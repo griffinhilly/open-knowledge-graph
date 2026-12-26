@@ -1,0 +1,831 @@
+{
+ "topic": "universal-themes-across-stories",
+ "learner": "self",
+ "understand": {
+  "what": "some subjects turn up in stories from many places and times: love, loss, home, growing up, death; a theme is what one story says about such a subject",
+  "same": "two stories can share the subject and say different or opposite things about it",
+  "claim": "the word universal is a claim; one can show a subject in the stories one has read, not in all the stories there are",
+  "own": "each telling has its own place, time and customs; they are part of what it says, not wrapping",
+  "ask": "so ask: what is shared? what is its own? how many stories have I looked at?"
+ },
+ "can": {
+  "pair": {
+   "claim": "recognize",
+   "does": "tells same subject from same theme"
+  },
+  "part": {
+   "claim": "recognize",
+   "does": "separates the shared concern from what belongs to this telling"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "cuts a claim about “all stories” down to what was looked at"
+  },
+  "carry": {
+   "claim": "produce",
+   "does": "carries a concern into another place and lets the place change it"
+  }
+ },
+ "errors": {
+  "picks-pair-s": {
+   "looks": "thinks they agree although they say opposite things or speak of different things",
+   "suggests": "they share a subject or a thing",
+   "next": "write one sentence for each plot; are the two sentences the same?"
+  },
+  "picks-pair-o": {
+   "looks": "sees a contradiction where the plots agree or never meet",
+   "suggests": "one ends well and the other badly, or they simply look different",
+   "next": "is it the same question that both answer?"
+  },
+  "picks-pair-n": {
+   "looks": "overlooks the subject that both share",
+   "suggests": "the people, things and places are so different",
+   "next": "leave out things and places: what is each plot about?"
+  },
+  "picks-part-c": {
+   "looks": "takes something that belongs to this telling for a concern of many",
+   "suggests": "it is the most striking part of the story",
+   "next": "could the sentence stand under a story from another place?"
+  },
+  "picks-part-f": {
+   "looks": "takes a common concern for a special feature of this telling",
+   "suggests": "it was found in this story, so it seems to belong to it",
+   "next": "leave out names and customs: is anything left?"
+  },
+  "picks-part-x": {
+   "looks": "thinks the summary does not carry it although it does",
+   "suggests": "it is not said in so many words",
+   "next": "point to the deed that shows it"
+  }
+ },
+ "jobs": [
+  "counterexample: a story that says the opposite about the same subject, in game same-subject-same-answer",
+  "find the error: card how-many-stories-is-all",
+  "new use: card carry-it-over"
+ ],
+ "left_out": {
+  "why tales are alike in many lands": "archetype-universal-pattern and comparative-mythology-patterns",
+  "whether all peoples share certain themes": "an open question for scholars; the page asks it and does not score it"
+ },
+ "sources": [
+  "Ovid, Metamorphoses, prose translation, Gutenberg 26073 (book 8 Philemon and Baucis, book 10 Orpheus)",
+  "Homeric Hymn to Demeter, tr. Evelyn-White, Gutenberg 348",
+  "Homer, Iliad book 24, tr. Butler, Gutenberg 2199",
+  "own spec: theme-identification-intro (twin: there topic, theme, event)"
+ ],
+ "lines": {
+  "pair": "two short plots: how do they stand to each other?",
+  "pair.s": "one sentence would fit both",
+  "pair.o": "what one shows, the other denies",
+  "pair.n": "they have a thing or a place in common, but no question",
+  "pair.w1": "What one gives comes back.",
+  "pair.w2": "What we hide can weigh more than what others think of it.",
+  "pair.w3": "Whoever has to be near an enemy finds a person.",
+  "pair.w4": "What one looks for far away was at home.",
+  "pair.w5": "Who wants too much can lose it all.",
+  "pair.w6": "What the old can do lives on in the young.",
+  "pair.w7": "Who will not grow old loses the others.",
+  "pair.w8": "Wits can do what strength cannot.",
+  "pair.w9": "Who has lied is not believed when it counts.",
+  "pair.w10": "Care goes back and forth between the ages.",
+  "pair.w11": "Is giving rewarded? One story says yes, the other says no.",
+  "pair.w12": "Should one speak? The two answer differently.",
+  "pair.w13": "Does need bring people together? Yes and no.",
+  "pair.w14": "Is it better to go or to stay? They disagree.",
+  "pair.w15": "May one break a rule in need? Each answers in its own way.",
+  "pair.w16": "What does one do with loss? One lets go, the other holds on.",
+  "pair.w17": "Do the small ones win? The two do not agree.",
+  "pair.w18": "Is it wrong to be curious? Here yes, there no.",
+  "pair.w19": "Can one still begin late in life? They answer differently.",
+  "pair.w20": "Does it pay to forgive? One hopes, the other warns.",
+  "pair.w21": "Both have a blanket. One is about asking, the other about pride.",
+  "pair.w22": "An island each time; one is about sharing, the other about waiting for a decision.",
+  "pair.w23": "Two captains, two worries.",
+  "pair.w24": "The snow is all that they share.",
+  "pair.w25": "Two kings, two questions.",
+  "pair.w26": "One is about greed, the other about handing on a skill.",
+  "pair.w27": "One is about peace between two people, one about patience.",
+  "pair.w28": "One is about unjust blame, the other about freedom and belonging.",
+  "pair.w29": "A bridge in both; trust here, farewell there.",
+  "pair.w30": "One is about justice, the other about memory.",
+  "part": "a story and a sentence about it: what does the sentence name?",
+  "part.c": "one could say it without the names, places and customs of this story",
+  "part.f": "it names a person, a custom, a place or a god of this story",
+  "part.x": "no line of the summary carries it",
+  "part.w1": "The fear of being left behind is known far beyond this tale.",
+  "part.w2": "These gods belong to this tale.",
+  "part.w3": "The summary says nothing of the kind.",
+  "part.w4": "Enemies who share a sorrow turn up in many stories.",
+  "part.w5": "The gesture belongs to the customs of this world.",
+  "part.w6": "Nothing is said about peace. In the poem the war goes on.",
+  "part.w7": "Parents in many stories feel so.",
+  "part.w8": "It is this goddess and her power.",
+  "part.w9": "Demeter does not forget. The summary shows the reverse.",
+  "part.w10": "One can say this of many other stories.",
+  "part.w11": "That is the rule in this very tale.",
+  "part.w12": "The summary does not say so.",
+  "part.w13": "That holds in many places without a well.",
+  "part.w14": "It is the custom of this town.",
+  "part.w15": "Nothing is said about a second well.",
+  "part.w16": "Stories of growing up are told in many places.",
+  "part.w17": "The rock is the test of this one island.",
+  "part.w18": "He turned back for his friend. Nobody says that he was weak.",
+  "part.w19": "Many stories show people who find each other in sorrow.",
+  "part.w20": "This law holds in the city of glass.",
+  "part.w21": "We hear nothing about that.",
+  "part.w22": "The thought fits stories without herds or bells.",
+  "part.w23": "It is a custom of these mountains.",
+  "part.w24": "The thief does not come up again.",
+  "part.w25": "One can find this in stories from many times.",
+  "part.w26": "That belongs to life on this station.",
+  "part.w27": "So far there is only a seed.",
+  "part.w28": "Many tales show the ages helping each other.",
+  "part.w29": "It is so at this market only.",
+  "part.w30": "Nothing is said about paying back."
+ },
+ "tasks": [
+  {
+   "id": "same-subject-same-answer",
+   "can": "pair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pair",
+    "groups": {
+     "s": "the same subject, and they say much the same about it",
+     "o": "the same subject, but they say the opposite",
+     "n": "they are about different subjects"
+    },
+    "items": [
+     {
+      "t": "A smith gives away his blanket, and a stranger pulls him out of the snow.\nA mouse shares her crumb, and a sparrow shows her the way.",
+      "g": "s",
+      "e": {
+       "o": "picks-pair-o",
+       "n": "picks-pair-n"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A queen hides her scar for years. When she shows it, nobody is shocked.\nA pilot hides his mistake. When he speaks, the others only nod.",
+      "g": "s",
+      "e": {
+       "o": "picks-pair-o",
+       "n": "picks-pair-n"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Two rivals are snowed in together and in the end share the soup.\nTwo enemy guards are locked in a tower and in the end teach each other songs.",
+      "g": "s",
+      "e": {
+       "o": "picks-pair-o",
+       "n": "picks-pair-n"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A boy leaves the island to find a treasure, and finds it under his own doorstep.\nA singer travels the world for the best song. It is the one her mother hummed.",
+      "g": "s",
+      "e": {
+       "o": "picks-pair-o",
+       "n": "picks-pair-n"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A town builds the highest tower, and it falls.\nA captain wants the fastest ship, and it is too light for the first storm.",
+      "g": "s",
+      "e": {
+       "o": "picks-pair-o",
+       "n": "picks-pair-n"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A grandson learns his grandfather’s trade when the old man can no longer hold the tools.\nA pupil turns the pages for the pianist whose hands have grown stiff, until she plays for him.",
+      "g": "s",
+      "e": {
+       "o": "picks-pair-o",
+       "n": "picks-pair-n"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "An old king asks the way to the well of youth, drinks, and knows nobody any more.\nA woman stops her clock at her finest hour, and the guests of that hour go home.",
+      "g": "s",
+      "e": {
+       "o": "picks-pair-o",
+       "n": "picks-pair-n"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A little tailor beats a giant with a trick.\nA girl gets past the locked gate by asking the guard about his roses.",
+      "g": "s",
+      "e": {
+       "o": "picks-pair-o",
+       "n": "picks-pair-n"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Nobody believes the shepherd, who has often lied, when the wolf comes.\nNobody opens for the messenger, who has often made jokes, when the dam breaks.",
+      "g": "s",
+      "e": {
+       "o": "picks-pair-o",
+       "n": "picks-pair-n"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A father carries his son across the river, and years later the son carries him.\nA teacher once read to a girl. Now the girl reads to her.",
+      "g": "s",
+      "e": {
+       "o": "picks-pair-o",
+       "n": "picks-pair-n"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A smith gives away his only blanket, and a stranger saves him.\nA miller gives away his grain, and nobody helps him when he is hungry.",
+      "g": "o",
+      "e": {
+       "s": "picks-pair-s",
+       "n": "picks-pair-n"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A queen tells her secret and is free.\nA gardener tells his secret and loses everything that he had.",
+      "g": "o",
+      "e": {
+       "s": "picks-pair-s",
+       "n": "picks-pair-n"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Two rivals are snowed in and become friends.\nTwo friends are snowed in and become enemies over the last candle.",
+      "g": "o",
+      "e": {
+       "s": "picks-pair-s",
+       "n": "picks-pair-n"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A boy leaves the island and finds his luck in the wide world.\nA boy leaves the island and finds that his luck was at home.",
+      "g": "o",
+      "e": {
+       "s": "picks-pair-s",
+       "n": "picks-pair-n"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A captain breaks the rule and saves the ship.\nA captain breaks the rule and loses the ship.",
+      "g": "o",
+      "e": {
+       "s": "picks-pair-s",
+       "n": "picks-pair-n"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A widow plants roses on the grave and learns to laugh again.\nA widow keeps the table laid for two, and time stands still for her.",
+      "g": "o",
+      "e": {
+       "s": "picks-pair-s",
+       "n": "picks-pair-n"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The youngest of three is laughed at and wins in the end.\nThe youngest of three is laughed at, tries it all the same and fails.",
+      "g": "o",
+      "e": {
+       "s": "picks-pair-s",
+       "n": "picks-pair-n"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A girl looks into the forbidden box and brings trouble on all.\nA girl looks into the forbidden box and finds the way to free her brothers.",
+      "g": "o",
+      "e": {
+       "s": "picks-pair-s",
+       "n": "picks-pair-n"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "An old man learns to read at eighty and writes to his sister.\nAn old man buys a violin at eighty and puts it away. “Too late,” he says.",
+      "g": "o",
+      "e": {
+       "s": "picks-pair-s",
+       "n": "picks-pair-n"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The town forgives the thief, and he becomes its baker.\nThe town forgives the thief, and by morning the silver is gone.",
+      "g": "o",
+      "e": {
+       "s": "picks-pair-s",
+       "n": "picks-pair-n"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A blanket is lost on a journey, and a boy learns to ask strangers for help.\nA blanket is so finely woven that its weaver grows vain.",
+      "g": "n",
+      "e": {
+       "s": "picks-pair-s",
+       "o": "picks-pair-o"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "On an island two brothers quarrel over their father’s land.\nOn an island a woman waits for the letter that tells her whether she may stay.",
+      "g": "n",
+      "e": {
+       "s": "picks-pair-s",
+       "o": "picks-pair-o"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A captain cannot forgive his son, though he misses him daily.\nA captain is afraid that the sea will one day be empty of fish.",
+      "g": "n",
+      "e": {
+       "s": "picks-pair-s",
+       "o": "picks-pair-o"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "In the snow a girl finds out who her real friends are.\nIn the snow an old man thinks of the work he never finished.",
+      "g": "n",
+      "e": {
+       "s": "picks-pair-s",
+       "o": "picks-pair-o"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A king wants to be loved, not feared, and does not know how to begin.\nA king has to choose between two languages for the schools of his country.",
+      "g": "n",
+      "e": {
+       "s": "picks-pair-s",
+       "o": "picks-pair-o"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A thief learns that stolen gold does not make him happy.\nA thief is proud of his craft and looks for a pupil.",
+      "g": "n",
+      "e": {
+       "s": "picks-pair-s",
+       "o": "picks-pair-o"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A garden is the only place where two sisters do not quarrel.\nA garden teaches a hasty man to wait.",
+      "g": "n",
+      "e": {
+       "s": "picks-pair-s",
+       "o": "picks-pair-o"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A wolf is hunted for what another wolf has done.\nA wolf cannot decide between the pack and the wide plain.",
+      "g": "n",
+      "e": {
+       "s": "picks-pair-s",
+       "o": "picks-pair-o"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A bridge is built, and two villages that have never spoken must learn to trust each other.\nA bridge is crossed by a man who will never come back to his old home.",
+      "g": "n",
+      "e": {
+       "s": "picks-pair-s",
+       "o": "picks-pair-o"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A song is stolen, and its singer fights for her name.\nA song reminds a soldier of how he was as a child.",
+      "g": "n",
+      "e": {
+       "s": "picks-pair-s",
+       "o": "picks-pair-o"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "shared-or-its-own",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "part",
+    "groups": {
+     "c": "a concern that many other stories share",
+     "f": "something that belongs to this telling",
+     "x": "something that the story does not say"
+    },
+    "items": [
+     {
+      "t": "Ovid, Rome: an old couple in Phrygia feed two strangers, the gods Jupiter and Mercury. They may wish for something, and wish to die in the same hour.\n“Two who love each other fear being left alone.”",
+      "g": "c",
+      "e": {
+       "f": "picks-part-f",
+       "x": "picks-part-x"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Ovid, Rome: an old couple in Phrygia feed two strangers, the gods Jupiter and Mercury. They may wish for something, and wish to die in the same hour.\n“Jupiter and Mercury are walking about in human shape.”",
+      "g": "f",
+      "e": {
+       "c": "picks-part-c",
+       "x": "picks-part-x"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Ovid, Rome: an old couple in Phrygia feed two strangers, the gods Jupiter and Mercury. They may wish for something, and wish to die in the same hour.\n“The gods punish the old couple.”",
+      "g": "x",
+      "e": {
+       "c": "picks-part-c",
+       "f": "picks-part-f"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Homer’s Iliad, Greece: old King Priam goes to his enemy Achilles, clasps his knees and asks for the body of his son. Both weep.\n“Grief joins even enemies.”",
+      "g": "c",
+      "e": {
+       "f": "picks-part-f",
+       "x": "picks-part-x"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Homer’s Iliad, Greece: old King Priam goes to his enemy Achilles, clasps his knees and asks for the body of his son. Both weep.\n“He clasps his knees, as one who begs does here.”",
+      "g": "f",
+      "e": {
+       "c": "picks-part-c",
+       "x": "picks-part-x"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Homer’s Iliad, Greece: old King Priam goes to his enemy Achilles, clasps his knees and asks for the body of his son. Both weep.\n“From now on the two peoples live in peace.”",
+      "g": "x",
+      "e": {
+       "c": "picks-part-c",
+       "f": "picks-part-f"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A Greek hymn: Demeter’s daughter is taken to the land of the dead. The mother lets nothing grow until she sees her again.\n“For one who has lost a child, the world is empty.”",
+      "g": "c",
+      "e": {
+       "f": "picks-part-f",
+       "x": "picks-part-x"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A Greek hymn: Demeter’s daughter is taken to the land of the dead. The mother lets nothing grow until she sees her again.\n“The goddess of grain stops the harvest.”",
+      "g": "f",
+      "e": {
+       "c": "picks-part-c",
+       "x": "picks-part-x"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A Greek hymn: Demeter’s daughter is taken to the land of the dead. The mother lets nothing grow until she sees her again.\n“It is best to forget what one has lost.”",
+      "g": "x",
+      "e": {
+       "c": "picks-part-c",
+       "f": "picks-part-f"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Ovid, Rome: Orpheus may lead his wife out of the land of the dead if he does not look back. On the way he worries, and he looks back.\n“Worry spoils what love has won.”",
+      "g": "c",
+      "e": {
+       "f": "picks-part-f",
+       "x": "picks-part-x"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Ovid, Rome: Orpheus may lead his wife out of the land of the dead if he does not look back. On the way he worries, and he looks back.\n“There is one condition: no look back until they are out.”",
+      "g": "f",
+      "e": {
+       "c": "picks-part-c",
+       "x": "picks-part-x"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Ovid, Rome: Orpheus may lead his wife out of the land of the dead if he does not look back. On the way he worries, and he looks back.\n“She had asked him to turn round.”",
+      "g": "x",
+      "e": {
+       "c": "picks-part-c",
+       "f": "picks-part-f"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Our own: in a desert town each family owns one hour of the well. Sahar gives her hour to the newcomers, and her own garden dries up.\n“Whoever helps others pays for it at times.”",
+      "g": "c",
+      "e": {
+       "f": "picks-part-f",
+       "x": "picks-part-x"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Our own: in a desert town each family owns one hour of the well. Sahar gives her hour to the newcomers, and her own garden dries up.\n“Water is counted in hours here.”",
+      "g": "f",
+      "e": {
+       "c": "picks-part-c",
+       "x": "picks-part-x"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Our own: in a desert town each family owns one hour of the well. Sahar gives her hour to the newcomers, and her own garden dries up.\n“The newcomers dig a well of their own.”",
+      "g": "x",
+      "e": {
+       "c": "picks-part-c",
+       "f": "picks-part-f"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Our own: on a whaling island a boy is a man once he has rowed round the rock. Nuno rows, turns back for a friend and has to wait a year.\n“Growing up can mean not coming first.”",
+      "g": "c",
+      "e": {
+       "f": "picks-part-f",
+       "x": "picks-part-x"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Our own: on a whaling island a boy is a man once he has rowed round the rock. Nuno rows, turns back for a friend and has to wait a year.\n“The rock decides who counts as a man.”",
+      "g": "f",
+      "e": {
+       "c": "picks-part-c",
+       "x": "picks-part-x"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Our own: on a whaling island a boy is a man once he has rowed round the rock. Nuno rows, turns back for a friend and has to wait a year.\n“Nuno was too weak for the row.”",
+      "g": "x",
+      "e": {
+       "c": "picks-part-c",
+       "f": "picks-part-f"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Our own: in a city of glass nobody may be sad outdoors. Two strangers weep in the same cellar and from then on meet there.\n“Shared sorrow is easier to bear than sorrow alone.”",
+      "g": "c",
+      "e": {
+       "f": "picks-part-f",
+       "x": "picks-part-x"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Our own: in a city of glass nobody may be sad outdoors. Two strangers weep in the same cellar and from then on meet there.\n“There is a law against being sad outdoors.”",
+      "g": "f",
+      "e": {
+       "c": "picks-part-c",
+       "x": "picks-part-x"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Our own: in a city of glass nobody may be sad outdoors. Two strangers weep in the same cellar and from then on meet there.\n“In the end the city drops the law.”",
+      "g": "x",
+      "e": {
+       "c": "picks-part-c",
+       "f": "picks-part-f"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Our own: in the mountains the bride brings a bell for the herd. Tilda brings none, for hers has been stolen, and the herd follows her voice.\n“What one can do counts for more than what one brings.”",
+      "g": "c",
+      "e": {
+       "f": "picks-part-f",
+       "x": "picks-part-x"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Our own: in the mountains the bride brings a bell for the herd. Tilda brings none, for hers has been stolen, and the herd follows her voice.\n“A bell is part of the wedding.”",
+      "g": "f",
+      "e": {
+       "c": "picks-part-c",
+       "x": "picks-part-x"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Our own: in the mountains the bride brings a bell for the herd. Tilda brings none, for hers has been stolen, and the herd follows her voice.\n“The thief is caught and says sorry.”",
+      "g": "x",
+      "e": {
+       "c": "picks-part-c",
+       "f": "picks-part-f"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Our own: on a space station two gardeners guard the last apple tree. When it dies, one of them finds that the other has kept a seed.\n“Even something very small is enough for hope.”",
+      "g": "c",
+      "e": {
+       "f": "picks-part-f",
+       "x": "picks-part-x"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Our own: on a space station two gardeners guard the last apple tree. When it dies, one of them finds that the other has kept a seed.\n“The last apple tree stands on a space station.”",
+      "g": "f",
+      "e": {
+       "c": "picks-part-c",
+       "x": "picks-part-x"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Our own: on a space station two gardeners guard the last apple tree. When it dies, one of them finds that the other has kept a seed.\n“The second tree bears better apples.”",
+      "g": "x",
+      "e": {
+       "c": "picks-part-c",
+       "f": "picks-part-f"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Our own: at the river market one pays with songs. Old Chidi has forgotten all of his, and a child lends him one.\n“The young can give something to the old.”",
+      "g": "c",
+      "e": {
+       "f": "picks-part-f",
+       "x": "picks-part-x"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Our own: at the river market one pays with songs. Old Chidi has forgotten all of his, and a child lends him one.\n“Whoever wants to buy something has to sing.”",
+      "g": "f",
+      "e": {
+       "c": "picks-part-c",
+       "x": "picks-part-x"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Our own: at the river market one pays with songs. Old Chidi has forgotten all of his, and a child lends him one.\n“The child wants two songs back.”",
+      "g": "x",
+      "e": {
+       "c": "picks-part-c",
+       "f": "picks-part-f"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-many-stories-is-all",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "“All peoples tell stories in which good wins.”",
+      "l": "three films, two fairy tales",
+      "h": "look for one story in which good does not win"
+     },
+     {
+      "c": "“Every culture believes that love is stronger than death.”",
+      "l": "Orpheus, who loses his wife a second time, and one love song",
+      "h": "does the first example fit at all?"
+     },
+     {
+      "c": "“Coming of age is the same everywhere: you leave home and find yourself.”",
+      "l": "four novels from two countries",
+      "h": "Nuno, who turns back for a friend and stays on his island"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the claim: {c} | what the speaker has read: {l}",
+   "ask": "count: how many stories, and from how many places? | find one that does not fit; hint: {h} | write the claim again so that it says no more than was looked at; begin with “In the stories that ...” | what would you have to read to be able to say more? | scholars disagree about whether there are themes of all people; write one good reason for each side",
+   "watch": [
+    {
+     "see": "you throw the claim away",
+     "means": "perhaps a smaller one is true",
+     "next": "cut it down: which stories, which places?"
+    },
+    {
+     "see": "your new claim says nothing any more",
+     "means": "you have cut too much",
+     "next": "name the likeness that you can show"
+    },
+    {
+     "see": "you say “all cultures” yourself",
+     "means": "it slips in easily",
+     "next": "put the number of stories in its place"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "carry-it-over",
+   "can": "carry",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "somebody comes home after a long time, and nobody knows him or her",
+      "p": "a fishing village; a space station"
+     },
+     {
+      "t": "the youngest is not believed",
+      "p": "a royal court; a repair shop"
+     },
+     {
+      "t": "two who are at odds have to share something",
+      "p": "a lighthouse; a night bus"
+     },
+     {
+      "t": "somebody has to let go of a thing he or she loves",
+      "p": "a farm in the mountains; a theater"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the concern: {t} | two places: {p}",
+   "ask": "write it as a short story of 100 words in the first place | write it again in the second place | let the place decide something: what does one eat, whom does one obey, what counts as a disgrace? | write one sentence under each: what does this story say about the concern? | are the two sentences the same? if so, change one story until it answers differently",
+   "watch": [
+    {
+     "see": "only the names have changed",
+     "means": "the place has done no work yet",
+     "next": "find a custom of the place that makes it harder or easier"
+    },
+    {
+     "see": "you use a real people and are not sure of its customs",
+     "means": "then you may be making them up",
+     "next": "take an invented place, or look it up first"
+    },
+    {
+     "see": "both stories have the same moral",
+     "means": "possible",
+     "next": "ask what an old and a young person there would say about it"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

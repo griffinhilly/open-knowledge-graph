@@ -1,0 +1,248 @@
+{
+ "title": "Climate zones",
+ "intro": "You are learning why some belts of the Earth are hot, some cold and some in between. You also learn what else changes the picture.",
+ "errors": {
+  "gives-the-latitude": {
+   "means": "You may have given the latitude itself as the height of the sun.",
+   "next": "Subtract the distance in degrees from 90."
+  },
+  "turns-the-direction": {
+   "means": "You may have gone the wrong way, up instead of down or down instead of up.",
+   "next": "Draw it: farther from the sun's spot means lower, and higher up means colder."
+  },
+  "thinks-the-sun-is-overhead-everywhere": {
+   "means": "You may think the noon sun stands straight above every town.",
+   "next": "Ask how far the town is from the one latitude under the sun."
+  },
+  "uses-the-wrong-day": {
+   "means": "You may have reckoned with the sun of another day.",
+   "next": "Ask where the spot under the sun is on this day."
+  },
+  "doubles-or-halves": {
+   "means": "Your answer is twice or half what it should be, so a step may have been done twice or left out.",
+   "next": "Put each step on its own line, and look for a 2 that the question does not give."
+  },
+  "counts-one-step-only": {
+   "means": "You may have counted one step when there are several.",
+   "next": "Multiply by the number of kilometers or degrees."
+  },
+  "forgets-the-rate": {
+   "means": "You may have used the bare number without the size of each step.",
+   "next": "Multiply each step by its size first."
+  },
+  "forgets-the-start": {
+   "means": "You may have given only the change, not the result.",
+   "next": "Write down what you begin with, then change it."
+  },
+  "counts-one-step-too-many": {
+   "means": "You may have gone one step too far.",
+   "next": "Count the steps again, one by one."
+  },
+  "loses-the-minus": {
+   "means": "You may have dropped a minus sign.",
+   "next": "Walk along a number line from one value to the other."
+  },
+  "adds-instead": {
+   "means": "You may have added, although the question asks for something else.",
+   "next": "Read what is asked, then pick the sum."
+  },
+  "takes-the-middle": {
+   "means": "You may have given an average where something else is asked.",
+   "next": "Ask whether the question wants a total, a gap or an average."
+  },
+  "leaves-one-part-out": {
+   "means": "You may have used only some of the numbers.",
+   "next": "Tick off each number as you use it."
+  },
+  "thinks-nothing-changes": {
+   "means": "You may think the share stays the same on a larger patch of ground.",
+   "next": "Share the same light over all the square meters."
+  },
+  "subtracts-instead": {
+   "means": "You may have subtracted where the light is shared out.",
+   "next": "Divide the light by the number of square meters."
+  },
+  "slips-a-place": {
+   "means": "A zero may have slipped, so the answer is ten times off.",
+   "next": "Count the zeros and estimate first."
+  },
+  "misses-the-main-cause": {
+   "means": "You may have picked a cause that plays a part but does less here.",
+   "next": "Ask how this place differs from one without the trait."
+  }
+ },
+ "tasks": {
+  "sun-height-and-more": {
+   "title": "Sun, height and rain",
+   "about": "This checks that you can work out sun height, temperature, distance and rainfall."
+  },
+  "what-makes-it-so": {
+   "title": "What makes it so?",
+   "about": "This checks that you can name the main cause of a climate."
+  },
+  "two-towns": {
+   "title": "Two towns",
+   "materials": "paper and a pencil; an atlas or a map website",
+   "setup": "Compare these two places:\n{n}",
+   "say": "1. Find both on the map. Note latitude, height and distance to the sea.\n2. Write three possible causes of the difference.\n3. Cross out each cause that is the same for both.\n4. See what is left. Compare:\n{a}\n5. Say how you would test it with a third town.\n6. Say where you would draw the border between the two climates, and how wide the line should be.",
+   "watch": [
+    {
+     "see": "If you name the distance to the sun:",
+     "means": "Both places are practically equally far from it.",
+     "next": "Compare how high the noon sun stands in each."
+    },
+    {
+     "see": "If you leave two causes standing:",
+     "means": "You may be right, since causes often work together.",
+     "next": "Ask which one you would miss more."
+    },
+    {
+     "see": "If your third town differs in one thing only:",
+     "means": "That makes a fair test.",
+     "next": "Say what you expect there, then look it up."
+    }
+   ],
+   "safety": "Use the map and paper only. Never look at the sun to find its height.",
+   "values": {
+    "Singapore, 1° north, 26 to 28 °C all year; Reykjavik, 64° north, 0 °C in January, 12 °C in July": "Singapore is 1° north, with 26 to 28 °C all year. Reykjavik is 64° north, with 0 °C in January and 12 °C in July.",
+    "Guayaquil, 2° south, 26 °C; Quito, 0°, 14 °C": "Guayaquil is 2° south and 26 °C. Quito is at 0° and 14 °C.",
+    "San Francisco, 38° north, July about 17 °C; St. Louis, 39° north, July 27 °C": "San Francisco is 38° north, with about 17 °C in July. St. Louis is 39° north, with 27 °C in July.",
+    "Cairo, 30° north, 2 cm of rain; New Orleans, 30° north, 160 cm of rain": "Cairo is 30° north and gets 2 cm of rain. New Orleans is 30° north and gets 160 cm.",
+    "Dublin, 53° north, January 5 °C; Irkutsk, 52° north, January −18 °C": "Dublin is 53° north, with 5 °C in January. Irkutsk is 52° north, with −18 °C in January.",
+    "latitude: both lie low and by the sea": "The cause is latitude, since both lie low and by the sea.",
+    "height: Quito lies 2,850 meters up": "The cause is height: Quito lies 2,850 meters up.",
+    "the sea: a cold current beside San Francisco": "The cause is the sea: a cold current runs beside San Francisco.",
+    "air: sinking dry air over Egypt, damp air from a warm sea over Louisiana": "The cause is moving air. Dry air sinks over Egypt, and damp air comes to Louisiana from a warm sea.",
+    "the sea: Dublin beside warm water, Irkutsk deep in Asia": "The cause is the sea: Dublin lies beside warm water, and Irkutsk deep inside Asia."
+   }
+  },
+  "break-the-belief": {
+   "title": "Break the belief",
+   "materials": "paper and a pencil; an atlas if you have one",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Find a case that breaks it. Look here:\n{t}\n2. Compare:\n{e}\n3. Write the sentence again so that it is true.\n4. Say why the false one is so easy to believe.",
+   "watch": [
+    {
+     "see": "If your place fits the sentence:",
+     "means": "You have shown that it can be true there.",
+     "next": "Look for a place or month where it is false."
+    },
+    {
+     "see": "If you back your case with a number:",
+     "means": "Numbers can settle such a matter.",
+     "next": "Name where the number comes from."
+    }
+   ],
+   "safety": "Use paper only. Never look at the sun.",
+   "values": {
+    "the Earth is 12,700 km thick, the sun 150 million km away": "The Earth is 12,700 km thick, and the sun is 150 million km away.",
+    "the difference is far too small; what counts is that the light comes straight down": "The difference is far too small. What counts is that the light comes straight down.",
+    "early January": "Think about early January.",
+    "then the Earth is nearest, and the north has winter; the tilt of the Earth makes the seasons": "Then the Earth is nearest to the sun, and the north has winter. The tilt of the Earth makes the seasons.",
+    "inner Antarctica, the Gobi in winter": "Think of inner Antarctica, or the Gobi desert in winter.",
+    "a desert is dry; it may be icy": "A desert is dry, and it may be icy.",
+    "Sudan, the coast of Peru": "Think of Sudan and the coast of Peru.",
+    "between the tropics there are also deserts and grasslands with a dry season": "Between the tropics there are also deserts, and grasslands with a dry season.",
+    "Winnipeg in January": "Think of Winnipeg in January.",
+    "the word means between hot and cold belts; winters there can reach −30 °C": "The word means between the hot and cold belts. Winters there can reach −30 °C."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How high does it stand there at noon, in degrees above the horizon? Tap one. Then tap the check mark.",
+  "num.i1.why": "Each degree away from the equator takes one degree off: 90 − 0 = 90.",
+  "num.i2": "How high does it stand there at noon, in degrees above the horizon? Tap one. Then tap the check mark.",
+  "num.i2.why": "Each degree away from the equator takes one degree off: 90 − 30 = 60.",
+  "num.i3": "How high does it stand there at noon, in degrees above the horizon? Tap one. Then tap the check mark.",
+  "num.i3.why": "Each degree away from the equator takes one degree off: 90 − 45 = 45.",
+  "num.i4": "How high does it stand there at noon, in degrees above the horizon? Tap one. Then tap the check mark.",
+  "num.i4.why": "Each degree away from the equator takes one degree off: 90 − 60 = 30.",
+  "num.i5": "How high does it stand there at noon, in degrees above the horizon? Tap one. Then tap the check mark.",
+  "num.i5.why": "Each degree away from the equator takes one degree off: 90 − 34 = 56.",
+  "num.i6": "How high does it stand in the town at noon? Tap one. Then tap the check mark.",
+  "num.i6.why": "The town is 21.5 degrees from the place under the sun: 90 − 21.5 = 68.5.",
+  "num.i7": "How high does it stand in the town at noon? Tap one. Then tap the check mark.",
+  "num.i7.why": "The town is 36.5 degrees from the place under the sun: 90 − 36.5 = 53.5.",
+  "num.i8": "How high does it stand in the town at noon? Tap one. Then tap the check mark.",
+  "num.i8.why": "The town is 6.5 degrees from the place under the sun: 90 − 6.5 = 83.5.",
+  "num.i9": "How high does it stand in the town at noon? Tap one. Then tap the check mark.",
+  "num.i9.why": "The town is 26.5 degrees from the place under the sun: 90 − 26.5 = 63.5.",
+  "num.i10": "What is the average there? Tap one. Then tap the check mark.",
+  "num.i10.why": "The height takes 6.5 × 2 = 13, and 26 − 13 = 13.",
+  "num.i11": "What is the average there? Tap one. Then tap the check mark.",
+  "num.i11.why": "The height takes 6.5 × 4 = 26, and 30 − 26 = 4.",
+  "num.i12": "What is the average there? Tap one. Then tap the check mark.",
+  "num.i12.why": "The height takes 6.5 × 3 = 19.5, and 20 − 19.5 = 0.5.",
+  "num.i13": "What is the average there? Tap one. Then tap the check mark.",
+  "num.i13.why": "The height takes 6.5 × 1 = 6.5, and 28 − 6.5 = 21.5.",
+  "num.i14": "By how many degrees does its year swing? Tap one. Then tap the check mark.",
+  "num.i14.why": "The swing is 24 − (−10) = 34 degrees.",
+  "num.i15": "By how many degrees does its year swing? Tap one. Then tap the check mark.",
+  "num.i15.why": "The swing is 17 − 12 = 5 degrees.",
+  "num.i16": "By how many degrees does its year swing? Tap one. Then tap the check mark.",
+  "num.i16.why": "The swing is 28 − 26 = 2 degrees.",
+  "num.i17": "By how many degrees does its year swing? Tap one. Then tap the check mark.",
+  "num.i17.why": "The swing is −2 − (−25) = 23 degrees.",
+  "num.i18": "How much does each square meter get now? Tap one. Then tap the check mark.",
+  "num.i18.why": "The share is 900 / 2 = 450, which is why a low sun warms less.",
+  "num.i19": "How much does each square meter get now? Tap one. Then tap the check mark.",
+  "num.i19.why": "The share is 900 / 3 = 300, which is why a low sun warms less.",
+  "num.i20": "How much does each square meter get now? Tap one. Then tap the check mark.",
+  "num.i20.why": "The share is 1,000 / 4 = 250, which is why a low sun warms less.",
+  "num.i21": "How much does each square meter get now? Tap one. Then tap the check mark.",
+  "num.i21.why": "The share is 800 / 5 = 160, which is why a low sun warms less.",
+  "num.i22": "How far apart are they? Tap one. Then tap the check mark.",
+  "num.i22.why": "The gap is 50 − 10 = 40 degrees, and 40 × 111 = 4,440 km.",
+  "num.i23": "How far apart are they? Tap one. Then tap the check mark.",
+  "num.i23.why": "The gap is 66.5 − 23.5 = 43 degrees, and 43 × 111 = 4,773 km.",
+  "num.i24": "How far apart are they? Tap one. Then tap the check mark.",
+  "num.i24.why": "The gap is 60 − 35 = 25 degrees, and 25 × 111 = 2,775 km.",
+  "num.i25": "How far apart are they? Tap one. Then tap the check mark.",
+  "num.i25.why": "The gap is 45 − 0 = 45 degrees, and 45 × 111 = 4,995 km.",
+  "num.i26": "How much falls in the year? Tap one. Then tap the check mark.",
+  "num.i26.why": "The sum is 2 + 3 + 40 + 55 = 100 cm, so this is no desert.",
+  "num.i27": "How much falls in the year? Tap one. Then tap the check mark.",
+  "num.i27.why": "The sum is 60 + 70 + 80 + 30 = 240 cm, so this is no desert.",
+  "num.i28": "How much falls in the year? Tap one. Then tap the check mark.",
+  "num.i28.why": "The sum is 0 + 1 + 0 + 3 = 4 cm, so this is a desert.",
+  "num.i29": "How much falls in the year? Tap one. Then tap the check mark.",
+  "num.i29.why": "The sum is 25 + 20 + 25 + 30 = 100 cm, so this is no desert.",
+  "cause": "What does most to explain this? Tap one. Then tap the check mark.",
+  "cause.r1": "Near the equator the noon sun is high all year.",
+  "cause.r2": "Far north, that end of the Earth is tilted toward the sun.",
+  "cause.r3": "Miami lies much farther south than Boston.",
+  "cause.r4": "The sun stays low there even in July.",
+  "cause.r5": "Light comes in low, and for months there is none at all.",
+  "cause.r6": "Day length and sun height barely change there.",
+  "cause.r7": "Going north, the sun stands lower.",
+  "cause.r8": "Southern Chile lies farther from the equator.",
+  "cause.r9": "Almost 6 km up it is about 35 degrees colder.",
+  "cause.r10": "Quito lies at 2,850 meters.",
+  "cause.r11": "Each belt farther up the slope is cooler.",
+  "cause.r12": "In an hour you climb through several belts of climate.",
+  "cause.r13": "Denver lies a mile higher.",
+  "cause.r14": "It cools fast as you go up.",
+  "cause.r15": "Most of Tibet lies above 4,000 meters.",
+  "cause.r16": "The summit is over 4,000 meters up.",
+  "cause.r17": "Cold water lies beside San Francisco, and land all around St. Louis.",
+  "cause.r18": "Warm water and west winds reach Ireland.",
+  "cause.r19": "The water around Dublin warms and cools slowly.",
+  "cause.r20": "Warm water flows up that coast.",
+  "cause.r21": "Winter wind comes off Asia there, and off water on the French coast.",
+  "cause.r22": "Water takes a long time to warm.",
+  "cause.r23": "Land changes temperature faster than water.",
+  "cause.r24": "A cold current runs along Peru.",
+  "cause.r25": "Air sinks there, so it warms and dries.",
+  "cause.r26": "Hot, damp air rises and cools.",
+  "cause.r27": "In both belts the air is sinking.",
+  "cause.r28": "The air rains out as it rises, then sinks dry on the far side.",
+  "cause.r29": "The far side of the range lies under sinking air.",
+  "cause.r30": "A belt of sinking air lies over it.",
+  "cause.r31": "The place where the air rises shifts.",
+  "cause.r32": "Damp air has lost its water on the way up the ranges.",
+  "cause.l": "The height of the sun and the length of the days.",
+  "cause.h": "Each kilometer upward is 6.5 degrees colder, on average.",
+  "cause.s": "Water warms and cools slowly, and currents bring warm or cold water.",
+  "cause.w": "Rising air cools and rains out, while sinking air warms and dries."
+ }
+}

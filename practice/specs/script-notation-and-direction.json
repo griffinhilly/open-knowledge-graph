@@ -1,0 +1,907 @@
+{
+ "topic": "script-notation-and-direction",
+ "learner": "self",
+ "understand": {
+  "two": "two texts: the script has what is spoken and the directions; the prompt book adds how it is really played",
+  "short": "the stage manager writes in signs: X means cross; DL means down left; numbers in the text go with arrows on a plan",
+  "key": "a key at the front of the book explains the signs, so that somebody else can take over",
+  "sides": "right and left are the actor’s own, facing the audience",
+  "paren": "a note in brackets is worth it when the words alone would be misread",
+  "play": "a direction has to be something that one can see or hear",
+  "room": "whatever actors can find for themselves may be left out"
+ },
+ "can": {
+  "signs": {
+   "claim": "transfer",
+   "does": "reads and writes the short signs of a prompt book"
+  },
+  "note": {
+   "claim": "explain",
+   "does": "judges directions in a script"
+  },
+  "book": {
+   "claim": "produce",
+   "does": "writes a move so that somebody else could take over"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "strikes out what one does not need"
+  }
+ },
+ "errors": {
+  "house-side": {
+   "looks": "turned right and left about",
+   "suggests": "reads the sides from the seats",
+   "next": "right is the actor’s right when facing the audience; the letter stays as it is"
+  },
+  "up-for-down": {
+   "looks": "turned up and down about",
+   "suggests": "mixes the two first letters",
+   "next": "U for up, the back; D for down, near the audience"
+  },
+  "wrong-sign": {
+   "looks": "took one sign for another",
+   "suggests": "X looks like crossing out, and ENT and EX are both short",
+   "next": "look at the key: X = cross, a walk across the stage"
+  },
+  "half-for-edge": {
+   "looks": "dropped or added a letter",
+   "suggests": "did not read each letter",
+   "next": "read the letters singly: C alone is the center"
+  },
+  "note-as-n": {
+   "looks": "chose “it tells what the words leave open” where it does not fit",
+   "suggests": "it is short and plain, so it may seem not to matter",
+   "next": "cover the brackets: does the line change?"
+  },
+  "note-as-d": {
+   "looks": "chose “it repeats what the words say” where it does not fit",
+   "suggests": "it is correct and can be played",
+   "next": "cover the brackets: is anything missing?"
+  },
+  "note-as-u": {
+   "looks": "chose “nobody can see or hear it” where it does not fit",
+   "suggests": "it tells something important, so it seems to be needed",
+   "next": "ask: what would a camera film?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-margin",
+   "can": "signs",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "margin",
+    "items": [
+     {
+      "id": "i1",
+      "show": "In the margin: MIA X UR",
+      "a": "Mia crosses to up right",
+      "no": {
+       "Mia crosses to up left": "house-side",
+       "Mia leaves by up right": "wrong-sign"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "In the margin: OTTO X UC",
+      "a": "Otto crosses to up center",
+      "no": {
+       "Otto crosses to down center": "up-for-down",
+       "Otto leaves by up center": "wrong-sign"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "In the margin: PIA X UL",
+      "a": "Pia crosses to up left",
+      "no": {
+       "Pia crosses to up right": "house-side",
+       "Pia crosses to down left": "up-for-down"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "In the margin: RAJ X R",
+      "a": "Raj crosses to right center",
+      "no": {
+       "Raj crosses to left center": "house-side",
+       "Raj leaves by right center": "wrong-sign"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "In the margin: UMA X C",
+      "a": "Uma crosses to center",
+      "no": {
+       "Uma leaves by center": "wrong-sign",
+       "Uma crosses to down center": "half-for-edge"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "In the margin: VITO X L",
+      "a": "Vito crosses to left center",
+      "no": {
+       "Vito crosses to right center": "house-side",
+       "Vito leaves by left center": "wrong-sign"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "In the margin: WES X DR",
+      "a": "Wes crosses to down right",
+      "no": {
+       "Wes crosses to down left": "house-side",
+       "Wes leaves by down right": "wrong-sign"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "In the margin: YARA X DC",
+      "a": "Yara crosses to down center",
+      "no": {
+       "Yara crosses to up center": "up-for-down",
+       "Yara leaves by down center": "wrong-sign"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "In the margin: ZOE X DL",
+      "a": "Zoe crosses to down left",
+      "no": {
+       "Zoe crosses to down right": "house-side",
+       "Zoe crosses to up left": "up-for-down"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "In the margin: MIA ENT UR",
+      "a": "Mia enters up right",
+      "no": {
+       "Mia enters up left": "house-side",
+       "Mia exits up right": "wrong-sign"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "In the margin: OTTO ENT UL",
+      "a": "Otto enters up left",
+      "no": {
+       "Otto enters up right": "house-side",
+       "Otto enters down left": "up-for-down"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "In the margin: PIA ENT R",
+      "a": "Pia enters right center",
+      "no": {
+       "Pia enters left center": "house-side",
+       "Pia exits right center": "wrong-sign"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In the margin: RAJ ENT L",
+      "a": "Raj enters left center",
+      "no": {
+       "Raj enters right center": "house-side",
+       "Raj exits left center": "wrong-sign"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "In the margin: UMA ENT DR",
+      "a": "Uma enters down right",
+      "no": {
+       "Uma enters down left": "house-side",
+       "Uma enters up right": "up-for-down"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In the margin: VITO ENT DL",
+      "a": "Vito enters down left",
+      "no": {
+       "Vito enters down right": "house-side",
+       "Vito enters up left": "up-for-down"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "In the margin: WES EX UR",
+      "a": "Wes exits up right",
+      "no": {
+       "Wes exits up left": "house-side",
+       "Wes enters up right": "wrong-sign"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "In the margin: YARA EX UL",
+      "a": "Yara exits up left",
+      "no": {
+       "Yara exits up right": "house-side",
+       "Yara exits down left": "up-for-down"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In the margin: ZOE EX R",
+      "a": "Zoe exits right center",
+      "no": {
+       "Zoe exits left center": "house-side",
+       "Zoe enters right center": "wrong-sign"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "In the margin: MIA EX L",
+      "a": "Mia exits left center",
+      "no": {
+       "Mia exits right center": "house-side",
+       "Mia enters left center": "wrong-sign"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In the margin: OTTO EX DR",
+      "a": "Otto exits down right",
+      "no": {
+       "Otto exits down left": "house-side",
+       "Otto exits up right": "up-for-down"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "In the margin: PIA EX DL",
+      "a": "Pia exits down left",
+      "no": {
+       "Pia exits down right": "house-side",
+       "Pia exits up left": "up-for-down"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Uma crosses to up right.",
+      "a": "UMA X UR",
+      "no": {
+       "UMA X UL": "house-side",
+       "UMA X DR": "up-for-down"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Vito crosses to up center.",
+      "a": "VITO X UC",
+      "no": {
+       "VITO X DC": "up-for-down",
+       "VITO EX UC": "wrong-sign"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Wes crosses to up left.",
+      "a": "WES X UL",
+      "no": {
+       "WES X UR": "house-side",
+       "WES X DL": "up-for-down"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Yara crosses to right center.",
+      "a": "YARA X R",
+      "no": {
+       "YARA X L": "house-side",
+       "YARA EX R": "wrong-sign"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Zoe crosses to center.",
+      "a": "ZOE X C",
+      "no": {
+       "ZOE EX C": "wrong-sign",
+       "ZOE X DC": "half-for-edge"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Mia crosses to left center.",
+      "a": "MIA X L",
+      "no": {
+       "MIA X R": "house-side",
+       "MIA EX L": "wrong-sign"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Otto crosses to down right.",
+      "a": "OTTO X DR",
+      "no": {
+       "OTTO X DL": "house-side",
+       "OTTO X UR": "up-for-down"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Pia crosses to down center.",
+      "a": "PIA X DC",
+      "no": {
+       "PIA X UC": "up-for-down",
+       "PIA EX DC": "wrong-sign"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Raj crosses to down left.",
+      "a": "RAJ X DL",
+      "no": {
+       "RAJ X DR": "house-side",
+       "RAJ X UL": "up-for-down"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Uma enters up right.",
+      "a": "UMA ENT UR",
+      "no": {
+       "UMA ENT UL": "house-side",
+       "UMA ENT DR": "up-for-down"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Vito enters up left.",
+      "a": "VITO ENT UL",
+      "no": {
+       "VITO ENT UR": "house-side",
+       "VITO EX UL": "wrong-sign"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Wes enters down right.",
+      "a": "WES ENT DR",
+      "no": {
+       "WES ENT DL": "house-side",
+       "WES ENT UR": "up-for-down"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Yara enters down left.",
+      "a": "YARA ENT DL",
+      "no": {
+       "YARA ENT DR": "house-side",
+       "YARA ENT UL": "up-for-down"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Zoe exits up right.",
+      "a": "ZOE EX UR",
+      "no": {
+       "ZOE EX UL": "house-side",
+       "ZOE ENT UR": "wrong-sign"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Mia exits up left.",
+      "a": "MIA EX UL",
+      "no": {
+       "MIA EX UR": "house-side",
+       "MIA EX DL": "up-for-down"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "Otto exits down right.",
+      "a": "OTTO EX DR",
+      "no": {
+       "OTTO EX DL": "house-side",
+       "OTTO EX UR": "up-for-down"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "Pia exits down left.",
+      "a": "PIA EX DL",
+      "no": {
+       "PIA EX DR": "house-side",
+       "PIA ENT DL": "wrong-sign"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "needed-double-or-unplayable",
+   "can": "note",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "note",
+    "groups": {
+     "n": "it tells what the words leave open",
+     "d": "it repeats what the words say",
+     "u": "nobody can see or hear it"
+    },
+    "items": [
+     {
+      "t": "OTTO: (to the dog) “You are under arrest.”",
+      "g": "n",
+      "e": {
+       "d": "note-as-d",
+       "u": "note-as-u"
+      }
+     },
+     {
+      "t": "PIA: (hiding the ring) “I have not found anything.”",
+      "g": "n",
+      "e": {
+       "d": "note-as-d",
+       "u": "note-as-u"
+      }
+     },
+     {
+      "t": "RAJ: “Nice hat.” (He is wearing the same one.)",
+      "g": "n",
+      "e": {
+       "d": "note-as-d",
+       "u": "note-as-u"
+      }
+     },
+     {
+      "t": "UMA: (whispering) “Fire.”",
+      "g": "n",
+      "e": {
+       "d": "note-as-d",
+       "u": "note-as-u"
+      }
+     },
+     {
+      "t": "VITO: “I will count to three.” (He falls asleep.)",
+      "g": "n",
+      "e": {
+       "d": "note-as-d",
+       "u": "note-as-u"
+      }
+     },
+     {
+      "t": "WES: (on the phone) “No, nobody is listening.”",
+      "g": "n",
+      "e": {
+       "d": "note-as-d",
+       "u": "note-as-u"
+      }
+     },
+     {
+      "t": "YARA: “Then goodbye.” (She does not move.)",
+      "g": "n",
+      "e": {
+       "d": "note-as-d",
+       "u": "note-as-u"
+      }
+     },
+     {
+      "t": "ZOE: (reading from her palm) “I have always loved poetry.”",
+      "g": "n",
+      "e": {
+       "d": "note-as-d",
+       "u": "note-as-u"
+      }
+     },
+     {
+      "t": "MIA: “Come in.” (Nobody comes.)",
+      "g": "n",
+      "e": {
+       "d": "note-as-d",
+       "u": "note-as-u"
+      }
+     },
+     {
+      "t": "OTTO: “Thank you, that is enough.” (She goes on pouring.)",
+      "g": "n",
+      "e": {
+       "d": "note-as-d",
+       "u": "note-as-u"
+      }
+     },
+     {
+      "t": "PIA: (in the voice of her aunt) “Elbows off the table!”",
+      "g": "n",
+      "e": {
+       "d": "note-as-d",
+       "u": "note-as-u"
+      }
+     },
+     {
+      "t": "RAJ: “What time is it?” (He asks for the time.)",
+      "g": "d",
+      "e": {
+       "n": "note-as-n",
+       "u": "note-as-u"
+      }
+     },
+     {
+      "t": "UMA: (angrily) “I hate you, get out, get out!”",
+      "g": "d",
+      "e": {
+       "n": "note-as-n",
+       "u": "note-as-u"
+      }
+     },
+     {
+      "t": "VITO: “No.” (It is his answer: no.)",
+      "g": "d",
+      "e": {
+       "n": "note-as-n",
+       "u": "note-as-u"
+      }
+     },
+     {
+      "t": "WES: (greeting them) “Good evening, everybody.”",
+      "g": "d",
+      "e": {
+       "n": "note-as-n",
+       "u": "note-as-u"
+      }
+     },
+     {
+      "t": "YARA: (in a hurry) “Quick, quick, we are late!”",
+      "g": "d",
+      "e": {
+       "n": "note-as-n",
+       "u": "note-as-u"
+      }
+     },
+     {
+      "t": "ZOE: (counting) “One, two, three, four.”",
+      "g": "d",
+      "e": {
+       "n": "note-as-n",
+       "u": "note-as-u"
+      }
+     },
+     {
+      "t": "MIA: (apologizing) “I am sorry, I beg your pardon.”",
+      "g": "d",
+      "e": {
+       "n": "note-as-n",
+       "u": "note-as-u"
+      }
+     },
+     {
+      "t": "OTTO: “Thank you so much.” (He thanks her.)",
+      "g": "d",
+      "e": {
+       "n": "note-as-n",
+       "u": "note-as-u"
+      }
+     },
+     {
+      "t": "PIA: “Help! Help!” (She calls for help.)",
+      "g": "d",
+      "e": {
+       "n": "note-as-n",
+       "u": "note-as-u"
+      }
+     },
+     {
+      "t": "RAJ: (happily) “This is the happiest day of my life!”",
+      "g": "d",
+      "e": {
+       "n": "note-as-n",
+       "u": "note-as-u"
+      }
+     },
+     {
+      "t": "UMA: “I will tell you a secret.” (She is going to tell one.)",
+      "g": "d",
+      "e": {
+       "n": "note-as-n",
+       "u": "note-as-u"
+      }
+     },
+     {
+      "t": "VITO: (who went to school in Rome) “Good morning.”",
+      "g": "u",
+      "e": {
+       "n": "note-as-n",
+       "d": "note-as-d"
+      }
+     },
+     {
+      "t": "WES: (like his grandfather a friend of tea) “Is there any tea?”",
+      "g": "u",
+      "e": {
+       "n": "note-as-n",
+       "d": "note-as-d"
+      }
+     },
+     {
+      "t": "YARA: (thinking of 1987) “Pass me the salt.”",
+      "g": "u",
+      "e": {
+       "n": "note-as-n",
+       "d": "note-as-d"
+      }
+     },
+     {
+      "t": "ZOE: “It is Tuesday.” (Tomorrow she will change her mind.)",
+      "g": "u",
+      "e": {
+       "n": "note-as-n",
+       "d": "note-as-d"
+      }
+     },
+     {
+      "t": "MIA: “I like the picture.” (It cost more than she knows.)",
+      "g": "u",
+      "e": {
+       "n": "note-as-n",
+       "d": "note-as-d"
+      }
+     },
+     {
+      "t": "OTTO: (here once before, in a dream) “Sit down.”",
+      "g": "u",
+      "e": {
+       "n": "note-as-n",
+       "d": "note-as-d"
+      }
+     },
+     {
+      "t": "PIA: “The door sticks.” (Her cousin repaired it last year.)",
+      "g": "u",
+      "e": {
+       "n": "note-as-n",
+       "d": "note-as-d"
+      }
+     },
+     {
+      "t": "RAJ: “All right.” (He would have been a good sailor.)",
+      "g": "u",
+      "e": {
+       "n": "note-as-n",
+       "d": "note-as-d"
+      }
+     },
+     {
+      "t": "UMA: (deep down a different person) “Two sugars, please.”",
+      "g": "u",
+      "e": {
+       "n": "note-as-n",
+       "d": "note-as-d"
+      }
+     },
+     {
+      "t": "VITO: “It has stopped raining.” (The smell reminds him of a town.)",
+      "g": "u",
+      "e": {
+       "n": "note-as-n",
+       "d": "note-as-d"
+      }
+     },
+     {
+      "t": "WES: “Is that your car?” (He does not know that it was his uncle’s.)",
+      "g": "u",
+      "e": {
+       "n": "note-as-n",
+       "d": "note-as-d"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-page-of-the-prompt-book",
+   "can": "book",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "“Who left the window open?” / “The cat.” / “We have no cat.”",
+      "m": "1 PIA X UL to the window, on “window”; 2 RAJ sits C, on “cat”; 3 PIA turns, looks at RAJ, after “no cat”"
+     },
+     {
+      "l": "“Is this seat taken?” / “By my umbrella.” / “Then I will hold it.”",
+      "m": "1 WES X DR to the bench, before the line; 2 YARA puts the umbrella on the bench, on “umbrella”; 3 WES takes it up and sits"
+     },
+     {
+      "l": "“They are coming!” / “Under the table!” / “There is no table.”",
+      "m": "1 MIA enters UR, on “coming”; 2 OTTO X C, on “table”; 3 both stop and look at the empty floor"
+     }
+    ]
+   },
+   "materials": "two sheets of paper, a pencil",
+   "setup": "three lines: {l}",
+   "ask": "write the lines on the right sheet with much room | on the left draw the stage from above, the house at the bottom | think of three moves; put a number into the line at the exact word | the same number stands beside a short note and on an arrow in the plan | one way: {m} | write a key: which signs do you use? | cover the lines: could somebody play the moves from your notes alone?",
+   "watch": [
+    {
+     "see": "the number stands at the word at which the move begins",
+     "means": "then it can be repeated each evening",
+     "next": "check if one of the moves begins too early"
+    },
+    {
+     "see": "right and left are as you see them on the paper",
+     "means": "with the house at the bottom, stage right is on the left of the sheet",
+     "next": "write R and L at the edge of the plan before you begin"
+    },
+    {
+     "see": "your note says why, not what",
+     "means": "a book like this keeps what is done",
+     "next": "cross out the feeling and leave the move"
+    },
+    {
+     "see": "somebody could not read a sign",
+     "means": "that is what the key is for",
+     "next": "add it to the key or write the word out"
+    }
+   ],
+   "safety": "on paper; whoever tries the moves out walks on a clear floor"
+  },
+  {
+   "id": "mend-an-overloaded-page",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "ZOE: (sadly, softly, with a sigh, thinking of the sea) “He is gone.” (She is sad.)",
+      "v": "ZOE: “He is gone.” (She folds his coat.)"
+     },
+     {
+      "t": "MIA: (loudly, happily, with sparkling eyes) “We won!” OTTO: (glad, but also a bit envious, since he always lost) “Great.”",
+      "v": "MIA: “We won!” OTTO: (turning over his own card) “Great.”"
+     },
+     {
+      "t": "VITO: (suspicious, since childhood) “Who are you?” UMA: (mysterious, like a cat in the night) “A friend.”",
+      "v": "VITO: “Who are you?” UMA: (keeping her glove on as she shakes his hand) “A friend.”"
+     },
+     {
+      "t": "(We hear that it is a stormy night and that the family used to be rich.) PIA: (cold) “Shut the window.”",
+      "v": "(Wind. On the wall, pale squares where pictures hung.) PIA: “Shut the window.”"
+     }
+    ]
+   },
+   "materials": "paper and two pencils of different colors",
+   "setup": "a page with too many notes: {t}",
+   "ask": "strike out what the words say already | strike out what nobody can see or hear | is there something important among the struck-out things? turn it into something one can see | one way: {v} | read both versions aloud | what did the first one take away from the actors?",
+   "watch": [
+    {
+     "see": "you turned a feeling into an act",
+     "means": "now the audience can find the feeling by itself",
+     "next": "ask: would another act tell another story?"
+    },
+    {
+     "see": "you struck out all of it, and now the line can be misread",
+     "means": "one short note is allowed",
+     "next": "put back the one that changes the line"
+    },
+    {
+     "see": "your act is as long as the old note",
+     "means": "an act, too, can be too much",
+     "next": "cut it to six words"
+    }
+   ],
+   "safety": "invented scenes; other endings and other acts are just as good"
+  }
+ ],
+ "left_out": {
+  "what a printed direction gives and leaves open": "stage-directions-and-performance-text has it",
+  "the view from the seats": "proscenium-staging-conventions has it"
+ },
+ "sources": [
+  "https://theatrecrafts.com/pages/home/topics/stage-management/blocking-notation/",
+  "https://human.libretexts.org/Bookshelves/Theater_and_Film/Technical_Theatre_Practicum_(Boltz)/01:_Chapters/1.10:_Blocking_Notation",
+  "https://lazybeescripts.co.uk/Publishing/StagePub/PlayDirections.aspx",
+  "https://en.wikipedia.org/wiki/Prompt_book",
+  "the signs ENT and EX: short forms made for the game, so the game gives its key"
+ ],
+ "lines": {
+  "margin.i1": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | what does it say?",
+  "margin.i1.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i2": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | what does it say?",
+  "margin.i2.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i3": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | what does it say?",
+  "margin.i3.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i4": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | what does it say?",
+  "margin.i4.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it. R or L alone means halfway back, at that side.",
+  "margin.i5": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | what does it say?",
+  "margin.i5.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i6": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | what does it say?",
+  "margin.i6.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it. R or L alone means halfway back, at that side.",
+  "margin.i7": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | what does it say?",
+  "margin.i7.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i8": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | what does it say?",
+  "margin.i8.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i9": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | what does it say?",
+  "margin.i9.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i10": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | what does it say?",
+  "margin.i10.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i11": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | what does it say?",
+  "margin.i11.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i12": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | what does it say?",
+  "margin.i12.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it. R or L alone means halfway back, at that side.",
+  "margin.i13": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | what does it say?",
+  "margin.i13.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it. R or L alone means halfway back, at that side.",
+  "margin.i14": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | what does it say?",
+  "margin.i14.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i15": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | what does it say?",
+  "margin.i15.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i16": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | what does it say?",
+  "margin.i16.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i17": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | what does it say?",
+  "margin.i17.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i18": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | what does it say?",
+  "margin.i18.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it. R or L alone means halfway back, at that side.",
+  "margin.i19": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | what does it say?",
+  "margin.i19.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it. R or L alone means halfway back, at that side.",
+  "margin.i20": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | what does it say?",
+  "margin.i20.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i21": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | what does it say?",
+  "margin.i21.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i22": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | how does the stage manager write it?",
+  "margin.i22.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i23": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | how does the stage manager write it?",
+  "margin.i23.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i24": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | how does the stage manager write it?",
+  "margin.i24.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i25": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | how does the stage manager write it?",
+  "margin.i25.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it. R or L alone means halfway back, at that side.",
+  "margin.i26": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | how does the stage manager write it?",
+  "margin.i26.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i27": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | how does the stage manager write it?",
+  "margin.i27.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it. R or L alone means halfway back, at that side.",
+  "margin.i28": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | how does the stage manager write it?",
+  "margin.i28.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i29": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | how does the stage manager write it?",
+  "margin.i29.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i30": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | how does the stage manager write it?",
+  "margin.i30.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i31": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | how does the stage manager write it?",
+  "margin.i31.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i32": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | how does the stage manager write it?",
+  "margin.i32.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i33": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | how does the stage manager write it?",
+  "margin.i33.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i34": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | how does the stage manager write it?",
+  "margin.i34.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i35": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | how does the stage manager write it?",
+  "margin.i35.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i36": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | how does the stage manager write it?",
+  "margin.i36.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i37": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | how does the stage manager write it?",
+  "margin.i37.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "margin.i38": "a stage manager writes the moves in the margin; key: X = cross, ENT = enter, EX = exit; R or L alone = halfway back, at that side | how does the stage manager write it?",
+  "margin.i38.why": "key: X = cross, ENT = enter, EX = exit; U = up, D = down, R = right, C = center, L = left | stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "note": "a line with a direction in brackets. what about the direction?",
+  "note.n": "without it one would play the line differently or miss something",
+  "note.d": "with or without it the line is played the same way",
+  "note.u": "it tells a thought, the past or a feeling with no act; the audience never gets it"
+ }
+}

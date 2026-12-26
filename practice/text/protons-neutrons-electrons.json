@@ -1,0 +1,246 @@
+{
+ "title": "Protons, neutrons, electrons",
+ "intro": "You are learning the three parts of an atom, and what each one decides.",
+ "errors": {
+  "gives-all-in-the-nucleus": {
+   "means": "You may have given the mass number, which counts protons too.",
+   "next": "Subtract the protons."
+  },
+  "copies-the-protons": {
+   "means": "You may have given the number of protons when something else was asked.",
+   "next": "Say which particle is asked for, then ask how the protons help you find it."
+  },
+  "adds-instead": {
+   "means": "You may have added when the sum goes the other way.",
+   "next": "Ask which parts make up the number you have."
+  },
+  "takes-off-the-electrons-too": {
+   "means": "You may have subtracted twice.",
+   "next": "Remember that electrons are not in the mass number."
+  },
+  "takes-half": {
+   "means": "You may have taken half, but protons and neutrons need not be equal.",
+   "next": "Subtract the protons from the mass number."
+  },
+  "turns-the-sign": {
+   "means": "You may have turned the sign around.",
+   "next": "Electrons are minus, so ask whether there is more plus or more minus."
+  },
+  "forgets-the-change": {
+   "means": "You may have given the neutral atom, although something was gained or lost.",
+   "next": "Count both kinds now."
+  },
+  "gives-the-change-only": {
+   "means": "You may have given only the change.",
+   "next": "Start with the protons and then change."
+  },
+  "doubles-or-halves": {
+   "means": "Your answer is twice or half what it should be, so a step may have been done twice or left out.",
+   "next": "Put each step on its own line, and look for a 2 that the question does not give."
+  },
+  "gives-one-atom-only": {
+   "means": "You may have given one atom when the difference is asked.",
+   "next": "Compare the two atoms."
+  },
+  "thinks-all-atoms-of-a-kind-are-equal": {
+   "means": "You may think all atoms of one element are alike.",
+   "next": "Ask what can differ when the protons do not."
+  },
+  "counts-the-electrons-too": {
+   "means": "You may have added the electrons to the mass.",
+   "next": "Count only what is in the nucleus."
+  },
+  "gives-one-part": {
+   "means": "You may have given only one kind of particle.",
+   "next": "Add protons and neutrons."
+  },
+  "thinks-neutral-means-none": {
+   "means": "You may think neutral means no electrons.",
+   "next": "Ask how many minus balance the plus."
+  },
+  "miscounts": {
+   "means": "Your count is off by one.",
+   "next": "Compare the plus and the minus again."
+  },
+  "slips-a-place": {
+   "means": "A zero may have slipped.",
+   "next": "Remember that 100 cm make 1 m."
+  },
+  "mixes-up-the-particles": {
+   "means": "You may have taken another particle.",
+   "next": "Ask which changed: the element, the charge or only the mass."
+  }
+ },
+ "tasks": {
+  "count-the-parts": {
+   "title": "Count the parts",
+   "about": "This checks that you can count protons, neutrons, electrons, charge and size."
+  },
+  "which-particle-is-it": {
+   "title": "Which particle?",
+   "about": "This checks that you can tell what each particle is responsible for."
+  },
+  "judge-the-model": {
+   "title": "Judge the model",
+   "materials": "paper and a pencil; dried beans of two kinds and some grains of rice if you like",
+   "setup": "A model of the atom:\n{m}.",
+   "say": "1. What does it show well?\n2. What does it show wrongly?\n3. Compare:\n{e}\n4. Change one thing so that it gets better.\n5. If the nucleus is a grape of 2 cm, how wide would the atom be? (About 400 meters.)\n6. Why do people go on using wrong models? Each one is good for something. What is this one good for?",
+   "watch": [
+    {
+     "see": "If you say that a model is either right or wrong:",
+     "means": "Each model shows one side.",
+     "next": "Write two lists: what it shows and what it hides."
+    },
+    {
+     "see": "If you want to draw the right size:",
+     "means": "It cannot be done on paper, since the nucleus would be too small to see.",
+     "next": "Say where the edge would be if the nucleus is a pencil dot."
+    },
+    {
+     "see": "If you ask what is between the nucleus and the electrons:",
+     "means": "Nothing made of atoms is there, and the cloud itself fills the room.",
+     "next": "Say what a drawing with only dots leaves out."
+    }
+   ],
+   "safety": "Keep beans and rice away from children under 3 or who mouth things, and do not put any in your nose or ears.",
+   "values": {
+    "beans in the middle of a plate, grains of rice around them": "beans in the middle of a plate, with grains of rice around them",
+    "good for counting; the size is wrong by thousands, and rice does not weigh 1,836 times less": "It is good for counting. The size is wrong by thousands, and rice does not weigh 1,836 times less.",
+    "electrons on neat rings, like planets": "electrons on neat rings, like planets",
+    "good for counting how many are farther out; but there are no paths": "It is good for counting how many are farther out, but there are no paths.",
+    "a fuzzy cloud with a dot in the middle": "a fuzzy cloud with a dot in the middle",
+    "good for where electrons are likely to be; one cannot count them": "It is good for showing where electrons are likely to be, but one cannot count them.",
+    "a pudding with raisins: plus stuff with minus bits in it": "a pudding with raisins, meaning plus stuff with minus bits in it",
+    "an old idea; experiments showed that all plus sits in a tiny middle": "It is an old idea. Experiments showed that all the plus sits in a tiny middle.",
+    "a pea in the middle of a stadium, a few grains of dust near the seats": "a pea in the middle of a stadium, with a few grains of dust near the seats",
+    "good for the emptiness; but the electrons are not little grains at fixed places": "It is good for showing the emptiness, but electrons are not little grains at fixed places."
+   }
+  },
+  "mend-the-atom-sentence": {
+   "title": "Mend the sentence",
+   "materials": "paper and a pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Find one atom that breaks it.\n2. Compare:\n{e}\n3. Mend the sentence.\n4. Make a small table for your atom: protons, neutrons, electrons, charge, mass number.",
+   "watch": [
+    {
+     "see": "If you know the exception at once:",
+     "means": "Make it part of the rule.",
+     "next": "Ask whether there is a second one."
+    },
+    {
+     "see": "If you mix up atomic number and mass number:",
+     "means": "The atomic number counts protons only.",
+     "next": "Say which of the two numbers is smaller."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "Every atom has protons, neutrons and electrons.": "Every atom has protons, neutrons and electrons.",
+    "All atoms of an element are exactly alike.": "All atoms of an element are exactly alike.",
+    "If an atom loses an electron it becomes another element.": "If an atom loses an electron it becomes another element.",
+    "An ion with a plus charge has gained protons.": "An ion with a plus charge has gained protons.",
+    "There are always as many neutrons as protons.": "There are always as many neutrons as protons.",
+    "ordinary hydrogen: 1 proton, 1 electron, no neutron": "Ordinary hydrogen has 1 proton, 1 electron and no neutron.",
+    "chlorine-35 and chlorine-37: 18 and 20 neutrons, both with 17 protons": "Chlorine-35 and chlorine-37 have 18 and 20 neutrons, and both have 17 protons.",
+    "sodium with 10 electrons is still sodium, with charge +1; only the protons count": "Sodium with 10 electrons is still sodium, with charge +1. Only the protons decide the element.",
+    "it has lost electrons; calcium 2+ has 20 protons and 18 electrons": "It has lost electrons: calcium 2+ has 20 protons and 18 electrons.",
+    "carbon-12 yes; gold has 79 protons and 118 neutrons": "Carbon-12 does, but gold has 79 protons and 118 neutrons."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How many neutrons does it have? Tap one. Then tap the check mark.",
+  "num.i1.why": "The mass number less the protons is 18 − 8 = 10.",
+  "num.i2": "How many neutrons does it have? Tap one. Then tap the check mark.",
+  "num.i2.why": "The mass number less the protons is 23 − 11 = 12.",
+  "num.i3": "How many neutrons does it have? Tap one. Then tap the check mark.",
+  "num.i3.why": "The mass number less the protons is 56 − 26 = 30.",
+  "num.i4": "How many neutrons does it have? Tap one. Then tap the check mark.",
+  "num.i4.why": "The mass number less the protons is 197 − 79 = 118.",
+  "num.i5": "How many electrons does it have now? Tap one. Then tap the check mark.",
+  "num.i5.why": "The sum is 20 − 2 = 18. The protons stay the same.",
+  "num.i6": "How many electrons does it have now? Tap one. Then tap the check mark.",
+  "num.i6.why": "The sum is 17 + 1 = 18. The protons stay the same.",
+  "num.i7": "How many electrons does it have now? Tap one. Then tap the check mark.",
+  "num.i7.why": "The sum is 13 − 3 = 10. The protons stay the same.",
+  "num.i8": "How many electrons does it have now? Tap one. Then tap the check mark.",
+  "num.i8.why": "The sum is 8 + 2 = 10. The protons stay the same.",
+  "num.i9": "What is its charge? Tap one. Then tap the check mark.",
+  "num.i9.why": "There are 12 plus and 10 minus, so 2 plus are left over. Neutrons do not count.",
+  "num.i10": "What is its charge? Tap one. Then tap the check mark.",
+  "num.i10.why": "There are 9 plus and 10 minus, so 1 minus is left over. Neutrons do not count.",
+  "num.i11": "What is its charge? Tap one. Then tap the check mark.",
+  "num.i11.why": "There are 3 plus and 2 minus, so 1 plus is left over. Neutrons do not count.",
+  "num.i12": "What is its charge? Tap one. Then tap the check mark.",
+  "num.i12.why": "There are 16 plus and 18 minus, so 2 minus are left over. Neutrons do not count.",
+  "num.i13": "How many more neutrons does the heavier one have? Tap one. Then tap the check mark.",
+  "num.i13.why": "The sum is 14 − 12 = 2. It is the same element, another isotope.",
+  "num.i14": "How many more neutrons does the heavier one have? Tap one. Then tap the check mark.",
+  "num.i14.why": "The sum is 238 − 235 = 3. It is the same element, another isotope.",
+  "num.i15": "How many more neutrons does the heavier one have? Tap one. Then tap the check mark.",
+  "num.i15.why": "The sum is 37 − 35 = 2. It is the same element, another isotope.",
+  "num.i16": "How many more neutrons does the heavier one have? Tap one. Then tap the check mark.",
+  "num.i16.why": "The sum is 26 − 24 = 2. It is the same element, another isotope.",
+  "num.i17": "What is its mass number? Tap one. Then tap the check mark.",
+  "num.i17.why": "The sum is 6 + 8 = 14. Electrons weigh next to nothing.",
+  "num.i18": "What is its mass number? Tap one. Then tap the check mark.",
+  "num.i18.why": "The sum is 1 + 0 = 1. Electrons weigh next to nothing.",
+  "num.i19": "What is its mass number? Tap one. Then tap the check mark.",
+  "num.i19.why": "The sum is 11 + 12 = 23. Electrons weigh next to nothing.",
+  "num.i20": "What is its mass number? Tap one. Then tap the check mark.",
+  "num.i20.why": "The sum is 2 + 2 = 4. Electrons weigh next to nothing.",
+  "num.i21": "How many electrons does a neutral atom of it have? Tap one. Then tap the check mark.",
+  "num.i21.why": "Neutral means as many minus as plus, so 13.",
+  "num.i22": "How many electrons does a neutral atom of it have? Tap one. Then tap the check mark.",
+  "num.i22.why": "Neutral means as many minus as plus, so 29.",
+  "num.i23": "How many electrons does a neutral atom of it have? Tap one. Then tap the check mark.",
+  "num.i23.why": "Neutral means as many minus as plus, so 47.",
+  "num.i24": "How many electrons does a neutral atom of it have? Tap one. Then tap the check mark.",
+  "num.i24.why": "Neutral means as many minus as plus, so 6.",
+  "num.i25": "How wide must the whole atom be? Tap one. Then tap the check mark.",
+  "num.i25.why": "The sum is 1 cm × 20,000 = 20,000 cm, which is 200 m.",
+  "num.i26": "How wide must the whole atom be? Tap one. Then tap the check mark.",
+  "num.i26.why": "The sum is 2 cm × 20,000 = 40,000 cm, which is 400 m.",
+  "num.i27": "How wide must the whole atom be? Tap one. Then tap the check mark.",
+  "num.i27.why": "The sum is 5 cm × 20,000 = 100,000 cm, which is 1,000 m.",
+  "num.i28": "How wide must the whole atom be? Tap one. Then tap the check mark.",
+  "num.i28.why": "The sum is 0.5 cm × 20,000 = 10,000 cm, which is 100 m.",
+  "change": "Which particle is behind it? Tap one. Then tap the check mark.",
+  "change.r1": "The number of protons decides the element.",
+  "change.r2": "The periodic table counts protons in order: hydrogen 1, helium 2.",
+  "change.r3": "An atom with 79 protons is gold.",
+  "change.r4": "Ordinary hydrogen has just one proton in its nucleus.",
+  "change.r5": "The proton's plus is as large as the electron's minus.",
+  "change.r6": "Equal signs push apart.",
+  "change.r7": "The element's name hangs on the number of protons.",
+  "change.r8": "Unlike signs pull, so protons hold the cloud.",
+  "change.r9": "Iron keeps its 26 protons wherever it is.",
+  "change.r10": "Becoming an ion leaves the nucleus alone.",
+  "change.r11": "No nucleus is without a proton.",
+  "change.r12": "Another neutron adds mass, but the element stays.",
+  "change.r13": "A neutron has mass and no charge, so it was found late.",
+  "change.r14": "Both kinds are hydrogen, and only the neutrons differ.",
+  "change.r15": "Neutrons pull at close range and push nothing away.",
+  "change.r16": "The two differ only in neutrons, 143 and 146.",
+  "change.r17": "A neutron is neutral.",
+  "change.r18": "Mass number minus protons gives the neutrons.",
+  "change.r19": "One more neutron only makes it heavier.",
+  "change.r20": "Heavy nuclei need more neutrons than protons.",
+  "change.r21": "Its hydrogen has a neutron, and the charge stays the same.",
+  "change.r22": "It is heavier than the proton by about one part in a thousand.",
+  "change.r23": "Electrons sit outside and are easily moved.",
+  "change.r24": "In metals some electrons are free to drift.",
+  "change.r25": "The chloride ion has one minus too many.",
+  "change.r26": "The cloud of electrons is wide and very light.",
+  "change.r27": "Losing one minus leaves sodium with a plus charge.",
+  "change.r28": "A shared pair of electrons makes a bond.",
+  "change.r29": "One can only say where electrons are likely to be.",
+  "change.r30": "Electrons weigh too little to count.",
+  "change.r31": "Other atoms meet the outside, where the electrons are.",
+  "change.r32": "Equal numbers of minus and plus cancel.",
+  "change.r33": "An electron is so light that about 1,836 match one proton.",
+  "change.p": "It is plus, and its number decides the element.",
+  "change.n": "It has no charge and changes only the mass.",
+  "change.e": "It is minus, very light and outside the nucleus."
+ }
+}

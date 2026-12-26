@@ -22,60 +22,92 @@ status: validated
 # Introduction Writing
 
 ## Core Idea
-An effective introduction accomplishes three tasks: it captures the reader's attention through a hook (an anecdote, a provocative question, a startling fact, or a vivid image), it provides enough context to make the thesis intelligible, and it presents a thesis statement that maps the argument ahead. The movement from hook to context to thesis should feel like a funnel — broad interest narrowing to a specific, arguable claim. The introduction also sets the tone and register for the entire essay, signaling to the reader what kind of intellectual experience to expect.
+An introduction brings your reader to your question and, in most school essays, to your claim. The opening raises a question that your claim answers. Then give only the background without which the claim cannot be understood. Reasons and examples wait for the body. You can write it first as a try, and again when you know what your essay says.
 
 ## How It's Best Learned
-Draft the introduction last, after the body paragraphs have clarified the actual argument. Write three different hooks for the same essay and evaluate which best fits the audience and purpose. Studying published introductions across genres reveals how professionals calibrate the funnel's width.
+1. Write your claim on a slip and keep it in sight.
+2. Write three openings: a scene, a number or fact, and a real question.
+3. Under each, write the question that it raises. Keep the one that your claim answers.
+4. Ask what a newcomer must know to understand the claim. Write only that.
+5. Write the claim.
+6. Take the opening away. If it fits another essay, it is too wide.
+7. When the body is finished, read the introduction again and mend its promises.
+8. Cover the body. Ask a partner, or yourself tomorrow, what the essay will show.
+
+If you are stuck, skip the introduction and begin with your first reason. Label invented scenes and numbers as invented. In a real essay, use true ones. You can do this alone or with any partner.
 
 ## Common Misconceptions
-- The introduction must be written first; experienced writers often draft it last because the argument clarifies during drafting.
-- A good hook is always dramatic or shocking; a well-framed question or a concise observation can be equally compelling when it genuinely connects to the thesis.
+- “You must write the introduction first.” Many people write it last, or write it twice.
+- “A good opening is dramatic.” It leads to your claim, and a small count can do that better than an explosion.
+- You may think “Begin wide: since the beginning of time ...” Such a sentence fits any essay and helps none.
+- “Give all the background you have found.” Give what the claim needs.
+- “The claim must be the last sentence of the first paragraph.” Often it is, but that is a custom, not a law.
 
 ## Questions
 
 ```yaml
-- question: "A student's introduction opens with a compelling anecdote about a California wildfire, provides three paragraphs of background on climate change, then ends with a thesis about Shakespeare's use of fire imagery in his tragedies. What is the primary structural problem?"
+- question: "Claim: “The night bus should stay.” Which opening leads to it?"
   type: multiple-choice
   options:
-    - "The context section is too long — introductions should have at most two sentences of background"
-    - "The hook does not connect logically to the thesis; it captures attention but misdirects it toward a topic the essay does not address"
-    - "The thesis should appear in the middle of the introduction, not at the end"
-    - "Personal anecdotes are inappropriate hooks for academic essays"
+    - "Since the beginning of time, people have traveled."
+    - "At 1:40 a.m., nine nurses wait on Mill Road."
+    - "The first motor buses had wheels of solid rubber."
+    - "In this essay I will write about the night bus."
   answer: 1
-  explanation: "The test for a hook is not 'is this dramatic?' but 'does this hook connect logically to my thesis?' A hook about wildfires and climate change primes the reader for an essay about environmental science, not Shakespearean tragedy. When the thesis arrives, the reader feels disoriented rather than prepared. The hook must make the thesis feel inevitable, not arbitrary."
+  explanation: "The scene raises the question of what these nurses would do without a bus. One opening fits any essay, one leads to history and one says nothing."
 
-- question: "Why do experienced writers often draft the introduction last, after writing the body paragraphs?"
+- question: "Claim: “Our school should drop the B week.” What does a stranger need first?"
   type: multiple-choice
   options:
-    - "The introduction is the shortest section and requires the least effort, so it can be done quickly at the end"
-    - "The argument clarifies during drafting — writing the body reveals what the actual thesis is, so the introduction can be precisely calibrated to that argument"
-    - "Context sections are independent of the argument and are easier to write once you are warmed up"
-    - "Hooks are unrelated to the essay's content and can be written at any point"
-  answer: 1
-  explanation: "Writers often begin with a thesis they think they have but discover a sharper, more specific claim by the time they finish the body. An introduction written first will frequently misrepresent the actual argument. Writing the body first clarifies what the essay actually argues, making it possible to write an introduction that sets up exactly that argument — and nothing else."
+    - "that more pupils come late in B weeks"
+    - "that timetables are printed on yellow paper"
+    - "that two timetables take turns, A and B"
+    - "that many schools are now being rebuilt"
+  answer: 2
+  explanation: "Without it the claim makes no sense. That pupils come late is a reason, so it belongs in the body."
 
-- question: "A hook that is dramatic, emotionally engaging, and captures the reader's attention in the opening lines will be effective in any essay."
-  type: true-false
-  answer: false
-  explanation: "A hook must connect logically to the thesis — it should create a question in the reader's mind that the essay will answer. A dramatic hook that is unrelated to the thesis misdirects the reader's attention rather than directing it. The best hooks feel, in retrospect, like they made the thesis unavoidable. Emotional engagement alone, without logical connection to the argument, produces an awkward pivot that weakens the introduction."
-
-- question: "Placing the thesis at or near the end of the introduction is a deliberate rhetorical choice: the end position carries the greatest emphasis and signals to the reader what to look for in the body."
+- question: "An opening can be exciting and still be wrong for the essay."
   type: true-false
   answer: true
-  explanation: "The funnel structure — hook to context to thesis — works because each step narrows toward the specific claim. Placing the thesis last means it is the final thing the reader encounters before entering the body, so it carries the most weight. A thesis buried midway through the introduction loses this emphasis and leaves the reader uncertain about what the essay will argue."
+  explanation: "If it raises a question that the essay does not answer, your reader waits for something that never comes."
 
-- question: "What is the purpose of the 'context' section in an introduction, and how do you determine how much context to include?"
+- question: "Every essay must have its claim in the last sentence of the first paragraph."
+  type: true-false
+  answer: false
+  explanation: "In many school essays it stands there, but other places work too. Ask your teacher what is expected."
+
+- question: "Claim: “The bike kitchen deserves a bigger room.” Write one opening and one sentence of background."
   type: short-answer
-  answer: "Context bridges the hook and the thesis by giving readers what they need to understand why the thesis matters. The amount depends entirely on what the reader must know before the thesis makes sense — for an essay about a specific novel, context might be two sentences naming the text and critical question; for a historical argument, it might be three sentences of background. Context is not a summary of everything you know; it is precisely calibrated to answer 'what does the reader need to follow my claim?'"
-  explanation: "The most common error is writing an over-long context section as a form of procrastination before the thesis — dumping everything the writer knows rather than selecting what the reader needs. This delays the thesis and signals that the writer hasn't identified what matters. The discipline of precise calibration is what separates effective introductions from bloated ones."
+  answer: "For example: “Last Tuesday, six people mended their bicycles on the sidewalk, in the rain. In the bike kitchen, neighbors repair bicycles together, free of charge.”"
+  explanation: "The scene raises a question, and the second sentence explains the name. Numbers and scenes in a real essay must be true."
 ```
 
 ## Explainer
 
-You already know how to develop a thesis statement and how to organize an essay's body. The introduction's job is to make both feel inevitable — to bring the reader from wherever they are to the point where your thesis lands with force. Think of the introduction as a funnel: it begins wide, capturing a general reader's interest, and narrows progressively until it delivers the specific, arguable claim that will drive everything that follows. Each sentence should move the reader one step closer to needing your argument.
+An introduction takes your reader from where they stand to your question. Usually it ends with your claim.
 
-The **hook** is the opening gambit. Its purpose is not to be entertaining — it is to create a question in the reader's mind that the essay will answer. An anecdote works when it concretizes something abstract; a statistic works when it reveals a gap between expectation and reality; a provocative question works when it genuinely has multiple plausible answers. The test is not "is this dramatic?" but "does this hook connect logically to my thesis?" A hook about deforestation statistics does not serve an essay about the rhetoric of climate policy — it might attract attention but it misdirects it. The best hooks feel, in retrospect, like they made the thesis unavoidable.
+Here is one built in steps, with invented facts. The claim is this: “Our school should drop the B week.”
 
-**Context** is the bridge between hook and thesis. Its length and depth depend on how much the reader needs to understand before the thesis makes sense. For an essay about a specific novel, the context might name the author, the text, and the critical question being addressed. For an essay about a historical event, it might provide three sentences of background. Context is not a summary of everything you know — it is precisely calibrated to answer the question "what does the reader need to follow my claim?" Over-long context sections delay the thesis and signal that the writer hasn't yet identified what matters.
+Step 1 is a wide try: “Time has always been important to people.” It fits any essay, so it goes out.
 
-The **thesis statement** should land at or near the end of the introduction. Its placement performs a function: everything before it is setup; the thesis is the payoff. A thesis buried in the middle of an introduction weakens the funnel effect and leaves the reader unsure what they're supposed to be looking for. The final sentence of an introduction often works best as the thesis because it is the position of greatest emphasis — the last thing the reader reads before entering the body. Notice also that the introduction sets the essay's **tone and register**: an academic argument uses a different vocabulary and level of formality than a personal essay or op-ed. The introduction is where that register is established, and the body must remain consistent with it.
+Step 2 is another try: “The first school bells were rung by hand.” Now your reader expects a history of bells, so it goes out too.
+
+Step 3 is an opening that leads there: “On Monday, a third of my class sat in the wrong room.” Your reader asks, “How can that happen?”
+
+Step 4 is the background: “We have two timetables that take turns, A and B.”
+
+Step 5 is the claim: “We should drop the B week.”
+
+Step 6 is to check what stays out. The count of late pupils does not belong here. It is a reason, so it comes in the body.
+
+Background answers “What is that?” Support answers “Why should I believe it?” If a sentence answers the second question, move it down.
+
+When your body is finished, read the introduction again. Writing often shows you what you really want to say. You may then need a new opening or a sharper claim.
+
+Other orders exist. Some texts begin with the claim, and some reach it late. School essays often want it at the end of the introduction. Ask your teacher what is expected.
+
+There is no fixed number of sentences. A long essay can take a longer way. A short one should reach its question quickly.
+
+An opening need not be dramatic. The test is whether it leads to your claim. A small count can do that better than an explosion.
+
+Read your first sentence and ask, “Could this begin an essay about something else?” If it could, it is too wide. Then look for a scene, a fact or a question that belongs to your subject alone.

@@ -22,41 +22,71 @@ status: validated
 # Periodization
 
 ## Core Idea
-Periodization is the practice of dividing the past into named segments — ancient, medieval, modern; pre-war, interwar, post-war — to make historical change legible. Every periodization scheme emphasizes certain changes as decisive turning points while obscuring continuities and the experiences of people for whom the boundary was less meaningful. Periodization is therefore a historiographical act with political and interpretive implications, not a neutral description of how time actually breaks. Scholars scrutinize periodization choices as windows into the assumptions of whoever drew the lines.
+Historians cut the past into pieces and give them names, and this is called periodization. People draw the lines, to answer a question. A good line has a reason: something really changes there. Other things go on across it, and in other places nobody notices it. So ask what changes, for whom, and who chose the name.
 
 ## How It's Best Learned
-Compare how the same century is periodized differently by European, East Asian, and African historiographies. Ask: whose experience defines the turning point? This makes visible the Eurocentrism often embedded in conventional period labels.
+1. Take a story that you know: your town, a sport or your own life.
+2. Write eight to ten dated facts on a strip.
+3. Ask one question and cut the strip into three parts.
+4. For each line, name one thing that changes and one that goes on.
+5. Ask another question and cut again.
+6. Lay the two cuts side by side and compare them. Which one explains more for its question?
+
+If you are stuck and cannot name a change at your line, move it or make it a wide band.
 
 ## Common Misconceptions
-- Periods are not objective features of the past; they are analytical constructs imposed by historians and always subject to revision.
-- 'The Middle Ages' is a meaningful category for European history but may be meaningless or misleading when applied globally.
+- “Periods are out there, one only has to find them.” People draw the lines, for a question.
+- “Then any line will do.” A line needs reasons, because something has to change there.
+- “A turning point turns everything.” After 1868, Japanese farmers still planted rice by hand.
+- “1500 is a border for the whole world.” Ask whose world.
+- “People in the Middle Ages knew that they lived in the middle.” The name was given later.
 
 ## Questions
 
 ```yaml
-- question: "A historian argues that 'the Middle Ages ended in 1453 with the fall of Constantinople.' This claim is best understood as which of the following?"
+- question: "You write about when families in one valley began to buy their bread. Where do you put the line?"
   type: multiple-choice
-  options: ["An objective fact recorded in the historical record", "An interpretive choice that foregrounds certain events and obscures others", "A consensus too well-established to question", "A description of a universal shift experienced across all cultures simultaneously"]
+  options:
+    - "Where a new king was crowned for the land"
+    - "Where bakeries opened in the valley"
+    - "At 1900, since it is round"
+    - "Where the next war began"
   answer: 1
-  explanation: "Choosing any specific date or event as a period boundary is an interpretive act. 1453 is meaningful in European political history but carries no particular significance for West African, Chinese, or pre-Columbian American history. All periodization choices foreground certain changes while obscuring continuities and the experiences of those for whom the boundary was less meaningful."
+  explanation: "A line should fit the question; kings, wars and round numbers do not change breakfast by themselves."
 
-- question: "The concept of 'the Middle Ages' is a useful and neutral organizing category for historians studying any part of the world."
+- question: "After 1066 French became the language of the English court, but villagers went on speaking English. So the same date can be a break for some and not for others."
   type: true-false
-  answer: false
-  explanation: "'The Middle Ages' was coined by European Renaissance scholars to describe the period between classical antiquity and their own era. It reflects European chronology and experience. Applying it globally imposes a Eurocentric framework that can distort the history of societies — in Africa, Asia, or the Americas — that experienced no equivalent transition and for whom the label carries no meaningful referent."
+  answer: true
+  explanation: "A line touches people differently; ask for whom it counts."
 
-- question: "What do a historian's periodization choices reveal about their assumptions?"
+- question: "A book divides Africa’s past into “before the Europeans”, “colonial” and “after”. What is the trouble with these lines? Suggest a better kind of line."
   type: short-answer
-  answer: "Periodization choices reveal which events or processes the historian treats as decisive turning points, whose experiences they consider historically representative, and which theoretical frameworks — national, civilizational, economic — they are working within."
-  explanation: "Since periods are analytical constructs rather than objective features of the past, the boundaries a historian draws reflect their interpretive priorities and intellectual context. Whose experience defines the turning point, which changes count as transformative, and which continuities are obscured — all of these are embedded in periodization decisions. Reading those choices critically is itself a form of historiographical analysis."
+  answer: "They make Europeans the center of the story and press thousands of years into one box. A better line comes from inside, such as about 1235, when the empire of Mali began."
+  explanation: "A good line fits the history that is told; one can still use the colonial dates for questions about colonies."
 ```
 
 ## Explainer
 
-When you open a history textbook and see chapters titled "Ancient World," "The Middle Ages," and "The Modern Era," you might assume these divisions simply reflect how time actually breaks — that there really was a moment when one era ended and another began. But periodization, the practice of dividing the past into named segments, is something historians do to the past, not something they discover in it. Every period boundary is a choice, and every choice involves prioritizing some changes over others while obscuring continuities that cut across the line.
+Try to cut your own life into three parts. Where would you make the two cuts? Would a friend cut in the same place?
 
-Consider the question of when "the medieval period" ended. Historians have proposed 1453 (the fall of Constantinople), 1492 (Columbus's voyage), 1517 (Luther's Reformation), and other dates. Each date makes sense depending on what you think was most transformative: the end of the Byzantine Empire, European contact with the Americas, or the fracture of Western Christianity. None of these dates carries meaning for a historian of the Mali Empire or Ming China, for whom the entire European framework of "medieval" is irrelevant. The very category "Middle Ages" was coined by Renaissance European scholars who saw themselves as reviving classical antiquity and imagined the intervening centuries as a dark interlude — it was never neutral, and it was always local.
+Periodization means cutting the past into named pieces. A line between pieces answers a question, so the question comes first. It might be one of these. Who ruled? What did people eat? How fast could news travel?
 
-This matters because the lines historians draw determine what gets foregrounded and what gets obscured. A periodization that treats 1789 (the French Revolution) as a decisive break emphasizes political transformation in Western Europe but may render invisible contemporaneous developments in Caribbean slave societies, Ottoman administrative structures, or Chinese dynastic cycles. Scholars working in postcolonial and global history have made challenging conventional period boundaries a central methodological project, asking the simple but powerful question: whose experience defines the turning point? When we encounter a period label, the productive question is not "when did this period start?" but "who decided it started there, and why?"
+Here is one line to test: the year 1868 in Japan. First, ask who governed. In that time the shogun, the military ruler, lost power. So the line is a break.
 
-Periodization is therefore an interpretive act with political and historiographical stakes, not a neutral administrative convenience. Choosing to periodize African history around internal developments rather than the dates of European colonization produces a fundamentally different account of African agency. This is why historians scrutinize periodization choices as windows into the assumptions of whoever drew the lines, and why proposing a new periodization — or challenging an existing one — is itself a scholarly argument, not merely an organizational preference.
+Second, ask how farmers worked. Rice was planted by hand before and after. So that goes on as before.
+
+Third, ask how people traveled. The first railroad opened in 1872, and lines grew for decades. That is a slow slope, not a sharp break.
+
+Fourth, look at Peru in 1868. This line did not touch it at all.
+
+So 1868 is a good line for the first question, about rulers. It is a poor one for the second, about farmers.
+
+Now ask for whom a date counts. In the United States, people often cut at 1776 and at 1865. For each date, ask what changed, and for whom.
+
+Names need care too. “Middle Ages” was made by people who came later. Words such as “golden” and “dark” judge a time.
+
+Lines can also come from inside a history. For Mali in West Africa, one such line is about 1235, when its empire began.
+
+This does not mean that anything goes. A good line must show what changes. Compare sources from before it and after it, from both sides.
+
+When you see a period name, ask: who cut here, and for which question?

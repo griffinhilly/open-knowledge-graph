@@ -1,0 +1,227 @@
+{
+ "title": "Scam messages and calls",
+ "intro": "You are learning what scams play on, how to check your own way, and what follows a slip.",
+ "errors": {
+  "trusts-the-look": {
+   "means": "You may trust a logo, name or voice because it looks and sounds right.",
+   "next": "Ask yourself: could somebody copy that?"
+  },
+  "hurries-along": {
+   "means": "You may do what the clock in the message says, for fear of losing something.",
+   "next": "Put the phone down for ten minutes."
+  },
+  "checks-inside-the-message": {
+   "means": "You may use the number or link that came with it, since it is right there.",
+   "next": "Ask yourself: who gave me this number?"
+  },
+  "sees-a-scam-in-all": {
+   "means": "You may take every message for a trap, to be on the safe side.",
+   "next": "Ask yourself: what does it want from me? Anything at all?"
+  },
+  "keeps-it-secret": {
+   "means": "You may want to keep quiet or blame the person, from shame or fear of trouble.",
+   "next": "Say one sentence to a grown-up: something odd happened online."
+  },
+  "one-more-try": {
+   "means": "You may go on talking or paying because it feels nearly solved.",
+   "next": "Stop there, since each payment calls for the next."
+  },
+  "took-it-for-scm-n": {
+   "means": "You may have seen nothing to do because it sounds friendly or usual.",
+   "next": "Ask yourself: does it want money, a code, a secret or a click?"
+  },
+  "took-it-for-scm-c": {
+   "means": "You may have wanted to check first because checking is a good habit.",
+   "next": "Ask yourself: is there still something to find out, or is it clear or done?"
+  },
+  "took-it-for-scm-s": {
+   "means": "You may have chosen to stop and report because it smells odd.",
+   "next": "Ask yourself: did it ask for something that no honest sender wants?"
+  },
+  "took-it-for-scm-a": {
+   "means": "You may have called for help at once because it sounds alarming.",
+   "next": "Ask yourself: has anything been given away or paid yet?"
+  }
+ },
+ "tasks": {
+  "what-now": {
+   "title": "What now?",
+   "about": "This checks that you can choose between nothing, your own check, stopping and quick help."
+  },
+  "who-is-really-there": {
+   "title": "Who is really there?",
+   "about": "This checks that you can find what a message plays on and the step that helps."
+  },
+  "your-own-way": {
+   "title": "Your own way to check",
+   "materials": "Paper and a pencil",
+   "setup": "An invented message: {msg}",
+   "say": "Write what it wants, by when and how.\nWhich feeling does it play on?\nWrite two ways to check that use nothing from the message.\nWho could you ask in the next five minutes?\nSuppose it is real. What do you lose by waiting an hour?\nCompare with this answer:\n{key}\nRewrite the message as an honest sender would write it.",
+   "watch": [
+    {
+     "see": "If your check uses the number from the message:",
+     "means": "Then you ask the sender about the sender.",
+     "next": "Find the number somewhere else."
+    },
+    {
+     "see": "If you wrote “scam, clear”:",
+     "means": "Maybe, but some are real.",
+     "next": "Write what would show it."
+    },
+    {
+     "see": "If you got a message like this yourself:",
+     "means": "Many people do.",
+     "next": "Do not answer. Show it to a grown-up."
+    }
+   ],
+   "safety": "Made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts.",
+   "values": {
+    "“Harbor Bank: card stopped! Confirm within 30 minutes: harborbank.card-help.example”": "“Harbor Bank: card stopped! Confirm within 30 minutes: harborbank.card-help.example”",
+    "fear and hurry; the number on the card, or the bank’s app; a real block can be lifted an hour later as well": "Fear and hurry.\nCheck with the number on the card, or in the bank’s app.\nA real block can be lifted an hour later as well.",
+    "“Hi Mom, new phone, please send $90 for the school trip, I will explain later”": "“Hi Mom, new phone, please send $90 for the school trip, I will explain later”",
+    "love and worry; call the old number, call the school; a trip can wait an hour": "Love and worry.\nCall the old number, or call the school.\nA trip can wait an hour.",
+    "joy and hurry; the maker’s own page, a friend; a prize that costs money is none": "Joy and hurry.\nCheck the maker’s own page, or ask a friend.\nA prize that costs money is none.",
+    "fear and injustice; open the game yourself; support page found on your own": "Fear and a feeling of injustice.\nOpen the game yourself.\nFind the support page on your own.",
+    "“Neighborhood group: found a gray cat, is it yours? I send a code, tell it to me so I know you are real”": "“Neighborhood group: found a gray cat, is it yours? I send a code, tell it to me so I know you are real”",
+    "hope; ask for a detail about the cat; the code opens an account and is never told": "Hope.\nAsk for a detail about the cat.\nThe code opens an account and is never told.",
+    "“You are among 5 winners of a Nimbo tablet! Pay $3 for shipping by 6 p.m.”": "“You are among 5 winners of a Nimbo tablet! Pay $3 for shipping by 6 p.m.”",
+    "“Star Quest team: your account will be deleted for cheating. Appeal here and sign in.”": "“Star Quest team: your account will be deleted for cheating. Appeal here and sign in.”"
+   }
+  },
+  "a-friend-calls-you": {
+   "title": "A friend calls you",
+   "materials": "Paper, a pencil and slips of paper",
+   "setup": "A friend tells you: {what}",
+   "say": "Write your first sentence to the friend. It must hold no blame.\nWrite each step on a slip and lay them in order. What is urgent?\nWho does each one: the friend, a grown-up or the owner of the account?\nWhat should be kept as proof?\nWhat do you say if the friend wants to tell nobody?\nCompare with this answer:\n{key}\nRead your first sentence aloud. Would you go on talking to this person?",
+   "watch": [
+    {
+     "see": "If your first sentence begins with “Why did you”:",
+     "means": "It sounds like blame.",
+     "next": "Begin with “Good that you told me.”"
+    },
+    {
+     "see": "If the friend wants you to promise silence:",
+     "means": "This is too large for two.",
+     "next": "Say: I will go with you to tell someone."
+    },
+    {
+     "see": "If something like this has happened to you:",
+     "means": "It happens to careful people too.",
+     "next": "Tell a grown-up you trust now. It is not your fault."
+    }
+   ],
+   "safety": "Made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts.\nIf you clicked, typed a password or paid: that happens to careful people too, and it is not your fault.\nTell a grown-up you trust at once. If the first one does not help, tell another.\nThe owner of the account changes the password on the real site and everywhere the same or a similar one was used, and turns on a second step.\nA card or bank number: a grown-up calls the number on the back of the card at once.\nA file was opened: a grown-up updates the security program and lets it search the device.\nA picture, a threat, sexual talk or somebody who wants to meet: it is never your fault, also when you answered, sent something or paid. You may still tell and get help.\nWhat you can do alone: send nothing more, pay nothing, do not go to meet them. Report the account to the site, then block it. Keep your profile and the messages. Do not copy the picture or send it on.\nWith an adult you trust: tell one right away. If the first one does not help, tell another.\nIn the US: report.cybertip.org or 1-800-843-5678, day and night. No adult to turn to: gethelp@ncmec.org.\nFree help to take pictures down without uploading them: takeitdown.ncmec.org.\nA person is hurting you, at home or elsewhere: call Childhelp, 1-800-422-4453, or text GO to that number. A shared device can show what was looked at.\nThoughts of dying or of hurting yourself: call or text 988, day or night.\n911 if there is danger now.",
+   "values": {
+    "tell a grown-up; new password for the mail first, then the game, on the real pages; turn on a second step; sign out all devices": "Tell a grown-up.\nNew password for the mail first, then the game, on the real pages.\nTurn on a second step and sign out all devices.",
+    "grown-up at once; call the card company, number on the back, ask for the money back; keep cards and receipt; report": "A grown-up at once.\nCall the card company on the number on the back and ask for the money back.\nKeep cards and receipt, and report it.",
+    "grown-up; report the payment in the app and ask to have it reversed; keep the chat; report the seller to the market site": "Tell a grown-up.\nReport the payment in the app and ask to have it reversed.\nKeep the chat.\nReport the seller to the market site.",
+    "“I typed my password on a page that looked like the game. I use it for my mail too.”": "“I typed my password on a page that looked like the game. I use it for my mail too.”",
+    "“I bought two gift cards for a man and sent him the numbers. $100.”": "“I bought two gift cards for a man and sent him the numbers. $100.”",
+    "“Somebody has a picture of me and says he will show it to all if I do not pay.”": "“Somebody has a picture of me and says he will show it to all if I do not pay.”",
+    "“A man was in our computer for half an hour, to repair it.”": "“A man was in our computer for half an hour, to repair it.”",
+    "“I paid $30 by app for a used controller, and the seller is gone.”": "“I paid $30 by app for a used controller, and the seller is gone.”",
+    "no payment, no more answers; keep the account and the messages; nobody copies the picture or sends it on; tell a grown-up now, who reports to the site, to the police and at report.cybertip.org; it is not the friend’s fault": "No payment and no more answers.\nKeep the account and the messages. Nobody copies the picture or sends it on.\nTell a grown-up now. They report it to the site, to the police and at report.cybertip.org.\nIt is not the friend’s fault.",
+    "off the net; grown-up at once; update the security program and let it search; new passwords from another device, second step on; a grown-up looks at the bank account and calls the bank if anything is odd": "Go off the net and tell a grown-up at once.\nUpdate the security program and let it search.\nMake new passwords from another device and turn on a second step.\nA grown-up looks at the bank account and calls the bank if anything is odd."
+   }
+  }
+ },
+ "lines": {
+  "scm.n": "It wants nothing risky from you.",
+  "scm.c": "Real ones look the same.",
+  "scm.s": "No honest sender asks for this.",
+  "scm.a": "Quick steps can still save much.",
+  "scm.r1": "It only reminds you.",
+  "scm.r2": "You started it yourself.",
+  "scm.r3": "It can be seen by the whole team, and nothing is asked.",
+  "scm.r4": "You both know of it.",
+  "scm.r5": "Public news on a page you opened.",
+  "scm.r6": "Just a dog.",
+  "scm.r7": "It wants nothing but a tap.",
+  "scm.r8": "Information for all.",
+  "scm.r9": "Look into the shop’s own page.",
+  "scm.r10": "Call the old number.",
+  "scm.r11": "Open the game yourself and look there.",
+  "scm.r12": "Ask at school tomorrow.",
+  "scm.r13": "Find the survey on the city’s own page.",
+  "scm.r14": "A grown-up calls the number on the card.",
+  "scm.r15": "Call the school with the number you have.",
+  "scm.r16": "A grown-up agrees on a public place, or not at all.",
+  "scm.r17": "No office takes gift cards.",
+  "scm.r18": "The code opens your own account.",
+  "scm.r19": "Nobody needs your password for that.",
+  "scm.r20": "It may be stolen money, and you would be part of it.",
+  "scm.r21": "Secrets plus money. Send nothing and tell a grown-up now.",
+  "scm.r22": "A stranger at your keyboard.",
+  "scm.r23": "A real prize costs nothing.",
+  "scm.r24": "No honest scout asks for that. Send nothing and tell a grown-up now.",
+  "scm.r25": "Tell a grown-up now. Change it on the real one, and wherever it was the same.",
+  "scm.r26": "Call the card company at once, keep card and receipt.",
+  "scm.r27": "Off the net and off the machine now. A grown-up helps.",
+  "scm.r28": "Report it in the app and to the bank now.",
+  "scm.r29": "No payment. Keep the messages and tell a grown-up now, who reports it at report.cybertip.org or 1-800-843-5678. It is not the friend’s fault.",
+  "scm.r30": "They changed it. Tell a grown-up now, and use the real site’s help.",
+  "scm.r31": "Call the number on the back of the card.",
+  "scm.r32": "Disconnect, update the security program, let it search.",
+  "scm": "What fits here? Tap one. Then tap the check mark.",
+  "who.i1": "What do you do first? Tap one. Then tap the check mark.",
+  "who.i1.why": "Voices can be copied from a short video.",
+  "who.i2": "What is it good for? Tap one. Then tap the check mark.",
+  "who.i2.why": "Whoever does not know it is not one of you.",
+  "who.i3": "Why does calling back not help? Tap one. Then tap the check mark.",
+  "who.i3.why": "Take the number from the card.",
+  "who.i4": "What does that prove? Tap one. Then tap the check mark.",
+  "who.i4.why": "Such data leaks or can be read online.",
+  "who.i5": "What does that tell you? Tap one. Then tap the check mark.",
+  "who.i5.why": "Programs write clean text for anybody.",
+  "who.i6": "What is the clock for? Tap one. Then tap the check mark.",
+  "who.i6.why": "Ten minutes of quiet cost you nothing.",
+  "who.i7": "What is this? Tap one. Then tap the check mark.",
+  "who.i7.why": "It asks for nothing risky, and you know the date.",
+  "who.i8": "How do you check it? Tap one. Then tap the check mark.",
+  "who.i8.why": "If it is real, you will find it there as well.",
+  "who.i9": "What comes after the $50? Tap one. Then tap the check mark.",
+  "who.i9.why": "Who pays is asked again.",
+  "who.i10": "What is likely with the $500? Tap one. Then tap the check mark.",
+  "who.i10.why": "A grown-up looks into the real account, not at a picture.",
+  "who.i11": "What is a wise answer? Tap one. Then tap the check mark.",
+  "who.i11.why": "The first payment can vanish later.",
+  "who.i12": "What may have happened to him? Tap one. Then tap the check mark.",
+  "who.i12.why": "Ask him in person.",
+  "who.i13": "What gives it away? Tap one. Then tap the check mark.",
+  "who.i13.why": "Jobs pay you, not the other way.",
+  "who.i14": "What do you do? Tap one. Then tap the check mark.",
+  "who.i14.why": "With these, somebody can pretend to be you.",
+  "who.i15": "What is the trick? Tap one. Then tap the check mark.",
+  "who.i15.why": "Nobody doubles money for strangers.",
+  "who.i16": "What is it? Tap one. Then tap the check mark.",
+  "who.i16.why": "Close the browser; if it will not close, restart; do not call.",
+  "who.i17": "What does he get with it? Tap one. Then tap the check mark.",
+  "who.i17.why": "Strangers never get control of a device.",
+  "who.i18": "What will the code do? Tap one. Then tap the check mark.",
+  "who.i18.why": "The friend’s account was probably taken the same way.",
+  "who.i19": "What is a calm next step? Tap one. Then tap the check mark.",
+  "who.i19.why": "A click alone is often harmless; telling is still good.",
+  "who.i20": "What would help more? Tap one. Then tap the check mark.",
+  "who.i20.why": "Who is scolded tells nothing next time.",
+  "who.i21": "What is the danger in that? Tap one. Then tap the check mark.",
+  "who.i21.why": "Scams catch people who are tired, busy or worried, clever ones as well.",
+  "who.i22": "What do they share? Tap one. Then tap the check mark.",
+  "who.i22.why": "Look for the pattern, not for the costume.",
+  "who.i23": "What is a fair judgment? Tap one. Then tap the check mark.",
+  "who.i23.why": "Not every request is a trap, and not every one is worth your data.",
+  "who.i24": "What does the real office do? Tap one. Then tap the check mark.",
+  "who.i24.why": "She finds the office’s number herself.",
+  "who.i25": "What is odd? Tap one. Then tap the check mark.",
+  "who.i25.why": "Pay at the machine or in the city’s own app.",
+  "who.i26": "What do you tell her? Tap one. Then tap the check mark.",
+  "who.i26.why": "Two weeks of kindness can be part of the plan. It is not Ella’s fault. She tells a grown-up now, who reports it at report.cybertip.org or 1-800-843-5678.",
+  "who.i27": "What can you do right now? Tap one. Then tap the check mark.",
+  "who.i27.why": "Then call the number on the back of the card together.",
+  "who.i28": "What is that good for? Tap one. Then tap the check mark.",
+  "who.i28.why": "Texts can be forwarded to 7726, reports go to ReportFraud.ftc.gov.",
+  "who.i29": "Who might that be? Tap one. Then tap the check mark.",
+  "who.i29.why": "Lists of people who once paid are sold.",
+  "who.i30": "Which one covers the most cases? Tap one. Then tap the check mark.",
+  "who.i30.why": "It works for calls, texts, mails and chats alike."
+ }
+}

@@ -1,0 +1,225 @@
+{
+  "title": "Marriage, gifts and families",
+  "intro": "You are learning how gifts, work and rules can tie two families when two grown-ups choose to marry.",
+  "errors": {
+    "direction-mixed-up": {
+      "means": "All four words belong to weddings, and they differ in who gives and who gets.",
+      "next": "Draw an arrow: from whom, and to whom?"
+    },
+    "work-is-not-goods": {
+      "means": "Work and gifts can both honor a family, so one can seem to be the other.",
+      "next": "Ask whether something is handed over, or something is done."
+    },
+    "family-or-the-wife-herself": {
+      "means": "The wife and her parents are on the same side, so what goes to each can blur.",
+      "next": "Ask who may spend it, or who gets it."
+    },
+    "gift-means-sale": {
+      "means": "A gift that goes with a marriage can look like a payment that makes somebody owned.",
+      "next": "Ask what she keeps: her name, her family, her rights."
+    },
+    "in-for-out": {
+      "means": "The words inside and outside, endo and exo, are easy to swap.",
+      "next": "Ask whether the partner is a member of the same group. Exo means out, endo means in."
+    },
+    "rule-says-more-than-it-does": {
+      "means": "A rule can seem to tell about love, numbers or feelings, when it only names groups.",
+      "next": "Read the rule again, word by word."
+    },
+    "one-for-all": {
+      "means": "One family’s way is easy to take for everybody’s.",
+      "next": "Ask who says this, and who says otherwise."
+    },
+    "custom-excuses-force": {
+      "means": "When something is called a custom, it can seem that nobody may object.",
+      "next": "Ask whether both are grown up, both said yes and both could say no."
+    }
+  },
+  "tasks": {
+    "which-way-does-it-go": {
+      "title": "Which way does it go?",
+      "about": "This checks whether you can tell bridewealth, dowry, bride service and dower apart."
+    },
+    "whom-does-the-rule-allow": {
+      "title": "What does the rule allow?",
+      "about": "This checks whether you can apply a marriage rule and see what does not follow."
+    },
+    "a-map-of-four-clans": {
+      "title": "Map of four clans",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "Four made-up clans live on {place}. All who marry are grown up and want it.",
+      "say": "Draw the four clans as circles. A clan is a group of relatives.\nWrite one rule, “marry outside your clan,” and one of your own.\nDraw six marriages over two generations as lines.\nAt each line, write which gift or work went along, and which way.\nNow this happens:\n{event}\nWho can ask whom for help, along which lines?\nOne person wants to marry against the rule. Write what they say, what the grandmother says, and how it ends without force.\nWhat would the map not show a stranger?",
+      "watch": [
+        {
+          "see": "If all your lines run between two clans only:",
+          "means": "The other clans stand alone in need.",
+          "next": "Add one line and say what it changes."
+        },
+        {
+          "see": "If only the men decide in your story:",
+          "means": "It was told that way for a long time.",
+          "next": "Let two women plan one of the marriages."
+        },
+        {
+          "see": "If the grandmother is just strict:",
+          "means": "She has reasons.",
+          "next": "Give her the best one."
+        },
+        {
+          "see": "If somebody in your story is forced:",
+          "means": "Forcing somebody to marry does harm, and here both have to want it.",
+          "next": "Write a way in which the no is heard."
+        }
+      ],
+      "values": {
+        "an island with one spring": "an island with one spring",
+        "two sides of a mountain": "the two sides of a mountain",
+        "a river with a ferry": "a river with a ferry",
+        "the edge of a desert": "the edge of a desert",
+        "the spring runs dry in the north": "The spring runs dry in the north.",
+        "the pass is closed by snow": "Snow closes the pass.",
+        "two clans quarrel about the ferry": "Two clans quarrel about the ferry.",
+        "a herd is lost in a storm": "A herd is lost in a storm."
+      }
+    },
+    "the-travel-writer": {
+      "title": "The travel writer",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "A made-up travel writer visits the made-up land of Orra and notes:\n“{note}”",
+      "say": "Underline each word that judges, and each that says “all.”\nWrite what the writer may really have seen, in two plain sentences.\nWrite three questions the writer should have asked, and of whom. Do not forget the bride.\nWrite the note again so a woman from there could say, “Yes, so it is with us.”\nOne hint:\n{hint}\nWhat could be a real point of criticism, and who there might make it?",
+      "watch": [
+        {
+          "see": "If your new note praises everything:",
+          "means": "That is the other half of the mistake.",
+          "next": "Add one voice that finds it hard."
+        },
+        {
+          "see": "If your questions go only to the oldest man:",
+          "means": "He sees only a part.",
+          "next": "Ask the bride, her brother and somebody who said no."
+        },
+        {
+          "see": "If you write “in their culture” again and again:",
+          "means": "Those words hide who does what.",
+          "next": "Write “the family that I met.”"
+        },
+        {
+          "see": "If the custom would mean force or child marriage for somebody:",
+          "means": "Both do harm, and calling it a custom does not excuse it.",
+          "next": "Write who can be asked for help. If this is planned for you or a friend, do not wait, even if no date is set. It is not your fault. Tell a grown-up you trust. If your own family plans it, choose somebody outside the family, such as a teacher, a nurse or a doctor. Tell them before any trip where it might happen. In the US, call 911 if there is danger now. The Childhelp hotline, a line in the US, is 1-800-422-4453: call day or night, or text GO to that number. It gives advice and does not take reports. You do not need proof. In another country, call the emergency number there if there is danger now."
+        }
+      ],
+      "values": {
+        "In Orra men buy their wives with cows": "In Orra men buy their wives with cows.",
+        "In Orra a daughter costs her parents a fortune": "In Orra a daughter costs her parents a fortune.",
+        "In Orra the poor bridegroom has to toil for his in-laws for two years": "In Orra the poor bridegroom has to toil for his in-laws for two years.",
+        "In Orra nobody knows love, for they marry by rules": "In Orra nobody knows love, for they marry by rules.",
+        "what do the cows go for, and what does the wife keep?": "What do the cows go for, and what does the wife keep?",
+        "which law or which people there work against demands for a dowry?": "Which law or which people there work against demands for a dowry?",
+        "what do both sides learn in this time?": "What do both sides learn in this time?",
+        "which rules, written or not, hold where you live?": "Which rules, written or not, hold where you live?"
+      }
+    }
+  },
+  "lines": {
+    "gift": "Two grown-ups marry because both want to. What is this gift or task called? Tap one. Then tap the check mark.",
+    "gift.b": "bridewealth",
+    "gift.d": "dowry",
+    "gift.s": "bride service",
+    "gift.m": "dower",
+    "gift.r1": "This is bridewealth, because it goes from his side to her family.",
+    "gift.r2": "This is bridewealth, shared among many, so two families are tied.",
+    "gift.r3": "This is bridewealth, a small gift that passes from his house to hers.",
+    "gift.r4": "This is bridewealth, a greeting from his side that her family receives.",
+    "gift.r5": "This is bridewealth, paid to her parents, with visits that keep the tie.",
+    "gift.r6": "This is bridewealth, so what came from his side goes back.",
+    "gift.r7": "This is bridewealth, moving on from house to house toward the wife’s side.",
+    "gift.r8": "This is bridewealth, paid as money now, with the same direction.",
+    "gift.r9": "This is dowry, which comes from her own family with her.",
+    "gift.r10": "This is dowry, her share of her family’s goods given early.",
+    "gift.r11": "This is dowry, which comes from her own house and goes with her.",
+    "gift.r12": "This is dowry, given into the marriage by her side.",
+    "gift.r13": "This is dowry, which falls on her parents to provide.",
+    "gift.r14": "This is dowry, which was hers from her own family.",
+    "gift.r15": "This is dowry, with which her side equips the couple.",
+    "gift.r16": "This is dowry, and India, for example, has banned such demands since 1961.",
+    "gift.r17": "This is bride service, his time and skill given to her family.",
+    "gift.r18": "This is bride service, work done for her family.",
+    "gift.r19": "This is bride service, where his labor takes the place of goods.",
+    "gift.r20": "This is bride service, since he joins their work for years.",
+    "gift.r21": "This is bride service, and the time of work lets them know him.",
+    "gift.r22": "This is bride service, years of work for her father in the old story.",
+    "gift.r23": "This is bride service, since a summer of work is what he gives.",
+    "gift.r24": "This is bride service, since carrying water was work for her parents.",
+    "gift.r25": "This is dower, which belongs to the wife alone.",
+    "gift.r26": "This is dower, promised to her as her safety.",
+    "gift.r27": "This is dower, which she may decide about on her own.",
+    "gift.r28": "This is dower, since mahr is owed to the wife.",
+    "gift.r29": "This is dower, promised from him to her for later.",
+    "gift.r30": "This is dower, and what she asks for herself can be many things.",
+    "gift.r31": "This is dower, so her family has no right to it.",
+    "gift.r32": "This is dower, meant to keep her safe without him.",
+    "rule.i1.why": "Tavi is Bear by the mother, so only Mela, who is Pine, is outside the clan.",
+    "rule.i2.why": "Kesi is Pine by the mother, and so is Bram. Odo is Salt and Rafi is Bear.",
+    "rule.i3.why": "Joran is Heron by the mother, so only Tia, who is Salt, is outside the clan.",
+    "rule.i4.why": "The child goes by its mother. Mira is Salt, so the child is Salt too.",
+    "rule.i5.why": "Arno is Heron by the father, so only Suri, who is Pine, is outside the clan.",
+    "rule.i6.why": "By the mother they are Pine and Salt. By the father they are Salt and Pine.",
+    "rule.i7.why": "Ulf is Pine by the father, so only Tia, who is Bear, is outside the clan.",
+    "rule.i8.why": "They are inside one group and outside another at the same time.",
+    "rule.i9.why": "The coast is outside the valley, though whether the rule is fair is another question.",
+    "rule.i10.why": "Marrying inside a group is endogamy, even without a written rule.",
+    "rule.i11.why": "A rule about groups says nothing about feelings.",
+    "rule.i12.why": "What one has bought one may sell, and nobody may do that with a person.",
+    "rule.i13.why": "One can reject the word “sale” and still see the pressure.",
+    "rule.i14.why": "People inside one custom differ, so ask several of them.",
+    "rule.i15.why": "Marriage under 18 violates human rights, custom or not. If this happens to you or a friend, do not wait. Tell a teacher, a nurse or a doctor now. In the US, call 911 in danger, or Childhelp at 1-800-422-4453.",
+    "rule.i16.why": "She could have said no, which sets an arranged marriage apart from a forced one.",
+    "rule.i17.why": "Many writers told it as if only men acted, though women choose and refuse.",
+    "rule.i18.why": "In-laws are people whom one may ask for help.",
+    "rule.i19.why": "Such rules are older than any science of genes, and the reasons are argued about.",
+    "rule.i20.why": "The son’s mother is from clan B as well, so the rule points to B once more.",
+    "rule.i21.why": "First a wife came from B to A, and now one goes from A to B.",
+    "rule.i22.why": "The yes of both comes first, and the gift may come along.",
+    "rule.i23.why": "Many families in many lands now find their own way.",
+    "rule.i24.why": "It is no real dowry, but the direction is the same, from her side.",
+    "rule.i25.why": "What a wife may do differs much among peoples that give cattle.",
+    "rule.i26.why": "The time of work is a time of testing for both of them.",
+    "rule.i27.why": "A custom is a frame that people fill in different ways.",
+    "rule.i28.why": "A small group that marries only inside runs short of partners who are not close kin.",
+    "rule.i29.why": "Outside the clan is still inside the valley.",
+    "rule.i30.why": "Those who live inside a custom can put it together anew.",
+    "rule.i31.why": "Giving, receiving and giving back is a tie in itself.",
+    "rule.i1": "Whom does the rule allow? Tap one. Then tap the check mark.",
+    "rule.i2": "Whom does the rule not allow? Tap one. Then tap the check mark.",
+    "rule.i3": "Whom does the rule allow? Tap one. Then tap the check mark.",
+    "rule.i4": "To which clan does their child belong? Tap one. Then tap the check mark.",
+    "rule.i5": "Whom does the rule allow? Tap one. Then tap the check mark.",
+    "rule.i6": "Does it matter whether clans go by the mother or by the father? Tap one. Then tap the check mark.",
+    "rule.i7": "Whom does the rule allow? Tap one. Then tap the check mark.",
+    "rule.i8": "What does the rule say? Tap one. Then tap the check mark.",
+    "rule.i9": "What does the rule say? Tap one. Then tap the check mark.",
+    "rule.i10": "Which pattern is that? Tap one. Then tap the check mark.",
+    "rule.i11": "What does this rule not tell you? Tap one. Then tap the check mark.",
+    "rule.i12": "What would show that this is wrong? Tap one. Then tap the check mark.",
+    "rule.i13": "What does her sentence show? Tap one. Then tap the check mark.",
+    "rule.i14": "How do both sentences fit together? Tap one. Then tap the check mark.",
+    "rule.i15": "What holds here? Tap one. Then tap the check mark.",
+    "rule.i16": "What makes this different from force? Tap one. Then tap the check mark.",
+    "rule.i17": "Which picture does she put right? Tap one. Then tap the check mark.",
+    "rule.i18": "What does the tie help with? Tap one. Then tap the check mark.",
+    "rule.i19": "What else do many scholars name? Tap one. Then tap the check mark.",
+    "rule.i20": "From which clan does the son’s wife come? Tap one. Then tap the check mark.",
+    "rule.i21": "What has happened between the clans? Tap one. Then tap the check mark.",
+    "rule.i22": "What does the law show? Tap one. Then tap the check mark.",
+    "rule.i23": "What does the scene show? Tap one. Then tap the check mark.",
+    "rule.i24": "Which of the four words comes closest? Tap one. Then tap the check mark.",
+    "rule.i25": "What is missing? Tap one. Then tap the check mark.",
+    "rule.i26": "What did the time do for her, too? Tap one. Then tap the check mark.",
+    "rule.i27": "What do you write? Tap one. Then tap the check mark.",
+    "rule.i28": "What trouble may come? Tap one. Then tap the check mark.",
+    "rule.i29": "Where do the partners come from? Tap one. Then tap the check mark.",
+    "rule.i30": "What does this show? Tap one. Then tap the check mark.",
+    "rule.i31": "What do the gifts do, if nobody gets richer? Tap one. Then tap the check mark."
+  }
+}

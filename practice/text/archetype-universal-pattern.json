@@ -116,7 +116,7 @@
   }
  },
  "lines": {
-  "why": "Stories from different places are alike. What does this speaker say about the cause?",
+  "why": "Stories from different places are alike. What does this speaker say about the cause? Tap one. Then tap the check mark.",
   "why.d": "The line describes; it does not say why.",
   "why.j": "The cause is inside every person from birth; this is Jung’s idea.",
   "why.t": "The cause is contact: somebody carried the story.",
@@ -157,7 +157,7 @@
   "why.w34": "An experience that everybody has had.",
   "why.w35": "Living together is the cause.",
   "why.w36": "The same danger in many places.",
-  "slip": "Is the step in this argument fair? If not, what is wrong with it?",
+  "slip": "Is the step in this argument fair? If not, what is wrong with it? Tap one. Then tap the check mark.",
   "slip.f": "The speaker concludes no more than was looked at.",
   "slip.c": "Cases that do not fit are left out or were never looked at.",
   "slip.n": "Whatever you bring, the speaker has an answer; so it says nothing.",

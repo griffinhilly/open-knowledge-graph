@@ -1,0 +1,1271 @@
+{
+ "topic": "health-insurance-basics",
+ "learner": "self",
+ "understand": {
+  "premium": "premium: the price for being covered, each month, ill or not",
+  "deductible": "deductible: what the patient pays first in a year before the plan pays for most care",
+  "share": "copay: a set sum for a visit; coinsurance: a share in percent, after the deductible",
+  "cap": "out-of-pocket maximum: the most a patient pays in a year for covered care in the network; the premium does not count in (healthcare.gov)",
+  "net": "network: the doctors and hospitals that have a price agreed with the plan",
+  "year": "compare plans by the whole year: twelve premiums plus the patient’s part",
+  "help": "US: no insurance is common and nobody’s shame; children can be signed up for Medicaid or CHIP at any time of the year if the family qualifies; health centers charge by income; an emergency room must check and treat an emergency whatever somebody can pay; hospitals have forms for help with bills (healthcare.gov, CMS, CFPB)",
+  "first": "feeling very ill comes before any question of money: tell a grown-up; in an emergency call 911"
+ },
+ "can": {
+  "word": {
+   "claim": "recognize",
+   "does": "tells which part of a plan is meant"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out what the patient pays"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds the slip about plans, bills and help"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "compares two plans over three kinds of year"
+  }
+ },
+ "errors": {
+  "skips-the-deductible": {
+   "looks": "takes the percent from the whole bill",
+   "suggests": "the percent sign stands out",
+   "next": "what does the patient pay first?"
+  },
+  "stops-at-the-deductible": {
+   "looks": "stops at the deductible",
+   "suggests": "one step of two",
+   "next": "what share of the rest does the patient pay?"
+  },
+  "ignores-the-cap": {
+   "looks": "goes past the most that the patient pays",
+   "suggests": "the sum was right up to there",
+   "next": "compare it with the maximum"
+  },
+  "pays-it-all": {
+   "looks": "lets the patient pay everything",
+   "suggests": "true only below the deductible",
+   "next": "which part does the plan take over?"
+  },
+  "swaps-who-pays": {
+   "looks": "gives the plan’s part",
+   "suggests": "the two parts add up to the bill",
+   "next": "who is asked for: patient or plan?"
+  },
+  "forgets-the-premiums": {
+   "looks": "leaves out the monthly price",
+   "suggests": "it is paid without any bill from a doctor",
+   "next": "twelve premiums belong to the year"
+  },
+  "one-month-only": {
+   "looks": "counts one premium",
+   "suggests": "the price is given for a month",
+   "next": "how many months has the year?"
+  },
+  "forgets-the-care": {
+   "looks": "leaves out the patient’s part of the care",
+   "suggests": "may have looked at the premium only",
+   "next": "add what the visits or the bill cost"
+  },
+  "low-premium-is-cheap": {
+   "looks": "goes by the premium alone",
+   "suggests": "it is the number in the ad",
+   "next": "what happens in a year with a large bill?"
+  },
+  "mixes-up-the-parts": {
+   "looks": "mixes up two parts of a plan",
+   "suggests": "the words are new and look alike",
+   "next": "say what is paid when: each month, first, at the visit, or in all"
+  },
+  "waits-because-of-money": {
+   "looks": "lets the bill decide before the illness",
+   "suggests": "the fear is real",
+   "next": "care for an emergency comes first; help with the bill comes after"
+  },
+  "no-help-there": {
+   "looks": "thinks that there is no help",
+   "suggests": "many people do not hear about it",
+   "next": "who could know: school nurse, clinic, hospital office?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by the sound of it",
+   "next": "read the scene again: what follows from it?"
+  },
+  "whichpartoftheplan-as-p": {
+   "looks": "puts something else under “premium”",
+   "suggests": "may take every payment to the insurer for the premium",
+   "next": "is it due also in a month without a doctor?"
+  },
+  "whichpartoftheplan-as-d": {
+   "looks": "puts something else under “deductible”",
+   "suggests": "may take every sum the patient pays for the deductible",
+   "next": "is it the first money of the year for care?"
+  },
+  "whichpartoftheplan-as-c": {
+   "looks": "puts something else under “copay”",
+   "suggests": "may take any small payment for a copay",
+   "next": "is it a set sum, or a percent?"
+  },
+  "whichpartoftheplan-as-s": {
+   "looks": "puts something else under “coinsurance”",
+   "suggests": "may think that every shared cost is coinsurance",
+   "next": "is there a percent in it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-part-of-the-plan",
+   "can": "word",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "whichpartoftheplan",
+    "groups": {
+     "p": "premium",
+     "d": "deductible",
+     "c": "copay",
+     "s": "coinsurance"
+    },
+    "items": [
+     {
+      "t": "180 dollars a month, ill or healthy",
+      "g": "p",
+      "e": {
+       "d": "whichpartoftheplan-as-d",
+       "c": "whichpartoftheplan-as-c",
+       "s": "whichpartoftheplan-as-s"
+      }
+     },
+     {
+      "t": "It is due in March, though nobody saw a doctor",
+      "g": "p",
+      "e": {
+       "d": "whichpartoftheplan-as-d",
+       "c": "whichpartoftheplan-as-c",
+       "s": "whichpartoftheplan-as-s"
+      }
+     },
+     {
+      "t": "The part that comes off the pay stub each payday",
+      "g": "p",
+      "e": {
+       "d": "whichpartoftheplan-as-d",
+       "c": "whichpartoftheplan-as-c",
+       "s": "whichpartoftheplan-as-s"
+      }
+     },
+     {
+      "t": "Without it the cover ends",
+      "g": "p",
+      "e": {
+       "d": "whichpartoftheplan-as-d",
+       "c": "whichpartoftheplan-as-c",
+       "s": "whichpartoftheplan-as-s"
+      }
+     },
+     {
+      "t": "The price of being in the plan at all",
+      "g": "p",
+      "e": {
+       "d": "whichpartoftheplan-as-d",
+       "c": "whichpartoftheplan-as-c",
+       "s": "whichpartoftheplan-as-s"
+      }
+     },
+     {
+      "t": "Each month the same, with an operation or without",
+      "g": "p",
+      "e": {
+       "d": "whichpartoftheplan-as-d",
+       "c": "whichpartoftheplan-as-c",
+       "s": "whichpartoftheplan-as-s"
+      }
+     },
+     {
+      "t": "Twelve of these make up a year",
+      "g": "p",
+      "e": {
+       "d": "whichpartoftheplan-as-d",
+       "c": "whichpartoftheplan-as-c",
+       "s": "whichpartoftheplan-as-s"
+      }
+     },
+     {
+      "t": "190 dollars, due on the first of each month",
+      "g": "p",
+      "e": {
+       "d": "whichpartoftheplan-as-d",
+       "c": "whichpartoftheplan-as-c",
+       "s": "whichpartoftheplan-as-s"
+      }
+     },
+     {
+      "t": "The first 1,500 dollars of care this year",
+      "g": "d",
+      "e": {
+       "p": "whichpartoftheplan-as-p",
+       "c": "whichpartoftheplan-as-c",
+       "s": "whichpartoftheplan-as-s"
+      }
+     },
+     {
+      "t": "It starts again at zero with the new plan year",
+      "g": "d",
+      "e": {
+       "p": "whichpartoftheplan-as-p",
+       "c": "whichpartoftheplan-as-c",
+       "s": "whichpartoftheplan-as-s"
+      }
+     },
+     {
+      "t": "Until it is used up, Omar pays most bills in full",
+      "g": "d",
+      "e": {
+       "p": "whichpartoftheplan-as-p",
+       "c": "whichpartoftheplan-as-c",
+       "s": "whichpartoftheplan-as-s"
+      }
+     },
+     {
+      "t": "Leg in a cast in January: Ida pays the first 800 dollars herself",
+      "g": "d",
+      "e": {
+       "p": "whichpartoftheplan-as-p",
+       "c": "whichpartoftheplan-as-c",
+       "s": "whichpartoftheplan-as-s"
+      }
+     },
+     {
+      "t": "Once this is reached, the plan begins to share the costs",
+      "g": "d",
+      "e": {
+       "p": "whichpartoftheplan-as-p",
+       "c": "whichpartoftheplan-as-c",
+       "s": "whichpartoftheplan-as-s"
+      }
+     },
+     {
+      "t": "Before the plan shares, one patient pays 500 and another 5,000",
+      "g": "d",
+      "e": {
+       "p": "whichpartoftheplan-as-p",
+       "c": "whichpartoftheplan-as-c",
+       "s": "whichpartoftheplan-as-s"
+      }
+     },
+     {
+      "t": "Checkups that prevent illness are mostly free before it is reached",
+      "g": "d",
+      "e": {
+       "p": "whichpartoftheplan-as-p",
+       "c": "whichpartoftheplan-as-c",
+       "s": "whichpartoftheplan-as-s"
+      }
+     },
+     {
+      "t": "“You have 300 dollars to go,” says the plan in May",
+      "g": "d",
+      "e": {
+       "p": "whichpartoftheplan-as-p",
+       "c": "whichpartoftheplan-as-c",
+       "s": "whichpartoftheplan-as-s"
+      }
+     },
+     {
+      "t": "25 dollars at the desk each time",
+      "g": "c",
+      "e": {
+       "p": "whichpartoftheplan-as-p",
+       "d": "whichpartoftheplan-as-d",
+       "s": "whichpartoftheplan-as-s"
+      }
+     },
+     {
+      "t": "10 dollars for a box of the usual medicine",
+      "g": "c",
+      "e": {
+       "p": "whichpartoftheplan-as-p",
+       "d": "whichpartoftheplan-as-d",
+       "s": "whichpartoftheplan-as-s"
+      }
+     },
+     {
+      "t": "The same sum, whether the visit took five minutes or fifty",
+      "g": "c",
+      "e": {
+       "p": "whichpartoftheplan-as-p",
+       "d": "whichpartoftheplan-as-d",
+       "s": "whichpartoftheplan-as-s"
+      }
+     },
+     {
+      "t": "40 dollars to see a specialist, 20 for the family doctor",
+      "g": "c",
+      "e": {
+       "p": "whichpartoftheplan-as-p",
+       "d": "whichpartoftheplan-as-d",
+       "s": "whichpartoftheplan-as-s"
+      }
+     },
+     {
+      "t": "Mina hands over 30 dollars, and the rest is the plan’s matter",
+      "g": "c",
+      "e": {
+       "p": "whichpartoftheplan-as-p",
+       "d": "whichpartoftheplan-as-d",
+       "s": "whichpartoftheplan-as-s"
+      }
+     },
+     {
+      "t": "A set sum that the card names: “office visit $20”",
+      "g": "c",
+      "e": {
+       "p": "whichpartoftheplan-as-p",
+       "d": "whichpartoftheplan-as-d",
+       "s": "whichpartoftheplan-as-s"
+      }
+     },
+     {
+      "t": "Three times at the doctor, three times 15 dollars",
+      "g": "c",
+      "e": {
+       "p": "whichpartoftheplan-as-p",
+       "d": "whichpartoftheplan-as-d",
+       "s": "whichpartoftheplan-as-s"
+      }
+     },
+     {
+      "t": "Paid at the visit, and no higher when the doctor’s bill is higher",
+      "g": "c",
+      "e": {
+       "p": "whichpartoftheplan-as-p",
+       "d": "whichpartoftheplan-as-d",
+       "s": "whichpartoftheplan-as-s"
+      }
+     },
+     {
+      "t": "20% of the hospital bill, once the first part is paid",
+      "g": "s",
+      "e": {
+       "p": "whichpartoftheplan-as-p",
+       "d": "whichpartoftheplan-as-d",
+       "c": "whichpartoftheplan-as-c"
+      }
+     },
+     {
+      "t": "The plan pays 80, the patient 20 out of each 100",
+      "g": "s",
+      "e": {
+       "p": "whichpartoftheplan-as-p",
+       "d": "whichpartoftheplan-as-d",
+       "c": "whichpartoftheplan-as-c"
+      }
+     },
+     {
+      "t": "The larger the bill, the larger this part",
+      "g": "s",
+      "e": {
+       "p": "whichpartoftheplan-as-p",
+       "d": "whichpartoftheplan-as-d",
+       "c": "whichpartoftheplan-as-c"
+      }
+     },
+     {
+      "t": "A tenth of the price of the brace",
+      "g": "s",
+      "e": {
+       "p": "whichpartoftheplan-as-p",
+       "d": "whichpartoftheplan-as-d",
+       "c": "whichpartoftheplan-as-c"
+      }
+     },
+     {
+      "t": "“You pay 30%, we pay 70%”",
+      "g": "s",
+      "e": {
+       "p": "whichpartoftheplan-as-p",
+       "d": "whichpartoftheplan-as-d",
+       "c": "whichpartoftheplan-as-c"
+      }
+     },
+     {
+      "t": "Of each 1,000 dollars after the deductible, Leo pays 200",
+      "g": "s",
+      "e": {
+       "p": "whichpartoftheplan-as-p",
+       "d": "whichpartoftheplan-as-d",
+       "c": "whichpartoftheplan-as-c"
+      }
+     },
+     {
+      "t": "A percent that ends when the yearly maximum is reached",
+      "g": "s",
+      "e": {
+       "p": "whichpartoftheplan-as-p",
+       "d": "whichpartoftheplan-as-d",
+       "c": "whichpartoftheplan-as-c"
+      }
+     },
+     {
+      "t": "It is worked out from the bill, not printed as a sum",
+      "g": "s",
+      "e": {
+       "p": "whichpartoftheplan-as-p",
+       "d": "whichpartoftheplan-as-d",
+       "c": "whichpartoftheplan-as-c"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-patient-pay",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatdoesthepatientpay",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Bill $18,500. Deductible $2,000, then the patient pays 30%. Most in a year: $4,000. Ben has had no other bills.",
+      "a": "$4,000",
+      "no": {
+       "$6,950": "ignores-the-cap",
+       "$5,550": "skips-the-deductible"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Amara’s plan costs $170 a month. This year: 6 visits with a copay of $30 each, nothing else.",
+      "a": "$2,220",
+      "no": {
+       "$2,580": "mixes-up-the-parts",
+       "$2,400": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Tia pays $100 a month. The deductible is $3,000. The only bill of the year is $1,500.",
+      "a": "$2,700",
+      "no": {
+       "$5,700": "mixes-up-the-parts",
+       "$4,200": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Zoe’s first bill of the year: $25,000. The plan: deductible $1,000, coinsurance 30%, maximum $5,000.",
+      "a": "$5,000",
+      "no": {
+       "$1,000": "stops-at-the-deductible",
+       "$25,000": "pays-it-all"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Premium $140 a month; copay $15 a visit. Zoe goes 8 times in the year.",
+      "a": "$1,800",
+      "no": {
+       "$120": "forgets-the-premiums",
+       "$1,980": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Wen pays $150 a month. After an operation the yearly maximum of $2,000 is reached.",
+      "a": "$3,800",
+      "no": {
+       "$25,800": "mixes-up-the-parts",
+       "$2,150": "one-month-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Plan of Rosa: first $500 alone, then 10%, never more than $5,000 a year. The first bill is $29,000.",
+      "a": "$3,350",
+      "no": {
+       "$2,900": "skips-the-deductible",
+       "$500": "stops-at-the-deductible"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A quiet year for Uma: 9 visits, $15 each time, and $210 a month for the plan.",
+      "a": "$2,655",
+      "no": {
+       "$135": "forgets-the-premiums",
+       "$345": "one-month-only"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A very hard year: Mina reaches the yearly maximum of $2,500. The plan costs $290 a month.",
+      "a": "$5,980",
+      "no": {
+       "$3,480": "forgets-the-care",
+       "$2,500": "forgets-the-premiums"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Bill $19,000. Deductible $2,000, then the patient pays 10%. Most in a year: $4,000. Chloe has had no other bills.",
+      "a": "$3,700",
+      "no": {
+       "$4,000": "mixes-up-the-parts",
+       "$15,300": "swaps-who-pays"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Goran’s plan costs $180 a month. This year: 5 visits with a copay of $30 each, nothing else.",
+      "a": "$2,310",
+      "no": {
+       "$2,670": "mixes-up-the-parts",
+       "$2,520": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Diego pays $170 a month. After an operation the yearly maximum of $1,500 is reached.",
+      "a": "$3,540",
+      "no": {
+       "$5,040": "mixes-up-the-parts",
+       "$20,040": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Viktor’s first bill of the year: $4,500. The plan: deductible $1,000, coinsurance 20%, maximum $5,000.",
+      "a": "$1,700",
+      "no": {
+       "$4,500": "pays-it-all",
+       "$900": "skips-the-deductible"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Premium $280 a month; copay $30 a visit. Diego goes 9 times in the year.",
+      "a": "$3,630",
+      "no": {
+       "$3,720": "mixes-up-the-parts",
+       "$3,360": "forgets-the-care"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A very hard year: Goran reaches the yearly maximum of $1,000. The plan costs $360 a month.",
+      "a": "$5,320",
+      "no": {
+       "$4,320": "forgets-the-care",
+       "$16,320": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Plan of Zoe: first $1,000 alone, then 10%, never more than $6,000 a year. The first bill is $11,000.",
+      "a": "$2,000",
+      "no": {
+       "$1,100": "skips-the-deductible",
+       "$1,000": "stops-at-the-deductible"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A quiet year for Wen: 8 visits, $20 each time, and $120 a month for the plan.",
+      "a": "$1,600",
+      "no": {
+       "$160": "forgets-the-premiums",
+       "$280": "one-month-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Yara pays $110 a month. After an operation the yearly maximum of $2,000 is reached.",
+      "a": "$3,320",
+      "no": {
+       "$2,110": "one-month-only",
+       "$2,000": "forgets-the-premiums"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Bill $25,000. Deductible $1,500, then the patient pays 20%. Most in a year: $4,000. Zoe has had no other bills.",
+      "a": "$4,000",
+      "no": {
+       "$25,000": "pays-it-all",
+       "$6,200": "ignores-the-cap"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Ben’s plan costs $300 a month. This year: 2 visits with a copay of $25 each, nothing else.",
+      "a": "$3,650",
+      "no": {
+       "$3,900": "mixes-up-the-parts",
+       "$3,950": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A very hard year: Uma reaches the yearly maximum of $2,000. The plan costs $300 a month.",
+      "a": "$5,600",
+      "no": {
+       "$7,600": "mixes-up-the-parts",
+       "$27,600": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Farah’s first bill of the year: $4,000. The plan: deductible $2,000, coinsurance 10%, maximum $5,000.",
+      "a": "$2,200",
+      "no": {
+       "$4,000": "pays-it-all",
+       "$2,000": "stops-at-the-deductible"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Premium $220 a month; copay $25 a visit. Diego goes 5 times in the year.",
+      "a": "$2,765",
+      "no": {
+       "$3,065": "mixes-up-the-parts",
+       "$125": "forgets-the-premiums"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Emre pays $220 a month. After an operation the yearly maximum of $1,500 is reached.",
+      "a": "$4,140",
+      "no": {
+       "$1,720": "one-month-only",
+       "$20,640": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Plan of Yara: first $2,000 alone, then 10%, never more than $5,000 a year. The first bill is $19,500.",
+      "a": "$3,750",
+      "no": {
+       "$1,950": "skips-the-deductible",
+       "$2,000": "stops-at-the-deductible"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A quiet year for Amara: 8 visits, $15 each time, and $350 a month for the plan.",
+      "a": "$4,320",
+      "no": {
+       "$470": "one-month-only",
+       "$120": "forgets-the-premiums"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Nia pays $160 a month. The deductible is $1,500. The only bill of the year is $1,000.",
+      "a": "$2,920",
+      "no": {
+       "$1,000": "forgets-the-premiums",
+       "$1,160": "one-month-only"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Bill $16,000. Deductible $500, then the patient pays 10%. Most in a year: $4,000. Oren has had no other bills.",
+      "a": "$2,050",
+      "no": {
+       "$4,000": "mixes-up-the-parts",
+       "$13,950": "swaps-who-pays"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Mina’s plan costs $140 a month. This year: 7 visits with a copay of $25 each, nothing else.",
+      "a": "$1,855",
+      "no": {
+       "$1,980": "mixes-up-the-parts",
+       "$2,155": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Deductible $1,500, premium $160 a month. Priya has one bill this year: $1,100.",
+      "a": "$3,020",
+      "no": {
+       "$3,420": "mixes-up-the-parts",
+       "$4,520": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Leo’s first bill of the year: $19,500. The plan: deductible $500, coinsurance 10%, maximum $4,000.",
+      "a": "$2,400",
+      "no": {
+       "$4,000": "mixes-up-the-parts",
+       "$500": "stops-at-the-deductible"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Premium $200 a month; copay $25 a visit. Sami goes 5 times in the year.",
+      "a": "$2,525",
+      "no": {
+       "$325": "one-month-only",
+       "$2,700": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "A very hard year: Oren reaches the yearly maximum of $2,000. The plan costs $260 a month.",
+      "a": "$5,120",
+      "no": {
+       "$7,120": "mixes-up-the-parts",
+       "$2,260": "one-month-only"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Plan of Yara: first $500 alone, then 20%, never more than $6,000 a year. The first bill is $5,000.",
+      "a": "$1,400",
+      "no": {
+       "$1,000": "skips-the-deductible",
+       "$500": "stops-at-the-deductible"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "A quiet year for Kiri: 8 visits, $25 each time, and $260 a month for the plan.",
+      "a": "$3,320",
+      "no": {
+       "$3,120": "forgets-the-care",
+       "$460": "one-month-only"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Jamal pays $310 a month. After an operation the yearly maximum of $2,500 is reached.",
+      "a": "$6,220",
+      "no": {
+       "$3,720": "forgets-the-care",
+       "$2,810": "one-month-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "plans-bills-and-help",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "plansbillsandhelp",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Plan A: 100 a month, maximum 6,000. Plan B: 200 a month, maximum 2,000. In a year with a very large bill:",
+      "a": "plan B",
+      "no": {
+       "plan A, for its price is half": "low-premium-is-cheap",
+       "both, for a bill is a bill": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“My plan has a deductible of 2,000, so I pay 2,000 a year in any case.”",
+      "a": "when bills for care come",
+      "no": {
+       "in twelve monthly parts": "mixes-up-the-parts",
+       "on the first day of January": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A family has no health insurance. The son, 12, has had an earache for days.",
+      "a": "ask the school nurse or a health center",
+      "no": {
+       "wait until the family has insurance": "waits-because-of-money",
+       "take some pills from a neighbor’s kitchen drawer": "waits-because-of-money"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Somebody has trouble breathing. “We cannot pay for this.”",
+      "a": "calling 911",
+      "no": {
+       "finding the plan’s card": "waits-because-of-money",
+       "asking what it will cost": "waits-because-of-money"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A hospital bill of 3,000 arrives. The mother cannot pay it.",
+      "a": "the hospital’s form for help with bills",
+      "no": {
+       "a loan with high interest, on the same day": "no-help-there",
+       "nothing, one must pay or hide": "no-help-there"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“We earn too much for Medicaid, so there is nothing for the children.”",
+      "a": "CHIP, made for such families",
+      "no": {
+       "a second Medicaid card": "no-help-there",
+       "a plan for grown-ups only": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“It is June. One can only sign up in the fall.” The question is about Medicaid or CHIP.",
+      "a": "One can apply at any time.",
+      "no": {
+       "One must wait for January.": "no-help-there",
+       "One must be ill first.": "no-help-there"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The plan paid 800, the patient 200. After the maximum is reached, a covered bill of 500 comes, in the network.",
+      "a": "0 dollars",
+      "no": {
+       "100 dollars": "ignores-the-cap",
+       "500 dollars": "pays-it-all"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“I am young and healthy, so insurance is useless for me.”",
+      "a": "that an accident or an illness can hit anybody",
+      "no": {
+       "that most young people live close to a hospital": "does-not-fit-the-scene",
+       "that healthy people pay no premium": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Dr. Lee is not in the plan’s network. Rob picks her for a checkup all the same.",
+      "a": "He pays more, or all of it.",
+      "no": {
+       "The plan pays her double for it.": "mixes-up-the-parts",
+       "His deductible disappears.": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A bad fall far from home. The nearest emergency room is not in the network.",
+      "a": "go there, the law limits the bill",
+      "no": {
+       "drive on to one that is in the network": "waits-because-of-money",
+       "call the plan first and wait for a yes": "waits-because-of-money"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The checkup was free, though nothing of the deductible is used up. “A mistake!”",
+      "a": "Most plans pay for prevention in full.",
+      "no": {
+       "The doctor forgot to write a bill for it.": "does-not-fit-the-scene",
+       "The premium went up that day.": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“We cannot pay the bill, so my parents did something wrong.”",
+      "a": "Many families have such bills, and there is help.",
+      "no": {
+       "Only careless families get bills.": "no-help-there",
+       "The children have to pay it as soon as they are grown up.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Bill: 1,000. Deductible 1,000, nothing used so far. “My insurance does not work, it paid nothing!”",
+      "a": "The first 1,000 are hers to pay.",
+      "no": {
+       "The plan lost her premium.": "mixes-up-the-parts",
+       "The doctor was too cheap.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A letter says: “This is not a bill.” It shows 640 dollars.",
+      "a": "the plan’s note on what it paid",
+      "no": {
+       "a bill that is due by tomorrow": "mixes-up-the-parts",
+       "a gift of 640 dollars": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A bill is higher than the plan’s letter says it should be.",
+      "a": "asking the plan and the doctor’s office",
+      "no": {
+       "paying twice to be sure": "does-not-fit-the-scene",
+       "sending the bill to the school nurse": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Copay 25, coinsurance 20%. The bill for one visit is 100. The card says “office visit: copay.”",
+      "a": "25 dollars",
+      "no": {
+       "20 dollars": "mixes-up-the-parts",
+       "45 dollars": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Anna turns 26 in May. She is on her parents’ plan.",
+      "a": "which cover comes next",
+      "no": {
+       "how to be 25 for one more year": "does-not-fit-the-scene",
+       "nothing, it lasts for life": "no-help-there"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“Emergency rooms are free in the US, the law says so.”",
+      "a": "They must treat an emergency.",
+      "no": {
+       "They may never send a bill.": "mixes-up-the-parts",
+       "They must treat a cold for nothing.": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A plan with 90 a month: deductible 7,000. Milo has 400 dollars saved.",
+      "a": "a bill he cannot pay at once",
+      "no": {
+       "that the premium is too high": "low-premium-is-cheap",
+       "none, 90 is a good price": "low-premium-is-cheap"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A girl of 13 feels worse each day, but she keeps quiet, for she knows that money is short.",
+      "a": "telling a grown-up she trusts",
+      "no": {
+       "waiting for payday": "waits-because-of-money",
+       "looking up prices alone": "waits-because-of-money"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“The plan covers my knee, so any doctor will do.”",
+      "a": "Is this doctor in the network?",
+      "no": {
+       "Is this knee insured twice?": "mixes-up-the-parts",
+       "Is the waiting room large?": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Used so far: 1,200 of a deductible of 1,500. A new bill: 1,000, then 20%.",
+      "a": "300",
+      "no": {
+       "1,000": "pays-it-all",
+       "1,500": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "On the phone: “Free health plan! We only need your Social Security number.”",
+      "a": "hang up",
+      "no": {
+       "give it, for it is free": "does-not-fit-the-scene",
+       "give the number of a brother": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A year with no illness: premium 200 a month, no visits. “2,400 for nothing.”",
+      "a": "cover for a year",
+      "no": {
+       "2,400 dollars of care next year": "mixes-up-the-parts",
+       "a lower deductible for ever": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Two plans have the same premium and the same maximum. One has a deductible of 500, one of 3,000. A bill of 2,000 comes.",
+      "a": "the one with 500",
+      "no": {
+       "the one with 3,000": "mixes-up-the-parts",
+       "the bill is the same, so both": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The mother works two jobs. Neither offers insurance.",
+      "a": "Many jobs offer none, above all part-time ones.",
+      "no": {
+       "She must have forgotten to ask.": "no-help-there",
+       "Having two jobs always means having two insurances.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The pharmacy wants 90 for a medicine. The family has 30 this week.",
+      "a": "Is there a cheaper kind or a program?",
+      "no": {
+       "May we take a third of each pill?": "waits-because-of-money",
+       "May we skip it until spring?": "waits-because-of-money"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“Once I have paid my deductible, all is free.” Coinsurance is 20%.",
+      "a": "a fifth of each bill, up to the maximum",
+      "no": {
+       "the whole deductible once more": "mixes-up-the-parts",
+       "nothing at all until his next birthday comes": "stops-at-the-deductible"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A patient reads: “You may sign here to give up your protection from surprise bills.” He does not have to.",
+      "a": "not to sign before asking",
+      "no": {
+       "to sign, for forms are polite": "does-not-fit-the-scene",
+       "to sign with a wrong name": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-kinds-of-year",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper, pencil, a calculator",
+   "setup": "an invented person: {p}\nplan A: 100 a month, deductible 3,000, then 20%, maximum 6,000\nplan B: 250 a month, deductible 500, then 20%, maximum 3,000",
+   "ask": "a quiet year: no bills; work out both plans for twelve months | a middle year: one bill of 2,000; work it out again | a very hard year: bills of 40,000; think of the maximum | compare: quiet A 1,200, B 3,000; middle A 3,200, B 3,800; hard A 7,200, B 6,000 | draw the six results as bars | now think of this person: {k} | write what each plan asks of the person: what each month, and what on a bad day?",
+   "watch": [
+    {
+     "see": "the premium is missing in the hard year",
+     "means": "it is due in every month",
+     "next": "add twelve premiums at the end"
+    },
+    {
+     "see": "you got 10,400 as the patient’s part for A in the hard year",
+     "means": "that is before the cap: 3,000 plus 20% of what is left, and the bill is 40,000",
+     "next": "never more than 6,000"
+    },
+    {
+     "see": "you wrote that one plan is the best",
+     "means": "it is better in one kind of year",
+     "next": "which year could this person not carry?"
+    },
+    {
+     "see": "you wrote that the person can pay for neither",
+     "means": "that is real for many people",
+     "next": "write who could be asked: Medicaid, CHIP, a health center"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home | nobody has to say anything about health at home | if you feel ill, tell a grown-up and do not wait because of money; in an emergency call 911",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Vera, 24, healthy, 7,000 dollars saved",
+      "k": "she could carry a hard year with A, though all savings would go"
+     },
+     {
+      "p": "Idris, 50, needs medicine each month, 900 dollars saved",
+      "k": "bills are sure to come, and 3,000 at once would be hard"
+     },
+     {
+      "p": "the Park family with a new baby, 2,000 dollars saved",
+      "k": "checkups are mostly free with both; what if there is a stay in the hospital?"
+     },
+     {
+      "p": "Lou, 30, has just lost a job, 300 dollars saved",
+      "k": "even 100 a month is a lot; first ask about Medicaid and about help with the price"
+     },
+     {
+      "p": "Greta, 61, had an operation last year, 15,000 dollars saved",
+      "k": "she can carry either; the hard year costs less with B"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "which plan to take": "no advice",
+  "accounts for health costs": "healthcare-savings-accounts",
+  "which kinds of insurance a person needs": "assessing-personal-insurance-needs",
+  "state rules": "they differ; healthcare.gov leads to the state office"
+ },
+ "sources": [
+  "https://www.healthcare.gov/choose-a-plan/your-total-costs/",
+  "https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/",
+  "https://www.healthcare.gov/medicaid-chip/childrens-health-insurance-program/",
+  "https://www.insurekidsnow.gov/",
+  "https://www.healthcare.gov/community-health-centers/",
+  "https://www.cms.gov/priorities/your-patient-rights/emergency-room-rights",
+  "https://www.consumerfinance.gov/ask-cfpb/is-there-financial-help-for-my-medical-bills-en-2124/"
+ ],
+ "lines": {
+  "whichpartoftheplan": "an invented US health plan; which part is meant?",
+  "whichpartoftheplan.p": "the price for being covered, due each month whether you are ill or not",
+  "whichpartoftheplan.d": "what the patient pays first in the year, before the plan shares most costs",
+  "whichpartoftheplan.c": "a set sum for one visit or one medicine",
+  "whichpartoftheplan.s": "a share in percent of a bill, after the deductible",
+  "whatdoesthepatientpay.i1": "How much does the patient pay?",
+  "whatdoesthepatientpay.i1.why": "18,500 less 2,000 is 16,500; 30% of 16,500 is 4,950; 2,000 plus 4,950 is 6,950; that is more than the maximum, so it stops at 4,000",
+  "whatdoesthepatientpay.i2": "What does the whole year cost?",
+  "whatdoesthepatientpay.i2.why": "12 times 170 is 2,040; 6 times 30 is 180; 2,040 plus 180 is 2,220",
+  "whatdoesthepatientpay.i3": "What does the whole year cost?",
+  "whatdoesthepatientpay.i3.why": "the bill is below the deductible, so 1,500 are paid in full; 12 times 100 is 1,200; 1,200 plus 1,500 is 2,700",
+  "whatdoesthepatientpay.i4": "How much does the patient pay?",
+  "whatdoesthepatientpay.i4.why": "25,000 less 1,000 is 24,000; 30% of 24,000 is 7,200; 1,000 plus 7,200 is 8,200; that is more than the maximum, so it stops at 5,000",
+  "whatdoesthepatientpay.i5": "What does the whole year cost?",
+  "whatdoesthepatientpay.i5.why": "12 times 140 is 1,680; 8 times 15 is 120; 1,680 plus 120 is 1,800",
+  "whatdoesthepatientpay.i6": "What does the whole year cost?",
+  "whatdoesthepatientpay.i6.why": "12 times 150 is 1,800; 1,800 plus 2,000 is 3,800; the premium is not part of the maximum",
+  "whatdoesthepatientpay.i7": "How much does the patient pay?",
+  "whatdoesthepatientpay.i7.why": "29,000 less 500 is 28,500; 10% of 28,500 is 2,850; 500 plus 2,850 is 3,350; that is not above the maximum of 5,000",
+  "whatdoesthepatientpay.i8": "What does the whole year cost?",
+  "whatdoesthepatientpay.i8.why": "12 times 210 is 2,520; 9 times 15 is 135; 2,520 plus 135 is 2,655",
+  "whatdoesthepatientpay.i9": "What does the whole year cost?",
+  "whatdoesthepatientpay.i9.why": "12 times 290 is 3,480; 3,480 plus 2,500 is 5,980; the premium is not part of the maximum",
+  "whatdoesthepatientpay.i10": "How much does the patient pay?",
+  "whatdoesthepatientpay.i10.why": "19,000 less 2,000 is 17,000; 10% of 17,000 is 1,700; 2,000 plus 1,700 is 3,700; that is not above the maximum of 4,000",
+  "whatdoesthepatientpay.i11": "What does the whole year cost?",
+  "whatdoesthepatientpay.i11.why": "12 times 180 is 2,160; 5 times 30 is 150; 2,160 plus 150 is 2,310",
+  "whatdoesthepatientpay.i12": "What does the whole year cost?",
+  "whatdoesthepatientpay.i12.why": "12 times 170 is 2,040; 2,040 plus 1,500 is 3,540; the premium is not part of the maximum",
+  "whatdoesthepatientpay.i13": "How much does the patient pay?",
+  "whatdoesthepatientpay.i13.why": "4,500 less 1,000 is 3,500; 20% of 3,500 is 700; 1,000 plus 700 is 1,700; that is not above the maximum of 5,000",
+  "whatdoesthepatientpay.i14": "What does the whole year cost?",
+  "whatdoesthepatientpay.i14.why": "12 times 280 is 3,360; 9 times 30 is 270; 3,360 plus 270 is 3,630",
+  "whatdoesthepatientpay.i15": "What does the whole year cost?",
+  "whatdoesthepatientpay.i15.why": "12 times 360 is 4,320; 4,320 plus 1,000 is 5,320; the premium is not part of the maximum",
+  "whatdoesthepatientpay.i16": "How much does the patient pay?",
+  "whatdoesthepatientpay.i16.why": "11,000 less 1,000 is 10,000; 10% of 10,000 is 1,000; 1,000 plus 1,000 is 2,000; that is not above the maximum of 6,000",
+  "whatdoesthepatientpay.i17": "What does the whole year cost?",
+  "whatdoesthepatientpay.i17.why": "12 times 120 is 1,440; 8 times 20 is 160; 1,440 plus 160 is 1,600",
+  "whatdoesthepatientpay.i18": "What does the whole year cost?",
+  "whatdoesthepatientpay.i18.why": "12 times 110 is 1,320; 1,320 plus 2,000 is 3,320; the premium is not part of the maximum",
+  "whatdoesthepatientpay.i19": "How much does the patient pay?",
+  "whatdoesthepatientpay.i19.why": "25,000 less 1,500 is 23,500; 20% of 23,500 is 4,700; 1,500 plus 4,700 is 6,200; that is more than the maximum, so it stops at 4,000",
+  "whatdoesthepatientpay.i20": "What does the whole year cost?",
+  "whatdoesthepatientpay.i20.why": "12 times 300 is 3,600; 2 times 25 is 50; 3,600 plus 50 is 3,650",
+  "whatdoesthepatientpay.i21": "What does the whole year cost?",
+  "whatdoesthepatientpay.i21.why": "12 times 300 is 3,600; 3,600 plus 2,000 is 5,600; the premium is not part of the maximum",
+  "whatdoesthepatientpay.i22": "How much does the patient pay?",
+  "whatdoesthepatientpay.i22.why": "4,000 less 2,000 is 2,000; 10% of 2,000 is 200; 2,000 plus 200 is 2,200; that is not above the maximum of 5,000",
+  "whatdoesthepatientpay.i23": "What does the whole year cost?",
+  "whatdoesthepatientpay.i23.why": "12 times 220 is 2,640; 5 times 25 is 125; 2,640 plus 125 is 2,765",
+  "whatdoesthepatientpay.i24": "What does the whole year cost?",
+  "whatdoesthepatientpay.i24.why": "12 times 220 is 2,640; 2,640 plus 1,500 is 4,140; the premium is not part of the maximum",
+  "whatdoesthepatientpay.i25": "How much does the patient pay?",
+  "whatdoesthepatientpay.i25.why": "19,500 less 2,000 is 17,500; 10% of 17,500 is 1,750; 2,000 plus 1,750 is 3,750; that is not above the maximum of 5,000",
+  "whatdoesthepatientpay.i26": "What does the whole year cost?",
+  "whatdoesthepatientpay.i26.why": "12 times 350 is 4,200; 8 times 15 is 120; 4,200 plus 120 is 4,320",
+  "whatdoesthepatientpay.i27": "What does the whole year cost?",
+  "whatdoesthepatientpay.i27.why": "the bill is below the deductible, so 1,000 are paid in full; 12 times 160 is 1,920; 1,920 plus 1,000 is 2,920",
+  "whatdoesthepatientpay.i28": "How much does the patient pay?",
+  "whatdoesthepatientpay.i28.why": "16,000 less 500 is 15,500; 10% of 15,500 is 1,550; 500 plus 1,550 is 2,050; that is not above the maximum of 4,000",
+  "whatdoesthepatientpay.i29": "What does the whole year cost?",
+  "whatdoesthepatientpay.i29.why": "12 times 140 is 1,680; 7 times 25 is 175; 1,680 plus 175 is 1,855",
+  "whatdoesthepatientpay.i30": "What does the whole year cost?",
+  "whatdoesthepatientpay.i30.why": "the bill is below the deductible, so 1,100 are paid in full; 12 times 160 is 1,920; 1,920 plus 1,100 is 3,020",
+  "whatdoesthepatientpay.i31": "How much does the patient pay?",
+  "whatdoesthepatientpay.i31.why": "19,500 less 500 is 19,000; 10% of 19,000 is 1,900; 500 plus 1,900 is 2,400; that is not above the maximum of 4,000",
+  "whatdoesthepatientpay.i32": "What does the whole year cost?",
+  "whatdoesthepatientpay.i32.why": "12 times 200 is 2,400; 5 times 25 is 125; 2,400 plus 125 is 2,525",
+  "whatdoesthepatientpay.i33": "What does the whole year cost?",
+  "whatdoesthepatientpay.i33.why": "12 times 260 is 3,120; 3,120 plus 2,000 is 5,120; the premium is not part of the maximum",
+  "whatdoesthepatientpay.i34": "How much does the patient pay?",
+  "whatdoesthepatientpay.i34.why": "5,000 less 500 is 4,500; 20% of 4,500 is 900; 500 plus 900 is 1,400; that is not above the maximum of 6,000",
+  "whatdoesthepatientpay.i35": "What does the whole year cost?",
+  "whatdoesthepatientpay.i35.why": "12 times 260 is 3,120; 8 times 25 is 200; 3,120 plus 200 is 3,320",
+  "whatdoesthepatientpay.i36": "What does the whole year cost?",
+  "whatdoesthepatientpay.i36.why": "12 times 310 is 3,720; 3,720 plus 2,500 is 6,220; the premium is not part of the maximum",
+  "plansbillsandhelp.i1": "Which one costs less?",
+  "plansbillsandhelp.i1.why": "A: 1,200 plus 6,000 is 7,200; B: 2,400 plus 2,000 is 4,400",
+  "plansbillsandhelp.i2": "When does he pay it?",
+  "plansbillsandhelp.i2.why": "in a year without bills nothing of it is due",
+  "plansbillsandhelp.i3": "What is a good step in the US?",
+  "plansbillsandhelp.i3.why": "health centers charge by income, also without insurance",
+  "plansbillsandhelp.i4": "What comes first?",
+  "plansbillsandhelp.i4.why": "an emergency room must check and treat an emergency whatever one can pay",
+  "plansbillsandhelp.i5": "What should be asked for first?",
+  "plansbillsandhelp.i5.why": "many US hospitals must have such a program; asking costs nothing",
+  "plansbillsandhelp.i6": "What may be overlooked?",
+  "plansbillsandhelp.i6.why": "it covers children free or at low cost; each state has its own line",
+  "plansbillsandhelp.i7": "What is right?",
+  "plansbillsandhelp.i7.why": "only the marketplace plans have a sign-up season",
+  "plansbillsandhelp.i8": "What does the patient pay?",
+  "plansbillsandhelp.i8.why": "above the maximum the plan pays all of it",
+  "plansbillsandhelp.i9": "What is left out?",
+  "plansbillsandhelp.i9.why": "insurance is for the rare large bill",
+  "plansbillsandhelp.i10": "What may happen?",
+  "plansbillsandhelp.i10.why": "the plan has no price agreed with her",
+  "plansbillsandhelp.i11": "What is right in the US?",
+  "plansbillsandhelp.i11.why": "most plans must treat emergency care like care in the network",
+  "plansbillsandhelp.i12": "What is the likely reason?",
+  "plansbillsandhelp.i12.why": "shots and many checkups cost nothing in the network",
+  "plansbillsandhelp.i13": "What is true?",
+  "plansbillsandhelp.i13.why": "illness is not chosen, and prices are high",
+  "plansbillsandhelp.i14": "What happened?",
+  "plansbillsandhelp.i14.why": "the deductible comes before the plan’s share",
+  "plansbillsandhelp.i15": "What is it?",
+  "plansbillsandhelp.i15.why": "an explanation of benefits; the bill comes from the doctor",
+  "plansbillsandhelp.i16": "What comes before paying?",
+  "plansbillsandhelp.i16.why": "mistakes happen, and one may ask",
+  "plansbillsandhelp.i17": "What is due?",
+  "plansbillsandhelp.i17.why": "the card says which rule holds for this visit",
+  "plansbillsandhelp.i18": "What should she look at before May?",
+  "plansbillsandhelp.i18.why": "in the US a parents’ plan can usually keep children until 26",
+  "plansbillsandhelp.i19": "What does the law say?",
+  "plansbillsandhelp.i19.why": "a bill may come later, and one can ask for help with it",
+  "plansbillsandhelp.i20": "What is the risk for him?",
+  "plansbillsandhelp.i20.why": "the low price moves the first large part to him",
+  "plansbillsandhelp.i21": "What would help most?",
+  "plansbillsandhelp.i21.why": "finding a way to pay is the work of grown-ups, and there is help",
+  "plansbillsandhelp.i22": "What is the missing question?",
+  "plansbillsandhelp.i22.why": "cover for a knee does not mean cover at each door",
+  "plansbillsandhelp.i23": "How much of the bill falls under the deductible?",
+  "plansbillsandhelp.i23.why": "1,500 less 1,200 is 300",
+  "plansbillsandhelp.i24": "What is wise?",
+  "plansbillsandhelp.i24.why": "real help is at healthcare.gov or 1-877-KIDS-NOW; no one has to give a number to a caller; tell a grown-up now",
+  "plansbillsandhelp.i25": "What did the money buy?",
+  "plansbillsandhelp.i25.why": "the large bill could have come on any day",
+  "plansbillsandhelp.i26": "Under which one does the patient pay less?",
+  "plansbillsandhelp.i26.why": "after 500 the plan begins to share",
+  "plansbillsandhelp.i27": "What is fair to say?",
+  "plansbillsandhelp.i27.why": "it is no sign of how well she cares; there are other ways to ask for cover",
+  "plansbillsandhelp.i28": "What is a good question at the desk?",
+  "plansbillsandhelp.i28.why": "often the same medicine exists without a brand, or a program helps; a doctor can be asked too",
+  "plansbillsandhelp.i29": "What still comes?",
+  "plansbillsandhelp.i29.why": "the plan pays 80%, the patient 20%",
+  "plansbillsandhelp.i30": "What is careful?",
+  "plansbillsandhelp.i30.why": "in the US nobody may ask for that in an emergency"
+ }
+}

@@ -1,0 +1,243 @@
+{
+ "title": "What people pass on",
+ "intro": "You are learning that people pass on more than money. You also learn how papers and talks help.",
+ "errors": {
+  "one-year-only": {
+   "means": "You may have counted one year only.",
+   "next": "How many years does it run?"
+  },
+  "one-person-only": {
+   "means": "You may have counted for one person only.",
+   "next": "How many are there?"
+  },
+  "adds-not-times": {
+   "means": "You may have added the numbers instead of multiplying.",
+   "next": "How often is this sum given?"
+  },
+  "forgets-the-thing": {
+   "means": "You may have left out the thing, which is worth something too.",
+   "next": "It is worth something too; what do both parts come to?"
+  },
+  "half-of-all": {
+   "means": "You may have left out what this person has got already.",
+   "next": "How much of it has this person got already?"
+  },
+  "gives-the-worth": {
+   "means": "You may have given the worth of the thing, not the part of the money.",
+   "next": "The question asks for a part of the money."
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again: what follows from it?"
+  },
+  "money-is-all": {
+   "means": "You may think that only money can be handed on.",
+   "next": "What else did this person hand on?"
+  },
+  "nobody-may-ask": {
+   "means": "You may think that this subject must not be talked about.",
+   "next": "Who is helped if nobody knows?"
+  },
+  "must-accept": {
+   "means": "You may think that whoever is offered something has to take it.",
+   "next": "May the younger one choose?"
+  },
+  "debts-go-to-children": {
+   "means": "You may think that children have to pay the debts from their own money.",
+   "next": "From whose money are they paid?"
+  },
+  "whatishandedon-as-t": {
+   "means": "You may think that every inheritance is a thing.",
+   "next": "Could it be put on a table or into an account?"
+  },
+  "whatishandedon-as-k": {
+   "means": "You may have thought of what a person has to be able to do for it.",
+   "next": "Who can do something now that they could not do before?"
+  },
+  "whatishandedon-as-d": {
+   "means": "You may think that whoever gets a thing gets a duty with it.",
+   "next": "Who has to act from now on?"
+  }
+ },
+ "tasks": {
+  "what-is-handed-on": {
+   "title": "What is handed on?",
+   "about": "This checks that you can tell money and things, skills and duties apart."
+  },
+  "over-years-and-between-people": {
+   "title": "Years and people",
+   "about": "This checks that you can work out shares and years."
+  },
+  "what-do-they-really-leave": {
+   "title": "What do they leave?",
+   "about": "This checks that you can think about wishes, papers and fairness."
+  },
+  "something-worth-handing-on": {
+   "title": "Something worth handing on",
+   "materials": "Paper and pencil.",
+   "setup": "Choose something of your own to hand on, or take this:\n{p}",
+   "say": "1. Write in one line what you would like to hand on. It may be very small.\n2. Make it ready for somebody who was not there:\n{f}\n3. Leave out nothing that you do without thinking. Those are the steps that get lost.\n4. Let a partner try it, or put it away for a day and follow it yourself, word by word.\n5. Mend the places where it failed.\n6. Write one sentence that says why it matters to you.\n7. Write what the other one may change, for whoever gets something may also change it.",
+   "watch": [
+    {
+     "see": "If a step was missing when somebody tried:",
+     "means": "Your hands know it, but the page does not.",
+     "next": "Do it slowly once more and stop at each move."
+    },
+    {
+     "see": "If you thought first of something that costs money:",
+     "means": "Many people do.",
+     "next": "Think of what you can do that somebody younger cannot do yet."
+    },
+    {
+     "see": "If you could not think of anything:",
+     "means": "Small things count, such as a joke or a way to fold a paper boat.",
+     "next": "Ask yourself what somebody has learned from you before."
+    },
+    {
+     "see": "If the reason is missing:",
+     "means": "Without it one keeps the thing and loses the sense.",
+     "next": "Finish the sentence “I want it to go on, because”."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home. Choose nothing with fire, blades, tools or medicine. Nobody has to talk about a loss, about family or about what will be left to whom. If you feel sad, you may stop and talk with somebody you trust."
+  }
+ },
+ "lines": {
+  "whatishandedon": "What is passed on here? Tap one. Then tap the check mark.",
+  "whatishandedon.t": "It can be held, sold or shared out.",
+  "whatishandedon.k": "The other one can do or knows something now.",
+  "whatishandedon.d": "Somebody has to look after something or decide from now on.",
+  "overyearsandbetweenpeople.i1": "How much is that in all? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i1.why": "2 times 40 is 80.\n16 times 80 is 1,280.",
+  "overyearsandbetweenpeople.i2": "How much of the money goes to Rosa? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i2.why": "17,500 plus 27,500 is 45,000.\n45,000 shared by 2 is 22,500.\n22,500 less 17,500 is 5,000.",
+  "overyearsandbetweenpeople.i3": "After how many years is it empty? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i3.why": "1,350 less 250 is 1,100.\n14,300 shared by 1,100 is 13.",
+  "overyearsandbetweenpeople.i4": "How much is that in all? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i4.why": "5 times 20 is 100.\n5 times 100 is 500.",
+  "overyearsandbetweenpeople.i5": "How much of the money goes to Zoe? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i5.why": "12,500 plus 30,500 is 43,000.\n43,000 shared by 2 is 21,500.\n21,500 less 12,500 is 9,000.",
+  "overyearsandbetweenpeople.i6": "After how many years is it empty? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i6.why": "750 less 150 is 600.\n4,800 shared by 600 is 8.",
+  "overyearsandbetweenpeople.i7": "How much is that in all? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i7.why": "3 times 150 is 450.\n7 times 450 is 3,150.",
+  "overyearsandbetweenpeople.i8": "How much of the money goes to Amara? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i8.why": "6,000 plus 22,500 is 28,500.\n28,500 shared by 2 is 14,250.\n14,250 less 6,000 is 8,250.",
+  "overyearsandbetweenpeople.i9": "After how many years is it empty? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i9.why": "500 less 100 is 400.\n4,800 shared by 400 is 12.",
+  "overyearsandbetweenpeople.i10": "How much is that in all? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i10.why": "3 times 50 is 150.\n5 times 150 is 750.",
+  "overyearsandbetweenpeople.i11": "How much of the money goes to Sami? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i11.why": "15,500 plus 25,500 is 41,000.\n41,000 shared by 2 is 20,500.\n20,500 less 15,500 is 5,000.",
+  "overyearsandbetweenpeople.i12": "After how many years is it empty? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i12.why": "1,150 less 600 is 550.\n7,700 shared by 550 is 14.",
+  "overyearsandbetweenpeople.i13": "How much is that in all? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i13.why": "3 times 20 is 60.\n5 times 60 is 300.",
+  "overyearsandbetweenpeople.i14": "How much of the money goes to Diego? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i14.why": "3,000 plus 8,500 is 11,500.\n11,500 shared by 2 is 5,750.\n5,750 less 3,000 is 2,750.",
+  "overyearsandbetweenpeople.i15": "After how many years is it empty? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i15.why": "1,450 less 500 is 950.\n11,400 shared by 950 is 12.",
+  "overyearsandbetweenpeople.i16": "How much is that in all? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i16.why": "2 times 20 is 40.\n4 times 40 is 160.",
+  "overyearsandbetweenpeople.i17": "How much of the money goes to Priya? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i17.why": "12,500 plus 39,500 is 52,000.\n52,000 shared by 2 is 26,000.\n26,000 less 12,500 is 13,500.",
+  "overyearsandbetweenpeople.i18": "After how many years is it empty? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i18.why": "1,150 less 650 is 500.\n9,000 shared by 500 is 18.",
+  "overyearsandbetweenpeople.i19": "How much is that in all? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i19.why": "6 times 20 is 120.\n5 times 120 is 600.",
+  "overyearsandbetweenpeople.i20": "How much of the money goes to Ivo? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i20.why": "14,000 plus 34,000 is 48,000.\n48,000 shared by 2 is 24,000.\n24,000 less 14,000 is 10,000.",
+  "overyearsandbetweenpeople.i21": "After how many years is it empty? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i21.why": "400 less 200 is 200.\n4,000 shared by 200 is 20.",
+  "overyearsandbetweenpeople.i22": "How much is that in all? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i22.why": "4 times 75 is 300.\n18 times 300 is 5,400.",
+  "overyearsandbetweenpeople.i23": "How much of the money goes to Goran? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i23.why": "1,000 plus 5,500 is 6,500.\n6,500 shared by 2 is 3,250.\n3,250 less 1,000 is 2,250.",
+  "overyearsandbetweenpeople.i24": "After how many years is it empty? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i24.why": "1,050 less 200 is 850.\n10,200 shared by 850 is 12.",
+  "overyearsandbetweenpeople.i25": "How much is that in all? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i25.why": "4 times 25 is 100.\n8 times 100 is 800.",
+  "overyearsandbetweenpeople.i26": "How much of the money goes to Goran? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i26.why": "2,500 plus 24,500 is 27,000.\n27,000 shared by 2 is 13,500.\n13,500 less 2,500 is 11,000.",
+  "overyearsandbetweenpeople.i27": "After how many years is it empty? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i27.why": "900 less 500 is 400.\n2,800 shared by 400 is 7.",
+  "overyearsandbetweenpeople.i28": "How much is that in all? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i28.why": "4 times 75 is 300.\n16 times 300 is 4,800.",
+  "overyearsandbetweenpeople.i29": "How much of the money goes to Rosa? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i29.why": "19,500 plus 49,000 is 68,500.\n68,500 shared by 2 is 34,250.\n34,250 less 19,500 is 14,750.",
+  "overyearsandbetweenpeople.i30": "After how many years is it empty? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i30.why": "900 less 500 is 400.\n3,200 shared by 400 is 8.",
+  "overyearsandbetweenpeople.i31": "How much is that in all? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i31.why": "6 times 15 is 90.\n10 times 90 is 900.",
+  "overyearsandbetweenpeople.i32": "How much of the money goes to Hana? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i32.why": "16,500 plus 34,500 is 51,000.\n51,000 shared by 2 is 25,500.\n25,500 less 16,500 is 9,000.",
+  "overyearsandbetweenpeople.i33": "After how many years is it empty? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i33.why": "750 less 550 is 200.\n1,000 shared by 200 is 5.",
+  "overyearsandbetweenpeople.i34": "How much is that in all? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i34.why": "4 times 50 is 200.\n10 times 200 is 2,000.",
+  "overyearsandbetweenpeople.i35": "How much of the money goes to Tia? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i35.why": "11,000 plus 36,000 is 47,000.\n47,000 shared by 2 is 23,500.\n23,500 less 11,000 is 12,500.",
+  "overyearsandbetweenpeople.i36": "After how many years is it empty? Tap one. Then tap the check mark.",
+  "overyearsandbetweenpeople.i36.why": "400 less 200 is 200.\n1,800 shared by 200 is 9.",
+  "whatdotheyreallyleave.i1": "What was overlooked? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i1.why": "A legacy can be a skill.",
+  "whatdotheyreallyleave.i2": "What is right in the United States? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i2.why": "Debts are paid from what she left. Tell a grown-up now, who can ask the caller for a letter.",
+  "whatdotheyreallyleave.i3": "What helps both most? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i3.why": "An uncle, a tenant or a sale may be possible.",
+  "whatdotheyreallyleave.i4": "Is that a mistake? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i4.why": "The mother may have wanted to thank for the care. Saying why would help.",
+  "whatdotheyreallyleave.i5": "Who is helped by a talk? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i5.why": "They need not guess what was wished.",
+  "whatdotheyreallyleave.i6": "What is that, seen over generations? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i6.why": "Money and care flow both ways.",
+  "whatdotheyreallyleave.i7": "What does he leave with that? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i7.why": "Without names a box of pictures falls silent.",
+  "whatdotheyreallyleave.i8": "Who will most likely get the account in the United States? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i8.why": "The will does not change an account with a named person.",
+  "whatdotheyreallyleave.i9": "What is likely about the federal estate tax of the United States in 2026? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i9.why": "In the United States in 2026 it begins above 15,000,000 dollars. Some states have rules of their own.",
+  "whatdotheyreallyleave.i10": "May he give it to a cousin who plays? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i10.why": "A gift belongs to the one who got it.",
+  "whatdotheyreallyleave.i11": "What was handed on? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i11.why": "Who gets the duty gets the say, too.",
+  "whatdotheyreallyleave.i12": "What would be a good use of Sunday? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i12.why": "Knowledge goes when nobody takes it over.",
+  "whatdotheyreallyleave.i13": "What does this forget? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i13.why": "Many get something small, and many use it for work or school.",
+  "whatdotheyreallyleave.i14": "What can be fair without cutting the ring? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i14.why": "It helps to ask what the ring means to each.",
+  "whatdotheyreallyleave.i15": "Does the letter replace a will? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i15.why": "A will has its form. A letter gives the reasons.",
+  "whatdotheyreallyleave.i16": "What would be wrong to say? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i16.why": "What a gift weighs depends on who gives it.",
+  "whatdotheyreallyleave.i17": "What would clear it up best while he lives? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i17.why": "A will should then say the same.",
+  "whatdotheyreallyleave.i18": "What is true? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i18.why": "One can say no. Before a yes one should look at the books with somebody who knows.",
+  "whatdotheyreallyleave.i19": "What makes it live on? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i19.why": "A language is handed on by speaking.",
+  "whatdotheyreallyleave.i20": "What is the weak point? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i20.why": "Illness does not come by plan.",
+  "whatdotheyreallyleave.i21": "Did Kim break a rule? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i21.why": "A wish is a wish. And helping can make one happy.",
+  "whatdotheyreallyleave.i22": "Which question should come early? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i22.why": "Who lives there, who pays the roof, what if one wants to sell.",
+  "whatdotheyreallyleave.i23": "What is more careful? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i23.why": "It can also look after a child or somebody who needs care. It costs money to set up.",
+  "whatdotheyreallyleave.i24": "What does the note do? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i24.why": "The club should follow the wish.",
+  "whatdotheyreallyleave.i25": "What should one ask? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i25.why": "Such numbers are often repeated, and the evidence is thin.",
+  "whatdotheyreallyleave.i26": "What may still go from one generation to the next? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i26.why": "Most of what people hand on has no price.",
+  "whatdotheyreallyleave.i27": "What could the family talk about? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i27.why": "Needs differ. Both views have good reasons.",
+  "whatdotheyreallyleave.i28": "What can be done with letters that cannot be done with a boat? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i28.why": "What is written can be shared without loss.",
+  "whatdotheyreallyleave.i29": "What may she say? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i29.why": "Feelings belong to it. Nobody has to talk at once.",
+  "whatdotheyreallyleave.i30": "What does the list hand on? Tap one. Then tap the check mark.",
+  "whatdotheyreallyleave.i30.why": "A habit of the house: they get bread all the same."
+ }
+}

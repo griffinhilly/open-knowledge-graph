@@ -1,0 +1,856 @@
+{
+ "topic": "antagonist-introduction",
+ "learner": "self",
+ "understand": {
+  "what": "the antagonist is whoever or whatever works against what the main character (the protagonist) wants",
+  "notvillain": "a villain does wrong; an antagonist stands in the way; the two words answer two questions, and one character can be both, one of them, or neither",
+  "why": "antagonists have reasons: they want the same thing, they want something that cannot go together with it, or they have a duty",
+  "other": "many teachers also call a storm, a rule or a fear an antagonist; others keep the word for characters; both customs are named on the page and not scored",
+  "side": "told from the other side, the antagonist would be the main character"
+ },
+ "can": {
+  "role": {
+   "claim": "recognize",
+   "does": "separates standing in the way from doing wrong"
+  },
+  "reason": {
+   "claim": "recognize",
+   "does": "names why the two goals clash"
+  },
+  "side": {
+   "claim": "transfer",
+   "does": "tells the same events from the antagonist’s side without changing them"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "invents an antagonist with a good reason"
+  }
+ },
+ "errors": {
+  "picks-role-b": {
+   "looks": "sees both although one of the two is missing",
+   "suggests": "an opponent soon looks like a bad person, and a bad person like an opponent",
+   "next": "ask two questions: is the goal blocked? is something done that is wrong?"
+  },
+  "picks-role-a": {
+   "looks": "overlooks a lie or a theft, or an obstacle that is not there",
+   "suggests": "may have read only for the goal",
+   "next": "how does this person do it, and is it the main character’s goal at all?"
+  },
+  "picks-role-v": {
+   "looks": "thinks the goal is untouched although this person blocks it",
+   "suggests": "may have looked only at what is done, not at whom it hits",
+   "next": "write down the goal: is it harder to reach now?"
+  },
+  "picks-clash-s": {
+   "looks": "sees one prize for two although they want different things",
+   "suggests": "they quarrel about one place or thing, so it looks like the same wish",
+   "next": "finish the sentence for each: this person wants ..."
+  },
+  "picks-clash-d": {
+   "looks": "sees two different wishes where the wish is one, or where a duty speaks",
+   "suggests": "two people, so it looks like two wishes",
+   "next": "could both be happy if there were two of the thing?"
+  },
+  "picks-clash-j": {
+   "looks": "sees a duty where a person’s own wish speaks",
+   "suggests": "somebody who says no sounds like an official",
+   "next": "would he or she say no to anybody else as well?"
+  }
+ },
+ "jobs": [
+  "counterexample: bad people who are no antagonists, in game role-or-badness",
+  "find the error: card the-other-side-tells-it",
+  "new use: card a-worthy-opponent"
+ ],
+ "left_out": {
+  "whose story it is": "protagonist-introduction",
+  "how a quarrel between two people goes on": "person-vs-person-conflict",
+  "whether a storm may be called an antagonist": "usage differs, so it is not scored"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Antagonist (summary only)",
+  "own passages; own specs: protagonist-introduction, conflict-types-overview"
+ ],
+ "lines": {
+  "role": "look at the character in quotation marks: does he or she stand in the main character’s way, and does he or she do wrong?",
+  "role.b": "works against the goal by lying, stealing, cheating or threatening",
+  "role.a": "works against the goal by fair means or for a good reason",
+  "role.v": "the wrong has nothing to do with the main character’s goal",
+  "role.w1": "He spoils her pie, and he does it in secret.",
+  "role.w2": "The lie costs him the boat.",
+  "role.w3": "Without the pages there is no speech, and hiding them is wrong.",
+  "role.w4": "He blocks them, and he lies.",
+  "role.w5": "He holds back what Ravi needs and takes money for it.",
+  "role.w6": "He works against her by a cruel means.",
+  "role.w7": "He has stolen the idea, and with it Tomas’s chance.",
+  "role.w8": "He has been bought to stop her.",
+  "role.w9": "The false story may take the cat from her.",
+  "role.w10": "The master shuts the door on him unfairly.",
+  "role.w11": "He cheats, and the tree will fall by it.",
+  "role.w12": "She stands between Ama and the prize, quite fairly.",
+  "role.w13": "She stops him for good reasons.",
+  "role.w14": "He gets what she wanted in an open vote.",
+  "role.w15": "She has the right to say no, and she blocks the road.",
+  "role.w16": "She works against his plan because she cares for him.",
+  "role.w17": "He asks for what is his.",
+  "role.w18": "She holds him up because she wants it to be right.",
+  "role.w19": "The other girl has done nothing but run.",
+  "role.w20": "He keeps to his job, and it goes against her wish.",
+  "role.w21": "She beats him with arguments.",
+  "role.w22": "He says no for the bird’s sake.",
+  "role.w23": "He cheats his customers, but her pie is safe.",
+  "role.w24": "That is wrong, and it changes nothing for the stars.",
+  "role.w25": "The pencils have nothing to do with the song.",
+  "role.w26": "He is a thief of words, and the flowers bloom all the same.",
+  "role.w27": "The aunts have never met the man.",
+  "role.w28": "It is a mean trick, and it is no trick against her lessons.",
+  "role.w29": "He does wrong, but the dog goes on learning.",
+  "role.w30": "The theft does not touch the pumpkin.",
+  "role.w31": "It is ugly, and her way is free.",
+  "role.w32": "The boasting does not stop the knife or the wood.",
+  "role.w33": "He breaks a rule, and the comet comes anyway.",
+  "clash": "why does this antagonist stand in the main character’s way?",
+  "clash.s": "there is one thing and two who want it",
+  "clash.d": "each wish makes the other impossible",
+  "clash.j": "the antagonist would do the same to anybody",
+  "clash.w1": "One ticket, two who want it.",
+  "clash.w2": "They want the same place in history.",
+  "clash.w3": "Both want the globe.",
+  "clash.w4": "He leaves one violin.",
+  "clash.w5": "There is one job.",
+  "clash.w6": "Both want that very board.",
+  "clash.w7": "They pull at the same thing.",
+  "clash.w8": "One crown, two who claim it.",
+  "clash.w9": "One room at one time.",
+  "clash.w10": "There is one spot.",
+  "clash.w11": "Books and bats cannot both have the quiet attic.",
+  "clash.w12": "If one gets the wish, the other loses it.",
+  "clash.w13": "It cannot be known and unknown.",
+  "clash.w14": "Noise and sleep do not go together.",
+  "clash.w15": "One raft cannot go both ways.",
+  "clash.w16": "One wants change, the other wants none.",
+  "clash.w17": "The same trees decide it, and the two want opposite things.",
+  "clash.w18": "They want different futures for one country.",
+  "clash.w19": "One film cannot end in both ways.",
+  "clash.w20": "Forgetting and writing pull apart.",
+  "clash.w21": "She would stop anybody. That is her job.",
+  "clash.w22": "He does it as a referee, not as an uncle.",
+  "clash.w23": "The guard watches over the globe for all.",
+  "clash.w24": "She judges by the task.",
+  "clash.w25": "He must keep everybody safe.",
+  "clash.w26": "She carries out what is written.",
+  "clash.w27": "It keeps an oath and has nothing against the hero.",
+  "clash.w28": "She says no to everybody.",
+  "clash.w29": "Everyone is kept out, for the patient’s sake.",
+  "clash.w30": "He would have closed for anyone."
+ },
+ "tasks": [
+  {
+   "id": "role-or-badness",
+   "can": "role",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "role",
+    "groups": {
+     "b": "stands in the way and does wrong",
+     "a": "stands in the way and does nothing wrong",
+     "v": "does wrong, but does not stand in the way"
+    },
+    "items": [
+     {
+      "t": "Ama wants to win the pie contest. In the night “the baker Krol” pours salt into her flour.",
+      "g": "b",
+      "e": {
+       "a": "picks-role-a",
+       "v": "picks-role-v"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Yusuf wants to buy back the family boat. “His cousin” tells the owner that he has no money, which is a lie.",
+      "g": "b",
+      "e": {
+       "a": "picks-role-a",
+       "v": "picks-role-v"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Lea wants to give the speech. “Vera” has hidden the pages.",
+      "g": "b",
+      "e": {
+       "a": "picks-role-a",
+       "v": "picks-role-v"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The town wants its old well back. “The mayor” has sold it and says that it never existed.",
+      "g": "b",
+      "e": {
+       "a": "picks-role-a",
+       "v": "picks-role-v"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Ravi wants to find his father. “The clerk” knows the address and asks for a bribe.",
+      "g": "b",
+      "e": {
+       "a": "picks-role-a",
+       "v": "picks-role-v"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Old Marthe wants to stay in her house. “The landlord” cuts off her heating to drive her out.",
+      "g": "b",
+      "e": {
+       "a": "picks-role-a",
+       "v": "picks-role-v"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Tomas wants to show his invention. “His partner” has already sold the drawings as his own.",
+      "g": "b",
+      "e": {
+       "a": "picks-role-a",
+       "v": "picks-role-v"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The runner Selam wants the medal. “Her trainer” has been paid to send her to the wrong start.",
+      "g": "b",
+      "e": {
+       "a": "picks-role-a",
+       "v": "picks-role-v"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Nell wants to keep the stray cat. “The neighbor” tells the shelter that she beats it.",
+      "g": "b",
+      "e": {
+       "a": "picks-role-a",
+       "v": "picks-role-v"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Ivo wants to be let into the guild. “The master” tears up his test paper before anybody has read it.",
+      "g": "b",
+      "e": {
+       "a": "picks-role-a",
+       "v": "picks-role-v"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Two children want to save the oak. “The builder” moves the marks on the map by night.",
+      "g": "b",
+      "e": {
+       "a": "picks-role-a",
+       "v": "picks-role-v"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Ama wants to win the pie contest. “Her best friend” has practiced all year and bakes a better pie.",
+      "g": "a",
+      "e": {
+       "b": "picks-role-b",
+       "v": "picks-role-v"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Yusuf wants to sail at once. “The harbor master” keeps all boats in until the storm is over.",
+      "g": "a",
+      "e": {
+       "b": "picks-role-b",
+       "v": "picks-role-v"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Lea wants to give the speech. “Omar” wants to give it as well, and the class votes for him.",
+      "g": "a",
+      "e": {
+       "b": "picks-role-b",
+       "v": "picks-role-v"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The town wants a new road. “Mrs. Lund” will not sell her orchard, which her mother planted.",
+      "g": "a",
+      "e": {
+       "b": "picks-role-b",
+       "v": "picks-role-v"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Ravi wants to leave school at once. “His grandmother” asks him every evening to finish the year first.",
+      "g": "a",
+      "e": {
+       "b": "picks-role-b",
+       "v": "picks-role-v"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Mina wants to keep the found ring. “The owner” has seen the notice and stands at the door.",
+      "g": "a",
+      "e": {
+       "b": "picks-role-b",
+       "v": "picks-role-v"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Tomas wants to print the story today. “The editor” wants two more witnesses.",
+      "g": "a",
+      "e": {
+       "b": "picks-role-b",
+       "v": "picks-role-v"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Selam wants the last place on the team. “Another girl” is faster by a second.",
+      "g": "a",
+      "e": {
+       "b": "picks-role-b",
+       "v": "picks-role-v"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Nell wants to take the cat with her. “The ship’s doctor” allows no animals on board.",
+      "g": "a",
+      "e": {
+       "b": "picks-role-b",
+       "v": "picks-role-v"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Ivo wants to win the debate. “Dalia” knows more than he does and proves him wrong.",
+      "g": "a",
+      "e": {
+       "b": "picks-role-b",
+       "v": "picks-role-v"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Two children want to cut the hedge into a dragon. “Their father” wants it left alone, for the wren is nesting.",
+      "g": "a",
+      "e": {
+       "b": "picks-role-b",
+       "v": "picks-role-v"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Ama wants to win the pie contest. “The man at the next stall” sells old eggs as fresh ones. She has eggs of her own.",
+      "g": "v",
+      "e": {
+       "b": "picks-role-b",
+       "a": "picks-role-a"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Yusuf wants to learn the night sky by heart. “His uncle” drives without paying for his ticket.",
+      "g": "v",
+      "e": {
+       "b": "picks-role-b",
+       "a": "picks-role-a"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Lea wants to find the author of an old song. “The new caretaker” steals pencils from the art room.",
+      "g": "v",
+      "e": {
+       "b": "picks-role-b",
+       "a": "picks-role-a"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The town wants to win the flower prize. “A poet” copies his poems from a dead poet.",
+      "g": "v",
+      "e": {
+       "b": "picks-role-b",
+       "a": "picks-role-a"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Ravi wants to make peace between his aunts. “A stranger at the station” cheats at cards.",
+      "g": "v",
+      "e": {
+       "b": "picks-role-b",
+       "a": "picks-role-a"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Marthe wants to learn to swim. “The grocer” puts his thumb on the scales.",
+      "g": "v",
+      "e": {
+       "b": "picks-role-b",
+       "a": "picks-role-a"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Tomas wants to teach his dog to sing. “The postman” reads other people’s cards.",
+      "g": "v",
+      "e": {
+       "b": "picks-role-b",
+       "a": "picks-role-a"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Selam wants to grow a giant pumpkin. “Her cousin” takes money from the club’s cash box.",
+      "g": "v",
+      "e": {
+       "b": "picks-role-b",
+       "a": "picks-role-a"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Nell wants to walk round the lake before breakfast. “A boy in the park” shouts at the ducks.",
+      "g": "v",
+      "e": {
+       "b": "picks-role-b",
+       "a": "picks-role-a"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Ivo wants to carve a chess set. “A guest of his neighbor” boasts of medals he never won.",
+      "g": "v",
+      "e": {
+       "b": "picks-role-b",
+       "a": "picks-role-a"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Two children want to see the comet. “The mayor” has parked where only the fire engine may stand.",
+      "g": "v",
+      "e": {
+       "b": "picks-role-b",
+       "a": "picks-role-a"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-do-they-clash",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "clash",
+    "groups": {
+     "s": "both want the same thing, and only one can have it",
+     "d": "they want two different things that cannot both happen",
+     "j": "it is the antagonist’s job or duty to stop this"
+    },
+    "items": [
+     {
+      "t": "There is one ticket left. Jun holds out the money. So does the woman beside him.",
+      "g": "s",
+      "e": {
+       "d": "picks-clash-d",
+       "j": "picks-clash-j"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Both climbers have dreamed since childhood of being the first on the peak. There can be one first.",
+      "g": "s",
+      "e": {
+       "d": "picks-clash-d",
+       "j": "picks-clash-j"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Pia bids nine for the old globe. From the back comes a voice: “Ten.”",
+      "g": "s",
+      "e": {
+       "d": "picks-clash-d",
+       "j": "picks-clash-j"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The two cousins learned from the same teacher. Now each of them wants his violin.",
+      "g": "s",
+      "e": {
+       "d": "picks-clash-d",
+       "j": "picks-clash-j"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Olek has applied for the job in the lighthouse. On the ferry he meets Britt, who has done so too.",
+      "g": "s",
+      "e": {
+       "d": "picks-clash-d",
+       "j": "picks-clash-j"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“I saw it first,” says Nadia. The boy has his hand on the other end of the skateboard.",
+      "g": "s",
+      "e": {
+       "d": "picks-clash-d",
+       "j": "picks-clash-j"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Two ravens, one crust. Neither lets go.",
+      "g": "s",
+      "e": {
+       "d": "picks-clash-d",
+       "j": "picks-clash-j"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The queen’s daughters are twins. Each believes that the crown is hers.",
+      "g": "s",
+      "e": {
+       "d": "picks-clash-d",
+       "j": "picks-clash-j"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Fatou needs the darkroom on Friday for her pictures. Emil needs it for his, at the same hour.",
+      "g": "s",
+      "e": {
+       "d": "picks-clash-d",
+       "j": "picks-clash-j"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Mr. Abe wants the place under the cherry tree for his bench. His brother has asked for the same spot.",
+      "g": "s",
+      "e": {
+       "d": "picks-clash-d",
+       "j": "picks-clash-j"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Jun is turning the attic into a library. His sister would leave it empty, for the bats that live there.",
+      "g": "d",
+      "e": {
+       "s": "picks-clash-s",
+       "j": "picks-clash-j"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Greta dreams of selling the farm. Her brother means to grow old on it.",
+      "g": "d",
+      "e": {
+       "s": "picks-clash-s",
+       "j": "picks-clash-j"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Pia would tell the whole world about the hidden lake. Her friend hopes that nobody ever hears of it.",
+      "g": "d",
+      "e": {
+       "s": "picks-clash-s",
+       "j": "picks-clash-j"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The dancer needs music that shakes the walls. The man downstairs bakes at night and has to sleep by day.",
+      "g": "d",
+      "e": {
+       "s": "picks-clash-s",
+       "j": "picks-clash-j"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Olek wants to take the river north. Britt, who owns half of the raft, wants to go south.",
+      "g": "d",
+      "e": {
+       "s": "picks-clash-s",
+       "j": "picks-clash-j"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Nadia wants to cut her long hair. Her friend wants the two of them to look alike forever.",
+      "g": "d",
+      "e": {
+       "s": "picks-clash-s",
+       "j": "picks-clash-j"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The gardener wants shade under the old elms. The painter next door wants light in her studio.",
+      "g": "d",
+      "e": {
+       "s": "picks-clash-s",
+       "j": "picks-clash-j"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The older twin wants the land to stay small and at peace. The younger one wants to make it large.",
+      "g": "d",
+      "e": {
+       "s": "picks-clash-s",
+       "j": "picks-clash-j"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Fatou wants to finish the film as a sad one. Emil, who pays for it, wants people to laugh at the end.",
+      "g": "d",
+      "e": {
+       "s": "picks-clash-s",
+       "j": "picks-clash-j"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Mr. Abe wants to forget the war. His niece wants him to write it down.",
+      "g": "d",
+      "e": {
+       "s": "picks-clash-s",
+       "j": "picks-clash-j"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "“I would love to hear you play,” says the night nurse, “but after ten I have to stop everyone.”",
+      "g": "j",
+      "e": {
+       "s": "picks-clash-s",
+       "d": "picks-clash-d"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The referee has sent off his own nephew. “The rule is the rule,” he says, “for him as well.”",
+      "g": "j",
+      "e": {
+       "s": "picks-clash-s",
+       "d": "picks-clash-d"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Pia wants to touch the globe. The museum guard shakes his head: he may let nobody do that, not even the director.",
+      "g": "j",
+      "e": {
+       "s": "picks-clash-s",
+       "d": "picks-clash-d"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The examiner likes Olek. She still fails him, as she fails all who miss the last buoy.",
+      "g": "j",
+      "e": {
+       "s": "picks-clash-s",
+       "d": "picks-clash-d"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Captain Reyes has nothing against Britt. Whoever has no vest stays on land, and she has none.",
+      "g": "j",
+      "e": {
+       "s": "picks-clash-s",
+       "d": "picks-clash-d"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "“I have no wish in this,” says the judge. “I read the will, and the will says no.”",
+      "g": "j",
+      "e": {
+       "s": "picks-clash-s",
+       "d": "picks-clash-d"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The dragon in the tale has sworn to guard the gate. It lets no one in, not friend and not foe.",
+      "g": "j",
+      "e": {
+       "s": "picks-clash-s",
+       "d": "picks-clash-d"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The librarian sighs. The oldest books do not leave the house, whoever asks.",
+      "g": "j",
+      "e": {
+       "s": "picks-clash-s",
+       "d": "picks-clash-d"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The queen’s doctor will not let the general in. “Not you, not her sons, not today. She must rest.”",
+      "g": "j",
+      "e": {
+       "s": "picks-clash-s",
+       "d": "picks-clash-d"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The gatekeeper has closed at sunset for thirty years. Fatou wants to get in and is a minute late.",
+      "g": "j",
+      "e": {
+       "s": "picks-clash-s",
+       "d": "picks-clash-d"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-other-side-tells-it",
+   "can": "side",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Ama wants to keep the wolf cub she has found. The ranger takes it away from her.",
+      "a": "the ranger",
+      "x": "“The ranger is the bad guy, because Ama cries.”"
+     },
+     {
+      "s": "The people of Lower Mill dam the brook to drive their saw. The people of Upper Mill open the dam by night.",
+      "a": "the people of Upper Mill, whose fields are under water",
+      "x": "“The ones who come by night are always the villains.”"
+     },
+     {
+      "s": "Captain Roe is looking for a treasure. An old woman has led three ships in the wrong direction.",
+      "a": "the old woman, whose village lies where the treasure is",
+      "x": "“She has no reason, she is just mean.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the story: {s} | the other side: {a}",
+   "ask": "write in one sentence what each side wants | tell the same events in 80 words, with the other side as the main character; change nothing that happens | who is the antagonist now? | answer the claim: {x} | was anything done that would be wrong from both sides? name it | do the same with a film or a game that you know",
+   "watch": [
+    {
+     "see": "you change an event so that the other side looks better",
+     "means": "then it is another story",
+     "next": "put the event back, and change only what we know and feel"
+    },
+    {
+     "see": "both sides are simply right",
+     "means": "possible, but look at what they do as well",
+     "next": "name one thing that each could have done in a fairer way"
+    },
+    {
+     "see": "you say “antagonist” and mean “evil”",
+     "means": "the word only says: against the main character",
+     "next": "try the sentence “She is the antagonist, and she is right”"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-worthy-opponent",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "wants to open a café on a boat"
+     },
+     {
+      "g": "wants to bring an old carousel back to life"
+     },
+     {
+      "g": "wants to find out who has been writing on the wall"
+     },
+     {
+      "g": "wants to be the youngest beekeeper in town"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "your main character {g}",
+   "ask": "invent somebody who stands in the way and does nothing wrong | give this person a reason of his or her own; write it as “I ...” | write one short scene in which both want something and both are polite | write a second one in which the opponent does one thing that is wrong; what has changed for the reader? | decide which of the two you would like to go on with, and why",
+   "watch": [
+    {
+     "see": "the opponent has no reason except to be in the way",
+     "means": "then he or she is only a wall",
+     "next": "ask what this person was doing before your main character came"
+    },
+    {
+     "see": "the opponent looks odd, is ill or comes from far away, and that is meant to make him or her sinister",
+     "means": "looks, illness and origin say nothing about what a person does",
+     "next": "take it out, and let a deed show it"
+    },
+    {
+     "see": "your main character is right in everything",
+     "means": "then there is nothing to decide",
+     "next": "give the opponent the better argument once"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

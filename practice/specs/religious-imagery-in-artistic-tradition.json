@@ -1,0 +1,881 @@
+{
+ "topic": "religious-imagery-in-artistic-tradition",
+ "learner": "self",
+ "understand": {
+  "three": "the holy can be shown by a figure, by writing or pattern, or by a sign or an empty place; many faiths use more than one way",
+  "use": "what people do with a work belongs to its meaning",
+  "living": "living religions are named in the present tense",
+  "islam": "figures are avoided in mosques and Quran copies, and they are common in much other art of Muslim lands; opinions differ",
+  "breaking": "when images were broken, both sides had reasons; name them and what was lost",
+  "codes": "signs hold for a time and a place; a halo, a color or an open hand does not mean the same everywhere",
+  "open": "some meanings are still debated; an honest label says so"
+ },
+ "can": {
+  "way": {
+   "claim": "recognize",
+   "does": "tells in which way a work points to what is holy"
+  },
+  "fair": {
+   "claim": "explain",
+   "does": "repairs unfair or too bold sentences about religious art"
+  },
+  "show": {
+   "claim": "produce",
+   "does": "shows one idea in three ways"
+  }
+ },
+ "errors": {
+  "overlooks-the-body": {
+   "looks": "misses that someone is shown",
+   "suggests": "the setting is full of signs or patterns",
+   "next": "is there a being with a body?"
+  },
+  "body-for-sign": {
+   "looks": "takes a figure for a sign",
+   "suggests": "the figure stands for something",
+   "next": "can you see a person or a being?"
+  },
+  "expects-a-person": {
+   "looks": "looks for a figure where there is none",
+   "suggests": "many holy pictures show persons",
+   "next": "who has a body here?"
+  },
+  "sign-for-pattern": {
+   "looks": "mixes up a sign or place with writing or pattern",
+   "suggests": "neither shows a being",
+   "next": "is it one thing or place, or words and ornament?"
+  },
+  "all-instead-of-many": {
+   "looks": "makes a rule for all out of many cases, or none out of some",
+   "suggests": "short sentences sound strong",
+   "next": "is there one case that does not fit?"
+  },
+  "makes-up-a-story": {
+   "looks": "gives a reason that nothing supports",
+   "suggests": "it could be true",
+   "next": "where does the text say so?"
+  },
+  "picks-one-reading": {
+   "looks": "drops the debate",
+   "suggests": "one answer is easier",
+   "next": "what do the others say?"
+  },
+  "beside-the-question": {
+   "looks": "picks something true that does not answer",
+   "suggests": "it belongs to the object",
+   "next": "read the question again"
+  },
+  "one-side-only": {
+   "looks": "tells one side only",
+   "suggests": "one side is easier to like",
+   "next": "what did the others lose or want?"
+  },
+  "past-tense-for-the-living": {
+   "looks": "speaks of living people as if they were gone",
+   "suggests": "the object is old",
+   "next": "who honors it today?"
+  },
+  "own-code-first": {
+   "looks": "reads a sign by one’s own habits",
+   "suggests": "the sign looks familiar",
+   "next": "what does it mean to those who made it?"
+  },
+  "picture-as-report": {
+   "looks": "takes a picture as a record of how it was",
+   "suggests": "it is full of details",
+   "next": "what did the painter know, and want?"
+  },
+  "overlooks-a-given-fact": {
+   "looks": "misses a fact in the text",
+   "suggests": "two facts must be held together",
+   "next": "read it again"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-the-holy-is-shown",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "way",
+    "groups": {
+     "f": "by a figure",
+     "w": "by writing or pattern",
+     "e": "by a sign or an empty place"
+    },
+    "items": [
+     {
+      "t": "A bronze Shiva dances in a ring of flames, one foot lifted. Hindus see the turning of the world in it.",
+      "g": "f",
+      "e": {
+       "w": "overlooks-the-body",
+       "e": "body-for-sign"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The Buddha sits with one hand touching the ground. He calls the earth to witness.",
+      "g": "f",
+      "e": {
+       "w": "overlooks-the-body",
+       "e": "body-for-sign"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "On a church wall in Ravenna, a young shepherd without a beard sits among his sheep. He stands for Christ.",
+      "g": "f",
+      "e": {
+       "w": "overlooks-the-body",
+       "e": "body-for-sign"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A carved elephant-headed god holds sweets. People greet him before they start something new.",
+      "g": "f",
+      "e": {
+       "w": "overlooks-the-body",
+       "e": "body-for-sign"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "On painted synagogue walls of the year 244, Moses stands beside a well.",
+      "g": "f",
+      "e": {
+       "w": "overlooks-the-body",
+       "e": "body-for-sign"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A saint on a wood panel looks straight out at the person who prays.",
+      "g": "f",
+      "e": {
+       "w": "overlooks-the-body",
+       "e": "body-for-sign"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "In a Persian book, winged angels carry gifts through a painted sky.",
+      "g": "f",
+      "e": {
+       "w": "overlooks-the-body",
+       "e": "body-for-sign"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A guardian with a fierce face and raised arm stands at a Japanese temple gate.",
+      "g": "f",
+      "e": {
+       "w": "overlooks-the-body",
+       "e": "body-for-sign"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A jade carving shows Guanyin, who hears the cries of the world, pouring water from a vase.",
+      "g": "f",
+      "e": {
+       "w": "overlooks-the-body",
+       "e": "body-for-sign"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "On a church door, twelve men sit in two rows and talk with one another.",
+      "g": "f",
+      "e": {
+       "w": "overlooks-the-body",
+       "e": "body-for-sign"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A band of Arabic letters, gold on blue, runs round the hall and quotes the Quran.",
+      "g": "w",
+      "e": {
+       "f": "expects-a-person",
+       "e": "sign-for-pattern"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Stars of tile grow out of one another and could go on past the edge of the wall.",
+      "g": "w",
+      "e": {
+       "f": "expects-a-person",
+       "e": "sign-for-pattern"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "In a gurdwara people bow toward a book under a canopy. Sikhs honor its words as their teacher.",
+      "g": "w",
+      "e": {
+       "f": "expects-a-person",
+       "e": "sign-for-pattern"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "In a Hebrew Bible, tiny writing forms knots and borders round the main text.",
+      "g": "w",
+      "e": {
+       "f": "expects-a-person",
+       "e": "sign-for-pattern"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Tibetan stones by a path are cut with the same six syllables again and again.",
+      "g": "w",
+      "e": {
+       "f": "expects-a-person",
+       "e": "sign-for-pattern"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The first word of a gospel fills a whole page with loops and knots.",
+      "g": "w",
+      "e": {
+       "f": "expects-a-person",
+       "e": "sign-for-pattern"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A mosque in Isfahan has a dome covered with winding plants that never tangle.",
+      "g": "w",
+      "e": {
+       "f": "expects-a-person",
+       "e": "sign-for-pattern"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A scroll in a Zen temple shows one large written sign, brushed in a single breath.",
+      "g": "w",
+      "e": {
+       "f": "expects-a-person",
+       "e": "sign-for-pattern"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A plain white church has only one line of Scripture painted over the door.",
+      "g": "w",
+      "e": {
+       "f": "expects-a-person",
+       "e": "sign-for-pattern"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Carved wood lets light fall through a net of six-sided forms onto the prayer rug.",
+      "g": "w",
+      "e": {
+       "f": "expects-a-person",
+       "e": "sign-for-pattern"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "An old Indian relief shows a throne with nobody on it. People bow to it.",
+      "g": "e",
+      "e": {
+       "f": "expects-a-person",
+       "w": "sign-for-pattern"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Two footprints with a wheel on each sole are carved in stone. Flowers lie before them.",
+      "g": "e",
+      "e": {
+       "f": "expects-a-person",
+       "w": "sign-for-pattern"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A curved niche in the wall shows which way Mecca lies. Nothing stands in it.",
+      "g": "e",
+      "e": {
+       "f": "expects-a-person",
+       "w": "sign-for-pattern"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A bare cross with no body on it stands on the altar table.",
+      "g": "e",
+      "e": {
+       "f": "expects-a-person",
+       "w": "sign-for-pattern"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "At a Shinto shrine a rope with white paper strips marks an old tree as holy.",
+      "g": "e",
+      "e": {
+       "f": "expects-a-person",
+       "w": "sign-for-pattern"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "In early Christian tombs somebody scratched a fish into the plaster.",
+      "g": "e",
+      "e": {
+       "f": "expects-a-person",
+       "w": "sign-for-pattern"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A chair is left free at the table on a feast night, for the prophet Elijah.",
+      "g": "e",
+      "e": {
+       "f": "expects-a-person",
+       "w": "sign-for-pattern"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A lamp burns day and night in front of the cabinet with the Torah scrolls.",
+      "g": "e",
+      "e": {
+       "f": "expects-a-person",
+       "w": "sign-for-pattern"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "On an old carving a horse walks without a rider. A parasol is held over the empty saddle.",
+      "g": "e",
+      "e": {
+       "f": "expects-a-person",
+       "w": "sign-for-pattern"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A gate of two posts and two beams stands in the water. Past it, holy ground begins.",
+      "g": "e",
+      "e": {
+       "f": "expects-a-person",
+       "w": "sign-for-pattern"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fair-and-exact",
+   "can": "fair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "ask": "fair",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“Islam forbids all pictures.”",
+      "a": "Mosques avoid figures; other art often had them.",
+      "no": {
+       "No picture was ever made in a Muslim land.": "all-instead-of-many",
+       "There is no rule or custom about it at all.": "all-instead-of-many"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A Mughal emperor kept albums full of painted portraits. The mosque he built has only plants and writing.",
+      "a": "Place and use make the difference.",
+      "no": {
+       "The emperor changed his faith when he built.": "makes-up-a-story",
+       "The painters were not able to work on walls.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Mosaics in the Umayyad Mosque show rivers, trees and houses but no people. Some see Paradise in them, others Damascus or the cities of the world.",
+      "a": "that scholars still discuss the meaning",
+      "no": {
+       "that they show Paradise, and nothing else": "picks-one-reading",
+       "that they have no meaning of any kind": "picks-one-reading"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Early Buddhist reliefs show an empty throne. Some scholars think the Buddha could not be shown. Others say that the relief shows a real holy place.",
+      "a": "There is no figure on the throne.",
+      "no": {
+       "The carver forgot to finish the work.": "makes-up-a-story",
+       "The throne belonged to a king.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "In 1566 crowds broke images in churches of the Low Countries.",
+      "a": "What did their preachers say about images?",
+      "no": {
+       "How much would the statues bring today?": "beside-the-question",
+       "Which tools were used on the statues?": "beside-the-question"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "In 1566 crowds broke images in churches. Some people held that God alone must be honored. Others held that the works helped them to honor God.",
+      "a": "Give both views and what was lost.",
+      "no": {
+       "Give only the first view, for the crowds were large.": "one-side-only",
+       "Give only the second view, for the art was old.": "one-side-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "In a church the heads of some saints were hacked off long ago. The lower rows are damaged, the upper ones are whole.",
+      "a": "People broke what they could reach.",
+      "no": {
+       "The upper saints were better loved.": "makes-up-a-story",
+       "Rain falls only on the lower rows.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A museum shows a Hindu bronze in a case. In a temple the same god is bathed, dressed and given flowers.",
+      "a": "what people do with the image",
+      "no": {
+       "which metal the image is made from": "beside-the-question",
+       "how tall and heavy the image is": "beside-the-question"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A sign in a museum says: “The Hindus believed that Shiva dances.” There are over a billion Hindus today.",
+      "a": "“believed” to “believe”",
+      "no": {
+       "“Hindus” to “ancient people”": "past-tense-for-the-living",
+       "“dances” to “danced”": "past-tense-for-the-living"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Open right hand, palm to the front, fingers up. A Buddha figure makes this sign.",
+      "a": "A sign was read by the visitor’s own code.",
+      "no": {
+       "The sculptor made a mistake with the hand.": "own-code-first",
+       "Hands in sculpture never mean anything.": "all-instead-of-many"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A halo appears round saints, round the Buddha, and round some emperors.",
+      "a": "A halo alone does not tell who it is.",
+      "no": {
+       "All of them belong to one religion.": "own-code-first",
+       "The emperors were saints.": "own-code-first"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The same story, the birth of Jesus, in two pictures. One shows a cave, one a wooden stable.",
+      "a": "They follow different traditions.",
+      "no": {
+       "One painter had not read any Bible.": "makes-up-a-story",
+       "They show two different children.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A Flemish painter sets the birth of Jesus in a snowy village of his own time.",
+      "a": "bring the story close to them",
+      "no": {
+       "teach them how Bethlehem really looked": "picture-as-report",
+       "prove that Jesus came from Flanders": "picture-as-report"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "An Ethiopian gospel book shows the evangelists with large, dark eyes and Ethiopian patterns.",
+      "a": "Each Christian land painted in its own way.",
+      "no": {
+       "The painter did not know the right faces.": "own-code-first",
+       "The book must be a late copy from Italy.": "own-code-first"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Blue stands for Mary in many Italian pictures. In a Russian icon she wears dark red over blue.",
+      "a": "They hold for a time and a place.",
+      "no": {
+       "They hold for all pictures everywhere.": "all-instead-of-many",
+       "They never have any meaning.": "all-instead-of-many"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A rich merchant kneels at the edge of an altar picture, painted as large as the saints.",
+      "a": "He shows that he paid for it.",
+      "no": {
+       "He wants to be taken for a saint himself.": "makes-up-a-story",
+       "He was present when the saints lived.": "picture-as-report"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A synagogue of the year 244 in Dura-Europos has walls full of Bible scenes with people.",
+      "a": "“Jews never made pictures of people.”",
+      "no": {
+       "“Many synagogues have no figures.”": "all-instead-of-many",
+       "“Jews know the story of Moses.”": "beside-the-question"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A video game uses a Buddha’s head as a trophy.",
+      "a": "For them it is not a decoration.",
+      "no": {
+       "They are against all kinds of games.": "all-instead-of-many",
+       "The head has the wrong hair color.": "beside-the-question"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You visit a gurdwara. You are asked to cover your head and take off your shoes.",
+      "a": "respect for the holy book and the place",
+      "no": {
+       "keeping visitors out of the hall": "makes-up-a-story",
+       "a rule for photos of the building": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A Quaker meeting room has benches and plain walls. No picture, no altar.",
+      "a": "The plainness is chosen and means something.",
+      "no": {
+       "They ran out of money for pictures.": "own-code-first",
+       "It has nothing to do with faith.": "own-code-first"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Some small dark figures from Kongo hold many iron nails. Old museum cards called them “fetishes”.",
+      "a": "names the people, the place and the use",
+      "no": {
+       "keeps the old word, since it is short": "past-tense-for-the-living",
+       "says only that they are strange": "own-code-first"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A mask from a village is danced once a year. The elders ask a museum not to show it.",
+      "a": "who may see it, and when",
+      "no": {
+       "whether masks can be danced at all": "beside-the-question",
+       "whether the glass case is large enough": "beside-the-question"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Two Last Supper scenes: in one all sit on one side of the table, in the other round it.",
+      "a": "You see every face.",
+      "no": {
+       "You learn how people ate in that year.": "picture-as-report",
+       "You can count the plates.": "beside-the-question"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Reformers in Zurich had the images taken out in 1524 in an orderly way, by decision of the town.",
+      "a": "that images were removed only by wild crowds",
+      "no": {
+       "that some Protestants turned against images": "overlooks-a-given-fact",
+       "that churches in Zurich once had images": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "After the Council of Trent, Catholic churches kept images. The council also warned against superstition.",
+      "a": "images, but with teaching and care",
+      "no": {
+       "no images in any church from then on": "overlooks-a-given-fact",
+       "images as gods to be worshiped": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“This pattern is only decoration.” It covers the wall that people face in prayer.",
+      "a": "ask what the pattern does in that place",
+      "no": {
+       "count how many colors the pattern has": "beside-the-question",
+       "decide that patterns can never mean a thing": "all-instead-of-many"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A book says that the star pattern “always means the infinity of God”.",
+      "a": "Few old texts say this.",
+      "no": {
+       "Stars are not found in patterns.": "overlooks-a-given-fact",
+       "Patterns are made without any plan.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A Christian relief of 1000 and a Buddhist relief of 1000 both tell a life in a row of scenes.",
+      "a": "how each one leads the eye through the story",
+      "no": {
+       "which of the two faiths tells the truth": "beside-the-question",
+       "which carver copied the other one’s work": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Rangoli patterns are laid at the door for Diwali and are swept away later.",
+      "a": "The making is a part of the meaning.",
+      "no": {
+       "The powder is very cheap to buy.": "beside-the-question",
+       "The patterns are too small to be art.": "own-code-first"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You do not know if an object is still sacred to someone.",
+      "a": "look up which community it comes from and what they say",
+      "no": {
+       "treat it as an old thing without owners": "past-tense-for-the-living",
+       "make up a story that sounds respectful": "makes-up-a-story"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-ways-one-idea",
+   "can": "show",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "i": "courage"
+     },
+     {
+      "i": "thankfulness"
+     },
+     {
+      "i": "memory of someone who is far away"
+     },
+     {
+      "i": "peace after a quarrel"
+     }
+    ]
+   },
+   "materials": "paper, ruler, pencil, colors",
+   "setup": "an idea that matters to people of any faith or none: {i}",
+   "ask": "sheet 1: show it by a person who does something | sheet 2: show it by a word and a pattern, without any being | sheet 3: show it by one thing or an empty place | lay them side by side; what can each one say that the others cannot? | which one would work for a person who cannot read your language?",
+   "watch": [
+    {
+     "see": "the empty place looks unfinished",
+     "means": "nothing around it points to it",
+     "next": "what could show that the place is waiting for someone?"
+    },
+    {
+     "see": "the pattern is only a border",
+     "means": "the word does all the work",
+     "next": "let the pattern carry something: order, growth, return"
+    },
+    {
+     "see": "you want to use a holy sign of a faith",
+     "means": "it belongs to people who honor it",
+     "next": "use a sign of your own"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "fair-label",
+   "can": "fair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a Buddha figure with one hand touching the ground"
+     },
+     {
+      "w": "a niche with tiles that shows the way to Mecca"
+     },
+     {
+      "w": "a Christian altar panel"
+     },
+     {
+      "w": "a bronze of the dancing Shiva"
+     }
+    ]
+   },
+   "materials": "the website of a museum, paper, pencil",
+   "setup": "find one real example in a museum collection: {w}",
+   "ask": "write what one can see, in one sentence | write who made or used it, where and when | write what people did or do with it | write what is not certain | check your words: present tense for a living faith, no “all”, no “always” without proof | read the label as if you belonged to this faith: is it fair?",
+   "watch": [
+    {
+     "see": "the label says “they believed”",
+     "means": "old objects pull you into the past tense",
+     "next": "are there people today who believe this?"
+    },
+    {
+     "see": "the label says what the shape means, with no source",
+     "means": "many websites do the same",
+     "next": "who says so? write “according to ...”"
+    },
+    {
+     "see": "the label tells only the material",
+     "means": "that part is easy to find",
+     "next": "what was it for?"
+    }
+   ],
+   "safety": "stay on the museum’s own pages"
+  }
+ ],
+ "left_out": {
+  "which saint is it": "religious-iconography-in-art-history",
+  "icons and the Council of 787": "byzantine-and-medieval-art",
+  "the story of Bernini and the Baroque": "left out: not needed for this age"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Aniconism_in_Islam",
+  "https://en.wikipedia.org/wiki/Aniconism_in_Buddhism",
+  "https://en.wikipedia.org/wiki/Aniconism_in_Judaism",
+  "https://en.wikipedia.org/wiki/Umayyad_Mosque",
+  "https://en.wikipedia.org/wiki/Mihrab",
+  "https://en.wikipedia.org/wiki/Beeldenstorm",
+  "https://en.wikipedia.org/wiki/Mudra",
+  "https://en.wikipedia.org/wiki/Nataraja",
+  "https://en.wikipedia.org/wiki/Halo_(religious_iconography)",
+  "https://en.wikipedia.org/wiki/Gurdwara",
+  "https://en.wikipedia.org/wiki/Dura-Europos_synagogue",
+  "https://en.wikipedia.org/wiki/Ethiopian_art",
+  "https://en.wikipedia.org/wiki/Mughal_painting"
+ ],
+ "lines": {
+  "way": "How does this place or work point to what is holy?",
+  "way.f": "You see a person or a being with a body.",
+  "way.w": "Words or patterns carry it. No being is shown.",
+  "way.e": "A thing, a trace or a free spot stands for it.",
+  "way.r1": "Shiva appears here with a dancing body.",
+  "way.r2": "You can see him sitting, and the gesture tells the moment.",
+  "way.r3": "Christ is shown as a man, though in the role of a shepherd.",
+  "way.r4": "Ganesha has a body, with the head of an elephant.",
+  "way.r5": "Moses is painted as a man.",
+  "way.r6": "The saint’s face is the center.",
+  "way.r7": "Angels are shown here as beings with bodies.",
+  "way.r8": "The guard is a figure, though not a gentle one.",
+  "way.r9": "Guanyin is present as a person with a vase.",
+  "way.r10": "The twelve apostles appear as men.",
+  "way.r11": "The words themselves are the center.",
+  "way.r12": "A pattern without end, with no being in it.",
+  "way.r13": "The words in the book are the center here, not a statue.",
+  "way.r14": "Letters are both text and ornament.",
+  "way.r15": "The repeated words are the prayer.",
+  "way.r16": "The word is made great, not a person.",
+  "way.r17": "Ornament covers the dome. No one is shown.",
+  "way.r18": "A written word hangs in the place of honor.",
+  "way.r19": "The line of text is all there is.",
+  "way.r20": "The net of forms does the work.",
+  "way.r21": "The throne points to the Buddha, or to the place where he sat.",
+  "way.r22": "A trace stands for the one who walked there.",
+  "way.r23": "The empty niche gives the direction for prayer.",
+  "way.r24": "The cross alone is the sign.",
+  "way.r25": "Rope and paper mark the place.",
+  "way.r26": "The fish was a sign among Christians.",
+  "way.r27": "In many Jewish homes the free place or cup stands for the guest.",
+  "way.r28": "The light is a sign of a lasting presence.",
+  "way.r29": "The parasol shows that someone honored is meant.",
+  "way.r30": "The gate marks a border and shows no one.",
+  "fair.i1": "What is more exact?",
+  "fair.i1.why": "The Quran does not itself ban pictures. Sayings of the Prophet and scholars differ on it, and books were full of people.",
+  "fair.i2": "What explains this best?",
+  "fair.i2.why": "What suits a private album may not suit a place of prayer.",
+  "fair.i3": "What should a label say?",
+  "fair.i3.why": "An honest label may name two or three readings.",
+  "fair.i4": "What do both sides agree on?",
+  "fair.i4.why": "What you can see is shared. What it means is under debate.",
+  "fair.i5": "Which question asks for their reasons?",
+  "fair.i5.why": "Words from the time show the beliefs. Anger at the rulers may have played a part too.",
+  "fair.i6": "What is a fair report?",
+  "fair.i6.why": "You can understand a reason without cheering for it.",
+  "fair.i7": "What is the simplest explanation?",
+  "fair.i7.why": "The pattern of damage is evidence. You still need a record to know when and why.",
+  "fair.i8": "What does the case leave out?",
+  "fair.i8.why": "For worshipers a god can be present in it. The museum shows a sculpture.",
+  "fair.i9": "What should be changed?",
+  "fair.i9.why": "A living faith gets the present tense.",
+  "fair.i10": "A visitor reads it as “Stop!” What went wrong?",
+  "fair.i10.why": "In Buddhist art the gesture means: do not be afraid.",
+  "fair.i11": "What follows?",
+  "fair.i11.why": "It marks someone as special. Look for more signs.",
+  "fair.i12": "Why might they differ?",
+  "fair.i12.why": "Eastern icons often show a cave, western pictures often a stable. The gospels do not describe the building.",
+  "fair.i13": "What can that do for the people of the village?",
+  "fair.i13.why": "The holy event seems to happen next door. It is no error about the climate.",
+  "fair.i14": "Which sentence is fair?",
+  "fair.i14.why": "Ethiopia has been Christian since the 300s. Its art is no copy with mistakes.",
+  "fair.i15": "What does this teach about colors as signs?",
+  "fair.i15.why": "There is no color code for all of Christian art.",
+  "fair.i16": "What does his picture add to the prayer?",
+  "fair.i16.why": "Faith and standing could go together. The picture serves both.",
+  "fair.i17": "Which claim must be given up?",
+  "fair.i17.why": "A single good case is enough against “never”.",
+  "fair.i18": "Why do many Buddhists object?",
+  "fair.i18.why": "A head cut from a figure of someone they revere is no fun prize. Ask before you use holy signs.",
+  "fair.i19": "What is this rule about?",
+  "fair.i19.why": "It holds for every guest, not only for Sikhs.",
+  "fair.i20": "What does a careful viewer say?",
+  "fair.i20.why": "People sit in silence and wait. Nothing should draw the eye away.",
+  "fair.i21": "What does a better card do?",
+  "fair.i21.why": "The nails sealed promises, and each one had its case. The old word was used to look down on people.",
+  "fair.i22": "What is at stake?",
+  "fair.i22.why": "Not every work was made for all eyes. Many museums now talk with the makers’ families.",
+  "fair.i23": "What does the one-sided table make possible?",
+  "fair.i23.why": "It is a painter’s choice. Real guests would sit round the table.",
+  "fair.i24": "Which picture does this correct?",
+  "fair.i24.why": "Not all of it was done by crowds. Town councils removed images too.",
+  "fair.i25": "What did it want?",
+  "fair.i25.why": "It answered the reformers and set limits at the same time.",
+  "fair.i26": "What should you do before you say “only”?",
+  "fair.i26.why": "It can calm, order the space or hint at what has no end. Not every maker left a note on this.",
+  "fair.i27": "What is the trouble?",
+  "fair.i27.why": "It is a fine reading, and many modern writers give it. “Always” needs proof from the time.",
+  "fair.i28": "What may you compare safely?",
+  "fair.i28.why": "The means can be compared without saying which faith is right.",
+  "fair.i29": "A student says: “Real religious art lasts.” What speaks against this?",
+  "fair.i29.why": "Sand mandalas in Tibetan Buddhism are swept up as well.",
+  "fair.i30": "What is a good first step?",
+  "fair.i30.why": "People of that faith often publish on it. A museum’s page may name them."
+ }
+}

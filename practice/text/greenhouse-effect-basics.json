@@ -1,0 +1,280 @@
+{
+ "title": "The greenhouse effect",
+ "intro": "You are learning how some gases in the air make the ground warmer. You also learn what people have changed.",
+ "errors": {
+  "leaves-one-part-out": {
+   "means": "You may have used only some of the numbers.",
+   "next": "Draw one arrow for each number."
+  },
+  "adds-instead": {
+   "means": "You may have added, although one amount goes the other way.",
+   "next": "Ask which arrow points out."
+  },
+  "doubles-or-halves": {
+   "means": "Your answer is twice or half what it should be, so a step may have been done twice or left out.",
+   "next": "Put each step on its own line, and look for a 2 that the question does not give."
+  },
+  "thinks-nothing-leaves": {
+   "means": "You may think that no energy leaves, but then it would heat up without end.",
+   "next": "Ask what must be equal when the temperature stays."
+  },
+  "forgets-the-start": {
+   "means": "You may have given only the change.",
+   "next": "Begin at the cold number, then add the change."
+  },
+  "loses-the-minus": {
+   "means": "You may have dropped a minus sign.",
+   "next": "Use a number line, starting below zero."
+  },
+  "turns-the-direction": {
+   "means": "You may have gone the wrong way.",
+   "next": "Remember that the gases warm and that the amount rises."
+  },
+  "forgets-the-gases": {
+   "means": "You may have left the gases out.",
+   "next": "Read what the gases do in the question."
+  },
+  "gives-the-difference": {
+   "means": "You may have given the rise in parts, not in percent.",
+   "next": "Divide the rise by the starting number."
+  },
+  "compares-with-the-end": {
+   "means": "You may have divided by the new number.",
+   "next": "Take the starting number as the whole."
+  },
+  "gives-the-new-share": {
+   "means": "You may have given the new amount as a percent.",
+   "next": "Take away 100 to keep only the rise."
+  },
+  "slips-a-place": {
+   "means": "A zero may have slipped.",
+   "next": "Remember that a million has six zeros."
+  },
+  "forgets-that-half-goes-up": {
+   "means": "You may have sent all of the caught energy down.",
+   "next": "Remember that gases send it in all directions."
+  },
+  "counts-what-slips-through": {
+   "means": "You may have given the part that was never caught.",
+   "next": "Work with the part the gases caught."
+  },
+  "counts-what-leaves": {
+   "means": "You may have given what goes to space, not what comes back.",
+   "next": "Follow the arrow that points down."
+  },
+  "counts-one-year-only": {
+   "means": "You may have counted one year only.",
+   "next": "Multiply by the number of years."
+  },
+  "forgets-the-rate": {
+   "means": "You may have left out the step for each year.",
+   "next": "Multiply the step by the number of years."
+  },
+  "calls-nature-man-made": {
+   "means": "You may think people cause everything with a greenhouse gas in it.",
+   "next": "Ask whether it would happen without engines and fields."
+  },
+  "calls-man-made-natural": {
+   "means": "You may take this for nature alone.",
+   "next": "Ask what has changed since 1800."
+  },
+  "puts-it-in-the-wrong-box": {
+   "means": "You may have tied this to the greenhouse effect, but something else is at work.",
+   "next": "Ask whether a gas takes up infrared here."
+  },
+  "misses-the-greenhouse": {
+   "means": "You may have missed that a gas is at work here.",
+   "next": "Follow the infrared from the ground."
+  }
+ },
+ "tasks": {
+  "energy-in-energy-out": {
+   "title": "Energy in, energy out",
+   "about": "This checks that you can follow energy coming in and going out with numbers."
+  },
+  "natural-stronger-or-something-else": {
+   "title": "Natural, stronger or else?",
+   "about": "This checks that you can tell the natural effect from what people add, and from other things."
+  },
+  "run-the-model": {
+   "title": "Run the model",
+   "materials": "paper, a pencil and a calculator",
+   "setup": "Rules, used over and over:\nThe sun gives the ground 8 units each round.\nThe ground sends up all it has.\nThe share the gases catch: {c}.\nHalf of what they catch goes to space, and half comes back to the ground.",
+   "say": "1. In round 1 the ground has 8.\n2. In round 2 it has 8 plus what came back. Go on for six rounds.\n3. Write down the number of the ground each time.\n4. When does it stop changing? Compare:\n{g}\n5. For the last round, add what slips through and what the gases send up. It is 8 again.\n6. So do the gases “trap” the energy forever? Say it better.\n7. Say what this model leaves out: clouds, seas, wind and many layers of air.",
+   "watch": [
+    {
+     "see": "If your numbers grow without end:",
+     "means": "You may forget that half goes up.",
+     "next": "Check round 2 with the rule."
+    },
+    {
+     "see": "If you find that 8 go out in the end, as many as come in:",
+     "means": "That is the heart of it: balance is back, but the ground is warmer.",
+     "next": "Think about the rounds just after more gas is added."
+    },
+    {
+     "see": "If you say that the gases make energy:",
+     "means": "They only send back a part.",
+     "next": "Say where each unit came from first."
+    }
+   ],
+   "safety": "Use paper only. Use no jar: baking soda and vinegar in a closed jar can burst it. Nobody sits in a parked car.",
+   "values": {
+    "none, as there is no greenhouse gas": "none, as there is no greenhouse gas",
+    "8, from the start": "The ground has 8 from the start.",
+    "a quarter": "a quarter",
+    "about 9.1": "It settles at about 9.1.",
+    "half": "half",
+    "about 10.7": "It settles at about 10.7.",
+    "three quarters": "three quarters",
+    "12.8": "It settles at 12.8.",
+    "nine tenths": "nine tenths",
+    "about 14.5": "It settles at about 14.5."
+   }
+  },
+  "a-fair-answer": {
+   "title": "A fair answer",
+   "materials": "paper and a pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Write what is true in it. Compare:\n{t}\n2. Then write what is missing or wrong:\n{e}\n3. How do people know? Name one measurement.\n4. Write an answer of three sentences that makes fun of nobody.\n5. What to do about it is also a question of values and costs. Write one thing people may see differently.",
+   "watch": [
+    {
+     "see": "If you begin with “that is stupid”:",
+     "means": "Then nobody listens.",
+     "next": "Begin with the true part."
+    },
+    {
+     "see": "If you say the world will end:",
+     "means": "The evidence does not say that, and every tenth of a degree less helps.",
+     "next": "Say what is measured."
+    },
+    {
+     "see": "If you worry about it:",
+     "means": "Many people do, and many work on it.",
+     "next": "Talk with somebody you trust, since one person does not carry this alone."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "The greenhouse effect is bad and must be stopped.": "The greenhouse effect is bad and must be stopped.",
+    "Carbon dioxide is only 0.04 percent of the air, so it cannot matter.": "Carbon dioxide is only 0.04 percent of the air, so it cannot matter.",
+    "The climate has always changed.": "The climate has always changed.",
+    "The gases are a glass roof above us.": "The gases are a glass roof above us.",
+    "It is the sun that has become stronger.": "It is the sun that has become stronger.",
+    "more of it causes harm": "More of it causes harm.",
+    "without the natural one the Earth would be frozen; the problem is the fast strengthening": "Without the natural one the Earth would be frozen. The problem is the fast strengthening.",
+    "the share is that small": "The share is that small.",
+    "nitrogen and oxygen hardly take up infrared at all; so the small rest does the work; a few drops of ink darken a glass of water": "Nitrogen and oxygen hardly take up infrared at all, so the small rest does the work. A few drops of ink darken a glass of water.",
+    "yes, with ice ages and warm times": "Yes, there have been ice ages and warm times.",
+    "each change had a cause; this one is fast, and measurements point to added gases, not to the sun": "Each change had a cause. This one is fast, and measurements point to added gases, not to the sun.",
+    "both keep a place warmer": "Both keep a place warmer.",
+    "no roof and no layer: the gases are mixed into all the air, and air rises freely; they take up infrared and send it out again": "There is no roof and no layer. The gases are mixed into all the air, and air rises freely. They take up infrared and send it out again.",
+    "the sun is where the energy comes from": "The sun is where the energy comes from.",
+    "measured since 1978 from space, its output has not risen; the upper air has cooled, which a stronger sun would not do": "Measured from space since 1978, its output has not risen. The upper air has cooled, which a stronger sun would not do."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How much must leave as infrared, so that the temperature stays the same? Tap one. Then tap the check mark.",
+  "num.i1.why": "What is taken in must go out again: 340 − 100 = 240.",
+  "num.i2": "How much must leave as infrared, so that the temperature stays the same? Tap one. Then tap the check mark.",
+  "num.i2.why": "What is taken in must go out again: 100 − 30 = 70.",
+  "num.i3": "How much must leave as infrared, so that the temperature stays the same? Tap one. Then tap the check mark.",
+  "num.i3.why": "What is taken in must go out again: 200 − 50 = 150.",
+  "num.i4": "How much must leave as infrared, so that the temperature stays the same? Tap one. Then tap the check mark.",
+  "num.i4.why": "What is taken in must go out again: 100 − 11 = 89.",
+  "num.i5": "How warm is it at the ground on average? Tap one. Then tap the check mark.",
+  "num.i5.why": "The sum is −18 + 33 = 15.",
+  "num.i6": "How warm is it at the ground on average? Tap one. Then tap the check mark.",
+  "num.i6.why": "The sum is −60 + 5 = −55.",
+  "num.i7": "How warm is it at the ground on average? Tap one. Then tap the check mark.",
+  "num.i7.why": "The sum is −46 + 506 = 460.",
+  "num.i8": "How warm is it at the ground on average? Tap one. Then tap the check mark.",
+  "num.i8.why": "The sum is −10 + 20 = 10.",
+  "num.i9": "By how many percent has it risen? Tap one. Then tap the check mark.",
+  "num.i9.why": "The rise is 350 − 280 = 70, and 70 / 280 = 0.25.",
+  "num.i10": "By how many percent has it risen? Tap one. Then tap the check mark.",
+  "num.i10.why": "The rise is 420 − 280 = 140, and 140 / 280 = 0.5.",
+  "num.i11": "By how many percent has it risen? Tap one. Then tap the check mark.",
+  "num.i11.why": "The rise is 360 − 300 = 60, and 60 / 300 = 0.2.",
+  "num.i12": "By how many percent has it risen? Tap one. Then tap the check mark.",
+  "num.i12.why": "The rise is 400 − 320 = 80, and 80 / 320 = 0.25.",
+  "num.i13": "How many are that among 100,000 molecules of air? Tap one. Then tap the check mark.",
+  "num.i13.why": "The sum is 420 × 100,000 / 1,000,000 = 42.",
+  "num.i14": "How many are that among 10,000 molecules of air? Tap one. Then tap the check mark.",
+  "num.i14.why": "The sum is 400 × 10,000 / 1,000,000 = 4.",
+  "num.i15": "How many are that among 100,000 molecules of air? Tap one. Then tap the check mark.",
+  "num.i15.why": "The sum is 280 × 100,000 / 1,000,000 = 28.",
+  "num.i16": "How many are that among 1,000,000 molecules of air? Tap one. Then tap the check mark.",
+  "num.i16.why": "The sum is 430 × 1,000,000 / 1,000,000 = 430.",
+  "num.i17": "How much comes back to the ground? Tap one. Then tap the check mark.",
+  "num.i17.why": "The gases send half down, and half of 80 is 40.",
+  "num.i18": "How much comes back to the ground? Tap one. Then tap the check mark.",
+  "num.i18.why": "The gases send half down, and half of 90 is 45.",
+  "num.i19": "How much comes back to the ground? Tap one. Then tap the check mark.",
+  "num.i19.why": "The gases send half down, and half of 40 is 20.",
+  "num.i20": "How much comes back to the ground? Tap one. Then tap the check mark.",
+  "num.i20.why": "The gases send half down, and half of 160 is 80.",
+  "num.i21": "How much gets out to space in all? Tap one. Then tap the check mark.",
+  "num.i21.why": "Here 20 slip through and 40 are sent up, 60 in all.",
+  "num.i22": "How much gets out to space in all? Tap one. Then tap the check mark.",
+  "num.i22.why": "Here 30 slip through and 45 are sent up, 75 in all.",
+  "num.i23": "How much gets out to space in all? Tap one. Then tap the check mark.",
+  "num.i23.why": "Here 10 slip through and 20 are sent up, 30 in all.",
+  "num.i24": "How much gets out to space in all? Tap one. Then tap the check mark.",
+  "num.i24.why": "Here 40 slip through and 80 are sent up, 120 in all.",
+  "num.i25": "What is it after 20 years? Tap one. Then tap the check mark.",
+  "num.i25.why": "The rise is 2.5 × 20 = 50, and 430 + 50 = 480. Slower burning means a smaller step.",
+  "num.i26": "What is it after 10 years? Tap one. Then tap the check mark.",
+  "num.i26.why": "The rise is 2 × 10 = 20, and 430 + 20 = 450. Slower burning means a smaller step.",
+  "num.i27": "What is it after 30 years? Tap one. Then tap the check mark.",
+  "num.i27.why": "The rise is 1 × 30 = 30, and 430 + 30 = 460. Slower burning means a smaller step.",
+  "num.i28": "What is it after 40 years? Tap one. Then tap the check mark.",
+  "num.i28.why": "The rise is 0.5 × 40 = 20, and 430 + 20 = 450. Slower burning means a smaller step.",
+  "num.i29": "How many units have piled up after 10 years, mostly in the sea? Tap one. Then tap the check mark.",
+  "num.i29.why": "Each year 240 − 239 = 1 stays, and 1 × 10 = 10.",
+  "num.i30": "How many units have piled up after 5 years, mostly in the sea? Tap one. Then tap the check mark.",
+  "num.i30.why": "Each year 240 − 238 = 2 stay, and 2 × 5 = 10.",
+  "num.i31": "How many units have piled up after 20 years, mostly in the sea? Tap one. Then tap the check mark.",
+  "num.i31.why": "Each year 238 − 238 = 0 stays. In balance nothing piles up.",
+  "num.i32": "How many units have piled up after 3 years, mostly in the sea? Tap one. Then tap the check mark.",
+  "num.i32.why": "Each year 241 − 239 = 2 stay, and 2 × 3 = 6.",
+  "which": "What does this sentence belong to? Tap one. Then tap the check mark.",
+  "which.r1": "Water vapor takes up infrared from the ground.",
+  "which.r2": "The 33 degrees come from gases that were there all along.",
+  "which.r3": "There were no people then, but the same gases.",
+  "which.r4": "Life as we know it needs the natural effect.",
+  "which.r5": "This was the old round, roughly even.",
+  "which.r6": "It is the same effect, very strong, on another planet.",
+  "which.r7": "Wet soil makes this gas with no help.",
+  "which.r8": "These were slow, natural swings.",
+  "which.r9": "That second part, from the air, is the effect itself.",
+  "which.r10": "Less vapor sends less infrared back down.",
+  "which.r11": "This happened long before any chimney.",
+  "which.r12": "The rise is mostly from coal, oil and gas.",
+  "which.r13": "This carbon lay in the ground for ages.",
+  "which.r14": "People set the stored carbon free into the air.",
+  "which.r15": "The herds that give off the gas are ours.",
+  "which.r16": "People make these wells.",
+  "which.r17": "Fields set free a gas that takes up infrared.",
+  "which.r18": "That is the mark of added gas, since a stronger sun would warm both.",
+  "which.r19": "Added gas lets less out until the Earth is warmer.",
+  "which.r20": "This part of the rise comes from stone, not fuel.",
+  "which.r21": "Carbon atoms carry a mark of their source.",
+  "which.r22": "This is faster than nature alone explains.",
+  "which.r23": "The glass stops the wind and the rising air.",
+  "which.r24": "This is another problem, with another gas and other light.",
+  "which.r25": "The tilt of the Earth causes the seasons.",
+  "which.r26": "A dark road takes up more sunlight.",
+  "which.r27": "Trapped air slows touch and flow of heat.",
+  "which.r28": "Stone, engines and little shade cause this.",
+  "which.r29": "One day is weather.",
+  "which.r30": "Darker snow takes up more sunlight.",
+  "which.r31": "The bags do harm, but not through infrared.",
+  "which.r32": "Fog is water drops after a cool night.",
+  "which.r33": "It changes the sunlight a little, not the gases.",
+  "which.n": "It went on long before people burned coal.",
+  "which.e": "More greenhouse gas comes from burning, farming and clearing.",
+  "which.x": "No greenhouse gas is at work, or it is another problem."
+ }
+}

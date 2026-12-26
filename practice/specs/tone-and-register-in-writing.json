@@ -1,0 +1,902 @@
+{
+ "topic": "tone-and-register-in-writing",
+ "learner": "self",
+ "understand": {
+  "two": "register is how formal the language is; it is set by who reads, what for, and the occasion. Tone is the attitude that shows: warm, dry, annoyed, amused",
+  "scale": "formality is a scale, not two boxes; a note to a coach lies between a chat and a petition",
+  "fit": "neither end is better; a stiff birthday card misses as much as a loose petition",
+  "word": "tone sits in single words: “finally,” “only,” “even,” “of course”",
+  "same": "the same fact can be told in several tones",
+  "shift": "a sudden change of register can be a slip or a joke; it is a slip when the reader is not meant to notice it",
+  "home": "the way people speak at home, a dialect or a second language is no lower register: every way of speaking has its formal and its easy side; school and offices often ask for standard English, and that is a custom of the place",
+  "plain": "formal is not long: a plain sentence can be fully formal"
+ },
+ "can": {
+  "register": {
+   "claim": "explain",
+   "does": "judges how formal a sentence is for its occasion"
+  },
+  "attitude": {
+   "claim": "transfer",
+   "does": "reads the writer’s attitude from one word"
+  },
+  "doors": {
+   "claim": "produce",
+   "does": "writes one message for three readers"
+  },
+  "dial": {
+   "claim": "transfer",
+   "does": "tells one fact in three tones and finds a sentence that jumps"
+  }
+ },
+ "errors": {
+  "calls-it-as-f": {
+   "looks": "thinks it fits",
+   "suggests": "the content is fine",
+   "next": "who reads it, and how well do they know you?"
+  },
+  "calls-it-as-t": {
+   "looks": "thinks it too stiff",
+   "suggests": "it has long words or is polite",
+   "next": "would the reader stumble over it, or simply nod?"
+  },
+  "calls-it-as-l": {
+   "looks": "thinks it too loose",
+   "suggests": "it is short or friendly",
+   "next": "short and friendly can fit: how close are the two, and what is at stake?"
+  },
+  "reads-the-fact": {
+   "looks": "reads only the fact",
+   "suggests": "the fact is the same in all versions",
+   "next": "leave the word out: what is gone?"
+  },
+  "hears-the-opposite": {
+   "looks": "hears the opposite attitude",
+   "suggests": "the word can be used in many ways",
+   "next": "put in a word with that attitude and compare"
+  },
+  "hears-too-much": {
+   "looks": "hears more than the word says",
+   "suggests": "the word gives a hint",
+   "next": "which part of that stands in the sentence?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "fits-stiff-or-loose",
+   "can": "register",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "register",
+    "groups": {
+     "f": "It fits",
+     "t": "Too stiff for this occasion",
+     "l": "Too loose for this occasion"
+    },
+    "items": [
+     {
+      "t": "Note to a sister: “Your turn to feed the fish. I did it twice, you know.”",
+      "g": "f",
+      "w": "f1",
+      "e": {
+       "t": "calls-it-as-t",
+       "l": "calls-it-as-l"
+      }
+     },
+     {
+      "t": "Letter to the town council: “We ask you to keep the footbridge open during the repair.”",
+      "g": "f",
+      "w": "f2",
+      "e": {
+       "t": "calls-it-as-t",
+       "l": "calls-it-as-l"
+      }
+     },
+     {
+      "t": "Lab report: “The seed in the dark cup grew longer and paler.”",
+      "g": "f",
+      "w": "f3",
+      "e": {
+       "t": "calls-it-as-t",
+       "l": "calls-it-as-l"
+      }
+     },
+     {
+      "t": "Card for a retired teacher: “Thank you for forty years of patience with our commas.”",
+      "g": "f",
+      "w": "f4",
+      "e": {
+       "t": "calls-it-as-t",
+       "l": "calls-it-as-l"
+      }
+     },
+     {
+      "t": "Text to a friend: “Running late, save me a seat?”",
+      "g": "f",
+      "w": "f5",
+      "e": {
+       "t": "calls-it-as-t",
+       "l": "calls-it-as-l"
+      }
+     },
+     {
+      "t": "Sign at a pool: “Please shower before you swim.”",
+      "g": "f",
+      "w": "f6",
+      "e": {
+       "t": "calls-it-as-t",
+       "l": "calls-it-as-l"
+      }
+     },
+     {
+      "t": "Email to a coach: “Hi Coach Ruiz, I will miss practice on Tuesday. See you Thursday!”",
+      "g": "f",
+      "w": "f7",
+      "e": {
+       "t": "calls-it-as-t",
+       "l": "calls-it-as-l"
+      }
+     },
+     {
+      "t": "Report for the school board: “Forty of the sixty lamps need repair.”",
+      "g": "f",
+      "w": "f8",
+      "e": {
+       "t": "calls-it-as-t",
+       "l": "calls-it-as-l"
+      }
+     },
+     {
+      "t": "Letter to a stranger who found your bag: “Thank you so much for handing it in.”",
+      "g": "f",
+      "w": "f9",
+      "e": {
+       "t": "calls-it-as-t",
+       "l": "calls-it-as-l"
+      }
+     },
+     {
+      "t": "Note on the fridge: “Soup is in the blue pot. Heat it slowly.”",
+      "g": "f",
+      "w": "f10",
+      "e": {
+       "t": "calls-it-as-t",
+       "l": "calls-it-as-l"
+      }
+     },
+     {
+      "t": "Speech at a club’s birthday: “Ten years ago, five of us met in a garage. Look at us now.”",
+      "g": "f",
+      "w": "f11",
+      "e": {
+       "t": "calls-it-as-t",
+       "l": "calls-it-as-l"
+      }
+     },
+     {
+      "t": "Note to a sister: “You are hereby informed that the fish require feeding.”",
+      "g": "t",
+      "w": "t1",
+      "e": {
+       "f": "calls-it-as-f",
+       "l": "calls-it-as-l"
+      }
+     },
+     {
+      "t": "Text to a friend: “I regret to inform you that my arrival will be delayed.”",
+      "g": "t",
+      "w": "t2",
+      "e": {
+       "f": "calls-it-as-f",
+       "l": "calls-it-as-l"
+      }
+     },
+     {
+      "t": "Birthday card to a cousin: “I wish to express my congratulations on the above occasion.”",
+      "g": "t",
+      "w": "t3",
+      "e": {
+       "f": "calls-it-as-f",
+       "l": "calls-it-as-l"
+      }
+     },
+     {
+      "t": "Asking a teammate for the ball: “Would you kindly consider passing it in my direction?”",
+      "g": "t",
+      "w": "t4",
+      "e": {
+       "f": "calls-it-as-f",
+       "l": "calls-it-as-l"
+      }
+     },
+     {
+      "t": "Invitation to a pajama party: “Guests are requested to appear in appropriate nightwear.”",
+      "g": "t",
+      "w": "t5",
+      "e": {
+       "f": "calls-it-as-f",
+       "l": "calls-it-as-l"
+      }
+     },
+     {
+      "t": "Chat with a cousin: “Pursuant to our talk, I shall bring the chips.”",
+      "g": "t",
+      "w": "t6",
+      "e": {
+       "f": "calls-it-as-f",
+       "l": "calls-it-as-l"
+      }
+     },
+     {
+      "t": "Thank-you note to Grandpa: “Receipt of the socks is gratefully acknowledged.”",
+      "g": "t",
+      "w": "t7",
+      "e": {
+       "f": "calls-it-as-f",
+       "l": "calls-it-as-l"
+      }
+     },
+     {
+      "t": "Comment under a friend’s cat picture: “The animal in question is of pleasing appearance.”",
+      "g": "t",
+      "w": "t8",
+      "e": {
+       "f": "calls-it-as-f",
+       "l": "calls-it-as-l"
+      }
+     },
+     {
+      "t": "Note to the neighbor you see daily: “The undersigned requests the return of the ladder.”",
+      "g": "t",
+      "w": "t9",
+      "e": {
+       "f": "calls-it-as-f",
+       "l": "calls-it-as-l"
+      }
+     },
+     {
+      "t": "Asking your brother for salt: “Should it be convenient, I would appreciate the salt.”",
+      "g": "t",
+      "w": "t10",
+      "e": {
+       "f": "calls-it-as-f",
+       "l": "calls-it-as-l"
+      }
+     },
+     {
+      "t": "Get-well card to a friend: “Your absence has been duly noted.”",
+      "g": "t",
+      "w": "t11",
+      "e": {
+       "f": "calls-it-as-f",
+       "l": "calls-it-as-l"
+      }
+     },
+     {
+      "t": "Letter to the town council: “Hey guys, don’t you dare touch our bridge, ok?”",
+      "g": "l",
+      "w": "l1",
+      "e": {
+       "f": "calls-it-as-f",
+       "t": "calls-it-as-t"
+      }
+     },
+     {
+      "t": "Lab report: “So the seed went totally nuts in the dark, lol.”",
+      "g": "l",
+      "w": "l2",
+      "e": {
+       "f": "calls-it-as-f",
+       "t": "calls-it-as-t"
+      }
+     },
+     {
+      "t": "Application to a summer course: “I’m kinda into bugs, so yeah, pick me.”",
+      "g": "l",
+      "w": "l3",
+      "e": {
+       "f": "calls-it-as-f",
+       "t": "calls-it-as-t"
+      }
+     },
+     {
+      "t": "Speech by a new clerk at the farewell of a judge: “Well, old pal, now you can sleep in!”",
+      "g": "l",
+      "w": "l4",
+      "e": {
+       "f": "calls-it-as-f",
+       "t": "calls-it-as-t"
+      }
+     },
+     {
+      "t": "Email to a museum you have never written to: “yo, u open monday?”",
+      "g": "l",
+      "w": "l5",
+      "e": {
+       "f": "calls-it-as-f",
+       "t": "calls-it-as-t"
+      }
+     },
+     {
+      "t": "Report for the school board: “Loads of the lamps are toast, basically.”",
+      "g": "l",
+      "w": "l6",
+      "e": {
+       "f": "calls-it-as-f",
+       "t": "calls-it-as-t"
+      }
+     },
+     {
+      "t": "Letter to a shop about a wrong bill: “You totally messed up, dudes. Fix it.”",
+      "g": "l",
+      "w": "l7",
+      "e": {
+       "f": "calls-it-as-f",
+       "t": "calls-it-as-t"
+      }
+     },
+     {
+      "t": "Notice at a closed bridge: “Heads up, this thing is kinda busted, lol!”",
+      "g": "l",
+      "w": "l8",
+      "e": {
+       "f": "calls-it-as-f",
+       "t": "calls-it-as-t"
+      }
+     },
+     {
+      "t": "Thank-you letter to a company that gave 500 dollars: “Cool, got the cash. Bye!”",
+      "g": "l",
+      "w": "l9",
+      "e": {
+       "f": "calls-it-as-f",
+       "t": "calls-it-as-t"
+      }
+     },
+     {
+      "t": "Rules for the chess tournament: “If you mess with the clock, that’s so not okay.”",
+      "g": "l",
+      "w": "l10",
+      "e": {
+       "f": "calls-it-as-f",
+       "t": "calls-it-as-t"
+      }
+     },
+     {
+      "t": "Letter of recommendation for a classmate: “She’s, like, super nice and stuff.”",
+      "g": "l",
+      "w": "l11",
+      "e": {
+       "f": "calls-it-as-f",
+       "t": "calls-it-as-t"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-this-word-let-on",
+   "can": "attitude",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "attitude",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“The letter FINALLY came on Friday.”",
+      "a": "they had been waiting for it",
+      "no": {
+       "they were surprised that it came so early": "hears-the-opposite",
+       "the letter came on a Friday": "reads-the-fact"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“ONLY forty people came.”",
+      "a": "they had hoped for more",
+      "no": {
+       "they found the hall too full": "hears-the-opposite",
+       "forty people were there": "reads-the-fact"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“AS MANY AS forty people came.”",
+      "a": "forty seems a lot to them",
+      "no": {
+       "they had counted on a hundred": "hears-the-opposite",
+       "the number was forty": "reads-the-fact"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“EVEN Mr. Bell laughed.”",
+      "a": "they did not expect it of him",
+      "no": {
+       "Mr. Bell laughs at everything, they think": "hears-the-opposite",
+       "Mr. Bell laughed": "reads-the-fact"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“He CLAIMS that he was at home.”",
+      "a": "they are not sure that it is true",
+      "no": {
+       "they know that he was at home": "hears-the-opposite",
+       "he said where he was": "reads-the-fact"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“She ADMITS that the plan was hers.”",
+      "a": "they see the plan as something bad",
+      "no": {
+       "they admire her for this good plan": "hears-the-opposite",
+       "the plan was hers": "reads-the-fact"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“The cook was GENEROUS with the salt.”",
+      "a": "the soup was too salty for them, and they tease",
+      "no": {
+       "they thank the cook for a gift": "hears-the-opposite",
+       "there was salt in the soup": "reads-the-fact"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“We were ALLOWED to wait outside.”",
+      "a": "they found it no favor at all",
+      "no": {
+       "they were glad to be outside": "hears-the-opposite",
+       "they stood outside for some time": "reads-the-fact"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“The dog is SLIM.”",
+      "a": "they see its shape kindly",
+      "no": {
+       "they fear that it does not get enough to eat": "hears-the-opposite",
+       "the dog has little weight": "reads-the-fact"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“The house is OUTDATED.”",
+      "a": "they would like it newer",
+      "no": {
+       "they are fond of its age, as of a treasure": "hears-the-opposite",
+       "it was built a long time ago": "reads-the-fact"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“The house is HISTORIC.”",
+      "a": "they respect its age",
+      "no": {
+       "they would like to see it pulled down": "hears-the-opposite",
+       "it was built a long time ago": "reads-the-fact"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“He STILL plays the drums.”",
+      "a": "they notice how long it has gone on",
+      "no": {
+       "he has only just begun, they think": "hears-the-opposite",
+       "drums are what he plays": "reads-the-fact"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“ANOTHER meeting is planned for Monday.”",
+      "a": "it is one more, after others",
+      "no": {
+       "they wrote the plan for it themselves": "hears-too-much",
+       "it is the very first one, and they are curious": "hears-the-opposite"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“The twins SCRIBBLED a note.”",
+      "a": "they find it was done fast or carelessly",
+      "no": {
+       "they praise the twins’ fine handwriting": "hears-the-opposite",
+       "there is a note by the twins": "reads-the-fact"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“UNFORTUNATELY, the pool is closed today.”",
+      "a": "they are sorry about it, or wish to seem so",
+      "no": {
+       "they are glad to have the day off": "hears-the-opposite",
+       "one cannot swim there today": "reads-the-fact"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“The new bench is, LET US SAY, colorful.”",
+      "a": "they do not quite like the colors",
+      "no": {
+       "it is their favorite bench in the park": "hears-the-opposite",
+       "the bench has several colors": "reads-the-fact"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“SURELY nobody wants that.”",
+      "a": "they expect us to agree",
+      "no": {
+       "they are asking because they have no idea": "hears-the-opposite",
+       "they have counted everybody’s votes": "hears-too-much"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“The boy INSISTED on paying.”",
+      "a": "he would not be talked out of it",
+      "no": {
+       "he had to be forced to pay": "hears-the-opposite",
+       "he was the richest one at the table": "hears-too-much"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“The speech lasted a FULL hour.”",
+      "a": "an hour seemed long to them",
+      "no": {
+       "it was over too soon for them": "hears-the-opposite",
+       "it took sixty minutes": "reads-the-fact"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“The speech lasted BARELY an hour.”",
+      "a": "an hour seemed short to them",
+      "no": {
+       "it went on for ever, they felt": "hears-the-opposite",
+       "it took nearly sixty minutes": "reads-the-fact"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“She MANAGED to open the jar.”",
+      "a": "it was not easy",
+      "no": {
+       "anybody could do it without trying": "hears-the-opposite",
+       "she is the strongest person they know": "hears-too-much"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“That is a BRAVE hat.”",
+      "a": "they would not dare to wear it",
+      "no": {
+       "they have the same hat and wear it daily": "hears-the-opposite",
+       "the hat belongs to a soldier": "hears-too-much"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“The office was KIND ENOUGH to answer after nine weeks.”",
+      "a": "they are annoyed at the wait",
+      "no": {
+       "they are touched by so much kindness": "hears-the-opposite",
+       "an answer came after nine weeks": "reads-the-fact"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“Our LITTLE choir sang.”",
+      "a": "they speak of it with affection",
+      "no": {
+       "they think that the choir is far too large": "hears-the-opposite",
+       "the choir has exactly six members": "hears-too-much"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“The plan is AMBITIOUS.”",
+      "a": "they find it large, perhaps too large",
+      "no": {
+       "they find it much too timid": "hears-the-opposite",
+       "they have already said no to it": "hears-too-much"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“He REMEMBERED to lock the door this time.”",
+      "a": "he had forgotten it before",
+      "no": {
+       "he has locked it each time so far": "hears-the-opposite",
+       "the door is locked": "reads-the-fact"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“The cat DEIGNED to look at us.”",
+      "a": "they find the cat grand, and it amuses them",
+      "no": {
+       "the cat ran to greet them with joy": "hears-the-opposite",
+       "the cat turned its eyes to them": "reads-the-fact"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“I MERELY asked a question.”",
+      "a": "they feel they were blamed for it",
+      "no": {
+       "they know that the question was a big attack": "hears-the-opposite",
+       "they asked something": "reads-the-fact"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“The rain was, OF COURSE, back by noon.”",
+      "a": "they had expected no better",
+      "no": {
+       "they were amazed to see rain": "hears-the-opposite",
+       "it rained around noon": "reads-the-fact"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“Somebody has THOUGHTFULLY eaten all the cookies.”",
+      "a": "they are cross, with a smile",
+      "no": {
+       "they are glad that the cookies are gone": "hears-the-opposite",
+       "there are no cookies left": "reads-the-fact"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-message-three-doors",
+   "can": "doors",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "The meeting is moved from Tuesday to Thursday, because the room has a leak.",
+      "a": "a friend in the club",
+      "b": "the leader, whom you know a little",
+      "c": "a guest from another town, whom you have never met"
+     },
+     {
+      "m": "You have found a wallet and do not know how to give it back.",
+      "a": "a friend whom you ask for advice",
+      "b": "the shop in front of which it lay",
+      "c": "the lost-and-found office of the town, where nobody knows you"
+     },
+     {
+      "m": "You cannot come to the rehearsal, and somebody must take your part.",
+      "a": "the friend who could do it",
+      "b": "the choir leader",
+      "c": "the parents who have paid for the concert"
+     },
+     {
+      "m": "The machine in the hall gave no change.",
+      "a": "a classmate who is about to use it",
+      "b": "the school office",
+      "c": "the company that owns it"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the message, invented: {m}",
+   "ask": "write it to {a} | write it to {b} | write it to {c} | mark in all three what is the same: the facts | mark what changes: greeting, length, words, what you explain | check three marks: each version holds all the facts that this reader needs; no word in the third would puzzle a stranger; none of the three is stiffer than the reader | read all three aloud: which one sounds most like you? | if at home you use another language or dialect, write the first version in it",
+   "watch": [
+    {
+     "see": "the third is full of words you never use",
+     "means": "formal is not the same as swollen",
+     "next": "say it plainly and politely"
+    },
+    {
+     "see": "a fact is missing in the first",
+     "means": "friends often know it already",
+     "next": "do they?"
+    },
+    {
+     "see": "all three sound the same",
+     "means": "then one of them does not fit",
+     "next": "what does each reader know about you?"
+    },
+    {
+     "see": "you think that your home speech is wrong",
+     "means": "it is right at home, and it has its own polite forms",
+     "next": "pick the version for the reader, not the better language"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "turn-the-tone",
+   "can": "dial",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "The cake fell on the floor.",
+      "p": "“The cake rose well. Its color was even. It was, like, sooo yummy. The crust was thin.”",
+      "j": "the third sentence"
+     },
+     {
+      "f": "The bus came eleven minutes late.",
+      "p": "“Dear Ms. Ito, thank you for your letter. We have checked the bus times. My bad, we goofed. The correct list is enclosed.”",
+      "j": "the sentence after “bus times”"
+     },
+     {
+      "f": "The neighbor has painted the fence orange.",
+      "p": "“Hey Sam, guess what I saw. The structure in question has undergone a change of color. It is orange! Come and look.”",
+      "j": "the second sentence"
+     },
+     {
+      "f": "It has snowed all night.",
+      "p": "“The snow lay ten inches deep at six. The roads were closed until nine. Snowball fight, anyone? The school opened at ten.”",
+      "j": "the third sentence"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the fact: {f} a text with one sentence that jumps: {p}",
+   "ask": "write the fact in one sentence so that it sounds annoyed | write it so that it sounds amused | write it so that it sounds dry, as in a report | do not write “I am annoyed” | underline the word that carries the tone in each | now the text: which sentence has another register than the rest? compare: {j} | write it so that it fits | check two marks: the fact is the same in all three; a stranger could put your three in the right order: annoyed, amused, dry | when could the jump be meant as a joke?",
+   "watch": [
+    {
+     "see": "you added new facts to change the tone",
+     "means": "then you have changed the event",
+     "next": "change words and order only"
+    },
+    {
+     "see": "you used three exclamation points",
+     "means": "the sign shouts, the word does not",
+     "next": "find one word that does it"
+    },
+    {
+     "see": "your repaired sentence is stiffer than its neighbors",
+     "means": "you jumped to the other side",
+     "next": "read the sentence before and after it aloud"
+    },
+    {
+     "see": "you like the jump",
+     "means": "it may be good",
+     "next": "will the reader see that you meant it?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "greeting and sign-off in emails": "email-security-and-professional-tone",
+  "tone in stories": "tone-in-storytelling",
+  "one’s own voice": "writer-voice-development",
+  "fitting content to reader and aim": "audience-and-purpose"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/using_appropriate_language/levels_of_formality.html"
+ ],
+ "lines": {
+  "register": "Does the sentence fit this occasion?",
+  "register.f": "its level is about what this reader expects here",
+  "register.t": "it sounds like an office where people are close or the matter is small",
+  "register.l": "it sounds like a chat where the reader expects care or does not know you",
+  "register.f1": "close people, a small matter, a wink",
+  "register.f2": "clear, polite, direct",
+  "register.f3": "it says what was seen, without chat",
+  "register.f4": "warm and careful",
+  "register.f5": "short is right here",
+  "register.f6": "polite and quick to read",
+  "register.f7": "friendly, and all is said",
+  "register.f8": "plain and formal at once",
+  "register.f9": "warm, not too close",
+  "register.f10": "all one needs at home",
+  "register.f11": "festive and easy, as the evening is",
+  "register.t1": "“Hereby” is far too official for a note to a sister.",
+  "register.t2": "office talk for five minutes’ delay",
+  "register.t3": "“the above occasion” is from a file",
+  "register.t4": "the game is over before the sentence is",
+  "register.t5": "unless it is meant as a joke, it is a court letter",
+  "register.t6": "“pursuant to” for chips",
+  "register.t7": "it reads like a stamp",
+  "register.t8": "a police report on a cat",
+  "register.t9": "“the undersigned” lives next door",
+  "register.t10": "the soup gets cold",
+  "register.t11": "it sounds like the attendance office",
+  "register.l1": "they do not know you, and you want something from them",
+  "register.l2": "fun to read, but what was seen?",
+  "register.l3": "liking bugs is good; the reader expects a reason",
+  "register.l4": "A new clerk hardly knows the judge and should not be so familiar.",
+  "register.l5": "strangers are helped by a greeting and a full question",
+  "register.l6": "how many, and what is wrong with them?",
+  "register.l7": "they are to check something, not to quarrel",
+  "register.l8": "Everybody must see at once that the bridge is closed and that this is serious.",
+  "register.l9": "too short a thanks for a big gift from strangers",
+  "register.l10": "what counts as messing, and what happens then?",
+  "register.l11": "the reader wants to know what she can do",
+  "attitude.i1": "What does the word in capitals let on about the writer?",
+  "attitude.i1.why": "“finally” tells of waiting",
+  "attitude.i2": "What does the word in capitals let on about the writer?",
+  "attitude.i2.why": "“only” makes forty small",
+  "attitude.i3": "What does the word in capitals let on about the writer?",
+  "attitude.i3.why": "the same number, now large",
+  "attitude.i4": "What does the word in capitals let on about the writer?",
+  "attitude.i4.why": "“even” marks the one from whom one would not expect it",
+  "attitude.i5": "What does the word in capitals let on about the writer?",
+  "attitude.i5.why": "“claims” keeps a distance; “says” would not",
+  "attitude.i6": "What does the word in capitals let on about the writer?",
+  "attitude.i6.why": "one admits a fault, not a success",
+  "attitude.i7": "What does the word in capitals let on about the writer?",
+  "attitude.i7.why": "praise for something one did not want: that is a joke",
+  "attitude.i8": "What does the word in capitals let on about the writer?",
+  "attitude.i8.why": "“allowed” for something nobody wants is dry",
+  "attitude.i9": "What does the word in capitals let on about the writer?",
+  "attitude.i9.why": "“skinny” would sound worried or unkind",
+  "attitude.i10": "What does the word in capitals let on about the writer?",
+  "attitude.i10.why": "“Outdated” says that the house no longer fits our time.",
+  "attitude.i11": "What does the word in capitals let on about the writer?",
+  "attitude.i11.why": "“run-down” would be the other view",
+  "attitude.i12": "What does the word in capitals let on about the writer?",
+  "attitude.i12.why": "“still”: one might have expected him to stop",
+  "attitude.i13": "What does the word in capitals let on about the writer?",
+  "attitude.i13.why": "“another” counts the ones before; more it does not say",
+  "attitude.i14": "What does the word in capitals let on about the writer?",
+  "attitude.i14.why": "“wrote” would leave it open",
+  "attitude.i15": "What does the word in capitals let on about the writer?",
+  "attitude.i15.why": "the word carries regret",
+  "attitude.i16": "What does the word in capitals let on about the writer?",
+  "attitude.i16.why": "“let us say” hunts for a polite word",
+  "attitude.i17": "What does the word in capitals let on about the writer?",
+  "attitude.i17.why": "“surely” invites a nod; it does not prove anything",
+  "attitude.i18": "What does the word in capitals let on about the writer?",
+  "attitude.i18.why": "“insisted” tells of others who said no",
+  "attitude.i19": "What does the word in capitals let on about the writer?",
+  "attitude.i19.why": "“full” lets one feel each minute",
+  "attitude.i20": "What does the word in capitals let on about the writer?",
+  "attitude.i20.why": "“barely” makes it small",
+  "attitude.i21": "What does the word in capitals let on about the writer?",
+  "attitude.i21.why": "“managed” tells of effort, not of records",
+  "attitude.i22": "What does the word in capitals let on about the writer?",
+  "attitude.i22.why": "brave is said of people; said of a hat, it winks",
+  "attitude.i23": "What does the word in capitals let on about the writer?",
+  "attitude.i23.why": "nine weeks and “kind enough” do not go together",
+  "attitude.i24": "What does the word in capitals let on about the writer?",
+  "attitude.i24.why": "“our little” sounds warm; it gives no count",
+  "attitude.i25": "What does the word in capitals let on about the writer?",
+  "attitude.i25.why": "it can be praise or a warning; it is no refusal",
+  "attitude.i26": "What does the word in capitals let on about the writer?",
+  "attitude.i26.why": "“remembered” with “this time” points back",
+  "attitude.i27": "What does the word in capitals let on about the writer?",
+  "attitude.i27.why": "“deigned” is a word for queens",
+  "attitude.i28": "What does the word in capitals let on about the writer?",
+  "attitude.i28.why": "“merely” defends",
+  "attitude.i29": "What does the word in capitals let on about the writer?",
+  "attitude.i29.why": "“of course” sighs",
+  "attitude.i30": "What does the word in capitals let on about the writer?",
+  "attitude.i30.why": "“thoughtfully” means the opposite here"
+ }
+}

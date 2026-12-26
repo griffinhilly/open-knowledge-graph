@@ -1,0 +1,922 @@
+{
+ "topic": "ph-scale",
+ "learner": "self",
+ "understand": {
+  "scale": "pH tells how acidic or basic a watery solution is: below 7 acidic, 7 neutral (at room temperature), above 7 basic",
+  "down": "the lower the number, the more acid (hydrogen ions) in each drop",
+  "ten": "each whole step is times ten: 2 steps 100, 3 steps 1,000",
+  "thin": "water moves an acid up toward 7, a base down toward 7, never past it",
+  "range": "most things lie between 0 and 14, but some very strong solutions go beyond",
+  "water": "only watery solutions have a pH; dry salt, oil or air do not",
+  "strong": "pH says how much acid there is in each drop, not which acid nor how “strong” in the chemist’s sense",
+  "safe": "neutral does not mean safe; low and high ends both burn",
+  "real": "clean rain about 5.6, for it takes up carbon dioxide; stomach 1 to 2; blood 7.4"
+ },
+ "can": {
+  "steps": {
+   "claim": "produce",
+   "does": "turns pH steps into times ten and back"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "judges what a pH number does and does not tell"
+  },
+  "cabbage": {
+   "claim": "explain",
+   "does": "orders kitchen liquids with cabbage juice and gives reasons"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a claim about pH"
+  }
+ },
+ "errors": {
+  "counts-the-steps": {
+   "looks": "gives the number of steps",
+   "suggests": "each step is times ten",
+   "next": "10, 100, 1,000 …"
+  },
+  "adds-tens": {
+   "looks": "adds ten for each step",
+   "suggests": "the steps multiply",
+   "next": "10 × 10 = 100"
+  },
+  "takes-one-step-too-many": {
+   "looks": "goes a step too far",
+   "suggests": "miscounted",
+   "next": "count from one number to the other"
+  },
+  "takes-one-step-too-few": {
+   "looks": "stops a step early",
+   "suggests": "miscounted",
+   "next": "count again"
+  },
+  "divides-the-numbers": {
+   "looks": "divides one pH by the other",
+   "suggests": "pH counts tens, not amounts",
+   "next": "how many steps between them?"
+  },
+  "turns-the-scale": {
+   "looks": "goes the wrong way",
+   "suggests": "more acid means a lower number",
+   "next": "where is lemon, where is water?"
+  },
+  "thinks-nothing-changes": {
+   "looks": "leaves the number",
+   "suggests": "each drop now holds something else",
+   "next": "more or less acid in a drop?"
+  },
+  "thinks-water-makes-it-neutral": {
+   "looks": "says 7 at once",
+   "suggests": "it only gets nearer to 7",
+   "next": "a tenth is one step"
+  },
+  "adds-instead": {
+   "looks": "adds",
+   "suggests": "the way from one to the other is asked",
+   "next": "subtract"
+  },
+  "slips-a-place": {
+   "looks": "is off by ten",
+   "suggests": "the point has slipped",
+   "next": "write them under each other"
+  },
+  "believes-a-false-claim": {
+   "looks": "takes a wrong claim for right",
+   "suggests": "test it: which way, how many tens?",
+   "next": "lower means more acidic; one step is ten times"
+  },
+  "doubts-a-true-claim": {
+   "looks": "takes a right claim for wrong",
+   "suggests": "reckon it through",
+   "next": "count the steps"
+  },
+  "asks-too-much-of-ph": {
+   "looks": "reads out of the number what is not in it",
+   "suggests": "pH tells only how acidic or basic",
+   "next": "what else would you have to know?"
+  },
+  "asks-too-little-of-ph": {
+   "looks": "thinks the number does not settle it",
+   "suggests": "it does",
+   "next": "count the steps"
+  }
+ },
+ "tasks": [
+  {
+   "id": "steps-of-ten",
+   "can": "steps",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "100 times",
+      "no": {
+       "2 times": "counts-the-steps",
+       "1,000 times": "takes-one-step-too-many"
+      },
+      "show": "Orange juice: pH 3. Black coffee: pH 5."
+     },
+     {
+      "id": "i2",
+      "a": "1,000 times",
+      "no": {
+       "100 times": "takes-one-step-too-few",
+       "10,000 times": "takes-one-step-too-many"
+      },
+      "show": "Lemon juice: pH 2. Rain: pH 5."
+     },
+     {
+      "id": "i3",
+      "a": "10,000 times",
+      "no": {
+       "1,000 times": "takes-one-step-too-few",
+       "2 times": "divides-the-numbers"
+      },
+      "show": "Tomato juice: pH 4. Sea water: pH 8."
+     },
+     {
+      "id": "i4",
+      "a": "10 times",
+      "no": {
+       "2 times": "counts-the-steps",
+       "100 times": "takes-one-step-too-many"
+      },
+      "show": "A pond: pH 6. Pure water: pH 7."
+     },
+     {
+      "id": "i5",
+      "a": "pH 4",
+      "no": {
+       "pH 3": "takes-one-step-too-many",
+       "pH 5": "takes-one-step-too-few"
+      },
+      "show": "Water has pH 5. Acid is dripped in until it is 10 times as acidic."
+     },
+     {
+      "id": "i6",
+      "a": "pH 4",
+      "no": {
+       "pH 9": "turns-the-scale",
+       "pH 5": "takes-one-step-too-few"
+      },
+      "show": "Water has pH 6. Acid is dripped in until it is 100 times as acidic."
+     },
+     {
+      "id": "i7",
+      "a": "pH 4",
+      "no": {
+       "pH 5": "takes-one-step-too-few",
+       "pH 10": "turns-the-scale"
+      },
+      "show": "Water has pH 7. Acid is dripped in until it is 1,000 times as acidic."
+     },
+     {
+      "id": "i8",
+      "a": "pH 3",
+      "no": {
+       "pH 2": "takes-one-step-too-many",
+       "pH 5": "turns-the-scale"
+      },
+      "show": "Water has pH 4. Acid is dripped in until it is 10 times as acidic."
+     },
+     {
+      "id": "i9",
+      "a": "100 times",
+      "no": {
+       "20 times": "adds-tens",
+       "10 times": "takes-one-step-too-few"
+      },
+      "show": "Water A has pH 9, water B has pH 7."
+     },
+     {
+      "id": "i10",
+      "a": "1,000 times",
+      "no": {
+       "30 times": "adds-tens",
+       "10,000 times": "takes-one-step-too-many"
+      },
+      "show": "Water A has pH 10, water B has pH 7."
+     },
+     {
+      "id": "i11",
+      "a": "1,000 times",
+      "no": {
+       "100 times": "takes-one-step-too-few",
+       "10,000 times": "takes-one-step-too-many"
+      },
+      "show": "Water A has pH 12, water B has pH 9."
+     },
+     {
+      "id": "i12",
+      "a": "100 times",
+      "no": {
+       "2 times": "counts-the-steps",
+       "20 times": "adds-tens"
+      },
+      "show": "Water A has pH 8, water B has pH 6."
+     },
+     {
+      "id": "i13",
+      "a": "pH 4",
+      "no": {
+       "pH 5": "takes-one-step-too-many",
+       "pH 7": "thinks-water-makes-it-neutral"
+      },
+      "show": "One cup of an acid with pH 3, no buffer in it, is thinned with pure water to 10 cups."
+     },
+     {
+      "id": "i14",
+      "a": "pH 5",
+      "no": {
+       "pH 3": "turns-the-scale",
+       "pH 6": "takes-one-step-too-many"
+      },
+      "show": "One cup of an acid with pH 4, no buffer in it, is thinned with pure water to 10 cups."
+     },
+     {
+      "id": "i15",
+      "a": "pH 3",
+      "no": {
+       "pH 2": "thinks-nothing-changes",
+       "pH 1": "turns-the-scale"
+      },
+      "show": "One cup of an acid with pH 2, no buffer in it, is thinned with pure water to 10 cups."
+     },
+     {
+      "id": "i16",
+      "a": "pH 6",
+      "no": {
+       "pH 4": "turns-the-scale",
+       "pH 7": "takes-one-step-too-many"
+      },
+      "show": "One cup of an acid with pH 5, no buffer in it, is thinned with pure water to 10 cups."
+     },
+     {
+      "id": "i17",
+      "a": "pH 5",
+      "no": {
+       "pH 1": "turns-the-scale",
+       "pH 7": "thinks-water-makes-it-neutral"
+      },
+      "show": "One cup of an acid with pH 3, no buffer in it, is thinned with pure water to 100 cups."
+     },
+     {
+      "id": "i18",
+      "a": "pH 6",
+      "no": {
+       "pH 5": "takes-one-step-too-few",
+       "pH 4": "thinks-nothing-changes"
+      },
+      "show": "One cup of an acid with pH 4, no buffer in it, is thinned with pure water to 100 cups."
+     },
+     {
+      "id": "i19",
+      "a": "pH 4",
+      "no": {
+       "pH 2": "thinks-nothing-changes",
+       "pH 7": "thinks-water-makes-it-neutral"
+      },
+      "show": "One cup of an acid with pH 2, no buffer in it, is thinned with pure water to 100 cups."
+     },
+     {
+      "id": "i20",
+      "a": "pH 3",
+      "no": {
+       "pH 1": "thinks-nothing-changes",
+       "pH 7": "thinks-water-makes-it-neutral"
+      },
+      "show": "One cup of an acid with pH 1, no buffer in it, is thinned with pure water to 100 cups."
+     },
+     {
+      "id": "i21",
+      "a": "5",
+      "no": {
+       "50": "adds-tens",
+       "6": "takes-one-step-too-many"
+      },
+      "show": "A lake falls from pH 8 to pH 3."
+     },
+     {
+      "id": "i22",
+      "a": "4",
+      "no": {
+       "8": "adds-instead",
+       "40": "adds-tens"
+      },
+      "show": "A lake falls from pH 6 to pH 2."
+     },
+     {
+      "id": "i23",
+      "a": "3",
+      "no": {
+       "2": "takes-one-step-too-few",
+       "30": "adds-tens"
+      },
+      "show": "A lake falls from pH 7 to pH 4."
+     },
+     {
+      "id": "i24",
+      "a": "2",
+      "no": {
+       "20": "adds-tens",
+       "8": "adds-instead"
+      },
+      "show": "A lake falls from pH 5 to pH 3."
+     },
+     {
+      "id": "i25",
+      "a": "0.3",
+      "no": {
+       "14.5": "adds-instead",
+       "3": "slips-a-place"
+      },
+      "show": "Blood should be near pH 7.4. In a sick person it is at 7.1."
+     },
+     {
+      "id": "i26",
+      "a": "0.1",
+      "no": {
+       "0": "thinks-nothing-changes",
+       "16.3": "adds-instead"
+      },
+      "show": "The sea was at about pH 8.2 long ago and is at about 8.1 now."
+     },
+     {
+      "id": "i27",
+      "a": "1.3",
+      "no": {
+       "0.13": "slips-a-place",
+       "0": "thinks-nothing-changes"
+      },
+      "show": "Clean rain has about pH 5.6, acid rain is at 4.3."
+     },
+     {
+      "id": "i28",
+      "a": "0.3",
+      "no": {
+       "1.3": "takes-one-step-too-many",
+       "3": "slips-a-place"
+      },
+      "show": "A garden bed went from pH 6.5 to 6.2."
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-number-tell",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "y": "yes, it follows",
+     "n": "no, it is wrong",
+     "k": "the pH cannot tell"
+    },
+    "items": [
+     {
+      "t": "A has pH 3, B has pH 5. A is 100 times as acidic.",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-claim",
+       "k": "asks-too-little-of-ph"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A juice is at 3.5. It is acidic.",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-claim",
+       "k": "asks-too-little-of-ph"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Soap water is at 9. It is basic.",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-claim",
+       "k": "asks-too-little-of-ph"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A is at 6, B at 8. A is the more acidic one.",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-claim",
+       "k": "asks-too-little-of-ph"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A lake went from 6 to 5. Now it is ten times as acidic.",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-claim",
+       "k": "asks-too-little-of-ph"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Pool water is at 7.4. It is slightly basic.",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-claim",
+       "k": "asks-too-little-of-ph"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Vinegar at 2.5 has more hydrogen ions in a drop than milk at 6.6.",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-claim",
+       "k": "asks-too-little-of-ph"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A at 9, B at 11: B is 100 times as basic.",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-claim",
+       "k": "asks-too-little-of-ph"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A drink at 4 is nearer to neutral than one at 2.",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-claim",
+       "k": "asks-too-little-of-ph"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Rain at 4.6 is ten times as acidic as rain at 5.6.",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-claim",
+       "k": "asks-too-little-of-ph"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A at 1 and B at 4 are 1,000 times apart in acidity.",
+      "g": "y",
+      "e": {
+       "n": "doubts-a-true-claim",
+       "k": "asks-too-little-of-ph"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A has pH 2, B has pH 4. B is twice as acidic.",
+      "g": "n",
+      "e": {
+       "y": "believes-a-false-claim",
+       "k": "asks-too-little-of-ph"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A liquid at 0 has no acid in it.",
+      "g": "n",
+      "e": {
+       "y": "believes-a-false-claim",
+       "k": "asks-too-little-of-ph"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A is at 8, B at 9: they are nearly equally basic.",
+      "g": "n",
+      "e": {
+       "y": "believes-a-false-claim",
+       "k": "asks-too-little-of-ph"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A juice at 3 is basic.",
+      "g": "n",
+      "e": {
+       "y": "believes-a-false-claim",
+       "k": "asks-too-little-of-ph"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "From 7 to 5 the acidity has doubled.",
+      "g": "n",
+      "e": {
+       "y": "believes-a-false-claim",
+       "k": "asks-too-little-of-ph"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Water at 6 is more acidic than water at 5.",
+      "g": "n",
+      "e": {
+       "y": "believes-a-false-claim",
+       "k": "asks-too-little-of-ph"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A at 13 is very acidic.",
+      "g": "n",
+      "e": {
+       "y": "believes-a-false-claim",
+       "k": "asks-too-little-of-ph"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A at 10 is ten times as basic as water at 7.",
+      "g": "n",
+      "e": {
+       "y": "believes-a-false-claim",
+       "k": "asks-too-little-of-ph"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "From 5.6 to 4.6 rain has become less acidic.",
+      "g": "n",
+      "e": {
+       "y": "believes-a-false-claim",
+       "k": "asks-too-little-of-ph"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Something at 7 is half acid, half free of acid.",
+      "g": "n",
+      "e": {
+       "y": "believes-a-false-claim",
+       "k": "asks-too-little-of-ph"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The step from 2 to 1 adds as much acid as the one from 6 to 5.",
+      "g": "n",
+      "e": {
+       "y": "believes-a-false-claim",
+       "k": "asks-too-little-of-ph"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A clear liquid at 7 is safe to drink.",
+      "g": "k",
+      "e": {
+       "y": "asks-too-much-of-ph",
+       "n": "asks-too-much-of-ph"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A is at 3, so A is lemon juice.",
+      "g": "k",
+      "e": {
+       "y": "asks-too-much-of-ph",
+       "n": "asks-too-much-of-ph"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A is at 4, so it tastes good.",
+      "g": "k",
+      "e": {
+       "y": "asks-too-much-of-ph",
+       "n": "asks-too-much-of-ph"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Two bottles at 5 hold equally much acid in all.",
+      "g": "k",
+      "e": {
+       "y": "asks-too-much-of-ph",
+       "n": "asks-too-much-of-ph"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A is at 6.5, so there is lead in it.",
+      "g": "k",
+      "e": {
+       "y": "asks-too-much-of-ph",
+       "n": "asks-too-much-of-ph"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A soil at 6 has enough nitrogen.",
+      "g": "k",
+      "e": {
+       "y": "asks-too-much-of-ph",
+       "n": "asks-too-much-of-ph"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Two drinks at 3 have the same sugar in them.",
+      "g": "k",
+      "e": {
+       "y": "asks-too-much-of-ph",
+       "n": "asks-too-much-of-ph"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The water is at 7.8, so it is clear.",
+      "g": "k",
+      "e": {
+       "y": "asks-too-much-of-ph",
+       "n": "asks-too-much-of-ph"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "A at 2 contains vinegar and not another acid.",
+      "g": "k",
+      "e": {
+       "y": "asks-too-much-of-ph",
+       "n": "asks-too-much-of-ph"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "The pond is at 7, so fish live in it.",
+      "g": "k",
+      "e": {
+       "y": "asks-too-much-of-ph",
+       "n": "asks-too-much-of-ph"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Shampoo at 5.5 is better for everybody than soap at 9.",
+      "g": "k",
+      "e": {
+       "y": "asks-too-much-of-ph",
+       "n": "asks-too-much-of-ph"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "A drink at 3 is cold.",
+      "g": "k",
+      "e": {
+       "y": "asks-too-much-of-ph",
+       "n": "asks-too-much-of-ph"
+      },
+      "w": "r34"
+     }
+    ]
+   }
+  },
+  {
+   "id": "purple-to-pink",
+   "can": "cabbage",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "5 drops of lemon juice in cup 2",
+      "r": "it turns pink",
+      "w": "why one can say that lemon is acidic without tasting it"
+     },
+     {
+      "t": "a small spoon of soda water in cup 3",
+      "r": "it turns blue or greenish",
+      "w": "on which side of 7 soda lies"
+     },
+     {
+      "t": "lemon in cup 2, soda water in cup 3",
+      "r": "pink and blue",
+      "w": "why cup 1 is needed"
+     },
+     {
+      "t": "2 drops of lemon in cup 2, then spoon after spoon of tap water",
+      "r": "the pink gets paler and more purple",
+      "w": "why water brings an acid nearer to 7 but not past it"
+     },
+     {
+      "t": "a clear lemon soda or white vinegar from the kitchen in cup 2",
+      "r": "pink, like lemon",
+      "w": "why the color tells the acid but not which acid it is"
+     }
+    ]
+   },
+   "materials": "a leaf of red cabbage torn small, in half a cup of cold water, pressed with a spoon for 3 minutes until the water is purple, then poured off; 3 white cups; a spoon; lemon juice; a pinch of baking soda in water; tap water",
+   "setup": "make it: put 2 spoons of purple water in each cup | cup 1 stays as it is, for comparing | try: {t}",
+   "ask": "say first what color you expect | do it | usual result: {r} | sort the cups from most acidic to most basic; can you give an exact pH? no, only an order: pink about 2 to 4, purple about 6 to 7, blue to green about 8 to 9 | explain {w} | pour everything into the sink and rinse the cups",
+   "watch": [
+    {
+     "see": "you say that pink means pH 3.0 exactly",
+     "means": "colors shade into each other",
+     "next": "what would you need? a color chart or a meter"
+    },
+    {
+     "see": "nothing changes",
+     "means": "the juice may be too thin or too dark",
+     "next": "thin it or use more leaf, and try lemon again"
+    },
+    {
+     "see": "you find that one drop does little at first and then the color jumps",
+     "means": "the scale runs in tens",
+     "next": "count the drops and make a table"
+    }
+   ],
+   "safety": "only food goes into the cups: no cleaner, bleach, drain opener, dishwasher powder or battery, and never mix such things; each food goes into its own cup, and any cup in which acid and soda meet stays open; juice stings in the eyes, so rinse with much water; cabbage stains; do not drink it"
+  },
+  {
+   "id": "mend-the-ph-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "pH 0 means no acid at all.",
+      "e": "it is very acidic; 0 is only a mark on the scale, and some mine waters go even below"
+     },
+     {
+      "x": "Everything has a pH.",
+      "e": "only what is dissolved in water; oil, dry sugar and air have none"
+     },
+     {
+      "x": "If one adds enough water to an acid it becomes a base.",
+      "e": "it gets nearer and nearer to 7 and never passes it"
+     },
+     {
+      "x": "Neutral things are harmless.",
+      "e": "salt water at 7 can make you very sick, and many poisons are neutral"
+     },
+     {
+      "x": "Acid rain means that all other rain is neutral.",
+      "e": "clean rain has about 5.6, for carbon dioxide from the air dissolves in it; acid rain lies around 4.2 to 4.4"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "what is true in it? | which number or example breaks it? | compare: {e} | write it correctly in one or two sentences | draw a line from 0 to 14 and mark lemon juice 2, clean rain 5.6, pure water 7, blood 7.4, soda water 8.5: where does your example lie?",
+   "watch": [
+    {
+     "see": "you say it is right, for it sounds like school",
+     "means": "try it with two numbers",
+     "next": "what happens in one step?"
+    },
+    {
+     "see": "you ask why somebody chose steps of ten",
+     "means": "the amounts run from 1 to a hundred million million; a short scale is handier",
+     "next": "which other scale does so? earthquakes"
+    }
+   ],
+   "safety": "paper only; do not test cleaners, medicines or pool chemicals at home"
+  }
+ ],
+ "jobs": {
+  "number": "steps-of-ten",
+  "new place": "what-does-the-number-tell",
+  "find the error and counterexample": "mend-the-ph-claim"
+ },
+ "left_out": {
+  "acids and bases, one by one": "acids-properties-and-examples, bases-properties-and-examples",
+  "logarithms": "only as steps of ten",
+  "pH strips and meters": "named, not needed"
+ },
+ "sources": [
+  "https://www.usgs.gov/water-science-school/science/ph-and-water",
+  "https://www.epa.gov/acidrain/what-acid-rain"
+ ],
+ "lines": {
+  "num.i1": "how many times as acidic is the first?",
+  "num.i1.why": "2 steps of ten: 100",
+  "num.i2": "how many times as acidic is the first?",
+  "num.i2.why": "3 steps of ten: 1,000",
+  "num.i3": "how many times as acidic is the first?",
+  "num.i3.why": "4 steps of ten: 10,000",
+  "num.i4": "how many times as acidic is the first?",
+  "num.i4.why": "1 step of ten: 10",
+  "num.i5": "what is its pH now?",
+  "num.i5.why": "10 is 1 step of ten, and more acid means a lower number",
+  "num.i6": "what is its pH now?",
+  "num.i6.why": "100 is 2 steps of ten, and more acid means a lower number",
+  "num.i7": "what is its pH now?",
+  "num.i7.why": "1,000 is 3 steps of ten, and more acid means a lower number",
+  "num.i8": "what is its pH now?",
+  "num.i8.why": "10 is 1 step of ten, and more acid means a lower number",
+  "num.i9": "how many times as basic is A?",
+  "num.i9.why": "2 steps of ten upward: 100",
+  "num.i10": "how many times as basic is A?",
+  "num.i10.why": "3 steps of ten upward: 1,000",
+  "num.i11": "how many times as basic is A?",
+  "num.i11.why": "3 steps of ten upward: 1,000",
+  "num.i12": "how many times as basic is A?",
+  "num.i12.why": "2 steps of ten upward: 100",
+  "num.i13": "what is its pH now?",
+  "num.i13.why": "a tenth of the acid in each drop is one step up: 3 + 1 = 4",
+  "num.i14": "what is its pH now?",
+  "num.i14.why": "a tenth of the acid in each drop is one step up: 4 + 1 = 5",
+  "num.i15": "what is its pH now?",
+  "num.i15.why": "a tenth of the acid in each drop is one step up: 2 + 1 = 3",
+  "num.i16": "what is its pH now?",
+  "num.i16.why": "a tenth of the acid in each drop is one step up: 5 + 1 = 6",
+  "num.i17": "what is its pH now?",
+  "num.i17.why": "a hundredth is two steps up: 3 + 2 = 5",
+  "num.i18": "what is its pH now?",
+  "num.i18.why": "a hundredth is two steps up: 4 + 2 = 6",
+  "num.i19": "what is its pH now?",
+  "num.i19.why": "a hundredth is two steps up: 2 + 2 = 4",
+  "num.i20": "what is its pH now?",
+  "num.i20.why": "a hundredth is two steps up: 1 + 2 = 3",
+  "num.i21": "by how many steps of ten has the acidity risen?",
+  "num.i21.why": "8 − 3 = 5; so it is 100,000 times as acidic",
+  "num.i22": "by how many steps of ten has the acidity risen?",
+  "num.i22.why": "6 − 2 = 4; so it is 10,000 times as acidic",
+  "num.i23": "by how many steps of ten has the acidity risen?",
+  "num.i23.why": "7 − 4 = 3; so it is 1,000 times as acidic",
+  "num.i24": "by how many steps of ten has the acidity risen?",
+  "num.i24.why": "5 − 3 = 2; so it is 100 times as acidic",
+  "num.i25": "by how many pH units has the number changed?",
+  "num.i25.why": "7.4 − 7.1 = 0.3; lower means more acidic; even a small step counts, since a whole one is times ten",
+  "num.i26": "by how many pH units has the number changed?",
+  "num.i26.why": "8.2 − 8.1 = 0.1; lower means more acidic; even a small step counts, since a whole one is times ten",
+  "num.i27": "by how many pH units has the number changed?",
+  "num.i27.why": "5.6 − 4.3 = 1.3; lower means more acidic; even a small step counts, since a whole one is times ten",
+  "num.i28": "by how many pH units has the number changed?",
+  "num.i28.why": "6.5 − 6.2 = 0.3; lower means more acidic; even a small step counts, since a whole one is times ten",
+  "tell": "does the claim follow from the pH?",
+  "tell.r1": "two steps of ten",
+  "tell.r2": "below 7",
+  "tell.r3": "above 7",
+  "tell.r4": "the lower number",
+  "tell.r5": "one step down",
+  "tell.r6": "a little above 7",
+  "tell.r7": "the lower number has more",
+  "tell.r8": "two steps up",
+  "tell.r9": "three steps from 7 instead of five",
+  "tell.r10": "one step down",
+  "tell.r11": "three steps",
+  "tell.r12": "B is the less acidic one, by 100 times",
+  "tell.r13": "it has a great deal",
+  "tell.r14": "one step is ten times",
+  "tell.r15": "below 7 is acidic",
+  "tell.r16": "it has risen 100 times",
+  "tell.r17": "the lower number is more acidic",
+  "tell.r18": "it is very basic",
+  "tell.r19": "three steps: 1,000 times",
+  "tell.r20": "the number fell, so more acidic",
+  "tell.r21": "7 is neutral, not a half share",
+  "tell.r22": "each is times ten, but of very different amounts",
+  "tell.r23": "poison can be neutral",
+  "tell.r24": "many liquids lie at 3",
+  "tell.r25": "taste depends on much else",
+  "tell.r26": "you must know how much liquid is in each",
+  "tell.r27": "the number does not show lead",
+  "tell.r28": "food for plants is another matter",
+  "tell.r29": "sugar is not acid",
+  "tell.r30": "mud does not show in the number",
+  "tell.r31": "many acids can bring water to 2",
+  "tell.r32": "they need oxygen and food too",
+  "tell.r33": "skin and hair differ, and other parts matter",
+  "tell.r34": "the number says nothing about cold or warm",
+  "tell.y": "the numbers are enough to say so",
+  "tell.n": "the numbers say something else",
+  "tell.k": "you would have to know something else"
+ }
+}

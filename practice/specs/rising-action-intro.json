@@ -1,0 +1,886 @@
+{
+ "topic": "rising-action-intro",
+ "learner": "self",
+ "understand": {
+  "what": "rising action is the part of a plot between the set-up and the turning point, in which the way to the goal gets harder or more comes to depend on it",
+  "two": "two things can rise: the difficulty (it is harder to get) and the stakes (more is lost if it fails)",
+  "because": "the steps are linked by “therefore” or “but”, not only by “and then”",
+  "pause": "quiet scenes belong to it too; not every event has to raise something, and a plot can have dips",
+  "notall": "many stories are built in this way, not all of them"
+ },
+ "can": {
+  "effect": {
+   "claim": "recognize",
+   "does": "tells what an event does to the goal: harder, more at stake, or nothing"
+  },
+  "next": {
+   "claim": "recognize",
+   "does": "picks the next step that grows out of what happened"
+  },
+  "link": {
+   "claim": "explain",
+   "does": "finds where a plot only strings events together and repairs it"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds three steps that rise"
+  }
+ },
+ "errors": {
+  "picks-effect-h": {
+   "looks": "says it is harder although the task itself has stayed the same",
+   "suggests": "the news is bad, so the task seems to have grown",
+   "next": "is something missing now that was needed? or does only more depend on it?"
+  },
+  "picks-effect-s": {
+   "looks": "says that more depends on it although only the way has got harder",
+   "suggests": "everything feels more serious",
+   "next": "what would be lost by failing that was not to be lost before?"
+  },
+  "picks-effect-n": {
+   "looks": "thinks the goal is untouched although something needed is gone or more hangs on it",
+   "suggests": "the event is quiet, or happens somewhere else",
+   "next": "write the goal before and after the event; is there any difference?"
+  },
+  "takes-the-easy-way-out": {
+   "looks": "picks a stroke of luck that ends the trouble",
+   "suggests": "wants to help the character",
+   "next": "who has done something here? what would be left to tell?"
+  },
+  "takes-a-side-road": {
+   "looks": "picks something exciting that has no link with what went before",
+   "suggests": "takes excitement for rising action",
+   "next": "join the two sentences with “therefore” or “but”; does it work?"
+  }
+ },
+ "jobs": [
+  "counterexample: a loud event that changes nothing for the goal, in game what-does-it-do-to-the-goal",
+  "find the error: card and-then-and-then",
+  "new use: card three-steps-up"
+ ],
+ "left_out": {
+  "the four parts of a plot": "narrative-arc-simple",
+  "the turning point": "climax-turning-point-intro"
+ },
+ "sources": [
+  "own passages",
+  "own spec: narrative-arc-simple (twin: there which part of the plot; here what one event does to the goal)"
+ ],
+ "lines": {
+  "effect": "what does the event do to the goal?",
+  "effect.h": "a tool, a helper, time or a way is gone",
+  "effect.s": "the task is the same; to fail would cost more, or to succeed would bring more",
+  "effect.n": "the task and what hangs on it are as before",
+  "effect.w1": "A part that she needs is gone.",
+  "effect.w2": "He has to carry everything himself now.",
+  "effect.w3": "She has to do the same with less.",
+  "effect.w4": "The best trail has been cut.",
+  "effect.w5": "It is harder to learn without seeing it.",
+  "effect.w6": "It is farther away now.",
+  "effect.w7": "There is less time for the same work.",
+  "effect.w8": "One who may give it away knows about it.",
+  "effect.w9": "Water that they had counted on is missing.",
+  "effect.w10": "There is more to mend than before.",
+  "effect.w11": "There are two chances fewer.",
+  "effect.w12": "The repair is the same, and it means more now.",
+  "effect.w13": "The way is as long as before, but his brother’s freedom hangs on it.",
+  "effect.w14": "She has to cook as before, and now the inn depends on it.",
+  "effect.w15": "To search is no harder, but a mistake would cost more.",
+  "effect.w16": "The steps are the same, and somebody will be watching who matters to him.",
+  "effect.w17": "The roof is no higher, but it is about more than one cat.",
+  "effect.w18": "Until now it was a boat for one. Now all wait for it.",
+  "effect.w19": "To keep silent is no harder, but now the surprise would mean far more.",
+  "effect.w20": "The way is the same, and a valley hangs on it.",
+  "effect.w21": "Nothing has got harder, but more is to be won.",
+  "effect.w22": "The riddle is the same, and now a child is waiting.",
+  "effect.w23": "Loud, but the radio is no better or worse for it.",
+  "effect.w24": "It is a nice meeting, and the way is as before.",
+  "effect.w25": "It gives her a fright and takes nothing from her.",
+  "effect.w26": "A great fire, but not on this trail.",
+  "effect.w27": "A bicycle does not help or hinder him.",
+  "effect.w28": "The cat does not care, and neither does the ladder.",
+  "effect.w29": "Beautiful, but the boat is where it was.",
+  "effect.w30": "It has nothing to do with what she knows.",
+  "effect.w31": "The way, the water and the load are the same.",
+  "effect.w32": "Strange, but it changes nothing between the two.",
+  "effect.w33": "The riddle is no harder and no more important.",
+  "next.i1": "which event carries the rising action on?",
+  "next.i1.why": "The request grows out of her lie and tightens it. The phone call would end it by luck.",
+  "next.i2": "which event carries the rising action on?",
+  "next.i2.why": "The bench is his answer to what they did, and it makes the box hard to reach.",
+  "next.i3": "which event carries the rising action on?",
+  "next.i3.why": "Her wish follows from the violin being hers, and now time presses.",
+  "next.i4": "which event carries the rising action on?",
+  "next.i4.why": "The order comes from what he found, and it puts him in a tight spot.",
+  "next.i5": "which event carries the rising action on?",
+  "next.i5.why": "The shriek comes from the lost snake. The trouble spreads.",
+  "next.i6": "which event carries the rising action on?",
+  "next.i6.why": "Now he loses in front of his son as well. The faint would take the decision from him.",
+  "next.i7": "which event carries the rising action on?",
+  "next.i7.why": "The truck follows from the letter in the box, and there is hardly any time.",
+  "next.i8": "which event carries the rising action on?",
+  "next.i8.why": "Her hand at the switch is the answer to the no. More is at stake now.",
+  "next.i9": "which event carries the rising action on?",
+  "next.i9.why": "The rain shows what the motor has cost. It grows out of her deed.",
+  "next.i10": "which event carries the rising action on?",
+  "next.i10.why": "Now he is near the key and under her eyes. Both the hope and the danger rise.",
+  "next.i11": "which event carries the rising action on?",
+  "next.i11.why": "The sheep run out because of the vote. What will it ask for next?",
+  "next.i12": "which event carries the rising action on?",
+  "next.i12.why": "He picks her because of what she said. The lie now has a price.",
+  "next.i13": "which event carries the rising action on?",
+  "next.i13.why": "The question grows out of the glove, and he must hide what he knows.",
+  "next.i14": "which event carries the rising action on?",
+  "next.i14.why": "The left-over wheel shows itself at the worst moment.",
+  "next.i15": "which event carries the rising action on?",
+  "next.i15.why": "The council’s wish follows from the oath and pulls her two ways.",
+  "next.i16": "which event carries the rising action on?",
+  "next.i16.why": "Now his silence costs somebody else dearly.",
+  "next.i17": "which event carries the rising action on?",
+  "next.i17.why": "The missing wood matters only now, in the fog.",
+  "next.i18": "which event carries the rising action on?",
+  "next.i18.why": "Her joke has spread, and it now makes someone look foolish.",
+  "next.i19": "which event carries the rising action on?",
+  "next.i19.why": "The call puts in danger what they have hidden.",
+  "next.i20": "which event carries the rising action on?",
+  "next.i20.why": "The request hits just the thing that he has bet on.",
+  "next.i21": "which event carries the rising action on?",
+  "next.i21.why": "His words come from their old quarrel, and here neither can walk away.",
+  "next.i22": "which event carries the rising action on?",
+  "next.i22.why": "A real count can test him. That follows straight from the lie.",
+  "next.i23": "which event carries the rising action on?",
+  "next.i23.why": "The skateboard explains the envelope and brings her brother into it.",
+  "next.i24": "which event carries the rising action on?",
+  "next.i24.why": "His sadness reaches the audience. It has become worse because of what went before.",
+  "next.i25": "which event carries the rising action on?",
+  "next.i25.why": "The rain makes the warning come true, step by step.",
+  "next.i26": "which event carries the rising action on?",
+  "next.i26.why": "Now he sees what he has done, and the clock is running.",
+  "next.i27": "which event carries the rising action on?",
+  "next.i27.why": "One of the two may be the wrong one. The dark has made it harder.",
+  "next.i28": "which event carries the rising action on?",
+  "next.i28.why": "They need her now, and pride stands in the way on both sides.",
+  "next.i29": "which event carries the rising action on?",
+  "next.i29.why": "The tale comes back to the one who told it.",
+  "next.i30": "which event carries the rising action on?",
+  "next.i30.why": "What she did not say now puts many people in danger.",
+  "next.i31": "which event carries the rising action on?",
+  "next.i31.why": "The king’s wish follows from its being his crown. Their secret has a deadline."
+ },
+ "tasks": [
+  {
+   "id": "what-does-it-do-to-the-goal",
+   "can": "effect",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "effect",
+    "groups": {
+     "h": "the goal is harder to reach now",
+     "s": "it is no harder, but more depends on it now",
+     "n": "nothing changes for the goal"
+    },
+    "items": [
+     {
+      "t": "Goal: to mend the old radio by Sunday. The only spare tube slips out of Zoe’s hand and breaks.",
+      "g": "h",
+      "e": {
+       "s": "picks-effect-s",
+       "n": "picks-effect-n"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Goal: to bring the letter over the pass. On the first evening Iwan’s mule goes lame.",
+      "g": "h",
+      "e": {
+       "s": "picks-effect-s",
+       "n": "picks-effect-n"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Goal: to win the cooking contest. Overnight the rule is changed: no salt, for anybody.",
+      "g": "h",
+      "e": {
+       "s": "picks-effect-s",
+       "n": "picks-effect-n"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Goal: to find the owner of the ring. The one woman who knew him has moved to another country.",
+      "g": "h",
+      "e": {
+       "s": "picks-effect-s",
+       "n": "picks-effect-n"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Goal: to learn the dance for the feast. Abel’s teacher hurts her foot and can only explain in words.",
+      "g": "h",
+      "e": {
+       "s": "picks-effect-s",
+       "n": "picks-effect-n"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Goal: to get the cat down from the roof. The cat climbs onto the chimney.",
+      "g": "h",
+      "e": {
+       "s": "picks-effect-s",
+       "n": "picks-effect-n"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Goal: to finish the boat before winter. The first frost comes three weeks early.",
+      "g": "h",
+      "e": {
+       "s": "picks-effect-s",
+       "n": "picks-effect-n"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Goal: to keep the party a secret. Little Tim, who cannot keep anything to himself, has heard it all.",
+      "g": "h",
+      "e": {
+       "s": "picks-effect-s",
+       "n": "picks-effect-n"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Goal: to cross the desert by the old map. At the third well there is only sand.",
+      "g": "h",
+      "e": {
+       "s": "picks-effect-s",
+       "n": "picks-effect-n"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Goal: to win back a friend’s trust. A second lie comes to light.",
+      "g": "h",
+      "e": {
+       "s": "picks-effect-s",
+       "n": "picks-effect-n"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Goal: to solve the riddle of the gate. The guard now allows one guess in place of three.",
+      "g": "h",
+      "e": {
+       "s": "picks-effect-s",
+       "n": "picks-effect-n"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Goal: to mend the old radio by Sunday. Zoe learns that her grandfather’s voice is on the tape inside.",
+      "g": "s",
+      "e": {
+       "h": "picks-effect-h",
+       "n": "picks-effect-n"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Goal: to bring the letter over the pass. Iwan reads the address: it is for the judge, and it can free his brother.",
+      "g": "s",
+      "e": {
+       "h": "picks-effect-h",
+       "n": "picks-effect-n"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Goal: to win the cooking contest. At noon the bank writes: without the prize money the inn will be closed.",
+      "g": "s",
+      "e": {
+       "h": "picks-effect-h",
+       "n": "picks-effect-n"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Goal: to find the owner of the ring. A goldsmith says that it is worth more than the whole street.",
+      "g": "s",
+      "e": {
+       "h": "picks-effect-h",
+       "n": "picks-effect-n"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Goal: to learn the dance for the feast. Abel hears that his mother is coming, for the first time in five years.",
+      "g": "s",
+      "e": {
+       "h": "picks-effect-h",
+       "n": "picks-effect-n"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Goal: to get the cat down from the roof. The neighbor calls up that she is going to have kittens any day.",
+      "g": "s",
+      "e": {
+       "h": "picks-effect-h",
+       "n": "picks-effect-n"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Goal: to finish the boat before winter. The village has decided to sail in it to the island where the grain is.",
+      "g": "s",
+      "e": {
+       "h": "picks-effect-h",
+       "n": "picks-effect-n"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Goal: to keep the party a secret. She tells a friend that nobody has ever done anything for her, not once.",
+      "g": "s",
+      "e": {
+       "h": "picks-effect-h",
+       "n": "picks-effect-n"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Goal: to cross the desert by the old map. In the evening they find out that the box holds the seed for the whole valley.",
+      "g": "s",
+      "e": {
+       "h": "picks-effect-h",
+       "n": "picks-effect-n"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Goal: to win back a friend’s trust. He is to choose in a week who may come with him to the coast.",
+      "g": "s",
+      "e": {
+       "h": "picks-effect-h",
+       "n": "picks-effect-n"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Goal: to solve the riddle of the gate. From behind it comes the voice of the lost child.",
+      "g": "s",
+      "e": {
+       "h": "picks-effect-h",
+       "n": "picks-effect-n"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Goal: to mend the old radio by Sunday. In the street two cars bump into each other, and everyone shouts.",
+      "g": "n",
+      "e": {
+       "h": "picks-effect-h",
+       "s": "picks-effect-s"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Goal: to bring the letter over the pass. Iwan meets a man with a talking parrot, laughs and walks on.",
+      "g": "n",
+      "e": {
+       "h": "picks-effect-h",
+       "s": "picks-effect-s"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Goal: to win the cooking contest. On the wall the picture of the first winner falls down.",
+      "g": "n",
+      "e": {
+       "h": "picks-effect-h",
+       "s": "picks-effect-s"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Goal: to find the owner of the ring. In the harbor a ship burns, but nobody on it has to do with the ring.",
+      "g": "n",
+      "e": {
+       "h": "picks-effect-h",
+       "s": "picks-effect-s"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Goal: to learn the dance for the feast. Abel’s cousin wins a bicycle in the raffle.",
+      "g": "n",
+      "e": {
+       "h": "picks-effect-h",
+       "s": "picks-effect-s"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Goal: to get the cat down from the roof. The mayor steps down after nineteen years.",
+      "g": "n",
+      "e": {
+       "h": "picks-effect-h",
+       "s": "picks-effect-s"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Goal: to finish the boat before winter. At night a shooting star crosses the sky, the brightest in years.",
+      "g": "n",
+      "e": {
+       "h": "picks-effect-h",
+       "s": "picks-effect-s"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Goal: to keep the party a secret. She gets a parking ticket and is angry all morning.",
+      "g": "n",
+      "e": {
+       "h": "picks-effect-h",
+       "s": "picks-effect-s"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Goal: to cross the desert by the old map. One of the camels gets a new name.",
+      "g": "n",
+      "e": {
+       "h": "picks-effect-h",
+       "s": "picks-effect-s"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Goal: to win back a friend’s trust. On the way to school a balloon with a stranger’s greeting lands at his feet.",
+      "g": "n",
+      "e": {
+       "h": "picks-effect-h",
+       "s": "picks-effect-s"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Goal: to solve the riddle of the gate. Behind the hill there is a thunderclap, and a tree splits in two.",
+      "g": "n",
+      "e": {
+       "h": "picks-effect-h",
+       "s": "picks-effect-s"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-comes-next",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "next",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Mila has told the class that she knows the famous singer. She does not know her.",
+      "a": "The class asks for a photo.",
+      "no": {
+       "The singer happens to call and wants to be friends.": "takes-the-easy-way-out",
+       "A new boy joins the class in May and likes soup.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Three friends have dug a hole in the park to hide a box. The park keeper has seen them.",
+      "a": "He puts up a bench right on the spot.",
+      "no": {
+       "He says that he saw nothing and goes home.": "takes-the-easy-way-out",
+       "In the zoo a small elephant is born at noon.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Theo has borrowed his sister’s violin without asking. A string snaps.",
+      "a": "His sister wants to play tonight.",
+      "no": {
+       "The string grows back by itself.": "takes-the-easy-way-out",
+       "Theo finds an old coin on the bus.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The ship’s cook has found out that there is food for ten days and not for twenty.",
+      "a": "He tells the captain, who orders him to be silent.",
+      "no": {
+       "The next morning land is in sight, with orange trees.": "takes-the-easy-way-out",
+       "The first mate learns to juggle with four spoons.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A girl has promised to look after the neighbor’s snake. The cage is empty.",
+      "a": "She hears a loud shriek from the stairs of the house.",
+      "no": {
+       "The snake lies in its cage again, sound asleep.": "takes-the-easy-way-out",
+       "Her pencil case has a new red zipper.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Old Hugo wants to win back the land with a game of chess. He has lost his queen.",
+      "a": "He notices that his son is watching.",
+      "no": {
+       "His rival faints, and the game counts as won for Hugo.": "takes-the-easy-way-out",
+       "In the next room there is cake with cherries.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Ben has written an angry letter and dropped it in the mailbox. Now he is sorry.",
+      "a": "The mail truck is just driving up.",
+      "no": {
+       "The letter has dropped out behind the box, unseen.": "takes-the-easy-way-out",
+       "His uncle breeds rabbits and sells them.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A robot has learned to say no. It says no to its maker.",
+      "a": "The maker reaches for the switch.",
+      "no": {
+       "The maker laughs and sets it free.": "takes-the-easy-way-out",
+       "A meteor passes the moon.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Two sisters run a ferry. The younger one has bought a motor in secret, with the money for the new roof.",
+      "a": "The first storm brings water through the roof.",
+      "no": {
+       "A rich stranger gives them a new roof for nothing.": "takes-the-easy-way-out",
+       "The older one has a birthday.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Tarik has found the door in the wall. It is locked, and the key hangs in the principal’s office.",
+      "a": "He is called to the principal, for another reason.",
+      "no": {
+       "The door springs open by itself, just for him alone.": "takes-the-easy-way-out",
+       "His shoes are half a size too large for him this year.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A town has voted for a dragon as mayor. In the first week it asks for one sheep a day.",
+      "a": "In the second week there are no sheep left.",
+      "no": {
+       "The dragon gets homesick and flies away for good.": "takes-the-easy-way-out",
+       "The town gets a new bus stop.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Nora has said that she can speak Portuguese. She cannot. A class from Brazil is coming.",
+      "a": "The teacher picks her to interpret.",
+      "no": {
+       "The visit is called off for good.": "takes-the-easy-way-out",
+       "Her cousin moves to the city.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A detective trusts his partner. In the partner’s coat he finds the missing glove.",
+      "a": "The partner asks whether he has seen his coat.",
+      "no": {
+       "The partner explains it all, and it was nothing.": "takes-the-easy-way-out",
+       "The detective buys new boots.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Lin wants to surprise her father with a repaired clock. She has a wheel left over.",
+      "a": "The clock strikes thirteen while he is in the hall.",
+      "no": {
+       "The clock runs better than ever without the little wheel.": "takes-the-easy-way-out",
+       "A pigeon sits on the roof.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The queen has sworn to marry whoever makes her laugh. The first one to do it is the enemy’s fool.",
+      "a": "Her council wants her to break the oath.",
+      "no": {
+       "He was a prince and a friend all along.": "takes-the-easy-way-out",
+       "It rains on the kitchen garden.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Emil has seen who broke the window: his best friend. The janitor blames somebody else.",
+      "a": "The wrong boy is to pay for it.",
+      "no": {
+       "The friend owns up at once.": "takes-the-easy-way-out",
+       "The glazier sings well at weddings.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "On the island they have burned the last wood. The ship that is to fetch them can come only by day.",
+      "a": "Fog comes up, and they have nothing for a signal.",
+      "no": {
+       "The ship is already there, a whole day too early for once.": "takes-the-easy-way-out",
+       "One of them can whistle through his teeth, very loudly.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Sofia has swapped the labels in the museum as a joke. A visitor buys a postcard.",
+      "a": "The director quotes the wrong label on television.",
+      "no": {
+       "Nobody ever notices, and she swaps them back in peace.": "takes-the-easy-way-out",
+       "The museum café has new cups.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The village has hidden the soldier who ran away. A patrol asks for water at the well.",
+      "a": "A child by the well calls out the soldier’s name.",
+      "no": {
+       "The patrol rides on and never returns.": "takes-the-easy-way-out",
+       "The well was dug by a great-grandfather.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Kwame has bet his bicycle that he will stay silent for a day. It is noon.",
+      "a": "His teacher asks him to read aloud.",
+      "no": {
+       "His friend forgets the bet and goes home.": "takes-the-easy-way-out",
+       "There is a new flag on the school.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two rivals have to climb on one rope. They are halfway up.",
+      "a": "The upper one says that he knows about the stolen plans.",
+      "no": {
+       "A huge eagle picks them up and carries both to the top.": "takes-the-easy-way-out",
+       "One of them has liked plums since he was four.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The baker’s boy has told a duchess that he is a count. She invites him to dinner.",
+      "a": "At the table sits a real count, who asks about his lands.",
+      "no": {
+       "The duchess says that she has always known.": "takes-the-easy-way-out",
+       "The boy’s oven is made of yellow brick.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Ines has decided to give back the money she found. The envelope is lighter than yesterday.",
+      "a": "Her brother has a new skateboard.",
+      "no": {
+       "The rest turns up in her other pocket.": "takes-the-easy-way-out",
+       "The mailman has a cold and sneezes.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A clown no longer finds anything funny. Tomorrow is the big show.",
+      "a": "The children in the front row start to cry.",
+      "no": {
+       "He wakes up and is as merry as he used to be.": "takes-the-easy-way-out",
+       "The tent has forty-two poles and a red flag.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The settlers have built their houses on the dry riverbed, though the old woman warned them.",
+      "a": "Upstream it has been raining for days.",
+      "no": {
+       "The river takes another way all by itself.": "takes-the-easy-way-out",
+       "One of them invents a card game.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Jonas has switched off the alarm so that his friend can sleep. It is the friend’s exam day.",
+      "a": "He finds the exam slip on the kitchen table.",
+      "no": {
+       "The exam has been put off for a whole week.": "takes-the-easy-way-out",
+       "The friend dreams of a lake.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A spy has to hand over the plans at the third lamp. All the lamps go out.",
+      "a": "Two people ask her for a light.",
+      "no": {
+       "The plans turn out not to be needed any more.": "takes-the-easy-way-out",
+       "She collects old maps.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The choir has thrown Alma out because she sang off key. Then the soloist loses her voice.",
+      "a": "They send Alma’s worst enemy to ask her.",
+      "no": {
+       "The soloist wakes up and is well again just in time.": "takes-the-easy-way-out",
+       "The hall has red chairs.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A boy has told his little brother that monsters live in the cellar. Now the brother will not go to bed.",
+      "a": "He tells their parents what he has heard.",
+      "no": {
+       "He sleeps well and forgets it overnight.": "takes-the-easy-way-out",
+       "The cellar has two windows.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The inventor has sold her flying machine without saying that it cannot land.",
+      "a": "The buyer invites the whole town to a flight.",
+      "no": {
+       "The machine learns to land all by itself in the night.": "takes-the-easy-way-out",
+       "She likes to eat soup with a wooden spoon at night.": "takes-a-side-road"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "The two guards have been playing cards while the crown was stolen. They alone know it.",
+      "a": "The king wants to wear it tonight.",
+      "no": {
+       "The thief brings it back with a deep bow.": "takes-the-easy-way-out",
+       "One guard has a sister in the north.": "takes-a-side-road"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "and-then-and-then",
+   "can": "link",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "1 Rita wants to get the kite out of the tree.\n2 And then it starts to rain.\n3 And then she meets a boy with a dog.\n4 And then her uncle calls.\n5 And then she gets the kite down.",
+      "c": "“There is a lot going on, so the action rises.”",
+      "x": "the rain can make the trunk slippery; the dog can run off with the string"
+     },
+     {
+      "p": "1 Omar wants to sell his grandfather’s watch.\n2 And then he has soup.\n3 And then he hears about a robbery.\n4 And then he loses a glove.\n5 And then he sells the watch.",
+      "c": "“It needs a car chase in the middle.”",
+      "x": "the watch can be the stolen one; the glove can lie at the wrong place"
+     },
+     {
+      "p": "1 The band wants to play at the feast.\n2 And then the drummer has a birthday.\n3 And then the hall is painted.\n4 And then a stranger claps.\n5 And then they play.",
+      "c": "“Each step must be worse than the one before, or it is wrong.”",
+      "x": "the paint can still be wet that evening; the stranger can be from another band"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a plot:\n{p}",
+   "ask": "replace each “and then” with “therefore” or “but”; where it does not work, the link is missing | change the steps as little as you can until every link holds; one hint: {x} | write behind each step: harder, more at stake, or a pause | what is wrong with this claim? {c} | try the test on a film: where does it say “and then”?",
+   "watch": [
+    {
+     "see": "you throw all the steps away",
+     "means": "you could, but this is a repair",
+     "next": "keep each thing, and give it something to do"
+    },
+    {
+     "see": "everything gets worse all the time",
+     "means": "a pause lets the reader breathe",
+     "next": "put in one quiet step that prepares the next one"
+    },
+    {
+     "see": "your step depends on a new stranger",
+     "means": "luck once is fine, twice is too much",
+     "next": "let one of those who are already there do it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "three-steps-up",
+   "can": "build",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "to get back a book lent to the wrong person",
+      "w": "a librarian who is afraid of dogs"
+     },
+     {
+      "g": "to bake a cake for four hundred people",
+      "w": "a baker’s son who has never baked alone"
+     },
+     {
+      "g": "to teach a parrot not to say one certain word",
+      "w": "a girl whose grandmother is coming to visit"
+     },
+     {
+      "g": "to be the first to row round the island",
+      "w": "two brothers who do not speak to each other"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the goal: {g} | who wants it: {w}",
+   "ask": "write one sentence that shows how it stands at the start | write step 1: the first thing goes wrong because of something the character does | write step 2: it grows out of step 1; this time more is at stake | write step 3: only one way is left, and it is the one that this character likes least | stop there; do not solve it | read it aloud; between the steps say “therefore” or “but”",
+   "watch": [
+    {
+     "see": "the steps come from outside each time: storm, illness, accident",
+     "means": "then things only happen to the character",
+     "next": "let step 1 come from a choice"
+    },
+    {
+     "see": "all three steps are the same size",
+     "means": "then nothing rises",
+     "next": "ask what could be lost now that was safe before"
+    },
+    {
+     "see": "you solve it at once",
+     "means": "it is tempting",
+     "next": "give the end to somebody else to write"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

@@ -1,0 +1,251 @@
+{
+ "title": "Fake shops and copied pages",
+ "intro": "You are learning to check a page in four places: address, offer, payment and who is behind it.",
+ "errors": {
+  "padlock-means-honest": {
+   "means": "You may trust the padlock, since a lock stands for safety.",
+   "next": "Ask yourself: safe from whom?"
+  },
+  "reads-the-first-name": {
+   "means": "You may have read the known name at the front, since we read from the left.",
+   "next": "Find the first single slash and go left from there."
+  },
+  "looks-good-is-good": {
+   "means": "You may judge a page by its looks, since good looks seem to cost work.",
+   "next": "Ask yourself: what could I check outside this page?"
+  },
+  "price-blinds": {
+   "means": "You may see only how cheap it is, since luck feels good.",
+   "next": "Compare with two other shops."
+  },
+  "any-way-to-pay": {
+   "means": "You may think all ways to pay are alike, since the sum is the same.",
+   "next": "Ask yourself: can the money come back if nothing arrives?"
+  },
+  "one-sign-is-proof": {
+   "means": "You may decide from one small thing because it stood out.",
+   "next": "Ask yourself: is there a second one?"
+  },
+  "took-it-for-fak-a": {
+   "means": "You may have chosen the address because many warnings begin there.",
+   "next": "Ask yourself: does this line say anything about where the page lives?"
+  },
+  "took-it-for-fak-o": {
+   "means": "You may have chosen the offer because offers are made to attract you.",
+   "next": "Ask yourself: is it about the goods and the price at all?"
+  },
+  "took-it-for-fak-p": {
+   "means": "You may have chosen the payment because money is always close by.",
+   "next": "Ask yourself: does it say how the money moves?"
+  },
+  "took-it-for-fak-c": {
+   "means": "You may have chosen the company because you want to know who it is.",
+   "next": "Ask yourself: does it tell of people, place or terms?"
+  }
+ },
+ "tasks": {
+  "where-is-the-crack": {
+   "title": "Where is the crack?",
+   "about": "This checks that you can find which part of a page speaks against it."
+  },
+  "would-you-order": {
+   "title": "Would you order?",
+   "about": "This checks that you can read addresses, weigh signs and choose the next step."
+  },
+  "how-much-too-cheap": {
+   "title": "How much too cheap?",
+   "about": "Work out how far a price lies below the usual one."
+  },
+  "file-on-a-shop": {
+   "title": "A file on a shop",
+   "materials": "Paper and a pencil",
+   "setup": "The invented shop: {shop}\nAddress: {url}\nOffer: {offer}\nPayment: {pay}\nAbout the shop: {who}",
+   "say": "Underline the owner in the address.\nFor each of the four places, write fine, odd or bad, and why.\nWhat could you check outside the page? Write two ways.\nGive a verdict: order, ask first or leave.\nHow sure are you, from 1 to 5? What would change it?\nCompare with this answer:\n{key}\nGive the file to a partner without your verdict, or return to it later. Is the verdict the same?",
+   "watch": [
+    {
+     "see": "If you decided from the first line:",
+     "means": "One place is not enough.",
+     "next": "Fill in all four, then judge."
+    },
+    {
+     "see": "If the plain little shop got “fake”:",
+     "means": "Plain is not dishonest.",
+     "next": "Ask what the outside check said."
+    },
+    {
+     "see": "If you want to try whether an address exists:",
+     "means": "These addresses are made up.",
+     "next": "Never test a suspicious address. Ask a grown-up."
+    }
+   ],
+   "safety": "Made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts.",
+   "values": {
+    "nimbo.outlet-now.example/tablets": "nimbo.outlet-now.example/tablets",
+    "tablet $49, elsewhere about $400": "tablet $49, elsewhere about $400",
+    "gift card or crypto": "gift card or crypto",
+    "no phone, no street": "no phone, no street",
+    "leave; the owner is outlet-now, and all four places are bad": "Leave.\nThe owner is outlet-now, and all four places are bad.",
+    "fernandpot.example/shop": "fernandpot.example/shop",
+    "flowerpots $14, elsewhere $12 to $18": "flowerpots $14, elsewhere $12 to $18",
+    "card": "card",
+    "street, phone, a blurry photo, one spelling mistake": "street, phone, a blurry photo, one spelling mistake",
+    "probably real and small; a grown-up calls the number, then orders": "Probably real and small.\nA grown-up calls the number, then orders.",
+    "rivershoes.example/sale": "rivershoes.example/sale",
+    "shoes $45 in place of $60, last season": "shoes $45 in place of $60, last season",
+    "card; returns 30 days": "card, with returns for 30 days",
+    "street, phone, reviews elsewhere mixed": "street, phone, mixed reviews elsewhere",
+    "order with a grown-up; a mix of reviews is a good sign": "Order with a grown-up.\nA mix of reviews is a good sign.",
+    "ticketfox.example/tonight": "ticketfox.example/tonight",
+    "sold-out show, front row, $40": "sold-out show, front row, $40",
+    "transfer app to a person": "transfer app to a person",
+    "opened two weeks ago": "opened two weeks ago",
+    "leave; the address is no copy of anybody, but offer, payment and age speak against it": "Leave.\nThe address copies nobody, but offer, payment and age speak against it.",
+    "harborbooks.example.login-help.example": "harborbooks.example.login-help.example",
+    "none; “sign in to keep your points”": "none, but “sign in to keep your points”",
+    "none": "none",
+    "the logo of the real shop": "the logo of the real shop",
+    "leave, tell the real shop; the owner is login-help; it wants the password, not money": "Leave and tell the real shop.\nThe owner is login-help.\nIt wants the password, not money.",
+    "Nimbo Outlet": "Nimbo Outlet",
+    "Fern & Pot": "Fern & Pot",
+    "River Shoes": "River Shoes",
+    "Ticket Fox": "Ticket Fox",
+    "Harbor Books": "Harbor Books"
+   }
+  },
+  "the-parcel-that-never-came": {
+   "title": "The parcel that never came",
+   "materials": "Paper and a pencil",
+   "setup": "What happened: {case}",
+   "say": "Draw a line with the days.\nWhat is urgent today, and what can wait?\nWho does each step? A grown-up speaks with the bank and the card company.\nList what has to be kept.\nWrite the message to the card company in three sentences: what was ordered, when and what went wrong.\nCompare with this answer:\n{key}\nName one thing you would do differently before the next order.",
+   "watch": [
+    {
+     "see": "If your first step is a new order elsewhere:",
+     "means": "The new shirt can wait. The money cannot.",
+     "next": "Tell a grown-up first. Then the card company."
+    },
+    {
+     "see": "If nobody at home knows of it yet:",
+     "means": "Telling is the first step.",
+     "next": "Say: I ordered something, and it went wrong."
+    },
+    {
+     "see": "If you wrote “my own fault”:",
+     "means": "The cheat is the one who cheated.",
+     "next": "Cross it out."
+    }
+   ],
+   "safety": "Made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts.\nIf you clicked, typed a password or paid: that happens to careful people too, and it is not your fault.\nTell a grown-up you trust at once. If the first one does not help, tell another.\nThe owner of the account changes the password on the real site and everywhere the same or a similar one was used, and turns on a second step.\nA card or bank number: a grown-up calls the number on the back of the card at once.\nA file was opened: a grown-up updates the security program and lets it search the device.",
+   "values": {
+    "paid by credit card 5 weeks ago, promised in 10 days, no answer to two mails": "Paid by credit card 5 weeks ago.\nPromised in 10 days.\nNo answer to two mails.",
+    "paid by transfer app this morning; now the page is gone": "Paid by transfer app this morning.\nNow the page is gone.",
+    "nothing paid, but the usual password was typed in at “sign in”": "Nothing paid, but the usual password was typed in at “sign in”.",
+    "the parcel came, with a cheap copy in it": "The parcel came, with a cheap copy in it.",
+    "paid with a gift card; the shop wants a second one “for customs”": "Paid with a gift card.\nThe shop wants a second one “for customs”.",
+    "now: tell a grown-up, who calls the card company and disputes the charge; keep order, mails and screenshots; report it": "Now: tell a grown-up, who calls the card company and disputes the charge.\nKeep order, mails and screenshots.\nReport it.",
+    "at once: tell a grown-up, who reports it in the app, asks to have it reversed and calls the bank; screenshots; report it": "At once: tell a grown-up. They report it in the app, ask to have it reversed and call the bank.\nTake screenshots.\nReport it.",
+    "at once: tell a grown-up; new password on the real page and wherever it was the same or similar; second step on": "At once: tell a grown-up.\nMake a new password on the real page and wherever it was the same or similar.\nTurn on the second step.",
+    "tell a grown-up; photos; do not rush to send it back at your own cost; ask the shop in writing, then the card company": "Tell a grown-up and take photos.\nDo not rush to send it back at your own cost.\nAsk the shop in writing, then the card company.",
+    "no second one; tell a grown-up, who calls the gift card company at once, number on the back, and asks for the money back; keep card and receipt; report it": "No second card.\nTell a grown-up. They call the gift card company at once, using the number on the back, and ask for the money back.\nKeep card and receipt.\nReport it."
+   }
+  }
+ },
+ "lines": {
+  "fak.a": "The owner’s part is another name.",
+  "fak.o": "Price or promise cannot be true.",
+  "fak.p": "The money could not come back.",
+  "fak.c": "No one you could reach.",
+  "fak.r1": "The part before the ending is shop-deals.",
+  "fak.r2": "A 1 in place of an i.",
+  "fak.r3": "The owner is help-order.",
+  "fak.r4": "Button and place differ.",
+  "fak.r5": "The known name stands in front, and pay-now owns it.",
+  "fak.r6": "One letter at the end.",
+  "fak.r7": "Only numbers, no name at all.",
+  "fak.r8": "A doubled letter.",
+  "fak.r9": "A tenth of the usual price.",
+  "fak.r10": "Today never ends.",
+  "fak.r11": "Nobody can have it yet.",
+  "fak.r12": "Too much of all.",
+  "fak.r13": "No body works like that.",
+  "fak.r14": "Every visitor is the millionth.",
+  "fak.r15": "Why would they still be there?",
+  "fak.r16": "Free grows more expensive with each mail.",
+  "fak.r17": "Whoever has the numbers has the money.",
+  "fak.r18": "A shop is not called Mike.",
+  "fak.r19": "Nobody can call that back.",
+  "fak.r20": "The discount costs you the protection.",
+  "fak.r21": "The PIN is for the machine only, never for a page.",
+  "fak.r22": "Who is that other name?",
+  "fak.r23": "With it they approve something else.",
+  "fak.r24": "Twice paid, nothing shipped.",
+  "fak.r25": "The template was never filled in.",
+  "fak.r26": "Nobody to be found.",
+  "fak.r27": "Copied text.",
+  "fak.r28": "The dates do not fit.",
+  "fak.r29": "Written by one hand.",
+  "fak.r30": "No shop there.",
+  "fak.r31": "Borrowed people.",
+  "fak.r32": "Others were there before you.",
+  "fak": "An invented page looks like a known shop. Where does it give itself away? Tap one. Then tap the check mark.",
+  "ord.i1": "Who owns this page? Tap one. Then tap the check mark.",
+  "ord.i1.why": "Go to the first single slash, then read to the left.",
+  "ord.i2": "Who owns this page? Tap one. Then tap the check mark.",
+  "ord.i2.why": "Here “shop” is a room inside the house of nimbo.example.",
+  "ord.i3": "Who owns this page? Tap one. Then tap the check mark.",
+  "ord.i3.why": "After the first single slash all is only a folder.",
+  "ord.i4": "What do you know now? Tap one. Then tap the check mark.",
+  "ord.i4.why": "Fake shops have padlocks too.",
+  "ord.i5": "What is sensible? Tap one. Then tap the check mark.",
+  "ord.i5.why": "The missing lock says something about the line, not about the owner.",
+  "ord.i6": "What do you conclude? Tap one. Then tap the check mark.",
+  "ord.i6.why": "The proof came from outside: you know the bakery.",
+  "ord.i7": "What do you conclude? Tap one. Then tap the check mark.",
+  "ord.i7.why": "A good look can be copied in minutes.",
+  "ord.i8": "What does the price tell? Tap one. Then tap the check mark.",
+  "ord.i8.why": "Small differences are normal; other checks still count.",
+  "ord.i9": "What does the price tell? Tap one. Then tap the check mark.",
+  "ord.i9.why": "Far below all others is a warning.",
+  "ord.i10": "How much less is that? Tap one. Then tap the check mark.",
+  "ord.i10.why": "76 of 95 dollars are missing, and 76 ÷ 95 = 0.8.",
+  "ord.i11": "What do you learn? Tap one. Then tap the check mark.",
+  "ord.i11.why": "Real shops use such tricks too, so go on checking.",
+  "ord.i12": "What does the first place mean? Tap one. Then tap the check mark.",
+  "ord.i12.why": "Go to the address that you know.",
+  "ord.i13": "Which way is safest? Tap one. Then tap the check mark.",
+  "ord.i13.why": "A bookmark goes where you once were.",
+  "ord.i14": "What can go wrong? Tap one. Then tap the check mark.",
+  "ord.i14.why": "Copycats buy addresses with common slips.",
+  "ord.i15": "Which gives better chances to get money back? Tap one. Then tap the check mark.",
+  "ord.i15.why": "A wrong charge on a card can be disputed.",
+  "ord.i16": "What does that say about the shop? Tap one. Then tap the check mark.",
+  "ord.i16.why": "No real shop insists on that.",
+  "ord.i17": "What now? Tap one. Then tap the check mark.",
+  "ord.i17.why": "Sum and name have to match what you buy.",
+  "ord.i18": "Where do you look next? Tap one. Then tap the check mark.",
+  "ord.i18.why": "On its own page the shop chooses what you see.",
+  "ord.i19": "How much does this one weigh? Tap one. Then tap the check mark.",
+  "ord.i19.why": "Look for a pattern, not for one voice.",
+  "ord.i20": "What do the $9 buy you at A? Tap one. Then tap the check mark.",
+  "ord.i20.why": "Cheap gets expensive when nothing comes.",
+  "ord.i21": "Which is cheaper? Tap one. Then tap the check mark.",
+  "ord.i21.why": "24 + 18 + 6 = 48.",
+  "ord.i22": "What does the grown-up do? Tap one. Then tap the check mark.",
+  "ord.i22.why": "Keep order, mails and screenshots.",
+  "ord.i23": "What is urgent beside the money? Tap one. Then tap the check mark.",
+  "ord.i23.why": "They try it everywhere, so change it wherever it was the same.",
+  "ord.i24": "What do you do? Tap one. Then tap the check mark.",
+  "ord.i24.why": "Signin-page is the owner.",
+  "ord.i25": "What is a good habit? Tap one. Then tap the check mark.",
+  "ord.i25.why": "Such messages can push ads and scares.",
+  "ord.i26": "Where do real updates come from? Tap one. Then tap the check mark.",
+  "ord.i26.why": "The file could be anything.",
+  "ord.i27": "What do you think? Tap one. Then tap the check mark.",
+  "ord.i27.why": "Weigh all of them.",
+  "ord.i28": "How sure can you be? Tap one. Then tap the check mark.",
+  "ord.i28.why": "Three signs that point the same way.",
+  "ord.i29": "Who should know? Tap one. Then tap the check mark.",
+  "ord.i29.why": "Do not pass the link on; others would tap it.",
+  "ord.i30": "What do you say? Tap one. Then tap the check mark.",
+  "ord.i30.why": "The first days count, and it happens to careful people."
+ }
+}

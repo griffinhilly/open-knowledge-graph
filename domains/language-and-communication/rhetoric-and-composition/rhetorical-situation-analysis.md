@@ -23,61 +23,87 @@ status: validated
 # Rhetorical Situation Analysis
 
 ## Core Idea
-Every act of communication arises from a specific rhetorical situation: an exigence (the problem or need prompting discourse), one or more audiences capable of responding, a set of constraints (genre expectations, cultural norms, timing, medium), and a speaker or writer with particular credibility and intent. Analyzing these elements together — rather than treating them in isolation — reveals why a given text takes the form it does and what alternative choices were available. This framework, rooted in Lloyd Bitzer's foundational work, transforms reading from passive consumption into strategic inquiry and makes writing choices deliberate rather than accidental.
+A text answers a situation: something called for it, somebody can act on it, something limits it and something should come of it. What called for it is known as the “exigence”: something is wrong, missing or due, and words can help. The audience in this sense is those who can do what the text asks. Limits, or “constraints,” include time, space, rules and what readers already believe. Change one part, and the text has to change too.
 
 ## How It's Best Learned
-Apply the framework to real communications that feel immediately relevant — a campus email, a political ad, a social media post — before moving to historical texts. Write a brief rhetorical situation analysis of your own essay-in-progress to clarify what you are actually trying to accomplish and for whom.
+1. Take a short text: a sign, a notice or a letter.
+2. Write “Because” and what called for it.
+3. Write who can act on it.
+4. Name two limits and the trace that each has left in the text.
+5. Write what should be different afterward.
+6. Change one part in your mind: other readers, less time or less space.
+7. Write the text for the new situation.
+8. Compare. What had to change?
+
+Do the same before you write a text of your own, since four short lines are enough. If you are stuck, ask why this was not written a month earlier. You can do this alone or with any partner.
 
 ## Common Misconceptions
-- The rhetorical situation is just "who is the audience"; it encompasses exigence, constraints, and speaker positioning as well, and each element shapes the others.
-- Context is background information to mention in an introduction; it is actually a set of active forces that should drive every decision from thesis to tone.
+- “The audience is everybody who reads it.” In this sense it is those who can act.
+- “What called for it and the aim are the same.” One lies before the text, and the other after it.
+- You may think “Limits are bad.” Three seconds of reading time make a sign clear.
+- “The situation is simply there.” Writers also choose what to speak about, and so make others see it.
+- “A good text is good everywhere.” A page that wins in an office may fail on a poster.
 
 ## Questions
 
 ```yaml
-- question: "A scientist publishes research on antibiotic resistance in a peer-reviewed microbiology journal. According to Bitzer's framework, which group is the rhetorical audience?"
+- question: "A flyer about a lost dog. “It hangs outside, and it is raining.” Which part of the situation is this?"
   type: multiple-choice
   options:
-    - "The general public who might read news coverage of the study"
-    - "Politicians who could fund future research"
-    - "Other scientists who can evaluate, replicate, or refute the findings"
-    - "Patients who might benefit from better treatments"
+    - "what called for the flyer"
+    - "who can act on it"
+    - "what limits it"
+    - "what should come of it"
   answer: 2
-  explanation: "Bitzer's audience is not everyone who might read or be affected — it is specifically those who have the capacity to respond to the exigence. The exigence here is a scientific problem calling for scientific resolution. Other scientists can validate, challenge, or build on the research; politicians and patients may be interested but lack the expertise to act on the scientific problem directly. Identifying the right audience requires asking: who can actually do something about this?"
+  explanation: "The dog’s being gone called for the flyer. The rain decides only what paper and ink one can use."
 
-- question: "A student analyzes the 'rhetorical situation' of MLK's Letter from Birmingham Jail by summarizing what King argued and who he addressed. What crucial dimension has the student missed?"
+- question: "A letter asks for a ramp at the town hall. Who can do what it asks?"
   type: multiple-choice
   options:
-    - "The constraints — the letter genre, King's status as a prisoner, timing, and what those forces ruled in and out"
-    - "The audience — they should list all possible audiences, not just the intended ones"
-    - "The thesis — they need to identify King's main claim before analyzing context"
-    - "The purpose — they need to explain why King wrote the letter at all"
+    - "those who run the building"
+    - "those who need the ramp"
+    - "those who read about it"
+    - "those who carried the letter"
   answer: 0
-  explanation: "Constraints are active forces shaping every choice in a text, not background details. King's letter was written from jail, addressed to fellow clergy, using the letter form in a moment of urgent public pressure — these constraints determined what tone, what appeals, and what moves were available. Simply identifying argument and audience treats context as static background rather than as the dynamic field that explains why every word was chosen."
+  explanation: "People who need the ramp may be the best ones to ask for it. Those in charge say yes and build it."
 
-- question: "The exigence of a rhetorical situation refers to the problem or urgency that calls communication into existence in the first place."
-  type: true-false
-  answer: true
-  explanation: "This is accurate. Without exigence — a problem that makes speaking or writing necessary — there is no rhetorical situation. Bitzer's key insight is that communication is always a response to something: a crisis, a contested question, an occasion requiring address. Identifying the exigence is the first step in rhetorical analysis because it explains why the text exists at all."
-
-- question: "In Bitzer's framework, the rhetorical audience includes everyone who might read or hear a text."
+- question: "“From May on the library will close at three.” For a petition for longer hours, this is the aim."
   type: true-false
   answer: false
-  explanation: "Bitzer's 'audience' is narrower than 'all readers.' The rhetorical audience is specifically those who have the capacity to respond to the exigence — to act on the problem. A speech about climate change delivered to climate scientists has a different rhetorical audience than the same speech to legislators, even if both hear the words. People who are informed but cannot act are not the rhetorical audience in Bitzer's sense. This precision clarifies what arguments to make and what appeals will actually matter."
+  explanation: "It is what called for the petition. The aim lies after it: open until six."
 
-- question: "How does analyzing the constraints of a rhetorical situation change the way you make decisions as a writer?"
+- question: "If readers have three seconds instead of three minutes, the text should change, even if the aim stays the same."
+  type: true-false
+  answer: true
+  explanation: "A limit has changed. A page becomes a line and a picture."
+
+- question: "A sign says: “Slow! Bend after 20 yards.” Name what called for it, who can act on it, one limit and the aim."
   type: short-answer
-  answer: "Constraints reveal which choices are actually available in a given situation. Genre conventions, medium, timing, the audience's prior assumptions, and the speaker's credibility all limit and shape what can be said effectively. Knowing the constraints helps a writer make deliberate choices — selecting arguments that will land, adopting a tone appropriate to the context, and avoiding moves that the situation rules out. Without this analysis, a writer may craft an argument that is logically valid but strategically ineffective."
-  explanation: "The key insight is that constraints are generative, not just limiting — they are the conditions that make meaning possible in a given context. A legal brief has different constraints than a tweet; a speech by a trusted insider has different constraints than one by an outsider. Analyzing these forces transforms writing from 'saying what I think' to 'choosing what will work in this situation.'"
+  answer: "For example: there were falls at the bend. Riders and drivers can act. They have about two seconds to read. They should brake before the bend."
+  explanation: "What happened before is only a guess, so “probably” is the honest word."
 ```
 
 ## Explainer
 
-From the rhetorical triangle, you know that every communicative act involves a speaker, an audience, and a message — and that ethos, pathos, and logos are the tools a speaker uses to move an audience. Rhetorical situation analysis zooms out further, asking: what caused this communication to exist at all, and what forces constrain what can be said? Lloyd Bitzer's framework identifies four elements that define any rhetorical situation. The **exigence** is the problem, urgency, or occasion that calls the communication into being — the thing that makes this moment one where speaking or writing is not only possible but necessary. A public health crisis creates an exigence for emergency messaging; a contested election creates an exigence for political persuasion. Without exigence, there is no reason to communicate at all.
+Every text answers a situation. You can find it by asking four things.
 
-The second element is the **audience** — specifically, the people who have the power to respond to the exigence in the way the speaker needs. This is more precise than just "who is listening." Not all listeners are the audience in Bitzer's sense; some people have no capacity to respond to a particular problem no matter how persuaded they are. A scientist writing about climate policy for a journal of climatology is addressing an audience that can validate or challenge the science; a senator is not in that audience. Identifying the relevant audience requires asking: who actually has the ability to do something about this problem? The answer often clarifies what arguments to make and what appeals will land.
+Here is an invented example: a letter to the bridge office about a footbridge.
 
-**Constraints** are the forces that limit what the speaker can say or how, and what the audience is likely to accept. Some constraints are material: the conventions of a legal brief, the character limit of a tweet, the three-minute testimony slot at a city council meeting. Others are social and cultural: the norms around what is appropriate to say in a given context, the ideological assumptions an audience already holds, the credibility or lack thereof that a speaker brings into the room. Constraints are not obstacles to cleverness — they are the conditions that make meaning possible. Knowing the constraints in a situation helps you understand why a text takes the form it does, and what alternative choices were foreclosed.
+Step 1 asks what called for it. A notice said that the footbridge will be closed for good. Without the notice, there would be no letter.
 
-Taken together, these elements transform how you read and write. Reading becomes an inquiry: what exigence prompted this text? Who was the intended audience, and what were they capable of doing? What constraints shaped the choices visible on the page — and what choices were invisible because they were ruled out before the first word was written? Writing becomes a strategic act: you are not just composing sentences, you are making choices within a situation. Before drafting, you should be able to answer: what problem am I responding to, who can act on it, and what constraints must my response navigate? That analysis should drive every decision from thesis selection to tone to genre to closing appeal.
+Step 2 asks who can act. The three people in the bridge office can. Those who miss the bridge most cannot decide, though they may be the ones who write.
+
+Step 3 asks what limits the letter. The office reads one page. It has little money. The bridge really has a crack.
+
+Step 4 asks what should come of it: one more year, with a weight limit.
+
+Step 5 shapes the letter. Name the crack yourself. Keep it to one page. Do not write “you do not care.” Offer a count of the people who cross.
+
+Step 6 changes one part. Now the text goes to the neighbors: “Count with us on Saturday at the bridge!” The reader is new, the aim on the way is new, and three lines are enough.
+
+The scholar Lloyd Bitzer wrote in 1968 that a situation calls for words. Richard Vatz answered in 1973 that speakers make situations by choosing what they talk about.
+
+In this example both are true. The notice was there, and somebody chose not to accept it.
+
+Before you write, try four short lines. Because of what? Who can act? What limits you? What should change?
 

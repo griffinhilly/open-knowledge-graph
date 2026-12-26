@@ -1,0 +1,121 @@
+{
+ "title": "Head starts and hurdles",
+ "intro": "You are learning what people mean by privilege, and how a hurdle can be taken away for more people.",
+ "errors": {
+  "cause-as-e": {
+   "means": "There is work in the sentence, so the gain can seem to come from it.",
+   "next": "Ask whether it would also have come without the work."
+  },
+  "cause-as-l": {
+   "means": "Nobody earned it, so a head start can look like luck.",
+   "next": "Ask whether it would go to the same people again next time."
+  },
+  "cause-as-h": {
+   "means": "Nobody did anything for it, so luck can look like a head start.",
+   "next": "Ask whether it goes to the same people again and again."
+  },
+  "change-as-r": {
+   "means": "It is friendly and helps, so it can look like a lasting change.",
+   "next": "Ask what happens to the next person who comes."
+  },
+  "change-as-o": {
+   "means": "It helps somebody, so it can look like today’s help even when it lasts.",
+   "next": "Ask whether it has to be done again next time."
+  },
+  "change-as-n": {
+   "means": "It is about the hurdle, so it can seem to do something.",
+   "next": "Ask what is different one hour later."
+  }
+ },
+ "tasks": {
+  "effort-luck-or-head-start": {
+   "title": "Effort, luck, or start?",
+   "about": "This checks that you can tell effort, luck and an unearned head start apart."
+  },
+  "one-time-for-all-or-nothing": {
+   "title": "Once, for all, or no?",
+   "about": "This checks that you can tell a changed rule from one-time help and from no change."
+  },
+  "same-letter-other-name": {
+   "title": "Same letter, other name",
+   "materials": "paper and pencil",
+   "setup": "A real study sent more than 83,000 invented applications to over 100 large US companies. The letters were alike; only the names differed. It counted who was called back.\nA result on calls for names common among White Americans, against names common among Black Americans:\n{f}",
+   "say": "If 100 people with the one kind of name are called, how many with the other?\nCheck:\n{c}\nWhat was the same in all letters? What was different?\nSo what can the difference not come from?\nWhat does the study not tell? Think of why a person did it, other companies and one applicant.\nWrite a sentence that keeps to what was counted.\nWhich step from the game would make the difference smaller?",
+   "watch": [
+    {
+     "see": "If you wrote “It cannot be the skills, since the letters were alike.”",
+     "means": "That is the strength of such a study.",
+     "next": "Write why one cannot simply compare real applicants in this way."
+    },
+    {
+     "see": "If you wrote “So all companies do it.”",
+     "means": "Some did it much more than others.",
+     "next": "Add “some,” and both numbers."
+    },
+    {
+     "see": "If you wrote “So everybody who was hired did not deserve it.”",
+     "means": "The study does not say that. They may have worked hard and had no hurdle.",
+     "next": "Write a sentence in which both are true."
+    },
+    {
+     "see": "If somebody insults, threatens or attacks you because of your name, skin, language, faith or whom you love.",
+     "means": "That is not an exercise. It has to stop, and a grown-up has to stop it.",
+     "next": "It is not your fault.\nYou may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence.\nCall 911 if there is danger now.\nTell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does.\nTo find the number of child-protection services or to talk it over first, call the Childhelp hotline, 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "The numbers are about companies. Nobody has to say which group they belong to.",
+   "values": {
+    "one of the companies with the worst mark: about 24 percent more": "At one of the companies with the worst mark: about 24 percent more.",
+    "100 calls for one kind of name would mean about 124 for the other": "For 100 calls for one kind of name, there would be about 124 for the other.",
+    "one of the companies with the best mark: about 3 percent more": "At one of the companies with the best mark: about 3 percent more.",
+    "100 calls would mean about 103": "For 100 calls for one kind of name, there would be about 103 for the other.",
+    "two companies side by side: at the one with the worst mark about 24 percent more, at the one with the best mark about 3 percent more": "Two companies side by side.\nAt the one with the worst mark: about 24 percent more.\nAt the one with the best mark: about 3 percent more.",
+    "for each 100 calls about 124 and about 103; so one number for all companies would hide much": "For each 100 calls, about 124 and about 103.\nSo one number for all companies would hide much."
+   }
+  },
+  "argue-about-the-word": {
+   "title": "Argue both sides",
+   "materials": "paper and pencil",
+   "setup": "A claim that people argue about:\n{c}",
+   "say": "Write the best case for it, so that somebody who holds it would nod.\nThen write the best case against it.\nCompare.\nFor: {p}\nAgainst: {k}\nOn which point do both agree?\nWrite a sentence about one hurdle that both sides could sign.\nWith a partner, each takes the side that is not their own.",
+   "watch": [
+    {
+     "see": "If both sides sound sensible in your text.",
+     "means": "Then you did it justice.",
+     "next": "Underline the one fact on which the argument turns."
+    },
+    {
+     "see": "If one side sounds silly.",
+     "means": "Then it is not yet its best case.",
+     "next": "Ask what this side is afraid of losing."
+    },
+    {
+     "see": "If it became an argument about who has it worst.",
+     "means": "Hardships cannot be added up like points.",
+     "next": "Go back to one hurdle: who meets it, and what would take it away?"
+    }
+   ],
+   "safety": "Name no parties and no real people. Nobody has to tell about their own family or money.",
+   "values": {
+    "it names something that those without the hurdle overlook; without a word one hardly talks about it": "It names something that those without the hurdle overlook. Without a word, one hardly talks about it.",
+    "some hear a reproach in it and stop listening; the hurdle itself could be named: no ramp, no captions": "Some hear blame in it and stop listening. The hurdle itself could be named: no ramp, no captions.",
+    "whoever has worked hard wants to be seen too; two people of one group can live quite differently": "Whoever has worked hard wants to be seen too. Two people of one group can live quite differently.",
+    "effort and a head start can both be true; the word speaks only of the second": "Effort and a head start can both be true. The word speaks only of the second.",
+    "a rule can be changed at once; nobody has to stand for a group": "A rule can be changed at once, and nobody has to stand for a group.",
+    "some hurdles meet the same group in many places; whoever looks at one rule only may miss the pattern": "Some hurdles meet the same group in many places. Whoever looks at only one rule may miss the pattern.",
+    "whoever has more room can move something more easily": "Whoever has more room can move something more easily.",
+    "nobody chose it, so it is no debt; one can help because it is fair, not because one is guilty": "Nobody chose it, so it is no debt. One can help because it is fair, without being guilty."
+   }
+  }
+ },
+ "lines": {
+  "cause": "Think about these invented people. What helped here? Tap one. Then tap the check mark.",
+  "cause.e": "It came from what the person did.",
+  "cause.l": "It could have hit anybody just as well.",
+  "cause.h": "A rule, a thing or a habit suits some people from the outset and not others.",
+  "change": "Somebody meets a hurdle that others do not have. What does this reaction do? Tap one. Then tap the check mark.",
+  "change.r": "The next one who comes will not meet the hurdle again.",
+  "change.o": "It is good help today, and the hurdle is still there tomorrow.",
+  "change.n": "A feeling, a remark or a reproach moves no hurdle."
+ }
+}

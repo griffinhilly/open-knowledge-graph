@@ -1,0 +1,968 @@
+{
+ "topic": "bread-baking-yeast-fermentation",
+ "learner": "self",
+ "understand": {
+  "alive": "yeast is a tiny living thing; it eats sugar from the flour and gives off gas, carbon dioxide",
+  "net": "wheat flour and water make gluten, a stretchy net that holds the gas; kneading or long rest builds it",
+  "dough-not-clock": "warmth, amount of yeast and salt change the pace, so the dough tells the time, not the clock",
+  "signs": "first rise: it has about doubled, seen by a mark; shaped loaf: a gentle poke comes back slowly; at once means wait, sagging means too long",
+  "slow-is-taste": "a long, cool rise brings more taste; more yeast only brings speed",
+  "percent": "bakers write each amount as a percent of the flour"
+ },
+ "can": {
+  "how-far-is-the-dough": {
+   "claim": "recognize",
+   "does": "reads the signs of a rising dough"
+  },
+  "why-did-the-loaf": {
+   "claim": "explain",
+   "does": "finds the cause in the life of the yeast, in the net or in the numbers"
+  },
+  "bread-counts-backwards": {
+   "claim": "produce",
+   "does": "plans a bread day backwards and leaves room for a slow dough"
+  },
+  "diary-of-a-dough": {
+   "claim": "explain",
+   "does": "finds the cause of a failed loaf in notes and plans one fair next try"
+  },
+  "percent-of-the-flour": {
+   "claim": "produce",
+   "does": "works out a percent of an amount, as bakers do with flour"
+  }
+ },
+ "errors": {
+  "goes-by-the-clock": {
+   "looks": "trusts the minutes in the recipe and not the dough",
+   "suggests": "a number looks safer than a look",
+   "next": "ask: how warm is the room, and what does the dough do?"
+  },
+  "more-yeast-more-good": {
+   "looks": "expects more yeast to make better bread",
+   "suggests": "yeast does the lifting, so more should lift more",
+   "next": "ask: what needs time and not speed?"
+  },
+  "mixes-up-the-signs": {
+   "looks": "reads a sign the wrong way round",
+   "suggests": "springing back sounds lively and good",
+   "next": "say it as a story: tight and full of strength, then relaxed, then tired"
+  },
+  "only-kneading-makes-the-net": {
+   "looks": "thinks that only strong hands build gluten",
+   "suggests": "kneading is what one sees",
+   "next": "ask: what do water and hours do alone?"
+  },
+  "forgets-it-is-alive": {
+   "looks": "treats yeast like a powder that always works",
+   "suggests": "it comes dry, in a small bag",
+   "next": "ask: was it too hot, too cold, too old?"
+  },
+  "percent-of-the-whole": {
+   "looks": "takes the percent of all the dough",
+   "suggests": "percent usually means a part of the whole",
+   "next": "in bread the flour is the 100"
+  },
+  "took-it-for-brd-m": {
+   "looks": "gives it more time",
+   "suggests": "waiting feels safe",
+   "next": "ask: is it still growing, or is it already sagging?"
+  },
+  "took-it-for-brd-r": {
+   "looks": "calls it ready",
+   "suggests": "the time in the recipe may be over",
+   "next": "ask: what do size and poke say?"
+  },
+  "took-it-for-brd-x": {
+   "looks": "says that it went too far",
+   "suggests": "a soft dough looks tired",
+   "next": "ask: does it sag or smell sharp, or is it only soft?"
+  },
+  "took-it-for-brd-u": {
+   "looks": "says that nobody can tell",
+   "suggests": "one is never quite sure with dough",
+   "next": "look again: is there a mark, a poke or a before and after?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-far-is-the-dough",
+   "can": "how-far-is-the-dough",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "brd",
+    "groups": {
+     "m": "more time",
+     "r": "it is ready for the next step",
+     "x": "it has gone too far",
+     "u": "nobody can tell from this"
+    },
+    "items": [
+     {
+      "t": "Shaped loaf: a gentle poke jumps back at once",
+      "g": "m",
+      "e": {
+       "r": "took-it-for-brd-r",
+       "x": "took-it-for-brd-x",
+       "u": "took-it-for-brd-u"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "First rise: the dough stands a finger above the tape; doubled would be a hand",
+      "g": "m",
+      "e": {
+       "r": "took-it-for-brd-r",
+       "x": "took-it-for-brd-x",
+       "u": "took-it-for-brd-u"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The recipe says one hour. In the cold hall, after one hour, it looks as it did at the start",
+      "g": "m",
+      "e": {
+       "r": "took-it-for-brd-r",
+       "x": "took-it-for-brd-x",
+       "u": "took-it-for-brd-u"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A jar with a band at 2 cups; the dough has reached 3",
+      "g": "m",
+      "e": {
+       "r": "took-it-for-brd-r",
+       "x": "took-it-for-brd-x",
+       "u": "took-it-for-brd-u"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Rolls on a tray, small and firm like rubber balls",
+      "g": "m",
+      "e": {
+       "r": "took-it-for-brd-r",
+       "x": "took-it-for-brd-x",
+       "u": "took-it-for-brd-u"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Dough from the refrigerator, cold and stiff, half a hand high as last night",
+      "g": "m",
+      "e": {
+       "r": "took-it-for-brd-r",
+       "x": "took-it-for-brd-x",
+       "u": "took-it-for-brd-u"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Two loaves, one yeast bag forgotten and added late; that one is flat and dense so far",
+      "g": "m",
+      "e": {
+       "r": "took-it-for-brd-r",
+       "x": "took-it-for-brd-x",
+       "u": "took-it-for-brd-u"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The poke fills up before you can count to one, in a loaf that was shaped ten minutes ago",
+      "g": "m",
+      "e": {
+       "r": "took-it-for-brd-r",
+       "x": "took-it-for-brd-x",
+       "u": "took-it-for-brd-u"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Shaped loaf: the poke comes back slowly and leaves a small dent",
+      "g": "r",
+      "e": {
+       "m": "took-it-for-brd-m",
+       "x": "took-it-for-brd-x",
+       "u": "took-it-for-brd-u"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "First rise: tape at 3 cups, dough at 6",
+      "g": "r",
+      "e": {
+       "m": "took-it-for-brd-m",
+       "x": "took-it-for-brd-x",
+       "u": "took-it-for-brd-u"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "After five hours in the cool cellar it stands twice as high as the pencil line",
+      "g": "r",
+      "e": {
+       "m": "took-it-for-brd-m",
+       "x": "took-it-for-brd-x",
+       "u": "took-it-for-brd-u"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Rolls that touched nobody now just touch each other, light and wobbly, dent stays small",
+      "g": "r",
+      "e": {
+       "m": "took-it-for-brd-m",
+       "x": "took-it-for-brd-x",
+       "u": "took-it-for-brd-u"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The recipe says two hours. After 70 minutes in a hot kitchen it has reached the band for double",
+      "g": "r",
+      "e": {
+       "m": "took-it-for-brd-m",
+       "x": "took-it-for-brd-x",
+       "u": "took-it-for-brd-u"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Overnight in the cold, domed and at the upper mark, a few bubbles under the skin",
+      "g": "r",
+      "e": {
+       "m": "took-it-for-brd-m",
+       "x": "took-it-for-brd-x",
+       "u": "took-it-for-brd-u"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A finger with flour leaves a mark that half fills while you count to three",
+      "g": "r",
+      "e": {
+       "m": "took-it-for-brd-m",
+       "x": "took-it-for-brd-x",
+       "u": "took-it-for-brd-u"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The bowl was a third full and is two thirds full now",
+      "g": "r",
+      "e": {
+       "m": "took-it-for-brd-m",
+       "x": "took-it-for-brd-x",
+       "u": "took-it-for-brd-u"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The loaf was tall at noon; at two it has a flat top and wrinkles",
+      "g": "x",
+      "e": {
+       "m": "took-it-for-brd-m",
+       "r": "took-it-for-brd-r",
+       "u": "took-it-for-brd-u"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A poke, and the whole loaf sighs and sinks",
+      "g": "x",
+      "e": {
+       "m": "took-it-for-brd-m",
+       "r": "took-it-for-brd-r",
+       "u": "took-it-for-brd-u"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "It rose over the edge of the bowl and has fallen in on itself, with a sharp smell",
+      "g": "x",
+      "e": {
+       "m": "took-it-for-brd-m",
+       "r": "took-it-for-brd-r",
+       "u": "took-it-for-brd-u"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Upper mark at nine, now, at one, it is back below it",
+      "g": "x",
+      "e": {
+       "m": "took-it-for-brd-m",
+       "r": "took-it-for-brd-r",
+       "u": "took-it-for-brd-u"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Shaped rolls have run together into one flat puddle",
+      "g": "x",
+      "e": {
+       "m": "took-it-for-brd-m",
+       "r": "took-it-for-brd-r",
+       "u": "took-it-for-brd-u"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "It was left on the warm heater all night; it is gray, wet and stringy",
+      "g": "x",
+      "e": {
+       "m": "took-it-for-brd-m",
+       "r": "took-it-for-brd-r",
+       "u": "took-it-for-brd-u"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The dent stays deep, and around it the dough caves in",
+      "g": "x",
+      "e": {
+       "m": "took-it-for-brd-m",
+       "r": "took-it-for-brd-r",
+       "u": "took-it-for-brd-u"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Big blisters on top, and the sides bulge over the pan and sag",
+      "g": "x",
+      "e": {
+       "m": "took-it-for-brd-m",
+       "r": "took-it-for-brd-r",
+       "u": "took-it-for-brd-u"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "“It has been an hour,” is all that the note says",
+      "g": "u",
+      "e": {
+       "m": "took-it-for-brd-m",
+       "r": "took-it-for-brd-r",
+       "x": "took-it-for-brd-x"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A photo of the dough, no mark, no photo from before",
+      "g": "u",
+      "e": {
+       "m": "took-it-for-brd-m",
+       "r": "took-it-for-brd-r",
+       "x": "took-it-for-brd-x"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "“I used two spoons of yeast.”",
+      "g": "u",
+      "e": {
+       "m": "took-it-for-brd-m",
+       "r": "took-it-for-brd-r",
+       "x": "took-it-for-brd-x"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A towel lies over the bowl, and nobody has looked",
+      "g": "u",
+      "e": {
+       "m": "took-it-for-brd-m",
+       "r": "took-it-for-brd-r",
+       "x": "took-it-for-brd-x"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The dough is in a wide bowl today and was in a narrow one yesterday",
+      "g": "u",
+      "e": {
+       "m": "took-it-for-brd-m",
+       "r": "took-it-for-brd-r",
+       "x": "took-it-for-brd-x"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "“It feels nice,” says your brother",
+      "g": "u",
+      "e": {
+       "m": "took-it-for-brd-m",
+       "r": "took-it-for-brd-r",
+       "x": "took-it-for-brd-x"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "The oven is hot already",
+      "g": "u",
+      "e": {
+       "m": "took-it-for-brd-m",
+       "r": "took-it-for-brd-r",
+       "x": "took-it-for-brd-x"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "The bag says: best before next May",
+      "g": "u",
+      "e": {
+       "m": "took-it-for-brd-m",
+       "r": "took-it-for-brd-r",
+       "x": "took-it-for-brd-x"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-did-the-loaf",
+   "can": "why-did-the-loaf",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "why",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Water of 160°F was poured on the yeast. Nothing rises.",
+      "a": "the heat killed the yeast",
+      "no": {
+       "there was too little yeast": "more-yeast-more-good",
+       "it needs ten minutes more": "goes-by-the-clock"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Water from the cold tap was used. After an hour hardly anything has happened.",
+      "a": "wait, it is only slow",
+      "no": {
+       "throw it out, it is dead": "forgets-it-is-alive",
+       "add three more bags of yeast": "more-yeast-more-good"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Same recipe: July 50 minutes, January two hours.",
+      "a": "a cold room slows the yeast",
+      "no": {
+       "yeast sleeps in winter": "forgets-it-is-alive",
+       "the winter yeast was less": "more-yeast-more-good"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Two breads, same flour. One rose for 2 hours, one overnight in the refrigerator. The second tastes of more.",
+      "a": "time for flavors to form",
+      "no": {
+       "more yeast than the other": "more-yeast-more-good",
+       "more kneading than the other": "only-kneading-makes-the-net"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Somebody takes three times the yeast, “so that it tastes better”.",
+      "a": "fast and rather plain",
+      "no": {
+       "tall and full of taste": "more-yeast-more-good",
+       "the same as ever": "goes-by-the-clock"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Flour, water, yeast and salt are stirred and stand for 14 hours. Nobody kneads.",
+      "a": "yes, water and time build it",
+      "no": {
+       "no, hands have to do it": "only-kneading-makes-the-net",
+       "only with double yeast": "more-yeast-more-good"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A loaf of rice flour and yeast stays flat. The yeast was fine.",
+      "a": "the stretchy net from wheat",
+      "no": {
+       "warmer water for the yeast": "forgets-it-is-alive",
+       "a second bag of yeast": "more-yeast-more-good"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A small piece is stretched until light shines through, and it does not tear.",
+      "a": "the net is strong",
+      "no": {
+       "it has risen too long": "mixes-up-the-signs",
+       "the yeast is alive": "forgets-it-is-alive"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The dough tears at once when it is stretched.",
+      "a": "rest it, then knead again",
+      "no": {
+       "more yeast": "more-yeast-more-good",
+       "into the oven, it is time": "goes-by-the-clock"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The loaf is small, tight and has a burst side.",
+      "a": "it went in too early",
+      "no": {
+       "it went in too late": "mixes-up-the-signs",
+       "the yeast was dead": "forgets-it-is-alive"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The loaf is flat, pale and coarse. It had been left for hours.",
+      "a": "it went in too late",
+      "no": {
+       "it went in too early": "mixes-up-the-signs",
+       "it was kneaded too little": "only-kneading-makes-the-net"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "500 grams of flour, 325 grams of water.",
+      "a": "65%",
+      "no": {
+       "39%": "percent-of-the-whole",
+       "33%": "percent-of-the-whole"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A recipe: 2% salt. There are 600 grams of flour and 400 of water.",
+      "a": "12 grams",
+      "no": {
+       "20 grams": "percent-of-the-whole",
+       "8 grams": "percent-of-the-whole"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Flour 100%, water 70%, salt 2%, yeast 1%.",
+      "a": "each is compared with the flour",
+      "no": {
+       "the baker slipped in the sum": "percent-of-the-whole",
+       "the yeast makes it grow": "more-yeast-more-good"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Dough A has 60% water, dough B 80%.",
+      "a": "B",
+      "no": {
+       "A": "percent-of-the-whole",
+       "neither, if kneaded": "only-kneading-makes-the-net"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Sugar 5 grams, salt 50 grams, in a dough of 500 grams of flour. It hardly rises.",
+      "a": "salt and sugar",
+      "no": {
+       "minutes and hours": "goes-by-the-clock",
+       "yeast and flour": "more-yeast-more-good"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The yeast stands in warm water with a pinch of sugar. After ten minutes: foam.",
+      "a": "it is alive",
+      "no": {
+       "the bread needs ten minutes": "goes-by-the-clock",
+       "there is too much of it": "more-yeast-more-good"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The same test, no foam, bag from three years ago.",
+      "a": "take a new bag",
+      "no": {
+       "wait until tomorrow": "goes-by-the-clock",
+       "use all of the old one": "more-yeast-more-good"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“Dough must double, each time, or the bread fails.”",
+      "a": "a good guide for the first rise",
+      "no": {
+       "it is a law for each rise": "goes-by-the-clock",
+       "it means that it is overdone": "mixes-up-the-signs"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Bread is full of holes.",
+      "a": "gas from the yeast",
+      "no": {
+       "air from the kneading": "only-kneading-makes-the-net",
+       "water that dripped in": "forgets-it-is-alive"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A bread was baked. Is there living yeast in it?",
+      "a": "no, the oven killed it",
+      "no": {
+       "yes, that is why it is soft": "forgets-it-is-alive",
+       "yes, if there was enough": "more-yeast-more-good"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Dinner is at 6. The loaf bakes 40 minutes and cools an hour.",
+      "a": "4:20",
+      "no": {
+       "5:20": "goes-by-the-clock",
+       "5:00": "goes-by-the-clock"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A dough takes 90 minutes at 75°F. The kitchen has 65°F today.",
+      "a": "more than 90 minutes",
+      "no": {
+       "90 minutes, as written": "goes-by-the-clock",
+       "less than 90 minutes": "mixes-up-the-signs"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Half the dough goes into the refrigerator, half stays out.",
+      "a": "the cold half much later",
+      "no": {
+       "both at the same time": "goes-by-the-clock",
+       "the cold half never": "forgets-it-is-alive"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A lid is screwed tight on a jar full of dough.",
+      "a": "gas presses until it bursts",
+      "no": {
+       "it rises better than ever": "more-yeast-more-good",
+       "the yeast needs light": "forgets-it-is-alive"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Your little cousin wants to nibble raw dough.",
+      "a": "no: raw flour can carry germs",
+      "no": {
+       "yes, once it has doubled": "mixes-up-the-signs",
+       "yes, yeast is healthy": "more-yeast-more-good"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The dog looks at the bowl with rising dough.",
+      "a": "raw dough can harm a dog badly",
+      "no": {
+       "dogs scare the yeast": "forgets-it-is-alive",
+       "it will be gone in an hour": "goes-by-the-clock"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You changed flour, water and time. The bread is better.",
+      "a": "that one of the three helped",
+      "no": {
+       "that the flour did it": "only-kneading-makes-the-net",
+       "that the time did it": "goes-by-the-clock"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "1 loaf takes 400 grams of flour. For the fair you need 6 loaves; flour comes in bags of 1,000 grams.",
+      "a": "3",
+      "no": {
+       "2": "percent-of-the-whole",
+       "6": "percent-of-the-whole"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Yeast in the recipe: 1%. Flour: 800 grams.",
+      "a": "8 grams",
+      "no": {
+       "80 grams": "percent-of-the-whole",
+       "1 gram": "percent-of-the-whole"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "bread-counts-backwards",
+   "can": "bread-counts-backwards",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "when": "Saturday 12:30",
+      "steps": "mix and knead 20 min, first rise 90, shape 10, second rise 45, bake 35, cool 60",
+      "day": "you have practice from 9 to 10",
+      "key": "260 minutes: start at 8:10; first rise 8:30 to 10:00 while you are at practice; bake at 10:55, out at 11:30"
+     },
+     {
+      "when": "Sunday 9:00 in the morning",
+      "steps": "mix 10 min, rise 12 hours in the cold, shape 10, second rise 60, bake 25, cool 15",
+      "day": "nobody wants to get up before 6:30",
+      "key": "out of the cold at 7:10, so start mixing on Saturday at 7:00 in the evening; bake at 8:20"
+     },
+     {
+      "when": "Wednesday 6:30 in the evening",
+      "steps": "mix 15 min, first rise 60, shape 15, second rise 30, bake 20, cool 20",
+      "day": "school ends at 3:30, home at 4:00",
+      "key": "160 minutes: start at 3:50, ten minutes too early; mix in the morning and let it rise in the cold, or eat at 6:40"
+     },
+     {
+      "when": "Friday 5:00 in the afternoon",
+      "steps": "mix 10 min, rise 14 hours in a cool room, shape 10, second rise 60, bake 45, cool 60",
+      "day": "the oven is taken from 3:00 on",
+      "key": "baked by 3:00, so in at 2:15, shaped at 1:05, mixed on Thursday at 10:55 in the evening; it cools for two hours"
+     },
+     {
+      "when": "Monday 7:00 in the evening",
+      "steps": "mix 20 min, first rise 120, shape 10, second rise 60, bake 30, cool 30",
+      "day": "the kitchen has 62°F",
+      "key": "270 minutes: start at 2:30, better earlier; cool room, slow dough"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "bread on the table: {when} | the steps: {steps} | the day: {day}",
+   "ask": "start at the table and go backwards; write a time at each step | mark hands-on steps dark and waiting light | at which waiting steps are you or somebody else at home? | the room is colder than thought: which step grows, and what do you move? | put a grown-up’s name at the oven | compare: {key} | write the sign, not only the time, beside each rise",
+   "watch": [
+    {
+     "see": "the plan has no spare minutes",
+     "means": "dough does not read plans",
+     "next": "add half an hour, or a night in the cold"
+    },
+    {
+     "see": "you let it cool for no time",
+     "means": "the inside is still setting",
+     "next": "put cooling into the plan"
+    },
+    {
+     "see": "the oven has your name",
+     "means": "oven and hot pan are for a grown-up",
+     "next": "take the marks, the clock and the shaping"
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "diary-of-a-dough",
+   "can": "diary-of-a-dough",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "notes": "kitchen 82°F; two hours as in the recipe; at one hour it stood at the mark for double",
+      "loaf": "flat, coarse, pale",
+      "key": "too long in the warmth; next time go by the mark"
+     },
+     {
+      "notes": "cellar 60°F; one hour as in the recipe; no mark on the bowl",
+      "loaf": "small, dense, burst at the side",
+      "key": "too short for the cold; mark the bowl, give it more time"
+     },
+     {
+      "notes": "yeast from the back of the shelf, no foam in the water; 80°F; three hours",
+      "loaf": "a brick, no holes at all",
+      "key": "the yeast was dead; test for foam first"
+     },
+     {
+      "notes": "half wheat, half rice flour; doubled slowly; poke came back slowly",
+      "loaf": "low and crumbly",
+      "key": "too little net; more wheat, or enjoy it as a flat bread"
+     },
+     {
+      "notes": "salt measured with the large spoon instead of the small one, so three times as much",
+      "loaf": "low, tight and very salty",
+      "key": "salt slowed the yeast; weigh it"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "somebody’s notes: {notes} | the bread: {loaf}",
+   "ask": "underline what tells about warmth, time, yeast, salt, net | write two causes that could explain the loaf | which line speaks for one of them and against the other? | plan the next try: change one thing, keep the rest | what will you look for, and when? | compare: {key} | write three lines of a good diary: what should always be in it?",
+   "watch": [
+    {
+     "see": "you change three things in the next try",
+     "means": "then nobody knows what helped",
+     "next": "choose the most likely one"
+    },
+    {
+     "see": "both causes fit all the notes",
+     "means": "a sign is missing",
+     "next": "write what the baker should have looked at"
+    },
+    {
+     "see": "you call it a failure",
+     "means": "dense bread makes good toast",
+     "next": "write what it can still be used for"
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "percent-of-the-flour",
+   "can": "percent-of-the-flour",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "part",
+     "rate"
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "baking powder and cakes": "baking-basics",
+  "wild yeast starters": "named only",
+  "chemistry of flavor": "left for later"
+ },
+ "sources": [
+  "https://www.kingarthurbaking.com/blog/2022/08/22/how-to-tell-if-bread-dough-has-risen-enough (opened: first rise by size, with a mark at the start; shaped loaf by the poke test; springs back at once: more time; collapses: too long)",
+  "other guides call a slow, partial spring-back ready: search summary only; both ways of saying it are named",
+  "that a warm room speeds yeast up and a cold one slows it, that salt slows it, that long rises bring more taste: from the page and the sister topic",
+  "practice/SAFETY-FACTS.md and the sister topic baking-basics: raw flour and raw dough are not tasted; hands and table are washed",
+  "all sums: worked out by script"
+ ],
+ "lines": {
+  "brd.m": "it still has strength to grow",
+  "brd.r": "risen, relaxed, not tired",
+  "brd.x": "the net is tired",
+  "brd.u": "the sign is missing",
+  "brd.r1": "it is still tight",
+  "brd.r2": "not even near double",
+  "brd.r3": "the cold slows the yeast",
+  "brd.r4": "double would be 4",
+  "brd.r5": "they have not relaxed yet",
+  "brd.r6": "it has hardly worked in there",
+  "brd.r7": "it began later",
+  "brd.r8": "ten minutes are few",
+  "brd.r9": "relaxed, with some strength left",
+  "brd.r10": "exactly double",
+  "brd.r11": "slow, but there",
+  "brd.r12": "they have filled their room",
+  "brd.r13": "warm rooms are fast",
+  "brd.r14": "the long way, same goal",
+  "brd.r15": "that is the slow return",
+  "brd.r16": "a third and a third again",
+  "brd.r17": "the gas gets out",
+  "brd.r18": "the net does not hold any more",
+  "brd.r19": "the yeast has run short of food",
+  "brd.r20": "up and down again",
+  "brd.r21": "nothing keeps their shape",
+  "brd.r22": "far too long and too warm",
+  "brd.r23": "no strength is left to return",
+  "brd.r24": "stretched beyond what it can hold",
+  "brd.r25": "an hour in which room?",
+  "brd.r26": "larger than what?",
+  "brd.r27": "that speaks of pace, not of now",
+  "brd.r28": "look first",
+  "brd.r29": "the height cannot be compared",
+  "brd.r30": "nice is not a sign",
+  "brd.r31": "that tells about the oven",
+  "brd.r32": "the yeast may be good; the dough has not been seen",
+  "brd": "What does this dough need?",
+  "why.i1": "What happened?",
+  "why.i1.why": "above about 140°F yeast dies",
+  "why.i2": "What now?",
+  "why.i2.why": "cold makes it slow, not dead",
+  "why.i3": "Why?",
+  "why.i3.why": "the dough goes by warmth, not by the calendar",
+  "why.i4": "What did the night give?",
+  "why.i4.why": "slow work brings more taste",
+  "why.i5": "What will come out?",
+  "why.i5.why": "time makes the taste, and there is less of it",
+  "why.i6": "Will there be a net?",
+  "why.i6.why": "that is how bread without kneading works",
+  "why.i7": "What is missing?",
+  "why.i7.why": "gas was made, and nothing held it",
+  "why.i8": "What does that show?",
+  "why.i8.why": "bakers call it the windowpane",
+  "why.i9": "What can help?",
+  "why.i9.why": "the net needs water, time and some work",
+  "why.i10": "What is likely?",
+  "why.i10.why": "much strength was left, and it tore its way out",
+  "why.i11": "What is likely?",
+  "why.i11.why": "the yeast had used up its food, and the net gave way",
+  "why.i12": "What percent water does a baker write?",
+  "why.i12.why": "325 ÷ 500 = 0.65; the flour is 100%",
+  "why.i13": "How much salt?",
+  "why.i13.why": "2% of 600, not of all 1,000",
+  "why.i14": "Why do they add up to 173%?",
+  "why.i14.why": "it is a way of comparing, not parts of a whole",
+  "why.i15": "Which one sticks to your hands?",
+  "why.i15.why": "more water makes it slack and sticky",
+  "why.i16": "What was mixed up?",
+  "why.i16.why": "a lot of salt slows the yeast down strongly",
+  "why.i17": "What does that tell?",
+  "why.i17.why": "the gas makes the foam",
+  "why.i18": "What do you do?",
+  "why.i18.why": "dead yeast makes no gas, however much there is",
+  "why.i19": "What is right about it?",
+  "why.i19.why": "for the shaped loaf the poke tells more",
+  "why.i20": "What made them?",
+  "why.i20.why": "the bubbles grew in the net and set in the heat",
+  "why.i21": "What do you say?",
+  "why.i21.why": "the middle gets far hotter than yeast can stand",
+  "why.i22": "When does it go in, at the latest?",
+  "why.i22.why": "6:00 less 1:00 less 0:40",
+  "why.i23": "What do you plan?",
+  "why.i23.why": "cooler means slower; the mark on the bowl decides",
+  "why.i24": "When will both be ready?",
+  "why.i24.why": "cold slows it and does not stop it",
+  "why.i25": "What can go wrong?",
+  "why.i25.why": "cover it loosely, with a cloth or a loose lid",
+  "why.i26": "What do you say?",
+  "why.i26.why": "flour is not cooked; only the baked bread is tasted",
+  "why.i27": "Why does the bowl go up high?",
+  "why.i27.why": "it goes on rising in a warm stomach; a grown-up calls the vet at once if some was eaten",
+  "why.i28": "What do you know?",
+  "why.i28.why": "change one, write it down, then the next",
+  "why.i29": "How many bags?",
+  "why.i29.why": "6 × 400 = 2,400 grams",
+  "why.i30": "How much yeast?",
+  "why.i30.why": "1% of 800 is 8"
+ }
+}

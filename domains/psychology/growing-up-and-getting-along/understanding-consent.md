@@ -35,7 +35,7 @@ Work alone or with any partner. Do all of it with words; nobody touches anybody.
 
 If you are stuck, ask what would have happened after a no.
 
-If somebody has gone over your no, or a grown-up or somebody much older wants touch, pictures or a secret, it is not your fault. Tell a grown-up you trust. Childhelp is 1-800-422-4453: call day or night, or text GO.
+If somebody has gone over your no, or a grown-up or somebody much older wants touch, pictures or a secret, it is not your fault. Tell a grown-up you trust. Childhelp is 1-800-422-4453: call day or night, or text GO to that number.
 
 ## Common Misconceptions
 - "Whoever does not say no agrees." Many people freeze. What is needed is a yes.
@@ -107,4 +107,4 @@ There are exceptions. Somebody may pull you away from a car without asking. A do
 
 **If somebody went over your no,** it is not your fault, also if you could not say it. Tell a grown-up you trust. If the first does not help, tell the next.
 
-**Help you can get yourself.** If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911.
+**Help you can get yourself.** If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO to that number. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911.

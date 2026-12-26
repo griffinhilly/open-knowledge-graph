@@ -1,0 +1,909 @@
+{
+ "topic": "central-angles-and-arcs",
+ "learner": "self",
+ "understand": {
+  "central": "a central angle has its corner at the center of the circle",
+  "measure": "the arc between its sides has as many degrees as the angle; the whole circle has 360°",
+  "minor": "an arc under 180° is a minor arc, exactly 180° a semicircle, over 180° a major arc",
+  "length": "arc length is a part of the way around: angle/360 × 2πr",
+  "differ": "degrees tell what part of the circle it is, length how far it is; two arcs of 60° can have different lengths",
+  "area": "a sector has the same part of the area: angle/360 × πr²"
+ },
+ "can": {
+  "around": {
+   "claim": "produce",
+   "does": "finds central angles that fill a circle"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells minor arc, semicircle and major arc apart"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "finds arc measure, arc length and sector area, finds slips"
+  },
+  "sector": {
+   "claim": "produce",
+   "does": "makes a sector and measures its arc"
+  }
+ },
+ "errors": {
+  "mixes-up-degrees-and-length": {
+   "looks": "takes the degrees of an arc for its length, or the other way around",
+   "suggests": "degrees give the part of the circle, the length depends on the radius too",
+   "next": "is the question “what part” or “how far”?"
+  },
+  "takes-the-other-arc": {
+   "looks": "takes the arc on the other side",
+   "suggests": "two points cut a circle into two arcs that add up to 360°",
+   "next": "which way around is meant?"
+  },
+  "misjudges-half-a-circle": {
+   "looks": "misjudges what is more or less than half",
+   "suggests": "half is 180°, 1/2 or 30 minutes",
+   "next": "compare with half"
+  },
+  "thinks-the-larger-circle-has-more-degrees": {
+   "looks": "gives a larger circle more degrees",
+   "suggests": "every full circle has 360°",
+   "next": "what part of its circle is each arc?"
+  },
+  "uses-the-area-for-the-length": {
+   "looks": "takes a part of the area where a part of the way around is asked",
+   "suggests": "the crust is a length, the slice an area",
+   "next": "crust or slice?"
+  },
+  "takes-half-without-reason": {
+   "looks": "takes half although nothing is cut in half",
+   "suggests": "the words do not speak of a half here",
+   "next": "which rule says that something is halved?"
+  },
+  "takes-180-for-the-whole-turn": {
+   "looks": "counts with 180° where the whole turn is meant",
+   "suggests": "a full turn has 360°",
+   "next": "how many degrees has a whole circle?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "angles-around-the-center",
+   "can": "around",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "angleRule",
+   "items": 8,
+   "params": {
+    "forms": [
+     "around"
+    ]
+   }
+  },
+  {
+   "id": "as-far-as-the-arc-goes",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "areaOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "arc"
+    ]
+   }
+  },
+  {
+   "id": "small-half-or-large",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "groups": {
+     "min": "a minor arc",
+     "semi": "a semicircle",
+     "maj": "a major arc"
+    },
+    "ask": "arc",
+    "items": [
+     {
+      "g": "min",
+      "t": "a central angle of 95°",
+      "e": {
+       "semi": "misjudges-half-a-circle",
+       "maj": "misjudges-half-a-circle"
+      }
+     },
+     {
+      "g": "min",
+      "t": "a central angle of 179°",
+      "e": {
+       "semi": "misjudges-half-a-circle",
+       "maj": "misjudges-half-a-circle"
+      }
+     },
+     {
+      "g": "min",
+      "t": "2/5 of a circle",
+      "e": {
+       "semi": "misjudges-half-a-circle",
+       "maj": "misjudges-half-a-circle"
+      },
+      "w": "w3"
+     },
+     {
+      "g": "min",
+      "t": "what is left when 200° are taken away",
+      "e": {
+       "semi": "misjudges-half-a-circle",
+       "maj": "takes-the-other-arc"
+      },
+      "w": "w4"
+     },
+     {
+      "g": "min",
+      "t": "the crust of 3 of 8 equal pizza slices",
+      "e": {
+       "semi": "misjudges-half-a-circle",
+       "maj": "misjudges-half-a-circle"
+      },
+      "w": "w5"
+     },
+     {
+      "g": "min",
+      "t": "the way of the minute hand in 25 minutes",
+      "e": {
+       "semi": "misjudges-half-a-circle",
+       "maj": "misjudges-half-a-circle"
+      },
+      "w": "w6"
+     },
+     {
+      "g": "min",
+      "t": "from 12 to 4 on a clock, clockwise",
+      "e": {
+       "semi": "misjudges-half-a-circle",
+       "maj": "misjudges-half-a-circle"
+      },
+      "w": "w7"
+     },
+     {
+      "g": "min",
+      "t": "45% of a circle graph",
+      "e": {
+       "semi": "misjudges-half-a-circle",
+       "maj": "misjudges-half-a-circle"
+      },
+      "w": "w8"
+     },
+     {
+      "g": "min",
+      "t": "an arc 5 cm long on a circle 12 cm around",
+      "e": {
+       "semi": "misjudges-half-a-circle",
+       "maj": "misjudges-half-a-circle"
+      },
+      "w": "w9"
+     },
+     {
+      "g": "min",
+      "t": "4 slices of 40° each",
+      "e": {
+       "semi": "misjudges-half-a-circle",
+       "maj": "misjudges-half-a-circle"
+      },
+      "w": "w10"
+     },
+     {
+      "g": "min",
+      "t": "the hour hand from noon to 5 p.m.",
+      "e": {
+       "semi": "misjudges-half-a-circle",
+       "maj": "misjudges-half-a-circle"
+      },
+      "w": "w11"
+     },
+     {
+      "g": "min",
+      "t": "0.4 of a full turn",
+      "e": {
+       "semi": "misjudges-half-a-circle",
+       "maj": "misjudges-half-a-circle"
+      },
+      "w": "w12"
+     },
+     {
+      "g": "semi",
+      "t": "a central angle of 180°",
+      "e": {
+       "min": "misjudges-half-a-circle",
+       "maj": "misjudges-half-a-circle"
+      }
+     },
+     {
+      "g": "semi",
+      "t": "the arc cut off by a diameter",
+      "e": {
+       "min": "misjudges-half-a-circle",
+       "maj": "misjudges-half-a-circle"
+      },
+      "w": "w14"
+     },
+     {
+      "g": "semi",
+      "t": "what is left when 180° are taken away",
+      "e": {
+       "min": "takes-the-other-arc",
+       "maj": "takes-the-other-arc"
+      },
+      "w": "w15"
+     },
+     {
+      "g": "semi",
+      "t": "the crust of 4 of 8 equal pizza slices",
+      "e": {
+       "min": "misjudges-half-a-circle",
+       "maj": "misjudges-half-a-circle"
+      },
+      "w": "w16"
+     },
+     {
+      "g": "semi",
+      "t": "the way of the minute hand in 30 minutes",
+      "e": {
+       "min": "misjudges-half-a-circle",
+       "maj": "misjudges-half-a-circle"
+      },
+      "w": "w17"
+     },
+     {
+      "g": "semi",
+      "t": "from 3 to 9 on a clock, clockwise",
+      "e": {
+       "min": "misjudges-half-a-circle",
+       "maj": "misjudges-half-a-circle"
+      },
+      "w": "w18"
+     },
+     {
+      "g": "semi",
+      "t": "50% of a circle graph",
+      "e": {
+       "min": "misjudges-half-a-circle",
+       "maj": "misjudges-half-a-circle"
+      }
+     },
+     {
+      "g": "semi",
+      "t": "an arc 6 cm long on a circle 12 cm around",
+      "e": {
+       "min": "misjudges-half-a-circle",
+       "maj": "misjudges-half-a-circle"
+      },
+      "w": "w20"
+     },
+     {
+      "g": "semi",
+      "t": "4 slices of 45° each",
+      "e": {
+       "min": "misjudges-half-a-circle",
+       "maj": "misjudges-half-a-circle"
+      },
+      "w": "w21"
+     },
+     {
+      "g": "semi",
+      "t": "the hour hand from noon to 6 p.m.",
+      "e": {
+       "min": "misjudges-half-a-circle",
+       "maj": "misjudges-half-a-circle"
+      },
+      "w": "w22"
+     },
+     {
+      "g": "semi",
+      "t": "3/6 of a circle",
+      "e": {
+       "min": "misjudges-half-a-circle",
+       "maj": "misjudges-half-a-circle"
+      },
+      "w": "w23"
+     },
+     {
+      "g": "semi",
+      "t": "an arc as long as π times the radius",
+      "e": {
+       "min": "misjudges-half-a-circle",
+       "maj": "misjudges-half-a-circle"
+      },
+      "w": "w24"
+     },
+     {
+      "g": "maj",
+      "t": "a central angle of 181°",
+      "e": {
+       "min": "misjudges-half-a-circle",
+       "semi": "misjudges-half-a-circle"
+      }
+     },
+     {
+      "g": "maj",
+      "t": "a central angle of 270°",
+      "e": {
+       "min": "misjudges-half-a-circle",
+       "semi": "misjudges-half-a-circle"
+      }
+     },
+     {
+      "g": "maj",
+      "t": "4/7 of a circle",
+      "e": {
+       "min": "misjudges-half-a-circle",
+       "semi": "misjudges-half-a-circle"
+      },
+      "w": "w27"
+     },
+     {
+      "g": "maj",
+      "t": "what is left when 170° are taken away",
+      "e": {
+       "min": "takes-the-other-arc",
+       "semi": "misjudges-half-a-circle"
+      },
+      "w": "w28"
+     },
+     {
+      "g": "maj",
+      "t": "the crust of 5 of 8 equal pizza slices",
+      "e": {
+       "min": "misjudges-half-a-circle",
+       "semi": "misjudges-half-a-circle"
+      },
+      "w": "w29"
+     },
+     {
+      "g": "maj",
+      "t": "the way of the minute hand in 35 minutes",
+      "e": {
+       "min": "misjudges-half-a-circle",
+       "semi": "misjudges-half-a-circle"
+      },
+      "w": "w30"
+     },
+     {
+      "g": "maj",
+      "t": "from 10 to 5 on a clock, clockwise",
+      "e": {
+       "min": "misjudges-half-a-circle",
+       "semi": "misjudges-half-a-circle"
+      },
+      "w": "w31"
+     },
+     {
+      "g": "maj",
+      "t": "55% of a circle graph",
+      "e": {
+       "min": "misjudges-half-a-circle",
+       "semi": "misjudges-half-a-circle"
+      },
+      "w": "w32"
+     },
+     {
+      "g": "maj",
+      "t": "an arc 7 cm long on a circle 12 cm around",
+      "e": {
+       "min": "misjudges-half-a-circle",
+       "semi": "misjudges-half-a-circle"
+      },
+      "w": "w33"
+     },
+     {
+      "g": "maj",
+      "t": "4 slices of 50° each",
+      "e": {
+       "min": "misjudges-half-a-circle",
+       "semi": "misjudges-half-a-circle"
+      },
+      "w": "w34"
+     },
+     {
+      "g": "maj",
+      "t": "the hour hand from noon to 8 p.m.",
+      "e": {
+       "min": "misjudges-half-a-circle",
+       "semi": "misjudges-half-a-circle"
+      },
+      "w": "w35"
+     },
+     {
+      "g": "maj",
+      "t": "0.6 of a full turn",
+      "e": {
+       "min": "misjudges-half-a-circle",
+       "semi": "misjudges-half-a-circle"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "part-of-the-circle",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "arcs",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A central angle is 80°.",
+      "a": "80°",
+      "no": {
+       "40°": "takes-half-without-reason",
+       "280°": "takes-the-other-arc"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A central angle is 80°.",
+      "a": "280°",
+      "no": {
+       "100°": "takes-180-for-the-whole-turn",
+       "80°": "takes-the-other-arc"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Points A, B, C on a circle, in this order. Arc AB is 70°, arc BC 95°.",
+      "a": "195°",
+      "no": {
+       "165°": "takes-the-other-arc",
+       "15°": "takes-180-for-the-whole-turn"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A circle has a radius of 9 cm. An arc has 40°.",
+      "a": "2π cm",
+      "no": {
+       "9π cm": "uses-the-area-for-the-length",
+       "π cm": "forgets-to-double"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A circle has a radius of 6 cm. An arc has 90°.",
+      "a": "3π cm",
+      "no": {
+       "9π cm": "uses-the-area-for-the-length",
+       "12π cm": "takes-the-whole-circle"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A circle has a radius of 6 cm. A slice has 60° at the center.",
+      "a": "6π square cm",
+      "no": {
+       "2π square cm": "mixes-up-area-and-circumference",
+       "36π square cm": "takes-the-whole-circle"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Circle P has radius 2 cm, circle Q radius 10 cm. Each has an arc of 60°.",
+      "a": "The arc on Q is 5 times as long.",
+      "no": {
+       "Both arcs are equally long.": "mixes-up-degrees-and-length",
+       "The arc on Q has 5 times the degrees.": "thinks-the-larger-circle-has-more-degrees"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Circle P has radius 2 cm, circle Q radius 10 cm. Each has an arc 3 cm long.",
+      "a": "the arc on P",
+      "no": {
+       "the arc on Q": "thinks-the-larger-circle-has-more-degrees",
+       "Both have the same.": "mixes-up-degrees-and-length"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A pizza is cut into 8 equal slices.",
+      "a": "45°",
+      "no": {
+       "22.5°": "takes-180-for-the-whole-turn",
+       "8°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A pizza is cut into 8 equal slices. Three are eaten.",
+      "a": "225°",
+      "no": {
+       "135°": "takes-the-other-arc",
+       "180°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The minute hand moves for 25 minutes.",
+      "a": "150°",
+      "no": {
+       "25°": "mixes-up-degrees-and-length",
+       "210°": "takes-the-other-arc"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The tip of a 10 cm minute hand moves for 15 minutes.",
+      "a": "15.7 cm",
+      "no": {
+       "90 cm": "mixes-up-degrees-and-length",
+       "78.5 cm": "uses-the-area-for-the-length"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "An arc is 1/5 of its circle.",
+      "a": "72°",
+      "no": {
+       "36°": "takes-180-for-the-whole-turn",
+       "5°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "An arc has 120°.",
+      "a": "1/3",
+      "no": {
+       "2/3": "takes-the-other-arc",
+       "1/2": "misjudges-half-a-circle"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "An arc is 5π cm long. The whole way around is 20π cm.",
+      "a": "90°",
+      "no": {
+       "5°": "mixes-up-degrees-and-length",
+       "45°": "takes-180-for-the-whole-turn"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "An arc of 30° is 2 cm long.",
+      "a": "24 cm",
+      "no": {
+       "12 cm": "takes-180-for-the-whole-turn",
+       "60 cm": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The central angles 3x, 2x and x fill a circle.",
+      "a": "60°",
+      "no": {
+       "30°": "takes-180-for-the-whole-turn",
+       "120°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In a circle graph 35% of a class chose soccer.",
+      "a": "126°",
+      "no": {
+       "35°": "mixes-up-degrees-and-length",
+       "63°": "takes-180-for-the-whole-turn"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The central angle is doubled, the radius stays.",
+      "a": "It doubles.",
+      "no": {
+       "It stays the same.": "may-be-guessing",
+       "It becomes 4 times as long.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The radius is doubled, the central angle stays.",
+      "a": "They stay the same.",
+      "no": {
+       "They double.": "thinks-the-larger-circle-has-more-degrees",
+       "They are halved.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The radius is doubled, the central angle stays.",
+      "a": "It doubles.",
+      "no": {
+       "It stays the same.": "mixes-up-degrees-and-length",
+       "It becomes 4 times as long.": "uses-the-area-for-the-length"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "An angle has its corner on the circle, not at the center.",
+      "a": "no, the corner must be at the center",
+      "no": {
+       "yes, it cuts out an arc": "may-be-guessing",
+       "yes, if it is under 180°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A central angle of 60° and the chord between its sides. The radius is 7 cm.",
+      "a": "7 cm",
+      "no": {
+       "14 cm": "takes-the-diameter-for-the-radius",
+       "3.5 cm": "takes-half-without-reason"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Two points on a circle are named A and B.",
+      "a": "which of the two arcs is meant",
+      "no": {
+       "where its ends are": "may-be-guessing",
+       "which circle it is on": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A round running track: you run through 270° of it. The full round is 400 m.",
+      "a": "300 m",
+      "no": {
+       "270 m": "mixes-up-degrees-and-length",
+       "100 m": "takes-the-other-arc"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: r = 12, angle 30°\nLine 2: 30/360 = 1/12\nLine 3: the way around: 1/12 of 144π = 12π\nLine 4: the arc is 12π long",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: arc AB is 110°\nLine 2: the other arc is 180° − 110°\nLine 3: so it is 70°",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "takes-180-for-the-whole-turn"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: four slices of 50° are taken\nLine 2: 4 × 50 = 200\nLine 3: 360 − 200 = 160\nLine 4: the rest is a major arc",
+      "a": "in line 4",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The Earth turns once in 24 hours.",
+      "a": "15°",
+      "no": {
+       "24°": "may-be-guessing",
+       "7.5°": "takes-180-for-the-whole-turn"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A door is 80 cm wide and opens to 90°.",
+      "a": "126 cm",
+      "no": {
+       "90 cm": "mixes-up-degrees-and-length",
+       "251 cm": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "make-a-sector",
+   "can": "sector",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "6",
+      "a": "60°",
+      "p": "1/6",
+      "l": "6.3",
+      "b": "9.4"
+     },
+     {
+      "r": "4",
+      "a": "90°",
+      "p": "1/4",
+      "l": "6.3",
+      "b": "9.4"
+     },
+     {
+      "r": "5",
+      "a": "72°",
+      "p": "1/5",
+      "l": "6.3",
+      "b": "9.4"
+     },
+     {
+      "r": "6",
+      "a": "40°",
+      "p": "1/9",
+      "l": "4.2",
+      "b": "6.3"
+     }
+    ]
+   },
+   "materials": "paper, a compass or string and a pencil, a ruler, a protractor, round-tip scissors, string",
+   "setup": "draw a circle with a radius of {r} cm; make a slice with {a} at the center",
+   "ask": "which part of the circle is the slice? ({p}) | guess the length of its arc; then lay a string along it and measure | calculate: that part of 2 · π · {r} (about {l} cm) | now draw a circle around the same center with a radius half as large again; make the sides of the angle longer: how many degrees has the new arc? how long is it? (about {b} cm) | cut out the slice: how many of them fill the circle? | explain in two sentences the difference between “degrees of an arc” and “length of an arc”",
+   "watch": [
+    {
+     "see": "string and calculation differ by a few millimeters",
+     "means": "the string slips on a curve",
+     "next": "use a thicker thread, or stand it on its edge"
+    },
+    {
+     "see": "the outer arc is said to have more degrees",
+     "means": "it is longer, but the angle is the same",
+     "next": "which part of its circle is it?"
+    },
+    {
+     "see": "the slices do not fill the circle",
+     "means": "the angle is a little off",
+     "next": "measure it again from the center"
+    },
+    {
+     "see": "both words are used rightly",
+     "means": "then try it with a clock",
+     "next": "how far does the tip of a hand go in 5 minutes?"
+    }
+   ],
+   "safety": "a compass has a point: close it when you finish; scissors at a table"
+  }
+ ],
+ "left_out": {
+  "arc measure from a central angle with fresh numbers": "no generator form; the list has it",
+  "the area of a slice with fresh numbers": "sector-area",
+  "angles with the corner on the circle": "later topic"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Circular_arc"
+ ],
+ "lines": {
+  "arc": "What kind of arc is it?",
+  "arc.min": "It is less than half of the circle, under 180°.",
+  "arc.semi": "It is exactly half of the circle, 180°.",
+  "arc.maj": "It is more than half of the circle, over 180°.",
+  "arc.w3": "2/5 of 360° is 144°.",
+  "arc.w4": "360 − 200 = 160.",
+  "arc.w5": "3 of 8 is less than half: 3 × 45° = 135°.",
+  "arc.w6": "25 × 6° = 150°.",
+  "arc.w7": "4 × 30° = 120°.",
+  "arc.w8": "Half is 50%.",
+  "arc.w9": "Half of 12 is 6, and 5 is less.",
+  "arc.w10": "4 × 40° = 160°.",
+  "arc.w11": "5 × 30° = 150°.",
+  "arc.w12": "0.4 × 360° = 144°.",
+  "arc.w14": "A diameter cuts the circle into two halves.",
+  "arc.w15": "360 − 180 = 180.",
+  "arc.w16": "4 of 8 is half.",
+  "arc.w17": "30 × 6° = 180°.",
+  "arc.w18": "6 × 30° = 180°.",
+  "arc.w20": "6 is half of 12.",
+  "arc.w21": "4 × 45° = 180°.",
+  "arc.w22": "6 × 30° = 180°.",
+  "arc.w23": "3/6 is 1/2.",
+  "arc.w24": "The whole way around is 2 · π · r, so this is half.",
+  "arc.w27": "Half of 7 is 3.5, and 4 is more.",
+  "arc.w28": "360 − 170 = 190.",
+  "arc.w29": "5 × 45° = 225°.",
+  "arc.w30": "35 × 6° = 210°.",
+  "arc.w31": "7 hour marks: 7 × 30° = 210°.",
+  "arc.w32": "Half is 50%.",
+  "arc.w33": "Half of 12 is 6, and 7 is more.",
+  "arc.w34": "4 × 50° = 200°.",
+  "arc.w35": "8 × 30° = 240°.",
+  "arc.w36": "0.6 × 360° = 216°.",
+  "arcs.i1": "How many degrees has its minor arc?",
+  "arcs.i1.why": "The arc has the measure of its central angle.",
+  "arcs.i2": "How many degrees has the major arc?",
+  "arcs.i2.why": "360 − 80.",
+  "arcs.i3": "How many degrees has the arc from C on to A?",
+  "arcs.i3.why": "360 − 70 − 95.",
+  "arcs.i4": "How long is the arc, in terms of π?",
+  "arcs.i4.why": "40/360 = 1/9, and 1/9 of 18π is 2π.",
+  "arcs.i5": "How long is the arc, in terms of π?",
+  "arcs.i5.why": "A quarter of 12π.",
+  "arcs.i6": "How large is the slice, in terms of π?",
+  "arcs.i6.why": "A sixth of 36π.",
+  "arcs.i7": "What is true?",
+  "arcs.i7.why": "Same part of the circle, but the way around is 5 times as long.",
+  "arcs.i8": "Which arc has more degrees?",
+  "arcs.i8.why": "3 cm are a larger part of the small circle.",
+  "arcs.i9": "How large is the angle of each slice at the center?",
+  "arcs.i9.why": "360 ÷ 8 = 45.",
+  "arcs.i10": "How many degrees has the arc of the rest?",
+  "arcs.i10.why": "5 × 45 = 225.",
+  "arcs.i11": "How many degrees does its tip pass?",
+  "arcs.i11.why": "Each minute is 6°.",
+  "arcs.i12": "About how far does it go?",
+  "arcs.i12.why": "A quarter of 20π.",
+  "arcs.i13": "How many degrees has it?",
+  "arcs.i13.why": "360 ÷ 5.",
+  "arcs.i14": "What part of the circle is it?",
+  "arcs.i14.why": "120/360.",
+  "arcs.i15": "How large is the central angle?",
+  "arcs.i15.why": "A quarter of 360°.",
+  "arcs.i16": "How long is the whole way around?",
+  "arcs.i16.why": "360 ÷ 30 = 12, and 12 × 2 = 24.",
+  "arcs.i17": "What is x?",
+  "arcs.i17.why": "6x = 360.",
+  "arcs.i18": "How large is the central angle?",
+  "arcs.i18.why": "0.35 × 360 = 126.",
+  "arcs.i19": "What happens to the arc length?",
+  "arcs.i19.why": "Twice the part of the same circle.",
+  "arcs.i20": "What happens to the degrees of the arc?",
+  "arcs.i20.why": "The part of the circle has not changed.",
+  "arcs.i21": "What happens to the arc length?",
+  "arcs.i21.why": "The way around doubles, and the arc is the same part of it.",
+  "arcs.i22": "Is it a central angle?",
+  "arcs.i22.why": "The place of the corner decides.",
+  "arcs.i23": "How long is the chord?",
+  "arcs.i23.why": "Two radii and 60° between them: all sides are equal.",
+  "arcs.i24": "What does “arc AB” alone not tell?",
+  "arcs.i24.why": "A third point on the arc makes it clear.",
+  "arcs.i25": "How far did you run?",
+  "arcs.i25.why": "Three quarters of 400.",
+  "arcs.i26": "Where is the first mistake?",
+  "arcs.i26.why": "An arc is a part of the way around, 24π: 2π.",
+  "arcs.i27": "Where is the first mistake?",
+  "arcs.i27.why": "Both arcs together make 360°: 250°.",
+  "arcs.i28": "Where is the first mistake?",
+  "arcs.i28.why": "160° is less than half a circle: a minor arc.",
+  "arcs.i29": "Through what angle does it turn in 1 hour?",
+  "arcs.i29.why": "360 ÷ 24 = 15.",
+  "arcs.i30": "About how long is the arc of its outer edge?",
+  "arcs.i30.why": "A quarter of 160π, that is 40π."
+ }
+}

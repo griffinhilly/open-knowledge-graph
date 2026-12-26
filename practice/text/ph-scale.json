@@ -1,0 +1,240 @@
+{
+ "title": "The pH scale",
+ "intro": "You are learning what the pH number tells about a watery liquid. You also learn why each step on the scale counts for so much.",
+ "errors": {
+  "counts-the-steps": {
+   "means": "You may have given the number of steps.",
+   "next": "Count each step as times ten: 10, 100, 1,000."
+  },
+  "adds-tens": {
+   "means": "You may have added ten for each step.",
+   "next": "Multiply the tens, so 2 steps are 10 × 10."
+  },
+  "takes-one-step-too-many": {
+   "means": "You may have gone one step too far.",
+   "next": "Count from one number to the other again."
+  },
+  "takes-one-step-too-few": {
+   "means": "You may have stopped one step early.",
+   "next": "Count from one number to the other again."
+  },
+  "divides-the-numbers": {
+   "means": "You may have divided one pH by the other.",
+   "next": "Ask how many steps lie between them."
+  },
+  "turns-the-scale": {
+   "means": "You may have gone the wrong way on the scale.",
+   "next": "Remember that more acid means a lower number."
+  },
+  "thinks-nothing-changes": {
+   "means": "You may have left the number as it was.",
+   "next": "Ask whether there is more or less acid in each drop now."
+  },
+  "thinks-water-makes-it-neutral": {
+   "means": "You may think water brings the pH to 7 at once.",
+   "next": "Remember that a tenth of the acid is only one step."
+  },
+  "adds-instead": {
+   "means": "You may have added where the gap between the two is asked.",
+   "next": "Subtract one from the other."
+  },
+  "slips-a-place": {
+   "means": "The decimal point may have slipped.",
+   "next": "Write the two numbers under each other."
+  },
+  "believes-a-false-claim": {
+   "means": "You may have taken a wrong claim for right.",
+   "next": "Test which way it goes and how many tens."
+  },
+  "doubts-a-true-claim": {
+   "means": "You may have taken a right claim for wrong.",
+   "next": "Count the steps and reckon it through."
+  },
+  "asks-too-much-of-ph": {
+   "means": "You may be reading out of the number what is not in it.",
+   "next": "Ask what else you would have to know."
+  },
+  "asks-too-little-of-ph": {
+   "means": "You may think the number does not settle it, but it does.",
+   "next": "Count the steps between the two."
+  }
+ },
+ "tasks": {
+  "steps-of-ten": {
+   "title": "Steps of ten",
+   "about": "This checks that you can work out how much pH numbers differ."
+  },
+  "what-does-the-number-tell": {
+   "title": "What can pH tell?",
+   "about": "This checks that you can tell what follows from a pH and what does not."
+  },
+  "purple-to-pink": {
+   "title": "Purple to pink",
+   "materials": "a leaf of red cabbage, half a cup of cold water and a spoon; 3 white cups; lemon juice; a pinch of baking soda in water; tap water",
+   "setup": "Tear the leaf small into the cold water. Press it with a spoon for 3 minutes until the water is purple, then pour the water off. Put 2 spoons of purple water in each cup. Cup 1 stays as it is, for comparing.\nTry this:\n{t}.",
+   "say": "1. Say first what color you expect.\n2. Do it.\n3. The usual result: {r}.\n4. Sort the cups from most acidic to most basic. You cannot get an exact pH, only an order: pink about 2 to 4, purple about 6 to 7, blue to green about 8 to 9.\n5. Explain {w}.\n6. Pour everything into the sink and rinse the cups.",
+   "watch": [
+    {
+     "see": "If you say that pink means a pH of 3.0 exactly:",
+     "means": "Colors shade into each other.",
+     "next": "Say what you would need: a color chart or a meter."
+    },
+    {
+     "see": "If nothing changes:",
+     "means": "The juice may be too thin or too dark.",
+     "next": "Thin it or use more leaf, and try lemon again."
+    },
+    {
+     "see": "If one drop does little at first and then the color jumps:",
+     "means": "The scale runs in tens.",
+     "next": "Count the drops and make a table."
+    }
+   ],
+   "safety": "Only food goes into the cups: no cleaner, bleach, drain opener, dishwasher powder or battery, and never mix such things. Each food goes into its own cup, and any cup in which acid and soda meet stays open. Juice stings in the eyes, so rinse with much water. Cabbage stains. Do not drink it.",
+   "values": {
+    "5 drops of lemon juice in cup 2": "5 drops of lemon juice in cup 2",
+    "it turns pink": "it turns pink",
+    "why one can say that lemon is acidic without tasting it": "why one can say that lemon is acidic without tasting it",
+    "a small spoon of soda water in cup 3": "a small spoon of baking soda water in cup 3",
+    "it turns blue or greenish": "it turns blue or greenish",
+    "on which side of 7 soda lies": "on which side of 7 baking soda lies",
+    "lemon in cup 2, soda water in cup 3": "lemon juice in cup 2 and baking soda water in cup 3",
+    "pink and blue": "pink and blue",
+    "why cup 1 is needed": "why cup 1 is needed",
+    "2 drops of lemon in cup 2, then spoon after spoon of tap water": "2 drops of lemon juice in cup 2, then spoon after spoon of tap water",
+    "the pink gets paler and more purple": "the pink gets paler and more purple",
+    "why water brings an acid nearer to 7 but not past it": "why water brings an acid nearer to 7 but not past it",
+    "a clear lemon soda or white vinegar from the kitchen in cup 2": "a clear lemon soda or white vinegar from the kitchen in cup 2",
+    "pink, like lemon": "pink, like lemon",
+    "why the color tells the acid but not which acid it is": "why the color tells of an acid but not which acid it is"
+   }
+  },
+  "mend-the-ph-claim": {
+   "title": "Mend the claim",
+   "materials": "paper and a pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Say what is true in it.\n2. Which number or example breaks it?\n3. Compare:\n{e}\n4. Write it correctly in one or two sentences.\n5. Draw a line from 0 to 14. Mark lemon juice 2, clean rain 5.6, pure water 7, blood 7.4 and baking soda water 8.5. Where does your example lie?",
+   "watch": [
+    {
+     "see": "If you say it is right, since it sounds like school:",
+     "means": "Sounding right is not enough.",
+     "next": "Try it with two numbers, and ask what happens in one step."
+    },
+    {
+     "see": "If you ask why somebody chose steps of ten:",
+     "means": "The amounts run from 1 to a hundred million million, so a short scale is handier.",
+     "next": "Name another scale that does this: the one for earthquakes."
+    }
+   ],
+   "safety": "Use paper only. Do not test cleaners, medicines or pool chemicals at home.",
+   "values": {
+    "pH 0 means no acid at all.": "pH 0 means no acid at all.",
+    "Everything has a pH.": "Everything has a pH.",
+    "If one adds enough water to an acid it becomes a base.": "If one adds enough water to an acid it becomes a base.",
+    "Neutral things are harmless.": "Neutral things are harmless.",
+    "Acid rain means that all other rain is neutral.": "Acid rain means that all other rain is neutral.",
+    "it is very acidic; 0 is only a mark on the scale, and some mine waters go even below": "It is very acidic. 0 is only a mark on the scale, and some waters from mines are said to go even below.",
+    "only what is dissolved in water; oil, dry sugar and air have none": "Only what is dissolved in water has a pH. Oil, dry sugar and air have none.",
+    "it gets nearer and nearer to 7 and never passes it": "It gets nearer and nearer to 7 and never passes it.",
+    "salt water at 7 can make you very sick, and many poisons are neutral": "Salt water at 7 can make you very sick, and many poisons are neutral.",
+    "clean rain has about 5.6, for carbon dioxide from the air dissolves in it; acid rain lies around 4.2 to 4.4": "Clean rain has about 5.6, because carbon dioxide from the air dissolves in it. Acid rain lies around 4.2 to 4.4."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How many times as acidic is the first? Tap one. Then tap the check mark.",
+  "num.i1.why": "There are 2 steps of ten, so it is 100 times as acidic.",
+  "num.i2": "How many times as acidic is the first? Tap one. Then tap the check mark.",
+  "num.i2.why": "There are 3 steps of ten, so it is 1,000 times as acidic.",
+  "num.i3": "How many times as acidic is the first? Tap one. Then tap the check mark.",
+  "num.i3.why": "There are 4 steps of ten, so it is 10,000 times as acidic.",
+  "num.i4": "How many times as acidic is the first? Tap one. Then tap the check mark.",
+  "num.i4.why": "There is 1 step of ten, so it is 10 times as acidic.",
+  "num.i5": "What is its pH now? Tap one. Then tap the check mark.",
+  "num.i5.why": "10 is 1 step of ten, and more acid means a lower number.",
+  "num.i6": "What is its pH now? Tap one. Then tap the check mark.",
+  "num.i6.why": "100 is 2 steps of ten, and more acid means a lower number.",
+  "num.i7": "What is its pH now? Tap one. Then tap the check mark.",
+  "num.i7.why": "1,000 is 3 steps of ten, and more acid means a lower number.",
+  "num.i8": "What is its pH now? Tap one. Then tap the check mark.",
+  "num.i8.why": "10 is 1 step of ten, and more acid means a lower number.",
+  "num.i9": "How many times as basic is A? Tap one. Then tap the check mark.",
+  "num.i9.why": "There are 2 steps of ten upward, so 100 times.",
+  "num.i10": "How many times as basic is A? Tap one. Then tap the check mark.",
+  "num.i10.why": "There are 3 steps of ten upward, so 1,000 times.",
+  "num.i11": "How many times as basic is A? Tap one. Then tap the check mark.",
+  "num.i11.why": "There are 3 steps of ten upward, so 1,000 times.",
+  "num.i12": "How many times as basic is A? Tap one. Then tap the check mark.",
+  "num.i12.why": "There are 2 steps of ten upward, so 100 times.",
+  "num.i13": "What is its pH now? Tap one. Then tap the check mark.",
+  "num.i13.why": "A tenth of the acid in each drop is one step up: 3 + 1 = 4.",
+  "num.i14": "What is its pH now? Tap one. Then tap the check mark.",
+  "num.i14.why": "A tenth of the acid in each drop is one step up: 4 + 1 = 5.",
+  "num.i15": "What is its pH now? Tap one. Then tap the check mark.",
+  "num.i15.why": "A tenth of the acid in each drop is one step up: 2 + 1 = 3.",
+  "num.i16": "What is its pH now? Tap one. Then tap the check mark.",
+  "num.i16.why": "A tenth of the acid in each drop is one step up: 5 + 1 = 6.",
+  "num.i17": "What is its pH now? Tap one. Then tap the check mark.",
+  "num.i17.why": "A hundredth of the acid is two steps up: 3 + 2 = 5.",
+  "num.i18": "What is its pH now? Tap one. Then tap the check mark.",
+  "num.i18.why": "A hundredth of the acid is two steps up: 4 + 2 = 6.",
+  "num.i19": "What is its pH now? Tap one. Then tap the check mark.",
+  "num.i19.why": "A hundredth of the acid is two steps up: 2 + 2 = 4.",
+  "num.i20": "What is its pH now? Tap one. Then tap the check mark.",
+  "num.i20.why": "A hundredth of the acid is two steps up: 1 + 2 = 3.",
+  "num.i21": "By how many steps of ten has the acidity risen? Tap one. Then tap the check mark.",
+  "num.i21.why": "The sum is 8 − 3 = 5, so it is 100,000 times as acidic.",
+  "num.i22": "By how many steps of ten has the acidity risen? Tap one. Then tap the check mark.",
+  "num.i22.why": "The sum is 6 − 2 = 4, so it is 10,000 times as acidic.",
+  "num.i23": "By how many steps of ten has the acidity risen? Tap one. Then tap the check mark.",
+  "num.i23.why": "The sum is 7 − 4 = 3, so it is 1,000 times as acidic.",
+  "num.i24": "By how many steps of ten has the acidity risen? Tap one. Then tap the check mark.",
+  "num.i24.why": "The sum is 5 − 3 = 2, so it is 100 times as acidic.",
+  "num.i25": "By how many pH units has the number changed? Tap one. Then tap the check mark.",
+  "num.i25.why": "The sum is 7.4 − 7.1 = 0.3. Lower means more acidic, and a whole step would be ten times.",
+  "num.i26": "By how many pH units has the number changed? Tap one. Then tap the check mark.",
+  "num.i26.why": "The sum is 8.2 − 8.1 = 0.1. Lower means more acidic, and a whole step would be ten times.",
+  "num.i27": "By how many pH units has the number changed? Tap one. Then tap the check mark.",
+  "num.i27.why": "The sum is 5.6 − 4.3 = 1.3. Lower means more acidic, and a whole step would be ten times.",
+  "num.i28": "By how many pH units has the number changed? Tap one. Then tap the check mark.",
+  "num.i28.why": "The sum is 6.5 − 6.2 = 0.3. Lower means more acidic, and a whole step would be ten times.",
+  "tell": "Does the claim follow from the pH? Tap one. Then tap the check mark.",
+  "tell.r1": "Two steps of ten make 100 times.",
+  "tell.r2": "A number below 7 means acidic.",
+  "tell.r3": "A number above 7 means basic.",
+  "tell.r4": "The lower number is the more acidic one.",
+  "tell.r5": "One step down means ten times as acidic.",
+  "tell.r6": "It lies a little above 7.",
+  "tell.r7": "The lower number has more hydrogen ions in a drop.",
+  "tell.r8": "Two steps up make 100 times as basic.",
+  "tell.r9": "It is three steps from 7 instead of five.",
+  "tell.r10": "One step down means ten times as acidic.",
+  "tell.r11": "Three steps make 1,000 times.",
+  "tell.r12": "B is the less acidic one, by 100 times.",
+  "tell.r13": "A number of 0 means a great deal of acid.",
+  "tell.r14": "One step is already ten times.",
+  "tell.r15": "A number below 7 means acidic.",
+  "tell.r16": "Two steps down make it rise 100 times.",
+  "tell.r17": "The lower number is the more acidic one.",
+  "tell.r18": "A high number means very basic.",
+  "tell.r19": "Three steps make 1,000 times.",
+  "tell.r20": "The number fell, so the rain became more acidic.",
+  "tell.r21": "Neutral is not a half share of acid.",
+  "tell.r22": "Each step is times ten, but of very different amounts.",
+  "tell.r23": "A poison can be neutral.",
+  "tell.r24": "Many liquids lie at 3.",
+  "tell.r25": "Taste depends on much more than acid.",
+  "tell.r26": "You would need to know how much liquid each bottle holds.",
+  "tell.r27": "The number does not show lead.",
+  "tell.r28": "Food for plants is another matter.",
+  "tell.r29": "Sugar is not acid.",
+  "tell.r30": "Mud does not show in the number.",
+  "tell.r31": "Many acids can bring water to 2.",
+  "tell.r32": "Fish need oxygen and food too.",
+  "tell.r33": "Skin and hair differ, and other parts of a product matter.",
+  "tell.r34": "The number says nothing about cold or warm.",
+  "tell.y": "The numbers are enough to say so.",
+  "tell.n": "The numbers say something else.",
+  "tell.k": "You would have to know something else."
+ }
+}

@@ -1,0 +1,1058 @@
+{
+ "topic": "logos-and-logical-reasoning",
+ "learner": "self",
+ "understand": {
+  "what": "logos is the appeal to reasons: does the conclusion follow from what is given?",
+  "two": "deductive: if the reasons are true, the conclusion must be true; inductive: the reasons make it likely, more or less",
+  "apart": "two questions, always both: are the reasons true? does the conclusion follow from them?",
+  "four": "four common faults: hasty generalization (too few cases), either/or (only two ways, though there are more), straw man (the other view is twisted, then beaten), ad hominem (the person is attacked, not the reason)",
+  "together": "that two things go together does not show that one makes the other; there may be a third thing, or chance, or it may be the other way round",
+  "repair": "most faults can be mended: make the claim smaller, add the third way, state the other view fairly, answer the reason",
+  "false": "a faulty argument can have a true conclusion; it is only not shown"
+ },
+ "can": {
+  "slip": {
+   "claim": "explain",
+   "does": "recognizes four faults and sound steps"
+  },
+  "carry": {
+   "claim": "transfer",
+   "does": "chooses the conclusion that the facts carry"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "mends faulty arguments without changing sides"
+  },
+  "self": {
+   "claim": "transfer",
+   "does": "writes an argument and tests each step as a doubter"
+  }
+ },
+ "errors": {
+  "calls-it-as-h": {
+   "looks": "calls it too few cases",
+   "suggests": "a number or a case is named",
+   "next": "is there a claim about all or most? does it rest on only a few?"
+  },
+  "calls-it-as-t": {
+   "looks": "calls it either/or",
+   "suggests": "two things are named",
+   "next": "does it say that there is no other way, and is there one?"
+  },
+  "calls-it-as-s": {
+   "looks": "calls it a twisted view",
+   "suggests": "two people disagree",
+   "next": "lay what was said beside the answer: is it the same view?"
+  },
+  "calls-it-as-a": {
+   "looks": "calls it an attack on the person",
+   "suggests": "a person is spoken about",
+   "next": "does what is said about them matter for this very question?"
+  },
+  "calls-it-as-n": {
+   "looks": "finds no slip",
+   "suggests": "the conclusion may well be true",
+   "next": "true or not: does it follow from what is given here?"
+  },
+  "claims-too-much": {
+   "looks": "concludes more than the facts show",
+   "suggests": "it sounds stronger",
+   "next": "which word goes too far: all, never, because, only?"
+  },
+  "takes-together-for-because": {
+   "looks": "takes going together for causing",
+   "suggests": "the two things rise and fall together",
+   "next": "what third thing could make both?"
+  },
+  "turns-it-round": {
+   "looks": "turns the rule round",
+   "suggests": "the words are the same",
+   "next": "all A are B: is each B an A?"
+  },
+  "overlooks-what-follows": {
+   "looks": "says that nothing follows",
+   "suggests": "careful is good",
+   "next": "what must be so if both sentences are true?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "name-the-slip",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "slip",
+    "groups": {
+     "h": "Too few cases (hasty generalization)",
+     "t": "Only two ways are offered, though there are more (either/or)",
+     "s": "The other view is twisted (straw man)",
+     "a": "The person is attacked, not the reason (ad hominem)",
+     "n": "No slip: the step holds"
+    },
+    "items": [
+     {
+      "t": "“The first two pages bored me. So it is a boring book.”",
+      "g": "h",
+      "w": "h1",
+      "e": {
+       "t": "calls-it-as-t",
+       "s": "calls-it-as-s",
+       "a": "calls-it-as-a",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“My cousin ate there once and felt ill. The place is dirty.”",
+      "g": "h",
+      "w": "h2",
+      "e": {
+       "t": "calls-it-as-t",
+       "s": "calls-it-as-s",
+       "a": "calls-it-as-a",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“It rained on both days of our trip. So it always rains in Alder.”",
+      "g": "h",
+      "w": "h3",
+      "e": {
+       "t": "calls-it-as-t",
+       "s": "calls-it-as-s",
+       "a": "calls-it-as-a",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“Three boys from that school pushed in line. They are all rude there.”",
+      "g": "h",
+      "w": "h4",
+      "e": {
+       "t": "calls-it-as-t",
+       "s": "calls-it-as-s",
+       "a": "calls-it-as-a",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“I tried one lesson and got one note right. I cannot learn the flute.”",
+      "g": "h",
+      "w": "h5",
+      "e": {
+       "t": "calls-it-as-t",
+       "s": "calls-it-as-s",
+       "a": "calls-it-as-a",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“Two of my friends like the plan. So the town is for it, too.”",
+      "g": "h",
+      "w": "h6",
+      "e": {
+       "t": "calls-it-as-t",
+       "s": "calls-it-as-s",
+       "a": "calls-it-as-a",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“The letter from 1804 has a spelling slip. People could not spell then.”",
+      "g": "h",
+      "w": "h7",
+      "e": {
+       "t": "calls-it-as-t",
+       "s": "calls-it-as-s",
+       "a": "calls-it-as-a",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“One lamp of this brand broke. Never buy that brand.”",
+      "g": "h",
+      "w": "h8",
+      "e": {
+       "t": "calls-it-as-t",
+       "s": "calls-it-as-s",
+       "a": "calls-it-as-a",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“Either we paint the hall now, or we let the building fall down.”",
+      "g": "t",
+      "w": "t1",
+      "e": {
+       "h": "calls-it-as-h",
+       "s": "calls-it-as-s",
+       "a": "calls-it-as-a",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“One can be honest or polite. I am honest. So I cannot be polite.”",
+      "g": "t",
+      "w": "t2",
+      "e": {
+       "h": "calls-it-as-h",
+       "s": "calls-it-as-s",
+       "a": "calls-it-as-a",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“Either you sing in the choir, or you do not care about our school.”",
+      "g": "t",
+      "w": "t3",
+      "e": {
+       "h": "calls-it-as-h",
+       "s": "calls-it-as-s",
+       "a": "calls-it-as-a",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“Shall we spend the money on lamps, or shall we leave people in the dark?”",
+      "g": "t",
+      "w": "t4",
+      "e": {
+       "h": "calls-it-as-h",
+       "s": "calls-it-as-s",
+       "a": "calls-it-as-a",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“We build this pool, or there will be no sports for anybody.”",
+      "g": "t",
+      "w": "t5",
+      "e": {
+       "h": "calls-it-as-h",
+       "s": "calls-it-as-s",
+       "a": "calls-it-as-a",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“There are two kinds of readers: those who finish a book and those who waste it.”",
+      "g": "t",
+      "w": "t6",
+      "e": {
+       "h": "calls-it-as-h",
+       "s": "calls-it-as-s",
+       "a": "calls-it-as-a",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“We buy the big tent or we stay at home.”",
+      "g": "t",
+      "w": "t7",
+      "e": {
+       "h": "calls-it-as-h",
+       "s": "calls-it-as-s",
+       "a": "calls-it-as-a",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“You are for the new timetable, or you want everything to stay as it is.”",
+      "g": "t",
+      "w": "t8",
+      "e": {
+       "h": "calls-it-as-h",
+       "s": "calls-it-as-s",
+       "a": "calls-it-as-a",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“Could we meet a little later?” – “So you want to cancel the whole club!”",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "h": "calls-it-as-h",
+       "t": "calls-it-as-t",
+       "a": "calls-it-as-a",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“I would like one day without homework.” – “So you want us all to stop learning!”",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "h": "calls-it-as-h",
+       "t": "calls-it-as-t",
+       "a": "calls-it-as-a",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“The song is a bit long.” – “Why do you hate music?”",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "h": "calls-it-as-h",
+       "t": "calls-it-as-t",
+       "a": "calls-it-as-a",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“Let us check the bill.” – “So you are calling the cook a thief!”",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "h": "calls-it-as-h",
+       "t": "calls-it-as-t",
+       "a": "calls-it-as-a",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“Cars should go slowly on our street.” – “You cannot ban all cars!”",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "h": "calls-it-as-h",
+       "t": "calls-it-as-t",
+       "a": "calls-it-as-a",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“I think chapter three needs work.” – “She says that my book is trash.”",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "h": "calls-it-as-h",
+       "t": "calls-it-as-t",
+       "a": "calls-it-as-a",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“Perhaps the dog should wait outside.” – “So you want to get rid of the dog!”",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "h": "calls-it-as-h",
+       "t": "calls-it-as-t",
+       "a": "calls-it-as-a",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“We could use less paper.” – “How are we to write without any paper?”",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "h": "calls-it-as-h",
+       "t": "calls-it-as-t",
+       "a": "calls-it-as-a",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“Do not listen to her on the bridge: she cannot even park straight.”",
+      "g": "a",
+      "w": "a1",
+      "e": {
+       "h": "calls-it-as-h",
+       "t": "calls-it-as-t",
+       "s": "calls-it-as-s",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“He says the count is wrong? He was thrown out of the choir!”",
+      "g": "a",
+      "w": "a2",
+      "e": {
+       "h": "calls-it-as-h",
+       "t": "calls-it-as-t",
+       "s": "calls-it-as-s",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“You are only twelve. So your plan must be nonsense from start to end.”",
+      "g": "a",
+      "w": "a3",
+      "e": {
+       "h": "calls-it-as-h",
+       "t": "calls-it-as-t",
+       "s": "calls-it-as-s",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“Why should I check his numbers? Look at his shoes.”",
+      "g": "a",
+      "w": "a4",
+      "e": {
+       "h": "calls-it-as-h",
+       "t": "calls-it-as-t",
+       "s": "calls-it-as-s",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“She found a slip in my text, but she is just jealous.”",
+      "g": "a",
+      "w": "a5",
+      "e": {
+       "h": "calls-it-as-h",
+       "t": "calls-it-as-t",
+       "s": "calls-it-as-s",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“Mr. Oduya is always late. So we need not think about his idea.”",
+      "g": "a",
+      "w": "a6",
+      "e": {
+       "h": "calls-it-as-h",
+       "t": "calls-it-as-t",
+       "s": "calls-it-as-s",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“You are against the fee? No wonder, you never could do math.”",
+      "g": "a",
+      "w": "a7",
+      "e": {
+       "h": "calls-it-as-h",
+       "t": "calls-it-as-t",
+       "s": "calls-it-as-s",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“The vet says to keep the rabbit warm. But she has such a silly laugh.”",
+      "g": "a",
+      "w": "a8",
+      "e": {
+       "h": "calls-it-as-h",
+       "t": "calls-it-as-t",
+       "s": "calls-it-as-s",
+       "n": "calls-it-as-n"
+      }
+     },
+     {
+      "t": "“All tickets with a star are free. This one has a star. So it is free.”",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "h": "calls-it-as-h",
+       "t": "calls-it-as-t",
+       "s": "calls-it-as-s",
+       "a": "calls-it-as-a"
+      }
+     },
+     {
+      "t": "“The shop is open or closed. The door is locked and the sign says closed. So it is closed.”",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "h": "calls-it-as-h",
+       "t": "calls-it-as-t",
+       "s": "calls-it-as-s",
+       "a": "calls-it-as-a"
+      }
+     },
+     {
+      "t": "“Of 300 bulbs tested, 6 failed. Most bulbs of this batch probably work.”",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "h": "calls-it-as-h",
+       "t": "calls-it-as-t",
+       "s": "calls-it-as-s",
+       "a": "calls-it-as-a"
+      }
+     },
+     {
+      "t": "“She was in the hall at nine, says the film. So she was not at the lake at nine.”",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "h": "calls-it-as-h",
+       "t": "calls-it-as-t",
+       "s": "calls-it-as-s",
+       "a": "calls-it-as-a"
+      }
+     },
+     {
+      "t": "“The key fits no other door here. It may be for the cellar.”",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "h": "calls-it-as-h",
+       "t": "calls-it-as-t",
+       "s": "calls-it-as-s",
+       "a": "calls-it-as-a"
+      }
+     },
+     {
+      "t": "“He sells this pump and praises it. So I will ask somebody who does not sell it, too.”",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "h": "calls-it-as-h",
+       "t": "calls-it-as-t",
+       "s": "calls-it-as-s",
+       "a": "calls-it-as-a"
+      }
+     },
+     {
+      "t": "“You said the hall is too small for sixty. It holds eighty, so size is no problem.”",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "h": "calls-it-as-h",
+       "t": "calls-it-as-t",
+       "s": "calls-it-as-s",
+       "a": "calls-it-as-a"
+      }
+     },
+     {
+      "t": "“Both twins tried the new path and were faster. For the two of them it is the faster way.”",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "h": "calls-it-as-h",
+       "t": "calls-it-as-t",
+       "s": "calls-it-as-s",
+       "a": "calls-it-as-a"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-may-we-conclude",
+   "can": "carry",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "carry",
+    "items": [
+     {
+      "id": "i1",
+      "show": "All lockers in row A are blue. This locker is blue.",
+      "a": "It may stand in row A or in another row.",
+      "no": {
+       "It stands in row A, since it is blue.": "turns-it-round",
+       "No locker in any other row is blue.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "All lockers in row A are blue. This locker stands in row A.",
+      "a": "It is blue.",
+      "no": {
+       "We cannot know its color from this.": "overlooks-what-follows",
+       "All blue lockers stand in row A.": "turns-it-round"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "In towns where more ice cream is sold, more people get sunburned.",
+      "a": "The two numbers rise together.",
+      "no": {
+       "Ice cream gives people sunburn.": "takes-together-for-because",
+       "Without ice cream, nobody would get sunburned.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Pupils who own a dictionary read better in this class.",
+      "a": "Owning one and reading well go together here.",
+      "no": {
+       "A dictionary will make any pupil a good reader.": "claims-too-much",
+       "They read better because of the dictionary.": "takes-together-for-because"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "We gave half the beds the new soil, by lot, and all the same water. The new-soil beds gave a third more beans.",
+      "a": "With all else alike, the new soil probably helped here.",
+      "no": {
+       "New soil gives a third more in every garden.": "claims-too-much",
+       "Nothing at all can be learned from this.": "overlooks-what-follows"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "No key on this ring fits the shed.",
+      "a": "If the shed has a key, it is not on this ring.",
+      "no": {
+       "The shed has no key at all any more.": "claims-too-much",
+       "We learn nothing about the shed key from this.": "overlooks-what-follows"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "If it snows, the pass is closed. The pass is closed.",
+      "a": "It may have snowed, or something else happened.",
+      "no": {
+       "It has snowed, for the pass is closed.": "turns-it-round",
+       "The pass is only ever closed when it snows.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "If it snows, the pass is closed. It is snowing.",
+      "a": "The pass is closed.",
+      "no": {
+       "It might be open; one cannot tell from this.": "overlooks-what-follows",
+       "The pass is closed only in winter.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "If it snows, the pass is closed. The pass is open.",
+      "a": "It is not snowing.",
+      "no": {
+       "It could be snowing all the same.": "overlooks-what-follows",
+       "It will not snow this week.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The rooster crows, and then the sun rises, every day.",
+      "a": "One comes before the other each day.",
+      "no": {
+       "The rooster makes the sun rise.": "takes-together-for-because",
+       "Without roosters there would be no morning.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Since the new sign went up, fewer people get lost. The old entrance was closed the same week.",
+      "a": "Sign or entrance: either could be the reason.",
+      "no": {
+       "The sign is the reason, for fewer people get lost since it went up.": "takes-together-for-because",
+       "Signs always help people find their way.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Every member of the band can read music. Lin cannot read music.",
+      "a": "Lin is not in the band.",
+      "no": {
+       "Lin could be in the band; we cannot tell.": "overlooks-what-follows",
+       "Whoever reads music is in the band.": "turns-it-round"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Nine of the ten oldest people here drink tea.",
+      "a": "Tea is common among the oldest here.",
+      "no": {
+       "Tea lets people grow old.": "takes-together-for-because",
+       "Whoever drinks tea will be old one day.": "turns-it-round"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Some of the coins in the box are silver.",
+      "a": "At least one coin in the box is silver.",
+      "no": {
+       "Some of the coins are not silver.": "claims-too-much",
+       "All silver coins are in the box.": "turns-it-round"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The later in the evening a bus leaves, the fewer riders it has.",
+      "a": "On this line, late buses carry fewer riders than early ones.",
+      "no": {
+       "People stay away because they fear the dark.": "takes-together-for-because",
+       "Nobody rides the last bus.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Only members may vote. Kofi voted, and all went by the rules.",
+      "a": "Kofi is a member.",
+      "no": {
+       "Every member voted.": "turns-it-round",
+       "We cannot tell whether Kofi is a member.": "overlooks-what-follows"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Only members may vote. Dana is a member.",
+      "a": "Dana may vote; whether she did, we do not know.",
+      "no": {
+       "Dana voted, since she is a member.": "turns-it-round",
+       "All members vote each time.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Villages with more storks have more births.",
+      "a": "Storks and births are higher in the same villages.",
+      "no": {
+       "The storks bring the babies there.": "takes-together-for-because",
+       "Every village needs more storks.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The bread was flat each time we forgot the salt, and good each time we did not (12 loaves).",
+      "a": "Salt probably matters in this recipe.",
+      "no": {
+       "Salt is all that good bread needs.": "claims-too-much",
+       "Twelve loaves tell us nothing.": "overlooks-what-follows"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "One of the three sisters is lying. Ana and Bea are telling the truth.",
+      "a": "It must be the third one who is lying.",
+      "no": {
+       "Any of the three could still be lying.": "overlooks-what-follows",
+       "The third one always lies.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Children with bigger feet read better.",
+      "a": "Feet and reading go together.",
+      "no": {
+       "Big feet help with reading.": "takes-together-for-because",
+       "Adults with big feet read best.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The film was praised by all six critics whom the ad quotes.",
+      "a": "Six critics praised it; the ad does not speak of others.",
+      "no": {
+       "All critics praised it.": "claims-too-much",
+       "The ad proves that the film is good, for critics know.": "takes-together-for-because"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "No bird in this book is blind. The kiwi is in this book.",
+      "a": "The kiwi is not blind, if the book is right.",
+      "no": {
+       "No bird in the world is blind.": "claims-too-much",
+       "About the kiwi we learn nothing here.": "overlooks-what-follows"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "When I wear my red socks, we win: three times out of three.",
+      "a": "Three games were won with the socks on.",
+      "no": {
+       "The socks bring us luck.": "takes-together-for-because",
+       "We will win every game in red socks.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "All poems in the notebook rhyme. This poem does not rhyme.",
+      "a": "It is not in the notebook.",
+      "no": {
+       "It could be in the notebook as well.": "overlooks-what-follows",
+       "All poems that rhyme are in the notebook.": "turns-it-round"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "40 of 50 people at the pool said they like swimming.",
+      "a": "Most of those asked at the pool like it.",
+      "no": {
+       "Four in five people in town like swimming.": "claims-too-much",
+       "The pool made them like swimming.": "takes-together-for-because"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The path is wet or it is icy. It is not icy.",
+      "a": "It is wet.",
+      "no": {
+       "It could still be dry.": "overlooks-what-follows",
+       "The path is always wet when it is not icy.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Most of the old houses have thick walls. This house is old.",
+      "a": "It probably has thick walls.",
+      "no": {
+       "It has thick walls, that is certain.": "claims-too-much",
+       "Houses with thick walls are old.": "turns-it-round"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Whoever finishes the race gets an apple. Mia has an apple.",
+      "a": "She may have it from the race or from home.",
+      "no": {
+       "She has finished the race.": "turns-it-round",
+       "No other person has an apple.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "After the bell was moved, two windows broke.",
+      "a": "The windows broke after the bell was moved.",
+      "no": {
+       "The bell’s sound broke the windows.": "takes-together-for-because",
+       "Bells and glass do not go together in any house.": "claims-too-much"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-the-step",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "“Two people were rude to me in that shop. People there are rude.”",
+      "h": "make the claim smaller, or say what one would have to count"
+     },
+     {
+      "a": "“Either the park gets a fence, or every duck will end up on the road.”",
+      "h": "name two other ways; then argue for the fence among them"
+     },
+     {
+      "a": "“Mr. Lund says the hall is too cold. He complains about everything.”",
+      "h": "answer the reason: how cold is it?"
+     },
+     {
+      "a": "“She wants the music softer. So she wants us to sit in silence!”",
+      "h": "say what she really asked, then why you still disagree"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a faulty argument, invented: {a}",
+   "ask": "write down: what is claimed? what is given for it? | name the slip in your own words: too few cases, only two ways, a twisted view, or the person instead of the reason | mend it and stay on the same side: {h} | write the mended argument in two or three sentences | check three marks: the claim is no larger than the reasons; no word is about the person; somebody from the other side would say: yes, that is what I said | is the mended one weaker? or only smaller?",
+   "watch": [
+    {
+     "see": "you wrote the opposite view",
+     "means": "that is another task",
+     "next": "stay on the side and repair the step"
+    },
+    {
+     "see": "you added “in my opinion”",
+     "means": "the step is still the same",
+     "next": "add a case, a way or a limit"
+    },
+    {
+     "see": "you find nothing left to argue",
+     "means": "then the argument was the slip",
+     "next": "say what one would have to find out"
+    },
+    {
+     "see": "you say: the claim is false",
+     "means": "perhaps, perhaps not",
+     "next": "it is only not shown"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "catch-yourself",
+   "can": "self",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Our class should have a plant in the room.",
+      "t": "does one good example carry it? is there only plant or no plant?"
+     },
+     {
+      "c": "Board games are better than card games for a rainy day.",
+      "t": "better for whom? from how many games do you know that?"
+     },
+     {
+      "c": "People in our town should greet each other on the street.",
+      "t": "what would somebody say who does not like it? can you say it fairly?"
+     },
+     {
+      "c": "The first and the last bus should be free.",
+      "t": "does free lead to more riders, or could something else do it?"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the claim: {c}",
+   "ask": "write five or six sentences that argue for it, with at least two reasons | draw an arrow from each reason to what it is to show | now play the doubter and ask at every arrow: is the reason true? does it lead there? | think of: {t} | mark the weakest arrow and mend it | write one fair sentence for the other side and answer it | check three marks: every “because” would survive the doubter; no “all,” “never” or “only” is left that you cannot show; the other side is stated so that it would nod | is the text better or only longer?",
+   "watch": [
+    {
+     "see": "you find no weak arrow",
+     "means": "it is hard with your own text",
+     "next": "wait a day, or argue against it aloud"
+    },
+    {
+     "see": "you use therefore and thus",
+     "means": "such words name a step, they do not make it",
+     "next": "take them out: does it still follow?"
+    },
+    {
+     "see": "both reasons are the same one",
+     "means": "then you have one",
+     "next": "look for one from another corner"
+    },
+    {
+     "see": "you change your mind",
+     "means": "that is what testing is for",
+     "next": "write down what changed it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "validity as a form with letters": "valid-vs-invalid-arguments",
+  "premise, conclusion, unsaid premise": "arguments-premises-and-conclusions",
+  "good and bad moves in a talk": "dialogue-and-argumentation"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/logic_in_argumentative_writing/fallacies.html",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/establishing_arguments/rhetorical_strategies.html"
+ ],
+ "lines": {
+  "slip": "What about this argument?",
+  "slip.h": "a claim about all or most rests on one or a few",
+  "slip.t": "a third way is left out",
+  "slip.s": "the answer hits something that nobody said",
+  "slip.a": "what is said about the person does not touch the reason",
+  "slip.n": "the conclusion goes no further than the reasons",
+  "slip.h1": "two pages of a whole book",
+  "slip.h2": "One meal of one guest is too little to judge the place.",
+  "slip.h3": "two days are not a climate",
+  "slip.h4": "three pupils out of a whole school",
+  "slip.h5": "one lesson for a whole instrument",
+  "slip.h6": "two friends are not the town",
+  "slip.h7": "one letter, one slip",
+  "slip.h8": "one lamp out of thousands",
+  "slip.t1": "one could paint later, or mend something else first",
+  "slip.t2": "one can be both",
+  "slip.t3": "one can care in many other ways",
+  "slip.t4": "cheaper lamps, or fewer, would be possible, too",
+  "slip.t5": "there are other sports and other places",
+  "slip.t6": "one can stop and still have gained something",
+  "slip.t7": "a small tent, a borrowed one, a hut",
+  "slip.t8": "one can want a third timetable",
+  "slip.s1": "later is not never",
+  "slip.s2": "one day was asked for, not all days",
+  "slip.s3": "a remark on length became hatred of music",
+  "slip.s4": "checking is not accusing",
+  "slip.s5": "slow is not banned",
+  "slip.s6": "one chapter became the whole book",
+  "slip.s7": "outside for a while is not away for good",
+  "slip.s8": "less is not none",
+  "slip.a1": "parking says nothing about her reason on the bridge",
+  "slip.a2": "the choir has nothing to do with the count",
+  "slip.a3": "Age alone does not show where the plan fails.",
+  "slip.a4": "shoes do not count",
+  "slip.a5": "the slip is there, jealous or not",
+  "slip.a6": "being late does not make the idea bad",
+  "slip.a7": "the reason against the fee is not answered",
+  "slip.a8": "the laugh does not touch the advice",
+  "slip.n1": "if the first two are true, the last must be",
+  "slip.n2": "open and closed are really the only two here",
+  "slip.n3": "many cases, and “probably most”",
+  "slip.n4": "nobody can be in two places at once",
+  "slip.n5": "“may be” claims no more than is shown",
+  "slip.n6": "his gain matters here, and he is not called a liar",
+  "slip.n7": "it answers exactly what was said",
+  "slip.n8": "the claim is about the twins only",
+  "carry.i1": "Which conclusion do these facts carry?",
+  "carry.i1.why": "the rule goes from row A to blue, not back",
+  "carry.i2": "Which conclusion do these facts carry?",
+  "carry.i2.why": "here the rule applies directly",
+  "carry.i3": "Which conclusion do these facts carry?",
+  "carry.i3.why": "Sunny weather could bring about both numbers.",
+  "carry.i4": "Which conclusion do these facts carry?",
+  "carry.i4.why": "good readers may ask for a dictionary, or homes with books have both",
+  "carry.i5": "Which conclusion do these facts carry?",
+  "carry.i5.why": "all else was alike and chance chose the beds; still, it is one garden",
+  "carry.i6": "Which conclusion do these facts carry?",
+  "carry.i6.why": "The fact speaks only of this ring, and it rules out every key on it.",
+  "carry.i7": "Which conclusion do these facts carry?",
+  "carry.i7.why": "a rock on the road can close it, too",
+  "carry.i8": "Which conclusion do these facts carry?",
+  "carry.i8.why": "the first sentence is given, so the second one settles it",
+  "carry.i9": "Which conclusion do these facts carry?",
+  "carry.i9.why": "if it snowed, the pass would be closed; it is open",
+  "carry.i10": "Which conclusion do these facts carry?",
+  "carry.i10.why": "before is not because",
+  "carry.i11": "Which conclusion do these facts carry?",
+  "carry.i11.why": "two things changed at once",
+  "carry.i12": "Which conclusion do these facts carry?",
+  "carry.i12.why": "if Lin were in the band, Lin could read music",
+  "carry.i13": "Which conclusion do these facts carry?",
+  "carry.i13.why": "perhaps nearly everybody here drinks tea",
+  "carry.i14": "Which conclusion do these facts carry?",
+  "carry.i14.why": "“some are” does not say what the others are",
+  "carry.i15": "Which conclusion do these facts carry?",
+  "carry.i15.why": "the reason is not given; and fewer is not nobody",
+  "carry.i16": "Which conclusion do these facts carry?",
+  "carry.i16.why": "only members may: so who voted by the rules is one",
+  "carry.i17": "Which conclusion do these facts carry?",
+  "carry.i17.why": "allowed is not done",
+  "carry.i18": "Which conclusion do these facts carry?",
+  "carry.i18.why": "larger villages have more roofs for storks and more families",
+  "carry.i19": "Which conclusion do these facts carry?",
+  "carry.i19.why": "twelve tries point the same way, for this recipe",
+  "carry.i20": "Which conclusion do these facts carry?",
+  "carry.i20.why": "one is left; and “is lying” is not “always lies”",
+  "carry.i21": "Which conclusion do these facts carry?",
+  "carry.i21.why": "older children have bigger feet and more practice",
+  "carry.i22": "Which conclusion do these facts carry?",
+  "carry.i22.why": "an ad quotes those who praised it",
+  "carry.i23": "Which conclusion do these facts carry?",
+  "carry.i23.why": "the step holds; whether the book is right is the other question",
+  "carry.i24": "Which conclusion do these facts carry?",
+  "carry.i24.why": "three wins can come together by chance",
+  "carry.i25": "Which conclusion do these facts carry?",
+  "carry.i25.why": "if it were in there, it would rhyme",
+  "carry.i26": "Which conclusion do these facts carry?",
+  "carry.i26.why": "who goes to a pool often likes swimming already",
+  "carry.i27": "Which conclusion do these facts carry?",
+  "carry.i27.why": "of the two that are given, one is left, for now",
+  "carry.i28": "Which conclusion do these facts carry?",
+  "carry.i28.why": "“most” gives a likely conclusion, not a sure one",
+  "carry.i29": "Which conclusion do these facts carry?",
+  "carry.i29.why": "apples can be had in other ways",
+  "carry.i30": "Which conclusion do these facts carry?",
+  "carry.i30.why": "after is not because of; a ball may have done it"
+ }
+}

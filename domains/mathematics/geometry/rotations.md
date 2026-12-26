@@ -20,62 +20,88 @@ status: validated
 # Geometric Transformations: Rotations
 
 ## Core Idea
-A rotation turns a figure about a fixed point (the center of rotation) by a specified angle. A positive angle typically means counterclockwise. Key coordinate rules for rotations about the origin: 90 degrees maps (x, y) to (-y, x); 180 degrees to (-x, -y); 270 degrees to (y, -x). Rotations are rigid motions that preserve distance, angle measure, and orientation.
+A **rotation** turns all points around one center by the same angle, in the same direction.
+Lengths and angles stay the same, and only the center stays in place.
+Counterclockwise is the positive direction.
+Around (0, 0), a turn of 90° sends (x, y) to (−y, x).
+A turn of 180° gives (−x, −y), and 270° gives (y, −x).
 
 ## How It's Best Learned
-Use tracing paper or dynamic geometry software to rotate figures. Start with 90, 180, and 270-degree rotations about the origin and memorize the coordinate rules. Practice rotating about points other than the origin by translating to the origin, rotating, then translating back. Verify distances are preserved.
+1. Trace a triangle and the axes on thin paper. Hold it with a pencil at (0, 0) and turn it a quarter.
+2. Read the new corners. The corner (5, 2) goes to (−2, 5).
+3. Say why. The 5 across became 5 up, and the 2 up became 2 to the left.
+4. Turn on. At 180° it is (−5, −2), and at 270° it is (2, −5).
+5. Note that 90° clockwise is the same as 270° counterclockwise.
+6. For another center, count the steps from it, turn the steps, and count again from the center.
+
+If you are stuck, first name the quarter where the point must land.
 
 ## Common Misconceptions
-- Confusing clockwise and counterclockwise (positive angles are counterclockwise by convention).
-- Mixing up the coordinate rules for 90 and 270-degree rotations.
-- Thinking rotations change the size of the figure.
-- Forgetting that rotation about a point other than the origin requires a different process.
+- “A quarter turn just swaps the numbers.” One sign changes too: (5, 2) goes to (−2, 5).
+- “90° means clockwise.” With no direction named, it is counterclockwise.
+- “(3, −5) goes to (−5, 3).” −y is −(−5) = 5, so the point is (5, 3).
+- “Always turn around (0, 0).” Look for the center that is given.
+- “The figure gets smaller when it is turned.” It only moves.
 
 ## Questions
 
 ```yaml
-- question: "Point (3, -4) is rotated 90° counterclockwise about the origin. What are the coordinates of its image?"
+- question: "(3, −2) is turned 90° counterclockwise around (0, 0). Where does it land?"
   type: multiple-choice
   options:
-    - "(-3, 4) — negating both coordinates"
-    - "(4, 3) — applying the rule (x, y) → (-y, x)"
-    - "(-4, -3) — applying the 270° rule instead"
-    - "(3, 4) — only changing the sign of y"
+    - "(−2, 3)"
+    - "(2, 3)"
+    - "(−2, −3)"
+    - "(−3, 2)"
   answer: 1
-  explanation: "The 90° counterclockwise rotation rule is (x, y) → (-y, x). For (3, -4): the new x is -(-4) = 4, and the new y is 3. Image: (4, 3). You can verify: the original point is in the fourth quadrant (positive x, negative y), and after a 90° counterclockwise turn it should move to the first quadrant — (4, 3) is correct. The most common error is applying the rule as (x, y) → (-x, y), which is a reflection, not a rotation."
+  explanation: "(x, y) goes to (−y, x), and −(−2) = 2. The point (−2, 3) forgets the sign, (−2, −3) is clockwise and (−3, 2) is the half turn."
 
-- question: "A student wants to rotate point (5, 2) by 90° counterclockwise about center (3, 1). What is the correct first step?"
+- question: "Which turn is the same as 270° counterclockwise?"
   type: multiple-choice
   options:
-    - "Apply the rotation formula directly: (5, 2) → (-2, 5)"
-    - "Subtract the center from the point to get (2, 1), then rotate about the origin"
-    - "Add the center to the point to get (8, 3), then rotate"
-    - "Reflect the point over the line y = x, then translate"
-  answer: 1
-  explanation: "Rotating about a non-origin center requires three steps: (1) translate by subtracting the center, (2) apply the origin rotation rule, (3) translate back by adding the center. Step 1: (5-3, 2-1) = (2, 1). Step 2: 90° CCW: (2, 1) → (-1, 2). Step 3: add center back: (-1+3, 2+1) = (2, 3). The direct application in answer A uses the rotation rule correctly but skips the translation steps, producing the wrong point in the wrong location."
+    - "90° counterclockwise"
+    - "180° clockwise"
+    - "90° clockwise"
+    - "270° clockwise"
+  answer: 2
+  explanation: "360 − 270 = 90, the other way around."
 
-- question: "A rotation is a rigid motion, so rotating a triangle produces a congruent triangle with the same side lengths and angle measures."
+- question: "A rotation keeps all lengths and angles."
   type: true-false
   answer: true
-  explanation: "Rigid motions (also called isometries) preserve all distances and angle measures — the shape is neither stretched nor compressed. A rotation moves every point the same angular amount around the center, maintaining every pairwise distance. The pre-image and image are congruent: corresponding sides are equal in length and corresponding angles are equal in measure. Unlike dilations (which change size), rotations never alter the scale of a figure."
+  explanation: "It only moves the figure. A copy on thin paper still fits."
 
-- question: "A 270° counterclockwise rotation about the origin maps point (x, y) to (-y, x)."
+- question: "To turn a point 90° counterclockwise around (0, 0), you only swap its two numbers."
   type: true-false
   answer: false
-  explanation: "The rule (-y, x) is the 90° counterclockwise rotation, not 270°. The 270° counterclockwise (equivalently, 90° clockwise) rule is (x, y) → (y, -x). You can verify: applying the 90° rule three times should give 270°. One application: (x,y)→(-y,x). Two: (-y,x)→(-x,-y). Three: (-x,-y)→(y,-x). So 270° maps (x,y) to (y,-x). A common memory aid: for 90° CCW, the x becomes negative-y; for 270° CCW, the y becomes negative-x."
+  explanation: "(5, 2) goes to (−2, 5). Swapping alone gives (2, 5), a reflection in the line y = x."
 
-- question: "Without memorizing the formulas, explain how you could derive the coordinate rule for a 90° counterclockwise rotation about the origin using geometric reasoning."
+- question: "Why does a quarter turn counterclockwise send (x, y) to (−y, x)?"
   type: short-answer
-  answer: "Start with a point on a known location, like (1, 0) on the positive x-axis. Rotating it 90° counterclockwise brings it to (0, 1) on the positive y-axis. This tells us: old x becomes new y, and old y becomes negative-new-x — or in rule form, (x, y) → (-y, x). Verify with (0, 1): it should rotate to (-1, 0) on the negative x-axis. Applying the rule: (-1, 0). Correct. The rule can be derived from any known point's rotation rather than memorized abstractly."
-  explanation: "Geometric derivation builds more durable understanding than memorization. The key insight is that (1, 0) rotates to (0, 1) — the positive x-axis rotates onto the positive y-axis — which pins down the transformation completely. Once you know where the axes go under rotation, you can determine where any point goes by decomposing it into x and y components. This also makes it easy to catch errors: if your rule maps (1, 0) anywhere other than (0, 1) for a 90° CCW rotation, the rule is wrong."
+  answer: "The step across (x) becomes a step up. The step up (y) becomes a step to the left, which gives −y."
+  explanation: "Test it with (5, 2): 5 right and 2 up become 5 up and 2 left, which is (−2, 5)."
 ```
 
 ## Explainer
 
-A **rotation** is a rigid motion — it slides a figure around a fixed point without stretching, flipping, or distorting it. That fixed point is called the **center of rotation**. Like the reflections you've already studied, rotations preserve distances and angle measures, which is why they're called rigid motions or isometries. The difference is that reflections flip orientation (left and right swap), while rotations preserve orientation: a clockwise-labeled triangle stays clockwise after rotation.
+A cabin on a Ferris wheel goes around, but it always stays the same distance from the middle. That is a **rotation**: every point turns around one center.
 
-The most useful rotations to memorize are the quarter-turn, half-turn, and three-quarter-turn about the origin. For a 90° counterclockwise rotation, the rule is (x, y) → (−y, x). You can verify this with a concrete point: (3, 0) should move to a point 3 units away, now pointing straight up, which is (0, 3). Applying the rule: (−0, 3) = (0, 3). Correct. For a 180° rotation, (x, y) → (−x, −y) — every point gets reflected through the origin. For 270° counterclockwise (same as 90° clockwise), (x, y) → (y, −x). Notice that applying the 90° rule twice gives the 180° rule, and three times gives 270° — the rules compose.
+To describe a turn you need three things: the center, the angle and the direction. **Counterclockwise**, against the hands of a clock, counts as positive. Each point keeps its distance from the center, so lengths and angles stay the same. The turned figure is congruent to the first.
 
-On the coordinate plane, these rules come from the angle addition in trigonometry, but you can derive them geometrically. When you rotate a point by 90° counterclockwise, the new x-coordinate equals the old y-coordinate negated (the point moved from the positive x-axis side toward the positive y-axis side), and the new y-coordinate equals the old x-coordinate. Drawing this out on graph paper for a few points builds the muscle memory faster than memorizing the formulas abstractly.
+Why does a quarter turn send (x, y) to (−y, x)? Picture the steps from (0, 0). A step to the right becomes a step up. A step up becomes a step to the left. So x goes into the second place, and y goes into the first place with a minus.
 
-Rotating about a point other than the origin requires a three-step process. First, **translate** so the center of rotation moves to the origin (subtract the center's coordinates from every point). Second, **apply the rotation formula** as if rotating about the origin. Third, **translate back** (add the center's coordinates back). This works because rotation rules are defined relative to the origin — you temporarily relocate the center of rotation to the origin, do the rotation, then move everything back. For instance, to rotate point (5, 3) by 90° about center (2, 1): subtract the center to get (3, 2), apply the 90° rule to get (−2, 3), add the center back to get (0, 4).
+The other rules follow. Turn twice and you get (−x, −y). Turn three times and you get (y, −x), which is the same as a quarter turn clockwise.
+
+Here is a worked example. Turn (5, 4) by 90° counterclockwise around the center (2, 1).
+
+Count the steps from the center:
+3 right and 3 up
+Turn the steps:
+3 up and 3 left
+Count again from the center:
+(2 − 3, 1 + 3) = (−1, 4)
+Check it. Both points are √18 from the center.
+
+A turn is not a flip. After a turn, the corners A, B, C still go around in the same direction. After a reflection, the direction is reversed.
+
+Some figures look the same after a turn around their middle. A square does after 90°. A regular six-sided figure does after 60°.

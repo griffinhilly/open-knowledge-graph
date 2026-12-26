@@ -1,0 +1,227 @@
+{
+ "title": "Cutting the past into periods",
+ "intro": "You are learning how people divide the past into periods. A line needs a reason, and it holds for some people and places.",
+ "errors": {
+  "overlooks-the-change": {
+   "means": "Daily life goes on as well, so the change can be easy to miss.",
+   "next": "Ask who ruled, or what the law was, after this date."
+  },
+  "overlooks-the-place": {
+   "means": "Place can seem a small thing beside a date.",
+   "next": "Ask if the fact happens where the line is drawn."
+  },
+  "line-changes-everything": {
+   "means": "A famous date can seem to change all of life.",
+   "next": "Ask if a farmer or a baker would notice it."
+  },
+  "line-holds-everywhere": {
+   "means": "The year is the same everywhere, so the line can seem to be too.",
+   "next": "Ask if people there had heard of it."
+  },
+  "line-from-politics": {
+   "means": "Books often cut at a ruler’s date for any subject.",
+   "next": "Ask if the date changes what you ask about."
+  },
+  "round-number": {
+   "means": "Round numbers are easy to learn and feel like borders.",
+   "next": "Ask what happens in this very year."
+  },
+  "one-true-line": {
+   "means": "School books often show one line, so it can seem the only one.",
+   "next": "Ask what another question would give."
+  },
+  "anything-goes": {
+   "means": "People make the lines, so it can seem that no reason is needed.",
+   "next": "Ask which line explains more."
+  },
+  "misreads-the-word": {
+   "means": "A period name is made of everyday words.",
+   "next": "Ask who said it, and what they wanted."
+  },
+  "overlooks-the-name-giver": {
+   "means": "The name is so common that you may not ask who gave it.",
+   "next": "Ask if people could say this about their own time."
+  },
+  "against-the-text": {
+   "means": "You chose a short answer that the text rules out.",
+   "next": "Read it again."
+  },
+  "beside-the-question": {
+   "means": "Your choice is near the topic but does not help.",
+   "next": "Ask if it would change your line."
+  },
+  "one-side-only": {
+   "means": "One story is simpler than several.",
+   "next": "Ask for whom each date counts."
+  },
+  "trusts-the-name": {
+   "means": "A well-known name or slogan is easy to accept.",
+   "next": "Calculate, or ask for the place."
+  },
+  "miscounts": {
+   "means": "Two dates are close to hand, so the wrong years slip in.",
+   "next": "Take the earlier year from the later one."
+  },
+  "makes-up-a-story": {
+   "means": "Your answer could be so, but nothing supports it.",
+   "next": "Point to where the text says it."
+  },
+  "says-too-much": {
+   "means": "Short sentences sound strong.",
+   "next": "Ask if it holds for all, or some."
+  }
+ },
+ "tasks": {
+  "break-or-carry-on": {
+   "title": "Break or carry on?",
+   "about": "This checks that you can tell what a line at a date does to a fact."
+  },
+  "argue-for-a-line": {
+   "title": "Argue for a line",
+   "about": "This checks that you can choose and test a line between periods."
+  },
+  "cut-a-story-twice": {
+   "title": "Cut a story twice",
+   "materials": "A strip of paper, two colored pencils, and a book or web page with dates",
+   "setup": "Your story: {s}.",
+   "say": "Enter eight to ten dated facts on the strip. Cut it into three periods with the first color, and write your question. Ask another question and cut again with the second color. For each line, name one thing that changes and one that goes on. Name your periods. Who would not like a name? Choose the better set for its question, and say why.",
+   "watch": [
+    {
+     "see": "If your lines stand at round numbers:",
+     "means": "Zeros look like borders.",
+     "next": "Ask what changes in that very year."
+    },
+    {
+     "see": "If both sets are the same:",
+     "means": "The question stayed the same.",
+     "next": "Ask from another view: a cook, a player or a neighbor."
+    },
+    {
+     "see": "If a name praises or blames:",
+     "means": "“Golden” or “dark” slips in easily.",
+     "next": "Find a name that describes."
+    }
+   ],
+   "safety": "Leave out private things if you show it to others."
+  },
+  "who-was-it-a-turn-for": {
+   "title": "A turn for whom?",
+   "materials": "Paper, pencil, and a history book or encyclopedia",
+   "setup": "The line: {d}.",
+   "say": "Draw four people on both sides of the line: one with power, one worker, one woman and one child. Look up what the date changed for people like them. Write a small “before” and “after” for each. Color the line thick where much changed and thin where little did. Write a title for the date that is fair to all four.",
+   "watch": [
+    {
+     "see": "If all four have the same change:",
+     "means": "One report was used for all.",
+     "next": "Look for a source on work or on schools."
+    },
+    {
+     "see": "If you find nothing about one of them:",
+     "means": "That is a finding too.",
+     "next": "Write “no source found so far.”"
+    },
+    {
+     "see": "If your title sounds like a cheer:",
+     "means": "The date is a holiday.",
+     "next": "Ask if all four would cheer."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "line": "Someone draws a line at a date. What does the line do to this fact? Tap one. Then tap the check mark.",
+  "line.b": "Here something is really different before and after.",
+  "line.o": "In the same place, the thing goes on as before.",
+  "line.n": "It belongs to another place that did not feel this date.",
+  "line.r1": "The ruler changed with the conquest.",
+  "line.r2": "These rights ended in that year.",
+  "line.r3": "The shogun lost power then.",
+  "line.r4": "It ended with the defeat.",
+  "line.r5": "An amendment banned it that year.",
+  "line.r6": "A free state took over from a colony.",
+  "line.r7": "French-speaking Normans took over the court.",
+  "line.r8": "Spain and its allies had defeated the Mexica.",
+  "line.r9": "People of every color could vote for the first time.",
+  "line.r10": "The wall opened in that year.",
+  "line.r11": "People went on fishing under the new ruler.",
+  "line.r12": "That stayed so for a long time.",
+  "line.r13": "A new government did not change this work.",
+  "line.r14": "Work by hand went on, often under harsh contracts.",
+  "line.r15": "The craft went on in the new state.",
+  "line.r16": "The court changed its language, the villages did not.",
+  "line.r17": "Many people speak Nahuatl even today.",
+  "line.r18": "The bread is the same before and after.",
+  "line.r19": "A new right did not change this habit.",
+  "line.r20": "Trains ran before and after, with more stations later.",
+  "line.r21": "No news of the city reached the Andes.",
+  "line.r22": "The prints followed their own market.",
+  "line.r23": "The kilns did not feel this battle.",
+  "line.r24": "The new government in Tokyo did not touch it.",
+  "line.r25": "No road leads from one to the other.",
+  "line.r26": "Mexico had no link with Rome.",
+  "line.r27": "Weather in Norway has no part in it.",
+  "line.r28": "In 1492 nobody in Beijing knew of it.",
+  "line.r29": "The Maya had a calendar of their own.",
+  "line.r30": "London’s theaters did not follow Japan’s rulers.",
+  "cut.i1": "What is the best place for the line? Tap one. Then tap the check mark.",
+  "cut.i1.why": "A line should fit the question. A king’s death does not change breakfast.",
+  "cut.i2": "Why can all three be useful? Tap one. Then tap the check mark.",
+  "cut.i2.why": "Fall of a city, sea routes, a round date for a whole bundle: the question decides.",
+  "cut.i3": "What is the best reply? Tap one. Then tap the check mark.",
+  "cut.i3.why": "Made does not mean random. Ask how much really changes there.",
+  "cut.i4": "What does the word “dark” tell you? Tap one. Then tap the check mark.",
+  "cut.i4.why": "They praised their own age by it. The centuries had universities, cathedrals and new plows.",
+  "cut.i5": "Who could first use such a name? Tap one. Then tap the check mark.",
+  "cut.i5.why": "You cannot know that you are in the middle. The words turn up in the 1400s.",
+  "cut.i6": "What does this plan do? Tap one. Then tap the check mark.",
+  "cut.i6.why": "Kingdoms, trade and faiths changed many times before. They shrink to one box.",
+  "cut.i7": "What speaks for this line? Tap one. Then tap the check mark.",
+  "cut.i7.why": "It marks the start of an empire. The line answers a question about Mali.",
+  "cut.i8": "“Since 1848 the French people have voted.” What is hidden? Tap one. Then tap the check mark.",
+  "cut.i8.why": "Ask for whom a date was a turning point.",
+  "cut.i9": "How can a book be fair to both? Tap one. Then tap the check mark.",
+  "cut.i9.why": "For many, 1865 weighs more. One date can be large and small at the same time.",
+  "cut.i10": "What is odd about this box? Tap one. Then tap the check mark.",
+  "cut.i10.why": "Some historians speak of a “long” decade and move its edges.",
+  "cut.i11": "How many years is that? Tap one. Then tap the check mark.",
+  "cut.i11.why": "1914 minus 1789 is 125. The name follows events, not the calendar.",
+  "cut.i12": "How many years is that? Tap one. Then tap the check mark.",
+  "cut.i12.why": "1991 minus 1914 is 77. It begins with a war and ends with the Soviet Union.",
+  "cut.i13": "What share of the period had passed by then? Tap one. Then tap the check mark.",
+  "cut.i13.why": "14 of 148 years. “From that period” would hide how early the gate is.",
+  "cut.i14": "Which finding would speak most against this line? Tap one. Then tap the check mark.",
+  "cut.i14.why": "Then 1870 would be one step of a long slope, not a break.",
+  "cut.i15": "Whom should you believe? Tap one. Then tap the check mark.",
+  "cut.i15.why": "One tells who ruled, one tells how people ate. The lines need not agree.",
+  "cut.i16": "What would be more honest on the poster? Tap one. Then tap the check mark.",
+  "cut.i16.why": "A slow change needs a slope. It began at different times in different places.",
+  "cut.i17": "What must you watch out for with letters from 1600? Tap one. Then tap the check mark.",
+  "cut.i17.why": "A letter from Paris can seem to arrive before it was sent.",
+  "cut.i18": "What does the choice of a year one tell? Tap one. Then tap the check mark.",
+  "cut.i18.why": "Other calendars start elsewhere. Each start is a statement.",
+  "cut.i19": "What does the name do? Tap one. Then tap the check mark.",
+  "cut.i19.why": "One museum in Amsterdam stopped using the name in 2019. The paintings stayed.",
+  "cut.i20": "Which cut has the best reason? Tap one. Then tap the check mark.",
+  "cut.i20.why": "Many things changed at once, and you can name them.",
+  "cut.i21": "What does this show? Tap one. Then tap the check mark.",
+  "cut.i21.why": "Both dates are true. They weigh differently for two people.",
+  "cut.i22": "Why not? Tap one. Then tap the check mark.",
+  "cut.i22.why": "Some names can only be given from behind. They make the time look like a waiting room.",
+  "cut.i23": "Which question shakes this sentence most? Tap one. Then tap the check mark.",
+  "cut.i23.why": "For a farmer in India or a smith in Benin the year 1500 had no such ring.",
+  "cut.i24": "“Printing with metal type began about 1450.” What do you do with this sentence? Tap one. Then tap the check mark.",
+  "cut.i24.why": "The date can stay, if the place is named.",
+  "cut.i25": "What do you need before you choose? Tap one. Then tap the check mark.",
+  "cut.i25.why": "Machines in space, or people in space? The words come before the date.",
+  "cut.i26": "What is the slip? Tap one. Then tap the check mark.",
+  "cut.i26.why": "A name for some centuries does nothing. People did things, and later we named the time.",
+  "cut.i27": "“Rome fell in 476.” What is missing? Tap one. Then tap the check mark.",
+  "cut.i27.why": "In Constantinople people went on calling themselves Romans.",
+  "cut.i28": "What is the lesson? Tap one. Then tap the check mark.",
+  "cut.i28.why": "Coasts change over thousands of years, phones over a few.",
+  "cut.i29": "Which evidence is strongest? Tap one. Then tap the check mark.",
+  "cut.i29.why": "A break shows only when both sides are compared.",
+  "cut.i30": "In which chapter does it belong? Tap one. Then tap the check mark.",
+  "cut.i30.why": "Sources that cross a line show if people felt any break."
+ }
+}

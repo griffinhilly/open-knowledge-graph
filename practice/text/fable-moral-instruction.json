@@ -126,7 +126,7 @@
   "moral.w24": "First he must do his own part.",
   "moral.w25": "One sure thing is enough.",
   "moral.w26": "He keeps what he has.",
-  "test": "Under the plot stands a moral in quotation marks. Does the plot carry it?",
+  "test": "Under the plot stands a moral in quotation marks. Does the plot carry it? Tap one. Then tap the check mark.",
   "test.y": "An event in the plot is a case of the moral.",
   "test.n": "An event in the plot speaks against the moral.",
   "test.o": "The sentence may be true, but nothing in this plot speaks for or against it.",

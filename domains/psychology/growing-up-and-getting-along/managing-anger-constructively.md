@@ -105,4 +105,4 @@ If somebody hurts, threatens or shames you, your anger is right. You need not ca
 
 If your anger often ends in hitting or breaking things, or you are afraid of yourself, a doctor or school counselor can help. That is no shame.
 
-If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.
+If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO to that number. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.

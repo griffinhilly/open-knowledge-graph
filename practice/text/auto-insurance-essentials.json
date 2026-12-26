@@ -1,0 +1,263 @@
+{
+ "title": "Car insurance",
+ "intro": "You are learning what the parts of a car insurance policy pay for, and what stays with the driver.",
+ "errors": {
+  "forgets-the-limit": {
+   "means": "You may have forgotten that the cover stops at a limit.",
+   "next": "What is the most that it pays?"
+  },
+  "gives-the-limit": {
+   "means": "You may have given the limit, not what is still missing.",
+   "next": "What is still missing above it?"
+  },
+  "pays-it-all": {
+   "means": "You may think that the driver pays everything.",
+   "next": "Which part does the cover take?"
+  },
+  "forgets-the-deductible": {
+   "means": "You may have left out the deductible, the first part the owner carries.",
+   "next": "Which first part does the owner carry?"
+  },
+  "gives-the-deductible": {
+   "means": "You may have given the other side of the sum.",
+   "next": "Who is asked for: owner or insurer?"
+  },
+  "ignores-the-worth": {
+   "means": "You may have gone by the bill and forgotten what the car was worth.",
+   "next": "The insurer pays no more than the car was worth."
+  },
+  "one-year-only": {
+   "means": "You may have compared the savings of one year only.",
+   "next": "How many months until the savings reach the gap?"
+  },
+  "whole-deductible": {
+   "means": "You may have used the whole deductible, not the difference.",
+   "next": "Only the difference between the two counts."
+  },
+  "wrong-cover": {
+   "means": "You may have picked a cover whose name is close to the right one.",
+   "next": "Whose harm is it, and what caused it?"
+  },
+  "name-means-all": {
+   "means": "You may think that comprehensive means everything.",
+   "next": "What does this cover leave out?"
+  },
+  "floor-is-enough": {
+   "means": "You may think that what the law asks for is always enough.",
+   "next": "How large can the harm to others be?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again: what follows from it?"
+  },
+  "whichcoverpays-as-l": {
+   "means": "You may think that any crash is a matter of liability.",
+   "next": "Who was harmed, and who did it?"
+  },
+  "whichcoverpays-as-c": {
+   "means": "You may think that every dent is a crash.",
+   "next": "Did the driver’s own car hit something?"
+  },
+  "whichcoverpays-as-o": {
+   "means": "You may have gone by the name, which sounds like everything.",
+   "next": "Was there a crash with a car or a thing?"
+  },
+  "whichcoverpays-as-u": {
+   "means": "You may think that this cover helps whenever another driver is in the crash.",
+   "next": "Who caused it, and can that person pay?"
+  }
+ },
+ "tasks": {
+  "which-cover-pays": {
+   "title": "Which cover is it?",
+   "about": "This checks that you can tell which cover is meant."
+  },
+  "who-pays-which-part": {
+   "title": "Who pays which part?",
+   "about": "This checks that you can work out limits, deductibles and payments."
+  },
+  "what-does-the-policy-say": {
+   "title": "What does the policy say?",
+   "about": "This checks that you know what a policy does, and what it leaves out."
+  },
+  "one-crash-four-seats": {
+   "title": "One crash, on a table",
+   "materials": "Paper, pencil and two small boxes or toy cars, on a table only.",
+   "setup": "An invented report. Nobody is badly hurt.\n{p}",
+   "say": "1. Draw the place from above and put the two boxes on it.\n2. For each damage write whose it is, who caused it and which cover is meant for it.\n3. Work it out:\n{s}\n4. Compare:\n{k}\n5. Write the story in five plain sentences, with no word that blames.\n6. Change one thing: the driver at fault has no insurance. What changes, and for whom?\n7. Write what comes first in any real crash: people, not cars.",
+   "watch": [
+    {
+     "see": "If one cover pays for everything in your list:",
+     "means": "Each cover has its own job.",
+     "next": "Go through harm to others, the driver’s car after a crash, the driver’s car without a crash and a driver without cover."
+    },
+    {
+     "see": "If the deductible stands beside the harm to others:",
+     "means": "It usually belongs to the cover for the driver’s own car.",
+     "next": "Put it on the other line."
+    },
+    {
+     "see": "If your report says “stupid” or “crazy”:",
+     "means": "A report tells what was seen.",
+     "next": "Write what moved, where, and in what order."
+    },
+    {
+     "see": "If you gave the owner more than the car was worth:",
+     "means": "The insurer does not pay more than the worth.",
+     "next": "Take the smaller of repair and worth."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home. Toy cars or boxes on a table only, never near a street. After a real crash: tell a grown-up. If somebody is hurt, call 911.",
+   "values": {
+    "the van 1,800; Eve’s own car 900; her deductible 500; her limit for damage to things 25,000": "The van 1,800.\nEve’s own car 900.\nHer deductible 500.\nHer limit for damage to things 25,000.",
+    "liability 1,800 for the van; collision 400 for her car; Eve carries 500": "Liability 1,800 for the van.\nCollision 400 for her car.\nEve carries 500.",
+    "the branch 1,500; the scrape on his own car 700; deductible 500 each time": "The branch 1,500.\nThe scrape on his own car 700.\nDeductible 500 each time.",
+    "comprehensive 1,000; collision 200; Milo carries 500 plus 500 is 1,000": "Comprehensive 1,000.\nCollision 200.\nMilo carries 500 plus 500 is 1,000.",
+    "the other car 30,000, for it is rare; her limit for damage to things 25,000; her own car is fine": "The other car 30,000, for it is rare.\nHer limit for damage to things 25,000.\nHer own car is fine.",
+    "liability 25,000; 5,000 are left for Sana": "Liability 25,000.\n5,000 are left for Sana.",
+    "the repair 3,000; the car was worth 2,400; deductible 400": "The repair 3,000.\nThe car was worth 2,400.\nDeductible 400.",
+    "the lamp broken by the deer 600; the sign 800; deductible 250": "The lamp broken by the deer 600.\nThe sign 800.\nDeductible 250.",
+    "comprehensive 350 for the lamp; liability 800 for the sign; Fia carries 250": "Comprehensive 350 for the lamp.\nLiability 800 for the sign.\nFia carries 250."
+   }
+  }
+ },
+ "lines": {
+  "whichcoverpays": "The driver has all four covers. Which one is meant for this? Tap one. Then tap the check mark.",
+  "whichcoverpays.l": "It is harm that this driver did to others.",
+  "whichcoverpays.c": "The driver’s own car was damaged in a crash.",
+  "whichcoverpays.o": "The driver’s own car was damaged or lost without a crash with a car or a thing.",
+  "whichcoverpays.u": "Somebody without insurance, or who fled, did the harm.",
+  "whopayswhichpart.i1": "How much is left for the driver to pay? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i1.why": "14,000 less 10,000 is 4,000.",
+  "whopayswhichpart.i2": "What does the insurer pay at most? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i2.why": "The smaller of 3,350 and 7,500 counts. 3,350 less 250 is 3,100.",
+  "whopayswhichpart.i3": "After how many months without damage has the lower price made up for the gap? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i3.why": "500 less 250 is 250.\n115 less 90 is 25.\n250 shared by 25 is 10.",
+  "whopayswhichpart.i4": "How much is left for the driver to pay? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i4.why": "34,000 less 25,000 is 9,000.",
+  "whopayswhichpart.i5": "What does the insurer pay at most? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i5.why": "The smaller of 6,000 and 5,000 counts. 5,000 less 1,000 is 4,000.",
+  "whopayswhichpart.i6": "After how many months without damage has the lower price made up for the gap? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i6.why": "750 less 250 is 500.\n70 less 65 is 5.\n500 shared by 5 is 100.",
+  "whopayswhichpart.i7": "How much is left for the driver to pay? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i7.why": "59,000 less 25,000 is 34,000.",
+  "whopayswhichpart.i8": "What does the insurer pay at most? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i8.why": "The smaller of 8,500 and 7,500 counts. 7,500 less 500 is 7,000.",
+  "whopayswhichpart.i9": "After how many months without damage has the lower price made up for the gap? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i9.why": "2,000 less 500 is 1,500.\n130 less 105 is 25.\n1,500 shared by 25 is 60.",
+  "whopayswhichpart.i10": "How much is left for the driver to pay? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i10.why": "19,000 less 15,000 is 4,000.",
+  "whopayswhichpart.i11": "What does the insurer pay at most? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i11.why": "The smaller of 6,000 and 2,500 counts. 2,500 less 500 is 2,000.",
+  "whopayswhichpart.i12": "After how many months without damage has the lower price made up for the gap? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i12.why": "500 less 250 is 250.\n80 less 55 is 25.\n250 shared by 25 is 10.",
+  "whopayswhichpart.i13": "How much is left for the driver to pay? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i13.why": "26,000 less 15,000 is 11,000.",
+  "whopayswhichpart.i14": "What does the insurer pay at most? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i14.why": "The smaller of 13,500 and 12,000 counts. 12,000 less 500 is 11,500.",
+  "whopayswhichpart.i15": "After how many months without damage has the lower price made up for the gap? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i15.why": "2,000 less 500 is 1,500.\n95 less 75 is 20.\n1,500 shared by 20 is 75.",
+  "whopayswhichpart.i16": "How much is left for the driver to pay? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i16.why": "33,000 less 15,000 is 18,000.",
+  "whopayswhichpart.i17": "What does the insurer pay at most? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i17.why": "The smaller of 7,500 and 5,500 counts. 5,500 less 250 is 5,250.",
+  "whopayswhichpart.i18": "After how many months without damage has the lower price made up for the gap? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i18.why": "1,000 less 500 is 500.\n95 less 85 is 10.\n500 shared by 10 is 50.",
+  "whopayswhichpart.i19": "How much is left for the driver to pay? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i19.why": "52,000 less 25,000 is 27,000.",
+  "whopayswhichpart.i20": "What does the insurer pay at most? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i20.why": "The smaller of 7,500 and 5,500 counts. 5,500 less 500 is 5,000.",
+  "whopayswhichpart.i21": "After how many months without damage has the lower price made up for the gap? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i21.why": "750 less 250 is 500.\n105 less 80 is 25.\n500 shared by 25 is 20.",
+  "whopayswhichpart.i22": "How much is left for the driver to pay? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i22.why": "38,000 less 25,000 is 13,000.",
+  "whopayswhichpart.i23": "What does the insurer pay at most? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i23.why": "The smaller of 5,250 and 10,500 counts. 5,250 less 250 is 5,000.",
+  "whopayswhichpart.i24": "After how many months without damage has the lower price made up for the gap? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i24.why": "1,000 less 250 is 750.\n130 less 105 is 25.\n750 shared by 25 is 30.",
+  "whopayswhichpart.i25": "How much is left for the driver to pay? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i25.why": "40,000 less 15,000 is 25,000.",
+  "whopayswhichpart.i26": "What does the insurer pay at most? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i26.why": "The smaller of 2,150 and 6,500 counts. 2,150 less 250 is 1,900.",
+  "whopayswhichpart.i27": "After how many months without damage has the lower price made up for the gap? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i27.why": "1,500 less 500 is 1,000.\n135 less 125 is 10.\n1,000 shared by 10 is 100.",
+  "whopayswhichpart.i28": "How much is left for the driver to pay? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i28.why": "115,000 less 50,000 is 65,000.",
+  "whopayswhichpart.i29": "What does the insurer pay at most? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i29.why": "The smaller of 4,500 and 3,500 counts. 3,500 less 1,000 is 2,500.",
+  "whopayswhichpart.i30": "After how many months without damage has the lower price made up for the gap? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i30.why": "1,250 less 250 is 1,000.\n120 less 95 is 25.\n1,000 shared by 25 is 40.",
+  "whopayswhichpart.i31": "How much is left for the driver to pay? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i31.why": "50,000 less 25,000 is 25,000.",
+  "whopayswhichpart.i32": "What does the insurer pay at most? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i32.why": "The smaller of 6,150 and 9,500 counts. 6,150 less 250 is 5,900.",
+  "whopayswhichpart.i33": "After how many months without damage has the lower price made up for the gap? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i33.why": "1,500 less 500 is 1,000.\n160 less 155 is 5.\n1,000 shared by 5 is 200.",
+  "whopayswhichpart.i34": "How much is left for the driver to pay? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i34.why": "32,000 less 10,000 is 22,000.",
+  "whopayswhichpart.i35": "What does the insurer pay at most? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i35.why": "The smaller of 10,500 and 7,000 counts. 7,000 less 500 is 6,500.",
+  "whopayswhichpart.i36": "After how many months without damage has the lower price made up for the gap? Tap one. Then tap the check mark.",
+  "whopayswhichpart.i36.why": "1,500 less 500 is 1,000.\n125 less 105 is 20.\n1,000 shared by 20 is 50.",
+  "whatdoesthepolicysay.i1": "What does the policy pay? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i1.why": "Wear and breakdown are no sudden event from outside.",
+  "whatdoesthepolicysay.i2": "What does “I had what the law asks” leave out? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i2.why": "80,000 less 25,000 is 55,000.",
+  "whatdoesthepolicysay.i3": "What is it for? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i3.why": "It is a part of one’s own policy.",
+  "whatdoesthepolicysay.i4": "How much does the policy pay for this person? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i4.why": "The first number is the limit for one person, in thousands.",
+  "whatdoesthepolicysay.i5": "What is the most that it could bring? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i5.why": "900 less 500 is 400.",
+  "whatdoesthepolicysay.i6": "What is wise? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i6.why": "Injuries and damage often show later. The police or insurer may ask.",
+  "whatdoesthepolicysay.i7": "What comes before all talk of insurance? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i7.why": "People first. Money can wait.",
+  "whatdoesthepolicysay.i8": "What may be a reason? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i8.why": "Place, age, yearly miles and past cover can count. The rules differ by state.",
+  "whatdoesthepolicysay.i9": "Which cover is meant for animals? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i9.why": "Insurers count animals there.",
+  "whatdoesthepolicysay.i10": "What should be checked first? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i10.why": "Often the cover goes with the car. The policy says so.",
+  "whatdoesthepolicysay.i11": "Why does the bank care? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i11.why": "If it is wrecked, the bank would have nothing in hand.",
+  "whatdoesthepolicysay.i12": "What does insurance not do? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i12.why": "It pays money, no more.",
+  "whatdoesthepolicysay.i13": "What could happen that costs far more? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i13.why": "He would have to pay for it himself. Most states fine or stop a driver without cover. Look up the rule of your own state.",
+  "whatdoesthepolicysay.i14": "What is a good step? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i14.why": "The new place, a rule or a mistake may be behind it.",
+  "whatdoesthepolicysay.i15": "What is the risk? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i15.why": "Leaving out a driver can cost the cover.",
+  "whatdoesthepolicysay.i16": "Who pays? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i16.why": "300 is less than 500.",
+  "whatdoesthepolicysay.i17": "Which insurance is the likely one? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i17.why": "Car cover is mostly for the car itself.",
+  "whatdoesthepolicysay.i18": "Which of her own covers can help her? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i18.why": "It steps in for the one who cannot pay.",
+  "whatdoesthepolicysay.i19": "What does B buy for 8 more a month? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i19.why": "100,000 less 25,000 is 75,000.",
+  "whatdoesthepolicysay.i20": "What does that mean? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i20.why": "It is a word about money, not about the engine.",
+  "whatdoesthepolicysay.i21": "On which number does the insurer base the payment? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i21.why": "The worth on the day before the crash. Some policies offer more.",
+  "whatdoesthepolicysay.i22": "What car insurance does she need? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i22.why": "There is nothing of hers to cover. A ride in a friend’s car is a matter of that car’s policy.",
+  "whatdoesthepolicysay.i23": "What did she not think of? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i23.why": "The lower price moves the first part to her.",
+  "whatdoesthepolicysay.i24": "What is careful? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i24.why": "A real insurer can be called back. Tell a grown-up now.",
+  "whatdoesthepolicysay.i25": "What do insurers ask for in truth? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i25.why": "The paint is no part of it.",
+  "whatdoesthepolicysay.i26": "What should the family do before the first trip? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i26.why": "Some policies include learners, some want to be told.",
+  "whatdoesthepolicysay.i27": "What may one weigh before asking for the money? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i27.why": "Some people carry small damage themselves.",
+  "whatdoesthepolicysay.i28": "Which pair is it? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i28.why": "Crash, and most of what is no crash.",
+  "whatdoesthepolicysay.i29": "What helps most? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i29.why": "Some companies count it, some do not. Asking is fair.",
+  "whatdoesthepolicysay.i30": "How much is still not paid after the first policy has paid? Tap one. Then tap the check mark.",
+  "whatdoesthepolicysay.i30.why": "40,000 less 15,000 is 25,000.\nThis cover is meant for that."
+ }
+}

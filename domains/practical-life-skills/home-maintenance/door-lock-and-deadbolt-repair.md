@@ -62,7 +62,7 @@ Stuck? Do the open-door test again.
     - "Opening by a timer that rings when time is up"
     - "Getting out at once from inside, with no key"
   answer: 3
-  explanation: "In smoke nobody can search for a key. A thumbturn on the inside opens with one move. If your door needs a key from inside, tell a grown-up today."
+  explanation: "In smoke nobody can search for a key. A thumbturn on the inside opens with one move. If your door needs a key from inside, tell a grown-up right away."
 
 - question: "If a bolt still sticks after the lock was cleaned, a bolt that no longer meets its hole is a likely cause."
   type: true-false

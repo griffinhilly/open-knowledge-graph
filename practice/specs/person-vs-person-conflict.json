@@ -1,0 +1,889 @@
+{
+ "topic": "person-vs-person-conflict",
+ "learner": "self",
+ "understand": {
+  "what": "person against person: two characters want things that do not go together, and each acts so as to get his or her own",
+  "moves": "such a conflict is a chain of moves; each move can sharpen it, ease it or leave it where it was",
+  "notright": "both can have good reasons; it needs no hate and no fight",
+  "end": "one gets it, each gives up something, somebody finds a way in which both get what they really need, or it stays unsettled",
+  "need": "under what somebody demands lies what he or she needs; the two sisters who quarrel about one orange are an old example from books on bargaining"
+ },
+ "can": {
+  "move": {
+   "claim": "recognize",
+   "does": "says what one move does to the quarrel"
+  },
+  "end": {
+   "claim": "recognize",
+   "does": "names the way in which it ends"
+  },
+  "chain": {
+   "claim": "explain",
+   "does": "finds the move at which a quarrel could have gone another way"
+  },
+  "need": {
+   "claim": "transfer",
+   "does": "finds what lies under the two demands and invents a way out"
+  }
+ },
+ "errors": {
+  "picks-move-u": {
+   "looks": "thinks it gets sharper although nothing is lost by it",
+   "suggests": "loud words sound like more trouble",
+   "next": "is anything different after this move, or only louder?"
+  },
+  "picks-move-d": {
+   "looks": "thinks it gets easier although nobody has come closer",
+   "suggests": "quiet or friendly words sound like peace",
+   "next": "who has given up or offered something?"
+  },
+  "picks-move-r": {
+   "looks": "thinks nothing has moved although something has been given or taken",
+   "suggests": "the words are small, or are the same as before",
+   "next": "compare before and after: what does each of them have now?"
+  },
+  "picks-end-o": {
+   "looks": "thinks one has won although the other got something too",
+   "suggests": "somebody has what he or she wanted",
+   "next": "what does the other one go home with?"
+  },
+  "picks-end-h": {
+   "looks": "sees a compromise where nobody has lost anything, or where one has lost all",
+   "suggests": "both are content or quiet, so it looks like meeting halfway",
+   "next": "what did each ask for at the start, and what is missing now?"
+  },
+  "picks-end-n": {
+   "looks": "sees a new idea where the thing was only divided",
+   "suggests": "dividing is also an idea",
+   "next": "does either of them still miss something?"
+  },
+  "picks-end-u": {
+   "looks": "thinks it is still open although it has been decided",
+   "suggests": "the two do not make up, so it seems open",
+   "next": "is there still something to decide?"
+  }
+ },
+ "jobs": [
+  "counterexample: loud words that change nothing, in game what-does-this-move-do",
+  "find the error: card where-it-turned",
+  "new use: card what-they-really-need"
+ ],
+ "left_out": {
+  "why the wishes clash": "antagonist-introduction",
+  "whether it is person, rule or self": "conflict-types-overview",
+  "violence between people": "left out; no scene needs it"
+ },
+ "sources": [
+  "own passages",
+  "the orange example is well known from books on bargaining (from memory; retold with other things here)"
+ ],
+ "lines": {
+  "move": "two people are at odds. What does the last move do to the quarrel?",
+  "move.u": "more is at stake now, or a way back is shut",
+  "move.d": "one of them takes a step toward the other",
+  "move.r": "both stand where they stood before",
+  "move.w1": "He has made a fact of it.",
+  "move.w2": "The other one has no water now.",
+  "move.w3": "Now a secret is at stake as well.",
+  "move.w4": "It is no longer about the fence alone.",
+  "move.w5": "If it burns, nobody can go.",
+  "move.w6": "Others are drawn in.",
+  "move.w7": "Under the word sorry there is a new insult.",
+  "move.w8": "He pays it back, and more is broken.",
+  "move.w9": "She has split the group.",
+  "move.w10": "A lie has been added to the ladder.",
+  "move.w11": "He gives up a part of it.",
+  "move.w12": "A small deed, and a step toward the other.",
+  "move.w13": "She takes back what hurt.",
+  "move.w14": "Somebody has made a start.",
+  "move.w15": "He shares what he had for himself.",
+  "move.w16": "She is ready to listen.",
+  "move.w17": "He asks the other for advice.",
+  "move.w18": "He tries to make up for it.",
+  "move.w19": "She offers to share it.",
+  "move.w20": "He gives it back and adds something.",
+  "move.w21": "Neither has given way.",
+  "move.w22": "It is loud, and it is the same as always.",
+  "move.w23": "They go round in a circle.",
+  "move.w24": "A new subject, and the fence stands where it stood.",
+  "move.w25": "The same demand, only louder.",
+  "move.w26": "They have only said it again.",
+  "move.w27": "He puts it off, and all remains as it was.",
+  "move.w28": "Nobody has decided anything.",
+  "move.w29": "Chance does not decide it either.",
+  "move.w30": "He has answered and said nothing.",
+  "end": "how does the quarrel end here?",
+  "end.o": "one wish comes true, the other is lost",
+  "end.h": "both get less than they asked for: a compromise",
+  "end.n": "nobody has to give up what matters",
+  "end.u": "the wishes still stand against each other",
+  "end.w1": "There was one seat.",
+  "end.w2": "The field has one owner now.",
+  "end.w3": "The other one stays outside.",
+  "end.w4": "She has it, he does not.",
+  "end.w5": "He keeps his word, and the piano is hers.",
+  "end.w6": "Whatever the cousin says, she does not get it.",
+  "end.w7": "Only one can hold the title.",
+  "end.w8": "One side has got its way.",
+  "end.w9": "Neither gets all.",
+  "end.w10": "Both have moved by ten.",
+  "end.w11": "Each has half of his week.",
+  "end.w12": "For her too few, for him too many.",
+  "end.w13": "Each has half a wall.",
+  "end.w14": "Both have given up two hours.",
+  "end.w15": "Each gets half.",
+  "end.w16": "Each sings half of the evening the other way.",
+  "end.w17": "They never needed it at the same time.",
+  "end.w18": "Each gets the part she needs, and all of it.",
+  "end.w19": "He earns, and she sails.",
+  "end.w20": "She has quiet, and he has more than before.",
+  "end.w21": "He keeps his cherries, and she has her birds.",
+  "end.w22": "The alley is no longer dark.",
+  "end.w23": "She gives up nothing and gets better bread.",
+  "end.w24": "The town crosses, and he has work.",
+  "end.w25": "The next morning will go on with it.",
+  "end.w26": "Nobody has decided.",
+  "end.w27": "Neither goes in, neither goes away.",
+  "end.w28": "Both still want it.",
+  "end.w29": "He agrees with her and keeps it.",
+  "end.w30": "Nobody knows whose it is.",
+  "end.w31": "It will go on another day.",
+  "end.w32": "A tie decides nothing."
+ },
+ "tasks": [
+  {
+   "id": "what-does-this-move-do",
+   "can": "move",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "move",
+    "groups": {
+     "u": "it sharpens the quarrel",
+     "d": "it eases the quarrel",
+     "r": "it leaves the quarrel where it was"
+    },
+    "items": [
+     {
+      "t": "Kai and Ruben both want the front room. While Kai is out, Ruben paints it green.",
+      "g": "u",
+      "e": {
+       "d": "picks-move-d",
+       "r": "picks-move-r"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The two farmers share a well. Today one of them has put a lock on it.",
+      "g": "u",
+      "e": {
+       "d": "picks-move-d",
+       "r": "picks-move-r"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“Then I will tell them who really wrote your song,” says Mei.",
+      "g": "u",
+      "e": {
+       "d": "picks-move-d",
+       "r": "picks-move-r"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "They have quarreled about the fence for years. This morning the old photo of the two of them lies torn in front of the door.",
+      "g": "u",
+      "e": {
+       "d": "picks-move-d",
+       "r": "picks-move-r"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Lars does not answer. He takes the map, the only one, and holds it over the candle.",
+      "g": "u",
+      "e": {
+       "d": "picks-move-d",
+       "r": "picks-move-r"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Until now it was between the two sisters. Now Olga calls their brothers and asks each one whose side he is on.",
+      "g": "u",
+      "e": {
+       "d": "picks-move-d",
+       "r": "picks-move-r"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“Say sorry.” Ben smiles and says, “Sorry that you are so slow.”",
+      "g": "u",
+      "e": {
+       "d": "picks-move-d",
+       "r": "picks-move-r"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The cook has thrown out the potter’s bowls. The potter now tells the guests what is in the soup.",
+      "g": "u",
+      "e": {
+       "d": "picks-move-d",
+       "r": "picks-move-r"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Both want to lead the tour. Vera leaves an hour early with half the group.",
+      "g": "u",
+      "e": {
+       "d": "picks-move-d",
+       "r": "picks-move-r"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Aziz had only asked for his ladder. “What ladder?” says the neighbor. It is leaning behind him.",
+      "g": "u",
+      "e": {
+       "d": "picks-move-d",
+       "r": "picks-move-r"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Kai and Ruben both want the front room. “Take it in the winter,” says Ruben, “you are always cold.”",
+      "g": "d",
+      "e": {
+       "u": "picks-move-u",
+       "r": "picks-move-r"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The two farmers share a well. Today one of them has mended the other’s bucket.",
+      "g": "d",
+      "e": {
+       "u": "picks-move-u",
+       "r": "picks-move-r"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "“I should not have said that about your song,” says Mei.",
+      "g": "d",
+      "e": {
+       "u": "picks-move-u",
+       "r": "picks-move-r"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "They have quarreled about the fence for years. This morning there is a pot of soup on the post.",
+      "g": "d",
+      "e": {
+       "u": "picks-move-u",
+       "r": "picks-move-r"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Lars pushes the only map into the middle of the table, so that both can see it.",
+      "g": "d",
+      "e": {
+       "u": "picks-move-u",
+       "r": "picks-move-r"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Olga wants to sell, her sister does not. “Show me what you would do with it,” says Olga and sits down.",
+      "g": "d",
+      "e": {
+       "u": "picks-move-u",
+       "r": "picks-move-r"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "“You have been at it for longer than I have,” says Ben. “Where would you begin?”",
+      "g": "d",
+      "e": {
+       "u": "picks-move-u",
+       "r": "picks-move-r"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The cook has thrown out the potter’s bowls. In the evening he stands at her door with glue and all the pieces.",
+      "g": "d",
+      "e": {
+       "u": "picks-move-u",
+       "r": "picks-move-r"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Both want to lead the tour. Vera hands over the whistle. “You up to the lake, I from there on.”",
+      "g": "d",
+      "e": {
+       "u": "picks-move-u",
+       "r": "picks-move-r"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Aziz wants his ladder back. The neighbor brings it, two weeks late, with a new rung.",
+      "g": "d",
+      "e": {
+       "u": "picks-move-u",
+       "r": "picks-move-r"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Kai and Ruben both want the front room. “Mine.” “Mine.” The light goes out, and in the morning they begin again.",
+      "g": "r",
+      "e": {
+       "u": "picks-move-u",
+       "d": "picks-move-d"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The two farmers share a well. “It is my well!” shouts the one, as on every market day. “Mine!” shouts the other.",
+      "g": "r",
+      "e": {
+       "u": "picks-move-u",
+       "d": "picks-move-d"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "“You always say that,” says Mei. “Because you always do it.” “You always say that.”",
+      "g": "r",
+      "e": {
+       "u": "picks-move-u",
+       "d": "picks-move-d"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "They have quarreled about the fence for years. Today they quarrel about whether it was nine years or ten.",
+      "g": "r",
+      "e": {
+       "u": "picks-move-u",
+       "d": "picks-move-d"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Lars has the map. “Give it here.” “No.” “Give it here!” “No!”",
+      "g": "r",
+      "e": {
+       "u": "picks-move-u",
+       "d": "picks-move-d"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Olga explains for the third time why she wants to sell. Her sister explains for the third time why she does not.",
+      "g": "r",
+      "e": {
+       "u": "picks-move-u",
+       "d": "picks-move-d"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "“Let us talk about it tomorrow,” says Ben. He has been saying so since Easter.",
+      "g": "r",
+      "e": {
+       "u": "picks-move-u",
+       "d": "picks-move-d"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The cook and the potter ask the innkeeper who is right. The innkeeper has to see to the horses.",
+      "g": "r",
+      "e": {
+       "u": "picks-move-u",
+       "d": "picks-move-d"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Both want to lead the tour. They draw straws. The straws are equally long.",
+      "g": "r",
+      "e": {
+       "u": "picks-move-u",
+       "d": "picks-move-d"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Aziz writes that he wants his ladder. The neighbor writes that he has received the letter.",
+      "g": "r",
+      "e": {
+       "u": "picks-move-u",
+       "d": "picks-move-d"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-is-it-settled",
+   "can": "end",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "end",
+    "groups": {
+     "o": "one gets it, the other does not",
+     "h": "each gives up a part",
+     "n": "a new idea gives both what they need",
+     "u": "it is not settled"
+    },
+    "items": [
+     {
+      "t": "Both wanted the last seat in the boat. Irma sits in it. Paul stands on the shore and waves with his hat.",
+      "g": "o",
+      "e": {
+       "h": "picks-end-h",
+       "n": "picks-end-n",
+       "u": "picks-end-u"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The judge gives the field to the elder brother. The younger one leaves the hall without a word.",
+      "g": "o",
+      "e": {
+       "h": "picks-end-h",
+       "n": "picks-end-n",
+       "u": "picks-end-u"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Two captains, one harbor. The storm lets one ship in before the chain goes up.",
+      "g": "o",
+      "e": {
+       "h": "picks-end-h",
+       "n": "picks-end-n",
+       "u": "picks-end-u"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The race is over by a nose. Dalia gets the horse for which the two had bet; Yann goes home on foot.",
+      "g": "o",
+      "e": {
+       "h": "picks-end-h",
+       "n": "picks-end-n",
+       "u": "picks-end-u"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“Heads,” says Rui. It is tails. He helps his sister to carry the piano into her house.",
+      "g": "o",
+      "e": {
+       "h": "picks-end-h",
+       "n": "picks-end-n",
+       "u": "picks-end-u"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The aunt has decided: the ring goes to Mira. Her cousin says that she never liked it anyway.",
+      "g": "o",
+      "e": {
+       "h": "picks-end-h",
+       "n": "picks-end-n",
+       "u": "picks-end-u"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "After nine hours one of the chess players lays down his king. The title stays in the north.",
+      "g": "o",
+      "e": {
+       "h": "picks-end-h",
+       "n": "picks-end-n",
+       "u": "picks-end-u"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The village votes about the old mill. It will be torn down. Those who wanted to save it take a last picture.",
+      "g": "o",
+      "e": {
+       "h": "picks-end-h",
+       "n": "picks-end-n",
+       "u": "picks-end-u"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Irma wanted the window open, Paul wanted it shut. Now it is open a crack, and she is a little warm, he a little cold.",
+      "g": "h",
+      "e": {
+       "o": "picks-end-o",
+       "n": "picks-end-n",
+       "u": "picks-end-u"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The seller asked for forty, the buyer offered twenty. They shake hands at thirty.",
+      "g": "h",
+      "e": {
+       "o": "picks-end-o",
+       "n": "picks-end-n",
+       "u": "picks-end-u"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "One brother wanted to fish all week, the other to climb all week. They fish until Wednesday and climb until Sunday.",
+      "g": "h",
+      "e": {
+       "o": "picks-end-o",
+       "n": "picks-end-n",
+       "u": "picks-end-u"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Dalia wanted a feast with a hundred guests, Yann a quiet evening. Thirty are coming.",
+      "g": "h",
+      "e": {
+       "o": "picks-end-o",
+       "n": "picks-end-n",
+       "u": "picks-end-u"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Rui wanted the wall blue, his sister wanted it red. They paint it half blue and half red. Both sigh.",
+      "g": "h",
+      "e": {
+       "o": "picks-end-o",
+       "n": "picks-end-n",
+       "u": "picks-end-u"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "She wanted to leave at six, he at ten. They leave at eight. She is bored until then, and he yawns.",
+      "g": "h",
+      "e": {
+       "o": "picks-end-o",
+       "n": "picks-end-n",
+       "u": "picks-end-u"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The two villages wanted the whole forest. The new line runs through the middle.",
+      "g": "h",
+      "e": {
+       "o": "picks-end-o",
+       "n": "picks-end-n",
+       "u": "picks-end-u"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "One singer wanted all the songs fast, the other all of them slow. The evening has seven of these and seven of those.",
+      "g": "h",
+      "e": {
+       "o": "picks-end-o",
+       "n": "picks-end-n",
+       "u": "picks-end-u"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Irma needs the table for sewing. Paul needs it for his puzzle. She sews by day, and he, who cannot sleep, does his puzzle at night.",
+      "g": "n",
+      "e": {
+       "o": "picks-end-o",
+       "h": "picks-end-h",
+       "u": "picks-end-u"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Both sisters want the pumpkin. One wants to carve the shell, the other wants to cook what is inside.",
+      "g": "n",
+      "e": {
+       "o": "picks-end-o",
+       "h": "picks-end-h",
+       "u": "picks-end-u"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "He wants to sell the boat because he needs money. She wants to sail. They take guests out to the island, and she steers.",
+      "g": "n",
+      "e": {
+       "o": "picks-end-o",
+       "h": "picks-end-h",
+       "u": "picks-end-u"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Dalia needs quiet for reading, Yann loves to drum. He finds a cellar where nobody hears him, and there is an echo as well.",
+      "g": "n",
+      "e": {
+       "o": "picks-end-o",
+       "h": "picks-end-h",
+       "u": "picks-end-u"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The gardener chases the birds out of his cherries, the girl would rather watch them. They plant a wild cherry at her window. The birds like it better.",
+      "g": "n",
+      "e": {
+       "o": "picks-end-o",
+       "h": "picks-end-h",
+       "u": "picks-end-u"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Rui will not walk through the dark alley, and his sister will not make the detour. The baker is glad to hang up a lamp.",
+      "g": "n",
+      "e": {
+       "o": "picks-end-o",
+       "h": "picks-end-h",
+       "u": "picks-end-u"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Two cooks want the one oven at noon. One of them finds out that her bread gets better overnight in the cooling oven.",
+      "g": "n",
+      "e": {
+       "o": "picks-end-o",
+       "h": "picks-end-h",
+       "u": "picks-end-u"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The town wants a bridge, the ferryman wants to keep his work. He becomes the man who opens the bridge for the big ships.",
+      "g": "n",
+      "e": {
+       "o": "picks-end-o",
+       "h": "picks-end-h",
+       "u": "picks-end-u"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "“This is not the end of it,” says Irma. Paul locks the shed. Both have a hand on the shovel.",
+      "g": "u",
+      "e": {
+       "o": "picks-end-o",
+       "h": "picks-end-h",
+       "n": "picks-end-n"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The judge has died. The papers about the field go back to the bottom of the pile.",
+      "g": "u",
+      "e": {
+       "o": "picks-end-o",
+       "h": "picks-end-h",
+       "n": "picks-end-n"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Two captains, one harbor. They have dropped their anchors side by side and watch each other through telescopes.",
+      "g": "u",
+      "e": {
+       "o": "picks-end-o",
+       "h": "picks-end-h",
+       "n": "picks-end-n"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "They have stopped talking about the horse. Each of them has a halter in the hall, ready to hand.",
+      "g": "u",
+      "e": {
+       "o": "picks-end-o",
+       "h": "picks-end-h",
+       "n": "picks-end-n"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "“You are right,” says Rui. “So give me the piano,” says his sister. “No,” says Rui.",
+      "g": "u",
+      "e": {
+       "o": "picks-end-o",
+       "h": "picks-end-h",
+       "n": "picks-end-n"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The letter with the aunt’s decision has been lost at sea. Mira and her cousin both dream of the ring.",
+      "g": "u",
+      "e": {
+       "o": "picks-end-o",
+       "h": "picks-end-h",
+       "n": "picks-end-n"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "The game breaks off at midnight. The board stays under a cloth, and nobody may touch it.",
+      "g": "u",
+      "e": {
+       "o": "picks-end-o",
+       "h": "picks-end-h",
+       "n": "picks-end-n"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "The vote ends seven to seven. The mill stands, and the shovels lie ready beside it.",
+      "g": "u",
+      "e": {
+       "o": "picks-end-o",
+       "h": "picks-end-h",
+       "n": "picks-end-n"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-it-turned",
+   "can": "chain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "1 Ida lends Per her tent.\n2 Per brings it back wet.\n3 Ida says nothing and puts it away.\n4 Weeks later it smells of mold.\n5 “You ruin everything,” says Ida.\n6 Per says that it was an old tent anyway.",
+      "c": "“It began at step 5, for there was no quarrel before.”",
+      "x": "at step 3 she could still have said it easily"
+     },
+     {
+      "q": "1 Two friends run a food stall.\n2 One of them changes the soup without asking.\n3 The guests like it.\n4 The other one changes the prices without asking.\n5 They count the money in silence.\n6 One of them takes down the sign with both names.",
+      "c": "“The one who changed the soup is to blame for all of it.”",
+      "x": "step 4 is an answer to step 2, but he could have asked"
+     },
+     {
+      "q": "1 Grandfather tells the story of the bear.\n2 His grandson writes it down and wins a prize.\n3 He forgets to name his grandfather.\n4 Grandfather reads it in the paper.\n5 He stops telling stories.\n6 The grandson asks what is wrong. “Nothing.”",
+      "c": "“There is no conflict, for nobody shouts.”",
+      "x": "step 6 is a door that stays shut"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a quarrel in six steps:\n{q}",
+   "ask": "write behind each step: sharpens, eases, or leaves it as it was | what does each of the two want? it need not be said anywhere | at which step could it most easily have gone another way? one view: {x} | write that step again, in two sentences | what is wrong with this claim? {c}",
+   "watch": [
+    {
+     "see": "you look for the guilty one",
+     "means": "a chain has more than one link",
+     "next": "write for each step what the other person saw of it"
+    },
+    {
+     "see": "your new step solves everything at once",
+     "means": "then the story is over",
+     "next": "let it get a little easier, no more"
+    },
+    {
+     "see": "you find another step than the one named",
+     "means": "there can be more than one",
+     "next": "give your reason: what was not yet broken there?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-they-really-need",
+   "can": "need",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "the lighthouse keeper wants the lamp lit all night",
+      "b": "the star watcher on the same island wants it dark"
+     },
+     {
+      "a": "the baker wants the street shut to cars",
+      "b": "the furniture maker wants to drive up to her door"
+     },
+     {
+      "a": "one brother wants to keep the piano that nobody plays",
+      "b": "the other needs the room for his workbench"
+     },
+     {
+      "a": "the older girl wants the story to end sadly",
+      "b": "the younger one wants it to end well"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "one side: {a} | the other side: {b}",
+   "ask": "write under each demand why this person makes it; that is the need | write three ends: one side gets it; both give up a part; a new idea serves both needs | write the last one as a scene of ten lines | who has the idea? it may be one of the two or a third person | is there anything that still hurts? put it in; a good end need not be sweet",
+   "watch": [
+    {
+     "see": "your new idea is a split down the middle",
+     "means": "that is a compromise",
+     "next": "ask what each one would still miss"
+    },
+    {
+     "see": "your idea works because of a miracle",
+     "means": "then the people have done nothing",
+     "next": "let it grow out of something that was in the scene from the start"
+    },
+    {
+     "see": "you find no idea for both",
+     "means": "sometimes there is none",
+     "next": "then write the best compromise, and say what it costs each of them"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

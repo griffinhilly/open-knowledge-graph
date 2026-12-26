@@ -1,0 +1,195 @@
+{
+ "title": "Scripts and stage directions",
+ "intro": "You are learning to read and write the short signs of a prompt book, and to judge stage directions.",
+ "errors": {
+  "house-side": {
+   "means": "You may have read the sides from the seats. Right is the actor’s right when facing the audience.",
+   "next": "Picture yourself on the stage facing the seats. The letter stays as it is."
+  },
+  "up-for-down": {
+   "means": "You may have mixed up the two first letters, U and D.",
+   "next": "U is up, at the back. D is down, near the audience."
+  },
+  "wrong-sign": {
+   "means": "X can look like crossing out, and ENT and EX are both short.",
+   "next": "Look at the key: X is a walk across the stage, ENT is enter, EX is exit."
+  },
+  "half-for-edge": {
+   "means": "A letter may have been added or dropped.",
+   "next": "Read the letters one by one. C alone is the center."
+  },
+  "note-as-n": {
+   "means": "The direction is short and plain, so you may have taken it to matter.",
+   "next": "Cover the brackets. Does the line change?"
+  },
+  "note-as-d": {
+   "means": "It is correct and can be played, so it can seem to repeat the words.",
+   "next": "Cover the brackets. Is anything missing?"
+  },
+  "note-as-u": {
+   "means": "It tells something important, so it can seem that nobody could show it.",
+   "next": "Ask what a camera would film."
+  }
+ },
+ "tasks": {
+  "read-the-margin": {
+   "title": "Read the margin",
+   "about": "This checks that you can read and write the short signs for moves."
+  },
+  "needed-double-or-unplayable": {
+   "title": "Needed or not?",
+   "about": "This checks that you can tell a useful direction from a repeat and from one nobody can play."
+  },
+  "a-page-of-the-prompt-book": {
+   "title": "A prompt book page",
+   "materials": "two sheets of paper, a pencil",
+   "setup": "Three lines:\n{l}",
+   "say": "Write the lines on the right sheet with much room.\nOn the left, draw the stage from above, with the seats at the bottom.\nThink of three moves. Put a number into the line at the exact word.\nPut the same number beside a short note and on an arrow in the plan.\nOne way:\n{m}\nWrite a key: which signs do you use?\nCover the lines. Could somebody play the moves from your notes alone?",
+   "watch": [
+    {
+     "see": "If the number stands at the word where the move begins.",
+     "means": "Then it can be repeated each evening.",
+     "next": "Check whether one of the moves begins too early."
+    },
+    {
+     "see": "If you put right and left as you see them on the paper.",
+     "means": "With the seats at the bottom, stage right is on the left of the sheet.",
+     "next": "Write R and L at the edge of the plan before you begin."
+    },
+    {
+     "see": "If your note says why, not what.",
+     "means": "A book like this keeps what is done.",
+     "next": "Cross out the feeling and leave the move."
+    },
+    {
+     "see": "If somebody could not read a sign.",
+     "means": "That is what the key is for.",
+     "next": "Add it to the key or write the word out."
+    }
+   ],
+   "safety": "Work on paper. Whoever tries the moves out walks on a clear floor.",
+   "values": {
+    "“Who left the window open?” / “The cat.” / “We have no cat.”": "“Who left the window open?”\n“The cat.”\n“We have no cat.”",
+    "1 PIA X UL to the window, on “window”; 2 RAJ sits C, on “cat”; 3 PIA turns, looks at RAJ, after “no cat”": "1. PIA X UL to the window, on “window.”\n2. RAJ sits C, on “cat.”\n3. PIA turns and looks at RAJ, after “no cat.”",
+    "“Is this seat taken?” / “By my umbrella.” / “Then I will hold it.”": "“Is this seat taken?”\n“By my umbrella.”\n“Then I will hold it.”",
+    "1 WES X DR to the bench, before the line; 2 YARA puts the umbrella on the bench, on “umbrella”; 3 WES takes it up and sits": "1. WES X DR to the bench, before the line.\n2. YARA puts the umbrella on the bench, on “umbrella.”\n3. WES picks it up and sits.",
+    "“They are coming!” / “Under the table!” / “There is no table.”": "“They are coming!”\n“Under the table!”\n“There is no table.”",
+    "1 MIA enters UR, on “coming”; 2 OTTO X C, on “table”; 3 both stop and look at the empty floor": "1. MIA ENT UR, on “coming.”\n2. OTTO X C, on “table.”\n3. Both stop and look at the empty floor."
+   }
+  },
+  "mend-an-overloaded-page": {
+   "title": "Mend the page",
+   "materials": "paper and two pencils of different colors",
+   "setup": "A page with too many notes:\n{t}",
+   "say": "Strike out what the words say already.\nStrike out what nobody can see or hear.\nIs something important among the struck-out things? Turn it into something one can see.\nOne way:\n{v}\nRead both versions aloud.\nWhat did the first one take away from the actors?",
+   "watch": [
+    {
+     "see": "If you turned a feeling into an act.",
+     "means": "Now the audience can find the feeling by itself.",
+     "next": "Ask whether another act would tell another story."
+    },
+    {
+     "see": "If you struck out all of it, and now the line can be misread.",
+     "means": "One short note is allowed.",
+     "next": "Put back the one that changes the line."
+    },
+    {
+     "see": "If your act is as long as the old note.",
+     "means": "An act, too, can be too much.",
+     "next": "Cut it to six words."
+    }
+   ],
+   "safety": "The scenes are invented. Other endings and other acts are just as good.",
+   "values": {
+    "MIA: (loudly, happily, with sparkling eyes) “We won!” OTTO: (glad, but also a bit envious, since he always lost) “Great.”": "MIA: (loudly, happily, with sparkling eyes) “We won!”\nOTTO: (glad, but also a bit envious, since he always lost) “Great.”",
+    "MIA: “We won!” OTTO: (turning over his own card) “Great.”": "MIA: “We won!”\nOTTO: (turning over his own card) “Great.”",
+    "VITO: (suspicious, since childhood) “Who are you?” UMA: (mysterious, like a cat in the night) “A friend.”": "VITO: (suspicious, since childhood) “Who are you?”\nUMA: (mysterious, like a cat in the night) “A friend.”",
+    "VITO: “Who are you?” UMA: (keeping her glove on as she shakes his hand) “A friend.”": "VITO: “Who are you?”\nUMA: (keeping her glove on as she shakes his hand) “A friend.”",
+    "(We hear that it is a stormy night and that the family used to be rich.) PIA: (cold) “Shut the window.”": "(We hear that it is a stormy night and that the family used to be rich.)\nPIA: (cold) “Shut the window.”",
+    "(Wind. On the wall, pale squares where pictures hung.) PIA: “Shut the window.”": "(Wind. On the wall, pale squares where pictures hung.)\nPIA: “Shut the window.”"
+   }
+  }
+ },
+ "lines": {
+  "margin.i1": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nWhat does it say? Tap one. Then tap the check mark.",
+  "margin.i1.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i2": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nWhat does it say? Tap one. Then tap the check mark.",
+  "margin.i2.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i3": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nWhat does it say? Tap one. Then tap the check mark.",
+  "margin.i3.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i4": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nWhat does it say? Tap one. Then tap the check mark.",
+  "margin.i4.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it. R or L alone means halfway back, at that side.",
+  "margin.i5": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nWhat does it say? Tap one. Then tap the check mark.",
+  "margin.i5.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i6": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nWhat does it say? Tap one. Then tap the check mark.",
+  "margin.i6.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it. R or L alone means halfway back, at that side.",
+  "margin.i7": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nWhat does it say? Tap one. Then tap the check mark.",
+  "margin.i7.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i8": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nWhat does it say? Tap one. Then tap the check mark.",
+  "margin.i8.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i9": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nWhat does it say? Tap one. Then tap the check mark.",
+  "margin.i9.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i10": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nWhat does it say? Tap one. Then tap the check mark.",
+  "margin.i10.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i11": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nWhat does it say? Tap one. Then tap the check mark.",
+  "margin.i11.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i12": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nWhat does it say? Tap one. Then tap the check mark.",
+  "margin.i12.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it. R or L alone means halfway back, at that side.",
+  "margin.i13": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nWhat does it say? Tap one. Then tap the check mark.",
+  "margin.i13.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it. R or L alone means halfway back, at that side.",
+  "margin.i14": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nWhat does it say? Tap one. Then tap the check mark.",
+  "margin.i14.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i15": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nWhat does it say? Tap one. Then tap the check mark.",
+  "margin.i15.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i16": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nWhat does it say? Tap one. Then tap the check mark.",
+  "margin.i16.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i17": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nWhat does it say? Tap one. Then tap the check mark.",
+  "margin.i17.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i18": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nWhat does it say? Tap one. Then tap the check mark.",
+  "margin.i18.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it. R or L alone means halfway back, at that side.",
+  "margin.i19": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nWhat does it say? Tap one. Then tap the check mark.",
+  "margin.i19.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it. R or L alone means halfway back, at that side.",
+  "margin.i20": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nWhat does it say? Tap one. Then tap the check mark.",
+  "margin.i20.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i21": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nWhat does it say? Tap one. Then tap the check mark.",
+  "margin.i21.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i22": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nHow is this move written? Tap one. Then tap the check mark.",
+  "margin.i22.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i23": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nHow is this move written? Tap one. Then tap the check mark.",
+  "margin.i23.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i24": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nHow is this move written? Tap one. Then tap the check mark.",
+  "margin.i24.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i25": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nHow is this move written? Tap one. Then tap the check mark.",
+  "margin.i25.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it. R or L alone means halfway back, at that side.",
+  "margin.i26": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nHow is this move written? Tap one. Then tap the check mark.",
+  "margin.i26.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i27": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nHow is this move written? Tap one. Then tap the check mark.",
+  "margin.i27.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it. R or L alone means halfway back, at that side.",
+  "margin.i28": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nHow is this move written? Tap one. Then tap the check mark.",
+  "margin.i28.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i29": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nHow is this move written? Tap one. Then tap the check mark.",
+  "margin.i29.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i30": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nHow is this move written? Tap one. Then tap the check mark.",
+  "margin.i30.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i31": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nHow is this move written? Tap one. Then tap the check mark.",
+  "margin.i31.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i32": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nHow is this move written? Tap one. Then tap the check mark.",
+  "margin.i32.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i33": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nHow is this move written? Tap one. Then tap the check mark.",
+  "margin.i33.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i34": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nHow is this move written? Tap one. Then tap the check mark.",
+  "margin.i34.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i35": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nHow is this move written? Tap one. Then tap the check mark.",
+  "margin.i35.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i36": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nHow is this move written? Tap one. Then tap the check mark.",
+  "margin.i36.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i37": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nHow is this move written? Tap one. Then tap the check mark.",
+  "margin.i37.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "margin.i38": "A stage manager writes moves in the margin.\nKey: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. R or L alone = halfway back, at that side.\nHow is this move written? Tap one. Then tap the check mark.",
+  "margin.i38.why": "Key: X = cross, ENT = enter, EX = exit. U = up, D = down, R = right, C = center, L = left. Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "note": "Here is a line with a direction in brackets. What about the direction? Tap one. Then tap the check mark.",
+  "note.n": "Without it you would play the line differently or miss something.",
+  "note.d": "With or without it, the line is played the same way.",
+  "note.u": "It tells a thought, the past or a feeling with no act. The audience never gets it."
+ }
+}

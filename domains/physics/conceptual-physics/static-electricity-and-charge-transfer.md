@@ -20,25 +20,39 @@ status: validated
 # Static Electricity and Charge Transfer
 
 ## Core Idea
-Static electricity occurs when electric charge builds up on an object rather than flowing as a current. Charge can be transferred between objects through three methods: friction (rubbing), conduction (direct contact), and induction (nearby charge causing separation without contact). Conductors allow charge to spread freely, while insulators keep charge localized. Grounding connects a charged object to Earth, neutralizing the charge.
+Static electricity is charge that has gathered on a thing and stays there for a while. A thing can become charged by rubbing (friction) or by touching a charged thing (conduction). It can also happen when a charged thing only comes near (induction). A wire to the Earth lets extra charge run off, which is called grounding. On metal charge spreads at once, while on plastic it stays where it is.
 
 ## How It's Best Learned
-Charge a balloon by rubbing it on fabric (friction), then touch it to an electroscope (conduction) and observe the leaves spread. Bring a charged rod near a neutral electroscope without touching (induction) and watch the leaves respond. Discuss how lightning rods use grounding to protect buildings.
+Work alone or with any partner.
+
+1. Hang a pea of kitchen foil on a dry thread. Rub a plastic comb on wool.
+2. Bring the comb near. The ball is pulled, though nobody charged it.
+3. Let them touch. On a dry day it often leaps away.
+4. Touch the ball with a finger and try again. It is pulled once more.
+5. Draw each step with plus and minus signs.
+6. If you get stuck, ask: was it rubbed, touched, only near, or joined to the Earth?
+
+Stay away from gas, fuel and spray cans. Use nothing with a plug, and keep the foil away from small children.
 
 ## Common Misconceptions
-- Static electricity only happens in dry weather. (Humidity reduces static buildup because moist air is slightly conductive, but static electricity can occur in any conditions.)
-- Charge transfer requires rubbing. (Rubbing is just one method. Charge also transfers through direct contact (conduction) and through the influence of nearby charges (induction).)
-- Grounding destroys charge. (Grounding transfers excess charge to or from the Earth, which is so large that the charge becomes negligible. The charge still exists, just spread out over an enormous area.)
-- Insulators cannot be charged. (Insulators can hold charge very well — in fact, they keep charge localized on their surface, which is why rubbing an insulator can build up strong static charges.)
+- “Only rubbing can charge a thing.” Touching and even nearness can do it.
+- “Grounding destroys charge.” The charge spreads over the Earth.
+- “Plastic cannot be charged.” It holds charge best, since it cannot run off.
+- “After a touch both always have equally much.” Only equal metal balls do. From plastic only the charge at the touched spot goes over.
+- “A lightning rod keeps lightning away.” It leads it past the rooms into the soil.
 
 ## Questions
 
 ```yaml
-- question: "How does charging by induction differ from charging by conduction?"
+- question: "A minus rod comes near a metal ball without touching it. A wire to the ground is joined to the ball and cut again; then the rod is taken away. What is the ball now?"
   type: multiple-choice
-  options: ["Induction requires rubbing; conduction does not", "Induction requires direct contact; conduction does not", "Induction separates charges without contact; conduction transfers charge through contact", "There is no difference"]
+  options:
+    - "neutral"
+    - "minus like the rod"
+    - "plus"
+    - "minus on one side only"
   answer: 2
-  explanation: "In conduction, charge transfers through direct touching. In induction, a nearby charged object causes charge separation in a neutral object without ever touching it."
+  explanation: "The rod has driven electrons down the wire, and when the wire is cut they cannot come back. So the ball lacks some and is plus. The rod itself has lost nothing."
 
 - question: "A lightning rod protects a building by providing a path for charge to flow safely into the ground."
   type: true-false
@@ -52,12 +66,24 @@ Charge a balloon by rubbing it on fabric (friction), then touch it to an electro
 ```
 
 ## Explainer
-You have probably experienced static electricity: a shock from a doorknob, a balloon sticking to a wall, or your hair standing up after pulling off a sweater. These are all examples of **static charge** — electric charge that builds up on an object and stays in place rather than flowing continuously like current in a circuit.
+In winter you touch a doorknob and get a small shock. Where did you get the charge?
 
-Charge transfer happens through three mechanisms. **Friction** (also called triboelectric charging) occurs when two materials rub together and electrons transfer from one surface to the other. When you rub a balloon on your hair, electrons move from the hair to the balloon. The balloon becomes negatively charged, and your hair becomes positively charged. Different material combinations transfer electrons in different directions — scientists have mapped out a "triboelectric series" that predicts which way electrons will go.
+Your sole and the carpet meet and part with each step. Electrons pass from one to the other. Which way they go depends on the two materials. This is charging by friction. Charge that gathers like this and stays a while is static electricity.
 
-**Conduction** is charge transfer through direct contact. When a charged object touches a neutral conductor, charge flows between them until they share the charge equally. Touch a negatively charged balloon to a neutral metal sphere and some excess electrons will flow to the sphere. Both objects end up with the same type of charge.
+Touching works too. Put a charged metal ball against a neutral one, and part of the charge goes over. Both end with the same sign. This is conduction.
 
-**Induction** is the most subtle method. A charged object brought near (but not touching) a neutral conductor causes the conductor's internal charges to rearrange. If the charged object is negative, electrons in the conductor are repelled to the far side, leaving the near side positive. If the conductor is then **grounded** (connected to Earth) while the charged object is still nearby, the repelled electrons drain away. When you remove the ground connection and then the charged object, the conductor is left with a net positive charge — without the charged object ever touching it.
+Here is an example. Ball A has 100 extra electrons, and an equal ball B has 50. They touch. There are 150 in all, so each ends with 75. That means 25 have crossed.
 
-**Grounding** is a critical safety concept. Earth is an enormous reservoir of charge — so large that any charge added to or removed from it has negligible effect. Connecting a charged object to Earth through a conductor allows the excess charge to flow away, neutralizing the object. This is the principle behind **lightning rods**: a pointed metal rod connected to the ground provides an easy path for lightning's massive charge transfer to flow safely into Earth rather than through the building. Anti-static wristbands used by electronics technicians work on the same principle, preventing static discharge from damaging sensitive components.
+Nearness alone can act. Hold a minus rod near a metal ball. It pushes electrons to the far side, and the near side becomes plus. This is induction. Nothing has passed over. Take the rod away, and all is as before.
+
+That changes if the electrons can leave. Join the ball to the ground while the rod is near. Cut the wire, and then take the rod away. The ball stays plus, the opposite sign to the rod.
+
+Joining a thing to the Earth is grounding. The Earth is so large that the extra charge gets lost in it. It is not destroyed.
+
+Back to the doorknob. Your charged hand comes near, the charges in the metal shift, and a spark jumps.
+
+On metal, charge spreads at once. On plastic it stays where it is, so it touches off only from that spot.
+
+Dry air gives more shocks, because damp air lets charge leak off.
+
+Sparks can light fuel vapor. At a gas station the engine stays off, and nobody slides back into the car while fuel flows. In a thunderstorm, go indoors, since lightning is a giant spark.

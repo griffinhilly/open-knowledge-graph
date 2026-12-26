@@ -1,0 +1,952 @@
+{
+ "topic": "economic-production-distribution",
+ "learner": "self",
+ "understand": {
+  "chain": "goods pass through stages in many places: material, parts, assembly, transport, design, sale; together a commodity chain (also: value chain)",
+  "value": "value added = what a stage gets for the thing minus what it paid for it; the stages keep very unequal parts of the price",
+  "why": "a plant stands where it stands for reasons: near the material, near the buyers, near others in the same trade, or where wages are lower; often several at once",
+  "cluster": "firms of one trade gather because they share skilled people, suppliers and know-how: agglomeration; it feeds itself, until crowding and high rents push some away",
+  "move": "distribution is part of the story: ports, roads and cold storage decide who can sell far away",
+  "views": "defenders of worldwide production point to jobs, incomes and cheaper goods; critics point to low pay, danger and dirt that stay with the poorer places; both can name facts"
+ },
+ "can": {
+  "why-there": {
+   "claim": "recognize",
+   "does": "names the reason that holds a plant in its place"
+  },
+  "value": {
+   "claim": "transfer",
+   "does": "works out who keeps what part of a price, and what follows"
+  },
+  "trace": {
+   "claim": "produce",
+   "does": "traces one thing from material to buyer"
+  },
+  "weigh": {
+   "claim": "explain",
+   "does": "weighs what a new plant brings to a place and what it costs"
+  }
+ },
+ "errors": {
+  "material-for-market": {
+   "looks": "mixes up nearness to the material and nearness to the buyers",
+   "suggests": "may not ask which journey is saved",
+   "next": "ask: what would be heavy, costly or spoiled on the longer way?"
+  },
+  "overlooks-the-neighbors": {
+   "looks": "overlooks that firms gather around each other",
+   "suggests": "may look only at the land",
+   "next": "ask: what do the other firms next door offer?"
+  },
+  "overlooks-the-wages": {
+   "looks": "overlooks the cost of work",
+   "suggests": "may take each place for equally dear",
+   "next": "ask: how much of the cost is people's working time?"
+  },
+  "all-is-cheap-labor": {
+   "looks": "takes low pay for the reason",
+   "suggests": "low pay is one reason among several",
+   "next": "ask: does the text speak of pay at all?"
+  },
+  "price-for-value": {
+   "looks": "takes the price at a stage for the value added there",
+   "suggests": "the price includes what earlier stages did",
+   "next": "subtract what the stage paid for the thing"
+  },
+  "wrong-stage": {
+   "looks": "reads another line of the list",
+   "suggests": "may have been too quick",
+   "next": "go through the stages one at a time"
+  },
+  "one-cause-only": {
+   "looks": "makes one cause the whole story",
+   "suggests": "several reasons often work together",
+   "next": "ask: what else would have to be true?"
+  },
+  "goes-beyond-the-text": {
+   "looks": "says more than the text gives",
+   "suggests": "it may be true, but the text does not show it",
+   "next": "point to the words that say it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-holds-it-there",
+   "can": "why-there",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "why",
+    "groups": {
+     "m": "near the material",
+     "b": "near the buyers",
+     "c": "near others in the same trade (agglomeration)",
+     "w": "where pay is lower"
+    },
+    "items": [
+     {
+      "t": "Ten tons of beets give little more than one ton of sugar. The mill stands among the fields.",
+      "g": "m",
+      "w": "r1",
+      "e": {
+       "b": "material-for-market",
+       "c": "one-cause-only",
+       "w": "all-is-cheap-labor"
+      }
+     },
+     {
+      "t": "Fresh milk spoils in hours, cheese keeps for months. The dairy is up in the valley with the cows.",
+      "g": "m",
+      "w": "r2",
+      "e": {
+       "b": "material-for-market",
+       "c": "one-cause-only",
+       "w": "all-is-cheap-labor"
+      }
+     },
+     {
+      "t": "The sawmill lies at the edge of the forest. Boards take up less room on a truck than trunks.",
+      "g": "m",
+      "w": "r3",
+      "e": {
+       "b": "material-for-market",
+       "c": "one-cause-only",
+       "w": "all-is-cheap-labor"
+      }
+     },
+     {
+      "t": "Most of the rock is thrown away, so the copper is separated next to the pit.",
+      "g": "m",
+      "w": "r4",
+      "e": {
+       "b": "material-for-market",
+       "c": "one-cause-only",
+       "w": "all-is-cheap-labor"
+      }
+     },
+     {
+      "t": "Fish is canned at the harbor within a day of the catch.",
+      "g": "m",
+      "w": "r5",
+      "e": {
+       "b": "material-for-market",
+       "c": "one-cause-only",
+       "w": "all-is-cheap-labor"
+      }
+     },
+     {
+      "t": "The brick works sits on top of its own clay.",
+      "g": "m",
+      "w": "r6",
+      "e": {
+       "b": "material-for-market",
+       "c": "one-cause-only",
+       "w": "all-is-cheap-labor"
+      }
+     },
+     {
+      "t": "A salt lake dries in the sun; the packing shed is on its shore.",
+      "g": "m",
+      "w": "r7",
+      "e": {
+       "b": "material-for-market",
+       "c": "one-cause-only",
+       "w": "all-is-cheap-labor"
+      }
+     },
+     {
+      "t": "The paper mill was built on the river that also brings the logs.",
+      "g": "m",
+      "w": "r8",
+      "e": {
+       "b": "material-for-market",
+       "c": "one-cause-only",
+       "w": "all-is-cheap-labor"
+      }
+     },
+     {
+      "t": "A press crushes the olives on the day of the harvest, in the same village.",
+      "g": "m",
+      "w": "r9",
+      "e": {
+       "b": "material-for-market",
+       "c": "one-cause-only",
+       "w": "all-is-cheap-labor"
+      }
+     },
+     {
+      "t": "Bread should be warm at breakfast. Each part of town has its own bakery.",
+      "g": "b",
+      "w": "r10",
+      "e": {
+       "m": "material-for-market",
+       "c": "one-cause-only",
+       "w": "all-is-cheap-labor"
+      }
+     },
+     {
+      "t": "A soda firm ships the syrup and adds the water in each large city.",
+      "g": "b",
+      "w": "r11",
+      "e": {
+       "m": "material-for-market",
+       "c": "one-cause-only",
+       "w": "all-is-cheap-labor"
+      }
+     },
+     {
+      "t": "Ready-mixed concrete hardens in about ninety minutes, so every town has a mixing plant.",
+      "g": "b",
+      "w": "r12",
+      "e": {
+       "m": "material-for-market",
+       "c": "one-cause-only",
+       "w": "all-is-cheap-labor"
+      }
+     },
+     {
+      "t": "Printers of the morning paper work inside the city, not beside the pulp mill.",
+      "g": "b",
+      "w": "r13",
+      "e": {
+       "m": "material-for-market",
+       "c": "one-cause-only",
+       "w": "all-is-cheap-labor"
+      }
+     },
+     {
+      "t": "Empty plastic bottles are mostly air. They are blown next to the plant that fills them.",
+      "g": "b",
+      "w": "r14",
+      "e": {
+       "m": "material-for-market",
+       "c": "one-cause-only",
+       "w": "all-is-cheap-labor"
+      }
+     },
+     {
+      "t": "The tailor moved into the station hall, because the travelers are there.",
+      "g": "b",
+      "w": "r15",
+      "e": {
+       "m": "material-for-market",
+       "c": "one-cause-only",
+       "w": "all-is-cheap-labor"
+      }
+     },
+     {
+      "t": "Large sofas fill a truck quickly. The workshop is an hour from the capital, where most are sold.",
+      "g": "b",
+      "w": "r16",
+      "e": {
+       "m": "material-for-market",
+       "c": "one-cause-only",
+       "w": "all-is-cheap-labor"
+      }
+     },
+     {
+      "t": "A car maker opened a plant abroad, in the country where it now sells the most cars.",
+      "g": "b",
+      "w": "r17",
+      "e": {
+       "m": "material-for-market",
+       "c": "one-cause-only",
+       "w": "all-is-cheap-labor"
+      }
+     },
+     {
+      "t": "Ice cream is made in the seaside town itself, and only in summer.",
+      "g": "b",
+      "w": "r18",
+      "e": {
+       "m": "material-for-market",
+       "c": "one-cause-only",
+       "w": "all-is-cheap-labor"
+      }
+     },
+     {
+      "t": "When a designer quits, she finds a new post across the street. So designers move here, and studios follow.",
+      "g": "c",
+      "w": "r19",
+      "e": {
+       "m": "overlooks-the-neighbors",
+       "b": "overlooks-the-neighbors",
+       "w": "all-is-cheap-labor"
+      }
+     },
+     {
+      "t": "In this valley forty shops make watch parts. A new watch firm finds every screw within ten miles.",
+      "g": "c",
+      "w": "r20",
+      "e": {
+       "m": "overlooks-the-neighbors",
+       "b": "overlooks-the-neighbors",
+       "w": "all-is-cheap-labor"
+      }
+     },
+     {
+      "t": "Software people meet at lunch and hear what works. New firms want to be at that table.",
+      "g": "c",
+      "w": "r21",
+      "e": {
+       "m": "overlooks-the-neighbors",
+       "b": "overlooks-the-neighbors",
+       "w": "all-is-cheap-labor"
+      }
+     },
+     {
+      "t": "Rents are the highest in the country, and still each young film company wants an office on this street.",
+      "g": "c",
+      "w": "r22",
+      "e": {
+       "m": "overlooks-the-neighbors",
+       "b": "overlooks-the-neighbors",
+       "w": "all-is-cheap-labor"
+      }
+     },
+     {
+      "t": "The town's school teaches glassblowing, since thirty workshops here need it. That brings the thirty-first.",
+      "g": "c",
+      "w": "r23",
+      "e": {
+       "m": "overlooks-the-neighbors",
+       "b": "overlooks-the-neighbors",
+       "w": "all-is-cheap-labor"
+      }
+     },
+     {
+      "t": "One repair firm serves all sixty tile makers in the town. A lone tile maker elsewhere would wait for days.",
+      "g": "c",
+      "w": "r24",
+      "e": {
+       "m": "overlooks-the-neighbors",
+       "b": "overlooks-the-neighbors",
+       "w": "all-is-cheap-labor"
+      }
+     },
+     {
+      "t": "Banks followed banks to this square: partners, lawyers and rivals can be reached on foot.",
+      "g": "c",
+      "w": "r25",
+      "e": {
+       "m": "overlooks-the-neighbors",
+       "b": "overlooks-the-neighbors",
+       "w": "all-is-cheap-labor"
+      }
+     },
+     {
+      "t": "Jewelers stand door to door in one lane. The gem cutters and polishers have settled there too.",
+      "g": "c",
+      "w": "r26",
+      "e": {
+       "m": "overlooks-the-neighbors",
+       "b": "overlooks-the-neighbors",
+       "w": "all-is-cheap-labor"
+      }
+     },
+     {
+      "t": "Sewing a shirt takes much time and few machines. The brand left for a country where an hour of work costs less.",
+      "g": "w",
+      "w": "r27",
+      "e": {
+       "m": "overlooks-the-wages",
+       "b": "overlooks-the-wages",
+       "c": "overlooks-the-wages"
+      }
+     },
+     {
+      "t": "A call center can be anywhere with a phone line. It opened where salaries are half as high.",
+      "g": "w",
+      "w": "r28",
+      "e": {
+       "m": "overlooks-the-wages",
+       "b": "overlooks-the-wages",
+       "c": "overlooks-the-wages"
+      }
+     },
+     {
+      "t": "Toys are painted by hand. The firm compared hourly wages in five countries and chose the lowest.",
+      "g": "w",
+      "w": "r29",
+      "e": {
+       "m": "overlooks-the-wages",
+       "b": "overlooks-the-wages",
+       "c": "overlooks-the-wages"
+      }
+     },
+     {
+      "t": "Shrimp caught in the north are peeled by hand far to the south, and shipped back.",
+      "g": "w",
+      "w": "r30",
+      "e": {
+       "m": "overlooks-the-wages",
+       "b": "overlooks-the-wages",
+       "c": "overlooks-the-wages"
+      }
+     },
+     {
+      "t": "When wages rose in the port city, the shoe plants moved inland, where workers earn less.",
+      "g": "w",
+      "w": "r31",
+      "e": {
+       "m": "overlooks-the-wages",
+       "b": "overlooks-the-wages",
+       "c": "overlooks-the-wages"
+      }
+     },
+     {
+      "t": "Two sites were equal in roads and taxes. In the second the same hour of assembly costs four dollars less.",
+      "g": "w",
+      "w": "r32",
+      "e": {
+       "m": "overlooks-the-wages",
+       "b": "overlooks-the-wages",
+       "c": "overlooks-the-wages"
+      }
+     },
+     {
+      "t": "Letters are typed into computers by hand on an island with low salaries.",
+      "g": "w",
+      "w": "r33",
+      "e": {
+       "m": "overlooks-the-wages",
+       "b": "overlooks-the-wages",
+       "c": "overlooks-the-wages"
+      }
+     },
+     {
+      "t": "The owner said openly: “We go where an hour of stitching is cheapest.”",
+      "g": "w",
+      "w": "r34",
+      "e": {
+       "m": "overlooks-the-wages",
+       "b": "overlooks-the-wages",
+       "c": "overlooks-the-wages"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-keeps-what",
+   "can": "value",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "chain",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A pair of shoes (made up) sells for $20. What each stage keeps: leather $1, sewing $2, shipping $1, brand $9, shop $7.",
+      "a": "10 percent",
+      "no": {
+       "35 percent": "wrong-stage",
+       "45 percent": "wrong-stage"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A phone (made up) sells for $80. What each stage keeps: metals $8, parts $16, assembly $4, brand $32, shop $20.",
+      "a": "$28",
+      "no": {
+       "$24": "wrong-stage",
+       "$60": "wrong-stage"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A jacket (made up): the brand stage buys it for $60, works on it and sells it on for $110.",
+      "a": "$50",
+      "no": {
+       "$110": "price-for-value",
+       "$60": "price-for-value"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A bag of coffee (made up) sells for $40. What each stage keeps: farm $4, mill $2, shipping $2, roaster $12, shop $20.",
+      "a": "10 percent",
+      "no": {
+       "5 percent": "wrong-stage",
+       "50 percent": "wrong-stage"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A pair of shoes (made up) sells for $100. What each stage keeps: leather $5, sewing $20, shipping $10, brand $35, shop $30.",
+      "a": "$35",
+      "no": {
+       "$25": "wrong-stage",
+       "$10": "wrong-stage"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A phone (made up): the brand stage buys it for $120, works on it and sells it on for $280.",
+      "a": "$160",
+      "no": {
+       "$280": "price-for-value",
+       "$120": "price-for-value"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A jacket (made up) sells for $60. What each stage keeps: cloth $6, sewing $9, shipping $3, brand $24, shop $18.",
+      "a": "5 percent",
+      "no": {
+       "30 percent": "wrong-stage",
+       "40 percent": "wrong-stage"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A bag of coffee (made up) sells for $120. What each stage keeps: farm $6, mill $12, shipping $6, roaster $54, shop $42.",
+      "a": "$24",
+      "no": {
+       "$18": "wrong-stage",
+       "$78": "wrong-stage"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A pair of shoes (made up): the brand stage buys it for $7, works on it and sells it on for $15.",
+      "a": "$8",
+      "no": {
+       "$15": "price-for-value",
+       "$7": "price-for-value"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A phone (made up) sells for $80. What each stage keeps: metals $12, parts $8, assembly $4, brand $20, shop $36.",
+      "a": "25 percent",
+      "no": {
+       "5 percent": "wrong-stage",
+       "45 percent": "wrong-stage"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A jacket (made up) sells for $200. What each stage keeps: cloth $20, sewing $10, shipping $10, brand $60, shop $100.",
+      "a": "$40",
+      "no": {
+       "$30": "wrong-stage",
+       "$10": "wrong-stage"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A bag of coffee (made up): the roaster stage buys it for $14, works on it and sells it on for $28.",
+      "a": "$14",
+      "no": {
+       "$28": "price-for-value",
+       "$15": "price-for-value"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“Made in Vietnam” stands on the box of a phone. Screen, chip and camera came from three other countries.",
+      "a": "where it was put together",
+      "no": {
+       "who gets the profit": "price-for-value",
+       "where the metals were mined": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A phone leaves a country at a price of $240. Work there added $9; the parts had come from abroad.",
+      "a": "$9",
+      "no": {
+       "$240": "price-for-value",
+       "$231": "price-for-value"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two regions grow the same berries. One has a cold store and a port road.",
+      "a": "the one with the cold store",
+      "no": {
+       "both, since the berries are equal": "one-cause-only",
+       "the one with lower pay": "all-is-cheap-labor"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A railroad of 1900 runs from a mine straight to the coast. No line joins the inland towns.",
+      "a": "those who shipped the ore",
+      "no": {
+       "the people of the inland towns": "goes-beyond-the-text",
+       "travelers who love the coast": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A cluster of 200 firms grows. Rents triple, and the roads are jammed. Ten firms leave.",
+      "a": "the pull has a limit",
+      "no": {
+       "there was never any pull": "one-cause-only",
+       "firms do not mind costs": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A city has the best harbor of the coast, yet its shipyards have closed. A yard abroad builds at half the cost.",
+      "a": "A good place can lose to a cheaper one.",
+      "no": {
+       "Harbors have nothing to do with ships.": "goes-beyond-the-text",
+       "Whoever has a harbor keeps its yards.": "one-cause-only"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“The brand does nothing. It only sticks its name on.” The brand pays for design, tests and ads.",
+      "a": "work that is not done by hand",
+      "no": {
+       "the color of the shoe": "goes-beyond-the-text",
+       "the number of shops in town": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“The plant pays little by our measure, so it does only harm.” Its workers earn more than on the farms nearby.",
+      "a": "What else could the workers do?",
+      "no": {
+       "What do the shoes cost here?": "goes-beyond-the-text",
+       "What is the brand's name?": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“The plant brings jobs, so it does only good.” Its dye runs into the river from which a village drinks.",
+      "a": "the people downstream",
+      "no": {
+       "the people with jobs": "wrong-stage",
+       "the owner of the plant": "wrong-stage"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Cocoa grows near the equator. Much chocolate is made in Europe, close to those who eat it.",
+      "a": "the buyers",
+      "no": {
+       "the material": "material-for-market",
+       "low pay": "all-is-cheap-labor"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Cheap shipping makes a trip across the ocean cost less than a dollar per shirt.",
+      "a": "sewing far from the buyers",
+      "no": {
+       "growing cotton without water": "goes-beyond-the-text",
+       "selling shirts without any shop": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "In a storm one port closes for ten days. Car plants on two continents stop.",
+      "a": "They wait for parts from that port.",
+      "no": {
+       "They had the same storm.": "goes-beyond-the-text",
+       "Their workers are on vacation.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A country sells raw cotton. It opens a spinning mill and sells yarn instead.",
+      "a": "It keeps a larger part of the price.",
+      "no": {
+       "It needs less work than before.": "goes-beyond-the-text",
+       "It gets the shop's part too.": "wrong-stage"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A town had one plant. It made only lamps, and lamps went out of fashion.",
+      "a": "All depended on one product.",
+      "no": {
+       "It was near its buyers.": "material-for-market",
+       "It had too many trades.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Farmers get $1 for the beans in a $15 bag of coffee. “So the shop keeps $14,” says Leo.",
+      "a": "Others take part of the $14.",
+      "no": {
+       "The farmers get $15.": "wrong-stage",
+       "$15 minus $1 is not $14.": "wrong-stage"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A map shows a dense dot for each chip plant. Most dots lie in two regions.",
+      "a": "The plants are bunched together.",
+      "no": {
+       "Pay there is the lowest.": "all-is-cheap-labor",
+       "The plants moved there last year.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two countries sew the same shirt. In the first an hour costs $1 and a shirt takes four hours. In the second an hour costs $3 and it takes one hour.",
+      "a": "in the second: $3",
+      "no": {
+       "in the first: $1": "all-is-cheap-labor",
+       "the same in both": "price-for-value"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“Trade made this region rich” and “trade made this region poor” stand in two books on one region.",
+      "a": "They look at different people.",
+      "no": {
+       "One region cannot be described.": "goes-beyond-the-text",
+       "Trade has no effects.": "goes-beyond-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-the-ground-to-the-shelf",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a cotton T-shirt",
+      "hint": "cotton needs warmth and water; sewing takes many hands",
+      "event": "the port closes for a month"
+     },
+     {
+      "thing": "a wooden chair",
+      "hint": "trunks are heavy; chairs take up much room",
+      "event": "the forest burns"
+     },
+     {
+      "thing": "a bar of chocolate",
+      "hint": "cocoa trees need warm, wet land; milk spoils",
+      "event": "the price of cocoa doubles"
+     },
+     {
+      "thing": "a bicycle",
+      "hint": "a hundred parts from many makers",
+      "event": "the maker of the chains stops work"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the thing: {thing}",
+   "ask": "draw the stages as a row of boxes: material, parts, putting together, shipping, design, shop | under each box write where it could take place and why there; a hint: {hint} | invent a price and share it out among the boxes so that the sum is right | color the box that keeps the most | now {event}: which boxes feel it first, and which places? | write what your drawing leaves out, for example the people who drive, clean and repair",
+   "watch": [
+    {
+     "see": "your shop box keeps nearly all",
+     "means": "shop rent, pay and brand are different things",
+     "next": "split the box in two"
+    },
+    {
+     "see": "all places have the same reason",
+     "means": "plants stand where they stand for different reasons",
+     "next": "ask for each box what would be dear to carry"
+    },
+    {
+     "see": "your shares do not add up to the price",
+     "means": "one stage may be counted twice",
+     "next": "write next to each box what it paid and what it got"
+    },
+    {
+     "see": "you do not know the true places",
+     "means": "nobody expects them; most firms do not print them either",
+     "next": "write “could be” and give a reason"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-plant-comes-to-town",
+   "can": "weigh",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "plant": "a shoe plant with 400 jobs at low pay",
+      "hint": "jobs now, but the plant may move on when pay rises"
+     },
+     {
+      "plant": "a huge warehouse beside the highway",
+      "hint": "quick jobs; trucks day and night"
+     },
+     {
+      "plant": "a mine that will run for twenty years",
+      "hint": "money for a school; what happens in year twenty-one?"
+     },
+     {
+      "plant": "a cold store and a new road to the port",
+      "hint": "farmers can sell abroad; the road cuts two farms in half"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a made-up town may get {plant}",
+   "ask": "letter A, from somebody who wants it: two good reasons with a number that you invent | letter B, from somebody who is against it: two good reasons with a number | each letter names one weak point of its own side; a hint: {hint} | list who gains, who pays, and who is not asked | write three conditions under which more people could say yes",
+   "watch": [
+    {
+     "see": "one letter is much weaker",
+     "means": "you may have a view of your own, and that is fine",
+     "next": "write the weak letter again as if you lived from it"
+    },
+    {
+     "see": "both letters speak of the same people",
+     "means": "others may gain or pay",
+     "next": "ask who lives downstream, next door or far away"
+    },
+    {
+     "see": "your conditions cost nothing",
+     "means": "somebody will have to pay for them",
+     "next": "write who does"
+    },
+    {
+     "see": "you want to say which side is right",
+     "means": "you may; the two letters come first",
+     "next": "add your view in one sentence at the end"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "living firms as good or bad cases": "left out; brands are not named",
+  "what a fair wage is": "people weigh it differently; not scored",
+  "costs that nobody meant": "labor geography comes later",
+  "prices by supply and demand": "supply-and-demand-basics",
+  "who gains from trade between countries": "comparative-advantage-and-trade"
+ },
+ "sources": [
+  "https://www.usitc.gov/publications/332/journals/08_lindendedrickkraemer_innovationjobcreationipod.pdf (summary only)",
+  "https://phys.org/news/2019-06-guts-apple-iphone-trump-wrong.pdf (summary only)",
+  "https://monthlyreview.org/wp-content/uploads/2015/07/10.1.1.466.3897.pdf (summary only)",
+  "https://en.wikipedia.org/wiki/Comparative_advantage"
+ ],
+ "lines": {
+  "why.r1": "carrying ten tons to save the haul of one would make no sense",
+  "why.r2": "milk is made into something that can travel, right where it is",
+  "why.r3": "the bark and waste stay behind, so the load gets smaller",
+  "why.r4": "nobody pays to ship rock that will be thrown away",
+  "why.r5": "the catch would spoil on a long trip",
+  "why.r6": "clay is heavy and cheap, so it is not worth a journey",
+  "why.r7": "the salt is picked up where it lies",
+  "why.r8": "river and logs are what the mill needs in bulk",
+  "why.r9": "olives lose quality if they wait",
+  "why.r10": "the product has to reach people fresh",
+  "why.r11": "water is found everywhere and dear to carry, so the last step is done close to those who drink it",
+  "why.r12": "the product cannot wait on a long road",
+  "why.r13": "the paper must be on the doorsteps by dawn",
+  "why.r14": "shipping air costs money, so the maker moves to the firm that buys them",
+  "why.r15": "customers walk past her door",
+  "why.r16": "bulky goods cost much to move, so the trip to the customer is kept short",
+  "why.r17": "the cars no longer cross an ocean to those who want them",
+  "why.r18": "the eaters are on the beach, and the product melts",
+  "why.r19": "many employers and many skilled people draw each other",
+  "why.r20": "suppliers are already there because of the others",
+  "why.r21": "ideas pass quickly between those who meet",
+  "why.r22": "being among the rest is worth the high rent to them",
+  "why.r23": "the skilled people were trained because of the workshops that came earlier",
+  "why.r24": "such a service pays only where there are many to serve",
+  "why.r25": "each firm that comes makes the square more useful to the next",
+  "why.r26": "the helpers of the trade gather where the trade is",
+  "why.r27": "working time is most of the cost, so its price decides",
+  "why.r28": "nothing has to be carried, so salaries decide",
+  "why.r29": "hand work makes wages the main cost",
+  "why.r30": "even the double trip costs less than the difference in wages",
+  "why.r31": "the plants followed the lower pay",
+  "why.r32": "all else is equal, so the hourly cost settles it",
+  "why.r33": "the letters travel as pictures; only the hours of typing cost money",
+  "why.r34": "she names the price of an hour of work herself",
+  "why": "which reason for the place does the text give?",
+  "why.m": "near the material",
+  "why.b": "near the buyers",
+  "why.c": "near others in the same trade (agglomeration)",
+  "why.w": "where pay is lower",
+  "chain.i1": "what percent of the price does the stage “sewing” keep?",
+  "chain.i1.why": "$2 out of $20 is 10 percent.",
+  "chain.i2": "how much do the first three stages keep together?",
+  "chain.i2.why": "$8 + $16 + $4 = $28; the rest, $52, stays with the last two.",
+  "chain.i3": "how much value does this stage add?",
+  "chain.i3.why": "Value added is what comes in minus what was paid: $110 - $60 = $50.",
+  "chain.i4": "what percent of the price does the stage “farm” keep?",
+  "chain.i4.why": "$4 out of $40 is 10 percent.",
+  "chain.i5": "how much do the first three stages keep together?",
+  "chain.i5.why": "$5 + $20 + $10 = $35; the rest, $65, stays with the last two.",
+  "chain.i6": "how much value does this stage add?",
+  "chain.i6.why": "Value added is what comes in minus what was paid: $280 - $120 = $160.",
+  "chain.i7": "what percent of the price does the stage “shipping” keep?",
+  "chain.i7.why": "$3 out of $60 is 5 percent.",
+  "chain.i8": "how much do the first three stages keep together?",
+  "chain.i8.why": "$6 + $12 + $6 = $24; the rest, $96, stays with the last two.",
+  "chain.i9": "how much value does this stage add?",
+  "chain.i9.why": "Value added is what comes in minus what was paid: $15 - $7 = $8.",
+  "chain.i10": "what percent of the price does the stage “brand” keep?",
+  "chain.i10.why": "$20 out of $80 is 25 percent.",
+  "chain.i11": "how much do the first three stages keep together?",
+  "chain.i11.why": "$20 + $10 + $10 = $40; the rest, $160, stays with the last two.",
+  "chain.i12": "how much value does this stage add?",
+  "chain.i12.why": "Value added is what comes in minus what was paid: $28 - $14 = $14.",
+  "chain.i13": "what does the label tell you for sure?",
+  "chain.i13.why": "the label names the last large step, not the whole chain",
+  "chain.i14": "how much of the $240 was made in that country?",
+  "chain.i14.why": "the other $231 paid for parts that others had made",
+  "chain.i15": "which region can sell fresh berries overseas?",
+  "chain.i15.why": "berries spoil, so the way to the buyer decides",
+  "chain.i16": "for whom does the line seem to be built?",
+  "chain.i16.why": "the line links mine and ship and passes the towns by",
+  "chain.i17": "what does this show about agglomeration?",
+  "chain.i17.why": "crowding works against the pull; which one wins can change",
+  "chain.i18": "which sentence fits?",
+  "chain.i18.why": "nearness to water is one reason, cost another",
+  "chain.i19": "what does the speaker overlook?",
+  "chain.i19.why": "design and tests are work too; whether their share is fair is another question",
+  "chain.i20": "which question does the speaker skip?",
+  "chain.i20.why": "to judge a job one also has to know the other choices people have",
+  "chain.i21": "who is missing in the sentence?",
+  "chain.i21.why": "those who bear a cost can be others than those who gain",
+  "chain.i22": "which reason for the place of the chocolate factories is given?",
+  "chain.i22.why": "the text says close to those who eat it",
+  "chain.i23": "what does this make possible?",
+  "chain.i23.why": "when the way costs little, distance counts for less",
+  "chain.i24": "why do far places feel it?",
+  "chain.i24.why": "a chain is only as steady as each of its links",
+  "chain.i25": "what changes for the country?",
+  "chain.i25.why": "it now does one more stage itself",
+  "chain.i26": "what made the town so easy to hurt?",
+  "chain.i26.why": "with several trades one can fail and others go on",
+  "chain.i27": "what is wrong with this?",
+  "chain.i27.why": "mill, ship, roaster and brand stand between farm and shop, and rent and pay come out of the shop's part",
+  "chain.i28": "what can you say from the map alone?",
+  "chain.i28.why": "a map of dots shows where, not why or since when",
+  "chain.i29": "where does the sewing cost less?",
+  "chain.i29.why": "four hours at $1 make $4; good machines and skill can beat low wages",
+  "chain.i30": "how can both have a point?",
+  "chain.i30.why": "owners, workers and farmers may have fared differently; ask who, and when"
+ }
+}

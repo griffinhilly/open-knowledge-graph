@@ -1,0 +1,219 @@
+{
+ "title": "Kinds of evidence",
+ "intro": "You are learning the kinds of evidence, which question each answers and where each is weak. The examples and their figures are invented.",
+ "errors": {
+  "takes-it-as-n": {
+   "means": "You may have taken this for a number because there is a figure or a “many” in it.",
+   "next": "Ask whether the count itself is the support or only a detail in a story."
+  },
+  "takes-it-as-c": {
+   "means": "You may have taken this for one case because a person or a place is named.",
+   "next": "Ask whether it tells what happened to them, or they speak as somebody who knows."
+  },
+  "takes-it-as-e": {
+   "means": "You may have taken this for an expert’s word because somebody is quoted or it sounds learned.",
+   "next": "Ask what this person knows about this very subject."
+  },
+  "takes-it-as-a": {
+   "means": "You may have taken this for an analogy because it compares or paints a picture.",
+   "next": "Check whether two different kinds of things stand side by side to explain one."
+  },
+  "answers-another-question": {
+   "means": "You may have picked evidence that is true and strong but answers another question.",
+   "next": "Ask what is asked: how many, what is it like, who knows or how to picture it."
+  },
+  "takes-an-outsider-for-an-expert": {
+   "means": "You may have picked this person because the name or title impresses.",
+   "next": "Ask whether this person’s work has to do with the question."
+  },
+  "finds-another-weakness": {
+   "means": "You may have named a weakness that belongs to other evidence.",
+   "next": "Look at this piece and ask whether that is really so here."
+  }
+ },
+ "tasks": {
+  "number-case-expert-or-comparison": {
+   "title": "Which kind of evidence?",
+   "about": "This checks that you can tell a number, a case, an expert and an analogy apart."
+  },
+  "which-piece-answers-it": {
+   "title": "Which piece answers it?",
+   "about": "This checks that you can match evidence to a question and see its weak side."
+  },
+  "swap-the-kind": {
+   "title": "Swap the kind",
+   "materials": "paper and a pencil",
+   "setup": "All of this is invented.\nClaim: {c}\nA number: {n}\nA case: {s}",
+   "say": "Write four sentences with the number: claim, evidence and what it shows. Write them again with the case instead.\nWhat does a reader know after one version and not after the other?\nWrite one with both. Which stands first, and why? Note which expert could add something.\nCheck: the number says “of how many” or “in what time.” The case has a detail one could see. A sentence after each says what it shows.",
+   "watch": [
+    {
+     "see": "If your case says “everybody” at the end:",
+     "means": "One case cannot carry that.",
+     "next": "Say what it shows about this one, then bring in the number."
+    },
+    {
+     "see": "If your number stands alone:",
+     "means": "Your reader cannot tell whether it is a lot.",
+     "next": "Give something to compare it with."
+    },
+    {
+     "see": "If you find one version always better:",
+     "means": "You may be thinking of only one reader.",
+     "next": "Ask who would like the other version."
+    },
+    {
+     "see": "If you want to use a real case of somebody you know:",
+     "means": "That story belongs to them.",
+     "next": "Ask them first, or invent a case and say so."
+    }
+   ],
+   "values": {
+    "in one hour, 17 cars did not stop": "In one hour, 17 cars did not stop.",
+    "on Tuesday, Emil had to jump back onto the curb": "On Tuesday, Emil had to jump back onto the curb.",
+    "in a year, 143 of 200 things left it working": "In a year, 143 of 200 things left it working.",
+    "a woman cried because her mother’s radio played again": "A woman cried because her mother’s radio played again.",
+    "20 of 24 in our class want it": "20 of 24 in our class want it.",
+    "since the pirate book, Jo borrows a book each week": "Since the pirate book, Jo borrows a book each week.",
+    "it was wrong on 88 days last year": "It was wrong on 88 days last year.",
+    "a wedding party arrived an hour late": "A wedding party arrived an hour late."
+   }
+  },
+  "where-does-the-picture-end": {
+   "title": "Where does it end?",
+   "materials": "paper and a pencil",
+   "setup": "The analogy: “{a}”",
+   "say": "Write two points in which the two things are alike, and two in which they are not.\nCompare with these:\n{g}\nWhich wrong conclusion could somebody draw from the picture?\nWrite your own analogy for a game, a tool or a dish. Add where it ends: “Unlike a ...”\nCheck two marks: a stranger understands the unknown thing better, and your last sentence names one real difference.\nWhat would you need if a reader asked, “But is it so?”",
+   "watch": [
+    {
+     "see": "If you say it is wrong because a town has no parents:",
+     "means": "Every analogy differs somewhere.",
+     "next": "Ask whether the difference matters for what is claimed."
+    },
+    {
+     "see": "If your analogy compares two things that nobody knows:",
+     "means": "It explains nothing yet.",
+     "next": "Compare with something from a kitchen or a street."
+    },
+    {
+     "see": "If it seems to prove your point very well:",
+     "means": "An analogy can only suggest.",
+     "next": "Add a count or a case."
+    },
+    {
+     "see": "If you found no limit:",
+     "means": "One may be hiding in a small part of the picture.",
+     "next": "Ask what in it has no partner."
+    }
+   ],
+   "values": {
+    "fits: it takes time; breaks: a bucket does nothing itself": "It fits, since both take time. It breaks, since a bucket does nothing itself.",
+    "fits: people depend on one another; breaks: you can move away, and you pay taxes, not hugs": "It fits, since people depend on one another. It breaks, since you can move away, and you pay taxes, not hugs.",
+    "fits: you can look things up; breaks: nobody has chosen the books or put them in order": "It fits, since you can look things up. It breaks, since nobody has chosen the books or put them in order.",
+    "fits: each part counts; breaks: a player can do the work of another for a while": "It fits, since each part counts. It breaks, since a player can do the work of another for a while."
+   }
+  }
+ },
+ "lines": {
+  "kind": "What kind of evidence is this? Tap one. Then tap the check mark.",
+  "kind.n": "The sentence rests on a count or a measurement.",
+  "kind.c": "The sentence tells of one person, place or event.",
+  "kind.e": "The sentence rests on the word of a person who knows the subject.",
+  "kind.a": "The sentence explains one thing by means of another.",
+  "kind.n1": "The lamps were counted, and you learn “of how many.”",
+  "kind.n2": "The rise of the water was measured.",
+  "kind.n3": "The share of members was counted.",
+  "kind.n4": "The two loaves were weighed and compared.",
+  "kind.n5": "The average comes from the times of many trips.",
+  "kind.n6": "The votes on both sides were counted.",
+  "kind.n7": "The distance that the bell carries was measured.",
+  "kind.n8": "The share of books was counted from the loan dates.",
+  "kind.n9": "The two figures are readings of a thermometer.",
+  "kind.c1": "The sentence tells of one fall of one person.",
+  "kind.c2": "The sentence tells the story of one boy.",
+  "kind.c3": "The sentence tells what happened in one town.",
+  "kind.c4": "The sentence tells of one event in one person’s life.",
+  "kind.c5": "The sentence tells of one baker.",
+  "kind.c6": "The sentence tells what one cousin did.",
+  "kind.c7": "The sentence tells one event, and the year only dates it.",
+  "kind.c8": "The sentence tells of one summer in one place.",
+  "kind.c9": "The sentence gives one lamp as an example.",
+  "kind.e1": "The engineer speaks, and bridges are her field.",
+  "kind.e2": "The head nurse speaks from what she knows through her work.",
+  "kind.e3": "The beekeeper speaks, and hives are his field.",
+  "kind.e4": "The teacher of the deaf speaks, and signs are her field.",
+  "kind.e5": "The man who tunes the organ speaks about what he knows.",
+  "kind.e6": "The woman who has studied mushrooms speaks in her field.",
+  "kind.e7": "The harbor pilot speaks, and landing ships is his job.",
+  "kind.e8": "The historian of the town speaks, and old papers are her field.",
+  "kind.e9": "The vet speaks, and animals are his field.",
+  "kind.a1": "A path is used to explain how a language is learned.",
+  "kind.a2": "A kitchen is used to picture a town.",
+  "kind.a3": "A pizza is used to explain how a budget works.",
+  "kind.a4": "A pump is used to explain how the heart works.",
+  "kind.a5": "A ladder is used to picture the loss of the last bus.",
+  "kind.a6": "Clay and a pot are used to picture a draft and a finished text.",
+  "kind.a7": "Damp is used to picture how rumors spread.",
+  "kind.a8": "A menu is used to explain what a headline is.",
+  "kind.a9": "A soup is used to picture a choir.",
+  "answer.i1": "The reader asks a question. Which piece of evidence answers it? Tap one. Then tap the check mark.",
+  "answer.i1.why": "The question “How often?” asks for a count.",
+  "answer.i2": "The reader asks a question. Which piece of evidence answers it? Tap one. Then tap the check mark.",
+  "answer.i2.why": "The question “What is it like?” asks for one case that is told.",
+  "answer.i3": "The reader asks a question. Which piece of evidence answers it? Tap one. Then tap the check mark.",
+  "answer.i3.why": "The inspector knows brakes and has tested these ones.",
+  "answer.i4": "The reader asks a question. Which piece of evidence answers it? Tap one. Then tap the check mark.",
+  "answer.i4.why": "The word “many” asks for a number.",
+  "answer.i5": "The reader asks a question. Which piece of evidence answers it? Tap one. Then tap the check mark.",
+  "answer.i5.why": "The word “whom” asks for a person who would be helped.",
+  "answer.i6": "The reader asks a question. Which piece of evidence answers it? Tap one. Then tap the check mark.",
+  "answer.i6.why": "The builder of the pier knows how wood lasts by the water.",
+  "answer.i7": "The reader asks a question. Which piece of evidence answers it? Tap one. Then tap the check mark.",
+  "answer.i7.why": "The reader asks for a picture, and the comparison gives one.",
+  "answer.i8": "The reader asks a question. Which piece of evidence answers it? Tap one. Then tap the check mark.",
+  "answer.i8.why": "A price is weighed against a saving, so a number answers.",
+  "answer.i9": "The reader asks a question. Which piece of evidence answers it? Tap one. Then tap the check mark.",
+  "answer.i9.why": "The words “a real school” ask for a case that happened.",
+  "answer.i10": "The reader asks a question. Which piece of evidence answers it? Tap one. Then tap the check mark.",
+  "answer.i10.why": "The word “rare” is a question about numbers.",
+  "answer.i11": "The reader asks a question. Which piece of evidence answers it? Tap one. Then tap the check mark.",
+  "answer.i11.why": "The picture from a person who has the illness says what it feels like.",
+  "answer.i12": "The reader asks a question. Which piece of evidence answers it? Tap one. Then tap the check mark.",
+  "answer.i12.why": "Only somebody who knows mushrooms can answer this one.",
+  "answer.i13": "The reader asks a question. Which piece of evidence answers it? Tap one. Then tap the check mark.",
+  "answer.i13.why": "A change shows in counts taken before and after.",
+  "answer.i14": "The reader asks a question. Which piece of evidence answers it? Tap one. Then tap the check mark.",
+  "answer.i14.why": "To say “worse,” you need two measurements.",
+  "answer.i15": "The reader asks a question. Which piece of evidence answers it? Tap one. Then tap the check mark.",
+  "answer.i15.why": "The sweater makes the thought easy to see, though it does not prove it.",
+  "answer.i16": "What is the weak side of this evidence? Tap one. Then tap the check mark.",
+  "answer.i16.why": "Three people are few, and they may be friends of the speaker.",
+  "answer.i17": "What is the weak side of this evidence? Tap one. Then tap the check mark.",
+  "answer.i17.why": "The rise sounds large, but it means one more accident.",
+  "answer.i18": "What is the weak side of this evidence? Tap one. Then tap the check mark.",
+  "answer.i18.why": "The title is real, but it belongs to another field.",
+  "answer.i19": "What is the weak side of this evidence? Tap one. Then tap the check mark.",
+  "answer.i19.why": "A school and a factory are alike in bells and rooms, not in what they make.",
+  "answer.i20": "What is the weak side of this evidence? Tap one. Then tap the check mark.",
+  "answer.i20.why": "One case says little, with no other plant to set beside it.",
+  "answer.i21": "What is the weak side of this evidence? Tap one. Then tap the check mark.",
+  "answer.i21.why": "People who buy the soap again like it, and the others are missing.",
+  "answer.i22": "What is the weak side of this evidence? Tap one. Then tap the check mark.",
+  "answer.i22.why": "One lucky case says little about how large the danger is.",
+  "answer.i23": "What is the weak side of this evidence? Tap one. Then tap the check mark.",
+  "answer.i23.why": "The picture helps with some things, but it does not hold for this one.",
+  "answer.i24": "What is the weak side of this evidence? Tap one. Then tap the check mark.",
+  "answer.i24.why": "One very high pay pulls the average far above what most earn.",
+  "answer.i25": "What is the weak side of this evidence? Tap one. Then tap the check mark.",
+  "answer.i25.why": "The captain may be right, but his job does not support the claim.",
+  "answer.i26": "The reader asks a question. Which piece of evidence answers it? Tap one. Then tap the check mark.",
+  "answer.i26.why": "The question “Who?” asks for a case of somebody who tried.",
+  "answer.i27": "The reader asks a question. Which piece of evidence answers it? Tap one. Then tap the check mark.",
+  "answer.i27.why": "The answer comes from somebody who measured the ice here today.",
+  "answer.i28": "The reader asks a question. Which piece of evidence answers it? Tap one. Then tap the check mark.",
+  "answer.i28.why": "The reader asks for a known thing, not for the figure.",
+  "answer.i29": "The reader asks a question. Which piece of evidence answers it? Tap one. Then tap the check mark.",
+  "answer.i29.why": "When a poem is the subject, its own words are the evidence.",
+  "answer.i30": "The reader asks a question. Which piece of evidence answers it? Tap one. Then tap the check mark.",
+  "answer.i30.why": "The word “always” asks for a count over many nights."
+ }
+}

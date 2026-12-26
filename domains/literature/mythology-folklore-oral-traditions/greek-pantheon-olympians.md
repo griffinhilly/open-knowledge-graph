@@ -23,62 +23,98 @@ status: draft
 # The Greek Pantheon: The Olympian Gods and Divine Hierarchies
 
 ## Core Idea
-The twelve Olympian deities embody different domains and character types, governing fate, war, wisdom, love, and natural forces. Greek deities are notably anthropomorphic—they have human emotions but immortal power. The Olympian hierarchy, with Zeus at apex, reflects and justifies political hierarchies in Greek city-states.
+The Olympians are the chief gods of ancient Greece, and poets had them live on Mount Olympus. People counted twelve, but not always the same twelve. Each god had fields for which people called on them, and the fields could overlap. The gods of the poems are strong but not all-powerful. They quarrel, make mistakes and get tricked.
 
 ## How It's Best Learned
-Read myths of individual Olympians and their interactions, noting which domains each governs and how their personalities shape their mythic roles. Study how Greek religion used these myths to understand fate, justice, and virtue.
+You can do this alone or with any partner.
+
+1. Learn the gods by their fields. Who is asked before a voyage, a wedding or a harvest?
+2. Find pairs that are easy to mix up: Athena and Ares, Hera and Aphrodite, Hestia and Hephaestus.
+3. Write down what each of the two would do.
+4. With every fact, ask whether it comes from a poem, from worship or from later times.
+5. Compare two lists of the twelve. Who is in only one of them?
+6. Read one old hymn, such as the one to Hermes.
+
+If you are stuck, do not ask “What is this the god of?” Ask who would turn to this god, and when.
 
 ## Common Misconceptions
-The Olympians are purely moral exemplars. (Greek gods are amoral by modern standards, acting from desire and preference.) Greek gods represent abstractions. (Though they embody domains, Olympians are depicted as specific personalities with histories.)
+- “There is a fixed list of twelve.” Hestia is in some, Dionysus in others, and Olympia had a list of its own.
+- “Hades is one of the twelve.” He is a brother of Zeus, but he lives below and is mostly not counted.
+- “The gods are models of good behavior.” In the poems they lie, steal and sulk. People honored them for their power.
+- “Zeus can do whatever he wants.” In the Iliad he would like to save his son and lets him die.
+- “Whoever knows the tales knows the religion.” Festivals, offerings and oaths were at least as important.
 
 ## Questions
 
 ```yaml
-- question: "The Greek Olympian gods embody:"
+- question: "A Greek general is looking for a clever plan, not for blind courage. Whom would he call on?"
   type: multiple-choice
   options:
-    - "Pure moral virtue and perfection"
-    - "Natural forces and human qualities (love, war, wisdom, agriculture) with personalities and conflicts reflecting divine and human drama"
-    - "Arbitrary supernatural beings with no cosmic function"
-    - "Simple entertainment with no theological content"
-  answer: 1
-  explanation: "Greek gods are anthropomorphic—possessing human emotions, desires, conflicts. Zeus desires mortals; Poseidon avenges slights; Athena champions heroes. Yet they embody cosmic principles: Zeus rules sky/order; Poseidon rules sea; Hades rules death. The pantheon maps human experience onto cosmic forces."
+  - "Ares"
+  - "Poseidon"
+  - "Hera"
+  - "Athena"
+  answer: 3
+  explanation: "Both have to do with war. Athena stands for skill and planning, Ares for the rage of battle."
 
-- question: "The Greek conception of gods differs from monotheistic conceptions primarily in that:"
+- question: "“Women have woven a robe, and a procession takes it up to Athena.” What is this?"
   type: multiple-choice
   options:
-    - "Greeks did not truly believe in gods"
-    - "Greek gods are personalized, conflicted, and invested in human affairs; they are not all-powerful, all-knowing, or purely moral but rather embody natural forces and human qualities"
-    - "Greek gods are more powerful and moral than monotheistic god"
-    - "There is no meaningful difference"
+  - "A scene from a poem"
+  - "A custom of worship"
+  - "An idea of modern times"
+  - "A rule for the gods"
   answer: 1
-  explanation: "Greek gods are finite, fallible, passionate beings invested in human drama. They are not omnipotent judges but participants in cosmic order. This theological structure differs fundamentally from monotheistic conceptions of a transcendent, all-knowing deity."
+  explanation: "People did this in Athens. In a tale the gods themselves would be doing something."
 
-- question: "Greek gods are depicted as all-powerful, all-knowing, and morally perfect beings."
+- question: "All ancient lists of the twelve Olympians name the same gods."
   type: true-false
   answer: false
-  explanation: "Greek gods are powerful but limited, passionate but not perfect, invested in human affairs but not omniscient. They are anthropomorphic forces—embodying human qualities alongside cosmic principles."
+  explanation: "Some have Hestia, others Dionysus. At Olympia even a river was among them."
 
-- question: "The Greek pantheon represents a systematic theology mapping human experience and natural forces onto divine figures."
+- question: "Hades is mostly not counted among the twelve Olympians."
   type: true-false
   answer: true
-  explanation: "Each god embodies a domain and qualities: Athena embodies wisdom and strategy; Ares embodies violent warfare; Aphrodite embodies desire. The relationships among gods reflect cosmic order and human values."
+  explanation: "He is a brother of Zeus, but he lives in the world below and not on Mount Olympus."
 
-- question: "Explain how the Greek pantheon functions as a theology integrating natural forces with human values and experiences."
+- question: "Hestia and Hephaestus both have to do with fire. What is the difference?"
   type: short-answer
-  answer: "Each Olympian embodies a cosmic domain and human qualities. Athena rules wisdom and strategic warfare; Aphrodite rules desire and fertility; Poseidon rules the sea and unpredictability. By mapping human qualities onto gods and gods onto natural forces, the pantheon integrates human experience with cosmic order. Humans experience love, rage, wisdom—these are not individual but manifestations of divine forces. Understanding yourself means understanding your relationship to these divine forces. This structure allows Greeks to conceptualize both natural phenomena (sea storms are Poseidon's anger) and human experience (erotic desire is Aphrodite) within a unified theological framework."
-  explanation: "This integration of natural and human through divine figures is why polytheism is not primitive but a sophisticated theology."
+  answer: "Hestia has the fire of the hearth, round which a family or a town gathers. Hephaestus has the fire of the forge, with which metal is worked."
+  explanation: "Fields can overlap. It helps to ask who would turn to the god, and for what."
 ```
 
 ## Explainer
 
+He is one day old and has already stolen fifty cows. This is the baby Hermes, in an old Greek hymn. Then he cuts the meat into twelve shares, one for each of the great gods.
 
-The Greek Olympian gods—Zeus, Hera, Poseidon, Athena, Apollo, Artemis, Aphrodite, Ares, and others—form a pantheon that is fundamentally anthropomorphic. The gods possess human emotions, desires, and conflicts. Zeus jealously guards his prerogatives; Hera avenges infidelities; Poseidon holds grudges; Aphrodite manipulates desire. They are not abstract principles but personalized beings invested in human affairs.
+The Olympians are the chief gods, said to live on Mount Olympus. Mostly they are Zeus, Hera, Poseidon, Demeter, Athena, Apollo, Artemis, Ares, Aphrodite, Hephaestus, Hermes, and either Hestia or Dionysus.
 
-**Yet these anthropomorphic gods embody cosmic principles.** Zeus rules the sky and cosmic order; Poseidon rules the sea and unpredictability; Hades rules death and the underworld; Athena embodies wisdom and strategic action. The pantheon maps natural forces and human values onto divine figures, creating a unified theological framework where personal experience and cosmic order are inseparable.
+The lists differ. Athens had an altar for twelve gods from about 522 BC. Olympia had a list with the river Alpheus in it. Hades is mostly not in a list, for he lives below.
 
-**This theological structure differs fundamentally from monotheism.** Greek gods are not all-powerful, all-knowing, or purely moral. They are limited beings whose conflicts drive cosmic events. They favor some mortals over others, not based on moral judgment but on preference and passion. This makes Greek religion less about cosmic justice and more about navigating a world where divine forces are powerful but not omnipotent or purely good.
+Here are their fields.
 
-**The pantheon reflects Greek values and social structures.** The hierarchy of gods mirrors human hierarchy. Conflicts among gods—Athena vs. Ares, Apollo vs. Artemis—reflect different values and approaches. The pantheon integrates conflict and diversity as cosmic constants, not anomalies to be overcome.
+Zeus: sky, oaths, guests.
+Hera: marriage.
+Poseidon: sea, earthquakes.
+Demeter: grain.
+Athena: skill, planning, also in war.
+Apollo: music, oracle, plague and healing.
+Artemis: hunt, wild animals, girls.
+Ares: the rage of battle.
+Aphrodite: love.
+Hephaestus: fire and metal.
+Hermes: roads, messages, trade, guide of the dead.
+Hestia: the hearth.
+Dionysus: wine and theater.
 
-**Gods interact directly in human affairs.** Unlike theologies where divine and human realms are separate, Greek gods participate in human drama. They appear in human form, take mortals as lovers, champion heroes, and personally interact with humans. This accessibility of the divine shapes Greek religion and literature fundamentally.
+Now an example. A bride prepares for her wedding.
+
+Step 1: ask what she wants.
+
+Step 2: if she wants to be loved, she turns to Aphrodite. If the marriage is to last, to Hera. Before she leaves her childhood behind, to Artemis.
+
+Step 3: three gods share one day. So ask what the wish is, not only what the occasion is.
+
+The gods have limits. In a hymn, even Aphrodite cannot move three goddesses: Athena, Artemis and Hestia. In the Iliad, Zeus lifts golden scales, and they show who has to die.
+
+We know these things from three kinds of sources. A poem tells of Hermes and the cows. Worship is the altar in Athens, the games at Olympia and the oracle at Delphi. Later times gave a planet the name Mars, and liked white statues that had once been painted.

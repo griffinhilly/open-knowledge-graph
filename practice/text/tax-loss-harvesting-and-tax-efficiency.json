@@ -1,0 +1,262 @@
+{
+ "title": "Gains, losses and tax",
+ "intro": "You are learning how gains and losses on investments count for tax. This page explains rules and gives no advice.",
+ "errors": {
+  "gains-only": {
+   "means": "You may have left out the losses.",
+   "next": "What does the loss take away?"
+  },
+  "adds-the-loss": {
+   "means": "You may have added the loss to the gain.",
+   "next": "Does a loss make the taxed gain larger or smaller?"
+  },
+  "one-gain-only": {
+   "means": "You may have counted only one of the two gains.",
+   "next": "Tick each sale."
+  },
+  "loss-as-tax": {
+   "means": "You may have taken the whole loss off the tax.",
+   "next": "The rate’s share of the loss is saved."
+  },
+  "gives-the-rest": {
+   "means": "You may have given the other part of the sum.",
+   "next": "Which part would have been tax?"
+  },
+  "forgets-the-cap": {
+   "means": "You may have forgotten the yearly limit.",
+   "next": "How much may count this year?"
+  },
+  "gives-the-cap": {
+   "means": "You may have given the limit, not what is left for later.",
+   "next": "What is left for later?"
+  },
+  "forgets-to-net": {
+   "means": "You may have used the limit before setting gains against losses.",
+   "next": "Gains and losses first, then the limit."
+  },
+  "paper-counts": {
+   "means": "You may think that a change of price counts before anything is sold.",
+   "next": "Was anything sold?"
+  },
+  "loss-is-good": {
+   "means": "You may think that a loss is good because the tax falls.",
+   "next": "How much is lost, how much tax is saved?"
+  },
+  "forgets-the-rule": {
+   "means": "You may have overlooked a date.",
+   "next": "How long was it held, and when was it bought again?"
+  },
+  "sure-gain": {
+   "means": "You may think that somebody can know where a price will go.",
+   "next": "Who could know this price?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again: what follows from it?"
+  },
+  "doesitcountthisyear-as-g": {
+   "means": "You may think that every rise in price is a gain for tax.",
+   "next": "Was it sold, and for more than it cost?"
+  },
+  "doesitcountthisyear-as-l": {
+   "means": "You may think that every fall in price is a loss for tax.",
+   "next": "Was it sold, and not bought again at once?"
+  },
+  "doesitcountthisyear-as-n": {
+   "means": "You may think that the rule about buying again stops every loss.",
+   "next": "Was there a sale? Was the same thing bought again?"
+  }
+ },
+ "tasks": {
+  "does-it-count-this-year": {
+   "title": "Does it count this year?",
+   "about": "This checks that you can tell which gains and losses count now."
+  },
+  "gains-less-losses": {
+   "title": "Gains less losses",
+   "about": "This checks that you can set gains and losses against each other."
+  },
+  "is-a-loss-a-win": {
+   "title": "Is a loss a win?",
+   "about": "This checks that you can say what a loss does for tax, and what it does not."
+  },
+  "a-year-of-invented-sales": {
+   "title": "A year of invented sales",
+   "materials": "Paper, pencil and a calculator.",
+   "setup": "An invented person sells things in one year. The rate on gains is 20% in this made-up country.\n{p}",
+   "say": "1. Draw a line for the year and mark each purchase and each sale.\n2. Write under each sale whether it is a gain or a loss, and how much.\n3. Set gains and losses against each other. What is taxed?\n4. Compare:\n{k}\n5. Work out how much tax the loss saved, and how much of the loss is still a loss.\n6. Now this turns up:\n{e}\n7. Does the loss still count under the rule of 30 days in the United States? Say why.\n8. Write one sentence that begins with “A loss is still a loss, because”.",
+   "watch": [
+    {
+     "see": "If something counts that was never sold:",
+     "means": "On paper a price moves every day.",
+     "next": "Cross out all lines without a sale."
+    },
+    {
+     "see": "If the tax saved is as large as the loss:",
+     "means": "The rate is missing.",
+     "next": "Take 20% of the loss."
+    },
+    {
+     "see": "If you wrote what the person should buy next:",
+     "means": "Nobody can know later prices.",
+     "next": "Write only what the rule says."
+    },
+    {
+     "see": "If your line of dates has no days on it:",
+     "means": "The rule about 30 days needs them.",
+     "next": "Count the days before and after the sale."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "A bought for 500, sold for 800; B bought for 600, sold for 400": "A bought for 500, sold for 800.\nB bought for 600, sold for 400.",
+    "gain 300, loss 200, taxed 100; tax saved 40, still lost 160": "Gain 300, loss 200, taxed 100.\nTax saved 40, still lost 160.",
+    "C bought for 1,000, sold for 1,500; D bought for 900, sold for 800": "C bought for 1,000, sold for 1,500.\nD bought for 900, sold for 800.",
+    "gain 500, loss 100, taxed 400; tax saved 20, still lost 80": "Gain 500, loss 100, taxed 400.\nTax saved 20, still lost 80.",
+    "E bought for 300, sold for 900; F fell from 700 to 400, not sold": "E bought for 300, sold for 900.\nF fell from 700 to 400, not sold.",
+    "G bought for 200, sold for 250; H bought for 800, sold for 500": "G bought for 200, sold for 250.\nH bought for 800, sold for 500.",
+    "gain 50, loss 300, taxed 0; 250 of the loss are left over": "Gain 50, loss 300, taxed 0.\n250 of the loss are left over.",
+    "K bought for 2,000, sold for 2,400; L bought for 1,200, sold for 1,000": "K bought for 2,000, sold for 2,400.\nL bought for 1,200, sold for 1,000.",
+    "gain 400, loss 200, taxed 200; tax saved 40, still lost 160": "Gain 400, loss 200, taxed 200.\nTax saved 40, still lost 160."
+   }
+  }
+ },
+ "lines": {
+  "doesitcountthisyear": "In the United States, invented people have an ordinary account. What is this for this year’s tax? Tap one. Then tap the check mark.",
+  "doesitcountthisyear.g": "It was sold for more than it had cost.",
+  "doesitcountthisyear.l": "It was sold for less than it had cost, and no rule stands in the way.",
+  "doesitcountthisyear.n": "Nothing was sold, or a rule stops the loss for now.",
+  "gainslesslosses.i1": "Which gain counts for tax? Tap one. Then tap the check mark.",
+  "gainslesslosses.i1.why": "1,800 plus 1,250 is 3,050.\n3,050 less 850 is 2,200.",
+  "gainslesslosses.i2": "How much tax does the loss save? Tap one. Then tap the check mark.",
+  "gainslesslosses.i2.why": "The loss takes 2,100 off the gain. 15% of 2,100 is 315.",
+  "gainslesslosses.i3": "How much of the loss moves to next year? Tap one. Then tap the check mark.",
+  "gainslesslosses.i3.why": "5,500 less 1,300 is 4,200.\n4,200 less 3,000 is 1,200.",
+  "gainslesslosses.i4": "Which gain counts for tax? Tap one. Then tap the check mark.",
+  "gainslesslosses.i4.why": "1,850 plus 850 is 2,700.\n2,700 less 700 is 2,000.",
+  "gainslesslosses.i5": "How much tax does the loss save? Tap one. Then tap the check mark.",
+  "gainslesslosses.i5.why": "The loss takes 1,800 off the gain. 20% of 1,800 is 360.",
+  "gainslesslosses.i6": "How much of the loss moves to next year? Tap one. Then tap the check mark.",
+  "gainslesslosses.i6.why": "4,400 less 400 is 4,000.\n4,000 less 1,000 is 3,000.",
+  "gainslesslosses.i7": "Which gain counts for tax? Tap one. Then tap the check mark.",
+  "gainslesslosses.i7.why": "1,400 plus 1,500 is 2,900.\n2,900 less 1,150 is 1,750.",
+  "gainslesslosses.i8": "How much tax does the loss save? Tap one. Then tap the check mark.",
+  "gainslesslosses.i8.why": "The loss takes 900 off the gain. 15% of 900 is 135.",
+  "gainslesslosses.i9": "How much of the loss moves to next year? Tap one. Then tap the check mark.",
+  "gainslesslosses.i9.why": "4,200 less 100 is 4,100.\n4,100 less 2,000 is 2,100.",
+  "gainslesslosses.i10": "Which gain counts for tax? Tap one. Then tap the check mark.",
+  "gainslesslosses.i10.why": "600 plus 1,150 is 1,750.\n1,750 less 500 is 1,250.",
+  "gainslesslosses.i11": "How much tax does the loss save? Tap one. Then tap the check mark.",
+  "gainslesslosses.i11.why": "The loss takes 2,000 off the gain. 10% of 2,000 is 200.",
+  "gainslesslosses.i12": "How much of the loss moves to next year? Tap one. Then tap the check mark.",
+  "gainslesslosses.i12.why": "8,100 less 1,300 is 6,800.\n6,800 less 3,000 is 3,800.",
+  "gainslesslosses.i13": "Which gain counts for tax? Tap one. Then tap the check mark.",
+  "gainslesslosses.i13.why": "1,150 plus 900 is 2,050.\n2,050 less 1,050 is 1,000.",
+  "gainslesslosses.i14": "How much tax does the loss save? Tap one. Then tap the check mark.",
+  "gainslesslosses.i14.why": "The loss takes 2,600 off the gain. 10% of 2,600 is 260.",
+  "gainslesslosses.i15": "How much of the loss moves to next year? Tap one. Then tap the check mark.",
+  "gainslesslosses.i15.why": "6,300 less 500 is 5,800.\n5,800 less 2,000 is 3,800.",
+  "gainslesslosses.i16": "Which gain counts for tax? Tap one. Then tap the check mark.",
+  "gainslesslosses.i16.why": "2,000 plus 1,000 is 3,000.\n3,000 less 950 is 2,050.",
+  "gainslesslosses.i17": "How much tax does the loss save? Tap one. Then tap the check mark.",
+  "gainslesslosses.i17.why": "The loss takes 2,200 off the gain. 25% of 2,200 is 550.",
+  "gainslesslosses.i18": "How much of the loss moves to next year? Tap one. Then tap the check mark.",
+  "gainslesslosses.i18.why": "6,100 less 1,800 is 4,300.\n4,300 less 500 is 3,800.",
+  "gainslesslosses.i19": "Which gain counts for tax? Tap one. Then tap the check mark.",
+  "gainslesslosses.i19.why": "300 plus 1,400 is 1,700.\n1,700 less 950 is 750.",
+  "gainslesslosses.i20": "How much tax does the loss save? Tap one. Then tap the check mark.",
+  "gainslesslosses.i20.why": "The loss takes 3,000 off the gain. 25% of 3,000 is 750.",
+  "gainslesslosses.i21": "How much of the loss moves to next year? Tap one. Then tap the check mark.",
+  "gainslesslosses.i21.why": "6,900 less 1,900 is 5,000.\n5,000 less 1,000 is 4,000.",
+  "gainslesslosses.i22": "Which gain counts for tax? Tap one. Then tap the check mark.",
+  "gainslesslosses.i22.why": "1,750 plus 1,050 is 2,800.\n2,800 less 850 is 1,950.",
+  "gainslesslosses.i23": "How much tax does the loss save? Tap one. Then tap the check mark.",
+  "gainslesslosses.i23.why": "The loss takes 200 off the gain. 10% of 200 is 20.",
+  "gainslesslosses.i24": "How much of the loss moves to next year? Tap one. Then tap the check mark.",
+  "gainslesslosses.i24.why": "6,900 less 1,800 is 5,100.\n5,100 less 3,000 is 2,100.",
+  "gainslesslosses.i25": "Which gain counts for tax? Tap one. Then tap the check mark.",
+  "gainslesslosses.i25.why": "1,100 plus 450 is 1,550.\n1,550 less 600 is 950.",
+  "gainslesslosses.i26": "How much tax does the loss save? Tap one. Then tap the check mark.",
+  "gainslesslosses.i26.why": "The loss takes 2,600 off the gain. 25% of 2,600 is 650.",
+  "gainslesslosses.i27": "How much of the loss moves to next year? Tap one. Then tap the check mark.",
+  "gainslesslosses.i27.why": "7,100 less 800 is 6,300.\n6,300 less 3,000 is 3,300.",
+  "gainslesslosses.i28": "Which gain counts for tax? Tap one. Then tap the check mark.",
+  "gainslesslosses.i28.why": "1,200 plus 950 is 2,150.\n2,150 less 1,500 is 650.",
+  "gainslesslosses.i29": "How much tax does the loss save? Tap one. Then tap the check mark.",
+  "gainslesslosses.i29.why": "The loss takes 2,500 off the gain. 25% of 2,500 is 625.",
+  "gainslesslosses.i30": "How much of the loss moves to next year? Tap one. Then tap the check mark.",
+  "gainslesslosses.i30.why": "4,800 less 500 is 4,300.\n4,300 less 3,000 is 1,300.",
+  "gainslesslosses.i31": "Which gain counts for tax? Tap one. Then tap the check mark.",
+  "gainslesslosses.i31.why": "1,700 plus 300 is 2,000.\n2,000 less 550 is 1,450.",
+  "gainslesslosses.i32": "How much tax does the loss save? Tap one. Then tap the check mark.",
+  "gainslesslosses.i32.why": "The loss takes 2,900 off the gain. 10% of 2,900 is 290.",
+  "gainslesslosses.i33": "How much of the loss moves to next year? Tap one. Then tap the check mark.",
+  "gainslesslosses.i33.why": "3,200 less 600 is 2,600.\n2,600 less 500 is 2,100.",
+  "gainslesslosses.i34": "Which gain counts for tax? Tap one. Then tap the check mark.",
+  "gainslesslosses.i34.why": "1,050 plus 1,450 is 2,500.\n2,500 less 1,050 is 1,450.",
+  "gainslesslosses.i35": "How much tax does the loss save? Tap one. Then tap the check mark.",
+  "gainslesslosses.i35.why": "The loss takes 2,700 off the gain. 20% of 2,700 is 540.",
+  "gainslesslosses.i36": "How much of the loss moves to next year? Tap one. Then tap the check mark.",
+  "gainslesslosses.i36.why": "1,400 less 100 is 1,300.\n1,300 less 500 is 800.",
+  "isalossawin.i1": "What is left of the loss after tax? Tap one. Then tap the check mark.",
+  "isalossawin.i1.why": "15% of 1,000 is 150.\n1,000 less 150 is 850.",
+  "isalossawin.i2": "What is right for this year? Tap one. Then tap the check mark.",
+  "isalossawin.i2.why": "In an ordinary account a rise on paper is no gain for tax.",
+  "isalossawin.i3": "What about the loss? Tap one. Then tap the check mark.",
+  "isalossawin.i3.why": "In the United States, the wash sale rule covers 30 days before or after the sale.",
+  "isalossawin.i4": "Which US rule holds? Tap one. Then tap the check mark.",
+  "isalossawin.i4.why": "More than a year would be needed for the lower rates.",
+  "isalossawin.i5": "What does it mostly do? Tap one. Then tap the check mark.",
+  "isalossawin.i5.why": "What is bought next has a lower cost, so a later gain is larger.",
+  "isalossawin.i6": "Which word gives it away? Tap one. Then tap the check mark.",
+  "isalossawin.i6.why": "Nobody knows later prices or rates.",
+  "isalossawin.i7": "What did the plan leave out? Tap one. Then tap the check mark.",
+  "isalossawin.i7.why": "A lower rate on a smaller sum can still be a loss.",
+  "isalossawin.i8": "What is fair to say? Tap one. Then tap the check mark.",
+  "isalossawin.i8.why": "The rule is for people who sell investments. Many families have none.",
+  "isalossawin.i9": "Which sum is taxed? Tap one. Then tap the check mark.",
+  "isalossawin.i9.why": "400 less 400 is 0.",
+  "isalossawin.i10": "What does US law say? Tap one. Then tap the check mark.",
+  "isalossawin.i10.why": "It is about investments and business.",
+  "isalossawin.i11": "What decides here? Tap one. Then tap the check mark.",
+  "isalossawin.i11.why": "Many people dislike a loss more than they like a gain.",
+  "isalossawin.i12": "What moves to next year? Tap one. Then tap the check mark.",
+  "isalossawin.i12.why": "5,000 less 3,000 is 2,000.",
+  "isalossawin.i13": "How can that be? Tap one. Then tap the check mark.",
+  "isalossawin.i13.why": "In the United States in 2026 the long-term rate is 0, 15 or 20%. It can change; look it up.",
+  "isalossawin.i14": "What happens to the tax this year? Tap one. Then tap the check mark.",
+  "isalossawin.i14.why": "In such accounts sales are not taxed each year.",
+  "isalossawin.i15": "What is wrong? Tap one. Then tap the check mark.",
+  "isalossawin.i15.why": "Only a sale makes it count.",
+  "isalossawin.i16": "What does the sale bring? Tap one. Then tap the check mark.",
+  "isalossawin.i16.why": "30 less 12 is 18.",
+  "isalossawin.i17": "Is the loss allowed? Tap one. Then tap the check mark.",
+  "isalossawin.i17.why": "The rule is about the same or nearly the same thing.",
+  "isalossawin.i18": "What does the US rule say? Tap one. Then tap the check mark.",
+  "isalossawin.i18.why": "A purchase by the spouse is counted too.",
+  "isalossawin.i19": "What usually weighs more? Tap one. Then tap the check mark.",
+  "isalossawin.i19.why": "Tax takes only a part of a gain.",
+  "isalossawin.i20": "What was forgotten? Tap one. Then tap the check mark.",
+  "isalossawin.i20.why": "2,000 less 500 is 1,500.\n20% of 1,500 is 300.",
+  "isalossawin.i21": "What is true? Tap one. Then tap the check mark.",
+  "isalossawin.i21.why": "For tax nothing counts yet, but the worth has fallen.",
+  "isalossawin.i22": "Why is that not sure? Tap one. Then tap the check mark.",
+  "isalossawin.i22.why": "Nobody knows whether there will be one.",
+  "isalossawin.i23": "Is that more than one year? Tap one. Then tap the check mark.",
+  "isalossawin.i23.why": "One year or less counts as short-term.",
+  "isalossawin.i24": "What counts for tax? Tap one. Then tap the check mark.",
+  "isalossawin.i24.why": "10 times 40 is 400.\n20 times 20 is 400.\nNothing was sold.",
+  "isalossawin.i25": "What is the right answer? Tap one. Then tap the check mark.",
+  "isalossawin.i25.why": "Accounts are for their owners. Nobody else logs in.",
+  "isalossawin.i26": "How would one say it plainly? Tap one. Then tap the check mark.",
+  "isalossawin.i26.why": "The rest of it is simply gone.",
+  "isalossawin.i27": "May the loss be set against other income in the US? Tap one. Then tap the check mark.",
+  "isalossawin.i27.why": "In the United States in 2026, up to 3,000 dollars a year.",
+  "isalossawin.i28": "What may that do? Tap one. Then tap the check mark.",
+  "isalossawin.i28.why": "Automatic purchases count under the 30-day rule too.",
+  "isalossawin.i29": "What is the difference? Tap one. Then tap the check mark.",
+  "isalossawin.i29.why": "One is in the law, the other is against it.",
+  "isalossawin.i30": "Which question comes first? Tap one. Then tap the check mark.",
+  "isalossawin.i30.why": "A sale is a decision about the money, not only about tax."
+ }
+}

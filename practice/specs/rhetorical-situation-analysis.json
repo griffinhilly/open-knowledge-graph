@@ -1,0 +1,958 @@
+{
+ "topic": "rhetorical-situation-analysis",
+ "learner": "self",
+ "understand": {
+  "what": "the situation of a text is everything around it that shaped it: what called for it, who can act on it, what limits it, what it is to bring about",
+  "exigence": "exigence is what calls for words now: something is wrong, missing or due, and words can help",
+  "audience": "the audience in this sense are those who can act, not all who happen to read it",
+  "constraint": "constraints are what helps or hinders: time, space, rules, what readers already believe, what the writer may say",
+  "purpose": "the purpose is what should be different afterward",
+  "writer": "the writer belongs to it, too: who speaks, and why do they",
+  "same": "change one part and the text should change",
+  "history": "the terms exigence, audience, constraints come from Lloyd Bitzer (1968); Richard Vatz (1973) objected that speakers also make a situation by choosing what to speak about"
+ },
+ "can": {
+  "part": {
+   "claim": "explain",
+   "does": "tells call, audience, limit and aim apart"
+  },
+  "who": {
+   "claim": "transfer",
+   "does": "finds the readers who can act on a text"
+  },
+  "notice": {
+   "claim": "explain",
+   "does": "takes a real text apart into its situation"
+  },
+  "change": {
+   "claim": "transfer",
+   "does": "writes a text again after one part of the situation has changed"
+  }
+ },
+ "errors": {
+  "takes-it-as-x": {
+   "looks": "takes it for the call",
+   "suggests": "it is a trouble",
+   "next": "did it make somebody write, or does it only make the writing harder?"
+  },
+  "takes-it-as-a": {
+   "looks": "takes it for the audience",
+   "suggests": "people are named",
+   "next": "can these people do what the text asks?"
+  },
+  "takes-it-as-c": {
+   "looks": "takes it for a limit",
+   "suggests": "it sounds difficult",
+   "next": "does it shape how one can write, or is it why one writes?"
+  },
+  "takes-it-as-p": {
+   "looks": "takes it for the aim",
+   "suggests": "somebody wants something",
+   "next": "is it the state afterward, or what came before?"
+  },
+  "is-touched-but-cannot-act": {
+   "looks": "names those whom it concerns but who cannot decide",
+   "suggests": "they care most",
+   "next": "can they say yes to this and make it happen?"
+  },
+  "only-hears-of-it": {
+   "looks": "names those who only hear of it",
+   "suggests": "they will read it, too",
+   "next": "what would change if they agreed?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "part-of-the-situation",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "part",
+    "groups": {
+     "x": "What called for the text (exigence)",
+     "a": "Who can act on it (audience)",
+     "c": "What helps or limits it (constraint)",
+     "p": "What should come of it (purpose)"
+    },
+    "items": [
+     {
+      "t": "A flyer about a lost dog. Since Monday the dog has been gone.",
+      "g": "x",
+      "w": "x1",
+      "e": {
+       "a": "takes-it-as-a",
+       "c": "takes-it-as-c",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "A flyer about a lost dog. The neighbors, out in the park each day.",
+      "g": "a",
+      "w": "a1",
+      "e": {
+       "x": "takes-it-as-x",
+       "c": "takes-it-as-c",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "A flyer about a lost dog. It hangs outside, and it is raining.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "x": "takes-it-as-x",
+       "a": "takes-it-as-a",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "A flyer about a lost dog. Whoever sees the dog should call at once.",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "x": "takes-it-as-x",
+       "a": "takes-it-as-a",
+       "c": "takes-it-as-c"
+      }
+     },
+     {
+      "t": "A letter about the footbridge. A notice says that it will be closed for good.",
+      "g": "x",
+      "w": "x2",
+      "e": {
+       "a": "takes-it-as-a",
+       "c": "takes-it-as-c",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "A letter about the footbridge. The three members of the bridge office.",
+      "g": "a",
+      "w": "a2",
+      "e": {
+       "x": "takes-it-as-x",
+       "c": "takes-it-as-c",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "A letter about the footbridge. The office reads one page at most.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "x": "takes-it-as-x",
+       "a": "takes-it-as-a",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "A letter about the footbridge. The bridge is to stay open one more year.",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "x": "takes-it-as-x",
+       "a": "takes-it-as-a",
+       "c": "takes-it-as-c"
+      }
+     },
+     {
+      "t": "A speech at a farewell. Ms. Ito leaves after thirty years.",
+      "g": "x",
+      "w": "x3",
+      "e": {
+       "a": "takes-it-as-a",
+       "c": "takes-it-as-c",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "A speech at a farewell. Ms. Ito and the forty people who worked with her.",
+      "g": "a",
+      "w": "a3",
+      "e": {
+       "x": "takes-it-as-x",
+       "c": "takes-it-as-c",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "A speech at a farewell. The food is getting cold, and everybody knows it.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "x": "takes-it-as-x",
+       "a": "takes-it-as-a",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "A speech at a farewell. She should go home feeling that she was seen.",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "x": "takes-it-as-x",
+       "a": "takes-it-as-a",
+       "c": "takes-it-as-c"
+      }
+     },
+     {
+      "t": "A sign at a crossing. Last week two bikes collided there.",
+      "g": "x",
+      "w": "x4",
+      "e": {
+       "a": "takes-it-as-a",
+       "c": "takes-it-as-c",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "A sign at a crossing. The riders coming down the hill.",
+      "g": "a",
+      "w": "a4",
+      "e": {
+       "x": "takes-it-as-x",
+       "c": "takes-it-as-c",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "A sign at a crossing. Whoever passes has two seconds to read it.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "x": "takes-it-as-x",
+       "a": "takes-it-as-a",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "A sign at a crossing. Everybody slows down before the bend.",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "x": "takes-it-as-x",
+       "a": "takes-it-as-a",
+       "c": "takes-it-as-c"
+      }
+     },
+     {
+      "t": "An article on the old mill. An archive has just found its plans.",
+      "g": "x",
+      "w": "x5",
+      "e": {
+       "a": "takes-it-as-a",
+       "c": "takes-it-as-c",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "An article on the old mill. People with plans, photos or stories in their attic.",
+      "g": "a",
+      "w": "a5",
+      "e": {
+       "x": "takes-it-as-x",
+       "c": "takes-it-as-c",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "An article on the old mill. The owner allows no pictures of the inside.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "x": "takes-it-as-x",
+       "a": "takes-it-as-a",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "An article on the old mill. People are to bring in what they still have.",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "x": "takes-it-as-x",
+       "a": "takes-it-as-a",
+       "c": "takes-it-as-c"
+      }
+     },
+     {
+      "t": "An apology to a customer. The shop sent him the wrong lamp, twice.",
+      "g": "x",
+      "w": "x6",
+      "e": {
+       "a": "takes-it-as-a",
+       "c": "takes-it-as-c",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "An apology to a customer. Mr. Bell, who is thinking of never coming back.",
+      "g": "a",
+      "w": "a6",
+      "e": {
+       "x": "takes-it-as-x",
+       "c": "takes-it-as-c",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "An apology to a customer. He has already had one letter with empty phrases.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "x": "takes-it-as-x",
+       "a": "takes-it-as-a",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "An apology to a customer. He trusts the shop with a third try.",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "x": "takes-it-as-x",
+       "a": "takes-it-as-a",
+       "c": "takes-it-as-c"
+      }
+     },
+     {
+      "t": "Directions for a new coffee machine. Since Tuesday nobody has got a cup out of it.",
+      "g": "x",
+      "w": "x7",
+      "e": {
+       "a": "takes-it-as-a",
+       "c": "takes-it-as-c",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "Directions for a new coffee machine. Tired people in front of it at seven.",
+      "g": "a",
+      "w": "a7",
+      "e": {
+       "x": "takes-it-as-x",
+       "c": "takes-it-as-c",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "Directions for a new coffee machine. They must fit on a card on its side.",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "x": "takes-it-as-x",
+       "a": "takes-it-as-a",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "Directions for a new coffee machine. Anybody can make a cup without calling for help.",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "x": "takes-it-as-x",
+       "a": "takes-it-as-a",
+       "c": "takes-it-as-c"
+      }
+     },
+     {
+      "t": "A petition for longer library hours. From May on it will close at three.",
+      "g": "x",
+      "w": "x8",
+      "e": {
+       "a": "takes-it-as-a",
+       "c": "takes-it-as-c",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "A petition for longer library hours. The council, whose vote sets the hours.",
+      "g": "a",
+      "w": "a8",
+      "e": {
+       "x": "takes-it-as-x",
+       "c": "takes-it-as-c",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "A petition for longer library hours. The council has just been told to save money.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "x": "takes-it-as-x",
+       "a": "takes-it-as-a",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "A petition for longer library hours. The doors should be open until six on two days.",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "x": "takes-it-as-x",
+       "a": "takes-it-as-a",
+       "c": "takes-it-as-c"
+      }
+     },
+     {
+      "t": "A note to the next class in this room. The window falls out if it is opened wide.",
+      "g": "x",
+      "w": "x9",
+      "e": {
+       "a": "takes-it-as-a",
+       "c": "takes-it-as-c",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "A note to the next class in this room. Whoever will reach for the handle first.",
+      "g": "a",
+      "w": "a9",
+      "e": {
+       "x": "takes-it-as-x",
+       "c": "takes-it-as-c",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "A note to the next class in this room. Notes on the board get wiped off at noon.",
+      "g": "c",
+      "w": "c9",
+      "e": {
+       "x": "takes-it-as-x",
+       "a": "takes-it-as-a",
+       "p": "takes-it-as-p"
+      }
+     },
+     {
+      "t": "A note to the next class in this room. The window is to stay shut until it is mended.",
+      "g": "p",
+      "w": "p9",
+      "e": {
+       "x": "takes-it-as-x",
+       "a": "takes-it-as-a",
+       "c": "takes-it-as-c"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-can-do-it",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "who",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A letter asks for a ramp at the town hall.",
+      "a": "the office that is in charge of the building",
+      "no": {
+       "people who use a wheelchair": "is-touched-but-cannot-act",
+       "readers of the paper in the next town": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A note asks that the hall be left clean after practice.",
+      "a": "the players who practice there",
+      "no": {
+       "the cleaner who finds the mess": "is-touched-but-cannot-act",
+       "the parents who read the notice board": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "An essay asks a jury to give the prize to the shorter poem.",
+      "a": "the jury",
+      "no": {
+       "the poet who wrote it": "is-touched-but-cannot-act",
+       "the guests at the prize evening": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A flyer asks people to share their cars on market day.",
+      "a": "drivers with an empty seat",
+      "no": {
+       "people who live on the crowded street": "is-touched-but-cannot-act",
+       "visitors who come by train": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A petition asks for a later first lesson.",
+      "a": "the board that sets the timetable",
+      "no": {
+       "pupils who are tired at eight": "is-touched-but-cannot-act",
+       "a radio host who talks about it": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A letter asks the author to explain the last line.",
+      "a": "the author",
+      "no": {
+       "the class that quarrels over the line": "is-touched-but-cannot-act",
+       "the shop that sells the book": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A sign asks riders to brake before the bend.",
+      "a": "riders who come down the hill",
+      "no": {
+       "people who have been knocked over there": "is-touched-but-cannot-act",
+       "the painter who made the sign": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A report asks for money for a new well pump.",
+      "a": "the fund that gives out such money",
+      "no": {
+       "the families at the dry well": "is-touched-but-cannot-act",
+       "pupils who read the report in class": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A post asks who has seen a gray cat.",
+      "a": "people who were on the street that evening",
+      "no": {
+       "the child who misses the cat": "is-touched-but-cannot-act",
+       "cat lovers on the other side of the world": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A recipe on a card asks for slow stirring.",
+      "a": "whoever stands at the pot",
+      "no": {
+       "the guests who will eat it": "is-touched-but-cannot-act",
+       "the printer of the card": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "An open letter asks a factory to filter its smoke.",
+      "a": "the management of the factory",
+      "no": {
+       "people with laundry on the line": "is-touched-but-cannot-act",
+       "collectors of open letters": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A speech asks the club to elect a second leader.",
+      "a": "members with a vote",
+      "no": {
+       "the leader who is worn out": "is-touched-but-cannot-act",
+       "last year’s members, who have moved away": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A note in a library book asks: please do not write in me.",
+      "a": "readers with a pencil in their hand",
+      "no": {
+       "the next reader who finds the scribbles": "is-touched-but-cannot-act",
+       "the maker of the pencil": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "An article asks for old photos of the harbor.",
+      "a": "people with boxes in the attic",
+      "no": {
+       "a historian who is writing on the harbor": "is-touched-but-cannot-act",
+       "tourists who are there for a day": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A letter asks the bus company to wait for the late train.",
+      "a": "the people who plan the timetable",
+      "no": {
+       "passengers who see the bus drive off": "is-touched-but-cannot-act",
+       "readers who own a car": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Safety rules ask that a helmet be worn on the wall.",
+      "a": "climbers, before they start",
+      "no": {
+       "the families of the climbers at home": "is-touched-but-cannot-act",
+       "people who watch climbing on TV": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A review asks the theater to turn up the lights on the stairs.",
+      "a": "the person in charge of the house",
+      "no": {
+       "guests who feel for each step": "is-touched-but-cannot-act",
+       "people who read reviews for fun": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "An email asks for one more day for the report.",
+      "a": "the teacher who set the date",
+      "no": {
+       "the partner who has done their half": "is-touched-but-cannot-act",
+       "a cousin who gets a copy": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A poster asks for blood donors.",
+      "a": "healthy adults who are allowed to give",
+      "no": {
+       "patients who are waiting": "is-touched-but-cannot-act",
+       "children who walk past the poster": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A note asks the neighbor to trim the hedge.",
+      "a": "the neighbor who owns the hedge",
+      "no": {
+       "the plants that stand in its shade": "is-touched-but-cannot-act",
+       "the mail carrier who sees the note": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A letter asks a museum to lend out a drum for one day.",
+      "a": "those who decide on the collection",
+      "no": {
+       "the village where the drum was made": "is-touched-but-cannot-act",
+       "a school class on a visit": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A message asks the group to choose a day by Friday.",
+      "a": "everybody who is coming on the trip",
+      "no": {
+       "the hut keeper who wants to know the day": "is-touched-but-cannot-act",
+       "a friend who cannot come at all": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A notice asks that dogs be kept on a leash in spring.",
+      "a": "people who walk their dogs there",
+      "no": {
+       "birds that breed on the ground": "is-touched-but-cannot-act",
+       "people who love maps of the park": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A letter asks the paper to correct a wrong name.",
+      "a": "the editors of the paper",
+      "no": {
+       "the woman whose name was wrong": "is-touched-but-cannot-act",
+       "a reader who saw the slip": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A speech asks the winners to share the prize.",
+      "a": "the winners",
+      "no": {
+       "the team that came second": "is-touched-but-cannot-act",
+       "people who hear the speech outside the hall": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A manual asks that the plug be pulled before cleaning.",
+      "a": "the person who is about to clean",
+      "no": {
+       "the people at home who hear the noise": "is-touched-but-cannot-act",
+       "the translator of the manual": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A proposal asks the class to swap two reports.",
+      "a": "the two groups who would have to swap",
+      "no": {
+       "the classmates who will listen": "is-touched-but-cannot-act",
+       "the class next door": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A letter asks a landlord to repair the heating.",
+      "a": "the landlord",
+      "no": {
+       "the tenants who sit in the cold": "is-touched-but-cannot-act",
+       "a cousin with a warm house": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "An essay asks readers to say hello to new neighbors.",
+      "a": "people who have new neighbors",
+      "no": {
+       "newcomers who know nobody yet": "is-touched-but-cannot-act",
+       "the magazine’s printer": "only-hears-of-it"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A sign asks guests to speak softly after ten.",
+      "a": "guests who sit in the garden at night",
+      "no": {
+       "the baby on the second floor": "is-touched-but-cannot-act",
+       "guests who left this morning": "only-hears-of-it"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "take-a-notice-apart",
+   "can": "notice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "a sign or notice in your street, school or house",
+      "q": "what must have happened before it was put up?"
+     },
+     {
+      "n": "a letter or email that came to your home and that you may read",
+      "q": "who has to do something after reading it?"
+     },
+     {
+      "n": "the back of a package",
+      "q": "which parts are there because of a rule?"
+     },
+     {
+      "n": "this notice, invented: “Because of last week’s burst pipe, the cellar stays locked until Friday. For urgent things, ask for the second key at number 4.”",
+      "q": "what does the writer expect people to be angry about?"
+     }
+    ]
+   },
+   "materials": "paper, pencil, the text or a copy by hand",
+   "setup": "take {n}",
+   "ask": "what called for it? write one sentence that begins: Because … | who can act on it? | what limits it: space, time, rules, moods? name two things | what should be different afterward? | think of: {q} | find one word or one detail in the text that is there because of a limit | check three marks: your “because” lies before the text in time; your audience can really do it; each limit has left a trace in the text | what would you change in the text?",
+   "watch": [
+    {
+     "see": "what called for it and what it is for are the same in your notes",
+     "means": "they mirror each other",
+     "next": "one lies before the text, one after it"
+    },
+    {
+     "see": "you wrote “everybody” as the audience",
+     "means": "everybody can read it",
+     "next": "who can do it?"
+    },
+    {
+     "see": "you cannot know what happened before",
+     "means": "then guess and say so: probably …",
+     "next": "which word made you think so?"
+    },
+    {
+     "see": "the letter is private",
+     "means": "leave it",
+     "next": "take the invented notice"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "change-one-part",
+   "can": "change",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "You want the club room to be open on Sundays, too. Reader: the caretaker, who would have to unlock it.",
+      "c": "now you write to the club members, who would have to take turns with the key"
+     },
+     {
+      "t": "You want your street to hold a flea market. You have one page.",
+      "c": "now you have a poster that people pass in three seconds"
+     },
+     {
+      "t": "You want to win readers for a book that you like. They know nothing about it.",
+      "c": "now they have all seen a poor film made from it"
+     },
+     {
+      "t": "You tell your team that the game is off. It is Monday, the game was to be on Saturday.",
+      "c": "now it is Saturday, one hour before the game"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the situation, invented: {t}",
+   "ask": "write down: what calls for it, who can act, what limits you, what should come of it | write the text in five or six sentences | now one part changes: {c} | which of the four parts is it? what else moves with it? | write the text again | lay both side by side: mark what stayed, what went, what is new | check three marks: the second text could not be sent in the first situation; the aim can still be seen; nothing stands in it only because it was in the first | which change was the largest: words, length, order or reasons?",
+   "watch": [
+    {
+     "see": "you only changed the greeting",
+     "means": "then the new situation has not reached the text",
+     "next": "what does this reader need that the first did not?"
+    },
+    {
+     "see": "the second text is longer although time is shorter",
+     "means": "it wants to carry everything along",
+     "next": "what must they know in the first five words?"
+    },
+    {
+     "see": "you changed your aim as well",
+     "means": "that can be right",
+     "next": "say so, and why"
+    },
+    {
+     "see": "you find the first text better",
+     "means": "perhaps you know that reader better",
+     "next": "what would you have to find out about the second?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fitting your own text to reader and aim": "audience-and-purpose",
+  "how the text works from inside": "rhetorical-analysis",
+  "what kind of question is disputed": "stasis-theory"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/rhetorical_situation/elements_of_rhetorical_situations.html",
+  "https://en.wikipedia.org/wiki/Rhetorical_situation"
+ ],
+ "lines": {
+  "part": "Which part of the situation is this?",
+  "part.x": "the trouble, the gap or the event that made somebody write now",
+  "part.a": "those whose yes, no or help the text needs",
+  "part.c": "time, space, rules, moods, what readers believe already",
+  "part.p": "what is to be different when it has been read",
+  "part.x1": "without that there would be no flyer",
+  "part.a1": "they could see the dog",
+  "part.c1": "it limits ink and paper, not the reason for the flyer",
+  "part.p1": "that is to come of it",
+  "part.x2": "the notice set the writers going",
+  "part.a2": "they decide about the closing",
+  "part.c2": "a limit on length",
+  "part.p2": "the wished-for result",
+  "part.x3": "her leaving is what calls for words",
+  "part.a3": "the words are meant to reach them",
+  "part.c3": "a reason to be short",
+  "part.p3": "a state afterward",
+  "part.x4": "the event that made a sign needed",
+  "part.a4": "they are the ones who can brake",
+  "part.c4": "it allows few words",
+  "part.p4": "what it is for",
+  "part.x5": "the find makes it news",
+  "part.a5": "they could send what is missing",
+  "part.c5": "a rule that the writer must keep",
+  "part.p5": "the wished-for result",
+  "part.x6": "the mistake calls for the letter",
+  "part.a6": "he can give the shop another chance",
+  "part.c6": "what he expects makes it harder",
+  "part.p6": "what the letter is to bring about",
+  "part.x7": "trouble that words can help with",
+  "part.a7": "they are to press the right button",
+  "part.c7": "space as a limit",
+  "part.p7": "the state afterward",
+  "part.x8": "the change that sets it off",
+  "part.a8": "it can change them",
+  "part.c8": "a hard fact that the text must deal with",
+  "part.p8": "the wished-for result",
+  "part.x9": "a danger that they cannot know of",
+  "part.a9": "they can leave it shut",
+  "part.c9": "it decides where the note must hang",
+  "part.p9": "the state that is wanted",
+  "who.i1": "Who can do what this text asks for?",
+  "who.i1.why": "those who need it can ask; the office can build",
+  "who.i2": "Who can do what this text asks for?",
+  "who.i2.why": "The players make the mess, so they can leave the hall clean.",
+  "who.i3": "Who can do what this text asks for?",
+  "who.i3.why": "the jury votes, the poet waits",
+  "who.i4": "Who can do what this text asks for?",
+  "who.i4.why": "a free seat is what is asked for",
+  "who.i5": "Who can do what this text asks for?",
+  "who.i5.why": "the board can change the hour",
+  "who.i6": "Who can do what this text asks for?",
+  "who.i6.why": "only the author can say what was meant, if they wish to",
+  "who.i7": "Who can do what this text asks for?",
+  "who.i7.why": "the brakes are on the bikes",
+  "who.i8": "Who can do what this text asks for?",
+  "who.i8.why": "the families have the need, the fund has the money",
+  "who.i9": "Who can do what this text asks for?",
+  "who.i9.why": "only somebody who was near can have seen it",
+  "who.i10": "Who can do what this text asks for?",
+  "who.i10.why": "the spoon is in the cook’s hand",
+  "who.i11": "Who can do what this text asks for?",
+  "who.i11.why": "an open letter is read by many; the filter is bought by one side",
+  "who.i12": "Who can do what this text asks for?",
+  "who.i12.why": "the votes decide it",
+  "who.i13": "Who can do what this text asks for?",
+  "who.i13.why": "who holds the pencil can put it down",
+  "who.i14": "Who can do what this text asks for?",
+  "who.i14.why": "the photos lie in those boxes",
+  "who.i15": "Who can do what this text asks for?",
+  "who.i15.why": "the plan can be changed at one desk",
+  "who.i16": "Who can do what this text asks for?",
+  "who.i16.why": "the helmet sits on the climber’s own head",
+  "who.i17": "Who can do what this text asks for?",
+  "who.i17.why": "the switch is in the house",
+  "who.i18": "Who can do what this text asks for?",
+  "who.i18.why": "who set the date can move it",
+  "who.i19": "Who can do what this text asks for?",
+  "who.i19.why": "the patients need it, the adults can give it",
+  "who.i20": "Who can do what this text asks for?",
+  "who.i20.why": "the hedge belongs to one person",
+  "who.i21": "Who can do what this text asks for?",
+  "who.i21.why": "the village would be glad of it; the museum has to say yes",
+  "who.i22": "Who can do what this text asks for?",
+  "who.i22.why": "those who come can choose",
+  "who.i23": "Who can do what this text asks for?",
+  "who.i23.why": "the leash is in the walkers’ hands",
+  "who.i24": "Who can do what this text asks for?",
+  "who.i24.why": "the editors print the correction",
+  "who.i25": "Who can do what this text asks for?",
+  "who.i25.why": "what one has won, one can share",
+  "who.i26": "Who can do what this text asks for?",
+  "who.i26.why": "the plug is next to the one who cleans",
+  "who.i27": "Who can do what this text asks for?",
+  "who.i27.why": "it needs a yes from both groups",
+  "who.i28": "Who can do what this text asks for?",
+  "who.i28.why": "the tenants write, the landlord orders the repair",
+  "who.i29": "Who can do what this text asks for?",
+  "who.i29.why": "the hello has to come from next door",
+  "who.i30": "Who can do what this text asks for?",
+  "who.i30.why": "the voices in the garden can be lowered"
+ }
+}

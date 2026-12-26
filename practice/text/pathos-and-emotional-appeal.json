@@ -1,0 +1,205 @@
+{
+ "title": "Pathos: appeals to feeling",
+ "intro": "You are learning to judge and use appeals to feeling: fair when they fit the facts and the question. The examples are invented.",
+ "errors": {
+  "finds-it-as-f": {
+   "means": "You may have called the appeal fair because it moves you or you agree with the aim.",
+   "next": "Put facts and words side by side. Do the facts carry the words, and do they bear on the question?"
+  },
+  "finds-it-as-b": {
+   "means": "You may have called it blown up because the feeling is strong.",
+   "next": "Strong is not the same as too strong, so check what the facts say."
+  },
+  "finds-it-as-o": {
+   "means": "You may have called it off the point because it tells of one person or uses a picture.",
+   "next": "Ask whether this would help to decide the question."
+  },
+  "finds-a-reason-that-is-not-there": {
+   "means": "You may have named a reason that you thought of yourself.",
+   "next": "Point to the words in the text that say it."
+  },
+  "overlooks-the-reason": {
+   "means": "You may have found no reason because the feeling was louder than the fact.",
+   "next": "Look for a fact that would still count if it were said dryly."
+  },
+  "takes-the-feeling-for-a-reason": {
+   "means": "You may have taken the feeling for a reason because it is strong.",
+   "next": "Ask whom it would convince who does not feel it already."
+  }
+ },
+ "tasks": {
+  "fits-blown-up-or-off-the-point": {
+   "title": "Fair, blown up or off the point?",
+   "about": "This checks that you can judge an appeal to feeling by the facts."
+  },
+  "strike-out-the-feeling": {
+   "title": "Strike out the feeling",
+   "about": "This checks that you can find the reason that is left without the words of feeling."
+  },
+  "one-person-one-number": {
+   "title": "One person, one number",
+   "materials": "paper and a pencil",
+   "setup": "All invented. A fact: {n}\nA person: {p}.",
+   "say": "Write three or four sentences about this one person. Say what they do and hold, but name no feeling.\nThen give the number in one sentence, and write what should follow.\nCheck three marks: the scene adds nothing to the facts, the reader learns how many, and the feeling fits what is decided.\nStrike out the scene. Is there still a reason? Then strike out the number.\nNow call up hope or pride instead.",
+   "watch": [
+    {
+     "see": "If your person has every trouble in the world:",
+     "means": "Your reader smells a trick.",
+     "next": "Keep the one trouble that the fact speaks of."
+    },
+    {
+     "see": "If you wrote “Imagine how terrible”:",
+     "means": "You are ordering your reader to feel.",
+     "next": "Show the hand, the bag or the stair."
+    },
+    {
+     "see": "If only pity comes out:",
+     "means": "There are more feelings.",
+     "next": "Ask what one could be glad or proud of here."
+    },
+    {
+     "see": "If you want to use a real person:",
+     "means": "They may not want to be your example.",
+     "next": "Ask them, or invent one and say so."
+    }
+   ]
+  },
+  "fair-or-foul": {
+   "title": "Fair or foul?",
+   "materials": "something to write with, and the text or your memory of it",
+   "setup": "The piece: {a}.",
+   "say": "Copy the words or describe the picture that calls up a feeling. Name the feeling.\nAsk three things. Is it true, as far as you can check? Does it belong to your decision? Is it as big as the facts?\nThink about this: {h}\nCall it fair, blown up or off the point, and say why. Then rewrite it fairly, so it still moves somebody.\nCheck two marks: your judgment names a fact or a missing fact, and your version holds only what you can show.",
+   "watch": [
+    {
+     "see": "If you call it a trick because it has feeling:",
+     "means": "Feeling can fit the facts.",
+     "next": "Go through the three questions."
+    },
+    {
+     "see": "If you like the aim and so find it fair:",
+     "means": "A good aim can be served by foul means.",
+     "next": "Ask whether you would judge the same words for the other side alike."
+    },
+    {
+     "see": "If your fair version is dull:",
+     "means": "Facts can be told warmly.",
+     "next": "Look for one detail that is true."
+    },
+    {
+     "see": "If you cannot check whether it is true:",
+     "means": "That is worth saying.",
+     "next": "Write down what you would need to know."
+    }
+   ],
+   "values": {
+    "an ad that you remember or find in print": "an ad that you remember or find in print",
+    "what is promised, and what has the thing to do with it?": "What is promised, and what has the thing to do with it?",
+    "a poster or a letter that asks for help": "a poster or a letter that asks for help",
+    "whom does it show, and does one learn how many and what the help will do?": "Whom does it show? Do you learn how many, and what the help will do?",
+    "a speech or a scene from a film in which somebody wants to win others over": "a speech, or a film scene in which somebody wants to win others over",
+    "which reason is left when the music stops?": "Which reason is left when the music stops?",
+    "this text, invented: “Every night, somewhere, a dog cries. Will you be the one who walks past? Buy Barko, the food with heart.”": "this invented text: “Every night, somewhere, a dog cries. Will you be the one who walks past? Buy Barko, the food with heart”",
+    "what have crying dogs to do with this food?": "What do crying dogs have to do with this food?"
+   }
+  }
+ },
+ "lines": {
+  "fair": "Judge the appeal by the facts given. What do you find? Tap one. Then tap the check mark.",
+  "fair.f": "The feeling has its ground in the facts and belongs to the question.",
+  "fair.b": "The words call for far more feeling than the facts can carry.",
+  "fair.o": "The feeling may be real, but it does not help to decide this question.",
+  "fair.f1": "The picture shows what waiting half an hour means for Mr. Ito.",
+  "fair.f2": "The joy is about two children who did learn to read there.",
+  "fair.f3": "The pride has its ground in the work that the volunteers did.",
+  "fair.f4": "The danger is real, and the railing is what must be decided.",
+  "fair.f5": "No other book has the songs, so losing them is a real danger.",
+  "fair.f6": "The hope is one that planting the lot could fulfill.",
+  "fair.f7": "The wonder is about the test that the bridge passed.",
+  "fair.f8": "The anger has a cause, and the rule would deal with it.",
+  "fair.f9": "The picture shows from inside what failed heating means.",
+  "fair.f10": "The guess is friendly and fits what is known about her.",
+  "fair.f11": "The small feeling matches a real trouble on the stairs.",
+  "fair.b1": "Waiting six minutes is not suffering.",
+  "fair.b2": "A dull color does not crush a whole generation.",
+  "fair.b3": "A band with another date does not cost a town its soul.",
+  "fair.b4": "Losing a dollar twice to a machine is not daylight robbery.",
+  "fair.b5": "Nets with small holes are not ruins.",
+  "fair.b6": "Eleven minutes of speech may bore, but nobody is marked for life.",
+  "fair.b7": "Holding a day longer is good, but it is no miracle.",
+  "fair.b8": "One bell in two years gives no ground for such fear.",
+  "fair.b9": "Coming fourth of nine deserves a warm word, but a smaller one.",
+  "fair.b10": "A clock of ten years is not the heart of a house.",
+  "fair.b11": "Three of fifty found the soup salty, and nobody wept.",
+  "fair.o1": "The memory touches us but says nothing about the bolts.",
+  "fair.o2": "Pity for the seller does not make a page cost less.",
+  "fair.o3": "Her trouble is real, but it does not show who broke the window.",
+  "fair.o4": "Thanks to the principal do not show whether the timetable is better.",
+  "fair.o5": "A dear memory of boots does not keep rain out of a tent.",
+  "fair.o6": "A happy summer trip does not pay the higher rent.",
+  "fair.o7": "Their hard training does not move the offside line.",
+  "fair.o8": "How the poem was written does not show whether it is about the river.",
+  "fair.o9": "Love for a great-aunt does not measure any salt.",
+  "fair.o10": "The sad news about the dog does not bear on opening hours.",
+  "fair.o11": "Cold fingers long ago do not put two villages back on a map.",
+  "strip.i1": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i1.why": "The missing boards count, with or without any pity.",
+  "strip.i2": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i2.why": "The sentences name love for the lake but give no fact.",
+  "strip.i3": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i3.why": "The two times are the reason, and they can be checked.",
+  "strip.i4": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i4.why": "Three calls to dare give no fact about the soap.",
+  "strip.i5": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i5.why": "Playing without a foul is not the same as winning, and only that is told.",
+  "strip.i6": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i6.why": "The fact that Ana cannot get in stands behind the shame.",
+  "strip.i7": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i7.why": "The memory is called up, but the kiosk is not described.",
+  "strip.i8": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i8.why": "The count of people and the rain show that people want to come.",
+  "strip.i9": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i9.why": "The speed at the crossing can be measured.",
+  "strip.i10": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i10.why": "The text does not even say what the yes is for.",
+  "strip.i11": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i11.why": "The times four and six are facts, and “glorious” is not.",
+  "strip.i12": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i12.why": "The text never says what “it” is, so no reason is left.",
+  "strip.i13": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i13.why": "The nine letters can be shown, whatever the writers felt.",
+  "strip.i14": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i14.why": "A street without one tree is easy to check.",
+  "strip.i15": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i15.why": "The text praises those who agree and gives them no ground.",
+  "strip.i16": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i16.why": "The missing pages are a fact that can be checked.",
+  "strip.i17": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i17.why": "Smiles and music could happen in any month.",
+  "strip.i18": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i18.why": "Lending chairs is something that the shop does for people.",
+  "strip.i19": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i19.why": "The sign and the locked door do not agree.",
+  "strip.i20": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i20.why": "Guilt is called up, but what was done and asked is not said.",
+  "strip.i21": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i21.why": "Finding what forty readers missed is a feat, with or without goose bumps.",
+  "strip.i22": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i22.why": "The count of wet days stands behind the sigh.",
+  "strip.i23": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i23.why": "The text does not say what the grandparents would see.",
+  "strip.i24": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i24.why": "The text gives no thing to hurry for and no reason.",
+  "strip.i25": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i25.why": "The text tells what he did, not whether he wanted money.",
+  "strip.i26": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i26.why": "The text praises the idea but says not one thing about it.",
+  "strip.i27": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i27.why": "Three lanterns of forty is a fact.",
+  "strip.i28": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i28.why": "The fear of missing out is there, but not what one would miss.",
+  "strip.i29": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i29.why": "The seedlings are there, and the text says nothing about later years.",
+  "strip.i30": "Strike out the words of feeling. What reason is left? Tap one. Then tap the check mark.",
+  "strip.i30.why": "The water and its state are the news."
+ }
+}

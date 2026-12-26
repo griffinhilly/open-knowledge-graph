@@ -1,0 +1,924 @@
+{
+ "topic": "post-impressionism-formal-exploration-and-expression",
+ "learner": "self",
+ "understand": {
+  "means": "four means can be looked at one by one: space, color, outline with flat areas, brush mark",
+  "tool": "the same means can serve different aims",
+  "name": "the name became known through a London show in 1910; the painters did not form a group",
+  "letters": "an aim is shown by words, studies and repeated choices; a viewer’s feeling is not a proof",
+  "gogh": "Van Gogh’s style came from study and choice; his letters show it; illness is not the cause",
+  "tahiti": "Gauguin’s words about Tahiti are his view; it was a colony with people who had names and a history",
+  "after": "later painters learned from these pictures, but the painters did not aim at Cubism"
+ },
+ "can": {
+  "means": {
+   "claim": "recognize",
+   "does": "names the means that a note speaks of"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "says what a letter, a date or a look can support"
+  },
+  "switch": {
+   "claim": "produce",
+   "does": "changes one means at a time in a drawing"
+  }
+ },
+ "errors": {
+  "follows-one-strong-word": {
+   "looks": "goes by one word, such as a color name",
+   "suggests": "color words turn up in many notes",
+   "next": "what is the sentence about: which tone, or how it was laid?"
+  },
+  "space-for-shape": {
+   "looks": "mixes up viewpoint and flat areas",
+   "suggests": "both make a picture look less deep",
+   "next": "is it about where you stand, or about edges?"
+  },
+  "overlooks-the-means": {
+   "looks": "picks a means that the note does not mention",
+   "suggests": "the picture may use it as well",
+   "next": "which means does this note name?"
+  },
+  "color-for-shape": {
+   "looks": "mixes up the tone with the area it fills",
+   "suggests": "flat areas are often in bold color",
+   "next": "would the note still work in black and white?"
+  },
+  "line-for-stroke": {
+   "looks": "mixes up an outline with a brush mark",
+   "suggests": "both are made with a brush",
+   "next": "does it close a shape, or fill it?"
+  },
+  "against-the-evidence": {
+   "looks": "picks a sentence that the facts contradict",
+   "suggests": "it sounds familiar",
+   "next": "hold it against the text"
+  },
+  "fact-beside-the-point": {
+   "looks": "picks a fact that does not touch the question",
+   "suggests": "it belongs to the story",
+   "next": "would the answer change without it?"
+  },
+  "feeling-as-proof": {
+   "looks": "takes a viewer’s feeling for the painter’s aim",
+   "suggests": "the picture moves you",
+   "next": "who else could feel something else?"
+  },
+  "says-too-much": {
+   "looks": "says more than the case shows",
+   "suggests": "a clear rule feels good",
+   "next": "one case, or all?"
+  },
+  "misreads-the-quote": {
+   "looks": "misunderstands or stretches a quotation",
+   "suggests": "the words seem familiar",
+   "next": "read each word again"
+  },
+  "overlooks-a-given-fact": {
+   "looks": "misses a fact in the text",
+   "suggests": "there are several",
+   "next": "check the dates and names"
+  },
+  "makes-up-a-story": {
+   "looks": "adds something nobody has said",
+   "suggests": "it could have been so",
+   "next": "where does the text say it?"
+  },
+  "trusts-the-traveler": {
+   "looks": "believes a visitor’s words about a people",
+   "suggests": "he had been there",
+   "next": "what did the people themselves know?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-means",
+   "can": "means",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 11,
+   "params": {
+    "ask": "means",
+    "groups": {
+     "s": "space and viewpoint",
+     "c": "choice of color",
+     "f": "outline and flat shape",
+     "b": "brush mark"
+    },
+    "items": [
+     {
+      "t": "The table top tips toward you, but the cups on it are seen from the side.",
+      "g": "s",
+      "e": {
+       "c": "overlooks-the-means",
+       "f": "space-for-shape",
+       "b": "overlooks-the-means"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The left edge of the shelf does not meet the right edge behind the jug.",
+      "g": "s",
+      "e": {
+       "c": "overlooks-the-means",
+       "f": "space-for-shape",
+       "b": "overlooks-the-means"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The far mountain looks as near as the pine branch in front of it.",
+      "g": "s",
+      "e": {
+       "c": "overlooks-the-means",
+       "f": "space-for-shape",
+       "b": "overlooks-the-means"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The floor rises like a wall. The chair on it seems ready to slide out.",
+      "g": "s",
+      "e": {
+       "c": "overlooks-the-means",
+       "f": "space-for-shape",
+       "b": "overlooks-the-means"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A road does not lead into the depth. It climbs straight up the canvas.",
+      "g": "s",
+      "e": {
+       "c": "overlooks-the-means",
+       "f": "space-for-shape",
+       "b": "overlooks-the-means"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "You look down on the plate and straight at the bottle beside it.",
+      "g": "s",
+      "e": {
+       "c": "overlooks-the-means",
+       "f": "space-for-shape",
+       "b": "overlooks-the-means"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The horizon is left out. The ground fills the canvas to its upper edge.",
+      "g": "s",
+      "e": {
+       "c": "overlooks-the-means",
+       "f": "space-for-shape",
+       "b": "overlooks-the-means"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "House, rock and sky seem to lie side by side, like one wall.",
+      "g": "s",
+      "e": {
+       "c": "overlooks-the-means",
+       "f": "space-for-shape",
+       "b": "overlooks-the-means"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The field is red, though the painter knew it was green.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-the-means",
+       "f": "color-for-shape",
+       "b": "overlooks-the-means"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "He wrote that he wanted a night café in a clash of red and green.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-the-means",
+       "f": "color-for-shape",
+       "b": "overlooks-the-means"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The shadow on her face is green, and the wall answers in pink.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-the-means",
+       "f": "color-for-shape",
+       "b": "overlooks-the-means"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The beach is painted pink. It balances the yellow of a dress.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-the-means",
+       "f": "color-for-shape",
+       "b": "overlooks-the-means"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "He used orange for the hair because the wall behind was pale blue.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-the-means",
+       "f": "color-for-shape",
+       "b": "overlooks-the-means"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The trees are blue in this painting. In a sketch from the same week they are green.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-the-means",
+       "f": "color-for-shape",
+       "b": "overlooks-the-means"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "She set a lemon yellow against violet, so that both would ring.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-the-means",
+       "f": "color-for-shape",
+       "b": "overlooks-the-means"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The sky over the harvest is a greenish yellow, more like a lemon than like air.",
+      "g": "c",
+      "e": {
+       "s": "overlooks-the-means",
+       "f": "color-for-shape",
+       "b": "overlooks-the-means"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A dark line runs round the apple, as lead runs round glass in a window.",
+      "g": "f",
+      "e": {
+       "s": "space-for-shape",
+       "c": "color-for-shape",
+       "b": "line-for-stroke"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The apron is one even white patch. No fold in it is shaded.",
+      "g": "f",
+      "e": {
+       "s": "space-for-shape",
+       "c": "color-for-shape",
+       "b": "line-for-stroke"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The coat has the edge of a paper cutout. Inside, it is all one tone.",
+      "g": "f",
+      "e": {
+       "s": "space-for-shape",
+       "c": "color-for-shape",
+       "b": "line-for-stroke"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The figures are closed off by thick blue contours.",
+      "g": "f",
+      "e": {
+       "s": "space-for-shape",
+       "c": "color-for-shape",
+       "b": "line-for-stroke"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The hill is a single smooth curve, filled in evenly like a map.",
+      "g": "f",
+      "e": {
+       "s": "space-for-shape",
+       "c": "color-for-shape",
+       "b": "line-for-stroke"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The women’s caps form a row of plain white shapes with crisp borders.",
+      "g": "f",
+      "e": {
+       "s": "space-for-shape",
+       "c": "color-for-shape",
+       "b": "line-for-stroke"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "In the print, black areas and white areas fit together like a puzzle.",
+      "g": "f",
+      "e": {
+       "s": "space-for-shape",
+       "c": "color-for-shape",
+       "b": "line-for-stroke"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The pond is a flat oval. Its rim is drawn with one firm line.",
+      "g": "f",
+      "e": {
+       "s": "space-for-shape",
+       "c": "color-for-shape",
+       "b": "line-for-stroke"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The paint of the sky was laid in curving ridges. You can feel their direction.",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-means",
+       "c": "follows-one-strong-word",
+       "f": "line-for-stroke"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Short parallel strokes slant one way, over trees and sky alike.",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-means",
+       "c": "follows-one-strong-word",
+       "f": "line-for-stroke"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The whole park is made of small dots, set down with great patience.",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-means",
+       "c": "follows-one-strong-word",
+       "f": "line-for-stroke"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Along the trunk the strokes run upward. On the grass they stick up like hairs.",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-means",
+       "c": "follows-one-strong-word",
+       "f": "line-for-stroke"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The yellow of the petals stands up from the canvas like icing.",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-means",
+       "c": "follows-one-strong-word",
+       "f": "line-for-stroke"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Square touches, set like bricks, build the rock.",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-means",
+       "c": "follows-one-strong-word",
+       "f": "line-for-stroke"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Long dashes circle round the lamp, one ring after another.",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-means",
+       "c": "follows-one-strong-word",
+       "f": "line-for-stroke"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "In some spots the canvas is bare between two thin, quick touches.",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-means",
+       "c": "follows-one-strong-word",
+       "f": "line-for-stroke"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-may-be-said",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "ask": "say",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Van Gogh wrote about the café at night: he tried to express strong human passions with red and green.",
+      "a": "He chose the colors for what they could express.",
+      "no": {
+       "He painted the room in the colors that it really had.": "against-the-evidence",
+       "He did not know which colors he was using.": "against-the-evidence"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Van Gogh was ill at times in his last years. He wrote hundreds of clear letters about color, drawing and paint.",
+      "a": "the letters, which show plans and choices",
+      "no": {
+       "the fact that he sold few pictures while he lived": "fact-beside-the-point",
+       "the fact that his brother dealt in art": "fact-beside-the-point"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The Starry Night was painted by day, in a studio. The view came from a window, and the village was added.",
+      "a": "The picture was put together with care.",
+      "no": {
+       "The picture is an exact report of one night.": "against-the-evidence",
+       "The picture was painted in the dark, out in a field.": "against-the-evidence"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A visitor says: “The Starry Night shows how sad he was.”",
+      "a": "That is your feeling. What did he write?",
+      "no": {
+       "That is right, since swirls always mean sadness.": "feeling-as-proof",
+       "That is wrong, since pictures have no feelings.": "says-too-much"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Cézanne said that he wanted to make Impressionism “something solid and lasting like the art in the museums”.",
+      "a": "He kept the bright touches and added firm build.",
+      "no": {
+       "He kept nothing at all and went back to brown shading.": "against-the-evidence",
+       "He kept the museums and gave up painting.": "misreads-the-quote"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“Cézanne’s tables tilt because he could not draw.”",
+      "a": "the tables in many of his pictures",
+      "no": {
+       "a photo of the painter at work outdoors": "fact-beside-the-point",
+       "a table from his time": "fact-beside-the-point"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "In a letter of 1904 Cézanne speaks of the cylinder, the sphere and the cone. He does not name the cube.",
+      "a": "“Cézanne told painters to use cubes.”",
+      "no": {
+       "“Cézanne named three round solids.”": "misreads-the-quote",
+       "“Cézanne wrote a letter about simple solids.”": "misreads-the-quote"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Braque painted at L’Estaque in 1908, where Cézanne had painted before. There was a large Cézanne show in Paris in 1907.",
+      "a": "strong: place, dates and likeness agree",
+      "no": {
+       "weak: a likeness is all there is": "overlooks-a-given-fact",
+       "none: Braque had painted there long before Cézanne": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The name Post-Impressionism became known through a London show of 1910. Van Gogh died in 1890, Cézanne in 1906.",
+      "a": "They never used the name for themselves.",
+      "no": {
+       "They chose the name together in a café.": "against-the-evidence",
+       "They disliked the name and protested.": "against-the-evidence"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Four painters: one works with dots, one with flat areas, one with thick strokes, one with tilted tables.",
+      "a": "All of them started from Impressionism.",
+      "no": {
+       "All of them painted in the same way.": "against-the-evidence",
+       "All of them lived in the same house in Paris.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Gauguin called people in Tahiti “savage” and “simple”. Tahiti was a French colony with churches, shops and laws.",
+      "a": "quote them as his view and correct the picture",
+      "no": {
+       "repeat them, since he had been there himself": "trusts-the-traveler",
+       "leave out that he ever went there at all, and hang the pictures": "says-too-much"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A label says: “Gauguin found an untouched island.” Missionaries and French officials had been there for decades.",
+      "a": "The island was not untouched.",
+      "no": {
+       "The island was not in the Pacific.": "makes-up-a-story",
+       "The island had no people on it at that time.": "against-the-evidence"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Gauguin owned Japanese prints. In 1888 he painted a red field cut by a slanting tree trunk.",
+      "a": "a print with such a tree that he could have seen",
+      "no": {
+       "a real tree with a slanting trunk in Brittany": "fact-beside-the-point",
+       "the fact that red is a common color in Japanese art": "feeling-as-proof"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Van Gogh copied two prints by Hiroshige in oil and added borders with Japanese signs.",
+      "a": "He knew these prints well.",
+      "no": {
+       "He could read and write Japanese.": "makes-up-a-story",
+       "He had been to Japan.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Sérusier painted a small landscape in 1888. Gauguin had told him: “How do you see these trees? They are yellow. So, put in yellow.”",
+      "a": "making the color stronger than you see it",
+      "no": {
+       "copying the color of the leaves as exactly as possible": "misreads-the-quote",
+       "using yellow because it was the cheapest paint": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Seurat needed about two years for his large park picture and made dozens of studies.",
+      "a": "“Dots are quick and playful.”",
+      "no": {
+       "“Dots blend from afar.”": "fact-beside-the-point",
+       "“Dots are small.”": "fact-beside-the-point"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The Fauves of 1905 used wild color. Vlaminck said that a Van Gogh show of 1901 had shaken him.",
+      "a": "a painter’s own memory of an influence",
+      "no": {
+       "a proof that all Fauves copied Van Gogh": "says-too-much",
+       "a guess made by some visitor to the show": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“Post-Impressionism led to Cubism, as a road leads to a town.”",
+      "a": "The painters did not know what would come.",
+      "no": {
+       "Real roads were not yet built in France at that time.": "misreads-the-quote",
+       "Cubism came before Cézanne was born.": "against-the-evidence"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A pear in a Cézanne: its left edge is drawn three times, slightly shifted.",
+      "a": "that he kept looking and correcting",
+      "no": {
+       "that three painters shared the work": "makes-up-a-story",
+       "that the pear was falling down": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Van Gogh wrote in 1888 that he had painted his bedroom walls violet. In the picture they look blue today.",
+      "a": "A red in the paint has faded.",
+      "no": {
+       "He forgot what color he had used on the walls.": "makes-up-a-story",
+       "Violet and blue are the same.": "against-the-evidence"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two people look at one swirl. One feels joy, the other fear.",
+      "a": "The mark alone does not fix the feeling.",
+      "no": {
+       "One of the two did not look closely enough.": "makes-up-a-story",
+       "A swirl can mean only joy, so one is wrong.": "feeling-as-proof"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Suzanne Valadon had worked as a model before she became a painter. She used strong dark outlines.",
+      "a": "By what rule were its painters chosen?",
+      "no": {
+       "Why did she not paint better?": "feeling-as-proof",
+       "How many models worked in Paris at that time?": "fact-beside-the-point"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Impressionists ask: how does it look now? A painter in 1889 asks: how can color carry a feeling?",
+      "a": "strokes of unmixed color",
+      "no": {
+       "a photo of the place": "makes-up-a-story",
+       "brown varnish over the whole picture": "against-the-evidence"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Cézanne painted one mountain about eighty times, in oil and in watercolor.",
+      "a": "The mountain was a problem he kept working on.",
+      "no": {
+       "The mountain was the only thing he could see from his house.": "makes-up-a-story",
+       "The first seventy pictures were all failures that he hid.": "says-too-much"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You cover the lower half of a print. The upper half shows flat colored areas and lines, but no light and shadow.",
+      "a": "how the areas are treated",
+      "no": {
+       "who painted it": "says-too-much",
+       "what the painter felt that day": "feeling-as-proof"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“He used red grass because he was angry.”",
+      "a": "What does the red do next to the other colors?",
+      "no": {
+       "How angry must someone be to paint grass red?": "feeling-as-proof",
+       "Who made him so angry on that day?": "feeling-as-proof"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A teacher says: “Copy the way Cézanne builds, not what he paints.”",
+      "a": "paint your own cup with small slanting planes",
+      "no": {
+       "paint the same apples in the same spots": "misreads-the-quote",
+       "buy the same kind of apples and a bowl like his": "misreads-the-quote"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "In 1888 Van Gogh and Gauguin worked in one house for nine weeks. They argued about working from memory.",
+      "a": "They exchanged ideas and still disagreed.",
+      "no": {
+       "They had one program and one style.": "against-the-evidence",
+       "They never saw each other’s work at all.": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A curator hangs a Seurat between a Van Gogh and a Gauguin without a word.",
+      "a": "that the three wanted the same thing",
+      "no": {
+       "that the three were painted in one year by one person": "makes-up-a-story",
+       "that the pictures are not for sale today": "fact-beside-the-point"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Émile Bernard and Louis Anquetin painted flat areas with dark outlines before Gauguin’s red field.",
+      "a": "Name the others who got there with him.",
+      "no": {
+       "Leave out Gauguin from now on.": "says-too-much",
+       "Call it an invention of Van Gogh alone.": "against-the-evidence"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-means-at-a-time",
+   "can": "switch",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "a mug and a spoon"
+     },
+     {
+      "o": "your shoe"
+     },
+     {
+      "o": "a chair by a wall"
+     }
+    ]
+   },
+   "materials": "four small sheets, colored pencils or paint",
+   "setup": "draw this four times: {o}",
+   "ask": "sheet 1: turn only the space: show the top from above and the side from the front | sheet 2: change only the colors; choose one pair of opposites | sheet 3: use only outlines and flat areas, no shading | sheet 4: let only the strokes work: follow the form with them | write under each sheet what changed for the viewer | take the sheet that surprised you and combine it with one more means",
+   "watch": [
+    {
+     "see": "two means changed at once",
+     "means": "it is hard to hold one back",
+     "next": "which one do you need? go back to the first for the other"
+    },
+    {
+     "see": "you write “it is sad”",
+     "means": "a feeling came up, which is fine",
+     "next": "add: “to me”, and name the mark that does it"
+    },
+    {
+     "see": "sheet 1 looks like a mistake",
+     "means": "you are used to one viewpoint",
+     "next": "is the tilt clear enough to look meant?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "letter-and-picture",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Van Gogh, The Bedroom, and his letters about it"
+     },
+     {
+      "p": "Van Gogh, Starry Night Over the Rhône, and his letters about it"
+     }
+    ]
+   },
+   "materials": "the free website of Van Gogh’s letters or a book with letters and pictures, paper",
+   "setup": "picture and letter: {p}",
+   "ask": "look at the picture first; write three things you see and one thing you feel | read what the painter wrote about it | make two columns: “the letter says” and “I see” | mark where they agree and where they do not | finish: “He wanted ... ; to me it does ... ”",
+   "watch": [
+    {
+     "see": "only feelings are in the list",
+     "means": "the picture is strong",
+     "next": "which color or line gives you this feeling?"
+    },
+    {
+     "see": "the letter settles everything",
+     "means": "it is by the painter himself",
+     "next": "a letter tells the aim, not the effect"
+    },
+    {
+     "see": "you find the talk about his illness first",
+     "means": "many books begin there",
+     "next": "leave it aside: what does he say about color?"
+    }
+   ],
+   "safety": "use a book, or a museum’s own website"
+  }
+ ],
+ "left_out": {
+  "aims of the single painters": "impressionism-and-post-impressionism",
+  "dots and optical mixing": "stippling-and-pointillism",
+  "what the Fauves and Expressionists did next": "fauvism-expressionism-color-and-emotional-intensity",
+  "color meanings": "color-relationships"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Paul_Cézanne",
+  "https://en.wikipedia.org/wiki/Mont_Sainte-Victoire_(Cézanne)",
+  "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
+  "https://en.wikipedia.org/wiki/The_Starry_Night",
+  "https://en.wikipedia.org/wiki/Vision_after_the_Sermon",
+  "https://en.wikipedia.org/wiki/Cloisonnism",
+  "https://en.wikipedia.org/wiki/Post-Impressionism",
+  "https://en.wikipedia.org/wiki/Houses_at_l'Estaque",
+  "https://en.wikipedia.org/wiki/Fauvism",
+  "https://en.wikipedia.org/wiki/Cubism"
+ ],
+ "lines": {
+  "means": "Which means does the note about this painting speak of?",
+  "means.s": "The note tells from where things are seen, or how near and far are treated.",
+  "means.c": "The note tells which color was chosen, not how it was put down.",
+  "means.f": "The note tells of edges and of areas without shading.",
+  "means.b": "The note tells how the paint was put down: its direction, thickness or size.",
+  "means.r1": "Two viewpoints meet on one table.",
+  "means.r2": "The two halves seem to be seen from different spots.",
+  "means.r3": "Near and far are pulled together.",
+  "means.r4": "The room is seen as if from high up.",
+  "means.r5": "The road goes up, not back.",
+  "means.r6": "One picture holds two eye levels.",
+  "means.r7": "Without a horizon you lose the way into the distance.",
+  "means.r8": "The distance between them is squeezed.",
+  "means.r9": "He picked a color that the field did not have.",
+  "means.r10": "He planned a pair of opposites.",
+  "means.r11": "Neither tone is meant as a report.",
+  "means.r12": "The beach got its pink for the sake of the picture.",
+  "means.r13": "Blue and orange make each other stronger.",
+  "means.r14": "The change was a decision.",
+  "means.r15": "Two opposites were placed together.",
+  "means.r16": "The tone is chosen, not copied.",
+  "means.r17": "The line closes the shape.",
+  "means.r18": "An unshaded patch is a flat shape.",
+  "means.r19": "A clear edge and one tone make it flat.",
+  "means.r20": "A contour is an outline.",
+  "means.r21": "The curve and the even filling count.",
+  "means.r22": "What you notice are the shapes and borders.",
+  "means.r23": "Areas do the work, not shading.",
+  "means.r24": "A firm rim and an even filling.",
+  "means.r25": "The ridges show the way of the brush.",
+  "means.r26": "It is about the slant of the strokes.",
+  "means.r27": "Dots are a way of putting paint down.",
+  "means.r28": "The stroke follows the thing.",
+  "means.r29": "Icing speaks of thick paint, not of the tone.",
+  "means.r30": "The touch builds the thing.",
+  "means.r31": "The dashes have a direction.",
+  "means.r32": "The note is about touches and gaps.",
+  "say.i1": "Which sentence rests on this letter?",
+  "say.i1.why": "He says it himself. This is better evidence than our mood in front of the picture.",
+  "say.i2": "“His illness made his style.” What speaks against this?",
+  "say.i2.why": "He worked mostly in the calm times between attacks. The style came from study and practice.",
+  "say.i3": "What follows?",
+  "say.i3.why": "He mixed what he had seen with what he made up.",
+  "say.i4": "What is the fairest reply?",
+  "say.i4.why": "In a letter he was not happy with this picture. He judged it as a picture.",
+  "say.i5": "What did he keep, and what did he add?",
+  "say.i5.why": "He did not turn his back on the older group. He had shown with them.",
+  "say.i6": "What helps most to test this?",
+  "say.i6.why": "If the tilt comes back again and again, and fits the design, it is hardly a slip.",
+  "say.i7": "Which claim needs repair?",
+  "say.i7.why": "The word “Cubism” makes people add the cube to his list.",
+  "say.i8": "How strong is the case that Braque learned from Cézanne?",
+  "say.i8.why": "Several kinds of evidence point one way. His own words support it too.",
+  "say.i9": "What follows?",
+  "say.i9.why": "A critic, Roger Fry, needed a title for the show. The painters had no such club.",
+  "say.i10": "Why do books put them into one chapter?",
+  "say.i10.why": "They share a starting point, not a style and not an aim.",
+  "say.i11": "How should a label treat his words?",
+  "say.i11.why": "He sold Paris a dream. The people there had a history and names.",
+  "say.i12": "What is wrong?",
+  "say.i12.why": "He complained himself that so much had changed.",
+  "say.i13": "What would link this trunk to a print?",
+  "say.i13.why": "Hiroshige made one, and Van Gogh copied it in 1887. Likeness plus access makes a good case.",
+  "say.i14": "What do the copies prove?",
+  "say.i14.why": "A copy is the strongest trace of contact there is.",
+  "say.i15": "What was the advice about?",
+  "say.i15.why": "A yellowish tree becomes pure yellow. Young painters kept the panel like a charm.",
+  "say.i16": "Which belief does this correct?",
+  "say.i16.why": "The picture was planned to the last figure.",
+  "say.i17": "What kind of evidence is this?",
+  "say.i17.why": "It is good evidence for him alone. Compare his pictures from before and after 1901.",
+  "say.i18": "What is misleading in this image?",
+  "say.i18.why": "Looking back, we see a road. They saw their own problems.",
+  "say.i19": "What can this trace show?",
+  "say.i19.why": "Each edge fits a slightly different look. He left the search visible.",
+  "say.i20": "What may have happened?",
+  "say.i20.why": "Some of his reds lose their color in light. So today’s color is not always his.",
+  "say.i21": "What does this tell about “the swirl means fear”?",
+  "say.i21.why": "Look for more: the title, the letters, the rest of the picture.",
+  "say.i22": "A book on the time leaves her out. What is the best question?",
+  "say.i22.why": "If the rule is “strong outline and bold color”, she fits.",
+  "say.i23": "Which tool can both use?",
+  "say.i23.why": "A tool does not fix the aim. That is why the later painters could take it over.",
+  "say.i24": "What does the number suggest?",
+  "say.i24.why": "Each picture tries another answer. A number alone does not tell you why, so look at the pictures.",
+  "say.i25": "What can you say for sure?",
+  "say.i25.why": "You can see that. The painter’s aim needs other evidence.",
+  "say.i26": "Which way of asking is better?",
+  "say.i26.why": "You can look at this and talk about it. Anger you would have to prove.",
+  "say.i27": "What do you do?",
+  "say.i27.why": "You take over a means and use it for something of yours.",
+  "say.i28": "What does this show about the “group”?",
+  "say.i28.why": "Contact does not mean one program.",
+  "say.i29": "What will visitors most easily believe?",
+  "say.i29.why": "A wall can make a claim without words. A short label helps.",
+  "say.i30": "How should the story of “Gauguin’s invention” change?",
+  "say.i30.why": "In 1888 a critic gave their style its own name, Cloisonnism."
+ }
+}

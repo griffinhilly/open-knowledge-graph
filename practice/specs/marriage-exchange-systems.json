@@ -1,0 +1,938 @@
+{
+ "topic": "marriage-exchange-systems",
+ "learner": "self",
+ "understand": {
+  "link": "in many societies a marriage of two adults also links two families; gifts, work and visits go back and forth",
+  "gifts": "four words: bridewealth goes from the husband’s side to the wife’s family; dowry is what the wife brings with her from her own family; bride service is work that the husband does for the wife’s family; dower (such as mahr in Islam) goes to the wife herself",
+  "notsale": "bridewealth is no price for a person: the wife stays a member of her own family, with rights and a name; the older word “bride price” misleads; critics, many of them women from societies that practice it, point out that high sums can still put pressure on a wife who wants to leave",
+  "rules": "exogamy: one marries outside the own group; endogamy: within it; a person can be bound by both at once, for example outside the clan and inside the faith",
+  "law": "what holds for all: both have to be grown up and both have to want it; marriage under 18 is a violation of human rights by the standards of the United Nations, and nobody may be forced",
+  "today": "these customs are alive and change: people argue about them, pay less, pay with money, or leave them out",
+  "theory": "Claude Levi-Strauss saw the marriage rules as a system of exchange between groups; critics answered that women act for themselves and are not gifts between men"
+ },
+ "can": {
+  "gifts": {
+   "claim": "recognize",
+   "does": "tells bridewealth, dowry, bride service and dower apart"
+  },
+  "rules": {
+   "claim": "transfer",
+   "does": "applies marriage rules and sees what does not follow"
+  },
+  "map": {
+   "claim": "produce",
+   "does": "draws how marriages link made-up clans"
+  },
+  "letter": {
+   "claim": "explain",
+   "does": "corrects a travel writer"
+  }
+ },
+ "errors": {
+  "direction-mixed-up": {
+   "looks": "mixes up from whom the things come and who gets them",
+   "suggests": "the four kinds differ in just this",
+   "next": "draw an arrow: from whom, to whom?"
+  },
+  "work-is-not-goods": {
+   "looks": "takes work for goods, or the other way round",
+   "suggests": "service is time and labor",
+   "next": "ask: is something handed over, or is something done?"
+  },
+  "family-or-the-wife-herself": {
+   "looks": "mixes up the wife and her family",
+   "suggests": "what belongs to her is another matter than what goes to her parents",
+   "next": "ask: who may spend it?"
+  },
+  "gift-means-sale": {
+   "looks": "takes the gift for a price",
+   "suggests": "nobody becomes anybody's property",
+   "next": "ask: what does she keep: name, family, rights?"
+  },
+  "in-for-out": {
+   "looks": "mixes up inside and outside",
+   "suggests": "exo means out, endo means in",
+   "next": "ask: is the partner a member of the same group?"
+  },
+  "rule-says-more-than-it-does": {
+   "looks": "reads more out of the rule than stands there",
+   "suggests": "a rule about groups says nothing about love or number",
+   "next": "read the rule again, word by word"
+  },
+  "one-for-all": {
+   "looks": "takes one family's way for everybody's",
+   "suggests": "within each people there are many views",
+   "next": "ask: who says this, and who says otherwise?"
+  },
+  "custom-excuses-force": {
+   "looks": "takes a custom for a reason to force somebody",
+   "suggests": "consent and full age hold everywhere",
+   "next": "ask: did both say yes, and could they have said no?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-way-does-it-go",
+   "can": "gifts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gift",
+    "groups": {
+     "b": "bridewealth",
+     "d": "dowry",
+     "s": "bride service",
+     "m": "dower"
+    },
+    "items": [
+     {
+      "t": "Themba's uncles bring eleven cattle to Nomsa's family.",
+      "g": "b",
+      "w": "r1",
+      "e": {
+       "d": "direction-mixed-up",
+       "s": "work-is-not-goods",
+       "m": "family-or-the-wife-herself"
+      }
+     },
+     {
+      "t": "His brothers and cousins put money together. Her father and aunts share it out among themselves.",
+      "g": "b",
+      "w": "r2",
+      "e": {
+       "d": "direction-mixed-up",
+       "s": "work-is-not-goods",
+       "m": "family-or-the-wife-herself"
+      }
+     },
+     {
+      "t": "Two hoes and a goat go from his mother's house to her mother's house.",
+      "g": "b",
+      "w": "r3",
+      "e": {
+       "d": "direction-mixed-up",
+       "s": "work-is-not-goods",
+       "m": "family-or-the-wife-herself"
+      }
+     },
+     {
+      "t": "Her family says: “With your cloth and your salt you have greeted us.”",
+      "g": "b",
+      "w": "r4",
+      "e": {
+       "d": "direction-mixed-up",
+       "s": "work-is-not-goods",
+       "m": "family-or-the-wife-herself"
+      }
+     },
+     {
+      "t": "He pays in parts over ten years. Each part is a visit to her parents.",
+      "g": "b",
+      "w": "r5",
+      "e": {
+       "d": "direction-mixed-up",
+       "s": "work-is-not-goods",
+       "m": "family-or-the-wife-herself"
+      }
+     },
+     {
+      "t": "If the two part, her family has to give back some of the herd.",
+      "g": "b",
+      "w": "r6",
+      "e": {
+       "d": "direction-mixed-up",
+       "s": "work-is-not-goods",
+       "m": "family-or-the-wife-herself"
+      }
+     },
+     {
+      "t": "His sister's marriage brought cattle in. The same cattle now go to the family of the woman he marries.",
+      "g": "b",
+      "w": "r7",
+      "e": {
+       "d": "direction-mixed-up",
+       "s": "work-is-not-goods",
+       "m": "family-or-the-wife-herself"
+      }
+     },
+     {
+      "t": "Today it is an envelope with money. Her aunts count it, laugh and give half of it back.",
+      "g": "b",
+      "w": "r8",
+      "e": {
+       "d": "direction-mixed-up",
+       "s": "work-is-not-goods",
+       "m": "family-or-the-wife-herself"
+      }
+     },
+     {
+      "t": "Elena brings linen, silver and a field from her parents into the new home.",
+      "g": "d",
+      "w": "r9",
+      "e": {
+       "b": "direction-mixed-up",
+       "s": "work-is-not-goods",
+       "m": "direction-mixed-up"
+      }
+     },
+     {
+      "t": "Her parents say: “The son gets the house later. You get your share now.”",
+      "g": "d",
+      "w": "r10",
+      "e": {
+       "b": "direction-mixed-up",
+       "s": "work-is-not-goods",
+       "m": "direction-mixed-up"
+      }
+     },
+     {
+      "t": "A chest is carried behind the bride. In it lies what her mother has woven for years.",
+      "g": "d",
+      "w": "r11",
+      "e": {
+       "b": "direction-mixed-up",
+       "s": "work-is-not-goods",
+       "m": "direction-mixed-up"
+      }
+     },
+     {
+      "t": "The contract lists the vineyards that come from her father's side. The husband manages them.",
+      "g": "d",
+      "w": "r12",
+      "e": {
+       "b": "direction-mixed-up",
+       "s": "work-is-not-goods",
+       "m": "direction-mixed-up"
+      }
+     },
+     {
+      "t": "Two sisters marry. Their father has to sell a field to give both of them something to take along.",
+      "g": "d",
+      "w": "r13",
+      "e": {
+       "b": "direction-mixed-up",
+       "s": "work-is-not-goods",
+       "m": "direction-mixed-up"
+      }
+     },
+     {
+      "t": "After his death she gets back what she once brought from home.",
+      "g": "d",
+      "w": "r14",
+      "e": {
+       "b": "direction-mixed-up",
+       "s": "work-is-not-goods",
+       "m": "direction-mixed-up"
+      }
+     },
+     {
+      "t": "Her brother ties the purse to her belt: “From us, for the two of you.”",
+      "g": "d",
+      "w": "r15",
+      "e": {
+       "b": "direction-mixed-up",
+       "s": "work-is-not-goods",
+       "m": "direction-mixed-up"
+      }
+     },
+     {
+      "t": "His family asks for a car from hers. The law of the land forbids such demands.",
+      "g": "d",
+      "w": "r16",
+      "e": {
+       "b": "direction-mixed-up",
+       "s": "work-is-not-goods",
+       "m": "direction-mixed-up"
+      }
+     },
+     {
+      "t": "For two winters he hunts for her parents and brings them the meat.",
+      "g": "s",
+      "w": "r17",
+      "e": {
+       "b": "work-is-not-goods",
+       "d": "direction-mixed-up",
+       "m": "family-or-the-wife-herself"
+      }
+     },
+     {
+      "t": "He clears a field for her mother and mends her roof. Then the wedding is held.",
+      "g": "s",
+      "w": "r18",
+      "e": {
+       "b": "work-is-not-goods",
+       "d": "direction-mixed-up",
+       "m": "family-or-the-wife-herself"
+      }
+     },
+     {
+      "t": "In a land without herds and stores there is little to give. So he gives his hands.",
+      "g": "s",
+      "w": "r19",
+      "e": {
+       "b": "work-is-not-goods",
+       "d": "direction-mixed-up",
+       "m": "family-or-the-wife-herself"
+      }
+     },
+     {
+      "t": "He lives with her people until the second child is born, and herds their goats.",
+      "g": "s",
+      "w": "r20",
+      "e": {
+       "b": "work-is-not-goods",
+       "d": "direction-mixed-up",
+       "m": "family-or-the-wife-herself"
+      }
+     },
+     {
+      "t": "“Can he fish, is he patient, does he share?” Her father sees it day by day, as he works beside him.",
+      "g": "s",
+      "w": "r21",
+      "e": {
+       "b": "work-is-not-goods",
+       "d": "direction-mixed-up",
+       "m": "family-or-the-wife-herself"
+      }
+     },
+     {
+      "t": "In the old story Jacob keeps Laban's sheep for seven years for Rachel.",
+      "g": "s",
+      "w": "r22",
+      "e": {
+       "b": "work-is-not-goods",
+       "d": "direction-mixed-up",
+       "m": "family-or-the-wife-herself"
+      }
+     },
+     {
+      "t": "He repairs her family's boats all summer. No coin changes hands.",
+      "g": "s",
+      "w": "r23",
+      "e": {
+       "b": "work-is-not-goods",
+       "d": "direction-mixed-up",
+       "m": "family-or-the-wife-herself"
+      }
+     },
+     {
+      "t": "Her grandmother says: “Your grandfather carried water for my parents for a year.”",
+      "g": "s",
+      "w": "r24",
+      "e": {
+       "b": "work-is-not-goods",
+       "d": "direction-mixed-up",
+       "m": "family-or-the-wife-herself"
+      }
+     },
+     {
+      "t": "The contract names a sum that belongs to her alone. Not even her father may touch it.",
+      "g": "m",
+      "w": "r25",
+      "e": {
+       "b": "family-or-the-wife-herself",
+       "d": "direction-mixed-up",
+       "s": "work-is-not-goods"
+      }
+     },
+     {
+      "t": "He gives her a ring and half of the promised gold now, the other half if they should part.",
+      "g": "m",
+      "w": "r26",
+      "e": {
+       "b": "family-or-the-wife-herself",
+       "d": "direction-mixed-up",
+       "s": "work-is-not-goods"
+      }
+     },
+     {
+      "t": "She buys a shop with what he had to hand over to her at the wedding.",
+      "g": "m",
+      "w": "r27",
+      "e": {
+       "b": "family-or-the-wife-herself",
+       "d": "direction-mixed-up",
+       "s": "work-is-not-goods"
+      }
+     },
+     {
+      "t": "The judge asks: “Has she received her mahr?” He has not yet paid it, so he owes it to her.",
+      "g": "m",
+      "w": "r28",
+      "e": {
+       "b": "family-or-the-wife-herself",
+       "d": "direction-mixed-up",
+       "s": "work-is-not-goods"
+      }
+     },
+     {
+      "t": "Before the witnesses he signs over an orchard to her, for her old age.",
+      "g": "m",
+      "w": "r29",
+      "e": {
+       "b": "family-or-the-wife-herself",
+       "d": "direction-mixed-up",
+       "s": "work-is-not-goods"
+      }
+     },
+     {
+      "t": "She asked for a course of study instead of gold. The contract says that he has to pay for it.",
+      "g": "m",
+      "w": "r30",
+      "e": {
+       "b": "family-or-the-wife-herself",
+       "d": "direction-mixed-up",
+       "s": "work-is-not-goods"
+      }
+     },
+     {
+      "t": "Her brothers wanted a part of it. “It is hers,” said the scholar, “and nobody else's.”",
+      "g": "m",
+      "w": "r31",
+      "e": {
+       "b": "family-or-the-wife-herself",
+       "d": "direction-mixed-up",
+       "s": "work-is-not-goods"
+      }
+     },
+     {
+      "t": "As a widow she lives in the house that he had promised to her on the wedding day.",
+      "g": "m",
+      "w": "r32",
+      "e": {
+       "b": "family-or-the-wife-herself",
+       "d": "direction-mixed-up",
+       "s": "work-is-not-goods"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "whom-does-the-rule-allow",
+   "can": "rules",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rule",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Rule: marry outside your clan. Clans go by the mother. Tavi is grown up; mother Bear, father Heron. Three grown-ups like Tavi: Suri (mother Bear, father Pine); Mela (mother Pine, father Bear); Nela (mother Bear, father Salt).",
+      "a": "Mela",
+      "no": {
+       "Suri": "in-for-out",
+       "Nela": "in-for-out"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Rule: marry outside your clan. Clans go by the mother. Kesi is grown up; mother Pine, father Salt. Three grown-ups like Kesi: Odo (mother Salt, father Pine); Rafi (mother Bear, father Heron); Bram (mother Pine, father Bear).",
+      "a": "Bram",
+      "no": {
+       "Odo": "in-for-out",
+       "Rafi": "in-for-out"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Rule: marry outside your clan. Clans go by the mother. Joran is grown up; mother Heron, father Bear. Three grown-ups like Joran: Lisa (mother Heron, father Salt); Runa (mother Heron, father Pine); Tia (mother Salt, father Heron).",
+      "a": "Tia",
+      "no": {
+       "Lisa": "in-for-out",
+       "Runa": "in-for-out"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Clans go by the mother. Mira’s mother is Salt, her father Pine. Pavel’s mother is Heron, his father Salt. Both are grown up. They marry because both want to, and later they have a child.",
+      "a": "Salt",
+      "no": {
+       "Heron": "rule-says-more-than-it-does",
+       "Pine": "rule-says-more-than-it-does"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Rule: marry outside your clan. Clans go by the father. Arno is grown up; mother Bear, father Heron. Three grown-ups like Arno: Suri (mother Bear, father Pine); Mela (mother Pine, father Heron); Nela (mother Salt, father Heron).",
+      "a": "Suri",
+      "no": {
+       "Mela": "in-for-out",
+       "Nela": "in-for-out"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Rule: marry outside your clan. Ina’s mother is Pine, her father Salt. Rafi’s mother is Salt, his father Pine. Both are grown up and like each other.",
+      "a": "No, the rule allows it both ways.",
+      "no": {
+       "Yes, it is allowed only by the mother.": "in-for-out",
+       "Yes, it is allowed only by the father.": "in-for-out"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Rule: marry outside your clan. Clans go by the father. Ulf is grown up; mother Salt, father Pine. Three grown-ups like Ulf: Lisa (mother Bear, father Pine); Runa (mother Heron, father Pine); Tia (mother Pine, father Bear).",
+      "a": "Tia",
+      "no": {
+       "Lisa": "in-for-out",
+       "Runa": "in-for-out"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“One marries inside the valley, but outside one’s own clan.” She is Bear from the valley, he is Heron from the valley. Both are grown up and like each other.",
+      "a": "It allows it.",
+      "no": {
+       "It forbids it: same valley.": "in-for-out",
+       "It forbids it: two clans.": "in-for-out"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“One marries inside the valley, but outside one’s own clan.” She is Bear from the valley, he is Pine from the coast. Both are grown up and like each other.",
+      "a": "It forbids it.",
+      "no": {
+       "It allows it: two clans.": "in-for-out",
+       "It allows it: both like each other.": "rule-says-more-than-it-does"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Many people marry somebody of the same religion or language, though no law asks for it.",
+      "a": "endogamy, by habit",
+      "no": {
+       "exogamy, by habit": "in-for-out",
+       "bride service": "work-is-not-goods"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“They have to marry outside the clan.”",
+      "a": "whether the two love each other",
+      "no": {
+       "that the two clans are not the same": "in-for-out",
+       "that clans exist there": "rule-says-more-than-it-does"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A family gives cattle for a marriage. A visitor writes: “He bought his wife.”",
+      "a": "She keeps her family, her name and her rights.",
+      "no": {
+       "The cattle were healthy and stayed so for years.": "rule-says-more-than-it-does",
+       "He paid it in parts.": "gift-means-sale"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In a village where cattle are given, a woman says: “The herd was large. If I leave, my brothers must pay it back, so they press me to stay.”",
+      "a": "The custom can weigh on a wife.",
+      "no": {
+       "So it was a purchase after all.": "gift-means-sale",
+       "All wives there want to leave.": "one-for-all"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Two wives in one village. One says: “Because of the large herd I am pressed to stay.” The other says: “The cattle show that his people honor mine. I am proud of it.”",
+      "a": "People inside a custom differ.",
+      "no": {
+       "One of the two is not telling the truth.": "one-for-all",
+       "The village has no custom.": "one-for-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A headman says: “She is fourteen. It is our custom.”",
+      "a": "A child must not be married, custom or not.",
+      "no": {
+       "Custom stands above it, for it is much older.": "custom-excuses-force",
+       "It holds if the gifts are large.": "custom-excuses-force"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“My family has found somebody whom I might like. I met him, thought about it for a year and said yes.” She is 27.",
+      "a": "She could have said no.",
+      "no": {
+       "The family was large.": "rule-says-more-than-it-does",
+       "A year is a long time.": "rule-says-more-than-it-does"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "An old book says: “Clan A gives its daughters to clan B.” Runa of clan A says: “I looked for him myself, and my aunt made the plan.”",
+      "a": "that clans swap women like goods",
+      "no": {
+       "that clans have names": "rule-says-more-than-it-does",
+       "that people marry at all": "rule-says-more-than-it-does"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Clan A and clan B are tied by nine marriages. In a drought A has no water.",
+      "a": "A can ask relatives in B.",
+      "no": {
+       "B and all its water now belong to A.": "gift-means-sale",
+       "It will rain in A.": "rule-says-more-than-it-does"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“They marry outside the group only because they know about genes.”",
+      "a": "It ties groups together.",
+      "no": {
+       "It makes groups smaller.": "in-for-out",
+       "It is always the law.": "rule-says-more-than-it-does"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Clans go by the father. A rule says: a man looks for a wife in his mother’s clan, and both must want it. A man of clan A has a mother from clan B. He marries by the rule, and later so does his son.",
+      "a": "from clan B again",
+      "no": {
+       "from clan A itself": "in-for-out",
+       "from a new clan each time": "rule-says-more-than-it-does"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A woman of clan B married into clan A. Her grown daughter, a member of A, now marries a man of B. Both want it.",
+      "a": "The direction has turned round.",
+      "no": {
+       "The tie has ended with her marriage.": "rule-says-more-than-it-does",
+       "A has joined B.": "gift-means-sale"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A law of South Africa of 1998 says that both must be over 18 and both must agree to a customary marriage. The law also lets an official allow exceptions under 18. Lobola, a gift to her family, may be part of it.",
+      "a": "Custom and rights can be joined.",
+      "no": {
+       "Lobola is forbidden.": "custom-excuses-force",
+       "Lobola replaces the yes.": "custom-excuses-force"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A young couple says: “We leave the gift out and use the money for a home.” The grandparents sigh.",
+      "a": "Customs change while people argue.",
+      "no": {
+       "The marriage does not count.": "rule-says-more-than-it-does",
+       "The custom never mattered to anybody.": "one-for-all"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "In some families of today the bride’s parents pay for the wedding feast.",
+      "a": "dowry",
+      "no": {
+       "bridewealth": "direction-mixed-up",
+       "bride service": "work-is-not-goods"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A page makes one rule about the wives in all societies with herds.",
+      "a": "a comparison of many societies",
+      "no": {
+       "a picture of a herd": "rule-says-more-than-it-does",
+       "the word bridewealth": "gift-means-sale"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Bride service lasts two years. He leaves after one, and she says: “Let him go, I don't want him.”",
+      "a": "She got to know him.",
+      "no": {
+       "She lost her clan.": "gift-means-sale",
+       "She owes him a year.": "custom-excuses-force"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“Everybody in this people does it that way.” You talk with five and hear three ways.",
+      "a": "“I heard three ways.”",
+      "no": {
+       "“They do it the first way.”": "one-for-all",
+       "“They have no rules.”": "one-for-all"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "One rule asks to marry inside the group. The group has 60 people.",
+      "a": "Few partners who are not close kin.",
+      "no": {
+       "Too many partners to choose from.": "in-for-out",
+       "No feasts for want of cattle.": "work-is-not-goods"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A clan may marry only outside. It has 200 members, and all of them live in one valley with three other clans.",
+      "a": "from the three other clans",
+      "no": {
+       "from its own 200": "in-for-out",
+       "from nowhere, it cannot work": "rule-says-more-than-it-does"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two friends from different peoples marry. “Which gifts do we take?” In the end they do a bit of both.",
+      "a": "People can build new customs.",
+      "no": {
+       "One people must win.": "one-for-all",
+       "Gifts are not allowed.": "rule-says-more-than-it-does"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "At a wedding both sides give gifts of the same worth.",
+      "a": "They tie the two sides.",
+      "no": {
+       "They show who has lost.": "gift-means-sale",
+       "They are a mistake.": "rule-says-more-than-it-does"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-map-of-four-clans",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "an island with one spring",
+      "event": "the spring runs dry in the north"
+     },
+     {
+      "place": "two sides of a mountain",
+      "event": "the pass is closed by snow"
+     },
+     {
+      "place": "a river with a ferry",
+      "event": "two clans quarrel about the ferry"
+     },
+     {
+      "place": "the edge of a desert",
+      "event": "a herd is lost in a storm"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "four made-up clans on {place}; all who marry are grown up and want it",
+   "ask": "draw the four clans as circles | write one rule: outside the clan, and one more of your own | mark six marriages of two generations as lines | write at each line which gift or work went along, and in which direction | now it comes: {event}; who can ask whom for help, along which lines? | one person wants to marry against the rule: write what this person says, what the grandmother says, and how it ends without force | what would the map not show a stranger?",
+   "watch": [
+    {
+     "see": "all lines run between two clans only",
+     "means": "then the others stand alone in need",
+     "next": "add one line and say what it changes"
+    },
+    {
+     "see": "only the men decide in your story",
+     "means": "so it was told for long",
+     "next": "let two women plan one of the marriages"
+    },
+    {
+     "see": "the grandmother is just strict",
+     "means": "she has reasons",
+     "next": "give her the best one"
+    },
+    {
+     "see": "somebody is forced",
+     "means": "not in this one: both have to want it",
+     "next": "write a way in which the no is heard"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-travel-writer",
+   "can": "letter",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "note": "In Orra men buy their wives with cows",
+      "hint": "what do the cows go for, and what does the wife keep?"
+     },
+     {
+      "note": "In Orra a daughter costs her parents a fortune",
+      "hint": "which law or which people there work against demands for a dowry?"
+     },
+     {
+      "note": "In Orra the poor bridegroom has to toil for his in-laws for two years",
+      "hint": "what do both sides learn in this time?"
+     },
+     {
+      "note": "In Orra nobody knows love, for they marry by rules",
+      "hint": "which rules, written or not, hold where you live?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a travel writer visits the made-up land of Orra and notes: “{note}”",
+   "ask": "underline each word that judges, and each that says “all” | write what the writer may really have seen, in two plain sentences | write three questions that the writer should have put, and to whom; do not forget the bride | write the note again so that a woman from there could say: “Yes, so it is with us” | one hint: {hint} | last: what could be a real point of criticism, and who there might make it?",
+   "watch": [
+    {
+     "see": "your new note praises everything",
+     "means": "that is the other half of the mistake",
+     "next": "add one voice that finds it hard"
+    },
+    {
+     "see": "your questions go only to the oldest man",
+     "means": "he sees a part",
+     "next": "ask the bride, her brother, somebody who said no"
+    },
+    {
+     "see": "you write “in their culture” three times",
+     "means": "each time it hides who does what",
+     "next": "write “the family that I met”"
+    },
+    {
+     "see": "the custom would mean force for somebody",
+     "means": "then the word custom does not excuse it",
+     "next": "write who can be asked for help there, If this is planned for you or a friend, do not wait, even if no date is set. It is not your fault. Tell a grown-up you trust. If your own family plans it, choose somebody outside the family, such as a teacher, a nurse or a doctor. Tell them before any trip where it might happen. In the US, call 911 if there is danger now. The Childhelp hotline, a line in the US, is 1-800-422-4453: call day or night, or text GO to that number. It gives advice and does not take reports. You do not need proof. In another country, call the emergency number there if there is danger now."
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "cousin marriage": "named only by clans, not judged; laws differ",
+  "levi strauss as result": "his view is told as contested",
+  "child marriage": "only as a violation of rights",
+  "numbers of cattle in real places": "no opened source"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bride_price",
+  "https://www.unicef.org/protection/child-marriage",
+  "https://www.gov.za/documents/recognition-customary-marriages-act (summary only)",
+  "https://en.wikipedia.org/wiki/Bride_service",
+  "https://en.wikipedia.org/wiki/Dowry"
+ ],
+ "lines": {
+  "gift.r1": "from his side to her family",
+  "gift.r2": "many give and many receive, so two families are tied",
+  "gift.r3": "small things too can seal it, from house to house",
+  "gift.r4": "they receive the greeting from his side",
+  "gift.r5": "it goes to her parents, and the visits keep the tie alive",
+  "gift.r6": "what they had from his side goes back",
+  "gift.r7": "the herd moves on from house to house, always to the wife's side",
+  "gift.r8": "the way has changed, the direction has not",
+  "gift.r9": "from her own family, with her",
+  "gift.r10": "her share of her family's goods, early",
+  "gift.r11": "it comes from her own house and goes with her",
+  "gift.r12": "her side gives them into the marriage",
+  "gift.r13": "a burden for the wife's parents",
+  "gift.r14": "it was hers from her family",
+  "gift.r15": "her side equips the couple",
+  "gift.r16": "demanding it from the wife's side has been banned in India, for example, since 1961",
+  "gift.r17": "he gives time and skill, no herd",
+  "gift.r18": "work done for her family",
+  "gift.r19": "labor takes the place of goods",
+  "gift.r20": "he joins their work for years",
+  "gift.r21": "the time of work lets them get to know him",
+  "gift.r22": "seven years of work for her father, and in the end it was fourteen",
+  "gift.r23": "the summer is what he gives",
+  "gift.r24": "carrying is work for the wife's parents",
+  "gift.r25": "it goes to the wife herself",
+  "gift.r26": "promised to her, as her safety",
+  "gift.r27": "she may decide on it alone",
+  "gift.r28": "mahr is owed to the wife, not to her family",
+  "gift.r29": "from him to her, for later",
+  "gift.r30": "what she asks for herself can be many things",
+  "gift.r31": "the family has no right to it",
+  "gift.r32": "it was meant to keep her safe without him",
+  "gift": "two grown-ups marry because both want to. What is this gift or task called?",
+  "gift.b": "bridewealth",
+  "gift.d": "dowry",
+  "gift.s": "bride service",
+  "gift.m": "dower",
+  "rule.i1": "whom does the rule allow?",
+  "rule.i1.why": "Tavi is Bear by the mother; Mela is Pine, the other two are Bear too. If they want to is up to them.",
+  "rule.i2": "Whom does the rule not allow?",
+  "rule.i2.why": "Kesi is Pine by the mother, and so is Bram. Odo is Salt and Rafi is Bear.",
+  "rule.i3": "whom does the rule allow?",
+  "rule.i3.why": "Joran is Heron by the mother; Tia is Salt, the other two are Heron too. If they want to is up to them.",
+  "rule.i4": "To which clan does their child belong?",
+  "rule.i4.why": "The child goes by its mother. Mira is Salt, so the child is Salt too.",
+  "rule.i5": "whom does the rule allow?",
+  "rule.i5.why": "Arno is Heron by the father; Suri is Pine, the other two are Heron too.",
+  "rule.i6": "Does it matter whether clans go by the mother or by the father?",
+  "rule.i6.why": "By the mother they are Pine and Salt. By the father they are Salt and Pine.",
+  "rule.i7": "whom does the rule allow?",
+  "rule.i7.why": "Ulf is Pine by the father; Tia is Bear, the other two are Pine too.",
+  "rule.i8": "what does the rule say?",
+  "rule.i8.why": "inside one group and outside another at once",
+  "rule.i9": "what does the rule say?",
+  "rule.i9.why": "the coast is outside the valley; whether such a rule should hold is another question",
+  "rule.i10": "which pattern is that?",
+  "rule.i10.why": "in the group is endo, also without a written rule",
+  "rule.i11": "what does this rule not tell you?",
+  "rule.i11.why": "a rule on groups is silent about feelings",
+  "rule.i12": "what would show that this is wrong?",
+  "rule.i12.why": "what one has bought one may sell; nobody may do that with a person",
+  "rule.i13": "what does her sentence show?",
+  "rule.i13.why": "one can reject the word sale and still see the pressure",
+  "rule.i14": "how do both sentences fit together?",
+  "rule.i14.why": "so ask several, and do not write “the people there think”",
+  "rule.i15": "what holds here?",
+  "rule.i15.why": "Marriage under 18 violates human rights, custom or not. If this happens to you or a friend, do not wait. Tell a teacher, a nurse or a doctor now. In the US, call 911 in danger, or Childhelp at 1-800-422-4453.",
+  "rule.i16": "what makes this different from force?",
+  "rule.i16.why": "an arranged marriage with a free yes and a forced one are two things",
+  "rule.i17": "which picture does she put right?",
+  "rule.i17.why": "many writers told it as if only men acted; women choose, advise, arrange and refuse",
+  "rule.i18": "what does the tie help with?",
+  "rule.i18.why": "in-laws are people whom one may ask",
+  "rule.i19": "what else do many scholars name?",
+  "rule.i19.why": "rules on whom one may marry are older than any science of genes; why they are so common is still argued about",
+  "rule.i20": "From which clan does the son’s wife come?",
+  "rule.i20.why": "The son’s mother is from clan B as well, so the rule points to B once more.",
+  "rule.i21": "what has happened between the clans?",
+  "rule.i21.why": "First a wife came from B to A, and now one goes from A to B.",
+  "rule.i22": "what does the law show?",
+  "rule.i22.why": "the yes of both comes first; the gift may come along",
+  "rule.i23": "what does the scene show?",
+  "rule.i23.why": "today many families in many lands find their own way",
+  "rule.i24": "which of the four words comes closest?",
+  "rule.i24.why": "it is no real dowry, but the direction is the same: from her side",
+  "rule.i25": "what is missing?",
+  "rule.i25.why": "what a wife may do differs much among peoples that give cattle",
+  "rule.i26": "what did the time do for her, too?",
+  "rule.i26.why": "the time of work is a time of testing, for both",
+  "rule.i27": "what do you write?",
+  "rule.i27.why": "a custom is a frame, and people fill it in different ways",
+  "rule.i28": "what trouble may come?",
+  "rule.i28.why": "small groups that marry only among themselves run out of people who are not closely related",
+  "rule.i29": "where do the partners come from?",
+  "rule.i29.why": "outside the clan is still inside the valley",
+  "rule.i30": "what does this show?",
+  "rule.i30.why": "a frame can be put together anew by those who live in it",
+  "rule.i31": "what do the gifts do, if nobody gets richer?",
+  "rule.i31.why": "giving, receiving and giving back is a tie in itself"
+ }
+}

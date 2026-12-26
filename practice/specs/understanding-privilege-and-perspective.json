@@ -1,0 +1,758 @@
+{
+ "topic": "understanding-privilege-and-perspective",
+ "learner": "self",
+ "understand": {
+  "word": "privilege, in this sense: a head start or a missing hurdle that somebody did not earn, often because of a group they belong to",
+  "both": "a person can work hard and have a head start; the one does not cancel the other",
+  "unseen": "a hurdle is hard to see for those who never meet it",
+  "mix": "nearly everybody has head starts in some things and hurdles in others; hardship is not cancelled by a head start",
+  "no-guilt": "nobody is guilty of a head start; one can still ask if a rule could be changed",
+  "word-argued": "people argue about the word: some find it clear, others find that it hides effort or puts people off; what a study measured can be talked about with or without it",
+  "measured": "invented applications that were alike but for the names: the worst-marked companies favored names common among White Americans by about 24 percent, the best by about 3 percent"
+ },
+ "can": {
+  "cause": {
+   "claim": "recognize",
+   "does": "tells effort, luck and a head start apart"
+  },
+  "change": {
+   "claim": "transfer",
+   "does": "tells a changed rule, a single favor and a mere remark apart"
+  },
+  "letter": {
+   "claim": "explain",
+   "does": "says what a study measured and what it did not"
+  },
+  "word": {
+   "claim": "produce",
+   "does": "gives both sides of an argument about a word their best case"
+  }
+ },
+ "errors": {
+  "cause-as-e": {
+   "looks": "chose “their own effort” where it does not fit",
+   "suggests": "there is work in the sentence, but the gain comes from elsewhere",
+   "next": "ask: would it also have come without the work?"
+  },
+  "cause-as-l": {
+   "looks": "chose “luck” where it does not fit",
+   "suggests": "nobody earned it, so it looks like a head start",
+   "next": "ask: would it go to the same people again next time?"
+  },
+  "cause-as-h": {
+   "looks": "chose “a head start nobody earned” where it does not fit",
+   "suggests": "it can look like luck, since nobody did anything for it",
+   "next": "ask: does it go to the same people again and again?"
+  },
+  "change-as-r": {
+   "looks": "chose “changes the rule or the place for all” where it does not fit",
+   "suggests": "it is friendly and helps, so it looks like a lasting change",
+   "next": "ask: what happens to the next person who comes?"
+  },
+  "change-as-o": {
+   "looks": "chose “helps one person this time” where it does not fit",
+   "suggests": "it helps somebody, but for longer than today",
+   "next": "ask: does it have to be done again next time?"
+  },
+  "change-as-n": {
+   "looks": "chose “leaves all as it was” where it does not fit",
+   "suggests": "it is about the hurdle, so it seems to do something",
+   "next": "ask: what is different one hour later?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "effort-luck-or-head-start",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "cause",
+    "groups": {
+     "e": "their own effort",
+     "l": "luck",
+     "h": "a head start nobody earned"
+    },
+    "items": [
+     {
+      "t": "Samir learns twenty words a day and passes the test.",
+      "g": "e",
+      "e": {
+       "l": "cause-as-l",
+       "h": "cause-as-h"
+      }
+     },
+     {
+      "t": "Olga rebuilds the model three times until it holds.",
+      "g": "e",
+      "e": {
+       "l": "cause-as-l",
+       "h": "cause-as-h"
+      }
+     },
+     {
+      "t": "Jin gets up at five to train before school.",
+      "g": "e",
+      "e": {
+       "l": "cause-as-l",
+       "h": "cause-as-h"
+      }
+     },
+     {
+      "t": "Nora asks for comments and rewrites the whole story.",
+      "g": "e",
+      "e": {
+       "l": "cause-as-l",
+       "h": "cause-as-h"
+      }
+     },
+     {
+      "t": "Pablo saves half a year for the drum.",
+      "g": "e",
+      "e": {
+       "l": "cause-as-l",
+       "h": "cause-as-h"
+      }
+     },
+     {
+      "t": "Mei practices the turn four hundred times.",
+      "g": "e",
+      "e": {
+       "l": "cause-as-l",
+       "h": "cause-as-h"
+      }
+     },
+     {
+      "t": "Isak carries newspapers in the rain and pays the fee himself.",
+      "g": "e",
+      "e": {
+       "l": "cause-as-l",
+       "h": "cause-as-h"
+      }
+     },
+     {
+      "t": "Leyla reads all of the rules before the game.",
+      "g": "e",
+      "e": {
+       "l": "cause-as-l",
+       "h": "cause-as-h"
+      }
+     },
+     {
+      "t": "Tom learns the bus plan by heart and is never late.",
+      "g": "e",
+      "e": {
+       "l": "cause-as-l",
+       "h": "cause-as-h"
+      }
+     },
+     {
+      "t": "Zuri prepares ten questions for the talk.",
+      "g": "e",
+      "e": {
+       "l": "cause-as-l",
+       "h": "cause-as-h"
+      }
+     },
+     {
+      "t": "Rui finds the mistake because he checks each line again.",
+      "g": "e",
+      "e": {
+       "l": "cause-as-l",
+       "h": "cause-as-h"
+      }
+     },
+     {
+      "t": "Samir draws the longest straw.",
+      "g": "l",
+      "e": {
+       "e": "cause-as-e",
+       "h": "cause-as-h"
+      }
+     },
+     {
+      "t": "The one question that Olga had just read comes up.",
+      "g": "l",
+      "e": {
+       "e": "cause-as-e",
+       "h": "cause-as-h"
+      }
+     },
+     {
+      "t": "It stops raining when Jin starts to run.",
+      "g": "l",
+      "e": {
+       "e": "cause-as-e",
+       "h": "cause-as-h"
+      }
+     },
+     {
+      "t": "Nora’s number is called in the raffle.",
+      "g": "l",
+      "e": {
+       "e": "cause-as-e",
+       "h": "cause-as-h"
+      }
+     },
+     {
+      "t": "The other goalkeeper slips.",
+      "g": "l",
+      "e": {
+       "e": "cause-as-e",
+       "h": "cause-as-h"
+      }
+     },
+     {
+      "t": "Mei finds a coin in the grass.",
+      "g": "l",
+      "e": {
+       "e": "cause-as-e",
+       "h": "cause-as-h"
+      }
+     },
+     {
+      "t": "The coin falls on heads, and Isak may begin.",
+      "g": "l",
+      "e": {
+       "e": "cause-as-e",
+       "h": "cause-as-h"
+      }
+     },
+     {
+      "t": "Leyla meets the author by chance on the train.",
+      "g": "l",
+      "e": {
+       "e": "cause-as-e",
+       "h": "cause-as-h"
+      }
+     },
+     {
+      "t": "The bus is late as well, so Tom still catches it.",
+      "g": "l",
+      "e": {
+       "e": "cause-as-e",
+       "h": "cause-as-h"
+      }
+     },
+     {
+      "t": "Zuri gets the last free ticket, because somebody ahead of her gave one back.",
+      "g": "l",
+      "e": {
+       "e": "cause-as-e",
+       "h": "cause-as-h"
+      }
+     },
+     {
+      "t": "The judge happens to love frogs, and Rui has painted one.",
+      "g": "l",
+      "e": {
+       "e": "cause-as-e",
+       "h": "cause-as-h"
+      }
+     },
+     {
+      "t": "The desks fit right-handers, and Samir is right-handed.",
+      "g": "h",
+      "e": {
+       "e": "cause-as-e",
+       "l": "cause-as-l"
+      }
+     },
+     {
+      "t": "The test is in English, the language that Olga speaks at home.",
+      "g": "h",
+      "e": {
+       "e": "cause-as-e",
+       "l": "cause-as-l"
+      }
+     },
+     {
+      "t": "Practice is at seven in the evening, and Jin lives next door.",
+      "g": "h",
+      "e": {
+       "e": "cause-as-e",
+       "l": "cause-as-l"
+      }
+     },
+     {
+      "t": "The building has only stairs, and Nora can walk.",
+      "g": "h",
+      "e": {
+       "e": "cause-as-e",
+       "l": "cause-as-l"
+      }
+     },
+     {
+      "t": "Pablo’s mother knows the people who choose.",
+      "g": "h",
+      "e": {
+       "e": "cause-as-e",
+       "l": "cause-as-l"
+      }
+     },
+     {
+      "t": "The color code is red and green, and Mei can tell the two apart.",
+      "g": "h",
+      "e": {
+       "e": "cause-as-e",
+       "l": "cause-as-l"
+      }
+     },
+     {
+      "t": "The summer course costs 900 dollars, and Isak’s parents can pay.",
+      "g": "h",
+      "e": {
+       "e": "cause-as-e",
+       "l": "cause-as-l"
+      }
+     },
+     {
+      "t": "The interviewer finds Leyla’s name easy and reads her letter first.",
+      "g": "h",
+      "e": {
+       "e": "cause-as-e",
+       "l": "cause-as-l"
+      }
+     },
+     {
+      "t": "Tom has a room of his own to study in; his classmates share.",
+      "g": "h",
+      "e": {
+       "e": "cause-as-e",
+       "l": "cause-as-l"
+      }
+     },
+     {
+      "t": "The school feast is always on a day that Zuri’s faith leaves free.",
+      "g": "h",
+      "e": {
+       "e": "cause-as-e",
+       "l": "cause-as-l"
+      }
+     },
+     {
+      "t": "The gloves come in one size, and it is Rui’s.",
+      "g": "h",
+      "e": {
+       "e": "cause-as-e",
+       "l": "cause-as-l"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-time-for-all-or-nothing",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "change",
+    "groups": {
+     "r": "changes the rule or the place for all",
+     "o": "helps one person this time",
+     "n": "leaves all as it was"
+    },
+    "items": [
+     {
+      "t": "The library puts a ramp beside the steps.",
+      "g": "r",
+      "e": {
+       "o": "change-as-o",
+       "n": "change-as-n"
+      }
+     },
+     {
+      "t": "The form gets longer lines, so that every name fits in.",
+      "g": "r",
+      "e": {
+       "o": "change-as-o",
+       "n": "change-as-n"
+      }
+     },
+     {
+      "t": "From now on the notice comes in the three languages of the building.",
+      "g": "r",
+      "e": {
+       "o": "change-as-o",
+       "n": "change-as-n"
+      }
+     },
+     {
+      "t": "The club moves practice to an hour when the buses run.",
+      "g": "r",
+      "e": {
+       "o": "change-as-o",
+       "n": "change-as-n"
+      }
+     },
+     {
+      "t": "The teacher lets everybody choose between speaking and writing.",
+      "g": "r",
+      "e": {
+       "o": "change-as-o",
+       "n": "change-as-n"
+      }
+     },
+     {
+      "t": "Left-handed scissors lie in each box from today.",
+      "g": "r",
+      "e": {
+       "o": "change-as-o",
+       "n": "change-as-n"
+      }
+     },
+     {
+      "t": "“We are taking the fee out of the rules.”",
+      "g": "r",
+      "e": {
+       "o": "change-as-o",
+       "n": "change-as-n"
+      }
+     },
+     {
+      "t": "The map now uses signs as well as colors.",
+      "g": "r",
+      "e": {
+       "o": "change-as-o",
+       "n": "change-as-n"
+      }
+     },
+     {
+      "t": "“From today I show all films with captions.”",
+      "g": "r",
+      "e": {
+       "o": "change-as-o",
+       "n": "change-as-n"
+      }
+     },
+     {
+      "t": "The date of the feast is chosen after a look at all calendars.",
+      "g": "r",
+      "e": {
+       "o": "change-as-o",
+       "n": "change-as-n"
+      }
+     },
+     {
+      "t": "“We now read all applications without names.”",
+      "g": "r",
+      "e": {
+       "o": "change-as-o",
+       "n": "change-as-n"
+      }
+     },
+     {
+      "t": "Two boys carry Nora up the steps.",
+      "g": "o",
+      "e": {
+       "r": "change-as-r",
+       "n": "change-as-n"
+      }
+     },
+     {
+      "t": "Isak lends his gloves for this game.",
+      "g": "o",
+      "e": {
+       "r": "change-as-r",
+       "n": "change-as-n"
+      }
+     },
+     {
+      "t": "“I can drive you home tonight, Jin.”",
+      "g": "o",
+      "e": {
+       "r": "change-as-r",
+       "n": "change-as-n"
+      }
+     },
+     {
+      "t": "Olga translates the letter for the new family.",
+      "g": "o",
+      "e": {
+       "r": "change-as-r",
+       "n": "change-as-n"
+      }
+     },
+     {
+      "t": "The teacher reads the red line aloud to Mei.",
+      "g": "o",
+      "e": {
+       "r": "change-as-r",
+       "n": "change-as-n"
+      }
+     },
+     {
+      "t": "Somebody gives Pablo the ten dollars for the trip.",
+      "g": "o",
+      "e": {
+       "r": "change-as-r",
+       "n": "change-as-n"
+      }
+     },
+     {
+      "t": "Leyla’s friend spells her name for the man at the desk.",
+      "g": "o",
+      "e": {
+       "r": "change-as-r",
+       "n": "change-as-n"
+      }
+     },
+     {
+      "t": "“Wait, I will hold the heavy door for you.”",
+      "g": "o",
+      "e": {
+       "r": "change-as-r",
+       "n": "change-as-n"
+      }
+     },
+     {
+      "t": "Zuri gets her exam a day later, as an exception.",
+      "g": "o",
+      "e": {
+       "r": "change-as-r",
+       "n": "change-as-n"
+      }
+     },
+     {
+      "t": "Rui writes down for his friend what was said in the film.",
+      "g": "o",
+      "e": {
+       "r": "change-as-r",
+       "n": "change-as-n"
+      }
+     },
+     {
+      "t": "The coach lets Samir go ten minutes early today.",
+      "g": "o",
+      "e": {
+       "r": "change-as-r",
+       "n": "change-as-n"
+      }
+     },
+     {
+      "t": "“I feel so bad that you cannot get in.”",
+      "g": "n",
+      "e": {
+       "r": "change-as-r",
+       "o": "change-as-o"
+      }
+     },
+     {
+      "t": "They tell her that it has always been like that here.",
+      "g": "n",
+      "e": {
+       "r": "change-as-r",
+       "o": "change-as-o"
+      }
+     },
+     {
+      "t": "“Whoever built these stairs should be ashamed.”",
+      "g": "n",
+      "e": {
+       "r": "change-as-r",
+       "o": "change-as-o"
+      }
+     },
+     {
+      "t": "A man remarks that he got in without any trouble.",
+      "g": "n",
+      "e": {
+       "r": "change-as-r",
+       "o": "change-as-o"
+      }
+     },
+     {
+      "t": "The club explains that it was not meant that way.",
+      "g": "n",
+      "e": {
+       "r": "change-as-r",
+       "o": "change-as-o"
+      }
+     },
+     {
+      "t": "They write a post about how unfair the world is.",
+      "g": "n",
+      "e": {
+       "r": "change-as-r",
+       "o": "change-as-o"
+      }
+     },
+     {
+      "t": "“If you really want to, you will manage.”",
+      "g": "n",
+      "e": {
+       "r": "change-as-r",
+       "o": "change-as-o"
+      }
+     },
+     {
+      "t": "“Everybody has some trouble or other.”",
+      "g": "n",
+      "e": {
+       "r": "change-as-r",
+       "o": "change-as-o"
+      }
+     },
+     {
+      "t": "They clap for her when she reaches the top.",
+      "g": "n",
+      "e": {
+       "r": "change-as-r",
+       "o": "change-as-o"
+      }
+     },
+     {
+      "t": "She is promised that they will think of her on the stairs.",
+      "g": "n",
+      "e": {
+       "r": "change-as-r",
+       "o": "change-as-o"
+      }
+     },
+     {
+      "t": "They argue for an hour about who has it hardest.",
+      "g": "n",
+      "e": {
+       "r": "change-as-r",
+       "o": "change-as-o"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-letter-other-name",
+   "can": "letter",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "one of the companies with the worst mark: about 24 percent more",
+      "c": "100 calls for one kind of name would mean about 124 for the other"
+     },
+     {
+      "f": "one of the companies with the best mark: about 3 percent more",
+      "c": "100 calls would mean about 103"
+     },
+     {
+      "f": "two companies side by side: at the one with the worst mark about 24 percent more, at the one with the best mark about 3 percent more",
+      "c": "for each 100 calls about 124 and about 103; so one number for all companies would hide much"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a real study: more than 83,000 invented applications to over 100 large US companies; the letters were alike, only the names differed; they counted who was called back | a result, calls for names common among White Americans against names common among Black Americans: {f}",
+   "ask": "if 100 people of the one kind of name are called, how many of the other? {c} | what was the same in all letters? what was different? | so what can the difference not come from? | what does the study not tell: why a person at the company did it, what happens at other companies, what one applicant went through? | write a sentence that keeps to what was counted | which step from the game would make the difference smaller?",
+   "watch": [
+    {
+     "see": "you wrote: “It cannot be the skills, since the letters were alike”",
+     "means": "that is the strength of such a study",
+     "next": "write why one simply cannot compare real applicants in this way"
+    },
+    {
+     "see": "you wrote: “So all companies do it”",
+     "means": "some did it much more than others",
+     "next": "add “some”, and both numbers"
+    },
+    {
+     "see": "you wrote: “So everybody who was hired did not deserve it”",
+     "means": "the study does not say that; they may have worked hard and had no hurdle",
+     "next": "write a sentence in which both are true"
+    },
+    {
+     "see": "somebody insults, threatens or attacks you because of your name, skin, language, faith or whom you love",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "numbers about companies; nobody has to say which group they belong to"
+  },
+  {
+   "id": "argue-about-the-word",
+   "can": "word",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "“The word privilege helps people to see hurdles.”",
+      "p": "it names something that those without the hurdle overlook; without a word one hardly talks about it",
+      "k": "some hear a reproach in it and stop listening; the hurdle itself could be named: no ramp, no captions"
+     },
+     {
+      "c": "“It says too little about effort.”",
+      "p": "whoever has worked hard wants to be seen too; two people of one group can live quite differently",
+      "k": "effort and a head start can both be true; the word speaks only of the second"
+     },
+     {
+      "c": "“One should talk about single rules, not about groups.”",
+      "p": "a rule can be changed at once; nobody has to stand for a group",
+      "k": "some hurdles meet the same group in many places; whoever looks at one rule only may miss the pattern"
+     },
+     {
+      "c": "“With a head start you owe others something.”",
+      "p": "whoever has more room can move something more easily",
+      "k": "nobody chose it, so it is no debt; one can help because it is fair, not because one is guilty"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a claim about which people argue: {c}",
+   "ask": "write the best case for it, so that somebody who holds it would nod | then the best case against it | compare: for: {p}; against: {k} | on which point do both agree? | write a sentence about one hurdle that both sides could sign | with a partner: each takes the side that is not their own",
+   "watch": [
+    {
+     "see": "both sides sound sensible in your text",
+     "means": "then you did it justice",
+     "next": "underline the one fact on which the argument turns"
+    },
+    {
+     "see": "one side sounds silly",
+     "means": "then it is not yet its best case",
+     "next": "ask: what is this side afraid of losing?"
+    },
+    {
+     "see": "it became an argument about who has it worst",
+     "means": "hardships cannot be added up like points",
+     "next": "go back to one hurdle: who meets it, and what would take it away?"
+    }
+   ],
+   "safety": "no parties, no names of real people; nobody has to tell about their own family or money"
+  }
+ ],
+ "left_out": {
+  "ready-made pictures of groups": "understanding-stereotypes-and-bias has them",
+  "asking somebody about their life": "empathy-across-differences has it"
+ },
+ "sources": [
+  "https://bfi.uchicago.edu/insight/research-summary/a-discrimination-report-card/",
+  "the arguments about the word, and the everyday examples: plain reasoning"
+ ],
+ "lines": {
+  "cause": "invented people. what helped here?",
+  "cause.e": "it came from what the person did",
+  "cause.l": "it could have hit anybody just as well",
+  "cause.h": "a rule, a thing or a habit suits some people from the outset and not others",
+  "change": "somebody meets a hurdle that others do not have. what does this reaction do?",
+  "change.r": "the next one who comes will not meet the hurdle again",
+  "change.o": "it is good help today, and the hurdle is still there tomorrow",
+  "change.n": "a feeling, a remark or a reproach moves no hurdle"
+ }
+}

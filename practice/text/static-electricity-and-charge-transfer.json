@@ -1,0 +1,252 @@
+{
+ "title": "Static electricity",
+ "intro": "You are learning how things become charged: by rubbing, by touching and by nearness alone. You also learn how charge leaves.",
+ "errors": {
+  "gives-the-total": {
+   "means": "You may have given both together.",
+   "next": "Share the total between the two."
+  },
+  "gives-what-crossed": {
+   "means": "You may have given the number that crossed over.",
+   "next": "Add it to what B had before."
+  },
+  "gives-what-each-has": {
+   "means": "You may have given what each has at the end.",
+   "next": "Take B's end number minus its start number."
+  },
+  "thinks-nothing-moves": {
+   "means": "You may have left things as they were, but electrons can move on metal.",
+   "next": "Ask what extra electrons do to one another: they push apart."
+  },
+  "halves-too-often": {
+   "means": "You may have halved once more than needed.",
+   "next": "Count how many times the charge is shared."
+  },
+  "forgets-that-one-loses-too": {
+   "means": "You may have moved the whole difference.",
+   "next": "Remember that A falls while B rises, so they meet halfway."
+  },
+  "thinks-all-go-over": {
+   "means": "You may think all of them cross over.",
+   "next": "Ask why more should go once both are even."
+  },
+  "forgets-the-other-ball": {
+   "means": "You may have counted only one ball.",
+   "next": "Begin with the total of both."
+  },
+  "stops-too-early": {
+   "means": "You may have stopped after the first touch.",
+   "next": "Halve again for the second one."
+  },
+  "shares-in-three-at-once": {
+   "means": "You may have divided by three, but they did not all touch at once.",
+   "next": "Go step by step."
+  },
+  "forgets-that-they-cancel": {
+   "means": "You may have added the too many and the too few.",
+   "next": "Fill the gaps first, then share."
+  },
+  "counts-it-twice": {
+   "means": "You may have counted the loss and the gain on one ball.",
+   "next": "Ask what A has gained and what B has lost."
+  },
+  "shares-with-a-small-earth": {
+   "means": "You may have shared by halves with the Earth.",
+   "next": "Ask how large the share of a giant would be."
+  },
+  "mixes-up-sock-and-rug": {
+   "means": "You may have followed the sock instead of the rug.",
+   "next": "Ask who gave and who got."
+  },
+  "adds-instead": {
+   "means": "You may have added, but the leak does not touch the rug.",
+   "next": "Follow the rug only."
+  },
+  "mixes-up-two-ways": {
+   "means": "You may have named another way of moving charge.",
+   "next": "Ask what touched what, and what changed."
+  }
+ },
+ "tasks": {
+  "follow-the-electrons": {
+   "title": "Follow the electrons",
+   "about": "This checks that you can count electrons as charge is shared, shifted or grounded."
+  },
+  "how-did-the-charge-move": {
+   "title": "How did charge move?",
+   "about": "This checks that you can tell rubbing, touching, nearness and leaking apart."
+  },
+  "the-ball-that-changes-its-mind": {
+   "title": "The changing ball",
+   "materials": "a plastic comb or ruler; dry wool or clean dry hair; a loose roll of kitchen foil as large as a pea; a dry thread as long as an arm; tape",
+   "setup": "Choose a dry day. Tape the thread to the edge of a table so that the foil ball hangs free.\nTry this: {t}.",
+   "say": "1. Say first what will happen.\n2. Do it three times and watch closely, since it can be over in a blink.\n3. The usual result on a dry day: {r}.\n4. Explain with electrons. What shifted, and what passed over?\n{w}\n5. Which part is nearness, which is touching and which is grounding?\n6. If nothing happens, rub longer, dry the comb or wait for a drier day. What does damp air do?",
+   "watch": [
+    {
+     "see": "If the ball hangs on the comb and does not leap off:",
+     "means": "The thread or air may be damp, or too little charge passed over.",
+     "next": "Dry the thread, rub again and let it touch the rubbed end."
+    },
+    {
+     "see": "If you say that the ball likes the comb and then does not:",
+     "means": "It is a nice picture, but what has changed?",
+     "next": "Count its electrons before and after the touch."
+    },
+    {
+     "see": "When you see that a push proves a charge but a pull does not:",
+     "means": "That is the test for an unknown thing.",
+     "next": "Find out whether another thing in the room is charged."
+    }
+   ],
+   "safety": "Use nothing with a plug, wire or socket. Stay away from gas, fuel and spray cans, where a spark could light the vapor. Keep the foil ball away from children under 3 or who mouth things. Never put the thread around a neck, and put it away after.",
+   "values": {
+    "bring the rubbed comb slowly near the ball and let them touch": "bring the rubbed comb slowly near the ball and let them touch",
+    "the ball swings to the comb, touches, and often leaps away": "the ball swings to the comb, touches and often leaps away",
+    "neutral ball: electrons shift, pull; after the touch both are minus, push": "In the neutral ball electrons shift, so it is pulled. After the touch both are minus, so they push.",
+    "after the ball has leaped away, follow it with the comb": "after the ball has leaped away, follow it with the comb",
+    "it keeps away from the comb": "it keeps away from the comb",
+    "both carry the same sign now": "Both carry the same sign now.",
+    "after the ball has leaped away, touch it with a finger, then bring the comb near again": "after the ball has leaped away, touch it with a finger, then bring the comb near again",
+    "it is pulled again": "it is pulled again",
+    "the finger lets the extra electrons run off: neutral once more": "The finger lets the extra electrons run off, so the ball is neutral once more.",
+    "hold the comb near without letting them touch, then take it away": "hold the comb near without letting them touch, then take it away",
+    "the ball leans over and swings back": "the ball leans over and swings back",
+    "shifted only; nothing passed over": "The electrons only shifted, and nothing passed over.",
+    "the same comb without rubbing it": "use the same comb without rubbing it",
+    "the ball does not care": "the ball does not move",
+    "no extra charge, so nothing is shifted": "There is no extra charge, so nothing is shifted."
+   }
+  },
+  "explain-the-shock": {
+   "title": "Explain the shock",
+   "materials": "paper and a pencil",
+   "setup": "Somebody explains:\n“{x}”",
+   "say": "1. Make four small drawings with plus and minus signs, as in a comic.\n2. Which step in the explanation is wrong?\n3. Compare:\n{e}\n4. Write the explanation in three sentences.\n5. What would have to be different for nothing to happen?",
+   "watch": [
+    {
+     "see": "If you have charge appear out of nothing:",
+     "means": "Each extra minus must be missing somewhere.",
+     "next": "Count the signs in each picture."
+    },
+    {
+     "see": "If you say that the Earth eats up the charge:",
+     "means": "It spreads out over a giant.",
+     "next": "Draw a huge ball beside a tiny one."
+    },
+    {
+     "see": "If you have drawn the step in which charges only shift:",
+     "means": "That is the step most often left out.",
+     "next": "Mark it with a color."
+    }
+   ],
+   "safety": "Use paper only. At a gas station a grown-up fuels, with the engine off and no smoking. Nobody gets back into the car while fuel flows. In a thunderstorm go indoors or into a closed car, and wait 30 minutes after the last thunder.",
+   "values": {
+    "The doorknob is full of electricity and shoots at me.": "The doorknob is full of electricity and shoots at me.",
+    "Grounding destroys the charge.": "Grounding destroys the charge.",
+    "A lightning rod keeps the flash away from the house.": "A lightning rod keeps the flash away from the house.",
+    "Plastic is an insulator, so it can never be charged.": "Plastic is an insulator, so it can never be charged.",
+    "You get shocks in winter because cold makes electricity.": "You get shocks in winter because cold makes electricity.",
+    "you are the charged one, from the carpet; near the metal a spark jumps between hand and knob": "You are the charged one, from the carpet. Near the metal a spark jumps between your hand and the knob.",
+    "it flows into the Earth and spreads out; the total stays the same": "The charge flows into the Earth and spreads out, and the total stays the same.",
+    "it may well be struck; it leads the current past the rooms into the soil": "The rod may well be struck. It leads the current past the rooms into the soil.",
+    "it charges very well by rubbing, and since charge cannot run off, it stays": "Plastic charges very well by rubbing, and since charge cannot run off, it stays.",
+    "heated winter air indoors is dry, so charge does not leak off and piles up": "Heated winter air indoors is dry, so charge does not leak off and piles up."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How many extra electrons does each have now? Tap one. Then tap the check mark.",
+  "num.i1.why": "The total stays, and equal balls share it: (100 + 50) / 2 = 75.",
+  "num.i2": "How many extra electrons does each have now? Tap one. Then tap the check mark.",
+  "num.i2.why": "The total stays, and equal balls share it: (80 + 20) / 2 = 50.",
+  "num.i3": "How many extra electrons does each have now? Tap one. Then tap the check mark.",
+  "num.i3.why": "The total stays, and equal balls share it: (64 + 36) / 2 = 50.",
+  "num.i4": "How many extra electrons does each have now? Tap one. Then tap the check mark.",
+  "num.i4.why": "The total stays, and equal balls share it: (90 + 10) / 2 = 50.",
+  "num.i5": "How many electrons cross over? Tap one. Then tap the check mark.",
+  "num.i5.why": "A goes down as B goes up, and they meet in the middle: (100 − 40) / 2 = 30.",
+  "num.i6": "How many electrons cross over? Tap one. Then tap the check mark.",
+  "num.i6.why": "A goes down as B goes up, and they meet in the middle: (70 − 30) / 2 = 20.",
+  "num.i7": "How many electrons cross over? Tap one. Then tap the check mark.",
+  "num.i7.why": "A goes down as B goes up, and they meet in the middle: (56 − 16) / 2 = 20.",
+  "num.i8": "How many electrons cross over? Tap one. Then tap the check mark.",
+  "num.i8.why": "A goes down as B goes up, and they meet in the middle: (200 − 60) / 2 = 70.",
+  "num.i9": "How many extra electrons are left on the first ball? Tap one. Then tap the check mark.",
+  "num.i9.why": "It is halved, then halved again: 80 → 40 → 20.",
+  "num.i10": "How many extra electrons are left on the first ball? Tap one. Then tap the check mark.",
+  "num.i10.why": "It is halved, then halved again: 120 → 60 → 30.",
+  "num.i11": "How many extra electrons are left on the first ball? Tap one. Then tap the check mark.",
+  "num.i11.why": "It is halved, then halved again: 200 → 100 → 50.",
+  "num.i12": "How many extra electrons are left on the first ball? Tap one. Then tap the check mark.",
+  "num.i12.why": "It is halved, then halved again: 48 → 24 → 12.",
+  "num.i13": "How many electrons too many does each have now? Tap one. Then tap the check mark.",
+  "num.i13.why": "First 40 of them fill the gaps in B. The 60 left are shared: 30 each.",
+  "num.i14": "How many electrons too many does each have now? Tap one. Then tap the check mark.",
+  "num.i14.why": "First 30 of them fill the gaps in B. The 60 left are shared: 30 each.",
+  "num.i15": "How many electrons too many does each have now? Tap one. Then tap the check mark.",
+  "num.i15.why": "First 20 of them fill the gaps in B. The 40 left are shared: 20 each.",
+  "num.i16": "How many electrons too many does each have now? Tap one. Then tap the check mark.",
+  "num.i16.why": "First 50 of them fill the gaps in B. The 30 left are shared: 15 each.",
+  "num.i17": "How many are missing on B? Tap one. Then tap the check mark.",
+  "num.i17.why": "The rod gave nothing, so what A has gained, B has lost: 30.",
+  "num.i18": "How many are missing on B? Tap one. Then tap the check mark.",
+  "num.i18.why": "The rod gave nothing, so what A has gained, B has lost: 76.",
+  "num.i19": "How many are missing on B? Tap one. Then tap the check mark.",
+  "num.i19.why": "The rod gave nothing, so what A has gained, B has lost: 12.",
+  "num.i20": "How many are missing on B? Tap one. Then tap the check mark.",
+  "num.i20.why": "The rod gave nothing, so what A has gained, B has lost: 48.",
+  "num.i21": "How many of the extra ones stay on the ball? Tap one. Then tap the check mark.",
+  "num.i21.why": "The Earth is so large that nearly all spread out over it, and next to none stay.",
+  "num.i22": "How many of the extra ones stay on the ball? Tap one. Then tap the check mark.",
+  "num.i22.why": "The Earth is so large that nearly all spread out over it, and next to none stay.",
+  "num.i23": "How many of the extra ones stay on the ball? Tap one. Then tap the check mark.",
+  "num.i23.why": "The Earth is so large that nearly all spread out over it, and next to none stay.",
+  "num.i24": "How many of the extra ones stay on the ball? Tap one. Then tap the check mark.",
+  "num.i24.why": "The Earth is so large that nearly all spread out over it, and next to none stay.",
+  "num.i25": "How many million electrons does the rug lack, if none came back to it? Tap one. Then tap the check mark.",
+  "num.i25.why": "The rug gave 9 million, and the leak only concerns the sock.",
+  "num.i26": "How many million electrons does the rug lack, if none came back to it? Tap one. Then tap the check mark.",
+  "num.i26.why": "The rug gave 20 million, and the leak only concerns the sock.",
+  "num.i27": "How many million electrons does the rug lack, if none came back to it? Tap one. Then tap the check mark.",
+  "num.i27.why": "The rug gave 15 million, and the leak only concerns the sock.",
+  "num.i28": "How many million electrons does the rug lack, if none came back to it? Tap one. Then tap the check mark.",
+  "num.i28.why": "The rug gave 30 million, and the leak only concerns the sock.",
+  "how": "What is at work here? Tap one. Then tap the check mark.",
+  "how.r1": "Wool and hair part, so one lacks electrons and the other has them.",
+  "how.r2": "Cloth and seat slide on each other.",
+  "how.r3": "Equal and opposite charges are the usual sign of rubbing.",
+  "how.r4": "Different cloths meet and part again and again.",
+  "how.r5": "Parting two surfaces is enough.",
+  "how.r6": "Countless grains bump and slide.",
+  "how.r7": "Sole and carpet meet and part.",
+  "how.r8": "Charge passes between them as they collide.",
+  "how.r9": "Both have the same sign, so charge was shared.",
+  "how.r10": "Part of the charge has stayed on the plate.",
+  "how.r11": "The ball took some minus and is now pushed off.",
+  "how.r12": "Equal balls share equally.",
+  "how.r13": "The person stands on plastic, so the charge cannot go on to the Earth.",
+  "how.r14": "The wire lets the charge spread over both cans.",
+  "how.r15": "Shared charge keeps its sign.",
+  "how.r16": "Some charge has gone over for good.",
+  "how.r17": "Electrons in the paper shift a little.",
+  "how.r18": "The electrons move to the far side of the can.",
+  "how.r19": "Nothing passed over, the charge was only shifted.",
+  "how.r20": "The water as a whole stays neutral.",
+  "how.r21": "The charges in the wall shift a little.",
+  "how.r22": "The cloud pushes electrons away in the ground.",
+  "how.r23": "The near side of the ball has the unlike charge.",
+  "how.r24": "The charge shifted first and was then cut off.",
+  "how.r25": "The charge flows into the ground.",
+  "how.r26": "The pipe leads into the ground.",
+  "how.r27": "Damp surfaces and air carry the charge off.",
+  "how.r28": "The charge runs off slowly and safely.",
+  "how.r29": "The rod is a good path from the roof into the soil.",
+  "how.r30": "Each electron runs off at once.",
+  "how.r31": "No charge can gather, so there is no spark.",
+  "how.r32": "The damp cloth lets the charge spread and leave.",
+  "how.f": "Electrons pass between two different surfaces.",
+  "how.c": "A charged thing touches another and part of the charge passes over.",
+  "how.i": "Electrons only shift inside the thing, and nothing passes over.",
+  "how.g": "The extra charge spreads out over something huge."
+ }
+}

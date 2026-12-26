@@ -1,0 +1,256 @@
+{
+  "title": "Early China: Shang and Zhou",
+  "intro": "You are learning about the Shang and Zhou kings, and how we can know what happened so long ago.",
+  "errors": {
+    "shang-for-zhou": {
+      "means": "Both houses ruled from the north and honored ancestors, so their scenes can blend.",
+      "next": "Ask whether the scene is before or after about 1046 BC."
+    },
+    "west-for-east": {
+      "means": "Both halves are called Zhou and have the same royal family.",
+      "next": "Ask who holds the power here: the king or the separate states."
+    },
+    "later-telling-for-trace": {
+      "means": "An old story can sound as old and as sure as the events it tells of.",
+      "next": "Ask when it was written and who is telling it."
+    },
+    "trace-for-later-telling": {
+      "means": "A dramatic thing or a few carved words can sound like part of a tale.",
+      "next": "Ask whether somebody could dig it up."
+    },
+    "finding-for-reading": {
+      "means": "A find and the meaning drawn from it often stand close together.",
+      "next": "Look for words such as “probably,” “suggests” or “scholars think.”"
+    },
+    "counts-wrong-way": {
+      "means": "Years BC get smaller as time goes on, which is easy to turn around.",
+      "next": "Draw a line and write the numbers from left to right, getting smaller."
+    },
+    "border-missed": {
+      "means": "A year near a border, or a nearby date, can be easy to take for the right one.",
+      "next": "Compare the year with both ends of the period."
+    },
+    "slips-by-a-hundred": {
+      "means": "A sum over hundreds is easy to miss by one hundred.",
+      "next": "Write the earlier year on top and the later one below it. Then take away again."
+    }
+  },
+  "tasks": {
+    "which-age": {
+      "title": "Which time?",
+      "about": "This checks whether you can place a scene in Shang, Western Zhou or Eastern Zhou."
+    },
+    "trace-story-reading": {
+      "title": "Trace, story or conclusion?",
+      "about": "This checks whether you can tell a trace, a later story and a modern conclusion apart."
+    },
+    "years-before": {
+      "title": "Years BC",
+      "about": "This checks whether you can reckon with years BC."
+    },
+    "a-question-on-a-bone": {
+      "title": "A question on a bone",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "You make a paper record like the ones from Anyang. Burn nothing.\nThe matter: {m}",
+      "say": "Cut paper shaped like a shoulder blade or a turtle shell.\nIn short lines write the day, who asks and the question.\nAsk twice: “It will ...” and “It will not ...”\nDraw a crack and say what the king sees in it.\nLeave a line for what really happened. Fill it in:\n{out}\nNow you are a scholar 3,000 years later with only this piece. What is certain, guessed or unknowable?\nName one thing a village might have asked that no bone tells.",
+      "watch": [
+        {
+          "see": "If the king is always right on your bone:",
+          "means": "Ask who had it carved.",
+          "next": "Think why few mistakes would stand there."
+        },
+        {
+          "see": "If your scholar knows too much:",
+          "means": "Only what stands on the piece is sure.",
+          "next": "Begin each line with “The bone says” or “I think.”"
+        },
+        {
+          "see": "If the village is missing:",
+          "means": "The bones come from the court.",
+          "next": "Write what is left of people who did not write: tools, graves, floors."
+        },
+        {
+          "see": "If you want to use fire and a real bone:",
+          "means": "That is not needed, and it is dangerous.",
+          "next": "Stay with paper and pencil."
+        }
+      ],
+      "values": {
+        "rain for the millet": "rain for the millet, a grain crop",
+        "a toothache of the king": "a toothache of the king",
+        "a campaign of Lady Fu Hao": "a campaign of Lady Fu Hao",
+        "the birth of a child": "the birth of a child",
+        "it did not rain": "It did not rain.",
+        "it got better, says the bone": "The bone says that it got better.",
+        "she came back": "She came back.",
+        "the bone tells what the king had said, and what came": "The bone tells what the king had said, and what came."
+      }
+    },
+    "heaven-has-spoken": {
+      "title": "Heaven has spoken",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "The battle of about 1046 BC is over. You speak {who}.",
+      "say": "The winners say: Heaven has taken the right to rule from the bad last king. It is ours now.\nWrite a speech of six sentences for the winners.\nThen write the answer:\n{ans}\nNow ask as a historian: who wrote down that the last king was so bad, and when?\nThe claim helped the winners. How could it one day be turned against them?\nWhat makes it better than “We are stronger”? What does it still not prove?",
+      "watch": [
+        {
+          "see": "If the beaten king is simply bad:",
+          "means": "That is how the winners told it.",
+          "next": "Let the scribe name one good thing about him."
+        },
+        {
+          "see": "If winning proves that Heaven is on the winner’s side:",
+          "means": "Then every winner would be right.",
+          "next": "Ask whether somebody could lose and still have Heaven’s favor."
+        },
+        {
+          "see": "If you find that it was all a trick:",
+          "means": "Many people may have believed it.",
+          "next": "Write a sentence for someone who truly does."
+        },
+        {
+          "see": "If the speech speaks of all China:",
+          "means": "The Zhou ruled a part of the north.",
+          "next": "Name a river or a city instead."
+        }
+      ],
+      "values": {
+        "before the beaten people of the old capital": "before the beaten people of the old capital",
+        "before your own relatives, who all want land": "before your own relatives, who all want land",
+        "two hundred years later, before a king who does not listen": "two hundred years later, before a king who does not listen",
+        "an old scribe of the Shang answers, politely, in a low voice": "An old scribe of the Shang answers politely, in a low voice.",
+        "a cousin asks: and if we rule badly?": "A cousin asks, “And if we rule badly?”",
+        "the king answers: Heaven is on my side, for I am on the throne": "The king answers, “Heaven is on my side, for I am on the throne.”"
+      }
+    }
+  },
+  "lines": {
+    "age": "Into which time does this belong? Tap one. Then tap the check mark.",
+    "age.s": "Shang, about 1600 to 1050 BC",
+    "age.w": "Western Zhou, about 1046 to 771 BC",
+    "age.e": "Eastern Zhou, 770 to 256 BC",
+    "age.r1": "Questions to the ancestors were carved on shells at the Shang court in Anyang.",
+    "age.r2": "Anyang was the last capital of the Shang kings.",
+    "age.r3": "Lady Fu Hao was a wife of the Shang king Wu Ding, about 1200 BC.",
+    "age.r4": "The Shang court asked bones about rain, war and even toothache.",
+    "age.r5": "Shang bones ask questions and sometimes record what happened.",
+    "age.r6": "The Shang king spoke to the high god Di through his ancestors.",
+    "age.r7": "Long rows of signs on bone begin with the Shang, from about 1250 BC.",
+    "age.r8": "Burials of this kind were found in the Shang royal graves at Anyang.",
+    "age.r9": "The last Shang king is described in books written under those who beat him.",
+    "age.r10": "Several centers stood side by side in Shang times, about 1200 BC.",
+    "age.r11": "The battle of about 1046 BC began Western Zhou rule.",
+    "age.r12": "The new Zhou house explained its victory with Heaven’s choice.",
+    "age.r13": "Western Zhou kings gave land to relatives and allies to hold it.",
+    "age.r14": "The duke of Zhou stands at the start of Western Zhou rule.",
+    "age.r15": "Long texts cast in bronze tell of gifts from strong Western Zhou kings.",
+    "age.r16": "Hao was the western capital, which the court later had to leave.",
+    "age.r17": "In Western Zhou the king was strong and the lords followed him.",
+    "age.r18": "The king was driven out in 841 BC, still in the western capital.",
+    "age.r19": "The fall of the western capital in 771 BC ends Western Zhou.",
+    "age.r20": "The oldest songs in the Book of Songs are placed in Western Zhou.",
+    "age.r21": "After 771 BC, in Eastern Zhou, the kings lost their power.",
+    "age.r22": "Confucius lived in Eastern Zhou, by tradition from 551 to 479 BC.",
+    "age.r23": "The great states fought in the Warring States, the last part of Eastern Zhou.",
+    "age.r24": "Iron spread widely in the last centuries of Eastern Zhou.",
+    "age.r25": "In Eastern Zhou the royal title no longer belonged to one ruler alone.",
+    "age.r26": "Many states in Eastern Zhou meant many princes open to new ideas.",
+    "age.r27": "In Eastern Zhou the lands became powers of their own.",
+    "age.r28": "Mass armies and crossbows belong to the late wars of Eastern Zhou.",
+    "age.r29": "Mencius lived in the fourth century BC, in Eastern Zhou.",
+    "age.r30": "The last king of the Zhou line fell at the end of Eastern Zhou.",
+    "tr": "What is this, for our knowledge of Shang and early Zhou? Tap one. Then tap the check mark.",
+    "tr.t": "a trace from the time itself",
+    "tr.l": "a story told much later",
+    "tr.m": "a conclusion of scholars today",
+    "tr.r1": "The bone and its carving are a trace more than 3,000 years old.",
+    "tr.r2": "The tomb is a trace that lay closed from about 1200 BC until 1976.",
+    "tr.r3": "The vessel is a trace, cast at that time.",
+    "tr.r4": "The pits are a trace, still lying as they were laid.",
+    "tr.r5": "The floor itself is a trace that is left from the time.",
+    "tr.r6": "The vessel is a trace, cast shortly after the battle.",
+    "tr.r7": "The molds are a trace, thrown away by smiths of that time.",
+    "tr.r8": "The shell is a trace from the court, even though nobody has read it.",
+    "tr.r9": "The figures are a trace that nobody touched for three thousand years.",
+    "tr.r10": "The words are a trace, carved in her own lifetime.",
+    "tr.r11": "The tale is a later story, in books from many centuries afterward.",
+    "tr.r12": "The tale is a later story, told to show how bad he was.",
+    "tr.r13": "The list is a later account, though the bones show much of it is right.",
+    "tr.r14": "The tale is a later story of origins, written down about 100 BC.",
+    "tr.r15": "The tale is a later story, told for its wise fisherman.",
+    "tr.r16": "The yellow emperor belongs to later stories from books of the war centuries.",
+    "tr.r17": "The speech is a later story, since nobody wrote it down as he spoke.",
+    "tr.r18": "The tale is a later story, written down about a thousand years after this king.",
+    "tr.r19": "The vase is a later picture, made more than two thousand years after his life.",
+    "tr.r20": "The tale comes from a much later book, and no text of the Xia is known.",
+    "tr.r21": "The date is a scholar’s conclusion from bronze texts and the sky.",
+    "tr.r22": "The view is a scholar’s conclusion from finds in many places.",
+    "tr.r23": "The idea is a scholar’s conclusion: the place is real, the name is a guess.",
+    "tr.r24": "The claim is a scholar’s conclusion, since older long texts are not found.",
+    "tr.r25": "The link is a scholar’s conclusion from the bones and vessel names.",
+    "tr.r26": "The pattern is a scholar’s conclusion from counting thousands of bones.",
+    "tr.r27": "The explanation is a scholar’s conclusion about what the claim was good for.",
+    "tr.r28": "The statement is a scholar’s conclusion, from the things to their use.",
+    "tr.r29": "The view is a scholar’s conclusion that weighs several causes.",
+    "tr.r30": "The count is a scholar’s report of what research has reached.",
+    "year.i1.why": "The year 1200 lies between 1600 and 1046, in Shang.",
+    "year.i2.why": "The year falls in Western Zhou, and 900 minus 771 is 129.",
+    "year.i3.why": "A hundred years after 551 BC is 451 BC.",
+    "year.i4.why": "Toward our era the numbers get smaller, and 479 minus 300 is 179.",
+    "year.i5.why": "The year falls in Shang, and 1500 minus 1046 is 454.",
+    "year.i6.why": "Three hundred years after 1000 BC is 700 BC, and 771 minus 700 is 71.",
+    "year.i7.why": "The year 700 lies between 770 and 475, in Spring and Autumn.",
+    "year.i8.why": "Both years are BC, so 260 minus 221 gives 39.",
+    "year.i9.why": "The year falls in Western Zhou, and 800 minus 771 is 29.",
+    "year.i10.why": "The year falls in Spring and Autumn, and 480 minus 475 is 5.",
+    "year.i11.why": "Sixty years after 1100 BC is 1040 BC.",
+    "year.i12.why": "A hundred and fifty years after 400 BC is 250 BC, and 250 minus 221 is 29.",
+    "year.i13.why": "Add the 1200 years before our era to the 1976 after it.",
+    "year.i14.why": "Both years are BC, so 1046 minus 221 gives 825.",
+    "year.i15.why": "Taking 479 from 551 gives 72, or 71 before that year’s birthday.",
+    "year.i16.why": "Taking 100 from 1250 gives 1150, so he was no witness.",
+    "year.i17.why": "Taking 256 from 771 gives 515, longer than the western time.",
+    "year.i18.why": "Adding 1200 and 1899 gives about 3,100.",
+    "year.i19.why": "Shang lasted 554 years and Zhou 790, and 790 minus 554 is 236.",
+    "year.i20.why": "Before our era the larger number is the earlier year.",
+    "year.i21.why": "Before our era the larger number is the earlier year.",
+    "year.i22.why": "In order of time they are 551, 475 and 256 BC.",
+    "year.i23.why": "Before our era the larger number is the earlier year.",
+    "year.i24.why": "Before our era the smaller number is the later year.",
+    "year.i25.why": "The year 1046 lies between 1100 and 1001.",
+    "year.i26.why": "The fourth century BC runs from 400 to 301.",
+    "year.i27.why": "Toward our era the year numbers get smaller.",
+    "year.i28.why": "After 1 BC comes 1 AD at once, so count one more.",
+    "year.i29.why": "The year 479 is earlier than 475, so he belongs to Spring and Autumn.",
+    "year.i30.why": "People then did not know a period began, so borders are set later.",
+    "year.i1": "Which time is that? Tap one. Then tap the check mark.",
+    "year.i2": "How long was it until the end of that period? Tap one. Then tap the check mark.",
+    "year.i3": "In which time was it written? Tap one. Then tap the check mark.",
+    "year.i4": "How far is the vessel from his death? Tap one. Then tap the check mark.",
+    "year.i5": "How long was it until the end of that period? Tap one. Then tap the check mark.",
+    "year.i6": "How long after the end of Western Zhou was it written down? Tap one. Then tap the check mark.",
+    "year.i7": "Which time is that? Tap one. Then tap the check mark.",
+    "year.i8": "How old is the vessel when Qin unites the states? Tap one. Then tap the check mark.",
+    "year.i9": "How long was it until the end of that period? Tap one. Then tap the check mark.",
+    "year.i10": "How long was it until the end of that period? Tap one. Then tap the check mark.",
+    "year.i11": "In which time was it written? Tap one. Then tap the check mark.",
+    "year.i12": "When was it written down, counted from the year of Qin? Tap one. Then tap the check mark.",
+    "year.i13": "How long did it lie closed? Tap one. Then tap the check mark.",
+    "year.i14": "How many years lie between? Tap one. Then tap the check mark.",
+    "year.i15": "How old did he become? Tap one. Then tap the check mark.",
+    "year.i16": "How much later did he write? Tap one. Then tap the check mark.",
+    "year.i17": "How long did the eastern time last? Tap one. Then tap the check mark.",
+    "year.i18": "How old was it then? Tap one. Then tap the check mark.",
+    "year.i19": "Which lasted longer, and by how much? Tap one. Then tap the check mark.",
+    "year.i20": "Which is the earliest? Tap one. Then tap the check mark.",
+    "year.i21": "Which is the earliest? Tap one. Then tap the check mark.",
+    "year.i22": "Which lies in the middle? Tap one. Then tap the check mark.",
+    "year.i23": "Which is the earliest? Tap one. Then tap the check mark.",
+    "year.i24": "Which is the latest? Tap one. Then tap the check mark.",
+    "year.i25": "In which century did he win? Tap one. Then tap the check mark.",
+    "year.i26": "Which year fits? Tap one. Then tap the check mark.",
+    "year.i27": "Which year is it now? Tap one. Then tap the check mark.",
+    "year.i28": "Which year is it now? Tap one. Then tap the check mark.",
+    "year.i29": "What is wrong? Tap one. Then tap the check mark.",
+    "year.i30": "Why do they differ? Tap one. Then tap the check mark."
+  }
+}

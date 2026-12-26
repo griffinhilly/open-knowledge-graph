@@ -1,0 +1,922 @@
+{
+ "topic": "organizational-patterns-argument",
+ "learner": "self",
+ "understand": {
+  "four": "four common patterns: problem and solution; cause and effect; comparison; reasons in order of weight",
+  "question": "each pattern answers another question: what should we do about it? why is it so, or what will follow? which of the two? why should I believe it?",
+  "claim": "the claim suggests the pattern; “X is better than Y” asks for a comparison",
+  "reader": "the reader decides where to begin: who already knows the problem wants the solution",
+  "weight": "strongest reason last builds up; strongest first reaches the hurried reader; both are used, and none is a law",
+  "compare": "a comparison can go block by block (all about A, then all about B) or point by point (price of A and B, then weight of A and B); same points for both",
+  "mix": "long texts mix patterns: a cause section can stand inside a problem-solution text",
+  "other": "other plans exist, for example one that begins by stating the other side fairly and looks for common ground (Rogerian argument)"
+ },
+ "can": {
+  "pattern": {
+   "claim": "explain",
+   "does": "recognizes the pattern behind an outline"
+  },
+  "begin": {
+   "claim": "transfer",
+   "does": "chooses the section with which to begin for a given reader"
+  },
+  "plans": {
+   "claim": "produce",
+   "does": "writes the first lines of one text in two patterns"
+  },
+  "compare": {
+   "claim": "transfer",
+   "does": "builds a comparison in two ways and finds a point that is missing on one side"
+  }
+ },
+ "errors": {
+  "sees-it-as-p": {
+   "looks": "takes it for problem and solution",
+   "suggests": "something bad is mentioned",
+   "next": "does a later line say what should be done about it?"
+  },
+  "sees-it-as-c": {
+   "looks": "takes it for cause and effect",
+   "suggests": "the lines follow one another",
+   "next": "does one line bring about the next?"
+  },
+  "sees-it-as-k": {
+   "looks": "takes it for a comparison",
+   "suggests": "two or more things are named",
+   "next": "is the same point asked of both?"
+  },
+  "sees-it-as-r": {
+   "looks": "takes it for a row of reasons",
+   "suggests": "each line could support something",
+   "next": "could you swap the lines without losing sense, except for their weight?"
+  },
+  "tells-what-they-know": {
+   "looks": "begins with what these readers already know or accept",
+   "suggests": "it is the usual order",
+   "next": "what do these readers know before they start?"
+  },
+  "skips-a-step": {
+   "looks": "begins with something they cannot judge yet",
+   "suggests": "it is the part you care for most",
+   "next": "what would they have to know to follow it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-plan-is-this",
+   "can": "pattern",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pattern",
+    "groups": {
+     "p": "Problem and solution",
+     "c": "Cause and effect",
+     "k": "Comparison",
+     "r": "Reasons in order of weight"
+    },
+    "items": [
+     {
+      "t": "1 Forty bikes lie in the rain. 2 A roof would cost 900 dollars. 3 The fair could pay for it.",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "c": "sees-it-as-c",
+       "k": "sees-it-as-k",
+       "r": "sees-it-as-r"
+      }
+     },
+     {
+      "t": "1 Nobody finds the clinic door. 2 A yellow line on the floor leads there soon. 3 Another clinic has done it.",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "c": "sees-it-as-c",
+       "k": "sees-it-as-k",
+       "r": "sees-it-as-r"
+      }
+     },
+     {
+      "t": "1 New members leave after a month. 2 Each could get a partner. 3 Who would train the partners?",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "c": "sees-it-as-c",
+       "k": "sees-it-as-k",
+       "r": "sees-it-as-r"
+      }
+     },
+     {
+      "t": "1 The pond smells in August. 2 Pumps cost too much. 3 Reeds would clean it slowly.",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "c": "sees-it-as-c",
+       "k": "sees-it-as-k",
+       "r": "sees-it-as-r"
+      }
+     },
+     {
+      "t": "1 Lunch takes forty minutes, thirty of them in line. 2 With two lines, the wait is halved. 3 The second counter is there already.",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "c": "sees-it-as-c",
+       "k": "sees-it-as-k",
+       "r": "sees-it-as-r"
+      }
+     },
+     {
+      "t": "1 Old films are falling to dust. 2 Copying them takes a machine. 3 Three towns could share one.",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "c": "sees-it-as-c",
+       "k": "sees-it-as-k",
+       "r": "sees-it-as-r"
+      }
+     },
+     {
+      "t": "1 The night shift has no warm food. 2 The kitchen closes at eight. 3 A shelf with an oven would do.",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "c": "sees-it-as-c",
+       "k": "sees-it-as-k",
+       "r": "sees-it-as-r"
+      }
+     },
+     {
+      "t": "1 Our letters to the council get no answer. 2 We could speak at the open meeting. 3 It takes place every month.",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "c": "sees-it-as-c",
+       "k": "sees-it-as-k",
+       "r": "sees-it-as-r"
+      }
+     },
+     {
+      "t": "1 The dam was closed. 2 The river below ran low. 3 The mills there stood still.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "p": "sees-it-as-p",
+       "k": "sees-it-as-k",
+       "r": "sees-it-as-r"
+      }
+     },
+     {
+      "t": "1 A frost killed the blossoms. 2 In fall there were few plums. 3 Jam became expensive.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "p": "sees-it-as-p",
+       "k": "sees-it-as-k",
+       "r": "sees-it-as-r"
+      }
+     },
+     {
+      "t": "1 The railway came. 2 The inns on the old road lost their guests. 3 The road grew over.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "p": "sees-it-as-p",
+       "k": "sees-it-as-k",
+       "r": "sees-it-as-r"
+      }
+     },
+     {
+      "t": "1 Phones got cameras. 2 People took more pictures. 3 They printed fewer of them.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "p": "sees-it-as-p",
+       "k": "sees-it-as-k",
+       "r": "sees-it-as-r"
+      }
+     },
+     {
+      "t": "1 The hall got a carpet. 2 The echo went. 3 The choir moved there.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "p": "sees-it-as-p",
+       "k": "sees-it-as-k",
+       "r": "sees-it-as-r"
+      }
+     },
+     {
+      "t": "1 Sheep ate the young trees. 2 Rain washed the bare soil down. 3 The stream filled with mud.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "p": "sees-it-as-p",
+       "k": "sees-it-as-k",
+       "r": "sees-it-as-r"
+      }
+     },
+     {
+      "t": "1 A teacher read one chapter aloud and stopped. 2 The class wanted to know the end. 3 The book was borrowed out for months.",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "p": "sees-it-as-p",
+       "k": "sees-it-as-k",
+       "r": "sees-it-as-r"
+      }
+     },
+     {
+      "t": "1 The price of salt fell. 2 Smoking fish no longer paid. 3 The smokehouses became homes.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "p": "sees-it-as-p",
+       "k": "sees-it-as-k",
+       "r": "sees-it-as-r"
+      }
+     },
+     {
+      "t": "1 The ferry costs four dollars, the bridge nothing. 2 The ferry takes ten minutes, the bridge twenty. 3 Both stop at night.",
+      "g": "k",
+      "w": "k1",
+      "e": {
+       "p": "sees-it-as-p",
+       "c": "sees-it-as-c",
+       "r": "sees-it-as-r"
+      }
+     },
+     {
+      "t": "1 In the book, the boy tells the story. 2 In the film, nobody does. 3 The book ends in winter, the film in spring.",
+      "g": "k",
+      "w": "k2",
+      "e": {
+       "p": "sees-it-as-p",
+       "c": "sees-it-as-c",
+       "r": "sees-it-as-r"
+      }
+     },
+     {
+      "t": "1 Wool: warm when wet, slow to dry. 2 Cotton: cold when wet, slow to dry.",
+      "g": "k",
+      "w": "k3",
+      "e": {
+       "p": "sees-it-as-p",
+       "c": "sees-it-as-c",
+       "r": "sees-it-as-r"
+      }
+     },
+     {
+      "t": "1 Both towns lie on the river. 2 One built walls, the other built docks. 3 One is a museum now, the other a port.",
+      "g": "k",
+      "w": "k4",
+      "e": {
+       "p": "sees-it-as-p",
+       "c": "sees-it-as-c",
+       "r": "sees-it-as-r"
+      }
+     },
+     {
+      "t": "1 By hand, a letter could take an hour. 2 Typed, it takes ten minutes. 3 The one by hand is kept longer.",
+      "g": "k",
+      "w": "k5",
+      "e": {
+       "p": "sees-it-as-p",
+       "c": "sees-it-as-c",
+       "r": "sees-it-as-r"
+      }
+     },
+     {
+      "t": "1 A wooden sled is heavy and lasts for years. 2 A plastic sled is light and cracks in the frost.",
+      "g": "k",
+      "w": "k6",
+      "e": {
+       "p": "sees-it-as-p",
+       "c": "sees-it-as-c",
+       "r": "sees-it-as-r"
+      }
+     },
+     {
+      "t": "1 The old rule let the captain choose. 2 The new one lets the team vote. 3 The old one was faster.",
+      "g": "k",
+      "w": "k7",
+      "e": {
+       "p": "sees-it-as-p",
+       "c": "sees-it-as-c",
+       "r": "sees-it-as-r"
+      }
+     },
+     {
+      "t": "1 Block letters can be read from afar. 2 Script cannot. 3 Script looks friendlier on a card.",
+      "g": "k",
+      "w": "k8",
+      "e": {
+       "p": "sees-it-as-p",
+       "c": "sees-it-as-c",
+       "r": "sees-it-as-r"
+      }
+     },
+     {
+      "t": "1 Chess is cheap. 2 It can be played anywhere. 3 Above all, it teaches you to think before you move.",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "p": "sees-it-as-p",
+       "c": "sees-it-as-c",
+       "k": "sees-it-as-k"
+      }
+     },
+     {
+      "t": "1 The mill should stay: it draws some visitors. 2 It gives shade. 3 Most of all, eleven people work there.",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "p": "sees-it-as-p",
+       "c": "sees-it-as-c",
+       "k": "sees-it-as-k"
+      }
+     },
+     {
+      "t": "1 Learn to swim, first of all, because it can save your life. 2 It is also fun. 3 And pools are open all year.",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "p": "sees-it-as-p",
+       "c": "sees-it-as-c",
+       "k": "sees-it-as-k"
+      }
+     },
+     {
+      "t": "1 Our paper needs a proofreader: slips look careless. 2 They confuse readers. 3 Last week one sent forty people to the wrong hall.",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "p": "sees-it-as-p",
+       "c": "sees-it-as-c",
+       "k": "sees-it-as-k"
+      }
+     },
+     {
+      "t": "1 Keep the piano: moving it costs a lot. 2 It is in tune. 3 And without it the school would have no choir.",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "p": "sees-it-as-p",
+       "c": "sees-it-as-c",
+       "k": "sees-it-as-k"
+      }
+     },
+     {
+      "t": "1 The key reason for the night bus is safety. 2 It also serves the movie theater. 3 A small gain: fewer parked cars.",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "p": "sees-it-as-p",
+       "c": "sees-it-as-c",
+       "k": "sees-it-as-k"
+      }
+     },
+     {
+      "t": "1 Write by hand now and then: pens are handy. 2 You draw while you write. 3 And you may think more slowly, which is the real gain.",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "p": "sees-it-as-p",
+       "c": "sees-it-as-c",
+       "k": "sees-it-as-k"
+      }
+     },
+     {
+      "t": "1 The town should save the seed bank: the building is free. 2 School classes visit it. 3 Some of its beans grow nowhere else.",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "p": "sees-it-as-p",
+       "c": "sees-it-as-c",
+       "k": "sees-it-as-k"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "begin-where-the-reader-is",
+   "can": "begin",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "begin",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Claim: The pump must be replaced. Readers: they carry water by hand every day.",
+      "a": "what a new pump costs and who pays",
+      "no": {
+       "how hard life is without a pump": "tells-what-they-know",
+       "which color the new pump should have": "skips-a-step"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Claim: The pump must be replaced. Readers: they live elsewhere and have never heard of it.",
+      "a": "what happens when it fails",
+      "no": {
+       "the price of a new pump, bolt by bolt": "skips-a-step",
+       "that water is important for life and that nobody can do without it": "tells-what-they-know"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Claim: Our club should merge with theirs. Readers: they think that the two clubs have nothing in common.",
+      "a": "what the two clubs share",
+      "no": {
+       "how the new name could be chosen": "skips-a-step",
+       "how many clubs there are now": "tells-what-they-know"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Claim: Close the lake for a year. Readers: fishers who say the fish are fine.",
+      "a": "the counts of fish from five years",
+      "no": {
+       "who will guard the shore at night": "skips-a-step",
+       "what they like about fishing there": "tells-what-they-know"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Claim: Close the lake for a year. Readers: fishers who saw the empty nets themselves.",
+      "a": "what a year of rest did in another lake",
+      "no": {
+       "that the nets have been empty this year": "tells-what-they-know",
+       "a list of penalties for each kind of boat": "skips-a-step"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Claim: Tent A is the better one. Readers: they do not know what matters in a tent.",
+      "a": "three things a tent must do",
+      "no": {
+       "that A weighs two pounds less than B": "skips-a-step",
+       "what a tent is used for": "tells-what-they-know"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Claim: Tent A is the better one. Readers: old hikers who ask only about storms.",
+      "a": "how both tents stood in the storm test",
+      "no": {
+       "that a tent should be dry inside": "tells-what-they-know",
+       "how the maker chose the name of tent A": "skips-a-step"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Claim: The song is older than the town. Readers: singers who know every verse by heart.",
+      "a": "the letter in which the song is first named",
+      "no": {
+       "how the first verse goes": "tells-what-they-know",
+       "a dispute over the letter’s ink": "skips-a-step"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Claim: The song is older than the town. Readers: people who have never heard the song.",
+      "a": "what the song is and who sings it",
+      "no": {
+       "a dispute over the ink of one letter and who has examined it": "skips-a-step",
+       "what a song is, and that many towns have one": "tells-what-they-know"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Claim: We need a second nurse. Readers: a busy board that reads one paragraph.",
+      "a": "the strongest reason: people wait nine days",
+      "no": {
+       "the history of the clinic since 1950": "tells-what-they-know",
+       "three small reasons that build up to it": "skips-a-step"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Claim: The wall fell because of the tree roots. Readers: they believe that the storm did it.",
+      "a": "what the storm explains and what it leaves open",
+      "no": {
+       "how to plant trees farther from walls": "skips-a-step",
+       "that the wall has fallen": "tells-what-they-know"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Claim: The wall fell because of the tree roots. Readers: builders who asked for the cause.",
+      "a": "the roots found under the stones",
+      "no": {
+       "what day it was when the wall came down": "tells-what-they-know",
+       "a new rule for all gardens in town": "skips-a-step"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Claim: Stairs should be painted at the edges. Readers: people who see well and never stumble.",
+      "a": "what the steps look like to weak eyes",
+      "no": {
+       "which paint dries fastest and which one lasts through two winters of boots": "skips-a-step",
+       "what stairs are for in a house": "tells-what-they-know"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Claim: Stairs should be painted at the edges. Readers: a group that asked for exactly this.",
+      "a": "a plan with cost and dates",
+      "no": {
+       "why edges are hard to see": "tells-what-they-know",
+       "the words for the thank-you speech afterward": "skips-a-step"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Claim: The word “nice” has changed its meaning. Readers: pupils who think that words never change.",
+      "a": "one word that changed in their own lifetime",
+      "no": {
+       "four sounds that shifted in the Middle Ages": "skips-a-step",
+       "what “nice” means to them today": "tells-what-they-know"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Claim: Mend the old bus. Readers: they compare every plan with buying a new one.",
+      "a": "the cost of both, side by side",
+      "no": {
+       "that the old bus is old": "tells-what-they-know",
+       "which seat covers the old bus should get": "skips-a-step"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Claim: The fair should move to June. Readers: farmers who fear for the harvest.",
+      "a": "what the harvest calendar says about June",
+      "no": {
+       "in which month the fair has been held so far": "tells-what-they-know",
+       "who prints the new posters and how large they should be this time": "skips-a-step"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Claim: Slow reading is worth it. Readers: they pride themselves on reading fast.",
+      "a": "what they gain by speed, fairly told",
+      "no": {
+       "a plan for reading one page a day": "skips-a-step",
+       "how good it feels to read fast": "tells-what-they-know"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Claim: The town should buy the empty lot. Readers: they do not know where the lot is.",
+      "a": "a small map and what stands there now",
+      "no": {
+       "a vote on the name of the new park": "skips-a-step",
+       "what kinds of things a town can buy": "tells-what-they-know"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Claim: The robot arm needs a guard rail. Readers: workers who were there when somebody got hurt.",
+      "a": "which rail fits, and when it can come",
+      "no": {
+       "what the arm did to somebody last year": "tells-what-they-know",
+       "a history of all robot arms since 1961": "skips-a-step"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Claim: The painting is a copy. Readers: they own it and love it.",
+      "a": "what you looked at, and how",
+      "no": {
+       "who might buy a copy": "skips-a-step",
+       "where in their living room it hangs": "tells-what-they-know"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Claim: Rehearse in the morning. Readers: a band that has only ever tried evenings.",
+      "a": "two weeks of mornings, two of evenings: what came out",
+      "no": {
+       "that they rehearse in the evening": "tells-what-they-know",
+       "who brings breakfast on which day": "skips-a-step"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Claim: The village lost its young people because the bus stopped. Readers: they blame phones.",
+      "a": "what happened in the villages that kept their bus",
+      "no": {
+       "how the new bus should be painted": "skips-a-step",
+       "how many young people they have seen leave": "tells-what-they-know"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Claim: Keep the hedge. Readers: a neighbor who wants light in the kitchen.",
+      "a": "how the hedge can stay and the kitchen get light",
+      "no": {
+       "what a hedge is": "tells-what-they-know",
+       "which birds might come in five years": "skips-a-step"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Claim: The code of the club should be one page. Readers: they have never read the eleven pages.",
+      "a": "a rule from page nine that nobody knew",
+      "no": {
+       "what a code is, and that the club has one": "tells-what-they-know",
+       "the best font for a single page": "skips-a-step"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Claim: Rye bread keeps longer than wheat bread. Readers: they want to know why.",
+      "a": "what happens in both loaves as days go by",
+      "no": {
+       "that bread can go hard": "tells-what-they-know",
+       "a price list for rye from eight mills": "skips-a-step"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Claim: Our school should learn first aid. Readers: teachers who agree but have no free hour.",
+      "a": "where in the timetable one hour could be found",
+      "no": {
+       "why first aid is useful": "tells-what-they-know",
+       "which certificate should hang in the hall": "skips-a-step"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Claim: The bell tower leans more each year. Readers: they look at it daily and notice nothing.",
+      "a": "two measurements, ten years apart",
+      "no": {
+       "what the bell tower is there for": "tells-what-they-know",
+       "which company could straighten it and how long the work would take": "skips-a-step"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Claim: Give the prize to the shorter poem. Readers: the jury, which has read both.",
+      "a": "the one line in which the shorter poem wins",
+      "no": {
+       "what the two poems are about": "tells-what-they-know",
+       "how the prize money should be spent": "skips-a-step"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Claim: Plant beans after corn. Readers: gardeners who plant corn in the same bed every year.",
+      "a": "what the soil looks like after four years of corn",
+      "no": {
+       "which crop they plant each year": "tells-what-they-know",
+       "a full plan of twelve beds for nine years": "skips-a-step"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-claim-two-plans",
+   "can": "plans",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "The town should bring back the paper timetable at bus stops.",
+      "a": "problem and solution",
+      "b": "comparison: paper and phone",
+      "q": "who is standing there without a phone?"
+     },
+     {
+      "c": "Our class should grow its own beans.",
+      "a": "reasons in order of weight",
+      "b": "cause and effect: what growing sets going",
+      "q": "what do they get out of it?"
+     },
+     {
+      "c": "The museum should let visitors touch some of its things.",
+      "a": "comparison: looking and touching",
+      "b": "problem and solution",
+      "q": "what about the things that break?"
+     },
+     {
+      "c": "The street needs a name sign again.",
+      "a": "cause and effect: what a missing sign leads to",
+      "b": "reasons in order of weight",
+      "q": "who has ever been lost here?"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the claim, invented: {c}",
+   "ask": "plan A: {a} | plan B: {b} | write four lines of outline for each | write the first two sentences of the text under each plan | imagine a reader who asks: {q} which plan answers sooner? | choose one plan and write why, in one sentence | check three marks: in each plan the lines follow the pattern’s question; no line would fit both plans in the same place; your reason names the reader | if you like, write the whole text by your plan",
+   "watch": [
+    {
+     "see": "both outlines have the same lines in the same order",
+     "means": "you have one plan with two names",
+     "next": "ask the question of plan B first: which of the two? why? what should be done?"
+    },
+    {
+     "see": "your comparison praises only one side",
+     "means": "then it is a row of reasons",
+     "next": "ask the same three points of both"
+    },
+    {
+     "see": "problem and solution: the solution gets one line",
+     "means": "many texts stop there",
+     "next": "what does it cost, who does it, does it work?"
+    },
+    {
+     "see": "you want to mix the plans",
+     "means": "good writers do",
+     "next": "say which one is the frame and which is a room in it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "block-or-point",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a book and the film made from it",
+      "h": "who tells it; how it ends; what is left out"
+     },
+     {
+      "x": "two ways to get to the same place",
+      "h": "time; price; what you see on the way"
+     },
+     {
+      "x": "two games you know",
+      "h": "how long; how much is luck; can one catch up?"
+     },
+     {
+      "x": "writing by hand and typing",
+      "h": "speed; corrections; what you keep"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "compare: {x}",
+   "ask": "make a table: two columns, one row for each point; possible points: {h} | fill in every box; an empty box means: think again or drop the row | write it block by block: all about the first, then all about the second, in the same order | write it point by point: one sentence for each row, both things in it | read both: where did you have to look back? | write one sentence that says what the comparison shows | check two marks: each row has something for both sides; the last sentence says more than “they are different” | which form would you take for a text of three pages, and why?",
+   "watch": [
+    {
+     "see": "one side has more rows",
+     "means": "you know it better, or like it better",
+     "next": "look for the same point on the other side"
+    },
+    {
+     "see": "your last sentence is: both have advantages",
+     "means": "true of nearly everything",
+     "next": "better for whom, or for what?"
+    },
+    {
+     "see": "block by block reads like two texts",
+     "means": "that is its danger",
+     "next": "take up a word of the first block in the second"
+    },
+    {
+     "see": "point by point reads like table tennis",
+     "means": "that is its danger",
+     "next": "put two small points into one paragraph"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "parts of an essay; faults in an outline; one pile in two orders": "essay-organization",
+  "where a paragraph breaks": "paragraphing-strategy",
+  "which order sounds nicer": "taste; not scored"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/establishing_arguments/organizing_your_argument.html",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/index.html"
+ ],
+ "lines": {
+  "pattern": "Which pattern does this outline follow?",
+  "pattern.p": "first what is wrong, then what could be done about it",
+  "pattern.c": "one thing leads to another, step by step or side by side",
+  "pattern.k": "two things are measured by the same points",
+  "pattern.r": "separate reasons for one claim, from lighter to heavier or the other way round",
+  "pattern.p1": "what is wrong, what would help, how it can be paid",
+  "pattern.p2": "trouble, plan, proof that the plan works",
+  "pattern.p3": "trouble, plan, a question about the plan",
+  "pattern.p4": "trouble, a plan that fails, a plan that fits",
+  "pattern.p5": "trouble, plan, why it can be done",
+  "pattern.p6": "trouble, need, a way to meet it",
+  "pattern.p7": "trouble, reason, remedy",
+  "pattern.p8": "trouble, plan, chance",
+  "pattern.c1": "each line brings about the next",
+  "pattern.c2": "The frost led to few plums, and that made jam expensive.",
+  "pattern.c3": "one event with its results",
+  "pattern.c4": "a change and what came of it",
+  "pattern.c5": "carpet, sound, choir: a chain",
+  "pattern.c6": "each step makes the next possible",
+  "pattern.c7": "one act and what it set going",
+  "pattern.c8": "price, trade, houses: a chain",
+  "pattern.k1": "price, time and hours are asked of both",
+  "pattern.k2": "book and film are set side by side",
+  "pattern.k3": "the same two points for both cloths",
+  "pattern.k4": "what is alike, then what differs",
+  "pattern.k5": "time and keeping are asked of both",
+  "pattern.k6": "Weight and length of life are asked of both sleds.",
+  "pattern.k7": "old and new, by who decides and by speed",
+  "pattern.k8": "two kinds of letters, measured by use",
+  "pattern.r1": "three separate reasons; “above all” marks the heaviest",
+  "pattern.r2": "lighter reasons first, the heaviest last",
+  "pattern.r3": "the heaviest stands first",
+  "pattern.r4": "three reasons, and the last weighs most",
+  "pattern.r5": "separate reasons that grow in weight",
+  "pattern.r6": "the weight falls from line to line",
+  "pattern.r7": "separate gains, the greatest last",
+  "pattern.r8": "the last reason cannot be replaced; it weighs most",
+  "begin.i1": "Your readers are described here. Which section should come first for them?",
+  "begin.i1.why": "they know the trouble; they want the way out",
+  "begin.i2": "Your readers are described here. Which section should come first for them?",
+  "begin.i2.why": "they must first see that something is wrong",
+  "begin.i3": "Your readers are described here. Which section should come first for them?",
+  "begin.i3.why": "as long as they see nothing in common, no plan can reach them",
+  "begin.i4": "Your readers are described here. Which section should come first for them?",
+  "begin.i4.why": "they doubt the problem, so it has to be shown first",
+  "begin.i5": "Your readers are described here. Which section should come first for them?",
+  "begin.i5.why": "they know the loss; the open question is whether the plan works",
+  "begin.i6": "Your readers are described here. Which section should come first for them?",
+  "begin.i6.why": "without the points of comparison, two pounds say nothing",
+  "begin.i7": "Your readers are described here. Which section should come first for them?",
+  "begin.i7.why": "it answers their one question",
+  "begin.i8": "Your readers are described here. Which section should come first for them?",
+  "begin.i8.why": "they know the song, not the proof of its age",
+  "begin.i9": "Your readers are described here. Which section should come first for them?",
+  "begin.i9.why": "first they need the thing that the claim is about",
+  "begin.i10": "Your readers are described here. Which section should come first for them?",
+  "begin.i10.why": "who may stop early should meet the best reason at once",
+  "begin.i11": "Your readers are described here. Which section should come first for them?",
+  "begin.i11.why": "as long as the storm seems enough, nobody asks about roots",
+  "begin.i12": "Your readers are described here. Which section should come first for them?",
+  "begin.i12.why": "it is the evidence they asked for",
+  "begin.i13": "Your readers are described here. Which section should come first for them?",
+  "begin.i13.why": "they do not know the problem from their own life",
+  "begin.i14": "Your readers are described here. Which section should come first for them?",
+  "begin.i14.why": "they are won already; now it must be done",
+  "begin.i15": "Your readers are described here. Which section should come first for them?",
+  "begin.i15.why": "an example that they have lived through opens the door",
+  "begin.i16": "Your readers are described here. Which section should come first for them?",
+  "begin.i16.why": "it is the comparison that they make anyway",
+  "begin.i17": "Your readers are described here. Which section should come first for them?",
+  "begin.i17.why": "their worry comes first; before it is answered they hear nothing else",
+  "begin.i18": "Your readers are described here. Which section should come first for them?",
+  "begin.i18.why": "who feels understood goes on listening",
+  "begin.i19": "Your readers are described here. Which section should come first for them?",
+  "begin.i19.why": "without the place the claim hangs in the air",
+  "begin.i20": "Your readers are described here. Which section should come first for them?",
+  "begin.i20.why": "they know the danger better than you",
+  "begin.i21": "Your readers are described here. Which section should come first for them?",
+  "begin.i21.why": "before they accept such a result, they need to see how it was found",
+  "begin.i22": "Your readers are described here. Which section should come first for them?",
+  "begin.i22.why": "they know one side only; the comparison gives them the other",
+  "begin.i23": "Your readers are described here. Which section should come first for them?",
+  "begin.i23.why": "phones are everywhere; the villages with a bus test the other cause",
+  "begin.i24": "Your readers are described here. Which section should come first for them?",
+  "begin.i24.why": "it begins with what the neighbor needs",
+  "begin.i25": "Your readers are described here. Which section should come first for them?",
+  "begin.i25.why": "it shows the trouble that the readers cannot know, because they never got so far",
+  "begin.i26": "Your readers are described here. Which section should come first for them?",
+  "begin.i26.why": "they asked for the cause",
+  "begin.i27": "Your readers are described here. Which section should come first for them?",
+  "begin.i27.why": "the obstacle is the time, not the will",
+  "begin.i28": "Your readers are described here. Which section should come first for them?",
+  "begin.i28.why": "the eye does not see slow change; the numbers do",
+  "begin.i29": "Your readers are described here. Which section should come first for them?",
+  "begin.i29.why": "the jury knows the poems and wants the reason",
+  "begin.i30": "Your readers are described here. Which section should come first for them?",
+  "begin.i30.why": "they must see what is wrong with the habit before they need a plan"
+ }
+}

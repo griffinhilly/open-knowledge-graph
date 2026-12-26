@@ -1,0 +1,238 @@
+{
+ "title": "How people change nature",
+ "intro": "You are learning the main ways people change living communities, what follows from each and what helps nature come back.",
+ "errors": {
+  "gives-what-is-left": {
+   "means": "You may have given what is left, not what is lost.",
+   "next": "Subtract the share left from 100."
+  },
+  "gives-the-difference": {
+   "means": "You may have given the bare difference.",
+   "next": "Divide it by the number at the start."
+  },
+  "compares-with-the-end": {
+   "means": "You may have divided by the new number.",
+   "next": "Take the earlier number as the whole."
+  },
+  "doubles-or-halves": {
+   "means": "Your answer is twice or half what it should be, so a step may have been done twice or left out.",
+   "next": "Put each step on its own line, and look for a 2 that the question does not give."
+  },
+  "leaves-one-part-out": {
+   "means": "You may have left out one step.",
+   "next": "Ask what is added and what is taken."
+  },
+  "adds-percent-as-a-number": {
+   "means": "You may have used the percent as if it were a plain number.",
+   "next": "Work out the share first."
+  },
+  "turns-the-direction": {
+   "means": "You may have gone the wrong way.",
+   "next": "Mark what grows with plus and what is taken with minus."
+  },
+  "thinks-all-may-be-taken": {
+   "means": "You may think the whole stock can be taken, but then nothing grows back.",
+   "next": "Take only what is added."
+  },
+  "thinks-none-may-be-taken": {
+   "means": "You may think nothing at all can be taken.",
+   "next": "Work out how many are added each year."
+  },
+  "slips-a-place": {
+   "means": "A zero may have slipped.",
+   "next": "Count the zeros and estimate first."
+  },
+  "gives-the-other-part": {
+   "means": "You may have given the other part.",
+   "next": "Ask whether the question wants what is lost or what remains."
+  },
+  "counts-one-year-only": {
+   "means": "You may have counted one step only.",
+   "next": "Multiply by the number of years or days."
+  },
+  "thinks-nothing-changes": {
+   "means": "You may have left it as it was, although some is used each day.",
+   "next": "Subtract what is used."
+  },
+  "takes-another-way": {
+   "means": "You may have picked another of the five ways, since several can act together.",
+   "next": "Ask what starts it and what would have to be undone."
+  }
+ },
+ "tasks": {
+  "losses-and-recoveries": {
+   "title": "Losses and recoveries",
+   "about": "This checks that you can work out losses, growth and limits with numbers."
+  },
+  "which-way-is-it": {
+   "title": "What starts it?",
+   "about": "This checks that you can name which of the five ways is at work."
+  },
+  "plan-a-recovery": {
+   "title": "Plan a recovery",
+   "materials": "paper and a pencil",
+   "setup": "You advise a town. The trouble:\n{n}",
+   "say": "1. Name the cause and draw the chain of effects, one after the other.\n2. Say why people do what they do there, and what they gain.\n3. Write two measures: one that removes the cause and one that helps nature come back.\n4. Who pays and who gains? How could it be fair to those who lose something?\n5. What would you measure, and when, to see whether it works?\n6. Compare:\n{e}",
+   "watch": [
+    {
+     "see": "If you begin with cleaning up and leave the cause:",
+     "means": "Then the trouble comes back.",
+     "next": "Say what must stop first."
+    },
+    {
+     "see": "If you blame somebody:",
+     "means": "People mostly have good reasons.",
+     "next": "Ask what would make the better way easy for them."
+    },
+    {
+     "see": "If you ask whether it all comes back:",
+     "means": "Some of it does, often slowly.",
+     "next": "Name what can never come back."
+    }
+   ],
+   "safety": "Use paper only. Do not touch dead or sick animals. Do not go into a pond, a river or the sea for this.",
+   "values": {
+    "a lake is green each summer, and fish die; around it are fields and an old sewage plant": "A lake is green each summer, and fish die. Around it are fields and an old sewage plant.",
+    "nutrients → algae → rotting → no oxygen; strips of plants along the banks, less fertilizer at better times, a better plant; measure nutrients and oxygen for ten years": "The chain is nutrients → algae → rotting → no oxygen. Plant strips along the banks, use less fertilizer at better times and improve the sewage plant. Measure nutrients and oxygen for ten years.",
+    "fishers catch less each year, and the fish are getting smaller": "Fishers catch less each year, and the fish are getting smaller.",
+    "taking too much; a limit on the catch, closed places where fish can breed; help for the fishers until the stock is back; count the fish": "Too much is taken. Set a limit on the catch and close some places so that fish can breed. Help the fishers until the stock is back, and count the fish.",
+    "on an island seabirds have stopped breeding since rats came": "On an island, seabirds have stopped breeding since rats came.",
+    "the rats eat eggs; on small islands they have been removed, and birds came back; then check every boat; count nests": "The rats eat the eggs. On small islands people have removed rats, and birds came back. Then check every boat and count nests.",
+    "a wood has been cut into five small pieces by roads, and the salamanders are dying out": "Roads have cut a wood into five small pieces, and the salamanders are dying out.",
+    "too small and cut off; tunnels under roads, strips of wood that join the pieces; count salamanders on both sides": "The pieces are too small and cut off. Build tunnels under the roads and strips of wood that join the pieces. Count salamanders on both sides.",
+    "a river was dammed for a mill that has long been closed; salmon no longer come": "A river was dammed for a mill that has long been closed, and salmon no longer come.",
+    "the way is blocked; take the dam away or build a fish ladder; look first at what lies in the mud behind it; count the salmon": "The way is blocked. Take the dam away or build a fish ladder. Look first at what lies in the mud behind it, and count the salmon."
+   }
+  },
+  "mend-the-one-sided-claim": {
+   "title": "Both sides",
+   "materials": "paper and a pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Say what is true in it.\n2. Say what it leaves out.\n3. Compare:\n{e}\n4. Write it with both sides in two sentences.\n5. Which number would you look up to test it, and who would have it?",
+   "watch": [
+    {
+     "see": "If you go to the other extreme:",
+     "means": "That is one-sided too.",
+     "next": "Find an example for each side."
+    },
+    {
+     "see": "If you feel sad or guilty:",
+     "means": "Many people do, but nobody your age has caused this, and much is being mended.",
+     "next": "Look for one place near you that has recovered."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "People only destroy nature.": "People only destroy nature.",
+    "Nature always recovers by itself.": "Nature always recovers by itself.",
+    "It is all because of climate change.": "It is all because of climate change.",
+    "Fishing must stop altogether.": "Fishing must stop altogether.",
+    "One person can save the planet by recycling.": "One person can save the planet by recycling.",
+    "they also bring it back: bald eagles in 48 US states went from 417 pairs in 1963 to more than 71,000 in 2018–19": "People also bring nature back. Bald eagles in 48 US states went from 417 pairs in 1963 to more than 71,000 in 2018–19.",
+    "often, once the cause is gone, but not always, and an extinct species never": "It often does once the cause is gone, but not always, and an extinct species never does.",
+    "so far the change of land and sea weighs more; a warming climate adds to it and grows": "So far the change of land and sea weighs more. A warming climate adds to it, and its share grows.",
+    "a stock can be fished for ever if no more is taken than grows back; many people live on it": "A stock can be fished forever if no more is taken than grows back. Many people live on fishing.",
+    "it helps a little; most depends on how land, energy and catch are managed; there people act together": "Recycling helps a little. Most depends on how land, energy and catches are managed, and there people act together."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How many percent are lost? Tap one. Then tap the check mark.",
+  "num.i1.why": "The loss is 100 of 400, which is 25 percent.",
+  "num.i2": "How many percent are lost? Tap one. Then tap the check mark.",
+  "num.i2.why": "The loss is 30 of 50, which is 60 percent.",
+  "num.i3": "How many percent are lost? Tap one. Then tap the check mark.",
+  "num.i3.why": "The loss is 80 of 800, which is 10 percent.",
+  "num.i4": "How many percent are lost? Tap one. Then tap the check mark.",
+  "num.i4.why": "The loss is 180 of 240, which is 75 percent.",
+  "num.i5": "How many are there after a year? Tap one. Then tap the check mark.",
+  "num.i5.why": "The sum is 1,000 + 200 − 150 = 1,050, so the stock is growing.",
+  "num.i6": "How many are there after a year? Tap one. Then tap the check mark.",
+  "num.i6.why": "The sum is 5,000 + 500 − 800 = 4,700, so the stock is shrinking.",
+  "num.i7": "How many are there after a year? Tap one. Then tap the check mark.",
+  "num.i7.why": "The sum is 2,000 + 600 − 500 = 2,100, so the stock is growing.",
+  "num.i8": "How many are there after a year? Tap one. Then tap the check mark.",
+  "num.i8.why": "The sum is 600 + 150 − 100 = 650, so the stock is growing.",
+  "num.i9": "How many can be caught each year so that the number stays the same? Tap one. Then tap the check mark.",
+  "num.i9.why": "Only what is added: 20 percent of 1,000 is 200.",
+  "num.i10": "How many can be caught each year so that the number stays the same? Tap one. Then tap the check mark.",
+  "num.i10.why": "Only what is added: 10 percent of 5,000 is 500.",
+  "num.i11": "How many can be caught each year so that the number stays the same? Tap one. Then tap the check mark.",
+  "num.i11.why": "Only what is added: 30 percent of 2,000 is 600.",
+  "num.i12": "How many can be caught each year so that the number stays the same? Tap one. Then tap the check mark.",
+  "num.i12.why": "Only what is added: 25 percent of 600 is 150.",
+  "num.i13": "About how many times as many is that? Tap one. Then tap the check mark.",
+  "num.i13.why": "The share is 9,789 / 417, which is about 23.",
+  "num.i14": "About how many times as many is that? Tap one. Then tap the check mark.",
+  "num.i14.why": "The comparison is 460 / 20 = 23.",
+  "num.i15": "About how many times as many is that? Tap one. Then tap the check mark.",
+  "num.i15.why": "The comparison is 270 / 30 = 9.",
+  "num.i16": "About how many times as many is that? Tap one. Then tap the check mark.",
+  "num.i16.why": "The comparison is 900 / 150 = 6.",
+  "num.i17": "How many thousand square kilometers are unchanged? Tap one. Then tap the check mark.",
+  "num.i17.why": "The unchanged share is 25 percent of 130, which is 32.5.",
+  "num.i18": "How many thousand square kilometers are unchanged? Tap one. Then tap the check mark.",
+  "num.i18.why": "The unchanged share is 60 percent of 100, which is 60.",
+  "num.i19": "How many thousand square kilometers are unchanged? Tap one. Then tap the check mark.",
+  "num.i19.why": "The unchanged share is 50 percent of 60, which is 30.",
+  "num.i20": "How many thousand square kilometers are unchanged? Tap one. Then tap the check mark.",
+  "num.i20.why": "The unchanged share is 70 percent of 200, which is 140.",
+  "num.i21": "How much less forest is there after 8 years? Tap one. Then tap the check mark.",
+  "num.i21.why": "Each year 40 − 8 = 32 are lost: 32 × 8 = 256. Young trees are not yet an old forest.",
+  "num.i22": "How much less forest is there after 12 years? Tap one. Then tap the check mark.",
+  "num.i22.why": "Each year 25 − 5 = 20 are lost: 20 × 12 = 240. Young trees are not yet an old forest.",
+  "num.i23": "How much less forest is there after 5 years? Tap one. Then tap the check mark.",
+  "num.i23.why": "Each year 60 − 12 = 48 are lost: 48 × 5 = 240. Young trees are not yet an old forest.",
+  "num.i24": "How much less forest is there after 20 years? Tap one. Then tap the check mark.",
+  "num.i24.why": "Each year 15 − 3 = 12 are lost: 12 × 20 = 240. Young trees are not yet an old forest.",
+  "num.i25": "How much is left after 5 days? Tap one. Then tap the check mark.",
+  "num.i25.why": "The sum is 8 − 1 × 5 = 3. Most fish flee or die below about 2.",
+  "num.i26": "How much is left after 3 days? Tap one. Then tap the check mark.",
+  "num.i26.why": "The sum is 9 − 2 × 3 = 3. Most fish flee or die below about 2.",
+  "num.i27": "How much is left after 4 days? Tap one. Then tap the check mark.",
+  "num.i27.why": "The sum is 7 − 1 × 4 = 3. Most fish flee or die below about 2.",
+  "num.i28": "How much is left after 2 days? Tap one. Then tap the check mark.",
+  "num.i28.why": "The sum is 10 − 2 × 2 = 6.",
+  "cause": "What starts the change here? Tap one. Then tap the check mark.",
+  "cause.r1": "The marsh itself is gone.",
+  "cause.r2": "Few prairie plants can live in a wheat field.",
+  "cause.r3": "The river has become a lake.",
+  "cause.r4": "The pieces left are too small for some animals.",
+  "cause.r5": "The nursery of many fish has gone.",
+  "cause.r6": "Nothing of the old soil is left.",
+  "cause.r7": "The sea floor itself is altered.",
+  "cause.r8": "Hunting took far more than could be born.",
+  "cause.r9": "More fish were caught than were born.",
+  "cause.r10": "The plants themselves are taken.",
+  "cause.r11": "Whales breed slowly, so killing soon left few.",
+  "cause.r12": "Elephants are taken faster than they grow up.",
+  "cause.r13": "Few young cannot make up for the catch.",
+  "cause.r14": "The trees themselves are the thing wanted.",
+  "cause.r15": "A poison went up the food chain.",
+  "cause.r16": "Too much of a good thing leaves the fish without oxygen.",
+  "cause.r17": "The oil coats feathers and gills.",
+  "cause.r18": "Turtles take the bags for jellyfish.",
+  "cause.r19": "The acid came with the rain.",
+  "cause.r20": "The light is in the wrong place.",
+  "cause.r21": "Lead is a poison.",
+  "cause.r22": "Very warm water makes corals lose the algae that feed them.",
+  "cause.r23": "The cool belt climbs up the mountain.",
+  "cause.r24": "The fish follow the temperature they need.",
+  "cause.r25": "Early spring puts the timing off.",
+  "cause.r26": "Hard frost used to stop these beetles.",
+  "cause.r27": "The bears hunt from the ice.",
+  "cause.r28": "Warm water swells and ice melts, so the sea rises.",
+  "cause.r29": "The birds did not know such a hunter.",
+  "cause.r30": "The mussels filter away the food of others.",
+  "cause.r31": "The trees had no defense against the newcomer.",
+  "cause.r32": "Rabbits had few enemies there and bred fast.",
+  "cause.r33": "Birds that nest on the ground have no defense.",
+  "cause.r34": "Pythons are strong hunters without rivals there.",
+  "cause.r35": "The vine grows over everything else.",
+  "cause.l": "The place itself is no longer there.",
+  "cause.x": "More is caught, hunted or cut than grows back.",
+  "cause.p": "Something harmful, or too much of something, gets in.",
+  "cause.c": "Heat, warmer water or shifted seasons start it.",
+  "cause.i": "A newcomer eats, crowds out or infects others."
+ }
+}

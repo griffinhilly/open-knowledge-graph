@@ -1,0 +1,167 @@
+{
+ "title": "Micro-interactions",
+ "intro": "You are learning to take one small thing a machine does and see its four parts. Then you can plan one yourself.",
+ "errors": {
+  "forgets-the-rule": {
+   "means": "You may be planning what is seen and not when it happens, because the picture is in your mind.",
+   "next": "Ask yourself: what happens if it is done twice, or too late?"
+  },
+  "forgets-the-end": {
+   "means": "You may be leaving open how it stops. Beginnings are more fun to plan.",
+   "next": "Ask yourself: who or what ends it?"
+  },
+  "slips-with-the-times": {
+   "means": "You may be mixing up units or adding wrongly. Tenths of a second are unfamiliar.",
+   "next": "Ask yourself: how many fit into one second?"
+  },
+  "more-is-better": {
+   "means": "You may be adding motion or sound without need, because small shows are charming.",
+   "next": "Ask yourself: what would be missing without it?"
+  },
+  "one-sense-only": {
+   "means": "You may be trusting one color, sound or light, because you notice it yourself.",
+   "next": "Ask yourself: who cannot see or hear it?"
+  },
+  "part-as-t": {
+   "means": "You may call it a trigger because each thing seems to set off the next.",
+   "next": "Ask yourself: has the machine done anything yet?"
+  },
+  "part-as-r": {
+   "means": "You may take it for a rule because rules hide behind what you see, and so do other parts.",
+   "next": "Ask yourself: does it say “if”, “only” or “how many”, in one way or another?"
+  },
+  "part-as-f": {
+   "means": "You may take it for the answer because an answer also follows a rule or a start.",
+   "next": "Ask yourself: could you notice it with eyes, ears or skin?"
+  },
+  "part-as-l": {
+   "means": "You may think of the loop because each thing happens in time.",
+   "next": "Ask yourself: is it about the first answer, or about what comes after it?"
+  }
+ },
+ "tasks": {
+  "which-of-the-four-parts": {
+   "title": "Which of the four parts?",
+   "about": "This checks that you can tell trigger, rule, feedback and loop apart."
+  },
+  "plan-the-small-thing": {
+   "title": "Plan the small thing",
+   "about": "This checks that you can judge and plan one small thing a machine does."
+  },
+  "four-lines-and-a-partner": {
+   "title": "Four lines and a partner",
+   "materials": "paper and pencil",
+   "setup": "Small thing: {x}",
+   "say": "Write four lines. 1: what sets it off. 2: the rule: when does it answer, and when not? 3: what do you see, hear or feel? 4: how does it stop, and what happens next time? Act it: your partner, or your other hand, does the trigger. You are the machine and do only what is written. Now try three odd triggers: twice in a row, by accident, not at all for a week. Mend the line that failed. Say it once for somebody who cannot see, and once for somebody who cannot hear.",
+   "watch": [
+    {
+     "see": "If you help out with something that is not written.",
+     "means": "You know what you meant, the machine does not.",
+     "next": "Write that sentence into line 2."
+    },
+    {
+     "see": "If nothing ends it.",
+     "means": "Line 4 is missing.",
+     "next": "Who or what makes it stop?"
+    },
+    {
+     "see": "If it answers with sound only.",
+     "means": "Some people get nothing from it.",
+     "next": "Add something to see or to feel."
+    }
+   ],
+   "safety": "Only act and write; build nothing with wires. No flashing lights: fast flashing can set off a seizure in some people."
+  },
+  "one-small-thing-in-use": {
+   "title": "One small thing in use",
+   "materials": "paper and pencil",
+   "setup": "Look at: {x}",
+   "say": "Write its four parts as you know them: trigger, rule, feedback and loop. Which part do you have to guess? When did it last annoy or mislead you? Which part was it? Change only that part, in one sentence. Draw it as a strip of three boxes: before, the moment and after. Who gains by your change, and who might lose?",
+   "watch": [
+    {
+     "see": "If all your changes are new pictures or sounds.",
+     "means": "The rule can be at fault as well.",
+     "next": "Ask what counts and when."
+    },
+    {
+     "see": "If the change helps you and disturbs others.",
+     "means": "A small thing also lives among people.",
+     "next": "Let each person choose, or make it quieter."
+    },
+    {
+     "see": "If you cannot name a loop.",
+     "means": "Many small things simply stop after one time.",
+     "next": "Write “once, then ready again”."
+    }
+   ],
+   "safety": "Look only at things you use every day. Leave switches in the wall, smoke alarms and emergency buttons alone. Do not go to the road for this card."
+  }
+ },
+ "lines": {
+  "part": "Small things with one task. Which part does this sentence tell you about? Tap one. Then tap the check mark.",
+  "part.t": "Up to here nothing has happened yet. This is what gets it going.",
+  "part.r": "Nobody sees this sentence. It decides what the machine does and what it leaves alone.",
+  "part.f": "You can see, hear or feel it. It tells you that something has happened.",
+  "part.l": "It speaks of the time after the first answer: going on, repeating, stopping, or getting used to you.",
+  "small.i1": "Is it a micro-interaction? Tap one. Then tap the check mark.",
+  "small.i1.why": "Something must set it off, and something must answer.",
+  "small.i2": "Is it a micro-interaction? Tap one. Then tap the check mark.",
+  "small.i2.why": "Inside it there are many small ones, such as the check mark behind a date.",
+  "small.i3": "Which part has to be thought over? Tap one. Then tap the check mark.",
+  "small.i3.why": "The light answers rightly to each clap. The rule should say what counts, such as “two claps, then silence”.",
+  "small.i4": "Which part was forgotten? Tap one. Then tap the check mark.",
+  "small.i4.why": "It started and it can be heard. No one said how long. Five minutes of ringing might be enough.",
+  "small.i5": "What keeps it from running all night because of a fallen towel? Tap one. Then tap the check mark.",
+  "small.i5.why": "The towel looks like a hand. A longest time ends it in any case.",
+  "small.i6": "How does that feel? Tap one. Then tap the check mark.",
+  "small.i6.why": "50 milliseconds are half of a tenth of a second. Up to about a tenth feels immediate.",
+  "small.i7": "How long does Sam wait in a day? Tap one. Then tap the check mark.",
+  "small.i7.why": "30 times 2 seconds are 60 seconds.",
+  "small.i8": "How many of them would fit into one second, one after the other? Tap one. Then tap the check mark.",
+  "small.i8.why": "One second has 1,000 milliseconds, and 1,000 divided by 200 is 5.",
+  "small.i9": "What would you change? Tap one. Then tap the check mark.",
+  "small.i9.why": "People have to notice it, read it and decide. That takes several seconds, and for some people more.",
+  "small.i10": "When should it tell you? Tap one. Then tap the check mark.",
+  "small.i10.why": "An early hint prevents the slip. Later you would have to come back and do it again.",
+  "small.i11": "What went wrong with the rule? Tap one. Then tap the check mark.",
+  "small.i11.why": "Wait until the person leaves the field. Nobody can type a whole name in one stroke.",
+  "small.i12": "What does the short stop tell you? Tap one. Then tap the check mark.",
+  "small.i12.why": "It is felt in the hand, so you need no screen. Of course the maker must tell you once what it means.",
+  "small.i13": "Who gets no answer from it? Tap one. Then tap the check mark.",
+  "small.i13.why": "Two forms, two words or a click would tell them as well.",
+  "small.i14": "What is missing? Tap one. Then tap the check mark.",
+  "small.i14.why": "A light in a bag helps nobody. A short buzz does.",
+  "small.i15": "Whom does this small thing serve? Tap one. Then tap the check mark.",
+  "small.i15.why": "Nothing real is lost if it goes out. A fair app lets you rest without a threat.",
+  "small.i16": "What would a fair maker add? Tap one. Then tap the check mark.",
+  "small.i16.why": "Without an end nothing tells you to stop. You should decide, and not the loop.",
+  "small.i17": "Which change respects the people in the house? Tap one. Then tap the check mark.",
+  "small.i17.why": "They live with it. A small lamp can carry the news as well.",
+  "small.i18": "What would you keep? Tap one. Then tap the check mark.",
+  "small.i18.why": "One sign that the tap has arrived is enough. The other three get in the way by the tenth tap.",
+  "small.i19": "What should answer at once? Tap one. Then tap the check mark.",
+  "small.i19.why": "The room is slow. The sign that your wish has arrived must not be.",
+  "small.i20": "What is worse than no feedback? Tap one. Then tap the check mark.",
+  "small.i20.why": "You rely on it and close the page. The rule must be: say “Saved” only after it is done.",
+  "small.i21": "Why is the trigger so slow here? Tap one. Then tap the check mark.",
+  "small.i21.why": "A quick touch happens by accident. Holding for three seconds hardly does.",
+  "small.i22": "What is wrong? Tap one. Then tap the check mark.",
+  "small.i22.why": "A warning must leave time to act. Two or three seconds before would help.",
+  "small.i23": "What does it spare you? Tap one. Then tap the check mark.",
+  "small.i23.why": "It tells you while you can still change the sentence.",
+  "small.i24": "Which part should change? Tap one. Then tap the check mark.",
+  "small.i24.why": "What helps a newcomer is in the way of somebody who has known it for weeks.",
+  "small.i25": "What are the dots good for? Tap one. Then tap the check mark.",
+  "small.i25.why": "Without them you might read off a number that is not yet settled.",
+  "small.i26": "Which line 4 completes the plan? Tap one. Then tap the check mark.",
+  "small.i26.why": "Line 4 is the loop: what happens afterward and next time.",
+  "small.i27": "What is the first thing to change? Tap one. Then tap the check mark.",
+  "small.i27.why": "Fast flashing can set off a seizure in some people. A lamp that simply stays on says the same.",
+  "small.i28": "What does the click not tell you? Tap one. Then tap the check mark.",
+  "small.i28.why": "The click answers for the switch only. A tiny light beside it could answer for the lamp.",
+  "small.i29": "How much longer does B take you in a day? Tap one. Then tap the check mark.",
+  "small.i29.why": "B takes 60 seconds, A takes 4. The difference is 56.",
+  "small.i30": "What does the maker learn? Tap one. Then tap the check mark.",
+  "small.i30.why": "Nobody comes to a switch to admire it. The task is what counts."
+ }
+}

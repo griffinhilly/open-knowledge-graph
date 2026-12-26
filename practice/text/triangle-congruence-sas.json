@@ -1,0 +1,155 @@
+{
+ "title": "Congruent triangles: SAS",
+ "intro": "You are learning when two sides and an angle are enough to fix a triangle.",
+ "errors": {
+  "takes-any-angle-for-the-one-between": {
+   "means": "For SAS the angle must be where the two sides meet.",
+   "next": "Find the corner that both sides touch."
+  },
+  "thinks-equal-angles-give-the-size": {
+   "means": "A larger triangle can have the same angles.",
+   "next": "Ask if any length is known."
+  },
+  "thinks-ssa-never-works": {
+   "means": "With a right angle, or a longer side across from it, only one triangle fits.",
+   "next": "Draw how many triangles you can."
+  },
+  "thinks-ssa-always-works": {
+   "means": "The free side can sometimes swing to two places.",
+   "next": "Draw the side that can swing."
+  },
+  "pairs-the-wrong-parts": {
+   "means": "Matching sides lie across from equal angles.",
+   "next": "Write both triangles in matching order."
+  },
+  "doubles-without-reason": {
+   "means": "Nothing here counts twice.",
+   "next": "Check what the words say about the two lengths."
+  },
+  "doubles-where-half-fits": {
+   "means": "The answer must be smaller than the number you were given.",
+   "next": "Ask whether the answer should be larger or smaller."
+  },
+  "uses-one-fact-only": {
+   "means": "Your answer has to fit both facts.",
+   "next": "Test your answer against each sentence."
+  },
+  "claims-too-much": {
+   "means": "It is true in some cases and not in others.",
+   "next": "Look for one case that breaks the claim."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "which-test-fits": {
+   "title": "Which test fits?",
+   "about": "This checks that you can name the test that fits, or see that none does."
+  },
+  "the-angle-between": {
+   "title": "The angle between",
+   "about": "This checks that you can use SAS and see when two sides and an angle fail."
+  },
+  "across-the-pond": {
+   "title": "Across a pretend pond",
+   "materials": "5 small things as marks (stones or books), a tape measure or string, paper",
+   "setup": "Work indoors on the floor, or in a yard you know. Put marks A and B on two sides of {o}, so you cannot measure straight across.",
+   "say": "1. Choose a point M from which you can walk straight to A and to B.\n2. Go from A to M and on in the same line, just as far. Mark C.\n3. Do the same from B. Mark D.\n4. Sketch it from above and mark equal lengths.\n5. Measure CD. How long is AB, and why? Name the test.\n6. Check AB with a string held straight and level above the thing. How close were you?\n7. No room? Go only {h}, and the same for D. What does CD tell you then?",
+   "watch": [
+    {
+     "see": "If CD and AB differ a lot:",
+     "means": "A, M and C may not be in one line.",
+     "next": "Look along the line from A over M, and move C."
+    },
+    {
+     "see": "If your only reason is that it looks the same:",
+     "means": "A reason needs named parts.",
+     "next": "Say which two sides match and which angle is between them."
+    },
+    {
+     "see": "If you named the angle at A:",
+     "means": "The angle must lie between the sides you measured.",
+     "next": "Find where the two lines cross."
+    },
+    {
+     "see": "If the shorter way gives equal parts of AB:",
+     "means": "The shape is the same, but not the size.",
+     "next": "Call these triangles similar, not congruent."
+    }
+   ],
+   "safety": "Use no real pond, road or ditch, only a thing on dry, flat ground. Keep the string off walkways afterward.",
+   "values": {
+    "half as far: MC is half of MA": "half as far, so that MC is half of MA",
+    "a third as far: MC is a third of MA": "a third as far, so that MC is a third of MA"
+   }
+  }
+ },
+ "lines": {
+  "sas.i1": "Which angle do you need for SAS? Tap one. Then tap the check mark.",
+  "sas.i1.why": "The sides AB and BC meet at B.",
+  "sas.i2": "Which two sides do you need for SAS? Tap one. Then tap the check mark.",
+  "sas.i2.why": "Both sides must begin at Q.",
+  "sas.i3": "Which pair completes SAS? Tap one. Then tap the check mark.",
+  "sas.i3.why": "The angle at A lies between AB and AC.",
+  "sas.i4": "Which test is that? Tap one. Then tap the check mark.",
+  "sas.i4.why": "BC lies across from A, so the angle is not between.",
+  "sas.i5": "How many different triangles fit? Tap one. Then tap the check mark.",
+  "sas.i5.why": "Side BC can reach the ray from A at two places.",
+  "sas.i6": "How many different triangles fit? Tap one. Then tap the check mark.",
+  "sas.i6.why": "BC is the longer side, so it meets the ray from A only once.",
+  "sas.i7": "How many different triangles fit? Tap one. Then tap the check mark.",
+  "sas.i7.why": "The angle lies between the two sides, which is SAS.",
+  "sas.i8": "How many different triangles fit? Tap one. Then tap the check mark.",
+  "sas.i8.why": "BC is too short to reach the ray from A.",
+  "sas.i9": "Are they congruent? Tap one. Then tap the check mark.",
+  "sas.i9.why": "AC must be 8 in both, by a² + b² = c².",
+  "sas.i10": "Are they congruent? Tap one. Then tap the check mark.",
+  "sas.i10.why": "Equal angles give the same shape, but one may be larger.",
+  "sas.i11": "What happens to the third side? Tap one. Then tap the check mark.",
+  "sas.i11.why": "A wider angle pushes the two ends farther apart.",
+  "sas.i12": "Why are the triangles MAB and MCD congruent? Tap one. Then tap the check mark.",
+  "sas.i12.why": "The angles at M are opposite, equal and between the sides.",
+  "sas.i13": "How long is CD? Tap one. Then tap the check mark.",
+  "sas.i13.why": "The two triangles are congruent, so matching sides are equal.",
+  "sas.i14": "What do you measure to know AB? Tap one. Then tap the check mark.",
+  "sas.i14.why": "In the congruent triangles, CD matches AB.",
+  "sas.i15": "Why are ABD and ACD congruent? Tap one. Then tap the check mark.",
+  "sas.i15.why": "The halved angle lies between the equal side and AD.",
+  "sas.i16": "How long is BD? Tap one. Then tap the check mark.",
+  "sas.i16.why": "The two halves are congruent, so BD = CD.",
+  "sas.i17": "Which facts give SAS for ABC and ADC? Tap one. Then tap the check mark.",
+  "sas.i17.why": "The right angles lie between the named sides.",
+  "sas.i18": "Anna and Ben both draw this triangle. What is true? Tap one. Then tap the check mark.",
+  "sas.i18.why": "Two sides and the angle between them fix everything.",
+  "sas.i19": "Are they congruent for sure? Tap one. Then tap the check mark.",
+  "sas.i19.why": "The 60° may lie between the sides in one and not in the other.",
+  "sas.i20": "Which test is it? Tap one. Then tap the check mark.",
+  "sas.i20.why": "The letters tell the order: angle, side, angle.",
+  "sas.i21": "Is that enough? Tap one. Then tap the check mark.",
+  "sas.i21.why": "The angles add up to 180°, so the third ones match too.",
+  "sas.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sas.i22.why": "The angle at A is not between AB and BC.",
+  "sas.i23": "What is true? Tap one. Then tap the check mark.",
+  "sas.i23.why": "Q lies between PQ and QR, so every line follows.",
+  "sas.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sas.i24.why": "C is the third letter, so it matches F.",
+  "sas.i25": "What fixes how wide the gap is? Tap one. Then tap the check mark.",
+  "sas.i25.why": "Two sides of 90 cm with 50° between them fix it.",
+  "sas.i26": "When is the distance between their tips the same as at 2:00? Tap one. Then tap the check mark.",
+  "sas.i26.why": "At both times the angle between the hands is 60°.",
+  "sas.i27": "What does it show when it meets the ray twice? Tap one. Then tap the check mark.",
+  "sas.i27.why": "AB, BC and the angle at A are the same in both triangles.",
+  "sas.i28": "Are they congruent for sure? Tap one. Then tap the check mark.",
+  "sas.i28.why": "Equal areas allow 60° or 120° between sides 5 and 5.",
+  "sas.i29": "Which is not enough to order it? Tap one. Then tap the check mark.",
+  "sas.i29.why": "Angles do not tell the size.",
+  "sas.i30": "Do you still need an angle? Tap one. Then tap the check mark.",
+  "sas.i30.why": "Three sides already fix the triangle, which is SSS."
+ }
+}

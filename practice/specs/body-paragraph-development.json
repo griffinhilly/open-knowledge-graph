@@ -1,0 +1,913 @@
+{
+ "topic": "body-paragraph-development",
+ "learner": "self",
+ "understand": {
+  "four": "a body paragraph usually needs four things: a point, something that can be checked, a sentence that says what it shows, and a link to the claim of the whole text",
+  "grow": "to develop a paragraph is to answer the questions that a reader asks: how do you know? what does that show? what has it to do with the whole?",
+  "order": "the usual order is point, evidence, explanation, link; other orders are fine as long as all jobs are done",
+  "long": "long is not developed: ten facts without a word on what they show are a list",
+  "unity": "what answers another question goes into another paragraph",
+  "number": "no law says how many sentences or pieces of evidence; two pieces are fine if each is explained",
+  "names": "schools use names such as claim, evidence, analysis; the names differ, the jobs are the same"
+ },
+ "can": {
+  "missing": {
+   "claim": "explain",
+   "does": "finds what a paragraph lacks"
+  },
+  "tie": {
+   "claim": "transfer",
+   "does": "finds the closing sentence that links a paragraph to the claim of the whole text"
+  },
+  "grow": {
+   "claim": "produce",
+   "does": "grows one fact into a full paragraph by answering the reader’s questions"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds what is missing in a thin paragraph and writes it"
+  }
+ },
+ "errors": {
+  "finds-lack-as-p": {
+   "looks": "misses the point",
+   "suggests": "the point may stand last or in plain words",
+   "next": "is there a sentence that somebody could disagree with?"
+  },
+  "finds-lack-as-e": {
+   "looks": "misses evidence",
+   "suggests": "the evidence is small or stands in the middle",
+   "next": "is there a count, a case, a date or a quotation?"
+  },
+  "finds-lack-as-x": {
+   "looks": "misses the explanation",
+   "suggests": "it can be a short sentence without “this shows”",
+   "next": "does any sentence say why the evidence matters for the point?"
+  },
+  "finds-lack-as-n": {
+   "looks": "finds nothing missing",
+   "suggests": "the paragraph sounds complete",
+   "next": "cover each sentence in turn: which job does it do?"
+  },
+  "stays-in-the-paragraph": {
+   "looks": "picks a sentence that repeats the paragraph",
+   "suggests": "it is true and sounds like an ending",
+   "next": "does it contain a thought from the claim of the whole text?"
+  },
+  "opens-a-new-door": {
+   "looks": "picks a sentence with a new point",
+   "suggests": "it fits the subject",
+   "next": "was this point shown in the paragraph?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-this-paragraph-missing",
+   "can": "missing",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "missing",
+    "groups": {
+     "p": "The point: no sentence says what the writer claims",
+     "e": "Evidence: nothing in it can be checked",
+     "x": "The explanation: nothing joins the evidence to the point",
+     "n": "Nothing: point, evidence and explanation are all there"
+    },
+    "items": [
+     {
+      "t": "The lamp by the gate went out in May. The one by the bridge flickers. On Sunday two people used their phones to see the steps.",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "e": "finds-lack-as-e",
+       "x": "finds-lack-as-x",
+       "n": "finds-lack-as-n"
+      }
+     },
+     {
+      "t": "Lina brings two sandwiches every day. She eats one. At the bus stop the other one is gone, and Ravi is not hungry any more.",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "e": "finds-lack-as-e",
+       "x": "finds-lack-as-x",
+       "n": "finds-lack-as-n"
+      }
+     },
+     {
+      "t": "In 1950 the village had four shops. In 1990 it had two. Today a van comes on Thursdays.",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "e": "finds-lack-as-e",
+       "x": "finds-lack-as-x",
+       "n": "finds-lack-as-n"
+      }
+     },
+     {
+      "t": "The captain checks the sky. Ten minutes later he checks it again. At dinner he sits facing the window.",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "e": "finds-lack-as-e",
+       "x": "finds-lack-as-x",
+       "n": "finds-lack-as-n"
+      }
+     },
+     {
+      "t": "The new glue costs 3 dollars, the old one 2. The old one held for a week. The new one has held since March.",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "e": "finds-lack-as-e",
+       "x": "finds-lack-as-x",
+       "n": "finds-lack-as-n"
+      }
+     },
+     {
+      "t": "Nineteen of us came by bike on Monday. On Tuesday it rained, and four did. On Wednesday it was dry again: seventeen.",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "e": "finds-lack-as-e",
+       "x": "finds-lack-as-x",
+       "n": "finds-lack-as-n"
+      }
+     },
+     {
+      "t": "The first bell rings at 7:50, the second at 7:55, the third at 8:00. After the third, the door is locked.",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "e": "finds-lack-as-e",
+       "x": "finds-lack-as-x",
+       "n": "finds-lack-as-n"
+      }
+     },
+     {
+      "t": "One poster shows a boat, one shows a bird, and one shows only the word “out” in red. People stop in front of the third one.",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "e": "finds-lack-as-e",
+       "x": "finds-lack-as-x",
+       "n": "finds-lack-as-n"
+      }
+     },
+     {
+      "t": "The park is far too dark. Everyone can see that it is dark. It has really become a very dark place.",
+      "g": "e",
+      "w": "e1",
+      "e": {
+       "p": "finds-lack-as-p",
+       "x": "finds-lack-as-x",
+       "n": "finds-lack-as-n"
+      }
+     },
+     {
+      "t": "Lina is a generous person. She has a big heart. Generosity is simply part of who she is.",
+      "g": "e",
+      "w": "e2",
+      "e": {
+       "p": "finds-lack-as-p",
+       "x": "finds-lack-as-x",
+       "n": "finds-lack-as-n"
+      }
+     },
+     {
+      "t": "The village has lost its shops. That is a great pity. Life there is not what it used to be.",
+      "g": "e",
+      "w": "e3",
+      "e": {
+       "p": "finds-lack-as-p",
+       "x": "finds-lack-as-x",
+       "n": "finds-lack-as-n"
+      }
+     },
+     {
+      "t": "The captain is worried. His worry fills the whole ship. You can feel it on every page.",
+      "g": "e",
+      "w": "e4",
+      "e": {
+       "p": "finds-lack-as-p",
+       "x": "finds-lack-as-x",
+       "n": "finds-lack-as-n"
+      }
+     },
+     {
+      "t": "The new glue is much better. It is stronger in every way. Nobody should buy the old one any more.",
+      "g": "e",
+      "w": "e5",
+      "e": {
+       "p": "finds-lack-as-p",
+       "x": "finds-lack-as-x",
+       "n": "finds-lack-as-n"
+      }
+     },
+     {
+      "t": "Good weather brings people to school by bike. The weather matters a lot. When it is good, bikes are popular.",
+      "g": "e",
+      "w": "e6",
+      "e": {
+       "p": "finds-lack-as-p",
+       "x": "finds-lack-as-x",
+       "n": "finds-lack-as-n"
+      }
+     },
+     {
+      "t": "Three bells are too many. They make people nervous, and nervous people learn badly. Two would be plenty.",
+      "g": "e",
+      "w": "e7",
+      "e": {
+       "p": "finds-lack-as-p",
+       "x": "finds-lack-as-x",
+       "n": "finds-lack-as-n"
+      }
+     },
+     {
+      "t": "Short words work best on a poster. They are strong. They hit the reader at once, and long ones never do.",
+      "g": "e",
+      "w": "e8",
+      "e": {
+       "p": "finds-lack-as-p",
+       "x": "finds-lack-as-x",
+       "n": "finds-lack-as-n"
+      }
+     },
+     {
+      "t": "The park needs new lamps. Two of the nine are broken. The town planted roses there last fall.",
+      "g": "x",
+      "w": "x1",
+      "e": {
+       "p": "finds-lack-as-p",
+       "e": "finds-lack-as-e",
+       "n": "finds-lack-as-n"
+      }
+     },
+     {
+      "t": "Lina is generous. Every day she brings two sandwiches and eats one. School ends at three.",
+      "g": "x",
+      "w": "x2",
+      "e": {
+       "p": "finds-lack-as-p",
+       "e": "finds-lack-as-e",
+       "n": "finds-lack-as-n"
+      }
+     },
+     {
+      "t": "The village is losing its center. In 1950 it had four shops, today it has none. It lies on a hill.",
+      "g": "x",
+      "w": "x3",
+      "e": {
+       "p": "finds-lack-as-p",
+       "e": "finds-lack-as-e",
+       "n": "finds-lack-as-n"
+      }
+     },
+     {
+      "t": "The captain is worried. He checks the sky twice in ten minutes. The ship is called the Anna.",
+      "g": "x",
+      "w": "x4",
+      "e": {
+       "p": "finds-lack-as-p",
+       "e": "finds-lack-as-e",
+       "n": "finds-lack-as-n"
+      }
+     },
+     {
+      "t": "The new glue is worth its price. It has held since March. It comes in a blue tube.",
+      "g": "x",
+      "w": "x5",
+      "e": {
+       "p": "finds-lack-as-p",
+       "e": "finds-lack-as-e",
+       "n": "finds-lack-as-n"
+      }
+     },
+     {
+      "t": "Rain keeps bikes at home. On Monday nineteen came by bike, on Tuesday four. Our bike stand is red.",
+      "g": "x",
+      "w": "x6",
+      "e": {
+       "p": "finds-lack-as-p",
+       "e": "finds-lack-as-e",
+       "n": "finds-lack-as-n"
+      }
+     },
+     {
+      "t": "The third bell should go. After it, the door is locked. The bells were a gift from the old station.",
+      "g": "x",
+      "w": "x7",
+      "e": {
+       "p": "finds-lack-as-p",
+       "e": "finds-lack-as-e",
+       "n": "finds-lack-as-n"
+      }
+     },
+     {
+      "t": "One short word can beat a picture. People stop in front of the poster with the word “out.” It hangs beside the stairs.",
+      "g": "x",
+      "w": "x8",
+      "e": {
+       "p": "finds-lack-as-p",
+       "e": "finds-lack-as-e",
+       "n": "finds-lack-as-n"
+      }
+     },
+     {
+      "t": "The park needs new lamps. Two of the nine are broken, both beside the steps. So people meet the darkest spot just where they can fall.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "p": "finds-lack-as-p",
+       "e": "finds-lack-as-e",
+       "x": "finds-lack-as-x"
+      }
+     },
+     {
+      "t": "Lina brings two sandwiches and gives one to Ravi. She never speaks of it, so she does not do it for thanks. That is generosity.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "p": "finds-lack-as-p",
+       "e": "finds-lack-as-e",
+       "x": "finds-lack-as-x"
+      }
+     },
+     {
+      "t": "The village is losing its center. Its last shop closed in 2019. People used to meet there; now each one drives to town alone.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "p": "finds-lack-as-p",
+       "e": "finds-lack-as-e",
+       "x": "finds-lack-as-x"
+      }
+     },
+     {
+      "t": "The captain is worried. He checks the sky twice in ten minutes. Nobody looks again so soon if he trusts what he saw.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "p": "finds-lack-as-p",
+       "e": "finds-lack-as-e",
+       "x": "finds-lack-as-x"
+      }
+     },
+     {
+      "t": "The new glue is worth its price. It has held since March; the old one held for a week. One tube now does the work of many.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "p": "finds-lack-as-p",
+       "e": "finds-lack-as-e",
+       "x": "finds-lack-as-x"
+      }
+     },
+     {
+      "t": "Rain keeps bikes at home. On dry Monday nineteen came, on wet Tuesday four. Nothing else had changed between the two days.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "p": "finds-lack-as-p",
+       "e": "finds-lack-as-e",
+       "x": "finds-lack-as-x"
+      }
+     },
+     {
+      "t": "The third bell should go. Whoever comes one minute late finds a locked door and misses an hour. The bell turns a small slip into a big one.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "p": "finds-lack-as-p",
+       "e": "finds-lack-as-e",
+       "x": "finds-lack-as-x"
+      }
+     },
+     {
+      "t": "One word can beat a picture. People stop in front of the poster that says only “out.” The word makes them ask who is out, and a question holds the eye.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "p": "finds-lack-as-p",
+       "e": "finds-lack-as-e",
+       "x": "finds-lack-as-x"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "tie-it-to-the-whole",
+   "can": "tie",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tie",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Whole text: Towns should plant trees along streets. Paragraph: shade kept our street 4 degrees cooler.",
+      "a": "So a row of trees is also a way to cool a town.",
+      "no": {
+       "Our street was 4 degrees cooler in the shade of the trees.": "stays-in-the-paragraph",
+       "Trees give birds a place to nest, and squirrels like them, too.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Whole text: The tale warns us of quick promises. Paragraph: the king promises his ring before he asks what for.",
+      "a": "The ring is the first price he pays for a quick word.",
+      "no": {
+       "The king gives his word before he asks what the ring is for.": "stays-in-the-paragraph",
+       "Later in the tale a fox appears, and it is a clever one.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Whole text: Our library should open earlier. Paragraph: twelve people wait at the door each morning.",
+      "a": "For these twelve, an earlier door would mean a real gain.",
+      "no": {
+       "Each morning a dozen people stand at the door.": "stays-in-the-paragraph",
+       "The library could use more chairs, and softer ones.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Whole text: Old recipes tell us about poverty. Paragraph: the soup uses the water of the potatoes.",
+      "a": "Whoever saves even that water has little to waste.",
+      "no": {
+       "The water of the potatoes goes into the soup.": "stays-in-the-paragraph",
+       "Another old recipe is for a cake with plums, nuts and honey.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Whole text: Small teams work better. Paragraph: in our group of four, everybody knew who did what.",
+      "a": "A group of twenty would have needed a list for that.",
+      "no": {
+       "All four of us knew who did what in our group of four.": "stays-in-the-paragraph",
+       "Our group laughed a lot.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Whole text: The river shaped the town. Paragraph: every old street runs down to the water.",
+      "a": "The river drew the map, long before any planner did.",
+      "no": {
+       "The old streets all lead to the water.": "stays-in-the-paragraph",
+       "The mayor’s house stands on the hill, far above the river.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Whole text: The narrator cannot be trusted. Paragraph: he says he slept, and he describes the moon at three.",
+      "a": "Whoever sees the moon at three was not asleep, so his word is weak.",
+      "no": {
+       "He slept, and he saw the moon at three.": "stays-in-the-paragraph",
+       "The narrator has an older sister, and she never answers his letters.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Whole text: Our school should repair, not buy. Paragraph: a new chair costs 80 dollars, a new leg 6.",
+      "a": "For the price of one chair we could save thirteen.",
+      "no": {
+       "A new leg costs far less than a whole new chair does.": "stays-in-the-paragraph",
+       "Buying chairs means waiting for weeks.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Whole text: Maps show what their makers cared about. Paragraph: the sailor’s map draws every rock and no village.",
+      "a": "A sailor fears rocks, and so the rocks got the ink.",
+      "no": {
+       "Rocks are on the map; villages are not.": "stays-in-the-paragraph",
+       "Other maps are drawn on silk or on skin.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Whole text: The market is more than a place to buy. Paragraph: old Mr. Ito comes daily and rarely buys.",
+      "a": "He comes for the people, and the market gives him that, too.",
+      "no": {
+       "Mr. Ito comes to the market every day and hardly ever buys anything.": "stays-in-the-paragraph",
+       "The market has the best cherries in the region.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Whole text: We should count birds in winter. Paragraph: in winter the trees are bare and one sees each bird.",
+      "a": "A count is only as good as our view, and winter gives the best.",
+      "no": {
+       "Without leaves one can see the birds.": "stays-in-the-paragraph",
+       "In winter many birds need food, and people hang it out for them.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Whole text: The new rule hurts beginners. Paragraph: a lost ball now costs two points; beginners lose many.",
+      "a": "The rule takes most from those who have least.",
+      "no": {
+       "Every lost ball costs two points.": "stays-in-the-paragraph",
+       "The rule was made by three people in an office upstairs.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Whole text: The bridge should be saved. Paragraph: 400 people cross it each day.",
+      "a": "If it goes, 400 people need a new way every morning.",
+      "no": {
+       "Every day, four hundred people walk or ride across the bridge.": "stays-in-the-paragraph",
+       "The bridge is very pretty at sunset.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Whole text: Learning by heart still has a use. Paragraph: a nurse knows the steps when the screen goes dark.",
+      "a": "What sits in the head works without power.",
+      "no": {
+       "The nurse knows the steps in the dark, too.": "stays-in-the-paragraph",
+       "Learning by heart was common in schools a hundred years ago.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Whole text: The fair has become too loud. Paragraph: the storyteller’s tent stood empty.",
+      "a": "Where nobody can hear a story, nobody sits down for one.",
+      "no": {
+       "The storyteller had no listeners.": "stays-in-the-paragraph",
+       "The fair costs more than it did, and it ends an hour earlier.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Whole text: Glass bottles beat cans for our club. Paragraph: we refilled one bottle 25 times.",
+      "a": "A can is empty once; the bottle served us a whole season.",
+      "no": {
+       "We filled one and the same bottle again and again, 25 times in all.": "stays-in-the-paragraph",
+       "Our club meets on Fridays, in the room above the bakery.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Whole text: The girl is the real hero. Paragraph: while the knight sleeps, she sees the smoke and rings the bell.",
+      "a": "The deed that counts is hers; the knight only gets the thanks.",
+      "no": {
+       "She rings the bell while he sleeps.": "stays-in-the-paragraph",
+       "The knight has a famous horse, and there are songs about it.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Whole text: Signs should have pictures. Paragraph: visitors from six countries got lost at the pool.",
+      "a": "A picture of a wave needs no translation.",
+      "no": {
+       "People from six countries could not find the pool.": "stays-in-the-paragraph",
+       "The pool closes at eight in the evening and opens at ten.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Whole text: Our garden saves water. Paragraph: a barrel under the roof fills in one storm.",
+      "a": "Each full barrel is water that we do not take from the tap.",
+      "no": {
+       "One storm fills the whole barrel under the roof.": "stays-in-the-paragraph",
+       "The garden has three kinds of beans.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Whole text: The film changes the book’s message. Paragraph: in the book the boy stays; in the film he leaves.",
+      "a": "Staying was the book’s whole point, and the film drops it.",
+      "no": {
+       "The boy leaves in the film.": "stays-in-the-paragraph",
+       "The film is twenty minutes too long for many people.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Whole text: Walking to school wakes you up. Paragraph: on foot, I was awake by the first bell; by bus, I yawned until ten.",
+      "a": "The walk did what the bus seat could not.",
+      "no": {
+       "By bus I yawned until ten.": "stays-in-the-paragraph",
+       "On foot one sees more dogs.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Whole text: The harbor needs a second pier. Paragraph: on Saturday, five boats waited two hours.",
+      "a": "At a second pier, some of the five could have unloaded at once.",
+      "no": {
+       "On Saturday, the five boats had to wait for two whole hours.": "stays-in-the-paragraph",
+       "The harbor was built in 1880, and its walls are of gray stone.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Whole text: Handwritten notes help me remember. Paragraph: I wrote one list, typed the other; a day later I knew more of the written one.",
+      "a": "At least for me, the hand helps the head.",
+      "no": {
+       "I had written the first list by hand.": "stays-in-the-paragraph",
+       "My handwriting is hard to read, says my teacher.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Whole text: The poem is about time. Paragraph: the clock stops in each verse.",
+      "a": "Each stop is a wish to hold the hour.",
+      "no": {
+       "In every verse there is a clock that stops.": "stays-in-the-paragraph",
+       "The poem does not rhyme.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Whole text: Our street is good for ball games. Paragraph: it ends at a wall, so no car drives through.",
+      "a": "No car means no shout of “car!” every minute.",
+      "no": {
+       "The street ends at a wall.": "stays-in-the-paragraph",
+       "Some of the neighbors like to play cards.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Whole text: The team won through patience. Paragraph: in the last ten minutes they passed the ball 60 times.",
+      "a": "They waited for the gap, and in the end it came.",
+      "no": {
+       "They passed the ball sixty times.": "stays-in-the-paragraph",
+       "Their coach is new.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Whole text: Salt was as good as money here. Paragraph: a contract of 1702 pays a mason in salt.",
+      "a": "A mason would not take what he could not spend.",
+      "no": {
+       "In 1702 a mason was paid in salt.": "stays-in-the-paragraph",
+       "Salt was used to keep meat and fish through the winter.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Whole text: The clinic should send reminders. Paragraph: last month 30 people forgot their visit.",
+      "a": "One message the day before could have brought many of the 30 in.",
+      "no": {
+       "Thirty people forgot to come.": "stays-in-the-paragraph",
+       "The clinic has a new door.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Whole text: The old hall sounds better than the new one. Paragraph: a whisper on stage reaches the last row.",
+      "a": "In the new hall, not even a shout does that.",
+      "no": {
+       "You can hear a whisper in the last row.": "stays-in-the-paragraph",
+       "The old hall has softer seats and a painted ceiling.": "opens-a-new-door"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Whole text: Mistakes are good teachers. Paragraph: after one sunk loaf I read about yeast for an hour.",
+      "a": "No perfect loaf ever sent me to a book.",
+      "no": {
+       "My loaf sank, and then I read about yeast.": "stays-in-the-paragraph",
+       "Yeast is a living thing, and there are many kinds of it.": "opens-a-new-door"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "grow-it-from-one-fact",
+   "can": "grow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "In our hall, the lost-and-found box holds 31 single gloves.",
+      "w": "people should care more for their things; or: a shelf at eye level would help"
+     },
+     {
+      "f": "The baker writes tomorrow’s bread on a board outside.",
+      "w": "she wants to waste less; or: she knows her customers"
+     },
+     {
+      "f": "On the class photo of 1962, nobody smiles.",
+      "w": "a photo was a serious matter; or: they were told not to"
+     },
+     {
+      "f": "The path across the lawn is not on any plan.",
+      "w": "people make their own ways; or: the planner forgot the bus stop"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "one fact, invented: {f}",
+   "ask": "decide what it could show; two of many ways: {w} | write the point | give the fact, and one more detail that you invent and label as invented | answer: what does that show? | answer: could it mean something else? then say why you still think so, or make the point smaller | write a last sentence that says why anybody should care | check three marks: one sentence could be doubted; one could be checked; one says how the two hang together | underline each in its own way; what has no line, cut or explain",
+   "watch": [
+    {
+     "see": "you have five facts and no thought",
+     "means": "it is a list",
+     "next": "cut three facts and explain two"
+    },
+    {
+     "see": "you have a thought and nothing under it",
+     "means": "the reader has to believe you",
+     "next": "go back to the fact; what exactly was seen?"
+    },
+    {
+     "see": "your explanation only repeats the fact",
+     "means": "nothing has been added",
+     "next": "begin with “nobody would … unless …”"
+    },
+    {
+     "see": "it came out in another order",
+     "means": "fine, if all jobs are done",
+     "next": "say why your order is better here"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mend-a-thin-one",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "Homework should be shorter. Many pupils say so. In our class 14 of 25 sit at it after eight. Homework should therefore be shorter.",
+      "m": "why sitting late matters; the last sentence only repeats"
+     },
+     {
+      "t": "The boy in the story is brave. He goes into the cellar. The cellar has eleven steps.",
+      "m": "what shows that he is afraid and goes all the same; the steps do no work yet"
+     },
+     {
+      "t": "Our park is popular. It is really loved. People like it. It has a pond and a dog meadow.",
+      "m": "a count or a case; what pond and meadow do for people"
+     },
+     {
+      "t": "In 1900 the trip took nine hours, in 1950 four, today it takes two.",
+      "m": "the point: what do these numbers show about the place or the people?"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a thin paragraph, invented: {t}",
+   "ask": "mark: point, evidence, explanation | write into the gap: what question would a reader ask here? | compare: {m} | rewrite the paragraph in four to six sentences; you may invent details, labeled as invented | cut every sentence that says something twice | check two marks: each sentence does a job that no other one does; a stranger could say your point after one reading | do the same with a paragraph from one of your own texts",
+   "watch": [
+    {
+     "see": "you made it longer by adding adjectives",
+     "means": "it is still thin",
+     "next": "ask: how do you know?"
+    },
+    {
+     "see": "you added a second point",
+     "means": "now it is two thin paragraphs",
+     "next": "keep one, or split it"
+    },
+    {
+     "see": "the paragraph is short and lacks nothing",
+     "means": "then it is done",
+     "next": "length is not a mark"
+    },
+    {
+     "see": "you cannot find what it should show",
+     "means": "perhaps the facts belong elsewhere",
+     "next": "write three possible points and choose"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the role of one sentence; the step from evidence to claim": "evidence-and-support",
+  "does each sentence serve the paragraph": "topic-sentences-and-unity",
+  "kinds of evidence": "evidence-types-in-writing"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/index.html",
+  "https://owl.purdue.edu/owl/general_writing/common_writing_assignments/argument_papers/body_paragraphs.html"
+ ],
+ "lines": {
+  "missing": "What does this paragraph lack most?",
+  "missing.p": "there are facts, and no sentence says what they are for",
+  "missing.e": "it only claims, in several ways",
+  "missing.x": "point and evidence stand side by side; nothing says how one leads to the other",
+  "missing.n": "point, evidence and explanation are there",
+  "missing.p1": "three facts; “the park is too dark” is nowhere said",
+  "missing.p2": "what does the writer want to show about Lina? it is not said",
+  "missing.p3": "the numbers go down, but no point is named",
+  "missing.p4": "that he is worried is left to the reader",
+  "missing.p5": "which one does the writer recommend, and why? no word",
+  "missing.p6": "a table in words, and no point",
+  "missing.p7": "what is wrong or right about it? it does not say",
+  "missing.p8": "no sentence says what this is to show",
+  "missing.e1": "the same claim three times; no lamp, no count",
+  "missing.e2": "no act of hers is told",
+  "missing.e3": "how many shops, since when? nothing to check",
+  "missing.e4": "on which page? no line is given",
+  "missing.e5": "no test, no number",
+  "missing.e6": "it repeats itself; no day is counted",
+  "missing.e7": "it gives reasons, but nothing that was seen or measured",
+  "missing.e8": "no poster is shown",
+  "missing.x1": "what do two broken lamps mean for people who walk there? not said",
+  "missing.x2": "why does the second sandwich show that she is generous? the step is missing",
+  "missing.x3": "what have shops to do with a center? that needs a sentence",
+  "missing.x4": "why does looking at the sky show worry? nothing says it",
+  "missing.x5": "The glue has held since March, but nothing says why that is worth the price.",
+  "missing.x6": "that Tuesday was the wet day and the rest was alike is not said",
+  "missing.x7": "what does the locked door do to anybody? it is not said",
+  "missing.x8": "what makes the word do that? no thought about it",
+  "missing.n1": "point, count, and why the place matters",
+  "missing.n2": "evidence first, then the explanation, then the point",
+  "missing.n3": "it says what a shop was for",
+  "missing.n4": "the last sentence says what the second look shows",
+  "missing.n5": "test, comparison, and what follows for the price",
+  "missing.n6": "the last sentence says why the rain is the likely reason",
+  "missing.n7": "case and meaning are both there",
+  "missing.n8": "The point comes first, then the poster, and the last sentence says why one word works.",
+  "tie.i1": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i1.why": "it lifts the one street up to towns",
+  "tie.i2": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i2.why": "it names the danger of quick promises",
+  "tie.i3": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i3.why": "it says what the twelve have to do with opening earlier",
+  "tie.i4": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i4.why": "it links the water to being poor",
+  "tie.i5": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i5.why": "it compares with a large team, and that is the claim",
+  "tie.i6": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i6.why": "it says that the river is the cause",
+  "tie.i7": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i7.why": "it says what the slip means for trust",
+  "tie.i8": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i8.why": "it turns the prices into a reason for repair",
+  "tie.i9": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i9.why": "it says what the maker cared about",
+  "tie.i10": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i10.why": "it names the “more”",
+  "tie.i11": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i11.why": "it links the bare trees to counting",
+  "tie.i12": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i12.why": "it says whom the rule hits",
+  "tie.i13": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i13.why": "it says what would be lost",
+  "tie.i14": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i14.why": "it names the use",
+  "tie.i15": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i15.why": "it links the empty tent to the noise",
+  "tie.i16": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i16.why": "it compares the two, as the claim does",
+  "tie.i17": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i17.why": "it weighs her against the knight",
+  "tie.i18": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i18.why": "it says how pictures would have helped",
+  "tie.i19": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i19.why": "it links the barrel to saving",
+  "tie.i20": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i20.why": "it says what the change does to the message",
+  "tie.i21": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i21.why": "it names the walk as the reason",
+  "tie.i22": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i22.why": "it says what the pier would change",
+  "tie.i23": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i23.why": "it draws the claim from the test, and no more than that",
+  "tie.i24": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i24.why": "it says what the clock has to do with time",
+  "tie.i25": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i25.why": "it links the wall to the games",
+  "tie.i26": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i26.why": "it says how the passes show patience",
+  "tie.i27": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i27.why": "it says why the contract shows salt as money",
+  "tie.i28": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i28.why": "it links forgetting to reminders",
+  "tie.i29": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i29.why": "it brings the comparison back",
+  "tie.i30": "Which closing sentence links this paragraph to the claim of the whole text?",
+  "tie.i30.why": "it says what the mistake did for learning"
+ }
+}

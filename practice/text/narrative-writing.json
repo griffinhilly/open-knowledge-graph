@@ -1,0 +1,194 @@
+{
+ "title": "Narrative writing",
+ "intro": "You are learning to tell a story with a point: a slow scene where it counts, and quick summary elsewhere. The examples are invented.",
+ "errors": {
+  "takes-it-as-s": {
+   "means": "You may have called this a scene because it has a detail or a picture in it.",
+   "next": "Ask whether you could film it in one go, without a jump in time."
+  },
+  "takes-it-as-m": {
+   "means": "You may have called this a summary because it is short or tells of the past.",
+   "next": "Ask how much time passes in these lines."
+  },
+  "takes-it-as-r": {
+   "means": "You may have called this reflection because the narrator speaks about themselves.",
+   "next": "Ask whether something happens here or the narrator thinks about what happened."
+  },
+  "goes-for-the-loudest": {
+   "means": "You may have picked the most exciting moment, since scenes are often exciting.",
+   "next": "Ask whether the point hangs on this moment."
+  },
+  "goes-for-the-way-there": {
+   "means": "You may have picked a step on the way because it belongs to the story.",
+   "next": "Ask whether one sentence could do for it."
+  }
+ },
+ "tasks": {
+  "slow-fast-or-stepping-back": {
+   "title": "Slow, fast or stepping back?",
+   "about": "This checks that you can tell a scene, a summary and reflection apart."
+  },
+  "which-moment-gets-the-scene": {
+   "title": "Which moment gets the scene?",
+   "about": "This checks that you can find the moment on which the point of a story hangs."
+  },
+  "one-minute-long": {
+   "title": "One minute long",
+   "materials": "paper and a pencil",
+   "setup": "The event: {e}.\nWhat it should show: {w}.\nUse this invented event, or a small one of your own that you like to share.",
+   "say": "Tell the whole event in two sentences. Choose the minute on which the point hangs. Write it as a scene of about ten sentences: what is done, said and heard.\nAdd one sentence for the time before and one for after. Add one sentence of reflection, if it needs one.\nCheck: the scene could be filmed in one go. The way there takes one sentence. A reader could say why you tell it.",
+   "watch": [
+    {
+     "see": "If your scene begins with getting up in the morning:",
+     "means": "You are telling the way there.",
+     "next": "Start as late as you can."
+    },
+    {
+     "see": "If everybody explains what they feel:",
+     "means": "The speech has turned into summary.",
+     "next": "Let one of them do something with a thing, such as a cup or a key."
+    },
+    {
+     "see": "If your last sentence is a rule for everybody:",
+     "means": "A moral can close the door.",
+     "next": "Say what it is for this narrator now."
+    },
+    {
+     "see": "If you do not want to write about your life:",
+     "means": "You need not.",
+     "next": "Use the invented event, which is just as good."
+    }
+   ]
+  },
+  "wrong-minute": {
+   "title": "The wrong minute",
+   "materials": "paper and a pencil",
+   "setup": "A draft, invented:\n“{d}”",
+   "say": "Write the point in one sentence. Which part is longest, and which carries the point?\nCompare this: {g}.\nPress the long part into one sentence and open the short one into six. Count words before and after.\nCheck: the longest part carries the point, and your scene adds no judgment such as “nice.”\nWhich version would you go on reading?",
+   "watch": [
+    {
+     "see": "If you kept all the details of the first part:",
+     "means": "They are true, but they do no work.",
+     "next": "Keep one that comes back later."
+    },
+    {
+     "see": "If your point differs from ours:",
+     "means": "Another moment may deserve the scene.",
+     "next": "Ask whether your scene fits your point."
+    },
+    {
+     "see": "If your scene has only speech:",
+     "means": "We do not know where we are.",
+     "next": "Add one thing to see and one to hear."
+    },
+    {
+     "see": "If you made it more dramatic:",
+     "means": "A hand or a name can be enough.",
+     "next": "Take the added drama out and read it again."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "speed": "What does the narrator do in these lines? Tap one. Then tap the check mark.",
+  "speed.s": "We are in one place for a short time, and we watch or listen.",
+  "speed.m": "Days, months or repeated events are pressed into a few words.",
+  "speed.r": "The story stands still while the narrator thinks about it.",
+  "speed.s1": "A few seconds pass, with movement, sound and speech.",
+  "speed.s2": "We are at one door for half a minute.",
+  "speed.s3": "We hear and watch two people at one counter.",
+  "speed.s4": "We climb along with the narrator, step by step.",
+  "speed.s5": "One movement follows another with the egg.",
+  "speed.s6": "We are in one place for one moment.",
+  "speed.s7": "We stand at the door as the singing stops.",
+  "speed.s8": "The present tense shows one short stretch of time.",
+  "speed.s9": "Two movements take only a few seconds.",
+  "speed.s10": "We get speech, movement and sound as they happen.",
+  "speed.s11": "The wait is told second by second.",
+  "speed.s12": "We follow one bite and one look.",
+  "speed.m1": "A whole summer is told in one sentence.",
+  "speed.m2": "Three years pass in one short sentence.",
+  "speed.m3": "Years go by while the letters stop.",
+  "speed.m4": "Ten years are pressed into one line.",
+  "speed.m5": "A long way through life is told in one line.",
+  "speed.m6": "Many evenings are told as one.",
+  "speed.m7": "A whole winter goes by.",
+  "speed.m8": "Many tries are listed in one row.",
+  "speed.m9": "Two summers pass in one sentence.",
+  "speed.m10": "Several weeks are told in one sentence.",
+  "speed.m11": "A long time before is told in one line.",
+  "speed.m12": "Many visits over the years are told as one.",
+  "speed.r1": "The narrator sets then against now, and nothing happens.",
+  "speed.r2": "The narrator explains a habit to themselves.",
+  "speed.r3": "The narrator weighs what mattered most.",
+  "speed.r4": "The narrator judges the event from later.",
+  "speed.r5": "The narrator says that their view has changed.",
+  "speed.r6": "The narrator draws a wish from what happened.",
+  "speed.r7": "The narrator thinks about what chance did.",
+  "speed.r8": "The narrator says what they make of it now.",
+  "speed.r9": "The narrator notices something while writing it down.",
+  "speed.r10": "The thought reaches beyond any one event.",
+  "speed.r11": "The narrator understands something about themselves.",
+  "speed.r12": "The narrator judges what they did and is not sure.",
+  "moment.i1": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i1.why": "The humming shows that my brother had listened.",
+  "moment.i2": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i2.why": "Getting out the word “help” is the hard moment of the point.",
+  "moment.i3": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i3.why": "Tying the lace shows the soft side of the teacher.",
+  "moment.i4": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i4.why": "The team is made on the bench, after the game is lost.",
+  "moment.i5": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i5.why": "Leaving the key on the counter is the trust.",
+  "moment.i6": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i6.why": "The joke is what turns the first day round.",
+  "moment.i7": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i7.why": "The filled bowl shows that the neighbor was kind.",
+  "moment.i8": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i8.why": "Lowering the camera is the act of waiting.",
+  "moment.i9": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i9.why": "Unpacking the last box says that she stays.",
+  "moment.i10": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i10.why": "The turning heads show who runs the kitchen.",
+  "moment.i11": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i11.why": "In that quiet moment, the silence is understood.",
+  "moment.i12": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i12.why": "Saying “no” to double shows what the boat is worth.",
+  "moment.i13": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i13.why": "Getting up to try the handle is the point itself.",
+  "moment.i14": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i14.why": "Hanging the medal on the dog shows how little it matters to her.",
+  "moment.i15": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i15.why": "With the second chair, the street starts to meet.",
+  "moment.i16": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i16.why": "The chattering teeth show that the captain is scared too.",
+  "moment.i17": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i17.why": "Finding the name shows that the recipe was a message.",
+  "moment.i18": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i18.why": "Tasting the water shows that the sea is new to him.",
+  "moment.i19": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i19.why": "Turning the map is the moment of doubt.",
+  "moment.i20": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i20.why": "Speaking up to the biggest boy is the brave act.",
+  "moment.i21": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i21.why": "Singing it on purpose makes the wrong note right.",
+  "moment.i22": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i22.why": "Counting out the last coin keeps the promise.",
+  "moment.i23": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i23.why": "Knees at the chin show that the narrator has grown.",
+  "moment.i24": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i24.why": "Closing the folder ends the interview.",
+  "moment.i25": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i25.why": "Turning round to help is the stop that wins.",
+  "moment.i26": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i26.why": "Answering before thinking shows that the old language is back.",
+  "moment.i27": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i27.why": "The echo is the house getting its noise.",
+  "moment.i28": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i28.why": "The guard looks past the rule to the reason for it.",
+  "moment.i29": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i29.why": "The hours at the table are the gift of time.",
+  "moment.i30": "The story should make this point. Which moment should be told slowly, as a scene? Tap one. Then tap the check mark.",
+  "moment.i30.why": "Giving up a game that was won shows the end of pretending."
+ }
+}

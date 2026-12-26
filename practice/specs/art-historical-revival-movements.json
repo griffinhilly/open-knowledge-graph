@@ -1,0 +1,869 @@
+{
+ "topic": "art-historical-revival-movements",
+ "learner": "self",
+ "understand": {
+  "three": "a revival keeps something, changes something and wants something",
+  "own": "the choice says much about the time that makes it",
+  "proof": "why they did it needs words from that time; a look alone gives only a guess",
+  "mistake": "a revival can rest on a mistake, like the “Roman” letters of the humanists or white marble",
+  "world": "revivals happen in many parts of the world, and some borrow from peoples who are alive today",
+  "knowing": "some works quote the past openly and expect you to notice",
+  "twin": "this page: what was kept, what was changed, what for; how periods get their names is on art-history-periodization"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "tells apart what a revival kept, what it changed and what it was for"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "asks why a style came back then, and says how far the evidence goes"
+  },
+  "design": {
+   "claim": "produce",
+   "does": "makes a small revival and says what it should mean"
+  }
+ },
+ "errors": {
+  "every-revival-is-new": {
+   "looks": "overlooks what goes back to the model",
+   "suggests": "the new building is what you see",
+   "next": "which feature did the old one have too?"
+  },
+  "revival-is-a-copy": {
+   "looks": "takes a change for a borrowed feature, or a revival for a copy",
+   "suggests": "the likeness catches the eye first",
+   "next": "did the old model have this?"
+  },
+  "takes-a-feature-for-a-reason": {
+   "looks": "gives a feature where a reason is asked",
+   "suggests": "features can be seen, reasons cannot",
+   "next": "does the note say what somebody wanted?"
+  },
+  "takes-a-reason-for-a-feature": {
+   "looks": "overlooks that the note tells a wish or an aim",
+   "suggests": "an old style is named in it",
+   "next": "could you see this in a photo of the building?"
+  },
+  "same-time-means-cause": {
+   "looks": "takes “at the same time” for “because of”",
+   "suggests": "both facts stand side by side",
+   "next": "what would show the link?"
+  },
+  "goes-past-the-evidence": {
+   "looks": "says more than the facts carry",
+   "suggests": "a bold claim sounds finished",
+   "next": "how many people or buildings does the fact speak for?"
+  },
+  "reads-the-revival-as-the-past": {
+   "looks": "takes a revival as a picture of the old time",
+   "suggests": "it looks old",
+   "next": "who made it, and when?"
+  },
+  "picks-the-wrong-case": {
+   "looks": "the choice does not touch the question",
+   "suggests": "it belongs to the same story",
+   "next": "say the question again in your own words"
+  },
+  "overlooks-a-given-fact": {
+   "looks": "misses or turns round a fact in the text",
+   "suggests": "there are two facts to hold",
+   "next": "read it again, date by date"
+  }
+ },
+ "tasks": [
+  {
+   "id": "kept-changed-or-why",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "part",
+    "groups": {
+     "k": "what was kept",
+     "c": "what was changed",
+     "w": "what the borrowing was for"
+    },
+    "items": [
+     {
+      "t": "Virginia’s Capitol of 1785 has a deep porch and a triangular gable. So does the Roman temple in Nîmes.",
+      "g": "k",
+      "e": {
+       "c": "every-revival-is-new",
+       "w": "takes-a-feature-for-a-reason"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The porch of the Vermont State House follows the Temple of Hephaestus in Athens.",
+      "g": "k",
+      "e": {
+       "c": "every-revival-is-new",
+       "w": "takes-a-feature-for-a-reason"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Britain’s Parliament was rebuilt after a fire. Its windows are pointed, like those of a medieval church.",
+      "g": "k",
+      "e": {
+       "c": "every-revival-is-new",
+       "w": "takes-a-feature-for-a-reason"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Schinkel’s guardhouse in Berlin has Doric columns that stand on the step without a base.",
+      "g": "k",
+      "e": {
+       "c": "every-revival-is-new",
+       "w": "takes-a-feature-for-a-reason"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Scholars in the 1400s took up the clear, round letters of books from about the year 800.",
+      "g": "k",
+      "e": {
+       "c": "every-revival-is-new",
+       "w": "takes-a-feature-for-a-reason"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Song dynasty workshops cast bronze vessels in shapes more than a thousand years old.",
+      "g": "k",
+      "e": {
+       "c": "every-revival-is-new",
+       "w": "takes-a-feature-for-a-reason"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "British architects in India put onion domes on public buildings, as Mughal builders had done.",
+      "g": "k",
+      "e": {
+       "c": "every-revival-is-new",
+       "w": "takes-a-feature-for-a-reason"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A house by Frank Lloyd Wright has the outline of temples at Palenque in Mexico.",
+      "g": "k",
+      "e": {
+       "c": "every-revival-is-new",
+       "w": "takes-a-feature-for-a-reason"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The gate of a London cemetery is framed by thick, sloping Egyptian pillars and carved signs.",
+      "g": "k",
+      "e": {
+       "c": "every-revival-is-new",
+       "w": "takes-a-feature-for-a-reason"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A painter of 1784 sets three brothers in front of round Roman arches and gives them Roman helmets.",
+      "g": "k",
+      "e": {
+       "c": "every-revival-is-new",
+       "w": "takes-a-feature-for-a-reason"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The temple in Nîmes has leafy Corinthian capitals. Jefferson’s Capitol has Ionic scrolls instead.",
+      "g": "c",
+      "e": {
+       "k": "revival-is-a-copy",
+       "w": "takes-a-feature-for-a-reason"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A Roman temple held the statue of a god. Virginia’s temple holds rooms for lawmakers.",
+      "g": "c",
+      "e": {
+       "k": "revival-is-a-copy",
+       "w": "takes-a-feature-for-a-reason"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The outside of a New York tower of 1913 looks Gothic. Inside, a steel frame carries it.",
+      "g": "c",
+      "e": {
+       "k": "revival-is-a-copy",
+       "w": "takes-a-feature-for-a-reason"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Railway stations in India wore domes and arches. Under the stone there were iron beams.",
+      "g": "c",
+      "e": {
+       "k": "revival-is-a-copy",
+       "w": "takes-a-feature-for-a-reason"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "At Disney’s offices in Burbank, dwarfs hold up the gable. In Athens, stone women hold up a porch.",
+      "g": "c",
+      "e": {
+       "k": "revival-is-a-copy",
+       "w": "takes-a-feature-for-a-reason"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Medieval churches often grew unevenly, part by part. Barry planned the new Parliament in even halves.",
+      "g": "c",
+      "e": {
+       "k": "revival-is-a-copy",
+       "w": "takes-a-feature-for-a-reason"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The outline of a Maya temple turned up on a movie theater in Los Angeles.",
+      "g": "c",
+      "e": {
+       "k": "revival-is-a-copy",
+       "w": "takes-a-feature-for-a-reason"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Old Chinese bronzes held food and wine for ancestors. Later ones stood on a scholar’s desk as art.",
+      "g": "c",
+      "e": {
+       "k": "revival-is-a-copy",
+       "w": "takes-a-feature-for-a-reason"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The humanists’ round letters were soon cast in metal for printing presses.",
+      "g": "c",
+      "e": {
+       "k": "revival-is-a-copy",
+       "w": "takes-a-feature-for-a-reason"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "An Egyptian-style gate of 1840 leads to a park with graves for ordinary Londoners.",
+      "g": "c",
+      "e": {
+       "k": "revival-is-a-copy",
+       "w": "takes-a-feature-for-a-reason"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Pugin praised pointed arches because he wanted a return to the faith of the Middle Ages.",
+      "g": "w",
+      "e": {
+       "k": "takes-a-reason-for-a-feature",
+       "c": "takes-a-reason-for-a-feature"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Jefferson chose a temple because lawmakers of a young state should think of old republics.",
+      "g": "w",
+      "e": {
+       "k": "takes-a-reason-for-a-feature",
+       "c": "takes-a-reason-for-a-feature"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Parliament asked for a Gothic or Elizabethan style. Members felt that it was England’s own.",
+      "g": "w",
+      "e": {
+       "k": "takes-a-reason-for-a-feature",
+       "c": "takes-a-reason-for-a-feature"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "British rulers liked Mughal domes. The domes made them look like the rightful heirs of the Mughals.",
+      "g": "w",
+      "e": {
+       "k": "takes-a-reason-for-a-feature",
+       "c": "takes-a-reason-for-a-feature"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Painters in Calcutta looked to Mughal pictures around 1905. They wanted an art free from British schools.",
+      "g": "w",
+      "e": {
+       "k": "takes-a-reason-for-a-feature",
+       "c": "takes-a-reason-for-a-feature"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A cemetery company liked Egyptian forms. They made people think of lasting for ever.",
+      "g": "w",
+      "e": {
+       "k": "takes-a-reason-for-a-feature",
+       "c": "takes-a-reason-for-a-feature"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "William Morris admired medieval workshops. He hoped that work by hand would make workers happier.",
+      "g": "w",
+      "e": {
+       "k": "takes-a-reason-for-a-feature",
+       "c": "takes-a-reason-for-a-feature"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The humanists liked the round letters. They believed that these were the letters of ancient Rome.",
+      "g": "w",
+      "e": {
+       "k": "takes-a-reason-for-a-feature",
+       "c": "takes-a-reason-for-a-feature"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A movie theater owner picked a temple front. A far-off, grand place would draw a crowd.",
+      "g": "w",
+      "e": {
+       "k": "takes-a-reason-for-a-feature",
+       "c": "takes-a-reason-for-a-feature"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Song scholars studied old bronzes. They wished to learn the right rites of the ancient kings.",
+      "g": "w",
+      "e": {
+       "k": "takes-a-reason-for-a-feature",
+       "c": "takes-a-reason-for-a-feature"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-then",
+   "can": "argue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "ask": "then",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Gothic Revival spread in Britain while factory towns grew fast.",
+      "a": "It suggests a question about what people missed.",
+      "no": {
+       "It proves that factories caused the style.": "same-time-means-cause",
+       "It shows that nobody at all liked living in towns.": "goes-past-the-evidence"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Pugin’s book Contrasts of 1836 sets medieval towns beside ugly modern ones.",
+      "a": "what Pugin thought of his own time",
+      "no": {
+       "what medieval towns looked like": "reads-the-revival-as-the-past",
+       "what all people in Britain wanted at that time": "goes-past-the-evidence"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The scholars of the 1400s thought that they were copying Roman letters. The books came from Charlemagne’s time.",
+      "a": "A revival can rest on a mistake.",
+      "no": {
+       "The scholars did not revive anything.": "revival-is-a-copy",
+       "The books were really Roman.": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The Oath of the Horatii was ordered for the French king. It was shown in 1785, four years before the Revolution.",
+      "a": "David painted it to bring the king down.",
+      "no": {
+       "It praises duty to the state above private feelings.": "overlooks-a-given-fact",
+       "People later linked it with the Revolution.": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Revival styles are copies made by people without ideas.”",
+      "a": "a Gothic tower with a steel frame and elevators",
+      "no": {
+       "a plaster cast of a Greek statue for a drawing school": "picks-the-wrong-case",
+       "a Gothic church repaired with old stones": "picks-the-wrong-case"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“A revival always looks back to one’s own ancestors.”",
+      "a": "Maya forms on a hotel in California",
+      "no": {
+       "Song scholars collecting old Chinese bronzes": "picks-the-wrong-case",
+       "English builders using English Gothic": "picks-the-wrong-case"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Revivals happen only in Europe and America.”",
+      "a": "Song dynasty bronzes in shapes from the Bronze Age",
+      "no": {
+       "a bank in Ohio with a porch copied from Athens": "picks-the-wrong-case",
+       "a Roman temple front in Virginia": "picks-the-wrong-case"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Mayan Revival hotels and theaters were built in the 1920s. Maya people live in Mexico and Guatemala today.",
+      "a": "The Maya had not vanished.",
+      "no": {
+       "Hotels should never be decorated in any style.": "goes-past-the-evidence",
+       "The temples were Egyptian.": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Jefferson took the porch of a Roman temple but changed the capitals.",
+      "a": "Why did a temple seem right for lawmakers?",
+      "no": {
+       "How many columns stand in front of the temple in Nîmes?": "takes-a-feature-for-a-reason",
+       "Which capital did he put in?": "takes-a-feature-for-a-reason"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Westminster Hall is from the 1090s. The buildings around it are from after 1840.",
+      "a": "the building dates of each part",
+      "no": {
+       "the shape of the windows on each side": "reads-the-revival-as-the-past",
+       "the color of the stone": "picks-the-wrong-case"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A mountain village decided in the 1960s that all its shops must look like an Alpine town.",
+      "a": "What did the village hope to gain?",
+      "no": {
+       "Is the wood real or fake?": "takes-a-feature-for-a-reason",
+       "Were its people from the Alps?": "picks-the-wrong-case"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Graves put seven dwarfs where a Greek temple might have stone women.",
+      "a": "to know the temple in Athens",
+      "no": {
+       "to know how much the building cost": "picks-the-wrong-case",
+       "to have worked at Disney": "picks-the-wrong-case"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A made-up case: two banks of 1830 have Greek porches. A letter by one owner says: “It must look as safe as a treasury.”",
+      "a": "It may have had the same aim, but we lack proof.",
+      "no": {
+       "It had the same aim, since it looks the same as the first.": "goes-past-the-evidence",
+       "It had no aim, since no letter exists.": "goes-past-the-evidence"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Ruins at Herculaneum and Pompeii were dug up from 1738 and 1748 on. Pictures of the finds were printed.",
+      "a": "Artists far away could study real Roman things.",
+      "no": {
+       "The finds proved that ancient Rome had never fallen.": "goes-past-the-evidence",
+       "The diggers built new temples there.": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Napoleon’s army went to Egypt in 1798. Scholars drew the temples. Egyptian chairs and gates came into fashion.",
+      "a": "helped",
+      "no": {
+       "alone caused": "same-time-means-cause",
+       "ended": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Howard Carter found Tutankhamun’s tomb in November 1922. An “Egyptian” theater in Hollywood had opened in October 1922.",
+      "a": "that the find gave the idea for this theater",
+      "no": {
+       "that many people in 1922 were fond of Egypt": "goes-past-the-evidence",
+       "that the find made later theaters popular": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The Pre-Raphaelites of 1848 wanted to paint as Italians did before Raphael. They used fine new colors.",
+      "a": "They changed things as well.",
+      "no": {
+       "They lied about their aim.": "every-revival-is-new",
+       "They had never seen any old Italian paintings.": "goes-past-the-evidence"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A guide says: “The builders loved the Middle Ages.” Its source is a photo of the building.",
+      "a": "words from the builders or their time",
+      "no": {
+       "a photo from the other side": "takes-a-feature-for-a-reason",
+       "a list of all pointed arches": "takes-a-feature-for-a-reason"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two towns, 1890. Town A builds a Gothic school. Town B builds a Gothic jail.",
+      "a": "One style can serve different aims.",
+      "no": {
+       "Gothic always stands for faith, whatever the building.": "goes-past-the-evidence",
+       "The towns had the same builder.": "goes-past-the-evidence"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Lawmakers in 1835 had to rebuild Parliament. They could pick a style.",
+      "a": "what members said in the debate",
+      "no": {
+       "what a guide to the city wrote in 2010": "picks-the-wrong-case",
+       "how the towers look at night": "takes-a-feature-for-a-reason"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“The new Capitol is a failed copy, for its columns have the wrong capitals.”",
+      "a": "The change was made on purpose.",
+      "no": {
+       "The temple has no capitals.": "overlooks-a-given-fact",
+       "The builders had never heard of the Roman temple.": "goes-past-the-evidence"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Greek marble temples were once painted. Many revival buildings of the 1800s are plain white.",
+      "a": "their own idea of Greece",
+      "no": {
+       "Greece as it was": "reads-the-revival-as-the-past",
+       "nothing that was Greek in any way": "every-revival-is-new"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You compare an old church with its revival twin. You have listed what is the same.",
+      "a": "what is different, and why",
+      "no": {
+       "the names of all visitors to both": "picks-the-wrong-case",
+       "the same list, in a finer hand": "revival-is-a-copy"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A band records a song in the style of the 1960s, with an old microphone. The words are about phones.",
+      "a": "what the words are about",
+      "no": {
+       "the old microphone": "revival-is-a-copy",
+       "the style of the sound": "revival-is-a-copy"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Indo-Saracenic buildings were planned mostly by British architects. Indian craftsmen did the work.",
+      "a": "that of the craftsmen",
+      "no": {
+       "that of the architects": "overlooks-a-given-fact",
+       "nobody’s": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A style from 1920 comes back in 2020. A shop says: “Timeless.”",
+      "a": "Why this style, and why now?",
+      "no": {
+       "How soon will people find it ugly again?": "picks-the-wrong-case",
+       "Which year was the better one?": "picks-the-wrong-case"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A dictator’s builders used thick plain columns to show power. A courthouse in Ohio has thick plain columns too.",
+      "a": "nothing, until you study its own story",
+      "no": {
+       "It was built for the same aim, since it looks alike.": "goes-past-the-evidence",
+       "Its columns must be torn down at once.": "goes-past-the-evidence"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A town restores its castle in 1900. It adds towers that the castle never had.",
+      "a": "which parts are from the Middle Ages",
+      "no": {
+       "which town the castle stands in and who lives there": "picks-the-wrong-case",
+       "which parts are made of stone": "picks-the-wrong-case"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The Bengal School painters of about 1905 borrowed from Mughal art. Some Indian nationalists called it a step back.",
+      "a": "People of one time can disagree about them.",
+      "no": {
+       "Mughal art was unknown in India.": "overlooks-a-given-fact",
+       "All Indian nationalists liked the new school.": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You want to call a building a revival.",
+      "a": "that its makers chose an older style",
+      "no": {
+       "that it is older than all the buildings around it": "reads-the-revival-as-the-past",
+       "that it is a poor copy": "revival-is-a-copy"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "revival-file",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "a public building near you, or one from a book, with columns or pointed arches"
+     },
+     {
+      "b": "a piece of clothing, a game or a song that copies an earlier decade"
+     },
+     {
+      "b": "a restaurant or shop that is made to look old"
+     }
+    ]
+   },
+   "materials": "paper, pencil; a book or a page of a museum or town",
+   "setup": "your case: {b}",
+   "ask": "write down the old style and one real example of it | make three columns: kept, changed, why | fill in at least two things in each of the first two columns | for “why”, look for words from the makers; if there are none, write “my guess” | finish the sentence: “This tells me about its own time that ...”",
+   "watch": [
+    {
+     "see": "the third column says “because it looks nice”",
+     "means": "that is true of nearly everything",
+     "next": "ask: why this old style and not another?"
+    },
+    {
+     "see": "a guess stands there as a fact",
+     "means": "it sounds sure in your head",
+     "next": "add “perhaps” and what would prove it"
+    },
+    {
+     "see": "nothing is in the column “changed”",
+     "means": "the likeness catches the eye first",
+     "next": "look at use, material, size and who paid"
+    },
+    {
+     "see": "no words by the makers can be found",
+     "means": "that is common for small buildings",
+     "next": "say so; a file with an honest gap is a good file"
+    }
+   ],
+   "safety": "look at buildings from the sidewalk, or in a book"
+  },
+  {
+   "id": "revive-it-yourself",
+   "can": "design",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "a Greek temple front",
+      "n": "a bus stop"
+     },
+     {
+      "o": "a medieval book page with a big first letter",
+      "n": "a page of rules for a game"
+     },
+     {
+      "o": "a pointed church window",
+      "n": "a phone case"
+     },
+     {
+      "o": "a carved Maya stepped frame",
+      "n": "a poster for a science fair"
+     }
+    ]
+   },
+   "materials": "paper, pencil, colors; one picture of the old model",
+   "setup": "old model: {o}. New thing: {n}",
+   "ask": "draw the old model quickly and mark three features | choose two features to keep and one to change on purpose | draw the new thing | write one line under it: what should the old style say here? | name the people the old style comes from, and what it was for",
+   "watch": [
+    {
+     "see": "all three features are copied",
+     "means": "it is safer",
+     "next": "what does the new thing need that the old one did not?"
+    },
+    {
+     "see": "you cannot say what the old style should mean",
+     "means": "you began with the look",
+     "next": "swap in another old style: what would change?"
+    },
+    {
+     "see": "a sacred thing has become mere decoration",
+     "means": "you did not know what it was for",
+     "next": "find out its use, and choose another feature if it is still sacred to people"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how periods are cut and named": "art-history-periodization",
+  "details of the columns": "classical-orders-architecture",
+  "the painters of Neoclassicism one by one": "neoclassicism-to-modernism"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Virginia_State_Capitol",
+  "https://en.wikipedia.org/wiki/Palace_of_Westminster",
+  "https://en.wikipedia.org/wiki/Augustus_Pugin",
+  "https://en.wikipedia.org/wiki/Gothic_Revival_architecture",
+  "https://en.wikipedia.org/wiki/Egyptian_Revival_architecture",
+  "https://en.wikipedia.org/wiki/Mayan_Revival_architecture",
+  "https://en.wikipedia.org/wiki/Indo-Saracenic_architecture",
+  "https://en.wikipedia.org/wiki/Neue_Wache",
+  "https://en.wikipedia.org/wiki/Team_Disney_Burbank",
+  "https://en.wikipedia.org/wiki/Oath_of_the_Horatii",
+  "https://en.wikipedia.org/wiki/Carolingian_Renaissance",
+  "https://en.wikipedia.org/wiki/Chinese_ritual_bronzes",
+  "https://en.wikipedia.org/wiki/Bengal_School_of_Art",
+  "https://en.wikipedia.org/wiki/Pre-Raphaelite_Brotherhood",
+  "https://en.wikipedia.org/wiki/Arts_and_Crafts_movement"
+ ],
+ "lines": {
+  "part": "Revivals borrow from the past. What does this note tell you?",
+  "part.k": "The note names a feature that goes back to the old model.",
+  "part.c": "The note names something that the old model did not have.",
+  "part.w": "The note says what people wanted to say or gain with the old style.",
+  "part.r1": "Porch and gable go back to the temple.",
+  "part.r2": "The porch form comes from Athens.",
+  "part.r3": "Pointed windows are the medieval feature.",
+  "part.r4": "Early Greek Doric columns had no base either.",
+  "part.r5": "The letter shapes go back to the older books.",
+  "part.r6": "The shapes come from ancient bronzes.",
+  "part.r7": "The dome shape goes back to Mughal buildings.",
+  "part.r8": "The outline is Maya.",
+  "part.r9": "Pillars and signs point to Egypt.",
+  "part.r10": "Arches and helmets are taken from Rome.",
+  "part.r11": "Scrolls stand where leaves stood.",
+  "part.r12": "The use inside is another one.",
+  "part.r13": "No medieval mason had a steel frame.",
+  "part.r14": "Iron beams and trains were not Mughal.",
+  "part.r15": "Dwarfs have taken the place of the women.",
+  "part.r16": "The even plan is not from the Middle Ages.",
+  "part.r17": "A temple form now serves for films.",
+  "part.r18": "The vessel got another job.",
+  "part.r19": "Metal type did not exist in the year 800.",
+  "part.r20": "Egypt never built a gate for such a park.",
+  "part.r21": "This is his reason, not a part of a building.",
+  "part.r22": "This tells what the temple should say.",
+  "part.r23": "They wanted a sign of their country’s past.",
+  "part.r24": "This is what the rulers gained.",
+  "part.r25": "The old style stood for independence.",
+  "part.r26": "The company used what people felt about Egypt.",
+  "part.r27": "He hoped for a better kind of work.",
+  "part.r28": "A mistaken belief can be a reason too.",
+  "part.r29": "The front should sell tickets.",
+  "part.r30": "The study served their own time.",
+  "then.i1": "What is the best use of this fact?",
+  "then.i1.why": "Two things at one time may be linked. You need words from that time to show it.",
+  "then.i2": "What does the book show most surely?",
+  "then.i2.why": "His pictures argue. They are strong evidence for his view, weak evidence for medieval towns.",
+  "then.i3": "What follows?",
+  "then.i3.why": "The letters worked well all the same. We still print with their children.",
+  "then.i4": "Which claim goes too far?",
+  "then.i4.why": "The king’s own office ordered it. Later viewers read it in a new way.",
+  "then.i5": "Which case speaks best against this?",
+  "then.i5.why": "Its builders solved a new problem and chose an old language for it.",
+  "then.i6": "Which case speaks against this?",
+  "then.i6.why": "The builders borrowed from a people who were not their own.",
+  "then.i7": "Which case speaks against this?",
+  "then.i7.why": "China revived its own past about nine hundred years ago.",
+  "then.i8": "What would be wrong with an ad that says “the vanished Maya”?",
+  "then.i8.why": "Millions of people speak Maya languages now. The ads turned a living people into decoration.",
+  "then.i9": "Which question asks about meaning, not form?",
+  "then.i9.why": "The other two can be answered with a ruler and a list.",
+  "then.i10": "A tourist says: “All of this is medieval.” What helps most?",
+  "then.i10.why": "An old hall can stand inside a revival. Only dates part them.",
+  "then.i11": "What is the most useful first question?",
+  "then.i11.why": "Often the answer is visitors. A letter or a town record can show it.",
+  "then.i12": "What does a viewer need to get the joke?",
+  "then.i12.why": "A quotation works only if you know the source, or are told.",
+  "then.i13": "What may you say about the other bank?",
+  "then.i13.why": "One letter speaks for one owner.",
+  "then.i14": "How could this feed a new love of the antique?",
+  "then.i14.why": "Prints carried the finds across Europe. That made borrowing easier, though it does not explain all of it.",
+  "then.i15": "Which word fits this link best?",
+  "then.i15.why": "The drawings gave models. Fashion had other causes too, and Egypt had been borrowed from before.",
+  "then.i16": "What do the dates rule out?",
+  "then.i16.why": "A cause cannot come after its effect.",
+  "then.i17": "What does the second sentence add?",
+  "then.i17.why": "A return in one thing can go with something new in another.",
+  "then.i18": "What is missing?",
+  "then.i18.why": "A look can hint at a reason. It cannot state one.",
+  "then.i19": "What does this comparison teach?",
+  "then.i19.why": "You have to ask in each case. The style alone does not tell you.",
+  "then.i20": "Which piece of evidence shows best what the style meant to them?",
+  "then.i20.why": "Their own words, from the time of the choice, are closest to the reason.",
+  "then.i21": "What does this judgment overlook?",
+  "then.i21.why": "Jefferson asked for the plainer Ionic order. A choice is not a slip.",
+  "then.i22": "What did the builders revive here?",
+  "then.i22.why": "They followed ruins that had lost their paint.",
+  "then.i23": "Which list is still missing?",
+  "then.i23.why": "Sameness shows the source. Difference shows the new time.",
+  "then.i24": "Which part is “changed”?",
+  "then.i24.why": "Sound and microphone look back. The topic belongs to now.",
+  "then.i25": "Whose view do letters by the architects leave out?",
+  "then.i25.why": "They built it, but their reasons are seldom in the files. Say so.",
+  "then.i26": "What would a historian ask?",
+  "then.i26.why": "The word “timeless” hides that someone chose it at a certain time.",
+  "then.i27": "What follows for the courthouse?",
+  "then.i27.why": "The same form served kings, republics and dictators.",
+  "then.i28": "What will a visitor in 2000 easily get wrong?",
+  "then.i28.why": "A restoration can be a revival in disguise.",
+  "then.i29": "What does this show about revivals?",
+  "then.i29.why": "The same picture could seem free to one person and old-fashioned to another.",
+  "then.i30": "What do you have to show?",
+  "then.i30.why": "An old style that never stopped is a tradition, not a revival."
+ }
+}

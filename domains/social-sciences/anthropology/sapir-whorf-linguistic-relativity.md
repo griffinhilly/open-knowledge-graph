@@ -23,55 +23,89 @@ status: validated
 # The Sapir-Whorf Hypothesis and Linguistic Relativity
 
 ## Core Idea
-The Sapir-Whorf hypothesis proposes that language structure shapes perception and thought; languages with different grammars and vocabularies may lead speakers to conceptualize reality differently. While strong determinism is unsupported, moderate linguistic relativity—that language influences but does not determine thought—remains influential in understanding how culture shapes cognition.
+Speakers of two languages do a task differently; is it the language? Perhaps, but the two groups also differ in school, land, work or age. A good test changes only one thing, needs no talking, and is repeated by others. Some famous results stood such tests, and some did not. So ask of each headline which task, how many people, how large, and whether it was found again.
+
+## How It's Best Learned
+
+You can do this alone or with any partner.
+
+1. Take a claim, such as “People who have the word do it better.”
+2. Write what you expect if it is true, and what if it is not.
+3. List everything besides language in which the two groups differ.
+4. Choose a task without talking.
+5. Think of a round that switches the words off, or one that teaches them.
+6. Ask who has found it again.
+7. Write a sentence that says no more than the numbers do.
+
+If you are stuck, ask “Compared with whom?”
+
+## Common Misconceptions
+
+- “Two groups differ, so the language did it.” They may differ in ten other things.
+- “People described the picture differently, so they saw it differently.” Describing is already language.
+- Some think “They have the words, therefore they notice.” They may have made the words because they noticed.
+- “It was in a study, so it holds.” Some well-known results were not found again.
+- You may hear “No difference was found, so there is none.” This task showed none.
 
 ## Questions
 
 ```yaml
-- question: "Russian speakers are faster at discriminating shades of blue that straddle the goluboy/siniy boundary than English speakers, but only for colors in peripheral vision. What does this finding best support?"
+- question: "Fishers with many words for waves judge waves better than city people. Why does this not show that the words did it?"
   type: multiple-choice
   options:
-    - "Linguistic determinism — Russian speakers literally perceive more colors than English speakers"
-    - "Linguistic relativity — Russian's categorical distinction makes certain perceptions more automatic, without making other distinctions impossible"
-    - "That language has no effect on color perception, since English speakers can still see the difference when they concentrate"
-    - "That Russian is a more precise language than English and therefore superior for scientific description"
-  answer: 1
-  explanation: "This experiment is a canonical piece of evidence for the weak Sapir-Whorf hypothesis (linguistic relativity), not the strong version. The key finding is that the effect only appears in peripheral vision — where language shapes automatic perception — not in deliberate focused comparison, where English speakers perform equally well. This shows that language influences the ease and automaticity of certain perceptions without blocking them. Linguistic determinism (option A) would predict English speakers can't see the difference at all, which is not what the data show."
+    - "The fishers also see waves every day."
+    - "Waves in the sea really have no names."
+    - "City people have no words at all."
+    - "Fishers talk too little to count."
+  answer: 0
+  explanation: "The groups differ in their work too. One would have to compare people with the same work and other words."
 
-- question: "A researcher argues: 'Because Guugu Yimithirr uses absolute cardinal directions (north/south/east/west) instead of egocentric terms (left/right), its speakers cannot reason about spatial relationships the way English speakers do.' What is the most significant problem with this claim?"
+- question: "In a study of 2007 Russian speakers were quicker with two blues that have two names. How can you test whether inner speech helps?"
   type: multiple-choice
   options:
-    - "It understates the effect — Guugu Yimithirr speakers actually have superior spatial reasoning in all contexts"
-    - "It conflates the strong and weak versions of the hypothesis — Guugu Yimithirr speakers develop different spatial habits, not an inability to reason spatially"
-    - "It is an accurate statement of the current scientific consensus on linguistic relativity"
-    - "Guugu Yimithirr speakers also use egocentric terms, so the premise is false"
-  answer: 1
-  explanation: "The claim slides from the weak version (different language → different cognitive habits) to the strong version (different language → cognitive inability). Guugu Yimithirr speakers do demonstrate remarkable compass-like spatial orientation that English speakers rarely develop — this is a real difference in habitual cognition. But the claim that they 'cannot' reason about spatial relationships the way English speakers do goes too far. The weak hypothesis says language creates worn grooves of habitual thought, not walls that block certain thoughts entirely."
+    - "let them repeat numbers silently meanwhile"
+    - "ask them which of the two blues they like"
+    - "test them again outdoors on a sunny day"
+    - "show them only shades of red for a while"
+  answer: 0
+  explanation: "If inner speech helps, the edge should go when the inner voice is busy. That is what this study found. A repeat in 2020 reported no such gain."
 
-- question: "The strong Sapir-Whorf hypothesis — the claim that language determines thought — remains an influential and widely accepted theory in contemporary linguistics and cognitive science."
-  type: true-false
-  answer: false
-  explanation: "The strong version (linguistic determinism) is now largely rejected. The empirical evidence against it is substantial: people can think about and understand concepts for which their language has no word; new words can always be coined; children raised without formal language still develop conceptual thought. The weak version (linguistic relativity — that language influences thought by creating habitual patterns without determining it) is far more defensible and continues to generate productive research. The common misconception is treating 'Sapir-Whorf' as a single theory, when it encompasses two very different claims."
-
-- question: "According to the weak Sapir-Whorf hypothesis, losing a language means losing more than just a communication system — it means losing a particular way of habitually attending to the world."
+- question: "If other teams try a famous study again and do not find the effect, the first result has become less sure."
   type: true-false
   answer: true
-  explanation: "This is the broader anthropological implication of linguistic relativity. If languages carve up conceptual space differently — encoding different categories, requiring different grammatical distinctions, encoding different evidential standards — then each language embeds a particular set of habitual perceptual and cognitive routines. Language loss is therefore not merely a loss of vocabulary; it is the erosion of ways of noticing and organizing experience that may have no exact equivalent in surviving languages. This is why linguistic diversity has real intellectual stakes beyond cultural preservation."
+  explanation: "One study can be luck. This happened with a well-known study on how speakers of Mandarin picture time."
 
-- question: "What is the key difference between linguistic determinism and linguistic relativity, and which version has stronger empirical support? Give an example that illustrates the distinction."
+- question: "In a study people describe a film in their own language, and the descriptions differ. Why does this not yet show that they saw it differently?"
   type: short-answer
-  answer: "Linguistic determinism claims language determines thought — you cannot think concepts your language lacks. Linguistic relativity claims language influences thought by making certain perceptions and categories more habitual and automatic, without blocking other thoughts. Linguistic relativity has stronger empirical support. Example: Russian speakers are faster at distinguishing blues that cross the goluboy/siniy boundary (relativity — language shapes automaticity), but English speakers can still make the distinction when focused (not determinism — the thought isn't blocked)."
-  explanation: "The determinism/relativity distinction is the central conceptual move in evaluating Sapir-Whorf. Determinism predicts cognitive impossibility (can't think X without word for X), which is falsified by evidence that humans can reason about things they lack words for. Relativity predicts differential ease and habituation (thinking X is faster/more automatic with a word for it), which is supported by color perception experiments, spatial cognition research, and studies on evidentiality and epistemic caution."
+  answer: "Describing is done with language, so of course it follows the grammar."
+  explanation: "One needs a task without words, such as pointing or choosing a picture."
+
+- question: "You want to know whether names help people to remember eight odd shapes. What do you do with a second group?"
+  type: short-answer
+  answer: "It sees the same eight shapes for the same time, but gets no names. Lots decide who goes into which group."
+  explanation: "Without the second group you cannot know whether looking alone would have been enough."
 ```
 
 ## Explainer
 
-From your work on language and culture, you already know that language is not just a neutral medium for expressing pre-formed thoughts — it is a system that organizes social life, encodes cultural values, and structures social categories. The Sapir-Whorf hypothesis takes that insight a step further and asks: does the structure of the language you speak actually shape *how you perceive and think about reality*? The answer depends entirely on which version of the hypothesis you're asking about.
+A headline says “Your language decides how you see.” How would you check it?
 
-The **strong version** — linguistic determinism — claims that language determines thought: you cannot think concepts your language lacks the words for. This version is now largely rejected. People can understand and reason about things they have no word for; deaf individuals raised without formal sign language still develop conceptual thought; new words can always be coined. The strong version collapses on the evidence that thought does not simply mirror language structure.
+Start with a made-up study. Skiers with nine words for snow tell kinds of snow apart better than city people who speak another language.
 
-The **weak version** — linguistic relativity — is far more interesting and defensible. It claims that language *influences* cognition: the categories and distinctions built into your language make certain ways of perceiving more habitual, faster, or more readily available, without making other perceptions impossible. The classic evidence comes from color perception. Russian has separate basic terms for light blue (*goluboy*) and dark blue (*siniy*) where English uses one term. Experiments show that Russian speakers are faster at discriminating colors that straddle this categorical boundary than English speakers — but only when the colors are in the periphery of vision, where language tends to influence perception automatically rather than deliberately. The linguistic category shapes perception at the margins without blocking it. Similarly, Guugu Yimithirr speakers use absolute cardinal directions (north, south, east, west) rather than egocentric terms (left, right) — and they maintain a compass-like spatial orientation that English speakers rarely develop.
+Ask four questions.
 
-The mechanism the weak version proposes is **habitual thought patterns**: the grammar and vocabulary of your language make you habitually attend to certain distinctions (grammatical gender, tense, number, evidentiality) and habitually ignore others. Languages that grammatically require speakers to mark whether information is witnessed firsthand or heard secondhand (evidentiality markers) may cultivate habits of epistemic caution. Languages with elaborate kinship terminology may facilitate rapid social categorization. These aren't cognitive walls — they are worn grooves in thinking that make certain paths easier to travel.
+First, what else differs? Skiers see snow all winter. So compare skiers with skiers.
 
-The broader anthropological significance is that the weak Sapir-Whorf hypothesis gives linguistic diversity real intellectual stakes. If languages carve up conceptual space differently, then the loss of a language is not just the loss of a communication system — it is the loss of a particular way of habitually attending to the world. This connects directly to your upcoming work on symbolic classification systems: the categories a culture encodes in language are the categories it treats as natural, obvious, and given, and those categories do real cognitive and social work.
+Second, is the task done with words? If they name the snow, we measure naming. So let them sort it in silence.
+
+Third, which way does it run? Perhaps they noticed first and made the words afterward. So teach nine words to half of a group of beginners, chosen by lot. Show the others the same snow without words.
+
+Fourth, will others find it again? Let a second team try.
+
+Now a real case. In a study of 2007, Russian speakers were a little quicker with two blues that have two names in Russian. Then they had to repeat numbers silently, and the edge was gone. With a pattern to keep in mind, it stayed. So it seemed that inner speech, the words you say in your head, helps at that moment. In 2020 another team repeated the test and reported no such gain. Both have to be told, and the question is open.
+
+Another real case is about time. A study of 2001 said that speakers of Mandarin picture time from top to bottom more often. Two teams tried again and did not find it. Later studies with other tasks did find a difference. The matter is open.
+
+Before you test, write your forecast. What do you expect if words matter, and what if they do not? If both answers are the same, the test cannot help you.
+
+A fair report says which task, how many people, how large a difference, and whether it was found again.

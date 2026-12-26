@@ -1,0 +1,789 @@
+{
+ "topic": "managing-anxiety-and-stress",
+ "learner": "self",
+ "understand": {
+  "two": "stress answers to something from outside, such as a test, and mostly fades with it; anxiety can go on when there is nothing there just now",
+  "alarm": "fear is an alarm; it can be right, and it can be a false alarm",
+  "false-alarm": "unpleasant but not dangerous: small steps, chosen by the person, help more than staying away",
+  "real": "somebody hurts or threatens you: the alarm is right; getting away and telling is no avoidance",
+  "where": "it shows in the body, in thoughts and in what one does",
+  "calm": "calming eases the alarm; it does not solve what caused it",
+  "help": "if it stays, or keeps somebody from school, sleep or friends, a doctor or counselor can help; it can be treated"
+ },
+ "can": {
+  "step": {
+   "claim": "transfer",
+   "does": "tells a step toward a harmless fear, staying away from it, and getting away from danger apart"
+  },
+  "where": {
+   "claim": "recognize",
+   "does": "sorts signs of stress"
+  },
+  "ladder": {
+   "claim": "produce",
+   "does": "plans small steps toward a harmless fear and sees where a ladder is wrong"
+  },
+  "heap": {
+   "claim": "transfer",
+   "does": "sorts a heap of worries by who can do something"
+  }
+ },
+ "errors": {
+  "step-as-c": {
+   "looks": "chose “goes a little way toward a harmless fear” where it does not fit",
+   "suggests": "the person does something, but the fear is not met by it, or there is real danger",
+   "next": "ask: is it harmless, and is the person a little nearer to it than before?"
+  },
+  "step-as-a": {
+   "looks": "chose “stays away from something harmless” where it does not fit",
+   "suggests": "leaving looks like avoiding even when it is right",
+   "next": "ask: could this person really be harmed there?"
+  },
+  "step-as-r": {
+   "looks": "chose “gets away from a real danger” where it does not fit",
+   "suggests": "fear feels the same whether or not there is danger",
+   "next": "ask: could somebody be hurt if the person stayed?"
+  },
+  "where-as-b": {
+   "looks": "chose “in the body” where it does not fit",
+   "suggests": "a feeling can seem to sit in the body",
+   "next": "ask: could a doctor see or measure it?"
+  },
+  "where-as-t": {
+   "looks": "chose “in thoughts” where it does not fit",
+   "suggests": "the thought may be about the body or about doing something",
+   "next": "ask: is it happening, or is it only being thought?"
+  },
+  "where-as-d": {
+   "looks": "chose “in what somebody does” where it does not fit",
+   "suggests": "some things that people do have a bodily cause",
+   "next": "ask: is it an act, or does the body do it by itself?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "step-away-or-stay-safe",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "step",
+    "groups": {
+     "c": "goes a little way toward a harmless fear",
+     "a": "stays away from something harmless",
+     "r": "gets away from a real danger"
+    },
+    "items": [
+     {
+      "t": "Omar fears phone calls. He calls the library and asks when it opens.",
+      "g": "c",
+      "e": {
+       "a": "step-as-a",
+       "r": "step-as-r"
+      }
+     },
+     {
+      "t": "Lia fears lifts. She rides one floor with her aunt, then walks.",
+      "g": "c",
+      "e": {
+       "a": "step-as-a",
+       "r": "step-as-r"
+      }
+     },
+     {
+      "t": "Jun is uneasy near calm dogs. He watches one from across the park.",
+      "g": "c",
+      "e": {
+       "a": "step-as-a",
+       "r": "step-as-r"
+      }
+     },
+     {
+      "t": "Before her talk Ada says the first two sentences to a friend.",
+      "g": "c",
+      "e": {
+       "a": "step-as-a",
+       "r": "step-as-r"
+      }
+     },
+     {
+      "t": "Pavel fears the diving course. He sits by the pool and watches the first lesson.",
+      "g": "c",
+      "e": {
+       "a": "step-as-a",
+       "r": "step-as-r"
+      }
+     },
+     {
+      "t": "Mira is nervous about the party. She goes for half an hour.",
+      "g": "c",
+      "e": {
+       "a": "step-as-a",
+       "r": "step-as-r"
+      }
+     },
+     {
+      "t": "Theo is afraid of the new school. He walks the way there in August.",
+      "g": "c",
+      "e": {
+       "a": "step-as-a",
+       "r": "step-as-r"
+      }
+     },
+     {
+      "t": "Ines blushes when she speaks. She asks one short question in class.",
+      "g": "c",
+      "e": {
+       "a": "step-as-a",
+       "r": "step-as-r"
+      }
+     },
+     {
+      "t": "Kofi dreads needles. He asks the nurse to show him each step first.",
+      "g": "c",
+      "e": {
+       "a": "step-as-a",
+       "r": "step-as-r"
+      }
+     },
+     {
+      "t": "Thunder scares Sana. Indoors, she listens to a recording, turned low.",
+      "g": "c",
+      "e": {
+       "a": "step-as-a",
+       "r": "step-as-r"
+      }
+     },
+     {
+      "t": "Eli is scared of being laughed at. He reads his poem to two people.",
+      "g": "c",
+      "e": {
+       "a": "step-as-a",
+       "r": "step-as-r"
+      }
+     },
+     {
+      "t": "Omar lets the phone ring and never finds out who it was.",
+      "g": "a",
+      "e": {
+       "c": "step-as-c",
+       "r": "step-as-r"
+      }
+     },
+     {
+      "t": "Lia fears the lift, so she climbs nine floors each day.",
+      "g": "a",
+      "e": {
+       "c": "step-as-c",
+       "r": "step-as-r"
+      }
+     },
+     {
+      "t": "Ada has a stomachache whenever a talk is due, and stays home.",
+      "g": "a",
+      "e": {
+       "c": "step-as-c",
+       "r": "step-as-r"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Theo hides the letter from the new school in a drawer.",
+      "g": "a",
+      "e": {
+       "c": "step-as-c",
+       "r": "step-as-r"
+      }
+     },
+     {
+      "t": "Ines looks at her shoes, so that she is not called on.",
+      "g": "a",
+      "e": {
+       "c": "step-as-c",
+       "r": "step-as-r"
+      }
+     },
+     {
+      "t": "Mira says that she is ill, although she would like to go.",
+      "g": "a",
+      "e": {
+       "c": "step-as-c",
+       "r": "step-as-r"
+      }
+     },
+     {
+      "t": "Eli tears up his poem before anybody can see it.",
+      "g": "a",
+      "e": {
+       "c": "step-as-c",
+       "r": "step-as-r"
+      }
+     },
+     {
+      "t": "Jun crosses the street for every dog on a leash.",
+      "g": "a",
+      "e": {
+       "c": "step-as-c",
+       "r": "step-as-r"
+      }
+     },
+     {
+      "t": "Kofi puts off the vaccination for the third time.",
+      "g": "a",
+      "e": {
+       "c": "step-as-c",
+       "r": "step-as-r"
+      }
+     },
+     {
+      "t": "Pavel fears his test result. He opens the mail weeks later.",
+      "g": "a",
+      "e": {
+       "c": "step-as-c",
+       "r": "step-as-r"
+      }
+     },
+     {
+      "t": "Sana will not sleep at her cousin’s, because it might rain.",
+      "g": "a",
+      "e": {
+       "c": "step-as-c",
+       "r": "step-as-r"
+      }
+     },
+     {
+      "t": "A man in a car calls Lia over. She runs into the shop and tells.",
+      "g": "r",
+      "e": {
+       "c": "step-as-c",
+       "a": "step-as-a"
+      }
+     },
+     {
+      "t": "Jun’s cousin hits him. He stays with his aunt and tells her why.",
+      "g": "r",
+      "e": {
+       "c": "step-as-c",
+       "a": "step-as-a"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Omar smells smoke in the hall and leaves the house at once.",
+      "g": "r",
+      "e": {
+       "c": "step-as-c",
+       "a": "step-as-a"
+      }
+     },
+     {
+      "t": "A stranger online wants Mira’s address. She shows it to her mother.",
+      "g": "r",
+      "e": {
+       "c": "step-as-c",
+       "a": "step-as-a"
+      }
+     },
+     {
+      "t": "Eli will not ride with a driver who has been drinking.",
+      "g": "r",
+      "e": {
+       "c": "step-as-c",
+       "a": "step-as-a"
+      }
+     },
+     {
+      "t": "Three older boys wait for Theo. He goes back in and gets a teacher.",
+      "g": "r",
+      "e": {
+       "c": "step-as-c",
+       "a": "step-as-a"
+      }
+     },
+     {
+      "t": "Ines will not be alone with the coach who touches her, and tells the counselor.",
+      "g": "r",
+      "e": {
+       "c": "step-as-c",
+       "a": "step-as-a"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Ada leaves the beach when she hears thunder.",
+      "g": "r",
+      "e": {
+       "c": "step-as-c",
+       "a": "step-as-a"
+      }
+     },
+     {
+      "t": "Kofi’s friends climb onto the train roof. He goes and fetches help.",
+      "g": "r",
+      "e": {
+       "c": "step-as-c",
+       "a": "step-as-a"
+      }
+     },
+     {
+      "t": "Sana’s boyfriend threatens her. She goes to her neighbor, who calls 911.",
+      "g": "r",
+      "e": {
+       "c": "step-as-c",
+       "a": "step-as-a"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Pavel stays off the ice that cracks, and warns the others.",
+      "g": "r",
+      "e": {
+       "c": "step-as-c",
+       "a": "step-as-a"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "body-thought-or-act",
+   "can": "where",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "where",
+    "groups": {
+     "b": "in the body",
+     "t": "in thoughts",
+     "d": "in what somebody does"
+    },
+    "items": [
+     {
+      "t": "“My hands are damp.”",
+      "g": "b",
+      "e": {
+       "t": "where-as-t",
+       "d": "where-as-d"
+      }
+     },
+     {
+      "t": "His heart beats fast on the stairs, though he walks slowly.",
+      "g": "b",
+      "e": {
+       "t": "where-as-t",
+       "d": "where-as-d"
+      }
+     },
+     {
+      "t": "The shoulders are hard as wood in the evening.",
+      "g": "b",
+      "e": {
+       "t": "where-as-t",
+       "d": "where-as-d"
+      }
+     },
+     {
+      "t": "Her mouth is dry before the first sentence.",
+      "g": "b",
+      "e": {
+       "t": "where-as-t",
+       "d": "where-as-d"
+      }
+     },
+     {
+      "t": "He has a headache every Sunday night.",
+      "g": "b",
+      "e": {
+       "t": "where-as-t",
+       "d": "where-as-d"
+      }
+     },
+     {
+      "t": "Her knees tremble at the board.",
+      "g": "b",
+      "e": {
+       "t": "where-as-t",
+       "d": "where-as-d"
+      }
+     },
+     {
+      "t": "His stomach cramps before the bus comes.",
+      "g": "b",
+      "e": {
+       "t": "where-as-t",
+       "d": "where-as-d"
+      }
+     },
+     {
+      "t": "She feels hot and then cold.",
+      "g": "b",
+      "e": {
+       "t": "where-as-t",
+       "d": "where-as-d"
+      }
+     },
+     {
+      "t": "“I am breathing faster than usual.”",
+      "g": "b",
+      "e": {
+       "t": "where-as-t",
+       "d": "where-as-d"
+      }
+     },
+     {
+      "t": "Red spots come up on her neck.",
+      "g": "b",
+      "e": {
+       "t": "where-as-t",
+       "d": "where-as-d"
+      }
+     },
+     {
+      "t": "His jaw hurts from clenching at night.",
+      "g": "b",
+      "e": {
+       "t": "where-as-t",
+       "d": "where-as-d"
+      }
+     },
+     {
+      "t": "“What if I forget everything?”",
+      "g": "t",
+      "e": {
+       "b": "where-as-b",
+       "d": "where-as-d"
+      }
+     },
+     {
+      "t": "“They are all looking at my hands.”",
+      "g": "t",
+      "e": {
+       "b": "where-as-b",
+       "d": "where-as-d"
+      }
+     },
+     {
+      "t": "The same picture of falling comes back again and again.",
+      "g": "t",
+      "e": {
+       "b": "where-as-b",
+       "d": "where-as-d"
+      }
+     },
+     {
+      "t": "“I will faint and never come back here.”",
+      "g": "t",
+      "e": {
+       "b": "where-as-b",
+       "d": "where-as-d"
+      }
+     },
+     {
+      "t": "In his mind he goes through the quarrel for the tenth time.",
+      "g": "t",
+      "e": {
+       "b": "where-as-b",
+       "d": "where-as-d"
+      }
+     },
+     {
+      "t": "She keeps wondering whether the message sounded rude.",
+      "g": "t",
+      "e": {
+       "b": "where-as-b",
+       "d": "where-as-d"
+      }
+     },
+     {
+      "t": "“It will go wrong, it always does.”",
+      "g": "t",
+      "e": {
+       "b": "where-as-b",
+       "d": "where-as-d"
+      }
+     },
+     {
+      "t": "He counts in his head what could happen on the trip.",
+      "g": "t",
+      "e": {
+       "b": "where-as-b",
+       "d": "where-as-d"
+      }
+     },
+     {
+      "t": "She cannot follow the lesson, because the test comes to her mind.",
+      "g": "t",
+      "e": {
+       "b": "where-as-b",
+       "d": "where-as-d"
+      }
+     },
+     {
+      "t": "“My heart is beating so fast, something must be wrong.”",
+      "g": "t",
+      "e": {
+       "b": "where-as-b",
+       "d": "where-as-d"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "He thinks at night of running away from the stage.",
+      "g": "t",
+      "e": {
+       "b": "where-as-b",
+       "d": "where-as-d"
+      }
+     },
+     {
+      "t": "“I checked the door five times.”",
+      "g": "d",
+      "e": {
+       "b": "where-as-b",
+       "t": "where-as-t"
+      }
+     },
+     {
+      "t": "“I have turned down every invitation this month.”",
+      "g": "d",
+      "e": {
+       "b": "where-as-b",
+       "t": "where-as-t"
+      }
+     },
+     {
+      "t": "She snaps at her brother over a spoon.",
+      "g": "d",
+      "e": {
+       "b": "where-as-b",
+       "t": "where-as-t"
+      }
+     },
+     {
+      "t": "He leaves the room before the results are read out.",
+      "g": "d",
+      "e": {
+       "b": "where-as-b",
+       "t": "where-as-t"
+      }
+     },
+     {
+      "t": "She stays up to redo a finished drawing.",
+      "g": "d",
+      "e": {
+       "b": "where-as-b",
+       "t": "where-as-t"
+      }
+     },
+     {
+      "t": "He no longer goes to band practice.",
+      "g": "d",
+      "e": {
+       "b": "where-as-b",
+       "t": "where-as-t"
+      }
+     },
+     {
+      "t": "She asks four people if she locked the bike.",
+      "g": "d",
+      "e": {
+       "b": "where-as-b",
+       "t": "where-as-t"
+      }
+     },
+     {
+      "t": "He scrolls on his phone until two in the morning.",
+      "g": "d",
+      "e": {
+       "b": "where-as-b",
+       "t": "where-as-t"
+      }
+     },
+     {
+      "t": "She eats lunch alone behind the gym now.",
+      "g": "d",
+      "e": {
+       "b": "where-as-b",
+       "t": "where-as-t"
+      }
+     },
+     {
+      "t": "He walks up and down in front of the office.",
+      "g": "d",
+      "e": {
+       "b": "where-as-b",
+       "t": "where-as-t"
+      }
+     },
+     {
+      "t": "She hands in nothing rather than something with mistakes.",
+      "g": "d",
+      "e": {
+       "b": "where-as-b",
+       "t": "where-as-t"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-ladder-of-small-steps",
+   "can": "ladder",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "Omar is afraid of phoning people he does not know.",
+      "l": "listen to a recorded message; call his aunt; call a shop with a note in his hand; call the club"
+     },
+     {
+      "w": "Ada is afraid of speaking in front of the class.",
+      "l": "say it to the wall; to one friend; to three; from her seat; at the front"
+     },
+     {
+      "w": "Lia is afraid of lifts.",
+      "l": "stand in front of one; step in and out with her aunt; ride one floor; ride three"
+     },
+     {
+      "w": "Jun is afraid of going home, because his cousin hits him there.",
+      "l": "no ladder: the danger is real; Jun tells a grown-up now, and a grown-up has to stop it"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented person: {w}",
+   "ask": "first question: is it unpleasant, or dangerous? if it is dangerous, stop here and write who has to be told | if not: write the goal at the top of a ladder | put four or five steps under it, the lowest so small that it is almost boring | compare: {l} | who decides when the next step comes? write it beside the ladder | what does the person do if a step was too big? write one smaller one in between",
+   "watch": [
+    {
+     "see": "your lowest step is one that could be done today",
+     "means": "that is how a ladder gets used",
+     "next": "write when, where and with whom"
+    },
+    {
+     "see": "you wrote that somebody pushes the person up",
+     "means": "steps that others force can make a fear worse",
+     "next": "write: “Omar decides when”"
+    },
+    {
+     "see": "you built a ladder for Jun",
+     "means": "getting used to blows is no goal; his fear is right",
+     "next": "cross it out and write whom he can tell"
+    },
+    {
+     "see": "you are afraid of a person who hurts, threatens or touches you",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust right away | outside the US: your country's emergency number"
+    },
+    {
+     "see": "fear keeps you from school, friends or sleep, or has lasted for weeks",
+     "means": "this is more than nerves, and it can be treated",
+     "next": "tell a grown-up you trust and ask a doctor or a school counselor; they plan such steps with you, so that you need not do it alone"
+    }
+   ],
+   "safety": "on paper; you need not test a fear of your own | never dangerous things: heights, water, roads, strangers"
+  },
+  {
+   "id": "take-the-heap-apart",
+   "can": "heap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "Mira: a test on Friday; her best friend is not writing; the hamster is ill; the kitchen light is broken",
+      "p": "hers: a plan for Friday, one message to her friend; a grown-up’s: the vet, the lamp; wait: whether her friend writes back"
+     },
+     {
+      "w": "Theo: two essays due; soccer three times a week; he sleeps at midnight; the bus is always late",
+      "p": "his: begin the first essay today for ten minutes; ask the coach for one free evening; a grown-up’s: talk with him about sleep and the bus"
+     },
+     {
+      "w": "Sana: her parents shout at night; she cannot do her math; she has to look after her little brother",
+      "p": "not hers to solve: the shouting; she tells a counselor or a relative now; the school can help with math; if she is afraid at night: Childhelp 1-800-422-4453, call day or night, or text GO to that number; danger: 911"
+     },
+     {
+      "w": "Kofi: exams in three weeks; a cold; he promised to paint the stage set; his room is a mess",
+      "p": "his: rest first, one page a day; tell the theater group that he can paint only the door; the room can wait"
+     }
+    ]
+   },
+   "materials": "paper, cut or torn into slips, and a pencil",
+   "setup": "an invented heap of worries: {w}",
+   "ask": "write each worry on its own slip | make three piles: this person can do something; a grown-up has to do it; nobody can do it, only wait | one way: {p} | from the first pile choose one slip and write a step of ten minutes | from the second pile: write the sentence with which the person tells a grown-up | last: which slip was never this person’s job?",
+   "watch": [
+    {
+     "see": "your first pile is small",
+     "means": "that is often so, and it makes the heap lighter",
+     "next": "do the ten-minute step on paper: what exactly happens in minute one?"
+    },
+    {
+     "see": "you put a quarrel between grown-ups into the first pile",
+     "means": "a young person cannot fix that and need not",
+     "next": "move it to the second pile and write whom to tell"
+    },
+    {
+     "see": "all slips lie in the third pile",
+     "means": "when things are too much, it can look like that",
+     "next": "give the slips to somebody you trust and ask them to sort with you"
+    },
+    {
+     "see": "there is a slip in your own heap about somebody who hurts or frightens you",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust right away | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "invented heaps; you need not write your own"
+  }
+ ],
+ "left_out": {
+  "the stress response in the body, two kinds of coping": "stress-and-coping has them",
+  "breathing and muscles": "speech-anxiety-physical-techniques and mindfulness-and-relaxation have them",
+  "which strategy where": "emotional-regulation-strategies has it"
+ },
+ "sources": [
+  "https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet",
+  "https://www.nemours.org/kidshealth/teens/articles/anxiety.html",
+  "https://www.nemours.org/kidshealth/teens/articles/stress.html",
+  "https://988lifeline.org/faq/"
+ ],
+ "lines": {
+  "step": "an invented person is afraid. what does this step do?",
+  "step.c": "nothing dangerous is there, and the person meets a piece of it, small enough to stand",
+  "step.a": "it brings relief at once; the fear stays as it was or grows; there is no blame in it, and a smaller step may be possible",
+  "step.r": "The alarm is right here, and nobody has to get used to it. Get away and tell a grown-up now. In danger now, call 911 from a safe place.",
+  "step.w1": "it brings relief at once; the fear stays as it was or grows; there is no blame in it, and a smaller step may be possible | the ache can be real; a grown-up and a doctor should know about it",
+  "where": "stress and anxiety can show in different places. where does this sign show?",
+  "where.b": "one can feel or measure it in the body",
+  "where.t": "it goes on in the head: a sentence, a picture or a question",
+  "where.d": "somebody watching could see it as something that is done or left out",
+  "where.w1": "it goes on in the head: a sentence, a picture or a question | the heart is the body’s part; the sentence about it is a thought",
+  "step.w2": "The alarm is right here. Whoever hurts, threatens or touches has to stop, and it is not the fault of the one who is afraid. Tell a grown-up now, or call Childhelp, 1-800-422-4453, day or night, or text GO to that number. In danger now, call 911."
+ }
+}

@@ -1,0 +1,910 @@
+{
+ "topic": "authority-and-legitimacy",
+ "learner": "self",
+ "understand": {
+  "three": "Max Weber (1864 to 1920) named three grounds on which people take orders as rightful: custom (traditional), trust in an extraordinary person (charismatic), belief in rules and offices (legal-rational)",
+  "doubt": "a doubt hits a ground at its own point: was it always so? is this person still the one? was it done by the rules?",
+  "mix": "real rule mixes the three; a mix can shift: when a founder dies, trust in the person has to turn into custom or rules",
+  "legal": "legal and accepted are two things: something can be legal and not accepted, or accepted and not legal",
+  "open": "whether people accept a rule can be asked and counted; whether they ought to accept it is another question"
+ },
+ "can": {
+  "ground": {
+   "claim": "recognize",
+   "does": "finds the ground that a claim or a doubt is about"
+  },
+  "two": {
+   "claim": "transfer",
+   "does": "keeps legal and accepted apart"
+  },
+  "after": {
+   "claim": "produce",
+   "does": "shows how the ground changes when a founder is gone"
+  },
+  "council": {
+   "claim": "explain",
+   "does": "explains how a new rule wins or loses acceptance"
+  }
+ },
+ "errors": {
+  "custom-for-person": {
+   "looks": "takes custom for the pull of a person",
+   "suggests": "here the length of time counts, not the gift of one",
+   "next": "ask: would it hold with another person of the same line?"
+  },
+  "custom-for-rule": {
+   "looks": "takes custom for a written rule",
+   "suggests": "nobody passed it, it has always been so",
+   "next": "ask: could one look it up?"
+  },
+  "person-for-office": {
+   "looks": "takes trust in a person for respect for an office",
+   "suggests": "the office would stay with somebody else in it",
+   "next": "exchange the person in your mind"
+  },
+  "office-for-person": {
+   "looks": "takes the office for the person",
+   "suggests": "here all hangs on this one person",
+   "next": "ask: what happens on the day the person leaves?"
+  },
+  "legal-so-accepted": {
+   "looks": "takes what is by the rules for what is accepted",
+   "suggests": "a rule can be correct and still find no belief",
+   "next": "ask: what do the people do and say?"
+  },
+  "accepted-so-legal": {
+   "looks": "takes what is accepted for what is by the rules",
+   "suggests": "people may follow what no law allows",
+   "next": "ask: does a rule permit it?"
+  },
+  "not-legal-so-not-accepted": {
+   "looks": "overlooks that people accept it",
+   "suggests": "the text shows it in what they do",
+   "next": "look for signs of consent"
+  },
+  "overlooks-the-rule": {
+   "looks": "overlooks that the rules were kept or broken",
+   "suggests": "the text says how it came about",
+   "next": "look for the vote, the paper, the court"
+  },
+  "halves-swapped": {
+   "looks": "swaps “legal, not accepted” and “accepted, not legal”",
+   "suggests": "the two names are mirror images",
+   "next": "say each half aloud: what do the rules say, and what do the people do?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-ground",
+   "can": "ground",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gr",
+    "groups": {
+     "c": "custom",
+     "p": "an extraordinary person",
+     "r": "rules and offices"
+    },
+    "items": [
+     {
+      "t": "“My family has led this valley for eleven generations.”",
+      "g": "c",
+      "w": "r1",
+      "e": {
+       "p": "custom-for-person",
+       "r": "custom-for-rule"
+      }
+     },
+     {
+      "t": "“Our grandparents already brought their quarrels to the oldest woman of the house.”",
+      "g": "c",
+      "w": "r2",
+      "e": {
+       "p": "custom-for-person",
+       "r": "custom-for-rule"
+      }
+     },
+     {
+      "t": "“But the crown never went to a second son before!”",
+      "g": "c",
+      "w": "r3",
+      "e": {
+       "p": "custom-for-person",
+       "r": "custom-for-rule"
+      }
+     },
+     {
+      "t": "“We bow because one bows here.”",
+      "g": "c",
+      "w": "r4",
+      "e": {
+       "p": "custom-for-person",
+       "r": "custom-for-rule"
+      }
+     },
+     {
+      "t": "“The elders sit on the north side. So it was, so it is.”",
+      "g": "c",
+      "w": "r5",
+      "e": {
+       "p": "custom-for-person",
+       "r": "custom-for-rule"
+      }
+     },
+     {
+      "t": "“The new chief has cut the ancient feast. Who is he to do so?”",
+      "g": "c",
+      "w": "r6",
+      "e": {
+       "p": "custom-for-person",
+       "r": "custom-for-rule"
+      }
+     },
+     {
+      "t": "“On this ship the cook rings the bell first; it was like that under my great-grandfather.”",
+      "g": "c",
+      "w": "r7",
+      "e": {
+       "p": "custom-for-person",
+       "r": "custom-for-rule"
+      }
+     },
+     {
+      "t": "“They found old songs that name another house as the first. Now people whisper.”",
+      "g": "c",
+      "w": "r8",
+      "e": {
+       "p": "custom-for-person",
+       "r": "custom-for-rule"
+      }
+     },
+     {
+      "t": "“Nobody can say when the village began to ask the miller. One has always asked.”",
+      "g": "c",
+      "w": "r9",
+      "e": {
+       "p": "custom-for-person",
+       "r": "custom-for-rule"
+      }
+     },
+     {
+      "t": "“The prince had himself crowned in a new city, not under the old oak.”",
+      "g": "c",
+      "w": "r10",
+      "e": {
+       "p": "custom-for-person",
+       "r": "custom-for-rule"
+      }
+     },
+     {
+      "t": "“She walked through the fire line and brought them all out. Since then they follow her.”",
+      "g": "p",
+      "w": "r11",
+      "e": {
+       "c": "person-for-office",
+       "r": "person-for-office"
+      }
+     },
+     {
+      "t": "“When he speaks, people leave their boats and go with him.”",
+      "g": "p",
+      "w": "r12",
+      "e": {
+       "c": "person-for-office",
+       "r": "person-for-office"
+      }
+     },
+     {
+      "t": "“He promised rain and it stayed dry for three years. The crowd got smaller.”",
+      "g": "p",
+      "w": "r13",
+      "e": {
+       "c": "person-for-office",
+       "r": "person-for-office"
+      }
+     },
+     {
+      "t": "“No one elected her. They say that a star stood over her house.”",
+      "g": "p",
+      "w": "r14",
+      "e": {
+       "c": "person-for-office",
+       "r": "person-for-office"
+      }
+     },
+     {
+      "t": "“Without him the movement does not know what to do.”",
+      "g": "p",
+      "w": "r15",
+      "e": {
+       "c": "person-for-office",
+       "r": "person-for-office"
+      }
+     },
+     {
+      "t": "“I would go through the desert for her. For her deputy, not a step.”",
+      "g": "p",
+      "w": "r16",
+      "e": {
+       "c": "person-for-office",
+       "r": "person-for-office"
+      }
+     },
+     {
+      "t": "“Since she was seen running away, the spell is broken.”",
+      "g": "p",
+      "w": "r17",
+      "e": {
+       "c": "person-for-office",
+       "r": "person-for-office"
+      }
+     },
+     {
+      "t": "“He wears no badge and holds no post. They kneel anyway.”",
+      "g": "p",
+      "w": "r18",
+      "e": {
+       "c": "person-for-office",
+       "r": "person-for-office"
+      }
+     },
+     {
+      "t": "“The prophet is dead. Who has the gift now?”",
+      "g": "p",
+      "w": "r19",
+      "e": {
+       "c": "person-for-office",
+       "r": "person-for-office"
+      }
+     },
+     {
+      "t": "“She had never been wrong before. This time she was, and they went home.”",
+      "g": "p",
+      "w": "r20",
+      "e": {
+       "c": "person-for-office",
+       "r": "person-for-office"
+      }
+     },
+     {
+      "t": "“I don't know the inspector. But the badge is real, so I open the door.”",
+      "g": "r",
+      "w": "r21",
+      "e": {
+       "c": "custom-for-rule",
+       "p": "office-for-person"
+      }
+     },
+     {
+      "t": "“She lost the count and handed over the keys the same day.”",
+      "g": "r",
+      "w": "r22",
+      "e": {
+       "c": "custom-for-rule",
+       "p": "office-for-person"
+      }
+     },
+     {
+      "t": "“Article 12 says that you may not sign this alone.”",
+      "g": "r",
+      "w": "r23",
+      "e": {
+       "c": "custom-for-rule",
+       "p": "office-for-person"
+      }
+     },
+     {
+      "t": "“The votes of two districts were never counted. So he is not our mayor.”",
+      "g": "r",
+      "w": "r24",
+      "e": {
+       "c": "custom-for-rule",
+       "p": "office-for-person"
+      }
+     },
+     {
+      "t": "“My boss is no hero. But she is the head of this department until June.”",
+      "g": "r",
+      "w": "r25",
+      "e": {
+       "c": "custom-for-rule",
+       "p": "office-for-person"
+      }
+     },
+     {
+      "t": "“The officer was off duty. Then he has no more right to give orders than I have.”",
+      "g": "r",
+      "w": "r26",
+      "e": {
+       "c": "custom-for-rule",
+       "p": "office-for-person"
+      }
+     },
+     {
+      "t": "“The judge should have withdrawn: it was a case of the judge's own cousin.”",
+      "g": "r",
+      "w": "r27",
+      "e": {
+       "c": "custom-for-rule",
+       "p": "office-for-person"
+      }
+     },
+     {
+      "t": "“You may dislike the fine. There is a form for that, and a date.”",
+      "g": "r",
+      "w": "r28",
+      "e": {
+       "c": "custom-for-rule",
+       "p": "office-for-person"
+      }
+     },
+     {
+      "t": "“The new director has the same rights as the old one, from the first morning.”",
+      "g": "r",
+      "w": "r29",
+      "e": {
+       "c": "custom-for-rule",
+       "p": "office-for-person"
+      }
+     },
+     {
+      "t": "“They changed the quorum the night before the vote. That won't do.”",
+      "g": "r",
+      "w": "r30",
+      "e": {
+       "c": "custom-for-rule",
+       "p": "office-for-person"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "by-the-book-or-by-heart",
+   "can": "two",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "two",
+    "groups": {
+     "l": "by the rules, but not accepted",
+     "a": "accepted, but not by the rules",
+     "b": "both",
+     "n": "neither"
+    },
+    "items": [
+     {
+      "t": "The fee was passed with all signatures. Nine of ten households do not pay it.",
+      "g": "l",
+      "w": "r1",
+      "e": {
+       "a": "halves-swapped",
+       "b": "legal-so-accepted",
+       "n": "overlooks-the-rule"
+      }
+     },
+     {
+      "t": "The governor was sent by the capital with papers in order. In the market people turn their backs.",
+      "g": "l",
+      "w": "r2",
+      "e": {
+       "a": "halves-swapped",
+       "b": "legal-so-accepted",
+       "n": "overlooks-the-rule"
+      }
+     },
+     {
+      "t": "The court has decided in due form. The village goes on as before and laughs.",
+      "g": "l",
+      "w": "r3",
+      "e": {
+       "a": "halves-swapped",
+       "b": "legal-so-accepted",
+       "n": "overlooks-the-rule"
+      }
+     },
+     {
+      "t": "The old council's term runs until May. Since the scandal nobody comes to its meetings.",
+      "g": "l",
+      "w": "r4",
+      "e": {
+       "a": "halves-swapped",
+       "b": "legal-so-accepted",
+       "n": "overlooks-the-rule"
+      }
+     },
+     {
+      "t": "The curfew is in the law book. Even the watchmen find it wrong and look away.",
+      "g": "l",
+      "w": "r5",
+      "e": {
+       "a": "halves-swapped",
+       "b": "legal-so-accepted",
+       "n": "overlooks-the-rule"
+      }
+     },
+     {
+      "t": "The successor was named as the statutes demand. The members leave the club in rows.",
+      "g": "l",
+      "w": "r6",
+      "e": {
+       "a": "halves-swapped",
+       "b": "legal-so-accepted",
+       "n": "overlooks-the-rule"
+      }
+     },
+     {
+      "t": "By law the well belongs to a company now. At night people take the lock off and feel in the right.",
+      "g": "l",
+      "w": "r7",
+      "e": {
+       "a": "halves-swapped",
+       "b": "legal-so-accepted",
+       "n": "overlooks-the-rule"
+      }
+     },
+     {
+      "t": "The board was elected by six of two thousand members, as the statutes allow. Everybody else says: “Not ours.”",
+      "g": "l",
+      "w": "r8",
+      "e": {
+       "a": "halves-swapped",
+       "b": "legal-so-accepted",
+       "n": "overlooks-the-rule"
+      }
+     },
+     {
+      "t": "No statute knows the old fisherman's court on the pier. Whoever loses there pays without a word.",
+      "g": "a",
+      "w": "r9",
+      "e": {
+       "l": "halves-swapped",
+       "b": "accepted-so-legal",
+       "n": "not-legal-so-not-accepted"
+      }
+     },
+     {
+      "t": "The assembly was forbidden. All the streets elected speakers anyway and keep to what they say.",
+      "g": "a",
+      "w": "r10",
+      "e": {
+       "l": "halves-swapped",
+       "b": "accepted-so-legal",
+       "n": "not-legal-so-not-accepted"
+      }
+     },
+     {
+      "t": "Nobody ever appointed Mrs. Ito. If she says “enough,” the quarrel in the yard is over.",
+      "g": "a",
+      "w": "r11",
+      "e": {
+       "l": "halves-swapped",
+       "b": "accepted-so-legal",
+       "n": "not-legal-so-not-accepted"
+      }
+     },
+     {
+      "t": "The strike leaders have no right to give out passes. At each corner the passes are honored.",
+      "g": "a",
+      "w": "r12",
+      "e": {
+       "l": "halves-swapped",
+       "b": "accepted-so-legal",
+       "n": "not-legal-so-not-accepted"
+      }
+     },
+     {
+      "t": "The founder stayed two years longer than the statutes permit. The members begged for it.",
+      "g": "a",
+      "w": "r13",
+      "e": {
+       "l": "halves-swapped",
+       "b": "accepted-so-legal",
+       "n": "not-legal-so-not-accepted"
+      }
+     },
+     {
+      "t": "The bridge toll was never decided by anybody. “It is for the poor,” they say, and gladly drop a coin.",
+      "g": "a",
+      "w": "r14",
+      "e": {
+       "l": "halves-swapped",
+       "b": "accepted-so-legal",
+       "n": "not-legal-so-not-accepted"
+      }
+     },
+     {
+      "t": "The priest marries couples without the state's paper. For the village they are married.",
+      "g": "a",
+      "w": "r15",
+      "e": {
+       "l": "halves-swapped",
+       "b": "accepted-so-legal",
+       "n": "not-legal-so-not-accepted"
+      }
+     },
+     {
+      "t": "The map gives the pasture to the crown. For ages the herders have shared it by their own list, and all keep to it.",
+      "g": "a",
+      "w": "r16",
+      "e": {
+       "l": "halves-swapped",
+       "b": "accepted-so-legal",
+       "n": "not-legal-so-not-accepted"
+      }
+     },
+     {
+      "t": "The mayor won the count, and those who voted against her come to her office with their worries.",
+      "g": "b",
+      "w": "r17",
+      "e": {
+       "l": "not-legal-so-not-accepted",
+       "a": "overlooks-the-rule",
+       "n": "overlooks-the-rule"
+      }
+     },
+     {
+      "t": "The new water rule was debated for a month and passed. Hardly anybody waters at noon now.",
+      "g": "b",
+      "w": "r18",
+      "e": {
+       "l": "not-legal-so-not-accepted",
+       "a": "overlooks-the-rule",
+       "n": "overlooks-the-rule"
+      }
+     },
+     {
+      "t": "The judge ruled against the richest man in town. He grumbled and paid.",
+      "g": "b",
+      "w": "r19",
+      "e": {
+       "l": "not-legal-so-not-accepted",
+       "a": "overlooks-the-rule",
+       "n": "overlooks-the-rule"
+      }
+     },
+     {
+      "t": "The queen has no power left but the one the constitution gives her. On her day the squares are full.",
+      "g": "b",
+      "w": "r20",
+      "e": {
+       "l": "not-legal-so-not-accepted",
+       "a": "overlooks-the-rule",
+       "n": "overlooks-the-rule"
+      }
+     },
+     {
+      "t": "The tax is high. The accounts hang at the town hall, and nearly all pay on time.",
+      "g": "b",
+      "w": "r21",
+      "e": {
+       "l": "not-legal-so-not-accepted",
+       "a": "overlooks-the-rule",
+       "n": "overlooks-the-rule"
+      }
+     },
+     {
+      "t": "The coach was chosen by the vote that the statutes ask for. Even the old team takes the new plan on.",
+      "g": "b",
+      "w": "r22",
+      "e": {
+       "l": "not-legal-so-not-accepted",
+       "a": "overlooks-the-rule",
+       "n": "overlooks-the-rule"
+      }
+     },
+     {
+      "t": "The guards read out the order of the court. The crowd makes room and lets them do it.",
+      "g": "b",
+      "w": "r23",
+      "e": {
+       "l": "not-legal-so-not-accepted",
+       "a": "overlooks-the-rule",
+       "n": "overlooks-the-rule"
+      }
+     },
+     {
+      "t": "After the recount, asked for by the loser, the loser shook hands. “It was fair.”",
+      "g": "b",
+      "w": "r24",
+      "e": {
+       "l": "not-legal-so-not-accepted",
+       "a": "overlooks-the-rule",
+       "n": "overlooks-the-rule"
+      }
+     },
+     {
+      "t": "A band took the customs house at night. People pay as long as the guns are there and spit behind them.",
+      "g": "n",
+      "w": "r25",
+      "e": {
+       "l": "overlooks-the-rule",
+       "a": "accepted-so-legal",
+       "b": "legal-so-accepted"
+      }
+     },
+     {
+      "t": "Someone calls himself the heir with a forged paper. Nobody comes to his feast.",
+      "g": "n",
+      "w": "r26",
+      "e": {
+       "l": "overlooks-the-rule",
+       "a": "accepted-so-legal",
+       "b": "legal-so-accepted"
+      }
+     },
+     {
+      "t": "The colonel put himself into the chair, against the constitution. The city hangs out black cloths.",
+      "g": "n",
+      "w": "r27",
+      "e": {
+       "l": "overlooks-the-rule",
+       "a": "accepted-so-legal",
+       "b": "legal-so-accepted"
+      }
+     },
+     {
+      "t": "A guard takes money for a door that is open to all. The people hiss.",
+      "g": "n",
+      "w": "r28",
+      "e": {
+       "l": "overlooks-the-rule",
+       "a": "accepted-so-legal",
+       "b": "legal-so-accepted"
+      }
+     },
+     {
+      "t": "He voted twice, was found out, and still sits there. His own friends ask him to leave.",
+      "g": "n",
+      "w": "r29",
+      "e": {
+       "l": "overlooks-the-rule",
+       "a": "accepted-so-legal",
+       "b": "legal-so-accepted"
+      }
+     },
+     {
+      "t": "The treasurer decided on the raise for the treasurer alone. “Give it back!” shouts the hall.",
+      "g": "n",
+      "w": "r30",
+      "e": {
+       "l": "overlooks-the-rule",
+       "a": "accepted-so-legal",
+       "b": "legal-so-accepted"
+      }
+     },
+     {
+      "t": "The neighbor put up a gate across the public path. The court said no, and all climb over it.",
+      "g": "n",
+      "w": "r31",
+      "e": {
+       "l": "overlooks-the-rule",
+       "a": "accepted-so-legal",
+       "b": "legal-so-accepted"
+      }
+     },
+     {
+      "t": "They changed the count in the night. In the morning the whole town stood in front of the hall.",
+      "g": "n",
+      "w": "r32",
+      "e": {
+       "l": "overlooks-the-rule",
+       "a": "accepted-so-legal",
+       "b": "legal-so-accepted"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "when-the-founder-is-gone",
+   "can": "after",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "a group that rescued people at sea",
+      "kin": "daughter",
+      "test": "a storm in which two leaders give two orders"
+     },
+     {
+      "g": "a wandering theater",
+      "kin": "brother",
+      "test": "a play fails, and half want to leave"
+     },
+     {
+      "g": "a village that was founded in the desert",
+      "kin": "grandson",
+      "test": "the well runs low"
+     },
+     {
+      "g": "a movement for clean rivers",
+      "kin": "closest friend",
+      "test": "a rich donor wants a seat"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "made up: {g} followed one extraordinary person; now this person is gone",
+   "ask": "write why people followed: which deeds, which words? | three ways are proposed: the founder’s {kin} takes over; the one with the same gift is sought; statutes with elections are written | tell for each way what people would say for it and what against it | choose one and tell the first year: {test} | on which ground does the group stand at the end: custom, person or rules? was something lost?",
+   "watch": [
+    {
+     "see": "you choose elections, for that is how it is done",
+     "means": "tell what gets lost with it",
+     "next": "let a member say: “She never needed a vote”"
+    },
+    {
+     "see": "the kin takes over and everybody is content",
+     "means": "why should the gift be passed on?",
+     "next": "ask what happens when the heir is wrong for the first time"
+    },
+    {
+     "see": "the search for a second gifted person fails",
+     "means": "that is what Weber saw as the weak point",
+     "next": "say who decides in the meantime"
+    },
+    {
+     "see": "all three get mixed",
+     "means": "that is how it mostly is",
+     "next": "write which one carries the most weight"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-first-year",
+   "can": "council",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "a long rule of one family",
+      "bad": "the old family comes back with a flag and tears"
+     },
+     {
+      "what": "a civil quarrel between two valleys",
+      "bad": "a council member from the smaller valley is caught stealing"
+     },
+     {
+      "what": "the end of a foreign rule",
+      "bad": "the borders were drawn by others, and one town does not want to belong"
+     },
+     {
+      "what": "a flood that swept away the old order",
+      "bad": "the promised houses are late by half a year"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "made up: a new council after {what}",
+   "ask": "write the state on the first day: who believes in it, who waits, who is against it? | the council can do only three things in the first year; choose from: publish the accounts, hold a vote, mend the wells, honor the old customs, hear complaints, punish the old rulers, promise much | say for each choice: whom does it win, whom does it lose? | then the bad day: {bad} | what helps the council now: that it is legal, that it is accepted, or that it could use force? | how would you find out whether people accept it, and not only ask its friends?",
+   "watch": [
+    {
+     "see": "you choose only things that please",
+     "means": "mended wells help, but the next drought will come",
+     "next": "add one that makes its decisions fair"
+    },
+    {
+     "see": "you believe that force would do",
+     "means": "ask what it costs, day after day",
+     "next": "write who guards the guards"
+    },
+    {
+     "see": "you ask only people in the square",
+     "means": "those who are afraid are not standing there",
+     "next": "find a way to ask in secret"
+    },
+    {
+     "see": "you think of a present state",
+     "means": "that would need far more facts",
+     "next": "keep to the made-up one"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "consent procedure results as grounds": "political-legitimacy-consent",
+  "kinds of power": "power-and-political-order",
+  "which ground is the most stable": "Weber gives no such order; not scored",
+  "named regimes": "left out"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/weber/",
+  "https://plato.stanford.edu/entries/legitimacy/"
+ ],
+ "lines": {
+  "gr.r1": "the claim rests on how long it has been so",
+  "gr.r2": "what was done before is reason enough",
+  "gr.r3": "the doubt says: this breaks with what has always been",
+  "gr.r4": "no reason but habit is given",
+  "gr.r5": "the seat is holy through time",
+  "gr.r6": "he hurt the very thing on which his place rests",
+  "gr.r7": "age gives the bell its right",
+  "gr.r8": "an older past is held against the present one",
+  "gr.r9": "the beginning is lost, and that makes it strong",
+  "gr.r10": "the doubt is about the broken usage",
+  "gr.r11": "a deed that others cannot do has won their trust",
+  "gr.r12": "the pull comes from him",
+  "gr.r13": "who lives by wonders loses with them",
+  "gr.r14": "she is held to be chosen by more than people",
+  "gr.r15": "all hangs on one human being",
+  "gr.r16": "it cannot simply be passed on",
+  "gr.r17": "the picture of the hero is hurt",
+  "gr.r18": "neither place nor age, just he himself",
+  "gr.r19": "the question can only come up where the gift was all",
+  "gr.r20": "the trust was in her sure eye",
+  "gr.r21": "the post counts, not the face",
+  "gr.r22": "what the count says goes, whoever it is",
+  "gr.r23": "the objection quotes a paragraph",
+  "gr.r24": "the doubt is about whether the procedure was kept",
+  "gr.r25": "the post has a holder and an end",
+  "gr.r26": "the right ends with the service",
+  "gr.r27": "a rule for judges was broken",
+  "gr.r28": "even the objection has its path",
+  "gr.r29": "the chair hands them on",
+  "gr.r30": "rules may be changed only by rules",
+  "gr": "somebody claims to be obeyed, or somebody doubts it. Which ground is it about?",
+  "gr.c": "custom",
+  "gr.p": "an extraordinary person",
+  "gr.r": "rules and offices",
+  "two.r1": "correct on paper, refused in the street",
+  "two.r2": "the papers are good, the backs say no",
+  "two.r3": "the verdict holds, and nobody holds to it",
+  "two.r4": "in office until May, but without belief",
+  "two.r5": "those who should enforce it do not believe in it",
+  "two.r6": "the statutes were kept, the members were not won",
+  "two.r7": "the law stands on one side, their sense of right on the other",
+  "two.r8": "valid, and yet no one feels it speaks for them",
+  "two.r9": "no law gives it power, belief does",
+  "two.r10": "against the ban, and yet it is followed",
+  "two.r11": "she has no post and is heeded",
+  "two.r12": "without a legal basis, but all go by it",
+  "two.r13": "the term was broken with their applause",
+  "two.r14": "no decision, and still it is taken as right",
+  "two.r15": "the state does not count it, the village does",
+  "two.r16": "the list has no force in law, but it holds among them",
+  "two.r17": "the rules were kept and the losers go along",
+  "two.r18": "passed and kept",
+  "two.r19": "in due form, and even the loser bows to it",
+  "two.r20": "within the law, and carried by the people",
+  "two.r21": "decided, open and accepted",
+  "two.r22": "rule and consent come together",
+  "two.r23": "an order of a court, and the crowd goes along",
+  "two.r24": "the path was kept and the loser says so",
+  "two.r25": "no rule and no belief, only fear",
+  "two.r26": "the paper is false, and nobody falls for it",
+  "two.r27": "the constitution is broken and the city shows what it thinks",
+  "two.r28": "no order allows it, and no one finds it right",
+  "two.r29": "the vote was false, and even friends have turned away",
+  "two.r30": "no vote, no consent",
+  "two.r31": "the court and the people are of one mind against it",
+  "two.r32": "the count is false, and the town does not take it",
+  "two": "how does this stand, in a made-up town?",
+  "two.l": "by the rules, but not accepted",
+  "two.a": "accepted, but not by the rules",
+  "two.b": "both",
+  "two.n": "neither"
+ }
+}

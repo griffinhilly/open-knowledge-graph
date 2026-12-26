@@ -1,0 +1,963 @@
+{
+ "topic": "modern-art-movements",
+ "learner": "self",
+ "understand": {
+  "questions": "each movement asked its own question: many views, feeling, what counts as art, pictures without things, dreams",
+  "dates": "Cubism and Expressionism began before the war of 1914; Dada was an answer to it; Surrealism followed in 1924",
+  "look": "the look alone does not tell the aim",
+  "names": "names often came from critics or loud leaflets",
+  "team": "Cubism was the work of two and then many, and learned from Cézanne and from African and Iberian sculpture",
+  "first": "af Klint painted abstract works from 1906, but nobody saw them; first and influential are two things",
+  "debated": "who sent in Fountain is debated",
+  "wide": "modern art was made in many cities, not only in Paris and Berlin"
+ },
+ "can": {
+  "move": {
+   "claim": "recognize",
+   "does": "matches a way of working with its movement"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "tests claims by dates and sources"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "treats one thing in four ways"
+  },
+  "manifest": {
+   "claim": "transfer",
+   "does": "writes a short manifesto and checks it against a work"
+  }
+ },
+ "errors": {
+  "broken-form-for-feeling": {
+   "looks": "mixes up many views with bent forms",
+   "suggests": "both change how a thing looks",
+   "next": "several sides, or a strong feeling?"
+  },
+  "pasted-means-dada": {
+   "looks": "goes by glue and scraps",
+   "suggests": "both used them",
+   "next": "do the scraps build a thing, or make fun?"
+  },
+  "corners-mean-no-subject": {
+   "looks": "overlooks a thing among the planes, or sees one where none is",
+   "suggests": "both have edges and planes",
+   "next": "can you name a thing?"
+  },
+  "loud-means-dada": {
+   "looks": "takes strong feeling for mockery, or mockery for feeling",
+   "suggests": "both are loud",
+   "next": "does it feel, or does it laugh?"
+  },
+  "color-means-no-subject": {
+   "looks": "takes free color for abstraction, or lines for feeling",
+   "suggests": "both use strong color",
+   "next": "is there still a person, an animal or a place?"
+  },
+  "odd-means-abstract": {
+   "looks": "takes odd for abstract",
+   "suggests": "both puzzle you",
+   "next": "is there a real object in it?"
+  },
+  "against-the-dates": {
+   "looks": "does not hold the dates against each other",
+   "suggests": "the story sounds good",
+   "next": "put the years in a row"
+  },
+  "against-the-text": {
+   "looks": "picks what the text rules out",
+   "suggests": "it is short",
+   "next": "read it again"
+  },
+  "makes-up-a-story": {
+   "looks": "adds something without support",
+   "suggests": "it could be so",
+   "next": "where does it say so?"
+  },
+  "fits-already": {
+   "looks": "picks a sentence that the fact does not trouble",
+   "suggests": "it is about the same thing",
+   "next": "which sentence would have to change?"
+  },
+  "likeness-is-proof": {
+   "looks": "takes “older” or “alike” for influence",
+   "suggests": "one follows the other in time",
+   "next": "could the painter have seen it?"
+  },
+  "trusts-the-name": {
+   "looks": "takes a name or a slogan at its word",
+   "suggests": "names stick",
+   "next": "who gave it, and why?"
+  },
+  "one-side-only": {
+   "looks": "makes a debate look settled",
+   "suggests": "one answer is easier",
+   "next": "what speaks for the other side?"
+  },
+  "beside-the-question": {
+   "looks": "picks something true that does not help",
+   "suggests": "it is near the topic",
+   "next": "would it change the answer?"
+  },
+  "mixes-up-aims": {
+   "looks": "gives a movement the aim of another one",
+   "suggests": "there are many names",
+   "next": "what did they want?"
+  },
+  "look-for-aim": {
+   "looks": "goes by the look",
+   "suggests": "forms are easy to see",
+   "next": "what was it made for?"
+  },
+  "says-too-much": {
+   "looks": "is too sure",
+   "suggests": "doubt is less fun",
+   "next": "what do you know for certain?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-question-drove-it",
+   "can": "move",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 11,
+   "params": {
+    "ask": "move",
+    "groups": {
+     "c": "Cubism: one thing, many views",
+     "e": "Expressionism: how it feels",
+     "d": "Dada: who says what art is?",
+     "a": "abstraction: no things at all"
+    },
+    "items": [
+     {
+      "t": "You see the mug from above and from the side. The handle turns up twice.",
+      "g": "c",
+      "e": {
+       "e": "broken-form-for-feeling",
+       "d": "pasted-means-dada",
+       "a": "corners-mean-no-subject"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A guitar is split into brown and gray planes. Yet you can still find its strings and its hole.",
+      "g": "c",
+      "e": {
+       "e": "broken-form-for-feeling",
+       "d": "pasted-means-dada",
+       "a": "corners-mean-no-subject"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The face has its nose in profile and both eyes in front.",
+      "g": "c",
+      "e": {
+       "e": "broken-form-for-feeling",
+       "d": "pasted-means-dada",
+       "a": "corners-mean-no-subject"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A real strip of printed oilcloth is pasted in to stand for the seat of a chair.",
+      "g": "c",
+      "e": {
+       "e": "broken-form-for-feeling",
+       "d": "pasted-means-dada",
+       "a": "corners-mean-no-subject"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Houses pile up like boxes. No road leads in, and each box has its own light.",
+      "g": "c",
+      "e": {
+       "e": "broken-form-for-feeling",
+       "d": "pasted-means-dada",
+       "a": "corners-mean-no-subject"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "He walks round the bottle in his mind and paints what he knows of it on one sheet.",
+      "g": "c",
+      "e": {
+       "e": "broken-form-for-feeling",
+       "d": "pasted-means-dada",
+       "a": "corners-mean-no-subject"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Two friends work so alike that it is hard to tell whose violin is whose.",
+      "g": "c",
+      "e": {
+       "e": "broken-form-for-feeling",
+       "d": "pasted-means-dada",
+       "a": "corners-mean-no-subject"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "In a brown web of edges a pipe, a glass and four letters of a newspaper show up.",
+      "g": "c",
+      "e": {
+       "e": "broken-form-for-feeling",
+       "d": "pasted-means-dada",
+       "a": "corners-mean-no-subject"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The street tilts, faces are green and sharp, and nobody looks at anybody.",
+      "g": "e",
+      "e": {
+       "c": "broken-form-for-feeling",
+       "d": "loud-means-dada",
+       "a": "color-means-no-subject"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A woodcut in harsh black and white: a head with hollow cheeks, cut with rough strokes.",
+      "g": "e",
+      "e": {
+       "c": "broken-form-for-feeling",
+       "d": "loud-means-dada",
+       "a": "color-means-no-subject"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The horses are blue. For the painter, blue stood for what is spiritual.",
+      "g": "e",
+      "e": {
+       "c": "broken-form-for-feeling",
+       "d": "loud-means-dada",
+       "a": "color-means-no-subject"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Friends in Dresden want art that shows what drives them, “directly and authentically”.",
+      "g": "e",
+      "e": {
+       "c": "broken-form-for-feeling",
+       "d": "loud-means-dada",
+       "a": "color-means-no-subject"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The mountain is purple and the lake is red, since the evening felt like that to her.",
+      "g": "e",
+      "e": {
+       "c": "broken-form-for-feeling",
+       "d": "loud-means-dada",
+       "a": "color-means-no-subject"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The hands are far too large. They seem to beg.",
+      "g": "e",
+      "e": {
+       "c": "broken-form-for-feeling",
+       "d": "loud-means-dada",
+       "a": "color-means-no-subject"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "After the war he paints a crowd in yellow and black, with mouths like open doors.",
+      "g": "e",
+      "e": {
+       "c": "broken-form-for-feeling",
+       "d": "loud-means-dada",
+       "a": "color-means-no-subject"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A bridge burns in orange under a sky with thick, nervous strokes. No bridge was on fire.",
+      "g": "e",
+      "e": {
+       "c": "broken-form-for-feeling",
+       "d": "loud-means-dada",
+       "a": "color-means-no-subject"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A poet cuts words from a newspaper, shakes them in a bag and reads them as they come.",
+      "g": "d",
+      "e": {
+       "c": "pasted-means-dada",
+       "e": "loud-means-dada",
+       "a": "odd-means-abstract"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A plumbing fixture is turned on its back, signed with a made-up name and sent to a show.",
+      "g": "d",
+      "e": {
+       "c": "pasted-means-dada",
+       "e": "loud-means-dada",
+       "a": "odd-means-abstract"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Torn paper falls on a sheet and is glued where it landed. So the title says, at least.",
+      "g": "d",
+      "e": {
+       "c": "pasted-means-dada",
+       "e": "loud-means-dada",
+       "a": "odd-means-abstract"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Scissors cut politicians, wheels and dancers from magazines. They now rush about in one wild scene.",
+      "g": "d",
+      "e": {
+       "c": "pasted-means-dada",
+       "e": "loud-means-dada",
+       "a": "odd-means-abstract"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "On a stage in Zurich a man in a cardboard tube recites a poem without any real words.",
+      "g": "d",
+      "e": {
+       "c": "pasted-means-dada",
+       "e": "loud-means-dada",
+       "a": "odd-means-abstract"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A bicycle wheel is mounted on a kitchen stool. It is called a work.",
+      "g": "d",
+      "e": {
+       "c": "pasted-means-dada",
+       "e": "loud-means-dada",
+       "a": "odd-means-abstract"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The writer of a manifesto says in it that he is against manifestos.",
+      "g": "d",
+      "e": {
+       "c": "pasted-means-dada",
+       "e": "loud-means-dada",
+       "a": "odd-means-abstract"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Visitors get an axe and may smash the piece on show.",
+      "g": "d",
+      "e": {
+       "c": "pasted-means-dada",
+       "e": "loud-means-dada",
+       "a": "odd-means-abstract"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Black lines cross at right angles. Some of the boxes are red, blue or yellow. That is all.",
+      "g": "a",
+      "e": {
+       "c": "corners-mean-no-subject",
+       "e": "color-means-no-subject",
+       "d": "odd-means-abstract"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Colors sweep and collide. The title is a number, as with a piece of music.",
+      "g": "a",
+      "e": {
+       "c": "corners-mean-no-subject",
+       "e": "color-means-no-subject",
+       "d": "odd-means-abstract"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A black square on white. The painter wanted to free painting from the weight of things.",
+      "g": "a",
+      "e": {
+       "c": "corners-mean-no-subject",
+       "e": "color-means-no-subject",
+       "d": "odd-means-abstract"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Spirals and huge petal-like forms, over three meters tall, in 1907. They map ideas about the spirit.",
+      "g": "a",
+      "e": {
+       "c": "corners-mean-no-subject",
+       "e": "color-means-no-subject",
+       "d": "odd-means-abstract"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Circles float over a thin grid. You look for a sun or a wheel, but the painter meant none.",
+      "g": "a",
+      "e": {
+       "c": "corners-mean-no-subject",
+       "e": "color-means-no-subject",
+       "d": "odd-means-abstract"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "He began with a tree, year after year, until only strokes across and strokes up were left.",
+      "g": "a",
+      "e": {
+       "c": "corners-mean-no-subject",
+       "e": "color-means-no-subject",
+       "d": "odd-means-abstract"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Bands of color meet in a disk. No thing is shown, only color.",
+      "g": "a",
+      "e": {
+       "c": "corners-mean-no-subject",
+       "e": "color-means-no-subject",
+       "d": "odd-means-abstract"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "He heard yellow like a trumpet and wrote that a picture could work without any object.",
+      "g": "a",
+      "e": {
+       "c": "corners-mean-no-subject",
+       "e": "color-means-no-subject",
+       "d": "odd-means-abstract"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "dates-and-claims",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "ask": "claim",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The First World War began in 1914. Die Brücke was founded in 1905. Cubist pictures were shown in 1908.",
+      "a": "Both came years before the war.",
+      "no": {
+       "Both came in the last year of the war.": "against-the-dates",
+       "Both came right after the war.": "against-the-dates"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Dada began in 1916 in Zurich, in a land that was not at war. Many of its people had fled from the fighting.",
+      "a": "There they could speak against the war.",
+      "no": {
+       "Zurich was the largest city in Europe.": "makes-up-a-story",
+       "The war was being fought in the streets of Zurich.": "against-the-text"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Hilma af Klint painted large abstract pictures from 1906 on. She asked that they not be shown until twenty years after her death.",
+      "a": "“Kandinsky was the first abstract painter.”",
+      "no": {
+       "“Kandinsky painted without objects.”": "fits-already",
+       "“Kandinsky wrote about art.”": "fits-already"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Af Klint’s abstract works were hardly known until the 1980s.",
+      "a": "No sign of it, since they were not on view.",
+      "no": {
+       "Yes, since they are older than his.": "likeness-is-proof",
+       "Yes, since both of them liked to use yellow and blue.": "likeness-is-proof"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Kandinsky saw a haystack by Monet and at first could not make out what it was. It stayed in his mind.",
+      "a": "A picture can be strong without a clear object.",
+      "no": {
+       "A picture must always show its object clearly.": "against-the-text",
+       "A picture gets better if it hangs upside down.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Braque later said that he and Picasso were like two climbers on one rope.",
+      "a": "“Picasso made Cubism alone.”",
+      "no": {
+       "“Cubism had several painters in Paris.”": "fits-already",
+       "“Braque painted jugs.”": "fits-already"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The name “Cubism” goes back to critics who spoke of “cubes” in 1908. It was meant as mockery.",
+      "a": "little, since the painters did not choose it",
+      "no": {
+       "that they wanted to paint dice and boxes only": "trusts-the-name",
+       "that math was their only aim": "trusts-the-name"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Picasso knew African masks and Iberian heads when he changed his way of painting faces in 1907.",
+      "a": "He learned from sculptors whose names he did not know.",
+      "no": {
+       "He invented these faces out of nothing.": "against-the-text",
+       "The masks were made later, as copies of his painted faces.": "against-the-dates"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A urinal was sent to a New York show in 1917 under the name R. Mutt. The rules said: everyone who pays may show. It was hidden from view.",
+      "a": "whether the makers of the show meant what they said",
+      "no": {
+       "whether visitors at the show liked the color white": "makes-up-a-story",
+       "whether plumbing was sold in New York": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Most books name Duchamp for this piece. In a letter of April 1917 he wrote that a woman friend had sent it in.",
+      "a": "that Duchamp is named as maker, and that this is debated",
+      "no": {
+       "that Duchamp surely made it, whatever the letter says": "one-side-only",
+       "that he surely stole it, since the letter says so": "one-side-only"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A visitor stands before a black square and says: “I could do that.”",
+      "a": "Why did nobody do it before 1915?",
+      "no": {
+       "How long would it take you to paint it?": "beside-the-question",
+       "Is black paint cheap?": "beside-the-question"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Mondrian moved lines and boxes for weeks until they balanced.",
+      "a": "“Abstract art is anything goes.”",
+      "no": {
+       "“Abstract art shows no things at all.”": "fits-already",
+       "“Lines can be black.”": "fits-already"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In 1937 the Nazis showed modern pictures as “degenerate” to mock them. Many artists lost their jobs or fled.",
+      "a": "A state can use art to shut people out.",
+      "no": {
+       "The pictures were poorly painted.": "trusts-the-name",
+       "The artists had agreed to be mocked in public.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Photography was made public in 1839. Cubism came about seventy years later.",
+      "a": "the steps in between, and other causes",
+      "no": {
+       "the name of the man who sold the first camera": "beside-the-question",
+       "the price of a photo in 1839": "beside-the-question"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Hannah Höch cut up photos from magazines in 1919. Fellow artists at first did not want her in their Dada show in Berlin.",
+      "a": "It broke rules of art but kept some of society’s.",
+      "no": {
+       "It had no members who worked with scissors and photos.": "against-the-text",
+       "It was open to everybody without a question.": "against-the-text"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A Surrealist of 1924 writes down what comes to mind without stopping. A Dada poet draws words from a bag.",
+      "a": "One trusts the mind, the other trusts chance.",
+      "no": {
+       "One of them uses paper, the other uses no paper at all.": "against-the-text",
+       "One is a joke, the other is a school test.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A cup, a saucer and a spoon are covered with fur. Meret Oppenheim made them in 1936.",
+      "a": "Two things meet that do not fit, as in a dream.",
+      "no": {
+       "It shows a cup from several sides at once.": "mixes-up-aims",
+       "It is made only of straight lines and basic colors.": "mixes-up-aims"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A poster has red and black wedges, no figure. It calls people to vote.",
+      "a": "No, the forms serve a message.",
+      "no": {
+       "Yes, since no figure can be seen.": "look-for-aim",
+       "Yes, since red and black are basic colors.": "look-for-aim"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A student calls a picture Cubist, “because it has many corners”. It is a flat pattern of triangles.",
+      "a": "a thing shown from several sides",
+      "no": {
+       "a few more corners and sharper edges": "look-for-aim",
+       "a brown frame": "beside-the-question"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Kirchner’s Berlin street pictures date from 1913 to 1915.",
+      "a": "The war had not begun in 1913.",
+      "no": {
+       "Berlin had no streets then.": "against-the-text",
+       "He never painted people in the street.": "against-the-text"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Broadway Boogie Woogie, 1943: small yellow, red and blue squares run along straight lines.",
+      "a": "City and music gave Mondrian ideas for the rhythm.",
+      "no": {
+       "It is an exact map of the traffic on Broadway.": "look-for-aim",
+       "He had stopped making abstract pictures.": "against-the-text"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Harlem in the 1920s: Aaron Douglas paints flat figures in rings of light. He uses Cubist forms and thinks of Egyptian and West African art.",
+      "a": "modern art made outside Paris and Berlin",
+      "no": {
+       "that Cubism had anything to do with form": "fits-already",
+       "that people had painted before the year 1920": "fits-already"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The Bauhaus, the Mexican muralists and Mondrian all wanted art to change life.",
+      "a": "By what means did each of them try?",
+      "no": {
+       "Which of them worked in the best weather?": "beside-the-question",
+       "Which of them came first in the alphabet?": "beside-the-question"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A timeline gives each movement one box, one after the other: 1907, 1916, 1924.",
+      "a": "that many ran at the same time",
+      "no": {
+       "that time runs on from left to right": "beside-the-question",
+       "that the numbers are years": "beside-the-question"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The Futurist manifesto of 1909 says that they “will destroy the museums, libraries, academies of every kind”. Futurist pictures hang in museums today.",
+      "a": "They tell the wish, not what came of it.",
+      "no": {
+       "They are contracts that everyone must keep.": "trusts-the-name",
+       "They are written after the works.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Arp said that he let torn squares fall and glued them where they lay. The squares lie rather evenly.",
+      "a": "He may have helped chance a little.",
+      "no": {
+       "He must have measured each square with a ruler.": "says-too-much",
+       "He never used any paper in his works.": "against-the-text"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“Expressionists painted green faces, so they could not see colors properly.”",
+      "a": "They used natural colors when they wanted to.",
+      "no": {
+       "Green paint was easy to buy in Germany.": "beside-the-question",
+       "Some people in the world do see colors differently.": "beside-the-question"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You see a picture with a violin, planes and pasted newspaper from 1913.",
+      "a": "The scraps still build a violin.",
+      "no": {
+       "The newspaper is pasted on, not painted.": "pasted-means-dada",
+       "The picture is quite old.": "beside-the-question"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A friend says: “Modern art wants to annoy us.”",
+      "a": "a Dada evening with nonsense poems",
+      "no": {
+       "a calm grid of lines by Mondrian": "mixes-up-aims",
+       "a row of Cubist jugs": "mixes-up-aims"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A book says: “After Cubism, art had to become abstract.”",
+      "a": "Most painters went on showing things.",
+      "no": {
+       "Cubism came after abstract art.": "against-the-dates",
+       "Nobody ever painted any abstract pictures.": "against-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-thing-four-questions",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "a cup"
+     },
+     {
+      "o": "your shoe"
+     },
+     {
+      "o": "an umbrella"
+     },
+     {
+      "o": "a bicycle"
+     }
+    ]
+   },
+   "materials": "four sheets, pencils, colors, old magazines, scissors, glue",
+   "setup": "the same thing four times: {o}",
+   "ask": "sheet 1: draw it from three sides and join the views in one drawing | sheet 2: draw it as you feel about it on a bad day; bend size and color | sheet 3: let chance help: tear, drop and glue, or give it a title that upsets its use | sheet 4: keep only its lines and one color until nobody can name it | write under each sheet the question that led you | which sheet taught you something about the thing, and which about pictures?",
+   "watch": [
+    {
+     "see": "sheet 1 is one view with corners",
+     "means": "corners are easier than views",
+     "next": "turn the thing and add what you see now"
+    },
+    {
+     "see": "on sheet 4 one can still name it",
+     "means": "a typical line is left",
+     "next": "take away the line that gives it away"
+    },
+    {
+     "see": "sheet 3 looks tidy",
+     "means": "you corrected chance",
+     "next": "drop the pieces once more and leave them"
+    }
+   ],
+   "safety": "cut away from your hand"
+  },
+  {
+   "id": "write-a-manifesto",
+   "can": "manifest",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "pictures on phones"
+     },
+     {
+      "w": "the walls of your town"
+     },
+     {
+      "w": "music in shops"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "your field: {w}",
+   "ask": "write three sentences that begin with “We are against ...” | write three that begin with “We want ...” | make or sketch one small work that follows them | check: does the work do what the text demands? | read a real manifesto on a museum website, or its summary. What does it want, and what does it leave open? | cross out one sentence of yours that only sounds loud",
+   "watch": [
+    {
+     "see": "there is only “against”",
+     "means": "it is easier to tear down",
+     "next": "what should be there instead?"
+    },
+    {
+     "see": "the work does not match the text",
+     "means": "that happened to real groups, too",
+     "next": "change one of the two"
+    },
+    {
+     "see": "people are attacked in it",
+     "means": "manifestos can be rude",
+     "next": "be against habits, not against persons"
+    }
+   ],
+   "safety": "keep it on paper; do not paint on real walls"
+  }
+ ],
+ "left_out": {
+  "where the four means came from": "post-impressionism-formal-exploration-and-expression",
+  "Bauhaus and design": "not part of this page"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cubism",
+  "https://en.wikipedia.org/wiki/Georges_Braque",
+  "https://en.wikipedia.org/wiki/Die_Brücke",
+  "https://en.wikipedia.org/wiki/Der_Blaue_Reiter",
+  "https://en.wikipedia.org/wiki/Franz_Marc",
+  "https://en.wikipedia.org/wiki/Ernst_Ludwig_Kirchner",
+  "https://en.wikipedia.org/wiki/Dada",
+  "https://en.wikipedia.org/wiki/Fountain_(Duchamp)",
+  "https://en.wikipedia.org/wiki/Hannah_Höch",
+  "https://en.wikipedia.org/wiki/Jean_Arp",
+  "https://en.wikipedia.org/wiki/Kurt_Schwitters",
+  "https://en.wikipedia.org/wiki/Surrealism",
+  "https://en.wikipedia.org/wiki/Surrealist_Manifesto",
+  "https://en.wikipedia.org/wiki/Meret_Oppenheim",
+  "https://en.wikipedia.org/wiki/Hilma_af_Klint",
+  "https://en.wikipedia.org/wiki/Wassily_Kandinsky",
+  "https://en.wikipedia.org/wiki/Piet_Mondrian",
+  "https://en.wikipedia.org/wiki/De_Stijl",
+  "https://en.wikipedia.org/wiki/Broadway_Boogie_Woogie",
+  "https://en.wikipedia.org/wiki/Harlem_Renaissance"
+ ],
+ "lines": {
+  "move": "Which way of working fits this note best?",
+  "move.c": "A thing is still there. It is taken apart and seen from several sides.",
+  "move.e": "People and places are bent and colored to carry a feeling.",
+  "move.d": "Chance, nonsense or a found thing pokes at the rules of art.",
+  "move.a": "Nothing from the world is shown. Lines and colors stand for themselves.",
+  "move.r1": "Two views of one mug are joined.",
+  "move.r2": "The guitar is still there, in parts.",
+  "move.r3": "Side view and front view meet.",
+  "move.r4": "The scrap plays a part in a still life.",
+  "move.r5": "Houses remain, but they do not share one view.",
+  "move.r6": "One thing, seen on a walk round it.",
+  "move.r7": "That was the work of Braque and Picasso: things broken into planes.",
+  "move.r8": "Things can be found in the web.",
+  "move.r9": "Color and tilt speak of being alone in a crowd.",
+  "move.r10": "Rough cuts give the head its mood.",
+  "move.r11": "Horses are still there. The color carries a feeling.",
+  "move.r12": "They speak of an inner drive.",
+  "move.r13": "“Felt like that” is the key.",
+  "move.r14": "Size is bent to serve a feeling.",
+  "move.r15": "The bent faces carry fright.",
+  "move.r16": "The fire is a feeling, not a report.",
+  "move.r17": "Chance writes the poem.",
+  "move.r18": "A found thing asks what art is.",
+  "move.r19": "Chance is said to have decided.",
+  "move.r20": "Photo pieces make fun of public life.",
+  "move.r21": "Nonsense is set against serious art.",
+  "move.r22": "A found thing takes the place of a sculpture.",
+  "move.r23": "It makes fun of its own form.",
+  "move.r24": "The show attacks the respect for art.",
+  "move.r25": "Lines and boxes stand for nothing but themselves.",
+  "move.r26": "A numbered title and no things.",
+  "move.r27": "There is nothing but the square.",
+  "move.r28": "The forms show ideas, not things from the world.",
+  "move.r29": "The circles are circles.",
+  "move.r30": "At the end the tree is gone.",
+  "move.r31": "Color is the subject here.",
+  "move.r32": "A picture without an object: that is the point.",
+  "claim.i1": "“These movements came out of the war.” What is right?",
+  "claim.i1.why": "Dada, founded in 1916, was an answer to the war. The others were not.",
+  "claim.i2": "Why does the place matter?",
+  "claim.i2.why": "Artists from several countries met in a small theater, the Cabaret Voltaire.",
+  "claim.i3": "Which sentence must change?",
+  "claim.i3.why": "“One of the first” is safer. Works that nobody saw can change a story later.",
+  "claim.i4": "Could they have influenced Mondrian around 1912?",
+  "claim.i4.why": "First does not mean influential. These are two questions.",
+  "claim.i5": "What did he learn, as he tells it?",
+  "claim.i5.why": "He wrote this down years later. It is his own story of a start.",
+  "claim.i6": "Which story does this correct?",
+  "claim.i6.why": "From 1908 to 1914 they saw each other nearly every day.",
+  "claim.i7": "What does the name tell you about the aim?",
+  "claim.i7.why": "Names from outside catch one feature. The aim was to show a thing more fully.",
+  "claim.i8": "What is a fair sentence?",
+  "claim.i8.why": "Say which people made the masks, if it is known. “Africa” is not one style.",
+  "claim.i9": "What did the piece test?",
+  "claim.i9.why": "“No jury” was the rule. The board still judged. That is what people argued about.",
+  "claim.i10": "What should a label say?",
+  "claim.i10.why": "Some think of Elsa von Freytag-Loringhoven. The proof is not complete.",
+  "claim.i11": "What is the most useful question?",
+  "claim.i11.why": "The hand is not the point here. The step was to call this enough for a picture.",
+  "claim.i12": "Which belief does this correct?",
+  "claim.i12.why": "You can like it or not. There were rules, and he worked by them.",
+  "claim.i13": "What does this show?",
+  "claim.i13.why": "The show said nothing true about the pictures. It showed what the rulers feared.",
+  "claim.i14": "“Photography caused Cubism.” What is missing?",
+  "claim.i14.why": "Painters went on painting likenesses for decades. A cause that waits so long needs help.",
+  "claim.i15": "What does this tell about the group?",
+  "claim.i15.why": "She did show there. Later books often left her out.",
+  "claim.i16": "What sets them apart?",
+  "claim.i16.why": "Surrealists hoped to find something hidden in us. Dada enjoyed that nothing had to be found.",
+  "claim.i17": "Why do people call it Surrealist?",
+  "claim.i17.why": "You know the cup and the fur. Together you can almost feel them on your lips.",
+  "claim.i18": "Is it abstract art for its own sake?",
+  "claim.i18.why": "The look alone does not tell the aim. Ask what it was made for.",
+  "claim.i19": "What would make it Cubist?",
+  "claim.i19.why": "Corners are only the outside. Cubism takes a subject apart.",
+  "claim.i20": "A label says: “He painted the horror of the war in the streets.” What is wrong for the early ones?",
+  "claim.i20.why": "He may have felt unease in the big city. That is another cause.",
+  "claim.i21": "The title names a street and a music. What may you conclude?",
+  "claim.i21.why": "He had moved to New York in 1940 and loved the music. It is still no map.",
+  "claim.i22": "What does the usual list “Cubism, Dada, Surrealism” miss?",
+  "claim.i22.why": "There were movements in Harlem, Mexico City, Tokyo and São Paulo, too.",
+  "claim.i23": "What is the best next question?",
+  "claim.i23.why": "Schools and lamps, walls for everyone, pure balance: one wish, three ways.",
+  "claim.i24": "What does such a line hide?",
+  "claim.i24.why": "In 1917 you could see Cubists, Expressionists, Dada and pure abstraction in one year.",
+  "claim.i25": "What does this teach about manifestos?",
+  "claim.i25.why": "A manifesto is a source for hopes and for the wish to be noticed.",
+  "claim.i26": "What can you say?",
+  "claim.i26.why": "Try it yourself: real falls make heaps and gaps. The title can still be part of the game.",
+  "claim.i27": "Which fact helps against this?",
+  "claim.i27.why": "Early works and sketches show it. The green was chosen.",
+  "claim.i28": "Which clue speaks for Cubism and against Dada?",
+  "claim.i28.why": "In a Dada piece the scraps would clash or mock. And Dada began in 1916.",
+  "claim.i29": "For which of these is it at least partly true?",
+  "claim.i29.why": "Dada wanted to shake people up. Mondrian hoped for harmony.",
+  "claim.i30": "Why is “had to” doubtful?",
+  "claim.i30.why": "Picasso himself never gave up the object. Paths that were taken look needed afterward."
+ }
+}

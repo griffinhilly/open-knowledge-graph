@@ -24,60 +24,83 @@ status: validated
 # Still Life: Selection, Arrangement, and Lighting
 
 ## Core Idea
-A thoughtfully arranged still life teaches drawing fundamentals—proportion, overlap, value, and perspective—without the complexity of figures or landscape. Object selection matters: objects of varied shapes, sizes, and values create visual interest. Lighting (single source, sidelighting, backlighting) dramatically affects how form reads. A strong arrangement rewards observation and makes the drawing process more enjoyable.
+Before the first line of a still life, you make three decisions. Which things do you take, where do they and you stand, and where does the light come from? Decide first what you want to practice. Things that differ in form, height and surface give you more to look at. Overlaps show what is in front. One lamp from the side makes light sides, dark sides and one clear shadow for each thing.
 
 ## How It's Best Learned
-Set up your own still life with objects you find interesting. Sketch from multiple angles before committing to one view. Adjust lighting and observe how shadows and highlights change.
+1. Write down one aim, such as round forms or shiny surfaces.
+2. Choose three things from your home that serve it.
+3. Put them so that one stands partly in front of another. Let no two edges just touch.
+4. Use one light: a flashlight or a cool LED lamp, from the side and a little above, or a window. Use no candle and no hot bulb. Lay nothing over the lamp. Keep the floor clear.
+5. Look from three seats and make a quick sketch from each.
+6. Mark the feet of the things, the lamp and your chair with tape.
+7. Draw.
+
+You can do this alone or compare sketches with a partner.
+
+If you are stuck, take one mug and one box.
 
 ## Common Misconceptions
-- Still life must include fruit and drapery; everyday objects are equally engaging.
-- Lighting must be neutral or flat; dramatic, directional light creates more interesting forms.
+- “A still life needs fruit and cloth.” A mug, a cable and a glove will do.
+- “The more things, the better.” Three that you look at long are plenty.
+- “More lamps show more.” Each lamp adds a shadow, and they cross.
+- “Light from the front or from behind is wrong.” It shows other things: patterns or outlines.
+- “Now I only have to draw.” Your chair counts, too: if you move, all overlaps change.
 
 ## Questions
 
 ```yaml
-- question: "You are setting up a still life specifically to practice rendering three-dimensional form. Where should you position your single desk lamp?"
+- question: "You want to practice light sides, dark sides and shadows. You have one cool LED lamp. Where do you put it?"
   type: multiple-choice
   options:
-    - "Directly above the objects to eliminate shadows and reveal true surface colors"
-    - "Directly in front of the objects so the light is even and consistent"
-    - "To one side and slightly above, at roughly 45 degrees, creating a clear light/shadow division"
-    - "Behind the objects to produce dramatic silhouettes and rim highlights"
+    - "right beside your head"
+    - "under the table, below all of the things"
+    - "to one side and a little above the things"
+    - "behind the things"
   answer: 2
-  explanation: "Sidelighting at roughly 45 degrees creates the full vocabulary of form: a distinct light side, shadow side, cast shadow, and reflected light on each object. This is what makes three-dimensional structure legible and drawable. Overhead and frontal light flatten form by minimizing shadows. Backlighting is visually dramatic but sacrifices surface detail — the interior of each object receives very little light, making form difficult to observe and render."
+  explanation: "From there you see lit and dark parts on each thing, and its shadow lies beside it."
 
-- question: "Which object grouping demonstrates the best variety for a learning-focused still life session?"
+- question: "You want to practice drawing different surfaces. Which three things serve this aim?"
   type: multiple-choice
   options:
-    - "Three round ceramic apples of different sizes"
-    - "A tall glass bottle, a matte terra cotta pot, and a folded cloth"
-    - "Two identical hardcover books stacked on top of each other"
-    - "Five small objects of similar height arranged in a horizontal row"
-  answer: 1
-  explanation: "The best grouping mixes form types (cylinder, rounded pot, draped fabric), contrasts surface qualities (specular glass vs. matte terra cotta vs. cloth), varies height for overlapping depth, and creates opportunities for interesting negative shapes. Three similar apples offer minimal variety in silhouette or surface response to light; stacked books are repetitive; a row of equal-height objects lacks depth and grouping. Variety in form, scale, and surface material is the guiding principle."
+    - "a spoon, a brick and a wool sock"
+    - "three white cups of different sizes"
+    - "three apples from the same tree"
+    - "a fork, a knife and a spoon, all of steel"
+  answer: 0
+  explanation: "Shiny, rough and soft: light behaves differently on each of them."
 
-- question: "Using multiple light sources on a still life creates a richer, more instructive study because it produces more varied and complex shadows."
+- question: "Two lamps make it easier to read the shadows of a still life than one lamp."
   type: true-false
   answer: false
-  explanation: "Multiple light sources create conflicting cross-shadows pointing in different directions, which makes it impossible to read a coherent three-dimensional story. When shadows contradict each other, form becomes harder to understand and render, not easier. A single dominant light source produces a clear, consistent vocabulary — one light side, one shadow side, one cast shadow — that reveals the three-dimensional structure of every object. 'More shadows' does not mean 'more informative.'"
+  explanation: "Each lamp throws its own shadow for each thing. The shadows cross and get hard to read."
 
-- question: "The arrangement of objects in a still life is a compositional decision that shapes the drawing before any mark is made."
+- question: "If you move your chair while you draw, the overlaps in your still life change."
   type: true-false
   answer: true
-  explanation: "Every arrangement choice — overlaps, groupings, height variations, gaps — creates visual relationships that determine what the drawing will look like before pencil touches paper. Overlapping objects creates depth and visual connection; negative shapes between objects are compositional elements in their own right; a unified cluster with a clear focal area is built into the setup, not invented during drawing. If the arrangement is random, the drawing inherits that randomness and cannot fully redeem it."
+  explanation: "What covers what depends on where your eye is. So mark the feet of the chair."
 
-- question: "Why is a single directional light source generally preferred over flat or frontal lighting for a still life form study?"
+- question: "A cup stands right behind a tall jug, and you cannot see it. Name two ways to cure this without taking a thing away."
   type: short-answer
-  answer: "A single directional light source — typically placed to one side and slightly above — produces a complete vocabulary of form on every object: a light side, a shadow side, a cast shadow, and reflected light in the shadow. These are the visual cues that communicate three-dimensionality on a flat surface. Flat or frontal lighting eliminates strong shadows, making objects appear two-dimensional and undifferentiated. Without directional light, there is very little information to observe and draw about how the surface turns in space."
-  explanation: "This is why the lighting choice is as much a drawing decision as a practical one. The light defines what information is available to the eye. Directional light makes form visible; flat light hides it. For a study specifically aimed at understanding volume and three-dimensional structure, the lighting must be set up to reveal rather than obscure those qualities."
+  answer: "Move the cup or the jug to the side. Or move your chair, so that the jug no longer stands between you and the cup."
+  explanation: "A new lamp would not help, for the light is not at fault."
 ```
 
 ## Explainer
 
-You already understand how composition organizes visual elements and how light direction creates shadow patterns that reveal form. Now the question becomes practical: how do you choose objects, arrange them, and light them so that the still life in front of you actually rewards the effort of drawing it? The answer is that a good still life setup is itself a compositional act — you are designing the subject before you ever pick up a pencil.
+Two people draw the same mug. One picture is dull and the other is not. Much was decided before the first line.
 
-**Object selection** is the first decision, and variety is the key principle. Choose objects that differ in height, width, and profile so that silhouettes overlap in interesting ways. Mix geometric and organic forms — a bottle next to an apple next to a folded cloth gives you cylinders, spheres, and flowing drapes all in one setup. Vary surface qualities too: a glossy ceramic pitcher reflects highlights sharply, while a matte terra cotta pot absorbs light softly. This range of materials trains your eye to see the difference between specular and diffuse reflection, and it prevents the drawing from feeling monotonous.
+A still life is a set of things that do not move, arranged to be drawn. You have three knobs to turn: things, places and light. If something is wrong, ask which knob.
 
-**Arrangement** is where your composition knowledge becomes physical. Use your thumbnail sketching skills to test several configurations before committing. Try the classic triangular grouping — one tall object flanked by two shorter ones — as a starting point, then break it by shifting objects off-center or partially behind each other. Overlapping objects creates depth and connects forms visually, while gaps between objects produce negative shapes that are just as important to evaluate. Step back frequently and squint: the arrangement should read as a unified cluster with a clear focal area, not a row of isolated objects.
+Choose things for your aim. To practice surfaces, take a spoon, a brick and a sock. For round forms, take a ball, a cup and an onion.
 
-**Lighting** transforms an ordinary arrangement into a compelling subject. A single, directional light source — a desk lamp placed to one side and slightly above — is the most reliable setup because it produces a clear light side, shadow side, cast shadow, and reflected light on every object. This is the vocabulary of form you practiced with basic light-and-shadow exercises, now applied to a complex scene. Sidelighting (roughly 45 degrees) gives the most readable form. Backlighting produces dramatic silhouettes and rim highlights but sacrifices surface detail. Overhead or frontal light flattens form and should generally be avoided for study setups. Whichever angle you choose, keep the light consistent — one dominant source prevents confusing cross-shadows that undermine the sense of three-dimensional space you are trying to capture.
+Next come places. A plan from above helps. What stands between you and a thing will hide it. Overlap is good, but edges that only touch are hard to read.
+
+Then comes light. Use one lamp from the side. Shadows fall away from it. Take a flashlight or a cool LED lamp, with no candle and no hot bulb. Lay nothing over it.
+
+Here is an example. A jug is 20 cm high. Your lamp is 60 cm high and 40 cm to the side of the jug. To find the shadow, take 40 times 20. Divide it by 60 minus 20. The shadow is 20 cm long.
+
+The lamp is at the left, so the shadow falls to the right. A shell stands 15 cm to the right of the jug, so it lies in the shadow. Which knob do you turn? You can move the shell 10 cm farther, or raise the lamp. Raised to 100 cm, the lamp makes a shadow only 10 cm long.
+
+Other light is no fault. From the front you see patterns. Against the window you see outlines.
+
+Mark all feet with tape before you draw. Daylight moves on by itself.

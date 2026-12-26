@@ -1,0 +1,200 @@
+{
+ "title": "Bigger and smaller recipes",
+ "intro": "You are learning to fit a recipe to any number of people and to change from one unit to another.",
+ "errors": {
+  "adds-a-fixed-amount": {
+   "means": "You may have added, since three more people feels like three more spoons.",
+   "next": "Work out what one person gets, then multiply."
+  },
+  "goes-the-wrong-way": {
+   "means": "You may have multiplied where you should divide, or mixed up the larger unit.",
+   "next": "Ask yourself first: should the new number be larger or smaller?"
+  },
+  "scales-heat-and-time": {
+   "means": "You may have multiplied minutes or degrees, since every recipe number looks alike.",
+   "next": "Ask yourself: does this number measure an amount of food?"
+  },
+  "takes-room-for-weight": {
+   "means": "You may treat a cup as a weight, or all cups as alike.",
+   "next": "Ask yourself: is that measured in a cup or on a scale?"
+  },
+  "stops-halfway": {
+   "means": "You may have stopped with a number from the middle of the sum.",
+   "next": "Read the question again when you have a number."
+  },
+  "keeps-the-number": {
+   "means": "You may have kept the number and changed only the name.",
+   "next": "Ask yourself: how many small ones fill one large one?"
+  },
+  "one-place-off": {
+   "means": "Your digits may be right while a zero got lost or came in.",
+   "next": "Make a rough guess first."
+  },
+  "adds-or-takes-instead": {
+   "means": "You may have added or taken away the two numbers.",
+   "next": "Think of filling the larger measure again and again."
+  }
+ },
+ "tasks": {
+  "spoons-cups-grams": {
+   "title": "Spoons, cups and grams",
+   "about": "This checks that you can change from one unit to another."
+  },
+  "same-taste-more-people": {
+   "title": "Same taste, more people",
+   "about": "This checks that you can find the missing number when two mixtures match."
+  },
+  "the-cook-asks": {
+   "title": "The cook asks",
+   "about": "This checks that you can scale a recipe, change units and find an error."
+  },
+  "one-recipe-three-tables": {
+   "title": "One recipe, three tables",
+   "materials": "Paper, a pencil, and a calculator if you like",
+   "setup": "The recipe {rec}\nThe tables: {tab}",
+   "say": "Write the factor for each table.\nMake a list for each one: amount, unit, food.\nChange odd numbers into measures that exist, such as ½ cup.\nPut a star beside each number that does not grow: heat and thickness.\nPut a wave beside strong spice, salt and baking powder. Test or taste first.\nCompare with this answer:\n{key}\nCover the recipe. Could a stranger cook from your lists alone?",
+   "watch": [
+    {
+     "see": "If all your lists have the same number added:",
+     "means": "Each person would then get a different share.",
+     "next": "Work out the share of one person first."
+    },
+    {
+     "see": "If a list says 0.4 of a spoon:",
+     "means": "The sum is right, and no such spoon exists.",
+     "next": "Go down to a smaller spoon."
+    },
+    {
+     "see": "If you multiplied the oven heat:",
+     "means": "Heat is a number, but it is no amount of food.",
+     "next": "Draw a box around all amounts first."
+    },
+    {
+     "see": "If your partner cannot follow a list:",
+     "means": "A unit or a step is missing.",
+     "next": "Ask which line made them stop."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "for 4: 2 cups lentils, 6 cups water, 1 onion, 1 teaspoon cumin": "for 4:\n2 cups lentils\n6 cups water\n1 onion\n1 teaspoon cumin",
+    "2 people, 6 people, 14 people": "2 people, 6 people, 14 people.",
+    "factors ½, 1½, 3½; lentils 1, 3 and 7 cups; water 3, 9 and 21 cups": "Factors ½, 1½, 3½.\nLentils 1, 3 and 7 cups.\nWater 3, 9 and 21 cups.",
+    "for 6: 1½ cups flour, 1 cup milk, 2 eggs, 1 tablespoon oil": "for 6:\n1½ cups flour\n1 cup milk\n2 eggs\n1 tablespoon oil",
+    "3 people, 9 people, 12 people": "3 people, 9 people, 12 people.",
+    "factors ½, 1½, 2; flour ¾, 2¼ and 3 cups; milk ½, 1½ and 2 cups; eggs 1, 3 and 4": "Factors ½, 1½, 2.\nFlour ¾, 2¼ and 3 cups.\nMilk ½, 1½ and 2 cups.\nEggs 1, 3 and 4.",
+    "for 8: 4 cups cooked rice, 2 cups peas, ½ cup oil and vinegar, ¼ teaspoon chili": "for 8:\n4 cups cooked rice\n2 cups peas\n½ cup oil and vinegar\n¼ teaspoon chili",
+    "2 people, 12 people, 20 people": "2 people, 12 people, 20 people.",
+    "factors ¼, 1½, 2½; rice 1, 6 and 10 cups; peas ½, 3 and 5 cups; dressing 2 tablespoons, ¾ cup and 1¼ cups": "Factors ¼, 1½, 2½.\nRice 1, 6 and 10 cups.\nPeas ½, 3 and 5 cups.\nDressing 2 tablespoons, ¾ cup and 1¼ cups.",
+    "for 5: 500 grams potatoes, 250 mL broth, 100 grams cheese": "for 5:\n500 grams potatoes\n250 mL broth\n100 grams cheese",
+    "3 people, 8 people, 20 people": "3 people, 8 people, 20 people.",
+    "factors 0.6, 1.6 and 4; potatoes 300, 800 and 2,000 grams; broth 150, 400 and 1,000 mL; cheese 60, 160 and 400 grams": "Factors 0.6, 1.6 and 4.\nPotatoes 300, 800 and 2,000 grams.\nBroth 150, 400 and 1,000 mL.\nCheese 60, 160 and 400 grams.",
+    "for 10: 5 cups oats, 1¼ cups oil, 2½ cups raisins": "for 10:\n5 cups oats\n1¼ cups oil\n2½ cups raisins",
+    "4 people, 6 people, 30 people": "4 people, 6 people, 30 people.",
+    "factors 0.4, 0.6 and 3; oats 2, 3 and 15 cups; oil ½, ¾ and 3¾ cups; raisins 1, 1½ and 7½ cups": "Factors 0.4, 0.6 and 3.\nOats 2, 3 and 15 cups.\nOil ½, ¾ and 3¾ cups.\nRaisins 1, 1½ and 7½ cups."
+   }
+  },
+  "why-does-it-hold": {
+   "title": "Why does multiplying work?",
+   "materials": "Squared paper and two colors",
+   "setup": "One batch: {one}\nSomebody says: {say}",
+   "say": "Draw one batch as colored squares, one square for each spoon or cup.\nDraw the new batch the way the person says.\nHow many squares of the first color stand beside each square of the second? Count in both drawings.\nDraw it once more, now multiplied.\nCompare with this answer:\n{key}\nWrite a rule that is true for every recipe. Add one example that shows why adding fails.",
+   "watch": [
+    {
+     "see": "If both drawings look alike to you:",
+     "means": "The total grew in both.",
+     "next": "Put the squares into small groups: how many for each one?"
+    },
+    {
+     "see": "If your rule names one recipe only:",
+     "means": "A rule has to hold for all.",
+     "next": "Put letters or the word “each” into it."
+    },
+    {
+     "see": "If you found a case where adding works:",
+     "means": "When both amounts are equal, the mix stays 1 to 1.",
+     "next": "Say why that case is special."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "1 spoon of lemon, 4 of water": "1 spoon of lemon, 4 of water",
+    "adding gives 3 and 6, twice as strong: 1 to 2 in place of 1 to 4; times three gives 3 and 12": "Adding gives 3 and 6, twice as strong: 1 to 2 in place of 1 to 4.\nTimes three gives 3 and 12.",
+    "2 spoons of oil, 1 of vinegar": "2 spoons of oil, 1 of vinegar",
+    "adding gives 5 and 4, nearly half vinegar; times three gives 6 and 3": "Adding gives 5 and 4, nearly half vinegar.\nTimes three gives 6 and 3.",
+    "3 cups of flour, 1 of water": "3 cups of flour, 1 of water",
+    "adding gives 4 and 2, a wet dough; times two gives 6 and 2": "Adding gives 4 and 2, a wet dough.\nTimes two gives 6 and 2.",
+    "4 spoons of cocoa, 2 of sugar": "4 spoons of cocoa, 2 of sugar",
+    "taking away gives 3 and 1, more bitter; half gives 2 and 1": "Taking away gives 3 and 1, more bitter.\nHalf gives 2 and 1.",
+    "1 cup of rice, 2 of water": "1 cup of rice, 2 of water",
+    "adding gives 3 and 4, too dry; times three gives 3 and 6": "Adding gives 3 and 4, too dry.\nTimes three gives 3 and 6."
+   }
+  }
+ },
+ "lines": {
+  "scl.i1": "How many cups? Tap one. Then tap the check mark.",
+  "scl.i1.why": "10 ÷ 4 = 2½, and 3 × 2½ = 7½.",
+  "scl.i2": "How much milk? Tap one. Then tap the check mark.",
+  "scl.i2.why": "9 ÷ 6 = 1½, and 2 × 1½ = 3.",
+  "scl.i3": "How much yogurt? Tap one. Then tap the check mark.",
+  "scl.i3.why": "2 is a quarter of 8. A quarter of ½ cup is ⅛ cup, and that is 2 tablespoons.",
+  "scl.i4": "How many level tablespoons? Tap one. Then tap the check mark.",
+  "scl.i4.why": "A cup is 16 tablespoons, and ¾ of 16 is 12.",
+  "scl.i5": "Which measure is quickest? Tap one. Then tap the check mark.",
+  "scl.i5.why": "2 × 8 = 16 tablespoons, and that is one cup.",
+  "scl.i6": "What did Sam do wrong? Tap one. Then tap the check mark.",
+  "scl.i6.why": "6 ÷ 4 = 1½, and 2 × 1½ = 3 cups.",
+  "scl.i7": "How long does each tray stay in? Tap one. Then tap the check mark.",
+  "scl.i7.why": "Each cookie is as thick as before, so each tray needs the old time.",
+  "scl.i8": "At what heat? Tap one. Then tap the check mark.",
+  "scl.i8.why": "Heat is not an amount of food; it stays.",
+  "scl.i9": "What about the time? Tap one. Then tap the check mark.",
+  "scl.i9.why": "More food warms slowly, but each piece softens at its old pace.",
+  "scl.i10": "What will happen? Tap one. Then tap the check mark.",
+  "scl.i10.why": "Heat has a longer way to the center of a deep cake.",
+  "scl.i11": "How far apart are they? Tap one. Then tap the check mark.",
+  "scl.i11.why": "30 grams for each cup, and there are 4 cups.",
+  "scl.i12": "How many cups is that? Tap one. Then tap the check mark.",
+  "scl.i12.why": "240 ÷ 120 = 2.",
+  "scl.i13": "How many US tablespoons is that? Tap one. Then tap the check mark.",
+  "scl.i13.why": "2 × 20 = 40 mL, and 40 ÷ 15 is about 2⅔.",
+  "scl.i14": "What is missing? Tap one. Then tap the check mark.",
+  "scl.i14.why": "250 − 240 = 10, and a teaspoon holds about 5 mL.",
+  "scl.i15": "How much is that in a measuring jug? Tap one. Then tap the check mark.",
+  "scl.i15.why": "The old imperial cup was larger; the jug shows mL whatever the cup was.",
+  "scl.i16": "What is the difference? Tap one. Then tap the check mark.",
+  "scl.i16.why": "Fluid ounces measure room; plain ounces measure weight.",
+  "scl.i17": "How much juice? Tap one. Then tap the check mark.",
+  "scl.i17.why": "There are 6 parts, and 12 ÷ 6 = 2.",
+  "scl.i18": "What is the careful way? Tap one. Then tap the check mark.",
+  "scl.i18.why": "The sum gives 8; strong spice is easy to add and hard to take out.",
+  "scl.i19": "What helps most? Tap one. Then tap the check mark.",
+  "scl.i19.why": "Guides differ here; one pan of muffins shows it before all the flour is used.",
+  "scl.i20": "What kind of batch is it? Tap one. Then tap the check mark.",
+  "scl.i20.why": "Below 1 means less than the recipe.",
+  "scl.i21": "What did she get? Tap one. Then tap the check mark.",
+  "scl.i21.why": "She turned the fraction around; the factor is 9 ÷ 12 = ¾.",
+  "scl.i22": "What is a good way? Tap one. Then tap the check mark.",
+  "scl.i22.why": "One beaten egg is about 3 tablespoons, so half is about 1½; the raw rest goes into the cold or is cooked.",
+  "scl.i23": "How much cream? Tap one. Then tap the check mark.",
+  "scl.i23.why": "6 ÷ 3 = 2, and 2 × ⅓ = ⅔.",
+  "scl.i24": "How many tomatoes? Tap one. Then tap the check mark.",
+  "scl.i24.why": "Half a tomato each, times 4.",
+  "scl.i25": "Is that enough? Tap one. Then tap the check mark.",
+  "scl.i25.why": "2 × 240 = 480.",
+  "scl.i26": "About how many grams? Tap one. Then tap the check mark.",
+  "scl.i26.why": "7 × 28 = 196.",
+  "scl.i27": "Will soup for 15 fit? Tap one. Then tap the check mark.",
+  "scl.i27.why": "15 ÷ 6 = 2½, and 2 × 2½ = 5.",
+  "scl.i28": "Which line is wrong? Tap one. Then tap the check mark.",
+  "scl.i28.why": "½ × 2 = 1 teaspoon; 2 teaspoons is four times as much.",
+  "scl.i29": "How long will it rise? Tap one. Then tap the check mark.",
+  "scl.i29.why": "Yeast works in every part of the dough at the same time.",
+  "scl.i30": "What is different from the small pot? Tap one. Then tap the check mark.",
+  "scl.i30.why": "A deep pot cools slowly; a grown-up puts it into shallow boxes and into the refrigerator within 2 hours (1 hour above 90°F).",
+  "scl.i31": "How much flour? Tap one. Then tap the check mark.",
+  "scl.i31.why": "450 ÷ 18 = 25 grams for each roll, times 10.",
+  "scl.i32": "How can he see that it is wrong? Tap one. Then tap the check mark.",
+  "scl.i32.why": "Three teaspoons fill one tablespoon: 6 ÷ 3 = 2."
+ }
+}

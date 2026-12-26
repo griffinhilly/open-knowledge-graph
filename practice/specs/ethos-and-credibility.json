@@ -1,0 +1,885 @@
+{
+ "topic": "ethos-and-credibility",
+ "learner": "self",
+ "understand": {
+  "what": "ethos is the trust that a writer earns; Aristotle names three things that earn it: good sense, good character and goodwill toward the listeners",
+  "three": "on the page: showing that you know the subject; being honest, also about what speaks against you; having the reader’s good in mind",
+  "page": "some trust comes with a name or a title; the rest is earned or lost sentence by sentence",
+  "fair": "stating the other view so that its holders would nod, and then answering it, usually earns trust; mocking it costs trust with those who hold it",
+  "lose": "trust is lost when the text says more than the writer knows: a number made rounder, a “some” that becomes “all”, a visit that never took place",
+  "careful": "careful spelling and a fitting tone help, and prove nothing about the case",
+  "not_proof": "a trustworthy writer can be wrong, and a stranger with no title can be right"
+ },
+ "can": {
+  "three": {
+   "claim": "explain",
+   "does": "tells which kind of trust a sentence earns"
+  },
+  "cost": {
+   "claim": "transfer",
+   "does": "compares a draft with the notes and finds the sentence that costs trust"
+  },
+  "fair": {
+   "claim": "produce",
+   "does": "writes an opening that states the best objection fairly and answers it"
+  },
+  "account": {
+   "claim": "transfer",
+   "does": "follows how trust rises and falls through a text, and mends one place"
+  }
+ },
+ "errors": {
+  "reads-it-as-k": {
+   "looks": "takes it for knowledge",
+   "suggests": "there is a fact or a number in it",
+   "next": "does it say how the writer knows, or something else about them?"
+  },
+  "reads-it-as-h": {
+   "looks": "takes it for honesty",
+   "suggests": "it sounds open and personal",
+   "next": "does it cost the writer anything to say it?"
+  },
+  "reads-it-as-g": {
+   "looks": "takes it for goodwill",
+   "suggests": "it sounds friendly",
+   "next": "does the reader get something out of it?"
+  },
+  "doubts-a-true-sentence": {
+   "looks": "picks a sentence that the notes carry",
+   "suggests": "it sounds bold or surprising",
+   "next": "find its words in the notes, one by one"
+  },
+  "doubts-a-careful-sentence": {
+   "looks": "picks a sentence that is careful",
+   "suggests": "careful words sound weak",
+   "next": "careful is not false: do the notes say the same?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "know-honest-or-kind",
+   "can": "three",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "three",
+    "groups": {
+     "k": "Knowledge: the writer has done, seen or studied it",
+     "h": "Honesty: the writer admits something that does not help them",
+     "g": "Goodwill: the writer thinks of what is good for the reader"
+    },
+    "items": [
+     {
+      "t": "“I have mended bicycles in this shop for nine years.”",
+      "g": "k",
+      "w": "k1",
+      "e": {
+       "h": "reads-it-as-h",
+       "g": "reads-it-as-g"
+      }
+     },
+     {
+      "t": "“Before writing this, I read the minutes of all twelve meetings.”",
+      "g": "k",
+      "w": "k2",
+      "e": {
+       "h": "reads-it-as-h",
+       "g": "reads-it-as-g"
+      }
+     },
+     {
+      "t": "“You cannot see it from the road; I climbed the hill three times to look.”",
+      "g": "k",
+      "w": "k3",
+      "e": {
+       "h": "reads-it-as-h",
+       "g": "reads-it-as-g"
+      }
+     },
+     {
+      "t": "“I took the older model apart and found the screw under the label.”",
+      "g": "k",
+      "w": "k4",
+      "e": {
+       "h": "reads-it-as-h",
+       "g": "reads-it-as-g"
+      }
+     },
+     {
+      "t": "“Three beekeepers in the valley showed me their hives.”",
+      "g": "k",
+      "w": "k5",
+      "e": {
+       "h": "reads-it-as-h",
+       "g": "reads-it-as-g"
+      }
+     },
+     {
+      "t": "“As a child I spoke this dialect at home, and I still dream in it.”",
+      "g": "k",
+      "w": "k6",
+      "e": {
+       "h": "reads-it-as-h",
+       "g": "reads-it-as-g"
+      }
+     },
+     {
+      "t": "“We measured the creek every Monday from March to June.”",
+      "g": "k",
+      "w": "k7",
+      "e": {
+       "h": "reads-it-as-h",
+       "g": "reads-it-as-g"
+      }
+     },
+     {
+      "t": "“The word had another meaning in 1700; I checked it in two old dictionaries.”",
+      "g": "k",
+      "w": "k8",
+      "e": {
+       "h": "reads-it-as-h",
+       "g": "reads-it-as-g"
+      }
+     },
+     {
+      "t": "“I was in the hall when the vote was counted.”",
+      "g": "k",
+      "w": "k9",
+      "e": {
+       "h": "reads-it-as-h",
+       "g": "reads-it-as-g"
+      }
+     },
+     {
+      "t": "“In my second winter as a mail carrier I learned which steps freeze first.”",
+      "g": "k",
+      "w": "k10",
+      "e": {
+       "h": "reads-it-as-h",
+       "g": "reads-it-as-g"
+      }
+     },
+     {
+      "t": "“The dough tears if the water is cold; I have tried it both ways.”",
+      "g": "k",
+      "w": "k11",
+      "e": {
+       "h": "reads-it-as-h",
+       "g": "reads-it-as-g"
+      }
+     },
+     {
+      "t": "“My own shop would lose money by this plan, and I am still for it.”",
+      "g": "h",
+      "w": "h1",
+      "e": {
+       "k": "reads-it-as-k",
+       "g": "reads-it-as-g"
+      }
+     },
+     {
+      "t": "“I was wrong about this last year, and I said so to nobody.”",
+      "g": "h",
+      "w": "h2",
+      "e": {
+       "k": "reads-it-as-k",
+       "g": "reads-it-as-g"
+      }
+     },
+     {
+      "t": "“It was getting dark while I counted, so I may be off by ten.”",
+      "g": "h",
+      "w": "h3",
+      "e": {
+       "k": "reads-it-as-k",
+       "g": "reads-it-as-g"
+      }
+     },
+     {
+      "t": "“The best argument against me is the price, and it is a good one.”",
+      "g": "h",
+      "w": "h4",
+      "e": {
+       "k": "reads-it-as-k",
+       "g": "reads-it-as-g"
+      }
+     },
+     {
+      "t": "“I should add that the owner is my cousin.”",
+      "g": "h",
+      "w": "h5",
+      "e": {
+       "k": "reads-it-as-k",
+       "g": "reads-it-as-g"
+      }
+     },
+     {
+      "t": "“This worked in our school; whether it works in yours, I cannot say.”",
+      "g": "h",
+      "w": "h6",
+      "e": {
+       "k": "reads-it-as-k",
+       "g": "reads-it-as-g"
+      }
+     },
+     {
+      "t": "“Two of the ten letters did not fit my idea. Here they are.”",
+      "g": "h",
+      "w": "h7",
+      "e": {
+       "k": "reads-it-as-k",
+       "g": "reads-it-as-g"
+      }
+     },
+     {
+      "t": "“You should know that I got the pump for free from the maker.”",
+      "g": "h",
+      "w": "h8",
+      "e": {
+       "k": "reads-it-as-k",
+       "g": "reads-it-as-g"
+      }
+     },
+     {
+      "t": "“One question remains, and I have found no answer to it.”",
+      "g": "h",
+      "w": "h9",
+      "e": {
+       "k": "reads-it-as-k",
+       "g": "reads-it-as-g"
+      }
+     },
+     {
+      "t": "“I used to laugh at people who said this.”",
+      "g": "h",
+      "w": "h10",
+      "e": {
+       "k": "reads-it-as-k",
+       "g": "reads-it-as-g"
+      }
+     },
+     {
+      "t": "“The first photo I took shows nothing, so I leave it out and say so.”",
+      "g": "h",
+      "w": "h11",
+      "e": {
+       "k": "reads-it-as-k",
+       "g": "reads-it-as-g"
+      }
+     },
+     {
+      "t": "“If you have only a minute, read the box at the end.”",
+      "g": "g",
+      "w": "g1",
+      "e": {
+       "k": "reads-it-as-k",
+       "h": "reads-it-as-h"
+      }
+     },
+     {
+      "t": "“Hard words are explained at the bottom of each page.”",
+      "g": "g",
+      "w": "g2",
+      "e": {
+       "k": "reads-it-as-k",
+       "h": "reads-it-as-h"
+      }
+     },
+     {
+      "t": "“Try it with an old shirt first, so that nothing you love is spoiled.”",
+      "g": "g",
+      "w": "g3",
+      "e": {
+       "k": "reads-it-as-k",
+       "h": "reads-it-as-h"
+      }
+     },
+     {
+      "t": "“If this is too much at once, do the first step and stop there.”",
+      "g": "g",
+      "w": "g4",
+      "e": {
+       "k": "reads-it-as-k",
+       "h": "reads-it-as-h"
+      }
+     },
+     {
+      "t": "“You can borrow the tool at the library; do not buy one for a single job.”",
+      "g": "g",
+      "w": "g5",
+      "e": {
+       "k": "reads-it-as-k",
+       "h": "reads-it-as-h"
+      }
+     },
+     {
+      "t": "“Those who cannot climb stairs will find the other door on Elm Street.”",
+      "g": "g",
+      "w": "g6",
+      "e": {
+       "k": "reads-it-as-k",
+       "h": "reads-it-as-h"
+      }
+     },
+     {
+      "t": "“Take this list along when you go; then you need not remember it all.”",
+      "g": "g",
+      "w": "g7",
+      "e": {
+       "k": "reads-it-as-k",
+       "h": "reads-it-as-h"
+      }
+     },
+     {
+      "t": "“Whichever side you choose, keep the receipt: you may want it back.”",
+      "g": "g",
+      "w": "g8",
+      "e": {
+       "k": "reads-it-as-k",
+       "h": "reads-it-as-h"
+      }
+     },
+     {
+      "t": "“The map is large on purpose, so that you can read it in the rain.”",
+      "g": "g",
+      "w": "g9",
+      "e": {
+       "k": "reads-it-as-k",
+       "h": "reads-it-as-h"
+      }
+     },
+     {
+      "t": "“Ask somebody at the desk if you get lost here; everybody does at first.”",
+      "g": "g",
+      "w": "g10",
+      "e": {
+       "k": "reads-it-as-k",
+       "h": "reads-it-as-h"
+      }
+     },
+     {
+      "t": "“Skip this part if the last one was clear to you.”",
+      "g": "g",
+      "w": "g11",
+      "e": {
+       "k": "reads-it-as-k",
+       "h": "reads-it-as-h"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-sentence-costs-trust",
+   "can": "cost",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "cost",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Notes: asked 12 neighbors; 7 want the bench; rain on the day.",
+      "a": "“The whole street wants the bench.”",
+      "no": {
+       "“Seven neighbors told me they want the bench.”": "doubts-a-true-sentence",
+       "“It rained that day, so I may have missed people.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Notes: saw the mill from the bus; read one article on it.",
+      "a": "“When I stood in the old mill, I heard the wheel.”",
+      "no": {
+       "“I have read about the mill in one article.”": "doubts-a-true-sentence",
+       "“I have only seen the mill from the road.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Notes: the pump failed on May 2, May 9 and June 1.",
+      "a": "“The pump fails almost every week.”",
+      "no": {
+       "“The pump failed three times.”": "doubts-a-true-sentence",
+       "“Two of the failures came within eight days in May.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Notes: my aunt runs the café; coffee 3 dollars, next door 2.50.",
+      "a": "“I have no tie to the café that I praise here.”",
+      "no": {
+       "“Coffee at the café costs more than next door.”": "doubts-a-true-sentence",
+       "“I am not neutral: my aunt runs it.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Notes: the letter says “perhaps in 1840”; no other paper found.",
+      "a": "“The house was built in 1840, as the letter proves.”",
+      "no": {
+       "“One letter gives 1840 as a possible year.”": "doubts-a-true-sentence",
+       "“I have found no second paper so far.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Notes: 200 visitors in 2024; 230 in 2025.",
+      "a": "“The number of visitors has doubled.”",
+      "no": {
+       "“Thirty more people came than the year before.”": "doubts-a-true-sentence",
+       "“Two years are too few to speak of a trend.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Notes: tried the glue on wood and on glass; it held on wood only.",
+      "a": "“The glue holds on whatever you try it on.”",
+      "no": {
+       "“On wood the glue held.”": "doubts-a-true-sentence",
+       "“On glass I had no luck with it.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Notes: talked to one farmer, for ten minutes, by phone.",
+      "a": "“All farmers say the same.”",
+      "no": {
+       "“One farmer told me about it on the phone.”": "doubts-a-true-sentence",
+       "“Other farmers may see this differently.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Notes: the study asked 40 pupils in one school.",
+      "a": "“A study shows what pupils in this country think.”",
+      "no": {
+       "“Forty pupils were asked in the study.”": "doubts-a-true-sentence",
+       "“The study looked at one school only.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Notes: the other side offers to pay half.",
+      "a": "“The other side has offered nothing at all.”",
+      "no": {
+       "“The other side would pay half.”": "doubts-a-true-sentence",
+       "“Their offer deserves an answer, though I am against it.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Notes: took the bus once; 50 minutes; the timetable says 45.",
+      "a": "“The bus needs hours for a few miles.”",
+      "no": {
+       "“My trip took five minutes longer than planned.”": "doubts-a-true-sentence",
+       "“I have taken this bus just once.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Notes: photo from the internet, place unknown.",
+      "a": "“I took this photo behind our school last week.”",
+      "no": {
+       "“I found this photo on the internet.”": "doubts-a-true-sentence",
+       "“I do not know where it was taken.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Notes: the coach said: “We might win if it stays dry.”",
+      "a": "“The coach is certain that we will win.”",
+      "no": {
+       "“Dry weather would help us, the coach thinks.”": "doubts-a-true-sentence",
+       "“The coach sees a chance, not more.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Notes: 9 of 10 light bulbs still work after a year.",
+      "a": "“Not one of the bulbs has failed.”",
+      "no": {
+       "“Nine of the ten bulbs still work.”": "doubts-a-true-sentence",
+       "“I tested ten bulbs, which is not many.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Notes: the song is from 1931; I like it more than the new one.",
+      "a": "“Experts agree that the old song is better.”",
+      "no": {
+       "“The song was written in 1931.”": "doubts-a-true-sentence",
+       "“I prefer it; that is a matter of taste.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Notes: the shelter found homes for 31 of 60 cats.",
+      "a": "“Almost all of the cats found a home.”",
+      "no": {
+       "“Thirty-one of the cats found a home.”": "doubts-a-true-sentence",
+       "“For 29 cats the shelter is still looking.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Notes: read the summary of the report, not the report.",
+      "a": "“I have worked through the full report.”",
+      "no": {
+       "“The summary speaks of a leak.”": "doubts-a-true-sentence",
+       "“I know the report only from its summary.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Notes: two people disagreed; one left early for the train.",
+      "a": "“She stormed out in anger.”",
+      "no": {
+       "“One of the two left early.”": "doubts-a-true-sentence",
+       "“They did not agree, and one had a train to catch.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Notes: looked up March only; the bridge was closed for 3 days.",
+      "a": "“The bridge was closed all spring.”",
+      "no": {
+       "“In March nobody could cross for three days.”": "doubts-a-true-sentence",
+       "“I have looked at March only.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Notes: idea for the ending came from Kofi.",
+      "a": "“The ending is entirely my own idea.”",
+      "no": {
+       "“The idea for the ending came from Kofi.”": "doubts-a-true-sentence",
+       "“I had help with the last part.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Notes: recipe tried once; the cake sank a little.",
+      "a": "“This recipe never fails.”",
+      "no": {
+       "“I have baked this cake one time.”": "doubts-a-true-sentence",
+       "“Mine sank a little in the middle.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Notes: the town spent 8,000 dollars on the fair; 5,000 came back; no figures from earlier years.",
+      "a": "“All 8,000 dollars were lost.”",
+      "no": {
+       "“In the end the town paid 3,000 dollars.”": "doubts-a-true-sentence",
+       "“I have no figures from earlier years.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Notes: the tree is about 100 years old, says the sign.",
+      "a": "“I counted the rings: it is 100 years old.”",
+      "no": {
+       "“A sign gives its age as about 100.”": "doubts-a-true-sentence",
+       "“I have not checked the age myself.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Notes: opponent’s words: “The plan is good but too early.”",
+      "a": "“My opponent calls the plan bad.”",
+      "no": {
+       "“My opponent finds the plan too early.”": "doubts-a-true-sentence",
+       "“On the plan itself we are not far apart.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Notes: survey: 5 yes, 5 no, 20 did not answer.",
+      "a": "“Half of our club said yes.”",
+      "no": {
+       "“Five people said yes, and five said no.”": "doubts-a-true-sentence",
+       "“Most members did not answer.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Notes: bought the coin in a shop; nobody there knew where it was found.",
+      "a": "“I dug this coin out of our field.”",
+      "no": {
+       "“I bought this coin in a shop.”": "doubts-a-true-sentence",
+       "“Where it was found I cannot say.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Notes: the new lamp uses less power; price 40 dollars.",
+      "a": "“The lamp costs next to nothing.”",
+      "no": {
+       "“It needs less power than the old one.”": "doubts-a-true-sentence",
+       "“Forty dollars may be too much for some.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Notes: my group lost the first game, then won three.",
+      "a": "“My group has never lost a game.”",
+      "no": {
+       "“My group won three games in a row.”": "doubts-a-true-sentence",
+       "“We began with a defeat.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Notes: a friend of the poet cut her poem.",
+      "a": "“The poet cut her own poem.”",
+      "no": {
+       "“A friend made the poem shorter.”": "doubts-a-true-sentence",
+       "“Whether she liked the cuts, I do not know.”": "doubts-a-careful-sentence"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Notes: asked the nurse one question; she said: “It depends.”",
+      "a": "“The nurse told me that it is harmless.”",
+      "no": {
+       "“I asked the nurse a single question.”": "doubts-a-true-sentence",
+       "“She gave no clear yes or no.”": "doubts-a-careful-sentence"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-other-side-first",
+   "can": "fair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "The school should have a later start.",
+      "o": "buses, clubs and parents’ work would all have to change"
+     },
+     {
+      "c": "The town should close one street to cars on Saturdays.",
+      "o": "shops fear for customers, and some people cannot walk far"
+     },
+     {
+      "c": "Our club should stop giving prizes.",
+      "o": "many members work toward them, and prizes are fun"
+     },
+     {
+      "c": "The library should lend out tools.",
+      "o": "tools break, somebody could get hurt, and repair costs money"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the claim, invented: {c}",
+   "ask": "version 1: write three sentences that brush the other side aside | version 2: first state the best objection; one possible: {o} | write it so that somebody who holds it would say: yes, that is what I mean | then answer it; grant what is right in it | lay both versions side by side: which writer would you lend your bicycle to? which words decided it? | check three marks: no mocking word is left; the objection stands in at least one full sentence; your answer speaks to this objection and not to another one",
+   "watch": [
+    {
+     "see": "your objection is one that nobody holds",
+     "means": "it was easy to beat",
+     "next": "ask what a clever opponent would say"
+    },
+    {
+     "see": "you wrote the objection so well that it wins",
+     "means": "good to know; perhaps your claim is too big",
+     "next": "make the claim smaller or change your mind"
+    },
+    {
+     "see": "the answer begins with “but” and changes the subject",
+     "means": "the objection is still standing",
+     "next": "quote one word of it and answer that"
+    },
+    {
+     "see": "version 1 sounds stronger to you",
+     "means": "it does to those who agree already",
+     "next": "read it as somebody from the other side"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-trust-account",
+   "can": "account",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a review of a film, a game or a tool",
+      "a": "does the writer say what they did not like, how long they used it, and whether it was a gift?"
+     },
+     {
+      "t": "a letter to the editor or an opinion piece",
+      "a": "does the writer say what speaks against them?"
+     },
+     {
+      "t": "an ad with a long text",
+      "a": "what is said about the price, the limits and who should not buy it?"
+     },
+     {
+      "t": "an essay of your own",
+      "a": "which sentence could you not prove if somebody asked?"
+     }
+    ]
+   },
+   "materials": "a printed or copied text, paper, pencil",
+   "setup": "take {t}",
+   "ask": "begin with ten points of trust | after each paragraph add or take away up to three points, and copy the words that made you do it | think of this, too: {a} | draw the points as a line | where is the sharpest drop? rewrite that sentence so that it costs nothing | check two marks: every change has words beside it; your new sentence is still true to what the writer can know | last question: is the writer right? that is a different question from trust",
+   "watch": [
+    {
+     "see": "the line only rises",
+     "means": "perhaps you agree with the writer",
+     "next": "read once as an opponent"
+    },
+    {
+     "see": "you took points off for a spelling slip",
+     "means": "many readers do; it says little about the case",
+     "next": "give the point back or say why not"
+    },
+    {
+     "see": "you took points off for “I think” or “perhaps”",
+     "means": "careful words can be honest",
+     "next": "would a bold sentence have been true?"
+    },
+    {
+     "see": "you gave points for a title",
+     "means": "it may fit the subject or not",
+     "next": "ask: a title in what?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "where borrowed trust comes from (white coat, fame)": "rhetorical-triangle",
+  "which source to believe": "evaluating-source-credibility-online",
+  "how the other view is twisted on purpose (straw man)": "logos-and-logical-reasoning"
+ },
+ "sources": [
+  "https://classics.mit.edu/Aristotle/rhetoric.2.ii.html",
+  "https://classics.mit.edu/Aristotle/rhetoric.1.i.html",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/establishing_arguments/rhetorical_strategies.html"
+ ],
+ "lines": {
+  "three": "What does this sentence show about the writer?",
+  "three.k": "the writer shows how they come to know the subject",
+  "three.h": "the writer gives something away that would have been easy to hide",
+  "three.g": "the sentence serves the reader, not the writer",
+  "three.k1": "nine years of doing it",
+  "three.k2": "the writer has studied the papers",
+  "three.k3": "the writer has looked for themselves",
+  "three.k4": "only somebody who has opened it knows that",
+  "three.k5": "the writer went to people who know",
+  "three.k6": "the writer knows it from inside",
+  "three.k7": "Measuring every Monday shows that the writers gathered their own facts.",
+  "three.k8": "the writer looked it up twice",
+  "three.k9": "an eyewitness",
+  "three.k10": "knowledge from the job",
+  "three.k11": "the writer has tested it",
+  "three.h1": "it speaks against the writer’s own gain",
+  "three.h2": "the writer admits a mistake",
+  "three.h3": "the writer names the weak spot of the count",
+  "three.h4": "the writer gives the other side its due",
+  "three.h5": "a tie that readers would want to know about",
+  "three.h6": "the writer does not claim more than was seen",
+  "three.h7": "what does not fit is shown, too",
+  "three.h8": "a gift that could have been hidden",
+  "three.h9": "the gap is not covered up",
+  "three.h10": "the writer admits an old prejudice",
+  "three.h11": "even the failed try is told",
+  "three.g1": "it saves the reader’s time",
+  "three.g2": "help for readers who need it",
+  "three.g3": "it protects the reader from a loss",
+  "three.g4": "no pressure; the reader’s strength counts",
+  "three.g5": "it saves the reader money",
+  "three.g6": "the writer thinks of all readers",
+  "three.g7": "a practical help",
+  "three.g8": "good for the reader, whatever they decide",
+  "three.g9": "The large map serves a reader who stands in the rain.",
+  "three.g10": "it takes the shame away",
+  "three.g11": "it respects the reader’s time",
+  "cost.i1": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i1.why": "seven of twelve people asked are not a whole street",
+  "cost.i2": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i2.why": "the writer was never inside",
+  "cost.i3": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i3.why": "three times in a month is not almost every week",
+  "cost.i4": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i4.why": "the aunt is a tie",
+  "cost.i5": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i5.why": "“perhaps” is no proof",
+  "cost.i6": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i6.why": "230 is not twice 200",
+  "cost.i7": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i7.why": "the notes say that it failed on glass",
+  "cost.i8": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i8.why": "The notes show one farmer on the phone, and one is not all.",
+  "cost.i9": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i9.why": "one school is not a country",
+  "cost.i10": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i10.why": "it hides the offer",
+  "cost.i11": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i11.why": "50 minutes are not hours",
+  "cost.i12": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i12.why": "the writer did not take it",
+  "cost.i13": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i13.why": "“might” and “if” are gone",
+  "cost.i14": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i14.why": "one of ten did fail",
+  "cost.i15": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i15.why": "no expert stands in the notes",
+  "cost.i16": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i16.why": "31 of 60 is about half",
+  "cost.i17": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i17.why": "the full report was not read",
+  "cost.i18": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i18.why": "The notes show that she left for a train, and they say nothing of anger.",
+  "cost.i19": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i19.why": "three days became a season",
+  "cost.i20": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i20.why": "Kofi’s share is hidden",
+  "cost.i21": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i21.why": "one try, and the cake sank",
+  "cost.i22": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i22.why": "the 5,000 that came back is left out",
+  "cost.i23": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i23.why": "nobody counted rings",
+  "cost.i24": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i24.why": "the opponent called it good",
+  "cost.i25": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i25.why": "five of thirty is a sixth, not half",
+  "cost.i26": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i26.why": "the find is made up",
+  "cost.i27": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i27.why": "The notes show a price of 40 dollars, which the sentence hides.",
+  "cost.i28": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i28.why": "The notes show that the first game was lost.",
+  "cost.i29": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i29.why": "The notes show that a friend cut the poem.",
+  "cost.i30": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them?",
+  "cost.i30.why": "“it depends” is not “harmless”"
+ }
+}

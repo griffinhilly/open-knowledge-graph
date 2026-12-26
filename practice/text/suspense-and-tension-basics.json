@@ -1,0 +1,167 @@
+{
+ "title": "Suspense and tension",
+ "intro": "You are learning to see how a story keeps you waiting, and to tell suspense from surprise.",
+ "errors": {
+  "picks-means-c": {
+   "means": "Time words turn up in many scenes, so it may have looked like a clock.",
+   "next": "Ask what happens when the time is up. If nothing does, it is something else."
+  },
+  "picks-means-r": {
+   "means": "You may suspect something yourself, so it may have seemed that you know more.",
+   "next": "Find the sentence that tells you, and ask whether the character hears it."
+  },
+  "picks-means-a": {
+   "means": "Something is open in all three, so it may have looked like a held answer.",
+   "next": "Ask whether there is one thing that could be said or opened now, and is not."
+  },
+  "picks-kind-s": {
+   "means": "It is exciting, so it may have seemed like suspense.",
+   "next": "Ask whether you knew beforehand that something could happen."
+  },
+  "picks-kind-u": {
+   "means": "Something big happens, so it may have looked like a surprise.",
+   "next": "Ask whether a sign before it made you wait."
+  },
+  "picks-kind-n": {
+   "means": "It is told quietly, so nothing may have seemed to be open.",
+   "next": "Ask which question you would like to have answered now."
+  }
+ },
+ "tasks": {
+  "what-keeps-us-waiting": {
+   "title": "What keeps us waiting?",
+   "about": "This checks that you can name the means a scene uses."
+  },
+  "suspense-surprise-or-neither": {
+   "title": "Suspense, surprise or neither?",
+   "about": "This checks that you can tell a wait from a sudden event."
+  },
+  "turn-the-shock-into-a-wait": {
+   "title": "Shock into wait",
+   "materials": "paper and pencil",
+   "setup": "The surprise:\n{s}\nA warning that you can use:\n{k}\nA claim:\n{c}",
+   "say": "Write the surprise in two sentences.\nNow warn the reader first.\nPut five sentences between the warning and the event.\nIn these five sentences, one must almost be saved.\nSay what the first version has that the second has not.\nSay what is wrong with the claim.",
+   "watch": [
+    {
+     "see": "If the warning comes in the same sentence as the event:",
+     "means": "There is no time to wait.",
+     "next": "Put something quite ordinary between them."
+    },
+    {
+     "see": "If your five sentences describe only the room:",
+     "means": "Waiting is not the same as being held up.",
+     "next": "Let each of them bring the event closer or farther away."
+    },
+    {
+     "see": "If you like the surprise better:",
+     "means": "A good reason counts, such as that it is funnier.",
+     "next": "Say what the reader feels in each version."
+    }
+   ],
+   "values": {
+    "the little brother puts the frog in and grins": "The little brother puts the frog in and grins.",
+    "one screw rolls across the floor and nobody sees it": "One screw rolls across the floor and nobody sees it.",
+    "two white envelopes lie side by side on his desk": "Two white envelopes lie side by side on his desk."
+   }
+  },
+  "tension-over-a-small-thing": {
+   "title": "A small thing",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The question:\n{s}",
+   "say": "Write one sentence on why it matters so much to this person.\nWrite a scene of 150 words with this one question.\nUse the clock, knowing more or a held answer.\nNobody may be hurt or in danger.\nStop one sentence before the answer.\nGive it to somebody. Do they ask, “And?”",
+   "watch": [
+    {
+     "see": "If you bring in a robber after all:",
+     "means": "You do not trust the small thing yet.",
+     "next": "Make it matter more to the person instead."
+    },
+    {
+     "see": "If the reader does not ask how it ends:",
+     "means": "Perhaps nothing hangs on it.",
+     "next": "Say earlier what it means to this person."
+    },
+    {
+     "see": "If you stretch it by describing everything:",
+     "means": "Long is not the same as tense.",
+     "next": "Let each sentence change the chance a little."
+    }
+   ],
+   "values": {
+    "whether the last piece of pie is still there": "Whether the last piece of pie is still there.",
+    "whether the elevator stops at the third floor": "Whether the elevator stops at the third floor.",
+    "whether the grandmother notices the new plate": "Whether the grandmother notices the new plate.",
+    "whether the bus driver has seen her wave": "Whether the bus driver has seen her wave."
+   }
+  }
+ },
+ "lines": {
+  "means": "By what chief means does the scene keep us waiting? Tap one. Then tap the check mark.",
+  "means.c": "There is a limit, and it comes closer.",
+  "means.r": "We would like to warn him or her.",
+  "means.a": "Somebody knows it, or it lies there, and we do not get it yet.",
+  "means.w1": "She has to be there before the sun is gone.",
+  "means.w2": "A minute is all he has.",
+  "means.w3": "The train will not wait for the cake.",
+  "means.w4": "The light runs out step by step.",
+  "means.w5": "One more ring, and it is over.",
+  "means.w6": "The water is the clock here.",
+  "means.w7": "At noon the chance is gone.",
+  "means.w8": "The battery decides how long she has.",
+  "means.w9": "It has to be done before the judges come and the swan is gone.",
+  "means.w10": "Midnight is the limit.",
+  "means.w11": "We know of it, and he does not.",
+  "means.w12": "He thinks that he is alone.",
+  "means.w13": "We have seen the key, and she has not.",
+  "means.w14": "We know who the man is.",
+  "means.w15": "She does not know about the signpost.",
+  "means.w16": "He is walking to an empty house.",
+  "means.w17": "We see both of them. They do not see each other.",
+  "means.w18": "She will notice it, and he suspects nothing.",
+  "means.w19": "She has not seen the note.",
+  "means.w20": "She takes him for a gardener.",
+  "means.w21": "She could say it, and she drinks.",
+  "means.w22": "She knows it now, and we do not.",
+  "means.w23": "What is in it? They do not open it.",
+  "means.w24": "The second name is put off.",
+  "means.w25": "What is behind it is kept from us.",
+  "means.w26": "He does not answer.",
+  "means.w27": "She keeps the answer to herself.",
+  "means.w28": "The verdict is on the paper, and she does not read it yet.",
+  "means.w29": "One word is missing, and she makes them wait for it.",
+  "means.w30": "The answer is there in part and is gone.",
+  "kind": "What does this do to a reader? Tap one. Then tap the check mark.",
+  "kind.s": "Something is open, and it matters.",
+  "kind.u": "Before it we expected nothing of the kind.",
+  "kind.n": "We are told something and do not wait for anything.",
+  "kind.w1": "We know of the seventh rung.",
+  "kind.w2": "We can see it coming.",
+  "kind.w3": "We wait to see whether the dog gets there.",
+  "kind.w4": "It has gone on once. Will it again?",
+  "kind.w5": "We hope that he looks down in time.",
+  "kind.w6": "There are two ends, and she prepares for both.",
+  "kind.w7": "Will it speak now?",
+  "kind.w8": "We fear that it is too short.",
+  "kind.w9": "We know it and wait.",
+  "kind.w10": "Will she make the wrong move?",
+  "kind.w11": "Nothing had pointed to it.",
+  "kind.w12": "Nobody had an idea of it.",
+  "kind.w13": "One does not expect that of a snowman.",
+  "kind.w14": "The evening was like any other.",
+  "kind.w15": "There was no sign of it before.",
+  "kind.w16": "Nothing had prepared us for that.",
+  "kind.w17": "The reader had no hint.",
+  "kind.w18": "Until then all was calm.",
+  "kind.w19": "She only wanted to dust.",
+  "kind.w20": "The crown comes out of the blue.",
+  "kind.w21": "Nothing is open, and nothing is new.",
+  "kind.w22": "We learn something and wait for nothing.",
+  "kind.w23": "It is over, and all is well.",
+  "kind.w24": "It is known, and it went as expected.",
+  "kind.w25": "There is no question in it.",
+  "kind.w26": "The show is over.",
+  "kind.w27": "It goes round in a circle, without a question.",
+  "kind.w28": "There is no more danger for the cake.",
+  "kind.w29": "We are told about a habit.",
+  "kind.w30": "That is information, and no more."
+ }
+}

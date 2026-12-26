@@ -1,0 +1,887 @@
+{
+ "topic": "linguistic-relativity-worldview",
+ "learner": "self",
+ "understand": {
+  "color": "color: Russian has two everyday words for blue, siniy for the darker and goluboy for the lighter; in a study of 2007 Russian speakers were a little quicker when two blues fell on two sides of that line; English speakers were not; while they repeated numbers silently, the edge was gone; a repeat in 2020 did not find the gain for these two blues",
+  "directions": "directions: speakers of Guugu Yimithirr in Queensland, Australia, can say north, south, east and west also for things on a table; in some tasks they laid things out by those directions, where Dutch speakers went by left and right; how much of that is due to language is argued about",
+  "snow": "snow: Franz Boas gave four root words for snow in 1911; retellings made fifty and a hundred of it; the languages of the Inuit and Yupik peoples build long words from parts, so a count depends on what you call a word; a study that counts by dialect finds about 40 in one Yupik dialect and at least 53 in one Inuit dialect; English has many as well",
+  "hopi": "Hopi: Benjamin Lee Whorf wrote that the Hopi language had no words or forms for time; Ekkehart Malotki showed in 1983, on some 600 pages, a great many; some scholars hold that Whorf meant only that time is ordered in another way",
+  "size": "what is shown: small to middling effects in certain tasks, mostly where words can help, and not all were found again; not shown: that a people lives in another world",
+  "people": "all these peoples live today; their languages are taught, spoken and argued over by their own speakers"
+ },
+ "can": {
+  "claims": {
+   "claim": "recognize",
+   "does": "tells a found result from a tale that grew"
+  },
+  "compass": {
+   "claim": "transfer",
+   "does": "changes between body directions and compass directions"
+  },
+  "room": {
+   "claim": "produce",
+   "does": "uses compass words for a while and says what it was like"
+  },
+  "count": {
+   "claim": "explain",
+   "does": "explains why it is hard to count the words for snow"
+  }
+ },
+ "errors": {
+  "studies-show-less": {
+   "looks": "takes a claim that no study shows for a result",
+   "suggests": "the studies found small effects in certain tasks",
+   "next": "ask: which task would show this?"
+  },
+  "found-in-studies": {
+   "looks": "takes a result for a tall tale",
+   "suggests": "this one was measured, though it is modest",
+   "next": "ask: does the sentence stay close to what was measured?"
+  },
+  "retold-until-grown": {
+   "looks": "passes on a story that grew in the retelling",
+   "suggests": "the first source said less",
+   "next": "ask: who counted, what, and where?"
+  },
+  "my-left-is-fixed": {
+   "looks": "takes left and right for fixed places",
+   "suggests": "they turn with the body; north does not",
+   "next": "turn on the spot: what stays?"
+  },
+  "turned-the-wrong-way": {
+   "looks": "goes round the wrong way",
+   "suggests": "north, east, south, west run clockwise",
+   "next": "draw a small compass"
+  },
+  "half-turn-forgotten": {
+   "looks": "takes the opposite side",
+   "suggests": "behind you lies the direction opposite to your face",
+   "next": "point with the arm in front first"
+  },
+  "goes-beyond-the-text": {
+   "looks": "says more than the text gives",
+   "suggests": "it may be true, but the text does not show it",
+   "next": "point to the words that say it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "found-or-grown",
+   "can": "claims",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "claim",
+    "groups": {
+     "y": "it stays close to what was found",
+     "r": "a wrong report about a language",
+     "n": "a leap from words to minds"
+    },
+    "items": [
+     {
+      "t": "“In 2007 Russian speakers were slightly faster when two blues had two names.”",
+      "g": "y",
+      "w": "r1",
+      "e": {
+       "r": "found-in-studies",
+       "n": "found-in-studies"
+      }
+     },
+     {
+      "t": "“Others tried the two blues again in 2020 and reported no gain.”",
+      "g": "y",
+      "w": "r2",
+      "e": {
+       "r": "found-in-studies",
+       "n": "found-in-studies"
+      }
+     },
+     {
+      "t": "“In Guugu Yimithirr one can say ‘the cup to the north of the plate.’”",
+      "g": "y",
+      "w": "r3",
+      "e": {
+       "r": "found-in-studies",
+       "n": "found-in-studies"
+      }
+     },
+     {
+      "t": "“Asked to lay a row of cards again, many speakers of Guugu Yimithirr went by north and south.”",
+      "g": "y",
+      "w": "r4",
+      "e": {
+       "r": "found-in-studies",
+       "n": "found-in-studies"
+      }
+     },
+     {
+      "t": "“Boas wrote down four roots for snow in 1911.”",
+      "g": "y",
+      "w": "r5",
+      "e": {
+       "r": "found-in-studies",
+       "n": "found-in-studies"
+      }
+     },
+     {
+      "t": "“Malotki listed a great many Hopi words for time in 1983.”",
+      "g": "y",
+      "w": "r6",
+      "e": {
+       "r": "found-in-studies",
+       "n": "found-in-studies"
+      }
+     },
+     {
+      "t": "“Inuit languages build long words from a root and endings, so any count of words depends on the rule.”",
+      "g": "y",
+      "w": "r7",
+      "e": {
+       "r": "found-in-studies",
+       "n": "found-in-studies"
+      }
+     },
+     {
+      "t": "“Two other teams could not find the first result on time in Mandarin again.”",
+      "g": "y",
+      "w": "r8",
+      "e": {
+       "r": "found-in-studies",
+       "n": "found-in-studies"
+      }
+     },
+     {
+      "t": "“Colors are easier to remember a while later if a word fits them.”",
+      "g": "y",
+      "w": "r9",
+      "e": {
+       "r": "found-in-studies",
+       "n": "found-in-studies"
+      }
+     },
+     {
+      "t": "“Scholars disagree on what the table results come from.”",
+      "g": "y",
+      "w": "r10",
+      "e": {
+       "r": "found-in-studies",
+       "n": "found-in-studies"
+      }
+     },
+     {
+      "t": "“A study of Hopi found no word for yesterday or tomorrow.”",
+      "g": "r",
+      "w": "r11",
+      "e": {
+       "y": "retold-until-grown",
+       "n": "retold-until-grown"
+      }
+     },
+     {
+      "t": "“Studies have counted exactly one hundred roots for snow in Inuit languages.”",
+      "g": "r",
+      "w": "r12",
+      "e": {
+       "y": "retold-until-grown",
+       "n": "retold-until-grown"
+      }
+     },
+     {
+      "t": "“In 1911 Boas counted fifty different words for snow.”",
+      "g": "r",
+      "w": "r13",
+      "e": {
+       "y": "retold-until-grown",
+       "n": "retold-until-grown"
+      }
+     },
+     {
+      "t": "“English has just one word for snow, and that is snow.”",
+      "g": "r",
+      "w": "r14",
+      "e": {
+       "y": "retold-until-grown",
+       "n": "retold-until-grown"
+      }
+     },
+     {
+      "t": "“There is one single language called Eskimo.”",
+      "g": "r",
+      "w": "r15",
+      "e": {
+       "y": "retold-until-grown",
+       "n": "retold-until-grown"
+      }
+     },
+     {
+      "t": "“Guugu Yimithirr died out long ago, so nobody speaks it.”",
+      "g": "r",
+      "w": "r16",
+      "e": {
+       "y": "retold-until-grown",
+       "n": "retold-until-grown"
+      }
+     },
+     {
+      "t": "“The test of 2007 showed that Russian has only one everyday word for blue.”",
+      "g": "r",
+      "w": "r17",
+      "e": {
+       "y": "retold-until-grown",
+       "n": "retold-until-grown"
+      }
+     },
+     {
+      "t": "“A count of Hopi words found names of things and not one verb.”",
+      "g": "r",
+      "w": "r18",
+      "e": {
+       "y": "retold-until-grown",
+       "n": "retold-until-grown"
+      }
+     },
+     {
+      "t": "“English speakers never use north and south for places.”",
+      "g": "r",
+      "w": "r19",
+      "e": {
+       "y": "retold-until-grown",
+       "n": "retold-until-grown"
+      }
+     },
+     {
+      "t": "“A study of Guugu Yimithirr found that it has no word for hand.”",
+      "g": "r",
+      "w": "r20",
+      "e": {
+       "y": "retold-until-grown",
+       "n": "retold-until-grown"
+      }
+     },
+     {
+      "t": "“Speakers of Hopi must feel time differently, for their language orders it in its own way.”",
+      "g": "n",
+      "w": "r21",
+      "e": {
+       "y": "studies-show-less",
+       "r": "studies-show-less"
+      }
+     },
+     {
+      "t": "“In a test, two names for blue made people quicker, so Russians see a richer sky than the English.”",
+      "g": "n",
+      "w": "r22",
+      "e": {
+       "y": "studies-show-less",
+       "r": "studies-show-less"
+      }
+     },
+     {
+      "t": "“In a study, people laid cards by north and south, so they never get lost.”",
+      "g": "n",
+      "w": "r23",
+      "e": {
+       "y": "studies-show-less",
+       "r": "studies-show-less"
+      }
+     },
+     {
+      "t": "“Whoever speaks of time from top to bottom feels time as falling.”",
+      "g": "n",
+      "w": "r24",
+      "e": {
+       "y": "studies-show-less",
+       "r": "studies-show-less"
+      }
+     },
+     {
+      "t": "“Because of its many wind words, a people hears the wind better than others do.”",
+      "g": "n",
+      "w": "r25",
+      "e": {
+       "y": "studies-show-less",
+       "r": "studies-show-less"
+      }
+     },
+     {
+      "t": "“Speakers of a language without a future form plan less for tomorrow.”",
+      "g": "n",
+      "w": "r26",
+      "e": {
+       "y": "studies-show-less",
+       "r": "studies-show-less"
+      }
+     },
+     {
+      "t": "“The more words for snow, the finer the feeling.”",
+      "g": "n",
+      "w": "r27",
+      "e": {
+       "y": "studies-show-less",
+       "r": "studies-show-less"
+      }
+     },
+     {
+      "t": "“Whoever speaks in short sentences thinks in short thoughts.”",
+      "g": "n",
+      "w": "r28",
+      "e": {
+       "y": "studies-show-less",
+       "r": "studies-show-less"
+      }
+     },
+     {
+      "t": "“A test shows that two people name colors differently, so they have two different kinds of eyes.”",
+      "g": "n",
+      "w": "r29",
+      "e": {
+       "y": "studies-show-less",
+       "r": "studies-show-less"
+      }
+     },
+     {
+      "t": "“Whorf's mistake about Hopi proves that language never matters.”",
+      "g": "n",
+      "w": "r30",
+      "e": {
+       "y": "studies-show-less",
+       "r": "studies-show-less"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "north-of-the-cup",
+   "can": "compass",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "side",
+    "items": [
+     {
+      "id": "i1",
+      "show": "You face north. The cup is on your right.",
+      "a": "east",
+      "no": {
+       "west": "turned-the-wrong-way",
+       "north": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You face south. The lamp is on your left.",
+      "a": "east",
+      "no": {
+       "west": "turned-the-wrong-way",
+       "south": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You face east. The shoe is in front of you.",
+      "a": "east",
+      "no": {
+       "west": "half-turn-forgotten",
+       "north": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You face west. The book is behind you.",
+      "a": "east",
+      "no": {
+       "west": "half-turn-forgotten",
+       "south": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You walk toward the south and feel the wind on your right cheek.",
+      "a": "west",
+      "no": {
+       "east": "turned-the-wrong-way",
+       "north": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You walk toward the east and feel the wind on your left cheek.",
+      "a": "north",
+      "no": {
+       "south": "turned-the-wrong-way",
+       "west": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You walk toward the west and feel the wind on your right cheek.",
+      "a": "north",
+      "no": {
+       "south": "turned-the-wrong-way",
+       "east": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You walk toward the north and feel the wind on your left cheek.",
+      "a": "west",
+      "no": {
+       "east": "turned-the-wrong-way",
+       "south": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You face east. The apple is to the south of you.",
+      "a": "on your right",
+      "no": {
+       "on your left": "turned-the-wrong-way",
+       "in front of you": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You face north. The bell is to the south of you.",
+      "a": "behind you",
+      "no": {
+       "in front of you": "half-turn-forgotten",
+       "on your left": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You face south. The spoon is to the south of you.",
+      "a": "in front of you",
+      "no": {
+       "behind you": "half-turn-forgotten",
+       "on your right": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You face west. The hat is to the south of you.",
+      "a": "on your left",
+      "no": {
+       "on your right": "turned-the-wrong-way",
+       "behind you": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You face east. A friend calls: “Go west!”",
+      "a": "turn round",
+      "no": {
+       "walk straight on": "half-turn-forgotten",
+       "turn right": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You face west. A friend calls: “Go west!”",
+      "a": "walk straight on",
+      "no": {
+       "turn round": "half-turn-forgotten",
+       "turn left": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You face south. A friend calls: “Go east!”",
+      "a": "turn left",
+      "no": {
+       "turn right": "turned-the-wrong-way",
+       "walk straight on": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You face north and the cup is on your left. You make a half turn. Nobody touches the cup.",
+      "a": "on your right",
+      "no": {
+       "on your left": "my-left-is-fixed",
+       "in front of you": "turned-the-wrong-way"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You face east and the lamp is on your right. You make a quarter turn to the right. Nobody touches the lamp.",
+      "a": "south",
+      "no": {
+       "north": "my-left-is-fixed",
+       "east": "turned-the-wrong-way"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You face south and the shoe is on your right. You make a quarter turn to the left. Nobody touches the shoe.",
+      "a": "behind you",
+      "no": {
+       "on your right": "my-left-is-fixed",
+       "in front of you": "turned-the-wrong-way"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You face west and the book is on your left. You make a half turn. Nobody touches the book.",
+      "a": "south",
+      "no": {
+       "east": "my-left-is-fixed",
+       "north": "turned-the-wrong-way"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You face north and the apple is on your right. You make a quarter turn to the right. Nobody touches the apple.",
+      "a": "in front of you",
+      "no": {
+       "on your right": "my-left-is-fixed",
+       "behind you": "turned-the-wrong-way"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You face south and the bell is on your left. You make a quarter turn to the left. Nobody touches the bell.",
+      "a": "east",
+      "no": {
+       "west": "my-left-is-fixed",
+       "north": "turned-the-wrong-way"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You face north. Cards lie from left to right: fox, cow, pig. You make a half turn to an empty table and lay them again, as it was for the body, from left to right.",
+      "a": "fox, cow, pig",
+      "no": {
+       "pig, cow, fox": "half-turn-forgotten",
+       "cow, fox, pig": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You face south. Cards lie from left to right: red, white, blue. You make a half turn to an empty table and lay them again, as it was by the compass.",
+      "a": "blue, white, red",
+      "no": {
+       "red, white, blue": "my-left-is-fixed",
+       "white, red, blue": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You face east. Cards lie from left to right: one, two, three.",
+      "a": "one",
+      "no": {
+       "three": "turned-the-wrong-way",
+       "two": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You face west. Cards lie from left to right: bird, fish, frog. You make a half turn to an empty table and lay them again, as it was by the compass.",
+      "a": "frog, fish, bird",
+      "no": {
+       "bird, fish, frog": "my-left-is-fixed",
+       "fish, bird, frog": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You face north. Cards lie from left to right: cup, pot, pan. You make a half turn to an empty table and lay them again, as it was for the body, from left to right.",
+      "a": "cup, pot, pan",
+      "no": {
+       "pan, pot, cup": "half-turn-forgotten",
+       "pot, cup, pan": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You face south. Cards lie from left to right: dog, hen, cat. A friend sits across the table and faces you.",
+      "a": "cat, hen, dog",
+      "no": {
+       "dog, hen, cat": "my-left-is-fixed",
+       "hen, dog, cat": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You face east. Cards lie from left to right: sun, moon, star. You make a half turn to an empty table and lay them again by the body: sun, moon, star.",
+      "a": "star",
+      "no": {
+       "sun": "half-turn-forgotten",
+       "moon": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You face west. Cards lie from left to right: leaf, nut, twig. The nut and the card to the north of it change places.",
+      "a": "leaf, twig, nut",
+      "no": {
+       "nut, leaf, twig": "turned-the-wrong-way",
+       "twig, nut, leaf": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two people lay the cards again after a half turn. One keeps left and right, the other keeps the compass.",
+      "a": "neither",
+      "no": {
+       "the one with the compass": "my-left-is-fixed",
+       "the one with left and right": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A people often uses the compass for small things. Its members also live outdoors much and know each hill.",
+      "a": "Life differs too, not only the words.",
+      "no": {
+       "Hills have no names.": "goes-beyond-the-text",
+       "A compass is made of iron.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "In the table task, some speakers of left-and-right languages can also lay by the compass when asked to.",
+      "a": "They can do both.",
+      "no": {
+       "They speak two languages.": "goes-beyond-the-text",
+       "They have no word for left.": "goes-beyond-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "an-hour-without-left",
+   "can": "room",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "lay a table and tell a partner where each thing goes"
+     },
+     {
+      "t": "guide a partner to a hidden shoe"
+     },
+     {
+      "t": "draw the room from memory and write the four sides at the edge"
+     },
+     {
+      "t": "lay five things in a row, turn to another table and lay them again in both ways"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a room, a yard or a shared table; the task: {t}",
+   "ask": "find north with a map or a phone; make a small sign for it | for as long as you like, up to an hour, say only north, south, east and west, never left and right, also for small things | the task: {t} | note three moments: when was it slow? when did it go by itself? what did you begin to notice? | then answer: did the words change what you can see, or what you pay heed to? | name one thing that this trial cannot show about people who speak like this from childhood",
+   "watch": [
+    {
+     "see": "you are slow and get cross",
+     "means": "speakers who grew up with it have had years of practice",
+     "next": "do only one task"
+    },
+    {
+     "see": "you turn and north turns with you",
+     "means": "that is left and right in new words",
+     "next": "look at the sign for north"
+    },
+    {
+     "see": "you feel that you now think like another people",
+     "means": "an hour of words is not a life in a language",
+     "next": "write what you noticed, and no more"
+    },
+    {
+     "see": "the partner laughs at the way it sounds",
+     "means": "hundreds of languages do it this way or partly so",
+     "next": "say one English case: the north side of the street"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-many-words-for-snow",
+   "can": "count",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "snow",
+      "r": "only roots; also built words such as snowdrift; also phrases such as wet snow"
+     },
+     {
+      "w": "rain",
+      "r": "only roots; also built words such as raindrop; also phrases such as light rain"
+     },
+     {
+      "w": "walking",
+      "r": "only roots; also words for the way it looks, such as limp; also phrases such as go on foot"
+     },
+     {
+      "w": "wind",
+      "r": "only roots; also built words such as windstorm; also phrases such as cold wind"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the word to count: {w}",
+   "ask": "write all English words that you find for it, in five minutes | now decide by rules: do two forms of one word count twice? do words made of two parts count? do phrases count? | count three times, by three rules: {r} | write the three numbers side by side | read this: Boas gave four snow roots in 1911; later papers wrote fifty and a hundred; by dialect and with built words others count 40 or 53 | write a short note to a newspaper that wants to print “They have a hundred words for snow”: what should stand there?",
+   "watch": [
+    {
+     "see": "your three numbers differ widely",
+     "means": "that is just the point",
+     "next": "write each number with its rule"
+    },
+    {
+     "see": "you want to know the true number",
+     "means": "without a rule there is none",
+     "next": "choose a rule and give the reason"
+    },
+    {
+     "see": "you write that the story is a lie",
+     "means": "there are many such words; only the count and what people made of it are shaky",
+     "next": "correct the number and keep the respect"
+    },
+    {
+     "see": "you find more words than for other things",
+     "means": "you have looked harder there, or the matter is important to many",
+     "next": "ask a person who skis or sails how many they use"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how strong a claim is": "linguistic-relativity-sapir-whorf (the claim)",
+  "how to design a test": "sapir-whorf-linguistic-relativity (careful testing)",
+  "number words of the piraha": "disputed; left out",
+  "gender of bridges": "the study was not found again; left for the page on testing"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/linguistics/whorfianism.html",
+  "https://en.wikipedia.org/wiki/Eskimo_words_for_snow",
+  "https://en.wikipedia.org/wiki/Hopi_time_controversy",
+  "https://en.wikipedia.org/wiki/Guugu_Yimithirr_language",
+  "https://doi.org/10.1371/journal.pone.0158725",
+  "https://langcog.stanford.edu/papers/winawer2007.pdf (summary only)",
+  "https://hira.hope.ac.uk/id/eprint/3058/ (repeat of 2020, summary only)"
+ ],
+ "lines": {
+  "claim.r1": "It was measured in 2007, though a repeat in 2020 reported no such gain.",
+  "claim.r2": "The repeat of 2020 reported no gain, so the first result is less sure.",
+  "claim.r3": "the language does this also for small things nearby",
+  "claim.r4": "that was seen, though its cause is argued over",
+  "claim.r5": "they stand in his handbook: on the ground, falling, drifting, a drift",
+  "claim.r6": "his book on it has some 600 pages",
+  "claim.r7": "that is how these languages work, and it makes counting hard",
+  "claim.r8": "two teams reported that",
+  "claim.r9": "names help most when memory is unsure",
+  "claim.r10": "land, habits and the task may play a part",
+  "claim.r11": "it has; the time words fill many pages",
+  "claim.r12": "the number came up in a newspaper; no one had counted so many roots",
+  "claim.r13": "he gave four; the fifty came much later",
+  "claim.r14": "sleet, slush, powder, flurry, blizzard, drift",
+  "claim.r15": "there are several Inuit and Yupik languages; many of their speakers do not want that old name",
+  "claim.r16": "hundreds of people spoke it at the census of 2021",
+  "claim.r17": "it has two everyday ones, siniy and goluboy",
+  "claim.r18": "nobody claims that; the quarrel is about forms for time",
+  "claim.r19": "they do for roads, coasts and cities, but hardly for cups",
+  "claim.r20": "it has words for hands; it uses them for the hands and not for places",
+  "claim.r21": "How a language orders time does not show how its speakers feel it.",
+  "claim.r22": "the study was about speed with squares, not about skies",
+  "claim.r23": "they train it daily, and still anybody can lose the way",
+  "claim.r24": "how one speaks of time does not show what one feels",
+  "claim.r25": "Words for the wind show what people talk about, not how well they hear.",
+  "claim.r26": "whole lands plan and save in such languages",
+  "claim.r27": "words show what people deal with, not how finely they feel",
+  "claim.r28": "The length of a sentence does not show the length of a thought.",
+  "claim.r29": "eyes are the same; the difference was in fast choices",
+  "claim.r30": "one false example does not empty the whole question",
+  "claim": "what stands behind this sentence?",
+  "claim.y": "it stays close to what was found",
+  "claim.r": "a wrong report about a language",
+  "claim.n": "a leap from words to minds",
+  "side.i1": "on which side of you is it by the compass?",
+  "side.i1.why": "Clockwise from north: east, south, west.",
+  "side.i2": "on which side of you is it by the compass?",
+  "side.i2.why": "Clockwise from south: west, north, east.",
+  "side.i3": "on which side of you is it by the compass?",
+  "side.i3.why": "Clockwise from east: south, west, north.",
+  "side.i4": "on which side of you is it by the compass?",
+  "side.i4.why": "Clockwise from west: north, east, south.",
+  "side.i5": "from which side does it blow?",
+  "side.i5.why": "Clockwise from south: west, north, east.",
+  "side.i6": "from which side does it blow?",
+  "side.i6.why": "Clockwise from east: south, west, north.",
+  "side.i7": "from which side does it blow?",
+  "side.i7.why": "Clockwise from west: north, east, south.",
+  "side.i8": "from which side does it blow?",
+  "side.i8.why": "Clockwise from north: east, south, west.",
+  "side.i9": "where is it for your body?",
+  "side.i9.why": "On your right is south, on your left north, behind you west.",
+  "side.i10": "where is it for your body?",
+  "side.i10.why": "On your right is east, on your left west, behind you south.",
+  "side.i11": "where is it for your body?",
+  "side.i11.why": "On your right is west, on your left east, behind you north.",
+  "side.i12": "where is it for your body?",
+  "side.i12.why": "On your right is north, on your left south, behind you east.",
+  "side.i13": "what do you do?",
+  "side.i13.why": "On your right is south, on your left north, behind you west.",
+  "side.i14": "what do you do?",
+  "side.i14.why": "On your right is north, on your left south, behind you east.",
+  "side.i15": "what do you do?",
+  "side.i15.why": "On your right is west, on your left east, behind you north.",
+  "side.i16": "where is it for your body now?",
+  "side.i16.why": "It lay to the west and still does. Now you face south, so west is on your right.",
+  "side.i17": "to which side of you is it by the compass now?",
+  "side.i17.why": "You turned, the lamp did not. It is still in the south.",
+  "side.i18": "where is it for your body now?",
+  "side.i18.why": "It lay to the west and still does. Now you face east, so west is behind you.",
+  "side.i19": "to which side of you is it by the compass now?",
+  "side.i19.why": "You turned, the book did not. It is still in the south.",
+  "side.i20": "where is it for your body now?",
+  "side.i20.why": "It lay to the east and still does. Now you face east, so east is in front of you.",
+  "side.i21": "to which side of you is it by the compass now?",
+  "side.i21.why": "You turned, the bell did not. It is still in the east.",
+  "side.i22": "what is the order from left to right now?",
+  "side.i22.why": "For the body the order stays, but by the compass the row is turned round.",
+  "side.i23": "what is the order from left to right now?",
+  "side.i23.why": "The red lay in the east. After the half turn east is on your right.",
+  "side.i24": "Which card lies farthest to the north?",
+  "side.i24.why": "Facing east, your left side is north, and “one” lies on the left.",
+  "side.i25": "what is the order from left to right now?",
+  "side.i25.why": "The bird lay in the south. After the half turn south is on your right.",
+  "side.i26": "what is the order from left to right now?",
+  "side.i26.why": "For the body the order stays, but by the compass the row is turned round.",
+  "side.i27": "In which order does your friend see them, from left to right?",
+  "side.i27.why": "Your friend’s left is your right, so the row is turned round.",
+  "side.i28": "Which card lies farthest to the north now?",
+  "side.i28.why": "You now face west, so your right side is north, and the star lies there.",
+  "side.i29": "What is the order from left to right now?",
+  "side.i29.why": "Facing west, north is on your right, so the nut changes places with the twig.",
+  "side.i30": "who has made a mistake?",
+  "side.i30.why": "“lay them as before” can be meant in two ways",
+  "side.i31": "what makes it hard to say that language is the cause?",
+  "side.i31.why": "the land and the habits could do it as well",
+  "side.i32": "what does this show?",
+  "side.i32.why": "the usual way is a habit and no limit"
+ }
+}

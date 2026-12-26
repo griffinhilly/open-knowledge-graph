@@ -23,59 +23,85 @@ status: validated
 # Information Architecture Fundamentals
 
 ## Core Idea
-Information architecture is the structural design of information spaces—how content is organized, categorized, and navigated to serve user goals and mental models. Strong IA anticipates how users will search for and understand information by organizing it intuitively. Poor IA forces users to guess where information lives and how it relates to other content.
+Information architecture is the order behind a collection: how things are grouped, named and linked. You can order by alphabet, by time, by subject or by task. Which is best depends on what the seeker knows. Good groups follow the way users think, not the departments of the maker. The menu is only the part you can see.
 
 ## How It's Best Learned
-Create card sorts with users to understand their mental models of categories. Sketch multiple organizational schemes and evaluate how each supports different user tasks.
+1. Write 24 things from one collection on slips, such as all that a library offers.
+2. Sort them into groups and name each group.
+3. Mix them and sort them in quite another way.
+4. Ask somebody else to sort them without talking. Ask first whether they want to.
+5. Which slips always lie together, and which ones wander?
+6. Draw a tree: collection, groups and things.
+7. Test it: think of five things to look for, and note where you turn wrong.
+
+If you work alone, test your own tree a day later.
+
+If you are stuck, begin with two slips that surely belong together.
 
 ## Common Misconceptions
-That information architecture is only relevant to websites. It applies to any system that must organize and present information—apps, documents, physical spaces.
+- “It matters only for websites.” A kitchen, a library and a toolbox need it too.
+- “The alphabet is always the clearest order.” Only if you know the name.
+- “One right order exists.” Seekers come with different knowledge, so offer more than one way in.
+- “A card sort shows that people will find things.” It shows how they group; test finding on its own.
+- “What does not fit goes under Other.” If it grows, the groups are wrong.
 
 ## Questions
 
 ```yaml
-- question: "A hospital website organizes content by medical department (Cardiology, Neurology, Orthopedics). Patients frequently cannot find what they need and report feeling lost. What does information architecture analysis suggest about the problem?"
+- question: "A hospital’s menu lists “Cardiology”, “Oncology” and “Radiology”. A visitor has a cough and is lost. Why?"
   type: multiple-choice
   options:
-    - "The site needs better search functionality — the organizational structure is not the issue"
-    - "The departments should be listed alphabetically to help users scan faster"
-    - "The structure reflects the hospital's internal organization, not how patients think about their health — the IA matches the organizer's model, not the user's mental model"
-    - "The site has too much content and needs to remove information to reduce complexity"
+    - "the menu is not in order of the alphabet"
+    - "the menu has too few entries for a hospital"
+    - "it follows the departments, not the visitors"
+    - "the visitor should have read the whole page first"
   answer: 2
-  explanation: "The classic IA failure is building structure around the organization's internal categories rather than users' mental models. Patients don't typically think 'I have a cardiology problem' — they think 'I have chest pain' or 'I need a checkup.' Organizing by department makes sense to hospital administrators; it doesn't match how patients navigate their health. A card sort with real patients would reveal entirely different groupings. This gap between organizer's model and user's mental model is the central problem IA addresses."
+  explanation: "Visitors think of what is wrong or what they want to do. The menu speaks the hospital’s language."
 
-- question: "A user knows the exact name of a specific law and wants to look it up quickly. Which organizational scheme is best suited to this task?"
+- question: "You remember a photo from last August, but not its name. Which order leads you to it?"
   type: multiple-choice
   options:
-    - "Topical — group laws by subject area"
-    - "Task-based — organize by what users want to accomplish with the law"
-    - "Alphabetical — arrange by exact name since the user already knows what they're looking for"
-    - "Chronological — arrange by when the law was enacted"
-  answer: 2
-  explanation: "Alphabetical organization is best when users know the exact name of what they are looking for. Since this user already knows the law's name, alphabetical lookup is the fastest path to the target. Topical would require guessing the right subject category; task-based would only help if their goal was to accomplish something with the law; chronological would require knowing when it was enacted. Different organizational schemes serve different user tasks — good IA often provides multiple access paths."
+    - "by time"
+    - "by the alphabet"
+    - "by the size of the file"
+    - "by the name of the camera"
+  answer: 0
+  explanation: "You know when it was taken. The best order starts from what you know."
 
-- question: "Good information architecture is visible and prominent — users should be aware of the organizational structure as they navigate a system."
-  type: true-false
-  answer: false
-  explanation: "Good IA is invisible: when users find what they need without consciously thinking about the structure, the architecture is working. The goal is not for users to admire or perceive the organizational system — it is for them to reach their target efficiently and intuitively. When users notice the structure, it often means something has gone wrong: they've ended up somewhere unexpected, categories feel arbitrary, or navigation has broken down. Awareness of structure is typically a symptom of IA failure, not success."
-
-- question: "A card sort is a research method that reveals how users mentally group and label content, which may differ significantly from how the organization structures it internally."
+- question: "If people have to puzzle over the order of a menu, the order does not fit them well."
   type: true-false
   answer: true
-  explanation: "Card sorting is a foundational IA research method precisely because it surfaces the gap between the organizer's model and the user's mental model. Participants group content cards and name their categories without being told how the organization has structured things — the results often reveal surprising groupings that cut across internal department lines, product categories, or technical boundaries. These user-generated categories, not the organization's preferences, should drive IA decisions."
+  explanation: "Good order lets you find a thing without thinking about how it is arranged."
 
-- question: "Why might an organization's natural way of structuring information differ from what users need, and how does information architecture address this gap?"
+- question: "A card sort shows how people group things in their minds."
+  type: true-false
+  answer: true
+  explanation: "They make heaps and name them. Whether they can also find things needs another test."
+
+- question: "In a card sort, 10 of 20 people put “Bike helmets” with “Sports” and 10 with “Clothes”. What would you do?"
   type: short-answer
-  answer: "Organizations naturally structure information around their internal logic — departments, product lines, technical categories — because that is how they think about their own work. Users structure information around their goals, tasks, and mental models of the problem domain, which rarely align with internal org charts. IA addresses this by using user research (especially card sorting) to discover how users actually think, then designing organizational structures and navigation patterns that match user expectations rather than organizational convenience."
-  explanation: "This is the central insight of IA: there is no 'objectively correct' organization — only organizations that match or fail to match user mental models. A library organized by acquisition date would be internally consistent but useless to patrons. The measure of good IA is always behavioral: can users find what they need? This shifts IA from a design preference to an empirical question answerable through user testing."
+  answer: "I would put them in one of the two groups and set a link to them in the other. Then both ways of thinking lead there."
+  explanation: "Neither half is wrong. A thing can be found on two ways."
 ```
 
 ## Explainer
 
-Think about the last time you walked into an unfamiliar grocery store looking for cinnamon. You probably navigated to the spice aisle by reading overhead signs, scanned alphabetically or by category, and found it within a minute. Now imagine a store where spices were shelved by country of origin, mixed in with sauces and oils from the same region, with no overhead signs. You would wander. That difference — between a structure that matches how people think and one that matches how the organizer thinks — is the core problem **information architecture** (IA) solves.
+You look for cinnamon in a strange shop. A shelf called “Spices” leads you there. A shelf called “Goods from Sri Lanka” does not.
 
-From your study of information hierarchy and wayfinding, you understand that content needs clear levels of importance and navigational cues. IA extends this by asking: what is the **organizational structure** itself? There are several fundamental schemes. **Alphabetical** organization works when users know the exact name of what they are looking for (a dictionary, a contacts list). **Chronological** organization suits content that unfolds over time (a news feed, a timeline). **Topical** organization groups content by subject (an encyclopedia, a university course catalog). **Task-based** organization arranges content around what users want to accomplish (a banking app with "Transfer," "Pay bills," "Check balance"). Most real systems combine multiple schemes — a recipe website might offer topical browsing (by cuisine) alongside search (by ingredient) and task flow (meal planning).
+Information architecture is how things are grouped, named and linked so that people can find them.
 
-The most important concept in IA is the distinction between the **organizer's model** and the **user's mental model**. Organizations naturally want to structure information around their internal departments, product lines, or technical categories. Users do not care about your org chart — they want to find information using the categories that make sense to *them*. The classic IA research method, the **card sort**, reveals this gap directly: you give users cards with content labels and ask them to group and name the categories. The results are often surprising — users create groupings that cut across internal boundaries in ways that feel obvious once you see them but that no insider would have proposed.
+Take a box of songs. You can order it by title, which is the alphabet. You can order it by year, which is time. You can group it by kind of music, which is subject. You can group it by use, such as running or sleeping, which is task.
 
-Good information architecture is invisible. When users find what they need without thinking about the structure, IA is doing its job. When users get lost, cannot find content they know exists, or repeatedly end up in the wrong section, the IA has failed. The practical output of IA work is a **site map** (the hierarchical structure of content), a **taxonomy** (the labeling and categorization system), and **navigation patterns** (how users move between sections). Each of these artifacts should be tested with real users, not just reviewed by stakeholders, because the only measure of good IA is whether the people who use the system can find what they need.
+Which order is best? It depends on what you know. The alphabet helps only if you know the name.
+
+A maker often orders by departments. A visitor thinks “I have a cough”.
+
+To learn how people think, try a card sort. They put slips into heaps and name them. In an open sort, they make the groups. In a closed sort, the groups are given.
+
+Here is an example from a library. 20 people sort 24 slips. 17 put “Lost keys” with “Lost and found”, so it goes there. “Bike helmets to borrow” lies 10 times with “Sports” and 10 times with “Things to borrow”. So it stands in one group and is linked from the other.
+
+Then comes a tree test, where people look for a thing in the bare list of groups. 7 of 10 look for “Return a book” under “Borrow”. It stood under “Contact”, so you move it.
+
+Each group needs a name that says what is in it. Ask somebody, “What would you expect here?” If “Other” holds half of all things, take that as a warning.
+
+The menu is only the tip that you can see. More than one way in helps more people.

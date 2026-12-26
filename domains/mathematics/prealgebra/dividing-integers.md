@@ -16,59 +16,94 @@ status: validated
 # Dividing Integers
 
 ## Core Idea
-Division of integers follows the same sign rules as multiplication: dividing two numbers with the same sign gives a positive quotient, and dividing two numbers with different signs gives a negative quotient. This is because division is the inverse of multiplication — if (−3) × (−4) = 12, then 12 ÷ (−4) = −3. Division by zero remains undefined. Integer division is heavily used in solving equations, working with rational expressions, and computing slopes.
+Dividing undoes multiplying: −24 ÷ 6 = −4, because −4 × 6 = −24.
+When you divide, the same signs give a positive answer: −24 ÷ (−6) = 4.
+Different signs give a negative answer.
+0 ÷ 5 = 0, but 5 ÷ 0 has no answer, since no number times 0 gives 5.
 
 ## How It's Best Learned
-Connect explicitly to multiplication: "dividing is asking what number times the divisor gives the dividend." Show that the sign rules must match multiplication's sign rules for consistency. Practice alongside multiplication so students see them as inverse operations. Include problems with zero as the dividend (result is 0) and as the divisor (undefined).
+1. Take a product you know: 3 × (−5) = −15. Write the two divisions that belong to it: −15 ÷ 3 = −5 and −15 ÷ (−5) = 3.
+2. Do the same with (−4) × (−6) = 24.
+3. List what you see about the signs. Same signs give a positive answer, and different signs a negative one.
+4. Practice in two moves. Find the size first and the sign second. Then check with a product.
+5. Try 7 ÷ 0. What times 0 is 7? Nothing is.
+6. Mix all four operations. Name the operation before you choose the sign.
+
+If you are stuck, write the division as a gap: ? × 6 = −24.
 
 ## Common Misconceptions
-- Students sometimes apply different sign rules for division than for multiplication — emphasize they are identical.
-- Confusion about 0 ÷ 5 = 0 versus 5 ÷ 0 = undefined.
-- Students may write −12 ÷ −4 = −3 (wrong sign) because they see two negatives and think the result should be negative.
+- “−24 ÷ (−6) = −4.” Check it: −4 × (−6) = 24, not −24. The answer is 4.
+- “7 ÷ 0 = 0.” 0 × 0 is 0, not 7. There is no answer.
+- “0 ÷ 7 has no answer.” The answer is 0, because 0 × 7 = 0.
+- “−12 ÷ 3 and 3 ÷ (−12) are the same.” They are −4 and −1/4.
+- “Two minus signs make a plus, so −9 + (−3) = 12.” That rule is for products and quotients. The sum is −12.
 
 ## Questions
 
 ```yaml
-- question: "A student claims that (−18) ÷ (−3) = −6, reasoning that 'two negatives in division must give a negative, like subtracting a negative.' What is wrong with this reasoning?"
+- question: "What is −24 ÷ 6?"
   type: multiple-choice
   options:
-    - "Nothing — two negatives in division do produce a negative result"
-    - "Division sign rules are the inverse of multiplication sign rules, so two negatives give a positive"
-    - "The reasoning is wrong because division sign rules are unrelated to multiplication sign rules"
-    - "The sign rules for division are the same as multiplication, so (−18) ÷ (−3) = 6, because division is the inverse of multiplication and must be consistent with it"
-  answer: 3
-  explanation: "Division is the inverse of multiplication and must use identical sign rules for consistency. To check: what number times (−3) gives (−18)? That number is 6, because 6 × (−3) = −18. So (−18) ÷ (−3) = 6. The student's confusion likely comes from mixing up different contexts where 'two negatives' have different effects — subtracting a negative does add, but dividing two negatives gives a positive, just like multiplying two negatives."
+    - "4, because 4 × 6 = 24"
+    - "−30, because −24 − 6 = −30"
+    - "−4, because −4 × 6 = −24"
+    - "−18, because −24 + 6 = −18"
+  answer: 2
+  explanation: "The answer times 6 must give −24."
 
-- question: "Which of the following expressions is UNDEFINED?"
+- question: "What is −35 ÷ (−7)?"
   type: multiple-choice
   options:
-    - "0 ÷ (−7)"
-    - "(−5) ÷ 5"
-    - "(−12) ÷ (−4)"
-    - "(−9) ÷ 0"
-  answer: 3
-  explanation: "(−9) ÷ 0 is undefined because you are asking: what number times 0 gives −9? Nothing times zero ever equals a nonzero number, so no answer exists. The other expressions all have valid answers: 0 ÷ (−7) = 0 (zero divided by anything nonzero is 0), (−5) ÷ 5 = −1, and (−12) ÷ (−4) = 3. The confusion between 0 ÷ n (= 0) and n ÷ 0 (undefined) is one of the most common errors."
+    - "−5"
+    - "5"
+    - "28"
+    - "−42"
+  answer: 1
+  explanation: "The check is 5 × (−7) = −35. The product −5 × (−7) would be 35, and the other two answers add or subtract."
 
-- question: "The sign rules for dividing integers are the same as the sign rules for multiplying integers: same signs give a positive result, different signs give a negative result."
-  type: true-false
-  answer: true
-  explanation: "This is precisely the key insight of the topic. Division is the inverse of multiplication, so the sign rules must be identical for the two operations to be consistent. If same-sign multiplication gives positive, then same-sign division must also give positive — otherwise the operations would contradict each other."
-
-- question: "Dividing zero by any number is undefined, just like dividing any number by zero."
+- question: "0 ÷ 9 and 9 ÷ 0 are both 0."
   type: true-false
   answer: false
-  explanation: "These two cases are completely different. Dividing zero BY a nonzero number gives zero: 0 ÷ 5 = 0, because 0 × 5 = 0. Dividing a nonzero number BY zero is what is undefined, because no number times 0 can give a nonzero result. The inverse-of-multiplication perspective makes this clear: 0 ÷ n asks 'what times n gives 0?' — the answer is always 0. But n ÷ 0 asks 'what times 0 gives n?' — impossible."
+  explanation: "0 ÷ 9 = 0, because 0 × 9 = 0. But 9 ÷ 0 has no answer, because no number times 0 is 9."
 
-- question: "A classmate says: 'Since (−3) × (−4) = 12, I must memorize a separate sign rule for division to figure out (−12) ÷ (−3).' Why is this reasoning wrong, and what is the correct answer?"
+- question: "Quotients follow the same sign rule as products."
+  type: true-false
+  answer: true
+  explanation: "Every division can be checked by a product, so the signs must fit there."
+
+- question: "Why has 7 ÷ 0 no answer?"
   type: short-answer
-  answer: "(−12) ÷ (−3) = 4. No separate rule is needed — division is the inverse of multiplication, so the sign rules are forced to be the same. To compute (−12) ÷ (−3), ask: what number times (−3) gives (−12)? The answer is 4, because 4 × (−3) = −12. Since same-sign multiplication gives positive, same-sign division must also give positive. The sign rules aren't separate facts to memorize; they follow automatically from the relationship between the two operations."
-  explanation: "The power of understanding division as the inverse of multiplication is that you don't need to memorize sign rules separately. Every division problem can be checked by converting it to a multiplication question. This is the conceptual core of the topic and the reason sign rules for division and multiplication are identical."
+  answer: "The answer would be a number that times 0 gives 7. But every number times 0 gives 0."
+  explanation: "For 0 ÷ 7 there is a number that fits: 0."
 ```
 
 ## Explainer
 
-You already know how to multiply integers, including the sign rules: positive × positive = positive, negative × negative = positive, positive × negative = negative. Division inherits exactly these same rules — and the reason is simple. Division is the inverse of multiplication. If you want to know what 12 ÷ (−4) equals, you are asking: "what number, when multiplied by −4, gives 12?" The answer is −3, because (−3) × (−4) = 12. The sign rules for division are not separate facts to memorize — they are forced by consistency with multiplication.
+You know that 24 ÷ 6 = 4, because 4 × 6 = 24. Dividing undoes multiplying. The same test works with signed numbers, so you never need to guess a sign.
 
-Let's trace through each case. Dividing two **positives** gives a positive: 15 ÷ 3 = 5, because 5 × 3 = 15. Dividing a **negative by a positive** (or positive by negative) gives a negative: (−15) ÷ 3 = −5, because (−5) × 3 = −15. Dividing a **negative by a negative** gives a positive: (−15) ÷ (−3) = 5, because 5 × (−3) = −15. The shortcut: same signs → positive quotient, different signs → negative quotient. This matches multiplication exactly.
+Look at all four cases. Each one is checked by a product.
+24 ÷ 6 = 4, since 4 × 6 = 24
+−24 ÷ 6 = −4, since −4 × 6 = −24
+24 ÷ (−6) = −4, since −4 × (−6) = 24
+−24 ÷ (−6) = 4, since 4 × (−6) = −24
 
-Division by zero requires special attention. You cannot divide by zero because there is no number satisfying ? × 0 = 5 — anything times zero is zero, never 5. Division *of* zero is fine: 0 ÷ 5 = 0, because 0 × 5 = 0. These two cases — zero as dividend versus zero as divisor — look superficially similar but are completely different. The inverse-of-multiplication perspective makes them easy to distinguish: ask "what times the divisor gives the dividend?" Zero times anything is zero, so 0 ÷ (any nonzero) = 0. But nothing times zero gives a nonzero number, so (nonzero) ÷ 0 is undefined.
+So when you divide, the same signs give a positive answer. Different signs give a negative one. Adding has other rules, so name the operation first.
+
+Here is a worked example. Four nights have −6, −2, 1 and −5 degrees. What is the mean?
+
+Add the four numbers:
+−6 + (−2) + 1 + (−5) = −12
+There are four numbers, so divide:
+−12 ÷ 4
+The signs differ, and 12 ÷ 4 = 3, so the mean is −3 degrees.
+Check: −3 × 4 = −12.
+
+Zero needs care. 0 ÷ 5 = 0, because 0 × 5 = 0. In the same way, 0 ÷ (−5) = 0. But 5 ÷ 0 has no answer. No number times 0 gives 5. And 0 ÷ 0 has no answer either. Every number times 0 gives 0, so no single number is the right one.
+
+In a fraction, it does not matter where the one minus sign stands. Both −6/3 and 6/−3 are −2.
+
+Order does matter. 12 ÷ (−3) = −4, but −3 ÷ 12 = −1/4.
+
+Work in two moves. First divide the sizes, as if there were no signs. Then choose the sign. Last, multiply your answer by the second number. You should get the first number back.
+
+A quotient does not have to be a whole number. −7 ÷ 2 = −3.5, and the signs work the same way. Check it: −3.5 × 2 = −7.

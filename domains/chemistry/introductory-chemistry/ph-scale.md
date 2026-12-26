@@ -23,16 +23,27 @@ status: validated
 # The pH Scale
 
 ## Core Idea
-The pH scale is a numerical scale from 0 to 14 that measures how acidic or basic a solution is. A pH below 7 is acidic, a pH of exactly 7 is neutral, and a pH above 7 is basic (alkaline). The lower the pH number, the more acidic the solution; the higher the number, the more basic. Each whole number change represents a tenfold change in acidity or basicity — so a pH of 3 is ten times more acidic than a pH of 4. Pure water has a pH of 7, which is neutral.
+pH tells how acidic or basic a watery solution is. Below 7 it is acidic, 7 is neutral and above 7 is basic. Most things lie between 0 and 14. The lower the number, the more acidic. Each whole step is ten times. So pH 3 is ten times as acidic as pH 4 and 100 times as acidic as pH 5.
 
 ## How It's Best Learned
-Test a variety of household substances with pH strips or a pH meter — lemon juice, vinegar, water, baking soda solution, milk, soap. Arrange them on a number line from 0 to 14 and observe the pattern. The hands-on testing makes the abstract scale feel concrete and memorable.
+Work alone or with any partner.
+
+1. Tear a leaf of red cabbage, press it in cold water for 3 minutes and pour off the purple water.
+2. Share it out into three white cups. One stays as it is.
+3. Put lemon juice in the second and a pinch of baking soda in water in the third. They turn pink and blue.
+4. Put the cups in order from acidic to basic.
+5. Draw a line from 0 to 14 and write over each step: times ten.
+6. If you get stuck, count the steps, then write a 1 with as many zeros.
+
+Only food goes into the cups. Use no cleaners, and never mix them. Juice stings in the eyes. Do not drink the cabbage water.
 
 ## Common Misconceptions
-- A pH of 0 does not mean "no acid" — it means the solution is extremely acidic. Zero is the acidic end of the scale.
-- The pH scale is not linear — it is logarithmic, so each whole number step represents a tenfold change. A pH of 2 is 100 times more acidic than a pH of 4.
-- Neutral (pH 7) does not mean safe — a substance can be neutral and still be harmful for other reasons.
-- Most everyday substances are not at the extremes of the scale — stomach acid is about pH 2, and oven cleaner is about pH 13-14, but most things you encounter are between pH 3 and pH 11.
+- “pH 0 means no acid.” It is very acidic.
+- “pH 2 is twice as acidic as pH 4.” It is 100 times as acidic: two steps of ten.
+- “Neutral means safe.” Many poisons are neutral.
+- “Everything has a pH.” Only watery solutions do; oil and dry sugar have none.
+- “Enough water turns an acid into a base.” It gets near 7, never past it.
+- “The scale ends at 0 and 14.” A few very strong solutions can go beyond.
 
 ## Questions
 
@@ -48,19 +59,38 @@ Test a variety of household substances with pH strips or a pH meter — lemon ju
   answer: false
   explanation: "A pH of 7 is neutral — neither acidic nor basic. This is the pH of pure water. Solutions with pH below 7 are acidic, and solutions with pH above 7 are basic (alkaline)."
 
-- question: "What is the approximate pH of stomach acid, and is it acidic, neutral, or basic?"
+- question: "Rain has pH 5.6. A lake has pH 3.6. How many times as acidic is the lake?"
   type: short-answer
-  answer: "Stomach acid has a pH of about 1-2, and it is strongly acidic."
-  explanation: "The hydrochloric acid in your stomach has a very low pH (about 1-2), making it one of the most acidic substances in your body. This strong acidity is necessary to break down food and kill harmful bacteria. Your stomach lining has special protective mechanisms to prevent the acid from damaging it."
+  answer: "100 times."
+  explanation: "5.6 − 3.6 = 2 steps, and each step is times ten: 10 × 10 = 100."
 ```
 
 ## Explainer
-You have learned that acids produce H+ ions and bases produce OH- ions. But how do you measure *how* acidic or basic a solution is? The answer is the **pH scale** — one of the most widely used measurement tools in all of science.
+One lake has a pH of 6, and another has a pH of 4. The numbers sound close. Yet fish can live in the first, and hardly any can live in the second. Why?
 
-The **pH scale** runs from **0 to 14**. A pH of 7 is exactly in the middle and represents a **neutral** solution — neither acidic nor basic. Pure water has a pH of 7. Solutions with a pH **below 7 are acidic** — the lower the number, the stronger the acid. Solutions with a pH **above 7 are basic** (also called alkaline) — the higher the number, the stronger the base. Stomach acid has a pH around 1-2 (very acidic). Lemon juice is about pH 2. Coffee is about pH 5. Blood is about pH 7.4 (slightly basic). Baking soda solution is about pH 8-9. Bleach is about pH 12-13.
+pH tells how acidic or basic a watery solution is. A solution is something dissolved, here in water. An acidic one holds many hydrogen ions, which are tiny charged particles. pH counts how many there are in each drop.
 
-One of the most important things to understand about the pH scale is that it is **logarithmic**, not linear. This means each whole number change represents a **tenfold change** in the concentration of hydrogen ions. A solution at pH 4 is not just slightly more acidic than one at pH 5 — it is 10 times more acidic. A solution at pH 3 is 100 times more acidic than pH 5 (10 x 10). A solution at pH 2 is 1,000 times more acidic than pH 5 (10 x 10 x 10). This is why the difference between pH 1 and pH 2 is much more dramatic than the difference between pH 6 and pH 7, even though both are a single unit apart.
+The amounts differ hugely from one liquid to another. So the scale counts in tens. A step down means ten times as many hydrogen ions. Down means more acid.
 
-You can measure pH in several ways. **pH paper** (or litmus strips) changes color when dipped in a solution — you compare the color to a chart to read the pH. **Universal indicator** is a liquid that turns different colors at different pH values, producing a rainbow spectrum from red (acidic) through green (neutral) to purple (basic). **pH meters** are electronic instruments that give precise numerical readings. Each method has its uses, from quick classroom tests to precise laboratory measurements.
+Try it. Lemon juice has a pH of about 2, and some rain has 5. That is 5 − 2 = 3 steps. So the lemon juice is 10 × 10 × 10 = 1,000 times as acidic. Now go back the other way. Something 100 times as acidic as pH 6 has two zeros, so two steps down: pH 4.
 
-The pH scale matters in countless real-world situations. Farmers test soil pH because different crops grow best in different pH ranges. Doctors monitor blood pH because even small deviations from 7.4 can be life-threatening. Pool owners test water pH to keep it safe for swimming. Environmental scientists measure the pH of rain (normal rain is about pH 5.6; acid rain can be below pH 4.5) and lake water. Understanding pH gives you a powerful tool for describing and controlling the chemical environment of virtually any water-based system.
+Here are some marks on the scale, all rough:
+
+- stomach juice 1 to 2
+- lemon juice 2
+- black coffee 5
+- clean rain 5.6
+- milk 6.5
+- pure water 7, the neutral point at room temperature
+- blood 7.4
+- sea water 8.1
+- baking soda water 8 to 9
+- bleach 12 to 13
+
+Oil and dry sugar have no pH, since they are not watery. Why is clean rain acidic? It takes up carbon dioxide from the air. Acid rain, caused by smoke from burning, lies around 4.2 to 4.4.
+
+Water moves both sides toward 7. It never carries an acid or a base past it.
+
+pH is measured with paper strips or a meter. Plant juice, such as red cabbage water, gives a rough order.
+
+Low and high ends both burn skin and eyes. Leave cleaners closed, and never mix them.

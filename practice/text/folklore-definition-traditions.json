@@ -115,7 +115,7 @@
   }
  },
  "lines": {
-  "kind": "What kind of folklore is this, if it is folklore at all?",
+  "kind": "What kind of folklore is this, if it is folklore at all? Tap one. Then tap the check mark.",
   "kind.s": "Words or a tune go from mouth to ear.",
   "kind.m": "People learn by watching how a thing is made.",
   "kind.d": "People learn an act by joining in.",
@@ -156,7 +156,7 @@
   "kind.w34": "Written down by an organization.",
   "kind.w35": "Made with instruments by experts.",
   "kind.w36": "A legal text.",
-  "idea": "What is behind this statement?",
+  "idea": "What is behind this statement? Tap one. Then tap the check mark.",
   "idea.r": "It speaks of passing on, of groups or of versions, and shuts nothing out.",
   "idea.o": "New things count too, if people pass them on.",
   "idea.p": "Every group has folklore, yours too.",

@@ -112,7 +112,7 @@
   }
  },
  "lines": {
-  "kind": "What kind of yōkai does this line tell about?",
+  "kind": "What kind of yōkai does this line tell about? Tap one. Then tap the check mark.",
   "kind.a": "A fox, a tanuki or a cat is behind it.",
   "kind.t": "A tool or a household object has a spirit of its own.",
   "kind.p": "It has a body and a home, such as a river, a mountain or a parlor.",
@@ -145,7 +145,7 @@
   "kind.w26": "People heard them in old Edo.",
   "kind.w27": "Only lights are seen, no body.",
   "kind.w28": "Nobody was seen; people gave the happening a name.",
-  "source": "Where does this come from?",
+  "source": "Where does this come from? Tap one. Then tap the check mark.",
   "source.c": "Somebody asked people and wrote down what they said.",
   "source.i": "The idea or the look comes from one maker.",
   "source.s": "Somebody asks from outside what yōkai are, or why people tell of them.",

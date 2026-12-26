@@ -25,61 +25,86 @@ status: validated
 # Self-Employment Tax Basics
 
 ## Core Idea
-Self-employed individuals pay both the employer and employee portions of Social Security and Medicare taxes, totaling 15.3% on net self-employment income (12.4% Social Security up to the wage base, 2.9% Medicare with no cap). This is in addition to regular income tax, which comes as a surprise to many new freelancers. Because no employer withholds taxes, self-employed workers must make quarterly estimated tax payments (Form 1040-ES) to avoid underpayment penalties. Net self-employment income is calculated on Schedule C (business income minus deductible business expenses) and Schedule SE (the actual SE tax calculation). The IRS allows a deduction for the employer-equivalent portion of SE tax (half of the 15.3%), which reduces adjusted gross income but not the SE tax itself.
+If you run your own small business in the United States, nobody takes taxes off your pay. Self-employment tax is how you pay for Social Security and Medicare. It is 15.3%, both halves together. Income tax is a second tax and is worked out on its own. Many people who run a business pay in four parts during the year.
 
 ## How It's Best Learned
-Take a freelancer earning $60,000 in gross revenue with $10,000 in business expenses and calculate the full tax picture: Schedule C net income, SE tax on Schedule SE, the above-the-line deduction for half of SE tax, and then income tax on the adjusted gross income. Compare total taxes to what a W-2 employee earning $50,000 would pay. The difference (often $3,000-$5,000+) makes the self-employment tax burden tangible.
+1. Make up a small business. Write what came in and what the work cost.
+2. Take the costs off. What is left is the profit.
+3. Use a made-up rule: the tax is 15% on 90% of the profit.
+4. Work out 90% first, then 15% of it.
+5. Share the tax by four.
+6. Write four months on a line, one for each part: April, June, September and January.
+7. Add a forgotten cost and see what changes.
+
+If you are stuck, ask: “Is this about what came in, or about what was left?”
 
 ## Common Misconceptions
-- Self-employment tax is the same as income tax; they are separate — SE tax funds Social Security and Medicare and is owed even if your income is low enough to owe zero income tax.
-- You only need to pay taxes once a year as a freelancer; the IRS requires quarterly estimated payments, and failing to pay quarterly can result in penalties even if you pay the full amount by April 15.
-- All self-employment income is subject to the full 15.3% SE tax; the Social Security portion (12.4%) only applies up to the annual wage base (around $168,600 in 2024), though the 2.9% Medicare portion has no cap and adds a 0.9% surcharge above $200,000.
+- “Self-employment tax is another word for income tax.” They are two taxes, and one can be due without the other.
+- “April is early enough for all of it.” Whoever expects to owe 1,000 dollars or more usually pays in four parts.
+- “It is counted on all that comes in.” Costs come off first, and then 92.35% of the profit counts.
+- “Half of it is given back.” Half only lowers the income used for income tax.
+- “It does not count for young people.” It holds at any age, from about 400 dollars of profit a year on.
 
 ## Questions
 
 ```yaml
-- question: "A freelance consultant earns $40,000 in net self-employment income and has no other income for the year. She pays her entire federal tax bill in one payment on April 15. Which best describes her situation?"
+- question: "Rob runs his own business and owes 3,000 dollars of tax for the year. He pays all of it in April. What is likely?"
   type: multiple-choice
   options:
-    - "She has handled her taxes correctly by paying in full by the filing deadline"
-    - "She may owe an underpayment penalty despite paying everything by April 15, because the IRS requires quarterly estimated payments throughout the year"
-    - "She only owes income tax, since she has no employer to remit SE tax on her behalf"
-    - "She qualifies for a full deduction of all SE taxes paid, eliminating most of her liability"
-  answer: 1
-  explanation: "The IRS expects taxes to be paid throughout the year as income is earned, not in a single lump sum in April. Self-employed workers must make quarterly estimated payments (Form 1040-ES) at four deadlines across the year. Failing to do so can trigger an underpayment penalty calculated on each quarter's shortfall — even if the full annual amount is paid by April 15. Paying in April is not the same as paying on time."
+    - "He pays a penalty, because parts were due earlier."
+    - "He gets a refund, because he paid at once."
+    - "He owes nothing more, because April is the only date."
+    - "He owes the same sum again in June."
+  answer: 0
+  explanation: "Whoever expects to owe 1,000 dollars or more usually pays in four parts, as the money comes in. The return in April only settles the rest."
 
-- question: "Why do self-employed workers pay a 15.3% SE tax rate rather than the 7.65% that employees see deducted from their paychecks?"
+- question: "Why is the rate 15.3% for somebody who runs a business and 7.65% on a pay stub?"
   type: multiple-choice
   options:
-    - "Self-employment income is taxed at a higher rate because it is treated as business profit rather than wages"
-    - "The IRS adds a surcharge for workers who choose not to have an employer withhold taxes"
-    - "Self-employed workers pay both the employee's share and the employer's matching share of Social Security and Medicare taxes"
-    - "The 15.3% rate bundles federal and state payroll taxes together"
+    - "It is an extra fee for not having any boss above you."
+    - "It includes the income tax for the same year as well."
+    - "It includes the half that an employer would pay."
+    - "It includes the state tax that is charged on top of it."
   answer: 2
-  explanation: "Every employee's FICA contribution is actually two equal payments: the 7.65% deducted from the paycheck and an additional 7.65% the employer pays invisibly on the employee's behalf. Together these total 15.3%. As a self-employed worker, you are simultaneously the employee and the employer — so you owe both halves. The 15.3% is not a penalty or surcharge; it is simply the full FICA obligation that corporations split between the paycheck and payroll taxes."
+  explanation: "7.65 plus 7.65 is 15.3. In a job the employer pays the second half on top of the wage."
 
-- question: "Self-employment tax is owed on net self-employment income even if that income is low enough that the worker owes zero federal income tax."
+- question: "Somebody with 5,000 dollars of profit can owe self-employment tax even if the income tax is zero."
   type: true-false
   answer: true
-  explanation: "SE tax and income tax are two separate obligations calculated independently. SE tax funds Social Security and Medicare; income tax funds general government. A freelancer can have income low enough to owe no income tax (after standard deduction) while still owing SE tax on that same income. Many new freelancers are surprised by this because employees never see SE tax as a distinct line item — it is hidden in employer payroll costs."
+  explanation: "The two taxes are worked out on their own. The standard deduction lowers only the income tax."
 
-- question: "The IRS deduction for half of self-employment tax reduces the amount of SE tax you owe."
+- question: "Half of the self-employment tax may be taken off the income, so only half of this tax has to be paid."
   type: true-false
   answer: false
-  explanation: "This is a common and consequential misunderstanding. The deduction for half of SE tax reduces your adjusted gross income, which in turn reduces the income tax you owe. But the SE tax calculation itself — on Schedule SE — is not affected. You still owe the full 15.3% on 92.35% of your net self-employment income. The deduction provides relief on the income tax side, not the SE tax side."
+  explanation: "The tax is paid in full. The half that comes off makes the income tax a little smaller."
 
-- question: "Explain why a self-employed person earning $60,000 net might pay several thousand dollars more in federal taxes than a W-2 employee earning $60,000 in wages — even though both report the same gross income."
+- question: "A made-up country takes 15% on 90% of the profit. Ina took in 1,500 dollars and had 500 dollars of costs. How much is the tax?"
   type: short-answer
-  answer: "The W-2 employee pays only the employee half of FICA (7.65%) — the employer pays the other half invisibly. The self-employed person pays both halves (15.3%) plus income tax on the same earnings. Even after the above-the-line deduction for half of SE tax (which reduces adjusted gross income slightly), the self-employed person's total federal tax burden is significantly higher. Additionally, the W-2 worker has taxes withheld automatically throughout the year, while the freelancer must also manage quarterly estimated payments or face underpayment penalties."
-  explanation: "The key insight is that the employer's share of payroll taxes is a real cost of labor that employees simply never see — it never appears on a pay stub. Self-employed workers are forced to see and pay this cost directly, which is why the SE tax rate appears so high compared to what employees observe on their paychecks."
+  answer: "135 dollars"
+  explanation: "1,500 less 500 is 1,000. 90% of 1,000 is 900. 15% of 900 is 135."
 ```
 
 ## Explainer
 
-When you work as an employee, your pay stub shows two separate FICA deductions — one for Social Security (6.2%) and one for Medicare (1.45%). What the pay stub doesn't show is that your employer pays an equal amount on your behalf, invisibly. The employer's matching 6.2% + 1.45% never appears in your check; it's a separate payroll tax the company remits. As a self-employed worker, you are simultaneously the employee and the employer — so you owe both halves. That's where the **15.3% self-employment tax** comes from: 12.4% Social Security + 2.9% Medicare, both sides combined.
+Sela, 16, sells hand-painted mugs on weekends in the United States. In her first year 3,000 dollars came in. “All mine,” she thinks, for nobody took anything off.
 
-The calculation flows through two IRS forms. **Schedule C** is where you report your business: gross revenue minus deductible business expenses equals net profit. That net profit is your self-employment income. **Schedule SE** takes that net profit and calculates the SE tax. The IRS applies SE tax to 92.35% of net profit (not 100%) — this adjustment approximates the fact that employees' wages are the base for FICA, not the total labor cost to the employer. On top of SE tax, you still owe regular income tax on the same net profit, calculated on your Form 1040. These are two separate tax obligations computed independently and then added together to get your total federal tax bill.
+Her aunt has a small shop and asks: “What did the mugs, the paint and the stand cost?” They cost 1,000 dollars.
+3,000 less 1,000 is 2,000.
 
-The one significant relief is the **deduction for half of SE tax**. Because the employer half of FICA is a deductible business expense for corporations, Congress gave self-employed workers a parallel deduction: you can deduct 50% of your SE tax from your gross income before calculating income tax. This reduces your adjusted gross income and therefore your income tax — but it does not reduce the SE tax itself. The practical effect is that the true additional tax burden of self-employment is less than the full 15.3% headline rate, but still substantial — typically several thousand dollars per year on moderate freelance income.
+That is the profit.
 
-**Quarterly estimated tax payments** are the logistical consequence of having no withholding. The IRS expects taxes to be paid throughout the year, not in a lump sum in April. The four quarterly deadlines fall roughly in April, June, September, and January. You estimate your expected income and tax liability, then prepay one quarter of that amount at each deadline using Form 1040-ES. Underpaying can trigger a penalty calculated on each quarter's shortfall — even if you pay everything by April 15. A common practical approach is to set aside 25–30% of every client payment into a dedicated savings account reserved for taxes, then make quarterly payments from that fund. This separates tax money from operating cash before it gets spent, which is the most reliable way to avoid an unpleasant surprise at filing time.
+In a job, Social Security and Medicare are paid by two. The worker pays 7.65% and the employer pays 7.65%. Sela is both, so she pays 15.3%. This is called self-employment tax. It is counted on 92.35% of the profit.
+92.35% of 2,000 is 1,847.
+15.3% of 1,847 is about 283 dollars.
+
+Her income tax is a second tax. She earned so little that it is zero this year. The self-employment tax is due all the same. It begins at about 400 dollars of profit a year, at any age.
+
+Half of the 283 dollars may come off her income when income tax is worked out. That does not make the 283 smaller.
+
+If she expects to owe 1,000 dollars or more, she usually has to pay during the year, in four parts. They are due around the middle of April, June, September and January. Somebody who waits until April can be charged a penalty, an extra charge. This year Sela owes less, so she can pay with the tax return. A grown-up looks it over with her.
+
+From now on she writes down each sale and each cost on the same day. She keeps a part of every sale in a jar for the tax.
+
+What does the tax do? It pays people who are old or disabled, or who have lost a parent, a husband or a wife. It also pays for care, mostly from age 65 on. Her own years of work are counted for later.
+
+These rates are for the United States, as of December 2026.

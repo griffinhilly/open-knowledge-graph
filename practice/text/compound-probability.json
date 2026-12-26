@@ -1,0 +1,166 @@
+{
+ "title": "Compound probability",
+ "intro": "You are learning how likely it is that two things both happen, together or one after the other.",
+ "errors": {
+  "takes-dependent-for-independent": {
+   "means": "After the first draw the count is different, so the old chance no longer fits.",
+   "next": "Count what is in the bag now."
+  },
+  "takes-independent-for-dependent": {
+   "means": "A coin does not remember, and one of these events cannot change the other.",
+   "next": "Ask what could carry an effect from the first to the second."
+  },
+  "changes-only-one-count": {
+   "means": "A marble that is gone is missing from all, and maybe from its color.",
+   "next": "Count the bag again, color by color."
+  },
+  "forgets-the-other-order": {
+   "means": "The two results can come in either order.",
+   "next": "Write down both orders."
+  },
+  "adds-instead-of-multiplying-chances": {
+   "means": "With “and” the chance gets smaller, so you multiply.",
+   "next": "Ask if both can be more likely than just one of them."
+  },
+  "mixes-up-and-with-at-least": {
+   "means": "“Both,” “at least one” and “none” are different groups of results.",
+   "next": "List the results and mark the ones that fit."
+  },
+  "claims-too-much": {
+   "means": "It is true in some cases and not in others.",
+   "next": "Look for one case that breaks the claim."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "gives-another-number-from-the-story": {
+   "means": "The number is in the story, but the question asks for something else.",
+   "next": "Read the question again and name what it wants."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  },
+  "misses-the-reason": {
+   "means": "A reason must make the answer certain, and this one does not.",
+   "next": "Ask if the answer would change without this fact."
+  }
+ },
+ "tasks": {
+  "put-it-back": {
+   "title": "Put it back",
+   "about": "This checks that you can find the chance of two draws when the first goes back."
+  },
+  "keep-it": {
+   "title": "Keep it",
+   "about": "This checks that you can find the chance of two draws when the first is kept."
+  },
+  "does-it-change": {
+   "title": "Does it change?",
+   "about": "This checks that you can spot dependent events, count orders and find slips."
+  },
+  "predict-then-try": {
+   "title": "Predict, then try",
+   "materials": "paper, a pencil, a bag or a hat, slips of paper of one size",
+   "setup": "Write R on {r} slips and B on {b} slips. Fold them all alike and put them in the bag.",
+   "say": "1. Find the chance of R twice in a row, putting the first back. Then keeping it. Check: {x} and {y}.\n2. Say why they differ.\n3. How often do you expect R twice in 40 tries? Check: {n}.\n4. Try 40 times each way. Mix well and keep a tally.\n5. Compare the tally with your numbers.\n6. Draw a tree: two branches for the first draw, two on each for the second. Write each chance.\n7. Multiply along one path.",
+   "watch": [
+    {
+     "see": "If your tally and your number differ by a few:",
+     "means": "That is normal for 40 tries.",
+     "next": "Join your tally with a partner’s, or do 40 more."
+    },
+    {
+     "see": "If both chances came out the same:",
+     "means": "The second draw was treated like the first.",
+     "next": "Lay out the slips that are left and count them."
+    },
+    {
+     "see": "If the four paths of your tree do not add up to 1:",
+     "means": "One branch has a wrong count.",
+     "next": "Check that the two branches from each point add up to 1."
+    },
+    {
+     "see": "If one letter comes up far too often:",
+     "means": "A slip may be larger, or the slips are not mixed.",
+     "next": "Fold them all alike and shake the bag before each draw."
+    }
+   ],
+   "values": {
+    "for 40 tries that is about 10 and 8": "about 10 times and 8 times",
+    "for 40 tries that is about 18 and 16": "about 18 times and 16 times",
+    "for 40 tries that is about 10 and 7": "about 10 times and 7 times",
+    "for 40 tries that is about 14 and 12": "about 14 times and 12 times"
+   }
+  }
+ },
+ "lines": {
+  "comp.i1": "What is the chance of heads and a 6? Tap one. Then tap the check mark.",
+  "comp.i1.why": "You need both, so take 1/6 of 1/2.",
+  "comp.i2": "What is the chance of three heads? Tap one. Then tap the check mark.",
+  "comp.i2.why": "Each flip has 1/2, and 1/2 × 1/2 × 1/2 = 1/8.",
+  "comp.i3": "What is the chance of heads next time? Tap one. Then tap the check mark.",
+  "comp.i3.why": "The coin is the same as before, and it does not remember.",
+  "comp.i4": "What is the chance that the next one is red? Tap one. Then tap the check mark.",
+  "comp.i4.why": "One red is gone, so 4 red are left among 7 marbles.",
+  "comp.i5": "What is the chance that the next one is red? Tap one. Then tap the check mark.",
+  "comp.i5.why": "All 5 red are still there among the 7 marbles left.",
+  "comp.i6": "What is the chance that the next one is red? Tap one. Then tap the check mark.",
+  "comp.i6.why": "The marble went back, so the bag is as before.",
+  "comp.i7": "Which two events are dependent? Tap one. Then tap the check mark.",
+  "comp.i7.why": "After the first card, one card is missing from the deck.",
+  "comp.i8": "Which two events are independent? Tap one. Then tap the check mark.",
+  "comp.i8.why": "Putting back and mixing makes the second draw just like the first.",
+  "comp.i9": "What is the chance that Ana is the helper now? Tap one. Then tap the check mark.",
+  "comp.i9.why": "Nine names are left, and hers is one of them.",
+  "comp.i10": "What is the chance that they match? Tap one. Then tap the check mark.",
+  "comp.i10.why": "After any first sock, 3 of the 7 left have its color.",
+  "comp.i11": "What is the chance of one head and one tail, in any order? Tap one. Then tap the check mark.",
+  "comp.i11.why": "Two of the 4 equally likely rows fit: HT and TH.",
+  "comp.i12": "Which is more likely? Tap one. Then tap the check mark.",
+  "comp.i12.why": "A 5 and a 6 can come in two ways, two sixes in one.",
+  "comp.i13": "What is the chance of the same number twice? Tap one. Then tap the check mark.",
+  "comp.i13.why": "The second cube must match the first, one chance in 6.",
+  "comp.i14": "What is the chance of at least one head? Tap one. Then tap the check mark.",
+  "comp.i14.why": "Only TT does not fit, and 1 − 1/4 = 3/4.",
+  "comp.i15": "What is the chance of rain and heads? Tap one. Then tap the check mark.",
+  "comp.i15.why": "You need both, so take half of 3/10.",
+  "comp.i16": "What is the chance of no green at all? Tap one. Then tap the check mark.",
+  "comp.i16.why": "Each spin misses green with 3/4, and 3/4 × 3/4 = 9/16.",
+  "comp.i17": "Someone says the chance of both is 7/6. How do you see that this is wrong? Tap one. Then tap the check mark.",
+  "comp.i17.why": "A chance is never larger than 1.",
+  "comp.i18": "What can the chance of A and B together be? Tap one. Then tap the check mark.",
+  "comp.i18.why": "Both together can never be more likely than A alone.",
+  "comp.i19": "What is the chance of B? Tap one. Then tap the check mark.",
+  "comp.i19.why": "The chance 1/3 fits, since 1/4 × 1/3 = 1/12.",
+  "comp.i20": "What is the chance of two hearts? Tap one. Then tap the check mark.",
+  "comp.i20.why": "After one heart, 12 hearts are left among 51 cards.",
+  "comp.i21": "How does the chance of two aces compare with putting the first back? Tap one. Then tap the check mark.",
+  "comp.i21.why": "One ace is gone, and 3/51 is less than 4/52.",
+  "comp.i22": "When is that more likely? Tap one. Then tap the check mark.",
+  "comp.i22.why": "With a red one gone, blue has 6 of 11, not 6 of 12.",
+  "comp.i23": "What is the chance of two reds? Tap one. Then tap the check mark.",
+  "comp.i23.why": "There is just one red marble, so a second cannot come.",
+  "comp.i24": "What is the chance that both write? Tap one. Then tap the check mark.",
+  "comp.i24.why": "The chances are 7/10, then 6/9, which gives 42/90.",
+  "comp.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "comp.i25.why": "Only 9 marbles are left, so the second chance is 3/9.",
+  "comp.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "comp.i26.why": "You need both, so multiply to get 1/36.",
+  "comp.i27": "What went wrong? Tap one. Then tap the check mark.",
+  "comp.i27.why": "Mixed can come in two orders, so its chance is 1/2.",
+  "comp.i28": "What is the chance of the bean soup with the rice dish? Tap one. Then tap the check mark.",
+  "comp.i28.why": "There are 3 × 4 = 12 equally likely pairs, and one fits.",
+  "comp.i29": "About how many get heads and part 3? Tap one. Then tap the check mark.",
+  "comp.i29.why": "About 100 get heads, and a fifth of those get part 3.",
+  "comp.i30": "What follows? Tap one. Then tap the check mark.",
+  "comp.i30.why": "You expect about 4 in 50, and small runs often differ a little.",
+  "comp.i31": "For which question does multiplying alone fit? Tap one. Then tap the check mark.",
+  "comp.i31.why": "“And” takes a part of a part, but “or” gathers more results."
+ }
+}

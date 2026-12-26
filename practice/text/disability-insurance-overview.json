@@ -1,0 +1,272 @@
+{
+ "title": "When pay stops for illness",
+ "intro": "You are learning how insurance can replace a part of the pay when somebody cannot work. You also learn what else can help.",
+ "errors": {
+  "gives-the-lost-part": {
+   "means": "You may have given the part that is lost.",
+   "next": "Is the paid part asked for?"
+  },
+  "full-pay": {
+   "means": "You may have counted the full pay.",
+   "next": "Which part does the plan pay?"
+  },
+  "forgets-the-tax": {
+   "means": "You may have left out the tax on the payment.",
+   "next": "Does something come off this money?"
+  },
+  "tax-on-the-pay": {
+   "means": "You may have worked out the tax on the pay instead of on the payment.",
+   "next": "On which sum is the tax worked out?"
+  },
+  "gives-the-payment": {
+   "means": "You may have stopped at what the plan pays.",
+   "next": "What do the costs come to?"
+  },
+  "gives-the-costs": {
+   "means": "You may have given the costs, not what is missing.",
+   "next": "What is there to pay them with?"
+  },
+  "forgets-what-is-saved": {
+   "means": "You may have left out what is saved already.",
+   "next": "What is there already?"
+  },
+  "one-month-only": {
+   "means": "You may have counted one month only.",
+   "next": "How many months without pay?"
+  },
+  "wrong-cover": {
+   "means": "You may have picked a cover that pays for something else.",
+   "next": "What caused it, and what has to be paid: the doctor or the rent?"
+  },
+  "only-accidents": {
+   "means": "You may think that only accidents keep people from work.",
+   "next": "Which illnesses keep people from work?"
+  },
+  "pays-at-once": {
+   "means": "You may think that a plan pays from the first day.",
+   "next": "From which day on is it paid?"
+  },
+  "cannot-work-at-all": {
+   "means": "You may think that a disability means no work at all.",
+   "next": "What can this person do, and what not?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again: what follows from it?"
+  },
+  "whichcoverismeant-as-w": {
+   "means": "You may think of this cover whenever a worker is ill.",
+   "next": "Did it happen by the work?"
+  },
+  "whichcoverismeant-as-s": {
+   "means": "You may have looked at the illness and not at how long it lasts.",
+   "next": "How long will the pay be missing?"
+  },
+  "whichcoverismeant-as-l": {
+   "means": "You may have looked at how bad it is, not at how long it lasts.",
+   "next": "Will it be over in a few months?"
+  },
+  "whichcoverismeant-as-h": {
+   "means": "You may think that every illness is a matter for health insurance.",
+   "next": "Is it the care that costs, or the pay that is missing?"
+  }
+ },
+ "tasks": {
+  "which-cover-is-meant": {
+   "title": "Which cover is meant?",
+   "about": "This checks that you can tell which kind of cover fits."
+  },
+  "pay-that-is-missing": {
+   "title": "The pay that is missing",
+   "about": "This checks that you can work out what arrives and what is missing."
+  },
+  "when-the-pay-stops": {
+   "title": "When the pay stops",
+   "about": "This checks that you know what a plan does, and what it does not do."
+  },
+  "a-bridge-of-months": {
+   "title": "A bridge of months",
+   "materials": "Paper, pencil and a ruler.",
+   "setup": "An invented person cannot work for a time:\n{p}",
+   "say": "1. Draw a line with the months that the case needs.\n2. Color the months: pay, nothing, or payment by a plan.\n3. Write the costs of a month above the line, and what comes in below it.\n4. Work out what is missing:\n{s}\n5. Compare:\n{k}\n6. Build the bridge. Write three things that could carry the gap, such as savings, a talk with the landlord or a friend.\n7. Now this changes:\n{e}\n8. Write one kind sentence to this person that does not say “poor you”.",
+   "watch": [
+    {
+     "see": "If the plan pays from the first day:",
+     "means": "There is mostly a waiting time.",
+     "next": "Move the color to the right."
+    },
+    {
+     "see": "If the doctor’s bill stands in the gap of pay:",
+     "means": "Care is paid by a different cover.",
+     "next": "Give it a line of its own."
+    },
+    {
+     "see": "If the bridge says only “Save more before”:",
+     "means": "That is too late for this person now.",
+     "next": "Write whom the person could ask today."
+    },
+    {
+     "see": "If your sentence tells the person what to feel:",
+     "means": "That is easily done.",
+     "next": "Ask a question instead, or offer something small."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home. Choose an invented person. If somebody at home is ill, you do not have to do this one. A talk with a trusted grown-up, a school nurse or a counselor is worth more.",
+   "values": {
+    "Ines, a seamstress, 6 months with a broken hand; plan 60% of 2,000 after 1 month": "Ines, a seamstress, 6 months with a broken hand.\nPlan 60% of 2,000 after 1 month.",
+    "costs 1,700 a month; savings 1,000": "Costs 1,700 a month.\nSavings 1,000.",
+    "month 1: 1,700; then 1,700 less 1,200 is 500 for 5 months: 2,500; together 4,200, less 1,000 is 3,200": "Month 1: 1,700.\nThen 1,700 less 1,200 is 500 for 5 months: 2,500.\nTogether 4,200, less 1,000 is 3,200.",
+    "Abel, a cook, 3 months ill; sick leave for 2 weeks, then no plan": "Abel, a cook, 3 months ill.\nSick leave for 2 weeks, then no plan.",
+    "costs 1,600 a month; half a month’s pay of 1,000 comes; savings 600": "Costs 1,600 a month.\nHalf a month’s pay of 1,000 comes.\nSavings 600.",
+    "3 times 1,600 is 4,800; less 1,000 is 3,800; less 600 is 3,200": "3 times 1,600 is 4,800.\nLess 1,000 is 3,800.\nLess 600 is 3,200.",
+    "Rosa, a driver, is hurt on her route; workers’ compensation pays two thirds of 2,400": "Rosa, a driver, is hurt on her route.\nWorkers’ compensation pays two thirds of 2,400.",
+    "two thirds of 2,400 are 1,600; 1,900 less 1,600 is 300; 4 times 300 is 1,200": "Two thirds of 2,400 are 1,600.\n1,900 less 1,600 is 300.\n4 times 300 is 1,200.",
+    "Tom works for himself and has no plan; he is ill for 2 months": "Tom works for himself and has no plan.\nHe is ill for 2 months.",
+    "costs 1,500 a month; savings 800": "Costs 1,500 a month.\nSavings 800.",
+    "2 times 1,500 is 3,000; less 800 is 2,200": "2 times 1,500 is 3,000.\nLess 800 is 2,200.",
+    "Mrs. Oduya, a teacher, a long illness; the plan begins after 3 months with 70% of 3,000": "Mrs. Oduya, a teacher, a long illness.\nThe plan begins after 3 months with 70% of 3,000.",
+    "costs 2,300 a month; savings 5,000": "Costs 2,300 a month.\nSavings 5,000.",
+    "first 3 months: 6,900, less 5,000 is 1,900; after that 2,300 less 2,100 is 200 a month": "First 3 months: 6,900, less 5,000 is 1,900.\nAfter that 2,300 less 2,100 is 200 a month."
+   }
+  }
+ },
+ "lines": {
+  "whichcoverismeant": "The person has all four. Which one is mainly meant for this? Tap one. Then tap the check mark.",
+  "whichcoverismeant.w": "The work itself caused the harm.",
+  "whichcoverismeant.s": "Pay is missing for weeks or a few months, and the work did not cause it.",
+  "whichcoverismeant.l": "Pay is missing for a very long time, and the work did not cause it.",
+  "whichcoverismeant.h": "A doctor, a hospital or a medicine has to be paid.",
+  "paythatismissing.i1": "How much arrives? Tap one. Then tap the check mark.",
+  "paythatismissing.i1.why": "70% of 4,500 is 3,150.\n10% of 3,150 is 315.\n3,150 less 315 is 2,835.",
+  "paythatismissing.i2": "How much is missing each month? Tap one. Then tap the check mark.",
+  "paythatismissing.i2.why": "50% of 1,900 is 950.\n1,100 less 950 is 150.",
+  "paythatismissing.i3": "How much is still missing for the waiting time? Tap one. Then tap the check mark.",
+  "paythatismissing.i3.why": "6 times 1,200 is 7,200.\n7,200 less 1,000 is 6,200.",
+  "paythatismissing.i4": "How much arrives? Tap one. Then tap the check mark.",
+  "paythatismissing.i4.why": "50% of 3,300 is 1,650.\n20% of 1,650 is 330.\n1,650 less 330 is 1,320.",
+  "paythatismissing.i5": "How much is missing each month? Tap one. Then tap the check mark.",
+  "paythatismissing.i5.why": "70% of 2,200 is 1,540.\n1,790 less 1,540 is 250.",
+  "paythatismissing.i6": "How much is still missing for the waiting time? Tap one. Then tap the check mark.",
+  "paythatismissing.i6.why": "6 times 1,800 is 10,800.\n10,800 less 3,600 is 7,200.",
+  "paythatismissing.i7": "How much arrives? Tap one. Then tap the check mark.",
+  "paythatismissing.i7.why": "60% of 5,500 is 3,300.\n15% of 3,300 is 495.\n3,300 less 495 is 2,805.",
+  "paythatismissing.i8": "How much is missing each month? Tap one. Then tap the check mark.",
+  "paythatismissing.i8.why": "60% of 4,100 is 2,460.\n3,310 less 2,460 is 850.",
+  "paythatismissing.i9": "How much is still missing for the waiting time? Tap one. Then tap the check mark.",
+  "paythatismissing.i9.why": "6 times 1,900 is 11,400.\n11,400 less 2,300 is 9,100.",
+  "paythatismissing.i10": "How much arrives? Tap one. Then tap the check mark.",
+  "paythatismissing.i10.why": "50% of 3,400 is 1,700.\n20% of 1,700 is 340.\n1,700 less 340 is 1,360.",
+  "paythatismissing.i11": "How much is missing each month? Tap one. Then tap the check mark.",
+  "paythatismissing.i11.why": "60% of 1,600 is 960.\n1,760 less 960 is 800.",
+  "paythatismissing.i12": "How much is still missing for the waiting time? Tap one. Then tap the check mark.",
+  "paythatismissing.i12.why": "6 times 2,600 is 15,600.\n15,600 less 2,900 is 12,700.",
+  "paythatismissing.i13": "How much arrives? Tap one. Then tap the check mark.",
+  "paythatismissing.i13.why": "60% of 1,700 is 1,020.\n15% of 1,020 is 153.\n1,020 less 153 is 867.",
+  "paythatismissing.i14": "How much is missing each month? Tap one. Then tap the check mark.",
+  "paythatismissing.i14.why": "60% of 2,900 is 1,740.\n2,190 less 1,740 is 450.",
+  "paythatismissing.i15": "How much is still missing for the waiting time? Tap one. Then tap the check mark.",
+  "paythatismissing.i15.why": "3 times 2,900 is 8,700.\n8,700 less 3,000 is 5,700.",
+  "paythatismissing.i16": "How much arrives? Tap one. Then tap the check mark.",
+  "paythatismissing.i16.why": "70% of 3,700 is 2,590.\n10% of 2,590 is 259.\n2,590 less 259 is 2,331.",
+  "paythatismissing.i17": "How much is missing each month? Tap one. Then tap the check mark.",
+  "paythatismissing.i17.why": "70% of 1,500 is 1,050.\n1,750 less 1,050 is 700.",
+  "paythatismissing.i18": "How much is still missing for the waiting time? Tap one. Then tap the check mark.",
+  "paythatismissing.i18.why": "2 times 2,400 is 4,800.\n4,800 less 1,100 is 3,700.",
+  "paythatismissing.i19": "How much arrives? Tap one. Then tap the check mark.",
+  "paythatismissing.i19.why": "60% of 1,800 is 1,080.\n15% of 1,080 is 162.\n1,080 less 162 is 918.",
+  "paythatismissing.i20": "How much is missing each month? Tap one. Then tap the check mark.",
+  "paythatismissing.i20.why": "50% of 2,000 is 1,000.\n1,300 less 1,000 is 300.",
+  "paythatismissing.i21": "How much is still missing for the waiting time? Tap one. Then tap the check mark.",
+  "paythatismissing.i21.why": "2 times 2,200 is 4,400.\n4,400 less 1,200 is 3,200.",
+  "paythatismissing.i22": "How much arrives? Tap one. Then tap the check mark.",
+  "paythatismissing.i22.why": "50% of 3,900 is 1,950.\n20% of 1,950 is 390.\n1,950 less 390 is 1,560.",
+  "paythatismissing.i23": "How much is missing each month? Tap one. Then tap the check mark.",
+  "paythatismissing.i23.why": "50% of 4,400 is 2,200.\n2,300 less 2,200 is 100.",
+  "paythatismissing.i24": "How much is still missing for the waiting time? Tap one. Then tap the check mark.",
+  "paythatismissing.i24.why": "5 times 2,000 is 10,000.\n10,000 less 1,400 is 8,600.",
+  "paythatismissing.i25": "How much arrives? Tap one. Then tap the check mark.",
+  "paythatismissing.i25.why": "50% of 4,300 is 2,150.\n20% of 2,150 is 430.\n2,150 less 430 is 1,720.",
+  "paythatismissing.i26": "How much is missing each month? Tap one. Then tap the check mark.",
+  "paythatismissing.i26.why": "50% of 2,300 is 1,150.\n1,850 less 1,150 is 700.",
+  "paythatismissing.i27": "How much is still missing for the waiting time? Tap one. Then tap the check mark.",
+  "paythatismissing.i27.why": "2 times 2,600 is 5,200.\n5,200 less 1,400 is 3,800.",
+  "paythatismissing.i28": "How much arrives? Tap one. Then tap the check mark.",
+  "paythatismissing.i28.why": "50% of 2,600 is 1,300.\n15% of 1,300 is 195.\n1,300 less 195 is 1,105.",
+  "paythatismissing.i29": "How much is missing each month? Tap one. Then tap the check mark.",
+  "paythatismissing.i29.why": "60% of 4,200 is 2,520.\n3,370 less 2,520 is 850.",
+  "paythatismissing.i30": "How much is still missing for the waiting time? Tap one. Then tap the check mark.",
+  "paythatismissing.i30.why": "2 times 2,200 is 4,400.\n4,400 less 1,100 is 3,300.",
+  "paythatismissing.i31": "How much arrives? Tap one. Then tap the check mark.",
+  "paythatismissing.i31.why": "60% of 4,400 is 2,640.\n20% of 2,640 is 528.\n2,640 less 528 is 2,112.",
+  "paythatismissing.i32": "How much is missing each month? Tap one. Then tap the check mark.",
+  "paythatismissing.i32.why": "70% of 1,500 is 1,050.\n1,600 less 1,050 is 550.",
+  "paythatismissing.i33": "How much is still missing for the waiting time? Tap one. Then tap the check mark.",
+  "paythatismissing.i33.why": "3 times 1,200 is 3,600.\n3,600 less 400 is 3,200.",
+  "paythatismissing.i34": "How much arrives? Tap one. Then tap the check mark.",
+  "paythatismissing.i34.why": "50% of 2,600 is 1,300.\n10% of 1,300 is 130.\n1,300 less 130 is 1,170.",
+  "paythatismissing.i35": "How much is missing each month? Tap one. Then tap the check mark.",
+  "paythatismissing.i35.why": "50% of 1,800 is 900.\n1,550 less 900 is 650.",
+  "paythatismissing.i36": "How much is still missing for the waiting time? Tap one. Then tap the check mark.",
+  "paythatismissing.i36.why": "6 times 900 is 5,400.\n5,400 less 800 is 4,600.",
+  "whenthepaystops.i1": "What does it not pay? Tap one. Then tap the check mark.",
+  "whenthepaystops.i1.why": "It pays for care, not for lost pay.",
+  "whenthepaystops.i2": "What does he leave out? Tap one. Then tap the check mark.",
+  "whenthepaystops.i2.why": "Heart, back, nerves and mind can stop work at a desk, too.",
+  "whenthepaystops.i3": "Why does it not fit? Tap one. Then tap the check mark.",
+  "whenthepaystops.i3.why": "It is for harm by the work.",
+  "whenthepaystops.i4": "What will surprise her? Tap one. Then tap the check mark.",
+  "whenthepaystops.i4.why": "100 less 60 is 40.",
+  "whenthepaystops.i5": "How many days are not covered? Tap one. Then tap the check mark.",
+  "whenthepaystops.i5.why": "90 less 20 is 70.",
+  "whenthepaystops.i6": "What is mixed up? Tap one. Then tap the check mark.",
+  "whenthepaystops.i6.why": "Many people with a disability work.",
+  "whenthepaystops.i7": "Which plan would more likely pay? Tap one. Then tap the check mark.",
+  "whenthepaystops.i7.why": "She could still teach or do other work.",
+  "whenthepaystops.i8": "What is the rule in the United States? Tap one. Then tap the check mark.",
+  "whenthepaystops.i8.why": "Paid by the person from taxed pay, they are not.",
+  "whenthepaystops.i9": "What is there between day 5 and day 15? Tap one. Then tap the check mark.",
+  "whenthepaystops.i9.why": "Savings, vacation days or help have to bridge it.",
+  "whenthepaystops.i10": "Is workers’ compensation out of the question? Tap one. Then tap the check mark.",
+  "whenthepaystops.i10.why": "Many states cover harm that the work caused over time, and often an illness that the work made worse. It is worth asking.",
+  "whenthepaystops.i11": "What makes that less sure? Tap one. Then tap the check mark.",
+  "whenthepaystops.i11.why": "And one needs years of work. Many claims are refused at first.",
+  "whenthepaystops.i12": "Who sends him sick pay? Tap one. Then tap the check mark.",
+  "whenthepaystops.i12.why": "He has no employer. He would need a plan of his own, or savings.",
+  "whenthepaystops.i13": "What is right? Tap one. Then tap the check mark.",
+  "whenthepaystops.i13.why": "Some plans limit how long. The paper says so.",
+  "whenthepaystops.i14": "Which cover may come next? Tap one. Then tap the check mark.",
+  "whenthepaystops.i14.why": "The two are often made to follow each other.",
+  "whenthepaystops.i15": "What does this not see? Tap one. Then tap the check mark.",
+  "whenthepaystops.i15.why": "Hardly anybody chooses that.",
+  "whenthepaystops.i16": "What can they do first? Tap one. Then tap the check mark.",
+  "whenthepaystops.i16.why": "Early talks help more than late ones.",
+  "whenthepaystops.i17": "What will the insurer most likely say? Tap one. Then tap the check mark.",
+  "whenthepaystops.i17.why": "Insurance is for what is not known yet.",
+  "whenthepaystops.i18": "What does he risk? Tap one. Then tap the check mark.",
+  "whenthepaystops.i18.why": "A true answer protects him.",
+  "whenthepaystops.i19": "Why? Tap one. Then tap the check mark.",
+  "whenthepaystops.i19.why": "Short illnesses are over before it begins.",
+  "whenthepaystops.i20": "How far below her usual take-home is she? Tap one. Then tap the check mark.",
+  "whenthepaystops.i20.why": "75 less 60 is 15.",
+  "whenthepaystops.i21": "Which cover pays the stitches? Tap one. Then tap the check mark.",
+  "whenthepaystops.i21.why": "It was not at work, and it is about care.",
+  "whenthepaystops.i22": "Which sentence says it in plain words? Tap one. Then tap the check mark.",
+  "whenthepaystops.i22.why": "A part of the pay, for a time.",
+  "whenthepaystops.i23": "What do some plans do then? Tap one. Then tap the check mark.",
+  "whenthepaystops.i23.why": "Then going back step by step is possible.",
+  "whenthepaystops.i24": "What decides here? Tap one. Then tap the check mark.",
+  "whenthepaystops.i24.why": "In the United States in March 2026, fewer than half of workers in private firms were offered a short-term plan.",
+  "whenthepaystops.i25": "What is the child’s task? Tap one. Then tap the check mark.",
+  "whenthepaystops.i25.why": "Grown-ups look after the bills. A teacher or a counselor listens.",
+  "whenthepaystops.i26": "What can be answered? Tap one. Then tap the check mark.",
+  "whenthepaystops.i26.why": "Rarer than at 60, but then many years of pay lie ahead.",
+  "whenthepaystops.i27": "Where could the 500 come from? Tap one. Then tap the check mark.",
+  "whenthepaystops.i27.why": "2,300 less 1,800 is 500.",
+  "whenthepaystops.i28": "What is a good next step? Tap one. Then tap the check mark.",
+  "whenthepaystops.i28.why": "Many first answers are changed later.",
+  "whenthepaystops.i29": "What is true about her? Tap one. Then tap the check mark.",
+  "whenthepaystops.i29.why": "What a plan pays depends on whether it asks about her own job.",
+  "whenthepaystops.i30": "What is mostly true in the United States? Tap one. Then tap the check mark.",
+  "whenthepaystops.i30.why": "Tell a boss at once and have it written down."
+ }
+}

@@ -1,0 +1,838 @@
+{
+ "topic": "agency-structure-anthropological-theory",
+ "learner": "self",
+ "understand": {
+  "words": "structure: what was there before you and sets the frame, such as rules, prices, language, habits, buildings; agency: what people do with it, choosing, bending, refusing, inventing",
+  "loop": "most anthropologists of today see a loop: the frame makes some acts easy and others hard; the acts keep the frame alive or change it",
+  "habitus": "Pierre Bourdieu called it habitus: ways of standing, speaking and judging that one has learned so early that they feel like nature; within them people improvise",
+  "giddens": "Anthony Giddens spoke of a duality: a rule lives only because people act by it, and people can act only because there are rules, as in a language",
+  "critics": "critics find that Bourdieu leaves people too little room and that Giddens gives them too much; so the quarrel goes on",
+  "enable": "a frame does not only stop people, it also makes things possible: without grammar no jokes"
+ },
+ "can": {
+  "scene": {
+   "claim": "recognize",
+   "does": "tells frame, act and change apart in a scene"
+  },
+  "claim": {
+   "claim": "transfer",
+   "does": "finds the one-sided claim"
+  },
+  "rule": {
+   "claim": "produce",
+   "does": "follows how a rule was changed by people"
+  },
+  "line": {
+   "claim": "explain",
+   "does": "explains an everyday pattern from both sides"
+  }
+ },
+ "errors": {
+  "frame-overlooked": {
+   "looks": "overlooks what was there before the person chose",
+   "suggests": "a choice is always made from what is on offer",
+   "next": "ask: what could this person not choose, and why?"
+  },
+  "person-overlooked": {
+   "looks": "overlooks that somebody does something with the frame",
+   "suggests": "rules do not act by themselves",
+   "next": "ask: who did what here, and could they have done otherwise?"
+  },
+  "change-overlooked": {
+   "looks": "overlooks that the frame itself is different afterward",
+   "suggests": "an act can stay inside a rule or move it",
+   "next": "ask: is the rule still the same at the end?"
+  },
+  "change-seen-too-early": {
+   "looks": "takes each act for a change of the frame",
+   "suggests": "the rule is still there afterward",
+   "next": "ask: what will the next person find?"
+  },
+  "one-side-only": {
+   "looks": "takes one side for the whole",
+   "suggests": "the sentence sees only the frame or only the will",
+   "next": "ask: what would the other side say?"
+  },
+  "loop-overlooked": {
+   "looks": "overlooks that the sentence names both",
+   "suggests": "it speaks of what shapes people and of what they do with it",
+   "next": "underline the two halves"
+  }
+ },
+ "tasks": [
+  {
+   "id": "frame-act-change",
+   "can": "scene",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "scene",
+    "groups": {
+     "s": "the frame that people find",
+     "a": "somebody makes use of the room inside it",
+     "c": "the frame itself is moved"
+    },
+    "items": [
+     {
+      "t": "The last bus leaves at six. After that nobody in the village goes to the town.",
+      "g": "s",
+      "w": "r1",
+      "e": {
+       "a": "frame-overlooked",
+       "c": "change-seen-too-early"
+      }
+     },
+     {
+      "t": "In this language you have to say whether you saw it yourself. All speakers do it without a thought.",
+      "g": "s",
+      "w": "r2",
+      "e": {
+       "a": "frame-overlooked",
+       "c": "change-seen-too-early"
+      }
+     },
+     {
+      "t": "A stall in the market costs forty coins a day. Whoever has only ten cannot sell there.",
+      "g": "s",
+      "w": "r3",
+      "e": {
+       "a": "frame-overlooked",
+       "c": "change-seen-too-early"
+      }
+     },
+     {
+      "t": "The hall has steps and no ramp. The council meets there.",
+      "g": "s",
+      "w": "r4",
+      "e": {
+       "a": "frame-overlooked",
+       "c": "change-seen-too-early"
+      }
+     },
+     {
+      "t": "Each child learns to greet the oldest first. Asked why, they say: “How else?”",
+      "g": "s",
+      "w": "r5",
+      "e": {
+       "a": "frame-overlooked",
+       "c": "change-seen-too-early"
+      }
+     },
+     {
+      "t": "School starts in the week of the harvest. Every year the same benches stay empty.",
+      "g": "s",
+      "w": "r6",
+      "e": {
+       "a": "frame-overlooked",
+       "c": "change-seen-too-early"
+      }
+     },
+     {
+      "t": "The clan's land goes to the sister's children. Every baby is born into this.",
+      "g": "s",
+      "w": "r7",
+      "e": {
+       "a": "frame-overlooked",
+       "c": "change-seen-too-early"
+      }
+     },
+     {
+      "t": "The forms ask for a family name. People who have none leave the line empty.",
+      "g": "s",
+      "w": "r8",
+      "e": {
+       "a": "frame-overlooked",
+       "c": "change-seen-too-early"
+      }
+     },
+     {
+      "t": "In the workshop the tools hang on the right. Left-handers work more slowly.",
+      "g": "s",
+      "w": "r9",
+      "e": {
+       "a": "frame-overlooked",
+       "c": "change-seen-too-early"
+      }
+     },
+     {
+      "t": "Whoever has no paper from the school may not take the test. That is how it has been since the time of the founders.",
+      "g": "s",
+      "w": "r10",
+      "e": {
+       "a": "frame-overlooked",
+       "c": "change-seen-too-early"
+      }
+     },
+     {
+      "t": "The last bus leaves at six. Lina asks the milk driver and rides home at ten.",
+      "g": "a",
+      "w": "r11",
+      "e": {
+       "s": "person-overlooked",
+       "c": "change-seen-too-early"
+      }
+     },
+     {
+      "t": "You must greet the oldest first. Ben does it, with a wink that makes all laugh.",
+      "g": "a",
+      "w": "r12",
+      "e": {
+       "s": "person-overlooked",
+       "c": "change-seen-too-early"
+      }
+     },
+     {
+      "t": "The stall costs too much. Three women share one and take turns by the hour.",
+      "g": "a",
+      "w": "r13",
+      "e": {
+       "s": "person-overlooked",
+       "c": "change-seen-too-early"
+      }
+     },
+     {
+      "t": "The form has two boxes. Kim ticks neither and writes a line beside them.",
+      "g": "a",
+      "w": "r14",
+      "e": {
+       "s": "person-overlooked",
+       "c": "change-seen-too-early"
+      }
+     },
+     {
+      "t": "The dance has nine fixed steps. No two dancers do the fourth in the same way.",
+      "g": "a",
+      "w": "r15",
+      "e": {
+       "s": "person-overlooked",
+       "c": "change-seen-too-early"
+      }
+     },
+     {
+      "t": "Asked to the feast, Oma Lu comes, as she must. She leaves before the speech, as she likes.",
+      "g": "a",
+      "w": "r16",
+      "e": {
+       "s": "person-overlooked",
+       "c": "change-seen-too-early"
+      }
+     },
+     {
+      "t": "The recipe is the grandmother's. Today there are no eggs, so Teo takes mashed beans.",
+      "g": "a",
+      "w": "r17",
+      "e": {
+       "s": "person-overlooked",
+       "c": "change-seen-too-early"
+      }
+     },
+     {
+      "t": "At work he speaks as the boss does, at home as his village does. He chooses by the minute.",
+      "g": "a",
+      "w": "r18",
+      "e": {
+       "s": "person-overlooked",
+       "c": "change-seen-too-early"
+      }
+     },
+     {
+      "t": "The bride has to wear red. She picks the red that her mother cannot stand.",
+      "g": "a",
+      "w": "r19",
+      "e": {
+       "s": "person-overlooked",
+       "c": "change-seen-too-early"
+      }
+     },
+     {
+      "t": "The song has the same tune each year. This time Mara sings it to the one who left.",
+      "g": "a",
+      "w": "r20",
+      "e": {
+       "s": "person-overlooked",
+       "c": "change-seen-too-early"
+      }
+     },
+     {
+      "t": "After Lina, others ask too. In spring the village runs its own late bus.",
+      "g": "c",
+      "w": "r21",
+      "e": {
+       "s": "change-overlooked",
+       "a": "change-overlooked"
+      }
+     },
+     {
+      "t": "So many people wrote beside the boxes that the new form has a free line.",
+      "g": "c",
+      "w": "r22",
+      "e": {
+       "s": "change-overlooked",
+       "a": "change-overlooked"
+      }
+     },
+     {
+      "t": "The women's shared stalls worked so well that the market now rents by the hour.",
+      "g": "c",
+      "w": "r23",
+      "e": {
+       "s": "change-overlooked",
+       "a": "change-overlooked"
+      }
+     },
+     {
+      "t": "Each year fewer greet the oldest first. The grandchildren no longer know that one did.",
+      "g": "c",
+      "w": "r24",
+      "e": {
+       "s": "change-overlooked",
+       "a": "change-overlooked"
+      }
+     },
+     {
+      "t": "They refused to climb the steps and met in the yard. Now there is a ramp.",
+      "g": "c",
+      "w": "r25",
+      "e": {
+       "s": "change-overlooked",
+       "a": "change-overlooked"
+      }
+     },
+     {
+      "t": "Young people used the word wrongly, as a joke. Today the dictionary gives it with the new sense.",
+      "g": "c",
+      "w": "r26",
+      "e": {
+       "s": "change-overlooked",
+       "a": "change-overlooked"
+      }
+     },
+     {
+      "t": "The parents kept the children at the harvest for three years. Then the school moved its start.",
+      "g": "c",
+      "w": "r27",
+      "e": {
+       "s": "change-overlooked",
+       "a": "change-overlooked"
+      }
+     },
+     {
+      "t": "A daughter took over the drum, though only sons did. Since then the drum goes to whoever plays best.",
+      "g": "c",
+      "w": "r28",
+      "e": {
+       "s": "change-overlooked",
+       "a": "change-overlooked"
+      }
+     },
+     {
+      "t": "The guild had to let the first outsider in. Her pupils now make up half of it.",
+      "g": "c",
+      "w": "r29",
+      "e": {
+       "s": "change-overlooked",
+       "a": "change-overlooked"
+      }
+     },
+     {
+      "t": "For fun the band played the hymn fast. Today every village plays it fast and thinks it was always so.",
+      "g": "c",
+      "w": "r30",
+      "e": {
+       "s": "change-overlooked",
+       "a": "change-overlooked"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "half-a-story",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "half",
+    "groups": {
+     "s": "only the frame counts",
+     "c": "only a person's will counts",
+     "b": "both, in a loop"
+    },
+    "items": [
+     {
+      "t": "“She became a baker because her street, her school and her time made her one. She had no part in it.”",
+      "g": "s",
+      "w": "r1",
+      "e": {
+       "c": "one-side-only",
+       "b": "one-side-only"
+      }
+     },
+     {
+      "t": "“Tell me where you were born, and I will tell you what you think.”",
+      "g": "s",
+      "w": "r2",
+      "e": {
+       "c": "one-side-only",
+       "b": "one-side-only"
+      }
+     },
+     {
+      "t": "“Myths think themselves in people's heads. Who tells them makes no difference.”",
+      "g": "s",
+      "w": "r3",
+      "e": {
+       "c": "one-side-only",
+       "b": "one-side-only"
+      }
+     },
+     {
+      "t": "“Nobody invents a fashion. Fashions roll over people like the weather.”",
+      "g": "s",
+      "w": "r4",
+      "e": {
+       "c": "one-side-only",
+       "b": "one-side-only"
+      }
+     },
+     {
+      "t": "“The rules of the village are a machine, and people are its wheels.”",
+      "g": "s",
+      "w": "r5",
+      "e": {
+       "c": "one-side-only",
+       "b": "one-side-only"
+      }
+     },
+     {
+      "t": "“He voted as his whole valley votes. Reasons are only what he tells himself.”",
+      "g": "s",
+      "w": "r6",
+      "e": {
+       "c": "one-side-only",
+       "b": "one-side-only"
+      }
+     },
+     {
+      "t": "“Children are wax. The culture presses its seal into them, and that is that.”",
+      "g": "s",
+      "w": "r7",
+      "e": {
+       "c": "one-side-only",
+       "b": "one-side-only"
+      }
+     },
+     {
+      "t": "“The system wanted the strike, so the strike came.”",
+      "g": "s",
+      "w": "r8",
+      "e": {
+       "c": "one-side-only",
+       "b": "one-side-only"
+      }
+     },
+     {
+      "t": "“Customs never change from within. Only a blow from outside can move them.”",
+      "g": "s",
+      "w": "r9",
+      "e": {
+       "c": "one-side-only",
+       "b": "one-side-only"
+      }
+     },
+     {
+      "t": "“She became a baker because she wanted to. That is all there is to it.”",
+      "g": "c",
+      "w": "r10",
+      "e": {
+       "s": "one-side-only",
+       "b": "one-side-only"
+      }
+     },
+     {
+      "t": "“Whoever comes late has chosen to be late.”",
+      "g": "c",
+      "w": "r11",
+      "e": {
+       "s": "one-side-only",
+       "b": "one-side-only"
+      }
+     },
+     {
+      "t": "“They lost the game because a town like that can only bring forth a team like that.”",
+      "g": "s",
+      "w": "r12",
+      "e": {
+       "c": "one-side-only",
+       "b": "one-side-only"
+      }
+     },
+     {
+      "t": "“The river town trades and the hill town herds simply because the people there chose to.”",
+      "g": "c",
+      "w": "r13",
+      "e": {
+       "s": "one-side-only",
+       "b": "one-side-only"
+      }
+     },
+     {
+      "t": "“I speak as I like. No one taught me how.”",
+      "g": "c",
+      "w": "r14",
+      "e": {
+       "s": "one-side-only",
+       "b": "one-side-only"
+      }
+     },
+     {
+      "t": "“People there marry early since each of them simply feels like it.”",
+      "g": "c",
+      "w": "r15",
+      "e": {
+       "s": "one-side-only",
+       "b": "one-side-only"
+      }
+     },
+     {
+      "t": "“He could have become anything. He just did not feel like it.”",
+      "g": "c",
+      "w": "r16",
+      "e": {
+       "s": "one-side-only",
+       "b": "one-side-only"
+      }
+     },
+     {
+      "t": "“Each one eats what tastes good. Habit has nothing to do with it.”",
+      "g": "c",
+      "w": "r17",
+      "e": {
+       "s": "one-side-only",
+       "b": "one-side-only"
+      }
+     },
+     {
+      "t": "“The custom exists because one day everybody separately had the same idea.”",
+      "g": "c",
+      "w": "r18",
+      "e": {
+       "s": "one-side-only",
+       "b": "one-side-only"
+      }
+     },
+     {
+      "t": "“A strong person needs no school, no road and no neighbor.”",
+      "g": "c",
+      "w": "r19",
+      "e": {
+       "s": "one-side-only",
+       "b": "one-side-only"
+      }
+     },
+     {
+      "t": "“That few in the valley play the drum is due only to them: they do not want to.”",
+      "g": "c",
+      "w": "r20",
+      "e": {
+       "s": "one-side-only",
+       "b": "one-side-only"
+      }
+     },
+     {
+      "t": "“She grew up among ovens, and that made baking easy to think of. What she bakes, nobody in the street had baked before.”",
+      "g": "b",
+      "w": "r21",
+      "e": {
+       "s": "loop-overlooked",
+       "c": "loop-overlooked"
+      }
+     },
+     {
+      "t": "“We learn the language from others, and by speaking we change it a little each day.”",
+      "g": "b",
+      "w": "r22",
+      "e": {
+       "s": "loop-overlooked",
+       "c": "loop-overlooked"
+      }
+     },
+     {
+      "t": "“The rule lives only because people follow it. When they stop, it dies.”",
+      "g": "b",
+      "w": "r23",
+      "e": {
+       "s": "loop-overlooked",
+       "c": "loop-overlooked"
+      }
+     },
+     {
+      "t": "“The feast tells them when to dance. How they dance tells the next feast what it will be.”",
+      "g": "b",
+      "w": "r24",
+      "e": {
+       "s": "loop-overlooked",
+       "c": "loop-overlooked"
+      }
+     },
+     {
+      "t": "“Few girls play since nobody hands them a drum. One took it, and now two teachers ask girls first.”",
+      "g": "b",
+      "w": "r25",
+      "e": {
+       "s": "loop-overlooked",
+       "c": "loop-overlooked"
+      }
+     },
+     {
+      "t": "“He voted like his valley, and he had argued with it for a year before.”",
+      "g": "b",
+      "w": "r26",
+      "e": {
+       "s": "loop-overlooked",
+       "c": "loop-overlooked"
+      }
+     },
+     {
+      "t": "“The game gives you the moves. Good players find moves in it that change how everybody plays.”",
+      "g": "b",
+      "w": "r27",
+      "e": {
+       "s": "loop-overlooked",
+       "c": "loop-overlooked"
+      }
+     },
+     {
+      "t": "“They had only bad land to choose from. From it they made terraces, which their children took for nature.”",
+      "g": "b",
+      "w": "r28",
+      "e": {
+       "s": "loop-overlooked",
+       "c": "loop-overlooked"
+      }
+     },
+     {
+      "t": "“Poverty closed many doors. She knew which were open, and she held one open for her neighbors.”",
+      "g": "b",
+      "w": "r29",
+      "e": {
+       "s": "loop-overlooked",
+       "c": "loop-overlooked"
+      }
+     },
+     {
+      "t": "“Our manners sit in our bodies before we can think about them. Still we can notice them and try others.”",
+      "g": "b",
+      "w": "r30",
+      "e": {
+       "s": "loop-overlooked",
+       "c": "loop-overlooked"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-moved-the-rule",
+   "can": "rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rule": "who may play on a certain field",
+      "spur": "ask somebody older how it was, or make it up"
+     },
+     {
+      "rule": "who cooks and who washes up in a family of a story",
+      "spur": "let nobody be simply bad in your story"
+     },
+     {
+      "rule": "what one wears to a certain feast",
+      "spur": "look for a photo from an earlier year, or invent one"
+     },
+     {
+      "rule": "how one speaks to teachers",
+      "spur": "which word was used before, and which one is used now?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a rule that is not what it once was: {rule}",
+   "ask": "write what the rule was before, and whom it helped, whom it hindered | who kept it alive, each day, by which small acts? | now tell step by step how it changed: who began, who joined in, who was against it? | {spur} | what did those who changed it need that was there already: a word, a room, a law, friends? | write the new rule and say whom it hinders now | one sentence of the form: the frame made ..., they did ..., since then ...",
+   "watch": [
+    {
+     "see": "one hero did it all alone",
+     "means": "then ask who opened the door for the hero",
+     "next": "add two people without whom it would not have worked"
+    },
+    {
+     "see": "it “just changed”",
+     "means": "rules do not act",
+     "next": "find the first person who did it otherwise"
+    },
+    {
+     "see": "the new rule is good for all",
+     "means": "hardly any is",
+     "next": "look for the one who has it harder now"
+    },
+    {
+     "see": "it is about something that hurts at home",
+     "means": "you need not take that one",
+     "next": "choose the field or the feast"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-same-every-day",
+   "can": "line",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "see": "the same people always sit at the same tables",
+      "test": "what would happen if the tables were round, or one were missing?"
+     },
+     {
+      "see": "nearly all choose the same dish",
+      "test": "what would happen if another stood in front?"
+     },
+     {
+      "see": "on the path everybody walks on the same side",
+      "test": "what does a visitor do in the first minute?"
+     },
+     {
+      "see": "in the group the same three always talk",
+      "test": "what would happen if each had to speak once before anybody speaks twice?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "you see this each day: {see}",
+   "ask": "write the explanation of somebody who sees only the frame: rules, rooms, prices, habits | write the explanation of somebody who sees only the will | cross out in each the sentence that goes too far | now build the loop: what makes the usual way easy, who repeats it, who does it otherwise and what happens then? | {test} | write what you would have to watch for a week to know more; ask people before you write anything down about them",
+   "watch": [
+    {
+     "see": "you write “they just want to”",
+     "means": "ask what else was on offer",
+     "next": "write three things that they could not choose"
+    },
+    {
+     "see": "you write “they have to”",
+     "means": "who would stop them?",
+     "next": "write what it would cost to do it otherwise"
+    },
+    {
+     "see": "you blame somebody",
+     "means": "look at the frame first",
+     "next": "write what this person finds each morning"
+    },
+    {
+     "see": "you think that you yourself choose freely",
+     "means": "so do the others",
+     "next": "look at your own seat"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what culture is": "culture-concept",
+  "who is a moral agent": "moral-agency-personhood",
+  "class and school choices": "the page uses it as its case; replaced, since readers may be meant by it",
+  "which side is right": "the loop is the common view; how much room there is stays open"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Practice_theory",
+  "https://en.wikipedia.org/wiki/Structure_and_agency"
+ ],
+ "lines": {
+  "scene.r1": "the timetable was there before them",
+  "scene.r2": "the grammar decides what must be said",
+  "scene.r3": "the price sorts people before anybody chooses",
+  "scene.r4": "the building decides who can come in",
+  "scene.r5": "learned so early that it feels like nature",
+  "scene.r6": "a calendar that was made elsewhere makes the gap",
+  "scene.r7": "nobody was asked, it was so before",
+  "scene.r8": "the form knows only one way to be called",
+  "scene.r9": "the way the room is made gives the pace",
+  "scene.r10": "a gate that stands there for all",
+  "scene.r11": "the timetable is the same; she finds a way",
+  "scene.r12": "he keeps to it and plays with it",
+  "scene.r13": "the price stays, they make something of it",
+  "scene.r14": "one person's answer; the form has not changed",
+  "scene.r15": "the steps are given, the manner is one's own",
+  "scene.r16": "duty kept, and yet a choice",
+  "scene.r17": "he improvises within what he has learned",
+  "scene.r18": "two ways are given, and he moves between them",
+  "scene.r19": "the color is given, the choice within it is hers",
+  "scene.r20": "an old thing used for her own purpose",
+  "scene.r21": "the timetable is a different one now",
+  "scene.r22": "next year's people find another form",
+  "scene.r23": "their way has become a rule for all",
+  "scene.r24": "through small steps a usage has gone",
+  "scene.r25": "the next meeting is open to more people",
+  "scene.r26": "the language itself has moved",
+  "scene.r27": "the calendar gave way",
+  "scene.r28": "what comes after her is ruled in another way",
+  "scene.r29": "the gate stands elsewhere now",
+  "scene.r30": "a whim has become the custom",
+  "scene": "what does this scene show above all?",
+  "scene.s": "the frame that people find",
+  "scene.a": "somebody makes use of the room inside it",
+  "scene.c": "the frame itself is moved",
+  "half.r1": "she herself does not appear as somebody who acts",
+  "half.r2": "the place is said to settle all",
+  "half.r3": "the tellers are left out",
+  "half.r4": "wearers as grass in the wind",
+  "half.r5": "wheels do not decide",
+  "half.r6": "his reasons are not taken seriously",
+  "half.r7": "wax does not answer back",
+  "half.r8": "a system wants nothing; people struck",
+  "half.r9": "those who live by them are said to be without any say",
+  "half.r10": "no word on what else was open to her",
+  "half.r11": "Only choice is named, while buses, work and bad luck are missing.",
+  "half.r12": "training, courage and luck of the players do not count here",
+  "half.r13": "river and hills are not mentioned",
+  "half.r14": "Only one person’s will is named, though the words came from others.",
+  "half.r15": "why do so many feel like it at the same age? That is not asked",
+  "half.r16": "the gates that stood before him are not mentioned",
+  "half.r17": "what tastes good is learned at a table",
+  "half.r18": "nobody is said to have learned it from anybody",
+  "half.r19": "all that carries this person is left out",
+  "half.r20": "Only the players’ wish is named, not who hands out the drums.",
+  "half.r21": "the street and her own part are both there",
+  "half.r22": "taken over and changed",
+  "half.r23": "the frame hangs on the acts",
+  "half.r24": "frame, act, new frame",
+  "half.r25": "the gate and the one who pushed it",
+  "half.r26": "the valley counts, and so does his arguing",
+  "half.r27": "the rules make the play possible, and the play moves the game",
+  "half.r28": "given land, own work, a new frame",
+  "half.r29": "doors that are closed, and what she did with the open one",
+  "half.r30": "deeply learned, and yet not iron",
+  "half": "how does this explanation see people?",
+  "half.s": "only the frame counts",
+  "half.c": "only a person's will counts",
+  "half.b": "both, in a loop"
+ }
+}

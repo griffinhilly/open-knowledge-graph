@@ -20,53 +20,94 @@ status: validated
 # Detecting Fake Websites and Online Scams
 
 ## Core Idea
-Fake websites mimic legitimate ones to steal credentials or money. Red flags include subtle URL misspellings, missing HTTPS security indicators, poor design quality, unrealistic offers, and pressure to act immediately. Always navigate to official websites by typing the address directly.
+A fake page can look exactly like a real one. Check four places: address, offer, payment, and who is behind it. In the address, find the first single slash and read to the left. The last name before it, with its ending, is the owner. The padlock says that the line is private, not that the shop is honest. If you slipped, tell a grown-up at once.
+
+## How It's Best Learned
+
+1. Take an invented shop from the card.
+2. Underline the owner. The page nimbo.example.pay-now.example/start belongs to pay-now.example.
+3. Write four lines: address, offer, payment and company.
+4. Think of two checks outside the page, such as a search for the name plus “complaint”.
+5. Give a verdict and say how sure you are.
+6. With a grown-up, make bookmarks for pages where you sign in.
+7. Before any real order, a grown-up looks at it and pays.
+
+Made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts.
+
+If you clicked, typed a password or paid: that happens to careful people too, and it is not your fault. Tell a grown-up you trust at once. If the first one does not help, tell another. The owner of the account changes the password on the real site and everywhere the same or a similar one was used, and turns on a second step. A card or bank number: a grown-up calls the number on the back of the card at once. A file was opened: a grown-up updates the security program and lets it search the device.
+
+If you are stuck, ask: what do I know that does not come from this page? You can work alone or with any partner.
+
+## Common Misconceptions
+
+- “A padlock means that the shop is honest.” It means that the line is private.
+- “The known name is in the address, so it is theirs.” Look just before the first single slash.
+- “Fakes look bad.” Many look perfect, and some real shops look plain.
+- “One odd thing proves it.” Look for a second and a third.
+- “All ways to pay are alike.” A charge on a credit card can be disputed. Money on a gift card is mostly gone.
 
 ## Questions
 
 ```yaml
-- question: "You receive an email from 'support@paypal.com.secure-verify.net' with a link to a site that has a padlock (HTTPS) and looks exactly like PayPal. Which statement is correct?"
+- question: "Who owns the page nimbo.example.secure-login.example/start?"
   type: multiple-choice
   options:
-    - "The site is likely legitimate — HTTPS confirms it is an official PayPal site"
-    - "The site is likely a scam — the real domain is 'secure-verify.net,' not 'paypal.com,' even though paypal.com appears in the address"
-    - "The email might be legitimate — companies often use third-party security subdomains like this"
-    - "You cannot determine legitimacy from the URL alone; the padlock is the most reliable trust signal"
+    - "nimbo.example"
+    - "secure-login.example"
+    - "start"
+    - "the maker of the browser"
   answer: 1
-  explanation: "Reading a domain correctly is critical: read from right to left, stopping at the first slash. The real domain is the part immediately before the first slash — here, 'secure-verify.net.' Everything before it is a subdomain that anyone can create freely. So 'paypal.com.secure-verify.net' is a subdomain of 'secure-verify.net,' not of 'paypal.com.' The padlock only confirms the connection to 'secure-verify.net' is encrypted — it says nothing about whether that site is trustworthy. This subdomain pattern (trusted brand as prefix of attacker's domain) is described as 'especially deceptive and extremely common.'"
+  explanation: "Go to the first single slash and read to the left. What stands further in front can be chosen freely."
 
-- question: "A website selling electronics has HTTPS, an attractive professional design, and prices about 40% below retail. Which signal is the most actionable red flag?"
+- question: "A shop has a padlock, fine photos and a tablet for $39 that costs $400 elsewhere. What weighs most?"
   type: multiple-choice
   options:
-    - "The padlock — HTTPS is only used by verified legitimate businesses"
-    - "The professional design — fake sites always look amateurish"
-    - "The prices — unrealistically low prices are a common scam signal, and the padlock only confirms encryption, not legitimacy"
-    - "The .com domain — legitimate businesses typically use .org or .net"
+    - "The padlock"
+    - "The photos"
+    - "The price"
+    - "The word tablet"
   answer: 2
-  explanation: "Unrealistically low prices are a classic scam signal. The padlock and HTTPS tell you only that the connection is encrypted, not that the site is legitimate — fake sites routinely use HTTPS. Professional-looking design is not a reliable signal either; scammers invest in appearing credible. The combination of polished appearance with prices far below market value is a strong fraud pattern: the product either never arrives or is counterfeit. HTTPS is necessary but not sufficient for trust."
+  explanation: "A tenth of the usual price is a strong warning. A padlock and photos are easy to get."
 
-- question: "A website with HTTPS and a padlock icon is safe to enter your password on."
+- question: "A page with a padlock is safe for your password."
   type: true-false
   answer: false
-  explanation: "HTTPS confirms that data between your browser and the server is encrypted and cannot be intercepted in transit. It says nothing about who controls the server. A phishing site can and routinely does use HTTPS, meaning your credentials are securely transmitted to the attacker — the encryption is working perfectly, just not in your favor. The padlock means 'this connection is private'; it does not mean 'this site is legitimate.' Its absence is a strong red flag; its presence is not a green light."
+  explanation: "The padlock keeps others from reading along. It does not say who gets the password at the other end."
 
-- question: "Urgency messages like 'Your account will be suspended in 24 hours' are a reliable indicator of a scam because legitimate institutions never communicate time-sensitive account issues."
+- question: "Every page that says “only today” is a fake."
   type: true-false
   answer: false
-  explanation: "The claim that legitimate institutions never communicate urgently is an overclaim. Real institutions do sometimes send time-sensitive alerts — password breach notifications, genuine fraud alerts. The key insight is not that urgency is always fake, but that artificial urgency is a scammer's primary tool for preventing you from pausing to verify. The correct response is to slow down: navigate directly to the official site by typing its URL, call the institution's known phone number, or check through an app you already have installed — rather than clicking the link in the urgent message."
+  explanation: "Real shops use pressure as well. Take it as a reason to check, not as proof."
 
-- question: "Why is typing a website's address directly into the browser safer than clicking a link in an email, even if the email looks legitimate and the link text shows the correct address?"
+- question: "A cousin ordered at a fake shop with a credit card and used their usual password. What are the next steps?"
   type: short-answer
-  answer: "Displayed link text can be completely different from the actual URL the link points to. An email can show 'www.paypal.com' as visible text while the underlying href points to 'paypa1-secure.com' or a subdomain of an attacker's domain. Even URLs that appear correct in email formatting may use Unicode lookalike characters or typosquatting that is hard to spot. When you type the address directly, you navigate to exactly what you type — no third party controls your destination. For high-stakes actions (banking, passwords, financial transactions), direct navigation eliminates the entire category of link-based phishing attacks in one habit."
-  explanation: "The fundamental vulnerability of clicking links is that displayed text and actual destination are independent — the browser goes to the href, not the text. Hovering reveals the true URL in a browser, but email clients may not show this, and even visible URLs can use deceptive Unicode characters. Direct navigation bypasses typosquatting, subdomain attacks, and display-text deception simultaneously, which is why it is the single most effective defensive habit for high-stakes web interactions."
+  answer: "Tell a grown-up, who calls the number on the back of the card and disputes the charge. Change the password on the real sites wherever it was the same. Keep the order and mails, and report it."
+  explanation: "The first days count, and it can happen to anybody."
 ```
 
 ## Explainer
 
-From your study of website anatomy, you know that a URL has a specific structure — protocol, domain, path, and query parameters — and that every element carries meaning. From evaluating source credibility, you know that not all online content is equally trustworthy and that surface appearance (professional-looking design) does not equal legitimate authority. Detecting fake websites is the application of both skills under adversarial conditions: someone has deliberately designed a page to fool you, and the question is which signals survive the deception.
+Put two shop pages side by side. They look the same: same logo, same photos, same colors. One is real, and one only copies it. Looks cannot tell you which.
 
-The **domain name** is the highest-value signal to check. Attackers use a technique called **typosquatting** — registering domains that look almost identical to legitimate ones but differ by one character: `paypa1.com` instead of `paypal.com`, `arnazon.com` instead of `amazon.com`, or `bankofamerica.com.support-login.net` (where the actual domain is `support-login.net`, not `bankofamerica.com`). That last pattern — a trusted brand name appearing as a subdomain of an attacker's real domain — is especially deceptive and extremely common. Always read the domain from right to left, stopping at the first slash: the real domain is the part immediately before the first `/`, and everything before it is a subdomain that anyone can create.
+Start with the address. Take nimbo.example.secure-login.example/start. Find the first single slash. Then read to the left. The owner is secure-login.example. The name nimbo in front could be chosen by anybody.
 
-**HTTPS** (the padlock icon) tells you the connection is encrypted — nobody can intercept the data in transit. What it does not tell you is that the site on the other end is legitimate. Fake websites routinely use HTTPS. A padlock means your credentials are securely transmitted to the attacker; the encryption is working perfectly, just not in your favor. HTTPS is a necessary but not sufficient condition for trust. Its absence is a strong red flag; its presence is not a green light.
+Now the padlock. It says that nobody can read along on the way. It does not say who waits at the other end. Fake shops have padlocks too.
 
-**Content and behavior signals** round out the detection toolkit. Fake sites often have inconsistent fonts, blurry logos, low-quality images, grammar errors, and links that go nowhere or loop back to the same page. **Urgency tactics** — "Your account will be suspended in 24 hours," "Only 2 left in stock at this price," "Claim your prize now" — are engineered to prevent you from pausing to think critically. Legitimate institutions do not demand immediate action that bypasses normal channels. The safest habit for high-stakes actions (banking, shopping, entering passwords) is to navigate directly by typing the known URL rather than clicking any link — from an email, search result, or ad — that claims to take you there.
+**One example.** An invented shop is called Nimbo Outlet. Check four places.
+
+- Address: nimbo.outlet-now.example/tablets. The owner is outlet-now.example.
+- Offer: a tablet for $49 that costs about $400. That is 88% less.
+- Payment: a gift card.
+- Company: no phone.
+
+All four are bad. Leave, and report it.
+
+Compare Fern & Pot. It looks plain and has one spelling mistake. The price is like elsewhere, and the phone answers. It is probably real.
+
+Check from outside the page. Search for the name plus “complaint”. Look at a map. Ask people you know. Real shops push you with “only today” too, so pressure alone proves nothing.
+
+How you get there matters. Use a bookmark. Typing by hand can slip, and the first search result may be paid for.
+
+Ways to pay differ. A charge on a credit card can be disputed. Money sent by gift card or transfer mostly stays gone. A grown-up calls the card company or the app at once all the same, since it can sometimes be stopped. A grown-up pays. A delivery should come when promised, or within 30 days if nothing was said.
+
+Did it already happen? It can happen to careful people, and it is not your fault. Tell a grown-up at once. That grown-up calls the card company. Keep the order and the mails. The account owner changes the password wherever it was used.

@@ -1,0 +1,156 @@
+{
+ "title": "Percent of a number",
+ "intro": "You are learning to find a part of a number when the part is given as a percent.",
+ "errors": {
+  "takes-the-wrong-whole": {
+   "means": "The words after “of” name the whole.",
+   "next": "Find which number is 100%."
+  },
+  "adds-percents-of-different-wholes": {
+   "means": "The second percent is taken from a new number.",
+   "next": "Work out the amount after each step."
+  },
+  "builds-it-from-wrong-pieces": {
+   "means": "5% is half of 10%, and 1% is a tenth of 10%.",
+   "next": "Write down 10%, 5% and 1% first."
+  },
+  "answers-another-kind-of-question": {
+   "means": "Part, whole and percent belong together, and you need the missing one.",
+   "next": "Say which of the three is missing."
+  },
+  "doubles-where-half-fits": {
+   "means": "The answer must be smaller than the number you were given.",
+   "next": "Ask whether the answer should be larger or smaller."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim sounded right but was not tried out.",
+   "next": "Put in numbers, or try one case."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "gives-another-number-from-the-story": {
+   "means": "The number is in the story, but the question asks for something else.",
+   "next": "Read the question again and name what it wants."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  },
+  "misses-the-reason": {
+   "means": "A reason must make the answer certain, and this one does not.",
+   "next": "Ask if the answer would change without this fact."
+  }
+ },
+ "tasks": {
+  "percent-of-it": {
+   "title": "Percent of it",
+   "about": "This checks that you can find a percent of a number."
+  },
+  "part-whole-or-percent": {
+   "title": "Part, whole or percent?",
+   "about": "This checks that you can tell which of the three numbers is missing."
+  },
+  "percent-with-sense": {
+   "title": "Percent with sense",
+   "about": "This checks that you can estimate, build from easy parts and find slips."
+  },
+  "a-bar-for-everything": {
+   "title": "A bar for percents",
+   "materials": "paper, a pencil, a ruler",
+   "setup": "Draw a bar 10 cm long. It stands for {w}. Write 0% and 100% at the ends, and 0 and {w} below.",
+   "say": "1. Mark every tenth: 10%, 20% and so on. Write the amounts below. One tenth is {t}.\n2. Show {p} on the bar and read off the amount.\n3. Say it as a sum: {m}.\n4. Now turn {p} into a decimal and multiply. Do you get {x} again?\n5. Where on your bar would 120% be? What would stand below?\n6. Write a story that needs {p} of {w}. Write another where {x} is known and the whole is asked.",
+   "watch": [
+    {
+     "see": "If your decimal and your bar do not agree:",
+     "means": "One of them has a slip.",
+     "next": "Check if your amount is above or below half of {w}."
+    },
+    {
+     "see": "If you said that 120% does not exist:",
+     "means": "The bar can go on.",
+     "next": "Add two more tenths at the right end."
+    },
+    {
+     "see": "If your story asks for the wrong thing:",
+     "means": "Part, whole and percent are easy to swap.",
+     "next": "Underline the words after “of”."
+    },
+    {
+     "see": "If both ways agree and you know why:",
+     "means": "You can now try it without drawing.",
+     "next": "Find 5% and 1% of {w} in your head."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "pctof.i1": "What is 40% of 70? Tap one. Then tap the check mark.",
+  "pctof.i1.why": "40% is four times 10%, and 4 × 7 = 28.",
+  "pctof.i2": "What is 5% of 360? Tap one. Then tap the check mark.",
+  "pctof.i2.why": "5% is half of 10%, and half of 36 is 18.",
+  "pctof.i3": "What is 3% of 250? Tap one. Then tap the check mark.",
+  "pctof.i3.why": "3% is three times 1%, and 3 × 2.5 = 7.5.",
+  "pctof.i4": "How do you build 16% of 80? Tap one. Then tap the check mark.",
+  "pctof.i4.why": "16% is 10% + 5% + 1%, which gives 12.8.",
+  "pctof.i5": "What is the quickest way? Tap one. Then tap the check mark.",
+  "pctof.i5.why": "25% is a quarter, so divide by 4.",
+  "pctof.i6": "Which one is right? Tap one. Then tap the check mark.",
+  "pctof.i6.why": "75% is three quarters, and one quarter of 24 is 6.",
+  "pctof.i7": "Which easier one gives the same? Tap one. Then tap the check mark.",
+  "pctof.i7.why": "Both are 4 × 75 ÷ 100 = 3.",
+  "pctof.i8": "Which one gives the same? Tap one. Then tap the check mark.",
+  "pctof.i8.why": "Both are 18 × 50 ÷ 100 = 9.",
+  "pctof.i9": "What can you say before you calculate? Tap one. Then tap the check mark.",
+  "pctof.i9.why": "100% is 45 and 200% is 90, so 120% lies between them.",
+  "pctof.i10": "What is it? Tap one. Then tap the check mark.",
+  "pctof.i10.why": "1% of 600 is 6, and 0.5% is half of that.",
+  "pctof.i11": "What is it? Tap one. Then tap the check mark.",
+  "pctof.i11.why": "100% means the whole number.",
+  "pctof.i12": "How large is the tip? Tap one. Then tap the check mark.",
+  "pctof.i12.why": "10% is 4 and 5% is 2, which makes 6 dollars.",
+  "pctof.i13": "What do you pay? Tap one. Then tap the check mark.",
+  "pctof.i13.why": "The discount is 30 dollars, and 120 − 30 = 90.",
+  "pctof.i14": "How many walked? Tap one. Then tap the check mark.",
+  "pctof.i14.why": "The walkers are 70% of the 200 children.",
+  "pctof.i15": "How many is that? Tap one. Then tap the check mark.",
+  "pctof.i15.why": "20% is a fifth, and a fifth of 50 is 10.",
+  "pctof.i16": "What percent is that? Tap one. Then tap the check mark.",
+  "pctof.i16.why": "20 out of 50 is the same as 40 out of 100.",
+  "pctof.i17": "Which number is it? Tap one. Then tap the check mark.",
+  "pctof.i17.why": "If 20 is half, the whole is 40.",
+  "pctof.i18": "How many are in the class? Tap one. Then tap the check mark.",
+  "pctof.i18.why": "10% are 3 students, so 100% are 30.",
+  "pctof.i19": "How do the numbers compare? Tap one. Then tap the check mark.",
+  "pctof.i19.why": "The same percent of a larger whole is a larger amount.",
+  "pctof.i20": "What is it now? Tap one. Then tap the check mark.",
+  "pctof.i20.why": "The price rises to 110, and 10% of 110 is 11.",
+  "pctof.i21": "How much of the old price do you pay? Tap one. Then tap the check mark.",
+  "pctof.i21.why": "Half is left, and 80% of a half is 40%.",
+  "pctof.i22": "How many adults cycle? Tap one. Then tap the check mark.",
+  "pctof.i22.why": "60% of 5,000 is 3,000, and 40% of 3,000 is 1,200.",
+  "pctof.i23": "How much was in it before? Tap one. Then tap the check mark.",
+  "pctof.i23.why": "130% is 650 ml, so 100% is 500 ml.",
+  "pctof.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pctof.i24.why": "35% means 35 hundredths, and 0.35 × 80 = 28.",
+  "pctof.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pctof.i25.why": "8% is 0.08, and 0.08 × 25 = 2.",
+  "pctof.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pctof.i26.why": "60% is six times 10%, and 6 × 9 = 54.",
+  "pctof.i27": "How do you see at once that it is wrong? Tap one. Then tap the check mark.",
+  "pctof.i27.why": "40% must be four times as much as 10%.",
+  "pctof.i28": "Which estimate is best? Tap one. Then tap the check mark.",
+  "pctof.i28.why": "65% of 200 is 130, and 198 is near 200.",
+  "pctof.i29": "What is p? Tap one. Then tap the check mark.",
+  "pctof.i29.why": "14 out of 200 is 7 out of 100.",
+  "pctof.i30": "Are still 15% of the trees oaks? Tap one. Then tap the check mark.",
+  "pctof.i30.why": "There are still 12 oaks, but now among 100 trees.",
+  "pctof.i31": "How many units are left? Tap one. Then tap the check mark.",
+  "pctof.i31.why": "10% is 400, so 35% is 1,200 + 200."
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "title": "Fear and small steps",
+ "intro": "You are learning when to meet a fear in small steps, and when to get away and tell.",
+ "errors": {
+  "step-as-c": {
+   "means": "You may have seen somebody doing something and counted it as a step. The fear may not be met, or the danger may be real.",
+   "next": "Ask two things: is it harmless, and is the person a little nearer to it than before?"
+  },
+  "step-as-a": {
+   "means": "Leaving can look like avoiding even when it is right, and the other way round.",
+   "next": "Ask whether this person could really be harmed there."
+  },
+  "step-as-r": {
+   "means": "Fear feels the same with danger and without it, so this is easy to choose.",
+   "next": "Ask whether somebody could be hurt if the person stayed."
+  },
+  "where-as-b": {
+   "means": "A feeling can seem to sit in the body, so this is easy to choose.",
+   "next": "Ask whether a doctor could see or measure it."
+  },
+  "where-as-t": {
+   "means": "The words may be about the body or about an act, and that can mislead.",
+   "next": "Ask whether it is happening, or only being thought."
+  },
+  "where-as-d": {
+   "means": "Some things that people do have a bodily cause, and that can mislead.",
+   "next": "Ask whether it is an act, or the body does it by itself."
+  }
+ },
+ "tasks": {
+  "step-away-or-stay-safe": {
+   "title": "Step, away, or safe?",
+   "about": "This checks that you can tell a small step, staying away, and getting safe apart."
+  },
+  "body-thought-or-act": {
+   "title": "Body, thought, or act?",
+   "about": "This checks that you can say where a sign of stress shows."
+  },
+  "a-ladder-of-small-steps": {
+   "title": "Build a ladder",
+   "materials": "paper and pencil",
+   "setup": "An invented person:\n{w}",
+   "say": "First ask: is it unpleasant, or dangerous? If it is dangerous, stop here and write who has to be told.\nIf not, write the goal at the top of a ladder. Put four or five steps under it. Make the lowest almost boring.\nOne ladder:\n{l}\nWrite beside the ladder who decides when the next step comes.\nIf one step was too big, write a smaller one in between.",
+   "watch": [
+    {
+     "see": "If your lowest step could be done today.",
+     "means": "That is how a ladder gets used.",
+     "next": "Write when, where and with whom."
+    },
+    {
+     "see": "If you wrote that somebody pushes the person up.",
+     "means": "Steps that others force can make a fear worse.",
+     "next": "Write: “Omar decides when.”"
+    },
+    {
+     "see": "If you built a ladder for Jun.",
+     "means": "Getting used to blows is no goal. His fear is right.",
+     "next": "Cross it out and write whom he can tell."
+    },
+    {
+     "see": "If you are afraid of a person who hurts, threatens or touches you.",
+     "means": "That is not an exercise. It has to stop, and a grown-up has to stop it.",
+     "next": "It is not your fault.\nYou may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence.\nCall 911 if there is danger now.\nTell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does.\nTo find the number of child-protection services or to talk it over first, call the Childhelp hotline, 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "If you think of hurting yourself or of not being alive, or you cannot bear it any more.",
+     "means": "It is serious, it is not your fault, and you need not carry it alone.",
+     "next": "Call 911 or go to the emergency room now if you have hurt yourself or are in danger now.\nSwallowed medicine or a cleaning product: call Poison Help, 1-800-222-1222, now. Call 911 if somebody is hard to wake, has a seizure or struggles to breathe.\nGo where another person is, away from anything that could hurt you.\nCall or text 988 in the US, day or night. You can do that yourself, alone, also when you are not sure that it is bad enough.\nThen tell a grown-up you trust right away.\nOutside the US, call your country’s emergency number."
+    },
+    {
+     "see": "If fear keeps you from school, friends or sleep, or has lasted for weeks.",
+     "means": "This is more than nerves, and it can be treated.",
+     "next": "Tell a grown-up you trust, and ask a doctor or a school counselor. They plan such steps with you, so you need not do it alone."
+    }
+   ],
+   "safety": "Work on paper. You need not test a fear of your own. A ladder is never for dangerous things: heights, water, roads or strangers.",
+   "values": {
+    "listen to a recorded message; call his aunt; call a shop with a note in his hand; call the club": "1. Listen to a recorded message.\n2. Call his aunt.\n3. Call a shop with a note in his hand.\n4. Call the club.",
+    "say it to the wall; to one friend; to three; from her seat; at the front": "1. Say it to the wall.\n2. Say it to one friend.\n3. Say it to three friends.\n4. Say it from her seat.\n5. Say it at the front.",
+    "stand in front of one; step in and out with her aunt; ride one floor; ride three": "1. Stand in front of a lift.\n2. Step in and out with her aunt.\n3. Ride one floor.\n4. Ride three floors.",
+    "no ladder: the danger is real; Jun tells a grown-up now, and a grown-up has to stop it": "No ladder, because the danger is real. Jun tells a grown-up now, and a grown-up has to stop it."
+   }
+  },
+  "take-the-heap-apart": {
+   "title": "Sort the heap",
+   "materials": "paper, cut or torn into slips, and a pencil",
+   "setup": "An invented heap of worries:\n{w}",
+   "say": "Write each worry on its own slip.\nMake three piles: this person can do something; a grown-up has to do it; nobody can, so it has to wait.\nOne way:\n{p}\nFrom the first pile, choose one slip and write a step of ten minutes.\nFor one slip in the second pile, write the sentence that tells a grown-up.\nLast, which slip was never this person’s job?",
+   "watch": [
+    {
+     "see": "If your first pile is small.",
+     "means": "That is often so, and it makes the heap lighter.",
+     "next": "Plan the ten-minute step on paper. What exactly happens in minute one?"
+    },
+    {
+     "see": "If you put a quarrel between grown-ups into the first pile.",
+     "means": "A young person cannot fix that and need not.",
+     "next": "Move it to the second pile and write whom to tell."
+    },
+    {
+     "see": "If all your slips lie in the third pile.",
+     "means": "When things are too much, it can look like that.",
+     "next": "Give the slips to somebody you trust and ask them to sort with you."
+    },
+    {
+     "see": "If a slip in your own heap is about somebody who hurts or frightens you.",
+     "means": "That is not an exercise. It has to stop, and a grown-up has to stop it.",
+     "next": "It is not your fault.\nYou may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence.\nCall 911 if there is danger now.\nTell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does.\nTo find the number of child-protection services or to talk it over first, call the Childhelp hotline, 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "If you think of hurting yourself or of not being alive, or you cannot bear it any more.",
+     "means": "It is serious, it is not your fault, and you need not carry it alone.",
+     "next": "Call 911 or go to the emergency room now if you have hurt yourself or are in danger now.\nSwallowed medicine or a cleaning product: call Poison Help, 1-800-222-1222, now. Call 911 if somebody is hard to wake, has a seizure or struggles to breathe.\nGo where another person is, away from anything that could hurt you.\nCall or text 988 in the US, day or night. You can do that yourself, alone, also when you are not sure that it is bad enough.\nThen tell a grown-up you trust right away.\nOutside the US, call your country’s emergency number."
+    }
+   ],
+   "safety": "The heaps are invented. You need not write your own.",
+   "values": {
+    "Mira: a test on Friday; her best friend is not writing; the hamster is ill; the kitchen light is broken": "Mira has a test on Friday.\nHer best friend is not writing.\nThe hamster is ill.\nThe kitchen light is broken.",
+    "hers: a plan for Friday, one message to her friend; a grown-up’s: the vet, the lamp; wait: whether her friend writes back": "Hers: a plan for Friday and one message to her friend.\nFor a grown-up: the vet and the light.\nWait: whether her friend writes back.",
+    "Theo: two essays due; soccer three times a week; he sleeps at midnight; the bus is always late": "Theo has two essays due.\nHe has soccer three times a week.\nHe falls asleep at midnight.\nThe bus is always late.",
+    "his: begin the first essay today for ten minutes; ask the coach for one free evening; a grown-up’s: talk with him about sleep and the bus": "His: ten minutes on the first essay today, and asking the coach for one free evening.\nWith a grown-up: a talk about sleep and the bus.",
+    "Sana: her parents shout at night; she cannot do her math; she has to look after her little brother": "Sana’s parents shout at night.\nShe cannot do her math.\nShe has to look after her little brother.",
+    "not hers to solve: the shouting; she tells a counselor or a relative now; the school can help with math; if she is afraid at night: Childhelp 1-800-422-4453, call day or night, or text GO to that number; danger: 911": "The shouting is not hers to solve. She tells a counselor or a relative now.\nThe school can help with math.\nIf she is afraid at night: Childhelp, 1-800-422-4453, call day or night, or text GO to that number.\nIn danger: 911.",
+    "Kofi: exams in three weeks; a cold; he promised to paint the stage set; his room is a mess": "Kofi has exams in three weeks.\nHe has a cold.\nHe promised to paint the stage set.\nHis room is a mess.",
+    "his: rest first, one page a day; tell the theater group that he can paint only the door; the room can wait": "His: rest first, then one page a day.\nHe tells the theater group that he can paint only the door.\nThe room can wait."
+   }
+  }
+ },
+ "lines": {
+  "step": "An invented person is afraid. What does this step do? Tap one. Then tap the check mark.",
+  "step.c": "Nothing dangerous is there. The person meets a piece of the thing, small enough to stand.",
+  "step.a": "It brings relief at once, and the fear stays as it was or grows. There is no blame in it, and a smaller step may be possible.",
+  "step.r": "The alarm is right here, and nobody has to get used to it. Get away and tell a grown-up now. In danger now, call 911 from a safe place.",
+  "step.w1": "It brings relief at once, and the fear stays as it was or grows. There is no blame in it, and a smaller step may be possible. The ache can be real, so a grown-up and a doctor should know about it.",
+  "where": "Stress and anxiety can show in different places. Where does this sign show? Tap one. Then tap the check mark.",
+  "where.b": "You can feel or measure it in the body.",
+  "where.t": "It goes on in the head, as a sentence, a picture or a question.",
+  "where.d": "Somebody watching could see it, as something done or left out.",
+  "where.w1": "It goes on in the head, as a sentence, a picture or a question. The heart is part of the body, but the sentence about it is a thought.",
+  "step.w2": "The alarm is right here. Whoever hurts, threatens or touches has to stop, and it is not the fault of the one who is afraid. Tell a grown-up now, or call Childhelp, 1-800-422-4453, day or night, or text GO to that number. In danger now, call 911."
+ }
+}

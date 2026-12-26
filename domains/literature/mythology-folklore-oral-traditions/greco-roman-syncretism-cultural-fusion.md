@@ -20,60 +20,94 @@ status: draft
 # Greco-Roman Syncretism: Mythology in Cultural Translation
 
 ## Core Idea
-When Romans encountered Greek mythology, they adapted it, identifying Roman gods with Greek ones while inflecting myths with Roman values. This process of syncretism reveals how cultures transform myths when encountering them. Roman adaptations emphasize duty, state power, and practical virtue differently than Greek originals, showing that mythology is not fixed but reinterpreted through new cultural lenses.
+When peoples meet, they compare their gods, and the word for beliefs growing together is syncretism. In ancient Rome three things happened. Two gods were said to be the same, a foreign god was taken over, or a god stayed without a partner. Jupiter was set equal to Zeus, Apollo came with his name, and Janus had no Greek partner. A shared partner does not make two gods the same, and Mars was honored more than Ares ever was.
 
 ## How It's Best Learned
-Compare Roman and Greek versions of the same mythic figures and episodes, noting where Romans' reinterpretations align with their social and political values.
+You can do this alone or with any partner.
+
+1. Choose a pair, such as Ares and Mars.
+2. Make three columns: Greek, both and Roman.
+3. Write into them tales, feasts, places and tasks.
+4. Ask what people in each city wanted from the god.
+5. Look for a god who fits into no pair, such as Janus or Terminus.
+6. Say how the two came together: set equal, taken over or neither.
+
+If you are stuck, put each name into the sentence, one after the other. Is it still true?
 
 ## Common Misconceptions
-Romans 'stole' Greek myths without understanding them. (Romans consciously adapted myths to fit their own worldview.) Greco-Roman syncretism is identical. (Careful analysis reveals significant differences in emphasis and meaning.)
+- “The Romans had no gods before the Greeks.” Janus, the Lares and Terminus were there, and Mars and Jupiter too.
+- “Mars is Ares in Latin.” The poets mock the one, and the city honors the other as a father.
+- “Mixing means that everybody agreed.” Gods often came with armies. Most Jews, for example, refused to call their god by other names.
+- “All pairs were borrowed.” Zeus and Jupiter are probably related from old times.
+- “Only Romans did this.” The Greek Herodotus did it with Egyptian gods long before.
 
 ## Questions
 
 ```yaml
-- question: "When Greeks encountered Roman culture, the syncretism (fusion) that resulted primarily involved:"
+- question: "In Bath the Romans prayed to Sulis Minerva. Sulis had been worshipped there before they came. What happened here?"
   type: multiple-choice
   options:
-    - "Complete replacement of Greek gods by Roman gods"
-    - "Identification of Greek and Roman gods as equivalent (Zeus = Jupiter, Athena = Minerva), with cultural exchange and integration"
-    - "Absolute preservation of Greek tradition unchanged"
-    - "Random mixing with no logic or pattern"
-  answer: 1
-  explanation: "Greco-Roman syncretism involved identifying Greek gods with Roman equivalents and merging theological traditions. Zeus and Jupiter, Athena and Minerva became understood as the same deities under different names. This allowed cultural integration while preserving distinct traditions."
+  - "Minerva stayed without a partner"
+  - "Sulis was brought to Rome"
+  - "Two goddesses were set equal"
+  - "Sulis was forbidden"
+  answer: 2
+  explanation: "Both names stand together, as if they were one goddess. That is how two gods were set equal."
 
-- question: "The theological significance of Greco-Roman syncretism is that:"
+- question: "Which god shows best that Rome did not take everything from the Greeks?"
   type: multiple-choice
   options:
-    - "It proves that all gods across cultures are actually the same"
-    - "It demonstrates how distinct theological traditions can be integrated through identification and cultural exchange, creating hybrid theology"
-    - "It shows that neither Greeks nor Romans truly believed in their gods"
-    - "It is purely political manipulation with no religious sincerity"
-  answer: 1
-  explanation: "Syncretism is a theological mechanism allowing distinct traditions to coexist. Identifying Zeus with Jupiter doesn't erase differences (Roman Jupiter had different associations, mythology, and cult). Rather, syncretism creates a framework where distinct traditions enrich each other."
+  - "Janus"
+  - "Apollo"
+  - "Hercules"
+  - "Asclepius"
+  answer: 0
+  explanation: "Janus, the god of doors and beginnings, has no Greek partner. The others came from the Greeks."
 
-- question: "Greco-Roman syncretism demonstrates that all religious traditions across cultures are ultimately expressing the same universal truths."
+- question: "Ares and Mars were honored in the same way in Greece and in Rome."
   type: true-false
   answer: false
-  explanation: "While syncretism involves identifying deities across traditions, it does not erase cultural distinctness. Greek and Roman theology remained distinct even as they were integrated. Syncretism facilitates coexistence of distinct traditions, not their reduction to sameness."
+  explanation: "In Greek poems Ares is feared and mocked. In Rome Mars was a father of the people, and a month bears his name."
 
-- question: "Religious syncretism occurs only through conscious political decision rather than through organic cultural contact and exchange."
+- question: "The Greeks, too, called foreign gods by the names of their own."
   type: true-false
-  answer: false
-  explanation: "While political authority can facilitate or suppress syncretism, it also occurs organically when cultures meet. Individuals encounter new traditions and integrate them. Syncretism is both political and organic."
+  answer: true
+  explanation: "Herodotus called the Egyptian Amun Zeus. That was long before Rome ruled Greece."
 
-- question: "Explain how Greco-Roman syncretism allowed distinct theological traditions to coexist and enrich each other."
+- question: "“The Romans just gave the Greek gods new names.” What is right about it, and what is wrong?"
   type: short-answer
-  answer: "Syncretism involved identifying Greek gods with Roman equivalents (Zeus/Jupiter) while preserving distinct cultural associations and mythologies. This allowed integration without requiring one tradition to be abandoned. A Greek merchant in Rome could worship Zeus-Jupiter, understanding both traditions. The merged deity incorporated elements from both cultures. This mechanism allowed cultural integration while maintaining theological distinctness. The syncretism was not complete merger (Greek and Roman theology remained distinguishable) but coexistence and mutual enrichment."
-  explanation: "This pattern of syncretism—maintaining distinction while creating identity and exchange—appears across cultures when traditions meet."
+  answer: "It is right that they told many Greek tales about Jupiter, Venus or Mercury. It is wrong because they had gods and customs of their own, and Mars, for example, meant something else to them than Ares did to the Greeks."
+  explanation: "Such a sentence is good for a first table and too short for the whole story."
 ```
 
 ## Explainer
 
+About 450 BC a Greek named Herodotus writes about Egypt. He writes that the Egyptians call Zeus Amun. He translates a god like a word.
 
-When Greeks and Romans encountered each other, their theological traditions underwent syncretism—fusion and integration rather than replacement. Greeks identified their gods with Roman equivalents: Zeus with Jupiter, Athena with Minerva, Aphrodite with Venus. This identification allowed cultural integration while preserving distinct traditions.
+Syncretism means that beliefs and customs of different peoples grow together. It happened in three ways.
 
-**Syncretism is not reduction to sameness.** Greek and Roman theology had distinct mythologies, ritual practices, and cultural associations. Identifying Zeus with Jupiter did not erase these differences but created a framework where both traditions enriched each other. A Greek merchant in Rome worshipped Zeus-Jupiter, understanding the deity through both traditions simultaneously.
+Two gods were set equal: Amun and Zeus. In Bath, in England, Sulis and Minerva were named in one breath as Sulis Minerva.
 
-**Syncretism involves both conscious choice and organic cultural encounter.** Political authority could facilitate or suppress syncretism, but it also occurred naturally when individuals from different cultures met. People integrated new traditions with existing ones, adapting and enriching both.
+A god was taken over: the Great Mother came to Rome from Asia Minor in 204 BC and got a temple. Apollo came and kept his name.
 
-**The theological result is hybrid theology maintaining distinctness.** Greco-Roman religion involved genuine integration—shared temples, merged myths, combined ritual—but also maintained cultural specificity. This shows that theological traditions are not static but dynamically responsive to cultural encounter, capable of enriching each other without losing identity.
+Or a god had no partner: Janus, with his two faces, god of doors and beginnings.
+
+Rome came to know the Greeks in several ways. Greek towns lay in southern Italy. The Etruscans, to the north of Rome, told Greek tales as well. In 399 BC images of gods were laid on couches at a feast in Rome, Apollo and Hercules among them.
+
+Here is an example with Ares and Mars.
+
+Step 1: both have war, a helmet and a spear.
+
+Step 2: only the Greek side has this. In the Iliad his own father cannot bear Ares.
+
+Step 3: only the Roman side has this. March is named after Mars, he guards the fields, and he is called father of the people.
+
+Step 4: ask what people wanted. The Romans asked him to protect city and grain. The Greeks were rather afraid of what Ares stands for.
+
+Step 5: whoever says “Mars is Ares” has told only a third of it.
+
+It is not always borrowing. Zeus and Jupiter probably both go back to an old sky god.
+
+Matching gods helped people to trade, swear oaths and live side by side. It had a cost too. Conquerors gave names to the gods of the conquered, and many old names are lost.
+
+Not all joined in. Most Jews held that there is one god, who cannot be exchanged for Jupiter.

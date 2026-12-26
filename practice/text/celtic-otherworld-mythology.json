@@ -108,7 +108,7 @@
   }
  },
  "lines": {
-  "tale": "In which of the four tales does this happen?",
+  "tale": "In which of the four tales does this happen? Tap one. Then tap the check mark.",
   "tale.b": "Bran sails out with a crew after a silver branch and a song, and finds home changed when he returns.",
   "tale.c": "Connla leaves his father the king in a crystal ship, after a month with an apple.",
   "tale.o": "Oisín rides over the sea with Niamh and loses three hundred years.",
@@ -149,7 +149,7 @@
   "tale.w34": "Pwyll meets Arawn in Glyn Cuch.",
   "tale.w35": "Pwyll and Arawn do so after the year.",
   "tale.w36": "The other three tales are Irish.",
-  "rule": "Think of the tales of Bran, Connla, Oisín and Pwyll as the lesson tells them. Is this so in all four, in some, or in none?",
+  "rule": "Think of the tales of Bran, Connla, Oisín and Pwyll as the lesson tells them. Is this so in all four, in some, or in none? Tap one. Then tap the check mark.",
   "rule.a": "You can go through the four tales and none breaks it.",
   "rule.s": "At least one tale has it and at least one breaks it.",
   "rule.n": "Not one of the four tales has it.",

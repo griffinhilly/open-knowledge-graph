@@ -1,0 +1,908 @@
+{
+ "topic": "perpendicular-bisectors",
+ "learner": "self",
+ "understand": {
+  "def": "the perpendicular bisector of a segment passes its middle at a right angle",
+  "equal": "every point on it is equally far from both ends",
+  "back": "every point equally far from both ends lies on it",
+  "sides": "points on A's side of it are nearer to A, points on B's side nearer to B",
+  "three": "the perpendicular bisectors of the three sides of a triangle meet in one point, equally far from all three corners: the circumcenter",
+  "where": "inside when all angles are under 90°, in the middle of the longest side for a right triangle, outside with an angle over 90°"
+ },
+ "can": {
+  "near": {
+   "claim": "recognize",
+   "does": "tells whether a point is nearer to A, nearer to B or on the perpendicular bisector"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses equal distance in places, figures and coordinates, finds slips"
+  },
+  "find": {
+   "claim": "produce",
+   "does": "finds the point equally far from three places"
+  }
+ },
+ "errors": {
+  "takes-close-for-equal-distance": {
+   "looks": "takes nearly equal distances for equal",
+   "suggests": "on the line both distances are exactly equal",
+   "next": "compare the squares of both distances"
+  },
+  "mixes-up-near-and-far": {
+   "looks": "names the point that is farther away",
+   "suggests": "the smaller distance belongs to the nearer point",
+   "next": "which of the two numbers is smaller?"
+  },
+  "misses-equal-distances": {
+   "looks": "does not see that both distances are equal",
+   "suggests": "work out steps across and up for both ends",
+   "next": "are the two squared distances the same?"
+  },
+  "thinks-between-is-enough": {
+   "looks": "thinks any point beside or between the two is equally far",
+   "suggests": "only points on one line are",
+   "next": "measure to both ends"
+  },
+  "thinks-only-the-middle-is-equally-far": {
+   "looks": "thinks only the midpoint is equally far from both ends",
+   "suggests": "all points on the perpendicular line through it are",
+   "next": "go straight up from the middle: do the distances stay equal?"
+  },
+  "forgets-the-right-angle": {
+   "looks": "takes any line through the middle",
+   "suggests": "it must stand at a right angle",
+   "next": "what angle does it make with the segment?"
+  },
+  "mixes-up-sides-and-corners": {
+   "looks": "says equally far from the sides instead of the corners",
+   "suggests": "corners belong to perpendicular bisectors, sides to angle bisectors",
+   "next": "distance to what?"
+  },
+  "gives-half-the-way": {
+   "looks": "gives half the length instead of the place of the middle",
+   "suggests": "half the way must be counted from one end",
+   "next": "where does the segment begin?"
+  },
+  "keeps-the-same-slope": {
+   "looks": "gives the line the same slope as the segment",
+   "suggests": "that line would be parallel",
+   "next": "what is the slope at a right angle?"
+  },
+  "takes-half-without-reason": {
+   "looks": "takes half although nothing is cut in half",
+   "suggests": "the words do not speak of a half here",
+   "next": "which rule says that something is halved?"
+  },
+  "doubles-without-reason": {
+   "looks": "doubles a number that should stay",
+   "suggests": "nothing here is there twice",
+   "next": "what does the drawing or the sentence say about the two lengths?"
+  },
+  "takes-nearly-for-exactly": {
+   "looks": "takes nearly right for exactly right",
+   "suggests": "close is not equal",
+   "next": "what is the exact value?"
+  },
+  "uses-one-fact-only": {
+   "looks": "uses one of the facts and forgets the other",
+   "suggests": "both facts must fit",
+   "next": "does your answer fit both sentences?"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "misses-the-reason": {
+   "looks": "names something true or likely that is not the reason",
+   "suggests": "a reason must make the answer certain",
+   "next": "ask: would the answer change if this were different?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "nearer-to-whom",
+   "can": "near",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "groups": {
+     "a": "nearer to A",
+     "on": "equally far from both",
+     "b": "nearer to B"
+    },
+    "ask": "near",
+    "items": [
+     {
+      "g": "on",
+      "t": "A(0, 0), B(6, 0), P(3, 5)",
+      "e": {
+       "a": "misses-equal-distances",
+       "b": "misses-equal-distances"
+      },
+      "w": "w1"
+     },
+     {
+      "g": "on",
+      "t": "A(0, 0), B(0, 8), P(7, 4)",
+      "e": {
+       "a": "misses-equal-distances",
+       "b": "misses-equal-distances"
+      },
+      "w": "w2"
+     },
+     {
+      "g": "on",
+      "t": "A(−1, 2), B(5, 2), P(2, −6)",
+      "e": {
+       "a": "misses-equal-distances",
+       "b": "misses-equal-distances"
+      },
+      "w": "w3"
+     },
+     {
+      "g": "on",
+      "t": "A(0, 0), B(4, 4), P(1, 3)",
+      "e": {
+       "a": "misses-equal-distances",
+       "b": "misses-equal-distances"
+      },
+      "w": "w4"
+     },
+     {
+      "g": "on",
+      "t": "A(0, 0), B(4, 4), P(6, −2)",
+      "e": {
+       "a": "misses-equal-distances",
+       "b": "misses-equal-distances"
+      },
+      "w": "w5"
+     },
+     {
+      "g": "on",
+      "t": "A(1, 1), B(5, 3), P(2, 4)",
+      "e": {
+       "a": "misses-equal-distances",
+       "b": "misses-equal-distances"
+      },
+      "w": "w6"
+     },
+     {
+      "g": "on",
+      "t": "A(−2, 0), B(2, 2), P(1, −1)",
+      "e": {
+       "a": "misses-equal-distances",
+       "b": "misses-equal-distances"
+      },
+      "w": "w7"
+     },
+     {
+      "g": "on",
+      "t": "A(3, −1), B(3, 7), P(−4, 3)",
+      "e": {
+       "a": "misses-equal-distances",
+       "b": "misses-equal-distances"
+      },
+      "w": "w8"
+     },
+     {
+      "g": "on",
+      "t": "A(0, 0), B(6, 2), P(2, 4)",
+      "e": {
+       "a": "misses-equal-distances",
+       "b": "misses-equal-distances"
+      },
+      "w": "w9"
+     },
+     {
+      "g": "on",
+      "t": "A(−3, −1), B(1, 3), P(0, 0)",
+      "e": {
+       "a": "misses-equal-distances",
+       "b": "misses-equal-distances"
+      },
+      "w": "w10"
+     },
+     {
+      "g": "on",
+      "t": "A(2, 5), B(8, 5), P(5, 1)",
+      "e": {
+       "a": "misses-equal-distances",
+       "b": "misses-equal-distances"
+      },
+      "w": "w11"
+     },
+     {
+      "g": "on",
+      "t": "A(0, 4), B(4, 0), P(3, 3)",
+      "e": {
+       "a": "misses-equal-distances",
+       "b": "misses-equal-distances"
+      },
+      "w": "w12"
+     },
+     {
+      "g": "a",
+      "t": "A(0, 0), B(6, 0), P(2, 5)",
+      "e": {
+       "on": "thinks-between-is-enough",
+       "b": "mixes-up-near-and-far"
+      },
+      "w": "w13"
+     },
+     {
+      "g": "a",
+      "t": "A(0, 0), B(0, 8), P(7, 3)",
+      "e": {
+       "on": "thinks-between-is-enough",
+       "b": "mixes-up-near-and-far"
+      },
+      "w": "w14"
+     },
+     {
+      "g": "a",
+      "t": "A(−1, 2), B(5, 2), P(1, −6)",
+      "e": {
+       "on": "thinks-between-is-enough",
+       "b": "mixes-up-near-and-far"
+      },
+      "w": "w15"
+     },
+     {
+      "g": "a",
+      "t": "A(0, 0), B(4, 4), P(1, 2)",
+      "e": {
+       "on": "takes-close-for-equal-distance",
+       "b": "mixes-up-near-and-far"
+      },
+      "w": "w16"
+     },
+     {
+      "g": "a",
+      "t": "A(0, 0), B(4, 4), P(5, −2)",
+      "e": {
+       "on": "takes-close-for-equal-distance",
+       "b": "mixes-up-near-and-far"
+      },
+      "w": "w17"
+     },
+     {
+      "g": "a",
+      "t": "A(1, 1), B(5, 3), P(1, 4)",
+      "e": {
+       "on": "takes-close-for-equal-distance",
+       "b": "mixes-up-near-and-far"
+      },
+      "w": "w18"
+     },
+     {
+      "g": "a",
+      "t": "A(−2, 0), B(2, 2), P(−1, 1)",
+      "e": {
+       "on": "takes-close-for-equal-distance",
+       "b": "mixes-up-near-and-far"
+      },
+      "w": "w19"
+     },
+     {
+      "g": "a",
+      "t": "A(3, −1), B(3, 7), P(−4, 2)",
+      "e": {
+       "on": "thinks-between-is-enough",
+       "b": "mixes-up-near-and-far"
+      },
+      "w": "w20"
+     },
+     {
+      "g": "a",
+      "t": "A(0, 0), B(6, 2), P(2, 3)",
+      "e": {
+       "on": "takes-close-for-equal-distance",
+       "b": "mixes-up-near-and-far"
+      },
+      "w": "w21"
+     },
+     {
+      "g": "a",
+      "t": "A(−3, −1), B(1, 3), P(−1, 0)",
+      "e": {
+       "on": "takes-close-for-equal-distance",
+       "b": "mixes-up-near-and-far"
+      },
+      "w": "w22"
+     },
+     {
+      "g": "a",
+      "t": "A(2, 5), B(8, 5), P(4, 1)",
+      "e": {
+       "on": "thinks-between-is-enough",
+       "b": "mixes-up-near-and-far"
+      },
+      "w": "w23"
+     },
+     {
+      "g": "a",
+      "t": "A(0, 4), B(4, 0), P(2, 3)",
+      "e": {
+       "on": "takes-close-for-equal-distance",
+       "b": "mixes-up-near-and-far"
+      },
+      "w": "w24"
+     },
+     {
+      "g": "b",
+      "t": "A(0, 0), B(6, 0), P(4, 5)",
+      "e": {
+       "a": "mixes-up-near-and-far",
+       "on": "thinks-between-is-enough"
+      },
+      "w": "w25"
+     },
+     {
+      "g": "b",
+      "t": "A(0, 0), B(0, 8), P(7, 5)",
+      "e": {
+       "a": "mixes-up-near-and-far",
+       "on": "thinks-between-is-enough"
+      },
+      "w": "w26"
+     },
+     {
+      "g": "b",
+      "t": "A(−1, 2), B(5, 2), P(3, −6)",
+      "e": {
+       "a": "mixes-up-near-and-far",
+       "on": "thinks-between-is-enough"
+      },
+      "w": "w27"
+     },
+     {
+      "g": "b",
+      "t": "A(0, 0), B(4, 4), P(3, 3)",
+      "e": {
+       "a": "mixes-up-near-and-far",
+       "on": "thinks-between-is-enough"
+      },
+      "w": "w28"
+     },
+     {
+      "g": "b",
+      "t": "A(0, 0), B(4, 4), P(6, −1)",
+      "e": {
+       "a": "mixes-up-near-and-far",
+       "on": "takes-close-for-equal-distance"
+      },
+      "w": "w29"
+     },
+     {
+      "g": "b",
+      "t": "A(1, 1), B(5, 3), P(3, 4)",
+      "e": {
+       "a": "mixes-up-near-and-far",
+       "on": "takes-close-for-equal-distance"
+      },
+      "w": "w30"
+     },
+     {
+      "g": "b",
+      "t": "A(−2, 0), B(2, 2), P(1, 0)",
+      "e": {
+       "a": "mixes-up-near-and-far",
+       "on": "takes-close-for-equal-distance"
+      },
+      "w": "w31"
+     },
+     {
+      "g": "b",
+      "t": "A(3, −1), B(3, 7), P(−4, 4)",
+      "e": {
+       "a": "mixes-up-near-and-far",
+       "on": "thinks-between-is-enough"
+      },
+      "w": "w32"
+     },
+     {
+      "g": "b",
+      "t": "A(0, 0), B(6, 2), P(3, 4)",
+      "e": {
+       "a": "mixes-up-near-and-far",
+       "on": "thinks-between-is-enough"
+      },
+      "w": "w33"
+     },
+     {
+      "g": "b",
+      "t": "A(−3, −1), B(1, 3), P(1, 0)",
+      "e": {
+       "a": "mixes-up-near-and-far",
+       "on": "takes-close-for-equal-distance"
+      },
+      "w": "w34"
+     },
+     {
+      "g": "b",
+      "t": "A(2, 5), B(8, 5), P(6, 1)",
+      "e": {
+       "a": "mixes-up-near-and-far",
+       "on": "thinks-between-is-enough"
+      },
+      "w": "w35"
+     },
+     {
+      "g": "b",
+      "t": "A(0, 4), B(4, 0), P(3, 2)",
+      "e": {
+       "a": "mixes-up-near-and-far",
+       "on": "takes-close-for-equal-distance"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "equally-far-from-two",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "per",
+    "items": [
+     {
+      "id": "i1",
+      "show": "P lies on the perpendicular bisector of AB. PA = 9 cm.",
+      "a": "9 cm",
+      "no": {
+       "4.5 cm": "takes-half-without-reason",
+       "18 cm": "doubles-without-reason"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "P lies on the perpendicular bisector of AB. PA = 2x + 3, PB = 5x − 9.",
+      "a": "11",
+      "no": {
+       "4": "stops-one-step-early",
+       "8": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "AB is 16 cm long. P lies on its perpendicular bisector, 6 cm above AB.",
+      "a": "10 cm",
+      "no": {
+       "14 cm": "adds-without-squaring",
+       "8 cm": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "AB is 24 cm long. P is 13 cm from A and 13 cm from B.",
+      "a": "5 cm",
+      "no": {
+       "1 cm": "subtracts-the-sides",
+       "12 cm": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "P is 7 cm from A and 7 cm from B.",
+      "a": "P is on the bisector line of AB.",
+      "no": {
+       "P is exactly in the middle of AB.": "thinks-only-the-middle-is-equally-far",
+       "AB must be 7 cm long as well.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Points equally far from two points A and B",
+      "a": "endlessly many, on a line",
+      "no": {
+       "only one, the middle of AB": "thinks-only-the-middle-is-equally-far",
+       "two, one on each side of AB": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Points of a plane equally far from the three corners of a triangle",
+      "a": "one",
+      "no": {
+       "endlessly many": "may-be-guessing",
+       "three": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Three points lie on one line.",
+      "a": "no, two of the lines are parallel",
+      "no": {
+       "yes, the middle one of the three": "thinks-between-is-enough",
+       "yes, but far away to one side": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A(2, 1) and B(8, 1)",
+      "a": "x = 5",
+      "no": {
+       "y = 1": "may-be-guessing",
+       "x = 3": "gives-half-the-way"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A(3, −2) and B(3, 8)",
+      "a": "y = 3",
+      "no": {
+       "x = 3": "may-be-guessing",
+       "y = 5": "gives-half-the-way"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "AB has the slope 2.",
+      "a": "−1/2",
+      "no": {
+       "2": "keeps-the-same-slope",
+       "−2": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A(0, 0) and B(4, 2)",
+      "a": "(2, 1)",
+      "no": {
+       "(4, 2)": "may-be-guessing",
+       "(0, 0)": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A(0, 0) and B(4, 2)",
+      "a": "(1, 3)",
+      "no": {
+       "(4, 3)": "may-be-guessing",
+       "(3, 3)": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Town A and town B will share a school, equally far from both.",
+      "a": "on one whole line of places",
+      "no": {
+       "only in the middle between them": "thinks-only-the-middle-is-equally-far",
+       "anywhere in the area between them": "thinks-between-is-enough"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Three villages want a fire station equally far from all three. Distance is measured straight across.",
+      "a": "perpendicular bisectors of the sides",
+      "no": {
+       "bisectors of the three angles": "mixes-up-sides-and-corners",
+       "medians from the three corners": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A point inside a triangle is equally far from its three sides.",
+      "a": "where the angle bisectors meet",
+      "no": {
+       "where the perpendicular bisectors meet": "mixes-up-sides-and-corners",
+       "where the medians meet": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A triangle has one angle of 120°.",
+      "a": "outside the triangle",
+      "no": {
+       "inside the triangle": "may-be-guessing",
+       "on its longest side": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A right triangle has sides 6, 8 and 10.",
+      "a": "5",
+      "no": {
+       "10": "may-be-guessing",
+       "4": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A line passes the middle of AB at an angle of 70°.",
+      "a": "no, the angle must be 90°",
+      "no": {
+       "yes, it halves AB": "forgets-the-right-angle",
+       "yes, 70° is steep enough": "takes-nearly-for-exactly"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A line meets AB at 90°, 3 cm from A and 5 cm from B.",
+      "a": "no, it misses the middle",
+      "no": {
+       "yes, the angle is right": "uses-one-fact-only",
+       "yes, it lies between A and B": "thinks-between-is-enough"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You fold paper so that point A lies on point B.",
+      "a": "the perpendicular bisector of AB",
+      "no": {
+       "the bisector of the angle at A": "mixes-up-sides-and-corners",
+       "the straight line through A and B": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "With a compass: equal arcs around A and B, larger than half of AB.",
+      "a": "Each is equally far from A and B.",
+      "no": {
+       "Each is right above the middle.": "misses-the-reason",
+       "Each is in the middle of an arc.": "misses-the-reason"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The arcs around A and B have a radius of 4 cm. AB is 10 cm.",
+      "a": "They do not meet.",
+      "no": {
+       "They cross twice.": "may-be-guessing",
+       "They touch once.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "M is the middle of AB. P lies on the perpendicular bisector of AB.",
+      "a": "PMA and PMB, by SAS",
+      "no": {
+       "PMA and PMB, by AAA": "may-be-guessing",
+       "PAB and PMA, by SSS": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "In a triangle ABC, AB = AC.",
+      "a": "A",
+      "no": {
+       "B": "may-be-guessing",
+       "none of them": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "In a triangle no two sides are equal.",
+      "a": "none",
+      "no": {
+       "one": "may-be-guessing",
+       "all three": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: A(1, 1), B(7, 5)\nLine 2: the middle is (4, 3)\nLine 3: the slope of AB is 4/6 = 2/3\nLine 4: the perpendicular bisector has the slope 2/3",
+      "a": "in line 4",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: PA = PB\nLine 2: so P is on the perpendicular bisector of AB\nLine 3: so P is the middle of AB",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "thinks-only-the-middle-is-equally-far"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A phone uses the nearer of two towers, A and B.",
+      "a": "on the bisector line of AB",
+      "no": {
+       "halfway along every road to B": "may-be-guessing",
+       "at the moment it passes tower B": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The circle around a triangle passes all three corners.",
+      "a": "where the perpendicular bisectors meet",
+      "no": {
+       "where the angle bisectors meet": "mixes-up-sides-and-corners",
+       "where the medians meet": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fair-meeting-point",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "all three angles under 90°",
+      "w": "inside the triangle",
+      "q": "the longest side"
+     },
+     {
+      "t": "with a right angle at A, sides from A of 6 cm and 8 cm",
+      "w": "in the middle of the side BC, 5 cm from each corner",
+      "q": "the side BC"
+     },
+     {
+      "t": "with a wide angle at A, about 120°",
+      "w": "outside, beyond the side BC",
+      "q": "the side BC"
+     },
+     {
+      "t": "with AB and AC equally long, 10 cm, and BC 6 cm",
+      "w": "inside, on the line of symmetry",
+      "q": "the shortest side"
+     }
+    ]
+   },
+   "materials": "paper, a ruler, a pencil; a compass if you have one",
+   "setup": "mark three homes A, B and C on the paper: {t}",
+   "ask": "guess a meeting point equally far from all three; measure: how good was it? | fold A onto B so that the points cover each other; open: this fold holds all points equally far from A and B | do the same for B and C | where do the folds cross? ({w}) | measure to all three homes | draw the circle around this point through A: what else does it pass? | test the third fold, for A and C | is this always the best place to meet? try another place near {q}: who must walk farther there?",
+   "watch": [
+    {
+     "see": "the three distances differ by more than 2 mm",
+     "means": "a fold missed its points",
+     "next": "hold the paper against the light when you fold"
+    },
+    {
+     "see": "the crossing lies off the paper",
+     "means": "the angle at A is very wide",
+     "next": "choose homes that are nearer to an equal-sided triangle"
+    },
+    {
+     "see": "the middle fold line is drawn through a corner",
+     "means": "it goes through the middle of a side, at a right angle",
+     "next": "which two points lie on each other?"
+    },
+    {
+     "see": "equally far is not always best",
+     "means": "right: far outside everybody walks far",
+     "next": "what would you count in its place?"
+    }
+   ],
+   "safety": "a compass has a point: close it when you finish"
+  }
+ ],
+ "left_out": {
+  "finding the meeting point in coordinates with fresh numbers": "no generator form",
+  "writing the equation of the line": "later topic"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bisection"
+ ],
+ "lines": {
+  "near": "Which of the two points is P nearer to?",
+  "near.a": "The distance from P to A is smaller.",
+  "near.on": "P lies on the perpendicular bisector of AB.",
+  "near.b": "The distance from P to B is smaller.",
+  "near.w1": "Distance squared to A: 34, to B: 34.",
+  "near.w2": "Distance squared to A: 65, to B: 65.",
+  "near.w3": "Distance squared to A: 73, to B: 73.",
+  "near.w4": "Distance squared to A: 10, to B: 10.",
+  "near.w5": "Distance squared to A: 40, to B: 40.",
+  "near.w6": "Distance squared to A: 10, to B: 10.",
+  "near.w7": "Distance squared to A: 10, to B: 10.",
+  "near.w8": "Distance squared to A: 65, to B: 65.",
+  "near.w9": "Distance squared to A: 20, to B: 20.",
+  "near.w10": "Distance squared to A: 10, to B: 10.",
+  "near.w11": "Distance squared to A: 25, to B: 25.",
+  "near.w12": "Distance squared to A: 10, to B: 10.",
+  "near.w13": "Distance squared to A: 29, to B: 41.",
+  "near.w14": "Distance squared to A: 58, to B: 74.",
+  "near.w15": "Distance squared to A: 68, to B: 80.",
+  "near.w16": "Distance squared to A: 5, to B: 13.",
+  "near.w17": "Distance squared to A: 29, to B: 37.",
+  "near.w18": "Distance squared to A: 9, to B: 17.",
+  "near.w19": "Distance squared to A: 2, to B: 10.",
+  "near.w20": "Distance squared to A: 58, to B: 74.",
+  "near.w21": "Distance squared to A: 13, to B: 17.",
+  "near.w22": "Distance squared to A: 5, to B: 13.",
+  "near.w23": "Distance squared to A: 20, to B: 32.",
+  "near.w24": "Distance squared to A: 5, to B: 13.",
+  "near.w25": "Distance squared to A: 41, to B: 29.",
+  "near.w26": "Distance squared to A: 74, to B: 58.",
+  "near.w27": "Distance squared to A: 80, to B: 68.",
+  "near.w28": "Distance squared to A: 18, to B: 2.",
+  "near.w29": "Distance squared to A: 37, to B: 29.",
+  "near.w30": "Distance squared to A: 13, to B: 5.",
+  "near.w31": "Distance squared to A: 9, to B: 5.",
+  "near.w32": "Distance squared to A: 74, to B: 58.",
+  "near.w33": "Distance squared to A: 25, to B: 13.",
+  "near.w34": "Distance squared to A: 17, to B: 9.",
+  "near.w35": "Distance squared to A: 32, to B: 20.",
+  "near.w36": "Distance squared to A: 13, to B: 5.",
+  "per.i1": "How long is PB?",
+  "per.i1.why": "Every point on it is equally far from both ends.",
+  "per.i2": "How long is PA?",
+  "per.i2.why": "2x + 3 = 5x − 9 gives x = 4.",
+  "per.i3": "How far is P from A?",
+  "per.i3.why": "Half of 16 is 8, and 8² + 6² = 100.",
+  "per.i4": "How far is P from the middle of AB?",
+  "per.i4.why": "13² − 12² = 25.",
+  "per.i5": "What do you know for sure?",
+  "per.i5.why": "Equal distances put P on the line, not always on AB.",
+  "per.i6": "Choose one.",
+  "per.i6.why": "Every point of the perpendicular bisector fits.",
+  "per.i7": "Choose one.",
+  "per.i7.why": "It is where the three perpendicular bisectors meet.",
+  "per.i8": "Is there a point equally far from all three?",
+  "per.i8.why": "Two parallel lines never meet.",
+  "per.i9": "Which line is the perpendicular bisector?",
+  "per.i9.why": "The segment lies flat, so the line stands upright through (5, 1).",
+  "per.i10": "Which line is the perpendicular bisector?",
+  "per.i10.why": "The segment stands upright, so the line is flat through (3, 3).",
+  "per.i11": "What slope has its perpendicular bisector?",
+  "per.i11.why": "Turned a quarter: 1 across, 2 up becomes 2 left, 1 up.",
+  "per.i12": "Which point does the perpendicular bisector pass?",
+  "per.i12.why": "It passes the middle of AB.",
+  "per.i13": "Which point is on the perpendicular bisector too?",
+  "per.i13.why": "(1, 3) is √10 from A and √10 from B.",
+  "per.i14": "Where can it stand?",
+  "per.i14.why": "It is the perpendicular bisector of AB. The middle is only the nearest place on it.",
+  "per.i15": "Which lines help?",
+  "per.i15.why": "The villages are corners, and equal distance from corners is needed.",
+  "per.i16": "Choose one.",
+  "per.i16.why": "The perpendicular bisectors belong to the corners.",
+  "per.i17": "Where do its perpendicular bisectors meet?",
+  "per.i17.why": "The point lies beyond the longest side.",
+  "per.i18": "How far is each corner from the point where the perpendicular bisectors meet?",
+  "per.i18.why": "It is the middle of the longest side.",
+  "per.i19": "Is it the perpendicular bisector?",
+  "per.i19.why": "It halves AB, but its points are not equally far from A and B.",
+  "per.i20": "Is it the perpendicular bisector?",
+  "per.i20.why": "It needs both: middle and right angle.",
+  "per.i21": "What is the fold line?",
+  "per.i21.why": "Points on the fold stay, so they are equally far from A and B.",
+  "per.i22": "Why do the two crossing points lie on the perpendicular bisector?",
+  "per.i22.why": "Two points fix the line.",
+  "per.i23": "What happens?",
+  "per.i23.why": "4 + 4 is less than 10. The radius must be more than 5.",
+  "per.i24": "Which triangles prove PA = PB?",
+  "per.i24.why": "MA = MB, right angles at M, and PM is shared.",
+  "per.i25": "Which corner lies on the perpendicular bisector of BC?",
+  "per.i25.why": "A is equally far from B and C.",
+  "per.i26": "How many of its corners lie on a perpendicular bisector of the opposite side?",
+  "per.i26.why": "That would need two equal sides.",
+  "per.i27": "Where is the first mistake?",
+  "per.i27.why": "At a right angle the slope is −3/2.",
+  "per.i28": "Where is the first mistake?",
+  "per.i28.why": "P can lie anywhere on the line.",
+  "per.i29": "Where does it change from A to B?",
+  "per.i29.why": "On one side A is nearer, on the other B.",
+  "per.i30": "Where is its center?",
+  "per.i30.why": "The center must be equally far from all three corners."
+ }
+}

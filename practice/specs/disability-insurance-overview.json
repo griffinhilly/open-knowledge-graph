@@ -1,0 +1,1277 @@
+{
+ "topic": "disability-insurance-overview",
+ "learner": "self",
+ "understand": {
+  "what": "disability insurance replaces a part of the pay when an illness or injury keeps somebody from working",
+  "part": "it pays a part, often 60%, not all; it does not pay the doctor",
+  "short": "short-term plans start after days or a few weeks and pay for some months; long-term plans start later and can pay for years",
+  "work": "workers’ compensation is something else: it is for harm that the work caused, run by the states in the US",
+  "waiting": "between the last pay and the first payment lies a waiting time that has to be bridged",
+  "tax": "US: who paid the price of the plan decides about tax: paid by the employer, the money is taxed; paid by the person from taxed pay, it is not (IRS)",
+  "people": "many people with a disability work; the word is no insult; some plans ask about one’s own job, some about any job",
+  "public": "US: Social Security pays disabled workers with enough years of work after a five-month wait; for people with little money there is SSI"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells which cover is meant for a case"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out payment, tax, gap and waiting time"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds the slip in what is said about being unable to work"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "bridges the time without pay for an invented person"
+  }
+ },
+ "errors": {
+  "gives-the-lost-part": {
+   "looks": "gives the part that is not paid",
+   "suggests": "the two parts add up to the pay",
+   "next": "is the paid part asked for?"
+  },
+  "full-pay": {
+   "looks": "takes the full pay",
+   "suggests": "one hopes for it",
+   "next": "which part does the plan pay?"
+  },
+  "forgets-the-tax": {
+   "looks": "leaves out the tax",
+   "suggests": "the first step is right",
+   "next": "does something come off this money?"
+  },
+  "tax-on-the-pay": {
+   "looks": "takes the tax off the old pay",
+   "suggests": "both are percents",
+   "next": "on which sum is the tax worked out?"
+  },
+  "gives-the-payment": {
+   "looks": "gives the payment, not the gap",
+   "suggests": "half of the way",
+   "next": "what do the costs come to?"
+  },
+  "gives-the-costs": {
+   "looks": "gives the costs",
+   "suggests": "the last number in the text",
+   "next": "what is there to pay them with?"
+  },
+  "forgets-what-is-saved": {
+   "looks": "leaves out the savings",
+   "suggests": "the costs are the large number",
+   "next": "what is there already?"
+  },
+  "one-month-only": {
+   "looks": "counts one month",
+   "suggests": "costs are given for a month",
+   "next": "how many months without pay?"
+  },
+  "wrong-cover": {
+   "looks": "takes another cover",
+   "suggests": "all of them come in when somebody is ill",
+   "next": "what caused it, and what has to be paid: the doctor or the rent?"
+  },
+  "only-accidents": {
+   "looks": "thinks of accidents only",
+   "suggests": "that is what one sees in films",
+   "next": "which illnesses keep people from work?"
+  },
+  "pays-at-once": {
+   "looks": "forgets the waiting time",
+   "suggests": "help seems to begin with the need",
+   "next": "from which day on is it paid?"
+  },
+  "cannot-work-at-all": {
+   "looks": "takes disability for being unable to do anything",
+   "suggests": "the word sounds large",
+   "next": "what can this person do, and what not?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by the sound of it",
+   "next": "read the scene again: what follows from it?"
+  },
+  "whichcoverismeant-as-w": {
+   "looks": "puts something else under “workers’ compensation”",
+   "suggests": "may think of it whenever a worker is ill",
+   "next": "did it happen by the work?"
+  },
+  "whichcoverismeant-as-s": {
+   "looks": "puts something else under “short-term disability plan”",
+   "suggests": "may have looked at the illness and not at how long it lasts",
+   "next": "how long will the pay be missing?"
+  },
+  "whichcoverismeant-as-l": {
+   "looks": "puts something else under “long-term disability plan”",
+   "suggests": "may have looked at how bad it is, not at how long it lasts",
+   "next": "will it be over in a few months?"
+  },
+  "whichcoverismeant-as-h": {
+   "looks": "puts something else under “health insurance”",
+   "suggests": "may think that every illness is a matter for health insurance",
+   "next": "is it the care that costs, or the pay that is missing?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-cover-is-meant",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "whichcoverismeant",
+    "groups": {
+     "w": "workers’ compensation",
+     "s": "short-term disability plan",
+     "l": "long-term disability plan",
+     "h": "health insurance"
+    },
+    "items": [
+     {
+      "t": "A roofer falls from the roof that he is mending for his firm",
+      "g": "w",
+      "e": {
+       "s": "whichcoverismeant-as-s",
+       "l": "whichcoverismeant-as-l",
+       "h": "whichcoverismeant-as-h"
+      }
+     },
+     {
+      "t": "A nurse is hurt while lifting a patient; doctor and lost pay",
+      "g": "w",
+      "e": {
+       "s": "whichcoverismeant-as-s",
+       "l": "whichcoverismeant-as-l",
+       "h": "whichcoverismeant-as-h"
+      }
+     },
+     {
+      "t": "Dust in the factory has made Mr. Abel’s lungs ill over the years",
+      "g": "w",
+      "e": {
+       "s": "whichcoverismeant-as-s",
+       "l": "whichcoverismeant-as-l",
+       "h": "whichcoverismeant-as-h"
+      }
+     },
+     {
+      "t": "A cook burns her hand on the stove of the restaurant",
+      "g": "w",
+      "e": {
+       "s": "whichcoverismeant-as-s",
+       "l": "whichcoverismeant-as-l",
+       "h": "whichcoverismeant-as-h"
+      }
+     },
+     {
+      "t": "A box falls on Jo’s foot in the store where she works",
+      "g": "w",
+      "e": {
+       "s": "whichcoverismeant-as-s",
+       "l": "whichcoverismeant-as-l",
+       "h": "whichcoverismeant-as-h"
+      }
+     },
+     {
+      "t": "A bus driver is hurt in a crash on his route",
+      "g": "w",
+      "e": {
+       "s": "whichcoverismeant-as-s",
+       "l": "whichcoverismeant-as-l",
+       "h": "whichcoverismeant-as-h"
+      }
+     },
+     {
+      "t": "After years at a loud machine, his hearing is damaged by it",
+      "g": "w",
+      "e": {
+       "s": "whichcoverismeant-as-s",
+       "l": "whichcoverismeant-as-l",
+       "h": "whichcoverismeant-as-h"
+      }
+     },
+     {
+      "t": "A gardener is stung at work and cannot work for a week",
+      "g": "w",
+      "e": {
+       "s": "whichcoverismeant-as-s",
+       "l": "whichcoverismeant-as-l",
+       "h": "whichcoverismeant-as-h"
+      }
+     },
+     {
+      "t": "Off work for six weeks after a planned operation; the rent goes on",
+      "g": "s",
+      "e": {
+       "w": "whichcoverismeant-as-w",
+       "l": "whichcoverismeant-as-l",
+       "h": "whichcoverismeant-as-h"
+      }
+     },
+     {
+      "t": "A broken leg from skating on Sunday; back at the desk in two months",
+      "g": "s",
+      "e": {
+       "w": "whichcoverismeant-as-w",
+       "l": "whichcoverismeant-as-l",
+       "h": "whichcoverismeant-as-h"
+      }
+     },
+     {
+      "t": "A bad flu with a long recovery: five weeks without pay",
+      "g": "s",
+      "e": {
+       "w": "whichcoverismeant-as-w",
+       "l": "whichcoverismeant-as-l",
+       "h": "whichcoverismeant-as-h"
+      }
+     },
+     {
+      "t": "Ten weeks at home after giving birth",
+      "g": "s",
+      "e": {
+       "w": "whichcoverismeant-as-w",
+       "l": "whichcoverismeant-as-l",
+       "h": "whichcoverismeant-as-h"
+      }
+     },
+     {
+      "t": "Pay is missing for a month after a fall at home",
+      "g": "s",
+      "e": {
+       "w": "whichcoverismeant-as-w",
+       "l": "whichcoverismeant-as-l",
+       "h": "whichcoverismeant-as-h"
+      }
+     },
+     {
+      "t": "Her hand is in a cast until June; it is April; she sews for a living",
+      "g": "s",
+      "e": {
+       "w": "whichcoverismeant-as-w",
+       "l": "whichcoverismeant-as-l",
+       "h": "whichcoverismeant-as-h"
+      }
+     },
+     {
+      "t": "Off until fall after an illness of the stomach; it is August",
+      "g": "s",
+      "e": {
+       "w": "whichcoverismeant-as-w",
+       "l": "whichcoverismeant-as-l",
+       "h": "whichcoverismeant-as-h"
+      }
+     },
+     {
+      "t": "A sprained back from moving house; he will soon be back",
+      "g": "s",
+      "e": {
+       "w": "whichcoverismeant-as-w",
+       "l": "whichcoverismeant-as-l",
+       "h": "whichcoverismeant-as-h"
+      }
+     },
+     {
+      "t": "An illness of the nerves; the pilot will not fly again for years",
+      "g": "l",
+      "e": {
+       "w": "whichcoverismeant-as-w",
+       "s": "whichcoverismeant-as-s",
+       "h": "whichcoverismeant-as-h"
+      }
+     },
+     {
+      "t": "A stroke; the doctors speak of two or three years, maybe more",
+      "g": "l",
+      "e": {
+       "w": "whichcoverismeant-as-w",
+       "s": "whichcoverismeant-as-s",
+       "h": "whichcoverismeant-as-h"
+      }
+     },
+     {
+      "t": "Her eyes are failing; she cannot go on as a driver",
+      "g": "l",
+      "e": {
+       "w": "whichcoverismeant-as-w",
+       "s": "whichcoverismeant-as-s",
+       "h": "whichcoverismeant-as-h"
+      }
+     },
+     {
+      "t": "No pay for 50 weeks now, and no end is in sight",
+      "g": "l",
+      "e": {
+       "w": "whichcoverismeant-as-w",
+       "s": "whichcoverismeant-as-s",
+       "h": "whichcoverismeant-as-h"
+      }
+     },
+     {
+      "t": "A deep depression that has lasted for over a year",
+      "g": "l",
+      "e": {
+       "w": "whichcoverismeant-as-w",
+       "s": "whichcoverismeant-as-s",
+       "h": "whichcoverismeant-as-h"
+      }
+     },
+     {
+      "t": "After a car crash on vacation he will need years to work again",
+      "g": "l",
+      "e": {
+       "w": "whichcoverismeant-as-w",
+       "s": "whichcoverismeant-as-s",
+       "h": "whichcoverismeant-as-h"
+      }
+     },
+     {
+      "t": "An illness that comes back again and again; no steady work since 2024",
+      "g": "l",
+      "e": {
+       "w": "whichcoverismeant-as-w",
+       "s": "whichcoverismeant-as-s",
+       "h": "whichcoverismeant-as-h"
+      }
+     },
+     {
+      "t": "The first plan ended after six months, and she is still ill",
+      "g": "l",
+      "e": {
+       "w": "whichcoverismeant-as-w",
+       "s": "whichcoverismeant-as-s",
+       "h": "whichcoverismeant-as-h"
+      }
+     },
+     {
+      "t": "The bill for the X-ray",
+      "g": "h",
+      "e": {
+       "w": "whichcoverismeant-as-w",
+       "s": "whichcoverismeant-as-s",
+       "l": "whichcoverismeant-as-l"
+      }
+     },
+     {
+      "t": "Three nights in the hospital",
+      "g": "h",
+      "e": {
+       "w": "whichcoverismeant-as-w",
+       "s": "whichcoverismeant-as-s",
+       "l": "whichcoverismeant-as-l"
+      }
+     },
+     {
+      "t": "Pills that he takes every day",
+      "g": "h",
+      "e": {
+       "w": "whichcoverismeant-as-w",
+       "s": "whichcoverismeant-as-s",
+       "l": "whichcoverismeant-as-l"
+      }
+     },
+     {
+      "t": "A visit to the eye doctor",
+      "g": "h",
+      "e": {
+       "w": "whichcoverismeant-as-w",
+       "s": "whichcoverismeant-as-s",
+       "l": "whichcoverismeant-as-l"
+      }
+     },
+     {
+      "t": "The operation itself, with the surgeon and the room",
+      "g": "h",
+      "e": {
+       "w": "whichcoverismeant-as-w",
+       "s": "whichcoverismeant-as-s",
+       "l": "whichcoverismeant-as-l"
+      }
+     },
+     {
+      "t": "Twelve hours with a therapist who trains the knee",
+      "g": "h",
+      "e": {
+       "w": "whichcoverismeant-as-w",
+       "s": "whichcoverismeant-as-s",
+       "l": "whichcoverismeant-as-l"
+      }
+     },
+     {
+      "t": "A blood test before the treatment",
+      "g": "h",
+      "e": {
+       "w": "whichcoverismeant-as-w",
+       "s": "whichcoverismeant-as-s",
+       "l": "whichcoverismeant-as-l"
+      }
+     },
+     {
+      "t": "The ride in the ambulance has to be paid",
+      "g": "h",
+      "e": {
+       "w": "whichcoverismeant-as-w",
+       "s": "whichcoverismeant-as-s",
+       "l": "whichcoverismeant-as-l"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pay-that-is-missing",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "paythatismissing",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Leo earned $4,500 a month. The plan pays 70% of it. 10% tax comes off the payment.",
+      "a": "$2,835",
+      "no": {
+       "$4,050": "full-pay",
+       "$3,150": "forgets-the-tax"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Ivo earned $1,900. The plan pays 50%, free of tax. Rent, food and the rest cost $1,100.",
+      "a": "$150",
+      "no": {
+       "$800": "full-pay",
+       "$950": "gives-the-payment"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The plan begins to pay after 6 months. Jamal’s costs: $1,200 a month. Saved: $1,000.",
+      "a": "$6,200",
+      "no": {
+       "$7,400": "does-not-fit-the-scene",
+       "$8,200": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Pay $3,300, plan 50%, tax 20% on what the plan pays: Jamal’s month.",
+      "a": "$1,320",
+      "no": {
+       "$990": "tax-on-the-pay",
+       "$2,640": "full-pay"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Costs of a month: $1,790. Hana’s plan pays 70% of $2,200, and no tax comes off.",
+      "a": "$250",
+      "no": {
+       "$125": "does-not-fit-the-scene",
+       "$1,540": "gives-the-payment"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Waiting time 6 months, costs $1,800 a month, savings $3,600: Leo plans ahead.",
+      "a": "$7,200",
+      "no": {
+       "$9,000": "does-not-fit-the-scene",
+       "$1,800": "one-month-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The employer paid for the plan, so Chloe’s payment is taxed at 15%. It is 60% of $5,500.",
+      "a": "$2,805",
+      "no": {
+       "$495": "does-not-fit-the-scene",
+       "$2,475": "tax-on-the-pay"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A plan with 60%, a pay of $4,100, costs of $3,310: Uma looks for the gap.",
+      "a": "$850",
+      "no": {
+       "$425": "does-not-fit-the-scene",
+       "$790": "full-pay"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Mina gets nothing in the first 6 months. Each month costs $1,900, and $2,300 are there.",
+      "a": "$9,100",
+      "no": {
+       "$1,900": "one-month-only",
+       "$2,300": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Leo earned $3,400 a month. The plan pays 50% of it. 20% tax comes off the payment.",
+      "a": "$1,360",
+      "no": {
+       "$1,700": "forgets-the-tax",
+       "$2,720": "full-pay"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Kiri earned $1,600. The plan pays 60%, free of tax. Rent, food and the rest cost $1,760.",
+      "a": "$800",
+      "no": {
+       "$960": "gives-the-payment",
+       "$1,760": "gives-the-costs"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The plan begins to pay after 6 months. Priya’s costs: $2,600 a month. Saved: $2,900.",
+      "a": "$12,700",
+      "no": {
+       "$15,600": "forgets-what-is-saved",
+       "$15,300": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Pay $1,700, plan 60%, tax 15% on what the plan pays: Leo’s month.",
+      "a": "$867",
+      "no": {
+       "$1,020": "forgets-the-tax",
+       "$680": "gives-the-lost-part"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Costs of a month: $2,190. Yara’s plan pays 60% of $2,900, and no tax comes off.",
+      "a": "$450",
+      "no": {
+       "$1,160": "gives-the-lost-part",
+       "$225": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Waiting time 3 months, costs $2,900 a month, savings $3,000: Sami plans ahead.",
+      "a": "$5,700",
+      "no": {
+       "$11,700": "does-not-fit-the-scene",
+       "$2,900": "one-month-only"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The employer paid for the plan, so Amara’s payment is taxed at 10%. It is 70% of $3,700.",
+      "a": "$2,331",
+      "no": {
+       "$1,110": "gives-the-lost-part",
+       "$259": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A plan with 70%, a pay of $1,500, costs of $1,750: Tia looks for the gap.",
+      "a": "$700",
+      "no": {
+       "$350": "does-not-fit-the-scene",
+       "$450": "gives-the-lost-part"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Leo gets nothing in the first 2 months. Each month costs $2,400, and $1,100 are there.",
+      "a": "$3,700",
+      "no": {
+       "$1,300": "one-month-only",
+       "$1,100": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Ben earned $1,800 a month. The plan pays 60% of it. 15% tax comes off the payment.",
+      "a": "$918",
+      "no": {
+       "$1,080": "forgets-the-tax",
+       "$1,530": "full-pay"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Wen earned $2,000. The plan pays 50%, free of tax. Rent, food and the rest cost $1,300.",
+      "a": "$300",
+      "no": {
+       "$1,000": "gives-the-payment",
+       "$700": "full-pay"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The plan begins to pay after 2 months. Oren’s costs: $2,200 a month. Saved: $1,200.",
+      "a": "$3,200",
+      "no": {
+       "$5,400": "does-not-fit-the-scene",
+       "$4,400": "forgets-what-is-saved"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Pay $3,900, plan 50%, tax 20% on what the plan pays: Tia’s month.",
+      "a": "$1,560",
+      "no": {
+       "$390": "does-not-fit-the-scene",
+       "$1,950": "forgets-the-tax"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Costs of a month: $2,300. Viktor’s plan pays 50% of $4,400, and no tax comes off.",
+      "a": "$100",
+      "no": {
+       "$2,100": "full-pay",
+       "$50": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Waiting time 5 months, costs $2,000 a month, savings $1,400: Ben plans ahead.",
+      "a": "$8,600",
+      "no": {
+       "$1,400": "does-not-fit-the-scene",
+       "$10,000": "forgets-what-is-saved"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The employer paid for the plan, so Diego’s payment is taxed at 20%. It is 50% of $4,300.",
+      "a": "$1,720",
+      "no": {
+       "$430": "does-not-fit-the-scene",
+       "$1,290": "tax-on-the-pay"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A plan with 50%, a pay of $2,300, costs of $1,850: Yara looks for the gap.",
+      "a": "$700",
+      "no": {
+       "$350": "does-not-fit-the-scene",
+       "$450": "full-pay"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Zoe gets nothing in the first 2 months. Each month costs $2,600, and $1,400 are there.",
+      "a": "$3,800",
+      "no": {
+       "$1,400": "does-not-fit-the-scene",
+       "$1,200": "one-month-only"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Nia earned $2,600 a month. The plan pays 50% of it. 15% tax comes off the payment.",
+      "a": "$1,105",
+      "no": {
+       "$1,300": "forgets-the-tax",
+       "$2,210": "full-pay"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Kiri earned $4,200. The plan pays 60%, free of tax. Rent, food and the rest cost $3,370.",
+      "a": "$850",
+      "no": {
+       "$2,520": "gives-the-payment",
+       "$1,680": "gives-the-lost-part"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The plan begins to pay after 2 months. Jamal’s costs: $2,200 a month. Saved: $1,100.",
+      "a": "$3,300",
+      "no": {
+       "$5,500": "does-not-fit-the-scene",
+       "$4,400": "forgets-what-is-saved"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Pay $4,400, plan 60%, tax 20% on what the plan pays: Hana’s month.",
+      "a": "$2,112",
+      "no": {
+       "$2,640": "forgets-the-tax",
+       "$528": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Costs of a month: $1,600. Ben’s plan pays 70% of $1,500, and no tax comes off.",
+      "a": "$550",
+      "no": {
+       "$1,600": "gives-the-costs",
+       "$100": "full-pay"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Waiting time 3 months, costs $1,200 a month, savings $400: Amara plans ahead.",
+      "a": "$3,200",
+      "no": {
+       "$4,000": "does-not-fit-the-scene",
+       "$1,200": "one-month-only"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "The employer paid for the plan, so Wen’s payment is taxed at 10%. It is 50% of $2,600.",
+      "a": "$1,170",
+      "no": {
+       "$1,040": "tax-on-the-pay",
+       "$130": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "A plan with 50%, a pay of $1,800, costs of $1,550: Mina looks for the gap.",
+      "a": "$650",
+      "no": {
+       "$250": "full-pay",
+       "$325": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Sami gets nothing in the first 6 months. Each month costs $900, and $800 are there.",
+      "a": "$4,600",
+      "no": {
+       "$900": "one-month-only",
+       "$800": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "when-the-pay-stops",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whenthepaystops",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“I have health insurance, so I am safe if I cannot work.”",
+      "a": "the rent",
+      "no": {
+       "the doctor": "wrong-cover",
+       "the hospital": "wrong-cover"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“I sit at a desk. I need to think only of accidents, and there are none.”",
+      "a": "illness",
+      "no": {
+       "the chair": "does-not-fit-the-scene",
+       "the way to the kitchen": "only-accidents"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Lena breaks her arm on Saturday while climbing a tree. She thinks of workers’ compensation.",
+      "a": "Her work did not cause it.",
+      "no": {
+       "She broke the wrong arm for it.": "does-not-fit-the-scene",
+       "It pays only for harm to the legs.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A plan pays 60%. Dee plans with her full pay.",
+      "a": "40% is missing",
+      "no": {
+       "60% is missing": "gives-the-lost-part",
+       "nothing is missing": "full-pay"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Waiting time 90 days. Ray has money for 20 days.",
+      "a": "70",
+      "no": {
+       "90": "forgets-what-is-saved",
+       "110": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A man in a wheelchair is the best programmer of his firm. “But he is disabled, he cannot work.”",
+      "a": "having a disability, and being unable to do this job",
+      "no": {
+       "wheels and chairs": "does-not-fit-the-scene",
+       "health insurance and long-term plans": "wrong-cover"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Two plans: one pays if she cannot do her own job, one only if she cannot do any job. A violinist loses two fingers’ strength.",
+      "a": "the one for her own job",
+      "no": {
+       "the one for any job": "cannot-work-at-all",
+       "neither, for fingers do not count": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Employer paid for the plan. The payment comes, and tax is taken off. “A mistake!”",
+      "a": "Such payments are taxed.",
+      "no": {
+       "Illness is free of all tax.": "forgets-the-tax",
+       "Only half the year is taxed.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Sick leave lasts 5 days, the short-term plan begins on day 15.",
+      "a": "a gap without pay",
+      "no": {
+       "double pay": "does-not-fit-the-scene",
+       "the long-term plan": "pays-at-once"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A warehouse worker’s back has worn out over years of lifting at work.",
+      "a": "no, it can count",
+      "no": {
+       "yes, only sudden accidents count": "only-accidents",
+       "yes, backs never count": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“US Social Security pays, so I need not think about it.”",
+      "a": "It has strict rules and a wait of five months.",
+      "no": {
+       "It is only for people over 90.": "does-not-fit-the-scene",
+       "It pays the full wage for a year.": "full-pay"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Kofi works for himself. He falls ill.",
+      "a": "nobody, by itself",
+      "no": {
+       "his customers": "does-not-fit-the-scene",
+       "his last boss, by law": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Amy’s depression keeps her from work. Her uncle says: “That is not a real illness.”",
+      "a": "It is one, and plans can cover it.",
+      "no": {
+       "It counts only if there is a cast.": "only-accidents",
+       "It is a matter of will and not of health.": "cannot-work-at-all"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A short-term plan pays for 26 weeks. After 26 weeks he is still ill.",
+      "a": "the long-term plan, if there is one",
+      "no": {
+       "the same short-term plan once more": "does-not-fit-the-scene",
+       "car insurance": "wrong-cover"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“She gets money and does nothing. Lucky.”",
+      "a": "an illness, less money and much paperwork",
+      "no": {
+       "that she has a second job": "does-not-fit-the-scene",
+       "that the money is a gift": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A family has no such plan. The mother is ill for two months.",
+      "a": "talk with the landlord, the boss and an office for help",
+      "no": {
+       "wait until the first letter from a court": "pays-at-once",
+       "buy a plan now for this illness": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Someone wants to buy a plan the day after a serious diagnosis.",
+      "a": "that this illness is not covered",
+      "no": {
+       "that it starts yesterday": "does-not-fit-the-scene",
+       "that he gets a much better price now": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "On the form Nils leaves out his bad knee.",
+      "a": "that a later claim is refused",
+      "no": {
+       "that his knee is counted twice": "does-not-fit-the-scene",
+       "nothing, forms are not read": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A longer waiting time makes the plan cheaper.",
+      "a": "The insurer pays less often.",
+      "no": {
+       "The insurer has more time to read.": "does-not-fit-the-scene",
+       "Ill people like to wait a little longer.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“60% of my pay is a disaster!” Her pay after tax was 75% of the full wage; the payment is free of tax.",
+      "a": "15 of each 100 dollars of full wage",
+      "no": {
+       "40 of each 100": "gives-the-lost-part",
+       "60 of each 100": "full-pay"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A waitress cuts her finger at home while cooking dinner for her children.",
+      "a": "health insurance",
+      "no": {
+       "workers’ compensation, for she works": "wrong-cover",
+       "the short-term plan": "wrong-cover"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "What does “to replace income” mean?",
+      "a": "Money comes although one cannot work.",
+      "no": {
+       "Somebody else gets the job and the pay for it.": "does-not-fit-the-scene",
+       "The income is changed into another currency.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Mateo can work three hours a day again.",
+      "a": "pay a part beside the part-time pay",
+      "no": {
+       "ask for all of the money back at once": "does-not-fit-the-scene",
+       "forbid him to work": "cannot-work-at-all"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Two workers with the same job and the same illness. One firm offers a plan, one does not.",
+      "a": "luck with the employer",
+      "no": {
+       "who of the two is more careful": "does-not-fit-the-scene",
+       "which of them is more ill": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A child of 13 hears that the father has to stay at home for months.",
+      "a": "none about money; asking and talking is all right",
+      "no": {
+       "to find a job at once": "does-not-fit-the-scene",
+       "to say nothing to anybody": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“I am 25. That is for old people.”",
+      "a": "Illness and accidents happen at 25 as well.",
+      "no": {
+       "At 25 one cannot fall ill.": "only-accidents",
+       "Plans begin at 65.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The plan pays 1,800, the costs are 2,300.",
+      "a": "savings, lower costs or help from others",
+      "no": {
+       "the plan, if asked again": "full-pay",
+       "the health insurance": "wrong-cover"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A letter: “Your claim is refused. You may appeal within 60 days.”",
+      "a": "get help and write back in time",
+      "no": {
+       "throw it away, since a no is a no": "does-not-fit-the-scene",
+       "wait for 61 days": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A baker is allergic to flour now. She can do other work, but not bake.",
+      "a": "She has lost her trade, not her skills.",
+      "no": {
+       "She can never work again.": "cannot-work-at-all",
+       "Nothing at all has changed for her at work.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“If I am hurt at work, I have to pay the doctor myself, for I was careless.”",
+      "a": "Workers’ compensation asks who was hurt at work, not whose fault it was.",
+      "no": {
+       "Careless people have no rights.": "does-not-fit-the-scene",
+       "The other workers have to pay.": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-bridge-of-months",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper, pencil, a ruler",
+   "setup": "an invented person gets ill: {p}",
+   "ask": "draw a line with six months | color the months: pay, nothing, payment by a plan | write the costs of a month above the line, and what comes in below it | work out what is missing: {s} | compare: {k} | build the bridge: write three things that could carry the gap, such as savings, a talk with the landlord, a friend | now this changes: {e} | write one sentence to this person that is kind and does not say “poor you”",
+   "watch": [
+    {
+     "see": "the plan pays from the first day",
+     "means": "there is mostly a waiting time",
+     "next": "move the color to the right"
+    },
+    {
+     "see": "the doctor’s bill stands in the gap of pay",
+     "means": "that is a different cover",
+     "next": "give it a line of its own"
+    },
+    {
+     "see": "the bridge says only “save more before”",
+     "means": "that is too late for this person now",
+     "next": "whom could one ask today?"
+    },
+    {
+     "see": "your sentence tells the person what to feel",
+     "means": "that is easily done",
+     "next": "ask a question instead, or offer something small"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home | choose an invented person | if somebody at home is ill, you do not have to do this one; a talk with a trusted grown-up, a school nurse or a counselor is worth more",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Ines, a seamstress, 6 months with a broken hand; plan 60% of 2,000 after 1 month",
+      "s": "costs 1,700 a month; savings 1,000",
+      "k": "month 1: 1,700; then 1,700 less 1,200 is 500 for 5 months: 2,500; together 4,200, less 1,000 is 3,200",
+      "e": "the landlord waits two months"
+     },
+     {
+      "p": "Abel, a cook, 3 months ill; sick leave for 2 weeks, then no plan",
+      "s": "costs 1,600 a month; half a month’s pay of 1,000 comes; savings 600",
+      "k": "3 times 1,600 is 4,800; less 1,000 is 3,800; less 600 is 3,200",
+      "e": "an office pays for food: 300 a month"
+     },
+     {
+      "p": "Rosa, a driver, is hurt on her route; workers’ compensation pays two thirds of 2,400",
+      "s": "costs 1,900 a month, for 4 months",
+      "k": "two thirds of 2,400 are 1,600; 1,900 less 1,600 is 300; 4 times 300 is 1,200",
+      "e": "she can do desk work after 2 months"
+     },
+     {
+      "p": "Tom works for himself and has no plan; he is ill for 2 months",
+      "s": "costs 1,500 a month; savings 800",
+      "k": "2 times 1,500 is 3,000; less 800 is 2,200",
+      "e": "two customers pay old bills: 900"
+     },
+     {
+      "p": "Mrs. Oduya, a teacher, a long illness; the plan begins after 3 months with 70% of 3,000",
+      "s": "costs 2,300 a month; savings 5,000",
+      "k": "first 3 months: 6,900, less 5,000 is 1,900; after that 2,300 less 2,100 is 200 a month",
+      "e": "the plan’s payment is taxed: 210 a month come off"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "which plan to buy": "no advice",
+  "premium and deductible": "insurance-principles",
+  "forms and fights with an insurer": "only: ask for help, answer in time"
+ },
+ "sources": [
+  "https://www.irs.gov/publications/p525",
+  "https://www.usa.gov/social-security-disability",
+  "https://www.usa.gov/workers-compensation",
+  "https://www.bls.gov/news.release/archives/ebs2_09252026.htm"
+ ],
+ "lines": {
+  "whichcoverismeant": "the person has all four; which one is mainly meant for this?",
+  "whichcoverismeant.w": "the work itself caused the harm",
+  "whichcoverismeant.s": "pay is missing for weeks or a few months, and the work did not cause it",
+  "whichcoverismeant.l": "pay is missing for a very long time, and the work did not cause it",
+  "whichcoverismeant.h": "a doctor, a hospital or a medicine has to be paid",
+  "paythatismissing.i1": "How much arrives?",
+  "paythatismissing.i1.why": "70% of 4,500 is 3,150; 10% of 3,150 is 315; 3,150 less 315 is 2,835",
+  "paythatismissing.i2": "How much is missing each month?",
+  "paythatismissing.i2.why": "50% of 1,900 is 950; 1,100 less 950 is 150",
+  "paythatismissing.i3": "How much is still missing for the waiting time?",
+  "paythatismissing.i3.why": "6 times 1,200 is 7,200; 7,200 less 1,000 is 6,200",
+  "paythatismissing.i4": "How much arrives?",
+  "paythatismissing.i4.why": "50% of 3,300 is 1,650; 20% of 1,650 is 330; 1,650 less 330 is 1,320",
+  "paythatismissing.i5": "How much is missing each month?",
+  "paythatismissing.i5.why": "70% of 2,200 is 1,540; 1,790 less 1,540 is 250",
+  "paythatismissing.i6": "How much is still missing for the waiting time?",
+  "paythatismissing.i6.why": "6 times 1,800 is 10,800; 10,800 less 3,600 is 7,200",
+  "paythatismissing.i7": "How much arrives?",
+  "paythatismissing.i7.why": "60% of 5,500 is 3,300; 15% of 3,300 is 495; 3,300 less 495 is 2,805",
+  "paythatismissing.i8": "How much is missing each month?",
+  "paythatismissing.i8.why": "60% of 4,100 is 2,460; 3,310 less 2,460 is 850",
+  "paythatismissing.i9": "How much is still missing for the waiting time?",
+  "paythatismissing.i9.why": "6 times 1,900 is 11,400; 11,400 less 2,300 is 9,100",
+  "paythatismissing.i10": "How much arrives?",
+  "paythatismissing.i10.why": "50% of 3,400 is 1,700; 20% of 1,700 is 340; 1,700 less 340 is 1,360",
+  "paythatismissing.i11": "How much is missing each month?",
+  "paythatismissing.i11.why": "60% of 1,600 is 960; 1,760 less 960 is 800",
+  "paythatismissing.i12": "How much is still missing for the waiting time?",
+  "paythatismissing.i12.why": "6 times 2,600 is 15,600; 15,600 less 2,900 is 12,700",
+  "paythatismissing.i13": "How much arrives?",
+  "paythatismissing.i13.why": "60% of 1,700 is 1,020; 15% of 1,020 is 153; 1,020 less 153 is 867",
+  "paythatismissing.i14": "How much is missing each month?",
+  "paythatismissing.i14.why": "60% of 2,900 is 1,740; 2,190 less 1,740 is 450",
+  "paythatismissing.i15": "How much is still missing for the waiting time?",
+  "paythatismissing.i15.why": "3 times 2,900 is 8,700; 8,700 less 3,000 is 5,700",
+  "paythatismissing.i16": "How much arrives?",
+  "paythatismissing.i16.why": "70% of 3,700 is 2,590; 10% of 2,590 is 259; 2,590 less 259 is 2,331",
+  "paythatismissing.i17": "How much is missing each month?",
+  "paythatismissing.i17.why": "70% of 1,500 is 1,050; 1,750 less 1,050 is 700",
+  "paythatismissing.i18": "How much is still missing for the waiting time?",
+  "paythatismissing.i18.why": "2 times 2,400 is 4,800; 4,800 less 1,100 is 3,700",
+  "paythatismissing.i19": "How much arrives?",
+  "paythatismissing.i19.why": "60% of 1,800 is 1,080; 15% of 1,080 is 162; 1,080 less 162 is 918",
+  "paythatismissing.i20": "How much is missing each month?",
+  "paythatismissing.i20.why": "50% of 2,000 is 1,000; 1,300 less 1,000 is 300",
+  "paythatismissing.i21": "How much is still missing for the waiting time?",
+  "paythatismissing.i21.why": "2 times 2,200 is 4,400; 4,400 less 1,200 is 3,200",
+  "paythatismissing.i22": "How much arrives?",
+  "paythatismissing.i22.why": "50% of 3,900 is 1,950; 20% of 1,950 is 390; 1,950 less 390 is 1,560",
+  "paythatismissing.i23": "How much is missing each month?",
+  "paythatismissing.i23.why": "50% of 4,400 is 2,200; 2,300 less 2,200 is 100",
+  "paythatismissing.i24": "How much is still missing for the waiting time?",
+  "paythatismissing.i24.why": "5 times 2,000 is 10,000; 10,000 less 1,400 is 8,600",
+  "paythatismissing.i25": "How much arrives?",
+  "paythatismissing.i25.why": "50% of 4,300 is 2,150; 20% of 2,150 is 430; 2,150 less 430 is 1,720",
+  "paythatismissing.i26": "How much is missing each month?",
+  "paythatismissing.i26.why": "50% of 2,300 is 1,150; 1,850 less 1,150 is 700",
+  "paythatismissing.i27": "How much is still missing for the waiting time?",
+  "paythatismissing.i27.why": "2 times 2,600 is 5,200; 5,200 less 1,400 is 3,800",
+  "paythatismissing.i28": "How much arrives?",
+  "paythatismissing.i28.why": "50% of 2,600 is 1,300; 15% of 1,300 is 195; 1,300 less 195 is 1,105",
+  "paythatismissing.i29": "How much is missing each month?",
+  "paythatismissing.i29.why": "60% of 4,200 is 2,520; 3,370 less 2,520 is 850",
+  "paythatismissing.i30": "How much is still missing for the waiting time?",
+  "paythatismissing.i30.why": "2 times 2,200 is 4,400; 4,400 less 1,100 is 3,300",
+  "paythatismissing.i31": "How much arrives?",
+  "paythatismissing.i31.why": "60% of 4,400 is 2,640; 20% of 2,640 is 528; 2,640 less 528 is 2,112",
+  "paythatismissing.i32": "How much is missing each month?",
+  "paythatismissing.i32.why": "70% of 1,500 is 1,050; 1,600 less 1,050 is 550",
+  "paythatismissing.i33": "How much is still missing for the waiting time?",
+  "paythatismissing.i33.why": "3 times 1,200 is 3,600; 3,600 less 400 is 3,200",
+  "paythatismissing.i34": "How much arrives?",
+  "paythatismissing.i34.why": "50% of 2,600 is 1,300; 10% of 1,300 is 130; 1,300 less 130 is 1,170",
+  "paythatismissing.i35": "How much is missing each month?",
+  "paythatismissing.i35.why": "50% of 1,800 is 900; 1,550 less 900 is 650",
+  "paythatismissing.i36": "How much is still missing for the waiting time?",
+  "paythatismissing.i36.why": "6 times 900 is 5,400; 5,400 less 800 is 4,600",
+  "whenthepaystops.i1": "What does it not pay?",
+  "whenthepaystops.i1.why": "it pays for care, not for lost pay",
+  "whenthepaystops.i2": "What does he leave out?",
+  "whenthepaystops.i2.why": "heart, back, nerves and mind can stop work at a desk, too",
+  "whenthepaystops.i3": "Why does it not fit?",
+  "whenthepaystops.i3.why": "it is for harm by the work",
+  "whenthepaystops.i4": "What will surprise her?",
+  "whenthepaystops.i4.why": "100 less 60 is 40",
+  "whenthepaystops.i5": "How many days are not covered?",
+  "whenthepaystops.i5.why": "90 less 20 is 70",
+  "whenthepaystops.i6": "What is mixed up?",
+  "whenthepaystops.i6.why": "many people with a disability work",
+  "whenthepaystops.i7": "Which plan would more likely pay?",
+  "whenthepaystops.i7.why": "she could still teach or do other work",
+  "whenthepaystops.i8": "What is the US rule?",
+  "whenthepaystops.i8.why": "paid by the person from taxed pay, they are not",
+  "whenthepaystops.i9": "What is there between day 5 and day 15?",
+  "whenthepaystops.i9.why": "savings, vacation days or help have to bridge it",
+  "whenthepaystops.i10": "Is workers’ compensation out of the question?",
+  "whenthepaystops.i10.why": "many states cover harm that the work caused over time, and often an illness that the work made worse; it is worth asking",
+  "whenthepaystops.i11": "What makes that less sure?",
+  "whenthepaystops.i11.why": "and one needs years of work; many claims are refused at first",
+  "whenthepaystops.i12": "Who sends him sick pay?",
+  "whenthepaystops.i12.why": "he has no employer; he would need a plan of his own, or savings",
+  "whenthepaystops.i13": "What is right?",
+  "whenthepaystops.i13.why": "some plans limit how long; the paper says so",
+  "whenthepaystops.i14": "Which cover may come next?",
+  "whenthepaystops.i14.why": "the two are often made to follow each other",
+  "whenthepaystops.i15": "What does this not see?",
+  "whenthepaystops.i15.why": "hardly anybody chooses that",
+  "whenthepaystops.i16": "What can they do first?",
+  "whenthepaystops.i16.why": "early talks help more than late ones",
+  "whenthepaystops.i17": "What will the insurer most likely say?",
+  "whenthepaystops.i17.why": "insurance is for what is not known yet",
+  "whenthepaystops.i18": "What does he risk?",
+  "whenthepaystops.i18.why": "a true answer protects him",
+  "whenthepaystops.i19": "Why?",
+  "whenthepaystops.i19.why": "short illnesses are over before it begins",
+  "whenthepaystops.i20": "How far below her usual take-home is she?",
+  "whenthepaystops.i20.why": "75 less 60 is 15",
+  "whenthepaystops.i21": "Which cover pays the stitches?",
+  "whenthepaystops.i21.why": "it was not at work, and it is about care",
+  "whenthepaystops.i22": "Which sentence says it in plain words?",
+  "whenthepaystops.i22.why": "a part of the pay, for a time",
+  "whenthepaystops.i23": "What do some plans do then?",
+  "whenthepaystops.i23.why": "then going back step by step is possible",
+  "whenthepaystops.i24": "What decides here?",
+  "whenthepaystops.i24.why": "in March 2026 fewer than half of US workers in private firms were offered a short-term plan",
+  "whenthepaystops.i25": "What is the child’s task?",
+  "whenthepaystops.i25.why": "grown-ups look after the bills; a teacher or a counselor listens",
+  "whenthepaystops.i26": "What can be answered?",
+  "whenthepaystops.i26.why": "rarer than at 60, but then many years of pay lie ahead",
+  "whenthepaystops.i27": "Where could the 500 come from?",
+  "whenthepaystops.i27.why": "2,300 less 1,800 is 500",
+  "whenthepaystops.i28": "What is a good next step?",
+  "whenthepaystops.i28.why": "many first answers are changed later",
+  "whenthepaystops.i29": "What is true about her?",
+  "whenthepaystops.i29.why": "what a plan pays depends on whether it asks about her own job",
+  "whenthepaystops.i30": "What is mostly true in the US?",
+  "whenthepaystops.i30.why": "tell a boss at once and have it written down"
+ }
+}

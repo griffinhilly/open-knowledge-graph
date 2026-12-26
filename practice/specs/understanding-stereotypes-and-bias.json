@@ -1,0 +1,774 @@
+{
+ "topic": "understanding-stereotypes-and-bias",
+ "learner": "self",
+ "understand": {
+  "stereotype": "a ready-made picture of a whole group that is put on each member",
+  "bias": "a lean for or against somebody that comes before the facts; people can have it without noticing",
+  "two-ways": "from the group to one person, or from one person to the whole group: both jumps fail",
+  "nice": "a flattering picture is one too: it still does not look at the person",
+  "overlap": "even where two groups differ on average, most people of both overlap",
+  "steps": "good intentions are weak; steps help: hide what does not matter, set the yardstick before, ask all the same",
+  "test": "a reaction-time test on the internet cannot say whether one person is prejudiced",
+  "target": "whoever is hit by it is not to blame and need not prove anything"
+ },
+ "can": {
+  "jump": {
+   "claim": "recognize",
+   "does": "finds where a judgment comes from"
+  },
+  "steps": {
+   "claim": "transfer",
+   "does": "judges whether a procedure keeps a lean out"
+  },
+  "overlap": {
+   "claim": "explain",
+   "does": "shows with numbers why an average does not describe a person"
+  },
+  "report": {
+   "claim": "explain",
+   "does": "says what a result allows and what it does not"
+  }
+ },
+ "errors": {
+  "jump-as-d": {
+   "looks": "chose “from the group to one person” where it does not fit",
+   "suggests": "the sentence names one person, so it may look like a judgment about a group",
+   "next": "ask: which way does the arrow go, group to person or person to group?"
+  },
+  "jump-as-u": {
+   "looks": "chose “from one person to the whole group” where it does not fit",
+   "suggests": "there is a group in the sentence, but nobody makes a rule for all of it",
+   "next": "ask: how many people has the speaker really met here?"
+  },
+  "jump-as-f": {
+   "looks": "chose “from what this person did” where it does not fit",
+   "suggests": "the sentence sounds fair because it names somebody",
+   "next": "ask: did this person do anything here, or do they only belong to something?"
+  },
+  "steps-as-h": {
+   "looks": "chose “hides what does not matter” where it does not fit",
+   "suggests": "the step makes the choice fairer, so it is easy to mix with the others",
+   "next": "ask: is something covered up here?"
+  },
+  "steps-as-y": {
+   "looks": "chose “sets one yardstick for all” where it does not fit",
+   "suggests": "a rule sounds like one yardstick even when it does not hold for everybody",
+   "next": "ask: was it fixed before, and does it hold for each of them?"
+  },
+  "steps-as-l": {
+   "looks": "chose “leaves the door open for a lean” where it does not fit",
+   "suggests": "a step can look odd and still make the choice fairer",
+   "next": "ask: could two people who did equally well be treated differently here?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-jump",
+   "can": "jump",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "jump",
+    "groups": {
+     "d": "from the group to one person",
+     "u": "from one person to the whole group",
+     "f": "from what this person did"
+    },
+    "items": [
+     {
+      "t": "“You come on bus twelve? Then you will not want to walk with us.”",
+      "g": "d",
+      "e": {
+       "u": "jump-as-u",
+       "f": "jump-as-f"
+      }
+     },
+     {
+      "t": "“Ravi is on the green team, so he can carry the boxes.”",
+      "g": "d",
+      "e": {
+       "u": "jump-as-u",
+       "f": "jump-as-f"
+      }
+     },
+     {
+      "t": "“She was born in May, so she is used to waiting.”",
+      "g": "d",
+      "e": {
+       "u": "jump-as-u",
+       "f": "jump-as-f"
+      }
+     },
+     {
+      "t": "“Somebody from the third floor! He will want the window open.”",
+      "g": "d",
+      "e": {
+       "u": "jump-as-u",
+       "f": "jump-as-f"
+      }
+     },
+     {
+      "t": "“He lives on Mill Road. He will not know this song.”",
+      "g": "d",
+      "e": {
+       "u": "jump-as-u",
+       "f": "jump-as-f"
+      }
+     },
+     {
+      "t": "“You have a blue bag, so you like to sit alone.”",
+      "g": "d",
+      "e": {
+       "u": "jump-as-u",
+       "f": "jump-as-f"
+      }
+     },
+     {
+      "t": "“The new one was in class 7B. Expect a long talk.”",
+      "g": "d",
+      "e": {
+       "u": "jump-as-u",
+       "f": "jump-as-f"
+      }
+     },
+     {
+      "t": "“Ines sits in row one. She can do the poster.”",
+      "g": "d",
+      "e": {
+       "u": "jump-as-u",
+       "f": "jump-as-f"
+      }
+     },
+     {
+      "t": "“He is in the Tuesday group. I will print the message for him.”",
+      "g": "d",
+      "e": {
+       "u": "jump-as-u",
+       "f": "jump-as-f"
+      }
+     },
+     {
+      "t": "“You are from house nine, you must be our goalkeeper.”",
+      "g": "d",
+      "e": {
+       "u": "jump-as-u",
+       "f": "jump-as-f"
+      }
+     },
+     {
+      "t": "“Her brother is in the blue team. Tell her no jokes.”",
+      "g": "d",
+      "e": {
+       "u": "jump-as-u",
+       "f": "jump-as-f"
+      }
+     },
+     {
+      "t": "“The first guest from Mill Road rang twice. Mill Road is always in a hurry.”",
+      "g": "u",
+      "e": {
+       "d": "jump-as-d",
+       "f": "jump-as-f"
+      }
+     },
+     {
+      "t": "“My cousin takes bus twelve and gets up at three. Nobody on bus twelve sleeps.”",
+      "g": "u",
+      "e": {
+       "d": "jump-as-d",
+       "f": "jump-as-f"
+      }
+     },
+     {
+      "t": "“We had one guest from that town, and he was late. They are all late there.”",
+      "g": "u",
+      "e": {
+       "d": "jump-as-d",
+       "f": "jump-as-f"
+      }
+     },
+     {
+      "t": "“Two from the green team quarreled. The green team cannot stand each other.”",
+      "g": "u",
+      "e": {
+       "d": "jump-as-d",
+       "f": "jump-as-f"
+      }
+     },
+     {
+      "t": "“A girl from row one shushed me. Row one hates noise.”",
+      "g": "u",
+      "e": {
+       "d": "jump-as-d",
+       "f": "jump-as-f"
+      }
+     },
+     {
+      "t": "“The man from house nine was grumpy. That is how they are in house nine.”",
+      "g": "u",
+      "e": {
+       "d": "jump-as-d",
+       "f": "jump-as-f"
+      }
+     },
+     {
+      "t": "“Two from class 7B forgot the date. You cannot rely on 7B.”",
+      "g": "u",
+      "e": {
+       "d": "jump-as-d",
+       "f": "jump-as-f"
+      }
+     },
+     {
+      "t": "“Grandpa will not touch my game, so nobody on his street likes games.”",
+      "g": "u",
+      "e": {
+       "d": "jump-as-d",
+       "f": "jump-as-f"
+      }
+     },
+     {
+      "t": "“Somebody with a blue bag laughed at my shoes. Blue bags are vain.”",
+      "g": "u",
+      "e": {
+       "d": "jump-as-d",
+       "f": "jump-as-f"
+      }
+     },
+     {
+      "t": "“Somebody from the third floor gave me an apple. The third floor is the kindest.”",
+      "g": "u",
+      "e": {
+       "d": "jump-as-d",
+       "f": "jump-as-f"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“My first teacher had a green coat and was strict. Green coats mean trouble.”",
+      "g": "u",
+      "e": {
+       "d": "jump-as-d",
+       "f": "jump-as-f"
+      }
+     },
+     {
+      "t": "“Ravi has asked three times for the heavy boxes. Let him.”",
+      "g": "f",
+      "e": {
+       "d": "jump-as-d",
+       "u": "jump-as-u"
+      }
+     },
+     {
+      "t": "“Ines drew the last two posters, and she offers to do this one.”",
+      "g": "f",
+      "e": {
+       "d": "jump-as-d",
+       "u": "jump-as-u"
+      }
+     },
+     {
+      "t": "“He was late on Monday and on Friday. I will ask him why.”",
+      "g": "f",
+      "e": {
+       "d": "jump-as-d",
+       "u": "jump-as-u"
+      }
+     },
+     {
+      "t": "“She said that she does not like jokes about her brother.”",
+      "g": "f",
+      "e": {
+       "d": "jump-as-d",
+       "u": "jump-as-u"
+      }
+     },
+     {
+      "t": "“The new one learned forty lines in a week.”",
+      "g": "f",
+      "e": {
+       "d": "jump-as-d",
+       "u": "jump-as-u"
+      }
+     },
+     {
+      "t": "“The drummer next door stopped at nine, as he had promised.”",
+      "g": "f",
+      "e": {
+       "d": "jump-as-d",
+       "u": "jump-as-u"
+      }
+     },
+     {
+      "t": "“Grandma set up the printer. I will ask her about mine.”",
+      "g": "f",
+      "e": {
+       "d": "jump-as-d",
+       "u": "jump-as-u"
+      }
+     },
+     {
+      "t": "“You told me that you would rather read today.”",
+      "g": "f",
+      "e": {
+       "d": "jump-as-d",
+       "u": "jump-as-u"
+      }
+     },
+     {
+      "t": "“This baker burned my bread twice. I will talk to him.”",
+      "g": "f",
+      "e": {
+       "d": "jump-as-d",
+       "u": "jump-as-u"
+      }
+     },
+     {
+      "t": "“He caught nine of ten balls. I want him in goal.”",
+      "g": "f",
+      "e": {
+       "d": "jump-as-d",
+       "u": "jump-as-u"
+      }
+     },
+     {
+      "t": "“The twins say that they want separate tables.”",
+      "g": "f",
+      "e": {
+       "d": "jump-as-d",
+       "u": "jump-as-u"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-step-help",
+   "can": "steps",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "steps",
+    "groups": {
+     "h": "hides what does not matter",
+     "y": "sets one yardstick for all",
+     "l": "leaves the door open for a lean"
+    },
+    "items": [
+     {
+      "t": "The pictures are taken off the forms before anybody reads them.",
+      "g": "h",
+      "e": {
+       "y": "steps-as-y",
+       "l": "steps-as-l"
+      }
+     },
+     {
+      "t": "The players sit behind a curtain, and the judges only listen.",
+      "g": "h",
+      "e": {
+       "y": "steps-as-y",
+       "l": "steps-as-l"
+      }
+     },
+     {
+      "t": "Each story carries a number, and the names lie in a drawer.",
+      "g": "h",
+      "e": {
+       "y": "steps-as-y",
+       "l": "steps-as-l"
+      }
+     },
+     {
+      "t": "One helper covers the street names on all letters.",
+      "g": "h",
+      "e": {
+       "y": "steps-as-y",
+       "l": "steps-as-l"
+      }
+     },
+     {
+      "t": "The poems are typed, so that nobody knows the handwriting.",
+      "g": "h",
+      "e": {
+       "y": "steps-as-y",
+       "l": "steps-as-l"
+      }
+     },
+     {
+      "t": "The birthday line is crossed out, since age plays no part here.",
+      "g": "h",
+      "e": {
+       "y": "steps-as-y",
+       "l": "steps-as-l"
+      }
+     },
+     {
+      "t": "“Tell us only afterward which school each drawing came from.”",
+      "g": "h",
+      "e": {
+       "y": "steps-as-y",
+       "l": "steps-as-l"
+      }
+     },
+     {
+      "t": "The cakes stand on white plates, without a note on who baked them.",
+      "g": "h",
+      "e": {
+       "y": "steps-as-y",
+       "l": "steps-as-l"
+      }
+     },
+     {
+      "t": "The voice on the tape is changed, because only the text counts.",
+      "g": "h",
+      "e": {
+       "y": "steps-as-y",
+       "l": "steps-as-l"
+      }
+     },
+     {
+      "t": "The bridge models are lettered A to K before the test.",
+      "g": "h",
+      "e": {
+       "y": "steps-as-y",
+       "l": "steps-as-l"
+      }
+     },
+     {
+      "t": "A helper removes the line “Who sent you?” before the letters are read.",
+      "g": "h",
+      "e": {
+       "y": "steps-as-y",
+       "l": "steps-as-l"
+      }
+     },
+     {
+      "t": "Every one of them gets the same three questions.",
+      "g": "y",
+      "e": {
+       "h": "steps-as-h",
+       "l": "steps-as-l"
+      }
+     },
+     {
+      "t": "“Before we open the first letter, we write down what counts.”",
+      "g": "y",
+      "e": {
+       "h": "steps-as-h",
+       "l": "steps-as-l"
+      }
+     },
+     {
+      "t": "All have twenty minutes for the puzzle, no matter who they are.",
+      "g": "y",
+      "e": {
+       "h": "steps-as-h",
+       "l": "steps-as-l"
+      }
+     },
+     {
+      "t": "Each drawing gets points for the same four things.",
+      "g": "y",
+      "e": {
+       "h": "steps-as-h",
+       "l": "steps-as-l"
+      }
+     },
+     {
+      "t": "Two people score each text by the same list and then compare.",
+      "g": "y",
+      "e": {
+       "h": "steps-as-h",
+       "l": "steps-as-l"
+      }
+     },
+     {
+      "t": "The passing mark is set in May; the tests come in June.",
+      "g": "y",
+      "e": {
+       "h": "steps-as-h",
+       "l": "steps-as-l"
+      }
+     },
+     {
+      "t": "Anyone who needs longer for a stated reason can ask, and the form says so.",
+      "g": "y",
+      "e": {
+       "h": "steps-as-h",
+       "l": "steps-as-l"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The answers to question one are read for all, then those to question two.",
+      "g": "y",
+      "e": {
+       "h": "steps-as-h",
+       "l": "steps-as-l"
+      }
+     },
+     {
+      "t": "They agree beforehand how to break a tie.",
+      "g": "y",
+      "e": {
+       "h": "steps-as-h",
+       "l": "steps-as-l"
+      }
+     },
+     {
+      "t": "Whoever brings a finished model may show it for five minutes.",
+      "g": "y",
+      "e": {
+       "h": "steps-as-h",
+       "l": "steps-as-l"
+      }
+     },
+     {
+      "t": "The rule about late letters is printed on the form and kept.",
+      "g": "y",
+      "e": {
+       "h": "steps-as-h",
+       "l": "steps-as-l"
+      }
+     },
+     {
+      "t": "They take the one they would like to have lunch with.",
+      "g": "l",
+      "e": {
+       "h": "steps-as-h",
+       "y": "steps-as-y"
+      }
+     },
+     {
+      "t": "They talk with each as long as it is fun.",
+      "g": "l",
+      "e": {
+       "h": "steps-as-h",
+       "y": "steps-as-y"
+      }
+     },
+     {
+      "t": "“Something about her does not fit, I cannot say what.”",
+      "g": "l",
+      "e": {
+       "h": "steps-as-h",
+       "y": "steps-as-y"
+      }
+     },
+     {
+      "t": "The coach chooses after a look at the photos.",
+      "g": "l",
+      "e": {
+       "h": "steps-as-h",
+       "y": "steps-as-y"
+      }
+     },
+     {
+      "t": "They change what counts once they have seen the names.",
+      "g": "l",
+      "e": {
+       "h": "steps-as-h",
+       "y": "steps-as-y"
+      }
+     },
+     {
+      "t": "“He reminds me of myself at that age.”",
+      "g": "l",
+      "e": {
+       "h": "steps-as-h",
+       "y": "steps-as-y"
+      }
+     },
+     {
+      "t": "The first question depends on what the person looks like.",
+      "g": "l",
+      "e": {
+       "h": "steps-as-h",
+       "y": "steps-as-y"
+      }
+     },
+     {
+      "t": "Friends of members need not hand in a letter.",
+      "g": "l",
+      "e": {
+       "h": "steps-as-h",
+       "y": "steps-as-y"
+      }
+     },
+     {
+      "t": "They leave out a part of town from which nobody ever came.",
+      "g": "l",
+      "e": {
+       "h": "steps-as-h",
+       "y": "steps-as-y"
+      }
+     },
+     {
+      "t": "The one who smiles most gets two extra points.",
+      "g": "l",
+      "e": {
+       "h": "steps-as-h",
+       "y": "steps-as-y"
+      }
+     },
+     {
+      "t": "They stop reading when they have found somebody they know.",
+      "g": "l",
+      "e": {
+       "h": "steps-as-h",
+       "y": "steps-as-y"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-groups-that-overlap",
+   "can": "overlap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "4, 5, 6, 7, 8",
+      "g": "5, 6, 7, 8, 9",
+      "r": "averages 6 and 7; of 25 pairs, Blue is ahead in 6, level in 4, Green ahead in 15"
+     },
+     {
+      "b": "2, 5, 6, 8, 9",
+      "g": "5, 6, 7, 7, 10",
+      "r": "averages 6 and 7; of 25 pairs, Blue is ahead in 9, level in 2, Green ahead in 14"
+     },
+     {
+      "b": "3, 3, 6, 9, 9",
+      "g": "5, 5, 5, 5, 5",
+      "r": "averages 6 and 5; of 25 pairs, Blue is ahead in 15, level in 0, Green ahead in 10"
+     },
+     {
+      "b": "1, 2, 3, 4, 10",
+      "g": "3, 3, 4, 5, 5",
+      "r": "averages 4 and 4; of 25 pairs, Blue is ahead in 7, level in 3, Green ahead in 15"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "two invented teams in a quiz; points of the five members | Blue: {b} | Green: {g}",
+   "ask": "work out both averages | now pair each Blue member with each Green one, 25 pairs, and count who is ahead | compare: {r} | somebody from Blue comes in: what do you know about their points? | write a true sentence about the two teams, and a false one that sounds almost the same | what would you have to do to know this one person’s points?",
+   "watch": [
+    {
+     "see": "you counted the pairs and found many where the “weaker” team is ahead",
+     "means": "that is the point: an average says little about one person",
+     "next": "write the false sentence that somebody could make of the averages"
+    },
+    {
+     "see": "you wrote: “Green is better”",
+     "means": "it is short, and it sounds as if each Green were better than each Blue",
+     "next": "add three words: “on average”, and then “by one point”"
+    },
+    {
+     "see": "your count differs from the one given",
+     "means": "a pair is easily missed",
+     "next": "make a table with five rows and five columns, and fill in B, G or a line"
+    },
+    {
+     "see": "one team has one very high number",
+     "means": "one member can pull an average up or down",
+     "next": "leave out this number and work it out again"
+    }
+   ],
+   "safety": "invented teams; do not do this with real groups of people"
+  },
+  {
+   "id": "what-the-test-can-say",
+   "can": "report",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "“The test says that I am prejudiced.”",
+      "v": "no: the makers write that it cannot show whether one person is prejudiced or not"
+     },
+     {
+      "c": "“I got another result yesterday, so I have changed.”",
+      "v": "no: the results of one person move about from day to day; the makers say not to take one score as lasting"
+     },
+     {
+      "c": "“With thousands of people the results can still show something.”",
+      "v": "yes: with many people together, the scores go along with behavior a little"
+     },
+     {
+      "c": "“A machine measured it, so I can do nothing about it.”",
+      "v": "no: it measures how quickly you sorted words; what you do is still your choice, and steps such as hiding names help"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a well-known test on the internet measures how fast people sort words and pictures into pairs | somebody says: {c}",
+   "ask": "what was measured: a time, a thought or an act? | does the sentence go further than that? | one answer: {v} | write the sentence so that it is true | which would you trust more to show how fair a club is: this test, or a list of whom it took and whom it turned down? why?",
+   "watch": [
+    {
+     "see": "you wrote: “It shows how fast somebody sorted”",
+     "means": "that is exactly what was measured",
+     "next": "now write what somebody would have to watch in order to see unfair acts"
+    },
+    {
+     "see": "you think that then the test is worth nothing",
+     "means": "for one person it says little; for very many it can show a small link",
+     "next": "write one question for which you would ask ten thousand people"
+    },
+    {
+     "see": "you are worried about a thought of your own that came up",
+     "means": "quick thoughts come to nearly everybody; they do not say what kind of person you are",
+     "next": "ask what you will do, not what crossed your mind"
+    },
+    {
+     "see": "somebody insults, threatens or attacks you because of a group you belong to",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "you need not take the test; nobody has to say what they think about any group"
+  }
+ ],
+ "left_out": {
+  "speaking for a whole culture": "cultural-identity-and-belonging has it",
+  "tilted reports": "identifying-misinformation-and-bias has them"
+ },
+ "sources": [
+  "https://implicit.harvard.edu/implicit/faqs.html",
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:16737372&format=json&resultType=core",
+  "https://bfi.uchicago.edu/insight/research-summary/a-discrimination-report-card/",
+  "https://www.cambridge.org/core/journals/behavioural-public-policy/article/contact-hypothesis-reevaluated/142C913E7FA9E121277B29E994124EC5/core-reader (summary only)"
+ ],
+ "lines": {
+  "jump": "how does this speaker come to the judgment?",
+  "jump.d": "the speaker has a picture of the group and puts it on somebody they have not looked at",
+  "jump.u": "one or two cases have to speak for everybody",
+  "jump.f": "the judgment rests on something this person did or said, and it stays with that person",
+  "jump.w1": "one or two cases have to speak for everybody | a friendly rule is a rule from one case as well",
+  "steps": "a club chooses new members. what does this step do?",
+  "steps.h": "what is hidden cannot sway anybody, and nothing needed for the choice is lost",
+  "steps.y": "everybody meets the same task, question or rule, fixed before the first one comes in",
+  "steps.l": "the choice can follow a feeling about the person, and nobody would notice",
+  "steps.w1": "everybody meets the same task, question or rule, fixed before the first one comes in | one rule can hold for all and still leave room for different needs"
+ }
+}

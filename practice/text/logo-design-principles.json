@@ -1,0 +1,170 @@
+{
+ "title": "Designing a logo",
+ "intro": "You are learning what a logo has to do. You test whether it still works when it is tiny or has only one color.",
+ "errors": {
+  "mixes-up-the-kinds": {
+   "means": "You may be taking one kind of logo for another, because many marks have letters and pictures.",
+   "next": "Ask yourself: which letters can you read, and is there a picture beside them?"
+  },
+  "slips-with-the-size": {
+   "means": "You may have worked out the small size wrongly. All parts shrink together.",
+   "next": "Ask yourself: how many times smaller is it?"
+  },
+  "color-does-the-work": {
+   "means": "You may be relying on color, because the sketch looks good in color.",
+   "next": "Ask yourself: what is left in one color?"
+  },
+  "says-everything": {
+   "means": "You may want the mark to tell the whole story, because the group does many things.",
+   "next": "Ask yourself: would it still be known at a glance?"
+  },
+  "comes-too-near": {
+   "means": "You may be copying or coming close to another mark, because known marks seem to work.",
+   "next": "Ask yourself: could a hurried person mix them up?"
+  },
+  "makes-a-law-of-it": {
+   "means": "You may be taking advice for a law, because it is often repeated.",
+   "next": "Ask yourself: is there a case where the opposite works?"
+  },
+  "kind-as-w": {
+   "means": "You may take it for the written name alone, because there are letters to read.",
+   "next": "Ask yourself: is each word of the name there, and nothing else?"
+  },
+  "kind-as-l": {
+   "means": "You may take it for initials, because the name is short or a drawing looks like a letter.",
+   "next": "Ask yourself: which letters stand there, and what is the whole name?"
+  },
+  "kind-as-s": {
+   "means": "You may see a symbol only, because a mark is often called a symbol.",
+   "next": "Ask yourself: could you read anything aloud?"
+  },
+  "kind-as-c": {
+   "means": "You may see two parts, because a letter can look like a picture, or a picture can stand for the name.",
+   "next": "Ask yourself: cover one part: is there another one left?"
+  }
+ },
+ "tasks": {
+  "which-kind-of-logo": {
+   "title": "Which kind of logo?",
+   "about": "This checks that you can tell the kinds of logo apart."
+  },
+  "will-it-survive": {
+   "title": "Will it survive?",
+   "about": "This checks that you can judge whether a mark works where it is used."
+  },
+  "one-idea-three-kinds": {
+   "title": "One idea, three kinds",
+   "materials": "paper, pencil, one black pen",
+   "setup": "Made-up group: {g}",
+   "say": "Write one sentence: by what should people know this group again? Sketch twelve tiny marks in ten minutes, each as large as a thumbnail, black only. Look for one idea you can say in one line, such as “a moon as the wheel of a bus”. Draw this idea three times: as the written name, as initials and as a symbol with the name. Say for each where it would work best: pen, shirt, sign or app. Lay them away. Tomorrow, draw the best one from memory. What has your hand left out?",
+   "watch": [
+    {
+     "see": "If all three tell different ideas.",
+     "means": "Then you have three clubs.",
+     "next": "Take one idea and change only the kind."
+    },
+    {
+     "see": "If the idea takes three sentences to explain.",
+     "means": "It holds too much.",
+     "next": "Which part would people draw from memory?"
+    },
+    {
+     "see": "If it reminds you of a mark you know.",
+     "means": "That happens quickly with simple forms.",
+     "next": "Change the form itself, not only a corner."
+    }
+   ],
+   "safety": "Made-up groups only. Do not copy or change the mark of a real one."
+  },
+  "the-hard-places": {
+   "title": "The hard places",
+   "materials": "paper, black pen, ruler, a mirror that hangs on the wall",
+   "setup": "Mark: {m}",
+   "say": "Draw the mark 12 centimeters wide, in black only. Draw it again 3 centimeters wide, then 1 centimeter, with the same pen. Circle each place where lines run together or vanish. Turn it round to white on black: do not just change the pen, but fill the ground. Look at it in a mirror and upside down. What else could it be? Leave out what failed and draw a second version with fewer and thicker parts. Test it in the same places again. Write which part you could never leave out.",
+   "watch": [
+    {
+     "see": "If the small one is only a dark spot.",
+     "means": "The gaps closed first.",
+     "next": "Make each gap at least as wide as your line."
+    },
+    {
+     "see": "If white on black looks thicker or thinner.",
+     "means": "The eye and the ink both play a part.",
+     "next": "Adjust it until the two look alike to you."
+    },
+    {
+     "see": "If nothing had to change.",
+     "means": "Then the places were not hard enough.",
+     "next": "Try 5 millimeters."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "All groups here are made up. Which kind of logo do they use? Tap one. Then tap the check mark.",
+  "kind.w": "You can read the name in full, and there is no picture beside it.",
+  "kind.l": "You see only first letters. Whoever does not know the group cannot read its name.",
+  "kind.s": "No letter of the name can be read. It must be learned before it says who it is.",
+  "kind.c": "A form and the name stand together. One day each may be used without the other.",
+  "survive.i1": "How thick is that line now? Tap one. Then tap the check mark.",
+  "survive.i1.why": "96 divided by 16 is 6. So everything gets six times smaller, and 6 divided by 6 is 1.",
+  "survive.i2": "How wide is the gap on the pencil? Tap one. Then tap the check mark.",
+  "survive.i2.why": "It is 12 times smaller, and 6 divided by 12 is 0.5.",
+  "survive.i3": "How thick must the thinnest line of the sketch be? Tap one. Then tap the check mark.",
+  "survive.i3.why": "The cap is four times smaller. So the sketch needs lines four times as thick.",
+  "survive.i4": "At the top the mark, below the same mark after a bad print. What has been lost? Tap one. Then tap the check mark.",
+  "survive.i4.why": "Ink ran into the four white squares. Wider gaps would have helped.",
+  "survive.i5": "What does this mark look like in a mirror? Tap one. Then tap the check mark.",
+  "survive.i5.why": "Left half and right half are alike. That is handy on a glass door, which is read from both sides.",
+  "survive.i6": "This E is the mark on a glass door. How does it look from inside? Tap one. Then tap the check mark.",
+  "survive.i6.why": "Glass turns left and right round. For a letter, a second sign on the inside helps.",
+  "survive.i7": "The mark is printed on a round coaster. What should the maker know? Tap one. Then tap the check mark.",
+  "survive.i7.why": "Both have five squares, but one hangs down and the other stands. On a round thing no side is up.",
+  "survive.i8": "What comes out of the copier? Tap one. Then tap the check mark.",
+  "survive.i8.why": "Only light and dark are left. A gap between the halves would save the form.",
+  "survive.i9": "What is the best cure? Tap one. Then tap the check mark.",
+  "survive.i9.why": "Color may be added where it can be had. The form has to stand without it.",
+  "survive.i10": "A club loves its yellow. What should its rules say? Tap one. Then tap the check mark.",
+  "survive.i10.why": "On white it nearly vanishes at any size. On dark ground it is as clear as can be.",
+  "survive.i11": "What can people passing by learn from it? Tap one. Then tap the check mark.",
+  "survive.i11.why": "A symbol has to be learned. Until then the name helps.",
+  "survive.i12": "What do you answer? Tap one. Then tap the check mark.",
+  "survive.i12.why": "A page can tell the rest. A mark only has to be known again.",
+  "survive.i13": "What is the real trouble? Tap one. Then tap the check mark.",
+  "survive.i13.why": "A mark is there to tell two groups apart. If it does not, it misleads.",
+  "survive.i14": "What is wrong with that? Tap one. Then tap the check mark.",
+  "survive.i14.why": "People would be misled. It can also break the law.",
+  "survive.i15": "What do you do? Tap one. Then tap the check mark.",
+  "survive.i15.why": "Two people often find the same simple form. Look first at groups that do the same as yours.",
+  "survive.i16": "What do you know now? Tap one. Then tap the check mark.",
+  "survive.i16.why": "Drawing shows what they kept, not whether they like it.",
+  "survive.i17": "What would you try? Tap one. Then tap the check mark.",
+  "survive.i17.why": "What nobody keeps can perhaps go. Test the version without them.",
+  "survive.i18": "What does this case show? Tap one. Then tap the check mark.",
+  "survive.i18.why": "After so many years people know it. For a new club that must fit on a pen, simple is still the easier way.",
+  "survive.i19": "What do many towns do in such a case? Tap one. Then tap the check mark.",
+  "survive.i19.why": "The lion’s head or one key can stand for the whole.",
+  "survive.i20": "What will readers see? Tap one. Then tap the check mark.",
+  "survive.i20.why": "m, i, n and u are all made of upright strokes. More room between the letters helps.",
+  "survive.i21": "Which kind of mark helps here? Tap one. Then tap the check mark.",
+  "survive.i21.why": "A lettermark is short. The full name can stand where there is room.",
+  "survive.i22": "What must the picture carry? Tap one. Then tap the check mark.",
+  "survive.i22.why": "Otherwise the visitor hears only “image” and does not know where they are.",
+  "survive.i23": "Which reason would help more? Tap one. Then tap the check mark.",
+  "survive.i23.why": "It names a place of use and what happens there. A favorite color says something about the member.",
+  "survive.i24": "What carries the form then? Tap one. Then tap the check mark.",
+  "survive.i24.why": "Only light and shade at the edge remain. A clear outline works, soft shading does not.",
+  "survive.i25": "Which one for a square app sign, and which for a long shop front? Tap one. Then tap the check mark.",
+  "survive.i25.why": "A square is 1 to 1, and a shop front is long. Two fixed versions save each printer from making a third one.",
+  "survive.i26": "What does the stamp maker ask for? Tap one. Then tap the check mark.",
+  "survive.i26.why": "A stamp prints ink or no ink. It knows no shades.",
+  "survive.i27": "What would be lost? Tap one. Then tap the check mark.",
+  "survive.i27.why": "A change can be right, but it needs a reason that is worth 30 years of learning.",
+  "survive.i28": "What is the trouble? Tap one. Then tap the check mark.",
+  "survive.i28.why": "People may think that doctors stand behind it. A mark can mislead without one word.",
+  "survive.i29": "Which is more likely to be known again? Tap one. Then tap the check mark.",
+  "survive.i29.why": "Twelve ropes in 5 mm are far finer than a pen line. One gap in a ring stays visible.",
+  "survive.i30": "Two clubs use these marks, O and C. How many squares tell them apart? Tap one. Then tap the check mark.",
+  "survive.i30.why": "Only the square in the middle of the right edge. On a tiny sign the two clubs will be mixed up."
+ }
+}

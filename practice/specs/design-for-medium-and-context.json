@@ -1,0 +1,841 @@
+{
+ "topic": "design-for-medium-and-context",
+ "learner": "self",
+ "understand": {
+  "medium": "medium: what carries the message: paper, a screen, a sign in a place, a film, a voice; context: where, when and by whom it is met",
+  "limits": "first ask four things: how far away, how much time, which light, weather and noise, what hands and eyes are busy with",
+  "give": "each medium gives something and takes something: paper needs no power, but cannot be changed; a screen can be changed, but its size is not known; a sign can be read by all who pass, but only for a moment; a film can show a movement, but runs on at its own pace",
+  "far": "rule of thumb for road signs: one inch of letter height for every 30 feet of distance; letters twice as far away must be twice as tall",
+  "time": "words that people can read in passing: about the seconds they have times the words per second",
+  "keep": "the message stays, the form changes; do not shrink a finished poster to a phone, but start again from the message",
+  "senses": "a message that matters goes through more than one sense, since some people cannot see it and others cannot hear it"
+ },
+ "can": {
+  "limit": {
+   "claim": "recognize",
+   "does": "tells which limit of a situation shapes the design most"
+  },
+  "work": {
+   "claim": "explain",
+   "does": "works out letter heights, reading times and what a medium can carry"
+  },
+  "three": {
+   "claim": "produce",
+   "does": "carries one message into three places"
+  },
+  "walk": {
+   "claim": "transfer",
+   "does": "tests a sign by distance and time"
+  }
+ },
+ "errors": {
+  "shrinks-the-poster": {
+   "looks": "keeps the form and changes only the size",
+   "suggests": "the work is already done",
+   "next": "what can people do in this place, and what not?"
+  },
+  "forgets-the-clock": {
+   "looks": "gives people more words than seconds",
+   "suggests": "the maker reads it at the desk",
+   "next": "how many seconds do they have?"
+  },
+  "slips-with-the-rule": {
+   "looks": "turns the rule for letter height round",
+   "suggests": "inches and feet mix easily",
+   "next": "how many times 30 feet is it?"
+  },
+  "one-sense-only": {
+   "looks": "trusts a single sense",
+   "suggests": "the maker sees and hears",
+   "next": "who cannot see it, and who cannot hear it?"
+  },
+  "likes-the-newest": {
+   "looks": "takes the newest medium for the best",
+   "suggests": "new things draw attention",
+   "next": "does it still work without power or signal?"
+  },
+  "limit-as-d": {
+   "looks": "thinks of distance where people stand near",
+   "suggests": "signs are often far away",
+   "next": "could they step closer, and would that cure it?"
+  },
+  "limit-as-t": {
+   "looks": "thinks of time where people can stay",
+   "suggests": "everybody seems to be in a hurry",
+   "next": "how many seconds do they really have?"
+  },
+  "limit-as-e": {
+   "looks": "blames the place for something else",
+   "suggests": "outdoors, weather comes to mind first",
+   "next": "would it work in a calm, bright room?"
+  },
+  "limit-as-h": {
+   "looks": "thinks of busy hands where people are free",
+   "suggests": "we often do two things at once",
+   "next": "what are they holding, or looking at?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-limits-it-most",
+   "can": "limit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "limit",
+    "groups": {
+     "d": "how far away people are",
+     "t": "how little time they have",
+     "e": "the light, the weather or the noise",
+     "h": "what hands or eyes are doing"
+    },
+    "items": [
+     {
+      "t": "The number on a buoy, for people on the beach who watch it all morning.",
+      "g": "d",
+      "e": {
+       "t": "limit-as-t",
+       "e": "limit-as-e",
+       "h": "limit-as-h"
+      }
+     },
+     {
+      "t": "The score, for those in the top row of the stadium.",
+      "g": "d",
+      "e": {
+       "t": "limit-as-t",
+       "e": "limit-as-e",
+       "h": "limit-as-h"
+      }
+     },
+     {
+      "t": "The name of a hut across the valley, for hikers resting on a bench.",
+      "g": "d",
+      "e": {
+       "t": "limit-as-t",
+       "e": "limit-as-e",
+       "h": "limit-as-h"
+      }
+     },
+     {
+      "t": "A mark on a water tower that the whole town can look at.",
+      "g": "d",
+      "e": {
+       "t": "limit-as-t",
+       "e": "limit-as-e",
+       "h": "limit-as-h"
+      }
+     },
+     {
+      "t": "The hymn numbers on the front wall, for the last bench of a bright church.",
+      "g": "d",
+      "e": {
+       "t": "limit-as-t",
+       "e": "limit-as-e",
+       "h": "limit-as-h"
+      }
+     },
+     {
+      "t": "A price list on the wall behind a wide counter. No line, no hurry.",
+      "g": "d",
+      "e": {
+       "t": "limit-as-t",
+       "e": "limit-as-e",
+       "h": "limit-as-h"
+      }
+     },
+     {
+      "t": "The letters on a hillside, seen from the harbor.",
+      "g": "d",
+      "e": {
+       "t": "limit-as-t",
+       "e": "limit-as-e",
+       "h": "limit-as-h"
+      }
+     },
+     {
+      "t": "The clock on a tower, for people in the park below.",
+      "g": "d",
+      "e": {
+       "t": "limit-as-t",
+       "e": "limit-as-e",
+       "h": "limit-as-h"
+      }
+     },
+     {
+      "t": "A plate on a boat that crosses in front of you and is gone.",
+      "g": "t",
+      "e": {
+       "d": "limit-as-d",
+       "e": "limit-as-e",
+       "h": "limit-as-h"
+      }
+     },
+     {
+      "t": "The stop names on a tram that rolls past the platform.",
+      "g": "t",
+      "e": {
+       "d": "limit-as-d",
+       "e": "limit-as-e",
+       "h": "limit-as-h"
+      }
+     },
+     {
+      "t": "A line of text in a film. The next one follows at once.",
+      "g": "t",
+      "e": {
+       "d": "limit-as-d",
+       "e": "limit-as-e",
+       "h": "limit-as-h"
+      }
+     },
+     {
+      "t": "Doors close in five seconds. A note beside them says why.",
+      "g": "t",
+      "e": {
+       "d": "limit-as-d",
+       "e": "limit-as-e",
+       "h": "limit-as-h"
+      }
+     },
+     {
+      "t": "Your floor comes next, and beside the elevator hangs a list.",
+      "g": "t",
+      "e": {
+       "d": "limit-as-d",
+       "e": "limit-as-e",
+       "h": "limit-as-h"
+      }
+     },
+     {
+      "t": "A slide that the speaker clicks away after three breaths.",
+      "g": "t",
+      "e": {
+       "d": "limit-as-d",
+       "e": "limit-as-e",
+       "h": "limit-as-h"
+      }
+     },
+     {
+      "t": "Leaflets on a table in a corridor, passed by people who do not stop.",
+      "g": "t",
+      "e": {
+       "d": "limit-as-d",
+       "e": "limit-as-e",
+       "h": "limit-as-h"
+      }
+     },
+     {
+      "t": "The name on a runner’s shirt as she passes just in front of you.",
+      "g": "t",
+      "e": {
+       "d": "limit-as-d",
+       "e": "limit-as-e",
+       "h": "limit-as-h"
+      }
+     },
+     {
+      "t": "A plan of the cave, at a spot that no lamp reaches.",
+      "g": "e",
+      "e": {
+       "d": "limit-as-d",
+       "t": "limit-as-t",
+       "h": "limit-as-h"
+      }
+     },
+     {
+      "t": "A spoken notice beside the waterfall, for people who sit there at lunch.",
+      "g": "e",
+      "e": {
+       "d": "limit-as-d",
+       "t": "limit-as-t",
+       "h": "limit-as-h"
+      }
+     },
+     {
+      "t": "Paper labels in a garden where it rains for weeks.",
+      "g": "e",
+      "e": {
+       "d": "limit-as-d",
+       "t": "limit-as-t",
+       "h": "limit-as-h"
+      }
+     },
+     {
+      "t": "A screen by the pool with the sun on it from morning till night.",
+      "g": "e",
+      "e": {
+       "d": "limit-as-d",
+       "t": "limit-as-t",
+       "h": "limit-as-h"
+      }
+     },
+     {
+      "t": "The bell of the oven in a hall full of hammering. The bakers sit and wait for it.",
+      "g": "e",
+      "e": {
+       "d": "limit-as-d",
+       "t": "limit-as-t",
+       "h": "limit-as-h"
+      }
+     },
+     {
+      "t": "A chalk notice on a pier, washed by the spray.",
+      "g": "e",
+      "e": {
+       "d": "limit-as-d",
+       "t": "limit-as-t",
+       "h": "limit-as-h"
+      }
+     },
+     {
+      "t": "The game board for a night in the tent when the flashlight’s battery is empty.",
+      "g": "e",
+      "e": {
+       "d": "limit-as-d",
+       "t": "limit-as-t",
+       "h": "limit-as-h"
+      }
+     },
+     {
+      "t": "A soft voice at the desk of a station while three trains wait there.",
+      "g": "e",
+      "e": {
+       "d": "limit-as-d",
+       "t": "limit-as-t",
+       "h": "limit-as-h"
+      }
+     },
+     {
+      "t": "A recipe, for somebody kneading dough up to the wrists.",
+      "g": "h",
+      "e": {
+       "d": "limit-as-d",
+       "t": "limit-as-t",
+       "e": "limit-as-e"
+      }
+     },
+     {
+      "t": "The next step of a knot, while both ends must be held tight.",
+      "g": "h",
+      "e": {
+       "d": "limit-as-d",
+       "t": "limit-as-t",
+       "e": "limit-as-e"
+      }
+     },
+     {
+      "t": "Notes for a pianist in the middle of a long, slow piece.",
+      "g": "h",
+      "e": {
+       "d": "limit-as-d",
+       "t": "limit-as-t",
+       "e": "limit-as-e"
+      }
+     },
+     {
+      "t": "Repair steps for somebody lying under a sink with a flashlight in one hand.",
+      "g": "h",
+      "e": {
+       "d": "limit-as-d",
+       "t": "limit-as-t",
+       "e": "limit-as-e"
+      }
+     },
+     {
+      "t": "The way through town, for a person on a bike who must watch the street.",
+      "g": "h",
+      "e": {
+       "d": "limit-as-d",
+       "t": "limit-as-t",
+       "e": "limit-as-e"
+      }
+     },
+     {
+      "t": "A counter for the rows, for a man who is knitting.",
+      "g": "h",
+      "e": {
+       "d": "limit-as-d",
+       "t": "limit-as-t",
+       "e": "limit-as-e"
+      }
+     },
+     {
+      "t": "Directions for a climber on the wall. Both hands are on the holds.",
+      "g": "h",
+      "e": {
+       "d": "limit-as-d",
+       "t": "limit-as-t",
+       "e": "limit-as-e"
+      }
+     },
+     {
+      "t": "The next line for an actor who is fencing on stage.",
+      "g": "h",
+      "e": {
+       "d": "limit-as-d",
+       "t": "limit-as-t",
+       "e": "limit-as-e"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-place-allows",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "place",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Rule of thumb for road signs: one inch of letter height for every 30 feet.\nThe sign must be read from 150 feet.",
+      "a": "5 inches",
+      "no": {
+       "150 inches": "slips-with-the-rule",
+       "3 inches": "slips-with-the-rule"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Rule of thumb: one inch of letter height for every 30 feet.\nThe letters on the gate are 2 inches tall.",
+      "a": "60 feet",
+      "no": {
+       "15 feet": "slips-with-the-rule",
+       "32 feet": "slips-with-the-rule"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Letters 4 inches tall work at 120 feet. Now people stand at 240 feet.",
+      "a": "twice the height",
+      "no": {
+       "half the height": "slips-with-the-rule",
+       "the same height, but bold": "shrinks-the-poster"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Rule: one inch for every 30 feet. A name of 10 letters; each letter is about as wide as it is tall.\nThe board is 40 inches wide. It must be read from 120 feet.",
+      "a": "just: it needs 40 inches",
+      "no": {
+       "no: it needs 1,200 inches": "slips-with-the-rule",
+       "easily: it needs 10 inches": "slips-with-the-rule"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "People pass a sign for 4 seconds. They read about 3 words in a second.",
+      "a": "12",
+      "no": {
+       "7": "forgets-the-clock",
+       "43": "forgets-the-clock"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A text of 30 words is shown in a film. People read about 3 words in a second.",
+      "a": "10 seconds",
+      "no": {
+       "3 seconds": "forgets-the-clock",
+       "90 seconds": "forgets-the-clock"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A path is lined with 5 small signs, one after the other. Walkers pass one every 10 seconds.",
+      "a": "tell a story bit by bit",
+      "no": {
+       "be read all at once from the start": "forgets-the-clock",
+       "be seen from a mile away": "shrinks-the-poster"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A poster has a map, three paragraphs and a title. It hangs beside an escalator that carries people past.",
+      "a": "perhaps the title",
+      "no": {
+       "the map with all its streets": "forgets-the-clock",
+       "the second paragraph": "forgets-the-clock"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The same poster now hangs in the hall where people wait 20 minutes.",
+      "a": "The long text can be worth reading.",
+      "no": {
+       "The title is no longer needed at all.": "shrinks-the-poster",
+       "Nothing: a poster is a poster.": "shrinks-the-poster"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A notice: “Pool closed today.” It is only shown on the pool’s web page.",
+      "a": "people who just walk over",
+      "no": {
+       "people who read web pages": "one-sense-only",
+       "people who cannot swim yet": "one-sense-only"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "An alarm in a factory rings loudly. Two of the workers are deaf, and others wear ear protection.",
+      "a": "a light that can be seen from each place",
+      "no": {
+       "a second bell with a finer tone": "one-sense-only",
+       "a note about the bell in the break room": "one-sense-only"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A bus shows the next stop on a board and says it aloud as well.",
+      "a": "Some cannot see it, some cannot hear it.",
+      "no": {
+       "The board is only there to look modern.": "likes-the-newest",
+       "The voice is needed only when the bus is late.": "one-sense-only"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You shrink a wall poster to the size of a phone. The title is fine, and the rest looks like dust.",
+      "a": "start again from the message",
+      "no": {
+       "use a sharper photo of the poster": "shrinks-the-poster",
+       "tell people to hold the phone closer": "shrinks-the-poster"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Your message is how to fold a paper crane.",
+      "a": "how the paper moves between two steps",
+      "no": {
+       "how large the finished crane is": "shrinks-the-poster",
+       "which color the paper has": "shrinks-the-poster"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The film on folding a crane runs on while you are still at step 3.",
+      "a": "They wait for you.",
+      "no": {
+       "They show the movement itself.": "shrinks-the-poster",
+       "They can be changed at night.": "likes-the-newest"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A storm cuts power and network for two days.",
+      "a": "a sheet on the door of the town hall",
+      "no": {
+       "a message to all phones in the town": "likes-the-newest",
+       "a film on the screens in the hall": "likes-the-newest"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A museum wants to change the opening hours four times a year.",
+      "a": "on a card that can be exchanged",
+      "no": {
+       "cut in stone above the entrance": "shrinks-the-poster",
+       "in the middle of a printed book": "shrinks-the-poster"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Cost of a poster: 200 dollars to set up, then 1 dollar for each copy.",
+      "a": "3 dollars",
+      "no": {
+       "2 dollars": "forgets-the-clock",
+       "201 dollars": "forgets-the-clock"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A trail sign shows the way with a small square code to scan. In this valley no phone has a signal.",
+      "a": "It gives nothing to those who are lost.",
+      "no": {
+       "It is far too large for the trail.": "shrinks-the-poster",
+       "Its square form does not suit a forest.": "likes-the-newest"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The label on a medicine box is meant for people of 80.",
+      "a": "size and contrast of the type",
+      "no": {
+       "the number of pills shown": "one-sense-only",
+       "the smell of the paper": "one-sense-only"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A radio play cannot show the room.",
+      "a": "by the echo of the steps",
+      "no": {
+       "by a dark picture on the cover": "one-sense-only",
+       "by a longer pause between the acts": "forgets-the-clock"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A talk with slides. Slide 4 holds 180 words, and the speaker says something else.",
+      "a": "People read or listen, not both well.",
+      "no": {
+       "People take in twice as much.": "forgets-the-clock",
+       "People see only the last word.": "forgets-the-clock"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A sign for skiers: thin gray letters on white.",
+      "a": "snow, fog and speed",
+      "no": {
+       "the price of the lift": "shrinks-the-poster",
+       "the name of the hill": "shrinks-the-poster"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Beside a hiking path stands a round table of metal. Arrows on it point to the peaks and name them.",
+      "a": "It stands at the very place.",
+      "no": {
+       "It has more room for words.": "likes-the-newest",
+       "It can be read at home.": "shrinks-the-poster"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A menu for a food truck. The line is long, and people read while they wait.",
+      "a": "high on the truck, large",
+      "no": {
+       "on a sheet at the counter only": "forgets-the-clock",
+       "on the back of the receipt": "forgets-the-clock"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“We have a strong picture. It will work on a stamp, on a bus and in a film.”",
+      "a": "try it at stamp size and in passing",
+      "no": {
+       "make it a little stronger still": "likes-the-newest",
+       "ask the maker if they are sure": "shrinks-the-poster"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A notice for a noisy gym hall, spoken once over the loudspeaker: “Group B meets at gate 3.”",
+      "a": "say it twice and show it on a board",
+      "no": {
+       "say it faster, before the noise grows": "forgets-the-clock",
+       "add a longer greeting in front": "forgets-the-clock"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Sign on a playground: a picture of a ball crossed out, and no words.",
+      "a": "for those who cannot read this language",
+      "no": {
+       "for those who cannot see the sign": "one-sense-only",
+       "for those who want to know the reason": "one-sense-only"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A book of 300 pages, carried on a long hike. A phone with the same text.",
+      "a": "It needs no charging.",
+      "no": {
+       "It weighs less than any phone.": "shrinks-the-poster",
+       "It can make its type larger.": "shrinks-the-poster"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Plan: first draw a wonderful picture, then ask where it will hang.",
+      "a": "The place may not allow what you drew.",
+      "no": {
+       "The picture may turn out too well.": "likes-the-newest",
+       "The place will change its size by itself.": "shrinks-the-poster"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-message-three-places",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "The cat Miro is missing. He is gray, shy and limps a little."
+     },
+     {
+      "m": "The bridge is closed until Friday. The way round takes ten minutes."
+     },
+     {
+      "m": "Free apples in the yard of number 8. Bring a bag."
+     }
+    ]
+   },
+   "materials": "four sheets of paper, a thick pen, a pencil",
+   "setup": "message: {m}",
+   "ask": "write the message in one sentence of at most eight words: this must arrive everywhere | place 1: beside a street where bikes pass in three seconds | place 2: on a phone, read while waiting for a bus | place 3: spoken once over a loudspeaker | make a draft for each; write the words down for place 3 | write under each: what did this place let me add? what did it force me to drop? | cover the drafts: can somebody who sees or hears only one of them do the right thing?",
+   "watch": [
+    {
+     "see": "all three use the same words",
+     "means": "then only the size has changed",
+     "next": "Give the phone more, and the street less."
+    },
+    {
+     "see": "the street version has more than ten words",
+     "means": "three seconds are over sooner",
+     "next": "Keep the picture or the word that people must act on."
+    },
+    {
+     "see": "the spoken one leaves out the number or the day",
+     "means": "what is heard cannot be read again",
+     "next": "Say the most important thing twice."
+    }
+   ],
+   "safety": "Make drafts on paper only. Hang nothing up by a road, and put no real address or phone number on it."
+  },
+  {
+   "id": "step-back-and-read",
+   "can": "walk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "GATE 7, OTTER, NORTH, BOAT"
+     },
+     {
+      "w": "ROOM 3, RIVER, SOUTH, BELL"
+     },
+     {
+      "w": "DECK 5, MAPLE, EAST, LAMP"
+     }
+    ]
+   },
+   "materials": "four strips of paper, a thick pen, a ruler, something to measure with",
+   "setup": "words: {w}",
+   "ask": "write one word on each strip with letters of 1, 2, 3 and 4 centimeters; use the same pen for all | tape them to a wall, in good light | walk back until you can only just read the smallest; measure the distance | bet: how far will the next one reach? then test | does twice the height give about twice the distance? | write your own rule: “One centimeter of height for every … meters” | look again in dim light: what happens to your rule?",
+   "watch": [
+    {
+     "see": "you can read a word that you wrote yourself from very far",
+     "means": "you know it already",
+     "next": "Let a partner write new words, or mix the strips face down and test yourself."
+    },
+    {
+     "see": "the distances do not double exactly",
+     "means": "eyes, light and the thickness of the pen play a part",
+     "next": "Say “about” and give the range."
+    },
+    {
+     "see": "in dim light the letters must be larger",
+     "means": "contrast has fallen",
+     "next": "Write the rule for the darkest hour in which people need the sign."
+    }
+   ],
+   "safety": "clear the way behind you before you step back; stay in a room or a yard, away from traffic"
+  }
+ ],
+ "left_out": {
+  "pixels, inches and print": "print-vs-digital-design-contexts",
+  "signs at forks": "information-hierarchy-and-wayfinding",
+  "contrast of colors": "typography-readability-legibility"
+ },
+ "sources": [
+  "https://www.in.gov/dA/cd7b5dcf0c/IMUTCD-Chapter-2A-11th-ed.pdf (opened by the first checker: “A minimum specific ratio of 1 inch of letter height per 30 feet of legibility distance should be used.”); other guides use 40 feet",
+  "reading and walking speeds are given in the questions as assumptions",
+  "plain arithmetic, checked by hand"
+ ],
+ "lines": {
+  "limit": "You plan a message for this place. Which limit shapes it most?",
+  "limit.d": "People could look as long as they like, in good light. From there small things cannot be made out.",
+  "limit.t": "It is near and well lit, and nothing else keeps them busy. It is gone, or they are gone, before a long text is read.",
+  "limit.e": "People are near and have time. The place itself drowns, dims or soaks the message.",
+  "limit.h": "They have time and light. What is missing is a free hand or a free eye.",
+  "place.i1": "How tall must the letters be?",
+  "place.i1.why": "150 divided by 30 is 5.",
+  "place.i2": "From how far can the gate be read, by this rule?",
+  "place.i2.why": "2 times 30 is 60.",
+  "place.i3": "What do the letters need?",
+  "place.i3.why": "Twice as far means that they look half as tall. So make them twice as tall: 8 inches.",
+  "place.i4": "Does the name fit on one line?",
+  "place.i4.why": "120 divided by 30 is 4 inches. Ten letters of 4 inches take 40.",
+  "place.i5": "How many words may it have at most?",
+  "place.i5.why": "4 times 3 is 12. Fewer is better, since they first have to notice it.",
+  "place.i6": "How long must it stay at least?",
+  "place.i6.why": "30 divided by 3 is 10.",
+  "place.i7": "What can this do that one large sign cannot?",
+  "place.i7.why": "Walking gives time in pieces. Each sign can hold one short part.",
+  "place.i8": "What do most people take away with them?",
+  "place.i8.why": "They have a few seconds. Give the title the message, and keep the rest for the place where people wait.",
+  "place.i9": "What changes?",
+  "place.i9.why": "Medium and form are alike. The time that people have is not.",
+  "place.i10": "Who will miss it?",
+  "place.i10.why": "A sheet on the door reaches those who come without looking first. Use both.",
+  "place.i11": "What must be added?",
+  "place.i11.why": "A warning that only the ear can catch leaves some people out.",
+  "place.i12": "Why both?",
+  "place.i12.why": "Two senses also help all those who are reading, dozing or talking.",
+  "place.i13": "What is the better way?",
+  "place.i13.why": "A phone can show one thing after another. So give each part its own screen.",
+  "place.i14": "What can a film show better than one photo?",
+  "place.i14.why": "A movement needs time. Size and color can be seen in a photo as well.",
+  "place.i15": "What do printed steps do better?",
+  "place.i15.why": "Paper keeps your place. A film has to be stopped and wound back.",
+  "place.i16": "Which notice still works?",
+  "place.i16.why": "Paper needs no power. Good plans for bad days use more than one way.",
+  "place.i17": "Where should the hours stand?",
+  "place.i17.why": "Put what changes into a form that can be changed.",
+  "place.i18": "What does each copy cost if you print 100?",
+  "place.i18.why": "200 plus 100 is 300 dollars, divided by 100 copies.",
+  "place.i19": "What is wrong with it?",
+  "place.i19.why": "Put the arrow and the name on the sign itself. A code can add more for later.",
+  "place.i20": "What does this change first?",
+  "place.i20.why": "Many eyes grow weaker with age. The message must be readable for those who need it.",
+  "place.i21": "How can it tell you that somebody is in a cave?",
+  "place.i21.why": "Each medium has its own means. For the ear, a cave is an echo.",
+  "place.i22": "What will happen?",
+  "place.i22.why": "Reading and listening to different words get in each other’s way. Put a few words or one picture there.",
+  "place.i23": "What did the maker forget?",
+  "place.i23.why": "White on white is lost in snow. In bad weather and at speed, large dark signs with strong forms are needed.",
+  "place.i24": "What does this medium use that a book cannot?",
+  "place.i24.why": "You stand there, follow the arrow and see the peak itself.",
+  "place.i25": "Where do the prices go?",
+  "place.i25.why": "If the line can read it, people have chosen by the time they reach the counter.",
+  "place.i26": "What would you do before you say yes?",
+  "place.i26.why": "A stamp is tiny, a bus drives by. Trying is cheap, and being sure is not a test.",
+  "place.i27": "What makes it safer to understand?",
+  "place.i27.why": "What is heard once is gone. A board stays.",
+  "place.i28": "For whom is this better than a sentence?",
+  "place.i28.why": "Pictures cross languages, small children included. The reason needs words.",
+  "place.i29": "Which is a true advantage of the paper book?",
+  "place.i29.why": "Each has its strong side: the phone is lighter and can enlarge the type.",
+  "place.i30": "What is risky in this order?",
+  "place.i30.why": "Distance, time, light and busy hands shape the work. Ask about them first."
+ }
+}

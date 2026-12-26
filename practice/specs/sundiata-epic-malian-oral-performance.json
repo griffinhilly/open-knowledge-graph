@@ -1,0 +1,917 @@
+{
+ "topic": "sundiata-epic-malian-oral-performance",
+ "learner": "self",
+ "understand": {
+  "what": "the epic of Sundiata (also Sunjata, Son-Jara) tells how Sundiata Keita founded the empire of Mali in the thirteenth century; it is performed to this day in Mali, Guinea, Gambia, Senegal and other places",
+  "who": "jeliw (one of them is a jeli; griot is the French word) carry it: families whose craft is speech, music and history",
+  "many": "there is no one right text; names, episodes and even whether he goes into exile differ from telling to telling",
+  "perform": "it is a performance: a speaker, music such as the ngoni or balafon, somebody who answers “naamu,” an occasion, listeners who belong to it",
+  "kela": "not all of it is free: in Kela, Mali, the jeliw guard a version, prepare long for it, and allow no recording at the great ceremony in Kangaba",
+  "history": "Sundiata and Soumaoro were real rulers; the epic is no report, and historians compare it with Arabic writings and other sources",
+  "walk": "the tellings say that he did not walk as a child and that others mocked him and his mother; the lesson tells it as it is told, without calling it a flaw"
+ },
+ "can": {
+  "level": {
+   "claim": "recognize",
+   "does": "tells the story, the performance and the history apart"
+  },
+  "say": {
+   "claim": "recognize",
+   "does": "chooses the sentence that fits several tellings"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "puts the outline of one telling in order"
+  },
+  "page": {
+   "claim": "explain",
+   "does": "says what is lost when a performance becomes a page"
+  },
+  "perform": {
+   "claim": "produce",
+   "does": "tells something with an answerer and a repeated line"
+  }
+ },
+ "errors": {
+  "picks-level-s": {
+   "looks": "takes it for the plot although it is about telling it or about research",
+   "suggests": "the names are those of the epic",
+   "next": "does it happen to people in the epic, or to people who tell or study it?"
+  },
+  "picks-level-p": {
+   "looks": "takes it for the performance although it happens in the plot or in research",
+   "suggests": "music and speech turn up in the plot as well",
+   "next": "could you be there yourself?"
+  },
+  "picks-level-h": {
+   "looks": "takes it for research although it is told or performed",
+   "suggests": "a year or a place is named",
+   "next": "who wants to know something here, and how?"
+  },
+  "makes-one-telling-the-only-one": {
+   "looks": "takes one telling for the only right one",
+   "suggests": "has met it in one book",
+   "next": "which telling is it? do others say the same?"
+  },
+  "goes-past-the-source": {
+   "looks": "takes the epic for a report, or for pure invention",
+   "suggests": "wants a clear yes or no",
+   "next": "what does the source show, and what does it leave open?"
+  },
+  "starts-at-the-end": {
+   "looks": "gives the steps from last to first",
+   "suggests": "may have read the question the other way round",
+   "next": "which one could stand without the others?"
+  },
+  "swaps-two-steps": {
+   "looks": "has two steps the wrong way round",
+   "suggests": "may know the scenes but not what each one needs",
+   "next": "what must already have happened for this step?"
+  }
+ },
+ "jobs": [
+  "counterexample: a version in which he is never exiled, in game what-may-one-say",
+  "find the error: card one-page-is-not-the-epic",
+  "new use: card you-need-an-answerer"
+ ],
+ "left_out": {
+  "what a jeli does in general": "west-african-griot lesson",
+  "how words are kept without writing": "oral-tradition-transmission",
+  "spells and killing in the war": "left out"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Epic_of_Sundiata",
+  "https://scholarlypublications.universiteitleiden.nl/download/1887/2773/1 (Jan Jansen, An Ethnography of the Epic of Sunjata in Kela)",
+  "https://ich.unesco.org/en/RL/manden-charter-proclaimed-in-kurukan-fuga-00290",
+  "https://en.wikipedia.org/wiki/Djanka_Tassey_Cond%C3%A9",
+  "https://en.wikipedia.org/wiki/Balla_Fass%C3%A9k%C3%A9",
+  "https://en.wikipedia.org/wiki/Balafon",
+  "https://edblogs.columbia.edu/worldepics/?p=445",
+  "https://scholarworks.iu.edu/journals/index.php/jfrr/article/view/38253",
+  "https://orias.berkeley.edu/node/146",
+  "https://www.bu.edu/africa/outreach/teachingresources/history/ancient-to-medieval-history/k_o_mali/sundiata-an-epic"
+ ],
+ "lines": {
+  "level": "what is this sentence about?",
+  "level.s": "it is part of the plot",
+  "level.p": "a speaker, listeners, music, an occasion",
+  "level.h": "somebody compares, dates, records or asks",
+  "level.w1": "So it begins in many tellings.",
+  "level.w2": "One of the best-known scenes.",
+  "level.w3": "She is a figure in the plot.",
+  "level.w4": "It is the time of exile.",
+  "level.w5": "It happens to him in the epic.",
+  "level.w6": "She belongs to the plot.",
+  "level.w7": "So they track him down in one telling.",
+  "level.w8": "It leads to the last battle.",
+  "level.w9": "A scene from the end of the exile.",
+  "level.w10": "The end of many tellings.",
+  "level.w11": "He carries the speaker along.",
+  "level.w12": "It is a rule of this ceremony.",
+  "level.w13": "That is how one sees it.",
+  "level.w14": "They take part.",
+  "level.w15": "A long evening with listeners.",
+  "level.w16": "The singer turns to those who are there.",
+  "level.w17": "It is the occasion.",
+  "level.w18": "So the craft is handed on.",
+  "level.w19": "It is alive today, in new sounds, too.",
+  "level.w20": "He shapes it with his voice.",
+  "level.w21": "An old book is compared with the epic.",
+  "level.w22": "Somebody compares.",
+  "level.w23": "It was recorded and printed.",
+  "level.w24": "It is about dating.",
+  "level.w25": "So a famous book came about, in 1960.",
+  "level.w26": "Somebody weighs the source.",
+  "level.w27": "A scholar watches and asks.",
+  "level.w28": "A travel report is compared with the epic.",
+  "level.w29": "It is about spelling in books.",
+  "level.w30": "They discuss the source.",
+  "say.i1": "which sentence fits?",
+  "say.i1.why": "Two tellings differ. That says nothing against either of them, or about the man.",
+  "say.i2": "which sentence fits?",
+  "say.i2.why": "The tellings share the scene and shape it in their own way.",
+  "say.i3": "which sentence fits?",
+  "say.i3.why": "He came from a family of jeliw and could not read or write. He had learned it by listening.",
+  "say.i4": "which sentence fits?",
+  "say.i4.why": "It is the custom of Kela. Elsewhere a singer may shape it more freely.",
+  "say.i5": "which sentence fits?",
+  "say.i5.why": "Many other tellings can be read and heard. This one belongs to those who guard it.",
+  "say.i6": "which sentence fits?",
+  "say.i6.why": "He was a real ruler of the Sosso. The picture comes from his enemies’ side.",
+  "say.i7": "which sentence fits?",
+  "say.i7.why": "To praise those who are there is part of the art. It is no proof of their descent.",
+  "say.i8": "which sentence fits?",
+  "say.i8.why": "Niane heard it from Mamoudou Kouyaté. Others tell it in verse and at greater length.",
+  "say.i9": "which sentence fits?",
+  "say.i9.why": "He mentions a king and a victory. Of the baobab branch he says nothing.",
+  "say.i10": "which sentence fits?",
+  "say.i10.why": "People in Mali decide what belongs to it. New instruments do not end an old art.",
+  "say.i11": "which sentence fits?",
+  "say.i11.why": "The tellings give no illness. They show how others treat him and his mother.",
+  "say.i12": "which sentence fits?",
+  "say.i12.why": "It is handed down by word of mouth. How old each sentence is, scholars discuss.",
+  "say.i13": "which sentence fits?",
+  "say.i13.why": "Griot came through French and is widely used. Whoever writes about Mali can say jeli.",
+  "say.i14": "which sentence fits?",
+  "say.i14.why": "The lion stands for him in praise. A performance can last many hours.",
+  "say.i15": "which sentence fits?",
+  "say.i15.why": "The answer keeps the speaker going. It is part of the form and no testimony.",
+  "say.i16": "which sentence fits?",
+  "say.i16.why": "A family looks after it, and it is honored. The tie to Soumaoro is handed down.",
+  "say.i17": "which sentence fits?",
+  "say.i17.why": "In Niane’s book it is said that a child is worth no more than its mother.",
+  "say.i18": "which sentence fits?",
+  "say.i18.why": "The tellings are not lists. What each person does in the plot counts for more.",
+  "say.i19": "which sentence fits?",
+  "say.i19.why": "He names his chain of teachers. It is a reason to listen, and no proof for each word.",
+  "say.i20": "which sentence fits?",
+  "say.i20.why": "To be a jeli, one is mostly born into it and learns for years. The epic belongs to many others too.",
+  "say.i21": "which sentence fits?",
+  "say.i21.why": "Islam and older beliefs are both found in the epic, in different measure.",
+  "say.i22": "which sentence fits?",
+  "say.i22.why": "Whoever translates chooses. It is worth comparing two.",
+  "say.i23": "which sentence fits?",
+  "say.i23.why": "Mansa Musa ruled about a hundred years after Sundiata. Arabic writers tell of his journey.",
+  "say.i24": "which sentence fits?",
+  "say.i24.why": "The Mande have words for both: fadenya and badenya. The epic plays through what they mean.",
+  "say.i25": "which sentence fits?",
+  "say.i25.why": "He is the naamu-sayer. In print his part is often left out.",
+  "say.i26": "which sentence fits?",
+  "say.i26.why": "A song of praise wants to honor. A historian would ask by what one measures.",
+  "say.i27": "which sentence fits?",
+  "say.i27.why": "Such figures come from about that time. For whom they stood, nobody knows for certain.",
+  "say.i28": "which sentence fits?",
+  "say.i28.why": "In many families the men speak and the women sing. There are exceptions on both sides.",
+  "say.i29": "which sentence fits?",
+  "say.i29.why": "In both Sundiata wins. What a teller stresses also shows what matters to the listeners.",
+  "say.i30": "which sentence fits?",
+  "say.i30.why": "The film uses the epic for the screen. It is a telling of our own time.",
+  "order1": "the outline in Niane’s telling: which order is right?",
+  "order1.why": "he can only return if he has been away, and win only after he has returned",
+  "order2": "how one book came about: which order is right?",
+  "order2.why": "one has to hear before one can write, and write before one can print",
+  "order3": "the scene with the branch, as Niane tells it: which order is right?",
+  "order3.why": "the insult comes before the deed, and the iron before the branch"
+ },
+ "tasks": [
+  {
+   "id": "story-performance-history",
+   "can": "level",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "level",
+    "groups": {
+     "s": "the story: what happens in the epic",
+     "p": "the performance: how it is told",
+     "h": "the research: what one finds out about it"
+    },
+    "items": [
+     {
+      "t": "A hunter foretells the king a great son.",
+      "g": "s",
+      "e": {
+       "p": "picks-level-p",
+       "h": "picks-level-h"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "He pulls himself up by a branch of the baobab and takes his first steps.",
+      "g": "s",
+      "e": {
+       "p": "picks-level-p",
+       "h": "picks-level-h"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The first wife of the king is jealous and wants her own son on the throne.",
+      "g": "s",
+      "e": {
+       "p": "picks-level-p",
+       "h": "picks-level-h"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Mother and children go from court to court, until Mema takes them in.",
+      "g": "s",
+      "e": {
+       "p": "picks-level-p",
+       "h": "picks-level-h"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Balla Fasséké plays the balafon of the enemy king in secret.",
+      "g": "s",
+      "e": {
+       "p": "picks-level-p",
+       "h": "picks-level-h"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "His sister Kolonkan watches over him.",
+      "g": "s",
+      "e": {
+       "p": "picks-level-p",
+       "h": "picks-level-h"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Messengers find him by the vegetables from home that they sell at the market.",
+      "g": "s",
+      "e": {
+       "p": "picks-level-p",
+       "h": "picks-level-h"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The nine kingdoms that Soumaoro has beaten join together.",
+      "g": "s",
+      "e": {
+       "p": "picks-level-p",
+       "h": "picks-level-h"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "He sends the king of Mema a sign, and is given earth for his mother’s grave.",
+      "g": "s",
+      "e": {
+       "p": "picks-level-p",
+       "h": "picks-level-h"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "After the victory the chiefs meet and hear how they are to live together.",
+      "g": "s",
+      "e": {
+       "p": "picks-level-p",
+       "h": "picks-level-h"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“Naamu,” answers a man after each line, and that means yes.",
+      "g": "p",
+      "e": {
+       "s": "picks-level-s",
+       "h": "picks-level-h"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "On the night of the ceremony in Kangaba no one may make a recording.",
+      "g": "p",
+      "e": {
+       "s": "picks-level-s",
+       "h": "picks-level-h"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The speaker leans on a stick, and beside him two men play the ngoni.",
+      "g": "p",
+      "e": {
+       "s": "picks-level-s",
+       "h": "picks-level-h"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The listeners bring gifts. A woman presses a bill into the singer’s hand.",
+      "g": "p",
+      "e": {
+       "s": "picks-level-s",
+       "h": "picks-level-h"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "It has gone on for four hours. Children have fallen asleep on the mats.",
+      "g": "p",
+      "e": {
+       "s": "picks-level-s",
+       "h": "picks-level-h"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A family is praised by name, for their ancestors are in it.",
+      "g": "p",
+      "e": {
+       "s": "picks-level-s",
+       "h": "picks-level-h"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Every seven years the roof of the holy house in Kangaba is renewed, and the jeliw of Kela speak.",
+      "g": "p",
+      "e": {
+       "s": "picks-level-s",
+       "h": "picks-level-h"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "He has been listening to his uncle for years. Tonight he may speak a part himself.",
+      "g": "p",
+      "e": {
+       "s": "picks-level-s",
+       "h": "picks-level-h"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "At a wedding in Bamako a woman sings his praise, with guitars and loudspeakers.",
+      "g": "p",
+      "e": {
+       "s": "picks-level-s",
+       "h": "picks-level-h"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The speaker slows down, bends forward and almost whispers.",
+      "g": "p",
+      "e": {
+       "s": "picks-level-s",
+       "h": "picks-level-h"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Ibn Khaldun, writing in the fourteenth century, names a king who may be the same man.",
+      "g": "h",
+      "e": {
+       "s": "picks-level-s",
+       "p": "picks-level-p"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Two tellings are laid side by side: in one there is no exile.",
+      "g": "h",
+      "e": {
+       "s": "picks-level-s",
+       "p": "picks-level-p"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "In 1968 Fa-Digi Sisòkò was recorded. The book came out years later.",
+      "g": "h",
+      "e": {
+       "s": "picks-level-s",
+       "p": "picks-level-p"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "“About 1235” stands in most books for the year of the great battle. It is an estimate.",
+      "g": "h",
+      "e": {
+       "s": "picks-level-s",
+       "p": "picks-level-p"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Djibril Tamsir Niane wrote down in French prose what he had heard from Mamoudou Kouyaté.",
+      "g": "h",
+      "e": {
+       "s": "picks-level-s",
+       "p": "picks-level-p"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Soumaoro was a real ruler. How cruel he was, one cannot tell from the epic of his enemies.",
+      "g": "h",
+      "e": {
+       "s": "picks-level-s",
+       "p": "picks-level-p"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Jan Jansen lived near the jeliw of Kela and describes how they prepare.",
+      "g": "h",
+      "e": {
+       "s": "picks-level-s",
+       "p": "picks-level-p"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A traveler saw balafons at the court of Mali in 1352. That fits what the tellings say.",
+      "g": "h",
+      "e": {
+       "s": "picks-level-s",
+       "p": "picks-level-p"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The name is spelled Sundiata, Sunjata or Son-Jara, depending on the language and the recorder.",
+      "g": "h",
+      "e": {
+       "s": "picks-level-s",
+       "p": "picks-level-p"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Scholars disagree about how old the rules of Kurukan Fuga are in their present form.",
+      "g": "h",
+      "e": {
+       "s": "picks-level-s",
+       "p": "picks-level-p"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-may-one-say",
+   "can": "say",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "say",
+    "items": [
+     {
+      "id": "i1",
+      "show": "In Niane’s book Sundiata goes into exile with his mother. In one recording from elsewhere they stay.",
+      "a": "Not all tellings have the exile.",
+      "no": {
+       "The recording has left something out.": "makes-one-telling-the-only-one",
+       "So there was no Sundiata.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "In Niane’s book an iron rod breaks, and a branch holds. In another telling he gets up when his mother orders him to.",
+      "a": "He gets up in both, in different ways.",
+      "no": {
+       "The iron rod belongs in every telling.": "makes-one-telling-the-only-one",
+       "Iron was bad in Mali at that time.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Djanka Tassey Condé told it in Guinea in 1994, in many hours, without a book.",
+      "a": "He knew it by ear and by heart.",
+      "no": {
+       "He had learned Niane’s book by heart.": "makes-one-telling-the-only-one",
+       "He made it all up that week.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "In Kela the jeliw rehearse before the ceremony, and only certain men may speak.",
+      "a": "Here care is taken over each word.",
+      "no": {
+       "All jeliw everywhere do it like this.": "makes-one-telling-the-only-one",
+       "They are hiding mistakes.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "At the ceremony in Kangaba no recording is allowed.",
+      "a": "One should respect the rule.",
+      "no": {
+       "So nobody knows the epic.": "makes-one-telling-the-only-one",
+       "So something bad is being hidden.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The epic shows Soumaoro as a cruel sorcerer. It is told by the side that won.",
+      "a": "His own side might tell it otherwise.",
+      "no": {
+       "He was in all things just as the epic says.": "makes-one-telling-the-only-one",
+       "He never existed.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A singer in Gambia names the ancestors of the family that has invited him.",
+      "a": "He ties the epic to his listeners.",
+      "no": {
+       "He has mixed up the text of the epic.": "makes-one-telling-the-only-one",
+       "This family founded Mali.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "In the book of 1960 it is a story in French prose of about a hundred pages.",
+      "a": "It is one telling, made into a book.",
+      "no": {
+       "It is the one original of the whole epic.": "makes-one-telling-the-only-one",
+       "It is a novel without a source.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "An Arabic writer of the fourteenth century names a king, Mari Jata, who defeated the Sosso.",
+      "a": "The epic may have a real core.",
+      "no": {
+       "He wrote down the epic itself.": "makes-one-telling-the-only-one",
+       "All that the epic says is proved.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Today singers with electric guitars sing praise of Sundiata.",
+      "a": "The tradition lives and changes.",
+      "no": {
+       "That is no longer the real thing.": "makes-one-telling-the-only-one",
+       "The epic was made for the guitar.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "In many tellings he could not walk as a child, and others mocked him for it.",
+      "a": "The epic tells of mockery and respect.",
+      "no": {
+       "All founders of empires begin so.": "makes-one-telling-the-only-one",
+       "Doctors have found out what he had at that time.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "In 2009 UNESCO put the Manden Charter on its list. People recite it every year in Kangaba.",
+      "a": "It matters to people there today.",
+      "no": {
+       "The words are the same as in 1236.": "makes-one-telling-the-only-one",
+       "It was invented in 2009.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The word griot stands in many books. In Mali people say jeli.",
+      "a": "Jeli is the word of the people there.",
+      "no": {
+       "The word griot is always wrong, in any book.": "makes-one-telling-the-only-one",
+       "There are no jeliw any more.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A schoolbook prints two pages of the epic with a picture of a lion.",
+      "a": "It is a small piece of a long work.",
+      "no": {
+       "These are the two most important pages.": "makes-one-telling-the-only-one",
+       "Sundiata was a lion.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A listener calls out “naamu” and “it is true.”",
+      "a": "The listeners help to carry it.",
+      "no": {
+       "Every audience has to say naamu.": "makes-one-telling-the-only-one",
+       "He has been there himself.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The balafon of Soumaoro is said to be kept in a village in Guinea to this day.",
+      "a": "People there guard it as his.",
+      "no": {
+       "All balafons come from this one.": "makes-one-telling-the-only-one",
+       "Its age has been fully proved.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Sogolon, his mother, is laughed at at court. In the tellings her power comes down to her son.",
+      "a": "She matters a great deal in the epic.",
+      "no": {
+       "Every telling has to begin with her story.": "makes-one-telling-the-only-one",
+       "Her powers have been proved.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Suppose one singer gives him nine sisters and brothers, and another one gives him four.",
+      "a": "Such numbers can differ.",
+      "no": {
+       "The larger number is the right one.": "makes-one-telling-the-only-one",
+       "One of the singers is lying.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A jeli says, “I have it from my father, and he had it from his.”",
+      "a": "So he shows where it comes from.",
+      "no": {
+       "It has not changed by one word.": "makes-one-telling-the-only-one",
+       "His father wrote it.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A teacher in Bamako has her class act the scene with the branch.",
+      "a": "One can learn it in school as well.",
+      "no": {
+       "Only this scene matters.": "makes-one-telling-the-only-one",
+       "The pupils in the class are jeliw from now on.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "In one recording there is a pilgrimage to Mecca in the first part. In others it is missing.",
+      "a": "Tellers link it to different things.",
+      "no": {
+       "Without Mecca it is incomplete.": "makes-one-telling-the-only-one",
+       "Sundiata was in Mecca, that is certain.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Two scholars translate the same line in different ways.",
+      "a": "A translation is one reading of it.",
+      "no": {
+       "The first one is always the best.": "makes-one-telling-the-only-one",
+       "The line has no meaning.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The empire of Mali later grew rich. Mansa Musa traveled to Mecca with much gold.",
+      "a": "Mali was one of the great empires.",
+      "no": {
+       "Sundiata went with him to Mecca as well.": "makes-one-telling-the-only-one",
+       "The gold is still in Kangaba.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "In the epic the half brothers compete, and children of one mother stand together.",
+      "a": "It shows ideas about families.",
+      "no": {
+       "All half brothers there are enemies.": "makes-one-telling-the-only-one",
+       "It proves how his family was.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A recording from 1968 has a second man in it who keeps answering.",
+      "a": "One hears two voices at work.",
+      "no": {
+       "The second man is a mistake.": "makes-one-telling-the-only-one",
+       "The second man is Sundiata’s jeli.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“Sundiata was the greatest king of all time,” sings the singer.",
+      "a": "Praise is part of his task.",
+      "no": {
+       "All historians say so.": "makes-one-telling-the-only-one",
+       "He was a bad king, really.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A museum shows a clay horseman from Mali with the label “Sundiata’s army?”",
+      "a": "The question mark is honest.",
+      "no": {
+       "All horsemen belonged to him.": "makes-one-telling-the-only-one",
+       "He sat for this figure.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Women sing large parts of the praise songs. They are called jelimusow.",
+      "a": "The art belongs to women, too.",
+      "no": {
+       "Only women sing them.": "makes-one-telling-the-only-one",
+       "Women founded the epic in 1960.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "In one telling Soumaoro is hit by an arrow with a rooster’s spur. In Fa-Digi Sisòkò’s telling he is chased and dries up.",
+      "a": "The end of the fight can differ.",
+      "no": {
+       "The arrow is the one true version.": "makes-one-telling-the-only-one",
+       "There were two battles.": "goes-past-the-source"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A film from the 1990s tells of his childhood, with actors.",
+      "a": "It is one more way of telling it.",
+      "no": {
+       "It is the last word on it.": "makes-one-telling-the-only-one",
+       "It shows real pictures of him.": "goes-past-the-source"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-road-of-sundiata",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 8,
+   "params": {
+    "lines": [
+     {
+      "id": "order1",
+      "steps": [
+       "a hunter foretells the birth of a great king",
+       "Sundiata pulls himself up and walks",
+       "he goes into exile with his mother",
+       "messengers from home find him in Mema",
+       "he defeats Soumaoro",
+       "the chiefs meet at Kurukan Fuga"
+      ]
+     },
+     {
+      "id": "order2",
+      "steps": [
+       "Mamoudou Kouyaté learns from his father",
+       "he tells the epic to Niane",
+       "Niane writes it in French",
+       "the book is printed in 1960",
+       "it is translated into English"
+      ]
+     },
+     {
+      "id": "order3",
+      "steps": [
+       "his mother needs leaves of the baobab and is mocked",
+       "he asks for an iron rod",
+       "the iron gives way under him",
+       "he gets up with a branch",
+       "he brings her the whole tree"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-page-is-not-the-epic",
+   "can": "page",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "“Sundiata could not walk. Then he could. Then he became king. The end.”",
+      "m": "no music, no answers, no names, no place",
+      "c": "“Now I know the epic.”"
+     },
+     {
+      "p": "a page from a book, with the words “The griot Kouyaté speaks:” and then forty lines of text",
+      "m": "the pauses, the voice, the second man with his “naamu”",
+      "c": "“Now I can perform it just like him.”"
+     },
+     {
+      "p": "a video of three minutes: a man sings, a guitar plays, people push money into his shirt pocket",
+      "m": "what the words mean, who is being praised, what came before",
+      "c": "“They pay him to flatter them, nothing more.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil; if you like, a recording of a jeli or of the kora or ngoni on the Internet",
+   "setup": "what you have before you: {p}",
+   "ask": "what can you learn from it? | what is missing? for example: {m} | answer the claim: {c} | whom would you have to ask to understand more? name two people and one question for each | which other thing do you know that loses something when it is written down: a joke, a recipe, a song?",
+   "watch": [
+    {
+     "see": "you say “the page is worthless”",
+     "means": "no, without it most of us would know nothing of it",
+     "next": "say what it can do and what it cannot"
+    },
+    {
+     "see": "you say “they”",
+     "means": "who, exactly?",
+     "next": "name the place and the people: the jeliw of Kela, a singer in Bamako"
+    },
+    {
+     "see": "you would like to know what is secret in Kela",
+     "means": "a natural wish",
+     "next": "write down why somebody may want to guard something"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "you-need-an-answerer",
+   "can": "perform",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "how your street or your school came to be the way it is",
+      "r": "“So it was.”"
+     },
+     {
+      "t": "how a dog, a cat or a crow in your neighborhood became famous",
+      "r": "“We have seen it.”"
+     },
+     {
+      "t": "how an invented town got its bridge",
+      "r": "“The river knows.”"
+     }
+    ]
+   },
+   "materials": "no paper; a partner, a recording of your own voice, or a stuffed animal as listener",
+   "setup": "your subject: {t}",
+   "ask": "plan five stations and keep them in your head; do not write a text | tell it for three minutes | after every few sentences comes the answer: {r} a partner says it; alone, you tap on the table and say it yourself | put in the name of somebody who is listening, and say something good about this person | tell it a second time; what has changed by itself? | why is this not a jeli performance? say it in one sentence; it is a borrowed idea, and theirs takes years to learn",
+   "watch": [
+    {
+     "see": "you get stuck",
+     "means": "that is what the answer is for: it gives you time",
+     "next": "repeat your last sentence and go on"
+    },
+    {
+     "see": "it comes out differently the second time",
+     "means": "the stations are the same",
+     "next": "write down only what stayed"
+    },
+    {
+     "see": "you put on an accent or a costume",
+     "means": "that would mock people who are alive",
+     "next": "speak as you always do"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

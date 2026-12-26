@@ -1,0 +1,207 @@
+{
+ "title": "Unity and harmony",
+ "intro": "You are learning what holds a work together. You find the theme and ask if a part that breaks it has a job.",
+ "errors": {
+  "theme-from-a-few": {
+   "means": "Two alike pieces catch the eye, so their feature can seem to be the theme.",
+   "next": "Count which feature four of them share."
+  },
+  "mends-the-wrong-thing": {
+   "means": "Any change can look like a repair, even to a feature that was never shared.",
+   "next": "Say what the other four share, then change only that."
+  },
+  "every-difference-counts": {
+   "means": "The part does look different, though the plan leaves this feature free.",
+   "next": "Read what the plan names, and treat all else as free."
+  },
+  "misses-the-break": {
+   "means": "Something else about the part fits, so the missing feature can slip past.",
+   "next": "Check the one feature that the plan names."
+  },
+  "exception-is-error": {
+   "means": "Breaking a rule sounds wrong, even when the break does a job.",
+   "next": "Ask what the part does for the viewer."
+  },
+  "any-reason-is-a-job": {
+   "means": "A cause was given, so it can sound like a job.",
+   "next": "Ask if it helps the work, or only tells how it came about."
+  }
+ },
+ "tasks": {
+  "find-the-exception": {
+   "title": "Find the exception",
+   "about": "This checks that you can find the theme and the part that breaks it."
+  },
+  "theme-job-or-stray": {
+   "title": "Theme, job or stray",
+   "about": "This checks that you can tell an exception with a job from a stray."
+  },
+  "cover-test": {
+   "title": "The cover test",
+   "materials": "{p}; a sheet of paper; a pencil",
+   "setup": "Your work: {p}.\nYou test its unity with a sheet of paper.",
+   "say": "Write in one sentence what runs through nearly all of it: a color, line, shape or subject. Cover one part. Do the other parts still belong together? Does the covered part follow the theme, break it for a job, or neither? A part with neither is a stray. Test five parts and list each one. For one that breaks the theme, say what would be lost if it followed. Change one thing to bring a stray into the family.",
+   "watch": [
+    {
+     "see": "If you name a theme that only two parts share:",
+     "means": "Two alike parts do not hold a page together.",
+     "next": "Count, because the theme should show in most parts."
+    },
+    {
+     "see": "If you call every odd part a mistake:",
+     "means": "An exception can do a job.",
+     "next": "Ask what the odd part shows first or explains."
+    },
+    {
+     "see": "If you call every odd part planned:",
+     "means": "A job must be named.",
+     "next": "Finish the sentence “It breaks the theme so that ...”"
+    },
+    {
+     "see": "If you find no theme at all:",
+     "means": "Some works hold together by subject or story, not by look.",
+     "next": "Ask what all parts are about."
+    }
+   ]
+  },
+  "one-exception-paid-for": {
+   "title": "An exception with a job",
+   "materials": "Three sheets of paper, pencil, colored pencils or felt pens",
+   "setup": "Theme: {t}.\nScene: {s}.",
+   "say": "On sheet 1, draw the scene with every part following the theme. On sheet 2, draw it with one exception that has a job: show the main person, mark danger or tell the time. On sheet 3, draw it with five exceptions. Lay them side by side, step back and look at each for three seconds. Where does your eye go first? Under sheet 2, write “The exception is ... Its job is ...”",
+   "watch": [
+    {
+     "see": "If the exception on sheet 2 does not show:",
+     "means": "It breaks the theme only a little.",
+     "next": "Let it differ in two ways, such as color and size."
+    },
+    {
+     "see": "If sheet 3 looks livelier and you like it more:",
+     "means": "Liking is yours to decide.",
+     "next": "Ask if a stranger can still say what the theme is."
+    },
+    {
+     "see": "If sheet 1 looks dull to you:",
+     "means": "Sameness can be calm or dull.",
+     "next": "Name a place where such calm would be useful."
+    },
+    {
+     "see": "If another person looks somewhere else first:",
+     "means": "Faces, words and the center pull the eye too.",
+     "next": "Move the exception and ask again."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "theme.i1": "Four of the five share one theme. Which piece is the exception? Tap one. Then tap the check mark.",
+  "theme.i1.why": "Four pieces are middle-sized. Piece 4 is large.",
+  "theme.i2": "One feature holds four of the five together. Which one? Tap one. Then tap the check mark.",
+  "theme.i2.why": "Four pieces are gray. Piece 4 is dark.",
+  "theme.i3": "Piece 4 breaks the theme. Which one change brings it into the family? Tap one. Then tap the check mark.",
+  "theme.i3.why": "Four pieces are frayed. Piece 4 is sharp-edged.",
+  "theme.i4": "Four of the five share one theme. Which piece is the exception? Tap one. Then tap the check mark.",
+  "theme.i4.why": "Four pieces are upright. Piece 2 is lying.",
+  "theme.i5": "One feature holds four of the five together. Which one? Tap one. Then tap the check mark.",
+  "theme.i5.why": "Four pieces are bells. Piece 4 is a star.",
+  "theme.i6": "Piece 2 breaks the theme. Which one change brings it into the family? Tap one. Then tap the check mark.",
+  "theme.i6.why": "Four pieces are middle-sized. Piece 2 is tiny.",
+  "theme.i7": "Four of the five share one theme. Which piece is the exception? Tap one. Then tap the check mark.",
+  "theme.i7.why": "Four pieces are pale. Piece 1 is gray.",
+  "theme.i8": "One feature holds four of the five together. Which one? Tap one. Then tap the check mark.",
+  "theme.i8.why": "Four pieces are frayed. Piece 1 is sharp-edged.",
+  "theme.i9": "Piece 2 breaks the theme. Which one change brings it into the family? Tap one. Then tap the check mark.",
+  "theme.i9.why": "Four pieces are upright. Piece 2 is slanted.",
+  "theme.i10": "Four of the five share one theme. Which piece is the exception? Tap one. Then tap the check mark.",
+  "theme.i10.why": "Four pieces are stars. Piece 2 is a bell.",
+  "theme.i11": "One feature holds four of the five together. Which one? Tap one. Then tap the check mark.",
+  "theme.i11.why": "Four pieces are large. Piece 3 is tiny.",
+  "theme.i12": "Piece 4 breaks the theme. Which one change brings it into the family? Tap one. Then tap the check mark.",
+  "theme.i12.why": "Four pieces are gray. Piece 4 is pale.",
+  "theme.i13": "Four of the five share one theme. Which piece is the exception? Tap one. Then tap the check mark.",
+  "theme.i13.why": "Four pieces are sharp-edged. Piece 3 is soft-edged.",
+  "theme.i14": "One feature holds four of the five together. Which one? Tap one. Then tap the check mark.",
+  "theme.i14.why": "Four pieces are slanted. Piece 4 is upright.",
+  "theme.i15": "Piece 2 breaks the theme. Which one change brings it into the family? Tap one. Then tap the check mark.",
+  "theme.i15.why": "Four pieces are leaves. Piece 2 is a star.",
+  "theme.i16": "Four of the five share one theme. Which piece is the exception? Tap one. Then tap the check mark.",
+  "theme.i16.why": "Four pieces are tiny. Piece 5 is middle-sized.",
+  "theme.i17": "One feature holds four of the five together. Which one? Tap one. Then tap the check mark.",
+  "theme.i17.why": "Four pieces are dark. Piece 4 is gray.",
+  "theme.i18": "Piece 2 breaks the theme. Which one change brings it into the family? Tap one. Then tap the check mark.",
+  "theme.i18.why": "Four pieces are sharp-edged. Piece 2 is soft-edged.",
+  "theme.i19": "Four of the five share one theme. Which piece is the exception? Tap one. Then tap the check mark.",
+  "theme.i19.why": "Four pieces are lying. Piece 1 is slanted.",
+  "theme.i20": "One feature holds four of the five together. Which one? Tap one. Then tap the check mark.",
+  "theme.i20.why": "Four pieces are stars. Piece 5 is a bell.",
+  "theme.i21": "Piece 4 breaks the theme. Which one change brings it into the family? Tap one. Then tap the check mark.",
+  "theme.i21.why": "Four pieces are large. Piece 4 is middle-sized.",
+  "theme.i22": "Four of the five share one theme. Which piece is the exception? Tap one. Then tap the check mark.",
+  "theme.i22.why": "Four pieces are dark. Piece 2 is gray.",
+  "theme.i23": "One feature holds four of the five together. Which one? Tap one. Then tap the check mark.",
+  "theme.i23.why": "Four pieces are frayed. Piece 3 is soft-edged.",
+  "theme.i24": "Piece 4 breaks the theme. Which one change brings it into the family? Tap one. Then tap the check mark.",
+  "theme.i24.why": "Four pieces are upright. Piece 4 is slanted.",
+  "theme.i25": "Four of the five share one theme. Which piece is the exception? Tap one. Then tap the check mark.",
+  "theme.i25.why": "Four pieces are leaves. Piece 4 is a star.",
+  "theme.i26": "One feature holds four of the five together. Which one? Tap one. Then tap the check mark.",
+  "theme.i26.why": "Four pieces are tiny. Piece 4 is large.",
+  "theme.i27": "Piece 4 breaks the theme. Which one change brings it into the family? Tap one. Then tap the check mark.",
+  "theme.i27.why": "Four pieces are gray. Piece 4 is dark.",
+  "theme.i28": "Four of the five share one theme. Which piece is the exception? Tap one. Then tap the check mark.",
+  "theme.i28.why": "Four pieces are sharp-edged. Piece 2 is frayed.",
+  "theme.i29": "One feature holds four of the five together. Which one? Tap one. Then tap the check mark.",
+  "theme.i29.why": "Four pieces are lying. Piece 2 is slanted.",
+  "theme.i30": "Piece 1 breaks the theme. Which one change brings it into the family? Tap one. Then tap the check mark.",
+  "theme.i30.why": "Four pieces are stars. Piece 1 is a bell.",
+  "theme.i31": "Four of the five share one theme. Which piece is the exception? Tap one. Then tap the check mark.",
+  "theme.i31.why": "Four pieces are middle-sized. Piece 2 is tiny.",
+  "theme.i32": "One feature holds four of the five together. Which one? Tap one. Then tap the check mark.",
+  "theme.i32.why": "Four pieces are pale. Piece 2 is dark.",
+  "theme.i33": "Piece 4 breaks the theme. Which one change brings it into the family? Tap one. Then tap the check mark.",
+  "theme.i33.why": "Four pieces are soft-edged. Piece 4 is frayed.",
+  "theme.i34": "Four of the five share one theme. Which piece is the exception? Tap one. Then tap the check mark.",
+  "theme.i34.why": "Four pieces are upright. Piece 5 is slanted.",
+  "theme.i35": "One feature holds four of the five together. Which one? Tap one. Then tap the check mark.",
+  "theme.i35.why": "Four pieces are fish. Piece 2 is a star.",
+  "theme.i36": "Piece 3 breaks the theme. Which one change brings it into the family? Tap one. Then tap the check mark.",
+  "theme.i36.why": "Four pieces are large. Piece 3 is tiny.",
+  "job": "Judge by the plan. What is this part? Tap one. Then tap the check mark.",
+  "job.e": "It has the feature that the plan names.",
+  "job.p": "It lacks the feature, and the plan or the page gives it something to do.",
+  "job.s": "It lacks the feature, and nothing in the work needs that.",
+  "job.r1": "Size is free in this plan. The line is what counts.",
+  "job.r2": "Color was left open. The corners are round like all others.",
+  "job.r3": "It is paper like the rest. Torn or neat was not settled.",
+  "job.r4": "It is small, but it leans as the plan asks.",
+  "job.r5": "The plan speaks of color, and cream is in it.",
+  "job.r6": "Gloved hands are hands. The theme is the subject.",
+  "job.r7": "Another letter, the same habit.",
+  "job.r8": "A dog is a new figure, but it is built as the plan says.",
+  "job.r9": "Only the height was fixed. Green is allowed.",
+  "job.r10": "Calm or lively, the marks are loose.",
+  "job.r11": "White on blue holds. Width was not part of the plan.",
+  "job.r12": "It is neither thin nor blue, and it marks the start.",
+  "job.r13": "The capitals tell you who won.",
+  "job.r14": "The sharp spot catches the first look.",
+  "job.r15": "The color is the thread of the story.",
+  "job.r16": "The other shape warns.",
+  "job.r17": "The missing lines are the ending.",
+  "job.r18": "Its place follows from its use.",
+  "job.r19": "The open door carries the next step of the story.",
+  "job.r20": "The crack is the point of the picture.",
+  "job.r21": "It holds what the brown squares cannot show.",
+  "job.r22": "The sudden speed lets us feel the shock.",
+  "job.r23": "Left over is where it came from, not what it does here.",
+  "job.r24": "An empty jar explains it but gives it no task.",
+  "job.r25": "Being free is no use for this picture.",
+  "job.r26": "The change makes us look for a meaning that is not there.",
+  "job.r27": "That is an accident with the cord.",
+  "job.r28": "Practice is a fine thing, but the picture has no use for it.",
+  "job.r29": "Unnoticed means unplanned.",
+  "job.r30": "Popular elsewhere is not a job in this scene.",
+  "job.r31": "The color points, and there is nothing to point to.",
+  "job.r32": "A slip breaks the plan and adds nothing.",
+  "job.r33": "It was laid down, not put into the row."
+ }
+}

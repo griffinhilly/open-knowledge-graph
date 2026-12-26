@@ -1,0 +1,924 @@
+{
+ "topic": "human-environment-adaptation",
+ "learner": "self",
+ "understand": {
+  "four": "four old and new ways to live with a season that brings too little or too much: move, store, reshape the land, spread the risk; most people combine them",
+  "both": "people change the land while they adapt to it; the changed land is what the next generation finds",
+  "price": "each way has a price: moving needs open land, storing needs work and guards, reshaping ties you to the place and needs upkeep, spreading gives up the best harvest of the best year",
+  "fit": "which way works better depends on how much the years differ; none is more advanced than another; herders, foragers and farmers live today",
+  "wild": "many places that look wild carry the work of people: burned grassland, planted palms, dark earth; how much and how far on purpose is studied case by case"
+ },
+ "can": {
+  "way": {
+   "claim": "recognize",
+   "does": "tells four ways to live with uncertain seasons apart"
+  },
+  "next": {
+   "claim": "explain",
+   "does": "says what a change to the land leads to, and where a claim goes too far"
+  },
+  "years": {
+   "claim": "transfer",
+   "does": "compares two plans over several years"
+  },
+  "read": {
+   "claim": "produce",
+   "does": "reads the work of people in a landscape"
+  }
+ },
+ "errors": {
+  "store-or-spread": {
+   "looks": "mixes up storing and spreading the risk",
+   "suggests": "both help in a bad year",
+   "next": "ask: is something kept for later, or are there several sources at once?"
+  },
+  "reshape-overlooked": {
+   "looks": "overlooks that the land itself was changed",
+   "suggests": "walls, ditches and soil can look like nature",
+   "next": "ask: would it look so if nobody had worked here?"
+  },
+  "move-overlooked": {
+   "looks": "overlooks that people or herds change their place",
+   "suggests": "moving is a plan, not a lack of one",
+   "next": "ask: where are they in the other season?"
+  },
+  "mixes-the-ways": {
+   "looks": "names another of the four ways",
+   "suggests": "in life they are often combined",
+   "next": "ask: what exactly gets them through the bad time?"
+  },
+  "one-year-decides": {
+   "looks": "judges by a single year",
+   "suggests": "a plan has to last through good and bad years",
+   "next": "add up all the years"
+  },
+  "later-is-better": {
+   "looks": "takes one way of living for a step on a ladder",
+   "suggests": "the text gives no ladder",
+   "next": "ask: better for what, and in which years?"
+  },
+  "no-side-effect": {
+   "looks": "overlooks what the answer to one problem does next",
+   "suggests": "changed land sets new tasks",
+   "next": "ask: and then?"
+  },
+  "wild-means-untouched": {
+   "looks": "takes land that looks wild for land without people's work",
+   "suggests": "signs of work can be easy to miss",
+   "next": "ask who lived there, and what they did"
+  },
+  "goes-beyond-the-text": {
+   "looks": "says more than the text gives",
+   "suggests": "it may be true, but the text does not show it",
+   "next": "point to the words that say it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "four-ways-through-the-year",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "way",
+    "groups": {
+     "m": "they move",
+     "s": "they store",
+     "r": "they reshape the land",
+     "p": "they spread the risk"
+    },
+    "items": [
+     {
+      "t": "Many Sámi herders in northern Norway follow their reindeer between coast and inland, as pasture changes.",
+      "g": "m",
+      "w": "r1",
+      "e": {
+       "s": "move-overlooked",
+       "r": "move-overlooked",
+       "p": "move-overlooked"
+      }
+     },
+     {
+      "t": "In the Alps cows climb to high meadows in June and come down in September.",
+      "g": "m",
+      "w": "r2",
+      "e": {
+       "s": "move-overlooked",
+       "r": "move-overlooked",
+       "p": "move-overlooked"
+      }
+     },
+     {
+      "t": "Fulani herders in West Africa take their cattle north when the rains come and south when they end.",
+      "g": "m",
+      "w": "r3",
+      "e": {
+       "s": "move-overlooked",
+       "r": "move-overlooked",
+       "p": "move-overlooked"
+      }
+     },
+     {
+      "t": "When the river floods the island, the families pull up their houses and set them down on the higher bank.",
+      "g": "m",
+      "w": "r4",
+      "e": {
+       "s": "move-overlooked",
+       "r": "move-overlooked",
+       "p": "move-overlooked"
+      }
+     },
+     {
+      "t": "The camp breaks up before the well is empty, and the pasture there gets two years to recover.",
+      "g": "m",
+      "w": "r5",
+      "e": {
+       "s": "move-overlooked",
+       "r": "move-overlooked",
+       "p": "move-overlooked"
+      }
+     },
+     {
+      "t": "Mongolian herders put up the ger, a round felt house, in a sheltered valley for the winter.",
+      "g": "m",
+      "w": "r6",
+      "e": {
+       "s": "move-overlooked",
+       "r": "move-overlooked",
+       "p": "move-overlooked"
+      }
+     },
+     {
+      "t": "Bees do not find enough here in July. The keeper drives her hives up to the heather.",
+      "g": "m",
+      "w": "r7",
+      "e": {
+       "s": "move-overlooked",
+       "r": "move-overlooked",
+       "p": "move-overlooked"
+      }
+     },
+     {
+      "t": "A fishing crew spends the winter months three harbors farther south, behind the fish.",
+      "g": "m",
+      "w": "r8",
+      "e": {
+       "s": "move-overlooked",
+       "r": "move-overlooked",
+       "p": "move-overlooked"
+      }
+     },
+     {
+      "t": "In the high Andes potatoes are frozen at night and dried by day. This chuño keeps for years.",
+      "g": "s",
+      "w": "r9",
+      "e": {
+       "m": "mixes-the-ways",
+       "r": "mixes-the-ways",
+       "p": "store-or-spread"
+      }
+     },
+     {
+      "t": "After the salmon run, racks in the smokehouse are full until spring.",
+      "g": "s",
+      "w": "r10",
+      "e": {
+       "m": "mixes-the-ways",
+       "r": "mixes-the-ways",
+       "p": "store-or-spread"
+      }
+     },
+     {
+      "t": "Each roof here leads rain into a tank under the house. It lasts through four dry months.",
+      "g": "s",
+      "w": "r11",
+      "e": {
+       "m": "mixes-the-ways",
+       "r": "mixes-the-ways",
+       "p": "store-or-spread"
+      }
+     },
+     {
+      "t": "Hay fills the barn to the beams, since snow will cover the meadow until April.",
+      "g": "s",
+      "w": "r12",
+      "e": {
+       "m": "mixes-the-ways",
+       "r": "mixes-the-ways",
+       "p": "store-or-spread"
+      }
+     },
+     {
+      "t": "The village keeps a locked grain house. It is opened only if a harvest fails.",
+      "g": "s",
+      "w": "r13",
+      "e": {
+       "m": "mixes-the-ways",
+       "r": "mixes-the-ways",
+       "p": "store-or-spread"
+      }
+     },
+     {
+      "t": "Cabbage goes into large jars with salt in October. The last jar is opened in March.",
+      "g": "s",
+      "w": "r14",
+      "e": {
+       "m": "mixes-the-ways",
+       "r": "mixes-the-ways",
+       "p": "store-or-spread"
+      }
+     },
+     {
+      "t": "Ice cut from the lake in January lay in sawdust and cooled the fish in August.",
+      "g": "s",
+      "w": "r15",
+      "e": {
+       "m": "mixes-the-ways",
+       "r": "mixes-the-ways",
+       "p": "store-or-spread"
+      }
+     },
+     {
+      "t": "Four barrels of flour stand in the cellar before the pass is snowed in.",
+      "g": "s",
+      "w": "r16",
+      "e": {
+       "m": "mixes-the-ways",
+       "r": "mixes-the-ways",
+       "p": "store-or-spread"
+      }
+     },
+     {
+      "t": "Ifugao farmers in the Philippines keep up stone and mud walls that turn steep slopes into level rice fields.",
+      "g": "r",
+      "w": "r17",
+      "e": {
+       "m": "reshape-overlooked",
+       "s": "reshape-overlooked",
+       "p": "reshape-overlooked"
+      }
+     },
+     {
+      "t": "Behind the dikes the Dutch pump water out day and night. Wheat grows below the level of the sea.",
+      "g": "r",
+      "w": "r18",
+      "e": {
+       "m": "reshape-overlooked",
+       "s": "reshape-overlooked",
+       "p": "reshape-overlooked"
+      }
+     },
+     {
+      "t": "A tunnel leads water from the foot of the hills out under the desert, and gardens grow there.",
+      "g": "r",
+      "w": "r19",
+      "e": {
+       "m": "reshape-overlooked",
+       "s": "reshape-overlooked",
+       "p": "reshape-overlooked"
+      }
+     },
+     {
+      "t": "Mud from the canals was heaped up into beds in the shallow lake near today's Mexico City. Some are still farmed.",
+      "g": "r",
+      "w": "r20",
+      "e": {
+       "m": "reshape-overlooked",
+       "s": "reshape-overlooked",
+       "p": "reshape-overlooked"
+      }
+     },
+     {
+      "t": "Stone lines laid across the slope hold back rain and soil. Millet now grows on what was bare ground.",
+      "g": "r",
+      "w": "r21",
+      "e": {
+       "m": "reshape-overlooked",
+       "s": "reshape-overlooked",
+       "p": "reshape-overlooked"
+      }
+     },
+     {
+      "t": "Charcoal, bones and waste from old villages have made patches of dark, rich ground in the Amazon forest.",
+      "g": "r",
+      "w": "r22",
+      "e": {
+       "m": "reshape-overlooked",
+       "s": "reshape-overlooked",
+       "p": "reshape-overlooked"
+      }
+     },
+     {
+      "t": "Rows of trees were planted against the wind. The soil in the lee no longer blows away.",
+      "g": "r",
+      "w": "r23",
+      "e": {
+       "m": "reshape-overlooked",
+       "s": "reshape-overlooked",
+       "p": "reshape-overlooked"
+      }
+     },
+     {
+      "t": "Every few years they set small fires with care, and fresh grass comes up where thicket was.",
+      "g": "r",
+      "w": "r24",
+      "e": {
+       "m": "reshape-overlooked",
+       "s": "reshape-overlooked",
+       "p": "reshape-overlooked"
+      }
+     },
+     {
+      "t": "One field lies low by the river, one high on the hill. In a wet year the high one bears, in a dry year the low one.",
+      "g": "p",
+      "w": "r25",
+      "e": {
+       "m": "mixes-the-ways",
+       "s": "store-or-spread",
+       "r": "mixes-the-ways"
+      }
+     },
+     {
+      "t": "She sows six kinds of beans in one plot. Some stand drought, some stand cold.",
+      "g": "p",
+      "w": "r26",
+      "e": {
+       "m": "mixes-the-ways",
+       "s": "store-or-spread",
+       "r": "mixes-the-ways"
+      }
+     },
+     {
+      "t": "Each family lends goats to relatives in far valleys. A disease never strikes all valleys at once.",
+      "g": "p",
+      "w": "r27",
+      "e": {
+       "m": "mixes-the-ways",
+       "s": "store-or-spread",
+       "r": "mixes-the-ways"
+      }
+     },
+     {
+      "t": "He fishes in the morning, grows yams and drives a taxi. If one fails, there are the other two.",
+      "g": "p",
+      "w": "r28",
+      "e": {
+       "m": "mixes-the-ways",
+       "s": "store-or-spread",
+       "r": "mixes-the-ways"
+      }
+     },
+     {
+      "t": "Whoever has a good hunt gives meat to all. Tomorrow someone else may have the luck.",
+      "g": "p",
+      "w": "r29",
+      "e": {
+       "m": "mixes-the-ways",
+       "s": "store-or-spread",
+       "r": "mixes-the-ways"
+      }
+     },
+     {
+      "t": "Three brothers work in three trades in three towns and send money home.",
+      "g": "p",
+      "w": "r30",
+      "e": {
+       "m": "mixes-the-ways",
+       "s": "store-or-spread",
+       "r": "mixes-the-ways"
+      }
+     },
+     {
+      "t": "The villages of the valley have a pact: if hail strikes one, the others bring seed.",
+      "g": "p",
+      "w": "r31",
+      "e": {
+       "m": "mixes-the-ways",
+       "s": "store-or-spread",
+       "r": "mixes-the-ways"
+      }
+     },
+     {
+      "t": "The farm keeps hens, plums and rye, though rye alone would pay best in most years.",
+      "g": "p",
+      "w": "r32",
+      "e": {
+       "m": "mixes-the-ways",
+       "s": "store-or-spread",
+       "r": "mixes-the-ways"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "and-what-comes-next",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "next",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Sacks of grain per person in five years (made up).\nPlan A, watered fields: 10, 10, 10, 0, 0.\nPlan B, herd and garden: 6, 6, 6, 6, 6.\nA person needs 5 sacks a year; grain does not keep.",
+      "a": "2",
+      "no": {
+       "3": "one-year-decides",
+       "4": "one-year-decides"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Sacks of grain per person in five years (made up).\nPlan A, watered fields: 12, 12, 2, 12, 2.\nPlan B, herd and garden: 7, 7, 7, 7, 7.\nA person needs 6 sacks a year; grain does not keep.",
+      "a": "plan B",
+      "no": {
+       "plan A": "one-year-decides",
+       "both of them": "one-year-decides"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Sacks of grain per person in five years (made up).\nPlan A, watered fields: 9, 9, 9, 9, 9.\nPlan B, herd and garden: 6, 7, 6, 7, 6.\nA person needs 5 sacks a year; grain does not keep.",
+      "a": "plan A",
+      "no": {
+       "plan B": "goes-beyond-the-text",
+       "sometimes A, sometimes B": "one-year-decides"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Sacks of grain per person in five years (made up).\nPlan A, watered fields: 15, 0, 15, 0, 15.\nPlan B, herd and garden: 8, 8, 8, 8, 8.\nA person needs 6 sacks a year; grain does not keep.",
+      "a": "in year 2",
+      "no": {
+       "in year 5": "goes-beyond-the-text",
+       "never, for its sum is 45": "one-year-decides"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Sacks of grain per person in five years (made up).\nPlan A, watered fields: 11, 11, 0, 11, 11.\nA person needs 7 sacks a year. A dry, tight store now lets grain keep for years.",
+      "a": "Yes: each good year leaves 4 over.",
+      "no": {
+       "No: year 3 brings no grain at all.": "one-year-decides",
+       "No: 44 sacks are too few for five years.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Sacks of grain per person in five years (made up).\nPlan A, watered fields: 14, 1, 14, 1, 1.\nPlan B, herd and garden: 6, 6, 6, 6, 6.\nA person needs 5 sacks a year; grain does not keep.",
+      "a": "plan B",
+      "no": {
+       "plan A": "one-year-decides",
+       "both of them": "one-year-decides"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Sacks of grain per person in five years (made up).\nPlan A, watered fields: 10, 9, 10, 9, 10.\nPlan B, herd and garden: 7, 7, 7, 7, 7.\nA person needs 8 sacks a year; grain does not keep.",
+      "a": "plan B",
+      "no": {
+       "plan A": "goes-beyond-the-text",
+       "neither of them": "one-year-decides"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Sacks of grain per person in five years (made up).\nPlan A, watered fields: 13, 13, 13, 0, 0.\nPlan B, herd and garden: 7, 7, 7, 7, 7.\nA person needs 6 sacks a year; grain does not keep.",
+      "a": "A has the larger sum, B feeds people each year.",
+      "no": {
+       "A has the larger sum and feeds people each year.": "one-year-decides",
+       "B has the larger sum and feeds people each year.": "one-year-decides"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Farmers drill deeper wells in a drought. The water in the ground sinks, and the neighbors' shallow wells run dry.",
+      "a": "drill deeper too",
+      "no": {
+       "stop needing water": "goes-beyond-the-text",
+       "fill in the deep wells": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A terrace wall on the slope breaks after ten years without care. Mud slides over the field below.",
+      "a": "It needs upkeep.",
+      "no": {
+       "It brings no harvest.": "goes-beyond-the-text",
+       "It has to be flat.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A traveler of 1800 writes: “Untouched wilderness!” In the ground lie charcoal, pots and rows of old palms.",
+      "a": "that people had worked there",
+      "no": {
+       "that forests grow": "goes-beyond-the-text",
+       "that travelers can write": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“The families here do not farm yet,” writes a visitor. The rain falls in another place each year.",
+      "a": "“yet”",
+      "no": {
+       "“families”": "goes-beyond-the-text",
+       "“farm”": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A dam gives water in summer. The mud that used to feed the fields now settles behind it.",
+      "a": "fertilizer",
+      "no": {
+       "more floods in summer": "goes-beyond-the-text",
+       "a second summer": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Rice farmers on Bali agree through their water temples when each group floods or drains its fields.",
+      "a": "agreement among many",
+      "no": {
+       "one farmer who owns the hill": "goes-beyond-the-text",
+       "rain at the same hour each day": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In the 1970s officials told farmers on Bali to plant whenever they could. Pests and water trouble grew. Later the old schedule came back.",
+      "a": "It held down pests.",
+      "no": {
+       "It made rain.": "goes-beyond-the-text",
+       "It saved the work of planting.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“They live in a hot land, so they have to live as they do.” In the next valley, just as hot, people live otherwise.",
+      "a": "that the climate leaves a choice",
+      "no": {
+       "that the valley is really cool": "goes-beyond-the-text",
+       "that heat has no effect": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Drained marsh makes good fields. After fifty years the drained ground has sunk by a yard.",
+      "a": "They must pump more.",
+      "no": {
+       "They need less drainage.": "no-side-effect",
+       "The marsh was never wet.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Scholars agree that people made much of the dark earth of the Amazon. Whether they meant to is still studied.",
+      "a": "People made it, perhaps without a plan.",
+      "no": {
+       "People planned every patch of it.": "goes-beyond-the-text",
+       "No people had a part in it.": "wild-means-untouched"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Each family adds one cow to the shared meadow, and each cow pays for its owner. After three years the grass is thin.",
+      "a": "Each saw only its own cow.",
+      "no": {
+       "Cows do not eat grass.": "goes-beyond-the-text",
+       "The meadow was private.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A village fences its dunes, and grass holds the sand. The neighbors' beach, one mile on, gets narrower.",
+      "a": "The held sand no longer drifts there.",
+      "no": {
+       "The neighbors took it away.": "goes-beyond-the-text",
+       "Beaches shrink when seen.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Irrigation is the modern way, so it is right everywhere.” This river falls dry two years in five.",
+      "a": "What happens in the dry years?",
+      "no": {
+       "Which way is newer?": "later-is-better",
+       "Who dug the first ditch?": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "After the trees were cut, the spring rains run off in hours and the stream floods the mill.",
+      "a": "held water back",
+      "no": {
+       "made the rain fall": "goes-beyond-the-text",
+       "kept the mill warm": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Half of the herd is sold before the dry season. The rest finds enough grass.",
+      "a": "the sale as a sign of bad luck",
+      "no": {
+       "the grass as green": "goes-beyond-the-text",
+       "the herd as animals": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A city paves its river meadows. Ten years later water stands in the cellars.",
+      "a": "no meadow, faster water, wet cellars",
+      "no": {
+       "wet cellars, then a paved meadow": "no-side-effect",
+       "paved meadow, drier cellars": "no-side-effect"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Old photos show an open plain. Today there is dense forest. The people who used to burn it each year were driven off.",
+      "a": "that the plain was kept by people",
+      "no": {
+       "that forest had always been there": "wild-means-untouched",
+       "that no one ever lived there": "wild-means-untouched"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A family has walls and ditches that are worth ten years of work. The river changes its bed.",
+      "a": "Their work is bound to the place.",
+      "no": {
+       "Their ditch can be carried away.": "goes-beyond-the-text",
+       "Their fields need no water.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A made-up captain of 1850 believes that he has to teach Inuit how to live in the cold. His men wear wool and freeze. The Inuit wear fur and do not.",
+      "a": "the people of the place",
+      "no": {
+       "the captain": "later-is-better",
+       "his men in wool": "later-is-better"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "New seed gives twice as much, but only with much water. The old seed gives half, with hardly any.",
+      "a": "in a run of dry years",
+      "no": {
+       "in each and every year": "one-year-decides",
+       "in the wettest year": "one-year-decides"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Salt is left in the soil when water dries off the watered fields. After decades little grows.",
+      "a": "a slow one",
+      "no": {
+       "one that shows in a week": "no-side-effect",
+       "one that comes from too little sun": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The town builds a wall against the flood. Behind it people feel safe and build houses close to the river.",
+      "a": "the damage if it breaks",
+      "no": {
+       "the height of the river's source": "goes-beyond-the-text",
+       "the need for boats": "goes-beyond-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "ten-years-two-plans",
+   "can": "years",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "plans": "plan A waters one large field; plan B keeps goats and moves",
+      "num": "plan A: good 12, bad 1; plan B: good 7, bad 5"
+     },
+     {
+      "plans": "plan A grows one kind of corn; plan B grows six kinds of food",
+      "num": "plan A: good 11, bad 2; plan B: good 7, bad 5"
+     },
+     {
+      "plans": "plan A fishes at one river mouth; plan B follows the fish along the coast",
+      "num": "plan A: good 13, bad 0; plan B: good 8, bad 5"
+     }
+    ]
+   },
+   "materials": "a coin, paper and pencil",
+   "setup": "one land, two plans: {plans}",
+   "ask": "draw a table with ten years; toss a coin for each: heads is a good year, tails a bad one | fill in by these numbers: {num} | a person needs 5 a year | count the hungry years and the sum for each plan | toss ten new years and compare | then mix: half of each plan, or a store that carries 3 over to the next year | write in which kind of land you would choose which plan, and what each costs",
+   "watch": [
+    {
+     "see": "you look only at the sum",
+     "means": "a sum hides the year in which nobody has food",
+     "next": "circle all years under 5"
+    },
+    {
+     "see": "nearly all coins were heads",
+     "means": "luck decides in ten tosses",
+     "next": "toss again, or decide: three bad years in a row"
+    },
+    {
+     "see": "your mixed plan is best each time",
+     "means": "mixing often helps; it also costs",
+     "next": "write what has to be given up for it"
+    },
+    {
+     "see": "you call one plan backward",
+     "means": "the numbers know no forward or backward",
+     "next": "say in which land it does well"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "who-made-this-place",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a park or a field you know, or a photo of one",
+      "hint": "straight lines, single kinds of trees, drains, paths"
+     },
+     {
+      "place": "a river with dikes in a picture or on a map",
+      "hint": "the river ran in bends once"
+     },
+     {
+      "place": "a hillside with steps for rice or vines",
+      "hint": "who carries the stones back up?"
+     },
+     {
+      "place": "a forest with old walls in it",
+      "hint": "the walls once ran around fields"
+     }
+    ]
+   },
+   "materials": "paper, two colors, a picture or map if you like",
+   "setup": "a landscape: {place}",
+   "ask": "draw it from the side or from above | mark in one color what nobody made, in another what people changed | a hint: {hint} | choose one changed thing and tell its story in four steps: before, what people did, what the land did then, what people have to do now | what would it look like after fifty years without people? | write one sentence that an old settler there might say about it",
+   "watch": [
+    {
+     "see": "all of it is in the first color",
+     "means": "work that is old looks like nature",
+     "next": "look for straight lines, stumps and rows"
+    },
+    {
+     "see": "all of it is in the second color",
+     "means": "rock, slope and rain are there without us",
+     "next": "mark what limits the people"
+    },
+    {
+     "see": "your story ends when the wall stands",
+     "means": "the land goes on working",
+     "next": "add who mends it and what it changed downhill"
+    },
+    {
+     "see": "you cannot know the true story",
+     "means": "a map, a museum or an older person may help",
+     "next": "mark guesses with a question mark"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "limits choices and the loop": "ecological-anthropology-adaptation",
+  "climate change": "climate-human-geography",
+  "which way of living is best": "not a question with one answer",
+  "lighting fires": "told as the work of trained people only; no task"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Subak_(irrigation)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11320335 (summary only)",
+  "https://eos.org/features/the-nutrient-rich-legacy-in-the-amazons-dark-earths (summary only)"
+ ],
+ "lines": {
+  "way.r1": "herd and herders change place with the seasons",
+  "way.r2": "the grass is used where it is green at that time",
+  "way.r3": "they go where rain has brought fresh grass",
+  "way.r4": "the houses themselves change place",
+  "way.r5": "leaving in time lets the place rest",
+  "way.r6": "the house can be taken along to the winter place",
+  "way.r7": "she brings the hives to another place",
+  "way.r8": "they follow the fish instead of waiting",
+  "way.r9": "dried food carries a good harvest into a bad year",
+  "way.r10": "smoked fish is kept for the months without salmon",
+  "way.r11": "rain of the wet months is kept for the dry ones",
+  "way.r12": "summer grass is kept as hay",
+  "way.r13": "grain from good years waits for a bad one",
+  "way.r14": "salt keeps the cabbage through winter",
+  "way.r15": "winter cold is kept for summer",
+  "way.r16": "the food for the closed months is there beforehand",
+  "way.r17": "the slope itself has been changed",
+  "way.r18": "sea floor has been turned into fields",
+  "way.r19": "the way of the water has been changed",
+  "way.r20": "beds have been built where there was only water",
+  "way.r21": "the lines change how water runs off",
+  "way.r22": "the soil itself has been changed by people",
+  "way.r23": "the trees change the place for good",
+  "way.r24": "fire keeps the land open; it is work with the land, done by people trained for it",
+  "way.r25": "whatever the year brings, one field bears",
+  "way.r26": "no single kind of weather ruins all six",
+  "way.r27": "the herd is not all in one place",
+  "way.r28": "three sources seldom fail together",
+  "way.r29": "luck and lack are shared among many",
+  "way.r30": "one lost job does not hit all of them",
+  "way.r31": "hail that ruins one village seldom hits them all",
+  "way.r32": "it gives up the best year so as to stand the worst",
+  "way": "by which way do these people get through the hard season?",
+  "way.m": "they move",
+  "way.s": "they store",
+  "way.r": "they reshape the land",
+  "way.p": "they spread the risk",
+  "next.i1": "how many hungry years does plan A have?",
+  "next.i1.why": "In plan A 2 of the five years stay under 5 sacks; the sum of 30 hides that.",
+  "next.i2": "under which plan does nobody go hungry in any year?",
+  "next.i2.why": "Plan A brings 40 sacks in all and plan B 35. Only plan B stays at 6 or more in each year.",
+  "next.i3": "Which plan gives more in each single year?",
+  "next.i3.why": "Here every year is good, so plan A’s 9 sacks beat 6 or 7 each time.",
+  "next.i4": "When does plan A first leave people hungry?",
+  "next.i4.why": "Year 2 brings nothing, and the 15 sacks of year 1 do not keep.",
+  "next.i5": "Does the store carry people through year 3?",
+  "next.i5.why": "Years 1 and 2 leave 4 sacks each. That makes 8, and year 3 needs 7.",
+  "next.i6": "under which plan does nobody go hungry in any year?",
+  "next.i6.why": "Plan A brings 31 sacks in all and plan B 30. Only plan B stays at 5 or more in each year.",
+  "next.i7": "Under which plan are people hungry every year?",
+  "next.i7.why": "Plan B gives 7 sacks each year and 8 are needed. In this steady land the fields do better.",
+  "next.i8": "Which sentence fits both plans?",
+  "next.i8.why": "The sums are 39 and 35, but plan A has two years with nothing.",
+  "next.i9": "what will the neighbors probably do next?",
+  "next.i9.why": "the answer to one drought has set a new task for others",
+  "next.i10": "what is the price of reshaping land?",
+  "next.i10.why": "the wall holds only as long as somebody mends it",
+  "next.i11": "what did the traveler miss?",
+  "next.i11.why": "charcoal, pots and rows are traces of people",
+  "next.i12": "which word goes too far?",
+  "next.i12.why": "it turns two ways of living into a ladder; here a herd can go where the rain fell",
+  "next.i13": "what may farmers downstream need now?",
+  "next.i13.why": "the river no longer brings the mud that fed the soil",
+  "next.i14": "what does the plan need most?",
+  "next.i14.why": "water passes from field to field, so nobody can plan alone",
+  "next.i15": "what had the old schedule done besides sharing water?",
+  "next.i15.why": "when neighbors leave fields empty at the same time, pests lose their food",
+  "next.i16": "what does the second sentence show?",
+  "next.i16.why": "the same heat, two ways: the place does not write the plan",
+  "next.i17": "what follows for the farmers?",
+  "next.i17.why": "the lower the ground, the more water has to be lifted out",
+  "next.i18": "which sentence keeps to that?",
+  "next.i18.why": "made by people and made on purpose are two claims",
+  "next.i19": "why did nobody see it coming?",
+  "next.i19.why": "many small steps add up; a shared rule can stop them, and many villages have one",
+  "next.i20": "what may be the link?",
+  "next.i20.why": "what is held in one place is missing in another",
+  "next.i21": "what should one ask first?",
+  "next.i21.why": "a way fits or does not fit its years; new or old does not settle it",
+  "next.i22": "what had the trees done?",
+  "next.i22.why": "roots and soil under trees let water in slowly",
+  "next.i23": "what would a visitor misread?",
+  "next.i23.why": "selling in time is part of the plan",
+  "next.i24": "which chain fits?",
+  "next.i24.why": "meadows had taken up the high water",
+  "next.i25": "what does the forest show?",
+  "next.i25.why": "when the work stopped, the trees came",
+  "next.i26": "why is it hard for them to leave?",
+  "next.i26.why": "what makes a place rich can also hold people fast there",
+  "next.i27": "who had the knowledge that counted there?",
+  "next.i27.why": "clothing of fur, made by people who live there, stood the cold",
+  "next.i28": "when is the old seed the better choice?",
+  "next.i28.why": "it depends on the years to come, which nobody knows",
+  "next.i29": "what kind of trouble is this?",
+  "next.i29.why": "some effects show only for the grandchildren",
+  "next.i30": "what has grown along with the wall?",
+  "next.i30.why": "more now stands where the water would go"
+ }
+}

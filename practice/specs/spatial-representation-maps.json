@@ -1,0 +1,924 @@
+{
+ "topic": "spatial-representation-maps",
+ "learner": "self",
+ "understand": {
+  "flat": "a round earth cannot be flattened without error; each map projection distorts size, shape, distance or direction, and most distort several",
+  "job": "so the question is not which map is right, but which one fits the job: Mercator (1569) keeps the angles for steering a ship and blows up land far from the equator; equal-area maps keep sizes and bend shapes",
+  "choice": "each map also chooses: how large an area, what to show, what to leave out, which names, which lines, what stands in the middle or on top",
+  "lines": "where a border is in dispute, an honest map says so, for example with a dashed line and a note",
+  "use": "leaving out is no lie by itself: a subway map without hills is useful; it becomes a problem when people take the gap for emptiness",
+  "ask": "ask of each map: who made it, for what, when, what is missing, who would draw it otherwise?"
+ },
+ "can": {
+  "choice": {
+   "claim": "recognize",
+   "does": "tells apart what flattening does and what the maker chose"
+  },
+  "job": {
+   "claim": "transfer",
+   "does": "finds the map that fits a job and what a map cannot show"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "draws one place for two different users"
+  },
+  "peel": {
+   "claim": "explain",
+   "does": "explains with a peel why flat maps have errors"
+  }
+ },
+ "errors": {
+  "projection-for-choice": {
+   "looks": "takes a choice of the maker for a result of flattening",
+   "suggests": "both change the picture",
+   "next": "ask: would it also be so on a globe?"
+  },
+  "choice-for-projection": {
+   "looks": "takes an effect of flattening for a choice of what to show",
+   "suggests": "the earth is round, the paper is not",
+   "next": "ask: is it about size, shape, distance or direction?"
+  },
+  "names-and-lines": {
+   "looks": "overlooks that a name or a line takes a side",
+   "suggests": "names and borders are drawn by people",
+   "next": "ask: who would write another name or draw another line?"
+  },
+  "scale-overlooked": {
+   "looks": "overlooks how large an area the map shows",
+   "suggests": "the same sheet can show a street or a continent",
+   "next": "ask: how much land lies on one inch?"
+  },
+  "one-right-map": {
+   "looks": "looks for the one map without error",
+   "suggests": "on flat paper there is none",
+   "next": "ask: which error does no harm for this job?"
+  },
+  "gap-is-empty": {
+   "looks": "takes a blank spot for empty land",
+   "suggests": "it may only mean: not shown or not known",
+   "next": "ask: what would people who live there draw in?"
+  },
+  "maker-is-liar": {
+   "looks": "takes a choice for a lie",
+   "suggests": "each map must leave out much",
+   "next": "ask: does the choice mislead for this use?"
+  },
+  "goes-beyond-the-text": {
+   "looks": "says more than the text gives",
+   "suggests": "it may be true, but the text does not show it",
+   "next": "point to the words that say it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-it-come-from",
+   "can": "choice",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "src",
+    "groups": {
+     "p": "flattening the globe (projection)",
+     "s": "how large an area it shows (scale)",
+     "o": "what was picked and left out",
+     "n": "which names and borders were used"
+    },
+    "items": [
+     {
+      "t": "Greenland looks about as large as Africa. In truth Africa is some fourteen times as large.",
+      "g": "p",
+      "w": "r1",
+      "e": {
+       "s": "choice-for-projection",
+       "o": "choice-for-projection",
+       "n": "choice-for-projection"
+      }
+     },
+     {
+      "t": "On this one Africa has the right area, but looks long and thin.",
+      "g": "p",
+      "w": "r2",
+      "e": {
+       "s": "choice-for-projection",
+       "o": "choice-for-projection",
+       "n": "choice-for-projection"
+      }
+     },
+     {
+      "t": "Antarctica runs along the whole lower edge like a white band.",
+      "g": "p",
+      "w": "r3",
+      "e": {
+       "s": "choice-for-projection",
+       "o": "choice-for-projection",
+       "n": "choice-for-projection"
+      }
+     },
+     {
+      "t": "A plane from New York to Tokyo seems to make a needless bend over Alaska.",
+      "g": "p",
+      "w": "r4",
+      "e": {
+       "s": "choice-for-projection",
+       "o": "choice-for-projection",
+       "n": "choice-for-projection"
+      }
+     },
+     {
+      "t": "Alaska seems as wide as Australia, which is in fact over four times as large.",
+      "g": "p",
+      "w": "r5",
+      "e": {
+       "s": "choice-for-projection",
+       "o": "choice-for-projection",
+       "n": "choice-for-projection"
+      }
+     },
+     {
+      "t": "Russia's far east is cut off and appears again on the left side.",
+      "g": "p",
+      "w": "r6",
+      "e": {
+       "s": "choice-for-projection",
+       "o": "choice-for-projection",
+       "n": "choice-for-projection"
+      }
+     },
+     {
+      "t": "Around the center all distances are right. Out at the rim they are not.",
+      "g": "p",
+      "w": "r7",
+      "e": {
+       "s": "choice-for-projection",
+       "o": "choice-for-projection",
+       "n": "choice-for-projection"
+      }
+     },
+     {
+      "t": "The lines that meet at the North Pole on a globe run side by side here.",
+      "g": "p",
+      "w": "r8",
+      "e": {
+       "s": "choice-for-projection",
+       "o": "choice-for-projection",
+       "n": "choice-for-projection"
+      }
+     },
+     {
+      "t": "The town is a dot. You cannot find the station.",
+      "g": "s",
+      "w": "r9",
+      "e": {
+       "p": "projection-for-choice",
+       "o": "scale-overlooked",
+       "n": "scale-overlooked"
+      }
+     },
+     {
+      "t": "Each house has its own outline, but you cannot tell which state you are in.",
+      "g": "s",
+      "w": "r10",
+      "e": {
+       "p": "projection-for-choice",
+       "o": "scale-overlooked",
+       "n": "scale-overlooked"
+      }
+     },
+     {
+      "t": "The coast is one smooth curve. A hiker there counts forty bays.",
+      "g": "s",
+      "w": "r11",
+      "e": {
+       "p": "projection-for-choice",
+       "o": "scale-overlooked",
+       "n": "scale-overlooked"
+      }
+     },
+     {
+      "t": "On this sheet the river is a blue thread, on the next it has islands and two bridges.",
+      "g": "s",
+      "w": "r12",
+      "e": {
+       "p": "projection-for-choice",
+       "o": "scale-overlooked",
+       "n": "scale-overlooked"
+      }
+     },
+     {
+      "t": "Two villages three miles apart have melted into one point.",
+      "g": "s",
+      "w": "r13",
+      "e": {
+       "p": "projection-for-choice",
+       "o": "scale-overlooked",
+       "n": "scale-overlooked"
+      }
+     },
+     {
+      "t": "The plan shows where the benches stand. For the way to the next city it is of no use.",
+      "g": "s",
+      "w": "r14",
+      "e": {
+       "p": "projection-for-choice",
+       "o": "scale-overlooked",
+       "n": "scale-overlooked"
+      }
+     },
+     {
+      "t": "All continents fit on a postcard; your street is nowhere.",
+      "g": "s",
+      "w": "r15",
+      "e": {
+       "p": "projection-for-choice",
+       "o": "scale-overlooked",
+       "n": "scale-overlooked"
+      }
+     },
+     {
+      "t": "The hill path makes nine turns. The road atlas draws one straight stroke.",
+      "g": "s",
+      "w": "r16",
+      "e": {
+       "p": "projection-for-choice",
+       "o": "scale-overlooked",
+       "n": "scale-overlooked"
+      }
+     },
+     {
+      "t": "The subway plan has no hills, no streets and no parks.",
+      "g": "o",
+      "w": "r17",
+      "e": {
+       "p": "projection-for-choice",
+       "s": "gap-is-empty",
+       "n": "gap-is-empty"
+      }
+     },
+     {
+      "t": "The visitor map marks each hotel and not one of the tent homes behind the station.",
+      "g": "o",
+      "w": "r18",
+      "e": {
+       "p": "projection-for-choice",
+       "s": "gap-is-empty",
+       "n": "gap-is-empty"
+      }
+     },
+     {
+      "t": "A chart of the harbor gives the depth of the water, and the town is a gray patch.",
+      "g": "o",
+      "w": "r19",
+      "e": {
+       "p": "projection-for-choice",
+       "s": "gap-is-empty",
+       "n": "gap-is-empty"
+      }
+     },
+     {
+      "t": "On the ski map there is no word about the farms below the lifts.",
+      "g": "o",
+      "w": "r20",
+      "e": {
+       "p": "projection-for-choice",
+       "s": "gap-is-empty",
+       "n": "gap-is-empty"
+      }
+     },
+     {
+      "t": "The map of 1890 leaves the inland white, although the maker had been told of large villages.",
+      "g": "o",
+      "w": "r21",
+      "e": {
+       "p": "projection-for-choice",
+       "s": "gap-is-empty",
+       "n": "gap-is-empty"
+      }
+     },
+     {
+      "t": "It shows where doctors work. How long people wait for them it does not show.",
+      "g": "o",
+      "w": "r22",
+      "e": {
+       "p": "projection-for-choice",
+       "s": "gap-is-empty",
+       "n": "gap-is-empty"
+      }
+     },
+     {
+      "t": "Roads are red and thick; footpaths, which most people here use, are missing.",
+      "g": "o",
+      "w": "r23",
+      "e": {
+       "p": "projection-for-choice",
+       "s": "gap-is-empty",
+       "n": "gap-is-empty"
+      }
+     },
+     {
+      "t": "Oil wells are marked, sacred springs are not.",
+      "g": "o",
+      "w": "r24",
+      "e": {
+       "p": "projection-for-choice",
+       "s": "gap-is-empty",
+       "n": "gap-is-empty"
+      }
+     },
+     {
+      "t": "One atlas writes Uluru, an older one Ayers Rock.",
+      "g": "n",
+      "w": "r25",
+      "e": {
+       "p": "names-and-lines",
+       "s": "names-and-lines",
+       "o": "names-and-lines"
+      }
+     },
+     {
+      "t": "Between the two countries runs a dashed line with a note: claimed by both.",
+      "g": "n",
+      "w": "r26",
+      "e": {
+       "p": "names-and-lines",
+       "s": "names-and-lines",
+       "o": "names-and-lines"
+      }
+     },
+     {
+      "t": "In one land's schoolbook the island has its color, in the neighbor's book it has theirs.",
+      "g": "n",
+      "w": "r27",
+      "e": {
+       "p": "names-and-lines",
+       "s": "names-and-lines",
+       "o": "names-and-lines"
+      }
+     },
+     {
+      "t": "The sea has one name on the maps of one coast and another on those of the opposite coast.",
+      "g": "n",
+      "w": "r28",
+      "e": {
+       "p": "names-and-lines",
+       "s": "names-and-lines",
+       "o": "names-and-lines"
+      }
+     },
+     {
+      "t": "Two websites show the same valley. In one it belongs to the north, in the other to the south.",
+      "g": "n",
+      "w": "r29",
+      "e": {
+       "p": "names-and-lines",
+       "s": "names-and-lines",
+       "o": "names-and-lines"
+      }
+     },
+     {
+      "t": "A town appears as Danzig on a map of 1910 and as Gdańsk on one of today.",
+      "g": "n",
+      "w": "r30",
+      "e": {
+       "p": "names-and-lines",
+       "s": "names-and-lines",
+       "o": "names-and-lines"
+      }
+     },
+     {
+      "t": "One atlas draws the border along the river, another along the ridge.",
+      "g": "n",
+      "w": "r31",
+      "e": {
+       "p": "names-and-lines",
+       "s": "names-and-lines",
+       "o": "names-and-lines"
+      }
+     },
+     {
+      "t": "The new government prints maps on which the old colonial words are gone.",
+      "g": "n",
+      "w": "r32",
+      "e": {
+       "p": "names-and-lines",
+       "s": "names-and-lines",
+       "o": "names-and-lines"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "right-map-for-the-job",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "job",
+    "items": [
+     {
+      "id": "i1",
+      "show": "On a Mercator map each length at 60 degrees north is drawn 2 times as long as at the equator.",
+      "a": "4 times",
+      "no": {
+       "2 times": "goes-beyond-the-text",
+       "8 times": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "On a Mercator map each length at about 70 degrees north is drawn 3 times as long as at the equator.",
+      "a": "9 times",
+      "no": {
+       "3 times": "goes-beyond-the-text",
+       "6 times": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A captain with a compass wants to hold one steady heading across the sea.",
+      "a": "one that keeps angles, like Mercator",
+      "no": {
+       "one that keeps areas": "one-right-map",
+       "one with the names of all towns": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You want to show how much rain forest is left on each continent.",
+      "a": "one that keeps areas",
+      "no": {
+       "one that keeps angles": "one-right-map",
+       "one with straight ship routes": "one-right-map"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You want to find the shortest flight from London to Los Angeles with your own hands.",
+      "a": "a string on a globe",
+      "no": {
+       "a ruler on a wall map": "one-right-map",
+       "a ruler on a city plan": "scale-overlooked"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“This map is wrong, so throw it out.” It keeps areas, but the shapes are bent.",
+      "a": "For comparing sizes it is right.",
+      "no": {
+       "Shapes do not exist on a globe.": "goes-beyond-the-text",
+       "All other maps are free of error.": "one-right-map"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A map of 1885 has a blank in the middle of the continent. The text beside it says: “Not yet explored.”",
+      "a": "by the mapmaker's people",
+      "no": {
+       "by anybody at all": "gap-is-empty",
+       "by the people who live there": "gap-is-empty"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Two maps of one city: on one, dots for each crime; on the other, dots for each playground.",
+      "a": "the choice of what to show",
+      "no": {
+       "the city": "goes-beyond-the-text",
+       "the projection": "choice-for-projection"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A country prints a map with the valley inside its border. The neighbor does the same.",
+      "a": "“Claimed by both countries”",
+      "no": {
+       "“Belongs to nobody”": "names-and-lines",
+       "“Belongs to us”": "names-and-lines"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A map colors each region by its winner. A huge region with few people is one large green patch, a tiny one with millions a small orange dot.",
+      "a": "the number of people",
+      "no": {
+       "the names of the regions": "goes-beyond-the-text",
+       "the order of the colors": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A subway plan shows two stations an inch apart. Between them you walk for half an hour.",
+      "a": "Not for changing trains.",
+      "no": {
+       "Yes, for each map must keep distances.": "one-right-map",
+       "Yes, the maker lied to us.": "maker-is-liar"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "On a map of the world made in Australia, south is on top.",
+      "a": "nothing",
+      "no": {
+       "the continents are in false places": "one-right-map",
+       "rivers on it flow uphill": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Many maps put Europe in the middle. Maps printed in China often put the Pacific there.",
+      "a": "The middle is chosen.",
+      "no": {
+       "The earth has two centers.": "goes-beyond-the-text",
+       "One of them is a fake.": "maker-is-liar"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A flood map from 1990 shows your street as dry. Since then the river bed has been changed.",
+      "a": "how old the map is",
+      "no": {
+       "which colors it uses": "goes-beyond-the-text",
+       "where its north is": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Many students believe Greenland is as big as Africa. “Mercator wanted to fool us,” says Jo.",
+      "a": "He made it for sailors.",
+      "no": {
+       "He made it for schools.": "goes-beyond-the-text",
+       "He hated Africa.": "maker-is-liar"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "People in a hill settlement draw their own map: paths, wells, the clinic tent. The official one shows “forest.”",
+      "a": "what the official one left out",
+      "no": {
+       "the true shape of the earth": "choice-for-projection",
+       "the height of the trees": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“The official map must be neutral. The state made it.”",
+      "a": "What did the state want it for?",
+      "no": {
+       "Is it printed in color?": "goes-beyond-the-text",
+       "Is it large?": "scale-overlooked"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "On a web map the lake looks larger the farther north it lies, though all lakes are equal.",
+      "a": "the projection",
+      "no": {
+       "the satellite": "goes-beyond-the-text",
+       "the season": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A delivery driver uses a map with one-way streets. A bird watcher uses one with ponds.",
+      "a": "Each has the right one for the task.",
+      "no": {
+       "the driver, because it has more lines": "one-right-map",
+       "the bird watcher, because it has fewer": "one-right-map"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "To show that few people live there, a company leaves out six villages. It wants to dig.",
+      "a": "The gap misleads for its purpose.",
+      "no": {
+       "It leaves something out.": "maker-is-liar",
+       "It is flat.": "choice-for-projection"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You have a map with 1 inch to 100 miles and want to walk through a town.",
+      "a": "The town is a dot on it.",
+      "no": {
+       "The town is drawn upside down.": "goes-beyond-the-text",
+       "The town has a wrong name.": "names-and-lines"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A treaty line of 1884 cuts straight through the land of one people.",
+      "a": "who sat at the table",
+      "no": {
+       "where languages change": "names-and-lines",
+       "where rivers run": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "In the key a cross means church. No sign is given for mosques, though there are nine.",
+      "a": "“Nine places are missing.”",
+      "no": {
+       "“The key is too long.”": "goes-beyond-the-text",
+       "“Crosses are not allowed.”": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A globe shows sizes, shapes and directions well.",
+      "a": "You see it all at once and can fold it.",
+      "no": {
+       "Flat maps are more exact.": "one-right-map",
+       "A globe is a projection too.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Four maps of one river: for boats, for fish, for tax, for floods. No two agree on what is thick and red.",
+      "a": "Thick and red means: matters here.",
+      "no": {
+       "One maker cannot draw.": "maker-is-liar",
+       "The river has moved.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The map puts a thick wall of red arrows around one country. The numbers behind it are small.",
+      "a": "It makes one feel a threat.",
+      "no": {
+       "It corrects the numbers.": "goes-beyond-the-text",
+       "It flattens the globe.": "choice-for-projection"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A map shows water pipes for the center and none for the edge of town. You do not know whether there are none.",
+      "a": "no pipes, or no data",
+      "no": {
+       "wet pipes, or dry pipes": "goes-beyond-the-text",
+       "old pipes, or new ones": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“Peters is right and Mercator is wrong,” says a poster. Peters keeps areas, Mercator keeps angles.",
+      "a": "right for what?",
+      "no": {
+       "who printed it first?": "goes-beyond-the-text",
+       "which one is prettier?": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A hiking map marks a spring. In August you find it dry.",
+      "a": "when the water runs",
+      "no": {
+       "where the spring is": "goes-beyond-the-text",
+       "which way is north": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A map of languages gives each valley one color. In most valleys people speak two or three.",
+      "a": "the mix",
+      "no": {
+       "the height of the valley": "goes-beyond-the-text",
+       "the size of the sheet": "scale-overlooked"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "peel-the-globe",
+   "can": "peel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "an orange or a mandarin that is easy to peel",
+      "look": "look at the circle near the top"
+     },
+     {
+      "thing": "a ball of clay with a thin sheet of clay around it",
+      "look": "measure the two circles"
+     },
+     {
+      "thing": "a ball wrapped tightly in paper",
+      "look": "count the folds near the top and at the middle"
+     }
+    ]
+   },
+   "materials": "the round thing, a pen, paper; wash your hands before you eat the fruit",
+   "setup": "you turn a round thing into a flat one: {thing}",
+   "ask": "draw a small circle near the middle, one near the top and a dot at the very top | bet first: what will happen to them if the skin has to lie flat? | take the skin off by hand in pieces as large as you can and press them flat | what went wrong: gaps, tears, folds? | now draw the whole on a sheet of paper without any gap: what did you have to stretch? {look} | write three sentences: why no flat map is free of error, what your drawing keeps, what it gives up | explain it to somebody who says: just make a better map",
+   "watch": [
+    {
+     "see": "the skin tears at the rim",
+     "means": "the outer edge has to grow when it is pressed flat",
+     "next": "leave the gaps; some real maps have such gaps"
+    },
+    {
+     "see": "your drawing has no gap",
+     "means": "then something has been stretched",
+     "next": "measure both circles again"
+    },
+    {
+     "see": "you say a computer could do it without error",
+     "means": "no method can; it was proved in the 1820s by Carl Friedrich Gauss",
+     "next": "ask which error the computer should choose"
+    },
+    {
+     "see": "the circle stays a circle but gets larger",
+     "means": "your map keeps shapes and gives up sizes, like Mercator",
+     "next": "name a job for which that is good"
+    }
+   ],
+   "safety": "No knife is needed. Do not eat fruit that you drew on with ink."
+  },
+  {
+   "id": "one-place-two-maps",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a made-up village by a river",
+      "a": "a truck driver",
+      "b": "a duck"
+     },
+     {
+      "place": "a school in a story",
+      "a": "a new pupil",
+      "b": "somebody who mends the pipes"
+     },
+     {
+      "place": "an island with two peoples who have different names for the same hill",
+      "a": "a visitor",
+      "b": "a school on the island"
+     },
+     {
+      "place": "a shopping street that you make up",
+      "a": "somebody in a wheelchair",
+      "b": "somebody who plants trees"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "one place: {place}; two users: {a} and {b}",
+   "ask": "write three things that each user needs | draw map 1 for the first, map 2 for the second; each has a title, a key and an arrow for north | leave out what the user does not need | lay them side by side: what is on both, what only on one? | which gap could mislead somebody? write a note for it | show both to a partner, or look at them tomorrow: can one tell the user from the map alone?",
+   "watch": [
+    {
+     "see": "both maps show nearly the same",
+     "means": "you drew the place, not the use",
+     "next": "cross out half of map 1"
+    },
+    {
+     "see": "one map is full to the edge",
+     "means": "more signs do not mean more help",
+     "next": "keep the five that the user needs"
+    },
+    {
+     "see": "you had to choose a name or a line",
+     "means": "that is where maps take sides",
+     "next": "write both names, or a note"
+    },
+    {
+     "see": "you wanted to draw your own street",
+     "means": "an invented place is safer to share",
+     "next": "change the names"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how large an area to look at": "spatial-scale-human-geography",
+  "sums with map scale": "math pages",
+  "real borders in dispute today": "described without names",
+  "what first was on top": "custom; no score"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mercator_projection",
+  "https://www.wolfram.com/language/11/geo-computation/area-distortion-by-a-projection.html (summary only)",
+  "https://nla.gov.au/digital-classroom/senior-secondary/cook-and-pacific/cook-legend-and-legacy/challenging-terra (summary only)"
+ ],
+ "lines": {
+  "src.r1": "on this world map land is stretched more and more toward the poles",
+  "src.r2": "an equal-area map pays for true sizes with bent shapes",
+  "src.r3": "a region around a pole has been pulled out into a strip",
+  "src.r4": "the shortest way on a round earth can look bent on flat paper",
+  "src.r5": "lands far from the equator come out too large here",
+  "src.r6": "a globe has no edge, a sheet does; somewhere it must be cut",
+  "src.r7": "the flat sheet can keep distances from one point only",
+  "src.r8": "that is how this way of flattening draws them",
+  "src.r9": "with a whole country on one sheet a town shrinks to a point",
+  "src.r10": "a small area fills the sheet, so the wide view is gone",
+  "src.r11": "with so much land on one inch small bays vanish",
+  "src.r12": "the next sheet shows less land in more detail",
+  "src.r13": "three miles are less than a pinhead here",
+  "src.r14": "it covers a single park",
+  "src.r15": "one inch stands for thousands of miles",
+  "src.r16": "an atlas has no room for turns of a few yards",
+  "src.r17": "for riders only lines and stops count",
+  "src.r18": "someone decided what visitors should see",
+  "src.r19": "captains need depths, not shops",
+  "src.r20": "skiers were in mind, not farmers",
+  "src.r21": "he knew of them and did not put them in",
+  "src.r22": "places are on it, waiting times are not",
+  "src.r23": "the maker had cars in mind",
+  "src.r24": "one use of the land was thought worth a sign, another was not",
+  "src.r25": "the first is the name of the Anangu, the second was given by a surveyor in 1873",
+  "src.r26": "the map says openly that the line is in dispute",
+  "src.r27": "each draws the claim of its own side",
+  "src.r28": "each coast has its own word for the same water",
+  "src.r29": "the line has been drawn by two different views of who owns it",
+  "src.r30": "the state and the language in use have changed",
+  "src.r31": "Each atlas follows the line that one of the two states claims.",
+  "src.r32": "the words for places were changed on purpose",
+  "src": "what makes the map look like this?",
+  "src.p": "flattening the globe (projection)",
+  "src.s": "how large an area it shows (scale)",
+  "src.o": "what was picked and left out",
+  "src.n": "which names and borders were used",
+  "job.i1": "how much too large does the area of a lake there look?",
+  "job.i1.why": "Length and width both double: 2 x 2 = 4.",
+  "job.i2": "how much too large does an island there look?",
+  "job.i2.why": "Length and width both grow threefold: 3 x 3 = 9.",
+  "job.i3": "which map helps?",
+  "job.i3.why": "Mercator drew it in 1569 for just this: a steady heading is a straight line",
+  "job.i4": "which map do you take?",
+  "job.i4.why": "if some lands are drawn too large, their forest looks too large as well",
+  "job.i5": "what do you use?",
+  "job.i5.why": "the tight string follows the round earth; a ruler follows the paper",
+  "job.i6": "what is the best answer?",
+  "job.i6.why": "each flat map errs somewhere; the job decides whether it matters",
+  "job.i7": "not yet explored by whom?",
+  "job.i7.why": "people lived there and knew their land well",
+  "job.i8": "what has changed between them?",
+  "job.i8.why": "both can be true, and each makes you think of something else",
+  "job.i9": "which note would be honest?",
+  "job.i9.why": "the note tells what is so without choosing a side",
+  "job.i10": "what does the eye get wrong?",
+  "job.i10.why": "the eye sees land, not people",
+  "job.i11": "is the plan bad?",
+  "job.i11.why": "it keeps the order of the stops and gives up distance",
+  "job.i12": "what is wrong with it?",
+  "job.i12.why": "up on a map is a custom; space has no up",
+  "job.i13": "what does this show?",
+  "job.i13.why": "a globe has no middle on its surface",
+  "job.i14": "what must you ask?",
+  "job.i14.why": "a map shows one time; places change",
+  "job.i15": "what do we know of his aim?",
+  "job.i15.why": "the map itself says that it is for navigation; that it was later used on classroom walls is another matter",
+  "job.i16": "what does their map add?",
+  "job.i16.why": "they show homes and paths that had no sign",
+  "job.i17": "which question tests this?",
+  "job.i17.why": "tax, war and road building each need another map",
+  "job.i18": "what is the reason?",
+  "job.i18.why": "most web maps use a form of Mercator",
+  "job.i19": "who has the better one?",
+  "job.i19.why": "better means better for something",
+  "job.i20": "what makes this different from a subway plan?",
+  "job.i20.why": "leaving out is normal; hiding what the reader needs is not",
+  "job.i21": "what is the trouble?",
+  "job.i21.why": "too much land on each inch for a walk",
+  "job.i22": "what can the line tell us?",
+  "job.i22.why": "such straight lines were often drawn far away, without those who lived there",
+  "job.i23": "what would you write to the maker?",
+  "job.i23.why": "the choice of signs decides what can be seen at all",
+  "job.i24": "why do we still use flat maps?",
+  "job.i24.why": "the globe is truer, but it does not fit in a pocket, and half is always turned away",
+  "job.i25": "what follows?",
+  "job.i25.why": "the style shows what the maker thinks important",
+  "job.i26": "what does the style do?",
+  "job.i26.why": "color and arrows speak too; look at the numbers",
+  "job.i27": "what are the two readings?",
+  "job.i27.why": "a gap can mean that nothing is there or that nobody looked",
+  "job.i28": "what does the poster forget to ask?",
+  "job.i28.why": "each keeps one thing and gives up another",
+  "job.i29": "what does the map not tell?",
+  "job.i29.why": "a sign for a place says nothing about seasons",
+  "job.i30": "what does the color hide?",
+  "job.i30.why": "one color for each area makes people look more alike than they are"
+ }
+}

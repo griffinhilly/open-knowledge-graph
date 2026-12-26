@@ -1,0 +1,859 @@
+{
+ "topic": "evidence-integration-analysis",
+ "learner": "self",
+ "understand": {
+  "three": "quote: the exact words, in quotation marks; paraphrase: one passage in your own words and your own sentence, with the same meaning; summary: the main point of a longer text, much shorter; all three name the source",
+  "when": "quote when the wording itself matters; paraphrase when the idea matters; summarize when the whole matters",
+  "patch": "patchwriting: the old sentence with a few words swapped; it stays very close to the old sentence, and it may show that one has not yet understood the passage",
+  "how": "a good paraphrase: read until you understand, put the text away, write, then compare",
+  "exact": "inside quotation marks nothing is changed; and what you leave out must not turn the meaning",
+  "frame": "before it: who speaks and why they count; after it: what you see in it; schools call it the evidence sandwich",
+  "words": "a special word of the source stays in quotation marks even in a paraphrase"
+ },
+ "can": {
+  "para": {
+   "claim": "explain",
+   "does": "judges a paraphrase against the original"
+  },
+  "exact": {
+   "claim": "transfer",
+   "does": "finds the quotation that keeps words and meaning"
+  },
+  "three": {
+   "claim": "produce",
+   "does": "quotes, paraphrases and summarizes one passage"
+  },
+  "sandwich": {
+   "claim": "transfer",
+   "does": "puts a quotation between an introduction and a reading of its words"
+  }
+ },
+ "errors": {
+  "takes-it-as-p": {
+   "looks": "takes it for a real paraphrase",
+   "suggests": "it reads smoothly",
+   "next": "lay the original beside it: same meaning? new build?"
+  },
+  "takes-it-as-w": {
+   "looks": "takes it for patchwork",
+   "suggests": "one or two words are the same",
+   "next": "names and plain words may return; is the build of the sentence the old one?"
+  },
+  "takes-it-as-m": {
+   "looks": "thinks that the meaning has changed",
+   "suggests": "it sounds quite different",
+   "next": "write the main fact of both in five words: is it the same?"
+  },
+  "turns-the-meaning": {
+   "looks": "accepts a cut that turns the meaning",
+   "suggests": "the quoted words do stand in the source",
+   "next": "what stands just before and after them?"
+  },
+  "changes-the-words": {
+   "looks": "accepts changed words inside the marks",
+   "suggests": "it says nearly the same",
+   "next": "compare the words between the marks letter by letter"
+  }
+ },
+ "tasks": [
+  {
+   "id": "own-words-patched-or-bent",
+   "can": "para",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "para",
+    "groups": {
+     "p": "A real paraphrase: new sentence, same meaning",
+     "w": "Patchwork: still the old sentence with some words swapped",
+     "m": "The meaning has changed"
+    },
+    "items": [
+     {
+      "t": "Original: “The harbor froze so rarely that nobody owned a sled.”\nNew: No house there had a sled, since ice in the harbor was a great exception.",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "w": "takes-it-as-w",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "Original: “The harbor froze so rarely that nobody owned a sled.”\nNew: The port froze so seldom that no one had a sled.",
+      "g": "w",
+      "w": "w1",
+      "e": {
+       "p": "takes-it-as-p",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "Original: “The harbor froze so rarely that nobody owned a sled.”\nNew: The people there were too poor to buy sleds for the winter.",
+      "g": "m",
+      "w": "m1",
+      "e": {
+       "p": "takes-it-as-p",
+       "w": "takes-it-as-w"
+      }
+     },
+     {
+      "t": "Original: “Most visitors spend less than ten seconds in front of a painting.”\nNew: Few of the people who come look at a picture for even ten seconds.",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "w": "takes-it-as-w",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "Original: “Most visitors spend less than ten seconds in front of a painting.”\nNew: Most guests spend under ten seconds in front of a picture.",
+      "g": "w",
+      "w": "w2",
+      "e": {
+       "p": "takes-it-as-p",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "Original: “Most visitors spend less than ten seconds in front of a painting.”\nNew: Visitors do not like paintings and leave the room after ten seconds.",
+      "g": "m",
+      "w": "m2",
+      "e": {
+       "p": "takes-it-as-p",
+       "w": "takes-it-as-w"
+      }
+     },
+     {
+      "t": "Original: “Because the road was closed, the village learned to bake its own bread.”\nNew: It took a blocked road to turn the villagers into bakers.",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "w": "takes-it-as-w",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "Original: “Because the road was closed, the village learned to bake its own bread.”\nNew: Because the street was shut, the village learned to make its own bread.",
+      "g": "w",
+      "w": "w3",
+      "e": {
+       "p": "takes-it-as-p",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "Original: “Because the road was closed, the village learned to bake its own bread.”\nNew: The village closed the road so that it could sell more of its bread.",
+      "g": "m",
+      "w": "m3",
+      "e": {
+       "p": "takes-it-as-p",
+       "w": "takes-it-as-w"
+      }
+     },
+     {
+      "t": "Original: “The third witness is the only one who mentions rain.”\nNew: Rain comes up in one of the statements, that of the third witness, and in no other.",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "w": "takes-it-as-w",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "Original: “The third witness is the only one who mentions rain.”\nNew: The third witness is the only person who speaks of rain.",
+      "g": "w",
+      "w": "w4",
+      "e": {
+       "p": "takes-it-as-p",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "Original: “The third witness is the only one who mentions rain.”\nNew: Only the third witness told the truth: it was raining.",
+      "g": "m",
+      "w": "m4",
+      "e": {
+       "p": "takes-it-as-p",
+       "w": "takes-it-as-w"
+      }
+     },
+     {
+      "t": "Original: “A map can be exact and still mislead.”\nNew: Even when every line is right, a map may give a false idea of a place.",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "w": "takes-it-as-w",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "Original: “A map can be exact and still mislead.”\nNew: A map can be precise and still deceive.",
+      "g": "w",
+      "w": "w5",
+      "e": {
+       "p": "takes-it-as-p",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "Original: “A map can be exact and still mislead.”\nNew: Maps are never quite exact, and so all of them mislead us.",
+      "g": "m",
+      "w": "m5",
+      "e": {
+       "p": "takes-it-as-p",
+       "w": "takes-it-as-w"
+      }
+     },
+     {
+      "t": "Original: “Nobody taught the crows; the young ones watched.”\nNew: The young crows learned by looking on, without any teacher.",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "w": "takes-it-as-w",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "Original: “Nobody taught the crows; the young ones watched.”\nNew: No one instructed the crows; the young ones looked on.",
+      "g": "w",
+      "w": "w6",
+      "e": {
+       "p": "takes-it-as-p",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "Original: “Nobody taught the crows; the young ones watched.”\nNew: The old crows taught the young ones by showing them how.",
+      "g": "m",
+      "w": "m6",
+      "e": {
+       "p": "takes-it-as-p",
+       "w": "takes-it-as-w"
+      }
+     },
+     {
+      "t": "Original: “The bridge cost twice as much as planned and was finished a year early.”\nNew: A year ahead of time the bridge stood, but the price had doubled.",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "w": "takes-it-as-w",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "Original: “The bridge cost twice as much as planned and was finished a year early.”\nNew: The bridge cost double what was planned and was completed a year early.",
+      "g": "w",
+      "w": "w7",
+      "e": {
+       "p": "takes-it-as-p",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "Original: “The bridge cost twice as much as planned and was finished a year early.”\nNew: The bridge was both late and too expensive, as so often.",
+      "g": "m",
+      "w": "m7",
+      "e": {
+       "p": "takes-it-as-p",
+       "w": "takes-it-as-w"
+      }
+     },
+     {
+      "t": "Original: “Some of the letters were never opened.”\nNew: Part of the mail is still sealed today.",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "w": "takes-it-as-w",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "Original: “Some of the letters were never opened.”\nNew: Some of the letters were never unsealed.",
+      "g": "w",
+      "w": "w8",
+      "e": {
+       "p": "takes-it-as-p",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "Original: “Some of the letters were never opened.”\nNew: Not one of these letters was ever read by anybody.",
+      "g": "m",
+      "w": "m8",
+      "e": {
+       "p": "takes-it-as-p",
+       "w": "takes-it-as-w"
+      }
+     },
+     {
+      "t": "Original: “The choir sang louder whenever the train passed.”\nNew: Each passing train made the singers raise their voices.",
+      "g": "p",
+      "w": "p9",
+      "e": {
+       "w": "takes-it-as-w",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "Original: “The choir sang louder whenever the train passed.”\nNew: The choir sang more loudly each time the train went by.",
+      "g": "w",
+      "w": "w9",
+      "e": {
+       "p": "takes-it-as-p",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "Original: “The choir sang louder whenever the train passed.”\nNew: The train was so loud that the choir had to stop singing.",
+      "g": "m",
+      "w": "m9",
+      "e": {
+       "p": "takes-it-as-p",
+       "w": "takes-it-as-w"
+      }
+     },
+     {
+      "t": "Original: “What looks like laziness may be a lack of sleep.”\nNew: Somebody who seems lazy is perhaps only tired.",
+      "g": "p",
+      "w": "p10",
+      "e": {
+       "w": "takes-it-as-w",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "Original: “What looks like laziness may be a lack of sleep.”\nNew: What seems like laziness might be a shortage of sleep.",
+      "g": "w",
+      "w": "w10",
+      "e": {
+       "p": "takes-it-as-p",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "Original: “What looks like laziness may be a lack of sleep.”\nNew: Laziness is really nothing but a lack of sleep.",
+      "g": "m",
+      "w": "m10",
+      "e": {
+       "p": "takes-it-as-p",
+       "w": "takes-it-as-w"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-the-quotation-honest",
+   "can": "exact",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "exact",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Source: “The soup was good, but nobody would call it cheap.”",
+      "a": "The reviewer calls the soup “good.”",
+      "no": {
+       "The reviewer says that nobody would call the soup “good.”": "turns-the-meaning",
+       "The reviewer calls the soup “tasty but expensive.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Source: “I would not say that the plan is bad.”",
+      "a": "She would “not say that the plan is bad.”",
+      "no": {
+       "She says “that the plan is bad.”": "turns-the-meaning",
+       "She says that “the plan isn’t a bad one.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Source: “The film is brilliant for about ten minutes.”",
+      "a": "He finds it “brilliant for about ten minutes.”",
+      "no": {
+       "He finds the film simply “brilliant.”": "turns-the-meaning",
+       "He finds it “great for some ten minutes.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Source: “Only two of the nine wells are safe.”",
+      "a": "The report calls “only two of the nine wells” safe.",
+      "no": {
+       "The report says that the “nine wells are safe.”": "turns-the-meaning",
+       "The report says that “just two of nine wells are safe.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Source: “In my youth I believed that nonsense about the comet.”",
+      "a": "He once believed “that nonsense about the comet.”",
+      "no": {
+       "He says: “I believed that nonsense,” and so he believes it.": "turns-the-meaning",
+       "He once believed “that rubbish about the comet.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Source: “The team might win if it does not rain.”",
+      "a": "The coach thinks the team “might win if it does not rain.”",
+      "no": {
+       "The coach is sure that his team will “win.”": "turns-the-meaning",
+       "The coach thinks the team “could win if it stays dry.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Source: “The old hall is ugly, and I love it.”",
+      "a": "She calls the hall “ugly,” and still loves it.",
+      "no": {
+       "She calls the hall “ugly,” so she must dislike it.": "turns-the-meaning",
+       "She says: “The old hall is ugly, but I love it.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Source: “Critics say the song is dull. They have not listened.”",
+      "a": "The writer defends the song: its critics “have not listened.”",
+      "no": {
+       "The writer finds that “the song is dull.”": "turns-the-meaning",
+       "The writer says that the critics “did not listen.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Source: “Nearly every bridge here was rebuilt after 1950.”",
+      "a": "According to the guide, “nearly every bridge here was rebuilt after 1950.”",
+      "no": {
+       "According to the guide, “every bridge here was rebuilt.”": "turns-the-meaning",
+       "According to the guide, “almost every bridge” was rebuilt.": "changes-the-words"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Source: “It is a myth that goats eat tin cans.”",
+      "a": "The vet calls it “a myth that goats eat tin cans.”",
+      "no": {
+       "The vet says that “goats eat tin cans.”": "turns-the-meaning",
+       "The vet calls it “a legend that goats eat tins.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Source: “The pills helped some, harmed none and cured nobody.”",
+      "a": "The pills “helped some,” the report says, but “cured nobody.”",
+      "no": {
+       "The pills “helped some, harmed none,” the report says, and stops there.": "turns-the-meaning",
+       "The pills “helped a few and healed nobody,” the report says.": "changes-the-words"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Source: “I have never seen a better boat, or a worse captain.”",
+      "a": "She praises the boat, not the captain: she has seen no “worse” one.",
+      "no": {
+       "She has “never seen a better” captain.": "turns-the-meaning",
+       "She has “never seen a finer boat or a poorer captain.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Source: “The dictionary lists the word as rare since 1900.”",
+      "a": "The word is “rare since 1900.”",
+      "no": {
+       "The word is “rare,” so it was never common.": "turns-the-meaning",
+       "The word has been “uncommon since 1900.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Source: “We were cold, wet and perfectly happy.”",
+      "a": "They were “cold, wet and perfectly happy.”",
+      "no": {
+       "They were “cold” and “wet,” a miserable trip.": "turns-the-meaning",
+       "They were “wet, cold and perfectly content.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Source: “If the dam breaks, the mill is lost.”",
+      "a": "The mill is lost only “if the dam breaks.”",
+      "no": {
+       "The engineer writes that “the mill is lost.”": "turns-the-meaning",
+       "“When the dam breaks, the mill will be lost,” she writes.": "changes-the-words"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Source: “Her first novel sold 300 copies, her second 300,000.”",
+      "a": "Her second novel “sold” a thousand times as many copies as her first.",
+      "no": {
+       "Her novels “sold 300 copies,” the article says.": "turns-the-meaning",
+       "Her second novel “sold three hundred thousand books.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Source: “Most, though not all, of the coins are false.”",
+      "a": "The museum calls “most, though not all,” of the coins false.",
+      "no": {
+       "“All of the coins are false,” says the museum.": "turns-the-meaning",
+       "The museum calls “most but not all” coins fake.": "changes-the-words"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Source: “The witness first said yes and later said no.”",
+      "a": "The witness “first said yes and later said no.”",
+      "no": {
+       "The witness “said yes,” and that settles it.": "turns-the-meaning",
+       "The witness “said yes at first, then no.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Source: “Even a bad map is better than no map in fog.”",
+      "a": "In fog, he prefers “even a bad map” to none.",
+      "no": {
+       "He thinks that “a bad map is better.”": "turns-the-meaning",
+       "In fog, “a poor map is better than none,” he writes.": "changes-the-words"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Source: “The recipe is simple; the shopping is not.”",
+      "a": "Only the shopping, she warns, is not “simple.”",
+      "no": {
+       "The recipe and the shopping are “simple.”": "turns-the-meaning",
+       "“The recipe is easy; the shopping is not,” she warns.": "changes-the-words"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Source: “I agree with every word except the last.”",
+      "a": "He agrees with all but “the last” word.",
+      "no": {
+       "“I agree with every word,” he writes.": "turns-the-meaning",
+       "“I agree with each word except the last,” he writes.": "changes-the-words"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Source: “The lake is safe for boats, not for swimmers.”",
+      "a": "The sign calls the lake safe “for boats, not for swimmers.”",
+      "no": {
+       "The sign says that “the lake is safe.”": "turns-the-meaning",
+       "The sign says: “Boats yes, swimmers no.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Source: “The poet never explained the last line, and never needed to.”",
+      "a": "The poet, she notes, “never needed to” explain the last line.",
+      "no": {
+       "The poet failed: he “never explained the last line.”": "turns-the-meaning",
+       "The poet “never needed to explain the last line.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Source: “We found no proof that the letter is real.”",
+      "a": "They found “no proof that the letter is real.”",
+      "no": {
+       "They found “proof that the letter is real.”": "turns-the-meaning",
+       "They found “no evidence that the letter is real.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Source: “The new bell is louder, which helps nobody.”",
+      "a": "The new bell is “louder,” he says, but of no help.",
+      "no": {
+       "The new bell is “louder,” he says, and so it is an improvement.": "turns-the-meaning",
+       "“The new bell is louder, which is no help to anybody,” he says.": "changes-the-words"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Source: “At eighty she still climbed, slowly, to the top.”",
+      "a": "At eighty she got “to the top,” if “slowly.”",
+      "no": {
+       "At eighty she climbed only “slowly” and gave up.": "turns-the-meaning",
+       "At eighty she “still slowly climbed to the top.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Source: “This method is quick, dirty and, for once, good enough.”",
+      "a": "The method is “good enough” only “for once.”",
+      "no": {
+       "The method is always “good enough.”": "turns-the-meaning",
+       "The method is “fast, dirty and good enough.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Source: “Nobody but the cook knew the secret.”",
+      "a": "The secret was known to “nobody but the cook.”",
+      "no": {
+       "“Nobody” knew the secret, says the story.": "turns-the-meaning",
+       "“Only the cook knew the secret,” says the story.": "changes-the-words"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Source: “The test was fair in every point but one.”",
+      "a": "The test, he writes, was unfair in “one” point.",
+      "no": {
+       "The test, he writes, was “fair in every point.”": "turns-the-meaning",
+       "The test, he writes, was “fair in all points but one.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Source: “It is not the longest poem, but it feels like it.”",
+      "a": "To this reader, it “feels like” the longest poem.",
+      "no": {
+       "To this reader, it is “the longest poem.”": "turns-the-meaning",
+       "To this reader, it “seems like” the longest poem.": "changes-the-words"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-passage-three-ways",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "“For eleven years the lamp on the pier was lit by hand. The keeper never missed a night, not even the night of the great storm, when he tied himself to the rail. When the electric lamp came, he still walked out each evening and looked at it.”",
+      "k": "he tied himself to the rail; he still walked out though he was not needed"
+     },
+     {
+      "s": "“Our school had one microscope, and it was kept in a locked case so that it would not break. In 1974 a new teacher lost the key on purpose, she told us later, and forced the case open. After that, the microscope broke twice a year and was used every day.”",
+      "k": "she lost the key on purpose; use costs repairs, and that is better"
+     },
+     {
+      "s": "“The best cook in our street could not taste sweet things. She asked the neighbors’ children to taste for her and trusted them completely. They took the job seriously and once sent back a whole cake.”",
+      "k": "she trusted the children; they were strict"
+     },
+     {
+      "s": "“A road sign near our village showed two distances to the same town: nine miles and eleven. Each faced another direction. For thirty years nobody complained, because everybody who lived there knew the way, and nobody else came.”",
+      "k": "two distances; nobody complained, because no stranger came"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a passage; the text is ours and invented; as its source write (Marlow, page 12): {s}",
+   "ask": "1 quote: choose a few words that you could not say better, and put them into a sentence of your own | 2 put the passage away and paraphrase one of its sentences | 3 summarize the whole in one sentence | name the source each time | compare the main points: {k} | lay the paraphrase beside the passage and mark words in a row that are the same | check three marks: the quoted words are exact; no more than three words in a row are the same in the paraphrase, apart from names; the summary leaves out every detail | which of the three would you use if you wrote about courage? about signs? about cooking?",
+   "watch": [
+    {
+     "see": "your paraphrase follows the passage word by word",
+     "means": "you looked at the text while writing",
+     "next": "turn it over and tell it to somebody"
+    },
+    {
+     "see": "your quotation is three lines long",
+     "means": "then the reader hears only the other voice",
+     "next": "cut it to the words that you want to speak about"
+    },
+    {
+     "see": "the summary has a name, a year and a number in it",
+     "means": "details have crept in",
+     "next": "ask: what happened, all in all?"
+    },
+    {
+     "see": "you wrote a word of your own into the quotation",
+     "means": "inside the marks nothing changes",
+     "next": "put it outside the marks"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "bread-and-filling",
+   "can": "sandwich",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "“The key hung where everybody could see it, and nobody spoke of it.”",
+      "s": "a novel, invented; the sentence stands in the first chapter",
+      "c": "The family hides something from the guests."
+     },
+     {
+      "q": "“I sold the piano. I kept the stool.”",
+      "s": "a letter by an old musician, invented",
+      "c": "He cannot let go of music."
+     },
+     {
+      "q": "“Visitors are requested not to disturb the fish by looking at them.”",
+      "s": "a sign in an old park, invented",
+      "c": "The people who wrote signs here thought little of visitors."
+     },
+     {
+      "q": "“We measured the field with a rope, and the rope was wet.”",
+      "s": "a farmer’s report of 1890, invented",
+      "c": "The old numbers for this field cannot be trusted."
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "you want to show: {c} your quotation: {q} it comes from {s}",
+   "ask": "write one sentence that brings the quotation in: who speaks, and where | put in the quotation, whole or in part | write two sentences after it: point to one word in it and say what it shows; then link it to your claim | cross out “this quote shows that” and begin with the word itself | check three marks: a stranger knows who speaks; one word of the quotation returns in your explanation; the last sentence speaks of your claim | now write it once more with a paraphrase in place of the quotation: what is lost?",
+   "watch": [
+    {
+     "see": "your sentence after it says the quotation again",
+     "means": "the reader has just read it",
+     "next": "choose one word: why this one?"
+    },
+    {
+     "see": "the quotation stands alone between two periods",
+     "means": "it dropped from the sky",
+     "next": "begin with who speaks, or build it into your sentence"
+    },
+    {
+     "see": "you see something else in it than the claim",
+     "means": "that is allowed",
+     "next": "change the claim and show it"
+    },
+    {
+     "see": "the paraphrase loses nothing",
+     "means": "then the wording did not matter",
+     "next": "that tells you when to quote"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "entries and brackets for sources (MLA, APA)": "research-and-citation",
+  "the step from evidence to claim": "evidence-and-support",
+  "commas and marks around quotations": "quotation-and-dialogue-mechanics"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/research_and_citation/using_research/quoting_paraphrasing_and_summarizing/index.html",
+  "https://owl.purdue.edu/owl/research_and_citation/using_research/quoting_paraphrasing_and_summarizing/paraphrasing.html",
+  "https://dacc.libguides.com/plagiarism/patchwriting"
+ ],
+ "lines": {
+  "para": "The writer names the source. What about the new version itself?",
+  "para.p": "words and build are new, and the meaning is kept",
+  "para.w": "the build and the order are the old ones; only single words are new",
+  "para.m": "something is added, lost or turned round",
+  "para.p1": "cause and result are kept, the build is new",
+  "para.w1": "port for harbor, seldom for rarely: the sentence is the old one",
+  "para.m1": "the original gives the rare ice as the reason, not money",
+  "para.p2": "the same finding from the other side; that they came to see it lies in the word visitor",
+  "para.w2": "three words swapped, nothing else",
+  "para.m2": "liking and leaving are not in the original",
+  "para.p3": "the road is still the cause; new build",
+  "para.w3": "step for step the old sentence",
+  "para.m3": "cause and result are turned round",
+  "para.p4": "same fact, new order",
+  "para.w4": "two words are new, the build is not",
+  "para.m4": "that he told the truth is added",
+  "para.p5": "exact and mislead are both kept in other words",
+  "para.w5": "two synonyms in the old frame",
+  "para.m5": "the original says that a map can be exact",
+  "para.p6": "watching and no teaching are both there",
+  "para.w6": "same two halves, same order",
+  "para.m6": "the original says that nobody taught them",
+  "para.p7": "early and twice the cost: both are kept",
+  "para.w7": "the old sentence with double and completed",
+  "para.m7": "it was early, not late",
+  "para.p8": "Mail that is still sealed was never opened, and “part” keeps the “some.”",
+  "para.w8": "The old sentence returns with one word swapped.",
+  "para.m8": "some has become all",
+  "para.p9": "same event, seen from the train",
+  "para.w9": "the order and the parts are the old ones",
+  "para.m9": "they sang louder; they did not stop",
+  "para.p10": "may be is kept as perhaps",
+  "para.w10": "three swaps in the old frame",
+  "para.m10": "“may be” is gone, and it now speaks of all laziness",
+  "exact.i1": "Which sentence quotes this source fairly?",
+  "exact.i1.why": "“good” stands there and is meant so",
+  "exact.i2": "Which sentence quotes this source fairly?",
+  "exact.i2.why": "the “not” must stay",
+  "exact.i3": "Which sentence quotes this source fairly?",
+  "exact.i3.why": "without the ten minutes, blame becomes praise",
+  "exact.i4": "Which sentence quotes this source fairly?",
+  "exact.i4.why": "the count is kept",
+  "exact.i5": "Which sentence quotes this source fairly?",
+  "exact.i5.why": "“in my youth” is carried by “once”",
+  "exact.i6": "Which sentence quotes this source fairly?",
+  "exact.i6.why": "might and if are both there",
+  "exact.i7": "Which sentence quotes this source fairly?",
+  "exact.i7.why": "“and” is the word in the source; both feelings are kept",
+  "exact.i8": "Which sentence quotes this source fairly?",
+  "exact.i8.why": "the dull song is the critics’ view, not the writer’s",
+  "exact.i9": "Which sentence quotes this source fairly?",
+  "exact.i9.why": "“nearly” is kept, in the right words",
+  "exact.i10": "Which sentence quotes this source fairly?",
+  "exact.i10.why": "without “a myth” the sentence says the opposite",
+  "exact.i11": "Which sentence quotes this source fairly?",
+  "exact.i11.why": "help and no cure are both named",
+  "exact.i12": "Which sentence quotes this source fairly?",
+  "exact.i12.why": "“worse” belongs to the captain",
+  "exact.i13": "Which sentence quotes this source fairly?",
+  "exact.i13.why": "the year belongs to it",
+  "exact.i14": "Which sentence quotes this source fairly?",
+  "exact.i14.why": "leaving out the happiness turns the sentence",
+  "exact.i15": "Which sentence quotes this source fairly?",
+  "exact.i15.why": "the “if” is what matters",
+  "exact.i16": "Which sentence quotes this source fairly?",
+  "exact.i16.why": "300 times 1,000 is 300,000; only “sold” is quoted",
+  "exact.i17": "Which sentence quotes this source fairly?",
+  "exact.i17.why": "the limit is kept",
+  "exact.i18": "Which sentence quotes this source fairly?",
+  "exact.i18.why": "both answers are given",
+  "exact.i19": "Which sentence quotes this source fairly?",
+  "exact.i19.why": "compared with none, and in fog",
+  "exact.i20": "Which sentence quotes this source fairly?",
+  "exact.i20.why": "simple is said of the recipe only",
+  "exact.i21": "Which sentence quotes this source fairly?",
+  "exact.i21.why": "the exception must be told",
+  "exact.i22": "Which sentence quotes this source fairly?",
+  "exact.i22.why": "a cut here could hurt somebody",
+  "exact.i23": "Which sentence quotes this source fairly?",
+  "exact.i23.why": "the words “never needed to” stand in the source, and the sense is kept",
+  "exact.i24": "Which sentence quotes this source fairly?",
+  "exact.i24.why": "“no” must not be lost, and “evidence” is another word",
+  "exact.i25": "Which sentence quotes this source fairly?",
+  "exact.i25.why": "his judgment stays with the word",
+  "exact.i26": "Which sentence quotes this source fairly?",
+  "exact.i26.why": "she did reach the top",
+  "exact.i27": "Which sentence quotes this source fairly?",
+  "exact.i27.why": "“for once” limits it",
+  "exact.i28": "Which sentence quotes this source fairly?",
+  "exact.i28.why": "the cook did know",
+  "exact.i29": "Which sentence quotes this source fairly?",
+  "exact.i29.why": "the one point stays visible",
+  "exact.i30": "Which sentence quotes this source fairly?",
+  "exact.i30.why": "it feels long; it is not the longest"
+ }
+}

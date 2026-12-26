@@ -1,0 +1,174 @@
+{
+ "title": "Themes across stories",
+ "intro": "You are learning to compare what stories from different places say about the same subject.",
+ "errors": {
+  "picks-pair-s": {
+   "means": "They share a subject or a thing, so they may have seemed to agree.",
+   "next": "Write one sentence for each plot, and see whether the two are the same."
+  },
+  "picks-pair-o": {
+   "means": "One may end well and the other badly, or they simply look different.",
+   "next": "Ask whether both answer the same question."
+  },
+  "picks-pair-n": {
+   "means": "The people, things and places are so different that the shared subject may have slipped past.",
+   "next": "Leave out things and places, and ask what each plot is about."
+  },
+  "picks-part-c": {
+   "means": "It is the most striking part of the story, so it may have seemed to matter everywhere.",
+   "next": "Ask whether the sentence could stand under a story from another place."
+  },
+  "picks-part-f": {
+   "means": "You found it in this story, so it may have seemed to belong only to it.",
+   "next": "Leave out names and customs, and see whether anything is left."
+  },
+  "picks-part-x": {
+   "means": "It is not said in so many words, so it may have seemed to be missing.",
+   "next": "Point to the deed that shows it."
+  }
+ },
+ "tasks": {
+  "same-subject-same-answer": {
+   "title": "Same subject, same answer?",
+   "about": "This checks that you can tell a shared subject from a shared theme."
+  },
+  "shared-or-its-own": {
+   "title": "Shared or its own?",
+   "about": "This checks that you can tell a common concern from a detail of one telling."
+  },
+  "how-many-stories-is-all": {
+   "title": "How many is all?",
+   "materials": "paper and pencil",
+   "setup": "The claim:\n{c}\nWhat the speaker has read:\n{l}\nA hint:\n{h}",
+   "say": "Count the stories and the places.\nFind a story that does not fit.\nWrite the claim again. Say no more than was looked at. Begin with “In the stories that …”.\nSay what you would have to read to be able to say more.\nScholars disagree on whether all people share some themes. Write one good reason for each side.",
+   "watch": [
+    {
+     "see": "If you throw the claim away:",
+     "means": "Perhaps a smaller one is true.",
+     "next": "Cut it down to which stories and which places."
+    },
+    {
+     "see": "If your new claim says nothing any more:",
+     "means": "You have cut too much.",
+     "next": "Name the likeness that you can show."
+    },
+    {
+     "see": "If you say “all cultures” yourself:",
+     "means": "It slips in easily.",
+     "next": "Put the number of stories in its place."
+    }
+   ],
+   "values": {
+    "three films, two fairy tales": "Three films, two fairy tales.",
+    "look for one story in which good does not win": "Look for one story in which good does not win.",
+    "Orpheus, who loses his wife a second time, and one love song": "Orpheus, who loses his wife a second time, and one love song.",
+    "does the first example fit at all?": "Does the first example fit at all?",
+    "four novels from two countries": "Four novels from two countries.",
+    "Nuno, who turns back for a friend and stays on his island": "Nuno, who turns back for a friend and stays on his island."
+   }
+  },
+  "carry-it-over": {
+   "title": "Carry it over",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The concern:\n{t}\nTwo places:\n{p}",
+   "say": "Write it as a story of 100 words in the first place.\nWrite it again in the second.\nLet the place decide something: what one eats, whom one obeys or what brings shame.\nUnder each story, write what it says about the concern.\nIf the two sentences are the same, change one story until it answers differently.",
+   "watch": [
+    {
+     "see": "If only the names have changed:",
+     "means": "The place has done no work yet.",
+     "next": "Find a custom of the place that makes it harder or easier."
+    },
+    {
+     "see": "If you use a real people and are not sure of its customs:",
+     "means": "Then you may be making them up.",
+     "next": "Take an invented place, or look it up first."
+    },
+    {
+     "see": "If both stories have the same lesson:",
+     "means": "That is possible.",
+     "next": "Ask what an old and a young person there would say about it."
+    }
+   ],
+   "values": {
+    "somebody comes home after a long time, and nobody knows him or her": "Somebody comes home after a long time, and nobody knows him or her.",
+    "a fishing village; a space station": "A fishing village; a space station.",
+    "the youngest is not believed": "The youngest is not believed.",
+    "a royal court; a repair shop": "A royal court; a repair shop.",
+    "two who are at odds have to share something": "Two who are at odds have to share something.",
+    "a lighthouse; a night bus": "A lighthouse; a night bus.",
+    "somebody has to let go of a thing he or she loves": "Somebody has to let go of a thing he or she loves.",
+    "a farm in the mountains; a theater": "A farm in the mountains; a theater."
+   }
+  }
+ },
+ "lines": {
+  "pair": "Two short plots: how do they stand to each other? Tap one. Then tap the check mark.",
+  "pair.s": "One sentence would fit both.",
+  "pair.o": "What one shows, the other denies.",
+  "pair.n": "They have a thing or a place in common, but no question.",
+  "pair.w1": "What one gives comes back.",
+  "pair.w2": "What we hide can weigh more than what others think of it.",
+  "pair.w3": "Whoever has to be near an enemy finds a person.",
+  "pair.w4": "What one looks for far away was at home.",
+  "pair.w5": "Who wants too much can lose it all.",
+  "pair.w6": "What the old can do lives on in the young.",
+  "pair.w7": "Who will not grow old loses the others.",
+  "pair.w8": "Wits can do what strength cannot.",
+  "pair.w9": "Who has lied is not believed when it counts.",
+  "pair.w10": "Care goes back and forth between the ages.",
+  "pair.w11": "Is giving rewarded? One story says yes, the other says no.",
+  "pair.w12": "Should one speak? The two answer differently.",
+  "pair.w13": "Does need bring people together? Yes and no.",
+  "pair.w14": "Is it better to go or to stay? They disagree.",
+  "pair.w15": "May one break a rule in need? Each answers in its own way.",
+  "pair.w16": "What does one do with loss? One lets go, the other holds on.",
+  "pair.w17": "Do the small ones win? The two do not agree.",
+  "pair.w18": "Is it wrong to be curious? Here yes, there no.",
+  "pair.w19": "Can one still begin late in life? They answer differently.",
+  "pair.w20": "Does it pay to forgive? One hopes, the other warns.",
+  "pair.w21": "Both have a blanket. One is about asking, the other about pride.",
+  "pair.w22": "An island each time; one is about sharing, the other about waiting for a decision.",
+  "pair.w23": "Two captains, two worries.",
+  "pair.w24": "The snow is all that they share.",
+  "pair.w25": "Two kings, two questions.",
+  "pair.w26": "One is about greed, the other about handing on a skill.",
+  "pair.w27": "One is about peace between two people, one about patience.",
+  "pair.w28": "One is about unjust blame, the other about freedom and belonging.",
+  "pair.w29": "A bridge in both; trust here, farewell there.",
+  "pair.w30": "One is about justice, the other about memory.",
+  "part": "A story and a sentence about it: what does the sentence name? Tap one. Then tap the check mark.",
+  "part.c": "One could say it without the names, places and customs of this story.",
+  "part.f": "It names a person, a custom, a place or a god of this story.",
+  "part.x": "No line of the summary carries it.",
+  "part.w1": "The fear of being left behind is known far beyond this tale.",
+  "part.w2": "These gods belong to this tale.",
+  "part.w3": "The summary says nothing of the kind.",
+  "part.w4": "Enemies who share a sorrow turn up in many stories.",
+  "part.w5": "The gesture belongs to the customs of this world.",
+  "part.w6": "Nothing is said about peace. In the poem the war goes on.",
+  "part.w7": "Parents in many stories feel so.",
+  "part.w8": "It is this goddess and her power.",
+  "part.w9": "Demeter does not forget. The summary shows the reverse.",
+  "part.w10": "One can say this of many other stories.",
+  "part.w11": "That is the rule in this very tale.",
+  "part.w12": "The summary does not say so.",
+  "part.w13": "That holds in many places without a well.",
+  "part.w14": "It is the custom of this town.",
+  "part.w15": "Nothing is said about a second well.",
+  "part.w16": "Stories of growing up are told in many places.",
+  "part.w17": "The rock is the test of this one island.",
+  "part.w18": "He turned back for his friend. Nobody says that he was weak.",
+  "part.w19": "Many stories show people who find each other in sorrow.",
+  "part.w20": "This law holds in the city of glass.",
+  "part.w21": "We hear nothing about that.",
+  "part.w22": "The thought fits stories without herds or bells.",
+  "part.w23": "It is a custom of these mountains.",
+  "part.w24": "The thief does not come up again.",
+  "part.w25": "One can find this in stories from many times.",
+  "part.w26": "That belongs to life on this station.",
+  "part.w27": "So far there is only a seed.",
+  "part.w28": "Many tales show the ages helping each other.",
+  "part.w29": "It is so at this market only.",
+  "part.w30": "Nothing is said about paying back."
+ }
+}

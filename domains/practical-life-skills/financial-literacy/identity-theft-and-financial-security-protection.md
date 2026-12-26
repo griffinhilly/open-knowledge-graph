@@ -30,7 +30,7 @@ Identity theft means that somebody uses your name and numbers as if they were yo
 6. Learn one place by heart: in the US IdentityTheft.gov.
 
 If you are stuck: Ask “Does this account exist already?”
-Use invented data only; never write a real password or number on a practice sheet. If it has really happened, tell a parent or another adult you trust today.
+Use invented data only; never write a real password or number on a practice sheet. If it has really happened, tell a parent or another adult you trust right away.
 
 ## Common Misconceptions
 - “It only happens to careless people.” Many thefts begin with data lost by a company.

@@ -1,0 +1,202 @@
+{
+ "title": "Ethos: earning trust",
+ "intro": "You are learning how a writer earns trust: by knowing, being honest and thinking of the reader. The people, notes and numbers in the examples are invented.",
+ "errors": {
+  "reads-it-as-k": {
+   "means": "You may have taken this for knowledge because there is a fact or a number in it.",
+   "next": "Ask whether it says how the writer knows, or something else about the writer."
+  },
+  "reads-it-as-h": {
+   "means": "You may have taken this for honesty because it sounds open and personal.",
+   "next": "Ask whether it costs the writer anything to say it."
+  },
+  "reads-it-as-g": {
+   "means": "You may have taken this for goodwill because it sounds friendly.",
+   "next": "Ask whether the reader gets something out of it."
+  },
+  "doubts-a-true-sentence": {
+   "means": "You may have picked a sentence that the notes carry, because it sounds bold or surprising.",
+   "next": "Find its words in the notes, one by one."
+  },
+  "doubts-a-careful-sentence": {
+   "means": "You may have picked a careful sentence because careful words sound weak.",
+   "next": "Careful is not false. Ask whether the notes say the same."
+  }
+ },
+ "tasks": {
+  "know-honest-or-kind": {
+   "title": "Know, honest or kind?",
+   "about": "This checks that you can tell which kind of trust a sentence builds."
+  },
+  "which-sentence-costs-trust": {
+   "title": "What costs trust?",
+   "about": "This checks that you can find the sentence that says more than the writer knows."
+  },
+  "the-other-side-first": {
+   "title": "The other side first",
+   "materials": "paper and a pencil",
+   "setup": "The claim, invented:\n“{c}”",
+   "say": "First write three sentences that brush the other side aside.\nThen start again with the best objection. One possible objection is that {o}.\nWrite it so that somebody who holds it would say, “Yes, that is what I mean.” Then answer it, and grant what is right in it.\nLay both versions side by side. To which writer would you lend your bicycle, and which words decided it?\nCheck three marks: no mocking word is left, the objection gets at least one full sentence, and your answer speaks to that objection.",
+   "watch": [
+    {
+     "see": "If nobody holds your objection:",
+     "means": "It was easy to beat.",
+     "next": "Ask what a clever opponent would say."
+    },
+    {
+     "see": "If your objection is so strong that it wins:",
+     "means": "Your claim may be too big.",
+     "next": "Make the claim smaller, or change your mind."
+    },
+    {
+     "see": "If your answer begins with “but” and changes the subject:",
+     "means": "The objection is still standing.",
+     "next": "Quote one word of it and answer that."
+    },
+    {
+     "see": "If the first version sounds stronger to you:",
+     "means": "It does to people who agree already.",
+     "next": "Read it as somebody from the other side."
+    }
+   ],
+   "values": {
+    "buses, clubs and parents’ work would all have to change": "buses, clubs and parents’ work would all have to change",
+    "shops fear for customers, and some people cannot walk far": "shops fear for their customers, and some people cannot walk far",
+    "tools break, somebody could get hurt, and repair costs money": "tools break, somebody could get hurt, and repairs cost money"
+   }
+  },
+  "the-trust-account": {
+   "title": "The trust account",
+   "materials": "a printed or copied text, paper and a pencil",
+   "setup": "Take {t}.",
+   "say": "Begin with ten points of trust. After each paragraph, add or take away up to three points. Copy the words that made you do it.\nAsk also, “{a}”\nDraw the points as a line. Where is the sharpest drop? Rewrite that sentence so that it costs nothing.\nCheck two marks: every change has words beside it, and your new sentence says only what the writer can know.\nLast, ask whether the writer is right. That is a different question from trust.",
+   "watch": [
+    {
+     "see": "If your line only rises:",
+     "means": "You may agree with the writer already.",
+     "next": "Read it once more as an opponent."
+    },
+    {
+     "see": "If you took points off for a spelling slip:",
+     "means": "Many readers do, though it says little about the case.",
+     "next": "Give the point back, or say why not."
+    },
+    {
+     "see": "If you took points off for “I think” or “perhaps”:",
+     "means": "Careful words can be honest.",
+     "next": "Ask whether a bold sentence would have been true."
+    },
+    {
+     "see": "If you gave points for a title:",
+     "means": "The title may or may not fit the subject.",
+     "next": "Ask what the title is in."
+    }
+   ],
+   "values": {
+    "does the writer say what they did not like, how long they used it, and whether it was a gift?": "Does the writer say what they disliked, how long they used it and whether it was a gift?",
+    "does the writer say what speaks against them?": "Does the writer say what speaks against their view?",
+    "what is said about the price, the limits and who should not buy it?": "What does it say about the price, the limits and who should not buy it?",
+    "which sentence could you not prove if somebody asked?": "Which sentence could you not prove if somebody asked?"
+   }
+  }
+ },
+ "lines": {
+  "three": "What does this sentence show about the writer? Tap one. Then tap the check mark.",
+  "three.k": "The sentence shows how the writer came to know the subject.",
+  "three.h": "The sentence gives away something that would have been easy to hide.",
+  "three.g": "The sentence serves the reader more than the writer.",
+  "three.k1": "Nine years of mending show how the writer knows.",
+  "three.k2": "Reading all the minutes shows that the writer studied the matter.",
+  "three.k3": "Three climbs show that the writer went to look.",
+  "three.k4": "Only somebody who has opened the older model would know where the screw is.",
+  "three.k5": "Visiting three beekeepers shows that the writer went to people who know.",
+  "three.k6": "Speaking the dialect as a child shows knowledge from inside.",
+  "three.k7": "Measuring every Monday shows that the writers gathered their own facts.",
+  "three.k8": "Checking two old dictionaries shows that the writer looked the word up.",
+  "three.k9": "Being in the hall shows that the writer saw the vote.",
+  "three.k10": "A winter on the job shows how the writer learned about the steps.",
+  "three.k11": "Trying both ways shows that the writer tested the dough.",
+  "three.h1": "The writer says that the plan would cost them money.",
+  "three.h2": "The writer admits a mistake that nobody knew about.",
+  "three.h3": "The writer names the weak spot in their own count.",
+  "three.h4": "The writer gives the best argument of the other side its due.",
+  "three.h5": "The writer names a family tie that readers would want to know.",
+  "three.h6": "The writer does not claim more than was seen at one school.",
+  "three.h7": "The writer shows the letters that did not fit the idea.",
+  "three.h8": "The writer tells of a gift that could have been hidden.",
+  "three.h9": "The writer does not cover up the gap that is left.",
+  "three.h10": "The writer admits an old habit that does not flatter them.",
+  "three.h11": "The writer tells of a failed try that could have been left out.",
+  "three.g1": "The tip saves the reader time.",
+  "three.g2": "The note helps the reader with hard words.",
+  "three.g3": "The advice protects the reader from spoiling something.",
+  "three.g4": "The sentence takes the pressure off the reader.",
+  "three.g5": "The advice saves the reader money.",
+  "three.g6": "The sentence helps readers who cannot use stairs.",
+  "three.g7": "The advice saves the reader from having to remember.",
+  "three.g8": "The advice is good for the reader, whatever they decide.",
+  "three.g9": "The large map serves a reader who stands in the rain.",
+  "three.g10": "The sentence helps a lost reader ask without shame.",
+  "three.g11": "The advice saves time for a reader who already understands.",
+  "cost.i1": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i1.why": "The notes show 7 of 12 neighbors, which is not the whole street.",
+  "cost.i2": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i2.why": "The notes show that the writer saw the mill only from the bus.",
+  "cost.i3": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i3.why": "The notes show three failures over a month, not one almost every week.",
+  "cost.i4": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i4.why": "The notes show that the writer’s aunt runs the café, which is a tie.",
+  "cost.i5": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i5.why": "The notes show only “perhaps,” which proves no date.",
+  "cost.i6": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i6.why": "The notes show 230 visitors after 200, which is far from double.",
+  "cost.i7": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i7.why": "The notes show that the glue failed on glass.",
+  "cost.i8": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i8.why": "The notes show one farmer on the phone, and one is not all.",
+  "cost.i9": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i9.why": "The notes show one school, not a whole country.",
+  "cost.i10": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i10.why": "The notes show that the other side offers to pay half.",
+  "cost.i11": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i11.why": "The notes show a trip of 50 minutes, not of hours.",
+  "cost.i12": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i12.why": "The notes show that the photo came from the internet.",
+  "cost.i13": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i13.why": "The notes show “might” and “if,” which the sentence drops.",
+  "cost.i14": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i14.why": "The notes show that one of the ten bulbs has failed.",
+  "cost.i15": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i15.why": "The notes show the writer’s own liking and no expert at all.",
+  "cost.i16": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i16.why": "The notes show 31 of 60 cats, which is about half.",
+  "cost.i17": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i17.why": "The notes show that only the summary was read.",
+  "cost.i18": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i18.why": "The notes show that she left for a train, and they say nothing of anger.",
+  "cost.i19": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i19.why": "The notes show a closing of 3 days, not of a whole spring.",
+  "cost.i20": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i20.why": "The notes show that the idea for the ending came from Kofi.",
+  "cost.i21": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i21.why": "The notes show one try, and that cake sank a little.",
+  "cost.i22": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i22.why": "The notes show that 5,000 dollars came back to the town.",
+  "cost.i23": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i23.why": "The notes show that the age comes from a sign, not from counted rings.",
+  "cost.i24": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i24.why": "The notes show that the opponent called the plan good.",
+  "cost.i25": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i25.why": "The notes show 5 yes answers from 30 members, which is not half.",
+  "cost.i26": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i26.why": "The notes show that the coin came from a shop.",
+  "cost.i27": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i27.why": "The notes show a price of 40 dollars, which the sentence hides.",
+  "cost.i28": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i28.why": "The notes show that the first game was lost.",
+  "cost.i29": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i29.why": "The notes show that a friend cut the poem.",
+  "cost.i30": "You have the writer’s notes. Which sentence would cost the writer trust if somebody saw them? Tap one. Then tap the check mark.",
+  "cost.i30.why": "The notes show “It depends,” which does not mean harmless."
+ }
+}

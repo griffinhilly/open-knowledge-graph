@@ -1,0 +1,194 @@
+{
+ "title": "Shopping on a budget",
+ "intro": "You are learning to compare prices, plan from your dinners and fit a list to the money there is.",
+ "errors": {
+  "looks-at-the-sticker": {
+   "means": "You may have gone by the price on the front, since it is the largest number.",
+   "next": "Divide the price by the amount."
+  },
+  "largest-is-cheapest": {
+   "means": "You may take the large pack without a sum, since it is often cheaper.",
+   "next": "Work out one ounce for both."
+  },
+  "forgets-what-gets-used": {
+   "means": "You may count the saving and not what ends up in the trash.",
+   "next": "Ask yourself: how much of it will be eaten in time?"
+  },
+  "believes-the-sign": {
+   "means": "You may trust the words on a sign, since bright signs look like a promise.",
+   "next": "Ask yourself: what did it cost before, and for how much of it?"
+  },
+  "forgets-the-money-today": {
+   "means": "You may spend more than there is today, since the saving comes later.",
+   "next": "Add up what is in the cart, rounding up."
+  },
+  "slips-in-the-sum": {
+   "means": "Your way may be right and a number not, since there are several steps.",
+   "next": "Make a rough guess and compare."
+  }
+ },
+ "tasks": {
+  "one-of-them": {
+   "title": "One of them",
+   "about": "Work out the price of one piece."
+  },
+  "the-price-after-the-sign": {
+   "title": "The price after the sign",
+   "about": "Work out a price after a cut or a rise."
+  },
+  "what-goes-into-the-cart": {
+   "title": "What goes into the cart?",
+   "about": "This checks that you can choose for a certain home with a certain amount of money."
+  },
+  "forty-dollars": {
+   "title": "A list that fits",
+   "materials": "Paper, a pencil, and a calculator if you like. The prices are invented.",
+   "setup": "The money: {money}\nAt home already: {shelf}\nWho eats: {who}\nPrices:\nrice 2 lb $2, dry beans 1 lb $2, lentils 1 lb $2\neggs 12 for $3, cabbage $2, carrots 2 lb $2\nonions 3 lb $3, potatoes 5 lb $4, canned tomatoes $1\nfrozen vegetables 1 lb $2, bread $3, milk ½ gallon $3\ncheese 8 oz $3, chicken 3 lb $7, bananas 2 lb $1\nnoodles 1 lb $1, oil $4",
+   "say": "Write the dinners first.\nCross out what is at home.\nWrite amounts and prices. Make a rough guess, then add up exactly.\nKeep about a tenth of the money for surprises.\nMark what spoils and is eaten first.\nSomething costs $2 more than you thought. What goes out, and which dinner changes?\nCompare with this one way:\n{key}",
+   "watch": [
+    {
+     "see": "If the sum fits but one dinner has only one thing in it:",
+     "means": "The money went into something else.",
+     "next": "Find the dinner that has three things, and share."
+    },
+    {
+     "see": "If you wrote “good” or “bad” beside a food:",
+     "means": "A list needs no grades.",
+     "next": "Write quick, filling, keeps or spoils."
+    },
+    {
+     "see": "If you forgot something that was at home:",
+     "means": "That happens to everybody.",
+     "next": "Begin the list at the cupboard."
+    },
+    {
+     "see": "If this sounds like your own home:",
+     "means": "Many families count each dollar, and that is no failing.",
+     "next": "You need not tell anybody. Keep the plan if it helps."
+    }
+   ],
+   "safety": "Paper only. The people and prices are invented.\nNobody has to talk about money at home.\nNobody writes down or counts what people at home eat.",
+   "values": {
+    "rice, oil, onions": "rice, oil and onions",
+    "two people, four dinners": "two people, four dinners",
+    "lentils 2, tomatoes 2 cans 2, cabbage 2, carrots 2, eggs 3, potatoes 4, bananas 1 = $16": "Lentils $2, 2 cans tomatoes $2, cabbage $2, carrots $2, eggs $3, potatoes $4, bananas $1.\nThat is $16.",
+    "nothing but salt": "nothing but salt",
+    "four people, five dinners": "four people, five dinners",
+    "rice 2, beans 2 bags 4, potatoes 4, onions 3, cabbage 2, carrots 2, tomatoes 3 cans 3, eggs 3, oil 4, frozen vegetables 2, cheese 3, bananas 1 = $33": "Rice $2, 2 bags beans $4, potatoes $4, onions $3, cabbage $2, carrots $2, 3 cans tomatoes $3, eggs $3, oil $4, frozen vegetables $2, cheese $3, bananas $1.\nThat is $33.",
+    "noodles, oil, half a bag of lentils": "noodles, oil, half a bag of lentils",
+    "three people, three dinners until the next pay": "three people, three dinners until the next pay",
+    "tomatoes 2 cans 2, carrots 2, cabbage 2, eggs 3 = $9": "2 cans tomatoes $2, carrots $2, cabbage $2, eggs $3.\nThat is $9.",
+    "a bag from the food pantry: beans, peanut butter, canned corn, cereal": "a bag from the food pantry: beans, peanut butter, canned corn, cereal",
+    "five people, four dinners; one may not eat egg": "five people, four dinners. One may not eat egg.",
+    "rice 2, potatoes 4, onions 3, cabbage 2, tomatoes 4 cans 4, chicken 7, carrots 2 = $24; no egg, and labels are read": "Rice $2, potatoes $4, onions $3, cabbage $2, 4 cans tomatoes $4, chicken $7, carrots $2.\nThat is $24.\nNo egg, and labels are read.",
+    "bread, oil": "bread and oil",
+    "three people, five dinners, no refrigerator for a week: it is broken": "three people, five dinners. The refrigerator is broken for a week.",
+    "rice, lentils 2 bags, tomatoes 4 cans, potatoes, onions, carrots, bananas: 2 + 4 + 4 + 4 + 3 + 2 + 1 = $20; nothing that needs the cold; small cans, and cook only what is eaten at once": "Rice, 2 bags lentils, 4 cans tomatoes, potatoes, onions, carrots, bananas.\n$2 + $4 + $4 + $4 + $3 + $2 + $1 = $20.\nNothing that needs the cold. Small cans, and cook only what is eaten at once."
+   }
+  },
+  "read-the-sign-twice": {
+   "title": "Read the sign twice",
+   "materials": "Paper and a pencil",
+   "setup": "The sign: {sign}\nThe small label: {label}",
+   "say": "Write what the sign wants you to think.\nWrite what it really says.\nWork out the price for one piece or one ounce, with and without the offer.\nFor whom is it a good deal, and for whom not?\nWrite an honest sign in ten words or fewer.\nCompare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If you trust none of the signs now:",
+     "means": "Some are real bargains.",
+     "next": "Let the unit price decide."
+    },
+    {
+     "see": "If your honest sign is longer than the first:",
+     "means": "Truth needs numbers.",
+     "next": "Keep the price for one and the size."
+    },
+    {
+     "see": "If it is a good deal for one home and not for another:",
+     "means": "Both can be right.",
+     "next": "Say what each home needs."
+    }
+   ],
+   "values": {
+    "24 rolls $12.00; beside it 6 rolls $2.70": "24 rolls $12.00. Beside it, 6 rolls $2.70.",
+    "50 cents against 45: the small pack is cheaper": "50 cents a roll against 45: the small pack is cheaper.",
+    "one costs $3.49": "one costs $3.49",
+    "3 × 3.49 = 10.47; 47 cents are saved, if you need three": "3 × 3.49 = 10.47.\n47 cents are saved, if you need three.",
+    "now 12 ounces for $4.20; last month 8 ounces for $2.80": "Now 12 ounces for $4.20. Last month 8 ounces for $2.80.",
+    "35 cents an ounce both times: nothing was free": "35 cents an ounce both times: nothing was free.",
+    "30 ounces $6.00; the usual box 12 ounces $2.64": "30 ounces $6.00. The usual box, 12 ounces, $2.64.",
+    "20 against 22 cents; good for those who eat 30 ounces before it turns stale": "20 against 22 cents an ounce.\nGood for those who eat 30 ounces before it turns stale.",
+    "three stores nearby ask $4.75 every day": "Three stores nearby ask $4.75 every day.",
+    "the old price may be real, but $5 is still not the lowest": "The old price may be real, but $5 is still not the lowest.",
+    "“MEGA PACK! 24 rolls!”": "“MEGA PACK! 24 rolls!”",
+    "“3 for $10”": "“3 for $10”",
+    "“50% MORE FREE!”": "“50% MORE FREE!”",
+    "“Family size”": "“Family size”",
+    "“Was $8, now $5!”": "“Was $8, now $5!”"
+   }
+  }
+ },
+ "lines": {
+  "shp.i1": "What does an ounce cost in each? Tap one. Then tap the check mark.",
+  "shp.i1.why": "270 ÷ 18 = 15, and 504 ÷ 42 = 12.",
+  "shp.i2": "Which costs less for an ounce? Tap one. Then tap the check mark.",
+  "shp.i2.why": "20 cents against 22: large is not always cheaper.",
+  "shp.i3": "Which costs less for an ounce? Tap one. Then tap the check mark.",
+  "shp.i3.why": "8 × 4 = 32 ounces in both; $4.00 is less than $4.80.",
+  "shp.i4": "Which is the better buy here? Tap one. Then tap the check mark.",
+  "shp.i4.why": "The second half of the gallon would go down the drain: $4.00 spent for what $2.40 buys.",
+  "shp.i5": "What does this home buy? Tap one. Then tap the check mark.",
+  "shp.i5.why": "The large bag costs more than all the money there is.",
+  "shp.i6": "What do you save by taking two? Tap one. Then tap the check mark.",
+  "shp.i6.why": "Many signs only name the usual price in another way.",
+  "shp.i7": "What does each can cost if you take three? Tap one. Then tap the check mark.",
+  "shp.i7.why": "Two are paid: $3 for three cans.",
+  "shp.i8": "What do two boxes cost? Tap one. Then tap the check mark.",
+  "shp.i8.why": "4 + 2 = 6, so $3 for each.",
+  "shp.i9": "Which is cheaper? Tap one. Then tap the check mark.",
+  "shp.i9.why": "40% of 5 is 2, so $3 is left; $2.80 is less.",
+  "shp.i10": "What does this sign do to many people? Tap one. Then tap the check mark.",
+  "shp.i10.why": "A limit sounds as if it must be a bargain.",
+  "shp.i11": "Which rough total helps at the shelf? Tap one. Then tap the check mark.",
+  "shp.i11.why": "Rounding up keeps you on the safe side. The exact total is $18.47.",
+  "shp.i12": "What is a calm way? Tap one. Then tap the check mark.",
+  "shp.i12.why": "The list shows what belongs to a dinner; the rest can wait.",
+  "shp.i13": "What was forgotten? Tap one. Then tap the check mark.",
+  "shp.i13.why": "The list starts from what is there.",
+  "shp.i14": "What fits this dinner? Tap one. Then tap the check mark.",
+  "shp.i14.why": "Cooked for a long time, canned ones do the job for a quarter of the price.",
+  "shp.i15": "What does a pound of peas cost, fresh? Tap one. Then tap the check mark.",
+  "shp.i15.why": "Two pounds in the pod give one pound of peas.",
+  "shp.i16": "Which costs less for the meat? Tap one. Then tap the check mark.",
+  "shp.i16.why": "Two thirds of a pound cost $2, so a full pound of meat costs $3.",
+  "shp.i17": "What is true? Tap one. Then tap the check mark.",
+  "shp.i17.why": "Money is one reason, hands and time are others.",
+  "shp.i18": "What are you paying for? Tap one. Then tap the check mark.",
+  "shp.i18.why": "Read the list and the weight; both are alike here.",
+  "shp.i19": "Which is cheaper? Tap one. Then tap the check mark.",
+  "shp.i19.why": "A pound has 16 ounces: 240 ÷ 16 = 15.",
+  "shp.i20": "Which costs less? Tap one. Then tap the check mark.",
+  "shp.i20.why": "3.50 − 0.50 = 3, which is still more than 2.",
+  "shp.i21": "What do you do? Tap one. Then tap the check mark.",
+  "shp.i21.why": "Mistakes happen; stores usually correct them.",
+  "shp.i22": "Where is it cheaper? Tap one. Then tap the check mark.",
+  "shp.i22.why": "4 − 3: one dollar more for the far store.",
+  "shp.i23": "What does the plan start with? Tap one. Then tap the check mark.",
+  "shp.i23.why": "One cabbage or one pot of beans can serve two or three meals.",
+  "shp.i24": "What stretches it best? Tap one. Then tap the check mark.",
+  "shp.i24.why": "They join what is there and make several dinners.",
+  "shp.i25": "What does the list look like? Tap one. Then tap the check mark.",
+  "shp.i25.why": "Such places are there to be used; look into the bag, then buy what is missing.",
+  "shp.i26": "What does a good pound from the bag cost? Tap one. Then tap the check mark.",
+  "shp.i26.why": "4.50 ÷ 4.5 = 1, which is still less than loose.",
+  "shp.i27": "What does the place tell you about the price? Tap one. Then tap the check mark.",
+  "shp.i27.why": "Such places are chosen to be seen; look at the unit price.",
+  "shp.i28": "What is missing? Tap one. Then tap the check mark.",
+  "shp.i28.why": "Without the old price nobody can see a saving.",
+  "shp.i29": "What would she change first? Tap one. Then tap the check mark.",
+  "shp.i29.why": "What is on paper is easier to follow than hunger.",
+  "shp.i30": "What fits? Tap one. Then tap the check mark.",
+  "shp.i30.why": "Bread from yesterday is fine if there is no mold on it, and toast does not mind.",
+  "shp.i31": "What goes into the cart last? Tap one. Then tap the check mark.",
+  "shp.i31.why": "Above 90°F cold food has one hour in all; an insulated bag with ice helps."
+ }
+}

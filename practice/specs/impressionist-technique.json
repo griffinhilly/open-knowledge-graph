@@ -1,0 +1,877 @@
+{
+ "topic": "impressionist-technique",
+ "learner": "self",
+ "understand": {
+  "wet": "wet paint drags along and streaks; dry paint stays clean below",
+  "side": "strokes side by side blend only in the eye, and the blend is an average, not extra light",
+  "proof": "sand, cracks, layers and letters show how a picture was made, and each shows only so much",
+  "tools": "tubes, flat brushes and light grounds helped; they did not make the movement alone",
+  "shadow": "a shadow in sun is lit by the sky; its color must be looked at, not taken from a rule",
+  "black": "most used little black; Manet went on using it",
+  "twin": "this page: read the paint; light, eye and clock are on impressionism-color-light-and-optical-perception"
+ },
+ "can": {
+  "surface": {
+   "claim": "recognize",
+   "does": "reads from the paint how a stroke was laid"
+  },
+  "evidence": {
+   "claim": "explain",
+   "does": "says what a trace shows and what it leaves open"
+  },
+  "try": {
+   "claim": "produce",
+   "does": "paints one subject in two ways and compares"
+  }
+ },
+ "errors": {
+  "wet-for-dry": {
+   "looks": "takes soft paint for hard paint",
+   "suggests": "one color lies on the other in both cases",
+   "next": "was the lower color dragged along?"
+  },
+  "dry-for-wet": {
+   "looks": "takes hard paint for soft paint",
+   "suggests": "one color lies on the other in both cases",
+   "next": "is the lower color clean and whole?"
+  },
+  "mixed-by-hand-or-by-eye": {
+   "looks": "mixes up paint stirred on the canvas with colors that blend in the eye",
+   "suggests": "both give a mixed look",
+   "next": "step close: do the strokes touch and streak?"
+  },
+  "overlooks-the-layer": {
+   "looks": "misses that one paint lies on the other",
+   "suggests": "the upper color is what you see first",
+   "next": "does something run on under it?"
+  },
+  "sees-a-layer-that-is-not-there": {
+   "looks": "finds a layer where the strokes only meet",
+   "suggests": "many paintings are layered",
+   "next": "is there bare ground between them?"
+  },
+  "goes-past-the-evidence": {
+   "looks": "says more than the trace shows",
+   "suggests": "the bold sentence sounds complete",
+   "next": "how much of the picture does the trace speak for?"
+  },
+  "makes-up-a-story": {
+   "looks": "gives a cause that nothing supports",
+   "suggests": "it sounds like a story one could tell",
+   "next": "which word in the text points to it?"
+  },
+  "fits-the-fact-already": {
+   "looks": "picks a sentence that the fact does not correct",
+   "suggests": "it is true and on the topic",
+   "next": "which belief would the fact surprise?"
+  },
+  "eye-mixes-like-a-palette": {
+   "looks": "treats blending in the eye like stirring paint",
+   "suggests": "both are called mixing",
+   "next": "light is averaged; paint takes light away"
+  },
+  "blending-adds-light": {
+   "looks": "believes that separate strokes give more light than their parts",
+   "suggests": "the surface looks lively",
+   "next": "can an average be larger than both numbers?"
+  },
+  "one-cause-does-it-all": {
+   "looks": "lets one invention explain everything",
+   "suggests": "the invention did matter",
+   "next": "what else had to be there?"
+  },
+  "fact-without-force": {
+   "looks": "picks a fact that does not touch the question",
+   "suggests": "it is true",
+   "next": "would the answer change without it?"
+  },
+  "rule-instead-of-looking": {
+   "looks": "puts a rule in place of the light of the day",
+   "suggests": "rules are quick",
+   "next": "what does this shadow look like?"
+  },
+  "overlooks-a-given-fact": {
+   "looks": "misses something that the text gives",
+   "suggests": "the text holds two facts",
+   "next": "read it again slowly"
+  },
+  "judges-by-effort": {
+   "looks": "judges by hard work or lack of skill",
+   "suggests": "smooth work looks like more work",
+   "next": "what was the aim?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-paint",
+   "can": "surface",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "paint",
+    "groups": {
+     "w": "into wet paint",
+     "d": "over dry paint",
+     "s": "beside it, not on it"
+    },
+    "items": [
+     {
+      "t": "The white stroke starts pure and ends pink. It dragged some red along.",
+      "g": "w",
+      "e": {
+       "d": "wet-for-dry",
+       "s": "mixed-by-hand-or-by-eye"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Where the yellow crosses the blue, there is a green smear.",
+      "g": "w",
+      "e": {
+       "d": "wet-for-dry",
+       "s": "mixed-by-hand-or-by-eye"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The edge of the cloud is soft. Gray and blue run together in fine streaks.",
+      "g": "w",
+      "e": {
+       "d": "wet-for-dry",
+       "s": "mixed-by-hand-or-by-eye"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "One brush mark holds three colors in thin lines, like toothpaste with stripes.",
+      "g": "w",
+      "e": {
+       "d": "wet-for-dry",
+       "s": "mixed-by-hand-or-by-eye"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The dark line of a mast plowed a groove and pushed up a rim of sky color.",
+      "g": "w",
+      "e": {
+       "d": "wet-for-dry",
+       "s": "mixed-by-hand-or-by-eye"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A red dot sits in the green field. Round it runs a brown ring where the two met.",
+      "g": "w",
+      "e": {
+       "d": "wet-for-dry",
+       "s": "mixed-by-hand-or-by-eye"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The painter drew a twig with the brush handle. The scratch pushed the blue aside.",
+      "g": "w",
+      "e": {
+       "d": "wet-for-dry",
+       "s": "mixed-by-hand-or-by-eye"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The light on the wave slides into the dark. No line parts them, and hairs left marks through both.",
+      "g": "w",
+      "e": {
+       "d": "wet-for-dry",
+       "s": "mixed-by-hand-or-by-eye"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A dab of white on brown has turned to beige at its far end.",
+      "g": "w",
+      "e": {
+       "d": "wet-for-dry",
+       "s": "mixed-by-hand-or-by-eye"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "In the reflection, brown wavers into blue. The colors are half stirred.",
+      "g": "w",
+      "e": {
+       "d": "wet-for-dry",
+       "s": "mixed-by-hand-or-by-eye"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Pale yellow catches only on the bumps of old blue strokes. The hollows stay blue.",
+      "g": "d",
+      "e": {
+       "w": "dry-for-wet",
+       "s": "overlooks-the-layer"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A pink stroke crosses a ridge of thick gray. The ridge is not dented, and the pink is clean.",
+      "g": "d",
+      "e": {
+       "w": "dry-for-wet",
+       "s": "overlooks-the-layer"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Under the green tree you can see the brush marks of a finished sky running on.",
+      "g": "d",
+      "e": {
+       "w": "dry-for-wet",
+       "s": "overlooks-the-layer"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A thin, clear glaze of red lies on the wall. The white under it is not stirred.",
+      "g": "d",
+      "e": {
+       "w": "dry-for-wet",
+       "s": "overlooks-the-layer"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A crack in the lower paint had been there already. The upper paint has run into it.",
+      "g": "d",
+      "e": {
+       "w": "dry-for-wet",
+       "s": "overlooks-the-layer"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A figure was added on the path. The stones shine through its skirt, sharp and whole.",
+      "g": "d",
+      "e": {
+       "w": "dry-for-wet",
+       "s": "overlooks-the-layer"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The signature runs over a rough patch. The letters skip from bump to bump.",
+      "g": "d",
+      "e": {
+       "w": "dry-for-wet",
+       "s": "overlooks-the-layer"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A second campaign of work: crisp orange dashes sit on a crust of older strokes.",
+      "g": "d",
+      "e": {
+       "w": "dry-for-wet",
+       "s": "overlooks-the-layer"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "An X-ray shows a whole boat below the water. The blue on top has none of its brown.",
+      "g": "d",
+      "e": {
+       "w": "dry-for-wet",
+       "s": "overlooks-the-layer"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The painter came back weeks later and laid a cool gray on the wall. Its lower color is untouched.",
+      "g": "d",
+      "e": {
+       "w": "dry-for-wet",
+       "s": "overlooks-the-layer"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Blue dash, gap, orange dash. In the gap you see the bare beige canvas.",
+      "g": "s",
+      "e": {
+       "w": "mixed-by-hand-or-by-eye",
+       "d": "sees-a-layer-that-is-not-there"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Short green and yellow touches fill the meadow like bricks. Each keeps its own edge.",
+      "g": "s",
+      "e": {
+       "w": "mixed-by-hand-or-by-eye",
+       "d": "sees-a-layer-that-is-not-there"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The water is made of level strokes. White canvas shows between the dark one and the light one.",
+      "g": "s",
+      "e": {
+       "w": "mixed-by-hand-or-by-eye",
+       "d": "sees-a-layer-that-is-not-there"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Up close you see red dabs next to green ones. No dab touches another.",
+      "g": "s",
+      "e": {
+       "w": "mixed-by-hand-or-by-eye",
+       "d": "sees-a-layer-that-is-not-there"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "From afar the skirt looks lilac. Up close, blue dashes and pink dashes lie in a row.",
+      "g": "s",
+      "e": {
+       "w": "mixed-by-hand-or-by-eye",
+       "d": "sees-a-layer-that-is-not-there"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The snow has rose touches and blue touches. A thin line of ground runs round every touch.",
+      "g": "s",
+      "e": {
+       "w": "mixed-by-hand-or-by-eye",
+       "d": "sees-a-layer-that-is-not-there"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A leaf is one flat green stroke. The sky stops just before it, with a hair’s gap.",
+      "g": "s",
+      "e": {
+       "w": "mixed-by-hand-or-by-eye",
+       "d": "sees-a-layer-that-is-not-there"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The cobbles are gray, tan and lilac spots. Each spot sits right on the primed canvas.",
+      "g": "s",
+      "e": {
+       "w": "mixed-by-hand-or-by-eye",
+       "d": "sees-a-layer-that-is-not-there"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Three strokes, three colors: roof, wall, shadow. They meet edge to edge and end cleanly.",
+      "g": "s",
+      "e": {
+       "w": "mixed-by-hand-or-by-eye",
+       "d": "sees-a-layer-that-is-not-there"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The boat was left out when the sea was painted. Its red sits in the empty spot.",
+      "g": "s",
+      "e": {
+       "w": "mixed-by-hand-or-by-eye",
+       "d": "sees-a-layer-that-is-not-there"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-surface-proves",
+   "can": "evidence",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "ask": "proof",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Grains of sand sit in the paint of Monet’s The Beach at Trouville, from 1870.",
+      "a": "At least part of it was painted on the beach.",
+      "no": {
+       "All of it was painted on the beach in one go.": "goes-past-the-evidence",
+       "He mixed sand into his paint to make it rough.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Monet’s letters say that he went on working on the Rouen Cathedral pictures in his studio in 1894.",
+      "a": "Impressionists finished everything on the spot.",
+      "no": {
+       "Impressionists liked to paint light and weather.": "fits-the-fact-already",
+       "Impressionists showed their work in public.": "fits-the-fact-already"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Blue and yellow dashes lie side by side. You walk back until they blend.",
+      "a": "a dull, grayish color",
+      "no": {
+       "a bright and juicy green": "eye-mixes-like-a-palette",
+       "a blue that glows more than before": "blending-adds-light"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A friend says: “Dots that blend in the eye are brighter than either color alone.”",
+      "a": "The blend lies between the two in brightness.",
+      "no": {
+       "The blend is always brighter than both of them.": "blending-adds-light",
+       "The blend is always darker than both of them.": "eye-mixes-like-a-palette"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Blue paint and orange paint are stirred on a palette.",
+      "a": "Each paint swallows some of the light.",
+      "no": {
+       "The stirring lets the paint dry too early.": "makes-up-a-story",
+       "The eye gets tired of two strong colors.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Metal paint tubes were patented in 1841. The first Impressionist show was in 1874.",
+      "a": "Tubes helped, but they were not enough.",
+      "no": {
+       "Tubes had nothing to do with it at all.": "goes-past-the-evidence",
+       "The movement must have begun in 1841.": "one-cause-does-it-all"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Before tubes, painters kept oil paint in tied pig bladders.",
+      "a": "carrying many colors into a field",
+      "no": {
+       "making colors that had never existed": "one-cause-does-it-all",
+       "seeing the colors of a shadow": "one-cause-does-it-all"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A wall text says: “The Impressionists banned black.”",
+      "a": "Manet, their friend, went on using black.",
+      "no": {
+       "Some shadows look blue on a sunny day.": "fits-the-fact-already",
+       "Black paint was sold in tubes as well.": "fact-without-force"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Sunny day, blue sky, white snow. A tree throws a shadow on the snow.",
+      "a": "The sky still lights that spot, and it is blue.",
+      "no": {
+       "Blue is the opposite of white on the wheel.": "makes-up-a-story",
+       "Snow turns blue as soon as it gets cold.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A yellow wall in the evening sun. The shadow on it looks slightly violet to the eye.",
+      "a": "partly the sky, partly contrast in the eye",
+      "no": {
+       "only the violet paint on the wall": "overlooks-a-given-fact",
+       "only the rule that shadows are violet": "rule-instead-of-looking"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Under a gray sky, a student paints every shadow violet “as Monet did”.",
+      "a": "A rule took the place of looking.",
+      "no": {
+       "Violet was not on sale in Monet’s time.": "makes-up-a-story",
+       "Shadows must be painted black instead.": "rule-instead-of-looking"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The painter left the light gray ground bare in the middle of a sky.",
+      "a": "serve as one of the sky’s own tones",
+      "no": {
+       "prove that the canvas was never paid for": "makes-up-a-story",
+       "show that the picture is a forgery": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "One painter works on white ground, another on dark brown.",
+      "a": "On white it looks lighter.",
+      "no": {
+       "On white it dries into a thick crust.": "makes-up-a-story",
+       "Nothing, as the ground is hidden.": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "An X-ray finds another composition under a finished landscape.",
+      "a": "The canvas was used twice, or the plan changed.",
+      "no": {
+       "The painter wanted to hide a secret from us.": "makes-up-a-story",
+       "The landscape on top is by another person.": "goes-past-the-evidence"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Critics of 1874 called the pictures sketches. The painters signed them and hung them for sale.",
+      "a": "The painters thought them finished.",
+      "no": {
+       "The painters agreed with the critics.": "overlooks-a-given-fact",
+       "The critics had painted them.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "On one canvas, the lowest paint was hard before the next strokes were laid over it.",
+      "a": "The painter came back at least once.",
+      "no": {
+       "The painter needed under one hour.": "wet-for-dry",
+       "The painter worked by lamplight.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Thick white strokes stand up from the canvas.",
+      "a": "They throw small shadows and catch the light.",
+      "no": {
+       "They turn yellow at once and begin to flow.": "makes-up-a-story",
+       "They look just as flat as a printed page.": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You know a Monet only from a screen.",
+      "a": "the relief and the real size of the strokes",
+      "no": {
+       "the subject and the title of the picture": "fact-without-force",
+       "the year in which the picture was made": "fact-without-force"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The metal ring on a brush can press the hairs flat. Flat brushes were common by the time of Impressionism.",
+      "a": "a short, square dab",
+      "no": {
+       "a perfect round dot": "overlooks-a-given-fact",
+       "a line as thin as a hair": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A Salon painter of 1870 blends until no brush mark is left. Monet leaves them.",
+      "a": "What should the viewer notice?",
+      "no": {
+       "Which one worked harder?": "judges-by-effort",
+       "Which one could not blend?": "judges-by-effort"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Loose strokes are quick, so they need no planning.”",
+      "a": "A sky left open where a mast will go",
+      "no": {
+       "A canvas that was sold in the year 1880": "fact-without-force",
+       "A stroke that is longer than the others": "fact-without-force"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You see violet, blue and rose dabs in a shadow. Together they are as dark as the shadow should be.",
+      "a": "how dark the whole patch is",
+      "no": {
+       "the exact color of each stone": "overlooks-a-given-fact",
+       "the number of dabs in the sun": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Photo of a painting, black and white. The orange sun in it nearly vanishes in the gray sky.",
+      "a": "Sun and sky are about equally light.",
+      "no": {
+       "The photo was taken after sunset.": "makes-up-a-story",
+       "The sun was painted over later.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A canvas is 40 cm wide. The dabs are 1 cm wide. A copy is 4 meters wide, with dabs of 1 cm too.",
+      "a": "The copy has many more dabs, equally large.",
+      "no": {
+       "The dabs of the copy look ten times larger.": "overlooks-a-given-fact",
+       "The dabs of the copy no longer blend.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Berthe Morisot showed in seven of the group’s eight exhibitions. A book from 1950 names only men.",
+      "a": "add her, and ask who else is missing",
+      "no": {
+       "trust it, since it is printed in a book": "goes-past-the-evidence",
+       "drop it, since old books are all wrong": "goes-past-the-evidence"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Two brown shadows. One was mixed from orange and blue, one came from a brown tube.",
+      "a": "No, one color can be made in several ways.",
+      "no": {
+       "Yes, a mixed brown always looks greenish.": "makes-up-a-story",
+       "Yes, since brown tubes did not exist.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A curator writes: “This was done in under one hour.” She has only a photo.",
+      "a": "a look at the layers under a microscope",
+      "no": {
+       "a second photo with better lighting": "fact-without-force",
+       "a list of the painter’s friends": "fact-without-force"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“Broken color means that the painter used only pure colors from the tube.”",
+      "a": "Many strokes were mixed first, then set apart.",
+      "no": {
+       "All strokes were blended smoothly on the canvas.": "mixed-by-hand-or-by-eye",
+       "No strokes were ever mixed on a palette.": "goes-past-the-evidence"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You paint red and green dashes. From across the room they turn to mud.",
+      "a": "make the dashes larger",
+      "no": {
+       "make the dashes smaller": "blending-adds-light",
+       "stir both colors first": "eye-mixes-like-a-palette"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Many Impressionist pictures look brighter than older ones in the same museum.",
+      "a": "old varnish that has turned brown",
+      "no": {
+       "the use of a light ground": "overlooks-a-given-fact",
+       "the choice of a sunny scene": "overlooks-a-given-fact"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "surface-detective",
+   "can": "evidence",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "soft edge, crisp dash over a dry layer, two dabs side by side"
+     },
+     {
+      "s": "a stroke with stripes, a skipping stroke over bumps, a gap that shows the ground"
+     }
+    ]
+   },
+   "materials": "washable poster paint or acrylic, stiff paper, two brushes, a rag, a lamp",
+   "setup": "make these three marks: {s}",
+   "ask": "make the three marks on one sheet and write on the back how you made each one | let the first layer dry where the mark needs it | shine the lamp from the side and look with your eyes close to the sheet | write for each mark: “I see ... , so ...” | the next day, or with a partner: read the marks without looking at the back | which mark could be read in two ways?",
+   "watch": [
+    {
+     "see": "every mark looks alike",
+     "means": "the paint was too thin or too wet",
+     "next": "use thicker paint and wait until the first layer feels dry"
+    },
+    {
+     "see": "you write “so the painter was in a hurry”",
+     "means": "a mark shows an order, not a mood",
+     "next": "say only what happened first and what second"
+    },
+    {
+     "see": "one mark fits two stories",
+     "means": "that is a real result",
+     "next": "which extra clue would decide it?"
+    }
+   ],
+   "safety": "use washable paint and cover the table"
+  },
+  {
+   "id": "one-spot-two-ways",
+   "can": "try",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "a cup in window light"
+     },
+     {
+      "o": "a lemon on a blue cloth"
+     },
+     {
+      "o": "a tree and its shadow, seen from the window"
+     }
+    ]
+   },
+   "materials": "paint or oil pastels, two sheets as large as a postcard, a clock",
+   "setup": "your subject: {o}",
+   "ask": "sheet 1: blend everything until no stroke can be seen | sheet 2: 15 minutes, short strokes side by side, and do not rub | before each stroke on sheet 2, look: how light, and toward which color? | leave some paper bare on purpose | hang both sheets up; look from close by and from five steps away | write down what each sheet shows better",
+   "watch": [
+    {
+     "see": "sheet 2 looks speckled from afar",
+     "means": "the strokes differ too much in lightness",
+     "next": "squint: match how light they are, and let only the color vary"
+    },
+    {
+     "see": "every shadow became violet",
+     "means": "a rule took over",
+     "next": "look again: is this one warm or cool?"
+    },
+    {
+     "see": "you want to say which sheet is right",
+     "means": "each one does another job",
+     "next": "name one thing that each shows better"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how light changes with the hour": "impressionism-color-light-and-optical-perception",
+  "dots by rule": "stippling-and-pointillism",
+  "the group and its shows": "impressionism-and-post-impressionism",
+  "outdoor painting in practice": "plein-air-painting"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Impressionism",
+  "https://en.wikipedia.org/wiki/Wet-on-wet",
+  "https://en.wikipedia.org/wiki/Impasto",
+  "https://en.wikipedia.org/wiki/Rouen_Cathedral_(Monet_series)",
+  "https://en.wikipedia.org/wiki/John_Goffe_Rand",
+  "https://en.wikipedia.org/wiki/Berthe_Morisot",
+  "https://www.nationalgallery.org.uk/paintings/claude-monet-the-beach-at-trouville"
+ ],
+ "lines": {
+  "paint": "A close look at oil paint. How did the second color get there?",
+  "paint.w": "The two colors were pulled into each other. That works only while both are wet.",
+  "paint.d": "The lower color stayed clean and unmoved. It was dry when the upper one came.",
+  "paint.s": "The strokes do not lie on each other. The ground or a clean edge parts them.",
+  "paint.r1": "Dry red would not have come along.",
+  "paint.r2": "The brush mixed them on the canvas.",
+  "paint.r3": "Streaks of both colors show that both could move.",
+  "paint.r4": "The brush picked up paint that had not set.",
+  "paint.r5": "Only soft paint can be pushed up into a rim.",
+  "paint.r6": "Brown is what the red and green made together.",
+  "paint.r7": "You can scratch like this only into soft paint.",
+  "paint.r8": "The same hairs moved both paints.",
+  "paint.r9": "The brown came up into the white.",
+  "paint.r10": "Half stirred paint was moved while soft.",
+  "paint.r11": "The bumps were hard when the yellow passed.",
+  "paint.r12": "A soft ridge would have been flattened.",
+  "paint.r13": "The sky was finished and hard before the tree came.",
+  "paint.r14": "The white did not mix into the glaze.",
+  "paint.r15": "Paint cracks only after it has set.",
+  "paint.r16": "The stones were not smeared.",
+  "paint.r17": "The rough patch was hard already.",
+  "paint.r18": "The older strokes had become a crust.",
+  "paint.r19": "A soft boat would have stained the blue.",
+  "paint.r20": "After weeks, thin oil paint is usually hard on top.",
+  "paint.r21": "The bare gap shows that nothing lies on top.",
+  "paint.r22": "Like bricks, they lie next to one another.",
+  "paint.r23": "Bare canvas parts the strokes.",
+  "paint.r24": "They cannot mix if they do not touch.",
+  "paint.r25": "Your eye does the blending here.",
+  "paint.r26": "The thin line of ground keeps them apart.",
+  "paint.r27": "The sky goes round the leaf, not under it.",
+  "paint.r28": "Each color has its own place on the canvas.",
+  "paint.r29": "They meet but do not overlap.",
+  "paint.r30": "The spot was kept free for it.",
+  "proof.i1": "What do they show?",
+  "proof.i1.why": "Wind blew them onto wet paint. They do not tell where the rest was done.",
+  "proof.i2": "Which belief does this correct?",
+  "proof.i2.why": "He painted in Rouen in 1892 and 1893. The rest was done at home.",
+  "proof.i3": "What do you see?",
+  "proof.i3.why": "The eye averages the light of both. It does not stir paint into green.",
+  "proof.i4": "What is right?",
+  "proof.i4.why": "It is an average. It can beat a dull palette mix, but not its own brighter part.",
+  "proof.i5": "Why does the mix look dull?",
+  "proof.i5.why": "What is left after both have taken their share is little and dark.",
+  "proof.i6": "What does the gap suggest?",
+  "proof.i6.why": "For thirty years painters had tubes and no Impressionism came of it.",
+  "proof.i7": "Which job did tubes make easier?",
+  "proof.i7.why": "A tube can be closed again. A pierced bladder leaks and dries.",
+  "proof.i8": "Which fact corrects it best?",
+  "proof.i8.why": "Most of the group used little black, or mixed their darks. That is no ban.",
+  "proof.i9": "Why might a painter mix blue into the shadow?",
+  "proof.i9.why": "The sun is blocked there. The light of the sky is not.",
+  "proof.i10": "What makes it look violet?",
+  "proof.i10.why": "A strong yellow pushes the gray beside it toward its opposite.",
+  "proof.i11": "What went wrong?",
+  "proof.i11.why": "Monet looked at this light on this day. Gray skies give other shadows.",
+  "proof.i12": "What can the bare ground do?",
+  "proof.i12.why": "In the 1870s several painters used gray or beige grounds in this way.",
+  "proof.i13": "What changes for thin paint?",
+  "proof.i13.why": "Light goes through thin paint and comes back from the ground below.",
+  "proof.i14": "What is a careful reading?",
+  "proof.i14.why": "Both happened often. More clues are needed to choose.",
+  "proof.i15": "What do the signatures suggest?",
+  "proof.i15.why": "The two sides had different ideas of “finished”.",
+  "proof.i16": "What does that tell about time?",
+  "proof.i16.why": "Paint needs days or weeks to set. Layers of hard paint count the returns.",
+  "proof.i17": "What do they do when a lamp shines from the side?",
+  "proof.i17.why": "Thick paint is a low relief. Moving the lamp changes the look.",
+  "proof.i18": "What about the technique are you missing?",
+  "proof.i18.why": "A screen flattens the paint and scales each picture to its own size.",
+  "proof.i19": "Which mark do they make easily?",
+  "proof.i19.why": "A flat edge sets down a patch in one touch.",
+  "proof.i20": "Which question is fair to both?",
+  "proof.i20.why": "One wants you to forget the paint, the other lets you see it.",
+  "proof.i21": "What speaks against this?",
+  "proof.i21.why": "To leave a gap you must know what comes there.",
+  "proof.i22": "What did the painter have to match?",
+  "proof.i22.why": "The colors may vary a lot if the lightness is right.",
+  "proof.i23": "What does that tell you?",
+  "proof.i23.why": "Only the color parts them. That can make the sun seem to flicker.",
+  "proof.i24": "You stand at 3 meters from each. What differs?",
+  "proof.i24.why": "Dabs of one size blend at one distance. The copy just holds more of them.",
+  "proof.i25": "What should you do with the book’s list?",
+  "proof.i25.why": "The records of the shows are better evidence than a later list.",
+  "proof.i26": "Can a photo tell them apart for sure?",
+  "proof.i26.why": "A lab can test which pigments are there. The eye alone cannot.",
+  "proof.i27": "What would help to test this?",
+  "proof.i27.why": "Layers show if paint had time to set between two sessions.",
+  "proof.i28": "What is closer to the truth?",
+  "proof.i28.why": "“Broken” tells how the strokes lie, not how pure they are.",
+  "proof.i29": "What can you change to keep them lively?",
+  "proof.i29.why": "Larger dashes stay apart for the eye at this distance.",
+  "proof.i30": "Which cause has nothing to do with the painter?",
+  "proof.i30.why": "Some older pictures were bright once and have yellow varnish on top."
+ }
+}

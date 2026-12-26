@@ -1,0 +1,556 @@
+{
+ "topic": "compound-probability",
+ "learner": "self",
+ "understand": {
+  "both": "for “first A, then B” multiply: the chance of A times the chance of B after A happened",
+  "why": "take 60 tries: half of them give heads, 30; one sixth of these give a 6, 5; so 5 of 60 = 1/12",
+  "independent": "two events are independent when the first does not change the chance of the second",
+  "dependent": "when something is taken and kept, the second chance has a new count, on top and below",
+  "orders": "“one red and one blue” can happen in two orders; add the two",
+  "smaller": "a chance of both is never larger than the chance of either one"
+ },
+ "can": {
+  "back": {
+   "claim": "produce",
+   "does": "finds the chance of two draws when the first is put back"
+  },
+  "kept": {
+   "claim": "produce",
+   "does": "finds the chance of two draws when the first is kept"
+  },
+  "think": {
+   "claim": "transfer",
+   "does": "tells dependent from independent, counts orders, finds slips"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "compares worked-out chances with real tries and says why they differ a little"
+  }
+ },
+ "errors": {
+  "takes-dependent-for-independent": {
+   "looks": "uses the old chance although something changed",
+   "suggests": "after the first draw the count is another one",
+   "next": "what is in the bag now?"
+  },
+  "takes-independent-for-dependent": {
+   "looks": "lets an event change one that has nothing to do with it",
+   "suggests": "a coin does not remember",
+   "next": "what could carry the effect from the first to the second?"
+  },
+  "changes-only-one-count": {
+   "looks": "changes only the top or only the bottom number",
+   "suggests": "a marble that is gone is missing among all, and perhaps among its color",
+   "next": "count the bag again, color by color"
+  },
+  "forgets-the-other-order": {
+   "looks": "counts one order where two are possible",
+   "suggests": "red-blue and blue-red both fit",
+   "next": "write the orders down"
+  },
+  "adds-instead-of-multiplying-chances": {
+   "looks": "adds the two chances for “both”",
+   "suggests": "with “and” the chance gets smaller",
+   "next": "can it be more likely that both happen than that one does?"
+  },
+  "mixes-up-and-with-at-least": {
+   "looks": "mixes up “both”, “at least one” and “none”",
+   "suggests": "these are different groups of outcomes",
+   "next": "list the outcomes and mark the ones that fit"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "gives-another-number-from-the-story": {
+   "looks": "gives a number from the question that was not asked for",
+   "suggests": "may have stopped at the first number that fits",
+   "next": "read the question again and name its unit"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "misses-the-reason": {
+   "looks": "names something true or likely that is not the reason",
+   "suggests": "a reason must make the answer certain",
+   "next": "ask: would the answer change if this were different?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "put-it-back",
+   "can": "back",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "chance",
+   "items": 8,
+   "params": {
+    "forms": [
+     "both"
+    ]
+   }
+  },
+  {
+   "id": "keep-it",
+   "can": "kept",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "chance",
+   "items": 8,
+   "params": {
+    "forms": [
+     "bothKept"
+    ]
+   }
+  },
+  {
+   "id": "does-it-change",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "comp",
+    "items": [
+     {
+      "id": "i1",
+      "show": "You flip a coin and roll a number cube.",
+      "a": "1/12",
+      "no": {
+       "2/3": "adds-instead-of-multiplying-chances",
+       "1/8": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You flip a coin three times.",
+      "a": "1/8",
+      "no": {
+       "1/6": "may-be-guessing",
+       "1/2": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A coin showed heads five times in a row.",
+      "a": "1/2",
+      "no": {
+       "less than 1/2": "takes-independent-for-dependent",
+       "more than 1/2": "takes-independent-for-dependent"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A bag has 5 red and 3 blue marbles. You take a red one and keep it.",
+      "a": "4/7",
+      "no": {
+       "5/8": "takes-dependent-for-independent",
+       "4/8": "changes-only-one-count"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A bag has 5 red and 3 blue marbles. You take a blue one and keep it.",
+      "a": "5/7",
+      "no": {
+       "5/8": "takes-dependent-for-independent",
+       "4/7": "changes-only-one-count"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A bag has 5 red and 3 blue marbles. You take a red one, put it back and mix.",
+      "a": "5/8",
+      "no": {
+       "4/7": "forgets-it-was-put-back",
+       "25/64": "gives-another-number-from-the-story"
+      }
+     },
+     {
+      "id": "i7",
+      "a": "You take two cards and keep both.",
+      "no": {
+       "You flip a coin, then roll a cube.": "takes-independent-for-dependent",
+       "You roll one cube two times.": "takes-independent-for-dependent"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "A card is drawn, put back, mixed, and drawn again.",
+      "no": {
+       "Two cards are dealt from one deck.": "takes-dependent-for-independent",
+       "Two names are drawn from one hat and kept out.": "takes-dependent-for-independent"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Two of 10 names are drawn: first a captain, then a helper. Ana is not drawn first.",
+      "a": "1/9",
+      "no": {
+       "1/10": "takes-dependent-for-independent",
+       "2/10": "gives-another-number-from-the-story"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A drawer has 4 black and 4 white socks. You take two in the dark.",
+      "a": "3/7",
+      "no": {
+       "1/2": "takes-dependent-for-independent",
+       "3/14": "forgets-the-other-order"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You flip two coins.",
+      "a": "1/2",
+      "no": {
+       "1/4": "forgets-the-other-order",
+       "1/3": "forgets-the-other-order"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You roll two number cubes.",
+      "a": "a 5 and a 6, in any order",
+      "no": {
+       "two sixes": "forgets-the-other-order",
+       "Both are equally likely.": "forgets-the-other-order"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You roll two number cubes.",
+      "a": "1/6",
+      "no": {
+       "1/36": "gives-another-number-from-the-story",
+       "1/3": "adds-instead-of-multiplying-chances"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You flip two coins.",
+      "a": "3/4",
+      "no": {
+       "1/4": "mixes-up-and-with-at-least",
+       "1": "adds-instead-of-multiplying-chances"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "It rains on 3 of 10 days in one town. A coin is flipped there each morning.",
+      "a": "3/20",
+      "no": {
+       "8/10": "adds-instead-of-multiplying-chances",
+       "3/10": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A spinner has 4 equal parts, one of them green. You spin twice.",
+      "a": "9/16",
+      "no": {
+       "1/16": "mixes-up-and-with-at-least",
+       "3/4": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The chance of A is 1/2, the chance of B is 2/3. They are independent.",
+      "a": "No chance is larger than 1.",
+      "no": {
+       "7/6 has the wrong bottom number.": "misses-the-reason",
+       "7/6 is not in simplest form.": "misses-the-reason"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The chance of A is 3/5. A and B are independent.",
+      "a": "3/10",
+      "no": {
+       "4/5": "adds-instead-of-multiplying-chances",
+       "1": "adds-instead-of-multiplying-chances"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The chance of A is 1/4. B is independent of A. A and B together have the chance 1/12.",
+      "a": "1/3",
+      "no": {
+       "1/8": "may-be-guessing",
+       "1/48": "multiplies-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A deck has 52 cards, 13 are hearts. You take two and keep them.",
+      "a": "13/52 × 12/51",
+      "no": {
+       "13/52 × 13/52": "takes-dependent-for-independent",
+       "13/52 × 12/52": "changes-only-one-count"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A deck has 52 cards, 4 are aces. You take two and keep them.",
+      "a": "It is smaller.",
+      "no": {
+       "It is the same.": "takes-dependent-for-independent",
+       "It is larger.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A bag has 6 red and 6 blue marbles. You want first red, then blue.",
+      "a": "when you keep the first one",
+      "no": {
+       "when you put the first one back": "may-be-guessing",
+       "It is the same both ways.": "takes-dependent-for-independent"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A bag has 1 red and 4 blue marbles. You take two and keep them.",
+      "a": "0",
+      "no": {
+       "1/25": "acts-as-if-it-was-put-back",
+       "1/20": "changes-only-one-count"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A box holds 10 pens, 3 are dry. You take two.",
+      "a": "7/15",
+      "no": {
+       "49/100": "takes-dependent-for-independent",
+       "1/15": "mixes-up-and-with-at-least"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: 4 red, 6 blue; two are taken and kept\nLine 2: first red: 4/10\nLine 3: second red: 3/10\nLine 4: both: 12/100",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: cube shows 6: 1/6\nLine 2: cube shows 6 again: 1/6\nLine 3: both: 1/6 + 1/6\nLine 4: = 1/3",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "takes-independent-for-dependent",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: two coins\nLine 2: the results are two heads, two tails, or mixed\nLine 3: so each has the chance 1/3",
+      "a": "The three results are not equally likely.",
+      "no": {
+       "A result is missing in line 2.": "may-be-guessing",
+       "Two coins do not have a chance.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A lunch menu has 3 soups and 4 main dishes. A machine picks one of each by chance.",
+      "a": "1/12",
+      "no": {
+       "1/7": "adds-instead-of-multiplying",
+       "7/12": "adds-instead-of-multiplying-chances"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "200 people flip a coin and spin a spinner with 5 equal parts.",
+      "a": "20",
+      "no": {
+       "140": "adds-instead-of-multiplying-chances",
+       "40": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "In 50 tries the pair “heads, then 6” came 6 times. Worked out it is 1/12.",
+      "a": "Small runs of tries often differ a little.",
+      "no": {
+       "The coin must be unfair.": "claims-too-much",
+       "The rule of multiplying is false.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Someone multiplies the two chances every time, also for “or”.",
+      "a": "heads and a 6",
+      "no": {
+       "heads or a 6": "mixes-up-and-with-at-least",
+       "a 5 or a 6": "mixes-up-and-with-at-least"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "predict-then-try",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "3",
+      "b": "3",
+      "x": "1/4",
+      "y": "1/5",
+      "n": "for 40 tries that is about 10 and 8"
+     },
+     {
+      "r": "4",
+      "b": "2",
+      "x": "4/9",
+      "y": "2/5",
+      "n": "for 40 tries that is about 18 and 16"
+     },
+     {
+      "r": "2",
+      "b": "2",
+      "x": "1/4",
+      "y": "1/6",
+      "n": "for 40 tries that is about 10 and 7"
+     },
+     {
+      "r": "3",
+      "b": "2",
+      "x": "9/25",
+      "y": "3/10",
+      "n": "for 40 tries that is about 14 and 12"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a bag or a hat, slips of paper of one size",
+   "setup": "write on slips: {r} times R and {b} times B; fold them all alike and put them in the bag",
+   "ask": "work out the chance of R twice in a row: once with putting back, once with keeping the first slip ({x} and {y}) | say why they differ | how many times would you expect it in 40 tries? ({n}) | try it 40 times with putting back, and 40 times with keeping; mix well; make a tally | compare the tally with your numbers | draw a tree: two branches for the first draw, two on each for the second; write the chance on each branch; multiply along one path",
+   "watch": [
+    {
+     "see": "tally and number differ by a few",
+     "means": "that is normal for 40 tries",
+     "next": "join your tally with a friend's, or do 40 more"
+    },
+    {
+     "see": "both chances came out the same",
+     "means": "the second draw was treated like the first",
+     "next": "lay out the slips that are left and count them"
+    },
+    {
+     "see": "the four paths of the tree do not add up to 1",
+     "means": "a branch has a wrong count",
+     "next": "check that two branches from one point add up to 1"
+    },
+    {
+     "see": "one letter comes up far too often",
+     "means": "a slip may be larger, or not mixed",
+     "next": "fold all alike and shake after each draw"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "chances with more than two draws or “in any order” with fresh numbers": "no form of chance; the list has them",
+  "formal notation P(B given A)": "later topic"
+ },
+ "sources": [
+  "https://openstax.org/books/introductory-statistics-2e/pages/3-2-independent-and-mutually-exclusive-events",
+  "https://wiredspace.wits.ac.za/bitstreams/0255d911-08bb-47b0-b9d3-504bcc21375c/download (summary only)"
+ ],
+ "lines": {
+  "comp.i1": "What is the chance of heads and a 6?",
+  "comp.i1.why": "Half of one sixth: 1/2 × 1/6.",
+  "comp.i2": "What is the chance of three heads?",
+  "comp.i2.why": "1/2 × 1/2 × 1/2. There are 8 equally likely rows, one is all heads.",
+  "comp.i3": "What is the chance of heads next time?",
+  "comp.i3.why": "The coin is the same, and it does not remember.",
+  "comp.i4": "What is the chance that the next one is red?",
+  "comp.i4.why": "4 red are left among 7 marbles.",
+  "comp.i5": "What is the chance that the next one is red?",
+  "comp.i5.why": "All 5 red are still there, among 7 marbles.",
+  "comp.i6": "What is the chance that the next one is red?",
+  "comp.i6.why": "The bag is as before. 25/64 is the chance of two reds in a row.",
+  "comp.i7": "Which two events are dependent?",
+  "comp.i7.why": "After the first card one is missing in the deck.",
+  "comp.i8": "Which two events are independent?",
+  "comp.i8.why": "Putting back and mixing makes the second draw like the first.",
+  "comp.i9": "What is the chance that Ana is the helper now?",
+  "comp.i9.why": "Nine names are left, and hers is one of them.",
+  "comp.i10": "What is the chance that they match?",
+  "comp.i10.why": "After any first sock, 3 of the 7 left have its color.",
+  "comp.i11": "What is the chance of one head and one tail, in any order?",
+  "comp.i11.why": "Of 4 equally likely rows, two fit: HT and TH.",
+  "comp.i12": "Which is more likely?",
+  "comp.i12.why": "5-6 and 6-5 are two of 36 ways, 6-6 is one.",
+  "comp.i13": "What is the chance of the same number twice?",
+  "comp.i13.why": "The second cube must match the first: one chance in 6.",
+  "comp.i14": "What is the chance of at least one head?",
+  "comp.i14.why": "Only TT does not fit: 1 − 1/4.",
+  "comp.i15": "What is the chance of rain and heads?",
+  "comp.i15.why": "Heads comes on half of the rainy days.",
+  "comp.i16": "What is the chance of no green at all?",
+  "comp.i16.why": "No green has the chance 3/4 each time: 3/4 × 3/4.",
+  "comp.i17": "Someone says the chance of both is 7/6. How do you see that this is wrong?",
+  "comp.i17.why": "1/2 and 2/3 were added. The right answer is 1/3.",
+  "comp.i18": "What can the chance of A and B together be?",
+  "comp.i18.why": "Both together can never be more likely than A alone.",
+  "comp.i19": "What is the chance of B?",
+  "comp.i19.why": "1/4 × 1/3 = 1/12.",
+  "comp.i20": "What is the chance of two hearts?",
+  "comp.i20.why": "After one heart, 12 are left among 51 cards.",
+  "comp.i21": "How does the chance of two aces compare with putting the first back?",
+  "comp.i21.why": "3/51 is less than 4/52, because an ace is already gone.",
+  "comp.i22": "When is that more likely?",
+  "comp.i22.why": "With a red one gone, blue has 6 of 11, not 6 of 12.",
+  "comp.i23": "What is the chance of two reds?",
+  "comp.i23.why": "There is only one red marble.",
+  "comp.i24": "What is the chance that both write?",
+  "comp.i24.why": "7/10 × 6/9 = 42/90.",
+  "comp.i25": "Where is the first mistake?",
+  "comp.i25.why": "Only 9 marbles are left: 3/9. Then 4/10 × 3/9 = 2/15.",
+  "comp.i26": "Where is the first mistake?",
+  "comp.i26.why": "For both, multiply: 1/36.",
+  "comp.i27": "What went wrong?",
+  "comp.i27.why": "Mixed can come in two orders, so it has the chance 1/2.",
+  "comp.i28": "What is the chance of the bean soup with the rice dish?",
+  "comp.i28.why": "3 × 4 = 12 equally likely pairs, and one fits.",
+  "comp.i29": "About how many get heads and part 3?",
+  "comp.i29.why": "About 100 get heads, and a fifth of them get part 3.",
+  "comp.i30": "What follows?",
+  "comp.i30.why": "50 ÷ 12 is about 4. Two more in 50 tries is not strange.",
+  "comp.i31": "For which question does multiplying alone fit?",
+  "comp.i31.why": "“And” takes a part of a part. “Or” gathers more outcomes."
+ }
+}

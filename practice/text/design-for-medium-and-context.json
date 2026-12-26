@@ -1,0 +1,167 @@
+{
+ "title": "Design for medium and place",
+ "intro": "You are learning to ask where and how a message will be met. Then you give it a form that works there.",
+ "errors": {
+  "shrinks-the-poster": {
+   "means": "You may be keeping the form and changing only the size, because the work already seems done.",
+   "next": "Ask yourself: what can people do in this place, and what not?"
+  },
+  "forgets-the-clock": {
+   "means": "You may be giving people more words than they have seconds. At a desk there is time to read.",
+   "next": "Ask yourself: how many seconds do they have?"
+  },
+  "slips-with-the-rule": {
+   "means": "You may be turning the rule for letter height round. Inches and feet mix easily.",
+   "next": "Ask yourself: how many times 30 feet is it?"
+  },
+  "one-sense-only": {
+   "means": "You may be trusting a single sense, because you can see and hear the message yourself.",
+   "next": "Ask yourself: who cannot see it, and who cannot hear it?"
+  },
+  "likes-the-newest": {
+   "means": "You may be taking the newest medium for the best, since new things draw attention.",
+   "next": "Ask yourself: does it still work without power or signal?"
+  },
+  "limit-as-d": {
+   "means": "You may be thinking of distance because signs are often far away. Here people may stand near.",
+   "next": "Ask yourself: could they step closer, and would that cure it?"
+  },
+  "limit-as-t": {
+   "means": "You may be thinking of time because everybody seems to be in a hurry. Here people may be able to stay.",
+   "next": "Ask yourself: how many seconds do they really have?"
+  },
+  "limit-as-e": {
+   "means": "You may be blaming the light, weather or noise, which often come to mind first outdoors.",
+   "next": "Ask yourself: would it work in a calm, bright room?"
+  },
+  "limit-as-h": {
+   "means": "You may be thinking of busy hands or eyes because people often do two things at once.",
+   "next": "Ask yourself: what are they holding, or looking at?"
+  }
+ },
+ "tasks": {
+  "what-limits-it-most": {
+   "title": "What limits it most?",
+   "about": "This checks that you can name the limit that shapes a message most."
+  },
+  "what-the-place-allows": {
+   "title": "What the place allows",
+   "about": "This checks that you can work with what a medium and a place allow."
+  },
+  "one-message-three-places": {
+   "title": "One message, three places",
+   "materials": "four sheets of paper, a thick pen, a pencil",
+   "setup": "Message: {m}",
+   "say": "Write the message in one sentence of at most eight words: this must arrive everywhere. Place 1: beside a street where bikes pass in three seconds. Place 2: on a phone, read while waiting for a bus. Place 3: spoken once over a loudspeaker. Make a draft for each, and write down the words for place 3. Under each draft write what this place let you add and what it made you drop. Cover the drafts. Could somebody who sees or hears only one of them do the right thing?",
+   "watch": [
+    {
+     "see": "If all three use the same words.",
+     "means": "Then only the size has changed.",
+     "next": "Give the phone more, and the street less."
+    },
+    {
+     "see": "If the street version has more than ten words.",
+     "means": "Three seconds are over sooner.",
+     "next": "Keep the picture or the word that people must act on."
+    },
+    {
+     "see": "If the spoken one leaves out the number or the day.",
+     "means": "What is heard cannot be read again.",
+     "next": "Say the most important thing twice."
+    }
+   ],
+   "safety": "Make drafts on paper only. Hang nothing up by a road, and put no real address or phone number on it."
+  },
+  "step-back-and-read": {
+   "title": "Step back and read",
+   "materials": "four strips of paper, a thick pen, a ruler, something to measure with",
+   "setup": "Words: {w}",
+   "say": "Write one word on each strip with letters of 1, 2, 3 and 4 centimeters. Use the same pen for all. Tape them to a wall, in good light. Walk back until you can only just read the smallest, and measure the distance. Bet how far the next one will reach, then test. Does twice the height give about twice the distance? Write your own rule: “One centimeter of height for every … meters.” Look again in dim light. What happens to your rule?",
+   "watch": [
+    {
+     "see": "If you can read a word that you wrote yourself from very far.",
+     "means": "You know it already.",
+     "next": "Let a partner write new words, or mix the strips face down and test yourself."
+    },
+    {
+     "see": "If the distances do not double exactly.",
+     "means": "Eyes, light and the thickness of the pen play a part.",
+     "next": "Say “about” and give the range."
+    },
+    {
+     "see": "If in dim light the letters must be larger.",
+     "means": "Contrast has fallen.",
+     "next": "Write the rule for the darkest hour in which people need the sign."
+    }
+   ],
+   "safety": "Clear the way behind you before you step back; stay in a room or a yard, away from traffic."
+  }
+ },
+ "lines": {
+  "limit": "You plan a message for this place. Which limit shapes it most? Tap one. Then tap the check mark.",
+  "limit.d": "People could look as long as they like, in good light. From there small things cannot be made out.",
+  "limit.t": "It is near and well lit, and nothing else keeps them busy. It is gone, or they are gone, before a long text is read.",
+  "limit.e": "People are near and have time. The place itself drowns, dims or soaks the message.",
+  "limit.h": "They have time and light. What is missing is a free hand or a free eye.",
+  "place.i1": "How tall must the letters be? Tap one. Then tap the check mark.",
+  "place.i1.why": "150 divided by 30 is 5.",
+  "place.i2": "From how far can the gate be read, by this rule? Tap one. Then tap the check mark.",
+  "place.i2.why": "2 times 30 is 60.",
+  "place.i3": "What do the letters need? Tap one. Then tap the check mark.",
+  "place.i3.why": "Twice as far means that they look half as tall. So make them twice as tall: 8 inches.",
+  "place.i4": "Does the name fit on one line? Tap one. Then tap the check mark.",
+  "place.i4.why": "120 divided by 30 is 4 inches. Ten letters of 4 inches take 40.",
+  "place.i5": "How many words may it have at most? Tap one. Then tap the check mark.",
+  "place.i5.why": "4 times 3 is 12. Fewer is better, since they first have to notice it.",
+  "place.i6": "How long must it stay at least? Tap one. Then tap the check mark.",
+  "place.i6.why": "30 divided by 3 is 10.",
+  "place.i7": "What can this do that one large sign cannot? Tap one. Then tap the check mark.",
+  "place.i7.why": "Walking gives time in pieces. Each sign can hold one short part.",
+  "place.i8": "What do most people take away with them? Tap one. Then tap the check mark.",
+  "place.i8.why": "They have a few seconds. Give the title the message, and keep the rest for the place where people wait.",
+  "place.i9": "What changes? Tap one. Then tap the check mark.",
+  "place.i9.why": "Medium and form are alike. The time that people have is not.",
+  "place.i10": "Who will miss it? Tap one. Then tap the check mark.",
+  "place.i10.why": "A sheet on the door reaches those who come without looking first. Use both.",
+  "place.i11": "What must be added? Tap one. Then tap the check mark.",
+  "place.i11.why": "A warning that only the ear can catch leaves some people out.",
+  "place.i12": "Why both? Tap one. Then tap the check mark.",
+  "place.i12.why": "Two senses also help all those who are reading, dozing or talking.",
+  "place.i13": "What is the better way? Tap one. Then tap the check mark.",
+  "place.i13.why": "A phone can show one thing after another. So give each part its own screen.",
+  "place.i14": "What can a film show better than one photo? Tap one. Then tap the check mark.",
+  "place.i14.why": "A movement needs time. Size and color can be seen in a photo as well.",
+  "place.i15": "What do printed steps do better? Tap one. Then tap the check mark.",
+  "place.i15.why": "Paper keeps your place. A film has to be stopped and wound back.",
+  "place.i16": "Which notice still works? Tap one. Then tap the check mark.",
+  "place.i16.why": "Paper needs no power. Good plans for bad days use more than one way.",
+  "place.i17": "Where should the hours stand? Tap one. Then tap the check mark.",
+  "place.i17.why": "Put what changes into a form that can be changed.",
+  "place.i18": "What does each copy cost if you print 100? Tap one. Then tap the check mark.",
+  "place.i18.why": "200 plus 100 is 300 dollars, divided by 100 copies.",
+  "place.i19": "What is wrong with it? Tap one. Then tap the check mark.",
+  "place.i19.why": "Put the arrow and the name on the sign itself. A code can add more for later.",
+  "place.i20": "What does this change first? Tap one. Then tap the check mark.",
+  "place.i20.why": "Many eyes grow weaker with age. The message must be readable for those who need it.",
+  "place.i21": "How can it tell you that somebody is in a cave? Tap one. Then tap the check mark.",
+  "place.i21.why": "Each medium has its own means. For the ear, a cave is an echo.",
+  "place.i22": "What will happen? Tap one. Then tap the check mark.",
+  "place.i22.why": "Reading and listening to different words get in each other’s way. Put a few words or one picture there.",
+  "place.i23": "What did the maker forget? Tap one. Then tap the check mark.",
+  "place.i23.why": "White on white is lost in snow. In bad weather and at speed, large dark signs with strong forms are needed.",
+  "place.i24": "What does this medium use that a book cannot? Tap one. Then tap the check mark.",
+  "place.i24.why": "You stand there, follow the arrow and see the peak itself.",
+  "place.i25": "Where do the prices go? Tap one. Then tap the check mark.",
+  "place.i25.why": "If the line can read it, people have chosen by the time they reach the counter.",
+  "place.i26": "What would you do before you say yes? Tap one. Then tap the check mark.",
+  "place.i26.why": "A stamp is tiny, a bus drives by. Trying is cheap, and being sure is not a test.",
+  "place.i27": "What makes it safer to understand? Tap one. Then tap the check mark.",
+  "place.i27.why": "What is heard once is gone. A board stays.",
+  "place.i28": "For whom is this better than a sentence? Tap one. Then tap the check mark.",
+  "place.i28.why": "Pictures cross languages, small children included. The reason needs words.",
+  "place.i29": "Which is a true advantage of the paper book? Tap one. Then tap the check mark.",
+  "place.i29.why": "Each has its strong side: the phone is lighter and can enlarge the type.",
+  "place.i30": "What is risky in this order? Tap one. Then tap the check mark.",
+  "place.i30.why": "Distance, time, light and busy hands shape the work. Ask about them first."
+ }
+}

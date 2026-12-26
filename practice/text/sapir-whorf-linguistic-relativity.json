@@ -1,0 +1,220 @@
+{
+ "title": "Testing language and thought",
+ "intro": "You are learning how to test whether language made a difference, and how to report it fairly.",
+ "errors": {
+  "other-difference": {
+   "means": "Language is what the study is about, so the other differences can slip past.",
+   "next": "Write down all that differs between the groups."
+  },
+  "task-is-talk": {
+   "means": "A task with words can look like a plain test of what people see or know.",
+   "next": "Ask whether it could be done in silence."
+  },
+  "too-little-data": {
+   "means": "A clear result or a good story can feel strong, however few stand behind it.",
+   "next": "Ask how many took part, and whether others found it too."
+  },
+  "turns-the-cause": {
+   "means": "It is natural to start with the words and see what follows.",
+   "next": "Ask what was there first: the words, or the thing people do."
+  },
+  "no-comparison": {
+   "means": "A result can seem to speak for itself.",
+   "next": "Ask: compared with whom?"
+  },
+  "nothing-changes": {
+   "means": "A step can sound useful even when the result would be the same either way.",
+   "next": "Write what you expect if words matter and if they do not."
+  },
+  "goes-beyond-the-text": {
+   "means": "The answer may sound sensible or true, though these words do not show it.",
+   "next": "Point to the words that say it."
+  }
+ },
+ "tasks": {
+  "where-is-the-hole": {
+   "title": "Where is the weak spot?",
+   "about": "This checks whether you can find the weak spot in a study."
+  },
+  "which-step-settles-it": {
+   "title": "Which step settles it?",
+   "about": "This checks whether you can choose the step that would settle a doubt."
+  },
+  "plan-a-small-test": {
+   "title": "Plan a small test",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Here is a question you can try with a few people:\n{q}",
+   "say": "Write what you would see if names help, and if they do not. If both are the same, change the plan.\nDraw lots to make two groups.\nGroup 1: {a}.\nGroup 2: {b}.\nLet people point or sort in silence.\nAsk each first whether they want to take part, and tell them afterward what it was about.\nWrite both numbers, then: “With so few people I can say only that ...”\nName one thing besides the names that could make a difference.",
+   "watch": [
+    {
+     "see": "If the group with names had more time:",
+     "means": "Time may have done it.",
+     "next": "Give both groups the same number of minutes."
+    },
+    {
+     "see": "If the results are what you hoped for:",
+     "means": "That is when to be careful.",
+     "next": "Let somebody else count who does not know the groups."
+    },
+    {
+     "see": "If you find no difference at all:",
+     "means": "That is a result too.",
+     "next": "Write it down as gladly as the other."
+    },
+    {
+     "see": "If somebody does not want to take part:",
+     "means": "That is their right.",
+     "next": "Thank them and do not ask again."
+    }
+   ],
+   "values": {
+    "do names help to remember odd shapes?": "Do names help to remember odd shapes?",
+    "do names help to sort shades?": "Do names help to sort shades?",
+    "do names help to know leaves again?": "Do names help to know leaves again?",
+    "sees eight scribbles, each with an invented name": "sees eight scribbles, each with an invented name",
+    "learns two names for light and dark green of one paint card": "learns two names for light and dark green on one paint card",
+    "learns the names of six leaves": "learns the names of six leaves",
+    "sees the same scribbles as long, without a name": "sees the same scribbles just as long, without names",
+    "looks at the same greens as long, without names": "looks at the same greens just as long, without names",
+    "looks at the same six leaves as long, without names": "looks at the same six leaves just as long, without names"
+   }
+  },
+  "two-headlines": {
+   "title": "Two headlines",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A made-up result:\n{r}",
+   "say": "Write a loud headline that says too much. Underline the word that misleads.\nWrite a fair one of twelve words at most.\nUnder it, write three sentences: who took part and how many, what they did, how large the difference was.\nAdd one that begins “We do not know yet whether ...”\nA hint:\n{h}\nRead both headlines to somebody. Which would they click? What should a paper do about that?",
+   "watch": [
+    {
+     "see": "If your fair headline is dull:",
+     "means": "The question can be exciting while the answer stays small.",
+     "next": "Try a question, such as “Do names help the nose?”"
+    },
+    {
+     "see": "If your loud one says “always,” “proves” or “decides”:",
+     "means": "Small words carry the stretch.",
+     "next": "Swap one for “in this test.”"
+    },
+    {
+     "see": "If you leave out the number of people:",
+     "means": "Nine and nine hundred weigh differently.",
+     "next": "Put the number into the first sentence."
+    },
+    {
+     "see": "If you want to add a cause:",
+     "means": "The result shows a difference, and a cause needs its own test.",
+     "next": "Write “may” and say how to find out."
+    }
+   ],
+   "values": {
+    "24 people who learned names for smells knew 2 of 20 more smells again than 24 who did not": "24 people who learned names for smells knew 2 of 20 more smells again than 24 who did not.",
+    "60 speakers of a language with compass words pointed north with an error of 14 degrees, 60 others of 31": "60 speakers of a language with compass words pointed north with an error of 14 degrees. For 60 others it was 31.",
+    "A study on number words with 9 people was tried again with 200, and the difference was gone": "A study on number words with 9 people was tried again with 200, and the difference was gone.",
+    "Two-language speakers judged a film a little more kindly in their second language, 5.2 against 5.0 out of 10": "Two-language speakers judged a film a little more kindly in their second language: 5.2 against 5.0 out of 10.",
+    "what else might the names have done: made them smell longer?": "What else might the names have done: made people smell longer?",
+    "who of them spends more time outdoors?": "Who of them spends more time outdoors?",
+    "which of the two deserves the headline?": "Which of the two studies deserves the headline?",
+    "how large is the gap beside the scale?": "How large is the gap beside the scale?"
+   }
+  }
+ },
+ "lines": {
+  "hole": "The study claims that language made the difference. Where is its weakest spot? Tap one. Then tap the check mark.",
+  "hole.o": "the groups differ in something else",
+  "hole.w": "the task is itself done by talking or writing",
+  "hole.f": "small numbers, or no second success",
+  "hole.d": "life may have shaped the language",
+  "hole.r1": "The divers differ in their work too, since they see fish daily.",
+  "hole.r2": "The groups differ in the time of testing, and tired people are slower.",
+  "hole.r3": "The groups differ in their way to school, which trains direction too.",
+  "hole.r4": "The groups differ in practice with touch screens.",
+  "hole.r5": "The groups differ in age, which matters for speed.",
+  "hole.r6": "The groups differ in gardening, which teaches plants.",
+  "hole.r7": "The groups differ in sailing, which trains judging distances.",
+  "hole.r8": "The groups differ in math lessons, which may explain the speed.",
+  "hole.r9": "Describing a picture is speaking, so it does not show what was seen.",
+  "hole.r10": "Calling out a name measures how soon the word is said.",
+  "hole.r11": "Writing in that language asks for the time, whatever is remembered.",
+  "hole.r12": "The question itself puts the word to work.",
+  "hole.r13": "Completing sentences shows how people talk about bridges.",
+  "hole.r14": "Explaining aloud shows the usual way of saying where things are.",
+  "hole.r15": "Short words are easier to repeat while learning a list.",
+  "hole.r16": "Telling a story follows the grammar, so memory was not tested.",
+  "hole.r17": "With seven people, a small difference can be luck.",
+  "hole.r18": "Two other teams did not find it again.",
+  "hole.r19": "One man on one evening is a story, not a study.",
+  "hole.r20": "One hit in twenty tries may be chance.",
+  "hole.r21": "Three people of one family cannot stand for others.",
+  "hole.r22": "The difference did not last from one day to the next.",
+  "hole.r23": "The study was done once with few people and not repeated.",
+  "hole.r24": "One slow person made the whole difference among five.",
+  "hole.r25": "Skiers may have made the words because they noticed the snow.",
+  "hole.r26": "The boats may have needed the currents first, then came the names.",
+  "hole.r27": "Careful cooks may have sought the words.",
+  "hole.r28": "Trains and shifts may have come before the words for lateness.",
+  "hole.r29": "People who live with horses may look closely first and then name.",
+  "hole.r30": "Work with dyes may have called for the words.",
+  "hole.r31": "The bees were there before the ninth word for swarms.",
+  "hole.r32": "Teenagers may have made the words because it happens so often.",
+  "step.i1.why": "A busy inner voice should remove the edge if inner speech causes it.",
+  "step.i2.why": "The pattern round shows that not just any extra load removes the edge.",
+  "step.i3.why": "Outdoor speakers of both languages differ only in language.",
+  "step.i4.why": "Changing one thing on purpose shows what follows from it.",
+  "step.i5.why": "The group without names shows what seeing the shapes does by itself.",
+  "step.i6.why": "Another team can fail to find it, which gives a success its weight.",
+  "step.i7.why": "A forecast written first cannot be bent afterward.",
+  "step.i8.why": "A claim that fits every result has not been tested.",
+  "step.i9.why": "The same people keep their school, age and eyes in both languages.",
+  "step.i10.why": "Practice can speed people up, so half should start with the other language.",
+  "step.i11.why": "The same instructions keep tone from making the difference.",
+  "step.i12.why": "Birds that nobody has seen give neither group a head start.",
+  "step.i13.why": "A silent answer by hand keeps talk out of the measure.",
+  "step.i14.why": "A gap of 2 is lost among differences of 200.",
+  "step.i15.why": "A first result that others miss does not count for much.",
+  "step.i16.why": "The language to be tested should be the one in use.",
+  "step.i17.why": "Where both villages share a language, it cannot be the cause.",
+  "step.i18.why": "Land, work and school are shared, while the home language differs.",
+  "step.i19.why": "Children match dots one by one without the word for seven.",
+  "step.i20.why": "Speakers know their language best, and old books can have holes.",
+  "step.i21.why": "Those who are tested can say what a task means to them.",
+  "step.i22.why": "A small gain in one task is just that.",
+  "step.i23.why": "Mixed results are the fair summary until the studies are weighed.",
+  "step.i24.why": "Unprinted misses can hide behind printed hits.",
+  "step.i25.why": "Writing direction is a habit that could order events too.",
+  "step.i26.why": "Another task or more people might still show a difference.",
+  "step.i27.why": "Hope can sway the timing when the timer knows who is who.",
+  "step.i28.why": "A habit that changes in minutes was not locked in before.",
+  "step.i29.why": "Students from one university are young, schooled and used to tests.",
+  "step.i30.why": "The group moved inland, keeping the language while life changed.",
+  "step.i1": "Which second round would test that? Tap one. Then tap the check mark.",
+  "step.i2": "What does the pattern round add? Tap one. Then tap the check mark.",
+  "step.i3": "Who should be tested as well? Tap one. Then tap the check mark.",
+  "step.i4": "What would you do? Tap one. Then tap the check mark.",
+  "step.i5": "Why the half without names? Tap one. Then tap the check mark.",
+  "step.i6": "What makes the result firmer? Tap one. Then tap the check mark.",
+  "step.i7": "Why is it good to write this first? Tap one. Then tap the check mark.",
+  "step.i8": "What is wrong with this test? Tap one. Then tap the check mark.",
+  "step.i9": "What stays the same in this way? Tap one. Then tap the check mark.",
+  "step.i10": "What else could explain it? Tap one. Then tap the check mark.",
+  "step.i11": "What should be made equal? Tap one. Then tap the check mark.",
+  "step.i12": "Which pictures would be fairer? Tap one. Then tap the check mark.",
+  "step.i13": "Why no speaking? Tap one. Then tap the check mark.",
+  "step.i14": "What can one say? Tap one. Then tap the check mark.",
+  "step.i15": "How would you report it? Tap one. Then tap the check mark.",
+  "step.i16": "What is the trouble? Tap one. Then tap the check mark.",
+  "step.i17": "What is this good for? Tap one. Then tap the check mark.",
+  "step.i18": "Why is this village a find? Tap one. Then tap the check mark.",
+  "step.i19": "What does the result speak against? Tap one. Then tap the check mark.",
+  "step.i20": "What comes first? Tap one. Then tap the check mark.",
+  "step.i21": "What should have been done? Tap one. Then tap the check mark.",
+  "step.i22": "What should the headline name? Tap one. Then tap the check mark.",
+  "step.i23": "What is the fairest sentence? Tap one. Then tap the check mark.",
+  "step.i24": "Why is that a problem? Tap one. Then tap the check mark.",
+  "step.i25": "What could be behind it, besides speech? Tap one. Then tap the check mark.",
+  "step.i26": "What may you say? Tap one. Then tap the check mark.",
+  "step.i27": "What would help? Tap one. Then tap the check mark.",
+  "step.i28": "What does it suggest? Tap one. Then tap the check mark.",
+  "step.i29": "Whom does the result speak for first? Tap one. Then tap the check mark.",
+  "step.i30": "What can one learn from them? Tap one. Then tap the check mark."
+ }
+}

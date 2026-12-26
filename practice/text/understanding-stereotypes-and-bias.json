@@ -1,0 +1,122 @@
+{
+ "title": "Stereotypes and bias",
+ "intro": "You are learning to spot a ready-made picture, and which steps help to choose fairly.",
+ "errors": {
+  "jump-as-d": {
+   "means": "The sentence names one person, so it may look like a judgment about a group.",
+   "next": "Ask which way the arrow goes, group to person or person to group."
+  },
+  "jump-as-u": {
+   "means": "There is a group in the sentence, but it may not make a rule for all of it.",
+   "next": "Ask how many people the speaker has really met here."
+  },
+  "jump-as-f": {
+   "means": "The sentence names somebody, so it can sound fair.",
+   "next": "Ask whether this person did anything here, or only belongs to something."
+  },
+  "steps-as-h": {
+   "means": "The step makes the choice fairer, so it is easy to mix with the others.",
+   "next": "Ask whether something is covered up here."
+  },
+  "steps-as-y": {
+   "means": "A rule can sound like one yardstick even when it does not hold for everybody.",
+   "next": "Ask whether it was fixed before, and whether it holds for each of them."
+  },
+  "steps-as-l": {
+   "means": "A step can look odd and still make the choice fairer.",
+   "next": "Ask whether two people who did equally well could be treated differently here."
+  }
+ },
+ "tasks": {
+  "which-jump": {
+   "title": "Which jump is it?",
+   "about": "This checks that you can tell which way a judgment jumps, or whether it rests on what somebody did."
+  },
+  "does-the-step-help": {
+   "title": "Does the step help?",
+   "about": "This checks that you can tell which steps make a choice fairer."
+  },
+  "two-groups-that-overlap": {
+   "title": "Two teams overlap",
+   "materials": "paper and pencil",
+   "setup": "Two invented teams in a quiz. These are the points of the five members.\nBlue: {b}\nGreen: {g}",
+   "say": "Work out both averages.\nNow pair each Blue member with each Green one, 25 pairs, and count who is ahead.\nCheck:\n{r}\nSomebody from Blue comes in. What do you know about their points?\nWrite a true sentence about the two teams, and a false one that sounds almost the same.\nWhat would you have to do to know this one person’s points?",
+   "watch": [
+    {
+     "see": "If you found many pairs where the team with the lower average is ahead.",
+     "means": "That is the point. An average says little about one person.",
+     "next": "Write the false sentence that somebody could make of the averages."
+    },
+    {
+     "see": "If you wrote “Green is better.”",
+     "means": "It is short, and it sounds as if each Green were better than each Blue.",
+     "next": "Add “on average,” and then “by how many points.”"
+    },
+    {
+     "see": "If your count differs from the one given.",
+     "means": "A pair is easily missed.",
+     "next": "Make a table with five rows and five columns. Fill in B, G or a line."
+    },
+    {
+     "see": "If one team has one very high number.",
+     "means": "One member can pull an average up or down.",
+     "next": "Leave out this number and work it out again."
+    }
+   ],
+   "safety": "The teams are invented. Do not do this with real groups of people.",
+   "values": {
+    "averages 6 and 7; of 25 pairs, Blue is ahead in 6, level in 4, Green ahead in 15": "The averages are 6 for Blue and 7 for Green. Of 25 pairs, Blue is ahead in 6, level in 4, and Green ahead in 15.",
+    "averages 6 and 7; of 25 pairs, Blue is ahead in 9, level in 2, Green ahead in 14": "The averages are 6 for Blue and 7 for Green. Of 25 pairs, Blue is ahead in 9, level in 2, and Green ahead in 14.",
+    "averages 6 and 5; of 25 pairs, Blue is ahead in 15, level in 0, Green ahead in 10": "The averages are 6 for Blue and 5 for Green. Of 25 pairs, Blue is ahead in 15, level in 0, and Green ahead in 10.",
+    "averages 4 and 4; of 25 pairs, Blue is ahead in 7, level in 3, Green ahead in 15": "The averages are 4 for Blue and 4 for Green. Of 25 pairs, Blue is ahead in 7, level in 3, and Green ahead in 15."
+   }
+  },
+  "what-the-test-can-say": {
+   "title": "What can it say?",
+   "materials": "paper and pencil",
+   "setup": "A well-known test on the internet measures how fast people sort words and pictures into pairs.\nSomebody says: {c}",
+   "say": "What was measured: a time, a thought or an act?\nDoes the sentence go further than that?\nOne answer:\n{v}\nWrite the sentence so that it is true.\nTo show how fair a club is, which would you trust more: this test, or a list of whom it took and turned down? Why?",
+   "watch": [
+    {
+     "see": "If you wrote “It shows how fast somebody sorted.”",
+     "means": "That is exactly what was measured.",
+     "next": "Now write what somebody would have to watch to see unfair acts."
+    },
+    {
+     "see": "If you think that then the test is worth nothing.",
+     "means": "For one person it says little. For very many it can show a small link.",
+     "next": "Write one question for which you would ask ten thousand people."
+    },
+    {
+     "see": "If you are worried about a thought of your own that came up.",
+     "means": "Quick thoughts come to nearly everybody. They do not say what kind of person you are.",
+     "next": "Ask what you will do, not what crossed your mind."
+    },
+    {
+     "see": "If somebody insults, threatens or attacks you because of a group you belong to.",
+     "means": "That is not an exercise. It has to stop, and a grown-up has to stop it.",
+     "next": "It is not your fault.\nYou may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence.\nCall 911 if there is danger now.\nTell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does.\nTo find the number of child-protection services or to talk it over first, call the Childhelp hotline, 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "You need not take the test. Nobody has to say what they think about any group.",
+   "values": {
+    "no: the makers write that it cannot show whether one person is prejudiced or not": "No. The makers write that it cannot show whether one person is prejudiced or not.",
+    "no: the results of one person move about from day to day; the makers say not to take one score as lasting": "No. The results of one person move about from day to day. The makers say not to take one score as lasting.",
+    "yes: with many people together, the scores go along with behavior a little": "Yes. With many people together, the scores go along with behavior a little.",
+    "no: it measures how quickly you sorted words; what you do is still your choice, and steps such as hiding names help": "No. It measures how quickly you sorted words. What you do is still your choice, and steps such as hiding names help."
+   }
+  }
+ },
+ "lines": {
+  "jump": "How does this speaker come to the judgment? Tap one. Then tap the check mark.",
+  "jump.d": "The speaker has a picture of the group and puts it on somebody they have not looked at.",
+  "jump.u": "One or two cases have to speak for everybody.",
+  "jump.f": "The judgment rests on something this person did or said, and it stays with that person.",
+  "jump.w1": "One or two cases have to speak for everybody. A friendly rule is a rule from one case as well.",
+  "steps": "A club chooses new members. What does this step do? Tap one. Then tap the check mark.",
+  "steps.h": "What is hidden cannot sway anybody, and nothing needed for the choice is lost.",
+  "steps.y": "Everybody meets the same task, question or rule, fixed before the first one comes in.",
+  "steps.l": "The choice can follow a feeling about the person, and nobody would notice.",
+  "steps.w1": "Everybody meets the same task, question or rule, fixed before the first one comes in. One rule can hold for all and still leave room for different needs."
+ }
+}

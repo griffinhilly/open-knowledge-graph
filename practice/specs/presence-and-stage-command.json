@@ -1,0 +1,764 @@
+{
+ "topic": "presence-and-stage-command",
+ "learner": "self",
+ "understand": {
+  "idea": "presence: the listeners know that it has begun, where to look and that somebody is taking care of the thread",
+  "learn": "it is made of things one can prepare: the first sentence, the room, what to do when something goes wrong",
+  "inside-outside": "nervousness shows less than speakers think: in one study 93 students rated their own nervousness 24 on average, guessed that the listeners would say 23, and the listeners said 17",
+  "disturb": "when something disturbs: stop, settle it briefly, say where we were, go on",
+  "no-fight": "nobody has to win against the audience",
+  "many-ways": "sitting, standing, signing, soft or loud, looking at faces or not: there are many ways to hold a room",
+  "mocking": "whoever mocks or threatens a speaker is a matter for the teacher, not for the speaker"
+ },
+ "can": {
+  "disturb": {
+   "claim": "transfer",
+   "does": "judges how a speaker deals with a disturbance"
+  },
+  "side": {
+   "claim": "explain",
+   "does": "tells what a speaker feels, what they guess and what listeners report"
+  },
+  "numbers": {
+   "claim": "explain",
+   "does": "compares feeling, guess and report"
+  },
+  "begin": {
+   "claim": "produce",
+   "does": "plans the beginning and a way back"
+  }
+ },
+ "errors": {
+  "disturb-as-g": {
+   "looks": "chose “settles it briefly and comes back to the point” where it does not fit",
+   "suggests": "it is short, but do the listeners get back into the talk?",
+   "next": "ask: does the talk go on, and can all follow?"
+  },
+  "disturb-as-i": {
+   "looks": "chose “goes on although people cannot follow” where it does not fit",
+   "suggests": "going on looks calm and strong",
+   "next": "ask: could everybody see and hear what was just said?"
+  },
+  "disturb-as-k": {
+   "looks": "chose “makes the disturbance bigger” where it does not fit",
+   "suggests": "the speaker does react to it, which seems right",
+   "next": "ask: what will the listeners talk about afterward?"
+  },
+  "side-as-f": {
+   "looks": "chose “what the speaker felt” where it does not fit",
+   "suggests": "it is about nervousness, which others might have noticed as well",
+   "next": "ask: who could say this sentence about themselves?"
+  },
+  "side-as-g": {
+   "looks": "chose “what the speaker thinks that others saw” where it does not fit",
+   "suggests": "the listeners stand in the sentence, so it sounds like a report from them",
+   "next": "ask: did a listener say it, or does the speaker suppose it?"
+  },
+  "side-as-l": {
+   "looks": "chose “what a listener reported” where it does not fit",
+   "suggests": "listeners can report something that the speaker felt too",
+   "next": "ask: who said it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "settle-skip-or-fight",
+   "can": "disturb",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "disturb",
+    "groups": {
+     "g": "settles it briefly and comes back to the point",
+     "i": "goes on although people cannot follow",
+     "k": "makes the disturbance bigger"
+    },
+    "items": [
+     {
+      "t": "A truck roars by. Asha waits until it is past and says the sentence again.",
+      "g": "g",
+      "e": {
+       "i": "disturb-as-i",
+       "k": "disturb-as-k"
+      }
+     },
+     {
+      "t": "The slide stays black. “Then I will draw it for you.” Bruno takes the chalk.",
+      "g": "g",
+      "e": {
+       "i": "disturb-as-i",
+       "k": "disturb-as-k"
+      }
+     },
+     {
+      "t": "Three come in late. Chloe points to the free chairs and says: “We are at the second bird.”",
+      "g": "g",
+      "e": {
+       "i": "disturb-as-i",
+       "k": "disturb-as-k"
+      }
+     },
+     {
+      "t": "A bottle falls over. “All right? Good. So: the river.”",
+      "g": "g",
+      "e": {
+       "i": "disturb-as-i",
+       "k": "disturb-as-k"
+      }
+     },
+     {
+      "t": "The microphone crackles. Deniz puts it down and asks if the last row can hear.",
+      "g": "g",
+      "e": {
+       "i": "disturb-as-i",
+       "k": "disturb-as-k"
+      }
+     },
+     {
+      "t": "Somebody calls out a question. “Good one. I will come to that at the end.”",
+      "g": "g",
+      "e": {
+       "i": "disturb-as-i",
+       "k": "disturb-as-k"
+      }
+     },
+     {
+      "t": "Faye loses her card. She says: “One moment,” finds it and reads the heading.",
+      "g": "g",
+      "e": {
+       "i": "disturb-as-i",
+       "k": "disturb-as-k"
+      }
+     },
+     {
+      "t": "A phone rings. Gil waits for a breath and goes on with the same sentence.",
+      "g": "g",
+      "e": {
+       "i": "disturb-as-i",
+       "k": "disturb-as-k"
+      }
+     },
+     {
+      "t": "The bell rings too early. Hana says her last sentence and thanks them.",
+      "g": "g",
+      "e": {
+       "i": "disturb-as-i",
+       "k": "disturb-as-k"
+      }
+     },
+     {
+      "t": "The interpreter lifts a hand. Ivo stops until she has caught up.",
+      "g": "g",
+      "e": {
+       "i": "disturb-as-i",
+       "k": "disturb-as-k"
+      }
+     },
+     {
+      "t": "Two whisper. Asha stops, looks at her card for a moment and asks: “Can we go on?”",
+      "g": "g",
+      "e": {
+       "i": "disturb-as-i",
+       "k": "disturb-as-k"
+      }
+     },
+     {
+      "t": "The truck is still roaring, and Bruno reads out the three numbers.",
+      "g": "i",
+      "e": {
+       "g": "disturb-as-g",
+       "k": "disturb-as-k"
+      }
+     },
+     {
+      "t": "The slide stays black. Chloe says: “As you can see here ...”",
+      "g": "i",
+      "e": {
+       "g": "disturb-as-g",
+       "k": "disturb-as-k"
+      }
+     },
+     {
+      "t": "Half of the class is still looking for seats while Deniz gives the key.",
+      "g": "i",
+      "e": {
+       "g": "disturb-as-g",
+       "k": "disturb-as-k"
+      }
+     },
+     {
+      "t": "The microphone is off. Faye speaks into it for five minutes.",
+      "g": "i",
+      "e": {
+       "g": "disturb-as-g",
+       "k": "disturb-as-k"
+      }
+     },
+     {
+      "t": "In the back they call: “Louder!” Gil lowers his head and reads on.",
+      "g": "i",
+      "e": {
+       "g": "disturb-as-g",
+       "k": "disturb-as-k"
+      }
+     },
+     {
+      "t": "The film has no sound. Hana lets it run and says nothing.",
+      "g": "i",
+      "e": {
+       "g": "disturb-as-g",
+       "k": "disturb-as-k"
+      }
+     },
+     {
+      "t": "Ivo has mixed up his cards and reads point four after point one.",
+      "g": "i",
+      "e": {
+       "g": "disturb-as-g",
+       "k": "disturb-as-k"
+      }
+     },
+     {
+      "t": "Everybody looks out at the fire engine. Asha explains the hardest step.",
+      "g": "i",
+      "e": {
+       "g": "disturb-as-g",
+       "k": "disturb-as-k"
+      }
+     },
+     {
+      "t": "The interpreter is two sentences behind, and Bruno speeds up.",
+      "g": "i",
+      "e": {
+       "g": "disturb-as-g",
+       "k": "disturb-as-k"
+      }
+     },
+     {
+      "t": "The sun shines on the screen. Chloe goes through all nine pictures.",
+      "g": "i",
+      "e": {
+       "g": "disturb-as-g",
+       "k": "disturb-as-k"
+      }
+     },
+     {
+      "t": "Rain drums on the roof. Deniz tells his story in a whisper.",
+      "g": "i",
+      "e": {
+       "g": "disturb-as-g",
+       "k": "disturb-as-k"
+      }
+     },
+     {
+      "t": "A phone rings. Faye says: “Of course, it is you again!”",
+      "g": "k",
+      "e": {
+       "g": "disturb-as-g",
+       "i": "disturb-as-i"
+      }
+     },
+     {
+      "t": "Gil’s slide fails, and he complains about the school’s computers for four minutes.",
+      "g": "k",
+      "e": {
+       "g": "disturb-as-g",
+       "i": "disturb-as-i"
+      }
+     },
+     {
+      "t": "Two whisper. Hana has them stand in front of the class.",
+      "g": "k",
+      "e": {
+       "g": "disturb-as-g",
+       "i": "disturb-as-i"
+      }
+     },
+     {
+      "t": "Ivo drops a card and apologizes nine times.",
+      "g": "k",
+      "e": {
+       "g": "disturb-as-g",
+       "i": "disturb-as-i"
+      }
+     },
+     {
+      "t": "Somebody laughs. Asha asks: “What is so stupid about me?”",
+      "g": "k",
+      "e": {
+       "g": "disturb-as-g",
+       "i": "disturb-as-i"
+      }
+     },
+     {
+      "t": "Three come in late. Bruno starts all over from the beginning, sighing.",
+      "g": "k",
+      "e": {
+       "g": "disturb-as-g",
+       "i": "disturb-as-i"
+      }
+     },
+     {
+      "t": "A boy calls from the back. Chloe makes a joke of his shoes.",
+      "g": "k",
+      "e": {
+       "g": "disturb-as-g",
+       "i": "disturb-as-i"
+      }
+     },
+     {
+      "t": "A chair squeaks. Deniz imitates it until everybody squeaks.",
+      "g": "k",
+      "e": {
+       "g": "disturb-as-g",
+       "i": "disturb-as-i"
+      }
+     },
+     {
+      "t": "Somebody sneezes. Faye lists all the illnesses of her family.",
+      "g": "k",
+      "e": {
+       "g": "disturb-as-g",
+       "i": "disturb-as-i"
+      }
+     },
+     {
+      "t": "Gil says after a slip: “I knew it, I cannot do this,” and explains why.",
+      "g": "k",
+      "e": {
+       "g": "disturb-as-g",
+       "i": "disturb-as-i"
+      }
+     },
+     {
+      "t": "It is loud. Hana shouts: “You are the worst class of all!”",
+      "g": "k",
+      "e": {
+       "g": "disturb-as-g",
+       "i": "disturb-as-i"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "felt-guessed-or-seen",
+   "can": "side",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "side",
+    "groups": {
+     "f": "what the speaker felt",
+     "g": "what the speaker thinks that others saw",
+     "l": "what a listener reported"
+    },
+    "items": [
+     {
+      "t": "Asha: “My knees were soft the whole time.”",
+      "g": "f",
+      "e": {
+       "g": "side-as-g",
+       "l": "side-as-l"
+      }
+     },
+     {
+      "t": "Bruno: “I was hot from the first word.”",
+      "g": "f",
+      "e": {
+       "g": "side-as-g",
+       "l": "side-as-l"
+      }
+     },
+     {
+      "t": "Chloe: “In the middle I began to enjoy it.”",
+      "g": "f",
+      "e": {
+       "g": "side-as-g",
+       "l": "side-as-l"
+      }
+     },
+     {
+      "t": "Deniz: “I heard my heart in my ears.”",
+      "g": "f",
+      "e": {
+       "g": "side-as-g",
+       "l": "side-as-l"
+      }
+     },
+     {
+      "t": "Faye: “I was more afraid of the end than of the start.”",
+      "g": "f",
+      "e": {
+       "g": "side-as-g",
+       "l": "side-as-l"
+      }
+     },
+     {
+      "t": "Gil: “On the inside I was counting the minutes.”",
+      "g": "f",
+      "e": {
+       "g": "side-as-g",
+       "l": "side-as-l"
+      }
+     },
+     {
+      "t": "Hana: “I was proud of the part with the map.”",
+      "g": "f",
+      "e": {
+       "g": "side-as-g",
+       "l": "side-as-l"
+      }
+     },
+     {
+      "t": "Ivo: “My stomach settled down after the second picture.”",
+      "g": "f",
+      "e": {
+       "g": "side-as-g",
+       "l": "side-as-l"
+      }
+     },
+     {
+      "t": "On a line from 0 to 10, Asha marks 8 for her fear.",
+      "g": "f",
+      "e": {
+       "g": "side-as-g",
+       "l": "side-as-l"
+      }
+     },
+     {
+      "t": "Bruno: “I had to think hard about the word harbor.”",
+      "g": "f",
+      "e": {
+       "g": "side-as-g",
+       "l": "side-as-l"
+      }
+     },
+     {
+      "t": "Chloe: “It felt like an hour to me.”",
+      "g": "f",
+      "e": {
+       "g": "side-as-g",
+       "l": "side-as-l"
+      }
+     },
+     {
+      "t": "Deniz: “They all saw how my hands shook.”",
+      "g": "g",
+      "e": {
+       "f": "side-as-f",
+       "l": "side-as-l"
+      }
+     },
+     {
+      "t": "Faye: “The back row must have been bored.”",
+      "g": "g",
+      "e": {
+       "f": "side-as-f",
+       "l": "side-as-l"
+      }
+     },
+     {
+      "t": "Gil: “My red face was surely all they looked at.”",
+      "g": "g",
+      "e": {
+       "f": "side-as-f",
+       "l": "side-as-l"
+      }
+     },
+     {
+      "t": "Hana: “The class surely noticed the missing card.”",
+      "g": "g",
+      "e": {
+       "f": "side-as-f",
+       "l": "side-as-l"
+      }
+     },
+     {
+      "t": "Ivo: “They will have thought that I had not practiced.”",
+      "g": "g",
+      "e": {
+       "f": "side-as-f",
+       "l": "side-as-l"
+      }
+     },
+     {
+      "t": "Asha guesses that the others would give her an 8 for fear.",
+      "g": "g",
+      "e": {
+       "f": "side-as-f",
+       "l": "side-as-l"
+      }
+     },
+     {
+      "t": "Bruno: “I bet nobody understood the end.”",
+      "g": "g",
+      "e": {
+       "f": "side-as-f",
+       "l": "side-as-l"
+      }
+     },
+     {
+      "t": "Chloe: “The teacher frowned, so she did not like it.”",
+      "g": "g",
+      "e": {
+       "f": "side-as-f",
+       "l": "side-as-l"
+      }
+     },
+     {
+      "t": "Deniz expects to read “too quiet” on every sheet.",
+      "g": "g",
+      "e": {
+       "f": "side-as-f",
+       "l": "side-as-l"
+      }
+     },
+     {
+      "t": "Faye: “Everybody could hear that I swallowed.”",
+      "g": "g",
+      "e": {
+       "f": "side-as-f",
+       "l": "side-as-l"
+      }
+     },
+     {
+      "t": "Gil: “They only clapped to be polite.”",
+      "g": "g",
+      "e": {
+       "f": "side-as-f",
+       "l": "side-as-l"
+      }
+     },
+     {
+      "t": "A girl in row two writes: “Hana seemed calm to me.”",
+      "g": "l",
+      "e": {
+       "f": "side-as-f",
+       "g": "side-as-g"
+      }
+     },
+     {
+      "t": "On fifteen sheets, Asha gets a 5 for nervousness on average.",
+      "g": "l",
+      "e": {
+       "f": "side-as-f",
+       "g": "side-as-g"
+      }
+     },
+     {
+      "t": "“I did not notice any missing card,” says Kwame.",
+      "g": "l",
+      "e": {
+       "f": "side-as-f",
+       "g": "side-as-g"
+      }
+     },
+     {
+      "t": "A boy at the window: “I liked how slowly Ivo began.”",
+      "g": "l",
+      "e": {
+       "f": "side-as-f",
+       "g": "side-as-g"
+      }
+     },
+     {
+      "t": "The teacher notes: “Could be heard as far as the door.”",
+      "g": "l",
+      "e": {
+       "f": "side-as-f",
+       "g": "side-as-g"
+      }
+     },
+     {
+      "t": "Two listeners write that they lost the thread at the map.",
+      "g": "l",
+      "e": {
+       "f": "side-as-f",
+       "g": "side-as-g"
+      }
+     },
+     {
+      "t": "“Did you shake? I was looking at the shell,” says Tara.",
+      "g": "l",
+      "e": {
+       "f": "side-as-f",
+       "g": "side-as-g"
+      }
+     },
+     {
+      "t": "On one sheet it says: “Bruno’s voice trembled at first.”",
+      "g": "l",
+      "e": {
+       "f": "side-as-f",
+       "g": "side-as-g"
+      }
+     },
+     {
+      "t": "Kwame tells at home what he learned about harbors.",
+      "g": "l",
+      "e": {
+       "f": "side-as-f",
+       "g": "side-as-g"
+      }
+     },
+     {
+      "t": "Nine of fifteen could name all three birds afterward.",
+      "g": "l",
+      "e": {
+       "f": "side-as-f",
+       "g": "side-as-g"
+      }
+     },
+     {
+      "t": "Someone from the last row: “The pictures were too small for me.”",
+      "g": "l",
+      "e": {
+       "f": "side-as-f",
+       "g": "side-as-g"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-numbers",
+   "can": "numbers",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "Asha: felt 8, guessed 8, listeners 5",
+      "r": "the listeners noticed less than she felt, and less than she guessed"
+     },
+     {
+      "n": "Bruno: felt 6, guessed 7, listeners 6",
+      "r": "here the listeners saw just what he felt; that happens too"
+     },
+     {
+      "n": "Chloe: felt 3, guessed 5, listeners 3",
+      "r": "she was calm and thought that she looked nervous"
+     },
+     {
+      "n": "Ivo: felt 9, guessed 9, listeners 7",
+      "r": "one could see some of it, still less than he thought; nobody has to hide it"
+     }
+    ]
+   },
+   "materials": "squared paper and a pencil",
+   "setup": "a real study: 93 students gave a talk; on average they rated their own nervousness 24, they guessed that the listeners would say 23, and the listeners said 17 | an invented case, nervousness from 0 to 10: {n}",
+   "ask": "draw three bars: felt, guessed, reported | what do they show? {r} | does it fit the study? may a single person differ from the average? | write a sentence to this speaker that is true and helps | what would be wrong with: “Nobody can see that you are nervous”? | last: is it bad if somebody sees it?",
+   "watch": [
+    {
+     "see": "you wrote: “They see less than you think, on average”",
+     "means": "that is just what was found",
+     "next": "add “perhaps you are different; ask one listener”"
+    },
+    {
+     "see": "you wrote that a good speaker is not nervous",
+     "means": "many good speakers are nervous every time",
+     "next": "cross it out and write what the listeners got from the talk"
+    },
+    {
+     "see": "you wrote that a speaker should hide it better",
+     "means": "hiding takes strength that the talk needs",
+     "next": "write what the speaker could do with the first sentence instead"
+    },
+    {
+     "see": "fear stops you every day or for weeks",
+     "means": "more than stage fright, and it can be treated",
+     "next": "if fear keeps you from school, friends or sleep, or does not go away, tell a grown-up you trust and ask a doctor or a school counselor for help; if you ever think of hurting yourself, call or text 988 in the US, day or night; in danger now: 911"
+    }
+   ],
+   "safety": "invented speakers; nobody rates the nervousness of anybody present"
+  },
+  {
+   "id": "first-half-minute",
+   "can": "begin",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "Chloe, in class; three are still talking",
+      "p": "she puts down her cards, waits for two breaths and says: “What does a lighthouse keeper do in fog?”"
+     },
+     {
+      "w": "Bruno, who signs, with an interpreter",
+      "p": "he shows the interpreter his first picture beforehand, waits until all look and signs the question"
+     },
+     {
+      "w": "Faye, who does not like to look into faces",
+      "p": "she looks at the clock at the back; she has written her question large on the first sheet"
+     },
+     {
+      "w": "Gil, on a video call; two cameras are off",
+      "p": "he says: “I begin in ten seconds,” holds a shell up to the camera and asks what it is"
+     }
+    ]
+   },
+   "materials": "paper and pencil; a watch",
+   "setup": "speaker: {w} | subject: one that you know well",
+   "ask": "write a plan for the first half minute: where, what in the hands, what first, which sentence | one way: {p} | write the way back for one mishap: stop, settle it, say where we were, go on | try the first half minute out, alone if you like; standing, sitting, signing or with a device | what tells the listeners that it has begun? | change one thing and compare",
+   "watch": [
+    {
+     "see": "your first sentence is about the subject",
+     "means": "the listeners are in it at once",
+     "next": "keep it and learn only this one by heart"
+    },
+    {
+     "see": "you begin with “I am sorry, I am no good at this”",
+     "means": "then everybody looks for mistakes",
+     "next": "cross it out; begin with the second sentence"
+    },
+    {
+     "see": "the way back is missing",
+     "means": "with a plan for one mishap most people feel safer",
+     "next": "write four words on your card: stop, settle, where, on"
+    },
+    {
+     "see": "somebody in the group mocks or threatens you",
+     "means": "you need not get the better of them in front of the class",
+     "next": "stop if you like; tell the teacher; if that does not help, the next grown-up"
+    }
+   ],
+   "safety": "nobody has to stand, look into eyes or move in a certain way | walk only where nothing lies in the way"
+  }
+ ],
+ "left_out": {
+  "why one moves, and where one stands": "posture-movement-presence has it",
+  "looking at people": "eye-contact-audience-connection has it",
+  "what one says to oneself beforehand": "speaker-confidence-cognitive has it"
+ },
+ "sources": [
+  "https://crisp.org.uiowa.edu/sites/crisp.org.uiowa.edu/files/2020-04/15.4.pdf",
+  "https://courses.lumenlearning.com/suny-rockland-standupspeakout/chapter/practicing-for-successful-speech-delivery/"
+ ],
+ "lines": {
+  "disturb": "something disturbs a talk. what does the speaker do?",
+  "disturb.g": "the listeners can follow again, and nobody is put on the spot",
+  "disturb.i": "the talk runs, but part of it does not arrive",
+  "disturb.k": "now all think about the disturbance, or somebody is shamed",
+  "side": "after a talk. what kind of statement is this?",
+  "side.f": "only the speaker can know it, from inside",
+  "side.g": "it is a guess about other heads; in one study such guesses were too dark on average",
+  "side.l": "it comes from somebody who sat there and said or wrote it"
+ }
+}

@@ -1,0 +1,220 @@
+{
+  "title": "Climate and people",
+  "intro": "You are learning why the same weather harms some places far more than others, and who put out the gas.",
+  "errors": {
+    "hazard-is-all": {
+      "means": "The storm or heat is the most striking part, so it can seem to be the whole danger.",
+      "next": "Ask: would it be as bad if nobody lived there, or if all had been warned?"
+    },
+    "exposure-for-means": {
+      "means": "You may have gone by where it happens or what the place is like.",
+      "next": "Ask: does it tell what the weather does, who is in its way, or what helps them cope?"
+    },
+    "means-for-exposure": {
+      "means": "Money, walls and warnings are tied to a place, so they can seem to tell who is in the way.",
+      "next": "Ask: would money change this fact?"
+    },
+    "only-money-counts": {
+      "means": "Money is easy to see and count, so it can hide other help or losses.",
+      "next": "Ask what else matters here, such as warnings, neighbors or a place people love."
+    },
+    "total-for-person": {
+      "means": "The sum for a whole country and the share for each person are both given in tons.",
+      "next": "Divide the sum by the number of people."
+    },
+    "year-for-all-time": {
+      "means": "The latest number stands out, though the gas stays in the air for a very long time.",
+      "next": "Ask since when it is counted, and add all those years."
+    },
+    "picks-one-count": {
+      "means": "One way of counting can look like the only one, especially when it gives a clear number.",
+      "next": "Ask what question this number answers, and what another count would show."
+    },
+    "goes-beyond-the-text": {
+      "means": "The answer may sound sensible or true, though these words do not show it.",
+      "next": "Point to the words that say it."
+    },
+    "reads-the-other-land": {
+      "means": "Two lands with several numbers each are easy to mix up.",
+      "next": "Put a finger on the name in the question, then use only the numbers behind that name."
+    }
+  },
+  "tasks": {
+    "what-makes-the-danger": {
+      "title": "What makes the danger?",
+      "about": "This checks whether you can tell hazard, exposure and means to cope apart."
+    },
+    "count-it-another-way": {
+      "title": "Count it another way",
+      "about": "This checks whether you can work out shares in several ways and say what each shows."
+    },
+    "three-things-for-one-town": {
+      "title": "Plan for one town",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "A made-up town:\n{town}",
+      "say": "Write three columns: hazard (weather or sea), exposure (who is in the way) and means to cope.\nSort in what you know. Invent three more facts.\nSpend 10 coins on any of these:\n{list}\nSay which column each coin changes.\nThen the bad day comes. Tell in five sentences what happens and who helps whom.\nWho gets forgotten? Move one coin for them.\nWhat can this town not solve alone?",
+      "watch": [
+        {
+          "see": "If all your coins go into walls:",
+          "means": "Walls change only one column.",
+          "next": "Ask what helps on the day the wall breaks."
+        },
+        {
+          "see": "If the old people are not in your story:",
+          "means": "Whoever is alone is often reached last.",
+          "next": "Write who knocks at their door."
+        },
+        {
+          "see": "If you spend coins on the weather column:",
+          "means": "A town cannot switch off a storm.",
+          "next": "Ask what the whole world could do about that."
+        },
+        {
+          "see": "If the topic makes you feel heavy:",
+          "means": "Many feel that way, and such plans have already saved very many lives.",
+          "next": "Talk with someone you trust, and look at what has worked."
+        }
+      ],
+      "values": {
+        "a fishing town, three feet above the tide; one road; 40 old people live alone": "A fishing town, three feet above the tide, with one road. Forty old people live alone.",
+        "a hot city with few trees; many roofs are black; some work outside": "A hot city with few trees. Many roofs are black, and some people work outside.",
+        "a hill village; rains now come at once instead of slowly; one bridge": "A hill village. Rain now comes all at once, not slowly. It has one bridge.",
+        "a siren, a higher road, a dike, a team of helpers, new houses uphill": "a siren, a higher road, a dike, a team of helpers, new houses uphill",
+        "trees, cool rooms, water points, longer midday breaks, white roofs": "trees, cool rooms, water points, longer midday breaks, white roofs",
+        "trees on the slope, a second bridge, a radio, a store of food, a wall": "trees on the slope, a second bridge, a radio, a store of food, a wall"
+      }
+    },
+    "who-should-pay": {
+      "title": "Who should pay?",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "A made-up meeting of three lands. The question:\n{q}",
+      "say": "Land A has put out most since 1850. Land B puts out most now, but little per person. Land C puts out hardly anything and floods each year.\nWrite a short speech for each: its best reason, a number you invent, one weak point it admits.\nA hint:\n{hint}\nAnswer land A as land C. Then answer C as A.\nWrite a proposal each could sign in part.\nYour own view may come last or stay with you.",
+      "watch": [
+        {
+          "see": "If one land is the villain:",
+          "means": "A real speaker would give good reasons.",
+          "next": "Write its speech so that its people would clap."
+        },
+        {
+          "see": "If all three use the same number:",
+          "means": "Each likes a different count.",
+          "next": "Give one the sum, one the share per person, one the sum since 1850."
+        },
+        {
+          "see": "If your proposal pleases everyone:",
+          "means": "Somebody has probably not read it.",
+          "next": "Say who gives up what."
+        },
+        {
+          "see": "If you doubt that people are warming the climate:",
+          "means": "Many studies from all over the world show it.",
+          "next": "Keep to the question on the card: what is fair?"
+        }
+      ],
+      "values": {
+        "who pays for dikes in land C?": "Who pays for dikes in land C?",
+        "who should put out less first?": "Who should put out less first?",
+        "who takes in people whose island is lost?": "Who takes in people whose island is lost?",
+        "by past, by wealth, by share of today, or all the same": "by past, by wealth, by today’s share, or all the same",
+        "those who began, those who put out most now, those who can do it most cheaply": "those who began, those who put out most now, those who can do it most cheaply",
+        "neighbors, those with room, those who caused most": "neighbors, those with room, those who caused most"
+      }
+    }
+  },
+  "lines": {
+    "part": "Which part of the danger does this describe? Tap one. Then tap the check mark.",
+    "part.h": "what the weather or the sea does (hazard)",
+    "part.e": "who or what is in the way (exposure)",
+    "part.c": "what helps or keeps people from coping (capacity)",
+    "part.r1": "It tells what the rain does, which is part of the hazard.",
+    "part.r2": "It describes the heat itself, which is the hazard.",
+    "part.r3": "It tells what the water does, not yet who is there.",
+    "part.r4": "It describes the storm itself, which is the hazard.",
+    "part.r5": "It tells what warming does to the ice, a change in nature.",
+    "part.r6": "It tells how the river is changing, with nobody yet named.",
+    "part.r7": "It counts windless hot days, so it describes the hazard.",
+    "part.r8": "Higher waves are part of what the storm does.",
+    "part.r9": "The change in winter cold is what lets the beetles live.",
+    "part.r10": "It describes the dry spell and nothing else.",
+    "part.r11": "The people are where the water would come.",
+    "part.r12": "The hospital stands where the river goes when it is high.",
+    "part.r13": "The town depends on what would be hit if the ice goes.",
+    "part.r14": "The crops are where the flood would run.",
+    "part.r15": "The workers are out in the heat.",
+    "part.r16": "The road lies within reach of the waves.",
+    "part.r17": "Three times as many houses now stand in the way.",
+    "part.r18": "The schools are where the earth would come down.",
+    "part.r19": "Much land and many farms can be hit, with nothing high nearby.",
+    "part.r20": "The old people are where the building gets hottest.",
+    "part.r21": "The warning gives people time to act.",
+    "part.r22": "A clinic without power cannot help when it is needed most.",
+    "part.r23": "Neighbors are help that does not come from money.",
+    "part.r24": "Insurance makes a loss good, so people can start again.",
+    "part.r25": "Without savings, the same loss lasts longer for a family.",
+    "part.r26": "Knowledge and seed help the farmers through a flood.",
+    "part.r27": "The thing that should hold water back is not cared for.",
+    "part.r28": "A plan and helpers get people to safety.",
+    "part.r29": "A warning that people cannot read does not help them.",
+    "part.r30": "Trees and cool rooms are steps against the effects of heat.",
+    "count.i1.why": "Bano’s 100 million tons shared by 5 million people make 20 tons each.",
+    "count.i2.why": "Cori has 5 tons per person and Dalu 50, though Cori’s sum is larger.",
+    "count.i3.why": "In all, Esk has 1500 million tons and Fenn 200 million.",
+    "count.i4.why": "Hyll’s 250 million tons shared by 50 million people make 5 tons each.",
+    "count.i5.why": "Ines has 4 tons per person and Jorv 3, though Jorv’s sum is larger.",
+    "count.i6.why": "In all, Kemi has 450 million tons and Luma 60 million.",
+    "count.i7.why": "Over all periods Orra has 30 and Pell 25 billion tons.",
+    "count.i8.why": "Quen’s 2, 4 and 30 billion tons add to 36 billion.",
+    "count.i9.why": "Over all periods Sund has 24 and Tarn 16 billion tons.",
+    "count.i10.why": "Ulm’s 5, 9 and 25 billion tons add to 39 billion.",
+    "count.i11.why": "Warnings, shelters and helpers were built up in between. Researchers name them as the main reasons, though the two storms also differed.",
+    "count.i12.why": "The effects do not stay where the gas was let out.",
+    "count.i13.why": "The storm was the same, so the difference lies elsewhere.",
+    "count.i14.why": "Forty shares of 1 percent add up to 40 percent.",
+    "count.i15.why": "Two hundred years of a little can add up to more than thirty years of much.",
+    "count.i16.why": "Science can measure amounts, but fairness also takes values.",
+    "count.i17.why": "It is well shown that people warm the climate, while fair shares are argued about.",
+    "count.i18.why": "One can count by who makes goods or by who buys them.",
+    "count.i19.why": "Leaving takes money, a place to go and someone who lets you in.",
+    "count.i20.why": "A home can be worth more than its price to those who live there.",
+    "count.i21.why": "Being in the way and being able to cope are two different things.",
+    "count.i22.why": "In busy streets somebody notices who needs help.",
+    "count.i23.why": "Salt gets into the ground water as higher waves reach farther.",
+    "count.i24.why": "Both agree someone must pay, but differ on what makes a share fair.",
+    "count.i25.why": "The wave still comes, but the trees make it do less harm.",
+    "count.i26.why": "The new rice wins ten years, so people also work on the cause.",
+    "count.i27.why": "Two streets can differ more than two countries.",
+    "count.i28.why": "The money stopped before the coast, so shares were unequal inside the country.",
+    "count.i29.why": "Not every loss can be counted in money.",
+    "count.i30.why": "Even inside one land, some people gain while others lose.",
+    "count.i1": "How many tons is that for each person in Bano? Tap one. Then tap the check mark.",
+    "count.i2": "Which land puts out more for each person? Tap one. Then tap the check mark.",
+    "count.i3": "Which land puts out more in all? Tap one. Then tap the check mark.",
+    "count.i4": "How many tons is that for each person in Hyll? Tap one. Then tap the check mark.",
+    "count.i5": "Which land puts out more for each person? Tap one. Then tap the check mark.",
+    "count.i6": "Which land puts out more in all? Tap one. Then tap the check mark.",
+    "count.i7": "Which land has put out more over all the time? Tap one. Then tap the check mark.",
+    "count.i8": "How much has Quen put out in all? Tap one. Then tap the check mark.",
+    "count.i9": "Which land has put out more over all the time? Tap one. Then tap the check mark.",
+    "count.i10": "How much has Ulm put out in all? Tap one. Then tap the check mark.",
+    "count.i11": "What does the drop suggest? Tap one. Then tap the check mark.",
+    "count.i12": "What is wrong with this step? Tap one. Then tap the check mark.",
+    "count.i13": "What should one look at first? Tap one. Then tap the check mark.",
+    "count.i14": "What do you get if you add them? Tap one. Then tap the check mark.",
+    "count.i15": "Which count may help the second land’s case? Tap one. Then tap the check mark.",
+    "count.i16": "What does science say here? Tap one. Then tap the check mark.",
+    "count.i17": "What is mixed up? Tap one. Then tap the check mark.",
+    "count.i18": "What would the other count show? Tap one. Then tap the check mark.",
+    "count.i19": "Why might the poorest stay? Tap one. Then tap the check mark.",
+    "count.i20": "Who will argue about it? Tap one. Then tap the check mark.",
+    "count.i21": "What is more exact? Tap one. Then tap the check mark.",
+    "count.i22": "Which means to cope was at work? Tap one. Then tap the check mark.",
+    "count.i23": "What will be lost long before it is under water? Tap one. Then tap the check mark.",
+    "count.i24": "What do both accept? Tap one. Then tap the check mark.",
+    "count.i25": "What is this? Tap one. Then tap the check mark.",
+    "count.i26": "What does this show? Tap one. Then tap the check mark.",
+    "count.i27": "What does it hide? Tap one. Then tap the check mark.",
+    "count.i28": "At which level did it fail? Tap one. Then tap the check mark.",
+    "count.i29": "What is not in the bill? Tap one. Then tap the check mark.",
+    "count.i30": "How is it hit? Tap one. Then tap the check mark."
+  }
+}

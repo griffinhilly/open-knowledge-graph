@@ -39,7 +39,7 @@ Work alone or with any partner.
 
 If you are stuck, put another name in and read it again. You need not judge your own family or friends.
 
-If somebody hurts you or makes you afraid, Childhelp is 1-800-422-4453: call day or night, or text GO. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.
+If somebody hurts you or makes you afraid, Childhelp is 1-800-422-4453: call day or night, or text GO to that number. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.
 
 ## Common Misconceptions
 - "Jealousy proves love." Jealousy is a feeling; checking and forbidding are acts.
@@ -71,7 +71,7 @@ If somebody hurts you or makes you afraid, Childhelp is 1-800-422-4453: call day
 - question: "If somebody hits you only once and says sorry, it does not count yet."
   type: true-false
   answer: false
-  explanation: "It counts the first time. You are not to blame, and you may tell a grown-up today. If you are in danger now, call 911."
+  explanation: "It counts the first time. You are not to blame, and you may tell a grown-up right away. If you are in danger now, call 911."
 
 - question: "“If you tell anybody, we are done.” What does this sentence do?"
   type: multiple-choice
@@ -115,7 +115,7 @@ People stay with someone who hurts them out of fear, love or hope, or because th
 
 **Help.** A partner who hurts, threatens or controls: call love is respect, 1-866-331-9474, or text LOVEIS to 22522.
 
-If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO.
+If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO to that number.
 
 If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night.
 

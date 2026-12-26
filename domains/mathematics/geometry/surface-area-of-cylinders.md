@@ -18,63 +18,91 @@ status: validated
 # Surface Area of Cylinders
 
 ## Core Idea
-A cylinder has two circular bases connected by a curved lateral surface. The surface area is SA = 2*pi*r^2 + 2*pi*r*h (two circle bases plus the lateral rectangle that wraps around). The lateral surface, when unrolled, is a rectangle with width = circumference of the base (2*pi*r) and height = h.
+The surface of a closed cylinder is two circles and a side.
+Unrolled, the side is a rectangle: 2πr long and h high.
+So the **surface area** is SA = 2πr² + 2πrh.
+Look at the real thing: without a lid it has only one circle, and a pipe has none.
 
 ## How It's Best Learned
-Demonstrate the unrolling of the lateral surface: cut a paper towel tube lengthwise and flatten it to show it is a rectangle. Compute the area of the two circles and the rectangle. Practice with various radii and heights. Give problems where students must find missing dimensions given the surface area.
+1. Wrap a sheet of paper once around a can. Cut it and lay it flat. It is a rectangle.
+2. Measure it. Its length is the way around, 2πr.
+3. Trace the circle twice.
+4. Calculate for r = 3 and h = 10. The circles are 2 × 9π = 18π, and the side is 6π × 10 = 60π. Together that is 78π, about 245 square units.
+5. Decide what is there: lid, bottom, both or none.
+6. Write square units.
+
+If you are stuck, say in words what you would cut out of paper to cover it.
 
 ## Common Misconceptions
-- Forgetting to include both circular bases.
-- Not recognizing that the lateral surface unrolls to a rectangle whose width is the circumference.
-- Confusing the formulas for surface area and volume.
+- “The label is as long as the can is wide.” It goes around, 2πr, which is a little over 3 times as long.
+- “The side is the whole surface.” Add the circles that are there.
+- “There are always two circles.” A mug has one, and a pipe has none.
+- “The diameter is 8, so the circles are 2 × π × 64.” Halve first: 2 × π × 16.
+- “The surface is 78π cubic cm.” A surface has square units.
 
 ## Questions
 
 ```yaml
-- question: "When the curved lateral surface of a cylinder is cut along one edge and unrolled flat, what shape does it form?"
+- question: "A closed can has a radius of 3 cm and a height of 10 cm. How large is its surface?"
   type: multiple-choice
   options:
-    - "A circle"
-    - "A rectangle"
-    - "A triangle"
-    - "A trapezoid"
+    - "60π square cm"
+    - "78π square cm"
+    - "90π square cm"
+    - "69π square cm"
   answer: 1
-  explanation: "The lateral surface of a cylinder — the 'side' of the can — unrolls into a flat rectangle. Its height equals the height of the cylinder (h), and its width equals the distance around the circular base, which is the circumference: 2πr. This is the key insight that makes the surface area formula understandable rather than memorized: the lateral area is just the area of that rectangle, width × height = 2πr × h = 2πrh. Visualizing or physically demonstrating this unrolling is the best way to internalize why the formula works."
+  explanation: "The circles are 2 × 9π = 18π, and the side is 6π × 10 = 60π. The number 60π leaves out the circles, 69π leaves out one circle, and 90π is the volume number."
 
-- question: "A cylinder has radius 3 and height 5. What is its total surface area?"
+- question: "The label of a can is laid flat. Which shape is it?"
   type: multiple-choice
   options:
-    - "30π (lateral surface only: 2π × 3 × 5)"
-    - "48π (two bases plus lateral: 2π(3²) + 2π(3)(5) = 18π + 30π)"
-    - "39π (one base plus lateral: π(3²) + 2π(3)(5) = 9π + 30π)"
-    - "33π (two bases plus half lateral: 2π(3²) + π(3)(5) = 18π + 15π)"
-  answer: 1
-  explanation: "Total surface area = 2πr² + 2πrh. With r = 3 and h = 5: two bases = 2π(9) = 18π; lateral surface = 2π(3)(5) = 30π; total = 48π. Option A (30π) is the common error of computing only the lateral surface and forgetting both circular bases — thinking of the cylinder as 'just the side.' Option C (39π) is the error of including only one base instead of two. The formula must include all three faces: top, bottom, and the unrolled side."
+    - "a rectangle as long as the can is wide"
+    - "a circle as large as the lid"
+    - "a rectangle as long as the way around"
+    - "a rectangle twice as high as the can"
+  answer: 2
+  explanation: "The label goes around, so it is 2πr long. Its height stays h."
 
-- question: "The width of the rectangle formed by unrolling a cylinder's lateral surface equals the circumference of the circular base."
+- question: "A pipe that is open at both ends has the surface 2πrh on its outside."
   type: true-false
   answer: true
-  explanation: "When you cut the lateral surface of a cylinder along a vertical line and unroll it, you travel exactly once around the circular base — a distance equal to the circumference, 2πr. This becomes the width of the resulting rectangle, while the height of the cylinder becomes the rectangle's height. Area = width × height = 2πr × h = 2πrh. Understanding why the width equals the circumference (not the diameter, not the radius) is the key to not just memorizing the formula but understanding it."
+  explanation: "It has no circles, only the side."
 
-- question: "The lateral surface area of a cylinder with radius r and height h is πrh."
+- question: "A closed can with r = 4, h = 6 has the same surface as one with r = 6, h = 4."
   type: true-false
   answer: false
-  explanation: "The correct formula for lateral surface area is 2πrh, not πrh. The factor of 2 comes from the circumference of the circle, which is 2πr — this is the width of the rectangle the lateral surface unrolls into. The area is then 2πr × h = 2πrh. A common error is using πr (the radius times π without the factor of 2) instead of 2πr (the circumference). This typically happens when students confuse the radius with the circumference, or when they use πd and substitute r instead of d."
+  explanation: "The surfaces are 80π and 120π. The labels are equal, but the circles are larger on the second can."
 
-- question: "Explain in your own words why the formula for the lateral surface area of a cylinder is 2πrh. Where does each part of the formula come from?"
+- question: "Explain where the parts of 2πr² + 2πrh come from."
   type: short-answer
-  answer: "If you cut the curved side of a cylinder along a straight vertical line and unroll it flat, you get a rectangle. The height of that rectangle is the same as the height h of the cylinder. The width of the rectangle is the distance all the way around the circular base — the circumference — which equals 2πr. The area of this rectangle is width × height = 2πr × h = 2πrh. So the formula comes directly from the fact that the lateral surface is a rectangle whose width equals the base's circumference."
-  explanation: "Students who understand the unrolling insight can reconstruct the formula even if they forget it on a test. Those who only memorize '2πrh' are helpless when asked to derive or explain it. The formula also explains why both r and h matter equally in the lateral term: the width of the rectangle depends on r (through the circumference), and the height of the rectangle is h."
+  answer: "2πr² is the two circles. 2πrh is the side, a rectangle 2πr long and h high."
+  explanation: "Unroll the side and you see the rectangle. Its length is the way around the circle."
 ```
 
 ## Explainer
 
-Surface area answers the question: if you peeled every face off a 3D shape and laid the pieces flat, how much total flat area would you have? For a **cylinder**, the shape has three faces: two circular bases (top and bottom) and one curved **lateral surface** (the side). Understanding the formula means understanding how each piece contributes.
+How much paper covers a can? To find out, take the can apart in your mind. You get a circle for the top, a circle for the bottom and one more piece, the side.
 
-The two circular bases are straightforward — you know from circle basics that the area of a circle is πr². There are two of them, so together they contribute 2πr².
+Unroll the side and lay it flat. It is a rectangle, because the side goes straight up everywhere. Its height is the height of the can, h. Its length is the way around the circle, 2πr.
 
-The lateral surface is the insight. Imagine taking a soup can, cutting it vertically along one edge, and unrolling it flat. What you get is a rectangle. Its height is the same h as the cylinder's height — that hasn't changed. Its width is the distance you'd travel if you walked all the way around the base of the cylinder once, which is the circumference of the circular base: 2πr. So the lateral surface area is width × height = 2πr · h = 2πrh.
+Here is a worked example. A closed can is 8 cm across and 5 cm high.
 
-Adding all three pieces: **SA = 2πr² + 2πrh**. This can be factored as 2πr(r + h), which is a useful form to recognize. The r + h term tells you that both the radius and height matter equally to the lateral area. A very wide, short cylinder and a very narrow, tall cylinder can have the same surface area if r + h is the same.
+Halve the way across:
+r = 4
+Find the two circles:
+2 × π × 16 = 32π
+Find the side. The way around is 8π, and the height is 5:
+8π × 5 = 40π
+Add them:
+32π + 40π = 72π, about 226 square cm
+Check it with a box around the can, 8 by 8 by 5. Its surface is 288 square cm, a bit more, as it should be.
 
-A common error is forgetting one or both circular bases. This typically happens when students think of the cylinder as "just the side" — the tube. Remember that a closed cylinder has two lids. If a problem asks for the **lateral surface area only** (like the label on a can), the formula is just 2πrh. If it asks for the **total surface area**, include both bases. Reading carefully which quantity is asked for is as important as knowing the formula.
+In one formula, the **surface area** is SA = 2πr² + 2πrh. The first part is the two circles. The second part is the side.
+
+Count only what is there. A mug with no lid has one circle. For r = 4 and h = 9 that is 72π + 16π. A pipe has only its side.
+
+Radius and height do not count the same. With r = 4 and h = 6 the surface is 80π. With r = 6 and h = 4 it is 120π. The radius is in the circles and in the side, but the height is only in the side.
+
+Ask what the question wants. To cover the outside, you need the surface area. To fill the inside, you need the volume.
+
+You can also go backward. A label is 24π square cm and 6 cm high. So the way around is 24π ÷ 6 = 4π, and the radius is 2 cm. Then you can find the circles too.

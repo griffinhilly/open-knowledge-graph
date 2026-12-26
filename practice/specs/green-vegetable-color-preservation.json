@@ -1,0 +1,878 @@
+{
+ "topic": "green-vegetable-color-preservation",
+ "learner": "self",
+ "understand": {
+  "two-stages": "in the first half minute green gets brighter, because air leaves the spaces between the cells; after some minutes it turns olive",
+  "why": "the green stuff, chlorophyll, holds a magnesium atom; heat and acid push it out, and what is left is olive-brown",
+  "three-levers": "short heat, quick cooling, sour things at the end",
+  "color-is-not-all": "olive beans are not spoiled and can taste very good; many dishes want them soft",
+  "fair-test": "a color test changes one thing only and compares in the same light"
+ },
+ "can": {
+  "greener-or-duller": {
+   "claim": "recognize",
+   "does": "foresees how a step changes the color"
+  },
+  "why-is-it-olive": {
+   "claim": "explain",
+   "does": "explains the color and judges tests and plans"
+  },
+  "five-jars-in-order": {
+   "claim": "explain",
+   "does": "puts results in order, finds the cause and designs the test that is missing"
+  },
+  "green-at-seven": {
+   "claim": "transfer",
+   "does": "plans cooking, cooling and dressing for a given time"
+  }
+ },
+ "errors": {
+  "more-heat-more-color": {
+   "looks": "thinks that longer cooking gives more color",
+   "suggests": "the color did get brighter at first",
+   "next": "ask: what happened after the first minutes?"
+  },
+  "sour-keeps-it-fresh": {
+   "looks": "adds lemon to save the green",
+   "suggests": "lemon does keep apples pale",
+   "next": "ask: is it a green leaf or a white fruit?"
+  },
+  "off-means-stop": {
+   "looks": "forgets that food goes on cooking after the heat is off",
+   "suggests": "the burner is off, so it seems over",
+   "next": "ask: how hot is the food itself?"
+  },
+  "olive-means-spoiled": {
+   "looks": "takes dull green for bad food",
+   "suggests": "fresh food is bright",
+   "next": "ask: how old is it, how was it kept, what is the dish?"
+  },
+  "unfair-comparison": {
+   "looks": "compares two pots that differ in more than one way",
+   "suggests": "the result was plain to see",
+   "next": "list all that was different"
+  },
+  "one-color-rule-for-all": {
+   "looks": "uses the rule for greens on red, orange or white food",
+   "suggests": "they are all vegetables",
+   "next": "ask: what gives this food its color?"
+  },
+  "took-it-for-grn-b": {
+   "looks": "expects it to stay bright",
+   "suggests": "the step sounds careful",
+   "next": "ask: how long is it hot, and is anything sour there?"
+  },
+  "took-it-for-grn-o": {
+   "looks": "expects olive",
+   "suggests": "heat is known to take color",
+   "next": "ask: how many minutes are there really?"
+  },
+  "took-it-for-grn-n": {
+   "looks": "expects a change in color",
+   "suggests": "the step belongs to the recipe, so it seems to matter",
+   "next": "ask: does it touch heat, time or acid?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "greener-or-duller",
+   "can": "greener-or-duller",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "grn",
+    "groups": {
+     "b": "it stays bright",
+     "o": "it turns olive",
+     "n": "no real change in color"
+    },
+    "items": [
+     {
+      "t": "Snow peas get one minute in boiling water, then ice",
+      "g": "b",
+      "e": {
+       "o": "took-it-for-grn-o",
+       "n": "took-it-for-grn-n"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Broccoli goes from the pot straight into ice water",
+      "g": "b",
+      "e": {
+       "o": "took-it-for-grn-o",
+       "n": "took-it-for-grn-n"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Spinach is dipped for ten seconds and cooled",
+      "g": "b",
+      "e": {
+       "o": "took-it-for-grn-o",
+       "n": "took-it-for-grn-n"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Beans are cut thin, so that they are done in half the time",
+      "g": "b",
+      "e": {
+       "o": "took-it-for-grn-o",
+       "n": "took-it-for-grn-n"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Lemon is squeezed over the beans at the table, right before the first bite",
+      "g": "b",
+      "e": {
+       "o": "took-it-for-grn-o",
+       "n": "took-it-for-grn-n"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Frozen peas are only warmed through",
+      "g": "b",
+      "e": {
+       "o": "took-it-for-grn-o",
+       "n": "took-it-for-grn-n"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Asparagus is lifted out while it still has a bite",
+      "g": "b",
+      "e": {
+       "o": "took-it-for-grn-o",
+       "n": "took-it-for-grn-n"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Hot beans are spread out on a cold tray, not left in a heap",
+      "g": "b",
+      "e": {
+       "o": "took-it-for-grn-o",
+       "n": "took-it-for-grn-n"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Bok choy goes into the wok last, for one minute",
+      "g": "b",
+      "e": {
+       "o": "took-it-for-grn-o",
+       "n": "took-it-for-grn-n"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Basil is dipped in hot water for seconds, then in ice, before it becomes pesto",
+      "g": "b",
+      "e": {
+       "o": "took-it-for-grn-o",
+       "n": "took-it-for-grn-n"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Green beans simmer in tomato sauce for 40 minutes",
+      "g": "o",
+      "e": {
+       "b": "took-it-for-grn-b",
+       "n": "took-it-for-grn-n"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Broccoli is boiled for 12 minutes",
+      "g": "o",
+      "e": {
+       "b": "took-it-for-grn-b",
+       "n": "took-it-for-grn-n"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Vinegar goes into the water with the beans",
+      "g": "o",
+      "e": {
+       "b": "took-it-for-grn-b",
+       "n": "took-it-for-grn-n"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Beans stand in the hot pot for half an hour, burner off",
+      "g": "o",
+      "e": {
+       "b": "took-it-for-grn-b",
+       "n": "took-it-for-grn-n"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Asparagus keeps warm under foil from six to seven",
+      "g": "o",
+      "e": {
+       "b": "took-it-for-grn-b",
+       "n": "took-it-for-grn-n"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Peas are canned: a long time at great heat",
+      "g": "o",
+      "e": {
+       "b": "took-it-for-grn-b",
+       "n": "took-it-for-grn-n"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Collard greens cook for an hour with a splash of cider vinegar",
+      "g": "o",
+      "e": {
+       "b": "took-it-for-grn-b",
+       "n": "took-it-for-grn-n"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A soup with spinach is boiled again on three evenings",
+      "g": "o",
+      "e": {
+       "b": "took-it-for-grn-b",
+       "n": "took-it-for-grn-n"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Cut kale is dressed with lemon in the morning and eaten at night",
+      "g": "o",
+      "e": {
+       "b": "took-it-for-grn-b",
+       "n": "took-it-for-grn-n"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Zucchini bakes for an hour in a dish with wine",
+      "g": "o",
+      "e": {
+       "b": "took-it-for-grn-b",
+       "n": "took-it-for-grn-n"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The beans are served in a blue bowl today, last time in a white one",
+      "g": "n",
+      "e": {
+       "b": "took-it-for-grn-b",
+       "o": "took-it-for-grn-o"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Pepper goes on top at the end",
+      "g": "n",
+      "e": {
+       "b": "took-it-for-grn-b",
+       "o": "took-it-for-grn-o"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The cook cuts the beans slantwise, equally thin",
+      "g": "n",
+      "e": {
+       "b": "took-it-for-grn-b",
+       "o": "took-it-for-grn-o"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Butter melts over the hot broccoli",
+      "g": "n",
+      "e": {
+       "b": "took-it-for-grn-b",
+       "o": "took-it-for-grn-o"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The pot is steel and not enamel, same size, same time",
+      "g": "n",
+      "e": {
+       "b": "took-it-for-grn-b",
+       "o": "took-it-for-grn-o"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The beans were washed twice before cooking",
+      "g": "n",
+      "e": {
+       "b": "took-it-for-grn-b",
+       "o": "took-it-for-grn-o"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The timer runs on a phone; last time it was the one on the stove",
+      "g": "n",
+      "e": {
+       "b": "took-it-for-grn-b",
+       "o": "took-it-for-grn-o"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A pinch of salt goes over the peas at the table",
+      "g": "n",
+      "e": {
+       "b": "took-it-for-grn-b",
+       "o": "took-it-for-grn-o"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The broccoli is lifted out with a sieve; Grandma uses a spoon and is just as quick",
+      "g": "n",
+      "e": {
+       "b": "took-it-for-grn-b",
+       "o": "took-it-for-grn-o"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The recipe calls them string beans, not green beans",
+      "g": "n",
+      "e": {
+       "b": "took-it-for-grn-b",
+       "o": "took-it-for-grn-o"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-is-it-olive",
+   "can": "why-is-it-olive",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "grw",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Raw beans are matte. After 30 seconds in boiling water they shine bright green.",
+      "a": "air left the gaps between cells",
+      "no": {
+       "new green was made by the heat": "more-heat-more-color",
+       "the water took acid out": "sour-keeps-it-fresh"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The same beans after 15 minutes.",
+      "a": "it lost its magnesium",
+      "no": {
+       "it sank to the middle": "more-heat-more-color",
+       "it was washed off like dirt": "one-color-rule-for-all"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A cook wants bright beans and adds lemon to the boiling water.",
+      "a": "olive beans",
+      "no": {
+       "the brightest beans": "sour-keeps-it-fresh",
+       "white beans": "one-color-rule-for-all"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Apple slices stay pale with lemon. Beans turn olive with lemon.",
+      "a": "two different changes of color",
+      "no": {
+       "one of the lemons was old": "sour-keeps-it-fresh",
+       "apples have hidden green": "one-color-rule-for-all"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Burner off, lid on, beans in the hot water.",
+      "a": "cooking",
+      "no": {
+       "nothing, the heat is off": "off-means-stop",
+       "cooling, as in ice": "sour-keeps-it-fresh"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Beans came out bright and lie in a deep heap. Ten minutes later the middle is dull.",
+      "a": "it stays hot the longest",
+      "no": {
+       "nothing cooks outside a pot": "off-means-stop",
+       "the middle is more sour": "sour-keeps-it-fresh"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Ice water or a cold plate: one pound of beans.",
+      "a": "ice water",
+      "no": {
+       "both at once, the pot is gone": "off-means-stop",
+       "the plate, it is dry": "more-heat-more-color"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Anna: 3 minutes, ice, salt. Ben: 9 minutes, no ice, no salt. Anna’s are brighter. “It was the salt.”",
+      "a": "time and ice were different too",
+      "no": {
+       "salt is sour and dulls them": "sour-keeps-it-fresh",
+       "Ben should have cooked longer": "more-heat-more-color"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "What would test the salt alone?",
+      "a": "same time, same ice, one pot with salt",
+      "no": {
+       "salt and ice against neither": "unfair-comparison",
+       "salt in beans, none in peas": "unfair-comparison"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Two bowls of beans are compared, one by the window, one under a yellow lamp.",
+      "a": "the light differs",
+      "no": {
+       "the yellow ones are old": "olive-means-spoiled",
+       "the one by the window got warmer": "more-heat-more-color"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A test of large and small pots with the same beans: tasters could not agree which was better.",
+      "a": "pot size mattered little there",
+      "no": {
+       "large pots are always better": "more-heat-more-color",
+       "the tasters did it wrong": "unfair-comparison"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Grandma’s green beans with tomato cooked for an hour. They are olive and soft.",
+      "a": "that is how this dish is meant",
+      "no": {
+       "they have gone bad": "olive-means-spoiled",
+       "more lemon would have saved them": "sour-keeps-it-fresh"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A box of cooked beans, three days in the cold, is a bit duller. It was kept at 38°F.",
+      "a": "yes, by the days and the cold",
+      "no": {
+       "no, the color says no": "olive-means-spoiled",
+       "no, it went on boiling": "off-means-stop"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Cooked beans, bright green, stood on a warm table for five hours.",
+      "a": "no, too long in the warm",
+      "no": {
+       "yes, bright green means fresh": "olive-means-spoiled",
+       "yes, the stove was off": "off-means-stop"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Red cabbage is cooked with vinegar. It turns bright red.",
+      "a": "its color works another way",
+      "no": {
+       "vinegar keeps all vegetables bright": "one-color-rule-for-all",
+       "so lemon helps green beans too": "sour-keeps-it-fresh"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Carrots simmer for 20 minutes and stay orange.",
+      "a": "their color stands heat well",
+      "no": {
+       "they have hidden green": "one-color-rule-for-all",
+       "20 minutes make color": "more-heat-more-color"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Baking soda in the water keeps beans green, and they get slimy.",
+      "a": "one goal can cost another",
+      "no": {
+       "more soda would mend it": "more-heat-more-color",
+       "soda is sour like lemon": "sour-keeps-it-fresh"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Canned peas are olive, frozen peas are bright.",
+      "a": "how long they were heated",
+      "no": {
+       "canned ones are older": "olive-means-spoiled",
+       "cans are filled with lemon": "sour-keeps-it-fresh"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Dinner is at 7. Beans need 3 minutes. The rice will be late, maybe 7:20.",
+      "a": "cook, ice, warm for a moment at 7:20",
+      "no": {
+       "cook, leave them in the pot": "off-means-stop",
+       "cook them from 7 to 7:20": "more-heat-more-color"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Salad for a picnic: green beans with vinegar dressing.",
+      "a": "just before eating",
+      "no": {
+       "the evening before, to protect them": "sour-keeps-it-fresh",
+       "into the hot beans, at once": "off-means-stop"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Broccoli: thick stems, small tops. All are lifted out when the stems are soft.",
+      "a": "the tops",
+      "no": {
+       "the stems": "more-heat-more-color",
+       "none if it was fresh": "olive-means-spoiled"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A cook boils beans until they are bright and takes them out raw inside.",
+      "a": "bright comes before done",
+      "no": {
+       "bright means twice done": "more-heat-more-color",
+       "they go on cooking in ice": "off-means-stop"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Pesto turns dark on top overnight, green below.",
+      "a": "air",
+      "no": {
+       "heat from the stove": "off-means-stop",
+       "the salt in it": "sour-keeps-it-fresh"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“My beans are olive, so there is nothing good left in them.”",
+      "a": "color tells little about that",
+      "no": {
+       "right, throw them out": "olive-means-spoiled",
+       "cook them longer to repair them": "more-heat-more-color"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Spinach, ten seconds in hot water: a full bowl becomes a handful, dark green.",
+      "a": "air and some water",
+      "no": {
+       "most of the green": "more-heat-more-color",
+       "the acid of the bowl": "sour-keeps-it-fresh"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Two cooks. One puts 2 pounds of beans into a small pot: it stops boiling for 5 minutes.",
+      "a": "more time in the heat until done",
+      "no": {
+       "they get greener in warm water": "more-heat-more-color",
+       "the small pot makes acid": "sour-keeps-it-fresh"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You want to plan, and Dad does the pot.",
+      "a": "set the clock, get the ice ready",
+      "no": {
+       "drain the boiling water": "off-means-stop",
+       "shake the pot now and then": "more-heat-more-color"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A recipe says: “Boil green beans for 20 to 25 minutes.” It is from 1950, from a family that liked them soft.",
+      "a": "another taste",
+      "no": {
+       "a mistake that made people ill": "olive-means-spoiled",
+       "too little lemon": "sour-keeps-it-fresh"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Beans A: 3 minutes. Beans B: 3 minutes, then a spoon of vinegar and an hour of waiting. B is duller.",
+      "a": "acid with time",
+      "no": {
+       "too little cooking": "more-heat-more-color",
+       "the beans were older": "olive-means-spoiled"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The label says: “with zinc” on a can of beans that are strangely bright.",
+      "a": "a metal in the green",
+      "no": {
+       "they were never cooked": "olive-means-spoiled",
+       "they lie in lemon juice": "sour-keeps-it-fresh"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "five-jars-in-order",
+   "can": "five-jars-in-order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rep": "all beans: A 3 min, ice; B 3 min, no ice, in a heap; C 12 min, ice; D 3 min with vinegar in the water, ice",
+      "key": "A brightest, then B, then C and D; A with B shows the ice, A with C the time, A with D the vinegar"
+     },
+     {
+      "rep": "all beans: A 1 min; B 4 min; C 8 min; D 8 min with lemon; all in ice",
+      "key": "A, B, C, D; A to C show time, C with D shows lemon; A with D shows two things at once"
+     },
+     {
+      "rep": "all beans: A 3 min, ice, eaten at once; B the same, vinegar at the table; C the same, vinegar, eaten next day",
+      "key": "A and B alike, C duller; B with C shows acid plus a day"
+     },
+     {
+      "rep": "A peas, 2 min; B beans, 5 min; C beans, 5 min, lemon",
+      "key": "only B with C is fair; A is another vegetable and another time"
+     },
+     {
+      "rep": "all beans: A 3 min, 1 pound in a large pot; B 3 min, 1 pound in a small pot; C 6 min, small pot; all in ice",
+      "key": "A with B shows the pot, perhaps no difference; B with C shows time"
+     }
+    ]
+   },
+   "materials": "paper, green and brown pencils",
+   "setup": "a made-up report from a kitchen test with green vegetables: {rep}",
+   "ask": "color a strip for each sample as you imagine it, from brightest to dullest | write the cause beside each: time, acid, waiting | which two samples differ in one thing only? what do they show? | which two may not be compared, and why? | compare: {key} | plan one more sample that would settle an open question | who works with the boiling water in your plan? write a grown-up’s name",
+   "watch": [
+    {
+     "see": "you compare the brightest with the dullest",
+     "means": "more than one thing differs there",
+     "next": "find neighbors that differ in one"
+    },
+    {
+     "see": "you cannot say what will happen in one sample",
+     "means": "that is an honest open question",
+     "next": "write how you would find out"
+    },
+    {
+     "see": "your test has a taste score too",
+     "means": "good: bright is not all",
+     "next": "keep color and taste in two columns"
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "green-at-seven",
+   "can": "green-at-seven",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dish": "warm green beans with butter, 3 minutes to boil",
+      "when": "7:00, the rest of the meal is never on time",
+      "key": "boil at 6:00, ice, dry, cold; into warm butter for a minute when all sit"
+     },
+     {
+      "dish": "bean salad with vinegar dressing",
+      "when": "picnic at 1:00, packed at 10:00",
+      "key": "beans boiled and cooled by 9:30, on ice; dressing in a jar; mixed at 1:00"
+     },
+     {
+      "dish": "pasta with broccoli, pasta 10 minutes, broccoli 3",
+      "when": "6:30",
+      "key": "broccoli into the pasta pot for the last 3 minutes; lemon on the plate"
+     },
+     {
+      "dish": "green soup from peas, 4 minutes",
+      "when": "12:30, reheated at school next day",
+      "key": "cook short, blend, cool flat, keep it cold on the way to school; a duller second day is normal"
+     },
+     {
+      "dish": "beans stewed in tomato, 40 minutes",
+      "when": "6:00",
+      "key": "no trick needed: this dish is meant to be olive and soft; start at 5:15"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "the dish: {dish} | the table: {when}",
+   "ask": "draw a line that ends at the table | mark boiling, ice, waiting in the refrigerator, warming, dressing | write minutes beside each | put a grown-up’s name at boiling water and draining; put yours at clock, ice and dressing | the guests are 30 minutes late: which mark moves, which does not? | compare: {key} | write the plan in three short orders for a cook who is in a hurry",
+   "watch": [
+    {
+     "see": "the dressing goes on early",
+     "means": "acid goes on working",
+     "next": "move it to the table"
+    },
+    {
+     "see": "the beans wait in the hot pot",
+     "means": "they cook on",
+     "next": "put ice between"
+    },
+    {
+     "see": "you worry about olive beans in a stew",
+     "means": "the dish does not ask for bright",
+     "next": "ask what the dish wants first"
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "ways to cook vegetables": "vegetable-cooking-methods",
+  "does a lid change the color": "often told; the tests we opened did not check it",
+  "vitamins": "cooking-nutrient-effects"
+ },
+ "sources": [
+  "https://www.yahoo.com/lifestyle/rules-big-pot-blanching-true-100000285.html (opened: large and small pots gave equal beans; the ice bath made the clearest difference; salt changed mostly the taste)",
+  "patents on canned greens, for example https://patents.google.com/patent/US5482727 (summary only: acid and heat take the magnesium out of chlorophyll, and olive-brown pheophytin is left)",
+  "that an open lid lets some of the acid escape: from the page and kitchen books; the tests that were opened did not check it, so it is not scored",
+  "the two stages, bright first and dull later, and the air between the cells: from memory, please check",
+  "practice/SAFETY-FACTS.md: burns, food out of the cold"
+ ],
+ "lines": {
+  "grn.b": "short heat, quick cooling or no acid",
+  "grn.o": "long heat or acid",
+  "grn.n": "it changes something else",
+  "grn.r1": "one minute is far too short to dull them",
+  "grn.r2": "the heat stops at once",
+  "grn.r3": "ten seconds only drive the air out",
+  "grn.r4": "less time in the heat",
+  "grn.r5": "the acid has no time",
+  "grn.r6": "they were dipped in hot water before freezing, and get little more",
+  "grn.r7": "a minute less counts",
+  "grn.r8": "a thin layer cools fast",
+  "grn.r9": "short and hot",
+  "grn.r10": "that keeps leaves from darkening",
+  "grn.r11": "long heat, and tomato is sour",
+  "grn.r12": "that is long past done",
+  "grn.r13": "acid from the first minute",
+  "grn.r14": "they go on cooking",
+  "grn.r15": "an hour of heat",
+  "grn.r16": "that is why they are olive",
+  "grn.r17": "time and acid together",
+  "grn.r18": "the minutes add up",
+  "grn.r19": "hours of acid, even in the cold",
+  "grn.r20": "long and sour",
+  "grn.r21": "the bowl changes only the look around them",
+  "grn.r22": "it touches neither heat nor acid",
+  "grn.r23": "the time stays the same",
+  "grn.r24": "fat makes it shine, the green stays",
+  "grn.r25": "neither one gives off acid",
+  "grn.r26": "water at the tap does nothing to it",
+  "grn.r27": "the minutes are the same",
+  "grn.r28": "taste changes, color does not",
+  "grn.r29": "the time is the same",
+  "grn.r30": "a name has no color",
+  "grn": "What will this do to the green, compared with cooking it just until done?",
+  "grw.i1": "What has happened?",
+  "grw.i1.why": "the air scattered the light; without it the green shows",
+  "grw.i2": "What has happened to the green stuff?",
+  "grw.i2.why": "heat and acid push the magnesium out, and olive-brown is left",
+  "grw.i3": "What comes out?",
+  "grw.i3.why": "acid speeds the change up",
+  "grw.i4": "Why the difference?",
+  "grw.i4.why": "lemon stops the browning of apples; in beans it harms the green stuff",
+  "grw.i5": "What goes on?",
+  "grw.i5.why": "the water stays near boiling for a long while",
+  "grw.i6": "Why the middle?",
+  "grw.i6.why": "the outside cools, the heap keeps its heat",
+  "grw.i7": "Which stops the cooking faster?",
+  "grw.i7.why": "water takes heat away on all sides",
+  "grw.i8": "What is wrong?",
+  "grw.i8.why": "with three differences nobody can say which one did it",
+  "grw.i9": "Which plan is fair?",
+  "grw.i9.why": "only the salt may differ",
+  "grw.i10": "What is wrong?",
+  "grw.i10.why": "look at both side by side",
+  "grw.i11": "What does it show?",
+  "grw.i11.why": "a rule that many repeat can be weaker than it sounds",
+  "grw.i12": "What do you say?",
+  "grw.i12.why": "color is one goal among others",
+  "grw.i13": "Is it still fine?",
+  "grw.i13.why": "3 to 4 days are the rule; color does not tell safety",
+  "grw.i14": "Are they fine?",
+  "grw.i14.why": "2 hours at most, 1 above 90°F; color does not show germs",
+  "grw.i15": "What do you learn?",
+  "grw.i15.why": "the red stuff likes acid, the green one does not",
+  "grw.i16": "Why?",
+  "grw.i16.why": "orange comes from another substance",
+  "grw.i17": "What is the lesson?",
+  "grw.i17.why": "it takes acid away, and it also breaks the cell walls",
+  "grw.i18": "What differs most?",
+  "grw.i18.why": "canning needs much heat, freezing needs a short dip",
+  "grw.i19": "What is the clever plan?",
+  "grw.i19.why": "cooled beans wait without losing color; a grown-up works with the boiling water",
+  "grw.i20": "When does the dressing go on?",
+  "grw.i20.why": "acid works on in the cold, only more slowly",
+  "grw.i21": "Which parts are dull?",
+  "grw.i21.why": "small parts were done long before; cut stems thinner or start them earlier",
+  "grw.i22": "What was overlooked?",
+  "grw.i22.why": "taste one that has been cooled: it should have a bite and no raw taste",
+  "grw.i23": "What touched the top?",
+  "grw.i23.why": "Air is a second enemy of green leaves. A little oil on top keeps it off, and pesto stays in the refrigerator.",
+  "grw.i24": "What do you answer?",
+  "grw.i24.why": "taste and safety are other questions",
+  "grw.i25": "What left it?",
+  "grw.i25.why": "the leaves lie close together, so the green looks deeper",
+  "grw.i26": "What may happen?",
+  "grw.i26.why": "cook a pound at a time, or count the time by tasting",
+  "grw.i27": "What do you do?",
+  "grw.i27.why": "hot water and steam are for him",
+  "grw.i28": "What do you call this?",
+  "grw.i28.why": "times change, and so do likes",
+  "grw.i29": "What changed the color of B?",
+  "grw.i29.why": "heat was equal, the vinegar was not",
+  "grw.i30": "What does that suggest?",
+  "grw.i30.why": "factories can do that; it is nothing for a kitchen"
+ }
+}

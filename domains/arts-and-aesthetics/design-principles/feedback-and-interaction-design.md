@@ -25,56 +25,82 @@ status: validated
 # Feedback and Interaction Design
 
 ## Core Idea
-Feedback—visual, auditory, or haptic responses to user actions—confirms that an action was registered and communicates the outcome. Effective feedback is immediate, clear, and proportional to the action. From button states changing color to loading indicators to confirmation messages, feedback closes the gap between user intent and system response, building trust and understanding.
+Using a machine is like a talk: you do something, and it answers. A good answer comes at once, says clearly what happened and is as loud as the matter needs. When something goes wrong, it says what is wrong and how to mend it. It blames nobody, and it never says “done” before it is done.
 
 ## How It's Best Learned
-Design a form submission flow with multiple feedback states: empty, hovered, focused, submitting, success, and error. Test whether users understand what happened and why at each step.
+1. Choose a small form, such as borrowing a boat: name, day and number of people.
+2. Write a slip for each answer: while you fill it in, after a mistake and while it is sending. Also when it has arrived or failed.
+3. Play it. One person fills it in, and the other answers only with slips.
+4. Make three mistakes on purpose.
+5. Write the missing slips.
+6. Read all slips aloud without looking at the form. Do they still make sense?
+7. Order them by weight. Which one must nobody miss?
+
+If you work alone, change chairs to play both sides. If you are stuck, begin with “The date is missing” and add what to do.
+
+## Common Misconceptions
+
+- “A red frame says enough.” It says that something is wrong, not what.
+- “Ask before each step, then nothing can go wrong.” People soon press “Yes” without reading.
+- “The louder, the safer.” If all is loud, the alarm is not heard either.
+- “If the program works, it needs no answer.” People press again when nothing happens.
+- “A small lie is kind.” “Sent” without a signal costs trust.
 
 ## Questions
 
 ```yaml
-- question: "A user taps a 'Submit' button on a mobile form. Nothing visually changes for 1.2 seconds while the server processes the request. What is the most significant design problem this creates?"
+- question: "50 people press “Order”. For five seconds nothing seems to happen, and 12 of them press again. Each press counts. How many orders arrive?"
   type: multiple-choice
   options:
-    - "The loading time is too slow — server response should be optimized before launch"
-    - "The button lacks sufficient visual contrast, making it hard to locate on the screen"
-    - "The absence of immediate feedback creates uncertainty about whether the tap registered, likely causing duplicate submissions or abandonment"
-    - "The form needs better error validation to prevent server delays on submission"
-  answer: 2
-  explanation: "Feedback must be immediate — within roughly 100ms for users to feel that the system responded. At 1.2 seconds with no visual change, users cannot tell whether their tap registered. The natural response is to tap again (duplicate submission) or assume something is broken and abandon. Even a subtle change — the button graying out, a loading spinner, a haptic pulse — closes this uncertainty gap immediately. Server speed is a separate concern from the feedback design problem."
+    - "12"
+    - "38"
+    - "50"
+    - "62"
+  answer: 3
+  explanation: "50 and 12 more. An answer at once would prevent the second press."
 
-- question: "An app shows a full-screen confetti animation every time a user checks off any item on a to-do list. Which feedback design principle does this most clearly violate?"
+- question: "A program shows fireworks each time you tick a small task. What is wrong with this answer?"
   type: multiple-choice
   options:
-    - "Immediacy — the animation takes too long to appear after the action"
-    - "Clarity — the animation doesn't explain in text what was completed"
-    - "Proportionality — the weight of the feedback is far greater than the weight of the action"
-    - "Consistency — the same animation should not be reused for every item"
-  answer: 2
-  explanation: "Proportionality requires feedback intensity to match action significance. Checking off a to-do item is a minor, routine action — it warrants a minor response like a strikethrough or checkmark. A full-screen animation treats a trivial action as a major event, which becomes annoying and disruptive through repetition. Proportionality scales from subtle (hover states, focus rings) to substantial (confirmation dialogs for irreversible actions like account deletion)."
+    - "it is too loud for a small matter"
+    - "it comes too late"
+    - "it does not tell what has happened"
+    - "it is too quiet to be noticed"
+  answer: 0
+  explanation: "A check mark is enough. After the tenth time the show only takes up time."
 
-- question: "A button currently processing a server request should look identical to its default state so users aren't confused by intermediate states."
+- question: "While a form is being sent, the button should look the same as before."
   type: true-false
   answer: false
-  explanation: "Interactive elements should communicate all meaningful states, including loading/processing. An unchanged button during server processing leaves users uncertain whether their action was received, prompting duplicate submissions. The loading state — a spinner, disabled appearance, or progress indicator — closes this communication gap. Well-designed buttons communicate at minimum: default, hover, active/pressed, disabled, and loading states. Each state serves a distinct communicative function."
+  explanation: "Then nobody knows whether the press was noticed. “Sending …” tells them."
 
-- question: "Feedback design is primarily an aesthetic concern — it improves how an interface looks and feels, but does not fundamentally affect whether users can accomplish their goals."
+- question: "A message should say “Saved” only after the file has really been saved."
   type: true-false
-  answer: false
-  explanation: "Feedback design is a structural requirement for any interactive system. Without feedback, users cannot know whether their actions had any effect. When a 'Submit' button produces no response, or a success message appears for a failed operation, users cannot accomplish their goals reliably — they retry unnecessarily, lose confidence, and abandon tasks. The deeper purpose of feedback is building trust: consistent, predictable responses make the interface feel reliable. Inadequate feedback is a functional failure, not a cosmetic one."
+  answer: true
+  explanation: "People rely on it and close the program. A false “Saved” is worse than none."
 
-- question: "A password input field shows only a red outline when the user enters an invalid password. Explain why this feedback is insufficient and describe what effective error feedback would include."
+- question: "A box for the number of people turns red, with the word “Invalid”. At most 6 are allowed. Write a better message and say why it is better."
   type: short-answer
-  answer: "A red outline indicates that something is wrong but doesn't explain what is wrong or how to fix it. Effective error feedback must be clear — it communicates not just that failure occurred but its nature and the path to resolution. An effective version includes the visual indicator plus a specific message such as 'Password must be at least 8 characters and include one number.' Without the message, users must guess the requirement and cycle through failed attempts. Clear error feedback is actionable: it empowers the user to correct the problem rather than leaving them stuck."
-  explanation: "This question targets the 'clear' principle of feedback design. Clarity means feedback communicates enough for the user to understand what happened and what to do next — not just that something happened. An error state that only signals failure without explaining it satisfies 'immediate' and 'proportional' but fails 'clear,' making the feedback incomplete."
+  answer: "“The boat holds 6 people at most. Please choose 1 to 6.” It says what is wrong and what will work, and it does not blame."
+  explanation: "“Invalid” only says that something is wrong."
 ```
 
 ## Explainer
 
-From your study of micro-interactions, you know that small, targeted responses to user actions — a button changing color on hover, a toggle sliding into position — are the atoms of interactive design. **Feedback and interaction design** scales this principle up to the full system level, asking: at every point in a user's journey, does the interface communicate clearly what has happened, what is happening, and what the user can do next? The core insight is that users are not passive viewers of a design — they are active participants in a conversation, and feedback is the system's side of that conversation.
+You tell a friend something and get no answer. So you say it again. With machines it is the same. An answer from a machine is called feedback.
 
-Effective feedback follows three principles: it is **immediate**, **proportional**, and **clear**. Immediacy means the system responds within the window of human perceptual continuity — roughly 100 milliseconds for the user to feel that the response is instantaneous. When a user taps a button and nothing visible changes for half a second, uncertainty floods in: Did it register? Should I tap again? Even a subtle change — a color shift, a brief animation, a haptic pulse — closes this gap and confirms that the system heard the input. Proportionality means the weight of the feedback should match the weight of the action. A minor action like hovering over a link warrants a minor response (an underline or color change); a major action like deleting an account warrants a major response (a confirmation dialog, a clear warning, and an explicit success or undo message). Feedback that is too dramatic for trivial actions feels annoying; feedback that is too subtle for consequential actions feels dangerous.
+A good answer has three qualities. It comes at once: a button changes as you press it. It is clear: it says “Saved” after your file is saved. It has the right weight: a small tick for a small task, not fireworks.
 
-**Feedback states** form a vocabulary that users learn through repetition. A well-designed interactive element typically communicates at least five states: default (what it looks like at rest), hover (the user's pointer is over it), active/pressed (the user is clicking or tapping), disabled (the action is unavailable), and focus (the element is selected via keyboard navigation, critical for accessibility). Form inputs add further states: empty, filled, validating, valid, and error. Each state needs to be visually distinct enough that users can distinguish them at a glance, but consistent enough in style that they clearly belong to the same element. The error state is especially important — it must not only indicate that something went wrong but explain what went wrong and how to fix it. A red outline around a field with no explanation is feedback without communication; a red outline with the message "Password must be at least 8 characters" is feedback that empowers the user to act.
+Some work takes longer. Then the program first says “Sending …”. Later it says “Sent”. It never says “Sent” too soon.
 
-The deeper purpose of feedback is to build **trust** between user and system. When every action produces a clear, predictable response, users develop confidence that the interface is reliable and that their actions have consequences they can understand and control. When feedback is absent, inconsistent, or misleading — when a "Submit" button produces no response, or a loading spinner runs indefinitely, or a success message appears for a failed operation — trust erodes rapidly. Users become hesitant, retry actions unnecessarily, or abandon the interface altogether. Good feedback design is therefore not decorative polish applied at the end of development; it is a structural requirement for any interactive system that expects sustained human engagement.
+A good error message stands beside the box. It uses plain words and says what will work. It keeps all that you typed, and it blames nobody.
+
+Here is an example. A boat holds at most 6 people, and you type 9. In a first try, the form shows a red frame. You do not know why. In a second try, it says “Invalid”. In a third try, it says “The boat holds 6 people at most. Please choose 1 to 6.”
+
+Then you type 6 and press “Book”. You read “Booking …” and after two seconds “Booked for Saturday, 6 people. Undo?” Each good answer says what happened, how things stand or what you can do.
+
+Should a program offer undo, or ask first? For a song removed from a list, undo is enough. Before a whole account is deleted, it should ask and name what will be lost. A question that comes forty times a day is no longer read.
+
+The answer must reach everybody. Color alone is not enough, so add a word and a sign. A screen reader, which reads the screen aloud, should read the message without moving the person away.
+
+Feedback should also be fair. A button says “No, thanks” and not “No, I like to waste money”.

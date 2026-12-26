@@ -1,0 +1,935 @@
+{
+ "topic": "elements-vs-compounds",
+ "learner": "self",
+ "understand": {
+  "element": "an element has only one kind of atom; 118 are known, about 90 of them are found in nature",
+  "compound": "a compound has two or more kinds of atoms bonded in a fixed ratio",
+  "mixture": "in a mixture the parts are only side by side, in any ratio",
+  "molecule": "molecule is another question: oxygen, O₂, is a molecule and an element; salt is a compound but has no molecules, only a crystal with a fixed ratio",
+  "new": "a compound has its own properties: salt is neither a metal nor a green gas",
+  "split": "filtering or boiling does not split a compound; it takes a chemical change",
+  "formula": "the small number says how many of the atom before it; none means 1",
+  "not-all": "gold in a ring is mostly a mixture of metals; air is a mixture of elements and compounds"
+ },
+ "can": {
+  "count": {
+   "claim": "produce",
+   "does": "counts atoms and kinds in a formula and uses fixed ratios"
+  },
+  "which": {
+   "claim": "recognize",
+   "does": "tells element, compound and mixture from what is observed"
+  },
+  "detect": {
+   "claim": "explain",
+   "does": "plans how to find out what a substance is"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "breaks a too simple rule with an example"
+  }
+ },
+ "errors": {
+  "counts-kinds-not-atoms": {
+   "looks": "counts the kinds",
+   "suggests": "each small number counts atoms",
+   "next": "add the small numbers"
+  },
+  "counts-atoms-not-kinds": {
+   "looks": "counts the atoms",
+   "suggests": "kinds are the different letters",
+   "next": "how many different symbols?"
+  },
+  "counts-one-kind-only": {
+   "looks": "counts one kind",
+   "suggests": "the others count too",
+   "next": "go through the formula"
+  },
+  "miscounts": {
+   "looks": "is off by a little",
+   "suggests": "no small number means 1",
+   "next": "touch each symbol once"
+  },
+  "leaves-one-part-out": {
+   "looks": "leaves a part out",
+   "suggests": "all parts count",
+   "next": "tick them off"
+  },
+  "forgets-the-small-number": {
+   "looks": "counts one in each molecule",
+   "suggests": "look at the small number",
+   "next": "how many in 1 molecule?"
+  },
+  "counts-every-kind": {
+   "looks": "counts all atoms",
+   "suggests": "only one kind is asked",
+   "next": "which symbol?"
+  },
+  "adds-instead": {
+   "looks": "adds",
+   "suggests": "each molecule has so many",
+   "next": "times"
+  },
+  "doubles-or-halves": {
+   "looks": "is off by two",
+   "suggests": "a factor of two went astray",
+   "next": "put each step on its own line, and look for a 2 that the question does not give."
+  },
+  "uses-up-one-kind-only": {
+   "looks": "looks at one kind",
+   "suggests": "both are needed",
+   "next": "for how many is the hydrogen enough? the oxygen?"
+  },
+  "gives-the-other-part": {
+   "looks": "gives the hydrogen",
+   "suggests": "the oxygen is asked",
+   "next": "which is 8 of 9?"
+  },
+  "thinks-half-and-half": {
+   "looks": "shares by halves",
+   "suggests": "the ratio is 1 to 8",
+   "next": "what do 9 grams give?"
+  },
+  "forgets-the-ratio": {
+   "looks": "takes three for each",
+   "suggests": "it is 3 for each 2",
+   "next": "how many pairs?"
+  },
+  "turns-the-ratio": {
+   "looks": "turns the ratio",
+   "suggests": "more oxide than iron",
+   "next": "check with 2 iron"
+  },
+  "takes-molecule-for-compound": {
+   "looks": "takes it for a compound",
+   "suggests": "count the kinds, not the atoms",
+   "next": "how many different symbols?"
+  },
+  "takes-it-for-an-element": {
+   "looks": "takes it for an element",
+   "suggests": "it holds more than one kind of atom",
+   "next": "what can it be split into?"
+  },
+  "takes-it-for-a-mixture": {
+   "looks": "takes it for a mixture",
+   "suggests": "the ratio is fixed, or there is only one kind",
+   "next": "can one have a little more of one part?"
+  },
+  "takes-a-mixture-for-pure": {
+   "looks": "takes it for one pure substance",
+   "suggests": "the parts can be picked out, or their share varies",
+   "next": "could there be more of one part?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-formula",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "24",
+      "no": {
+       "12": "counts-one-kind-only",
+       "25": "miscounts"
+      },
+      "show": "One molecule of grape sugar: C₆H₁₂O₆."
+     },
+     {
+      "id": "i2",
+      "a": "11",
+      "no": {
+       "10": "miscounts",
+       "12": "miscounts"
+      },
+      "show": "One molecule of propane: C₃H₈."
+     },
+     {
+      "id": "i3",
+      "a": "4",
+      "no": {
+       "2": "counts-kinds-not-atoms",
+       "3": "miscounts"
+      },
+      "show": "One molecule of hydrogen peroxide: H₂O₂."
+     },
+     {
+      "id": "i4",
+      "a": "5",
+      "no": {
+       "2": "counts-kinds-not-atoms",
+       "6": "miscounts"
+      },
+      "show": "One molecule of methane: CH₄."
+     },
+     {
+      "id": "i5",
+      "a": "3",
+      "no": {
+       "45": "counts-atoms-not-kinds",
+       "4": "miscounts"
+      },
+      "show": "One molecule of table sugar: C₁₂H₂₂O₁₁."
+     },
+     {
+      "id": "i6",
+      "a": "1",
+      "no": {
+       "2": "miscounts",
+       "3": "counts-atoms-not-kinds"
+      },
+      "show": "One molecule of ozone: O₃."
+     },
+     {
+      "id": "i7",
+      "a": "2",
+      "no": {
+       "1": "miscounts",
+       "3": "counts-atoms-not-kinds"
+      },
+      "show": "One molecule of carbon dioxide: CO₂."
+     },
+     {
+      "id": "i8",
+      "a": "2",
+      "no": {
+       "4": "counts-atoms-not-kinds",
+       "3": "counts-one-kind-only"
+      },
+      "show": "One molecule of ammonia: NH₃."
+     },
+     {
+      "id": "i9",
+      "a": "100",
+      "no": {
+       "52": "adds-instead",
+       "25": "doubles-or-halves"
+      },
+      "show": "50 molecules of water, H₂O."
+     },
+     {
+      "id": "i10",
+      "a": "60",
+      "no": {
+       "120": "doubles-or-halves",
+       "90": "counts-every-kind"
+      },
+      "show": "30 molecules of carbon dioxide, CO₂."
+     },
+     {
+      "id": "i11",
+      "a": "60",
+      "no": {
+       "20": "forgets-the-small-number",
+       "80": "counts-every-kind"
+      },
+      "show": "20 molecules of ammonia, NH₃."
+     },
+     {
+      "id": "i12",
+      "a": "100",
+      "no": {
+       "29": "adds-instead",
+       "50": "doubles-or-halves"
+      },
+      "show": "25 molecules of methane, CH₄."
+     },
+     {
+      "id": "i13",
+      "a": "6",
+      "no": {
+       "12": "uses-up-one-kind-only",
+       "18": "adds-instead"
+      },
+      "show": "You have 12 hydrogen atoms and 6 oxygen atoms. Water is H₂O."
+     },
+     {
+      "id": "i14",
+      "a": "4",
+      "no": {
+       "8": "doubles-or-halves",
+       "5": "miscounts"
+      },
+      "show": "You have 20 hydrogen atoms and 4 oxygen atoms. Water is H₂O."
+     },
+     {
+      "id": "i15",
+      "a": "8",
+      "no": {
+       "30": "uses-up-one-kind-only",
+       "46": "adds-instead"
+      },
+      "show": "You have 16 hydrogen atoms and 30 oxygen atoms. Water is H₂O."
+     },
+     {
+      "id": "i16",
+      "a": "4",
+      "no": {
+       "8": "doubles-or-halves",
+       "5": "uses-up-one-kind-only"
+      },
+      "show": "You have 9 hydrogen atoms and 5 oxygen atoms. Water is H₂O."
+     },
+     {
+      "id": "i17",
+      "a": "16 g",
+      "no": {
+       "9 g": "thinks-half-and-half",
+       "18 g": "leaves-one-part-out"
+      },
+      "show": "When water is split, 9 grams of it always give 1 gram of hydrogen and 8 grams of oxygen. A lab splits 18 grams."
+     },
+     {
+      "id": "i18",
+      "a": "32 g",
+      "no": {
+       "18 g": "thinks-half-and-half",
+       "16 g": "doubles-or-halves"
+      },
+      "show": "When water is split, 9 grams of it always give 1 gram of hydrogen and 8 grams of oxygen. A lab splits 36 grams."
+     },
+     {
+      "id": "i19",
+      "a": "80 g",
+      "no": {
+       "160 g": "doubles-or-halves",
+       "90 g": "leaves-one-part-out"
+      },
+      "show": "When water is split, 9 grams of it always give 1 gram of hydrogen and 8 grams of oxygen. A lab splits 90 grams."
+     },
+     {
+      "id": "i20",
+      "a": "24 g",
+      "no": {
+       "12 g": "doubles-or-halves",
+       "48 g": "doubles-or-halves"
+      },
+      "show": "When water is split, 9 grams of it always give 1 gram of hydrogen and 8 grams of oxygen. A lab splits 27 grams."
+     },
+     {
+      "id": "i21",
+      "a": "22 g",
+      "no": {
+       "6 g": "leaves-one-part-out",
+       "16 g": "leaves-one-part-out"
+      },
+      "show": "3 grams of carbon always bind 8 grams of oxygen to make carbon dioxide. A lab burns 6 grams of carbon."
+     },
+     {
+      "id": "i22",
+      "a": "44 g",
+      "no": {
+       "12 g": "leaves-one-part-out",
+       "88 g": "doubles-or-halves"
+      },
+      "show": "3 grams of carbon always bind 8 grams of oxygen to make carbon dioxide. A lab burns 12 grams of carbon."
+     },
+     {
+      "id": "i23",
+      "a": "110 g",
+      "no": {
+       "80 g": "leaves-one-part-out",
+       "220 g": "doubles-or-halves"
+      },
+      "show": "3 grams of carbon always bind 8 grams of oxygen to make carbon dioxide. A lab burns 30 grams of carbon."
+     },
+     {
+      "id": "i24",
+      "a": "55 g",
+      "no": {
+       "23 g": "adds-instead",
+       "40 g": "leaves-one-part-out"
+      },
+      "show": "3 grams of carbon always bind 8 grams of oxygen to make carbon dioxide. A lab burns 15 grams of carbon."
+     },
+     {
+      "id": "i25",
+      "a": "30",
+      "no": {
+       "31": "adds-instead",
+       "32": "miscounts"
+      },
+      "show": "Salt has 1 sodium for each chloride. A tiny crystal has 30 sodium."
+     },
+     {
+      "id": "i26",
+      "a": "24",
+      "no": {
+       "6": "turns-the-ratio",
+       "14": "adds-instead"
+      },
+      "show": "Calcium chloride has 2 chloride for each calcium. A tiny crystal has 12 calcium."
+     },
+     {
+      "id": "i27",
+      "a": "21",
+      "no": {
+       "17": "adds-instead",
+       "7": "doubles-or-halves"
+      },
+      "show": "In one kind of rust there are 3 oxide for each 2 iron. A tiny crystal has 14 iron."
+     },
+     {
+      "id": "i28",
+      "a": "30",
+      "no": {
+       "32": "miscounts",
+       "60": "forgets-the-ratio"
+      },
+      "show": "In aluminum oxide there are 3 oxide for each 2 aluminum. A tiny crystal has 20 aluminum."
+     }
+    ]
+   }
+  },
+  {
+   "id": "element-compound-mixture",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "which",
+    "groups": {
+     "e": "an element",
+     "c": "a compound",
+     "m": "a mixture"
+    },
+    "items": [
+     {
+      "t": "the ozone high above us, O₃",
+      "g": "e",
+      "e": {
+       "c": "takes-molecule-for-compound",
+       "m": "takes-it-for-a-mixture"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "the helium in a party balloon",
+      "g": "e",
+      "e": {
+       "c": "takes-molecule-for-compound",
+       "m": "takes-it-for-a-mixture"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "nitrogen, N₂, before it meets anything else",
+      "g": "e",
+      "e": {
+       "c": "takes-molecule-for-compound",
+       "m": "takes-it-for-a-mixture"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "the pure copper inside a wire",
+      "g": "e",
+      "e": {
+       "c": "takes-molecule-for-compound",
+       "m": "takes-it-for-a-mixture"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "a diamond, nothing but carbon",
+      "g": "e",
+      "e": {
+       "c": "takes-molecule-for-compound",
+       "m": "takes-it-for-a-mixture"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "yellow sulfur, S₈, found at a volcano",
+      "g": "e",
+      "e": {
+       "c": "takes-molecule-for-compound",
+       "m": "takes-it-for-a-mixture"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "a substance that no lab has ever split into simpler ones, with its own box in the periodic table",
+      "g": "e",
+      "e": {
+       "c": "takes-molecule-for-compound",
+       "m": "takes-it-for-a-mixture"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "liquid mercury in an old thermometer",
+      "g": "e",
+      "e": {
+       "c": "takes-molecule-for-compound",
+       "m": "takes-it-for-a-mixture"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "the graphite of which a pure carbon rod is made",
+      "g": "e",
+      "e": {
+       "c": "takes-molecule-for-compound",
+       "m": "takes-it-for-a-mixture"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "the silvery metal sodium, stored under oil",
+      "g": "e",
+      "e": {
+       "c": "takes-molecule-for-compound",
+       "m": "takes-it-for-a-mixture"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "gold dust with nothing else in it",
+      "g": "e",
+      "e": {
+       "c": "takes-molecule-for-compound",
+       "m": "takes-it-for-a-mixture"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "dry ice, frozen CO₂",
+      "g": "c",
+      "e": {
+       "e": "takes-it-for-an-element",
+       "m": "takes-it-for-a-mixture"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "pure table salt, NaCl",
+      "g": "c",
+      "e": {
+       "e": "takes-it-for-an-element",
+       "m": "takes-it-for-a-mixture"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "distilled water",
+      "g": "c",
+      "e": {
+       "e": "takes-it-for-an-element",
+       "m": "takes-it-for-a-mixture"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "baking soda, NaHCO₃",
+      "g": "c",
+      "e": {
+       "e": "takes-it-for-an-element",
+       "m": "takes-it-for-a-mixture"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "rust, made as iron takes up oxygen",
+      "g": "c",
+      "e": {
+       "e": "takes-it-for-an-element",
+       "m": "takes-it-for-a-mixture"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "a white powder; however you make it, it has 40 g calcium for each 16 g oxygen",
+      "g": "c",
+      "e": {
+       "e": "takes-it-for-an-element",
+       "m": "takes-it-for-a-mixture"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "the gas in a stove, CH₄, cleaned of all else",
+      "g": "c",
+      "e": {
+       "e": "takes-it-for-an-element",
+       "m": "takes-it-for-a-mixture"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "pure white sugar, C₁₂H₂₂O₁₁",
+      "g": "c",
+      "e": {
+       "e": "takes-it-for-an-element",
+       "m": "takes-it-for-a-mixture"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "a clear liquid that boils at one steady temperature and can be split into two gases by current in a lab",
+      "g": "c",
+      "e": {
+       "e": "takes-it-for-an-element",
+       "m": "takes-it-for-a-mixture"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "quartz, SiO₂, clear as glass",
+      "g": "c",
+      "e": {
+       "e": "takes-it-for-an-element",
+       "m": "takes-it-for-a-mixture"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "the white ash that is left when magnesium has burned in pure oxygen",
+      "g": "c",
+      "e": {
+       "e": "takes-it-for-an-element",
+       "m": "takes-it-for-a-mixture"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "the air in this room",
+      "g": "m",
+      "e": {
+       "e": "takes-a-mixture-for-pure",
+       "c": "takes-a-mixture-for-pure"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "sea water",
+      "g": "m",
+      "e": {
+       "e": "takes-a-mixture-for-pure",
+       "c": "takes-a-mixture-for-pure"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "bronze, copper melted with some tin",
+      "g": "m",
+      "e": {
+       "e": "takes-a-mixture-for-pure",
+       "c": "takes-a-mixture-for-pure"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "a ring of 14-karat gold",
+      "g": "m",
+      "e": {
+       "e": "takes-a-mixture-for-pure",
+       "c": "takes-a-mixture-for-pure"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "iron powder stirred into yellow sulfur, both still to be seen",
+      "g": "m",
+      "e": {
+       "e": "takes-a-mixture-for-pure",
+       "c": "takes-a-mixture-for-pure"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "lemonade from the kitchen",
+      "g": "m",
+      "e": {
+       "e": "takes-a-mixture-for-pure",
+       "c": "takes-a-mixture-for-pure"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "granite with its white, gray and black grains",
+      "g": "m",
+      "e": {
+       "e": "takes-a-mixture-for-pure",
+       "c": "takes-a-mixture-for-pure"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "milk",
+      "g": "m",
+      "e": {
+       "e": "takes-a-mixture-for-pure",
+       "c": "takes-a-mixture-for-pure"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "steel, iron with a little carbon and chromium",
+      "g": "m",
+      "e": {
+       "e": "takes-a-mixture-for-pure",
+       "c": "takes-a-mixture-for-pure"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "a bottle of soda water",
+      "g": "m",
+      "e": {
+       "e": "takes-a-mixture-for-pure",
+       "c": "takes-a-mixture-for-pure"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "brass for a trumpet",
+      "g": "m",
+      "e": {
+       "e": "takes-a-mixture-for-pure",
+       "c": "takes-a-mixture-for-pure"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "soil from a garden",
+      "g": "m",
+      "e": {
+       "e": "takes-a-mixture-for-pure",
+       "c": "takes-a-mixture-for-pure"
+      },
+      "w": "r34"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-unknown-stuff",
+   "can": "detect",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "gray powder; a magnet pulls out one part, a yellow part stays",
+      "a": "a mixture: a magnet does not break bonds"
+     },
+     {
+      "n": "clear liquid; salt stays behind when it has dried up; each sample has a different amount",
+      "a": "a mixture, such as sea water"
+     },
+     {
+      "n": "colorless gas; burns; always gives only water when it burns",
+      "a": "it holds hydrogen and no carbon; probably the element hydrogen, but test whether it can be split"
+     },
+     {
+      "n": "white crystals; melted and split by current they always give a soft metal and a green gas in the same ratio",
+      "a": "a compound: two elements in a fixed ratio, such as salt"
+     },
+     {
+      "n": "colorless gas; molecules of two atoms",
+      "a": "not yet: two equal atoms, an element (N₂); two different ones, a compound (CO)"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "on a label in a lab it says: “{n}”",
+   "ask": "is it an element, a compound or a mixture, or can you not tell yet? | which words decided it? | compare: {a} | write the next test that you would ask the lab to do, and what each result would tell | how can one be sure that something is an element? only by trying to split it in many ways; water was once taken for one",
+   "watch": [
+    {
+     "see": "you decide by color or looks",
+     "means": "looks do not show the kinds of atoms",
+     "next": "ask about ratio, splitting, boiling"
+    },
+    {
+     "see": "you say “I cannot tell yet”",
+     "means": "often the best answer",
+     "next": "name the one thing you must know"
+    },
+    {
+     "see": "you use the steady ratio",
+     "means": "that is the strongest sign",
+     "next": "what would a mixture show?"
+    }
+   ],
+   "safety": "paper only: these are lab reports, not things to try; do not heat, burn or split anything at home"
+  },
+  {
+   "id": "break-the-simple-rule",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Every molecule is a compound.",
+      "e": "O₂ and N₂ are molecules with one kind of atom: elements"
+     },
+     {
+      "x": "Every compound is made of molecules.",
+      "e": "salt is one endless pattern of sodium and chloride, 1 to 1, without molecules"
+     },
+     {
+      "x": "A compound acts like a blend of its elements.",
+      "e": "sodium reacts fiercely with water and chlorine is a poison gas; salt is on your food"
+     },
+     {
+      "x": "What looks the same all through is pure.",
+      "e": "brass, clear salt water and air look even and are mixtures"
+     },
+     {
+      "x": "Boiling splits water into hydrogen and oxygen.",
+      "e": "the bubbles are water as a gas; the molecules stay whole"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a rule from a notebook: “{x}”",
+   "ask": "find an example that fits the rule | now find one that breaks it | compare: {e} | mend the rule | draw your example with circles, one pattern for each kind of atom",
+   "watch": [
+    {
+     "see": "you find only examples that fit",
+     "means": "a rule falls with a single one that does not",
+     "next": "look among gases with one symbol, or among crystals"
+    },
+    {
+     "see": "your circles show the difference at once",
+     "means": "the best proof",
+     "next": "let somebody else sort your drawings"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "jobs": {
+  "number": "read-the-formula",
+  "new place": "the-unknown-stuff",
+  "find the error and counterexample": "break-the-simple-rule"
+ },
+ "left_out": {
+  "mixtures and how to part them": "pure-substances-and-mixtures",
+  "atoms": "what-is-an-atom",
+  "a real splitting of water": "no current and no gas at home"
+ },
+ "sources": [
+  "https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter"
+ ],
+ "lines": {
+  "num.i1": "how many atoms is it made of?",
+  "num.i1.why": "6 + 12 + 6 = 24; no small number means 1",
+  "num.i2": "how many atoms is it made of?",
+  "num.i2.why": "3 + 8 = 11; no small number means 1",
+  "num.i3": "how many atoms is it made of?",
+  "num.i3.why": "2 + 2 = 4; no small number means 1",
+  "num.i4": "how many atoms is it made of?",
+  "num.i4.why": "1 + 4 = 5; no small number means 1",
+  "num.i5": "how many elements are in it?",
+  "num.i5.why": "carbon, hydrogen, oxygen: 3; so it is a compound",
+  "num.i6": "how many elements are in it?",
+  "num.i6.why": "oxygen: 1; so it is an element, though it is a molecule",
+  "num.i7": "how many elements are in it?",
+  "num.i7.why": "carbon, oxygen: 2; so it is a compound",
+  "num.i8": "how many elements are in it?",
+  "num.i8.why": "nitrogen, hydrogen: 2; so it is a compound",
+  "num.i9": "how many hydrogen atoms are in them?",
+  "num.i9.why": "50 × 2 = 100",
+  "num.i10": "how many oxygen atoms are in them?",
+  "num.i10.why": "30 × 2 = 60",
+  "num.i11": "how many hydrogen atoms are in them?",
+  "num.i11.why": "20 × 3 = 60",
+  "num.i12": "how many hydrogen atoms are in them?",
+  "num.i12.why": "25 × 4 = 100",
+  "num.i13": "how many water molecules can they form at most?",
+  "num.i13.why": "hydrogen is enough for 6, oxygen for 6; the smaller number counts: 6",
+  "num.i14": "how many water molecules can they form at most?",
+  "num.i14.why": "hydrogen is enough for 10, oxygen for 4; the smaller number counts: 4",
+  "num.i15": "how many water molecules can they form at most?",
+  "num.i15.why": "hydrogen is enough for 8, oxygen for 30; the smaller number counts: 8",
+  "num.i16": "how many water molecules can they form at most?",
+  "num.i16.why": "hydrogen is enough for 4, oxygen for 5; the smaller number counts: 4",
+  "num.i17": "how many grams of oxygen does it get?",
+  "num.i17.why": "18 / 9 = 2; 8 × 2 = 16; the ratio never changes",
+  "num.i18": "how many grams of oxygen does it get?",
+  "num.i18.why": "36 / 9 = 4; 8 × 4 = 32; the ratio never changes",
+  "num.i19": "how many grams of oxygen does it get?",
+  "num.i19.why": "90 / 9 = 10; 8 × 10 = 80; the ratio never changes",
+  "num.i20": "how many grams of oxygen does it get?",
+  "num.i20.why": "27 / 9 = 3; 8 × 3 = 24; the ratio never changes",
+  "num.i21": "how many grams of carbon dioxide form?",
+  "num.i21.why": "6 g carbon bind 16 g oxygen: 22 g in all",
+  "num.i22": "how many grams of carbon dioxide form?",
+  "num.i22.why": "12 g carbon bind 32 g oxygen: 44 g in all",
+  "num.i23": "how many grams of carbon dioxide form?",
+  "num.i23.why": "30 g carbon bind 80 g oxygen: 110 g in all",
+  "num.i24": "how many grams of carbon dioxide form?",
+  "num.i24.why": "15 g carbon bind 40 g oxygen: 55 g in all",
+  "num.i25": "how many chloride does it have?",
+  "num.i25.why": "30 × 1 = 30; no molecules here, only a fixed ratio",
+  "num.i26": "how many chloride does it have?",
+  "num.i26.why": "12 × 2 = 24; no molecules here, only a fixed ratio",
+  "num.i27": "how many oxide does it have?",
+  "num.i27.why": "14 × 1.5 = 21; no molecules here, only a fixed ratio",
+  "num.i28": "how many oxide does it have?",
+  "num.i28.why": "20 × 1.5 = 30; no molecules here, only a fixed ratio",
+  "which": "what is it?",
+  "which.r1": "three atoms, all of one kind",
+  "which.r2": "single atoms of one kind",
+  "which.r3": "a molecule of two equal atoms",
+  "which.r4": "copper atoms only",
+  "which.r5": "one kind of atom in a firm pattern",
+  "which.r6": "rings of eight equal atoms",
+  "which.r7": "that is what the boxes stand for",
+  "which.r8": "one kind of atom, though it is a liquid",
+  "which.r9": "the same atoms as in diamond, in another order",
+  "which.r10": "it is on its own; salt is something else",
+  "which.r11": "many grains, one kind of atom",
+  "which.r12": "carbon and oxygen, 1 to 2",
+  "which.r13": "a fixed ratio 1 to 1, though it has no molecules",
+  "which.r14": "always 2 hydrogen to 1 oxygen",
+  "which.r15": "four kinds in a fixed ratio",
+  "which.r16": "iron and oxygen are bonded",
+  "which.r17": "the ratio never changes",
+  "which.r18": "carbon and hydrogen, 1 to 4",
+  "which.r19": "three kinds in a fixed ratio",
+  "which.r20": "one substance, yet two kinds of atoms",
+  "which.r21": "silicon and oxygen, 1 to 2",
+  "which.r22": "magnesium bonded to oxygen",
+  "which.r23": "nitrogen, oxygen and others; damp air has more water",
+  "which.r24": "the salt can be 3 percent or 4",
+  "which.r25": "makers choose how much tin",
+  "which.r26": "14 parts of 24 are gold, the rest other metals",
+  "which.r27": "a magnet pulls the iron out",
+  "which.r28": "you may add more sugar",
+  "which.r29": "the grains are different substances",
+  "which.r30": "fat, water, sugar and more, not always equally much",
+  "which.r31": "many recipes",
+  "which.r32": "water with gas that escapes little by little",
+  "which.r33": "copper and zinc, sometimes more, sometimes less zinc",
+  "which.r34": "every handful is different",
+  "which.e": "only one kind of atom",
+  "which.c": "several kinds, bonded in a fixed ratio",
+  "which.m": "several substances side by side, in any ratio"
+ }
+}

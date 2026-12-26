@@ -1,0 +1,208 @@
+{
+ "title": "The epic of Sundiata",
+ "intro": "You are learning what the epic of Sundiata tells, how trained singers perform it, and what one may say about it.",
+ "errors": {
+  "picks-level-s": {
+   "means": "The names are those of the epic, so it may have looked like the plot.",
+   "next": "Ask whether it happens to people in the epic, or to people who tell or study it."
+  },
+  "picks-level-p": {
+   "means": "Music and speech turn up in the plot as well.",
+   "next": "Ask whether you could be there yourself."
+  },
+  "picks-level-h": {
+   "means": "A year or a place is named, so it may have looked like research.",
+   "next": "Ask who wants to know something here, and how."
+  },
+  "makes-one-telling-the-only-one": {
+   "means": "You may have met it in one book first.",
+   "next": "Ask which telling it is, and whether others say the same."
+  },
+  "goes-past-the-source": {
+   "means": "A clear yes or no is tempting.",
+   "next": "Ask what the source shows, and what it leaves open."
+  },
+  "starts-at-the-end": {
+   "means": "You may have read the question the other way round.",
+   "next": "Ask which step could stand without the others."
+  },
+  "swaps-two-steps": {
+   "means": "You may know the scenes but not yet what each one needs.",
+   "next": "Ask what must already have happened for this step."
+  }
+ },
+ "tasks": {
+  "story-performance-history": {
+   "title": "Story, performance or research?",
+   "about": "This checks that you can tell the plot, the telling and the study of it apart."
+  },
+  "what-may-one-say": {
+   "title": "What may one say?",
+   "about": "This checks that you can say no more than a telling or a source shows."
+  },
+  "the-road-of-sundiata": {
+   "title": "The road of Sundiata",
+   "about": "This checks that you can put the steps of a telling and of a book in order."
+  },
+  "one-page-is-not-the-epic": {
+   "title": "One page is not all",
+   "materials": "paper and pencil; if you like, an Internet recording of a jeli, or of the kora or ngoni",
+   "setup": "What you have before you:\n{p}\nWhat is missing, for example:\n{m}\nA claim:\n{c}",
+   "say": "Say what you can learn from it.\nSay what is missing.\nAnswer the claim.\nName two people whom you would ask, and one question for each.\nThink of something else that loses something when written down, such as a joke, recipe or song.",
+   "watch": [
+    {
+     "see": "If you say “the page is worthless”:",
+     "means": "Without it, most of us would know nothing of the epic.",
+     "next": "Say what a page can do and what it cannot."
+    },
+    {
+     "see": "If you say “they”:",
+     "means": "That does not say who.",
+     "next": "Name the place and the people, such as the jeliw of Kela."
+    },
+    {
+     "see": "If you would like to know what is secret in Kela:",
+     "means": "That is a natural wish.",
+     "next": "Write down why somebody may want to guard something."
+    }
+   ],
+   "values": {
+    "no music, no answers, no names, no place": "No music, no answers, no names, no place.",
+    "a page from a book, with the words “The griot Kouyaté speaks:” and then forty lines of text": "A page from a book, with the words “The griot Kouyaté speaks:” and then forty lines of text.",
+    "the pauses, the voice, the second man with his “naamu”": "The pauses, the voice, the second man with his “naamu”.",
+    "a video of three minutes: a man sings, a guitar plays, people push money into his shirt pocket": "A video of three minutes: a man sings, a guitar plays, people push money into his shirt pocket.",
+    "what the words mean, who is being praised, what came before": "What the words mean, who is being praised, what came before."
+   }
+  },
+  "you-need-an-answerer": {
+   "title": "You need an answerer",
+   "materials": "no paper; a partner, your own recorded voice or a stuffed animal as listener",
+   "setup": "Your subject:\n{t}\nThe answer:\n{r}",
+   "say": "Plan five stations and keep them in your head. Write no text.\nTell it for three minutes.\nEvery few sentences comes the answer. A partner says it. Alone, tap the table and say it.\nName a listener, and say something good about this person.\nTell it again. What has changed by itself?\nOurs is a borrowed idea. Say why it is not a jeli performance, which takes years to learn.",
+   "watch": [
+    {
+     "see": "If you get stuck:",
+     "means": "The answer is there to give you time.",
+     "next": "Repeat your last sentence and go on."
+    },
+    {
+     "see": "If it comes out differently the second time:",
+     "means": "The stations are the same.",
+     "next": "Write down only what stayed."
+    },
+    {
+     "see": "If you want to put on an accent or a costume:",
+     "means": "That would mock people who are alive.",
+     "next": "Speak as you always do."
+    }
+   ],
+   "values": {
+    "how your street or your school came to be the way it is": "How your street or your school came to be the way it is.",
+    "how a dog, a cat or a crow in your neighborhood became famous": "How a dog, a cat or a crow in your neighborhood became famous.",
+    "how an invented town got its bridge": "How an invented town got its bridge."
+   }
+  }
+ },
+ "lines": {
+  "level": "What is this sentence about? Tap one. Then tap the check mark.",
+  "level.s": "It is part of the plot.",
+  "level.p": "A speaker, listeners, music, an occasion.",
+  "level.h": "Somebody compares, dates, records or asks.",
+  "level.w1": "So it begins in many tellings.",
+  "level.w2": "One of the best-known scenes.",
+  "level.w3": "She is a figure in the plot.",
+  "level.w4": "It is the time of exile.",
+  "level.w5": "It happens to him in the epic.",
+  "level.w6": "She belongs to the plot.",
+  "level.w7": "So they track him down in one telling.",
+  "level.w8": "It leads to the last battle.",
+  "level.w9": "A scene from the end of the exile.",
+  "level.w10": "The end of many tellings.",
+  "level.w11": "He carries the speaker along.",
+  "level.w12": "It is a rule of this ceremony.",
+  "level.w13": "That is how one sees it.",
+  "level.w14": "They take part.",
+  "level.w15": "A long evening with listeners.",
+  "level.w16": "The singer turns to those who are there.",
+  "level.w17": "It is the occasion.",
+  "level.w18": "So the craft is handed on.",
+  "level.w19": "It is alive today, in new sounds, too.",
+  "level.w20": "He shapes it with his voice.",
+  "level.w21": "An old book is compared with the epic.",
+  "level.w22": "Somebody compares.",
+  "level.w23": "It was recorded and printed.",
+  "level.w24": "It is about dating.",
+  "level.w25": "So a famous book came about, in 1960.",
+  "level.w26": "Somebody weighs the source.",
+  "level.w27": "A scholar watches and asks.",
+  "level.w28": "A travel report is compared with the epic.",
+  "level.w29": "It is about spelling in books.",
+  "level.w30": "They discuss the source.",
+  "say.i1": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i1.why": "Two tellings differ. That says nothing against either of them, or about the man.",
+  "say.i2": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i2.why": "The tellings share the scene and shape it in their own way.",
+  "say.i3": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i3.why": "He came from a family of jeliw and could not read or write. He had learned it by listening.",
+  "say.i4": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i4.why": "It is the custom of Kela. Elsewhere a singer may shape it more freely.",
+  "say.i5": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i5.why": "Many other tellings can be read and heard. This one belongs to those who guard it.",
+  "say.i6": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i6.why": "He was a real ruler of the Sosso. The picture comes from his enemies’ side.",
+  "say.i7": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i7.why": "To praise those who are there is part of the art. It is no proof of their descent.",
+  "say.i8": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i8.why": "Niane heard it from Mamoudou Kouyaté. Others tell it in verse and at greater length.",
+  "say.i9": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i9.why": "He mentions a king and a victory. Of the baobab branch he says nothing.",
+  "say.i10": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i10.why": "People in Mali decide what belongs to it. New instruments do not end an old art.",
+  "say.i11": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i11.why": "The tellings give no illness. They show how others treat him and his mother.",
+  "say.i12": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i12.why": "It is handed down by word of mouth. How old each sentence is, scholars discuss.",
+  "say.i13": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i13.why": "Griot came through French and is widely used. Whoever writes about Mali can say jeli.",
+  "say.i14": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i14.why": "The lion stands for him in praise. A performance can last many hours.",
+  "say.i15": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i15.why": "The answer keeps the speaker going. It is part of the form and no testimony.",
+  "say.i16": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i16.why": "A family looks after it, and it is honored. The tie to Soumaoro is handed down.",
+  "say.i17": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i17.why": "In Niane’s book it is said that a child is worth no more than its mother.",
+  "say.i18": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i18.why": "The tellings are not lists. What each person does in the plot counts for more.",
+  "say.i19": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i19.why": "He names his chain of teachers. It is a reason to listen, and no proof for each word.",
+  "say.i20": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i20.why": "To be a jeli, one is mostly born into it and learns for years. The epic belongs to many others too.",
+  "say.i21": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i21.why": "Islam and older beliefs are both found in the epic, in different measure.",
+  "say.i22": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i22.why": "Whoever translates chooses. It is worth comparing two.",
+  "say.i23": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i23.why": "Mansa Musa ruled about a hundred years after Sundiata. Arabic writers tell of his journey.",
+  "say.i24": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i24.why": "The Mande have words for both: fadenya and badenya. The epic plays through what they mean.",
+  "say.i25": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i25.why": "He is the naamu-sayer. In print his part is often left out.",
+  "say.i26": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i26.why": "A song of praise wants to honor. A historian would ask by what one measures.",
+  "say.i27": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i27.why": "Such figures come from about that time. For whom they stood, nobody knows for certain.",
+  "say.i28": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i28.why": "In many families the men speak and the women sing. There are exceptions on both sides.",
+  "say.i29": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i29.why": "In both Sundiata wins. What a teller stresses also shows what matters to the listeners.",
+  "say.i30": "Which sentence fits? Tap one. Then tap the check mark.",
+  "say.i30.why": "The film uses the epic for the screen. It is a telling of our own time.",
+  "order1": "The outline in Niane’s telling: which order is right? Tap them in order. Then tap the check mark.",
+  "order1.why": "He can only return if he has been away, and win only after he has returned.",
+  "order2": "How one book came about: which order is right? Tap them in order. Then tap the check mark.",
+  "order2.why": "One has to hear before one can write, and write before one can print.",
+  "order3": "The scene with the branch, as Niane tells it: which order is right? Tap them in order. Then tap the check mark.",
+  "order3.why": "The insult comes before the deed, and the iron before the branch."
+ }
+}

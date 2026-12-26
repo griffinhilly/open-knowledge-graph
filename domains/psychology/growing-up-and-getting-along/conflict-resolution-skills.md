@@ -111,4 +111,4 @@ Useful sentences are “What do you need it for?”, “If I understand you righ
 
 Sometimes a conflict stays open, or a friendship ends. That need not be a failure.
 
-If it is harm and not a quarrel, get help. If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.
+If it is harm and not a quarrel, get help. If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO to that number. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.

@@ -1,0 +1,948 @@
+{
+ "topic": "pest-exclusion-and-sealing-entry-points",
+ "learner": "self",
+ "understand": {
+  "size": "a mouse gets through a hole as wide as a pencil, ¼ inch; insects need less",
+  "three-reasons": "animals come for food, water and shelter; closing holes works best together with a clean, dry home",
+  "metal": "rodents gnaw through foam and plastic; metal wool or mesh stops them, foam only holds it",
+  "free": "some openings must stay free: dryer vent, flue, air for the furnace, slots in brick",
+  "order": "first find out whether an animal is inside; nobody closes it in",
+  "who": "the reader measures, draws and tells; droppings, nests, bats, wasps, poison and traps are not theirs"
+ },
+ "can": {
+  "which-kind-of-closing": {
+   "claim": "transfer",
+   "does": "matches the opening with the right way to close it, or not"
+  },
+  "think-like-a-mouse": {
+   "claim": "explain",
+   "does": "reasons about size, material, order and safety"
+  },
+  "mouse-on-a-floor-plan": {
+   "claim": "produce",
+   "does": "inspects a drawn home and writes a list with place, size, way of closing and person"
+  },
+  "in-which-order": {
+   "claim": "explain",
+   "does": "puts the steps in order and explains what goes wrong otherwise"
+  }
+ },
+ "errors": {
+  "judges-by-the-eye": {
+   "looks": "thinks that such a small hole does not matter",
+   "suggests": "a mouse looks larger than a pencil",
+   "next": "hold a pencil to it"
+  },
+  "soft-stuff-will-do": {
+   "looks": "closes it with something that can be gnawed",
+   "suggests": "it looks shut",
+   "next": "ask: could teeth get through?"
+  },
+  "closes-what-must-breathe": {
+   "looks": "closes a vent or a way out for water",
+   "suggests": "it is a hole like the others",
+   "next": "ask: what comes out of here: air, water, exhaust?"
+  },
+  "shuts-them-in": {
+   "looks": "closes the hole while something is inside",
+   "suggests": "speed seems good",
+   "next": "ask: who may be behind it?"
+  },
+  "goes-near-it-alone": {
+   "looks": "touches, sweeps or chases",
+   "suggests": "one wants to help",
+   "next": "step back and tell a grown-up"
+  },
+  "holes-are-all": {
+   "looks": "forgets food and water",
+   "suggests": "the hole is where they come in",
+   "next": "ask: why do they want to come in?"
+  },
+  "took-it-for-pst-m": {
+   "looks": "would pack metal in",
+   "suggests": "metal stops teeth, so it seems right everywhere",
+   "next": "ask: does it have to open, breathe or drain?"
+  },
+  "took-it-for-pst-d": {
+   "looks": "would use a strip or a screen",
+   "suggests": "it closes without shutting it for good",
+   "next": "ask: does anything open here? or is it a plain hole?"
+  },
+  "took-it-for-pst-f": {
+   "looks": "would leave it free",
+   "suggests": "being careful with openings is right",
+   "next": "ask: does something really have to get out here?"
+  },
+  "took-it-for-pst-a": {
+   "looks": "thinks of an animal inside",
+   "suggests": "holes and animals belong together",
+   "next": "ask: is there a sign of one: noise, droppings, coming and going?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-kind-of-closing",
+   "can": "which-kind-of-closing",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pst",
+    "groups": {
+     "m": "metal first, then a seal",
+     "d": "a strip, brush or new screen",
+     "f": "keep it free, ask a professional",
+     "a": "first the animal, then the hole"
+    },
+    "items": [
+     {
+      "t": "A finger-wide ring of air around the water pipe under the sink",
+      "g": "m",
+      "e": {
+       "d": "took-it-for-pst-d",
+       "f": "took-it-for-pst-f",
+       "a": "took-it-for-pst-a"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "An old cable hole in the foundation, nothing in it any more",
+      "g": "m",
+      "e": {
+       "d": "took-it-for-pst-d",
+       "f": "took-it-for-pst-f",
+       "a": "took-it-for-pst-a"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A gap as wide as a pencil where the TV cable comes through the wall",
+      "g": "m",
+      "e": {
+       "d": "took-it-for-pst-d",
+       "f": "took-it-for-pst-f",
+       "a": "took-it-for-pst-a"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A crack in the foundation wall, as long as an arm",
+      "g": "m",
+      "e": {
+       "d": "took-it-for-pst-d",
+       "f": "took-it-for-pst-f",
+       "a": "took-it-for-pst-a"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A knothole in the wall of the pantry, clean around it",
+      "g": "m",
+      "e": {
+       "d": "took-it-for-pst-d",
+       "f": "took-it-for-pst-f",
+       "a": "took-it-for-pst-a"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The hole under the sink where an old water pipe once was",
+      "g": "m",
+      "e": {
+       "d": "took-it-for-pst-d",
+       "f": "took-it-for-pst-f",
+       "a": "took-it-for-pst-a"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A corner of the garage wall where the concrete has broken off",
+      "g": "m",
+      "e": {
+       "d": "took-it-for-pst-d",
+       "f": "took-it-for-pst-f",
+       "a": "took-it-for-pst-a"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A gap around the drain pipe of the washing machine, dry and quiet",
+      "g": "m",
+      "e": {
+       "d": "took-it-for-pst-d",
+       "f": "took-it-for-pst-f",
+       "a": "took-it-for-pst-a"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Light shines in under the front door",
+      "g": "d",
+      "e": {
+       "m": "took-it-for-pst-m",
+       "f": "took-it-for-pst-f",
+       "a": "took-it-for-pst-a"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The rubber at the bottom of the garage door is torn",
+      "g": "d",
+      "e": {
+       "m": "took-it-for-pst-m",
+       "f": "took-it-for-pst-f",
+       "a": "took-it-for-pst-a"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A tear as long as a thumb in the kitchen window’s mesh",
+      "g": "d",
+      "e": {
+       "m": "took-it-for-pst-m",
+       "f": "took-it-for-pst-f",
+       "a": "took-it-for-pst-a"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The sliding door leaves a slit at the side when it is shut",
+      "g": "d",
+      "e": {
+       "m": "took-it-for-pst-m",
+       "f": "took-it-for-pst-f",
+       "a": "took-it-for-pst-a"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The hatch to the attic lies crooked, nobody lives up there",
+      "g": "d",
+      "e": {
+       "m": "took-it-for-pst-m",
+       "f": "took-it-for-pst-f",
+       "a": "took-it-for-pst-a"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The cat flap no longer falls shut",
+      "g": "d",
+      "e": {
+       "m": "took-it-for-pst-m",
+       "f": "took-it-for-pst-f",
+       "a": "took-it-for-pst-a"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The double door of the shed has a gap in the middle",
+      "g": "d",
+      "e": {
+       "m": "took-it-for-pst-m",
+       "f": "took-it-for-pst-f",
+       "a": "took-it-for-pst-a"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The mesh over the attic’s air opening is full of holes, no one has nested there",
+      "g": "d",
+      "e": {
+       "m": "took-it-for-pst-m",
+       "f": "took-it-for-pst-f",
+       "a": "took-it-for-pst-a"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The flap outside, where the dryer blows warm, damp air",
+      "g": "f",
+      "e": {
+       "m": "took-it-for-pst-m",
+       "d": "took-it-for-pst-d",
+       "a": "took-it-for-pst-a"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The metal pipe on the roof that belongs to the gas water heater",
+      "g": "f",
+      "e": {
+       "m": "took-it-for-pst-m",
+       "d": "took-it-for-pst-d",
+       "a": "took-it-for-pst-a"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Slots between the bricks in the lowest row",
+      "g": "f",
+      "e": {
+       "m": "took-it-for-pst-m",
+       "d": "took-it-for-pst-d",
+       "a": "took-it-for-pst-a"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The grille beside the furnace, cold air comes in",
+      "g": "f",
+      "e": {
+       "m": "took-it-for-pst-m",
+       "d": "took-it-for-pst-d",
+       "a": "took-it-for-pst-a"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The opening at the end of the drain from the air conditioner",
+      "g": "f",
+      "e": {
+       "m": "took-it-for-pst-m",
+       "d": "took-it-for-pst-d",
+       "a": "took-it-for-pst-a"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The chimney of the wood stove",
+      "g": "f",
+      "e": {
+       "m": "took-it-for-pst-m",
+       "d": "took-it-for-pst-d",
+       "a": "took-it-for-pst-a"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The pipe where the bathroom fan blows out",
+      "g": "f",
+      "e": {
+       "m": "took-it-for-pst-m",
+       "d": "took-it-for-pst-d",
+       "a": "took-it-for-pst-a"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The plastic pipe through which the new furnace blows white mist",
+      "g": "f",
+      "e": {
+       "m": "took-it-for-pst-m",
+       "d": "took-it-for-pst-d",
+       "a": "took-it-for-pst-a"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Scratching in the wall every evening, and a hole beside the porch",
+      "g": "a",
+      "e": {
+       "m": "took-it-for-pst-m",
+       "d": "took-it-for-pst-d",
+       "f": "took-it-for-pst-f"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Bats leave a slit under the roof at dusk",
+      "g": "a",
+      "e": {
+       "m": "took-it-for-pst-m",
+       "d": "took-it-for-pst-d",
+       "f": "took-it-for-pst-f"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A raccoon comes out of a hole under the porch at dusk",
+      "g": "a",
+      "e": {
+       "m": "took-it-for-pst-m",
+       "d": "took-it-for-pst-d",
+       "f": "took-it-for-pst-f"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Wasps fly in and out of a crack in the siding",
+      "g": "a",
+      "e": {
+       "m": "took-it-for-pst-m",
+       "d": "took-it-for-pst-d",
+       "f": "took-it-for-pst-f"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Birds carry straw into the open vent of the attic",
+      "g": "a",
+      "e": {
+       "m": "took-it-for-pst-m",
+       "d": "took-it-for-pst-d",
+       "f": "took-it-for-pst-f"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Under the shed there is fresh digging, and something growls",
+      "g": "a",
+      "e": {
+       "m": "took-it-for-pst-m",
+       "d": "took-it-for-pst-d",
+       "f": "took-it-for-pst-f"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Something runs over the ceiling at night; one gap is at the gutter",
+      "g": "a",
+      "e": {
+       "m": "took-it-for-pst-m",
+       "d": "took-it-for-pst-d",
+       "f": "took-it-for-pst-f"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A squirrel slips through the broken board each morning",
+      "g": "a",
+      "e": {
+       "m": "took-it-for-pst-m",
+       "d": "took-it-for-pst-d",
+       "f": "took-it-for-pst-f"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "think-like-a-mouse",
+   "can": "think-like-a-mouse",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mse",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A pencil just fits into the hole beside the pipe.",
+      "a": "yes",
+      "no": {
+       "no, a mouse is thicker": "judges-by-the-eye",
+       "only if there is food": "holes-are-all"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“A mouse needs a hole as large as a quarter.”",
+      "a": "small holes stay open",
+      "no": {
+       "they close too many vents": "closes-what-must-breathe",
+       "they trap mice inside": "shuts-them-in"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A hole was filled with foam only. Two weeks later it is open again, with crumbs of foam below.",
+      "a": "metal inside the foam",
+      "no": {
+       "a second can of foam": "holes-are-all",
+       "a smaller hole": "judges-by-the-eye"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Metal wool lies loosely in the hole.",
+      "a": "it holds the metal in place",
+      "no": {
+       "it is what stops the teeth": "soft-stuff-will-do",
+       "it lets the wall breathe": "closes-what-must-breathe"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A house has one hole left, and the kitchen has open cereal and a dripping tap.",
+      "a": "food and water",
+      "no": {
+       "the vents": "closes-what-must-breathe",
+       "only the hole": "judges-by-the-eye"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "All holes are closed. “Now crumbs do not matter any more.”",
+      "a": "they still draw the next ones",
+      "no": {
+       "right, nothing can get in now": "holes-are-all",
+       "right, foam keeps the smell in": "soft-stuff-will-do"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The dryer’s flap is stuck open, and a mouse could get in. Dad wants to put fine mesh over it.",
+      "a": "lint clogs the mesh and can burn",
+      "no": {
+       "mesh is too soft for teeth": "soft-stuff-will-do",
+       "a mouse does not fit in": "judges-by-the-eye"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The CO alarm sounds the day after somebody closed “all the holes in the basement”.",
+      "a": "get out, call 911 from outside",
+      "no": {
+       "look for the hole that was closed": "closes-what-must-breathe",
+       "open it again yourself": "goes-near-it-alone"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You hear scratching in the wall. The hole outside is open.",
+      "a": "the animal cannot get out",
+      "no": {
+       "foam would be better than metal": "soft-stuff-will-do",
+       "the wall needs that air": "closes-what-must-breathe"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A bat hangs in the room, very still.",
+      "a": "leave, shut the door, tell",
+      "no": {
+       "catch it with a thick towel": "goes-near-it-alone",
+       "close the window quickly": "shuts-them-in"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Dark grains like rice lie behind the boxes in the garage.",
+      "a": "do not touch or sweep, tell a grown-up",
+      "no": {
+       "sweep them up and look closer": "goes-near-it-alone",
+       "put the food somewhere else, that is all": "holes-are-all"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You find a gray lump of paper with wasps on it.",
+      "a": "step back slowly and tell",
+      "no": {
+       "knock it down with a broom": "goes-near-it-alone",
+       "close the hole fast": "shuts-them-in"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Little blue blocks lie on the shed floor.",
+      "a": "poison; hands off, tell at once",
+      "no": {
+       "chalk; put them into the box": "goes-near-it-alone",
+       "old food; throw it in the trash": "holes-are-all"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "There is a 1-inch slit under the door, 36 inches long.",
+      "a": "a sweep, 36 inches long",
+      "no": {
+       "36 inches of foam": "soft-stuff-will-do",
+       "a mat, pushed in for good": "closes-what-must-breathe"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Mesh with holes of ½ inch covers the attic’s air opening.",
+      "a": "mice",
+      "no": {
+       "nothing with fur": "judges-by-the-eye",
+       "no air": "closes-what-must-breathe"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Now “¼-inch mesh” made of metal wire covers the same opening.",
+      "a": "air and small insects",
+      "no": {
+       "rats": "judges-by-the-eye",
+       "nothing, not even air": "closes-what-must-breathe"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Outside it is bright. You stand in the dark garage, door shut, and see a thin line of light.",
+      "a": "a gap to the outside",
+      "no": {
+       "a reason to climb up there": "goes-near-it-alone",
+       "nothing, light is no mouse": "judges-by-the-eye"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Same garage at night, a grown-up shines a lamp from outside.",
+      "a": "some gaps show only from that side",
+      "no": {
+       "mice come toward light": "holes-are-all",
+       "to see whether air moves": "closes-what-must-breathe"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Six holes, 2 inches of metal wool each. A roll has 9 inches.",
+      "a": "2",
+      "no": {
+       "1": "judges-by-the-eye",
+       "12": "soft-stuff-will-do"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A firewood pile leans on the house wall, below a gap.",
+      "a": "the place of the pile",
+      "no": {
+       "the gap, with paper": "soft-stuff-will-do",
+       "nothing until winter": "shuts-them-in"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Branches touch the roof.",
+      "a": "it is their bridge",
+      "no": {
+       "the roof cannot breathe": "closes-what-must-breathe",
+       "nothing, food is in the kitchen": "holes-are-all"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A strip of bare gravel runs around the house.",
+      "a": "you see tracks and holes sooner",
+      "no": {
+       "it hurts their feet": "soft-stuff-will-do",
+       "it lets air into the wall": "closes-what-must-breathe"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The apartment above has cockroaches too. Your family closes its own gaps.",
+      "a": "the whole building, through the landlord",
+      "no": {
+       "only more poison in your flat": "holes-are-all",
+       "foam under the front door": "soft-stuff-will-do"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The family rents. There is a hole behind the stove.",
+      "a": "photo, date, message to the landlord",
+      "no": {
+       "pull out the stove yourself": "goes-near-it-alone",
+       "push paper in": "soft-stuff-will-do"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "An ad: “This sound box drives all mice away. No sealing needed.”",
+      "a": "who tested it, and how?",
+      "no": {
+       "does it come with foam?": "soft-stuff-will-do",
+       "is it louder than the kitchen?": "holes-are-all"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "In May, bats live under the roof. The professional says: “We wait until August.”",
+      "a": "the young ones cannot fly yet",
+      "no": {
+       "in August they are smaller": "judges-by-the-eye",
+       "metal does not hold in May": "soft-stuff-will-do"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The gap at the gutter is high up. You can see it from the lawn.",
+      "a": "photo with zoom, mark, tell",
+      "no": {
+       "fetch the ladder, only to look": "goes-near-it-alone",
+       "forget it, mice do not climb": "holes-are-all"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Fresh crumbs of wood lie below a small, round hole in a beam.",
+      "a": "a grown-up, then a professional",
+      "no": {
+       "nobody, fill it with paint": "soft-stuff-will-do",
+       "nobody, it is too small": "judges-by-the-eye"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "After the work: four weeks without new droppings or gnaw marks.",
+      "a": "the closing works, keep looking",
+      "no": {
+       "they have only lost their appetite": "holes-are-all",
+       "they are all shut in": "shuts-them-in"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A tube of caulk says “stops everything”. The hole is as wide as a thumb.",
+      "a": "caulk alone can be gnawed",
+      "no": {
+       "caulk is enough for mice": "soft-stuff-will-do",
+       "the hole should stay open": "closes-what-must-breathe"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mouse-on-a-floor-plan",
+   "can": "mouse-on-a-floor-plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "home": "a small house with a garage",
+      "finds": "1: ring of ⅜ inch around the tap pipe; 2: garage rubber torn; 3: dryer flap stuck open; 4: bird seed in a paper bag",
+      "key": "metal and seal; new rubber; keep free, new flap; seed into a tin with a lid"
+     },
+     {
+      "home": "an apartment on the second floor",
+      "finds": "1: gap of ½ inch around the sink pipes; 2: slit under the door to the hall; 3: air grille in the bathroom; 4: trash without a lid",
+      "key": "metal and seal, through the landlord; door sweep; keep free; a lid"
+     },
+     {
+      "home": "an old farmhouse",
+      "finds": "1: scratching above the ceiling and a gap at the gutter; 2: hole of 1 inch in the pantry; 3: furnace grille; 4: firewood at the wall",
+      "key": "first the animal, a professional; metal and seal; keep free; move the wood"
+     },
+     {
+      "home": "a school kitchen",
+      "finds": "1: screen with a tear; 2: old cable hole of ¼ inch; 3: droppings under a shelf; 4: crumbs under the bread table",
+      "key": "new screen; metal and seal, since ¼ inch is enough for a mouse; do not touch, tell the caretaker; sweep where there are no droppings"
+     },
+     {
+      "home": "a mobile home",
+      "finds": "1: torn mesh in the skirt, ½ inch holes; 2: gap at the water line, ⅛ inch; 3: water heater’s vent; 4: dripping tap outside",
+      "key": "new ¼-inch mesh; too small for a mouse, seal against insects; keep free; mend the tap"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a ruler",
+   "setup": "the home: {home} | findings: {finds}",
+   "ask": "draw the home from above and number the findings | hold each size against a pencil, ¼ inch: could a mouse pass? | write beside each: metal and seal, strip or screen, keep free, first the animal | write who does it; nothing with droppings, animals, wires, gas or ladders is yours | what in the kitchen or the yard invites them? two changes that cost nothing | compare: {key} | what would you check four weeks later?",
+   "watch": [
+    {
+     "see": "you closed all of them the same way",
+     "means": "each place has its own job",
+     "next": "ask what opens, breathes or drips"
+    },
+    {
+     "see": "you closed an opening that has to stay free",
+     "means": "look what comes out of it",
+     "next": "write “keep free” in red"
+    },
+    {
+     "see": "you found something at home while drawing",
+     "means": "good eyes",
+     "next": "do not touch it; show it to a grown-up"
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food | Bats, wasps, mice, rats, nests and droppings: you never touch, sweep or chase them. Tell a grown-up. After any contact with a bat, alive or dead, a grown-up calls a doctor or the health department. | Bait, traps and sprays are for grown-ups, by the label, in their own container, locked up. Swallowed, breathed in, on skin or in an eye: call Poison Help 1-800-222-1222 at once; 911 if somebody collapses, has a seizure, has trouble breathing or cannot be woken. | Never seal a vent or an air opening of a furnace, water heater or fireplace. Working CO alarms on every floor."
+  },
+  {
+   "id": "in-which-order",
+   "can": "in-which-order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "a squirrel in the attic",
+      "order": "close the gap, put food away, call somebody, listen for noise",
+      "key": "listen, call a professional, animal out, close the gap with metal, trim the branch, check"
+     },
+     {
+      "case": "mice in the kitchen wall",
+      "order": "foam, foam, clean up, look for holes",
+      "key": "tell a grown-up, look for holes, food into tins, a grown-up or professional closes the holes with metal and seal and in the same days catches those inside, check for four weeks"
+     },
+     {
+      "case": "bats under the roof in June",
+      "order": "mesh today, look in August whether they are gone",
+      "key": "nobody touches them, a wildlife professional, wait until the young ones fly, a one-way way out, then close"
+     },
+     {
+      "case": "an old basement with a gas furnace, holes everywhere",
+      "order": "close all holes in one weekend, buy an alarm later",
+      "key": "alarm first, a professional marks what stays free, then metal and seal for the rest"
+     },
+     {
+      "case": "ants along the window every spring",
+      "order": "spray, spray again, wipe the counter",
+      "key": "wipe the trail and the counter, find the crack, seal it in dry weather; spray is hardly needed and never yours"
+     }
+    ]
+   },
+   "materials": "paper slips, a pencil",
+   "setup": "the case: {case} | somebody’s order: {order}",
+   "ask": "write each step on a slip | which step can hurt an animal or people if it comes too early? | lay your own order | write “because” between two slips | what is the sign that the last step may begin? | compare: {key} | write a note of four lines to the person who made the first order, friendly and clear",
+   "watch": [
+    {
+     "see": "closing comes first in your order",
+     "means": "who may be behind it?",
+     "next": "put listening and looking before"
+    },
+    {
+     "see": "the alarm is at the end",
+     "means": "then the danger comes before the warning",
+     "next": "put it first"
+    },
+    {
+     "see": "you gave yourself the step with the animal",
+     "means": "that is for a professional",
+     "next": "your slip says: tell"
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food | Bats, wasps, mice, rats, nests and droppings: you never touch, sweep or chase them. Tell a grown-up. After any contact with a bat, alive or dead, a grown-up calls a doctor or the health department."
+  }
+ ],
+ "left_out": {
+  "poison and traps": "for grown-ups; not taught",
+  "which animal is it": "pest-control-basics",
+  "plan over the year": "pest-prevention-and-control-planning"
+ },
+ "sources": [
+  "https://basc.pnnl.gov/resource-guides/proper-clothes-dryer-venting (opened: Pacific Northwest National Laboratory for the US Department of Energy: “No screen should be installed in the duct terminus (IRC M1502.3)”; it could trap lint; a damper that closes by itself)",
+  "https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html (opened: mice pass a hole of ¼ inch; steel wool with caulk or foam to hold it; lath screen, metal, cement or hardware cloth for larger holes; where to look)",
+  "https://www.epa.gov/safepestcontrol/dos-and-donts-pest-control (opened)",
+  "practice/SAFETY-FACTS.md and the sister topics pest-control-basics and pest-prevention-and-control-planning (poison, droppings, bats)",
+  "that dryer vents and flues must not be screened with mesh: from memory (lint and exhaust); please check",
+  "that animals are let out before the last hole is closed: from memory; please check",
+  "all sums: worked out by script",
+  "https://extensionpubs.unl.edu/publication/g1530/2003/html/view (opened: 24 gauge, ¼ x ¼-inch mesh keeps mice out)",
+  "https://ipm.ucanr.edu/home-and-landscape/house-mouse/ (opened: mice enter gaps from ¼ inch; foam, plastic and rubber do not stop them)",
+  "https://abc7ny.com/post/dryer-fires-not-just-from-lint-traps;-check-vents-too/5297875/ (opened: no wire screen or cloth over the dryer’s wall damper, lint clogs it)"
+ ],
+ "lines": {
+  "pst.m": "it can stay shut for good",
+  "pst.d": "it has to open, or let air in",
+  "pst.f": "exhaust or water has to get out",
+  "pst.a": "somebody may be inside",
+  "pst.r1": "the pipe never moves",
+  "pst.r2": "it serves nobody now",
+  "pst.r3": "wide enough for a mouse",
+  "pst.r4": "nothing opens there",
+  "pst.r5": "plain wood, plain hole",
+  "pst.r6": "left over from the last kitchen",
+  "pst.r7": "mesh and cement hold there",
+  "pst.r8": "the drain itself stays as it is",
+  "pst.r9": "it has to swing",
+  "pst.r10": "it goes up and down each day",
+  "pst.r11": "that window is open all summer",
+  "pst.r12": "it slides in a track",
+  "pst.r13": "it has to be lifted now and then",
+  "pst.r14": "the cat needs it",
+  "pst.r15": "both halves open",
+  "pst.r16": "The attic needs its air. Wire mesh of ¼ inch lets it in and keeps mice out.",
+  "pst.r17": "mesh would catch lint and can start a fire",
+  "pst.r18": "exhaust; a professional checks the cap",
+  "pst.r19": "The wall drains and dries through them, so nobody plugs them.",
+  "pst.r20": "the flame takes its air from there",
+  "pst.r21": "it drips all summer",
+  "pst.r22": "It has to stay open. Only a chimney sweep puts a proper cap on it.",
+  "pst.r23": "damp air has to leave; the flap can be renewed",
+  "pst.r24": "it is its exhaust",
+  "pst.r25": "whoever scratches is still in there",
+  "pst.r26": "bats; a wildlife professional, and never in the weeks with young ones",
+  "pst.r27": "It lives there at the moment.",
+  "pst.r28": "closed in, they find a way into the rooms",
+  "pst.r29": "a nest is being built",
+  "pst.r30": "step back; a grown-up calls animal control",
+  "pst.r31": "the gap is also its way out",
+  "pst.r32": "it may have young ones up there",
+  "pst": "What does this place need?",
+  "mse.i1": "Can a mouse get in?",
+  "mse.i1.why": "A hole ¼ inch wide is enough.",
+  "mse.i2": "What happens to somebody who believes that?",
+  "mse.i2.why": "a pencil’s width is enough, and a quarter is nearly four times as wide",
+  "mse.i3": "What had been missing?",
+  "mse.i3.why": "teeth go through foam",
+  "mse.i4": "What does the seal around it do?",
+  "mse.i4.why": "otherwise it is pulled out",
+  "mse.i5": "What draws animals here?",
+  "mse.i5.why": "closing holes and tidying up belong together",
+  "mse.i6": "What do you say?",
+  "mse.i6.why": "doors open each day, and insects need hardly any gap",
+  "mse.i7": "What is wrong with that?",
+  "mse.i7.why": "a new flap that shuts by itself; a professional checks the duct",
+  "mse.i8": "What do you do first?",
+  "mse.i8.why": "then a professional finds the closed vent",
+  "mse.i9": "What is wrong with closing it now?",
+  "mse.i9.why": "it may die there or gnaw its way into a room",
+  "mse.i10": "What do you do?",
+  "mse.i10.why": "Bats can carry rabies, and a bite can be too small to see. After any contact, or a bat in a room with somebody asleep, a grown-up calls a doctor at once.",
+  "mse.i11": "What do you do?",
+  "mse.i11.why": "dust from droppings can make people ill; a grown-up wets them first",
+  "mse.i12": "What is your part?",
+  "mse.i12.why": "a professional or a grown-up deals with it",
+  "mse.i13": "What might they be?",
+  "mse.i13.why": "Bait can look like candy. Touched or swallowed: call Poison Help, 1-800-222-1222, at once.",
+  "mse.i14": "What closes it so that the door still opens?",
+  "mse.i14.why": "it moves with the door",
+  "mse.i15": "What gets through?",
+  "mse.i15.why": "A mouse needs only ¼ inch, and these holes are twice as wide.",
+  "mse.i16": "What still gets through?",
+  "mse.i16.why": "“¼-inch mesh” is measured from wire to wire. The wire takes up room, so its holes are a little smaller, and mice stay out. The attic can still breathe.",
+  "mse.i17": "What did you find?",
+  "mse.i17.why": "mark it on the plan",
+  "mse.i18": "Why do it again?",
+  "mse.i18.why": "two looks find more than one",
+  "mse.i19": "How many rolls?",
+  "mse.i19.why": "6 × 2 = 12 inches. One roll has only 9, so it takes two.",
+  "mse.i20": "What is easy to change?",
+  "mse.i20.why": "piles are shelter and a ladder",
+  "mse.i21": "What does that have to do with animals?",
+  "mse.i21.why": "a grown-up or a tree service trims them",
+  "mse.i22": "What does it help with?",
+  "mse.i22.why": "nothing can hide there",
+  "mse.i23": "What else is needed?",
+  "mse.i23.why": "they walk along pipes from flat to flat",
+  "mse.i24": "What is a good first step?",
+  "mse.i24.why": "the gas line is close; the owner has to act",
+  "mse.i25": "What do you ask?",
+  "mse.i25.why": "a promise without a test is only a promise",
+  "mse.i26": "Why wait?",
+  "mse.i26.why": "they would die inside; many places protect them by law",
+  "mse.i27": "What do you do?",
+  "mse.i27.why": "mice climb well, and ladders are for grown-ups",
+  "mse.i28": "Who should know?",
+  "mse.i28.why": "insects may be eating the wood",
+  "mse.i29": "What does that suggest?",
+  "mse.i29.why": "a check after the work is part of the work",
+  "mse.i30": "What is true?",
+  "mse.i30.why": "metal first, or metal mesh with cement"
+ }
+}

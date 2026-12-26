@@ -19,61 +19,85 @@ status: validated
 # Triangle Congruence: SSS
 
 ## Core Idea
-The Side-Side-Side (SSS) Congruence Postulate states that if three sides of one triangle are congruent to three sides of another triangle, then the two triangles are congruent. This means all corresponding parts (both sides and angles) are congruent. SSS is intuitive: three fixed side lengths can form only one triangle shape (up to reflection). It is one of the primary tools for proving triangles congruent.
+Two triangles are **congruent** when one can be moved, turned or flipped exactly onto the other.
+The **SSS** test says that if all three sides match, the triangles are congruent.
+The reason is that with the three sides fixed, no angle can open or close.
+Three equal angles are not enough, since a small and a large triangle can have the same angles.
 
 ## How It's Best Learned
-Use physical manipulatives or dynamic geometry software to show that fixing three side lengths determines a unique triangle. Present the postulate formally, then practice identifying SSS in diagrams by marking congruent sides (tick marks). Write two-column or paragraph proofs using SSS.
+1. Cut strips of 6, 8 and 9 cm and join them. Only one triangle comes out, apart from its mirror image.
+2. Join four strips. The frame can be pushed. Add a strip from corner to corner, and it is stiff.
+3. Draw a triangle from three sides with two circles.
+4. To compare two triangles, write the sides of both from short to long.
+5. Look for a shared side. It counts as an equal pair.
+6. Write the corners in matching order.
+
+If you are stuck, ask which pairs of sides you have, and which one is missing.
 
 ## Common Misconceptions
-- Thinking that SSS also requires an angle to be known; it does not.
-- Confusing SSS with AAA, which does NOT prove congruence (only similarity).
-- Failing to identify shared sides in overlapping triangles (reflexive property).
+- “Two equal sides are enough.” The third side can still change.
+- “The sides are 4, 5, 6 and 6, 5, 4, so they differ.” Sort them, and they are the same.
+- “Three equal angles are enough.” They fix the shape, not the size.
+- “The mirror image is another triangle.” Flipping is allowed.
+- “The shared side does not count.” It is equal to itself, so it is a pair.
 
 ## Questions
 
 ```yaml
-- question: "Two triangles share a side. The other two sides of triangle 1 are 5 cm and 8 cm. The other two sides of triangle 2 are also 5 cm and 8 cm. What can you conclude?"
+- question: "Two triangles have the sides 7, 8, 9 and 9, 7, 8. What do you know?"
   type: multiple-choice
   options:
-    - "The triangles are similar but not necessarily congruent, because no angles are known"
-    - "The triangles are congruent by SSS — the shared side provides the third pair of equal sides"
-    - "You cannot conclude congruence without knowing at least one angle"
-    - "The triangles are congruent by SAS, not SSS, because the shared side is between the other two"
+    - "They differ in the order of sides."
+    - "They are congruent by SSS."
+    - "You also need one angle."
+    - "They have equal angles only."
   answer: 1
-  explanation: "The shared side is equal to itself by the reflexive property — a segment is always congruent to itself. This provides the third pair of equal sides. With all three pairs of sides equal (5, 8, and the shared side), SSS congruence is established. No angle information is needed. This is one of the most useful patterns in geometric proof: when two triangles share an edge, that edge automatically gives you one congruent pair."
+  explanation: "Sorted, both lists are 7, 8, 9. The order of writing does not matter."
 
-- question: "Two equilateral triangles both have all angles equal to 60°. Which statement must be true?"
+- question: "Two triangles have the angles 40°, 60° and 80°. What do you know?"
   type: multiple-choice
   options:
-    - "The triangles are congruent, because all angles match"
-    - "The triangles are similar but not necessarily congruent — equal angles do not fix the side lengths"
-    - "The triangles are congruent if and only if they also share a side"
-    - "The triangles are neither similar nor congruent unless all six parts match"
-  answer: 1
-  explanation: "Three equal angles (AAA) proves similarity, not congruence. Two equilateral triangles can have all angles equal to 60° while one has side length 3 cm and the other has side length 10 cm — same shape, different sizes. Congruence requires equal size; AAA alone cannot guarantee this. This is the central distinction: SSS proves congruence, AAA proves only similarity."
+    - "They are surely congruent."
+    - "They have equal sides."
+    - "They have the same shape."
+    - "They have equal areas."
+  answer: 2
+  explanation: "One can be larger than the other. Angles fix the shape, not the size."
 
-- question: "If three angles of one triangle are equal to three angles of another triangle, the triangles must be congruent."
-  type: true-false
-  answer: false
-  explanation: "Three equal angles (AAA) proves similarity only — the triangles have the same shape but can be any size. Two equilateral triangles, one with side 2 cm and another with side 200 cm, have all angles equal to 60° but are clearly not congruent. Congruence requires matching both shape AND size, which is why SSS guarantees it while AAA does not."
-
-- question: "Once SSS congruence is established between two triangles, you can conclude that corresponding angles are also congruent, even though no angle information was given."
+- question: "A triangle with fixed sides cannot be pushed into another shape."
   type: true-false
   answer: true
-  explanation: "SSS congruence means the triangles are identical — every part matches. Since congruent triangles have all corresponding parts equal, the angles are automatically congruent even though they were never measured. This is the power of CPCTC (Corresponding Parts of Congruent Triangles are Congruent): establishing congruence through any method unlocks all six corresponding parts — three sides and three angles."
+  explanation: "The three sides fix all angles. That is why triangles hold bridges and shelves stiff."
 
-- question: "Why do three fixed side lengths uniquely determine a triangle, while three fixed angle measures do not?"
+- question: "If two sides of one triangle match two sides of another, the triangles are congruent."
+  type: true-false
+  answer: false
+  explanation: "The angle between the two sides can differ, and then the third side differs too."
+
+- question: "In the figure ABCD, AB = AD and CB = CD. Why are the triangles ABC and ADC congruent?"
   type: short-answer
-  answer: "Three fixed side lengths are rigid: once you fix the lengths, the only way to connect them forms one triangle shape (up to reflection). Angles cannot compress or expand the triangle without changing side lengths. Three fixed angle measures, however, allow the triangle to be scaled to any size — the angles determine shape but not size. A triangle with angles 60°-60°-60° could have sides of 1 cm, 10 cm, or 1000 cm. This is why SSS proves congruence (same shape and size) while AAA proves only similarity (same shape, any size)."
-  explanation: "The rigidity of triangles — unlike quadrilaterals, which can be deformed while keeping side lengths constant — is the geometric foundation of many engineering applications, from bridge trusses to structural supports. It is also what makes SSS a postulate rather than a theorem: it reflects a fundamental geometric truth about rigid structures."
+  answer: "AB = AD, CB = CD, and AC belongs to both. That is three pairs of equal sides, which is SSS."
+  explanation: "The shared side counts as a pair because it is equal to itself."
 ```
 
 ## Explainer
 
-Triangles are rigid. Unlike a square, which can be pushed into a parallelogram while keeping side lengths fixed, a triangle with fixed side lengths has only one possible shape. This rigidity — three side lengths uniquely determine a triangle — is the geometric intuition behind the **Side-Side-Side (SSS) congruence postulate**. If all three sides of one triangle match all three sides of another, the triangles are not merely similar; they are identical in shape and size and can be placed exactly on top of each other.
+A wooden gate with four boards can sag into a slant. A carpenter nails one more board across it, from corner to corner. Why does that help?
 
-You can verify this physically. Fix three rigid sticks of lengths 3, 4, and 5 cm and try to form a different triangle with them. You cannot — there is only one triangle those lengths can form (plus its mirror image, which is congruent). From your prerequisite on segment and distance, you know what it means for segments to be equal in length; SSS simply requires all three corresponding pairs to match. The triangle's angles are fully locked in by the sides — you get the angles for free, even though you never measured them.
+Two figures are **congruent** when they have the same shape and size. One can be moved, turned or flipped onto the other. For triangles, write the corners in matching order: A with D, B with E, C with F.
 
-In a proof, establishing SSS means finding three pairs of congruent sides and labeling the correspondence clearly. One pair is often **given** explicitly. A second pair may come from the problem context — equal radii, equal distances from a fixed point, or a symmetric construction. The third is frequently a **shared side**: two triangles that share a common segment automatically have one pair of equal sides by the reflexive property (a segment is congruent to itself). This shared-side observation is one of the most commonly overlooked tools. Whenever you see two triangles that overlap or share an edge, ask whether that shared edge can serve as the third pair.
+The **SSS** test says that triangles with three matching sides are congruent. Here is why. Draw the side AB. The corner C is a fixed distance from A, so it lies on a circle around A. It is also a fixed distance from B, so it lies on a circle around B. The two circles cross at two points, one above and one below. They give mirror images, so there is really just one triangle.
 
-Once SSS is established, you can invoke CPCTC to conclude that corresponding *angles* are congruent — converting the side information into angle information. Note carefully what SSS cannot do: knowing three equal *angles* (AAA) does not prove congruence, only similarity. Triangles can share all three angle measures while having different sizes. SSS requires all three *side lengths* to match, not just shapes. This distinction between congruence (same shape and size) and similarity (same shape only) is one of the central themes the next topics will develop further.
+Here is a worked example. A kite ABCD has AB = AD = 5 and CB = CD = 8. Draw AC.
+
+List the pairs:
+AB and AD, both 5
+CB and CD, both 8
+AC and AC, shared
+So ABC and ADC are congruent by SSS. That means the angles at B and D are equal.
+
+Fewer facts are not enough. With two equal sides, the angle between them can open or close. With three equal angles, the size is still free. Triangles with sides 6, 8, 10 and 3, 4, 5 have the same angles, but one is larger.
+
+Now back to the gate. Four sides do not fix a frame, so it can lean. One board from corner to corner splits it into two triangles. Each triangle has three fixed sides, so it cannot change its shape, and the gate stays square.
+
+When you compare two triangles, sort their sides first. Sides 4, 6, 7 and sides 7, 4, 6 are the same three lengths.

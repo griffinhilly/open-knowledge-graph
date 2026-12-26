@@ -1,0 +1,893 @@
+{
+ "topic": "linguistic-relativity-sapir-whorf",
+ "learner": "self",
+ "understand": {
+  "claims": "three claims are often mixed up: language fixes thought (determinism, the strong claim), language nudges thought (relativity, the weak claim), language only labels thoughts that are there anyway",
+  "names": "Edward Sapir and Benjamin Lee Whorf wrote about it in the 1920s to 1940s; they never put forward one joint hypothesis; others made up the name later",
+  "strong": "the strong claim has few defenders: people learn new words, translate, and notice things for which they have no word",
+  "weak": "the weak claim is worked on today: effects are found for some tasks and are mostly small; how large and how lasting they are is argued about",
+  "noword": "“no word for it” does not mean “no idea of it”: you can say it in three words, borrow a word or coin one",
+  "strength": "so look first at the little words: cannot, must, tends to, makes easier"
+ },
+ "can": {
+  "strength": {
+   "claim": "recognize",
+   "does": "tells how strong a claim about language and thought is"
+  },
+  "flaw": {
+   "claim": "transfer",
+   "does": "finds what does not follow in an argument from words"
+  },
+  "noword": {
+   "claim": "produce",
+   "does": "says an idea for which English has no single word"
+  },
+  "voices": {
+   "claim": "explain",
+   "does": "gives three views in words their holders would sign"
+  }
+ },
+ "errors": {
+  "nudge-for-cage": {
+   "looks": "takes a nudge for a cage",
+   "suggests": "the text speaks of easier, quicker or by habit",
+   "next": "look for the little words: tends, helps, more often"
+  },
+  "cage-for-nudge": {
+   "looks": "overlooks that the text says cannot",
+   "suggests": "cannot and must are far stronger than tends to",
+   "next": "ask: does the text leave any way out?"
+  },
+  "label-for-nudge": {
+   "looks": "overlooks that the text gives language no part in thinking",
+   "suggests": "labels come after the thought here",
+   "next": "ask: what comes first in this text, word or thought?"
+  },
+  "nudge-for-label": {
+   "looks": "sees an effect where the text gives none",
+   "suggests": "the text says that all think alike and only the words differ",
+   "next": "ask: would anything change with another language?"
+  },
+  "no-word-no-idea": {
+   "looks": "concludes from a missing word to a missing idea",
+   "suggests": "you can know a feeling before you know a word for it",
+   "next": "ask: could one say it in five words?"
+  },
+  "one-word-says-all": {
+   "looks": "reads the character of a people out of one word",
+   "suggests": "words have histories of their own",
+   "next": "ask: what would follow about your own language?"
+  },
+  "goes-beyond-the-text": {
+   "looks": "says more than the text gives",
+   "suggests": "it may be true, but the text does not show it",
+   "next": "point to the words that say it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-strong-is-the-claim",
+   "can": "strength",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "str",
+    "groups": {
+     "c": "it fixes thought (determinism)",
+     "n": "it nudges thought (relativity)",
+     "l": "it only labels thoughts"
+    },
+    "items": [
+     {
+      "t": "“Whoever has no word for freedom cannot long for it.”",
+      "g": "c",
+      "w": "r1",
+      "e": {
+       "n": "cage-for-nudge",
+       "l": "cage-for-nudge"
+      }
+     },
+     {
+      "t": "“The limits of your grammar are walls, and no mind gets over them.”",
+      "g": "c",
+      "w": "r2",
+      "e": {
+       "n": "cage-for-nudge",
+       "l": "cage-for-nudge"
+      }
+     },
+     {
+      "t": "“Two people with different mother tongues can never mean the same thing.”",
+      "g": "c",
+      "w": "r3",
+      "e": {
+       "n": "cage-for-nudge",
+       "l": "cage-for-nudge"
+      }
+     },
+     {
+      "t": "“A people without number words is unable to tell five from six, ever.”",
+      "g": "c",
+      "w": "r4",
+      "e": {
+       "n": "cage-for-nudge",
+       "l": "cage-for-nudge"
+      }
+     },
+     {
+      "t": "“Take away the word, and the feeling itself is gone.”",
+      "g": "c",
+      "w": "r5",
+      "e": {
+       "n": "cage-for-nudge",
+       "l": "cage-for-nudge"
+      }
+     },
+     {
+      "t": "“What your language does not name does not exist for you.”",
+      "g": "c",
+      "w": "r6",
+      "e": {
+       "n": "cage-for-nudge",
+       "l": "cage-for-nudge"
+      }
+     },
+     {
+      "t": "“One could not even dream of what one's language has no verb for.”",
+      "g": "c",
+      "w": "r7",
+      "e": {
+       "n": "cage-for-nudge",
+       "l": "cage-for-nudge"
+      }
+     },
+     {
+      "t": "“If the rulers wipe out a word, the thought becomes impossible.”",
+      "g": "c",
+      "w": "r8",
+      "e": {
+       "n": "cage-for-nudge",
+       "l": "cage-for-nudge"
+      }
+     },
+     {
+      "t": "“Without a future tense, nobody could plan for tomorrow.”",
+      "g": "c",
+      "w": "r9",
+      "e": {
+       "n": "cage-for-nudge",
+       "l": "cage-for-nudge"
+      }
+     },
+     {
+      "t": "“A translator can only pretend; each language is locked into its own world.”",
+      "g": "c",
+      "w": "r10",
+      "e": {
+       "n": "cage-for-nudge",
+       "l": "cage-for-nudge"
+      }
+     },
+     {
+      "t": "“All that you see, you see as your language has cut it up, with no exception.”",
+      "g": "c",
+      "w": "r11",
+      "e": {
+       "n": "cage-for-nudge",
+       "l": "cage-for-nudge"
+      }
+     },
+     {
+      "t": "“Having two words for blue may make you a bit quicker at telling the two apart.”",
+      "g": "n",
+      "w": "r12",
+      "e": {
+       "c": "nudge-for-cage",
+       "l": "label-for-nudge"
+      }
+     },
+     {
+      "t": "“If you must mark who saw it, you will tend to remember who saw it.”",
+      "g": "n",
+      "w": "r13",
+      "e": {
+       "c": "nudge-for-cage",
+       "l": "label-for-nudge"
+      }
+     },
+     {
+      "t": "“Speakers who use north and south indoors keep better track of where north is.”",
+      "g": "n",
+      "w": "r14",
+      "e": {
+       "c": "nudge-for-cage",
+       "l": "label-for-nudge"
+      }
+     },
+     {
+      "t": "“Language is like a path through a field. You can leave it, but mostly you don't.”",
+      "g": "n",
+      "w": "r15",
+      "e": {
+       "c": "nudge-for-cage",
+       "l": "label-for-nudge"
+      }
+     },
+     {
+      "t": "“Names for colors help us remember them a minute later.”",
+      "g": "n",
+      "w": "r16",
+      "e": {
+       "c": "nudge-for-cage",
+       "l": "label-for-nudge"
+      }
+     },
+     {
+      "t": "“Learning a second language gave me one more way to sort my day.”",
+      "g": "n",
+      "w": "r17",
+      "e": {
+       "c": "nudge-for-cage",
+       "l": "label-for-nudge"
+      }
+     },
+     {
+      "t": "“A name for a smell makes it easier to pick out again. Without it you still smell it.”",
+      "g": "n",
+      "w": "r18",
+      "e": {
+       "c": "nudge-for-cage",
+       "l": "label-for-nudge"
+      }
+     },
+     {
+      "t": "“Whoever talks of time as money may waste it with a worse conscience.”",
+      "g": "n",
+      "w": "r19",
+      "e": {
+       "c": "nudge-for-cage",
+       "l": "label-for-nudge"
+      }
+     },
+     {
+      "t": "“Our words draw our eyes to some things first. The rest is there when we look again.”",
+      "g": "n",
+      "w": "r20",
+      "e": {
+       "c": "nudge-for-cage",
+       "l": "label-for-nudge"
+      }
+     },
+     {
+      "t": "“In quick tasks the mother tongue shows; give people time and the difference shrinks.”",
+      "g": "n",
+      "w": "r21",
+      "e": {
+       "c": "nudge-for-cage",
+       "l": "label-for-nudge"
+      }
+     },
+     {
+      "t": "“The grammar of gender could color, slightly, how people picture a bridge.”",
+      "g": "n",
+      "w": "r22",
+      "e": {
+       "c": "nudge-for-cage",
+       "l": "label-for-nudge"
+      }
+     },
+     {
+      "t": "“People everywhere think alike. They only pin different sounds on it.”",
+      "g": "l",
+      "w": "r23",
+      "e": {
+       "c": "nudge-for-label",
+       "n": "nudge-for-label"
+      }
+     },
+     {
+      "t": "“First comes the idea. Then we look for a word to put on it.”",
+      "g": "l",
+      "w": "r24",
+      "e": {
+       "c": "nudge-for-label",
+       "n": "nudge-for-label"
+      }
+     },
+     {
+      "t": "“Babies tell two from three before they speak. Speech just names what they have.”",
+      "g": "l",
+      "w": "r25",
+      "e": {
+       "c": "nudge-for-label",
+       "n": "nudge-for-label"
+      }
+     },
+     {
+      "t": "“Change every word in the dictionary, and not one thought would change.”",
+      "g": "l",
+      "w": "r26",
+      "e": {
+       "c": "nudge-for-label",
+       "n": "nudge-for-label"
+      }
+     },
+     {
+      "t": "“Languages are like coats: you can swap them, and the person underneath is the same.”",
+      "g": "l",
+      "w": "r27",
+      "e": {
+       "c": "nudge-for-label",
+       "n": "nudge-for-label"
+      }
+     },
+     {
+      "t": "“The mind has a language of its own. English and Tamil are translations of it.”",
+      "g": "l",
+      "w": "r28",
+      "e": {
+       "c": "nudge-for-label",
+       "n": "nudge-for-label"
+      }
+     },
+     {
+      "t": "“That one tongue has five words here and another has one tells you about dictionaries, not minds.”",
+      "g": "l",
+      "w": "r29",
+      "e": {
+       "c": "nudge-for-label",
+       "n": "nudge-for-label"
+      }
+     },
+     {
+      "t": "“The hunter without a word for it sees the same bird as you do, in just the same way.”",
+      "g": "l",
+      "w": "r30",
+      "e": {
+       "c": "nudge-for-label",
+       "n": "nudge-for-label"
+      }
+     },
+     {
+      "t": "“What you can say in one language you can say in all. Thought does not care which one you use.”",
+      "g": "l",
+      "w": "r31",
+      "e": {
+       "c": "nudge-for-label",
+       "n": "nudge-for-label"
+      }
+     },
+     {
+      "t": "“A new word is a handle on a jug that was already full.”",
+      "g": "l",
+      "w": "r32",
+      "e": {
+       "c": "nudge-for-label",
+       "n": "nudge-for-label"
+      }
+     },
+     {
+      "t": "“We talk differently because we live differently. The talk itself changes nothing.”",
+      "g": "l",
+      "w": "r33",
+      "e": {
+       "c": "nudge-for-label",
+       "n": "nudge-for-label"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-not-follow",
+   "can": "flaw",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "flaw",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“The language of the Orri has no word for privacy. So the Orri do not care to be alone.” They knock at doors and wait.",
+      "a": "They knock and wait.",
+      "no": {
+       "They speak a language.": "goes-beyond-the-text",
+       "They have doors in many colors.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "English has no single word for “the day after tomorrow.”",
+      "a": "They need four words for it.",
+      "no": {
+       "They cannot plan that far.": "no-word-no-idea",
+       "They have shorter weeks.": "no-word-no-idea"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "German has the word “Schadenfreude,” the joy at another’s bad luck. A headline claims that nobody without the word knows the feeling. Readers of English laugh at a clown who falls.",
+      "a": "Others feel it without the word.",
+      "no": {
+       "The word is not German at all.": "goes-beyond-the-text",
+       "Nobody ever feels it.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The French word for work is often traced back to a Latin word for a tool of torture. A column draws a conclusion from this about how people in France work today.",
+      "a": "very little",
+      "no": {
+       "that they hate each kind of work": "one-word-says-all",
+       "that they hurt each other": "one-word-says-all"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“He has no word for the color between green and blue, so he sees no color there.” He matches the paint without a mistake.",
+      "a": "He matches it.",
+      "no": {
+       "He paints often.": "goes-beyond-the-text",
+       "He knows the words green and blue.": "no-word-no-idea"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A book says: “Sapir and Whorf put forward the Sapir-Whorf hypothesis together.”",
+      "a": "Others gave it that name later.",
+      "no": {
+       "Both of them signed it in the same year.": "goes-beyond-the-text",
+       "It was Whorf's first book.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Studies found that language can speed up a choice by a tenth of a second. So language makes us who we are.”",
+      "a": "from a small effect to all of life",
+      "no": {
+       "from one language to a study of another": "goes-beyond-the-text",
+       "from seconds to minutes": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“If language shapes thought, then speakers of one language all think the same.” Two sisters argue in one language all day.",
+      "a": "differences inside a language",
+      "no": {
+       "only one opinion for each language": "nudge-for-cage",
+       "no influence of any kind": "label-for-nudge"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“The strong claim is false, so language has no influence at all.”",
+      "a": "the weak one",
+      "no": {
+       "the strong one": "cage-for-nudge",
+       "the oldest one": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“The weak claim is right, so whoever lacks a word cannot have the thought.”",
+      "a": "The strong claim came back in.",
+      "no": {
+       "The weak claim was explained well.": "nudge-for-cage",
+       "The two claims were kept apart.": "nudge-for-cage"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "In 1750 nobody had a word for “scientist.” It was coined in the 1830s.",
+      "a": "scientists without that word",
+      "no": {
+       "people who knew nothing of science": "no-word-no-idea",
+       "writers of dictionaries": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A deaf child without a sign language invents signs for “where?” and for things that are not in the room.",
+      "a": "that thought needs a given language",
+      "no": {
+       "that signs are always made with the hands": "goes-beyond-the-text",
+       "that children like to play": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A poet mixes two languages because “this one is better for the sea, that one for my grandmother.”",
+      "a": "a nudge",
+      "no": {
+       "a cage": "nudge-for-cage",
+       "no effect at all": "label-for-nudge"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“Whoever reads this in translation reads nothing of it.” The reader cries at the same place as readers of the original.",
+      "a": "Much comes across.",
+      "no": {
+       "All of it comes across.": "label-for-nudge",
+       "Nothing comes across.": "cage-for-nudge"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A tribe in a novel has one word for “brother” and “cousin.” A visitor writes: “They cannot tell them apart.” The mothers never mix them up.",
+      "a": "one word can cover two things",
+      "no": {
+       "novels do not tell what is true": "goes-beyond-the-text",
+       "cousins are rare in that tribe": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Our language has forty words for camels, so our minds are richer.” Car mechanics have hundreds of words for parts.",
+      "a": "what people deal with much",
+      "no": {
+       "how clever people are": "one-word-says-all",
+       "how old the language is": "one-word-says-all"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Whorf looked at grammar more than at single words. A web page says: “Whorf counted words.”",
+      "a": "grammar and word list",
+      "no": {
+       "two languages of one land": "goes-beyond-the-text",
+       "spoken and written words": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In one language you must add an ending that says whether you saw it yourself. A learner of it says: “Now I notice more often how I know a thing.”",
+      "a": "A rule can train attention.",
+      "no": {
+       "English speakers cannot tell how they know a thing.": "nudge-for-cage",
+       "Endings have no use.": "label-for-nudge"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“No one can think without words.” You turn a puzzle piece in your mind until it fits.",
+      "a": "thinking in pictures",
+      "no": {
+       "having a name for the puzzle": "goes-beyond-the-text",
+       "doing puzzles in silence": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“People think alike everywhere, so it does not matter if a language dies.”",
+      "a": "Songs and stories die with it.",
+      "no": {
+       "Its speakers can no longer think at all.": "nudge-for-cage",
+       "The others lose words of theirs.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A headline: “New words change your brain.” The study: people who learned names for two greens sorted them a little faster.",
+      "a": "“Names help to sort greens”",
+      "no": {
+       "“Words rebuild the mind”": "nudge-for-cage",
+       "“Greens do not exist”": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“In my language the sun is a woman, in yours a man. So we see two suns.” Both make hay when it shines.",
+      "a": "endings and articles",
+      "no": {
+       "what the sun does all day": "nudge-for-cage",
+       "when hay is made": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A speaker of a language without tenses says: “I go tomorrow. I go now. I go last year.”",
+      "a": "with other words",
+      "no": {
+       "not at all": "no-word-no-idea",
+       "with a second language": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A guidebook explains the character of whole peoples by the grammar of their languages.",
+      "a": "a cliché about peoples",
+      "no": {
+       "the weak claim, well put": "one-word-says-all",
+       "a result of studies": "one-word-says-all"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Asked for the strong claim's best argument, Ada says: “I cannot find any thought that I could not put into words.”",
+      "a": "One would hardly notice it.",
+      "no": {
+       "Ada has no thoughts of her own.": "goes-beyond-the-text",
+       "Words are not made of thoughts.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Someone taught two languages from birth switches in the middle of a sentence and stays the same person with the same plans.",
+      "a": "the cage",
+      "no": {
+       "the nudge": "cage-for-nudge",
+       "the label": "label-for-nudge"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“It is untranslatable!” says the ad, and then explains the word in twelve words.",
+      "a": "The ad translates it.",
+      "no": {
+       "The word is a brand name.": "goes-beyond-the-text",
+       "Twelve is an odd number.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“Science has shown that we live in the world our language builds.” Asked for studies, the speaker names two on small tasks, one of which was not found again.",
+      "a": "Some tasks showed some effect.",
+      "no": {
+       "All of life was put to the test.": "nudge-for-cage",
+       "No effect was ever found.": "label-for-nudge"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "In Orwell's novel 1984 the rulers cut words so that nobody can think against them.",
+      "a": "It makes it harder.",
+      "no": {
+       "It works for sure.": "nudge-for-cage",
+       "It has no effect at all.": "label-for-nudge"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“We say 'the sun rises,' so we believe it goes around us.”",
+      "a": "We know better and still say so.",
+      "no": {
+       "The sun does go around us.": "goes-beyond-the-text",
+       "Nobody uses this phrase.": "goes-beyond-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-word-for-it",
+   "can": "noword",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "i": "the warm feeling of being indoors while it storms"
+     },
+     {
+      "i": "the wish to have said something clever an hour ago"
+     },
+     {
+      "i": "the stretch between waking up and getting up"
+     },
+     {
+      "i": "the wet print that a glass leaves on a table"
+     },
+     {
+      "i": "the two people who both stop to let the other go first"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "an idea for which English has no single everyday word: {i}",
+   "ask": "say it in as few words as you can | tell about a time in a story, or make one up, when somebody feels or does this | coin a word for it and use it in three sentences | give it to a partner, or read it tomorrow: is it clear? | now answer: did you have the idea before the word? what got easier once the word was there? | which of the three claims does your trial fit: cage, nudge, label? say also what one trial cannot show",
+   "watch": [
+    {
+     "see": "you need twenty words",
+     "means": "that is allowed; try to name only the core",
+     "next": "strike out all but the last sentence"
+    },
+    {
+     "see": "you had never thought of it before the card",
+     "means": "the card used words, so it proves little either way",
+     "next": "look for one that you know well and that has no name"
+    },
+    {
+     "see": "your word is so good that you see the thing often now",
+     "means": "that would be a nudge",
+     "next": "ask whether it was not there before"
+    },
+    {
+     "see": "you say: so the strong claim is true",
+     "means": "you just thought of something without a word",
+     "next": "read the claim again: it says cannot"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "three-at-one-table",
+   "can": "voices",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "a child grows up with two languages",
+      "h": "A must say what happens to two worlds in one head"
+     },
+     {
+      "c": "a language dies out with its last speaker",
+      "h": "C must say what is lost, if not thoughts"
+     },
+     {
+      "c": "a new word, such as “bullying,” is suddenly in all the papers",
+      "h": "B will say: now it is noticed; C will say: it was always there"
+     },
+     {
+      "c": "a mathematician thinks for a week without a word",
+      "h": "A must explain it"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "three people talk about this: {c}",
+   "ask": "person A thinks that language fixes thought, B that it nudges, C that it only labels | write two sentences for each, so that this person would nod | a hint for the case: {h} | let each name one thing that is hard for the own view to explain | ask: what would each have to see in order to change the mind? | write which of the three claims a study could test most easily, and why",
+   "watch": [
+    {
+     "see": "person A sounds silly",
+     "means": "few hold the strong claim today, but it has a strong side",
+     "next": "let A say: try to think of justice without any word"
+    },
+    {
+     "see": "person C has nothing to say",
+     "means": "many scholars of mind stand near C",
+     "next": "let C start with babies, or with translation"
+    },
+    {
+     "see": "nobody changes the mind for anything",
+     "means": "then the claim cannot be tested",
+     "next": "write one thing that would count against it"
+    },
+    {
+     "see": "you find B right at once",
+     "means": "then look for what B cannot explain",
+     "next": "ask: how large must a nudge be to matter?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the studies themselves": "linguistic-relativity-worldview (the evidence)",
+  "how to test it": "sapir-whorf-linguistic-relativity (careful testing)",
+  "whether the mind has a language of its own": "open; one voice says so",
+  "which claim is right": "only the strong claim is called widely rejected; the rest is open"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/linguistics/whorfianism.html",
+  "https://en.wikipedia.org/wiki/Linguistic_relativity"
+ ],
+ "lines": {
+  "str.r1": "without the word there is no longing: no way out is left",
+  "str.r2": "walls that no mind can cross are a cage",
+  "str.r3": "never leaves no room for understanding",
+  "str.r4": "unable, ever: the word decides what is possible",
+  "str.r5": "the feeling is said to depend wholly on the word",
+  "str.r6": "not named, not there: that is total",
+  "str.r7": "dreams too are said to be shut in",
+  "str.r8": "so runs the plan of the rulers in Orwell's novel 1984",
+  "str.r9": "the tense is made the condition for planning",
+  "str.r10": "locked worlds leave nothing to translate",
+  "str.r11": "no exception makes it a law",
+  "str.r12": "a bit quicker: an effect, and no wall",
+  "str.r13": "a habit of attention grows from a rule of grammar",
+  "str.r14": "practice makes better; others can learn it too",
+  "str.r15": "easy to follow, possible to leave",
+  "str.r16": "help is less than fix and more than nothing",
+  "str.r17": "another way is added; the first was no prison",
+  "str.r18": "easier with the word, possible without",
+  "str.r19": "may: an influence on how one feels",
+  "str.r20": "first does not mean only",
+  "str.r21": "an effect that fades is a nudge",
+  "str.r22": "slightly, and it could: a weak claim",
+  "str.r23": "the thinking is the same, the sounds differ",
+  "str.r24": "the word comes last and changes nothing",
+  "str.r25": "the sorting is there before the word",
+  "str.r26": "words are made out to be without any effect",
+  "str.r27": "the coat does nothing to the one who wears it",
+  "str.r28": "the inner language is said to be common to all",
+  "str.r29": "the difference stops at the word list",
+  "str.r30": "the word adds nothing to the seeing",
+  "str.r31": "thinking does not depend on the language",
+  "str.r32": "the handle does not change what is in the jug",
+  "str.r33": "life shapes the talk, and the talk shapes nothing",
+  "str": "how much does the speaker think that language does to thought?",
+  "str.c": "it fixes thought (determinism)",
+  "str.n": "it nudges thought (relativity)",
+  "str.l": "it only labels thoughts",
+  "flaw.i1": "what speaks against it?",
+  "flaw.i1.why": "they act on the idea without having one word for it",
+  "flaw.i2": "what follows about English speakers?",
+  "flaw.i2.why": "what one language says in a word another says in several",
+  "flaw.i3": "what is wrong with the headline?",
+  "flaw.i3.why": "English has even borrowed the word, since people knew the feeling",
+  "flaw.i4": "what does an old meaning tell about people today?",
+  "flaw.i4.why": "speakers mostly do not know where a word comes from",
+  "flaw.i5": "what shows that he sees it?",
+  "flaw.i5.why": "the matching needs the eye, not the word",
+  "flaw.i6": "what does the history of the name say?",
+  "flaw.i6.why": "the two never wrote a joint hypothesis; the label came from later scholars",
+  "flaw.i7": "where does the argument jump?",
+  "flaw.i7.why": "a tenth of a second in one task is not a whole way of being",
+  "flaw.i8": "what does the word “shape” allow?",
+  "flaw.i8.why": "an influence is one among many",
+  "flaw.i9": "which claim was forgotten?",
+  "flaw.i9.why": "between cage and nothing lies the nudge",
+  "flaw.i10": "what has happened here?",
+  "flaw.i10.why": "cannot belongs to the strong claim",
+  "flaw.i11": "what were people like Newton before that?",
+  "flaw.i11.why": "the word came long after the work",
+  "flaw.i12": "against which claim does this speak?",
+  "flaw.i12.why": "the child had thoughts and made a language for them; still, each deaf child needs a sign language early",
+  "flaw.i13": "which claim fits best?",
+  "flaw.i13.why": "each language makes something easier, and she moves between them",
+  "flaw.i14": "what does the reader's reaction suggest?",
+  "flaw.i14.why": "some of the sound is lost, and the story still arrives",
+  "flaw.i15": "what did the visitor overlook?",
+  "flaw.i15.why": "English says uncle for two kinds of uncle and nobody is confused",
+  "flaw.i16": "what does a long list of words show?",
+  "flaw.i16.why": "those who work with a thing need words for it, in every language",
+  "flaw.i17": "what did the page mix up?",
+  "flaw.i17.why": "his main point was the patterns one has to use in each sentence",
+  "flaw.i18": "which claim does this fit?",
+  "flaw.i18.why": "one report proves nothing, but it fits the weak claim",
+  "flaw.i19": "what speaks against it?",
+  "flaw.i19.why": "turning a shape in the mind needs no sentence",
+  "flaw.i20": "which point is missing?",
+  "flaw.i20.why": "one need not believe in the cage to see a loss",
+  "flaw.i21": "which headline would be fair?",
+  "flaw.i21.why": "it says what was found and no more",
+  "flaw.i22": "what does the grammar of the word decide?",
+  "flaw.i22.why": "grammar can be colored by a word, but both live by one sun",
+  "flaw.i23": "how does she show the time?",
+  "flaw.i23.why": "a time word does the job of an ending",
+  "flaw.i24": "what is this?",
+  "flaw.i24.why": "it pins a character on millions of people by their language",
+  "flaw.i25": "why is this no proof?",
+  "flaw.i25.why": "what one cannot say is hard to report; that shows nothing either way",
+  "flaw.i26": "which claim has a hard time with this?",
+  "flaw.i26.why": "two locked worlds in one head would not go together",
+  "flaw.i27": "what is the joke?",
+  "flaw.i27.why": "no single word is not the same as no translation",
+  "flaw.i28": "what would be fair to say?",
+  "flaw.i28.why": "the size of the claim should fit the size of the studies",
+  "flaw.i29": "what would the weak claim say about the plan?",
+  "flaw.i29.why": "people can use old words in new ways, joke, or coin new ones",
+  "flaw.i30": "what speaks against it?",
+  "flaw.i30.why": "a phrase can outlive the belief it came from"
+ }
+}

@@ -22,61 +22,90 @@ status: validated
 # Triangle Inequality Theorem
 
 ## Core Idea
-The Triangle Inequality Theorem states that the sum of the lengths of any two sides of a triangle must be greater than the length of the third side. Equivalently, the difference of any two sides must be less than the third side. This determines whether three given lengths can form a triangle. It also implies that the shortest path between two points is a straight line.
+In every triangle each side is shorter than the other two together. This is the **triangle inequality**.
+So three lengths make a triangle only when the two shorter ones together are longer than the longest.
+3, 4, 6 works, but 2, 3, 6 does not, because 2 + 3 is only 5.
+A sum equal to the longest, as in 4, 5, 9, gives a flat line.
 
 ## How It's Best Learned
-Give students sets of three lengths and ask them to determine which can form triangles. Use physical sticks or straws to demonstrate that if two short sides cannot "reach" across the long side, no triangle forms. Formalize into three inequalities (a + b > c, a + c > b, b + c > a) and note that only the case with the longest side matters.
+1. Cut strips of 3, 4, 6, 7 and 8 cm.
+2. Try 3, 4, 6: it closes. Try 3, 4, 8: it does not. Try 3, 4, 7: it falls flat.
+3. Each time, compare the sum of the two shorter ones with the longest.
+4. Keep 5 and 8, and look for the third side. It is more than 3 and less than 13.
+5. Check with numbers: 4 and 12 work, but 3 and 13 do not.
+6. Sort the lengths first. Then one check is enough.
+
+If you are stuck, ask which is the longest, and whether the other two can bridge it.
 
 ## Common Misconceptions
-- Using >= instead of > (equality gives a degenerate triangle, which is a straight line, not a triangle).
-- Checking only one inequality instead of all three (though the critical one is always the two shorter sides summing to more than the longest).
-- Confusing this with the Pythagorean theorem inequality for classifying acute/obtuse triangles.
+- “2, 3, 6 works, since 3 + 6 is more than 2.” Check the two shorter ones: 2 + 3 is less than 6.
+- “4, 5, 9 is a very thin triangle.” It is flat, so it is no triangle.
+- “With 5 and 8 the third can be anything under 13.” It must also be more than 3.
+- “The largest angle touches the longest side.” It lies across from it.
 
 ## Questions
 
 ```yaml
-- question: "Side lengths of 5, 5, and 10 are given. Can these form a triangle?"
+- question: "Which three lengths make a triangle?"
   type: multiple-choice
   options:
-    - "Yes — two sides equal the third, which satisfies the Triangle Inequality"
-    - "No — the two shorter sides must be strictly greater than the longest, but 5 + 5 = 10, not more than 10"
-    - "Yes — any three positive lengths can form a triangle"
-    - "No — only right triangles can have two equal sides"
-  answer: 1
-  explanation: "The Triangle Inequality requires a strict greater-than (>), not greater-than-or-equal. When 5 + 5 = 10, the three points are collinear — A, B, and C lie on a straight line and the shape collapses to a segment with zero area. This degenerate case is excluded by the strict inequality. Using ≥ instead of > is the most common error students make on this topic."
+    - "2, 3 and 6"
+    - "5, 5 and 10"
+    - "4, 6 and 9"
+    - "1, 7 and 9"
+  answer: 2
+  explanation: "4 + 6 = 10 is more than 9. The sums 2 + 3 and 1 + 7 are too short, and 5 + 5 = 10 is flat."
 
-- question: "When checking whether three lengths can form a triangle, which inequality is the only one that can actually fail?"
+- question: "Two sides of a triangle are 5 and 8. Which numbers can the third side be?"
   type: multiple-choice
   options:
-    - "The two longer sides must exceed the shortest"
-    - "The two shorter sides must exceed the longest"
-    - "All three pairwise inequalities must be checked independently"
-    - "The longest side must be more than twice the shortest"
+    - "more than 5 and less than 8"
+    - "more than 3 and less than 13"
+    - "more than 0 and less than 13"
+    - "at least 3 and at most 13"
   answer: 1
-  explanation: "If the two shorter sides sum to more than the longest, the other two inequalities follow automatically — adding the longer of the two short sides to the longest side will always exceed the remaining short side. Only the binding constraint (shortest pair vs. longest side) can fail. This is why in practice you only need to check: do the two smaller lengths sum to more than the largest?"
+  explanation: "The ends are the difference and the sum. They are left out, because there the triangle is flat."
 
-- question: "If a + b = c for side lengths a, b, and c (where c is the longest), then a, b, and c form a valid (non-degenerate) triangle."
+- question: "The lengths 4, 5 and 9 make a triangle."
   type: true-false
   answer: false
-  explanation: "When a + b = c exactly, the three points A, B, and C are collinear — the 'triangle' degenerates to a line segment with zero area. The Triangle Inequality requires strict greater-than (a + b > c), not greater-than-or-equal. This degenerate case is the most common source of error when students use ≥ instead of >."
+  explanation: "4 + 5 is exactly 9, so the strips lie flat on one line."
 
-- question: "The Triangle Inequality implies that traveling from point A to point C by detouring through any intermediate point B will always cover more distance than going directly from A to C."
+- question: "In a triangle ABC, going from A over B to C is longer than going straight to C."
   type: true-false
   answer: true
-  explanation: "This is the geometric heart of the theorem. Going directly covers |AC|. Any detour through B covers |AB| + |BC|, which by the Triangle Inequality must be strictly greater than |AC|. The straight-line path is always the shortest. This extends beyond geometry — the Triangle Inequality is one of the axioms any well-defined distance function must satisfy in mathematics."
+  explanation: "That is the triangle inequality. Only when B lies on the segment AC are both equal, and then there is no triangle."
 
-- question: "Why does the Triangle Inequality use strict greater-than (>) rather than greater-than-or-equal (≥), and what happens geometrically when equality holds?"
+- question: "The sides are 2, 3 and 6. A friend says it is a triangle, since 3 + 6 is more than 2. What do you answer?"
   type: short-answer
-  answer: "When equality holds (a + b = c), the three vertices are collinear — they lie on a straight line, producing a degenerate 'triangle' with zero area that is geometrically just a segment. A true triangle requires the two shorter sides to actually 'reach past' the longest, not merely touch it. The strict inequality (>) excludes this degenerate case."
-  explanation: "The distinction matters both for geometric correctness (a degenerate triangle is not a triangle) and for applying the theorem: the strict inequality is what ensures the three points form a closed polygon with positive area. Any problem that allows equality is implicitly permitting straight-line configurations, which violates the definition of a triangle."
+  answer: "Check the two shorter sides against the longest: 2 + 3 = 5 is less than 6, so it cannot close."
+  explanation: "A sum with the longest side in it always works, so it tells nothing."
 ```
 
 ## Explainer
 
-You know that **distance** between two points is a positive quantity measuring how far apart they are. The **Triangle Inequality Theorem** makes a claim that feels intuitive but has precise consequences: the sum of the lengths of any two sides of a triangle must be strictly greater than the length of the third side. For side lengths a, b, and c, this means a + b > c, a + c > b, and b + c > a must all hold simultaneously.
+You want to cross a square lawn from one corner to the other. You can walk straight, or go along two edges. The straight way is shorter. That is true in every triangle, and it gives a rule.
 
-Think of it physically. Lay the longest side flat on a table. The other two sides must pivot from the endpoints and meet somewhere above. If those two sides are too short to reach each other, no triangle forms — you cannot close the shape. Only the binding constraint matters: the two shorter sides together must exceed the longest. If that inequality holds, the other two follow automatically (because the shorter sides are already less than the longest, so adding anything to either one pushes comfortably past it). In practice, check only: do the two smaller lengths sum to more than the largest?
+Each side of a triangle is shorter than the other two together. This is the **triangle inequality**.
 
-The strict inequality matters. If a + b = c exactly, the three points are **collinear** — A, B, and C lie on a straight line, and the "triangle" collapses to a segment with zero area. This **degenerate** case is excluded by the strict greater-than requirement. Using ≥ instead of > is the most common error; it allows the degenerate case through and produces answers that are geometrically incorrect.
+To test three lengths, sort them first. You only need one check: add the two shorter ones and compare with the longest. The other two checks always work, because the longest side plus anything is already more than the third.
 
-The Triangle Inequality also carries a deeper geometric truth: the **shortest path between two points is a straight line**. Going directly from A to C covers distance |AC|. Detouring through any other point B requires |AB| + |BC| > |AC|, guaranteed by the theorem. This principle extends far beyond triangles: in any setting where "distance" is defined — coordinate planes, three-dimensional space, and even abstract metric spaces — the Triangle Inequality is one of the fundamental axioms that any reasonable distance function must satisfy. The geometric intuition you build here scales directly into analysis and topology.
+Here is a worked example. Two sides are 7 and 12. Which lengths can the third side, x, have?
+
+It must be shorter than the other two together:
+x < 19
+The side of 12 must also be shorter than 7 and x together:
+12 < 7 + x
+So:
+x > 5
+The third side lies between 5 and 19, with both ends left out.
+Check with 6: 6 + 7 = 13 is more than 12, so it closes.
+Check with 5: 5 + 7 = 12 is not more than 12.
+
+What happens at 5? The two short strips lie along the long one. They reach its far end with no room to rise, so there is no triangle, just a flat line.
+
+Sides and angles go together too. The longest side lies across from the largest angle, and the shortest side across from the smallest.
+
+The rule also works for any three points A, B and C. The way AB + BC is at least AC. The two are equal only when B lies on the segment AC.
+
+Another check: with sides 7 and 7, the third side lies between 0 and 14. With sides 3 and 10, it lies between 7 and 13. The difference and the sum always give the ends.

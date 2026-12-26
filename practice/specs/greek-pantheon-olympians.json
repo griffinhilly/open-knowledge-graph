@@ -1,0 +1,837 @@
+{
+ "topic": "greek-pantheon-olympians",
+ "learner": "self",
+ "understand": {
+  "what": "the Olympians are the chief gods of ancient Greece, said to live on Mount Olympus; people counted twelve, but the lists differ, above all over Hestia and Dionysus",
+  "fields": "each god has fields that people called on him or her for; fields overlap: Athena and Ares both have to do with war",
+  "limits": "they are powerful and not all-powerful: in the poems they quarrel, are tricked, and cannot do everything",
+  "three": "three things should be kept apart: what a poem tells; what people did at altars and festivals; what later ages made of it",
+  "hades": "Hades is a brother of Zeus and lives below the earth; so he is mostly not counted among the twelve"
+ },
+ "can": {
+  "whom": {
+   "claim": "recognize",
+   "does": "says which god people would call on, and why not the neighbor"
+  },
+  "source": {
+   "claim": "recognize",
+   "does": "tells poem, worship and later use apart"
+  },
+  "list": {
+   "claim": "explain",
+   "does": "argues whether a list of twelve can be right"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses the idea of fields for something of today"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes a neighbor for the one that is meant",
+   "suggests": "knows the field, but not who does what in it",
+   "next": "what does this one do that the other does not?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that has nothing to do with the clue",
+   "suggests": "has not met this one yet, or is guessing",
+   "next": "read the clue again: who does this in the lesson?"
+  },
+  "picks-source-t": {
+   "looks": "takes something people did, or something of later times, for part of a tale",
+   "suggests": "a god is named",
+   "next": "could a traveler have seen it in Greece?"
+  },
+  "picks-source-w": {
+   "looks": "takes a tale or something of later times for worship",
+   "suggests": "it sounds solemn",
+   "next": "who does something here: the gods or the people?"
+  },
+  "picks-source-l": {
+   "looks": "takes something ancient for a later invention",
+   "suggests": "it looks familiar",
+   "next": "could it have been there before Rome ruled Greece?"
+  }
+ },
+ "jobs": [
+  "counterexample: a god who is famous today and hardly in the lists, in the quiz (Hades)",
+  "find the error: card twelve-or-thirteen",
+  "new use: card a-shrine-at-the-corner"
+ ],
+ "left_out": {
+  "when and why gods step in": "divine-intervention lesson",
+  "Greek and Roman gods compared": "greco-roman-syncretism-cultural-fusion",
+  "stories of force against women": "left out on purpose"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Twelve_Olympians",
+  "https://www.gutenberg.org/ebooks/348 (Homeric Hymns, tr. Evelyn-White)",
+  "https://www.gutenberg.org/ebooks/2199 (Iliad, tr. Butler)",
+  "festivals and customs (Panathenaea, herms, the bears of Artemis at Brauron, Eleusis) from memory"
+ ],
+ "lines": {
+  "whom": "in ancient Greece: which god would this person most likely call on?",
+  "whom.why": "every clue fits one name only",
+  "whom.w1": "Poseidon rules the sea.",
+  "whom.w2": "He was also called the earth-shaker.",
+  "whom.w3": "Demeter has to do with grain and harvest.",
+  "whom.w4": "The festival of sowing belongs to her.",
+  "whom.w5": "Wine is the gift of Dionysus.",
+  "whom.w6": "The plays in Athens were part of a festival of Dionysus.",
+  "whom.w7": "Hermes carries messages and guards travelers.",
+  "whom.w8": "Trade was his field, and thieves called on him too.",
+  "whom.w9": "Hermes leads the dead. Hades receives them.",
+  "whom.w10": "Weaving and skilled handwork belong to Athena.",
+  "whom.w11": "She stands for thinking in war, Ares for its rage.",
+  "whom.w12": "She helps with skilled work. Poseidon has the sea itself.",
+  "whom.w13": "Fire that works metal is his.",
+  "whom.w14": "In the Iliad he makes the armor of Achilles.",
+  "whom.w15": "Marriage belongs to Hera, falling in love to Aphrodite.",
+  "whom.w16": "Hera watches over marriage.",
+  "whom.w17": "Love and longing are the field of Aphrodite.",
+  "whom.w18": "Beauty belongs to her.",
+  "whom.w19": "The lyre is Apollo’s, though Hermes made the first one.",
+  "whom.w20": "The oracle at Delphi was his.",
+  "whom.w21": "In the Iliad he sends the plague and takes it away.",
+  "whom.w22": "The wild animals and the hunt are hers.",
+  "whom.w23": "Artemis watches over girls until they marry.",
+  "whom.w24": "The hearth is hers. The fire of the smith belongs to Hephaestus.",
+  "whom.w25": "The shared hearth of a town belongs to Hestia.",
+  "whom.w26": "Ares stands for the rage of war.",
+  "whom.w27": "The clever trick would be for Athena.",
+  "whom.w28": "Zeus watches over oaths.",
+  "whom.w29": "Guests and strangers are under the protection of Zeus.",
+  "whom.w30": "Rain, thunder and lightning come from Zeus.",
+  "whom.w31": "Hades rules the world below.",
+  "whom.w32": "He rules there. Hermes only shows the way.",
+  "source": "where does this belong?",
+  "source.t": "it is something the gods do in a tale",
+  "source.w": "there is an altar, a gift, a festival or a custom",
+  "source.l": "it comes from a time after the ancient Greeks",
+  "source.w1": "It is told in the Iliad, book 14.",
+  "source.w2": "The Hymn to Hermes tells it.",
+  "source.w3": "A scene from the Iliad.",
+  "source.w4": "The Hymn to Demeter tells it.",
+  "source.w5": "It stands at the end of the first book of the Iliad.",
+  "source.w6": "Hesiod tells of it.",
+  "source.w7": "It is told in the Iliad, book 5.",
+  "source.w8": "The hymn tells how the lyre came to be.",
+  "source.w9": "The long Hymn to Aphrodite tells it.",
+  "source.w10": "A scene from the first book of the Iliad.",
+  "source.w11": "It stood in the market, and one could touch it.",
+  "source.w12": "The games were a festival of the god.",
+  "source.w13": "It was the great festival of Athens.",
+  "source.w14": "Such pillars stood in many streets.",
+  "source.w15": "It was a custom at Brauron, near Athens.",
+  "source.w16": "People did so when they drank.",
+  "source.w17": "It was a secret festival for Demeter and her daughter.",
+  "source.w18": "People gave such gifts for being healed.",
+  "source.w19": "A sacrifice was to help on the voyage.",
+  "source.w20": "People really went there to ask.",
+  "source.w21": "Botticelli painted it in the 1480s.",
+  "source.w22": "These are the Roman names, and we use them.",
+  "source.w23": "That was in the 1960s and 1970s.",
+  "source.w24": "The ancient poems tell nothing of the kind.",
+  "source.w25": "In ancient times many statues were painted.",
+  "source.w26": "Ancient poets did not work with such tables.",
+  "source.w27": "A company of our time chose the name.",
+  "source.w28": "That is a thought of modern times.",
+  "source.w29": "The game uses the old god in its own way.",
+  "source.w30": "Operas have existed for about four hundred years."
+ },
+ "tasks": [
+  {
+   "id": "whom-would-they-ask",
+   "can": "whom",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "whom",
+    "choices": 4,
+    "pairs": [
+     {
+      "q": "A sailor wants a calm sea.",
+      "a": "Poseidon",
+      "near": [
+       "Hermes",
+       "Zeus"
+      ],
+      "w": "w1"
+     },
+     {
+      "q": "A town by the coast has felt an earthquake.",
+      "a": "Poseidon",
+      "near": [
+       "Hephaestus",
+       "Hades"
+      ],
+      "w": "w2"
+     },
+     {
+      "q": "A farmer has sown her grain.",
+      "a": "Demeter",
+      "near": [
+       "Hestia",
+       "Dionysus"
+      ],
+      "w": "w3"
+     },
+     {
+      "q": "Women celebrate at the time of sowing, for a good harvest.",
+      "a": "Demeter",
+      "near": [
+       "Hera",
+       "Artemis"
+      ],
+      "w": "w4"
+     },
+     {
+      "q": "A winegrower opens the first jar of the year.",
+      "a": "Dionysus",
+      "near": [
+       "Demeter",
+       "Hestia"
+      ],
+      "w": "w5"
+     },
+     {
+      "q": "In Athens new plays are shown at a god’s festival.",
+      "a": "Dionysus",
+      "near": [
+       "Apollo",
+       "Hermes"
+      ],
+      "w": "w6"
+     },
+     {
+      "q": "A messenger has a long road ahead of him.",
+      "a": "Hermes",
+      "near": [
+       "Apollo",
+       "Poseidon"
+      ],
+      "w": "w7"
+     },
+     {
+      "q": "A trader hopes for good business.",
+      "a": "Hermes",
+      "near": [
+       "Hephaestus",
+       "Athena"
+      ],
+      "w": "w8"
+     },
+     {
+      "q": "Someone has died and should find the way down.",
+      "a": "Hermes",
+      "near": [
+       "Hades",
+       "Apollo"
+      ],
+      "w": "w9"
+     },
+     {
+      "q": "A weaver wants to do the finest work of her life.",
+      "a": "Athena",
+      "near": [
+       "Aphrodite",
+       "Hephaestus"
+      ],
+      "w": "w10"
+     },
+     {
+      "q": "A general is looking for a clever plan.",
+      "a": "Athena",
+      "near": [
+       "Ares",
+       "Zeus"
+      ],
+      "w": "w11"
+     },
+     {
+      "q": "A shipbuilder asks for a good idea for his ship.",
+      "a": "Athena",
+      "near": [
+       "Poseidon",
+       "Hephaestus"
+      ],
+      "w": "w12"
+     },
+     {
+      "q": "A smith lights the forge.",
+      "a": "Hephaestus",
+      "near": [
+       "Hestia",
+       "Athena"
+      ],
+      "w": "w13"
+     },
+     {
+      "q": "Someone needs armor that no other smith could make.",
+      "a": "Hephaestus",
+      "near": [
+       "Ares",
+       "Athena"
+      ],
+      "w": "w14"
+     },
+     {
+      "q": "A bride prepares for her wedding and hopes for a lasting marriage.",
+      "a": "Hera",
+      "near": [
+       "Aphrodite",
+       "Hestia"
+      ],
+      "w": "w15"
+     },
+     {
+      "q": "A wife asks for protection for her marriage.",
+      "a": "Hera",
+      "near": [
+       "Demeter",
+       "Hestia"
+      ],
+      "w": "w16"
+     },
+     {
+      "q": "A young man hopes that she will love him back.",
+      "a": "Aphrodite",
+      "near": [
+       "Hera",
+       "Artemis"
+      ],
+      "w": "w17"
+     },
+     {
+      "q": "A girl looks into the mirror and asks for beauty.",
+      "a": "Aphrodite",
+      "near": [
+       "Hera",
+       "Athena"
+      ],
+      "w": "w18"
+     },
+     {
+      "q": "A singer tunes the lyre before the contest.",
+      "a": "Apollo",
+      "near": [
+       "Hermes",
+       "Dionysus"
+      ],
+      "w": "w19"
+     },
+     {
+      "q": "A town sends people to Delphi to ask what it should do.",
+      "a": "Apollo",
+      "near": [
+       "Zeus",
+       "Athena"
+      ],
+      "w": "w20"
+     },
+     {
+      "q": "People pray that a sickness may leave the town.",
+      "a": "Apollo",
+      "near": [
+       "Hades",
+       "Artemis"
+      ],
+      "w": "w21"
+     },
+     {
+      "q": "A hunter goes into the mountain forest.",
+      "a": "Artemis",
+      "near": [
+       "Ares",
+       "Apollo"
+      ],
+      "w": "w22"
+     },
+     {
+      "q": "Parents ask for protection for their young daughter.",
+      "a": "Artemis",
+      "near": [
+       "Hera",
+       "Aphrodite"
+      ],
+      "w": "w23"
+     },
+     {
+      "q": "Before supper the family gives the first share to the fire of the house.",
+      "a": "Hestia",
+      "near": [
+       "Hephaestus",
+       "Hera"
+      ],
+      "w": "w24"
+     },
+     {
+      "q": "A new colony takes along fire from the hearth of the mother town.",
+      "a": "Hestia",
+      "near": [
+       "Zeus",
+       "Hephaestus"
+      ],
+      "w": "w25"
+     },
+     {
+      "q": "A fighter wants to feel the fury of battle.",
+      "a": "Ares",
+      "near": [
+       "Athena",
+       "Zeus"
+      ],
+      "w": "w26"
+     },
+     {
+      "q": "Soldiers give thanks for wild courage, not for a clever trick.",
+      "a": "Ares",
+      "near": [
+       "Athena",
+       "Hermes"
+      ],
+      "w": "w27"
+     },
+     {
+      "q": "Two men swear an oath, and a god is to punish whoever breaks it.",
+      "a": "Zeus",
+      "near": [
+       "Hermes",
+       "Hades"
+      ],
+      "w": "w28"
+     },
+     {
+      "q": "A stranger knocks and asks for shelter.",
+      "a": "Zeus",
+      "near": [
+       "Hestia",
+       "Hermes"
+      ],
+      "w": "w29"
+     },
+     {
+      "q": "Farmers look up to the sky and wait for rain.",
+      "a": "Zeus",
+      "near": [
+       "Demeter",
+       "Poseidon"
+      ],
+      "w": "w30"
+     },
+     {
+      "q": "Someone would like to say a word to the lord of the dead.",
+      "a": "Hades",
+      "near": [
+       "Hermes",
+       "Zeus"
+      ],
+      "w": "w31"
+     },
+     {
+      "q": "A family buries its grandfather and names the king of the realm below.",
+      "a": "Hades",
+      "near": [
+       "Poseidon",
+       "Hermes"
+      ],
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "poem-altar-or-later",
+   "can": "source",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "source",
+    "groups": {
+     "t": "a story: a poem or hymn tells it",
+     "w": "worship: people in ancient Greece did it",
+     "l": "later: another age made it"
+    },
+    "items": [
+     {
+      "t": "Hera borrows Aphrodite’s ribbon to turn the head of her own husband.",
+      "g": "t",
+      "e": {
+       "w": "picks-source-w",
+       "l": "picks-source-l"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "On the day he is born Hermes steals his brother’s cattle and makes them walk backward.",
+      "g": "t",
+      "e": {
+       "w": "picks-source-w",
+       "l": "picks-source-l"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Zeus lifts golden scales and weighs the fates of two heroes.",
+      "g": "t",
+      "e": {
+       "w": "picks-source-w",
+       "l": "picks-source-l"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Demeter sits by a well, looking like an old woman, and nobody knows her.",
+      "g": "t",
+      "e": {
+       "w": "picks-source-w",
+       "l": "picks-source-l"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Hephaestus hobbles from guest to guest and pours, and the gods laugh.",
+      "g": "t",
+      "e": {
+       "w": "picks-source-w",
+       "l": "picks-source-l"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "For ten years the young gods fight against the Titans.",
+      "g": "t",
+      "e": {
+       "w": "picks-source-w",
+       "l": "picks-source-l"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Ares, wounded, screams as loud as ten thousand men and runs to his father.",
+      "g": "t",
+      "e": {
+       "w": "picks-source-w",
+       "l": "picks-source-l"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The baby Hermes stretches strings over a tortoise shell and sings.",
+      "g": "t",
+      "e": {
+       "w": "picks-source-w",
+       "l": "picks-source-l"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Hestia has two suitors, and she swears that she will never marry.",
+      "g": "t",
+      "e": {
+       "w": "picks-source-w",
+       "l": "picks-source-l"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Apollo comes down like the night, and his arrows bring the plague.",
+      "g": "t",
+      "e": {
+       "w": "picks-source-w",
+       "l": "picks-source-l"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Athens has an altar for twelve gods. Distances are measured from it.",
+      "g": "w",
+      "e": {
+       "t": "picks-source-t",
+       "l": "picks-source-l"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Every four years runners meet at Olympia, and oxen are offered to Zeus.",
+      "g": "w",
+      "e": {
+       "t": "picks-source-t",
+       "l": "picks-source-l"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Women have woven a robe, and a procession takes it up to Athena.",
+      "g": "w",
+      "e": {
+       "t": "picks-source-t",
+       "l": "picks-source-l"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "At the crossroads stands a pillar with the head of Hermes. Whoever passes by may touch it.",
+      "g": "w",
+      "e": {
+       "t": "picks-source-t",
+       "l": "picks-source-l"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Little girls dance as bears for Artemis.",
+      "g": "w",
+      "e": {
+       "t": "picks-source-t",
+       "l": "picks-source-l"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The first drops from the cup are poured on the ground, for the gods.",
+      "g": "w",
+      "e": {
+       "t": "picks-source-t",
+       "l": "picks-source-l"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "In Eleusis those who have been admitted keep silent about what they have seen.",
+      "g": "w",
+      "e": {
+       "t": "picks-source-t",
+       "l": "picks-source-l"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A sick man has a small foot of clay hung up in the temple, to say thank you.",
+      "g": "w",
+      "e": {
+       "t": "picks-source-t",
+       "l": "picks-source-l"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Before the ships leave, a bull is killed on the beach, for Poseidon.",
+      "g": "w",
+      "e": {
+       "t": "picks-source-t",
+       "l": "picks-source-l"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Kings send gold to Delphi and wait for the answer of the priestess.",
+      "g": "w",
+      "e": {
+       "t": "picks-source-t",
+       "l": "picks-source-l"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A painter in Florence shows Venus standing on a shell.",
+      "g": "l",
+      "e": {
+       "t": "picks-source-t",
+       "w": "picks-source-w"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The red planet is called Mars, the largest one Jupiter.",
+      "g": "l",
+      "e": {
+       "t": "picks-source-t",
+       "w": "picks-source-w"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The spaceships that flew to the moon bore the name Apollo.",
+      "g": "l",
+      "e": {
+       "t": "picks-source-t",
+       "w": "picks-source-w"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "In a cartoon Hades has blue flames for hair and wants to rule the world.",
+      "g": "l",
+      "e": {
+       "t": "picks-source-t",
+       "w": "picks-source-w"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "In the museum the gods stand there snow-white. The paint has come off.",
+      "g": "l",
+      "e": {
+       "t": "picks-source-t",
+       "w": "picks-source-w"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A schoolbook sorts the gods into a table with a job for each.",
+      "g": "l",
+      "e": {
+       "t": "picks-source-t",
+       "w": "picks-source-w"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A sports shoe is named after the goddess of victory.",
+      "g": "l",
+      "e": {
+       "t": "picks-source-t",
+       "w": "picks-source-w"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A psychologist calls clever people “the Athena type.”",
+      "g": "l",
+      "e": {
+       "t": "picks-source-t",
+       "w": "picks-source-w"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "In a computer game Zeus throws lightning when you press a button.",
+      "g": "l",
+      "e": {
+       "t": "picks-source-t",
+       "w": "picks-source-w"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "An opera has Orpheus sing in Italian for Hades.",
+      "g": "l",
+      "e": {
+       "t": "picks-source-t",
+       "w": "picks-source-w"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "twelve-or-thirteen",
+   "can": "list",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "Zeus, Hera, Poseidon, Demeter, Athena, Apollo, Artemis, Ares, Aphrodite, Hephaestus, Hermes, Hestia",
+      "c": "“Dionysus is missing. So the list is wrong.”",
+      "h": "some lists have Hestia, others Dionysus"
+     },
+     {
+      "l": "at Olympia, in six pairs: among them Cronus, Rhea and the river Alpheus",
+      "c": "“Cronus is a Titan. The people of Olympia did not know their own religion.”",
+      "h": "at this place these gods mattered"
+     },
+     {
+      "l": "Zeus, Poseidon, Hades and nine others",
+      "c": "“Hades has to be in it, for he is a brother of Zeus.”",
+      "h": "being a brother is one thing, living on Olympus another"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a list: {l} | somebody says: {c}",
+   "ask": "what does the speaker take for granted? | answer in two sentences; a hint: {h} | who could have made this list, and for what place? | why might people have liked the number twelve so much? collect ideas; nobody knows for certain | make a list of the “great” ones of something you know well, and let somebody argue with it",
+   "watch": [
+    {
+     "see": "you look for the right list",
+     "means": "there were several",
+     "next": "ask: right for whom, and where?"
+    },
+    {
+     "see": "you say “the Greeks could not agree”",
+     "means": "they did not need to",
+     "next": "there was no book that all had to follow"
+    },
+    {
+     "see": "you know the story of how Dionysus got the seat of Hestia",
+     "means": "it is often told today",
+     "next": "we have found no ancient text that tells it; check it before you pass it on"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-shrine-at-the-corner",
+   "can": "use",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a big train station"
+     },
+     {
+      "p": "a hospital, seen from the kitchen"
+     },
+     {
+      "p": "a school on the first day"
+     },
+     {
+      "p": "a soccer stadium an hour before the game"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the place: {p}",
+   "ask": "which concerns do people have there? write five | which Greek god would have had to do with each? one god may come twice | where do two gods share a field? write what each of them would look after | which concern has no god? invent a field that is missing, without a name from a religion of today | write the inscription for a small stone at the entrance: one sentence that asks for something",
+   "watch": [
+    {
+     "see": "each god gets exactly one concern",
+     "means": "the fields overlapped",
+     "next": "find a concern for which two could be asked"
+    },
+    {
+     "see": "only Zeus helps",
+     "means": "he has a great deal, but not all",
+     "next": "ask who looks after roads, or the fire in the kitchen"
+    },
+    {
+     "see": "you make fun of praying",
+     "means": "people then meant it, and many do today",
+     "next": "write the sentence as if you needed the help"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

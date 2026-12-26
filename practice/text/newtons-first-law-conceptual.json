@@ -1,0 +1,278 @@
+{
+ "title": "Newton's first law",
+ "intro": "You are learning that motion needs no force to go on, and that a force is needed to change it.",
+ "errors": {
+  "thinks-motion-runs-out": {
+   "means": "You may think a push gets used up, so the thing slows by itself.",
+   "next": "Ask what is there to slow it in this case."
+  },
+  "gives-the-distance": {
+   "means": "You may have given a distance where a speed is asked.",
+   "next": "Ask how fast, not how far."
+  },
+  "gives-the-speed": {
+   "means": "You may have given the speed and left out one step.",
+   "next": "Check which unit the question asks for."
+  },
+  "thinks-speed-grows": {
+   "means": "You may think it gets faster on its own.",
+   "next": "Ask whether any force is left over."
+  },
+  "adds-the-numbers": {
+   "means": "You may have added two numbers that do not add up here.",
+   "next": "Ask which way each one acts."
+  },
+  "subtracts-the-numbers": {
+   "means": "You may have subtracted where both act the same way or the units differ.",
+   "next": "Draw an arrow for each."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied, although each second takes a part away.",
+   "next": "Ask how often that part fits."
+  },
+  "doubles-it": {
+   "means": "Your answer is twice too large, so you may have counted one number twice.",
+   "next": "Say what each number in the question stands for, and use it once."
+  },
+  "halves-it": {
+   "means": "Your answer is half as large as it should be, so you may have divided once too often.",
+   "next": "Check it backward: does it lead to the numbers in the question?"
+  },
+  "thinks-the-winner-moves": {
+   "means": "You may think one side must be stronger for the thing to move.",
+   "next": "Ask what a stronger side would do: make it faster and faster."
+  },
+  "forgets-one-force": {
+   "means": "You may have counted only one of the forces.",
+   "next": "List all the pushes and pulls."
+  },
+  "thinks-forces-always-cancel": {
+   "means": "You may think the two forces always cancel.",
+   "next": "Compare the two numbers."
+  },
+  "forgets-the-moving-bus": {
+   "means": "You may have given the speed over the road, but the rider moves too.",
+   "next": "Compare the box with the bus."
+  },
+  "thinks-it-stops-along": {
+   "means": "You may think the box brakes together with the bus.",
+   "next": "Ask what would have to push it back."
+  },
+  "takes-going-on-for-a-push": {
+   "means": "You may be looking for a force that drives it on.",
+   "next": "Ask what acts on it now, not earlier."
+  },
+  "misses-the-hidden-forces": {
+   "means": "You may think nothing acts on it, although something cancels something.",
+   "next": "Ask what holds it up and what holds it back."
+  },
+  "misses-the-change": {
+   "means": "You may have called it no change, but slowing and turning count too.",
+   "next": "Compare speed and direction before and after."
+  }
+ },
+ "tasks": {
+  "what-is-left-over": {
+   "title": "What is left over?",
+   "about": "This checks that you can work out speeds, distances and forces when forces do or do not cancel."
+  },
+  "goes-on-cancels-or-changes": {
+   "title": "Goes on, cancels, changes?",
+   "about": "This checks that you can tell whether forces cancel or one is left over."
+  },
+  "less-and-less-friction": {
+   "title": "Less and less friction",
+   "materials": "a small toy car or a round pencil that can roll; a book as a low ramp, one finger high; {m}",
+   "setup": "Set the ramp on a clear table or floor. Let the thing go from the same height each time. Measure how far it gets on the flat with a ruler or in hand widths. Do three tries each, on {s} and then on {t}.",
+   "say": "1. Say first which way will be longer.\n2. Write the middle one of the three numbers for each.\n3. The usual result: {r}.\n4. What is the same in both? What slows the thing?\n5. Go on in your head: smoother, smoother still, no friction and no air. How far would it go?\n6. Write the law in your own words, without saying “keeps moving because of the push”.",
+   "watch": [
+    {
+     "see": "If the numbers jump about:",
+     "means": "The start height or your push may differ.",
+     "next": "Let go without pushing, and take the middle number."
+    },
+    {
+     "see": "If you say that the push ran out:",
+     "means": "There was no push after the ramp.",
+     "next": "Name the force that works against the thing on the flat."
+    },
+    {
+     "see": "If you say it would go on forever:",
+     "means": "That is the step Galileo and Newton took in their heads.",
+     "next": "Say why nobody has seen it on Earth."
+    },
+    {
+     "see": "If the smoother cover was no better:",
+     "means": "Soft or bumpy things can brake too.",
+     "next": "Name what touched the wheels or the pencil."
+    }
+   ],
+   "safety": "Keep the ramp low and the floor clear, and leave nothing lying where people walk. Keep small toys away from children under 3 or who mouth things.",
+   "values": {
+    "a towel": "a towel",
+    "a towel laid flat": "a towel laid flat",
+    "the bare table": "the bare table",
+    "much farther on the bare table": "much farther on the bare table",
+    "a sheet of sandpaper or a rough doormat": "a sheet of sandpaper or a rough doormat",
+    "the rough sheet": "the rough sheet",
+    "the bare floor": "the bare floor",
+    "the rough sheet stops it soon": "the rough sheet stops it soon",
+    "a thin sweater": "a thin sweater",
+    "the sweater laid flat": "the sweater laid flat",
+    "a sheet of smooth paper": "a sheet of smooth paper",
+    "the sweater stops it within a few hand widths": "the sweater stops it within a few hand widths",
+    "a sheet of kitchen foil, smoothed out, and a sheet of paper towel": "a smoothed sheet of kitchen foil and a sheet of paper towel",
+    "the paper towel": "the paper towel",
+    "the foil": "the foil",
+    "usually farther on the foil if it has no creases": "usually farther on the foil, if it has no creases",
+    "a rug and a bare floor": "a rug and a bare floor",
+    "the rug": "the rug",
+    "the rug stops it much sooner": "the rug stops it much sooner"
+   }
+  },
+  "find-the-invented-force": {
+   "title": "The invented force",
+   "materials": "paper and a pencil",
+   "setup": "Somebody explains:\n“{x}”",
+   "say": "1. Draw the thing. Add an arrow for each push or pull that is there now, and write who or what does it.\n2. Which force in the explanation has nobody who does it?\n3. Compare:\n{e}\n4. Tell the same event again, seen by {w}.",
+   "watch": [
+    {
+     "see": "If you draw an arrow for the motion:",
+     "means": "Motion is no force.",
+     "next": "Use another color for the speed."
+    },
+    {
+     "see": "If each of your arrows has a sender:",
+     "means": "That is the best test for a real force.",
+     "next": "Try it on a ball in flight: gravity and air, nothing else."
+    },
+    {
+     "see": "If you leave a thing that lies still without any arrow:",
+     "means": "Gravity acts on it, and something holds it.",
+     "next": "Say what would happen if the table vanished."
+    }
+   ],
+   "safety": "Think and draw only. Try nothing in a moving car or bus: keep your belt on, and hold on when you stand.",
+   "values": {
+    "The force of the throw carries the ball to the goal.": "The force of the throw carries the ball to the goal.",
+    "In a left turn a force pushes me to the right.": "In a left turn a force pushes me to the right.",
+    "When the bus brakes, something throws me forward.": "When the bus brakes, something throws me forward.",
+    "A car at a steady speed needs more push than drag, or it would stand still.": "A car at a steady speed needs more push than drag, or it would stand still.",
+    "The book lies still, so no force acts on it.": "The book lies still, so no force acts on it.",
+    "after it leaves the hand the hand does nothing; only gravity and air act; the ball has speed, not a force inside": "After the ball leaves the hand, the hand does nothing. Only gravity and air act, and the ball has speed, not a force inside.",
+    "the ball": "the ball",
+    "the car turns left, you go straight on, until the door or belt pushes you to the left": "The car turns left while you go straight on, until the door or belt pushes you to the left.",
+    "somebody on a bridge above the road": "somebody on a bridge above the road",
+    "you keep your speed, the bus loses its own; your feet or the pole slow you": "You keep your speed while the bus loses its own. Your feet or the pole slow you.",
+    "somebody at the bus stop": "somebody at the bus stop",
+    "equal is enough; more push would make it faster and faster": "Equal is enough. More push would make it faster and faster.",
+    "an engineer with two arrows": "an engineer with two arrows",
+    "gravity pulls it down, the table pushes it up just as strongly": "Gravity pulls it down, and the table pushes it up just as strongly.",
+    "the table": "the table"
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How fast is it after 5 more seconds? Tap one. Then tap the check mark.",
+  "num.i1.why": "No force is left over, so the speed stays 6 m/s.",
+  "num.i2": "How fast is it after 4 more seconds? Tap one. Then tap the check mark.",
+  "num.i2.why": "No force is left over, so the speed stays 30 m/s.",
+  "num.i3": "How fast is it after 10 more seconds? Tap one. Then tap the check mark.",
+  "num.i3.why": "No force is left over, so the speed stays 3 m/s.",
+  "num.i4": "How fast is it after 7 more seconds? Tap one. Then tap the check mark.",
+  "num.i4.why": "No force is left over, so the speed stays 8 m/s.",
+  "num.i5": "How far does it get in 20 seconds? Tap one. Then tap the check mark.",
+  "num.i5.why": "The speed stays, so 12 × 20 = 240 km.",
+  "num.i6": "How far does it get in 30 seconds? Tap one. Then tap the check mark.",
+  "num.i6.why": "The speed stays, so 15 × 30 = 450 km.",
+  "num.i7": "How far does it get in 10 seconds? Tap one. Then tap the check mark.",
+  "num.i7.why": "The speed stays, so 17 × 10 = 170 km.",
+  "num.i8": "How far does it get in 60 seconds? Tap one. Then tap the check mark.",
+  "num.i8.why": "The speed stays, so 9 × 60 = 540 km.",
+  "num.i9": "How large are friction and air drag together? Tap one. Then tap the check mark.",
+  "num.i9.why": "At steady speed on a straight path the two sides are equal, so 40 N.",
+  "num.i10": "How large are friction and air drag together? Tap one. Then tap the check mark.",
+  "num.i10.why": "At steady speed on a straight path the two sides are equal, so 250 N.",
+  "num.i11": "How large are friction and air drag together? Tap one. Then tap the check mark.",
+  "num.i11.why": "At steady speed on a straight path the two sides are equal, so 15 N.",
+  "num.i12": "How large are friction and air drag together? Tap one. Then tap the check mark.",
+  "num.i12.why": "At steady speed on a straight path the two sides are equal, so 600 N.",
+  "num.i13": "Which force is left over? Tap one. Then tap the check mark.",
+  "num.i13.why": "The sum is 50 − 30 = 20 newtons, so the box speeds up.",
+  "num.i14": "Which force is left over? Tap one. Then tap the check mark.",
+  "num.i14.why": "The sum is 80 − 65 = 15 newtons, so the box speeds up.",
+  "num.i15": "Which force is left over? Tap one. Then tap the check mark.",
+  "num.i15.why": "The sum is 24 − 9 = 15 newtons, so the box speeds up.",
+  "num.i16": "Which force is left over? Tap one. Then tap the check mark.",
+  "num.i16.why": "The sum is 120 − 75 = 45 newtons, so the box speeds up.",
+  "num.i17": "How large is the pull to the right? Tap one. Then tap the check mark.",
+  "num.i17.why": "At rest nothing is left over: 30 + 20 = 50 N.",
+  "num.i18": "How large is the pull to the right? Tap one. Then tap the check mark.",
+  "num.i18.why": "At rest nothing is left over: 45 + 10 = 55 N.",
+  "num.i19": "How large is the pull to the right? Tap one. Then tap the check mark.",
+  "num.i19.why": "At rest nothing is left over: 12 + 26 = 38 N.",
+  "num.i20": "How large is the pull to the right? Tap one. Then tap the check mark.",
+  "num.i20.why": "At rest nothing is left over: 70 + 15 = 85 N.",
+  "num.i21": "How fast does the box slide forward, seen by a rider who holds on? Tap one. Then tap the check mark.",
+  "num.i21.why": "The box keeps 12 m/s while the bus has 4: 12 − 4 = 8.",
+  "num.i22": "How fast does the box slide forward, seen by a rider who holds on? Tap one. Then tap the check mark.",
+  "num.i22.why": "The box keeps 15 m/s while the bus has 9: 15 − 9 = 6.",
+  "num.i23": "How fast does the box slide forward, seen by a rider who holds on? Tap one. Then tap the check mark.",
+  "num.i23.why": "The box keeps 20 m/s while the bus has 5: 20 − 5 = 15.",
+  "num.i24": "How fast does the box slide forward, seen by a rider who holds on? Tap one. Then tap the check mark.",
+  "num.i24.why": "The box keeps 10 m/s while the bus has 7: 10 − 7 = 3.",
+  "num.i25": "How large is the push or pull upward? Tap one. Then tap the check mark.",
+  "num.i25.why": "In steady motion or at rest, up and down are equal: 700 N.",
+  "num.i26": "How large is the push or pull upward? Tap one. Then tap the check mark.",
+  "num.i26.why": "In steady motion or at rest, up and down are equal: 9,000 N.",
+  "num.i27": "How large is the push or pull upward? Tap one. Then tap the check mark.",
+  "num.i27.why": "In steady motion or at rest, up and down are equal: 300 N.",
+  "num.i28": "How large is the push or pull upward? Tap one. Then tap the check mark.",
+  "num.i28.why": "In steady motion or at rest, up and down are equal: 2 units.",
+  "num.i29": "After how many seconds does it lie still? Tap one. Then tap the check mark.",
+  "num.i29.why": "The sum is 6 / 2 = 3. Without friction it would never stop.",
+  "num.i30": "After how many seconds does it lie still? Tap one. Then tap the check mark.",
+  "num.i30.why": "The sum is 12 / 3 = 4. Without friction it would never stop.",
+  "num.i31": "After how many seconds does it lie still? Tap one. Then tap the check mark.",
+  "num.i31.why": "The sum is 8 / 4 = 2. Without friction it would never stop.",
+  "num.i32": "After how many seconds does it lie still? Tap one. Then tap the check mark.",
+  "num.i32.why": "The sum is 10 / 2 = 5. Without friction it would never stop.",
+  "cause": "Which sentence fits best? Tap one. Then tap the check mark.",
+  "cause.r1": "Far from everything, no force is needed to go on.",
+  "cause.r2": "The bus slows while you keep your speed.",
+  "cause.r3": "Nothing pushes it along its path, forward or back.",
+  "cause.r4": "The card has left, and the coin keeps its rest for a moment.",
+  "cause.r5": "The groceries keep the old speed for a moment.",
+  "cause.r6": "Nobody pushes it any more, and it goes on.",
+  "cause.r7": "The bottle stops, but the ketchup goes on.",
+  "cause.r8": "The carpet moves, and the dust stays behind.",
+  "cause.r9": "The horse is stopped by its legs, and the rider goes on.",
+  "cause.r10": "The pull of the paper is too short to matter.",
+  "cause.r11": "Hardly anything pushes it forward or back, so the bag keeps up with the train.",
+  "cause.r12": "The weight down and the shelf up are equal.",
+  "cause.r13": "The drive of the wheels equals drag and friction.",
+  "cause.r14": "Weight and drag are equal, yet it still moves.",
+  "cause.r15": "The cord pulls up as strongly as gravity pulls down.",
+  "cause.r16": "The pulls are equal and point opposite ways.",
+  "cause.r17": "The kick makes up for the drag of the water.",
+  "cause.r18": "The cable pulls just as hard as gravity.",
+  "cause.r19": "The push equals the friction.",
+  "cause.r20": "The motor and the water push equally.",
+  "cause.r21": "Wind, string and weight add up to nothing.",
+  "cause.r22": "Lift and weight, engine and drag make two equal pairs.",
+  "cause.r23": "The direction changes because the road pushes it inward.",
+  "cause.r24": "Gravity goes on pulling, so in a moment the ball falls.",
+  "cause.r25": "Friction and air are left over against the motion.",
+  "cause.r26": "The drive is larger than the drag.",
+  "cause.r27": "The wall pushes and turns it back.",
+  "cause.r28": "Hardly anything balances gravity.",
+  "cause.r29": "Gravity bends its path all the time.",
+  "cause.r30": "Friction is left over.",
+  "cause.r31": "The floor gives the ball a push to the side.",
+  "cause.r32": "The hand pulls the bucket inward all the way.",
+  "cause.r33": "The engine beats the weight.",
+  "cause.k": "It just goes on, and no force drives it that way.",
+  "cause.c": "Forces act on it and cancel.",
+  "cause.f": "A force is left over and changes its motion."
+ }
+}

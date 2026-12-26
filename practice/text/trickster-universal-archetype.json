@@ -105,7 +105,7 @@
   }
  },
  "lines": {
-  "gain": "Who has the gain at the end of this trick?",
+  "gain": "Who has the gain at the end of this trick? Tap one. Then tap the check mark.",
   "gain.t": "The trickster ends up better off, and nobody else is said to gain.",
   "gain.b": "The trickster ends up worse off than before.",
   "gain.o": "People have something new or good afterward.",
@@ -136,7 +136,7 @@
   "gain.w25": "The village has water.",
   "gain.w26": "Two countries have peace.",
   "gain.w27": "The people in the valley have sun now.",
-  "rule": "Think of the four stories in the lesson: Anansi and the stories, Raven and the light, Hermes and the cattle, Loki and the wall. Is this so in all four, in some, or in none?",
+  "rule": "Think of the four stories in the lesson: Anansi and the stories, Raven and the light, Hermes and the cattle, Loki and the wall. Is this so in all four, in some, or in none? Tap one. Then tap the check mark.",
   "rule.a": "You can go through the four stories and none breaks it.",
   "rule.s": "At least one story has it and at least one does not.",
   "rule.n": "Not one of the four stories has it.",

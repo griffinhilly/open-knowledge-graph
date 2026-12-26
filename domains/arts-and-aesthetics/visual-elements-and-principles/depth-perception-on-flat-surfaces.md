@@ -21,61 +21,84 @@ status: validated
 # Creating Depth Perception on Flat Surfaces
 
 ## Core Idea
-Several techniques create the illusion of depth on a flat surface: overlapping shapes (one in front hides part of one behind), size variation (larger = closer), vertical placement (higher on page often means farther away), atmospheric perspective (hazier and duller = farther), and linear perspective (parallel lines converge toward a vanishing point). Most effective artworks use multiple depth cues together.
+A sheet of paper is flat, yet you can see near and far on it. Five clues do this: overlap, size, place on the page, haze and lines that run together. Each clue tells a part, and overlap tells what is in front, but not how far. Take one clue away, and you find out what it did. A picture can also be flat on purpose.
 
 ## How It's Best Learned
-Paint or draw a simple landscape using three distinct spatial planes (foreground, middle, background) and applying multiple depth techniques in each. Experiment with omitting one technique at a time to see which ones matter most.
+1. Draw a simple scene with something near, something in the middle and something far.
+2. Use four clues. Near things cover far ones, are larger, stand lower and are darker.
+3. Trace the scene four times. Take one clue away each time.
+4. Mix the sheets and put the things in order from near to far.
+5. Note where you were unsure.
+6. Repeat this with another scene before you make a rule.
+
+If you are stuck and cannot say which clue is missing, lay the first drawing beside it. Then look for the one difference.
 
 ## Common Misconceptions
-Linear perspective is the only way to show depth. Depth always requires realistic detail or color variation. Abstract work cannot suggest spatial recession.
+- “Only lines that meet in a point can show depth.” Overlapping hills that get paler do it too.
+- “Higher on the page is always farther.” That holds for the ground. Clouds and ceilings work the other way round.
+- “Large means near.” Only if the things are equally large in the real world.
+- “Overlap shows how far away something is.” It shows only what is in front.
+- “More clues make a better picture.” A map or a pattern may need none.
 
 ## Questions
 
 ```yaml
-- question: "A medieval manuscript illustration shows soldiers in the foreground drawn large and overlapping buildings, while distant mountains appear smaller and higher on the page — but with no converging lines or vanishing points. How much sense of depth does this composition convey?"
+- question: "In an old book, soldiers cover part of a wall, and small hills stand higher on the page. No lines meet in a point. Which clues to depth does it use?"
   type: multiple-choice
   options:
-    - "None — without linear perspective there is no convincing illusion of depth"
-    - "A strong sense of depth, because overlapping, size variation, and vertical placement are each independent depth cues"
-    - "Minimal depth — atmospheric perspective is missing, so the space feels flat"
-    - "Depth only in the foreground — the middle and background require perspective lines"
+    - "None, for the lines do not meet"
+    - "Overlap, size and place"
+    - "Only the haze"
+    - "Overlap and nothing else"
   answer: 1
-  explanation: "Linear perspective is just one depth cue among several. Overlapping (occlusion), size variation, and vertical placement each provide independent evidence for spatial recession, and all three are present in this illustration. Many powerful non-Western and pre-Renaissance traditions achieve convincing depth without vanishing points. The key misconception this question attacks is the idea that linear perspective is the only legitimate way to create depth."
+  explanation: "The soldiers cover the wall, the hills are small and stand high; three clues work without any vanishing point."
 
-- question: "An artist wants to create the most convincing illusion of deep space in a landscape painting. Which strategy is most effective?"
+- question: "You want to know what the haze does in your drawing of hills. What is a fair test?"
   type: multiple-choice
   options:
-    - "Use only linear perspective with precisely constructed vanishing points, since it is the most mathematically rigorous cue"
-    - "Use only atmospheric perspective — hazy, cool, low-contrast distances — since it is the most naturalistic cue"
-    - "Layer multiple depth cues simultaneously: overlapping forms, diminishing size, higher vertical placement, atmospheric perspective, and converging lines"
-    - "Paint everything in maximum realistic detail, since accuracy produces the strongest spatial illusion"
+    - "Compare it with a photo of the sea"
+    - "Draw it again with darker hills and bigger trees"
+    - "Draw it again without haze and change nothing else"
+    - "Ask a friend if the hills are pretty"
   answer: 2
-  explanation: "Depth cues are additive — each one you layer in makes the illusion more convincing. No single cue, however precise, matches the effect of several working together. Option D is counterproductive: equal detail throughout the composition actually flattens the sense of depth because atmospheric perspective implies distance precisely by reducing detail and contrast in the far planes."
+  explanation: "If only the haze changes, the difference comes from the haze; bigger trees would be a second change."
 
-- question: "Overlapping shapes create a sense of depth even in completely abstract compositions, without any color, shading, or perspective."
+- question: "Card A hides a corner of card B, and card B hides a corner of card C. So A lies above C, even if they do not touch."
   type: true-false
   answer: true
-  explanation: "Occlusion (overlapping) is the most basic and automatic depth cue. When one shape partially covers another, the visual system immediately reads the covered shape as farther away — regardless of content, color, or style. Even two plain geometric forms on a white background create an unambiguous spatial relationship when one overlaps the other. This works in purely abstract art, diagrams, and icons as readily as in representational painting."
+  explanation: "The order is passed on from card to card; it does not tell how thick the gap is."
 
-- question: "Objects placed higher in a composition always appear farther from the viewer than objects placed lower."
+- question: "In a long hall, the farthest ceiling lamp hangs highest on the page."
   type: true-false
   answer: false
-  explanation: "Higher placement tends to read as more distant because we associate it with a receding ground plane in everyday experience. But this is a tendency, not a rule — context overrides it. In scenes with a sky or ceiling plane, higher elements may appear closer. Bird's-eye views, water reflections, and abstract compositions can establish spatial logics where vertical position means something different. The cue works as a default assumption, not an absolute."
+  explanation: "The ceiling is above your eyes, so it comes down toward eye level as it goes back; on the floor it is the other way round."
 
-- question: "Why do artists typically combine multiple depth cues rather than relying on a single technique like linear perspective?"
+- question: "A drawing uses only overlap. What can you tell about its space, and what can you not tell?"
   type: short-answer
-  answer: "Because depth cues are additive — each one provides independent evidence for spatial recession, and the combined effect is more convincing than any single cue alone. Linear perspective can feel mechanical without tonal variation or overlapping. Atmospheric perspective alone struggles at short distances. Overlapping alone doesn't tell the viewer how far back objects recede. Combining cues also provides redundancy: in any given area of a composition, some cues may be weak or absent, and others can carry the spatial reading. Additionally, some traditions (Chinese scroll painting, abstraction) deliberately avoid linear perspective while still achieving strong depth through other cues."
-  explanation: "The practical implication is that learning to create depth isn't about mastering one technique but about building a toolkit of independent cues and understanding when each is most effective — then deploying several intentionally rather than defaulting to perspective as the default solution."
+  answer: "I can tell what is in front of what. I cannot tell how far apart the things are or how large they are in the real world."
+  explanation: "Size, place and haze would add this; so many pictures use several clues."
 ```
 
 ## Explainer
 
-You already understand that form creates the illusion of three-dimensional objects on a flat surface — a sphere looks round because of how light and shadow describe its volume. Depth perception extends this idea from individual objects to entire scenes: how do you make a viewer feel that some things are near and others are far away, all on a surface that has zero actual depth?
+Hold a finger in front of a far tree and shut one eye. The finger hides the tree. You know at once what is in front.
 
-The answer is that our visual system uses multiple **depth cues** simultaneously, and the most convincing artwork layers several of them together. The simplest cue is **overlapping** (also called occlusion): when one shape partially covers another, we instantly read the covered shape as farther away. This requires no color, no shading, no perspective — just the arrangement of edges. It is so powerful that even completely abstract shapes feel spatially ordered when they overlap. Next is **size variation**: objects that are physically the same size appear smaller when farther away. A row of fence posts diminishing in size immediately suggests recession into space, even without any other cue.
+A flat picture can give you five clues. Overlap means that a near thing covers part of a far one. Size means that far things look smaller. Place means that on the ground, farther things sit higher on the page. Haze makes far things paler. Lines that are side by side in the world run together as they go back.
 
-**Vertical placement** on the picture plane is another intuitive cue — objects placed higher in the composition tend to read as more distant, because in our everyday experience the ground plane rises toward the horizon as it recedes. Combined with size variation, this creates a convincing ground plane. **Atmospheric perspective**, which you may recognize from landscape observation, adds color and value shifts: distant objects lose contrast, shift toward cooler and more muted colors, and have softer edges. This mimics how particles in the atmosphere scatter light between the viewer and distant objects.
+Try this with three hills, each with a tree. First use four clues. The near hill covers the next one. Its tree is tall, it stands low on the page and it is dark.
 
-**Linear perspective** is the most mathematically precise depth cue: parallel lines in the real world appear to converge toward a **vanishing point** on the horizon. Railroad tracks, building edges, and tiled floors all demonstrate this convergence. One-point perspective uses a single vanishing point for scenes viewed head-on; two-point perspective uses two vanishing points for corner views. But linear perspective is just one tool among many — a common mistake is to treat it as the only way to create depth. Many powerful works (Chinese scroll paintings, medieval manuscripts, children's book illustrations) achieve convincing spatial depth using overlapping, size, placement, and atmospheric effects without any vanishing points at all.
+Second, take overlap away and draw the hills apart. Size, place and tone still tell the order.
 
-The key insight is that depth cues are additive: each one you layer in makes the illusion more convincing. A composition with overlapping shapes, diminishing sizes, atmospheric color shifts, and converging perspective lines will feel deeply spatial. But even two or three of these cues working together can be enough. Experiment by building a composition with all the cues active, then removing them one at a time — you will quickly discover which ones carry the most weight for a given scene and learn to deploy them intentionally rather than relying on any single technique.
+Third, take the haze away and make all hills equally dark. You can still tell the order, but to many people the space feels tighter.
+
+Fourth, take size, place and haze away, and leave only overlap. You know what is in front, but not how far.
+
+Fifth, take all clues away. Now three equal hills stand side by side, with no near and far.
+
+Numbers can help you with size. Take two equal posts. The one drawn half as tall stands twice as far away.
+
+One rule turns round above your eyes. Clouds and ceilings that are farther away sit lower on the page.
+
+Paper cannot do everything. Move your head in a room, and near things shift against far ones. On a sheet they do not. Both of your eyes also get the same picture.
+
+A map and many patterns are flat on purpose. So before you add any clue, first ask what the picture is for.

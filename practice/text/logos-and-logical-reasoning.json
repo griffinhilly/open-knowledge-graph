@@ -1,0 +1,228 @@
+{
+ "title": "Logos: the appeal to reasons",
+ "intro": "You are learning to check whether reasons carry a conclusion, and to spot common slips. The arguments here are invented.",
+ "errors": {
+  "calls-it-as-h": {
+   "means": "You may have called it “too few cases” because a number or a case is named.",
+   "next": "Ask whether a claim about all or most rests on only a few."
+  },
+  "calls-it-as-t": {
+   "means": "You may have called it “either/or” because two things are named.",
+   "next": "Ask whether it says there is no other way, and whether there is one."
+  },
+  "calls-it-as-s": {
+   "means": "You may have called it a twisted view because two people disagree.",
+   "next": "Lay what was said beside the answer and ask whether it is the same view."
+  },
+  "calls-it-as-a": {
+   "means": "You may have called it an attack on the person because a person is spoken about.",
+   "next": "Ask whether what is said about them matters for this very question."
+  },
+  "calls-it-as-n": {
+   "means": "You may have found no slip because the conclusion may well be true.",
+   "next": "True or not, ask whether it follows from what is given here."
+  },
+  "claims-too-much": {
+   "means": "You may have picked a conclusion that sounds stronger than the facts allow.",
+   "next": "Find the word that goes too far, such as “all,” “never,” “because” or “only.”"
+  },
+  "takes-together-for-because": {
+   "means": "You may have thought one thing causes the other because they rise and fall together.",
+   "next": "Ask what third thing could make both."
+  },
+  "turns-it-round": {
+   "means": "You may have turned the rule round because the words are the same.",
+   "next": "If all A are B, ask whether each B is also an A."
+  },
+  "overlooks-what-follows": {
+   "means": "You may have said that nothing follows because it seemed careful.",
+   "next": "Ask what must be so if the sentences are true."
+  }
+ },
+ "tasks": {
+  "name-the-slip": {
+   "title": "Name the slip",
+   "about": "This checks that you can name a slip in an argument, or see that the step holds."
+  },
+  "what-may-we-conclude": {
+   "title": "What may we conclude?",
+   "about": "This checks that you can pick a conclusion that goes no further than the facts."
+  },
+  "mend-the-step": {
+   "title": "Mend the step",
+   "materials": "paper and a pencil",
+   "setup": "A faulty argument, invented:\n{a}",
+   "say": "Write what is claimed and what is given for it.\nName the slip in your own words: too few cases, only two ways, a twisted view or the person instead of the reason.\nMend it and stay on the same side. A hint: {h}.\nWrite the mended argument in two or three sentences.\nCheck: the claim is no bigger than the reasons. No word is about the person. The other side would agree that this is what they said.\nIs yours weaker, or only smaller?",
+   "watch": [
+    {
+     "see": "If you wrote the opposite view:",
+     "means": "That is another task.",
+     "next": "Stay on the side and repair the step."
+    },
+    {
+     "see": "If you only added “in my opinion”:",
+     "means": "The step is still the same.",
+     "next": "Add a case, a way or a limit."
+    },
+    {
+     "see": "If you find nothing left to argue:",
+     "means": "The argument may have been only the slip.",
+     "next": "Say what one would have to find out."
+    },
+    {
+     "see": "If you say that the claim is false:",
+     "means": "It may be, and it may not.",
+     "next": "Say only that it is not yet shown."
+    }
+   ],
+   "values": {
+    "make the claim smaller, or say what one would have to count": "make the claim smaller, or say what one would have to count",
+    "name two other ways; then argue for the fence among them": "name two other ways, then argue for the fence among them",
+    "answer the reason: how cold is it?": "answer the reason by asking how cold the hall is",
+    "say what she really asked, then why you still disagree": "say what she really asked, then why you still disagree"
+   }
+  },
+  "catch-yourself": {
+   "title": "Catch yourself",
+   "materials": "paper and a pencil",
+   "setup": "The claim: “{c}”",
+   "say": "Write five or six sentences for it, with at least two reasons. Draw an arrow from each reason to what it shows.\nNow play the doubter. At each arrow ask whether the reason is true and leads there.\nThink about this: {t}\nMend the weakest arrow. Write one fair sentence for the other side and answer it.\nCheck three marks: every “because” survives the doubter, no unproven “all,” “never” or “only” is left, and the other side would nod.\nIs your text better, or only longer?",
+   "watch": [
+    {
+     "see": "If you find no weak arrow:",
+     "means": "It is hard to see one in your own text.",
+     "next": "Wait a day, or argue against it aloud."
+    },
+    {
+     "see": "If you use “therefore” and “thus”:",
+     "means": "These words name a step but do not make it.",
+     "next": "Take them out and ask whether it still follows."
+    },
+    {
+     "see": "If both of your reasons are the same one:",
+     "means": "You have only one reason.",
+     "next": "Look for one from another corner."
+    },
+    {
+     "see": "If you change your mind:",
+     "means": "That is what testing is for.",
+     "next": "Write down what changed it."
+    }
+   ],
+   "values": {
+    "does one good example carry it? is there only plant or no plant?": "Does one good example carry it? Is it only plant or no plant?",
+    "better for whom? from how many games do you know that?": "Better for whom? From how many games do you know that?",
+    "what would somebody say who does not like it? can you say it fairly?": "What would somebody say who does not like it? Can you say it fairly?",
+    "does free lead to more riders, or could something else do it?": "Does “free” lead to more riders, or could something else do it?"
+   }
+  }
+ },
+ "lines": {
+  "slip": "What about this argument? Tap one. Then tap the check mark.",
+  "slip.h": "A claim about all or most rests on one case or a few.",
+  "slip.t": "Two ways are offered, although a third way is left out.",
+  "slip.s": "The answer hits a view that nobody in the talk said.",
+  "slip.a": "What is said about the person does not touch the reason.",
+  "slip.n": "The conclusion goes no further than the reasons allow.",
+  "slip.h1": "Two pages are too few to judge a whole book.",
+  "slip.h2": "One meal of one guest is too little to judge the place.",
+  "slip.h3": "Two days of rain are too few to show a climate.",
+  "slip.h4": "Three pupils are too few to judge a whole school.",
+  "slip.h5": "One lesson is too little to judge what you can learn.",
+  "slip.h6": "Two friends are too few to speak for a town.",
+  "slip.h7": "One letter with one slip is too little to judge all people then.",
+  "slip.h8": "One broken lamp is too little to judge the whole brand.",
+  "slip.t1": "The hall could be painted later, or something else could be mended first.",
+  "slip.t2": "A person can be both honest and polite.",
+  "slip.t3": "Somebody can care about the school in many ways other than singing.",
+  "slip.t4": "Cheaper lamps, or fewer of them, are also possible.",
+  "slip.t5": "Other sports and other places are left out.",
+  "slip.t6": "A reader can stop early and still have gained something.",
+  "slip.t7": "A small tent, a borrowed tent or a hut is left out.",
+  "slip.t8": "A third timetable is also possible.",
+  "slip.s1": "A later meeting was asked for, not an end to the club.",
+  "slip.s2": "One day without homework was asked for, not the end of learning.",
+  "slip.s3": "A remark on length was turned into hatred of music.",
+  "slip.s4": "Checking the bill was asked for, and nobody was called a thief.",
+  "slip.s5": "Slow cars were asked for, not a ban on cars.",
+  "slip.s6": "Work on one chapter was asked for, and the whole book was not judged.",
+  "slip.s7": "Waiting outside was asked for, not getting rid of the dog.",
+  "slip.s8": "Less paper was asked for, not no paper.",
+  "slip.a1": "How she parks says nothing about her reason on the bridge.",
+  "slip.a2": "The choir has nothing to do with whether the count is wrong.",
+  "slip.a3": "Age alone does not show where the plan fails.",
+  "slip.a4": "His shoes say nothing about his numbers.",
+  "slip.a5": "The slip is in the text whether she is jealous or not.",
+  "slip.a6": "His lateness does not make his idea bad.",
+  "slip.a7": "The reason against the fee is left without an answer.",
+  "slip.a8": "Her laugh does not touch her advice about the rabbit.",
+  "slip.n1": "If the first two sentences are true, the last one must be.",
+  "slip.n2": "Open and closed are the only two ways here.",
+  "slip.n3": "Many cases were tested, and the claim says only “most” and “probably.”",
+  "slip.n4": "Nobody can be in two places at one time.",
+  "slip.n5": "The words “may be” claim no more than was shown.",
+  "slip.n6": "His gain matters here, and he is not called a liar.",
+  "slip.n7": "The answer meets exactly what was said.",
+  "slip.n8": "The claim speaks only of the two twins who were tried.",
+  "carry.i1": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i1.why": "The rule goes from row A to blue and not back again.",
+  "carry.i2": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i2.why": "The rule about row A applies to this locker directly.",
+  "carry.i3": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i3.why": "Sunny weather could bring about both numbers.",
+  "carry.i4": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i4.why": "Good readers may ask for a dictionary, or homes with books may bring both.",
+  "carry.i5": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i5.why": "All else was alike and chance chose the beds, but it is one garden.",
+  "carry.i6": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i6.why": "The fact speaks only of this ring, and it rules out every key on it.",
+  "carry.i7": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i7.why": "Something else, such as a rock on the road, can close the pass too.",
+  "carry.i8": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i8.why": "The first sentence is given, so the snow settles what happens.",
+  "carry.i9": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i9.why": "If it were snowing, the pass would be closed, and it is open.",
+  "carry.i10": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i10.why": "Coming before something is not the same as causing it.",
+  "carry.i11": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i11.why": "Two things changed at once, so either one could be the reason.",
+  "carry.i12": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i12.why": "If Lin were in the band, Lin could read music.",
+  "carry.i13": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i13.why": "The facts show that tea is common here and not what it does.",
+  "carry.i14": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i14.why": "“Some are” tells nothing about what the other coins are.",
+  "carry.i15": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i15.why": "The facts give no reason, and “fewer” does not mean “nobody.”",
+  "carry.i16": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i16.why": "Only members may vote, so someone who voted by the rules is one.",
+  "carry.i17": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i17.why": "Being allowed to vote is not the same as having voted.",
+  "carry.i18": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i18.why": "Larger villages may have both more roofs for storks and more families.",
+  "carry.i19": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i19.why": "Twelve tries point the same way, for this one recipe.",
+  "carry.i20": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i20.why": "One sister is left, and “is lying” does not mean “always lies.”",
+  "carry.i21": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i21.why": "Older children have both bigger feet and more practice in reading.",
+  "carry.i22": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i22.why": "An ad quotes those who praised the film and says nothing of others.",
+  "carry.i23": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i23.why": "The step holds, and whether the book is right is another question.",
+  "carry.i24": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i24.why": "Three wins can come together with red socks by chance.",
+  "carry.i25": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i25.why": "If the poem were in the notebook, it would rhyme.",
+  "carry.i26": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i26.why": "People who go to a pool are likely to like swimming already.",
+  "carry.i27": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i27.why": "Of the two ways given, only one is left.",
+  "carry.i28": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i28.why": "The word “most” gives a likely conclusion and not a sure one.",
+  "carry.i29": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i29.why": "Apples can be had in other ways than by finishing the race.",
+  "carry.i30": "Which conclusion do these facts carry? Tap one. Then tap the check mark.",
+  "carry.i30.why": "Coming after the bell was moved does not show that the bell did it."
+ }
+}

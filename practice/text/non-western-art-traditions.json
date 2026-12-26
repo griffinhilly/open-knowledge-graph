@@ -1,0 +1,224 @@
+{
+ "title": "Art traditions beyond Europe",
+ "intro": "You are learning to meet each art tradition on its own terms. You ask who made a work, where, when and what for.",
+ "errors": {
+  "suspects-a-fair-sentence": {
+   "means": "The topic makes you careful, so a plain fact can look like a fault.",
+   "next": "Check if it says who, where, when or what for."
+  },
+  "overlooks-the-yardstick": {
+   "means": "A sentence that compares with Europe can sound like praise.",
+   "next": "Ask if you would say this about a French work."
+  },
+  "overlooks-the-stopped-clock": {
+   "means": "A word like “always” can sound respectful.",
+   "next": "Look for a date."
+  },
+  "yardstick-or-clock": {
+   "means": "Both faults make a people seem small, so they are easy to swap.",
+   "next": "Ask if it compares with Europe, or leaves out time."
+  },
+  "makes-up-a-story": {
+   "means": "Your answer could be so, but nothing supports it.",
+   "next": "Point to where the text says it."
+  },
+  "misreads-the-word": {
+   "means": "An everyday word can seem to say more than it does.",
+   "next": "Ask what the word itself tells."
+  },
+  "beside-the-question": {
+   "means": "Your choice is about the same thing but does not answer.",
+   "next": "Read the question again."
+  },
+  "fits-already": {
+   "means": "You chose a belief that this fact does not trouble.",
+   "next": "Ask which belief would be surprised by the fact."
+  },
+  "overlooks-a-given-fact": {
+   "means": "There are several facts, and one may have slipped.",
+   "next": "Read it again."
+  },
+  "against-the-facts": {
+   "means": "Your choice sounds familiar, but the text says otherwise.",
+   "next": "Hold it against the text."
+  },
+  "trusts-the-traveler": {
+   "means": "An outsider who was there can sound sure.",
+   "next": "Ask what the visitor could know, and what was expected."
+  },
+  "stops-the-clock": {
+   "means": "Old things can feel more real than new ones.",
+   "next": "Remember that each old form once started as something new."
+  },
+  "says-too-much": {
+   "means": "A short rule made from one case is tempting.",
+   "next": "Ask if it holds for all, or some."
+  },
+  "own-code-first": {
+   "means": "Your own habits feel like common sense.",
+   "next": "Ask what the makers say."
+  },
+  "one-way-street": {
+   "means": "One direction of learning is told more often.",
+   "next": "Ask who learned from whom, each time."
+  },
+  "trusts-the-count": {
+   "means": "A larger number of pages can look like more worth.",
+   "next": "Ask who decided how much to write."
+  }
+ },
+ "tasks": {
+  "what-the-label-does": {
+   "title": "What does the label do?",
+   "about": "This checks that you can tell a fair label sentence from two common faults. The label sentences were written for this game."
+  },
+  "on-its-own-terms": {
+   "title": "On its own terms",
+   "about": "This checks that you can judge claims about art from many places."
+  },
+  "relabel": {
+   "title": "Write a better label",
+   "materials": "The online collection of a museum, paper and pencil",
+   "setup": "A bad label from an old shelf: {b}",
+   "say": "Underline the words that rank, or that stop the clock. Find a real object of this kind in the collection and open its page. Note the people, place, date, maker if known, and use. Write a new label of four sentences. Add one sentence on how the object came to the museum, or write that the page does not say.",
+   "watch": [
+    {
+     "see": "If your new label only sounds kinder:",
+     "means": "The bad word is gone, but nothing took its place.",
+     "next": "Put a fact where the word stood."
+    },
+    {
+     "see": "If the maker is “unknown”:",
+     "means": "Nobody wrote the name down.",
+     "next": "If the page says so, write “The collector did not record the name.”"
+    },
+    {
+     "see": "If you found five peoples in one “Africa”:",
+     "means": "That is the point.",
+     "next": "Choose one, and name the town or region."
+    }
+   ],
+   "safety": "Stay on the museum’s own pages."
+  },
+  "own-words-of-an-art": {
+   "title": "Judge by another measure",
+   "materials": "Paper, brush, water, washable paint, scissors and cardboard",
+   "setup": "Try this measure: {q}.\nMake {d}.",
+   "say": "Make three tries. Judge them by this measure alone, not by asking if they look real. Mark the best one and say why, in the words of the measure. Write what you noticed that you had not seen before. Write one line on where the measure comes from.",
+   "watch": [
+    {
+     "see": "If you judge by likeness after all:",
+     "means": "It is the habit you know.",
+     "next": "Say the measure aloud before you look."
+    },
+    {
+     "see": "If you copy a pattern that belongs to someone:",
+     "means": "It looks good to you.",
+     "next": "Invent your own, and keep the idea, not the sign."
+    },
+    {
+     "see": "If all three tries look alike:",
+     "means": "You were careful.",
+     "next": "Change speed or pressure on purpose."
+    }
+   ],
+   "safety": "Use washable paint and cut away from your hand."
+  }
+ },
+ "lines": {
+  "label": "A sentence from a museum label. What does it do? Tap one. Then tap the check mark.",
+  "label.n": "It tells who, where, when or what for.",
+  "label.e": "European art is the yardstick here.",
+  "label.t": "It leaves out change, as if a people had no history.",
+  "label.r1": "Name, place, time and patron are given.",
+  "label.r2": "Both makers are named, with their place.",
+  "label.r3": "It names a time and a change.",
+  "label.r4": "It gives the origin and tells how it left.",
+  "label.r5": "Name and year stand on the work itself.",
+  "label.r6": "It tells what changed, when and where.",
+  "label.r7": "It says honestly what is known and what is not.",
+  "label.r8": "It shows how work was shared at the court.",
+  "label.r9": "Place, time and the makers’ own choice are named.",
+  "label.r10": "Place, year and use are given.",
+  "label.r11": "Greece is used as the top mark.",
+  "label.r12": "“Correct” means here: as in Italy.",
+  "label.r13": "He is made great by a European name.",
+  "label.r14": "The surprise shows what was expected.",
+  "label.r15": "Their worth is tied to a painter in Paris.",
+  "label.r16": "It lists what is missing if you wish for Florence.",
+  "label.r17": "Shading in the European way is made the goal.",
+  "label.r18": "Oil painting is treated as the next step up.",
+  "label.r19": "It is allowed to be art only after this test.",
+  "label.r20": "It takes one way of making as the only full one.",
+  "label.r21": "“Always” wipes out every change.",
+  "label.r22": "No art is untouched by history.",
+  "label.r23": "Patterns have dates and makers like anything else.",
+  "label.r24": "A whole continent becomes one man without a date.",
+  "label.r25": "Dot paintings on boards and canvas began in the 1970s.",
+  "label.r26": "There were schools, quarrels and new starts.",
+  "label.r27": "“Traditional” is not a date.",
+  "label.r28": "Maya people are alive today.",
+  "label.r29": "Nobody asked when things changed.",
+  "label.r30": "Nobody lives outside of time.",
+  "terms.i1": "What is odd about this last name? Tap one. Then tap the check mark.",
+  "terms.i1.why": "China, Peru and Nigeria have little in common except that they are not Europe. Name the place.",
+  "terms.i2": "What is a fair way to handle it? Tap one. Then tap the check mark.",
+  "terms.i2.why": "The word comes from Europe’s view of the world. You can use it and still go past it.",
+  "terms.i3": "A visitor says: “The leaves are not green.” What was missed? Tap one. Then tap the check mark.",
+  "terms.i3.why": "Black ink can show pressure, speed and the painter’s learning.",
+  "terms.i4": "Which belief does this correct? Tap one. Then tap the check mark.",
+  "terms.i4.why": "His list was discussed in China for over a thousand years.",
+  "terms.i5": "How should you use his division? Tap one. Then tap the check mark.",
+  "terms.i5.why": "The names do not even tell where the painters lived.",
+  "terms.i6": "Which old idea does his name correct? Tap one. Then tap the check mark.",
+  "terms.i6.why": "Collectors often did not ask. People at home knew who had carved a door.",
+  "terms.i7": "What may this really mean? Tap one. Then tap the check mark.",
+  "terms.i7.why": "“Unknown to us” is more honest than “unknown”.",
+  "terms.i8": "What belongs on the label of such a piece? Tap one. Then tap the check mark.",
+  "terms.i8.why": "The history of the object goes on after it was made.",
+  "terms.i9": "What had shaped his mistake? Tap one. Then tap the check mark.",
+  "terms.i9.why": "The guess fitted what many Europeans believed at that time.",
+  "terms.i10": "What does his claim teach us? Tap one. Then tap the check mark.",
+  "terms.i10.why": "He could not believe that Yoruba artists had made them. They had, long before he came.",
+  "terms.i11": "What does a photo of the pattern leave out? Tap one. Then tap the check mark.",
+  "terms.i11.why": "Cloth like this speaks when it is worn.",
+  "terms.i12": "What is the best reply? Tap one. Then tap the check mark.",
+  "terms.i12.why": "The weavers chose what to take up. Italian painters worked for buyers as well.",
+  "terms.i13": "Which sentence is right? Tap one. Then tap the check mark.",
+  "terms.i13.why": "Both parts are true, and one does not cancel the other.",
+  "terms.i14": "What should a viewer accept? Tap one. Then tap the check mark.",
+  "terms.i14.why": "The makers decide what they share. You can still enjoy the picture.",
+  "terms.i15": "What does this speak against? Tap one. Then tap the check mark.",
+  "terms.i15.why": "The jars are over a thousand years old. We do not know the men’s names.",
+  "terms.i16": "How should a book put this? Tap one. Then tap the check mark.",
+  "terms.i16.why": "“All Inca walls fit perfectly” is as wrong as “they had no skill”.",
+  "terms.i17": "Which image fits best? Tap one. Then tap the check mark.",
+  "terms.i17.why": "Nobody in this story stayed untouched, and nobody only took.",
+  "terms.i18": "What is the fairest reading? Tap one. Then tap the check mark.",
+  "terms.i18.why": "A painter who can shade and does not shade has made a choice.",
+  "terms.i19": "Which idea of Christian art do they widen? Tap one. Then tap the check mark.",
+  "terms.i19.why": "They are among the oldest painted gospels in the world.",
+  "terms.i20": "What does this tell you about the art of “the rest”? Tap one. Then tap the check mark.",
+  "terms.i20.why": "The number of pages shows a choice made by the authors.",
+  "terms.i21": "Which question helps to compare them fairly? Tap one. Then tap the check mark.",
+  "terms.i21.why": "You can ask both the same thing. Neither one is the yardstick for the other.",
+  "terms.i22": "What is the simplest correction? Tap one. Then tap the check mark.",
+  "terms.i22.why": "Africa has over fifty countries and thousands of kinds of art.",
+  "terms.i23": "What is a fair sentence? Tap one. Then tap the check mark.",
+  "terms.i23.why": "You can value the paintings and still name what was left out.",
+  "terms.i24": "Why do museums drop it? Tap one. Then tap the check mark.",
+  "terms.i24.why": "It said more about those who used it. Name the makers and the time.",
+  "terms.i25": "What is this? Tap one. Then tap the check mark.",
+  "terms.i25.why": "Learning and adding go together. Every living art works like this.",
+  "terms.i26": "How do you use the two? Tap one. Then tap the check mark.",
+  "terms.i26.why": "The scholar knows the language. The old book may record what was lost since then.",
+  "terms.i27": "What speaks against this? Tap one. Then tap the check mark.",
+  "terms.i27.why": "Respect means knowing the arguments, not keeping silent.",
+  "terms.i28": "What do you write? Tap one. Then tap the check mark.",
+  "terms.i28.why": "They may be signs of rank, families or something else. Say what is open.",
+  "terms.i29": "What does the wall say without words? Tap one. Then tap the check mark.",
+  "terms.i29.why": "A map puts something in the middle, and that is a choice.",
+  "terms.i30": "What is unequal here? Tap one. Then tap the check mark.",
+  "terms.i30.why": "Research decides what we can say. The gap is not in the pots."
+ }
+}

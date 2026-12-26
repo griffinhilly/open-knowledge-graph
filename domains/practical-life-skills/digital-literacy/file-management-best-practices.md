@@ -18,63 +18,89 @@ status: validated
 # File Management Best Practices
 
 ## Core Idea
-Good file management means using clear naming conventions, keeping files organized, deleting unnecessary files, and maintaining backups. These practices prevent losing important work and keep your computer running smoothly.
+Good order has four parts: names, places, copies and cleaning up. Keep three copies, on two kinds of storage, one of them somewhere else. A synced folder also passes on what you delete, so by itself it is no backup. A backup counts when you have brought a file back from it.
 
 ## How It's Best Learned
-Rename files using descriptive names like 'homework-math-2026-03'. Clean up your desktop by moving files into folders. Learn about external drives or cloud storage for backups.
+1. Choose the one folder that you would miss most.
+2. Count. How many copies are there, of which kinds, and where?
+3. Make the missing copy. Ask a grown-up first if it costs money or needs an account.
+4. Name one file by topic, date and version, such as history-essay-2026-03-09-v2.
+5. Bring one file back from the copy into a new folder, and open it.
+6. Write four rules on one page: names, places, copies and cleaning up.
+7. Once a month, empty the downloads folder. Delete only what you can get again.
+
+Ask before you delete what belongs to others.
+
+If you are stuck, ask: what if this device were gone tonight? You can work alone or with any partner.
 
 ## Common Misconceptions
-- File names don't matter if you remember them. (Clear names like 'report-final-march' are much easier to find than 'document1'.)
-- Deleted files are gone forever. (They often remain on the drive until overwritten; backups can recover them.)
-- Backups are optional if you're careful. (Everyone makes mistakes or experiences hardware failure; backups are essential.)
+- “It is in the synced folder, so it is safe.” If you delete it here, it usually goes there as well. Look for old versions, and keep a real backup.
+- “Two copies on one desk are enough.” One fire or thief takes both.
+- “The program says done.” Try it: bring a file back.
+- “Deleted is gone.” Not always, so an old phone is fully reset before it is sold.
+- “I am careful, so I need no copy.” Drives fail without anybody’s fault.
 
 ## Questions
 
 ```yaml
-- question: "A student keeps all her schoolwork on her laptop and backs it up monthly to an external hard drive stored on the same desk. Which backup risk is she NOT protected against?"
+- question: "A student has the files on a laptop and each week on a drive that lies beside it. Which loss would hit both?"
   type: multiple-choice
   options:
-    - "The laptop's hard drive failing unexpectedly"
-    - "Accidentally overwriting a file she needs"
-    - "A theft, fire, or flood destroying both the laptop and the external drive at the same location"
-    - "The backup drive becoming full over time"
-  answer: 2
-  explanation: "The 3-2-1 backup rule requires at least one copy to be off-site (or in the cloud). Keeping both the original and the backup at the same physical location means any disaster at that location — theft, fire, flood — destroys both simultaneously. The student needs a cloud service (Google Drive, OneDrive) or an off-site drive to satisfy the '1 off-site' requirement."
+    - "The laptop’s disk fails"
+    - "A file is deleted by mistake"
+    - "The drive gets lost at a friend’s home"
+    - "The desk burns"
+  answer: 3
+  explanation: "One place, one fire. A further copy belongs somewhere else."
 
-- question: "Which filename best follows file management best practices?"
+- question: "Which name still helps in a year?"
   type: multiple-choice
   options:
-    - "FinalReport.docx"
-    - "report (1).docx"
-    - "history-essay-causes-wwi-2026-03-draft2.docx"
-    - "My History Essay Final Version ACTUAL FINAL.docx"
-  answer: 2
-  explanation: "A good filename answers three questions at a glance: what is this, when was it made, and what version is it? 'history-essay-causes-wwi-2026-03-draft2.docx' is descriptive, includes a date in YYYY-MM format (which sorts chronologically), uses hyphens instead of spaces (avoiding software parsing issues), and indicates the version. The other options are vague, include spaces or parentheses, or rely on informal version labels that communicate nothing about the file's actual content."
+    - "essay-final-new-corrected-copy"
+    - "history-essay-2026-03-09-v2"
+    - "document(1)"
+    - "my-really-last-one-I-promise"
+  answer: 1
+  explanation: "It tells topic, date and version, and the date sorts by itself."
 
-- question: "The '3-2-1 backup rule' means keeping three copies of your data: the original file and two backups stored in the same location for easy access."
+- question: "You delete a file in a synced folder on your phone. On the laptop it stays in the folder."
   type: true-false
   answer: false
-  explanation: "The 3-2-1 rule specifies: at least 3 copies, on at least 2 different types of media, with at least 1 copy off-site (or in the cloud). Storing all copies in the same location defeats the purpose — a single physical disaster (fire, theft, flood) would destroy all copies. The off-site requirement is specifically designed to protect against location-specific disasters."
+  explanation: "Sync passes the deletion on. The service’s trash or an old version may help for some time."
 
-- question: "Keeping the desktop nearly empty and using it as a workspace rather than a storage location is a meaningful file management practice, not just an aesthetic preference."
+- question: "A backup from which nobody has ever brought a file back may turn out useless."
   type: true-false
   answer: true
-  explanation: "Files accumulated on the desktop slow down display refresh, make it impossible to find specific files by scanning, and encourage disorganized storage habits. The desktop is a temporary staging area — a workspace — not a folder. Well-organized file management requires that files live in descriptively named folders within a logical structure, not loose on the desktop where they cannot be systematically searched or sorted."
+  explanation: "Only a test shows whether the files can be opened."
 
-- question: "Why do naming conventions like 'history-essay-2026-03-draft2.docx' improve file management compared to names like 'document1.docx' or 'Final Essay'?"
+- question: "What does the 3-2-1 rule say, and what is each number good for?"
   type: short-answer
-  answer: "Descriptive names make files self-identifying — you can determine content, date, and version at a glance without opening the file. Dates in YYYY-MM format sort chronologically when files are listed by name. Hyphens instead of spaces prevent issues when software or command-line tools interpret spaces as separators. Version labels ('draft2') prevent overwriting earlier versions. Together, these conventions reduce search time and prevent confusion over which version is current."
-  explanation: "The investment of 10 seconds per file at creation saves minutes of searching later. 'document1.docx' is meaningless a month after creation; 'history-essay-causes-wwi-2026-03-draft2.docx' communicates subject, date, and version instantly. At scale — hundreds of files across years of work — this difference becomes enormous."
+  answer: "Three copies, so that one loss is not the last. Two kinds of storage, so that they do not fail together. One elsewhere, so that a fire or thief does not get all."
+  explanation: "For example: the laptop, a drive in the drawer, and the cloud."
 ```
 
 ## Explainer
 
-You already know how to organize files into folders — that's the foundation. File management best practices build on that foundation by answering a more practical question: how do you organize files so that you (and others) can find them quickly, avoid losing them, and keep your system running cleanly over time?
+It is the evening before your essay is due, and the laptop does not start. Where is your essay now?
 
-**Naming conventions** are the single most impactful habit. A good filename answers three questions at a glance: what is this, when was it made, and what version is it? Compare "document1.docx" versus "history-essay-civil-war-2026-03-draft2.docx" — the second one is searchable, self-describing, and sortable. Dates in YYYY-MM-DD format sort chronologically when you list files by name. Avoiding spaces in filenames (use hyphens or underscores instead) prevents problems when software or commands interpret the space as a separator. The investment of 10 seconds per file at creation time saves minutes of searching later.
+Good file order has four parts: names, places, copies and cleaning up.
 
-**Folder structure** should reflect how you actually look for things, not some ideal taxonomy. A practical rule: if a folder has more than 20–30 files in it, you will struggle to scan it visually — sub-divide it. But over-nesting (five levels of folders for three files) wastes time on navigation. A shallow tree with consistent naming at each level works better than a deeply nested tree with inconsistent naming. Keeping your **desktop** nearly empty is a separate but important discipline — the desktop is not a storage location; it's a workspace. Files left there accumulate, slow down the computer's display refresh, and make it impossible to find anything.
+**One example.** Nora has 40 GB of school work and photos. All of it is on a laptop and in a synced folder. She tests five bad days.
 
-**Backups** follow the **3-2-1 rule**: keep at least 3 copies, on at least 2 different types of media, with at least 1 copy off-site (or in the cloud). Hard drives fail without warning; ransomware can encrypt all local files; a house fire destroys local backups. The inconvenience of a backup routine is tiny compared to the catastrophic cost of losing years of schoolwork, photos, or documents. Cloud services (Google Drive, OneDrive, iCloud) automatically satisfy the off-site requirement; an external drive satisfies the different-media requirement. Setting up automatic backup once means you never have to remember to do it manually.
+- The drive dies: the cloud helps.
+- A thief takes the laptop: the cloud helps.
+- Fire: the cloud helps.
+- A file is deleted by mistake: it goes in both places, unless old versions are kept.
+- A harmful program locks the files: the same problem.
 
-Regularly **pruning** unnecessary files — deleting duplicates, clearing downloads folders, emptying trash — serves two purposes. It keeps storage from filling up (a nearly-full drive slows the computer down significantly), and it reduces the cognitive overhead of finding what you need. A clean, well-named file structure is ultimately an investment in your own future attention: every minute spent organizing files now buys back several minutes of searching later.
+She has found the gap. She adds a drive, copies to it each Friday and unplugs it. Now she has a laptop, a drive and the cloud. That is three copies, on two kinds of storage, one elsewhere. Then she brings one file back as a test. It opens.
+
+Sync and backup are two different pictures. Sync is a mirror: what changes here changes there. A backup is an old photo: it shows how things were.
+
+How often should you copy? As often as the work you can bear to lose. For names, use topic, date and version.
+
+When you clean up, what you can get again goes first. A drive that is nearly full slows a computer down. Icons on the desktop hardly do.
+
+Do not delete what belongs to others. On a shared computer, sign out. Before an old phone leaves, reset it with a grown-up.
+
+Write your four rules on one page.

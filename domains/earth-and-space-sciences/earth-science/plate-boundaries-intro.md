@@ -25,15 +25,24 @@ status: validated
 # Plate Boundaries
 
 ## Core Idea
-Earth's outer layer is broken into large pieces called tectonic plates that fit together like a cracked eggshell. These plates move slowly in different directions, and the most dramatic geological activity happens at their edges — plate boundaries. There are three main types: divergent boundaries (plates moving apart, creating new crust), convergent boundaries (plates moving toward each other, causing one to slide under the other or both to crumple upward), and transform boundaries (plates sliding past each other horizontally). Most earthquakes, volcanoes, and mountain ranges are found along plate boundaries.
+The outer shell of the Earth is broken into stiff slabs called tectonic plates. They move a few centimeters a year. Where two meet is a plate boundary. Plates moving apart make a divergent boundary, and plates coming together a convergent one. Plates sliding past each other make a transform boundary. Most earthquakes, volcanoes and high mountains lie along these edges.
 
 ## How It's Best Learned
-Use two books or pieces of cardboard on a table to model each boundary type: slide them apart (divergent), push them together with one going under (convergent/subduction) or both crumpling (convergent/collision), and slide them past each other (transform). Then show a world map of earthquake and volcano locations — the pattern immediately reveals the plate boundaries. The "Ring of Fire" around the Pacific makes the connection between plate boundaries and geological hazards visceral.
+Work alone or with any partner.
+
+1. Lay two books on a table. Pull them apart, push them so that one goes under, and slide them past.
+2. For each, write whether crust is made, lost or neither.
+3. Look at a world map of earthquakes, for example on the website of the USGS (United States Geological Survey). Trace the lines.
+4. Choose one line. Use its trench, ridge or volcanoes to work out what the plates do.
+5. Change one speed: 4 cm a year is 40 km in a million years.
+6. If you get stuck, ask first what the plates carry at the edge, land or sea floor.
 
 ## Common Misconceptions
-- Plates and continents are the same thing. Many plates include both continental and oceanic crust. The North American plate, for example, includes part of the Atlantic Ocean floor.
-- Plate boundaries are narrow lines. They are actually zones that can be hundreds of kilometers wide, with many smaller faults and deformation features.
-- Only convergent boundaries have volcanoes. Volcanoes also occur at divergent boundaries (mid-ocean ridges) and over hot spots far from any boundary (like Hawaii).
+- “A plate is a continent.” Most plates carry both land and sea floor.
+- “A boundary is a thin line.” Often it is a zone, up to hundreds of kilometers wide.
+- “Volcanoes stand only at boundaries.” Hawaii is far from any.
+- “Colliding plates always make volcanoes.” Land against land makes mountains, hardly any volcanoes.
+- “The sinking plate melts and comes up as lava.” It gives off water, and the hot mantle above it melts more easily.
 
 ## Questions
 
@@ -60,12 +69,20 @@ Use two books or pieces of cardboard on a table to model each boundary type: sli
 ```
 
 ## Explainer
-You know that Earth's continents have moved over time and that the planet is built in layers. Now comes the mechanism that connects those ideas: **plate tectonics**. Earth's outermost layer — the crust plus the very top of the mantle, together called the lithosphere — is not one continuous shell. It is cracked into about 15 major pieces called **tectonic plates** that fit together like a jigsaw puzzle with no gaps.
+The ground under you feels still, yet it moves a few centimeters each year. The Earth’s outer shell is the crust and the stiff top of the mantle. It is broken into pieces called plates: seven very large ones and many small ones.
 
-These plates are in constant slow motion, driven by heat convection in the mantle beneath them. Most of the action happens where plates meet — at **plate boundaries**. There are three types, and each produces a different set of geological features.
+What drives them? It is thought that the main drive is the pull of their cold, sinking edges. Slow flow in the solid mantle and a push from the ridges help too.
 
-At **divergent boundaries**, plates move apart. As they separate, hot mantle rock rises into the gap, melts, and solidifies into new crust. This is happening right now along the **Mid-Atlantic Ridge**, a massive underwater mountain chain running down the middle of the Atlantic Ocean. Iceland sits right on top of this ridge — it is literally being pulled in two directions, with new rock being created in the middle. Divergent boundaries on land create rift valleys, like the East African Rift, which may eventually split the African continent into two pieces.
+Plates meet in three ways. Where they move apart, mantle rises. The pressure on it falls, so part of it melts and makes new sea floor. This happens at the Mid-Atlantic Ridge and in Iceland. On land it opens a rift, a long split valley, as in East Africa.
 
-At **convergent boundaries**, plates move toward each other. What happens depends on what type of crust is involved. When oceanic crust meets continental crust, the denser oceanic plate slides under the continental plate in a process called **subduction**. The subducting plate melts as it descends into the hot mantle, and the resulting magma rises to form volcanic mountain chains — the Andes in South America formed this way. When two continental plates collide, neither subducts easily because continental crust is too buoyant. Instead, the crust crumples and folds upward, building enormous mountain ranges — the Himalayas are still growing as India pushes into Asia.
+Where they move toward each other with sea floor at the edge, the denser plate dives under. This is called subduction. It makes a trench, a line of volcanoes and the strongest earthquakes. The sinking plate gives off water, and the hot mantle above it then melts. The Andes and Japan are examples.
 
-At **transform boundaries**, plates slide horizontally past each other. No crust is created or destroyed — the plates just grind sideways. The **San Andreas Fault** in California is the most famous example, where the Pacific Plate slides northwestward past the North American Plate. Transform boundaries produce earthquakes but generally not volcanoes, because there is no subduction or upwelling of magma — just friction between enormous slabs of rock moving in different directions.
+Where land meets land, both are too light to sink far. The crust piles up, as in the Himalayas, where it is about 70 km thick.
+
+Where plates slide past each other, as at the San Andreas Fault, there are earthquakes and hardly any volcanoes.
+
+Now an example. The South Atlantic is about 5,000 km wide and began to open about 125 million years ago. So 5,000 / 125 = 40 km in a million years. That is 4 cm a year on average. Farther north the ocean opens more slowly, roughly 2.5 cm a year.
+
+A plate is not a continent, since most plates carry both land and sea floor. A boundary is often a wide zone, not a line. Some volcanoes, as in Hawaii, lie far from any boundary.
+
+Plates can stick. Strain builds up for a hundred years and is let go in a minute. No one can say the day of an earthquake.

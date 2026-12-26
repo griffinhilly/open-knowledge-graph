@@ -1,0 +1,211 @@
+{
+ "title": "Religious imagery in art",
+ "intro": "You are learning how works of many faiths point to what is holy. You also learn to describe them fairly.",
+ "errors": {
+  "overlooks-the-body": {
+   "means": "The setting is full of signs or patterns, so a figure can slip past.",
+   "next": "Ask if there is a being with a body."
+  },
+  "body-for-sign": {
+   "means": "A figure can stand for something, so it can seem to be a sign.",
+   "next": "Ask if you can see a person or a being."
+  },
+  "expects-a-person": {
+   "means": "Many holy pictures show persons, so you may look for one.",
+   "next": "Ask who has a body here."
+  },
+  "sign-for-pattern": {
+   "means": "Neither a sign nor a pattern shows a being.",
+   "next": "Ask if it is one thing or place, or words and ornament."
+  },
+  "all-instead-of-many": {
+   "means": "Short sentences about all or none sound strong.",
+   "next": "Look for one case that does not fit."
+  },
+  "makes-up-a-story": {
+   "means": "Your reason could be true, but nothing supports it.",
+   "next": "Point to where the text says it."
+  },
+  "picks-one-reading": {
+   "means": "One answer is easier than a debate.",
+   "next": "Ask what the others say."
+  },
+  "beside-the-question": {
+   "means": "Your choice belongs to the object but does not answer.",
+   "next": "Read the question again."
+  },
+  "one-side-only": {
+   "means": "One side can be easier to like.",
+   "next": "Ask what the others lost or wanted."
+  },
+  "past-tense-for-the-living": {
+   "means": "The object is old, so its people can seem gone.",
+   "next": "Ask who honors it today."
+  },
+  "own-code-first": {
+   "means": "A sign can look familiar, so you read it by your own habits.",
+   "next": "Ask what it means to those who made it."
+  },
+  "picture-as-report": {
+   "means": "A picture full of details can look like a record.",
+   "next": "Ask what the painter knew, and wanted."
+  },
+  "overlooks-a-given-fact": {
+   "means": "Two facts must be held together, and one may slip.",
+   "next": "Read it again."
+  }
+ },
+ "tasks": {
+  "how-the-holy-is-shown": {
+   "title": "How is the holy shown?",
+   "about": "This checks that you can tell the way a work points to what is holy."
+  },
+  "fair-and-exact": {
+   "title": "Fair and exact",
+   "about": "This checks that you can judge sentences about religious works."
+  },
+  "three-ways-one-idea": {
+   "title": "Three ways, one idea",
+   "materials": "Paper, ruler, pencil and colors",
+   "setup": "An idea that matters to people of any faith or none: {i}.",
+   "say": "On sheet 1, show the idea by a person who does something. On sheet 2, show it by a word and a pattern, without any being. On sheet 3, show it by one thing or an empty place. Lay them side by side. What can each say that the others cannot? Which would work for a person who cannot read your language?",
+   "watch": [
+    {
+     "see": "If your empty place looks unfinished:",
+     "means": "Nothing around it points to it.",
+     "next": "Show that the place is waiting for someone."
+    },
+    {
+     "see": "If your pattern is only a border:",
+     "means": "The word does all the work.",
+     "next": "Let the pattern carry something, such as order, growth or return."
+    },
+    {
+     "see": "If you want to use a holy sign of a faith:",
+     "means": "It belongs to people who honor it.",
+     "next": "Use a sign of your own."
+    }
+   ]
+  },
+  "fair-label": {
+   "title": "A fair label",
+   "materials": "A museum website, paper and pencil",
+   "setup": "Find one real example in a museum collection: {w}.",
+   "say": "Write what one can see, in one sentence. Write who made or used it, where and when. Write what people did or do with it. Write what is not certain. Check your words: present tense for a living faith, and no “all” or “always” without proof. Read your label as if you belonged to this faith. Is it fair?",
+   "watch": [
+    {
+     "see": "If your label says “they believed”:",
+     "means": "Old objects pull you into the past tense.",
+     "next": "Check if people believe this today."
+    },
+    {
+     "see": "If your label says what a shape means, with no source:",
+     "means": "Many websites do the same.",
+     "next": "Write “according to ...” and name who says so."
+    },
+    {
+     "see": "If your label tells only the material:",
+     "means": "That part is easy to find.",
+     "next": "Add what it was for."
+    }
+   ],
+   "safety": "Stay on the museum’s own pages."
+  }
+ },
+ "lines": {
+  "way": "How does this place or work point to what is holy? Tap one. Then tap the check mark.",
+  "way.f": "You see a person or a being with a body.",
+  "way.w": "Words or patterns carry it. No being is shown.",
+  "way.e": "A thing, a trace or a free spot stands for it.",
+  "way.r1": "Shiva appears here with a dancing body.",
+  "way.r2": "You can see him sitting, and the gesture tells the moment.",
+  "way.r3": "Christ is shown as a man, though in the role of a shepherd.",
+  "way.r4": "Ganesha has a body, with the head of an elephant.",
+  "way.r5": "Moses is painted as a man.",
+  "way.r6": "The saint’s face is the center.",
+  "way.r7": "Angels are shown here as beings with bodies.",
+  "way.r8": "The guard is a figure, though not a gentle one.",
+  "way.r9": "Guanyin is present as a person with a vase.",
+  "way.r10": "The twelve apostles appear as men.",
+  "way.r11": "The words themselves are the center.",
+  "way.r12": "A pattern without end, with no being in it.",
+  "way.r13": "The words in the book are the center here, not a statue.",
+  "way.r14": "Letters are both text and ornament.",
+  "way.r15": "The repeated words are the prayer.",
+  "way.r16": "The word is made great, not a person.",
+  "way.r17": "Ornament covers the dome. No one is shown.",
+  "way.r18": "A written word hangs in the place of honor.",
+  "way.r19": "The line of text is all there is.",
+  "way.r20": "The net of forms does the work.",
+  "way.r21": "The throne points to the Buddha, or to the place where he sat.",
+  "way.r22": "A trace stands for the one who walked there.",
+  "way.r23": "The empty niche gives the direction for prayer.",
+  "way.r24": "The cross alone is the sign.",
+  "way.r25": "Rope and paper mark the place.",
+  "way.r26": "The fish was a sign among Christians.",
+  "way.r27": "In many Jewish homes the free place or cup stands for the guest.",
+  "way.r28": "The light is a sign of a lasting presence.",
+  "way.r29": "The parasol shows that someone honored is meant.",
+  "way.r30": "The gate marks a border and shows no one.",
+  "fair.i1": "What is more exact? Tap one. Then tap the check mark.",
+  "fair.i1.why": "The Quran does not itself ban pictures. Sayings of the Prophet and scholars differ on it, and books were full of people.",
+  "fair.i2": "What explains this best? Tap one. Then tap the check mark.",
+  "fair.i2.why": "What suits a private album may not suit a place of prayer.",
+  "fair.i3": "What should a label say? Tap one. Then tap the check mark.",
+  "fair.i3.why": "An honest label may name two or three readings.",
+  "fair.i4": "What do both sides agree on? Tap one. Then tap the check mark.",
+  "fair.i4.why": "What you can see is shared. What it means is under debate.",
+  "fair.i5": "Which question asks for their reasons? Tap one. Then tap the check mark.",
+  "fair.i5.why": "Words from the time show the beliefs. Anger at the rulers may have played a part too.",
+  "fair.i6": "What is a fair report? Tap one. Then tap the check mark.",
+  "fair.i6.why": "You can understand a reason without cheering for it.",
+  "fair.i7": "What is the simplest explanation? Tap one. Then tap the check mark.",
+  "fair.i7.why": "The pattern of damage is evidence. You still need a record to know when and why.",
+  "fair.i8": "What does the case leave out? Tap one. Then tap the check mark.",
+  "fair.i8.why": "For worshipers a god can be present in it. The museum shows a sculpture.",
+  "fair.i9": "What should be changed? Tap one. Then tap the check mark.",
+  "fair.i9.why": "A living faith gets the present tense.",
+  "fair.i10": "A visitor reads it as “Stop!” What went wrong? Tap one. Then tap the check mark.",
+  "fair.i10.why": "In Buddhist art the gesture means: do not be afraid.",
+  "fair.i11": "What follows? Tap one. Then tap the check mark.",
+  "fair.i11.why": "It marks someone as special. Look for more signs.",
+  "fair.i12": "Why might they differ? Tap one. Then tap the check mark.",
+  "fair.i12.why": "Eastern icons often show a cave, western pictures often a stable. The gospels do not describe the building.",
+  "fair.i13": "What can that do for the people of the village? Tap one. Then tap the check mark.",
+  "fair.i13.why": "The holy event seems to happen next door. It is no error about the climate.",
+  "fair.i14": "Which sentence is fair? Tap one. Then tap the check mark.",
+  "fair.i14.why": "Ethiopia has been Christian since the 300s. Its art is no copy with mistakes.",
+  "fair.i15": "What does this teach about colors as signs? Tap one. Then tap the check mark.",
+  "fair.i15.why": "There is no color code for all of Christian art.",
+  "fair.i16": "What does his picture add to the prayer? Tap one. Then tap the check mark.",
+  "fair.i16.why": "Faith and standing could go together. The picture serves both.",
+  "fair.i17": "Which claim must be given up? Tap one. Then tap the check mark.",
+  "fair.i17.why": "A single good case is enough against “never”.",
+  "fair.i18": "Why do many Buddhists object? Tap one. Then tap the check mark.",
+  "fair.i18.why": "A head cut from a figure of someone they revere is no fun prize. Ask before you use holy signs.",
+  "fair.i19": "What is this rule about? Tap one. Then tap the check mark.",
+  "fair.i19.why": "It holds for every guest, not only for Sikhs.",
+  "fair.i20": "What does a careful viewer say? Tap one. Then tap the check mark.",
+  "fair.i20.why": "People sit in silence and wait. Nothing should draw the eye away.",
+  "fair.i21": "What does a better card do? Tap one. Then tap the check mark.",
+  "fair.i21.why": "The nails sealed promises, and each one had its case. The old word was used to look down on people.",
+  "fair.i22": "What is at stake? Tap one. Then tap the check mark.",
+  "fair.i22.why": "Not every work was made for all eyes. Many museums now talk with the makers’ families.",
+  "fair.i23": "What does the one-sided table make possible? Tap one. Then tap the check mark.",
+  "fair.i23.why": "It is a painter’s choice. Real guests would sit round the table.",
+  "fair.i24": "Which picture does this correct? Tap one. Then tap the check mark.",
+  "fair.i24.why": "Not all of it was done by crowds. Town councils removed images too.",
+  "fair.i25": "What did it want? Tap one. Then tap the check mark.",
+  "fair.i25.why": "It answered the reformers and set limits at the same time.",
+  "fair.i26": "What should you do before you say “only”? Tap one. Then tap the check mark.",
+  "fair.i26.why": "It can calm, order the space or hint at what has no end. Not every maker left a note on this.",
+  "fair.i27": "What is the trouble? Tap one. Then tap the check mark.",
+  "fair.i27.why": "It is a fine reading, and many modern writers give it. “Always” needs proof from the time.",
+  "fair.i28": "What may you compare safely? Tap one. Then tap the check mark.",
+  "fair.i28.why": "The means can be compared without saying which faith is right.",
+  "fair.i29": "A student says: “Real religious art lasts.” What speaks against this? Tap one. Then tap the check mark.",
+  "fair.i29.why": "Sand mandalas in Tibetan Buddhism are swept up as well.",
+  "fair.i30": "What is a good first step? Tap one. Then tap the check mark.",
+  "fair.i30.why": "People of that faith often publish on it. A museum’s page may name them."
+ }
+}

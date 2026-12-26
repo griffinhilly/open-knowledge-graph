@@ -1,0 +1,200 @@
+{
+ "title": "Using evidence from a source",
+ "intro": "You are learning to quote, paraphrase and summarize, and to say what you see in a source. The sources and names in the examples are invented.",
+ "errors": {
+  "takes-it-as-p": {
+   "means": "You may have called this a real paraphrase because it reads smoothly.",
+   "next": "Lay the original beside it. Is the meaning the same, and is the sentence built anew?"
+  },
+  "takes-it-as-w": {
+   "means": "You may have called this patchwork because one or two words are the same.",
+   "next": "Names and plain words may return. Ask whether the old sentence is still there."
+  },
+  "takes-it-as-m": {
+   "means": "You may have thought that the meaning changed because the sentence sounds quite different.",
+   "next": "Write the main fact of both in five words and compare."
+  },
+  "turns-the-meaning": {
+   "means": "You may have accepted this cut because the quoted words do stand in the source.",
+   "next": "Read what stands just before and after them."
+  },
+  "changes-the-words": {
+   "means": "You may have accepted this because it says nearly the same.",
+   "next": "Compare the words between the quotation marks letter by letter."
+  }
+ },
+ "tasks": {
+  "own-words-patched-or-bent": {
+   "title": "Own words, patched or bent?",
+   "about": "This checks that you can tell a real paraphrase from patchwork and from a changed meaning."
+  },
+  "is-the-quotation-honest": {
+   "title": "Is the quotation honest?",
+   "about": "This checks that you can find the quotation that keeps both the words and the sense."
+  },
+  "one-passage-three-ways": {
+   "title": "One passage, three ways",
+   "materials": "paper and a pencil",
+   "setup": "An invented passage by Marlow, page 12:\n{s}",
+   "say": "Quote a few words in your sentence. Put the passage away and paraphrase one sentence. Summarize the whole in one. Name the source each time.\nCompare these main points: {k}.\nCheck: exact quotation, at most three copied words in a row, no details in the summary.",
+   "watch": [
+    {
+     "see": "If your paraphrase follows the passage word by word:",
+     "means": "You were looking at the text while you wrote.",
+     "next": "Turn it over and tell it to somebody, or say it aloud."
+    },
+    {
+     "see": "If your quotation is three lines long:",
+     "means": "Your reader then hears only the other voice.",
+     "next": "Cut it to the words that you want to speak about."
+    },
+    {
+     "see": "If your summary has a name, a year and a number in it:",
+     "means": "Details have crept in.",
+     "next": "Ask what happened, all in all."
+    },
+    {
+     "see": "If you wrote a word of your own into the quotation:",
+     "means": "Inside the marks, nothing may change.",
+     "next": "Put your word outside the marks."
+    }
+   ],
+   "values": {
+    "he tied himself to the rail; he still walked out though he was not needed": "the keeper tied himself to the rail, and he still walked out when nobody needed him",
+    "she lost the key on purpose; use costs repairs, and that is better": "the teacher lost the key on purpose, and using a thing that needs repairs is better",
+    "she trusted the children; they were strict": "the cook trusted the children, and they were strict",
+    "two distances; nobody complained, because no stranger came": "the sign gave two distances, and nobody complained because no stranger came"
+   }
+  },
+  "bread-and-filling": {
+   "title": "Bread and filling",
+   "materials": "paper and a pencil",
+   "setup": "Your claim: {c}\nYour quotation: {q}\nIt comes from {s}.",
+   "say": "Write one sentence that brings in the quotation: who speaks, and where. Then add two sentences. Point to one word and say what it shows. Then link it to your claim.\nBegin with the word itself, not with “This quote shows that.”\nCheck three marks: a stranger knows who speaks, one quoted word comes back, and the last sentence speaks of your claim.\nThen try a paraphrase instead. What is lost?",
+   "watch": [
+    {
+     "see": "If your next sentence says the quotation again:",
+     "means": "Your reader has just read it.",
+     "next": "Choose one word and ask why it is there."
+    },
+    {
+     "see": "If the quotation stands alone between two periods:",
+     "means": "Nothing leads your reader into it.",
+     "next": "Begin with who speaks, or build it into your sentence."
+    },
+    {
+     "see": "If you see something other than the claim in it:",
+     "means": "That is allowed.",
+     "next": "Change the claim and show the new one."
+    },
+    {
+     "see": "If your paraphrase loses nothing:",
+     "means": "The wording did not matter here.",
+     "next": "Let that tell you when to quote."
+    }
+   ],
+   "values": {
+    "a novel, invented; the sentence stands in the first chapter": "the first chapter of an invented novel",
+    "a letter by an old musician, invented": "an invented letter by an old musician",
+    "a sign in an old park, invented": "an invented sign in an old park",
+    "a farmer’s report of 1890, invented": "an invented report by a farmer in 1890"
+   }
+  }
+ },
+ "lines": {
+  "para": "The writer names the source. What about the new version itself? Tap one. Then tap the check mark.",
+  "para.p": "The words and the sentence are new, and the meaning is kept.",
+  "para.w": "The old sentence is still there, with only some words swapped.",
+  "para.m": "Something is added, lost or turned round, so the meaning is different.",
+  "para.p1": "The cause and the result are both kept, in a sentence built anew.",
+  "para.w1": "Only words such as “port” and “seldom” are swapped into the old sentence.",
+  "para.m1": "The original blames the rare ice, but this sentence blames money.",
+  "para.p2": "The same finding is told from the other side, in a new sentence.",
+  "para.w2": "Three words are swapped, and the rest of the sentence stays.",
+  "para.m2": "The original says nothing about liking or leaving.",
+  "para.p3": "The closed road is still the cause, but the sentence is new.",
+  "para.w3": "The sentence follows the old one step by step with other words.",
+  "para.m3": "The cause and the result are turned round.",
+  "para.p4": "The same fact is kept, and it is told in a new order.",
+  "para.w4": "Two words are new, but the sentence is built as before.",
+  "para.m4": "The original does not say that the third witness told the truth.",
+  "para.p5": "Both “exact” and “mislead” are carried over into a new sentence.",
+  "para.w5": "Two words with a like meaning are set into the old frame.",
+  "para.m5": "The original says that a map can be exact, not that it never is.",
+  "para.p6": "The watching and the lack of a teacher are both in a new sentence.",
+  "para.w6": "The same two halves come in the same order, with other words.",
+  "para.m6": "The original says that nobody taught them.",
+  "para.p7": "The early finish and the double cost are both kept in a new sentence.",
+  "para.w7": "The old sentence returns with “double” and “completed” set in.",
+  "para.m7": "The bridge was early, so calling it late turns the fact round.",
+  "para.p8": "Mail that is still sealed was never opened, and “part” keeps the “some.”",
+  "para.w8": "The old sentence returns with one word swapped.",
+  "para.m8": "The word “some” has become “all.”",
+  "para.p9": "The same event is told from the side of the train.",
+  "para.w9": "The order and the parts of the sentence are the old ones.",
+  "para.m9": "The original says that the choir sang louder, not that it stopped.",
+  "para.p10": "The careful “may be” is kept as “perhaps,” in a new sentence.",
+  "para.w10": "Three words are swapped inside the old frame.",
+  "para.m10": "The words “may be” are gone, so the sentence now claims too much.",
+  "exact.i1": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i1.why": "The word “good” stands in the source, and it is meant in this way.",
+  "exact.i2": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i2.why": "The word “not” stays, so the sense of the source is kept.",
+  "exact.i3": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i3.why": "The ten minutes stay, and without them blame would turn into praise.",
+  "exact.i4": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i4.why": "The count of two out of nine is kept.",
+  "exact.i5": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i5.why": "The word “once” carries “in my youth,” and the words quoted are exact.",
+  "exact.i6": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i6.why": "Both “might” and “if” stay in the quoted words.",
+  "exact.i7": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i7.why": "Both of her feelings are kept, and the quoted word is exact.",
+  "exact.i8": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i8.why": "The dull song is the view of the critics, not of the writer.",
+  "exact.i9": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i9.why": "The word “nearly” stays, inside the exact words of the source.",
+  "exact.i10": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i10.why": "The words “a myth” stay, and without them the sentence says the opposite.",
+  "exact.i11": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i11.why": "Both the help and the lack of a cure are named.",
+  "exact.i12": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i12.why": "The word “worse” belongs to the captain, and the sentence keeps it there.",
+  "exact.i13": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i13.why": "The year stays with the word “rare,” as in the source.",
+  "exact.i14": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i14.why": "The happiness stays in, and without it the sense would turn.",
+  "exact.i15": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i15.why": "The “if” is what matters here, and it stays.",
+  "exact.i16": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i16.why": "The word “sold” is exact, and 300 times 1,000 is 300,000.",
+  "exact.i17": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i17.why": "The limit “not all” stays inside the exact words.",
+  "exact.i18": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i18.why": "Both answers of the witness are given.",
+  "exact.i19": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i19.why": "The words are exact, and the comparison with no map is kept.",
+  "exact.i20": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i20.why": "The word “simple” is said of the recipe only, and that is kept.",
+  "exact.i21": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i21.why": "The one exception is told, so the sense stays.",
+  "exact.i22": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i22.why": "The words are exact, and swimmers are still warned.",
+  "exact.i23": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i23.why": "The words “never needed to” stand in the source, and the sense is kept.",
+  "exact.i24": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i24.why": "The word “no” stays, and “proof” is not changed to another word.",
+  "exact.i25": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i25.why": "His judgment that it is no help stays with the word “louder.”",
+  "exact.i26": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i26.why": "The sentence keeps that she did reach the top.",
+  "exact.i27": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i27.why": "The words “for once” stay, and they limit the praise.",
+  "exact.i28": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i28.why": "The words are exact, and the cook still knows the secret.",
+  "exact.i29": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i29.why": "The one point where the test was unfair stays in view.",
+  "exact.i30": "Which sentence quotes this source fairly? Tap one. Then tap the check mark.",
+  "exact.i30.why": "The words “feels like” keep it from being the longest in fact."
+ }
+}

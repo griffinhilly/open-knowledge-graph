@@ -1,0 +1,159 @@
+{
+ "title": "Area of triangles",
+ "intro": "You are learning how to find the area of any triangle, and why the rule works.",
+ "errors": {
+  "thinks-leaning-changes-the-area": {
+   "means": "Only the base and the height count, not how far the top moves sideways.",
+   "next": "Check whether the base and the height are still the same."
+  },
+  "looks-for-the-height-inside-only": {
+   "means": "A height goes to the line of the base, and you may make that line longer.",
+   "next": "Lengthen the base line and draw the height down to it."
+  },
+  "pairs-the-wrong-base-and-height": {
+   "means": "Each height belongs to one side, which it meets at a right angle.",
+   "next": "Find the side that this height stands on."
+  },
+  "scales-both-sides": {
+   "means": "Only the lengths that really change bring in the factor.",
+   "next": "Say which lengths changed, and how many times."
+  },
+  "doubles-where-half-fits": {
+   "means": "The answer must be smaller than the number you were given.",
+   "next": "Ask whether the answer should be larger or smaller."
+  },
+  "halves-where-double-fits": {
+   "means": "The answer must be larger than the number you were given.",
+   "next": "Ask whether the answer should be larger or smaller."
+  },
+  "found-one-part-only": {
+   "means": "The whole has more parts than this one.",
+   "next": "List what else must be counted."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim sounded right but was not tried out.",
+   "next": "Put in numbers, or try one case."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "gives-another-number-from-the-story": {
+   "means": "The number is in the story, but the question asks for something else.",
+   "next": "Read the question again and name what it wants."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "half-of-a-parallelogram": {
+   "title": "Area of a triangle",
+   "about": "This checks that you can work out the area of a triangle."
+  },
+  "triangle-or-parallelogram": {
+   "title": "Half or whole?",
+   "about": "This checks that you keep triangles and parallelograms apart."
+  },
+  "base-and-its-height": {
+   "title": "A base and its height",
+   "about": "This checks that you can pick a base with its height and find slips."
+  },
+  "two-copies-one-parallelogram": {
+   "title": "Two copies, one shape",
+   "materials": "paper, a ruler, a pencil, scissors with round tips, something with a square corner",
+   "setup": "Draw a triangle: {t}. Put a second sheet behind it and cut out two equal copies.",
+   "say": "1. Turn one copy half around. Lay it beside the other to make a parallelogram.\n2. Measure its base and height. What is its area? Check: {p} square centimeters.\n3. So what is the area of one triangle? Check: {a}.\n4. Choose another side of the triangle as base. Draw its height with the square corner.\n5. Measure and calculate again.\n6. The two results should be close. Why not exactly equal?\n7. Write why every triangle is half of a parallelogram, not only a right one.",
+   "watch": [
+    {
+     "see": "If the two copies make a kite, not a parallelogram:",
+     "means": "One copy was flipped over, not turned.",
+     "next": "Turn it around on the table without lifting it."
+    },
+    {
+     "see": "If the second base gives a very different area:",
+     "means": "The height may not meet the base at a right angle.",
+     "next": "Lengthen the base line if needed and use the square corner again."
+    },
+    {
+     "see": "If the two areas differ by one or two:",
+     "means": "That comes from measuring.",
+     "next": "Notice that half a millimeter on each length can cause it."
+    },
+    {
+     "see": "If you wrote that only right triangles are half:",
+     "means": "That is the picture of a cut rectangle.",
+     "next": "Show the same with your copies and with a leaning triangle."
+    }
+   ],
+   "safety": "Cut with scissors while you sit at a table, and cut away from your body."
+  }
+ },
+ "lines": {
+  "tria.i1": "Which one gives its area? Tap one. Then tap the check mark.",
+  "tria.i1.why": "A triangle is half of a parallelogram, so halve 10 × 7 to get 35.",
+  "tria.i2": "What is its area in square centimeters? Tap one. Then tap the check mark.",
+  "tria.i2.why": "The sides 6 and 8 meet at the right angle, so 6 × 8 ÷ 2 = 24.",
+  "tria.i3": "Which two sides do you need for the area? Tap one. Then tap the check mark.",
+  "tria.i3.why": "The sides 5 and 12 meet at the right angle, so one is the other’s height.",
+  "tria.i4": "What is its height? Tap one. Then tap the check mark.",
+  "tria.i4.why": "The height 6 fits, since 8 × 6 ÷ 2 = 24.",
+  "tria.i5": "What is its base? Tap one. Then tap the check mark.",
+  "tria.i5.why": "The base 7 fits, since 7 × 10 ÷ 2 = 35.",
+  "tria.i6": "What is the area of each triangle? Tap one. Then tap the check mark.",
+  "tria.i6.why": "The two triangles are equal, so each gets half of 50.",
+  "tria.i7": "How do their heights compare? Tap one. Then tap the check mark.",
+  "tria.i7.why": "The triangle’s area is halved, so it needs twice the height to match.",
+  "tria.i8": "What happens to the area? Tap one. Then tap the check mark.",
+  "tria.i8.why": "One factor in base × height ÷ 2 doubles, so the area doubles.",
+  "tria.i9": "What happens to the area? Tap one. Then tap the check mark.",
+  "tria.i9.why": "Both factors are three times as large, and 3 × 3 = 9.",
+  "tria.i10": "What happens to the area? Tap one. Then tap the check mark.",
+  "tria.i10.why": "Base and height stay the same, so the area does too.",
+  "tria.i11": "What is the area? Tap one. Then tap the check mark.",
+  "tria.i11.why": "The height 12 belongs to the side 14, and 14 × 12 ÷ 2 = 84.",
+  "tria.i12": "How long is the height on the side 15? Tap one. Then tap the check mark.",
+  "tria.i12.why": "The height 11.2 fits, since 15 × 11.2 ÷ 2 = 84.",
+  "tria.i13": "Where do the heights on the two short sides lie? Tap one. Then tap the check mark.",
+  "tria.i13.why": "They meet those sides only after the lines are made longer.",
+  "tria.i14": "How many heights does a triangle have? Tap one. Then tap the check mark.",
+  "tria.i14.why": "Each side can be the base, and each base has its own height.",
+  "tria.i15": "Which side of a triangle can be the base? Tap one. Then tap the check mark.",
+  "tria.i15.why": "Any side works when you take the height that belongs to it.",
+  "tria.i16": "What is the area? Tap one. Then tap the check mark.",
+  "tria.i16.why": "The base is 6 and the height is 5, so 6 × 5 ÷ 2 = 15.",
+  "tria.i17": "What is the area? Tap one. Then tap the check mark.",
+  "tria.i17.why": "The base is 4 and the height, outside, is 3, so 4 × 3 ÷ 2 = 6.",
+  "tria.i18": "What is the area? Tap one. Then tap the check mark.",
+  "tria.i18.why": "The upright base is 8 and the height is 7 − 2 = 5.",
+  "tria.i19": "How much cloth is that at least? Tap one. Then tap the check mark.",
+  "tria.i19.why": "The sail is a triangle, so 4 × 9 ÷ 2 = 18.",
+  "tria.i20": "What is its area? Tap one. Then tap the check mark.",
+  "tria.i20.why": "Half of 7 × 5 = 35 is 17.5, and an area need not be whole.",
+  "tria.i21": "What is the area of the front? Tap one. Then tap the check mark.",
+  "tria.i21.why": "The square has 36 and the roof 6 × 4 ÷ 2 = 12.",
+  "tria.i22": "What area is left? Tap one. Then tap the check mark.",
+  "tria.i22.why": "The cut corner is 4 × 3 ÷ 2 = 6, and 60 − 6 = 54.",
+  "tria.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "tria.i23.why": "An area needs square centimeters, not centimeters.",
+  "tria.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "tria.i24.why": "The side 15 lies across from the right angle, so the height is 9.",
+  "tria.i25": "What does Zoe get? Tap one. Then tap the check mark.",
+  "tria.i25.why": "Zoe halves twice, so she gets only half of the right area.",
+  "tria.i26": "Which one is not the same? Tap one. Then tap the check mark.",
+  "tria.i26.why": "Halving both b and h gives a quarter of b × h, not a half.",
+  "tria.i27": "Which has the larger area? Tap one. Then tap the check mark.",
+  "tria.i27.why": "Both are 24, since 6 × 8 ÷ 2 and 12 × 4 ÷ 2 agree.",
+  "tria.i28": "What is the area now? Tap one. Then tap the check mark.",
+  "tria.i28.why": "The base stays and the height doubles, so the area doubles to 40.",
+  "tria.i29": "What part of the rectangle does it cover? Tap one. Then tap the check mark.",
+  "tria.i29.why": "Its base and height are the sides of the rectangle, wherever the corner is.",
+  "tria.i30": "How do the two areas compare? Tap one. Then tap the check mark.",
+  "tria.i30.why": "Both pieces have half of the base and the same height."
+ }
+}

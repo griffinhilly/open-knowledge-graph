@@ -1,0 +1,914 @@
+{
+ "topic": "conclusion-writing",
+ "learner": "self",
+ "understand": {
+  "job": "a conclusion says what follows now that the reasons are on the table",
+  "sowhat": "ask “so what?”: for whom does it matter, what should happen, what is still open?",
+  "together": "drawing together (synthesis) is more than a list: one thought that rests on all the points",
+  "look": "a short look back helps in a long text; in a short one the reader still remembers",
+  "no_new": "new reasons and new evidence belong in the body; a new question or a next step may stand at the end",
+  "size": "stay the size of what you have shown; one bus stop does not change the world",
+  "differ": "teachers differ on whether the claim should be said again; if it is, use fresh words"
+ },
+ "can": {
+  "ending": {
+   "claim": "explain",
+   "does": "judges what the last sentence of a text does"
+  },
+  "together": {
+   "claim": "transfer",
+   "does": "finds the sentence that draws all the points together"
+  },
+  "so": {
+   "claim": "produce",
+   "does": "asks “so what?” three times and stops at the right size"
+  },
+  "missing": {
+   "claim": "transfer",
+   "does": "writes the ending for somebody else’s text before reading theirs"
+  }
+ },
+ "errors": {
+  "takes-it-as-f": {
+   "looks": "finds that it says what follows",
+   "suggests": "it sounds like an ending",
+   "next": "what does it add: a step, a new fact, or only size?"
+  },
+  "takes-it-as-r": {
+   "looks": "finds only a repetition",
+   "suggests": "it uses words of the claim",
+   "next": "is there a thought in it that the claim does not have?"
+  },
+  "takes-it-as-n": {
+   "looks": "finds new support",
+   "suggests": "it holds something that the claim did not say",
+   "next": "is it a reason for the claim, or something that comes out of it?"
+  },
+  "takes-it-as-b": {
+   "looks": "finds it far too big",
+   "suggests": "it looks beyond the subject",
+   "next": "how far does the text itself reach?"
+  },
+  "covers-one-point": {
+   "looks": "picks a sentence that rests on one point only",
+   "suggests": "that point is the strongest or the last",
+   "next": "cross out one point after the other: does the sentence still need each?"
+  },
+  "goes-beyond-the-points": {
+   "looks": "picks a sentence that the points cannot carry",
+   "suggests": "it sounds like a grand ending",
+   "next": "which point speaks of that?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-this-ending-do",
+   "can": "ending",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "ending",
+    "groups": {
+     "f": "It goes one step on: a result, a next step, a question or a limit",
+     "r": "It only says the claim again",
+     "n": "It brings new support, which belongs in the body",
+     "b": "It grows far too big for what was shown"
+    },
+    "items": [
+     {
+      "t": "Text: why our night bus should stay.\nEnd: “So the town should run the bus for one more year and then count again.”",
+      "g": "f",
+      "w": "f1",
+      "e": {
+       "r": "takes-it-as-r",
+       "n": "takes-it-as-n",
+       "b": "takes-it-as-b"
+      }
+     },
+     {
+      "t": "Text: the pond has found a new use.\nEnd: “The next step is small: a sign, a bench, and no more mowing at the edge.”",
+      "g": "f",
+      "w": "f2",
+      "e": {
+       "r": "takes-it-as-r",
+       "n": "takes-it-as-n",
+       "b": "takes-it-as-b"
+      }
+     },
+     {
+      "t": "Text: the narrator hides something.\nEnd: “So on a second reading, one should listen for what he leaves out.”",
+      "g": "f",
+      "w": "f3",
+      "e": {
+       "r": "takes-it-as-r",
+       "n": "takes-it-as-n",
+       "b": "takes-it-as-b"
+      }
+     },
+     {
+      "t": "Text: mending costs less than it seems.\nEnd: “Before you throw the next lamp away, ask at the repair table first.”",
+      "g": "f",
+      "w": "f4",
+      "e": {
+       "r": "takes-it-as-r",
+       "n": "takes-it-as-n",
+       "b": "takes-it-as-b"
+      }
+     },
+     {
+      "t": "Text: a sailor’s map leaves out the villages.\nEnd: “What will people miss on the maps in our phones?”",
+      "g": "f",
+      "w": "f5",
+      "e": {
+       "r": "takes-it-as-r",
+       "n": "takes-it-as-n",
+       "b": "takes-it-as-b"
+      }
+     },
+     {
+      "t": "Text: our survey on the new menu.\nEnd: “Whether other schools would answer the same way is something we do not know yet.”",
+      "g": "f",
+      "w": "f6",
+      "e": {
+       "r": "takes-it-as-r",
+       "n": "takes-it-as-n",
+       "b": "takes-it-as-b"
+      }
+     },
+     {
+      "t": "Text: why the choir needs two leaders.\nEnd: “The vote is on Friday; those who agree should come.”",
+      "g": "f",
+      "w": "f7",
+      "e": {
+       "r": "takes-it-as-r",
+       "n": "takes-it-as-n",
+       "b": "takes-it-as-b"
+      }
+     },
+     {
+      "t": "Text: short words work on signs.\nEnd: “For our own school map, this means: out goes ‘sanitary facilities,’ in comes ‘toilets.’”",
+      "g": "f",
+      "w": "f8",
+      "e": {
+       "r": "takes-it-as-r",
+       "n": "takes-it-as-n",
+       "b": "takes-it-as-b"
+      }
+     },
+     {
+      "t": "Text: why our night bus should stay.\nEnd: “For all these reasons, our night bus should stay.”",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "f": "takes-it-as-f",
+       "n": "takes-it-as-n",
+       "b": "takes-it-as-b"
+      }
+     },
+     {
+      "t": "Text: the pond has found a new use.\nEnd: “In conclusion, one can say that the pond has a new use now.”",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "f": "takes-it-as-f",
+       "n": "takes-it-as-n",
+       "b": "takes-it-as-b"
+      }
+     },
+     {
+      "t": "Text: the narrator hides something.\nEnd: “As I have shown in this essay, something is being hidden by the narrator.”",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "f": "takes-it-as-f",
+       "n": "takes-it-as-n",
+       "b": "takes-it-as-b"
+      }
+     },
+     {
+      "t": "Text: mending costs less than it seems.\nEnd: “So, as we have seen above, mending is less costly than one thinks.”",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "f": "takes-it-as-f",
+       "n": "takes-it-as-n",
+       "b": "takes-it-as-b"
+      }
+     },
+     {
+      "t": "Text: a sailor’s map leaves out the villages.\nEnd: “All in all, the villages are not on the sailor’s map.”",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "f": "takes-it-as-f",
+       "n": "takes-it-as-n",
+       "b": "takes-it-as-b"
+      }
+     },
+     {
+      "t": "Text: why the choir needs two leaders.\nEnd: “To sum up: two leaders are what the choir needs.”",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "f": "takes-it-as-f",
+       "n": "takes-it-as-n",
+       "b": "takes-it-as-b"
+      }
+     },
+     {
+      "t": "Text: short words work on signs.\nEnd: “This proves that on signs, short words are the ones that work.”",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "f": "takes-it-as-f",
+       "n": "takes-it-as-n",
+       "b": "takes-it-as-b"
+      }
+     },
+     {
+      "t": "Text: our bakery changed the street.\nEnd: “And that is how our street was changed by the bakery.”",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "f": "takes-it-as-f",
+       "n": "takes-it-as-n",
+       "b": "takes-it-as-b"
+      }
+     },
+     {
+      "t": "Text: why our night bus should stay.\nEnd: “Besides, in March the driver counted thirty riders after midnight.”",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "f": "takes-it-as-f",
+       "r": "takes-it-as-r",
+       "b": "takes-it-as-b"
+      }
+     },
+     {
+      "t": "Text: the pond has found a new use.\nEnd: “By the way, a heron has been seen there three times since May.”",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "f": "takes-it-as-f",
+       "r": "takes-it-as-r",
+       "b": "takes-it-as-b"
+      }
+     },
+     {
+      "t": "Text: the narrator hides something.\nEnd: “On page 40, too, he burns a letter without telling us why.”",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "f": "takes-it-as-f",
+       "r": "takes-it-as-r",
+       "b": "takes-it-as-b"
+      }
+     },
+     {
+      "t": "Text: mending costs less than it seems.\nEnd: “Another reason is that new lamps often break sooner than old ones.”",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "f": "takes-it-as-f",
+       "r": "takes-it-as-r",
+       "b": "takes-it-as-b"
+      }
+     },
+     {
+      "t": "Text: a sailor’s map leaves out the villages.\nEnd: “A second map, from 1602, does the same with all the roads.”",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "f": "takes-it-as-f",
+       "r": "takes-it-as-r",
+       "b": "takes-it-as-b"
+      }
+     },
+     {
+      "t": "Text: why the choir needs two leaders.\nEnd: “I forgot to say that four rehearsals were canceled last year.”",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "f": "takes-it-as-f",
+       "r": "takes-it-as-r",
+       "b": "takes-it-as-b"
+      }
+     },
+     {
+      "t": "Text: short words work on signs.\nEnd: “In a test, eight of ten visitors read the short sign first.”",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "f": "takes-it-as-f",
+       "r": "takes-it-as-r",
+       "b": "takes-it-as-b"
+      }
+     },
+     {
+      "t": "Text: our bakery changed the street.\nEnd: “The rent of the apartments above it went up by a tenth as well.”",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "f": "takes-it-as-f",
+       "r": "takes-it-as-r",
+       "b": "takes-it-as-b"
+      }
+     },
+     {
+      "t": "Text: why our night bus should stay.\nEnd: “With this one bus, we will end loneliness in the modern world.”",
+      "g": "b",
+      "w": "b1",
+      "e": {
+       "f": "takes-it-as-f",
+       "r": "takes-it-as-r",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "Text: the pond has found a new use.\nEnd: “Thus the future of all life on earth is decided at our pond.”",
+      "g": "b",
+      "w": "b2",
+      "e": {
+       "f": "takes-it-as-f",
+       "r": "takes-it-as-r",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "Text: the narrator hides something.\nEnd: “This shows that no human being ever tells the truth.”",
+      "g": "b",
+      "w": "b3",
+      "e": {
+       "f": "takes-it-as-f",
+       "r": "takes-it-as-r",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "Text: mending costs less than it seems.\nEnd: “If we all mend our lamps, there will never be poverty again.”",
+      "g": "b",
+      "w": "b4",
+      "e": {
+       "f": "takes-it-as-f",
+       "r": "takes-it-as-r",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "Text: a sailor’s map leaves out the villages.\nEnd: “Every map ever drawn is therefore a lie.”",
+      "g": "b",
+      "w": "b5",
+      "e": {
+       "f": "takes-it-as-f",
+       "r": "takes-it-as-r",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "Text: why the choir needs two leaders.\nEnd: “Nations, too, would live in peace if they had two leaders.”",
+      "g": "b",
+      "w": "b6",
+      "e": {
+       "f": "takes-it-as-f",
+       "r": "takes-it-as-r",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "Text: short words work on signs.\nEnd: “Long words will soon disappear from all languages.”",
+      "g": "b",
+      "w": "b7",
+      "e": {
+       "f": "takes-it-as-f",
+       "r": "takes-it-as-r",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "Text: our survey on the new menu.\nEnd: “At last we know what people everywhere want to eat.”",
+      "g": "b",
+      "w": "b8",
+      "e": {
+       "f": "takes-it-as-f",
+       "r": "takes-it-as-r",
+       "n": "takes-it-as-n"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-thought-from-all",
+   "can": "together",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "together",
+    "items": [
+     {
+      "id": "i1",
+      "show": "1 The mill gives work. 2 It draws visitors. 3 The village meets in its yard.",
+      "a": "The mill feeds the village in more ways than one.",
+      "no": {
+       "Without the mill, eleven people would have no work and no wages from Monday on.": "covers-one-point",
+       "Every village needs a mill to survive.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "1 The boy lies to the baker. 2 He lies to his aunt. 3 He tells the dog the truth.",
+      "a": "He is honest only where nobody can answer.",
+      "no": {
+       "He cannot be honest with his aunt.": "covers-one-point",
+       "Children tell animals the truth and lie to all grown-ups.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "1 The path is dark. 2 It is steep. 3 It is the only way to the clinic.",
+      "a": "Those who need the path most are the ones it endangers.",
+      "no": {
+       "The path should get lamps as soon as the money for them is there.": "covers-one-point",
+       "The town does not care about sick people.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "1 She copied letters by lamplight. 2 She sold eggs for paper. 3 She read to the neighbors.",
+      "a": "For her, reading was worth a price, and then a gift.",
+      "no": {
+       "She used eggs to pay for her paper since she had no money of her own.": "covers-one-point",
+       "She became the greatest scholar of her time.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "1 The shirt dries overnight. 2 It never needs ironing. 3 It lasts for years.",
+      "a": "On a long trip, one such shirt can do the work of several.",
+      "no": {
+       "You can wash the shirt in the evening and wear it the next day.": "covers-one-point",
+       "Nobody will ever buy any other shirt again.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "1 The team trains less than others. 2 It talks after each game. 3 It loses rarely.",
+      "a": "Perhaps talking does for them what training does for others.",
+      "no": {
+       "The team hardly ever loses when it plays against others from the region.": "covers-one-point",
+       "Training is a waste of time in every sport.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "1 The clock is wrong. 2 The calendar shows last year. 3 The plants are fresh.",
+      "a": "Somebody still comes here, but not to know the time.",
+      "no": {
+       "The clock has not been set.": "covers-one-point",
+       "The owner hates all clocks in the world and all calendars, too.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "1 The ferry is slow. 2 It is expensive. 3 On it, people from both shores talk.",
+      "a": "A bridge would save us time and cost us a meeting place.",
+      "no": {
+       "A bridge would be faster than the ferry.": "covers-one-point",
+       "With a bridge, people would never speak to each other again.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "1 The first draft had nine pages. 2 The last had three. 3 Readers liked the last best.",
+      "a": "What was cut had done its work and was not missed.",
+      "no": {
+       "The last draft was the shortest one with only three pages.": "covers-one-point",
+       "All books should have three pages.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "1 Scrub jays hide food. 2 They remember where. 3 Some move it later if another jay watched.",
+      "a": "A scrub jay stores food in a way that is hard to rob.",
+      "no": {
+       "A scrub jay can find its food again.": "covers-one-point",
+       "Scrub jays think exactly as people do.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "1 The old hall leaks. 2 It is cold. 3 Every seat is sold out.",
+      "a": "People come for something that comfort cannot replace.",
+      "no": {
+       "The roof of the hall should be mended soon.": "covers-one-point",
+       "People love to be cold and wet.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "1 The letter is short. 2 It has no greeting. 3 It was sent the same night.",
+      "a": "It was written by somebody in a hurry.",
+      "no": {
+       "The writer did not greet the reader.": "covers-one-point",
+       "The writer was an unkind person all his life.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "1 Our garden uses rainwater. 2 It makes its own soil. 3 It feeds the rabbits.",
+      "a": "Little comes in from outside, and little is wasted.",
+      "no": {
+       "The garden needs no water from the tap.": "covers-one-point",
+       "Gardens like ours will feed the whole planet.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "1 The king asks a child. 2 He asks a beggar. 3 He never asks his ministers.",
+      "a": "He looks for answers where nobody gains by flattering him.",
+      "no": {
+       "The king likes to talk with children.": "covers-one-point",
+       "Ministers can never be trusted in any country or at any time.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "1 The new sign has two words. 2 It has a picture. 3 Nobody gets lost now.",
+      "a": "The sign works because it asks so little of the reader.",
+      "no": {
+       "The sign shows a picture as well.": "covers-one-point",
+       "Signs with text should be forbidden from now on, in all towns.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "1 The bus is late on Mondays. 2 Mondays are market days. 3 The market blocks Mill Road.",
+      "a": "The market, not the driver, holds up the bus.",
+      "no": {
+       "There is a market every Monday.": "covers-one-point",
+       "The market should be banned from the town for good.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "1 He practiced before school. 2 He practiced on the train, without a piano. 3 He practiced one bar for a week.",
+      "a": "What looks like a gift had a timetable.",
+      "no": {
+       "He even practiced while he was on the train.": "covers-one-point",
+       "Anybody can become a famous pianist who has a train ticket.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "1 The word is missing in the old dictionaries. 2 Two songs use it. 3 Both come from the coast.",
+      "a": "It was probably a word of the coast that no book noticed.",
+      "no": {
+       "Two songs have the word in them.": "covers-one-point",
+       "Old dictionaries are useless and may be thrown away without regret.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "1 The bakery lets people pay later. 2 It lends out umbrellas. 3 It keeps keys for the neighbors.",
+      "a": "It sells bread, but what it gives is trust.",
+      "no": {
+       "At the bakery you can pay later.": "covers-one-point",
+       "Shops matter more than families in every town on earth.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "1 The game takes ten minutes. 2 It needs no board. 3 A six-year-old can win.",
+      "a": "It is a game for wherever people have to wait together.",
+      "no": {
+       "The game is over after ten minutes so nobody has to wait long for the next round.": "covers-one-point",
+       "No other game will be played in future.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "1 Three witnesses saw a blue car. 2 They stood in three places. 3 They had not talked.",
+      "a": "Their agreement counts, because each saw it alone.",
+      "no": {
+       "The car that they saw was blue.": "covers-one-point",
+       "Witnesses are always right whatever they say they have seen.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "1 The poem names no person. 2 It names no place. 3 It says “you” in each line.",
+      "a": "Whoever reads it can feel meant.",
+      "no": {
+       "The poem uses the word “you” a lot.": "covers-one-point",
+       "The poet had no friends and no home.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "1 The bridge is ugly. 2 It has stood for ninety years. 3 The two before it fell within ten.",
+      "a": "Here a bridge is worth more for standing than for its looks.",
+      "no": {
+       "The bridge has been standing for ninety years.": "covers-one-point",
+       "Beautiful bridges always fall down.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "1 The class voted. 2 Few knew what the plan would cost. 3 Now many are angry.",
+      "a": "A vote is worth as much as what the voters know.",
+      "no": {
+       "Many in the class are now quite angry about it.": "covers-one-point",
+       "Classes should never vote.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "1 The diary stops in May. 2 It goes on in July. 3 The June pages are cut out.",
+      "a": "June was written, and somebody did not want it read.",
+      "no": {
+       "There is a gap in the diary.": "covers-one-point",
+       "The writer committed a crime in June.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "1 The tower is the tallest building. 2 It has no windows to the town. 3 Its door opens to the sea.",
+      "a": "Whoever built it was watching the water, not the people.",
+      "no": {
+       "No building in the town is as tall as this one.": "covers-one-point",
+       "The builder hated the whole town.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "1 My cake sank. 2 I looked up why. 3 The next one rose.",
+      "a": "The first cake paid for the second.",
+      "no": {
+       "The second cake was better than the first.": "covers-one-point",
+       "One should ruin every first cake on purpose.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "1 The tale has no villain. 2 Everybody means well. 3 It ends badly.",
+      "a": "Good will is not enough, the tale seems to say.",
+      "no": {
+       "There is nobody evil in this tale at all.": "covers-one-point",
+       "People who mean well are dangerous.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "1 The chair is made of one board. 2 It needs no screw. 3 It costs four dollars.",
+      "a": "Its maker left out everything that could be left out.",
+      "no": {
+       "The chair is not expensive to buy at a price of only four dollars.": "covers-one-point",
+       "All furniture will look like this one day.": "goes-beyond-the-points"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "1 The guide speaks four languages. 2 She waits for the slowest. 3 She knows no dates.",
+      "a": "She guides people rather than buildings.",
+      "no": {
+       "She speaks to visitors in four languages.": "covers-one-point",
+       "Guides who know dates are bad guides.": "goes-beyond-the-points"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-times-so-what",
+   "can": "so",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Our count shows that the night bus carries thirty riders.",
+      "l": "1 nurses get home; 2 the clinic can keep its hours; 3 a town without a night bus is a town without a night shift"
+     },
+     {
+      "c": "In the tale, the wolf keeps his word and the hunter does not.",
+      "l": "1 the thanks go to the wrong one; 2 the villagers judge by looks; 3 readers are asked whether they do so, too"
+     },
+     {
+      "c": "The old pond is full of frogs now that nobody uses it.",
+      "l": "1 leaving it alone helped; 2 other unused corners could be left alone; 3 not every empty place needs a plan"
+     },
+     {
+      "c": "Pupils who chose their own book read to the end more often.",
+      "l": "1 choosing helped here; 2 one free choice a term is worth a try; 3 whether it helps with textbooks is open"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the text has shown, invented: {c}",
+   "ask": "write: so what? and answer in one sentence | ask it of your answer, then of the next answer | compare: {l} | which answer is still carried by what was shown? where does it get too big? go back one step from there | write an ending of three or four sentences: a fresh short look back, the step you chose, a last line | check three marks: no new evidence; the claim is not copied word for word; the last line is no bigger than the text | write a second last line that is a real open question; which one fits better?",
+   "watch": [
+    {
+     "see": "If your third answer is about the whole world:",
+     "means": "It has grown too big for the text.",
+     "next": "Take the second answer."
+    },
+    {
+     "see": "you wrote “in conclusion, I have shown”",
+     "means": "the reader can see that it is the end",
+     "next": "begin with what follows"
+    },
+    {
+     "see": "a good new reason came to you while writing",
+     "means": "that happens at the end",
+     "next": "move it into the body"
+    },
+    {
+     "see": "you end with a question",
+     "means": "good if the text has made it new",
+     "next": "leave it out if the text already answered it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "write-the-missing-end",
+   "can": "missing",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "an opinion piece from a newspaper",
+      "n": "what do they want the reader to do?"
+     },
+     {
+      "t": "an article in a school or club magazine",
+      "n": "does the last line go beyond the subject?"
+     },
+     {
+      "t": "a page in a science or history book",
+      "n": "does it end with a summary, a question or a link to the next page?"
+     },
+     {
+      "t": "an old essay of your own",
+      "n": "what did you not dare to say?"
+     }
+    ]
+   },
+   "materials": "the text, a sheet to cover its end, paper, pencil",
+   "setup": "take {t}; cover the last paragraph before you read",
+   "ask": "read up to the cover | write the points in three short lines | write an ending of three sentences: one thought that rests on all three, what follows, a last line | uncover and compare | ask: {n} | copy one thing that the other ending does better, and one that yours does better | check two marks: your thought needs all three points; somebody who reads only your ending knows what the text was about",
+   "watch": [
+    {
+     "see": "your ending lists the three points",
+     "means": "a list is a start",
+     "next": "ask what they have in common"
+    },
+    {
+     "see": "the real ending repeats the beginning",
+     "means": "in a long text that can help",
+     "next": "was this text so long?"
+    },
+    {
+     "see": "you disagree with the text",
+     "means": "fine",
+     "next": "the ending should still follow from its points; write your own view below"
+    },
+    {
+     "see": "the text just stops",
+     "means": "some do, news reports for example",
+     "next": "say what kind of text it is and whether an end is missing"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "in which part of an essay a sentence stands": "essay-organization",
+  "the link at the end of one paragraph": "body-paragraph-development",
+  "which ending is more beautiful": "taste; not scored"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/common_writing_assignments/argument_papers/conclusions.html",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/expository_essays.html",
+  "https://en.wikipedia.org/wiki/California_scrub_jay"
+ ],
+ "lines": {
+  "ending": "What does this last sentence do?",
+  "ending.f": "it goes one step on from what was shown",
+  "ending.r": "nothing is added to the claim",
+  "ending.n": "the reader meets a reason or a fact for the first time",
+  "ending.b": "the text has shown something small; this is about everybody or everything",
+  "ending.f1": "The sentence turns the claim into a step that the town can take.",
+  "ending.f2": "it says what to do now",
+  "ending.f3": "it says what this means for readers",
+  "ending.f4": "it follows for the reader’s day",
+  "ending.f5": "a new question that the text has opened",
+  "ending.f6": "it says how far the result reaches",
+  "ending.f7": "it calls for something small and possible",
+  "ending.f8": "it uses the result",
+  "ending.r1": "the claim once more, word for word",
+  "ending.r2": "the claim with “in conclusion” in front",
+  "ending.r3": "only the order of the words is new",
+  "ending.r4": "the claim in other words",
+  "ending.r5": "that was the claim from the start",
+  "ending.r6": "nothing is added",
+  "ending.r7": "the claim with a drum roll",
+  "ending.r8": "the same thought, turned round",
+  "ending.n1": "a count that would have been needed earlier",
+  "ending.n2": "a new observation",
+  "ending.n3": "a fresh piece of evidence",
+  "ending.n4": "a further reason; it needs a paragraph",
+  "ending.n5": "a second case for the claim",
+  "ending.n6": "evidence that came too late",
+  "ending.n7": "a test result belongs in the body",
+  "ending.n8": "a new fact that nobody has weighed yet",
+  "ending.b1": "one bus line cannot carry that",
+  "ending.b2": "from one pond to all life",
+  "ending.b3": "one narrator is not everybody",
+  "ending.b4": "a lamp does not reach that far",
+  "ending.b5": "one map does not judge them all",
+  "ending.b6": "a choir proves nothing about nations",
+  "ending.b7": "the text spoke of signs only",
+  "ending.b8": "one school was asked",
+  "together.i1": "Which sentence draws all three points together?",
+  "together.i1.why": "work, visitors and meetings are three ways",
+  "together.i2": "Which sentence draws all three points together?",
+  "together.i2.why": "the two lies and the dog are all needed",
+  "together.i3": "Which sentence draws all three points together?",
+  "together.i3.why": "danger and need meet in this thought",
+  "together.i4": "Which sentence draws all three points together?",
+  "together.i4.why": "effort, cost and sharing are in it",
+  "together.i5": "Which sentence draws all three points together?",
+  "together.i5.why": "The shirt can be worn day after day for years only because all three points are true.",
+  "together.i6": "Which sentence draws all three points together?",
+  "together.i6.why": "“perhaps” is right: three facts suggest it, they do not prove it",
+  "together.i7": "Which sentence draws all three points together?",
+  "together.i7.why": "old time and fresh plants together",
+  "together.i8": "Which sentence draws all three points together?",
+  "together.i8.why": "gain and loss are both there",
+  "together.i9": "Which sentence draws all three points together?",
+  "together.i9.why": "length, cutting and readers are joined",
+  "together.i10": "Which sentence draws all three points together?",
+  "together.i10.why": "Hiding, remembering and moving the food are all in this sentence.",
+  "together.i11": "Which sentence draws all three points together?",
+  "together.i11.why": "discomfort and full seats together",
+  "together.i12": "Which sentence draws all three points together?",
+  "together.i12.why": "three signs of haste",
+  "together.i13": "Which sentence draws all three points together?",
+  "together.i13.why": "water, soil and food all turn in a circle",
+  "together.i14": "Which sentence draws all three points together?",
+  "together.i14.why": "who is asked and who is not",
+  "together.i15": "Which sentence draws all three points together?",
+  "together.i15.why": "little text, a picture, and the result",
+  "together.i16": "Which sentence draws all three points together?",
+  "together.i16.why": "the three facts form one chain",
+  "together.i17": "Which sentence draws all three points together?",
+  "together.i17.why": "three kinds of practice behind what looks easy",
+  "together.i18": "Which sentence draws all three points together?",
+  "together.i18.why": "books, songs and place",
+  "together.i19": "Which sentence draws all three points together?",
+  "together.i19.why": "Paying later, borrowed umbrellas and keys for the neighbors all rest on trust.",
+  "together.i20": "Which sentence draws all three points together?",
+  "together.i20.why": "short, light and fair for all ages",
+  "together.i21": "Which sentence draws all three points together?",
+  "together.i21.why": "three, separate, silent: all three make the weight",
+  "together.i22": "Which sentence draws all three points together?",
+  "together.i22.why": "the empty places make room for any reader",
+  "together.i23": "Which sentence draws all three points together?",
+  "together.i23.why": "The sentence needs the ugly look, the long life and the two that fell.",
+  "together.i24": "Which sentence draws all three points together?",
+  "together.i24.why": "vote, missing facts and anger hang together",
+  "together.i25": "Which sentence draws all three points together?",
+  "together.i25.why": "cut pages show that there was something; what it was stays open",
+  "together.i26": "Which sentence draws all three points together?",
+  "together.i26.why": "height, windows and door all point to the sea",
+  "together.i27": "Which sentence draws all three points together?",
+  "together.i27.why": "failure, search and success in one line",
+  "together.i28": "Which sentence draws all three points together?",
+  "together.i28.why": "good will and bad ending together",
+  "together.i29": "Which sentence draws all three points together?",
+  "together.i29.why": "one board, no screw, low price: all are leaving out",
+  "together.i30": "Which sentence draws all three points together?",
+  "together.i30.why": "languages, waiting and missing dates in one thought"
+ }
+}

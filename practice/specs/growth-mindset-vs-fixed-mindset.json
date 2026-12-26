@@ -1,0 +1,779 @@
+{
+ "topic": "growth-mindset-vs-fixed-mindset",
+ "learner": "self",
+ "understand": {
+  "two": "fixed: “I am like this, and it will stay so”; growth: “this can be learned, at least in part”",
+  "mix": "nearly everybody has both, depending on the subject and the day",
+  "not-magic": "the belief alone does little; a new way of working, time, help and good conditions do the work",
+  "study-1": "over 12,000 ninth graders in the US, an online lesson of less than an hour: students with lower grades gained about 0.1 grade points on average",
+  "study-2": "a review of 63 studies: a small effect on average, and none that could be told from zero after correcting for studies that were never published",
+  "blame": "a bad result can come from poor teaching, no quiet place, hunger, fear or glasses that are missing; that is not a wrong mindset",
+  "no-duty": "nobody has to grow out of being shy, or out of an illness or disability"
+ },
+ "can": {
+  "say": {
+   "claim": "recognize",
+   "does": "tells a closed door, an empty cheer and a next step apart"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "holds a claim against two studies"
+  },
+  "method": {
+   "claim": "transfer",
+   "does": "looks for what to change instead of what to feel"
+  },
+  "size": {
+   "claim": "explain",
+   "does": "sees what a small average gain means"
+  }
+ },
+ "errors": {
+  "say-as-x": {
+   "looks": "chose “makes one result into a rule for ever” where it does not fit",
+   "suggests": "it says something about what cannot be done, but not for ever",
+   "next": "look for a word or a thought that shuts the door for good"
+  },
+  "say-as-e": {
+   "looks": "chose “cheers, but names nothing to do” where it does not fit",
+   "suggests": "a hopeful sentence can hold a real step",
+   "next": "ask: what exactly would this person do at four o’clock tomorrow?"
+  },
+  "say-as-n": {
+   "looks": "chose “names something to do differently” where it does not fit",
+   "suggests": "effort is named, so it seems to be a step",
+   "next": "ask: is this another way, or only more of the same?"
+  },
+  "claim-as-f": {
+   "looks": "chose “fits the studies” where it does not fit",
+   "suggests": "it uses careful words but still says more or less than was found",
+   "next": "check each half of the sentence against A and B"
+  },
+  "claim-as-m": {
+   "looks": "chose “promises more than was found” where it does not fit",
+   "suggests": "the sentence mentions a gain, which study A did find",
+   "next": "ask: how big, for whom, and how sure?"
+  },
+  "claim-as-l": {
+   "looks": "chose “brushes aside what was found” where it does not fit",
+   "suggests": "a small effect sounds like none",
+   "next": "ask: what did study A find for students with lower grades?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-sentence-do",
+   "can": "say",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "say",
+    "groups": {
+     "x": "makes one result into a rule for ever",
+     "e": "cheers, but names nothing to do",
+     "n": "names something to do differently"
+    },
+    "items": [
+     {
+      "t": "“Languages and I do not go together.”",
+      "g": "x",
+      "e": {
+       "e": "say-as-e",
+       "n": "say-as-n"
+      }
+     },
+     {
+      "t": "“My sister got the music, I got the noise.”",
+      "g": "x",
+      "e": {
+       "e": "say-as-e",
+       "n": "say-as-n"
+      }
+     },
+     {
+      "t": "“People like me do not get picked for that.”",
+      "g": "x",
+      "e": {
+       "e": "say-as-e",
+       "n": "say-as-n"
+      }
+     },
+     {
+      "t": "“I was no good at it in second grade, and that settles it.”",
+      "g": "x",
+      "e": {
+       "e": "say-as-e",
+       "n": "say-as-n"
+      }
+     },
+     {
+      "t": "“Either you can draw or you cannot. I cannot.”",
+      "g": "x",
+      "e": {
+       "e": "say-as-e",
+       "n": "say-as-n"
+      }
+     },
+     {
+      "t": "“My head is simply not made for numbers.”",
+      "g": "x",
+      "e": {
+       "e": "say-as-e",
+       "n": "say-as-n"
+      }
+     },
+     {
+      "t": "“Dad was a bad swimmer, so I am one.”",
+      "g": "x",
+      "e": {
+       "e": "say-as-e",
+       "n": "say-as-n"
+      }
+     },
+     {
+      "t": "“If I needed help, that proves it.”",
+      "g": "x",
+      "e": {
+       "e": "say-as-e",
+       "n": "say-as-n"
+      }
+     },
+     {
+      "t": "“The others were born fast.”",
+      "g": "x",
+      "e": {
+       "e": "say-as-e",
+       "n": "say-as-n"
+      }
+     },
+     {
+      "t": "“I have reached the end of what I can learn here.”",
+      "g": "x",
+      "e": {
+       "e": "say-as-e",
+       "n": "say-as-n"
+      }
+     },
+     {
+      "t": "“A four in physics. So that is what I am, a four.”",
+      "g": "x",
+      "e": {
+       "e": "say-as-e",
+       "n": "say-as-n"
+      }
+     },
+     {
+      "t": "“I just have to believe in myself, and then it will come.”",
+      "g": "e",
+      "e": {
+       "x": "say-as-x",
+       "n": "say-as-n"
+      }
+     },
+     {
+      "t": "“It will work out in the end if I only want it enough.”",
+      "g": "e",
+      "e": {
+       "x": "say-as-x",
+       "n": "say-as-n"
+      }
+     },
+     {
+      "t": "“Everything is possible for people who dream, and I am one of them.”",
+      "g": "e",
+      "e": {
+       "x": "say-as-x",
+       "n": "say-as-n"
+      }
+     },
+     {
+      "t": "“I am going to try really, really hard on the next test.”",
+      "g": "e",
+      "e": {
+       "x": "say-as-x",
+       "n": "say-as-n"
+      }
+     },
+     {
+      "t": "“Failure is my friend, and every mistake is a gift to me.”",
+      "g": "e",
+      "e": {
+       "x": "say-as-x",
+       "n": "say-as-n"
+      }
+     },
+     {
+      "t": "“Champions never give up, so I will not give up either.”",
+      "g": "e",
+      "e": {
+       "x": "say-as-x",
+       "n": "say-as-n"
+      }
+     },
+     {
+      "t": "“Next Tuesday I will simply do better than I did today.”",
+      "g": "e",
+      "e": {
+       "x": "say-as-x",
+       "n": "say-as-n"
+      }
+     },
+     {
+      "t": "“I have not made it yet, and that is a wonderful thing.”",
+      "g": "e",
+      "e": {
+       "x": "say-as-x",
+       "n": "say-as-n"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“My brain is growing while I sit here with this bad grade.”",
+      "g": "e",
+      "e": {
+       "x": "say-as-x",
+       "n": "say-as-n"
+      }
+     },
+     {
+      "t": "“From now on I think only good thoughts.”",
+      "g": "e",
+      "e": {
+       "x": "say-as-x",
+       "n": "say-as-n"
+      }
+     },
+     {
+      "t": "“Hard work beats everything, so I will just work harder.”",
+      "g": "e",
+      "e": {
+       "x": "say-as-x",
+       "n": "say-as-n"
+      }
+     },
+     {
+      "t": "“I will do the wrong ones again, with the book open.”",
+      "g": "n",
+      "e": {
+       "x": "say-as-x",
+       "e": "say-as-e"
+      }
+     },
+     {
+      "t": "“I am asking Kofi to show me how he holds the bow.”",
+      "g": "n",
+      "e": {
+       "x": "say-as-x",
+       "e": "say-as-e"
+      }
+     },
+     {
+      "t": "“Reading it again did not help. I will draw it this time.”",
+      "g": "n",
+      "e": {
+       "x": "say-as-x",
+       "e": "say-as-e"
+      }
+     },
+     {
+      "t": "“Today I practice only the turn, and slowly.”",
+      "g": "n",
+      "e": {
+       "x": "say-as-x",
+       "e": "say-as-e"
+      }
+     },
+     {
+      "t": "“I start again at page three.”",
+      "g": "n",
+      "e": {
+       "x": "say-as-x",
+       "e": "say-as-e"
+      }
+     },
+     {
+      "t": "“I need a desk without the television. I will ask at the library.”",
+      "g": "n",
+      "e": {
+       "x": "say-as-x",
+       "e": "say-as-e"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“Ten words a day, and on Sunday my cousin tests me.”",
+      "g": "n",
+      "e": {
+       "x": "say-as-x",
+       "e": "say-as-e"
+      }
+     },
+     {
+      "t": "“I tell the teacher that I cannot see the board.”",
+      "g": "n",
+      "e": {
+       "x": "say-as-x",
+       "e": "say-as-e"
+      }
+     },
+     {
+      "t": "“I will write the two formulas side by side.”",
+      "g": "n",
+      "e": {
+       "x": "say-as-x",
+       "e": "say-as-e"
+      }
+     },
+     {
+      "t": "“Four half hours in place of two hours in one go.”",
+      "g": "n",
+      "e": {
+       "x": "say-as-x",
+       "e": "say-as-e"
+      }
+     },
+     {
+      "t": "“I will record the poem and listen for where I stop.”",
+      "g": "n",
+      "e": {
+       "x": "say-as-x",
+       "e": "say-as-e"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "too-much-too-little",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "claim",
+    "groups": {
+     "f": "fits the studies",
+     "m": "promises more than was found",
+     "l": "brushes aside what was found"
+    },
+    "items": [
+     {
+      "t": "In study A the gain was about a tenth of a grade point.",
+      "g": "f",
+      "e": {
+       "m": "claim-as-m",
+       "l": "claim-as-l"
+      }
+     },
+     {
+      "t": "In study A the students with lower grades gained a little, on average.",
+      "g": "f",
+      "e": {
+       "m": "claim-as-m",
+       "l": "claim-as-l"
+      }
+     },
+     {
+      "t": "A lesson of under an hour can go with a small gain for some.",
+      "g": "f",
+      "e": {
+       "m": "claim-as-m",
+       "l": "claim-as-l"
+      }
+     },
+     {
+      "t": "The two studies do not give quite the same picture.",
+      "g": "f",
+      "e": {
+       "m": "claim-as-m",
+       "l": "claim-as-l"
+      }
+     },
+     {
+      "t": "After study B, one should not expect much from such lessons.",
+      "g": "f",
+      "e": {
+       "m": "claim-as-m",
+       "l": "claim-as-l"
+      }
+     },
+     {
+      "t": "Some in study A may have gained nothing at all.",
+      "g": "f",
+      "e": {
+       "m": "claim-as-m",
+       "l": "claim-as-l"
+      }
+     },
+     {
+      "t": "Study A was about ninth graders in the United States.",
+      "g": "f",
+      "e": {
+       "m": "claim-as-m",
+       "l": "claim-as-l"
+      }
+     },
+     {
+      "t": "Study B looked at many trials, large and small.",
+      "g": "f",
+      "e": {
+       "m": "claim-as-m",
+       "l": "claim-as-l"
+      }
+     },
+     {
+      "t": "An average gain does not tell how one student did.",
+      "g": "f",
+      "e": {
+       "m": "claim-as-m",
+       "l": "claim-as-l"
+      }
+     },
+     {
+      "t": "How much such lessons bring is still argued about.",
+      "g": "f",
+      "e": {
+       "m": "claim-as-m",
+       "l": "claim-as-l"
+      }
+     },
+     {
+      "t": "Neither study tells what happens in a drawing class.",
+      "g": "f",
+      "e": {
+       "m": "claim-as-m",
+       "l": "claim-as-l"
+      }
+     },
+     {
+      "t": "Whoever changes their mindset will get top grades.",
+      "g": "m",
+      "e": {
+       "f": "claim-as-f",
+       "l": "claim-as-l"
+      }
+     },
+     {
+      "t": "One hour of lessons turns the lowest grades into the highest.",
+      "g": "m",
+      "e": {
+       "f": "claim-as-f",
+       "l": "claim-as-l"
+      }
+     },
+     {
+      "t": "Study A shows that talent does not exist.",
+      "g": "m",
+      "e": {
+       "f": "claim-as-f",
+       "l": "claim-as-l"
+      }
+     },
+     {
+      "t": "It is proven that anyone can learn anything.",
+      "g": "m",
+      "e": {
+       "f": "claim-as-f",
+       "l": "claim-as-l"
+      }
+     },
+     {
+      "t": "Bad grades come from a fixed mindset.",
+      "g": "m",
+      "e": {
+       "f": "claim-as-f",
+       "l": "claim-as-l"
+      }
+     },
+     {
+      "t": "The lesson helped every student who took it.",
+      "g": "m",
+      "e": {
+       "f": "claim-as-f",
+       "l": "claim-as-l"
+      }
+     },
+     {
+      "t": "Schools can save the money for tutors now.",
+      "g": "m",
+      "e": {
+       "f": "claim-as-f",
+       "l": "claim-as-l"
+      }
+     },
+     {
+      "t": "With the right belief, extra time and help are not needed.",
+      "g": "m",
+      "e": {
+       "f": "claim-as-f",
+       "l": "claim-as-l"
+      }
+     },
+     {
+      "t": "Study B shows a strong effect in 63 schools.",
+      "g": "m",
+      "e": {
+       "f": "claim-as-f",
+       "l": "claim-as-l"
+      }
+     },
+     {
+      "t": "A tenth of a point a week adds up to a full grade by summer.",
+      "g": "m",
+      "e": {
+       "f": "claim-as-f",
+       "l": "claim-as-l"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The lessons work for all ages and in every country.",
+      "g": "m",
+      "e": {
+       "f": "claim-as-f",
+       "l": "claim-as-l"
+      }
+     },
+     {
+      "t": "Study A found no difference whatever.",
+      "g": "l",
+      "e": {
+       "f": "claim-as-f",
+       "m": "claim-as-m"
+      }
+     },
+     {
+      "t": "The gain in study A was so small that it must be made up.",
+      "g": "l",
+      "e": {
+       "f": "claim-as-f",
+       "m": "claim-as-m"
+      }
+     },
+     {
+      "t": "What people believe about learning can never matter.",
+      "g": "l",
+      "e": {
+       "f": "claim-as-f",
+       "m": "claim-as-m"
+      }
+     },
+     {
+      "t": "Study B proves that nobody ever gained anything.",
+      "g": "l",
+      "e": {
+       "f": "claim-as-f",
+       "m": "claim-as-m"
+      }
+     },
+     {
+      "t": "Since the studies differ, both are worthless.",
+      "g": "l",
+      "e": {
+       "f": "claim-as-f",
+       "m": "claim-as-m"
+      }
+     },
+     {
+      "t": "Nobody can get better at a subject; that is what B shows.",
+      "g": "l",
+      "e": {
+       "f": "claim-as-f",
+       "m": "claim-as-m"
+      }
+     },
+     {
+      "t": "With 12,000 students one can find out nothing.",
+      "g": "l",
+      "e": {
+       "f": "claim-as-f",
+       "m": "claim-as-m"
+      }
+     },
+     {
+      "t": "A tenth of a point is the same as nothing for everybody.",
+      "g": "l",
+      "e": {
+       "f": "claim-as-f",
+       "m": "claim-as-m"
+      }
+     },
+     {
+      "t": "The lesson made the students worse.",
+      "g": "l",
+      "e": {
+       "f": "claim-as-f",
+       "m": "claim-as-m"
+      }
+     },
+     {
+      "t": "Study B shows that students cannot change.",
+      "g": "l",
+      "e": {
+       "f": "claim-as-f",
+       "m": "claim-as-m"
+      }
+     },
+     {
+      "t": "There is nothing left to find out about it.",
+      "g": "l",
+      "e": {
+       "f": "claim-as-f",
+       "m": "claim-as-m"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "change-the-method",
+   "can": "method",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "Zeynep reads her history notes five times and gets a D.",
+      "c": "another method: close the notes and write down what she remembers; then look what is missing"
+     },
+     {
+      "w": "Marcus practices the whole piece every day and stumbles at the same bar.",
+      "c": "another cut: only this bar and the one before it, slowly"
+     },
+     {
+      "w": "Aylin shares a room with two small brothers and gets nothing done.",
+      "c": "another place or time, and that takes a grown-up: the library, a room at school after class; it is not her mindset"
+     },
+     {
+      "w": "Ben guesses at the words on the board and has headaches.",
+      "c": "a grown-up arranges an eye test; no belief replaces glasses"
+     },
+     {
+      "w": "Noor does not raise her hand, because the teacher laughs at mistakes.",
+      "c": "the teacher has to stop that; Noor may tell a counselor or a parent; it is not her mindset"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented person: {w}",
+   "ask": "write what has been tried so far | what could be changed: the method, the amount, the time, the place, the help? | who can change it: this person, or a grown-up? | one way: {c} | write the next step as one sentence with a day and a place | last: what would go wrong if you told this person only “believe in yourself”?",
+   "watch": [
+    {
+     "see": "you named one thing to change and who can do it",
+     "means": "that is worth more than any cheer",
+     "next": "add how the person will see after a week whether it helped"
+    },
+    {
+     "see": "you wrote: “try harder”",
+     "means": "more of the same often brings more of the same",
+     "next": "cross it out and change one of the five: method, amount, time, place, help"
+    },
+    {
+     "see": "you put it all on the person",
+     "means": "with Aylin, Ben and Noor the trouble lies outside them",
+     "next": "ask: would it still happen in another room, with another teacher?"
+    },
+    {
+     "see": "you are shouted at, shamed or hit for your grades",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust right away | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "invented people; nobody has to tell their grades"
+  },
+  {
+   "id": "how-big-is-a-tenth",
+   "can": "size",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "2.0, 2.0, 2.0, 2.0, 2.0",
+      "b": "2.1, 2.1, 2.1, 2.1, 2.1",
+      "r": "averages 2.0 and 2.1; all five are a tenth higher"
+     },
+     {
+      "a": "1.0, 1.5, 2.0, 2.5, 3.0",
+      "b": "1.0, 1.5, 2.5, 2.5, 3.0",
+      "r": "averages 2.0 and 2.1; one is half a point higher, four are the same"
+     },
+     {
+      "a": "1.5, 1.5, 2.0, 2.5, 2.5",
+      "b": "2.0, 1.0, 2.5, 2.0, 3.0",
+      "r": "averages 2.0 and 2.1; three are half a point higher, two are half a point lower"
+     },
+     {
+      "a": "1.0, 2.0, 2.0, 2.0, 3.0",
+      "b": "2.0, 2.0, 2.0, 2.0, 2.5",
+      "r": "averages 2.0 and 2.1; one is a full point higher, one half a point lower, three the same"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "invented grade points, five students before a lesson about learning and the same five after it | before: {a} | after: {b}",
+   "ask": "work out both averages | then go through the five one by one: who went up, who went down, who stayed? | compare: {r} | the average gain is a tenth in all versions of this card; what does it hide here? | could something else have changed the grades? how would you find out? | write one honest sentence for the school paper",
+   "watch": [
+    {
+     "see": "you wrote that the same average can come from quite different changes",
+     "means": "that is why one asks about more than the average",
+     "next": "write which list you would like to see beside the average"
+    },
+    {
+     "see": "you noticed that a second group without the lesson is missing",
+     "means": "without it nobody knows what would have happened anyway",
+     "next": "describe this second group in one sentence; study A had one"
+    },
+    {
+     "see": "you wrote: “The lesson helped”",
+     "means": "perhaps; or the test was easier, or it was spring",
+     "next": "write two other reasons that could give the same numbers"
+    }
+   ],
+   "safety": "invented numbers"
+  }
+ ],
+ "left_out": {
+  "talking back to dark thoughts": "cognitive-reappraisal has it",
+  "goals and plans": "goal-setting-and-motivation has them"
+ },
+ "sources": [
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC6786290&format=json&resultType=core",
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:36326645&format=json&resultType=core",
+  "https://news.gatech.edu/news/2022/11/07/researchers-find-education-intervention-doesnt-live-promise",
+  "https://news.stanford.edu/stories/2019/08/changing-students-mindsets-learning-improves-grades (summary only: 0.10 grade points, 12,000 ninth graders)"
+ ],
+ "lines": {
+  "say": "after something went wrong, an invented person says this to themselves. what does the sentence do?",
+  "say.x": "one result, or one kind of result, is turned into something that can never change",
+  "say.e": "it sounds good, and tomorrow morning nobody would know what to do",
+  "say.n": "there is a step in it: another way, another time, or somebody to ask",
+  "say.w1": "it sounds good, and tomorrow morning nobody would know what to do | “yet” alone is not a step",
+  "say.w2": "there is a step in it: another way, another time, or somebody to ask | the place can be the trouble, not the person",
+  "claim": "study A: less than one hour of lessons online for over 12,000 ninth graders; those with lower grades gained about 0.1 grade points on average. study B: 63 studies put together; a small effect, not clearly different from none. does the sentence fit?",
+  "claim.f": "it says what was found, and leaves open what was not",
+  "claim.m": "neither study found anything as big, as sure or as wide as that",
+  "claim.l": "something was found or left open, and the sentence wipes it away",
+  "claim.w1": "neither study found anything as big, as sure or as wide as that | the tenth was the whole gain, not a weekly one"
+ }
+}

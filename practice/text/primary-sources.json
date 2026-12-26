@@ -1,0 +1,235 @@
+{
+ "title": "Primary sources",
+ "intro": "You are learning to weigh sources from the time you study. A source can be strong for one question and weak for another.",
+ "errors": {
+  "wish-or-ignorance": {
+   "means": "Both an aim and a lack of knowledge lead to wrong statements.",
+   "next": "Ask if the maker gains by it, or just was not there."
+  },
+  "overlooks-the-aim": {
+   "means": "The text sounds like a plain report, so the gain is easy to miss.",
+   "next": "Ask who gets something if people believe it."
+  },
+  "knowing-or-remembering": {
+   "means": "Both “was not there” and “long ago” make a report uncertain.",
+   "next": "Ask if the person saw it."
+  },
+  "overlooks-the-place": {
+   "means": "The report sounds sure, so you may not ask where the maker stood.",
+   "next": "Ask if one could see that from there."
+  },
+  "overlooks-the-years": {
+   "means": "A story full of life can hide how much time has passed.",
+   "next": "Count the years that lie in between."
+  },
+  "overlooks-the-road": {
+   "means": "You think of the author first, not of those who came after.",
+   "next": "Ask who has copied, cut or translated it."
+  },
+  "memory-or-copy": {
+   "means": "Both memory and copying change a story.",
+   "next": "Ask if it is one person who remembers, or many hands."
+  },
+  "trusts-the-material": {
+   "means": "Stone or old paper looks solid.",
+   "next": "Ask who had it carved or written."
+  },
+  "throws-it-all-out": {
+   "means": "One fault or weakness can seem to spoil the whole source.",
+   "next": "Ask what it is still good for."
+  },
+  "trusts-it-all": {
+   "means": "A source from the time itself can seem right in each word.",
+   "next": "Ask who says so, and why."
+  },
+  "against-the-text": {
+   "means": "You chose a short answer that the text rules out.",
+   "next": "Read it again."
+  },
+  "makes-up-a-story": {
+   "means": "Your answer could be so, but nothing supports it.",
+   "next": "Point to where the text says it."
+  },
+  "beside-the-question": {
+   "means": "Your choice is true or near the topic but does not help.",
+   "next": "Ask if it would change the answer."
+  },
+  "says-too-much": {
+   "means": "A clear sentence can sound better than an honest one.",
+   "next": "Find the word that would make it honest."
+  },
+  "trusts-the-name": {
+   "means": "A rank or a famous name often helps, but not always.",
+   "next": "Ask what this person could see."
+  },
+  "many-say-so": {
+   "means": "Many voices can feel like a vote.",
+   "next": "Ask if they all have it from one place."
+  },
+  "not-written-not-there": {
+   "means": "You see only what is on paper, so silence can look like absence.",
+   "next": "Ask who would have written it down."
+  },
+  "overlooks-a-given-fact": {
+   "means": "Your answer is true, but we know it anyway.",
+   "next": "Ask what is new in this source."
+  }
+ },
+ "tasks": {
+  "why-it-may-mislead": {
+   "title": "Why may it mislead?",
+   "about": "This checks that you can find the main weak spot of a source. Cases without names are made up."
+  },
+  "what-may-we-conclude": {
+   "title": "What may we conclude?",
+   "about": "This checks that you can say what follows from sources with clashes or gaps. Small cases without names are made up."
+  },
+  "three-witnesses": {
+   "title": "Three witnesses",
+   "materials": "Paper and pencil; people you know well, or three written sources from a book",
+   "setup": "The event: {e}.\nIt lies at least some weeks back.",
+   "say": "Write your own account first, in five sentences. Ask two people, one after the other, and write down what each says. Mark in green what all three say, in red what clashes and in blue what only one says. For each red spot, ask if someone wants something, could not know, forgot, or if the story changed. Find one trace nobody made up, such as a photo. Sign three sentences and add one that begins “We do not know ...”",
+   "watch": [
+    {
+     "see": "If you decide by two against one:",
+     "means": "Votes feel fair.",
+     "next": "Check if the two could have talked with each other before."
+    },
+    {
+     "see": "If your own account counts as the true one:",
+     "means": "You were there, but so were they.",
+     "next": "Note what you could not see from your place."
+    },
+    {
+     "see": "If there is no red spot at all:",
+     "means": "You asked them together, or in a leading way.",
+     "next": "Ask each one alone, “What happened then?”"
+    }
+   ],
+   "safety": "Ask only family and friends, and ask if they agree that you write it down."
+  },
+  "letter-to-the-future": {
+   "title": "A letter to the future",
+   "materials": "Paper, a pen and an envelope",
+   "setup": "Write a source for a reader in two hundred years.\nThe subject: {d}.",
+   "say": "Write ten sentences: time, place, things, prices, sounds and smells. Add one thing you saw yourself, and mark one you only heard. Explain two words that may be forgotten by then. Write one sentence on what you would rather not tell; you need not say what it is. Say whose view is missing. Date the letter and keep it.",
+   "watch": [
+    {
+     "see": "If only special events are in it:",
+     "means": "Normal days seem not worth telling.",
+     "next": "Add what nobody would write down, since all know it."
+    },
+    {
+     "see": "If it praises everything:",
+     "means": "One wants to look good.",
+     "next": "Add one thing that went wrong."
+    },
+    {
+     "see": "If heard and seen are mixed:",
+     "means": "That happens to all witnesses.",
+     "next": "Underline what you saw yourself."
+    }
+   ],
+   "safety": "Leave out full names, addresses and secrets."
+  }
+ },
+ "lines": {
+  "weak": "This source is from the time itself. What is its main weak spot? Tap one. Then tap the check mark.",
+  "weak.w": "The maker gains if people believe this.",
+  "weak.k": "The maker was too far away, or asked about something hidden.",
+  "weak.r": "The person was there, but told it much later.",
+  "weak.c": "What we hold is not quite what was first made.",
+  "weak.r1": "The king wanted to look like the winner.",
+  "weak.r2": "The maker wants to sell the bottle.",
+  "weak.r3": "The more he lists, the more he gets.",
+  "weak.r4": "He wants the money, so all sounds well.",
+  "weak.r5": "He wants to keep his post.",
+  "weak.r6": "A larger town gets the station sooner.",
+  "weak.r7": "He wants the judge to side with him.",
+  "weak.r8": "He wants votes.",
+  "weak.r9": "She was not in the room and heard only rumors.",
+  "weak.r10": "From down there he could not see it.",
+  "weak.r11": "Nobody could know the result yet.",
+  "weak.r12": "He could neither see nor understand it.",
+  "weak.r13": "The cause could not be known at that time.",
+  "weak.r14": "He saw only his own small part.",
+  "weak.r15": "Thoughts cannot be seen from outside.",
+  "weak.r16": "One afternoon is not enough to count a city.",
+  "weak.r17": "Seventy-four years lie in between.",
+  "weak.r18": "Nobody keeps each word for forty years.",
+  "weak.r19": "They were both there, and the years have mixed things up.",
+  "weak.r20": "He was there, but much time had passed.",
+  "weak.r21": "The match lies decades back.",
+  "weak.r22": "She was there. The memory is more than seventy years old.",
+  "weak.r23": "It looks like a diary but was written later.",
+  "weak.r24": "The time may have shrunk in his mind.",
+  "weak.r25": "Each step may have dropped or added words.",
+  "weak.r26": "Copy follows copy, and slips creep in.",
+  "weak.r27": "Two translators stand between us and the writer.",
+  "weak.r28": "The printed text is not the whole diary.",
+  "weak.r29": "A part of the words is by the editor.",
+  "weak.r30": "On such a road words change.",
+  "weak.r31": "The interviewer’s pen stands between us and the speaker.",
+  "weak.r32": "What was cut we cannot hear.",
+  "conclude.i1": "What can you say with good reason? Tap one. Then tap the check mark.",
+  "conclude.i1.why": "Later both made peace. Two boasts that clash point to a draw or to doubt.",
+  "conclude.i2": "What are the carvings good for in spite of the boast? Tap one. Then tap the check mark.",
+  "conclude.i2.why": "A boast about the end can sit on true details. Test them one by one.",
+  "conclude.i3": "What did this prove? Tap one. Then tap the check mark.",
+  "conclude.i3.why": "A text cannot use words that did not exist yet. Today it is dated to the 700s.",
+  "conclude.i4": "For what is it a real primary source? Tap one. Then tap the check mark.",
+  "conclude.i4.why": "A fake is a true witness of its own time.",
+  "conclude.i5": "What did the test of the paper decide? Tap one. Then tap the check mark.",
+  "conclude.i5.why": "A lab cannot say if words are true. It can say when a paper is too young.",
+  "conclude.i6": "What is the lesson? Tap one. Then tap the check mark.",
+  "conclude.i6.why": "The experts compared fake with fake. So all fitted well.",
+  "conclude.i7": "Why did the paper get it wrong? Tap one. Then tap the check mark.",
+  "conclude.i7.why": "A strike made it print early, and polls had pointed to Dewey.",
+  "conclude.i8": "For which question is it a good source? Tap one. Then tap the check mark.",
+  "conclude.i8.why": "A wrong forecast shows what seemed sure at that time.",
+  "conclude.i9": "What makes him strong on the fire? Tap one. Then tap the check mark.",
+  "conclude.i9.why": "No long memory lies between. He still saw only what was in front of him.",
+  "conclude.i10": "What is this rumor good evidence for? Tap one. Then tap the check mark.",
+  "conclude.i10.why": "Many wrote it down. That shows how widespread the fear was, not that it was true.",
+  "conclude.i11": "What is a careful sentence? Tap one. Then tap the check mark.",
+  "conclude.i11.why": "“Recorded” keeps the door open for those whom nobody listed.",
+  "conclude.i12": "What does the letter tell us that no general’s report does? Tap one. Then tap the check mark.",
+  "conclude.i12.why": "It wants nothing from history. It was thrown out and lay in wet soil for 1,900 years.",
+  "conclude.i13": "What is the most likely reason? Tap one. Then tap the check mark.",
+  "conclude.i13.why": "People still do so under a typed letter. It may be the oldest Latin in a woman’s hand.",
+  "conclude.i14": "What may have changed the answers? Tap one. Then tap the check mark.",
+  "conclude.i14.why": "Speakers had reason to be careful with white visitors. Silence can be a sign, too.",
+  "conclude.i15": "How do you use what they said? Tap one. Then tap the check mark.",
+  "conclude.i15.why": "What people need today may color what they say of then. Compare with others and with farm books.",
+  "conclude.i16": "What do the two groups show side by side? Tap one. Then tap the check mark.",
+  "conclude.i16.why": "The past was the same, the room was not.",
+  "conclude.i17": "What can the book show against its maker’s will? Tap one. Then tap the check mark.",
+  "conclude.i17.why": "He wrote it to keep order. We can read it as evidence of a great wrong.",
+  "conclude.i18": "What do we learn about Sandy from this? Tap one. Then tap the check mark.",
+  "conclude.i18.why": "A notice by the man who held him still shows a person who acted.",
+  "conclude.i19": "How many witnesses do you have? Tap one. Then tap the check mark.",
+  "conclude.i19.why": "They may have copied from one report. Look for where each one had it from.",
+  "conclude.i20": "They do not contradict each other. What do you do? Tap one. Then tap the check mark.",
+  "conclude.i20.why": "Different places give different pieces. The names keep the sum honest.",
+  "conclude.i21": "Which question can clear this up? Tap one. Then tap the check mark.",
+  "conclude.i21.why": "At ten it may have sung, at noon it may have been still.",
+  "conclude.i22": "What should make you careful? Tap one. Then tap the check mark.",
+  "conclude.i22.why": "If the rival was the real heir, Darius had stolen the throne. No other side speaks here.",
+  "conclude.i23": "What does this show about the worth of a source? Tap one. Then tap the check mark.",
+  "conclude.i23.why": "For “who was the heir?” it is weak, for the languages it is a treasure.",
+  "conclude.i24": "What may have shaped the letter? Tap one. Then tap the check mark.",
+  "conclude.i24.why": "The letter honors his uncle. Still, he says that he wrote down what he saw or soon heard, and his cloud fits what we know of volcanoes.",
+  "conclude.i25": "What may you conclude? Tap one. Then tap the check mark.",
+  "conclude.i25.why": "Each word tells about things and their value. The feeling behind it stays open.",
+  "conclude.i26": "What do the repeats suggest? Tap one. Then tap the check mark.",
+  "conclude.i26.why": "Nobody forbids again what has stopped. A law shows a wish, not a street.",
+  "conclude.i27": "What does this tell about the cook? Tap one. Then tap the check mark.",
+  "conclude.i27.why": "What is kept depends on who had power. Look for her in wage lists and court files.",
+  "conclude.i28": "For which question is this a strong source? Tap one. Then tap the check mark.",
+  "conclude.i28.why": "It is wrong as a forecast and honest as a hope.",
+  "conclude.i29": "What speaks against this? Tap one. Then tap the check mark.",
+  "conclude.i29.why": "One diary has one pair of eyes. The book may rest on two hundred, if it shows them.",
+  "conclude.i30": "What do you write? Tap one. Then tap the check mark.",
+  "conclude.i30.why": "You may use it, if the reader can see whose voice it is."
+ }
+}

@@ -1,0 +1,973 @@
+{
+ "topic": "form-dimensionality-and-volume",
+ "learner": "self",
+ "understand": {
+  "form": "a shape has height and width; a form also has depth: it takes up room and has a new view at each step round it",
+  "cut": "a flat cut through a form shows a shape: a level cut through a cone is a circle, a cut through its tip is a triangle, a slanting one an oval",
+  "scale": "if every length is doubled, the surface becomes 4 times and the room inside 8 times as large",
+  "views": "one outline fits many forms; even three outlines can leave something open",
+  "make": "carving takes volume away, building up adds; a hole or a hollow is shaped space",
+  "draw": "on paper form is an illusion: tone, wrapping lines, overlap and foreshortening give it",
+  "twin": "this page: volume, cuts and views; names of the four solids are on introducing-form-and-three-dimensions; what each mark in a drawing tells is on two-dimensional-three-dimensional-form-transition"
+ },
+ "can": {
+  "cut": {
+   "claim": "recognize",
+   "does": "sees in the head which face a flat cut gives"
+  },
+  "room": {
+   "claim": "explain",
+   "does": "reasons about volume, surface, views and hollow space; finds the error in worked answers"
+  },
+  "slice": {
+   "claim": "transfer",
+   "does": "predicts and tests cuts in clay"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds and draws a form from three outlines"
+  }
+ },
+ "errors": {
+  "pictures-the-outside": {
+   "looks": "gives the outline of the solid and not of the cut",
+   "suggests": "the outside is what we see every day",
+   "next": "imagine a sheet of glass in the solid: where do they touch?"
+  },
+  "misses-the-slant": {
+   "looks": "takes a slanting cut for a straight one, or the other way round",
+   "suggests": "both cut through something round",
+   "next": "is the cut as long as it is wide?"
+  },
+  "area-for-volume": {
+   "looks": "counts two directions where three grow, or three where two grow",
+   "suggests": "area and volume grow at the same time",
+   "next": "ask: is it a skin or a filling?"
+  },
+  "just-doubles": {
+   "looks": "lets everything grow as the height does",
+   "suggests": "twice as tall sounds like twice as much",
+   "next": "count small cubes: length, width, height"
+  },
+  "outline-is-form": {
+   "looks": "takes one outline or one view for the whole form",
+   "suggests": "we often see a thing from one side",
+   "next": "walk round it in your head"
+  },
+  "forgets-inside": {
+   "looks": "forgets the inside, or what is hidden",
+   "suggests": "only the outside shows",
+   "next": "what is in the middle?"
+  },
+  "mixes-carve-and-build": {
+   "looks": "mixes taking away and adding",
+   "suggests": "both end in a figure",
+   "next": "is there more or less material than at the start?"
+  },
+  "says-too-much": {
+   "looks": "says more than the view or the mark tells",
+   "suggests": "a guess fills the gap",
+   "next": "name what can be seen, and no more"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-straight-cut",
+   "can": "cut",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "cut",
+    "groups": {
+     "c": "a circle",
+     "t": "a triangle",
+     "r": "a rectangle or a square",
+     "o": "an oval, not a circle"
+    },
+    "items": [
+     {
+      "t": "A ball, cut far from its middle.",
+      "g": "c",
+      "e": {
+       "t": "pictures-the-outside",
+       "r": "pictures-the-outside",
+       "o": "misses-the-slant"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A can, cut level, halfway up.",
+      "g": "c",
+      "e": {
+       "t": "pictures-the-outside",
+       "r": "pictures-the-outside",
+       "o": "misses-the-slant"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A cone on its base, cut level near the tip.",
+      "g": "c",
+      "e": {
+       "t": "pictures-the-outside",
+       "r": "pictures-the-outside",
+       "o": "misses-the-slant"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "An egg that stands on its blunt end, cut level.",
+      "g": "c",
+      "e": {
+       "t": "pictures-the-outside",
+       "r": "pictures-the-outside",
+       "o": "misses-the-slant"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Half a ball on its flat side, cut level.",
+      "g": "c",
+      "e": {
+       "t": "pictures-the-outside",
+       "r": "pictures-the-outside",
+       "o": "misses-the-slant"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A round candle, sawed straight across.",
+      "g": "c",
+      "e": {
+       "t": "pictures-the-outside",
+       "r": "pictures-the-outside",
+       "o": "misses-the-slant"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A lampshade, wide below and narrow above, filled with plaster and cut level.",
+      "g": "c",
+      "e": {
+       "t": "pictures-the-outside",
+       "r": "pictures-the-outside",
+       "o": "misses-the-slant"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "An onion shaped like a ball, cut from the top through the root.",
+      "g": "c",
+      "e": {
+       "t": "pictures-the-outside",
+       "r": "pictures-the-outside",
+       "o": "misses-the-slant"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A drop of glass that hangs from a thread, cut level.",
+      "g": "c",
+      "e": {
+       "t": "pictures-the-outside",
+       "r": "pictures-the-outside",
+       "o": "misses-the-slant"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A cone, cut straight down through its tip.",
+      "g": "t",
+      "e": {
+       "c": "pictures-the-outside",
+       "r": "pictures-the-outside",
+       "o": "pictures-the-outside"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A pyramid with a square base, cut straight down through its tip.",
+      "g": "t",
+      "e": {
+       "c": "pictures-the-outside",
+       "r": "pictures-the-outside",
+       "o": "pictures-the-outside"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A tent with a ridge, cut straight across the ridge.",
+      "g": "t",
+      "e": {
+       "c": "pictures-the-outside",
+       "r": "pictures-the-outside",
+       "o": "pictures-the-outside"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A cube that loses one corner to the saw.",
+      "g": "t",
+      "e": {
+       "c": "pictures-the-outside",
+       "r": "pictures-the-outside",
+       "o": "pictures-the-outside"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A pyramid with a three-sided base, cut level.",
+      "g": "t",
+      "e": {
+       "c": "pictures-the-outside",
+       "r": "pictures-the-outside",
+       "o": "pictures-the-outside"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A door wedge, cut upright from its thick end to its thin edge.",
+      "g": "t",
+      "e": {
+       "c": "pictures-the-outside",
+       "r": "pictures-the-outside",
+       "o": "pictures-the-outside"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A brick with one corner sawed off.",
+      "g": "t",
+      "e": {
+       "c": "pictures-the-outside",
+       "r": "pictures-the-outside",
+       "o": "pictures-the-outside"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A three-sided chocolate bar, cut straight across.",
+      "g": "t",
+      "e": {
+       "c": "pictures-the-outside",
+       "r": "pictures-the-outside",
+       "o": "pictures-the-outside"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A pyramid with a square base, cut upright through the tip, from one base corner to the opposite one.",
+      "g": "t",
+      "e": {
+       "c": "pictures-the-outside",
+       "r": "pictures-the-outside",
+       "o": "pictures-the-outside"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A can, cut straight down through its middle.",
+      "g": "r",
+      "e": {
+       "c": "pictures-the-outside",
+       "t": "pictures-the-outside",
+       "o": "pictures-the-outside"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A can, cut straight down close to its wall.",
+      "g": "r",
+      "e": {
+       "c": "pictures-the-outside",
+       "t": "pictures-the-outside",
+       "o": "pictures-the-outside"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A brick, cut straight across.",
+      "g": "r",
+      "e": {
+       "c": "pictures-the-outside",
+       "t": "pictures-the-outside",
+       "o": "pictures-the-outside"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A cube, cut from one top edge down to the opposite bottom edge.",
+      "g": "r",
+      "e": {
+       "c": "pictures-the-outside",
+       "t": "pictures-the-outside",
+       "o": "pictures-the-outside"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A pyramid with a square base, cut level halfway up.",
+      "g": "r",
+      "e": {
+       "c": "pictures-the-outside",
+       "t": "pictures-the-outside",
+       "o": "pictures-the-outside"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A tent with a ridge, cut level halfway up.",
+      "g": "r",
+      "e": {
+       "c": "pictures-the-outside",
+       "t": "pictures-the-outside",
+       "o": "pictures-the-outside"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A tent with a ridge, cut straight down along the ridge.",
+      "g": "r",
+      "e": {
+       "c": "pictures-the-outside",
+       "t": "pictures-the-outside",
+       "o": "pictures-the-outside"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A round candle, split from top to bottom along the wick.",
+      "g": "r",
+      "e": {
+       "c": "pictures-the-outside",
+       "t": "pictures-the-outside",
+       "o": "pictures-the-outside"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A door wedge, cut upright, straight across its width.",
+      "g": "r",
+      "e": {
+       "c": "pictures-the-outside",
+       "t": "pictures-the-outside",
+       "o": "pictures-the-outside"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A can, cut at a slant from wall to wall.",
+      "g": "o",
+      "e": {
+       "c": "misses-the-slant",
+       "t": "pictures-the-outside",
+       "r": "pictures-the-outside"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A round broomstick, sawed at a slant.",
+      "g": "o",
+      "e": {
+       "c": "misses-the-slant",
+       "t": "pictures-the-outside",
+       "r": "pictures-the-outside"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A cone, cut at a slight slant from side to side.",
+      "g": "o",
+      "e": {
+       "c": "misses-the-slant",
+       "t": "pictures-the-outside",
+       "r": "pictures-the-outside"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "A long smooth melon, cut lengthwise.",
+      "g": "o",
+      "e": {
+       "c": "misses-the-slant",
+       "t": "pictures-the-outside",
+       "r": "pictures-the-outside"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "An egg that lies on its side, cut lengthwise along the middle.",
+      "g": "o",
+      "e": {
+       "c": "misses-the-slant",
+       "t": "pictures-the-outside",
+       "r": "pictures-the-outside"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "A round candle, cut slantwise below the wick.",
+      "g": "o",
+      "e": {
+       "c": "misses-the-slant",
+       "t": "pictures-the-outside",
+       "r": "pictures-the-outside"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "A carrot, sliced slantwise in the middle.",
+      "g": "o",
+      "e": {
+       "c": "misses-the-slant",
+       "t": "pictures-the-outside",
+       "r": "pictures-the-outside"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "A round marble column that broke along a smooth, slanting plane.",
+      "g": "o",
+      "e": {
+       "c": "misses-the-slant",
+       "t": "pictures-the-outside",
+       "r": "pictures-the-outside"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "A loaf with round ends, cut lengthwise from end to end.",
+      "g": "o",
+      "e": {
+       "c": "misses-the-slant",
+       "t": "pictures-the-outside",
+       "r": "pictures-the-outside"
+      },
+      "w": "r36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-much-room",
+   "can": "room",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "ask": "room",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A clay cube has an edge of 1 cm. You want a clay cube with an edge of 2 cm.",
+      "a": "8",
+      "no": {
+       "2": "just-doubles",
+       "4": "area-for-volume"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A model of a statue is 20 cm tall. The statue will be five times as tall, wide and deep.",
+      "a": "125 times",
+      "no": {
+       "25 times": "area-for-volume",
+       "5 times": "just-doubles"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A model of a statue is 20 cm tall. The statue will be five times as tall, wide and deep.",
+      "a": "25 times",
+      "no": {
+       "125 times": "area-for-volume",
+       "5 times": "just-doubles"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A clay ball is rolled into a long, thin snake. Nothing is added or taken away.",
+      "a": "the amount of clay",
+      "no": {
+       "the area of its skin": "area-for-volume",
+       "the outline from above": "outline-is-form"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Two boxes. A is 2 by 2 by 6. B is 3 by 3 by 3.",
+      "a": "B, though it is shorter",
+      "no": {
+       "A, since it is taller": "just-doubles",
+       "both have the same": "area-for-volume"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A solid cube is built of 27 small cubes. The one in the very middle is taken out through a hidden way.",
+      "a": "no change at all",
+      "no": {
+       "a hole on each side": "forgets-inside",
+       "a smaller cube": "area-for-volume"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A big cube is made of 3 by 3 by 3 small cubes. Its whole outside is painted red, then it is taken apart.",
+      "a": "1",
+      "no": {
+       "0": "forgets-inside",
+       "9": "area-for-volume"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The same red cube of 27 small cubes is taken apart.",
+      "a": "8",
+      "no": {
+       "6": "outline-is-form",
+       "12": "outline-is-form"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A shoe box stands on a table. You may look from one place only.",
+      "a": "3",
+      "no": {
+       "4": "forgets-inside",
+       "6": "forgets-inside"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "From the front a thing looks like a circle. From the side it looks like a rectangle.",
+      "a": "a can that lies on its side",
+      "no": {
+       "a ball that rolls to the side": "outline-is-form",
+       "a cone": "outline-is-form"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "From the front and from the side a thing looks like a triangle. From above it looks like a circle.",
+      "a": "a cone",
+      "no": {
+       "a pyramid with four sides": "outline-is-form",
+       "a ball with a point": "outline-is-form"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "From the front, the side and above, a thing shows a square each time.",
+      "a": "A cube fits, but other forms may fit too.",
+      "no": {
+       "It must be a cube, since only cubes show squares.": "outline-is-form",
+       "It must be hollow.": "says-too-much"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A sculptor has a block of stone and wants a standing cat.",
+      "a": "makes it smaller, chip by chip",
+      "no": {
+       "keeps it the same all the time": "mixes-carve-and-build",
+       "makes it larger, piece by piece": "mixes-carve-and-build"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "An artist adds lumps of clay to a wire figure.",
+      "a": "Mistakes can be covered or taken off again.",
+      "no": {
+       "The figure loses volume all the time.": "mixes-carve-and-build",
+       "The figure has only one side.": "outline-is-form"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A bowl and a solid half ball have the same outline from the side.",
+      "a": "a look from above, or their weight",
+      "no": {
+       "a longer look from the side": "outline-is-form",
+       "a photo with sharper edges": "outline-is-form"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The bowl holds 1 liter of water. You press the clay wall thinner and wider.",
+      "a": "the room inside",
+      "no": {
+       "the amount of clay": "forgets-inside",
+       "neither of the two": "forgets-inside"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A sculptor of the 20th century carves a hole right through a stone figure.",
+      "a": "Air becomes a part of the shape.",
+      "no": {
+       "The figure becomes a flat picture.": "outline-is-form",
+       "The stone grows by the size of the hole.": "forgets-inside"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A face on a coin stands out by less than a millimeter. A statue can be seen from all sides.",
+      "a": "a relief: form that rises from a ground",
+      "no": {
+       "a drawing: marks with no depth": "outline-is-form",
+       "a statue: form with a front, a back and two sides": "outline-is-form"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You draw a melon as a plain oval. Now you add curved lines that run round it like rubber bands.",
+      "a": "how the surface bulges",
+      "no": {
+       "how heavy the melon is": "says-too-much",
+       "what color the melon has": "says-too-much"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "On a drawn can the ring round its middle is a straight line. On another can the ring bends downward.",
+      "a": "the height of the eye",
+      "no": {
+       "the size of the can": "just-doubles",
+       "the weight of the can": "says-too-much"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A pencil points straight at your eye. In your drawing it is hardly longer than wide.",
+      "a": "No, length that points at you looks short.",
+      "no": {
+       "Yes, a pencil is long from every side.": "outline-is-form",
+       "Yes, unless the pencil is broken.": "outline-is-form"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Two drawings show a circle. In A the tone runs softly from light to dark. In B it is one even gray.",
+      "a": "that the surface curves",
+      "no": {
+       "that the circle is larger": "just-doubles",
+       "that the thing is made of glass": "says-too-much"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“This chair has a beautiful outline from the front. So it will look good from all sides.”",
+      "a": "One view does not tell the others.",
+      "no": {
+       "Chairs have no outline at all.": "says-too-much",
+       "A front view is always ugly.": "says-too-much"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You pour one glass of sand onto a table. It makes a cone. You pour a second glass on top.",
+      "a": "It grows, but is not doubled.",
+      "no": {
+       "It is exactly doubled.": "just-doubles",
+       "It stays the same.": "forgets-inside"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A paper cutout of a horse can stand up. A clay horse can stand up too.",
+      "a": "“What do I see if I walk round it?”",
+      "no": {
+       "“Is it brown or white?”": "outline-is-form",
+       "“Which of them is taller?”": "just-doubles"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A box 10 by 10 by 10 cm is filled with juice. A second box is 20 by 10 by 10 cm.",
+      "a": "twice as much",
+      "no": {
+       "four times as much": "area-for-volume",
+       "eight times as much": "area-for-volume"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A cube of cheese is cut into eight equal cubes.",
+      "a": "the total surface",
+      "no": {
+       "the total amount of cheese": "area-for-volume",
+       "the length of each edge": "just-doubles"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You want to draw a hand that holds a cup.",
+      "a": "They help you to see which parts turn away.",
+      "no": {
+       "Hands are really made of boxes and tubes.": "says-too-much",
+       "With them no shading is needed any more.": "outline-is-form"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Worked answer: “The doll house is 1/10 as tall, wide and deep as the house. So 10 doll houses fit into the house.”",
+      "a": "1,000 would fit, not 10.",
+      "no": {
+       "100 would fit, not 10.": "area-for-volume",
+       "10 is right.": "just-doubles"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Worked answer: “From above I see a square. So the thing is a cube.”",
+      "a": "a pyramid with a square base",
+      "no": {
+       "a ball on a square table": "outline-is-form",
+       "a can with a round lid": "outline-is-form"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A clay bar is 8 cm long. You cut it into two halves and lay them side by side.",
+      "a": "the outline and the surface",
+      "no": {
+       "the amount of clay in the two halves": "area-for-volume",
+       "nothing, since it is one bar": "outline-is-form"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "guess-the-cut",
+   "can": "slice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "a cone",
+      "x": "level; straight down through the tip; at a slight slant"
+     },
+     {
+      "o": "a can form",
+      "x": "straight across; straight down; at a slant"
+     },
+     {
+      "o": "a cube",
+      "x": "level; one corner off; from a top edge down to the opposite bottom edge"
+     },
+     {
+      "o": "an egg form",
+      "x": "straight across; lengthwise; at a slant"
+     }
+    ]
+   },
+   "materials": "modeling clay or playdough, a piece of string about 30 cm long or an old plastic card, paper, pencil",
+   "setup": "your form: {o}. Three cuts: {x}",
+   "ask": "make the form as large as your fist | before each cut, draw the face that you expect | cut: pull the string through the clay, or press the card through | press the cut face on paper and trace it | put the form together again before the next cut | lay your three guesses beside the three tracings; which one surprised you? | say in one sentence why that cut has this shape",
+   "watch": [
+    {
+     "see": "the clay bends, and the cut is not flat",
+     "means": "soft clay gives way",
+     "next": "cool the clay for a while, or pull the string slowly and tight"
+    },
+    {
+     "see": "you drew the outside of the form",
+     "means": "the outside and the cut are two different things",
+     "next": "imagine a sheet of glass in the clay: where does it touch the clay?"
+    },
+    {
+     "see": "you drew a circle for a slanting cut",
+     "means": "the slant stretches the round face",
+     "next": "measure the tracing in two directions"
+    },
+    {
+     "see": "all three guesses fit",
+     "means": "you can turn the form in your head",
+     "next": "find a cut through a cube that gives six sides"
+    }
+   ],
+   "safety": "no knife is needed; playdough with flour and clay are not food; wash your hands afterward"
+  },
+  {
+   "id": "form-from-three-views",
+   "can": "build",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "front: a square; side: a square; above: a circle"
+     },
+     {
+      "v": "front: a triangle; side: a rectangle; above: a rectangle"
+     },
+     {
+      "v": "front: a circle; side: a rectangle; above: a rectangle"
+     },
+     {
+      "v": "front: a square; side: a triangle; above: a rectangle"
+     }
+    ]
+   },
+   "materials": "modeling clay, or stiff paper with tape; paper, pencil, a lamp",
+   "setup": "three outlines of one form: {v}",
+   "ask": "build a form that has these three outlines | check each view with one eye shut, or by the shadow that it throws on a wall | draw your form once so that three sides show | give it tone from light to dark, so that somebody can see which parts are flat and which are curved | now carve or bend it so that it is a new form but keeps all three outlines, if you can | write one sentence: what do three outlines leave open?",
+   "watch": [
+    {
+     "see": "two views fit and the third does not",
+     "means": "you built from one outline only",
+     "next": "turn the form so that the wrong view faces you, and change only what sticks out"
+    },
+    {
+     "see": "the shadow on the wall is stretched",
+     "means": "the lamp stands at a slant",
+     "next": "hold the form close to the wall and put the lamp straight in front of it"
+    },
+    {
+     "see": "the drawing looks flat",
+     "means": "all sides have the same tone",
+     "next": "choose where the lamp is, and make the side that turns away darkest"
+    },
+    {
+     "see": "another form comes out than a friend’s",
+     "means": "more than one form can fit",
+     "next": "compare: where do they differ although the outlines agree?"
+    }
+   ],
+   "safety": "a lamp can get hot: do not touch the bulb, and lay no paper on it"
+  }
+ ],
+ "left_out": {
+  "names and faces of the four solids": "introducing-form-and-three-dimensions",
+  "shading step by step": "two-dimensional-three-dimensional-form-transition",
+  "formulas for the volume of cones and balls": "the geometry pages",
+  "sculpture with knives or chisels": "tools need a grown-up; string and a plastic card do"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cross_section_(geometry)",
+  "https://en.wikipedia.org/wiki/Square%E2%80%93cube_law"
+ ],
+ "lines": {
+  "cut": "A saw makes one flat cut. What shape is the new face?",
+  "cut.c": "All points on the rim of the cut are equally far from its middle.",
+  "cut.t": "The cut meets three flat or straight limits.",
+  "cut.r": "The cut has two pairs of parallel sides and square corners.",
+  "cut.o": "The cut runs at a slant or along a long round body.",
+  "cut.r1": "Every flat cut through a ball is round, large or small.",
+  "cut.r2": "Level layers of an upright can are all like its lid.",
+  "cut.r3": "Each level layer of a cone is round. Near the tip it is small.",
+  "cut.r4": "From above, an upright egg is round at every height.",
+  "cut.r5": "It is still a ball there, so the layer is round.",
+  "cut.r6": "Straight across means parallel to its round ends.",
+  "cut.r7": "It is a cone without its tip. Its level layers are round.",
+  "cut.r8": "Through the middle or not, a ball gives a round face.",
+  "cut.r9": "A hanging drop is round when you look up at it from below.",
+  "cut.r10": "The two slanting sides and the base give three straight edges.",
+  "cut.r11": "The cut goes through two sloping faces and the base.",
+  "cut.r12": "It repeats the front of the tent.",
+  "cut.r13": "The cut meets the three faces that form this corner.",
+  "cut.r14": "Each level layer is a smaller copy of the base.",
+  "cut.r15": "It repeats the side of the wedge.",
+  "cut.r16": "Three faces meet at a corner, and the cut crosses all three.",
+  "cut.r17": "Every slice straight across is like the end of the bar.",
+  "cut.r18": "Two sloping edges and the line across the base make three sides.",
+  "cut.r19": "Two straight walls, the line across the lid and the line across the floor.",
+  "cut.r20": "It is narrower than through the middle, but the corners are still square.",
+  "cut.r21": "The cut repeats the small end of the brick.",
+  "cut.r22": "Two sides are edges of the cube. The other two are longer.",
+  "cut.r23": "Each level layer is a smaller copy of the base.",
+  "cut.r24": "The layer is as long as the tent and narrower than its floor.",
+  "cut.r25": "The cut runs from the ridge to the floor, and its ends are upright.",
+  "cut.r26": "The wick lies in the middle of a tall face with straight sides.",
+  "cut.r27": "The cut is as wide as the wedge, and its sides are upright.",
+  "cut.r28": "The slant makes the round face longer in one direction.",
+  "cut.r29": "Its width stays the same, but the slant adds length.",
+  "cut.r30": "The cut is level in no direction but one, so it is stretched.",
+  "cut.r31": "The melon is longer than it is wide, and the cut shows this.",
+  "cut.r32": "You see its outline: long, and round at both ends.",
+  "cut.r33": "A slanting cut through a round body is longer than it is wide.",
+  "cut.r34": "The slices are longer than straight slices, though the carrot is the same.",
+  "cut.r35": "The break is as wide as the column and longer than wide.",
+  "cut.r36": "The cut follows the longest way through a round body.",
+  "room.i1": "How many small cubes of clay do you need?",
+  "room.i1.why": "Two in length, two in width and two in height: 2 × 2 × 2.",
+  "room.i2": "How many times as much clay will it need?",
+  "room.i2.why": "5 × 5 × 5. Each of the three directions grows.",
+  "room.i3": "How many times as much gold leaf will cover it?",
+  "room.i3.why": "Leaf covers a surface, and that has two directions: 5 × 5.",
+  "room.i4": "What has stayed the same?",
+  "room.i4.why": "The outline and the surface change. The room that the clay fills does not.",
+  "room.i5": "Which one has more room inside?",
+  "room.i5.why": "A holds 24 small cubes, B holds 27.",
+  "room.i6": "What does a viewer see from outside?",
+  "room.i6.why": "The middle cube touches no outer face. Form has an inside that no view shows.",
+  "room.i7": "How many small cubes have no paint?",
+  "room.i7.why": "Only the one in the very middle touches no outer face.",
+  "room.i8": "How many small cubes have three red faces?",
+  "room.i8.why": "They are the corners. A cube has eight.",
+  "room.i9": "How many of its faces can you see at most?",
+  "room.i9.why": "Opposite faces never show together. Of three pairs you see one each.",
+  "room.i10": "Which form fits both views?",
+  "room.i10.why": "Its round end faces you, and its long wall shows from the side.",
+  "room.i11": "Which form is it?",
+  "room.i11.why": "The round view from above rules out the pyramids.",
+  "room.i12": "What can you say for sure?",
+  "room.i12.why": "You can carve a cube in ways that keep all three outlines.",
+  "room.i13": "What does the sculptor do to the volume?",
+  "room.i13.why": "Carving takes away. What is gone does not come back.",
+  "room.i14": "How does this way of working differ from carving?",
+  "room.i14.why": "Building up adds and allows changes. Carved stone cannot be put back.",
+  "room.i15": "What tells them apart?",
+  "room.i15.why": "The outline is the same. The bowl has an inside space that the half ball lacks.",
+  "room.i16": "What grows?",
+  "room.i16.why": "The same clay now goes round more space.",
+  "room.i17": "What does the hole do for the form?",
+  "room.i17.why": "You see through it, and the inner walls catch light. Empty space can be shaped too.",
+  "room.i18": "What is the face on the coin?",
+  "room.i18.why": "It has real depth, but little, and no back.",
+  "room.i19": "What do these lines tell?",
+  "room.i19.why": "Lines that wrap a form follow its hills and valleys.",
+  "room.i20": "What is the difference?",
+  "room.i20.why": "A straight ring lies at eye level. A ring that bends down is seen from above.",
+  "room.i21": "Is the drawing wrong?",
+  "room.i21.why": "This is called foreshortening. The pencil keeps its length, and the picture of it does not.",
+  "room.i22": "What does A tell that B does not?",
+  "room.i22.why": "The tone tells how the surface turns to the light.",
+  "room.i23": "What is the weak step?",
+  "room.i23.why": "A form has many outlines. A maker of chairs checks them all.",
+  "room.i24": "What happens to the height of the cone?",
+  "room.i24.why": "The heap gets wider too. Twice the sand spreads over three directions.",
+  "room.i25": "Which question separates shape from form here?",
+  "room.i25.why": "The cutout shrinks to a line from the side. The clay horse shows a new view at each step.",
+  "room.i26": "How much more does the second box hold?",
+  "room.i26.why": "Only one direction is doubled here, so the room doubles too.",
+  "room.i27": "What has grown?",
+  "room.i27.why": "The cheese is the same, but new faces lie open. So small cubes dry out faster.",
+  "room.i28": "Why do many drawing books start with boxes and cylinders?",
+  "room.i28.why": "A finger is no cylinder, but the cylinder shows where light, dark and overlap go.",
+  "room.i29": "What is right?",
+  "room.i29.why": "Ten along the length, ten along the width, ten up: 10 × 10 × 10.",
+  "room.i30": "Which thing breaks this argument?",
+  "room.i30.why": "Its view from above is a square too, with two crossing lines at most.",
+  "room.i31": "What is different now?",
+  "room.i31.why": "The clay fills the same amount of room as before."
+ }
+}

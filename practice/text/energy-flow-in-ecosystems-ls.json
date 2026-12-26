@@ -1,0 +1,238 @@
+{
+ "title": "Energy through living things",
+ "intro": "You are learning how energy comes into nature as light, moves from eaten to eater and leaves as warmth.",
+ "errors": {
+  "stops-a-level-too-early": {
+   "means": "You may have stopped one step below the level in the question.",
+   "next": "Count the arrows from the plants again."
+  },
+  "goes-a-level-too-far": {
+   "means": "You may have gone one step too far.",
+   "next": "Count the arrows from the plants again."
+  },
+  "gives-what-is-not-passed-on": {
+   "means": "You may have given the part that does not move up.",
+   "next": "Ask which part the next eater can get."
+  },
+  "doubles-or-halves": {
+   "means": "Your answer is twice or half what it should be, so a step may have been done twice or left out.",
+   "next": "Put each step on its own line, and look for a 2 that the question does not give."
+  },
+  "divides-only-once": {
+   "means": "You may have divided by 20 or 30 at once.",
+   "next": "Divide by ten again at each step."
+  },
+  "leaves-one-part-out": {
+   "means": "You may have left one part out.",
+   "next": "Take away both the droppings and the living."
+  },
+  "thinks-nothing-is-left": {
+   "means": "You may think nothing is left, but then nobody could grow.",
+   "next": "Subtract each part from what was eaten."
+  },
+  "takes-the-rule-for-exact": {
+   "means": "You may have used ten percent where the numbers are given.",
+   "next": "Work with the numbers in the question."
+  },
+  "slips-a-place": {
+   "means": "A zero may have slipped.",
+   "next": "Remember that one percent is one hundredth."
+  },
+  "turns-the-direction": {
+   "means": "You may have gone the wrong way along the chain.",
+   "next": "Remember that the plants must store more than the eaters."
+  },
+  "adds-instead": {
+   "means": "You may have added, although the used part is gone.",
+   "next": "Subtract what was used."
+  },
+  "thinks-energy-is-recycled": {
+   "means": "You may think that no energy ever leaves.",
+   "next": "Ask where the warmth of your body goes."
+  },
+  "gives-the-other-part": {
+   "means": "You may have given what stays when what leaves was asked.",
+   "next": "Subtract what stays from what came in."
+  },
+  "mixes-up-energy-and-stuff": {
+   "means": "You may have mixed up energy with matter such as atoms.",
+   "next": "Ask whether it comes back to be used again."
+  },
+  "forgets-that-it-holds-for-both": {
+   "means": "You may have seen only one side of it.",
+   "next": "Ask what is in a bite of food."
+  }
+ },
+ "tasks": {
+  "follow-the-units": {
+   "title": "Follow the units",
+   "about": "This checks that you can follow energy along a food chain with numbers."
+  },
+  "energy-or-stuff": {
+   "title": "Energy or matter?",
+   "about": "This checks that you can tell what flows through from what goes around."
+  },
+  "account-for-a-meal": {
+   "title": "Where a meal goes",
+   "materials": "paper, a pencil and a calculator",
+   "setup": "These are rounded figures. Of each 100 units eaten:\n{n}",
+   "say": "1. Draw one wide arrow that splits into droppings, living and growing.\n2. Write the numbers on them. Do they add up to 100?\n3. Say what each arrow feeds. Droppings feed decomposers, growth can feed the next eater, and living ends as warmth.\n4. Why does this animal divide it like that? Compare:\n{w}\n5. Say where all of it is after 10 years.\n6. Another animal of the same kind eats 10 units. How much of that goes into growing?",
+   "watch": [
+    {
+     "see": "If you write that energy is used up or gone:",
+     "means": "It is never gone, since it has become warmth.",
+     "next": "Write where each unit went."
+    },
+    {
+     "see": "If you wonder what keeps the animal warm:",
+     "means": "It is the same warmth that the animal gives off.",
+     "next": "Say why a mammal needs so much more of it."
+    },
+    {
+     "see": "If you see that a tenth is only a middle:",
+     "means": "Cold-blooded animals pass on much more.",
+     "next": "Say which you would farm to get most food from least feed."
+    }
+   ],
+   "safety": "Use paper only. This is about animals in nature, not about how much a person should eat.",
+   "values": {
+    "a caterpillar: 50 in droppings, 33 for living, 17 for growing": "A caterpillar puts 50 into droppings, 33 into living and 17 into growing.",
+    "cold-blooded, it does not heat itself; and leaves are hard to digest": "It is cold-blooded, so it does not heat itself, and leaves are hard to digest.",
+    "a squirrel: 20 in droppings, 78 for living, about 2 for growing": "A squirrel puts 20 into droppings, 78 into living and about 2 into growing.",
+    "warm-blooded: most goes for warmth and moving": "It is warm-blooded, so most goes into warmth and moving.",
+    "a grazing cow (rounded): 60 in droppings and gas, 36 for living, 4 for growing": "A grazing cow puts 60 into droppings and gas, 36 into living and 4 into growing.",
+    "grass is hard to digest, and the cow is warm": "Grass is hard to digest, and the cow is warm.",
+    "a fish that eats fish (rounded): 20 in droppings, 60 for living, 20 for growing": "A fish that eats fish puts 20 into droppings, 60 into living and 20 into growing.",
+    "its food is easy to digest, and it does not heat its body": "Its food is easy to digest, and it does not heat its body.",
+    "a small songbird (rounded): 25 in droppings, 74 for living, 1 for growing": "A small songbird puts 25 into droppings, 74 into living and 1 into growing.",
+    "small and warm: it loses warmth fast and flies": "It is small and warm, so it loses warmth fast, and it flies."
+   }
+  },
+  "mend-the-pyramid": {
+   "title": "Mend the poster",
+   "materials": "paper and a pencil",
+   "setup": "A sentence from a poster:\n“{x}”",
+   "say": "1. Draw it.\n2. Find a case where it fails, or a part it leaves out.\n3. Compare:\n{e}\n4. Write a better poster line of at most 15 words.",
+   "watch": [
+    {
+     "see": "If you look for one more exact number:",
+     "means": "The rule is rough.",
+     "next": "Write it as a range, from one number to another."
+    },
+    {
+     "see": "If you mix up a pyramid of numbers and one of energy:",
+     "means": "Counting heads and counting energy give different shapes.",
+     "next": "Think about one oak and its caterpillars."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "90 percent of the energy is lost as heat when a rabbit is eaten.": "90 percent of the energy is lost as heat when a rabbit is eaten.",
+    "There are always more plants than plant eaters.": "There are always more plants than plant eaters.",
+    "Decomposers send the energy back to the plants.": "Decomposers send the energy back to the plants.",
+    "All life lives on sunlight.": "All life lives on sunlight.",
+    "Exactly 10 percent goes to the next level.": "Exactly 10 percent goes to the next level.",
+    "much was never eaten or left as droppings, and feeds decomposers; warmth comes from living, all day long, not from the moment of eating": "Much was never eaten or left as droppings, and it feeds decomposers. Warmth comes from living all day long, not from the moment of eating.",
+    "one oak can feed ten thousand caterpillars; by energy the oak is still the wide step": "One oak can feed ten thousand caterpillars. Counted by energy, the oak is still the wide step.",
+    "they send back minerals; the energy leaves as warmth": "Decomposers send back minerals, while the energy leaves as warmth.",
+    "nearly all; at hot springs in the dark deep sea bacteria live on chemicals and feed worms and crabs": "Nearly all life does. At hot springs in the dark deep sea, bacteria live on chemicals and feed worms and crabs.",
+    "in a spring in Florida it was about 14 percent at the first step and about 5 at the last": "In a spring in Florida it was about 14 percent at the first step and about 5 at the last."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "About how much gets into the animals that eat plant eaters? Tap one. Then tap the check mark.",
+  "num.i1.why": "Divide by 10 twice: 10,000 / 10 / 10 = 100.",
+  "num.i2": "About how much gets into the third level of eaters? Tap one. Then tap the check mark.",
+  "num.i2.why": "Divide by 10 three times: 50,000 / 1,000 = 50.",
+  "num.i3": "About how much gets into plant eaters? Tap one. Then tap the check mark.",
+  "num.i3.why": "Divide by 10 once: 8,000 / 10 = 800.",
+  "num.i4": "About how much gets into the third level of eaters? Tap one. Then tap the check mark.",
+  "num.i4.why": "Divide by 10 three times: 200,000 / 1,000 = 200.",
+  "num.i5": "How much is left for growing? Tap one. Then tap the check mark.",
+  "num.i5.why": "Take 200 − 110 − 60 = 30. Only this can feed the next eater.",
+  "num.i6": "How much is left for growing? Tap one. Then tap the check mark.",
+  "num.i6.why": "Take 1,000 − 600 − 300 = 100. Only this can feed the next eater.",
+  "num.i7": "How much is left for growing? Tap one. Then tap the check mark.",
+  "num.i7.why": "Take 50 − 20 − 25 = 5. Only this can feed the next eater.",
+  "num.i8": "How much is left for growing? Tap one. Then tap the check mark.",
+  "num.i8.why": "Take 400 − 250 − 120 = 30. Only this can feed the next eater.",
+  "num.i9": "What percent was passed on? Tap one. Then tap the check mark.",
+  "num.i9.why": "The share is 1,140 / 7,600 = 0.15. Ten percent is only a rough middle.",
+  "num.i10": "What percent was passed on? Tap one. Then tap the check mark.",
+  "num.i10.why": "The share is 48 / 400 = 0.12. Ten percent is only a rough middle.",
+  "num.i11": "What percent was passed on? Tap one. Then tap the check mark.",
+  "num.i11.why": "The share is 200 / 2,500 = 0.08. Ten percent is only a rough middle.",
+  "num.i12": "What percent was passed on? Tap one. Then tap the check mark.",
+  "num.i12.why": "The share is 9 / 60 = 0.15. Ten percent is only a rough middle.",
+  "num.i13": "How much must the plants store for that? Tap one. Then tap the check mark.",
+  "num.i13.why": "Go down 1 step, and multiply by 10: 10 × 10 = 100.",
+  "num.i14": "How much must the plants store for that? Tap one. Then tap the check mark.",
+  "num.i14.why": "Go down 1 step, and multiply by 10: 20 × 10 = 200.",
+  "num.i15": "How much must the plants store for that? Tap one. Then tap the check mark.",
+  "num.i15.why": "Go down 2 steps, and multiply by 10 each time: 5 × 10 × 10 = 500.",
+  "num.i16": "How much must the plants store for that? Tap one. Then tap the check mark.",
+  "num.i16.why": "Go down 1 step, and multiply by 10: 4 × 10 = 40.",
+  "num.i17": "How much is stored and can feed others? Tap one. Then tap the check mark.",
+  "num.i17.why": "Take 1,000 − 700 = 300. The rest left as warmth.",
+  "num.i18": "How much is stored and can feed others? Tap one. Then tap the check mark.",
+  "num.i18.why": "Take 20,000 − 13,200 = 6,800. The rest left as warmth.",
+  "num.i19": "How much is stored and can feed others? Tap one. Then tap the check mark.",
+  "num.i19.why": "Take 500 − 340 = 160. The rest left as warmth.",
+  "num.i20": "How much is stored and can feed others? Tap one. Then tap the check mark.",
+  "num.i20.why": "Take 80 − 60 = 20. The rest left as warmth.",
+  "num.i21": "How much is that? Tap one. Then tap the check mark.",
+  "num.i21.why": "The sum is 5,000 / 100 × 1 = 50.",
+  "num.i22": "How much is that? Tap one. Then tap the check mark.",
+  "num.i22.why": "The sum is 20,000 / 100 × 2 = 400.",
+  "num.i23": "How much is that? Tap one. Then tap the check mark.",
+  "num.i23.why": "The sum is 3,000 / 100 × 2 = 60.",
+  "num.i24": "How much is that? Tap one. Then tap the check mark.",
+  "num.i24.why": "The sum is 800 / 100 × 1 = 8.",
+  "num.i25": "How much leaves it as warmth? Tap one. Then tap the check mark.",
+  "num.i25.why": "What comes in goes out again, so all of it leaves. Eaters and decomposers together give it off.",
+  "num.i26": "How much leaves it as warmth? Tap one. Then tap the check mark.",
+  "num.i26.why": "Take 500 − 20 = 480. Eaters and decomposers together give it off.",
+  "num.i27": "How much leaves it as warmth? Tap one. Then tap the check mark.",
+  "num.i27.why": "Take 900 − 50 = 850. Eaters and decomposers together give it off.",
+  "num.i28": "How much leaves it as warmth? Tap one. Then tap the check mark.",
+  "num.i28.why": "What comes in goes out again, so all of it leaves. Eaters and decomposers together give it off.",
+  "which": "What does this sentence speak about? Tap one. Then tap the check mark.",
+  "which.r1": "Light carries no atoms.",
+  "which.r2": "Warmth spread in the air feeds nobody.",
+  "which.r3": "What has left does not come back.",
+  "which.r4": "The rough rule of a tenth is about energy.",
+  "which.r5": "These are units of energy.",
+  "which.r6": "There is less energy at each step, always.",
+  "which.r7": "Tiny decomposers set this warmth free.",
+  "which.r8": "The light has become chemical energy.",
+  "which.r9": "Sunlight is the supply that would stop.",
+  "which.r10": "Leaves need light, not warmth.",
+  "which.r11": "The energy ends as infrared that leaves the ground and air.",
+  "which.r12": "Atoms go around for ages.",
+  "which.r13": "It makes a round through soil and bodies.",
+  "which.r14": "Plants take up these minerals again.",
+  "which.r15": "The same atoms are used again and again.",
+  "which.r16": "The plant takes in atoms, not yet food.",
+  "which.r17": "Grams measure mass.",
+  "which.r18": "Plants need this mineral.",
+  "which.r19": "This is carbon in carbon dioxide.",
+  "which.r20": "Roots take up minerals.",
+  "which.r21": "The same atoms turn up in new company.",
+  "which.r22": "Calcium and carbon are stored in the shell.",
+  "which.r23": "A bite holds atoms and the energy stored in their bonds.",
+  "which.r24": "Food passes on the two together.",
+  "which.r25": "Not all of the food was taken out.",
+  "which.r26": "A seed holds building material and fuel.",
+  "which.r27": "Wood is both material and fuel.",
+  "which.r28": "Fat is made of atoms and is a store of fuel.",
+  "which.r29": "Food comes into the stream from outside.",
+  "which.r30": "The mother builds and fuels her calf with it.",
+  "which.r31": "What is not eaten goes to the decomposers, whole.",
+  "which.r32": "The fish brings food from the sea.",
+  "which.r33": "The first step of a food chain passes on both.",
+  "which.e": "It passes through and leaves as warmth.",
+  "which.s": "It is used again and again.",
+  "which.b": "Food carries atoms and energy together."
+ }
+}

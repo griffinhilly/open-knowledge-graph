@@ -1,0 +1,1274 @@
+{
+ "topic": "life-insurance-types",
+ "learner": "self",
+ "understand": {
+  "what": "life insurance pays money to somebody when the insured person dies; that one is the beneficiary",
+  "term": "term: covers a set number of years; nothing is paid if the person is alive at the end",
+  "whole": "whole life: meant to last for life, with a fixed price and a saved part, the cash value, that grows by a rule",
+  "universal": "universal life: meant to last long as well; price and benefit can be changed within limits, and it can end if too little money is in it",
+  "who": "it matters where others live on somebody’s pay or work; many people need none, such as most children",
+  "loan": "an unpaid loan on the policy is taken off what the family gets (NAIC)",
+  "soft": "many families have none; then there are still funeral help, friends, Social Security for children and a husband or wife (US), and people to ask"
+ },
+ "can": {
+  "type": {
+   "claim": "recognize",
+   "does": "tells the kinds of policy apart"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out a gap, all payments and what is paid out"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds the slip in what is said about life insurance"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "finds out who in an invented family leans on whom"
+  }
+ },
+ "errors": {
+  "needs-only": {
+   "looks": "counts the needs and leaves out savings",
+   "suggests": "the needs are the large numbers",
+   "next": "what is there already?"
+  },
+  "forgets-the-debts": {
+   "looks": "leaves out the debts",
+   "suggests": "the yearly sum is the longer step",
+   "next": "what else has to be paid?"
+  },
+  "adds-the-savings": {
+   "looks": "adds the savings to the need",
+   "suggests": "a sign may be turned",
+   "next": "do savings make the gap larger or smaller?"
+  },
+  "one-year-only": {
+   "looks": "counts one year",
+   "suggests": "the text names a yearly or monthly sum",
+   "next": "for how many years?"
+  },
+  "month-for-year": {
+   "looks": "takes the month for the year",
+   "suggests": "the price is given for a month",
+   "next": "how many months has a year?"
+  },
+  "forgets-the-loan": {
+   "looks": "leaves out the loan",
+   "suggests": "the sum in the policy is easy to see",
+   "next": "what comes off before it is paid?"
+  },
+  "gives-the-loan": {
+   "looks": "gives what comes off",
+   "suggests": "the other side of the sum",
+   "next": "what is left for the family?"
+  },
+  "takes-off-too-much": {
+   "looks": "takes off something that does not count here",
+   "suggests": "all numbers in the text get used",
+   "next": "which of them has to do with the payout?"
+  },
+  "mixes-the-types": {
+   "looks": "takes one kind for another",
+   "suggests": "the names are alike",
+   "next": "how long does it last, and can the price change?"
+  },
+  "money-back": {
+   "looks": "expects money back although nothing happened",
+   "suggests": "it was paid for years",
+   "next": "what was bought: a sum, or cover for a time?"
+  },
+  "everybody-needs-it": {
+   "looks": "thinks that everybody needs it",
+   "suggests": "ads sound like that",
+   "next": "who would lack money if this person were gone?"
+  },
+  "worth-of-a-person": {
+   "looks": "takes the sum for the worth of a person",
+   "suggests": "the word life stands in it",
+   "next": "what is the money for?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by the sound of it",
+   "next": "read the scene again: what follows from it?"
+  },
+  "whichkindofpolicy-as-t": {
+   "looks": "puts something else under “term life only”",
+   "suggests": "may take every policy with an end for this one",
+   "next": "is the end fixed from the start, and is nothing saved?"
+  },
+  "whichkindofpolicy-as-w": {
+   "looks": "puts something else under “whole life only”",
+   "suggests": "may take everything with a saved part for this one",
+   "next": "is the price fixed for good?"
+  },
+  "whichkindofpolicy-as-u": {
+   "looks": "puts something else under “universal life only”",
+   "suggests": "may take everything that is meant for life for this one",
+   "next": "can the owner change what is paid in?"
+  },
+  "whichkindofpolicy-as-a": {
+   "looks": "puts something else under “all three”",
+   "suggests": "may have thought of one kind and stopped there",
+   "next": "would it be wrong for one of the others?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-kind-of-policy",
+   "can": "type",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "whichkindofpolicy",
+    "groups": {
+     "t": "term life only",
+     "w": "whole life only",
+     "u": "universal life only",
+     "a": "all three"
+    },
+    "items": [
+     {
+      "t": "It runs until a fixed date, and then the cover is over",
+      "g": "t",
+      "e": {
+       "w": "whichkindofpolicy-as-w",
+       "u": "whichkindofpolicy-as-u",
+       "a": "whichkindofpolicy-as-a"
+      }
+     },
+     {
+      "t": "Nothing is saved in it; it is cover and no more",
+      "g": "t",
+      "e": {
+       "w": "whichkindofpolicy-as-w",
+       "u": "whichkindofpolicy-as-u",
+       "a": "whichkindofpolicy-as-a"
+      }
+     },
+     {
+      "t": "Fits a debt that will be paid off in 15 years",
+      "g": "t",
+      "e": {
+       "w": "whichkindofpolicy-as-w",
+       "u": "whichkindofpolicy-as-u",
+       "a": "whichkindofpolicy-as-a"
+      }
+     },
+     {
+      "t": "At its end one often has to ask anew, at the price for that age",
+      "g": "t",
+      "e": {
+       "w": "whichkindofpolicy-as-w",
+       "u": "whichkindofpolicy-as-u",
+       "a": "whichkindofpolicy-as-a"
+      }
+     },
+     {
+      "t": "Alive at the end, and nothing is paid out",
+      "g": "t",
+      "e": {
+       "w": "whichkindofpolicy-as-w",
+       "u": "whichkindofpolicy-as-u",
+       "a": "whichkindofpolicy-as-a"
+      }
+     },
+     {
+      "t": "The cheapest one at first for the same benefit",
+      "g": "t",
+      "e": {
+       "w": "whichkindofpolicy-as-w",
+       "u": "whichkindofpolicy-as-u",
+       "a": "whichkindofpolicy-as-a"
+      }
+     },
+     {
+      "t": "Bought for the years until the children have grown up",
+      "g": "t",
+      "e": {
+       "w": "whichkindofpolicy-as-w",
+       "u": "whichkindofpolicy-as-u",
+       "a": "whichkindofpolicy-as-a"
+      }
+     },
+     {
+      "t": "“How many years would you like: 10, 20 or 30?”",
+      "g": "t",
+      "e": {
+       "w": "whichkindofpolicy-as-w",
+       "u": "whichkindofpolicy-as-u",
+       "a": "whichkindofpolicy-as-a"
+      }
+     },
+     {
+      "t": "The price stays the same for life, and so does the benefit",
+      "g": "w",
+      "e": {
+       "t": "whichkindofpolicy-as-t",
+       "u": "whichkindofpolicy-as-u",
+       "a": "whichkindofpolicy-as-a"
+      }
+     },
+     {
+      "t": "Its savings grow by a fixed table in the contract",
+      "g": "w",
+      "e": {
+       "t": "whichkindofpolicy-as-t",
+       "u": "whichkindofpolicy-as-u",
+       "a": "whichkindofpolicy-as-a"
+      }
+     },
+     {
+      "t": "Meant to last, and nobody can lower the payment for a poor month",
+      "g": "w",
+      "e": {
+       "t": "whichkindofpolicy-as-t",
+       "u": "whichkindofpolicy-as-u",
+       "a": "whichkindofpolicy-as-a"
+      }
+     },
+     {
+      "t": "Each payment is the same at 30 and at 80",
+      "g": "w",
+      "e": {
+       "t": "whichkindofpolicy-as-t",
+       "u": "whichkindofpolicy-as-u",
+       "a": "whichkindofpolicy-as-a"
+      }
+     },
+     {
+      "t": "The table shows today what the cash value will be in year 25",
+      "g": "w",
+      "e": {
+       "t": "whichkindofpolicy-as-t",
+       "u": "whichkindofpolicy-as-u",
+       "a": "whichkindofpolicy-as-a"
+      }
+     },
+     {
+      "t": "Meant to last, with nothing to choose from month to month",
+      "g": "w",
+      "e": {
+       "t": "whichkindofpolicy-as-t",
+       "u": "whichkindofpolicy-as-u",
+       "a": "whichkindofpolicy-as-a"
+      }
+     },
+     {
+      "t": "Fixed payment, fixed benefit, and a saved part",
+      "g": "w",
+      "e": {
+       "t": "whichkindofpolicy-as-t",
+       "u": "whichkindofpolicy-as-u",
+       "a": "whichkindofpolicy-as-a"
+      }
+     },
+     {
+      "t": "Pays a bit too much early on, so that the price can stay level for life",
+      "g": "w",
+      "e": {
+       "t": "whichkindofpolicy-as-t",
+       "u": "whichkindofpolicy-as-u",
+       "a": "whichkindofpolicy-as-a"
+      }
+     },
+     {
+      "t": "One may pay more this month and less the next, within limits",
+      "g": "u",
+      "e": {
+       "t": "whichkindofpolicy-as-t",
+       "w": "whichkindofpolicy-as-w",
+       "a": "whichkindofpolicy-as-a"
+      }
+     },
+     {
+      "t": "The saved part earns interest that can go up and down",
+      "g": "u",
+      "e": {
+       "t": "whichkindofpolicy-as-t",
+       "w": "whichkindofpolicy-as-w",
+       "a": "whichkindofpolicy-as-a"
+      }
+     },
+     {
+      "t": "It is meant to last, but can run out if too little was paid in",
+      "g": "u",
+      "e": {
+       "t": "whichkindofpolicy-as-t",
+       "w": "whichkindofpolicy-as-w",
+       "a": "whichkindofpolicy-as-a"
+      }
+     },
+     {
+      "t": "The owner may ask for a lower benefit and pay less",
+      "g": "u",
+      "e": {
+       "t": "whichkindofpolicy-as-t",
+       "w": "whichkindofpolicy-as-w",
+       "a": "whichkindofpolicy-as-a"
+      }
+     },
+     {
+      "t": "Costs are taken out of the saved part each month",
+      "g": "u",
+      "e": {
+       "t": "whichkindofpolicy-as-t",
+       "w": "whichkindofpolicy-as-w",
+       "a": "whichkindofpolicy-as-a"
+      }
+     },
+     {
+      "t": "A year with small payments is possible if enough is saved in it",
+      "g": "u",
+      "e": {
+       "t": "whichkindofpolicy-as-t",
+       "w": "whichkindofpolicy-as-w",
+       "a": "whichkindofpolicy-as-a"
+      }
+     },
+     {
+      "t": "Its owner gets a yearly letter: is there still enough in it to go on?",
+      "g": "u",
+      "e": {
+       "t": "whichkindofpolicy-as-t",
+       "w": "whichkindofpolicy-as-w",
+       "a": "whichkindofpolicy-as-a"
+      }
+     },
+     {
+      "t": "Flexible payments are its special feature",
+      "g": "u",
+      "e": {
+       "t": "whichkindofpolicy-as-t",
+       "w": "whichkindofpolicy-as-w",
+       "a": "whichkindofpolicy-as-a"
+      }
+     },
+     {
+      "t": "Somebody is named who will get the money",
+      "g": "a",
+      "e": {
+       "t": "whichkindofpolicy-as-t",
+       "w": "whichkindofpolicy-as-w",
+       "u": "whichkindofpolicy-as-u"
+      }
+     },
+     {
+      "t": "It pays when the insured person dies while the policy holds",
+      "g": "a",
+      "e": {
+       "t": "whichkindofpolicy-as-t",
+       "w": "whichkindofpolicy-as-w",
+       "u": "whichkindofpolicy-as-u"
+      }
+     },
+     {
+      "t": "Whoever is old or ill mostly pays more for it",
+      "g": "a",
+      "e": {
+       "t": "whichkindofpolicy-as-t",
+       "w": "whichkindofpolicy-as-w",
+       "u": "whichkindofpolicy-as-u"
+      }
+     },
+     {
+      "t": "If nobody pays for years, the cover ends",
+      "g": "a",
+      "e": {
+       "t": "whichkindofpolicy-as-t",
+       "w": "whichkindofpolicy-as-w",
+       "u": "whichkindofpolicy-as-u"
+      }
+     },
+     {
+      "t": "The questions about health must be answered truthfully",
+      "g": "a",
+      "e": {
+       "t": "whichkindofpolicy-as-t",
+       "w": "whichkindofpolicy-as-w",
+       "u": "whichkindofpolicy-as-u"
+      }
+     },
+     {
+      "t": "The company can refuse to insure somebody",
+      "g": "a",
+      "e": {
+       "t": "whichkindofpolicy-as-t",
+       "w": "whichkindofpolicy-as-w",
+       "u": "whichkindofpolicy-as-u"
+      }
+     },
+     {
+      "t": "The family has to tell the company and send a paper",
+      "g": "a",
+      "e": {
+       "t": "whichkindofpolicy-as-t",
+       "w": "whichkindofpolicy-as-w",
+       "u": "whichkindofpolicy-as-u"
+      }
+     },
+     {
+      "t": "It is a contract with an insurer",
+      "g": "a",
+      "e": {
+       "t": "whichkindofpolicy-as-t",
+       "w": "whichkindofpolicy-as-w",
+       "u": "whichkindofpolicy-as-u"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "gap-price-payout",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gappricepayout",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Priya’s family would need $11,000 a year for 5 years and $7,000 for debts. $7,000 are saved.",
+      "a": "$55,000",
+      "no": {
+       "$69,000": "adds-the-savings",
+       "$62,000": "needs-only"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Yara pays $64 a month for a term policy of 10 years.",
+      "a": "$7,680",
+      "no": {
+       "$8,448": "does-not-fit-the-scene",
+       "$15,360": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A whole life policy pays $30,000. Amara had borrowed $10,500 on it and never paid it back; the interest is $400.",
+      "a": "$19,100",
+      "no": {
+       "$40,500": "adds-the-savings",
+       "$30,000": "forgets-the-loan"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Debts $13,000, savings $14,000, and for 10 years $10,000 a year: that is Diego’s sheet.",
+      "a": "$99,000",
+      "no": {
+       "$23,000": "one-year-only",
+       "$113,000": "needs-only"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Term of 20 years, $40 each month. Priya is alive and well at the end.",
+      "a": "$9,600",
+      "no": {
+       "$800": "month-for-year",
+       "$10,080": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Benefit $200,000. Still owed: a loan on the policy of $8,500, and $750 of interest. Ivo is the one named.",
+      "a": "$190,750",
+      "no": {
+       "$191,500": "forgets-the-loan",
+       "$182,250": "takes-off-too-much"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Priya counts: 4 years at $12,000, plus $17,000 that are owed. There are savings of $17,000.",
+      "a": "$48,000",
+      "no": {
+       "$29,000": "one-year-only",
+       "$31,000": "forgets-the-debts"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A policy costs Rosa $51 a month and runs 20 years.",
+      "a": "$12,240",
+      "no": {
+       "$5,100": "does-not-fit-the-scene",
+       "$1,020": "month-for-year"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Unpaid loan on the policy: $9,500, interest $650. The benefit is $190,000. It goes to Goran.",
+      "a": "$179,850",
+      "no": {
+       "$170,350": "takes-off-too-much",
+       "$10,150": "gives-the-loan"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Tia’s family would need $8,000 a year for 6 years and $11,000 for debts. $20,000 are saved.",
+      "a": "$39,000",
+      "no": {
+       "$59,000": "needs-only",
+       "$79,000": "adds-the-savings"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Ivo pays $78 a month for a term policy of 30 years.",
+      "a": "$28,080",
+      "no": {
+       "$56,160": "does-not-fit-the-scene",
+       "$29,016": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A whole life policy pays $140,000. Jamal had borrowed $12,000 on it and never paid it back; the interest is $300.",
+      "a": "$127,700",
+      "no": {
+       "$152,000": "adds-the-savings",
+       "$128,000": "forgets-the-loan"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Debts $17,000, savings $19,000, and for 3 years $19,000 a year: that is Ben’s sheet.",
+      "a": "$55,000",
+      "no": {
+       "$57,000": "forgets-the-debts",
+       "$36,000": "one-year-only"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Term of 10 years, $42 each month. Nia is alive and well at the end.",
+      "a": "$5,040",
+      "no": {
+       "$504": "one-year-only",
+       "$10,080": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Benefit $135,000. Still owed: a loan on the policy of $14,000, and $300 of interest. Mina is the one named.",
+      "a": "$120,700",
+      "no": {
+       "$106,700": "takes-off-too-much",
+       "$149,000": "adds-the-savings"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Farah counts: 8 years at $8,000, plus $27,000 that are owed. There are savings of $3,000.",
+      "a": "$88,000",
+      "no": {
+       "$61,000": "forgets-the-debts",
+       "$64,000": "forgets-the-debts"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A policy costs Ivo $53 a month and runs 15 years.",
+      "a": "$9,540",
+      "no": {
+       "$795": "month-for-year",
+       "$5,300": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Unpaid loan on the policy: $1,000, interest $650. The benefit is $120,000. It goes to Emre.",
+      "a": "$118,350",
+      "no": {
+       "$1,650": "gives-the-loan",
+       "$117,350": "takes-off-too-much"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Uma’s family would need $17,000 a year for 5 years and $10,000 for debts. $14,000 are saved.",
+      "a": "$81,000",
+      "no": {
+       "$95,000": "needs-only",
+       "$85,000": "forgets-the-debts"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Sami pays $62 a month for a term policy of 10 years.",
+      "a": "$7,440",
+      "no": {
+       "$8,184": "does-not-fit-the-scene",
+       "$14,880": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A whole life policy pays $45,000. Yara had borrowed $7,000 on it and never paid it back; the interest is $400.",
+      "a": "$37,600",
+      "no": {
+       "$38,000": "forgets-the-loan",
+       "$52,000": "adds-the-savings"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Debts $25,000, savings $24,000, and for 6 years $10,000 a year: that is Diego’s sheet.",
+      "a": "$61,000",
+      "no": {
+       "$109,000": "adds-the-savings",
+       "$60,000": "forgets-the-debts"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Term of 30 years, $30 each month. Leo is alive and well at the end.",
+      "a": "$10,800",
+      "no": {
+       "$900": "month-for-year",
+       "$11,160": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Benefit $105,000. Still owed: a loan on the policy of $8,000, and $150 of interest. Viktor is the one named.",
+      "a": "$96,850",
+      "no": {
+       "$88,850": "takes-off-too-much",
+       "$113,000": "adds-the-savings"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Priya counts: 13 years at $18,000, plus $25,000 that are owed. There are savings of $21,000.",
+      "a": "$238,000",
+      "no": {
+       "$234,000": "forgets-the-debts",
+       "$213,000": "forgets-the-debts"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A policy costs Mina $27 a month and runs 30 years.",
+      "a": "$9,720",
+      "no": {
+       "$810": "month-for-year",
+       "$2,700": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Unpaid loan on the policy: $13,000, interest $300. The benefit is $90,000. It goes to Leo.",
+      "a": "$76,700",
+      "no": {
+       "$13,300": "gives-the-loan",
+       "$63,700": "takes-off-too-much"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Rosa’s family would need $18,000 a year for 11 years and $15,000 for debts. $7,000 are saved.",
+      "a": "$206,000",
+      "no": {
+       "$213,000": "needs-only",
+       "$220,000": "adds-the-savings"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Priya pays $75 a month for a term policy of 10 years.",
+      "a": "$9,000",
+      "no": {
+       "$18,000": "does-not-fit-the-scene",
+       "$9,900": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A whole life policy pays $155,000. Oren had borrowed $5,000 on it and never paid it back; the interest is $700.",
+      "a": "$149,300",
+      "no": {
+       "$155,000": "forgets-the-loan",
+       "$150,000": "forgets-the-loan"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Debts $28,000, savings $2,000, and for 11 years $12,000 a year: that is Priya’s sheet.",
+      "a": "$158,000",
+      "no": {
+       "$130,000": "forgets-the-debts",
+       "$162,000": "adds-the-savings"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Term of 5 years, $85 each month. Tia is alive and well at the end.",
+      "a": "$5,100",
+      "no": {
+       "$425": "month-for-year",
+       "$6,120": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Benefit $55,000. Still owed: a loan on the policy of $9,000, and $600 of interest. Priya is the one named.",
+      "a": "$45,400",
+      "no": {
+       "$36,400": "takes-off-too-much",
+       "$64,000": "adds-the-savings"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Viktor counts: 14 years at $6,000, plus $19,000 that are owed. There are savings of $12,000.",
+      "a": "$91,000",
+      "no": {
+       "$72,000": "forgets-the-debts",
+       "$84,000": "forgets-the-debts"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "A policy costs Sami $82 a month and runs 5 years.",
+      "a": "$4,920",
+      "no": {
+       "$984": "one-year-only",
+       "$410": "month-for-year"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Unpaid loan on the policy: $9,000, interest $100. The benefit is $70,000. It goes to Viktor.",
+      "a": "$60,900",
+      "no": {
+       "$9,100": "gives-the-loan",
+       "$51,900": "takes-off-too-much"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-leans-on-whom",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "wholeansonwhom",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“20 years paid, and I get nothing back. I was cheated!” It was a term policy.",
+      "a": "cover for 20 years",
+      "no": {
+       "a loan for 20 years": "mixes-the-types",
+       "savings that are lost now": "money-back"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Lars, 23, lives alone, has no debts, and nobody lives on his pay.",
+      "a": "most likely nobody",
+      "no": {
+       "his boss, each month": "everybody-needs-it",
+       "the insurer, at once": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A father does not earn. He looks after three small children.",
+      "a": "Yes, his work would have to be paid for.",
+      "no": {
+       "No, only pay counts.": "does-not-fit-the-scene",
+       "No, children cost nothing.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“My aunt’s policy says 50,000. So her life is worth 50,000.”",
+      "a": "bills and years to come",
+      "no": {
+       "a prize for a good life": "worth-of-a-person",
+       "the price of the person": "worth-of-a-person"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The form still names a friend from 1998. The man has had a wife and children for years.",
+      "a": "the friend on the form",
+      "no": {
+       "the wife, for she is closer": "does-not-fit-the-scene",
+       "all of them in equal parts": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Term policy to age 60. She dies at 71, long after it ended.",
+      "a": "nothing, the term was over",
+      "no": {
+       "everything, for she had paid": "money-back",
+       "half, for she paid for half her life": "money-back"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "On the question “Do you smoke?” Al writes no, though he does.",
+      "a": "The insurer may refuse to pay.",
+      "no": {
+       "Nothing, it is a private matter.": "does-not-fit-the-scene",
+       "He pays more each spring.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A universal policy: Eva pays very little for some years. A letter says: “Not enough left.”",
+      "a": "The cover could end.",
+      "no": {
+       "The price is fixed for life now.": "mixes-the-types",
+       "The term is over after 20 years.": "mixes-the-types"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "An ad: “Every child needs a policy!” The Riveras count each dollar.",
+      "a": "whose pay the family lives on",
+      "no": {
+       "the age of the child": "everybody-needs-it",
+       "the picture in the ad": "everybody-needs-it"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“I took out 5,000 from my cash value, so what? My children get the full sum.”",
+      "a": "An unpaid loan comes off the sum.",
+      "no": {
+       "The children must pay it at once.": "does-not-fit-the-scene",
+       "Cash value is only a picture.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A family had no life insurance. The mother has died.",
+      "a": "Social Security for survivors",
+      "no": {
+       "a policy bought now for the past": "does-not-fit-the-scene",
+       "a law that ends all rent": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The same benefit: term costs 25 a month, whole life 260.",
+      "a": "One is likely to pay out some day, one is not.",
+      "no": {
+       "Whole life is only for the rich.": "worth-of-a-person",
+       "Term is a trick.": "money-back"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A salesman says: “Whole life is the best for everybody.” He earns more when he sells it.",
+      "a": "what he earns by each kind",
+      "no": {
+       "how long he has had his car": "does-not-fit-the-scene",
+       "which policy is the best for all": "everybody-needs-it"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "An uncle says: “Whole life is always a rip-off.”",
+      "a": "somebody who will need money all life long",
+      "no": {
+       "somebody with a debt for two years": "mixes-the-types",
+       "somebody whom nobody leans on": "everybody-needs-it"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Ada’s work gives her a policy of one year’s pay. She changes jobs.",
+      "a": "whether the cover ends with the job",
+      "no": {
+       "whether her boss inherits it": "does-not-fit-the-scene",
+       "whether she gets a year’s pay now": "money-back"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A loan for the house runs 14 more years.",
+      "a": "a term of about 15 years",
+      "no": {
+       "whole life, for a house stands long": "mixes-the-types",
+       "none, houses need no money": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Mr. Ito, 80, has raised his children. They earn well. His funeral is paid for.",
+      "a": "It has become small.",
+      "no": {
+       "It is at its largest now.": "everybody-needs-it",
+       "It has moved to the insurer.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Two parents, two children, one pay. After ten years the older child earns.",
+      "a": "It gets smaller with time.",
+      "no": {
+       "It gets larger with each year.": "does-not-fit-the-scene",
+       "It stays fixed by law.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“If I talk about it, something will happen to Mom.”",
+      "a": "Talking does not make it happen.",
+      "no": {
+       "It is safer never to ask.": "does-not-fit-the-scene",
+       "It happens to those who are insured.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A stranger on the phone: “You are named in a policy. Send 200 for the papers.”",
+      "a": "a trick",
+      "no": {
+       "a kind insurer": "does-not-fit-the-scene",
+       "a term policy": "mixes-the-types"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Bo lets his policy lapse in March, for money is tight. In May he can pay again.",
+      "a": "asking the insurer to start it again",
+      "no": {
+       "getting back all that he has paid": "money-back",
+       "paying in the name of a neighbor": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“I am a woman of 30, my friend is a man of 60. Why is his price higher?”",
+      "a": "The chance of dying in the term grows with age.",
+      "no": {
+       "Insurers like women more.": "worth-of-a-person",
+       "He has a longer name.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A family gets 40,000 after a death. A cousin says: “Now you are rich.”",
+      "a": "what the money has to replace",
+      "no": {
+       "that 40,000 is a large number": "worth-of-a-person",
+       "that he will get a half": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A shop wants to insure the life of a famous singer whom nobody there knows.",
+      "a": "One must stand to lose something by the death.",
+      "no": {
+       "The singer is too famous to be priced.": "worth-of-a-person",
+       "Only relatives may ever insure somebody.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Cash value 3,000, benefit 50,000. The owner dies.",
+      "a": "50,000, not 53,000",
+      "no": {
+       "53,000, both together": "does-not-fit-the-scene",
+       "3,000, the saved part": "mixes-the-types"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Whole life: after two years Pia stops and gets back 90 of the 2,400 she paid.",
+      "a": "Early payments go mostly into costs and cover.",
+      "no": {
+       "The insurer counted wrong.": "money-back",
+       "The term was over.": "mixes-the-types"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“We cannot pay for a policy.” The family cooks for neighbors and is cooked for.",
+      "a": "They help one another, and that counts, too.",
+      "no": {
+       "They do not love their children.": "worth-of-a-person",
+       "They must sell something at once.": "everybody-needs-it"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A sheet: years times pay, plus debts, less savings.",
+      "a": "an estimate",
+      "no": {
+       "the exact need": "does-not-fit-the-scene",
+       "the worth of the person": "worth-of-a-person"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Term, whole, universal. In which one can Noor pay 40 in May and 90 in June, as it suits her?",
+      "a": "universal",
+      "no": {
+       "whole life": "mixes-the-types",
+       "term": "mixes-the-types"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The insured man paid for 30 years. His daughter does not know that there is a policy.",
+      "a": "telling one person where the paper is",
+      "no": {
+       "hoping that the insurer reads the news": "does-not-fit-the-scene",
+       "putting the paper where nobody looks": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-leans-on-whom-map",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper and pencil",
+   "setup": "an invented family, all alive and well: {p}",
+   "ask": "write each name in a circle | draw an arrow from each person to the ones they help with money, and one in another color for help with work or care | look for the circle with the most arrows going out: what would be missing for a while without this help? | work out the gap by the sheet: {s} | compare: {k} | now this happens: {e} | draw the arrows anew; does the gap get larger or smaller? | write one kind of help on the map that no insurance could replace",
+   "watch": [
+    {
+     "see": "only pay has arrows",
+     "means": "care and work at home help as well",
+     "next": "draw them in the second color"
+    },
+    {
+     "see": "the savings made the gap larger",
+     "means": "they are there already",
+     "next": "take them off"
+    },
+    {
+     "see": "somebody with no arrows got a policy",
+     "means": "perhaps because everybody else had one",
+     "next": "who would lack money without this person?"
+    },
+    {
+     "see": "the map makes you sad",
+     "means": "that can happen, and it is all right",
+     "next": "stop, and talk with somebody you trust"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home | take an invented family, never your own | whoever has lost somebody, or feels sad, may skip this and talk with a person they trust",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Mara drives a truck; Jon looks after their two small children",
+      "s": "10 years at 20,000, debts 5,000, savings 8,000",
+      "k": "needs 205,000, gap 197,000",
+      "e": "both children are grown up and earn"
+     },
+     {
+      "p": "Teo lives alone; he sends his parents 200 dollars a month",
+      "s": "5 years at 2,400, debts 1,000, savings 3,000",
+      "k": "needs 13,000, gap 10,000",
+      "e": "his parents now get a pension"
+     },
+     {
+      "p": "Gran Ada, 77; her children earn, her apartment is paid for",
+      "s": "no years, debts 0, funeral 6,000, savings 7,000",
+      "k": "needs 6,000, no gap: 1,000 more than needed",
+      "e": "she takes in a grandson of ten"
+     },
+     {
+      "p": "Rui and Sam both earn; they pay off a house",
+      "s": "3 years at 12,000, debts 90,000, savings 10,000",
+      "k": "needs 126,000, gap 116,000",
+      "e": "the house is paid off"
+     },
+     {
+      "p": "Ola has a grown brother with a disability whom she supports",
+      "s": "20 years at 6,000, debts 0, savings 15,000",
+      "k": "needs 120,000, gap 105,000",
+      "e": "a second sister helps with half of it"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "which kind to buy": "no advice",
+  "premium, deductible, limits": "insurance-principles",
+  "tax and investing inside a policy": "left out: advice for investors"
+ },
+ "sources": [
+  "https://content.naic.org/consumer/life-insurance.htm",
+  "https://www.irs.gov/publications/p525"
+ ],
+ "lines": {
+  "whichkindofpolicy": "an ordinary policy: what does this sentence belong to?",
+  "whichkindofpolicy.t": "it covers a set number of years and saves nothing",
+  "whichkindofpolicy.w": "it is meant for life, with a fixed price and savings that grow by a rule",
+  "whichkindofpolicy.u": "price and benefit can be moved within limits",
+  "whichkindofpolicy.a": "it holds for every life insurance",
+  "gappricepayout.i1": "How large is the gap?",
+  "gappricepayout.i1.why": "5 times 11,000 is 55,000; 55,000 plus 7,000 is 62,000; 62,000 less 7,000 is 55,000",
+  "gappricepayout.i2": "How much is paid in over the whole term?",
+  "gappricepayout.i2.why": "12 times 64 is 768; 10 times 768 is 7,680",
+  "gappricepayout.i3": "How much is paid out?",
+  "gappricepayout.i3.why": "10,500 plus 400 is 10,900; 30,000 less 10,900 is 19,100",
+  "gappricepayout.i4": "How large is the gap?",
+  "gappricepayout.i4.why": "10 times 10,000 is 100,000; 100,000 plus 13,000 is 113,000; 113,000 less 14,000 is 99,000",
+  "gappricepayout.i5": "How much is paid in over the whole term?",
+  "gappricepayout.i5.why": "12 times 40 is 480; 20 times 480 is 9,600",
+  "gappricepayout.i6": "How much is paid out?",
+  "gappricepayout.i6.why": "8,500 plus 750 is 9,250; 200,000 less 9,250 is 190,750",
+  "gappricepayout.i7": "How large is the gap?",
+  "gappricepayout.i7.why": "4 times 12,000 is 48,000; 48,000 plus 17,000 is 65,000; 65,000 less 17,000 is 48,000",
+  "gappricepayout.i8": "How much is paid in over the whole term?",
+  "gappricepayout.i8.why": "12 times 51 is 612; 20 times 612 is 12,240",
+  "gappricepayout.i9": "How much is paid out?",
+  "gappricepayout.i9.why": "9,500 plus 650 is 10,150; 190,000 less 10,150 is 179,850",
+  "gappricepayout.i10": "How large is the gap?",
+  "gappricepayout.i10.why": "6 times 8,000 is 48,000; 48,000 plus 11,000 is 59,000; 59,000 less 20,000 is 39,000",
+  "gappricepayout.i11": "How much is paid in over the whole term?",
+  "gappricepayout.i11.why": "12 times 78 is 936; 30 times 936 is 28,080",
+  "gappricepayout.i12": "How much is paid out?",
+  "gappricepayout.i12.why": "12,000 plus 300 is 12,300; 140,000 less 12,300 is 127,700",
+  "gappricepayout.i13": "How large is the gap?",
+  "gappricepayout.i13.why": "3 times 19,000 is 57,000; 57,000 plus 17,000 is 74,000; 74,000 less 19,000 is 55,000",
+  "gappricepayout.i14": "How much is paid in over the whole term?",
+  "gappricepayout.i14.why": "12 times 42 is 504; 10 times 504 is 5,040",
+  "gappricepayout.i15": "How much is paid out?",
+  "gappricepayout.i15.why": "14,000 plus 300 is 14,300; 135,000 less 14,300 is 120,700",
+  "gappricepayout.i16": "How large is the gap?",
+  "gappricepayout.i16.why": "8 times 8,000 is 64,000; 64,000 plus 27,000 is 91,000; 91,000 less 3,000 is 88,000",
+  "gappricepayout.i17": "How much is paid in over the whole term?",
+  "gappricepayout.i17.why": "12 times 53 is 636; 15 times 636 is 9,540",
+  "gappricepayout.i18": "How much is paid out?",
+  "gappricepayout.i18.why": "1,000 plus 650 is 1,650; 120,000 less 1,650 is 118,350",
+  "gappricepayout.i19": "How large is the gap?",
+  "gappricepayout.i19.why": "5 times 17,000 is 85,000; 85,000 plus 10,000 is 95,000; 95,000 less 14,000 is 81,000",
+  "gappricepayout.i20": "How much is paid in over the whole term?",
+  "gappricepayout.i20.why": "12 times 62 is 744; 10 times 744 is 7,440",
+  "gappricepayout.i21": "How much is paid out?",
+  "gappricepayout.i21.why": "7,000 plus 400 is 7,400; 45,000 less 7,400 is 37,600",
+  "gappricepayout.i22": "How large is the gap?",
+  "gappricepayout.i22.why": "6 times 10,000 is 60,000; 60,000 plus 25,000 is 85,000; 85,000 less 24,000 is 61,000",
+  "gappricepayout.i23": "How much is paid in over the whole term?",
+  "gappricepayout.i23.why": "12 times 30 is 360; 30 times 360 is 10,800",
+  "gappricepayout.i24": "How much is paid out?",
+  "gappricepayout.i24.why": "8,000 plus 150 is 8,150; 105,000 less 8,150 is 96,850",
+  "gappricepayout.i25": "How large is the gap?",
+  "gappricepayout.i25.why": "13 times 18,000 is 234,000; 234,000 plus 25,000 is 259,000; 259,000 less 21,000 is 238,000",
+  "gappricepayout.i26": "How much is paid in over the whole term?",
+  "gappricepayout.i26.why": "12 times 27 is 324; 30 times 324 is 9,720",
+  "gappricepayout.i27": "How much is paid out?",
+  "gappricepayout.i27.why": "13,000 plus 300 is 13,300; 90,000 less 13,300 is 76,700",
+  "gappricepayout.i28": "How large is the gap?",
+  "gappricepayout.i28.why": "11 times 18,000 is 198,000; 198,000 plus 15,000 is 213,000; 213,000 less 7,000 is 206,000",
+  "gappricepayout.i29": "How much is paid in over the whole term?",
+  "gappricepayout.i29.why": "12 times 75 is 900; 10 times 900 is 9,000",
+  "gappricepayout.i30": "How much is paid out?",
+  "gappricepayout.i30.why": "5,000 plus 700 is 5,700; 155,000 less 5,700 is 149,300",
+  "gappricepayout.i31": "How large is the gap?",
+  "gappricepayout.i31.why": "11 times 12,000 is 132,000; 132,000 plus 28,000 is 160,000; 160,000 less 2,000 is 158,000",
+  "gappricepayout.i32": "How much is paid in over the whole term?",
+  "gappricepayout.i32.why": "12 times 85 is 1,020; 5 times 1,020 is 5,100",
+  "gappricepayout.i33": "How much is paid out?",
+  "gappricepayout.i33.why": "9,000 plus 600 is 9,600; 55,000 less 9,600 is 45,400",
+  "gappricepayout.i34": "How large is the gap?",
+  "gappricepayout.i34.why": "14 times 6,000 is 84,000; 84,000 plus 19,000 is 103,000; 103,000 less 12,000 is 91,000",
+  "gappricepayout.i35": "How much is paid in over the whole term?",
+  "gappricepayout.i35.why": "12 times 82 is 984; 5 times 984 is 4,920",
+  "gappricepayout.i36": "How much is paid out?",
+  "gappricepayout.i36.why": "9,000 plus 100 is 9,100; 70,000 less 9,100 is 60,900",
+  "wholeansonwhom.i1": "What did he get?",
+  "wholeansonwhom.i1.why": "like a fire insurance without a fire",
+  "wholeansonwhom.i2": "Who would lack money if he died?",
+  "wholeansonwhom.i2.why": "so the question can wait, whatever an ad says",
+  "wholeansonwhom.i3": "Would money be missing without him?",
+  "wholeansonwhom.i3.why": "care, cooking and driving cost money when somebody else does them",
+  "wholeansonwhom.i4": "What is the sum for?",
+  "wholeansonwhom.i4.why": "nobody can put a price on a person",
+  "wholeansonwhom.i5": "Who will most likely get the money?",
+  "wholeansonwhom.i5.why": "the form counts; one should look at it after a wedding or a birth",
+  "wholeansonwhom.i6": "What does it pay?",
+  "wholeansonwhom.i6.why": "whole life would be meant for that case, at a higher price",
+  "wholeansonwhom.i7": "What may happen later?",
+  "wholeansonwhom.i7.why": "wrong answers can cost the family the money",
+  "wholeansonwhom.i8": "What does the letter warn of?",
+  "wholeansonwhom.i8.why": "costs come out of the saved part each month",
+  "wholeansonwhom.i9": "What should they think of first?",
+  "wholeansonwhom.i9.why": "mostly nobody lives on a child’s pay",
+  "wholeansonwhom.i10": "What is wrong?",
+  "wholeansonwhom.i10.why": "so the family gets less",
+  "wholeansonwhom.i11": "What may help the children in the US?",
+  "wholeansonwhom.i11.why": "many children of a worker who died get a monthly sum; a grown-up can ask",
+  "wholeansonwhom.i12": "What explains most of the difference?",
+  "wholeansonwhom.i12.why": "whole life is meant to last until death, and it saves a part",
+  "wholeansonwhom.i13": "What should one ask him?",
+  "wholeansonwhom.i13.why": "then one knows what may pull at his advice",
+  "wholeansonwhom.i14": "What could speak for it in some cases?",
+  "wholeansonwhom.i14.why": "such as a grown child with a disability who is cared for",
+  "wholeansonwhom.i15": "What should she find out?",
+  "wholeansonwhom.i15.why": "often it does",
+  "wholeansonwhom.i16": "Which kind of policy has the same shape?",
+  "wholeansonwhom.i16.why": "cover for as long as the debt lasts",
+  "wholeansonwhom.i17": "What has happened to the need?",
+  "wholeansonwhom.i17.why": "fewer people live on his money",
+  "wholeansonwhom.i18": "What about the gap that a policy should fill?",
+  "wholeansonwhom.i18.why": "fewer years and fewer people",
+  "wholeansonwhom.i19": "What is true?",
+  "wholeansonwhom.i19.why": "and if it frightens you, tell her so",
+  "wholeansonwhom.i20": "What is it most likely?",
+  "wholeansonwhom.i20.why": "real insurers do not ask the family for a fee first; hang up and tell a grown-up now",
+  "wholeansonwhom.i21": "What may be possible?",
+  "wholeansonwhom.i21.why": "many have a time and rules for that, sometimes with new questions about health",
+  "wholeansonwhom.i22": "What counts most here?",
+  "wholeansonwhom.i22.why": "the price follows the risk",
+  "wholeansonwhom.i23": "What does he not see?",
+  "wholeansonwhom.i23.why": "years of pay, care and a person",
+  "wholeansonwhom.i24": "Why is that not allowed?",
+  "wholeansonwhom.i24.why": "otherwise it would be a bet on a life",
+  "wholeansonwhom.i25": "What do most whole life policies pay?",
+  "wholeansonwhom.i25.why": "mostly the cash value is a part of the benefit, not something on top",
+  "wholeansonwhom.i26": "Why so little?",
+  "wholeansonwhom.i26.why": "the saved part grows slowly at first",
+  "wholeansonwhom.i27": "What is fair to say?",
+  "wholeansonwhom.i27.why": "a policy is one kind of help among others",
+  "wholeansonwhom.i28": "What does it give?",
+  "wholeansonwhom.i28.why": "nobody knows the years ahead",
+  "wholeansonwhom.i29": "Which one?",
+  "wholeansonwhom.i29.why": "within limits",
+  "wholeansonwhom.i30": "What helps?",
+  "wholeansonwhom.i30.why": "the insurer often does not know that somebody has died"
+ }
+}

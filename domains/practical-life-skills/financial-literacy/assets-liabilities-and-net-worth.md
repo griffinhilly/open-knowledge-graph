@@ -29,61 +29,103 @@ status: validated
 # Assets, Liabilities, and Net Worth
 
 ## Core Idea
-Net worth—total assets minus total liabilities—is the single most important metric of financial health and wealth trajectory. Understanding asset types (liquid, fixed, appreciating) and liability types (secured, unsecured, short-term, long-term) enables strategic financial planning and goal-setting.
+Net worth is all that you own, at what it would bring today, less all that you owe. What you own is called an asset, and what you owe is called a liability. Some debts have a thing behind them, such as a car. If they are not paid, the lender may take it. Net worth can be below zero, and it says nothing about what a person is worth.
 
 ## How It's Best Learned
-Calculate your own net worth comprehensively, categorizing each asset and liability. Track it quarterly or annually over 1-2 years and observe which categories drive change.
+1. Invent a household with a car, some savings and two debts.
+2. Fold a sheet: owned on the left, owed on the right.
+3. Write for each thing what it would bring today.
+4. Write beside each debt whether a thing stands behind it.
+5. Add up both sides and take the right one from the left one.
+6. Let the household pay one debt from the savings, and work it out again.
+7. Let the car lose 500 of its worth, and work it out again.
+
+If you are stuck, ask: “Is it owned, owed, or only used?” Use invented people, never your own family’s numbers.
 
 ## Common Misconceptions
-Income determines wealth (savings rate does); debt is always bad (strategic debt can leverage growth); net worth must always be positive; net worth growth is only from income.
+- “Whoever earns a lot is rich.” Pay is a flow, and what counts here is what is left.
+- “A thing is worth what it cost.” The list takes what it would bring today.
+- “The car is mine, so its whole price counts for me.” What is still owed on the loan comes off.
+- “Below zero means failure.” Many people start there, after school or an illness.
+- “All debts are alike.” Some have a thing behind them that can be taken.
 
 ## Questions
 
 ```yaml
-- question: "Person A earns $200,000 per year but carries $400,000 in consumer debt and saves only $5,000 annually. Person B earns $60,000 per year, carries no consumer debt, and saves $15,000 annually. After ten years, assuming no investment returns, who has the higher net worth?"
+- question: "A car is worth 6,000 dollars. 4,500 dollars of the loan are still owed. How much does this car add to the owner’s net worth?"
   type: multiple-choice
   options:
-    - "Person A, because higher income always produces more wealth over time"
-    - "Person B, because their net worth grows by $15,000 per year while Person A's debt likely grows faster than their savings"
-    - "They are equal, because income and savings rate balance out over a decade"
-    - "Person A, because earning more means more available to save even if current savings are low"
-  answer: 1
-  explanation: "This scenario illustrates the core insight: income is a flow, net worth is a stock, and it's the stock that determines financial health. Person A's high income is undermined by high debt and a low savings rate — after 10 years their net worth could still be deeply negative. Person B's lower income with a higher savings rate produces steady, compounding net worth growth. The common misconception (Option A) conflates earning capacity with accumulated wealth."
+    - "6,000 dollars"
+    - "4,500 dollars"
+    - "1,500 dollars"
+    - "10,500 dollars"
+  answer: 2
+  explanation: "6,000 less 4,500 is 1,500. 6,000 forgets the loan, and 10,500 adds the debt."
 
-- question: "Which of the following best explains why a mortgage on an appreciating home can improve net worth even while you're still making payments?"
+- question: "In one year Ola’s house loses 2,000 dollars of its worth. She pays 5,000 of the loan from her pay. What happens to her net worth?"
   type: multiple-choice
   options:
-    - "Mortgage payments reduce liabilities, so any debt paydown mechanically increases net worth"
-    - "The home's market value (an asset) may grow faster than the mortgage balance (a liability), so the gap between them — your home equity — increases on both sides simultaneously"
-    - "Mortgages are always good debt because interest is tax-deductible"
-    - "Net worth includes future income, so the mortgage is offset by projected salary growth"
-  answer: 1
-  explanation: "The key insight is that net worth is assets minus liabilities, so both sides of the balance sheet matter simultaneously. If a home appreciates at 5% per year while the mortgage balance shrinks through payments, home equity (the asset value minus the remaining debt) grows from two directions at once. Option A is partially correct but incomplete — it ignores the asset appreciation side. Options C and D introduce factors not part of the net worth calculation itself."
+    - "It rises by 3,000 dollars."
+    - "It rises by 5,000 dollars."
+    - "It falls by 2,000 dollars."
+    - "It rises by 7,000 dollars."
+  answer: 0
+  explanation: "5,000 less 2,000 is 3,000. Both sides of the list moved."
 
-- question: "A person with a high salary necessarily has a higher net worth than a person with a lower salary."
+- question: "Somebody with high pay always has a higher net worth than somebody with low pay."
   type: true-false
   answer: false
-  explanation: "Income (salary) is a flow — what comes in each period. Net worth is a stock — what has accumulated. High earners who spend everything, accumulate consumer debt, or save very little can have lower net worth than moderate earners who save consistently and avoid debt. Two people with identical salaries can have wildly different net worths depending on their savings rate, debt levels, and asset choices. Confusing income with wealth is one of the most common financial misconceptions."
+  explanation: "Pay is what comes in. Net worth is what is owned less what is owed on one day."
 
-- question: "Tracking net worth annually is more informative than tracking income because net worth captures both accumulation and debt, revealing whether your financial position is actually improving."
+- question: "Paying 300 dollars of a debt from savings leaves the net worth as it is."
   type: true-false
   answer: true
-  explanation: "Net worth captures the full picture: the assets you've accumulated and the liabilities you carry. A rising income that's entirely consumed by spending and debt doesn't improve net worth. A flat income with consistent saving and debt reduction does. Trajectory — is net worth growing? — is what reveals whether you are building toward financial independence, regardless of what the income number says."
+  explanation: "300 less is owned and 300 less is owed."
 
-- question: "Why is net worth considered a better measure of financial health than income, and what practical information does a net worth calculation reveal that an income figure does not?"
+- question: "A list shows a net worth of 1,400 dollars and debts of 900. How much is owned in all? Name one thing that the list does not show."
   type: short-answer
-  answer: "Income tells you how much money flows in each period; net worth tells you how much has accumulated. A high income with high debt and low savings produces little net worth, while a modest income with disciplined savings and low debt can produce substantial net worth. Net worth reveals your actual financial position — what you truly own free and clear — and its trajectory (growing or shrinking, and why) shows whether your financial behavior is building toward independence or just sustaining current spending."
-  explanation: "The income vs. net worth distinction is foundational to financial literacy. Savings rate (not income level) is the primary driver of net worth growth for most people. A net worth calculation also distinguishes between asset types (appreciating vs. depreciating) and liability types (strategic vs. high-cost consumer debt), enabling better decisions about where to direct resources."
+  answer: "2,300 dollars. It does not show pay, health, luck or what somebody does for others."
+  explanation: "1,400 plus 900 is 2,300."
 ```
 
 ## Explainer
 
-Net worth is a simple subtraction: everything you own minus everything you owe. You already know how to do that arithmetic. What makes this powerful is that it collapses your entire financial picture into one number that tells you where you actually stand — not where your income is, not where your spending is, but what you have built. Two people with identical salaries can have wildly different net worths depending on what they've accumulated and what they owe. This is why net worth, not income, is the correct measure of financial health and progress.
+Nadia is 24 and fixes elevators. One evening she takes a sheet and folds it. On the left she writes what she owns, on the right what she owes.
 
-**Assets** are things you own that have value. They fall into a few natural categories. **Liquid assets** — cash, checking and savings accounts, money market funds — can be converted to cash immediately. **Investment assets** — stocks, bonds, retirement accounts, index funds — are the primary drivers of long-term net worth growth because they appreciate over time. **Fixed assets** — your home, car, furniture — have value but can't be quickly converted to cash and often depreciate. **Appreciating assets** (typically real estate and investment accounts) tend to grow; **depreciating assets** (cars, electronics) lose value. Understanding which category your assets fall into tells you whether your balance sheet is working for you or just sitting there.
+**Left:**
+1,300 dollars in savings.
+A deposit of 700 that her landlord must give back one day.
+A van. She paid 9,000 for it, but today a buyer would give 6,000, and that is the number for the list.
 
-**Liabilities** are things you owe. A **mortgage** is a secured liability — the bank's loan is backed by the house itself, so if you stop paying, they can take the collateral. **Car loans** work the same way. **Credit card balances and personal loans** are unsecured — no collateral, which is why their interest rates are much higher. The key insight about liabilities is that not all debt is equally harmful. A mortgage taken on a home that appreciates faster than the interest rate is building net worth even as you pay it down. A car loan on a vehicle losing 15% of its value per year, at 7% interest, is actively shrinking your net worth from two directions simultaneously.
+1,300 plus 700 is 2,000.
+2,000 plus 6,000 is 8,000.
 
-The practical habit this framework builds is periodic net worth tracking — typically once per year or quarterly. List every asset with its approximate current value. List every outstanding debt balance. Subtract. What matters is the **trajectory**: is net worth growing? Is the growth coming from assets appreciating or from liabilities shrinking? A young person with student debt and modest savings might have a negative net worth, but if the trend is rising at $10,000 per year, that trajectory leads somewhere good. Someone earning a high salary but accumulating consumer debt faster than savings might have a neutral or declining net worth despite their income — which is the core insight: income is a flow, net worth is a stock, and it's the stock that ultimately determines financial independence.
+That is all that she owns. The word for it is assets.
+
+**Right:**
+4,500 of the loan for the van.
+1,000 on a card.
+4,000 for her training.
+
+4,500 plus 1,000 is 5,500.
+5,500 plus 4,000 is 9,500.
+
+The word for what she owes is liabilities.
+
+8,000 less 9,500 is below zero by 1,500. Her net worth, what is owned less what is owed, is minus 1,500.
+
+Is that bad? It is common after a training. The sheet does not show that she has a trade, a pay or good health.
+
+The debts are not all alike. Behind the van loan stands the van. If she stops paying, the lender may take it. That is called a secured debt. Behind the card stands no thing. Such a debt often costs more interest.
+
+How much of the van is hers?
+6,000 less 4,500 is 1,500.
+This part is called equity.
+
+A year later the van is worth 5,000, and 2,500 of its loan are paid from her pay. The worth fell by 1,000 and the debt by 2,500.
+2,500 less 1,000 is 1,500.
+Her net worth is now zero.
+
+It is one number for one day. It is not a grade, and nobody has to show it to others.
 
 

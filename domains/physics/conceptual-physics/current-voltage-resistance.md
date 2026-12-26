@@ -22,16 +22,25 @@ status: validated
 # Current, Voltage, and Resistance
 
 ## Core Idea
-Current is the flow of electric charge through a circuit, measured in amperes (A). Voltage is the electrical "pressure" that pushes charge through the circuit, measured in volts (V). Resistance is how much a material opposes the flow of charge, measured in ohms (Ω). These three quantities are the foundation of all circuit analysis — voltage drives current, and resistance limits it.
+Current is how much charge flows past each second, and it is counted in amperes. Voltage is how strongly the battery pushes between two points, in volts. Resistance is how hard it is for charge to pass, in ohms. More voltage drives more current. More resistance lets less through.
 
 ## How It's Best Learned
-Use a water analogy: voltage is like water pressure, current is like the flow rate, and resistance is like a narrow pipe. A grown-up is beside you, builds a simple circuit with wires, a bulb and only a new plain zinc-carbon AA or AAA battery (1.5 volts) in a holder, and puts the battery in last. Never use button, lithium, rechargeable, 9 volt or car batteries, and never an outlet. The bulb is always in the loop: never run a wire, foil or paper clip from one battery end to the other, because it gets hot enough to burn. If a wire or battery gets warm, let go and step back. Change only the bulb, trying two small bulbs of different kinds one after the other, with the battery out in between, and see how brightness changes. Look at the effect of a higher voltage in an online circuit simulator: a bigger battery makes wires and bulbs hot.
+Work alone or with any partner.
+
+1. Learn the water picture. A difference in height is voltage, liters each second are current, and a narrow pipe is resistance.
+2. Draw a loop on paper and cover the wires with paper bits. Move all of them one step at the same time.
+3. Choose easy numbers, 12 volts and 4 ohms. The current is 12 / 4 = 3 amperes. Then double one of the two and say first what will happen.
+4. Look at the same change in an online circuit simulator.
+5. If you get stuck, ask: is this flow, push or hindrance?
+
+A real circuit is only for a grown-up to build with you, as in the lesson on simple circuits. It uses a new plain zinc-carbon AA or AAA battery (1.5 volts) in a holder. The bulb is always in the loop, and the battery goes in last. Never use button, lithium, rechargeable, 9 volt or car batteries, and never an outlet. Never put a wire, foil or paper clip from one battery end to the other: it gets hot enough to burn. If a wire or battery gets warm, let go, step back and call the grown-up.
 
 ## Common Misconceptions
-- Current is "used up" as it flows through a circuit. (Current is the same everywhere in a simple series loop. It is energy that gets used, not current.)
-- Voltage is the same as current. (Voltage is the energy per unit charge — the "push." Current is the actual flow of charges. They are related but different.)
-- Thicker wires have more resistance. (Thicker wires have less resistance because there is more room for electrons to flow, like a wider pipe allowing more water through.)
-- Batteries store current. (Batteries store chemical energy. They create a voltage difference that drives current through a circuit.)
+- “The lamp uses up current.” As much comes back as went in; the lamp takes energy.
+- “Voltage flows.” Charge flows; voltage is the push between two points.
+- “A thick wire has more resistance.” It has more room, so it has less.
+- “A battery stores current.” It stores chemical energy; the charge is in the wires already.
+- “Electrons race through the wire at the speed of light.” Each drifts less than a millimeter a second in an ordinary wire. The push spreads fast, and all start almost at once.
 
 ## Questions
 
@@ -47,19 +56,31 @@ Use a water analogy: voltage is like water pressure, current is like the flow ra
   answer: false
   explanation: "Current entering a light bulb equals current leaving it. The bulb converts electrical energy to light and heat, but the flow of charge (current) is not consumed."
 
-- question: "What three factors are needed to describe the basic behavior of any electric circuit?"
+- question: "A lamp in a loop is swapped for one with twice the resistance. The battery stays. What happens to the current, and where in the loop?"
   type: short-answer
-  answer: "Current (the flow of charge, in amps), voltage (the electrical push, in volts), and resistance (the opposition to flow, in ohms)."
-  explanation: "These three quantities — current, voltage, and resistance — are the fundamental building blocks of circuit analysis, connected by Ohm's Law: V = IR."
+  answer: "It becomes half as large, everywhere in the loop."
+  explanation: "Current = voltage / resistance, so twice the ohms gives half the amperes. There is only one path, so the flow is the same at every point."
 ```
 
 ## Explainer
-Understanding electricity starts with three key concepts: **current**, **voltage**, and **resistance**. A helpful way to grasp all three is a water analogy. Imagine water flowing through a system of pipes. The water flow rate is like current, the water pressure is like voltage, and any narrow sections or blockages in the pipes are like resistance.
+You flip a switch, and a far lamp goes on at once. Did electrons race there from the switch? No.
 
-**Current** (I) is the flow of electric charge, specifically the rate at which charge passes a point in the circuit. It is measured in **amperes** (amps, A). One amp means one coulomb of charge passes by every second. In metal wires, it is electrons that flow. An important fact that surprises many students: current is not "used up" by devices in the circuit. The same current that enters a light bulb exits it. What the bulb uses is electrical energy, not the flowing charges themselves.
+A wire is already full of electrons that can move. The battery pushes them all at once, much like the links of a bicycle chain. Each electron drifts less than a millimeter a second in an ordinary wire. The push spreads very fast, so all start almost together.
 
-**Voltage** (V) is the electrical potential difference between two points — it is the energy available per unit of charge. Think of it as the "push" that drives electrons through the circuit. A 9V battery provides more push per charge than a 1.5V battery, just like a high-pressure water pump pushes water harder than a low-pressure one. Without voltage, there is no reason for charges to flow, just like water in a horizontal pipe with no pressure difference sits still.
+Three words describe a circuit, which is a loop that charge can go around.
 
-**Resistance** (R) is the opposition a material offers to the flow of current, measured in **ohms** (Ω). A thin wire has more resistance than a thick one (less room for electrons). A long wire has more resistance than a short one (more material to push through). Materials like copper have very low resistance (good **conductors**), while materials like rubber have very high resistance (good **insulators**). The filament in an incandescent light bulb is made of high-resistance wire so that the electrical energy converts to heat and light.
+Current is the charge that passes a point each second. It is counted in amperes. One ampere is one coulomb (a fixed amount of charge) each second.
 
-These three quantities are deeply interconnected. More voltage pushes more current through the same resistance. More resistance reduces the current for the same voltage. This relationship is captured precisely by **Ohm's Law** (V = IR), which you will explore in the next topic. For now, the essential insight is that circuits are systems where voltage provides the driving force, current is the resulting flow, and resistance determines how much flow occurs for a given push.
+Voltage is the push, meaning the energy for each coulomb. It is counted in volts. It is there between the ends of a battery even when nothing flows.
+
+Resistance is how hard it is for charge to pass, counted in ohms. A long or thin wire has more, and a short or thick one has less. Rubber has a huge resistance, and copper a tiny one.
+
+The rule that links them is called Ohm’s law: current = voltage / resistance.
+
+Try it. A battery gives 12 volts to a part with 4 ohms. The current is 12 / 4 = 3 amperes. Now add a second part of 4 ohms in the same loop. Together there are 8 ohms. So the current is 12 / 8 = 1.5 amperes. It is 1.5 amperes everywhere in the loop, also before the first part.
+
+What do the parts take, then? They take energy. All the charge comes back to the battery, but each bit of it carries less energy.
+
+The rule has a limit. It needs a resistance that stays steady. The thin thread of an old-style bulb gets very hot, and its resistance rises.
+
+Too much current heats wires. That is why nobody joins the two ends of a battery with a bare wire.

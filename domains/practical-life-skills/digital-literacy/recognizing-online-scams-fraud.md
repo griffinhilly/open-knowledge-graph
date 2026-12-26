@@ -23,63 +23,108 @@ status: validated
 # Recognizing Online Scams and Fraud
 
 ## Core Idea
-Online scams range from phishing emails impersonating banks to fake websites selling counterfeit goods. Common tactics include creating urgency, requesting personal information, offering unrealistic deals, and exploiting authority or trust. Recognizing warning signs—suspicious email addresses, grammatical errors, password requests, unexpected attachments—helps you avoid becoming a victim.
+A scam plays with feelings: fear, joy, hurry or trust. Most have four signs. Somebody pretends, there is a problem or a prize, you must hurry, and you must pay one certain way. Check on your own way, never through the message. If it has happened, tell a grown-up at once. It is not your fault.
 
 ## How It's Best Learned
-Review examples of common scam emails and identify red flags. Practice identifying what you'd do if you received a suspicious message.
+1. Take an invented message from the card, or write one with example names.
+2. Mark: who does it say it is? Problem or prize? Is there a clock? How should you pay?
+3. Write two ways to check without using the message.
+4. Practice the sentence “I will call you back”, and then hang up.
+5. Choose a family word for emergencies.
+6. With a grown-up, list the numbers of the bank, the school and the phone company.
+7. Practice the first sentence for a friend who slipped.
+
+Made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts.
+
+If you clicked, typed a password or paid: that happens to careful people too, and it is not your fault. Tell a grown-up you trust at once. If the first one does not help, tell another. The owner of the account changes the password on the real site and everywhere the same or a similar one was used, and turns on a second step. A card or bank number: a grown-up calls the number on the back of the card at once. A file was opened: a grown-up updates the security program and lets it search the device.
+
+If you are stuck, ask: who came to whom? You can work alone or with any partner.
 
 ## Common Misconceptions
-- Scammers only target older people.
-- Professional-looking emails must be legitimate.
-- You're too smart to fall for a scam.
+- “Only older people fall for it.” People of every age do. There are scams for gamers and job seekers too.
+- “It has my name and a good logo, so it is real.” Both can be copied.
+- “I am too clever for that.” Whoever thinks so checks less.
+- “Every urgent message is a scam.” Some are real. The check on your own way works for both.
+- “Now it is too late, better say nothing.” The first hours count, so tell a grown-up.
 
 ## Questions
 
 ```yaml
-- question: "You receive an urgent email from your bank saying your account will be suspended in 24 hours unless you verify your credentials by clicking the link. The email has your bank's logo and looks professional. What is the most important warning sign that this may be a scam?"
+- question: "A text says: “Your bank card is blocked. Call this number within 30 minutes.” What is the best next step?"
   type: multiple-choice
   options:
-    - "The email is too short to be from a legitimate bank"
-    - "Banks never contact customers about account issues"
-    - "The artificial urgency is designed to prevent you from verifying the contact through official channels"
-    - "Professional-looking emails are always from legitimate sources"
+    - "Call the number in the text"
+    - "Answer and ask who it is"
+    - "Call the number on the card"
+    - "Wait until the 30 minutes are over"
   answer: 2
-  explanation: "Urgency is the primary social engineering tool in scams — it shuts down critical thinking by creating panic. A legitimate bank will always give you time to respond and will provide verifiable contact channels. The professional appearance (option D) is a common trap: scammers invest heavily in mimicking real organizations. The correct response is to ignore the email entirely and log into your account directly through the bank's known website."
+  explanation: "The number on the card does not come from the sender. If the block is real, the bank will know of it."
 
-- question: "A caller claims to be from the IRS and says you owe back taxes and will be arrested unless you pay immediately via gift cards. You're skeptical but they provide a case number and sound official. What should you do?"
+- question: "A caller says he is from the tax office and wants gift cards today. What gives it away most clearly?"
   type: multiple-choice
   options:
-    - "Ask them to call back in an hour to give you time to prepare the gift cards"
-    - "Hang up and contact the IRS directly through a number you find yourself on their official website"
-    - "Ask the caller for their badge number and supervisor's name before complying"
-    - "Pay a small portion to show good faith while you verify the claim"
+    - "He speaks very politely"
+    - "He wants gift cards"
+    - "He knows your name"
+    - "He calls in the afternoon"
   answer: 1
-  explanation: "The correct response to any unsolicited inbound contact claiming to be an authority is to hang up and initiate contact yourself through a channel you independently verify. The IRS does not demand immediate payment by gift card — that is a major red flag. Options A and C are wrong because they keep engaging with the potential scammer. Option D is wrong because any payment validates the scam and leads to escalating demands."
+  explanation: "No office takes gift cards. Name, voice and politeness can belong to anybody."
 
-- question: "Smart, technically literate people rarely fall for online scams because they can recognize the warning signs."
+- question: "Clever people who know computers do not fall for scams."
   type: true-false
   answer: false
-  explanation: "This is one of the most dangerous misconceptions about scams. Scammers calibrate their approaches to their targets: investment fraud is designed to fool financially sophisticated people; tech-support scams target those comfortable with computers. The 'I'm too smart to be scammed' belief is itself a vulnerability — it reduces vigilance. Every scam catches people in a vulnerable moment (distracted, emotional, or facing a novel scenario), regardless of general intelligence or technical knowledge."
+  explanation: "Scams catch people who are busy, worried or hopeful. Whoever feels safe checks less."
 
-- question: "An unsolicited email that includes your correct name and account number is more convincing and therefore more dangerous than a generic phishing email."
+- question: "A message with your correct name and school can still be a scam."
   type: true-false
   answer: true
-  explanation: "Personalized information makes scams more convincing because it bypasses the mental shortcut 'this can't be real — they don't know who I am.' Scammers obtain personal details from data breaches, social media, and purchased data lists. A message that correctly identifies you feels legitimate, which is exactly why it's more dangerous. The correct sender address check still applies — look at the full email address, not just the display name, and verify through official channels regardless."
+  explanation: "Such data can be found or stolen. It proves nothing about the sender."
 
-- question: "Why is initiating contact yourself — rather than responding to inbound contact — such a reliable defense against scams?"
+- question: "A friend typed a password on a fake page and is ashamed. What do you say, and what comes next?"
   type: short-answer
-  answer: "When you initiate contact through a verified official channel (the number on your bank card, the official website you navigate to yourself), you bypass all the ways scammers can impersonate legitimate organizations. A scammer can fake an email address, spoof a phone number, build a lookalike website, and provide a fake callback number — but they cannot intercept your call to a number you found independently. Responding to inbound contact means trusting that the contact is what it claims to be, which is exactly what scammers exploit."
-  explanation: "Social engineering gives the scammer control of the communication channel — they choose how to reach you, what identity to project, and what verification they offer. By initiating contact yourself through a trusted source, you switch control of the channel. This single rule — never act on inbound contact you didn't initiate — protects against nearly every category of fraud: phishing, vishing, impersonation, and tech-support scams alike."
+  answer: "“Good that you told me. This happens to many.” Then a grown-up is told. The password is changed on the real site and wherever it was the same, and a second step is turned on."
+  explanation: "Blame costs time, and the first hours count."
 ```
 
 ## Explainer
 
-You already know how to evaluate whether a source is credible — checking who's behind a website, looking for corroborating sources, questioning whether a claim makes sense. Online scams work by short-circuiting exactly that process. Their core technique is **social engineering**: manipulating human psychology rather than breaking technical security. Scammers don't need to hack your bank — they just need to make you hand over your credentials voluntarily.
+Your phone buzzes: “30 minutes left!” Your heart beats faster. That is what the sender wants.
 
-The most reliable trick in a scammer's toolkit is **urgency**. "Your account will be closed in 24 hours." "You've been selected — respond now or lose your prize." Urgency shuts down the deliberate credibility evaluation you've learned to do, replacing it with panic. The antidote is simple: any legitimate institution — your bank, the IRS, a retailer — will give you time and a verifiable way to respond. If you feel rushed, that's a red flag, not a reason to comply.
+Most scams have four signs.
 
-**Phishing** is the specific form of scam that impersonates a trusted entity to steal credentials or money. The tell is almost always in the details: the sender's email address will be slightly off (support@paypa1.com rather than support@paypal.com), the links will route to a lookalike domain, and the branding may be subtly wrong. Applying your source-credibility skills here means checking the actual URL before clicking, hovering over links to see the destination, and going directly to the known website rather than following links in messages. A legitimate email from your bank should be verifiable by logging in directly.
+- Somebody pretends: “This is your bank.”
+- There is a problem or a prize: “You have won a tablet.”
+- You must hurry: “Only 15 minutes!”
+- You must pay or answer one certain way: “Pay with gift cards.”
 
-Scams also exploit **authority and trust** by impersonating government agencies (IRS, Social Security Administration), tech support (Microsoft, Apple), and family members in distress ("grandparent scams"). The psychological lever is that these are entities you're conditioned to comply with or help. Any unsolicited contact claiming to be an authority and requesting immediate payment, gift cards, wire transfers, or credentials should be treated as high-risk until you can independently verify the contact through an official channel you look up yourself — not a number the caller provides.
+**One example.** Mom gets this text: “Harbor Bank: card stopped, confirm within 30 minutes: harborbank.card-help.example.”
 
-The hardest misconception to shake is that smart people don't get scammed. Scams are specifically calibrated to the target: a tech-support scam targeting seniors looks different from an investment fraud targeting financially sophisticated people. The common thread is that every scam catches you in a vulnerable moment — distracted, emotional, or encountering a scenario you haven't seen before. The practical defense is a personal rule: never provide personal information, credentials, or payment in response to *inbound* contact you didn't initiate, regardless of how legitimate it appears. Always initiate verification yourself through a trusted channel.
+Who? It says it is the bank. Problem? A stopped card. Clock? 30 minutes. Way? Only this link.
+
+Now take your own way. Mom calls the number on the card. The bank knows of no block. She forwards the text to 7726 to report it. It cost six minutes.
+
+This works because the scammer cannot sit at both ends. A name, a logo, a voice and clean spelling look good and prove nothing. Some urgent messages are real, and the same check fits them.
+
+Never give away codes, passwords, control of your device or gift card numbers.
+
+Did you slip? It happens to careful people, and it is not your fault. Tell a grown-up at once. If the first one does not help, tell another. A grown-up calls the card company. The account owner changes the password and turns on a second step.
+
+Does somebody threaten to show pictures?
+
+A picture, a threat, sexual talk or somebody who wants to meet: it is never your fault, also when you answered, sent something or paid. You may still tell and get help.
+
+What you can do alone: send nothing more, pay nothing, do not go to meet them. Report the account to the site, then block it. Keep your profile and the messages. Do not copy the picture or send it on.
+
+With an adult you trust: tell one right away. If the first one does not help, tell another.
+
+In the US: report.cybertip.org or 1-800-843-5678, day and night. No adult to turn to: gethelp@ncmec.org.
+
+Free help to take pictures down without uploading them: takeitdown.ncmec.org.
+
+A person is hurting you, at home or elsewhere: call Childhelp, 1-800-422-4453, or text GO to that number. A shared device can show what was looked at.
+
+Thoughts of dying or of hurting yourself: call or text 988, day or night.
+
+911 if there is danger now.
+
+You can report scams at ReportFraud.ftc.gov. Texts can go to 7726.

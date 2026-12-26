@@ -1,0 +1,204 @@
+{
+ "title": "The framed stage",
+ "intro": "You are learning the words for places on a framed stage, and what the frame hides.",
+ "errors": {
+  "house-side": {
+   "means": "You may have named the side as the other party sees it. The seats and the stage see it the other way round.",
+   "next": "Stand on the stage in your mind, look at the seats and find your right hand."
+  },
+  "up-for-down": {
+   "means": "Up and down can sound like above and below.",
+   "next": "Think of a slope: up is at the back, down is near the audience."
+  },
+  "half-for-edge": {
+   "means": "A direction has two parts, and one may have been skipped.",
+   "next": "Read the two parts one by one: first up or down, then the side."
+  },
+  "did-not-move": {
+   "means": "You may have read where the actor began and not the move.",
+   "next": "Put a coin on the first place and push it."
+  },
+  "part-as-s": {
+   "means": "Work that happens nearby can seem to belong to the show in view.",
+   "next": "Ask whether the audience sees it."
+  },
+  "part-as-w": {
+   "means": "It is near the stage and has to do with the play, so the wings seem likely.",
+   "next": "Ask whether somebody in the middle of the audience would see it."
+  },
+  "part-as-f": {
+   "means": "It is out of sight, just as in the wings.",
+   "next": "Ask whether it comes from the side or from the top."
+  },
+  "part-as-h": {
+   "means": "It happens near the front, so the house can seem likely.",
+   "next": "Ask on which side of the frame it is."
+  }
+ },
+ "tasks": {
+  "stage-or-seat": {
+   "title": "Stage side or seat side?",
+   "about": "This checks that you can turn stage words into what the audience sees, and back."
+  },
+  "stage-wings-fly-house": {
+   "title": "Where is it?",
+   "about": "This checks that you know the stage, the wings, the fly space and the house."
+  },
+  "theater-in-a-box": {
+   "title": "Theater in a box",
+   "materials": "a shoebox, paper, a pencil, blunt scissors, tape, a few small figures",
+   "setup": "Lay the box on its long side. The open side is the frame.\nMark DL, DC, DR, CS (center stage), UL, UC and UR on the floor, from the actor’s view.\nYour task: {t}.",
+   "say": "Set it up as you think best.\nLook in from the middle, then from far left and far right, at the height of the box.\nWho does not see it?\nChange one thing.\nOne way:\n{p}\nWrite the places down in stage words.\nIs there a place that everybody sees well? Is it always the strongest?",
+   "watch": [
+    {
+     "see": "If somebody could see into the wings from the side.",
+     "means": "This happens in real theaters too.",
+     "next": "Add a strip of paper at the side as a cloth, and look again."
+    },
+    {
+     "see": "If your marks are the wrong way round.",
+     "means": "You may have written them as you see them from the seats.",
+     "next": "Turn the box, look out from the back wall and name the sides again."
+    },
+    {
+     "see": "If everything stands in one line at the front.",
+     "means": "Nobody hides anybody, but it looks like a class photo.",
+     "next": "Move two things upstage and look from all three seats."
+    },
+    {
+     "see": "If you put the most important thing in the middle at the front.",
+     "means": "That is a strong place, but not the only one.",
+     "next": "Try it alone at the back, with empty space around it."
+    }
+   ],
+   "safety": "Cut and tape on a table. Put no lamps or candles in the box.",
+   "values": {
+    "place it upstage center, a little raised, with nothing in front": "Place it upstage center, a little raised, with nothing in front.",
+    "curtain at the side, set at a slant, so that it is open to the front": "Set the curtain at the side, at a slant, so that it is open to the front.",
+    "seats on three sides only, the front stays free": "Put seats on three sides only, and leave the front free.",
+    "deep in the wings; from the outermost seat one looks farthest in": "Push it deep into the wings. From the outermost seat one looks farthest in."
+   }
+  },
+  "the-same-scene-elsewhere": {
+   "title": "Move the scene",
+   "materials": "paper and pencil",
+   "setup": "A scene, planned for a framed stage:\n{s}\nThe new place: {f}.",
+   "say": "Draw both stages from above, with the audience.\nPut in the people and the furniture, first in the frame, then in the new place.\nWhat has to change? Think of this:\n{n}\nWhat is lost, and what is gained?\nWrite one sentence of advice to the actors in the new place.\nWhich scene would you leave in the frame, and why?",
+   "watch": [
+    {
+     "see": "If you changed the furniture as well as the people.",
+     "means": "Both can take the view away from somebody.",
+     "next": "Check it from the worst seat."
+    },
+    {
+     "see": "If you kept the back wall in a place with no back.",
+     "means": "That is a habit from the framed stage.",
+     "next": "Show the room by the floor, by sound or by a thing that hangs."
+    },
+    {
+     "see": "If you wrote that the new place is always better.",
+     "means": "Each kind gains something and loses something.",
+     "next": "Name one thing that only the frame can do."
+    }
+   ],
+   "safety": "Work on paper.",
+   "values": {
+    "side seats see profiles; tall things go to the back wall; actors turn more": "Side seats see faces from the side.\nTall things go to the back wall.\nActors turn more.",
+    "each half sees the other half; two ends for the ways in; no back wall": "Each half of the audience sees the other half.\nThe two ends are the ways in.\nThere is no back wall.",
+    "no wall, no frame; low things only; someone always sees a back": "There is no wall and no frame.\nUse low things only.\nSomebody always sees a back.",
+    "no fixed front; people have to find out where to look; paths must be kept free": "There is no fixed front.\nPeople have to find out where to look.\nPaths must be kept free."
+   }
+  }
+ },
+ "lines": {
+  "place.i1": "This is a framed stage, and the audience sits on one side. Where does the audience see it? Tap one. Then tap the check mark.",
+  "place.i1.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i2": "This is a framed stage, and the audience sits on one side. Where does the audience see it? Tap one. Then tap the check mark.",
+  "place.i2.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i3": "This is a framed stage, and the audience sits on one side. Where does the audience see it? Tap one. Then tap the check mark.",
+  "place.i3.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i4": "This is a framed stage, and the audience sits on one side. Where does the audience see it? Tap one. Then tap the check mark.",
+  "place.i4.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i5": "This is a framed stage, and the audience sits on one side. Where does the audience see it? Tap one. Then tap the check mark.",
+  "place.i5.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i6": "This is a framed stage, and the audience sits on one side. Where does the audience see it? Tap one. Then tap the check mark.",
+  "place.i6.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i7": "This is a framed stage, and the audience sits on one side. Where does the audience see it? Tap one. Then tap the check mark.",
+  "place.i7.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i8": "This is a framed stage, and the audience sits on one side. Where does the audience see it? Tap one. Then tap the check mark.",
+  "place.i8.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i9": "This is a framed stage, and the audience sits on one side. Where does the audience see it? Tap one. Then tap the check mark.",
+  "place.i9.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i10": "This is a framed stage, and the audience sits on one side. What does the stage manager write? Tap one. Then tap the check mark.",
+  "place.i10.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i11": "This is a framed stage, and the audience sits on one side. What does the stage manager write? Tap one. Then tap the check mark.",
+  "place.i11.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i12": "This is a framed stage, and the audience sits on one side. What does the stage manager write? Tap one. Then tap the check mark.",
+  "place.i12.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i13": "This is a framed stage, and the audience sits on one side. What does the stage manager write? Tap one. Then tap the check mark.",
+  "place.i13.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i14": "This is a framed stage, and the audience sits on one side. What does the stage manager write? Tap one. Then tap the check mark.",
+  "place.i14.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i15": "This is a framed stage, and the audience sits on one side. What does the stage manager write? Tap one. Then tap the check mark.",
+  "place.i15.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i16": "This is a framed stage, and the audience sits on one side. What does the stage manager write? Tap one. Then tap the check mark.",
+  "place.i16.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i17": "This is a framed stage, and the audience sits on one side. What does the stage manager write? Tap one. Then tap the check mark.",
+  "place.i17.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i18": "This is a framed stage, and the audience sits on one side. What does the stage manager write? Tap one. Then tap the check mark.",
+  "place.i18.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i19": "This is a framed stage, and the audience sits on one side. Where does the audience see the actor now? Tap one. Then tap the check mark.",
+  "place.i19.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i20": "This is a framed stage, and the audience sits on one side. Where does the audience see the actor now? Tap one. Then tap the check mark.",
+  "place.i20.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i21": "This is a framed stage, and the audience sits on one side. Where does the audience see the actor now? Tap one. Then tap the check mark.",
+  "place.i21.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i22": "This is a framed stage, and the audience sits on one side. Where does the audience see the actor now? Tap one. Then tap the check mark.",
+  "place.i22.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i23": "This is a framed stage, and the audience sits on one side. Where does the audience see the actor now? Tap one. Then tap the check mark.",
+  "place.i23.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i24": "This is a framed stage, and the audience sits on one side. Where does the audience see the actor now? Tap one. Then tap the check mark.",
+  "place.i24.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i25": "This is a framed stage, and the audience sits on one side. Where does the audience see the actor now? Tap one. Then tap the check mark.",
+  "place.i25.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i26": "This is a framed stage, and the audience sits on one side. Where does the audience see the actor now? Tap one. Then tap the check mark.",
+  "place.i26.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i27": "This is a framed stage, and the audience sits on one side. Where does the audience see the actor now? Tap one. Then tap the check mark.",
+  "place.i27.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i28": "This is a framed stage, and the audience sits on one side. Where does the audience see the actor now? Tap one. Then tap the check mark.",
+  "place.i28.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i29": "This is a framed stage, and the audience sits on one side. Where does the audience see the actor now? Tap one. Then tap the check mark.",
+  "place.i29.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i30": "This is a framed stage, and the audience sits on one side. Where does the audience see the actor now? Tap one. Then tap the check mark.",
+  "place.i30.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i31": "This is a framed stage, and the audience sits on one side. Where does the audience see the actor now? Tap one. Then tap the check mark.",
+  "place.i31.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i32": "This is a framed stage, and the audience sits on one side. Where does the audience see the actor now? Tap one. Then tap the check mark.",
+  "place.i32.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i33": "This is a framed stage, and the audience sits on one side. Where does the audience see the actor now? Tap one. Then tap the check mark.",
+  "place.i33.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i34": "This is a framed stage, and the audience sits on one side. Where does the audience see the actor now? Tap one. Then tap the check mark.",
+  "place.i34.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i35": "This is a framed stage, and the audience sits on one side. Where does the audience see the actor now? Tap one. Then tap the check mark.",
+  "place.i35.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i36": "This is a framed stage, and the audience sits on one side. Where does the audience see the actor now? Tap one. Then tap the check mark.",
+  "place.i36.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i37": "This is a framed stage, and the audience sits on one side. Where does the audience see the actor now? Tap one. Then tap the check mark.",
+  "place.i37.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i38": "This is a framed stage, and the audience sits on one side. Where does the audience see the actor now? Tap one. Then tap the check mark.",
+  "place.i38.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i39": "This is a framed stage, and the audience sits on one side. Where does the audience see the actor now? Tap one. Then tap the check mark.",
+  "place.i39.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i40": "This is a framed stage, and the audience sits on one side. Where does the audience see the actor now? Tap one. Then tap the check mark.",
+  "place.i40.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i41": "This is a framed stage, and the audience sits on one side. Where does the audience see the actor now? Tap one. Then tap the check mark.",
+  "place.i41.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "place.i42": "This is a framed stage, and the audience sits on one side. Where does the audience see the actor now? Tap one. Then tap the check mark.",
+  "place.i42.why": "Stage left and right are the actor’s own, facing the audience. Up is away from the audience, and down is toward it.",
+  "part": "Where in the theater does this happen? Tap one. Then tap the check mark.",
+  "part.s": "The audience is meant to see it, inside the frame.",
+  "part.w": "It is beside the stage, hidden from the audience.",
+  "part.f": "It hangs over the stage, out of sight, until it is let down.",
+  "part.h": "It is on the other side of the frame, where the seats are."
+ }
+}

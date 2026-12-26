@@ -25,62 +25,90 @@ status: validated
 # Early Chinese Civilizations: Shang and Zhou Dynasties
 
 ## Core Idea
-The Shang Dynasty (c. 1600–1046 BCE) represents China's first historically documented dynasty, known through oracle bone inscriptions—the earliest form of Chinese writing—and elaborate bronze ritual vessels. The Zhou Dynasty that followed (1046–256 BCE) was the longest-lasting Chinese dynasty and produced the philosophical traditions (Confucianism, Daoism) that would define Chinese culture for millennia. The Zhou political system, which gradually decentralized into competing states during the 'Warring States' period, reflects the tension between central authority and regional power that recurs throughout Chinese history.
+The oldest long texts in Chinese that we know are questions to the dead, carved on bones and shells. They come from about 1250 BC, from the court of the Shang, who ruled part of the north. About 1046 BC the Zhou won and said that Heaven had given them the right to rule. Their kings were strong until 771 BC, and then many states fought until 221 BC. From before the Shang we have finds but no texts, and the stories about that time are much later.
 
 ## How It's Best Learned
-Oracle bone inscriptions make excellent primary source exercises: they record divination queries from Shang kings, offering a window into royal ideology and daily concerns simultaneously.
+You can do this alone or with any partner.
+
+1. Draw a line from 1600 to 200 BC, with the larger numbers on the left.
+2. Mark 1250 for carved bones, 1046 for the Zhou victory and 771 for the fall of the capital. Also mark 551 to 479 for Confucius, by tradition. Add 475, about the start of the Warring States, and 221, when Qin unites them.
+3. Below each mark, write how we know it: from a trace of the time, or from a later book?
+4. Write a question as on a bone, once as yes and once as no.
+5. Write something that no bone tells you.
+
+If you get stuck, remember that with years BC the larger number is the earlier one.
 
 ## Common Misconceptions
-- 'Chinese civilization' is not monolithic; the Shang and Zhou were ethnically and culturally distinct from later dynasties.
-- The Mandate of Heaven was a Zhou political innovation used to justify their overthrow of the Shang—it was political theory, not ancient tradition.
+- “Shang ruled China.” They ruled a part of the north, and other peoples had cities and bronze as well.
+- “It was the first writing.” It is the first large body we know, and its well-formed signs suggest there may have been older ones.
+- Some say “Confucius lived in the Warring States.” He died in 479 BC, before they began.
+- “The last Shang king was a monster.” So say books by those who followed him.
+- You may hear “The Mandate of Heaven is older than the Zhou.” We first meet it with them.
+- “Yu cast nine vessels, so there was a Xia house.” The tale stands in later books, and scholars argue about the Xia.
 
 ## Questions
 
 ```yaml
-- question: "The Zhou Dynasty overthrew the Shang and needed to justify their seizure of power. Their solution was the Mandate of Heaven. What did this doctrine accomplish politically?"
+- question: "After their victory of about 1046 BC the Zhou said that Heaven had given them the right to rule. Why was that useful?"
   type: multiple-choice
   options:
-    - "It established that all Chinese dynasties were divinely eternal and could not be overthrown"
-    - "It reframed the Zhou conquest as Heaven's judgment against a corrupt Shang king, making rebellion into righteous order-restoration"
-    - "It gave the Zhou king direct priestly authority over religious ceremonies, replacing Shang diviners"
-    - "It claimed the Zhou were direct descendants of the Shang royal line and therefore legitimate heirs"
-  answer: 1
-  explanation: "The Mandate of Heaven solved a specific legitimacy problem: the Zhou had conquered a dynasty with divine sanction. By arguing that Heaven grants rule to the virtuous and withdraws it from the corrupt, the Zhou could present their conquest not as rebellion but as Heaven's own verdict against the depraved last Shang king. This doctrine simultaneously justified the Zhou takeover, established a moral framework for legitimate rule, and provided a template for explaining every subsequent dynastic change — any conqueror could claim Heaven had transferred its mandate."
+    - "It made the victory look rightful."
+    - "It put an end to all further wars."
+    - "It gave the Shang their land back."
+    - "It made the king live for ever."
+  answer: 0
+  explanation: "It said: we did not just win, the old king had lost the right. The same thought could later be turned against bad Zhou kings."
 
-- question: "Oracle bone inscriptions from the Shang Dynasty are particularly valuable as historical sources for which reason?"
+- question: "What can the carved bones of Anyang not tell us well?"
   type: multiple-choice
   options:
-    - "They contain narrative histories of Shang military campaigns written by court historians"
-    - "They record direct royal queries and sometimes outcomes, offering unmediated access to royal concerns rather than later retrospective accounts"
-    - "They were written in classical Chinese identical to the language used by Confucius and later historians"
-    - "They were discovered in such large quantities that historians can reconstruct the complete Shang legal code"
+    - "what the king wanted to ask about"
+    - "what people in the villages thought"
+    - "what the written signs looked like"
+    - "whether rain mattered to the court"
   answer: 1
-  explanation: "Oracle bones are extraordinary precisely because they are not polished retrospective narratives — they are direct records of Shang kings consulting divinity about specific, immediate concerns: military campaigns, agricultural forecasts, the king's health. This immediacy is rare in ancient history. Most ancient sources are written well after the fact, shaped by the concerns of later audiences. Oracle bones give historians a window into royal anxiety and aspiration in the moment. They are also the earliest Chinese writing, making them foundational for understanding the origins of Chinese script."
+  explanation: "The bones come from the court. Of people who did not write we know from graves, tools and floors."
 
-- question: "The Mandate of Heaven was an ancient Chinese religious tradition that predated both the Shang and Zhou dynasties."
+- question: "The story of Yu and the nine vessels was written down by people who lived in his time."
   type: true-false
   answer: false
-  explanation: "The Mandate of Heaven was a Zhou political innovation, invented specifically to justify the Zhou overthrow of the Shang. The Shang claimed divine sanction through their own ritual practices (including oracle bone divination). When the Zhou needed to explain why they could legitimately replace a divinely sanctioned dynasty, they created the Mandate of Heaven doctrine. Framing it as ancient tradition was part of its rhetorical power — but it was, in fact, a new political theory."
+  explanation: "It stands in books from many centuries later. No text from that early time is known."
 
-- question: "The political fragmentation of the Warring States period had a negative effect on Chinese intellectual life, suppressing the philosophical creativity of the era."
+- question: "Confucius, who by tradition died in 479 BC, lived in the Warring States, which began about 475 BC."
   type: true-false
   answer: false
-  explanation: "This gets the relationship backwards. The political fragmentation of the Warring States period actually generated enormous philosophical creativity. Competing states created intense demand for advisors offering practical wisdom on governance, diplomacy, and statecraft. This 'intellectual market' is what produced Confucianism, Daoism, and Legalism. The Zhou era is simultaneously China's greatest political fragmentation and its greatest philosophical creativity — a pattern that echoes in other civilizations. Political crisis and intellectual flourishing were causally linked, not opposed."
+  explanation: "479 BC is earlier than 475 BC. He lived in the Spring and Autumn period."
 
-- question: "Why was the Mandate of Heaven a more powerful political doctrine than simply claiming 'we won the war, therefore we rule'? What did it add that made it useful for centuries of subsequent Chinese dynasties?"
+- question: "Why do historians not simply believe the story that the last Shang king had a lake of wine?"
   type: short-answer
-  answer: "Victory in war alone only explains why the current ruler holds power — it does not explain why that is legitimate or what would make it illegitimate. The Mandate of Heaven added a moral framework: Heaven grants rule to the virtuous and withdraws it from the corrupt. This meant any future conqueror could also claim Heaven's mandate (justifying their own takeover), while rulers were incentivized to govern virtuously (lest they appear to be losing Heaven's favor). The doctrine also provided a theoretical explanation for natural disasters and social disorder as signs of Heaven's displeasure, giving political meaning to otherwise random events. Every subsequent Chinese dynasty that replaced its predecessor could invoke the same template."
-  explanation: "The doctrine's durability came from its structural generalizability — it could justify any successful transfer of power while condemning any predecessor as corrupt. It also provided a feedback mechanism linking governance quality to political stability in the public imagination, which served both rulers (who could cite it as motivation for good rule) and subjects (who could use it to frame resistance against tyranny as Heaven's will)."
+  answer: "It was written later, by people who followed those who beat him. They had a reason to make him look bad."
+  explanation: "It may still hold a grain of truth: many wine vessels were found. But that is a guess, not a proof."
 ```
 
 ## Explainer
 
-You've learned to use periodization as an organizing tool — dividing history into phases with identifiable characteristics and transition points. China's Shang and Zhou dynasties are foundational periods that established patterns of political organization, writing, and philosophical thought that persisted for over three millennia. But appreciating them requires resisting a natural assumption: that "ancient Chinese civilization" was always essentially what China became. The Shang were not proto-Han Chinese ruling over a unified China — they were one of several competing regional powers in the North China Plain, distinguished by their material culture, religious practices, and eventually their writing system.
+The story goes that in 1899 a scholar in Beijing saw signs on old bones that were being sold as medicine. What did they say?
 
-The Shang Dynasty (c. 1600–1046 BCE) is the first Chinese dynasty confirmed by both archaeological evidence and written records. The written records are extraordinary: **oracle bones** — animal shoulder blades and turtle plastrons used in royal divination. Shang diviners would apply heated metal to bones, causing cracks, then interpret the crack patterns as divine answers to questions posed by the king. These questions ranged from military strategy ("Will we prevail in the campaign against the Qiang?") to agricultural forecasting ("Will there be rain for the harvest?") to the health of the royal family. The inscriptions recording these queries and sometimes their outcomes constitute the **earliest Chinese writing** — an ancestor of modern Chinese characters. For a historian, they are a uniquely intimate primary source: direct records of royal anxiety and aspiration, not the polished retrospective narratives most ancient sources provide.
+They carried questions, such as “Will it rain?” and “Will the birth go well?” They had been asked at the court of the Shang kings in Anyang, from about 1250 BC.
 
-The Zhou Dynasty's emergence (1046 BCE) introduced one of history's most consequential political doctrines. When the Zhou overthrew the last Shang king — who they characterized as depraved and tyrannical — they faced a legitimacy problem: they had conquered a dynasty that claimed divine sanction. Their solution was the **Mandate of Heaven** (*tianming*): the idea that Heaven (*tian*) grants the right to rule to virtuous kings, and withdraws it from corrupt ones, signaled by natural disasters, social disorder, and ultimately military defeat. The Zhou conquest was not rebellion — it was Heaven's own judgment against the Shang. This doctrine did three powerful things simultaneously: it justified the Zhou takeover, established a moral framework for legitimate rule, and provided a theoretical account of dynastic change that would be invoked by every subsequent Chinese dynasty that replaced its predecessor.
+It went like this. Small pits were made in a cattle bone or a turtle shell. Then it was heated until it cracked. The king read the cracks. The question, and sometimes what happened, were carved beside them. We call these pieces oracle bones, because people used them to ask what was hidden.
 
-The Zhou's political structure — a centralized king granting fiefs to royal relatives and loyal allies — worked while the dynasty was strong, but gradually the fiefholders became autonomous rulers in their own right. By the **Spring and Autumn period** (771–476 BCE) and **Warring States period** (475–221 BCE), the Zhou king was a ceremonial figurehead while dozens of competing states fought for dominance. This decentralization had an unexpected cultural consequence: the political crisis of competing states created enormous demand for advisors who could offer practical wisdom on governance, diplomacy, and statecraft. Into this intellectual market stepped the great philosophers: Confucius developed his ethics of ritual propriety and social hierarchy as a response to the disorder he witnessed; Daoism emerged as a rejection of the artificiality of social conventions; Legalists argued that strong laws and punishments, not virtue, were what held states together. The Zhou era is thus simultaneously the period of China's greatest political fragmentation and its greatest philosophical creativity — a pattern that echoes in other civilizations facing political crisis.
+See what one bone can tell. It says, “Fu Hao is to gather men for war.”
+
+First, what is certain? At the court, a woman of this name was thought of as a leader.
+
+Second, is there another trace? Her tomb, found in 1976, held axes and 468 bronzes.
+
+Third, what can we conclude? She was very likely a wife of King Wu Ding.
+
+Fourth, what is not told? We do not learn what her soldiers thought. Nor do we learn what people felt who were killed to be buried with the mighty.
+
+The Shang did not rule all of China. In the southwest, at Sanxingdui, others cast huge bronze masks.
+
+About 1046 BC the Zhou won. They said that Heaven takes the right to rule from bad kings and gives it to good ones. This is called the Mandate of Heaven. A mandate is a right to act, and this one could be turned against the Zhou too.
+
+The Zhou gave land to relatives. In 771 BC their capital fell, the court moved east, and the lords became their own masters. Confucius, a teacher, lived then, by tradition from 551 to 479 BC. From about 475 BC the great wars began. By 221 BC the state of Qin had beaten all the others.
+
+And before the Shang? There are cities such as Erlitou, but no texts. Later books tell of a ruling house called Xia and of Yu, who tamed a flood. Whether Erlitou was its city is argued about.
 
 

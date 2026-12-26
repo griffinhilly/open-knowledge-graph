@@ -23,61 +23,86 @@ status: validated
 # Social Contract Theory and Political Obligation
 
 ## Core Idea
-Social contract theory proposes that legitimate political authority arises from an agreement among individuals to form a government and accept its rules. This theory underlies modern democracy, explains why people have obligations to obey law, and justifies limitations on governmental power.
+Why should you obey a state that you never chose? One answer says that rule is a kind of agreement. You did agree, or you would have good reason to. To test this, thinkers imagine life without a state and ask what would be missing. Hobbes, Locke and Rousseau imagined different things and got different states. Critics ask who was really asked, and whether anybody could say no.
 
 ## How It's Best Learned
-Read excerpts from Hobbes, Locke, and Rousseau to understand different versions of the theory. Apply the logic to contemporary social agreements (constitutional moments, revolutions, independence). Debate whether consent can be inferred from residence or must be explicit.
+You can do this alone or with any partner.
+
+1. Imagine your street without any state for a month.
+2. Write three things that get worse and one that does not.
+3. Write one rule that would help, and say who should watch over it.
+4. Look at your rule. Does it calm a fear, as Hobbes wanted? Does it guard something of yours, as Locke wanted? Or does it have everyone decide together, as Rousseau wanted?
+5. Let one neighbor say no. What happens now?
+
+If you are stuck, ask what the person speaking fears most.
 
 ## Common Misconceptions
-The social contract is not a historical document or event. Not all people must actively agree; the theory explains obligation even when consent is implicit. The theory does not require unanimous agreement, only sufficient consensus to maintain order.
+- “They really signed it one day.” Most of these thinkers mean a test in thought.
+- “All three say the same.” Hobbes wants one strong ruler, Locke a state that can be dismissed, and Rousseau laws made by all.
+- Some say “Whoever stays has agreed.” That was Locke’s idea, and Hume answered that a poor farmhand cannot simply leave.
+- “The majority decides, so nobody has to agree.” The first agreement, to go by majorities at all, is thought of as everybody’s.
+- You may hear “No contract, no duties.” There can be other reasons, for example not to harm others.
 
 ## Questions
 
 ```yaml
-- question: "Locke argues that by remaining in a territory and using its roads and institutions, a person has implicitly consented to the government's authority. Which of the following is the strongest objection to this 'tacit consent' argument?"
+- question: "“You live here and use the roads, so you have agreed.” What is Hume’s objection?"
   type: multiple-choice
   options:
-    - "People don't actually sign contracts with governments, so consent cannot be real"
-    - "Residence is not always a meaningful choice — the poor and marginalized often cannot simply leave"
-    - "Locke's argument only applies to people who own property"
-    - "Tacit consent cannot override explicit disagreement with specific laws"
-  answer: 1
-  explanation: "The deepest objection to Locke's tacit consent argument is that it treats residence as a voluntary act when it often is not. Emigration requires resources, legal status, and opportunity. For many people — especially the poor and historically marginalized — 'staying means consenting' is not a meaningful choice. This critique motivates later theorists like Rawls to shift from asking what people *did* consent to (tacit or explicit) to asking what they *would* consent to under fair conditions."
+    - "Many people cannot simply leave."
+    - "Roads are not the same as laws."
+    - "Only owners of land can agree."
+    - "Nobody really uses the roads."
+  answer: 0
+  explanation: "To stay is a yes only if one could also go. Hume compares it with somebody who was carried aboard a ship asleep."
 
-- question: "A political activist argues that a law is illegitimate because it violates fundamental rights that individuals possessed before any government existed — rights that government was created specifically to protect. Which social contract theorist's framework most directly underwrites this argument?"
+- question: "In our words: “If the guard robs the house, one may send the guard away.” Whose thought is this?"
   type: multiple-choice
   options:
-    - "Hobbes — because he prioritizes sovereign authority to maintain order"
-    - "Locke — because he grounds pre-political natural rights that limit and can dissolve government"
-    - "Rousseau — because he emphasizes collective self-governance through the general will"
-    - "Rawls — because his veil of ignorance produces principles that constrain legislation"
+    - "Hobbes"
+    - "Locke"
+    - "Rousseau"
   answer: 1
-  explanation: "Locke's social contract begins from the premise that natural rights to life, liberty, and property exist before government. Individuals create government only to protect these pre-existing rights, and they retain the right to dissolve a government that violates them. This Lockean logic is the direct ancestor of arguments about constitutional rights, natural law, and the right of revolution."
+  explanation: "For Locke the state is there to guard rights that people already have. If it breaks them, it can be dismissed. Hobbes feared that more than a bad ruler."
 
-- question: "All major social contract theorists agree that political obligation is binding because it is, in some sense, self-imposed — grounded in consent (actual or hypothetical) rather than mere force."
+- question: "Hobbes thought that people without a state would have to live in fear of each other."
   type: true-false
   answer: true
-  explanation: "Despite their many disagreements about the state of nature and the form of legitimate government, Hobbes, Locke, Rousseau, and Rawls share this structural claim: obedience to law is morally different from submission to a conqueror because it reflects a form of agreement. You are obligated to follow the law not because someone conquered you, but because you — or your rational counterpart in the thought experiment — consented to those terms. This is what distinguishes legitimate authority from mere power."
+  explanation: "So he wanted one strong power. Rousseau thought that humans were not bad by nature."
 
-- question: "Social contract theory holds that there was a real historical moment when individuals gathered, deliberated, and explicitly agreed to form a government — and this founding event is what makes current laws binding."
+- question: "For most of its thinkers the social contract is a test in thought and not a meeting that took place."
   type: true-false
-  answer: false
-  explanation: "The 'social contract' is a thought experiment, not a historical event. No such founding meeting occurred. The theory asks a hypothetical question: what political arrangement would rational individuals agree to if they were choosing from scratch? The answer to that hypothetical is what justifies real political authority — not because anyone actually signed anything, but because legitimate government is the kind of arrangement that rational people would agree to. Conflating the thought experiment with history is one of the most common misconceptions about the theory."
+  answer: true
+  explanation: "They ask what people would have reason to agree to. Critics reply that a promise not made binds nobody."
 
-- question: "What is the 'state of nature' thought experiment, and why is it central to social contract theory's justification of political authority?"
+- question: "What is the “state of nature,” and why do thinkers imagine it?"
   type: short-answer
-  answer: "The state of nature is a hypothetical scenario imagining what human life would be like before any government or political institutions existed. Social contract theorists use it to identify the problems that government is meant to solve and the terms rational individuals would accept to escape those problems. Hobbes's brutal state of nature justifies strong sovereign power; Locke's benign state of nature justifies limited government that protects pre-existing rights; Rousseau's peaceful state of nature makes social inequality the problem government must address. The thought experiment is central because it derives political obligation from rational self-interest: if government solves the problems of the state of nature on terms you would have accepted, you are bound by it even without explicit agreement."
-  explanation: "The state of nature functions as a baseline against which to evaluate political arrangements. It asks: what would life be like without this government? The answer identifies what government is for — and sets the limits on what kind of government is legitimate. This is why different theorists' different descriptions of the state of nature lead to dramatically different political conclusions."
+  answer: "It is life without any state, thought up in the mind. What is missing there shows what a state is for and how far its power should go."
+  explanation: "Hobbes missed safety, Locke a fair judge, and Rousseau saw that trouble came with property and envy."
 ```
 
 ## Explainer
 
-You already know that authority requires legitimacy — that power alone is not enough to make obedience morally obligatory. Social contract theory is the most influential answer to the question: *where does that legitimacy come from?* The core move is a thought experiment. Imagine people in a **state of nature** — before governments exist — and ask: what kind of political arrangement would rational individuals voluntarily agree to? The answer to that hypothetical question is what justifies real political authority.
+You never signed anything to join your country. So why should its law bind you?
 
-The three great contract theorists give strikingly different answers because they imagine different states of nature. Hobbes describes pre-political life as a war of all against all — "solitary, poor, nasty, brutish, and short" — and concludes that rational people would surrender nearly all rights to a sovereign in exchange for security. Locke begins from a more benign state of nature where natural rights to life, liberty, and property already exist; people create government only to protect those pre-existing rights, and can dissolve government when it violates them. Rousseau argues that natural humans are peaceful and free, and that social inequality is the product of civilization rather than nature — the legitimate social contract must preserve collective self-governance, not merely protect individual holdings.
+A famous answer says to think of rule as an agreement. It was not signed one day. It is one that you would have good reason to agree to. This idea is called the social contract.
 
-These different starting points generate different political conclusions. Hobbes's logic supports near-absolute sovereignty; Locke's underwrites limited government and the right of revolution; Rousseau's inspires participatory democracy and popular sovereignty. Despite their disagreements, all three share the structural claim: **political obligation is binding because it is (in some sense) self-imposed**. You are obligated to follow the law not because someone conquered you, but because you — or your rational counterpart in the hypothetical — agreed to those terms.
+To test it, imagine forty people on an island after a shipwreck. There is no government, no police and no judge. Thinkers call life without any state the “state of nature.”
 
-The hardest problem for the theory is consent. You likely never signed anything. Locke's response is the concept of **tacit consent**: by remaining in a territory, enjoying its protections, and using its roads and institutions, you implicitly accept its authority. Critics find this unconvincing — residence is not always a real choice, especially for the poor. Later theorists like Rawls reframe the problem: instead of asking what people *did* consent to, ask what principles people *would* choose behind a **veil of ignorance** — not knowing their place in society. This hypothetical consent grounds Rawls's principles of justice. The debate about what kind of consent legitimizes authority is still very much alive in political philosophy.
+Thomas Hobbes would say that at night nobody sleeps, because each fears the others. So everyone should give nearly all power to one ruler, and keep it that way.
 
-The practical payoff of knowing this theory is that it lets you identify the underlying logic in political arguments you encounter every day. When someone says a law is illegitimate because it violates fundamental rights, that is Lockean social contract reasoning. When someone argues that democratic majorities can legitimately override individual preferences, they are invoking something closer to Rousseau's general will. When national security arguments justify sweeping executive power, the ghost of Hobbes is present. Social contract theory is not just historical philosophy — it is the grammar of modern political justification.
+John Locke would say that each person already owns the hut that they built. What is missing is a fair judge. So the islanders found a state to be that judge and guard what is theirs. If it steals, they may dismiss it.
+
+Jean-Jacques Rousseau would say that people alone were peaceful, and trouble came with the first fence. So all should make the laws together, and then nobody has a master.
+
+The same island gives three starting points and three different states.
+
+But who has agreed? Giving consent means saying yes. Some people swear an oath, yet most just stay. Locke called that silent consent. David Hume answered with a picture. You were carried aboard a ship asleep, and now you are free to jump into the sea.
+
+Others say it is enough that you would agree. Ronald Dworkin answered that a contract I would have signed is no contract.
+
+Carole Pateman and Charles Mills asked who was meant by “all.” Women and people who were not white were mostly left out.
+
+John Rawls used the idea in 1971 as a test. Choose the rules before you know whether you will be rich or poor, ill or well.
+
+The idea has moved many people who wrote constitutions, the basic laws of a country. Whether it can really explain why we should obey is still argued about.

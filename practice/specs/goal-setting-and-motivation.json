@@ -1,0 +1,787 @@
+{
+ "topic": "goal-setting-and-motivation",
+ "learner": "self",
+ "understand": {
+  "goal": "a goal says what; a plan says when, where and how",
+  "if-then": "an if-then plan ties a step to a moment: “If I put down my school bag, then I take out the drum”",
+  "studies": "94 studies put together: people with such plans reached their goals clearly more often on average; it helps most when one really wants the goal, and little when the plan is vague",
+  "from-in-out": "interest and values pull from inside, rewards and pressure from outside; often both are there",
+  "both-count": "in 183 studies interest went more with how well something was done, rewards more with how much; the two need not fight",
+  "let-go": "changing a goal or letting it go can be a good decision",
+  "not-will": "a goal missed is no proof of a weak will; time, money, health and other people have a say",
+  "whose": "nobody has to want what others want for them; training through pain, hunger or fear is no goal"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells a wish, a goal and an if-then plan apart"
+  },
+  "turn": {
+   "claim": "transfer",
+   "does": "decides whether the plan, the goal or something else needs to change"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "ties a small step to a moment that comes anyway"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "thinks through what rewards do"
+  }
+ },
+ "errors": {
+  "kind-as-w": {
+   "looks": "chose “a wish: one cannot see when it is reached” where it does not fit",
+   "suggests": "it sounds firm, so it may seem more than a wish",
+   "next": "ask: how would somebody else see that it is done?"
+  },
+  "kind-as-g": {
+   "looks": "chose “a goal: clear, but no plan yet” where it does not fit",
+   "suggests": "there is a number or a date, so it looks like a plan",
+   "next": "ask: what happens tomorrow, and at which moment?"
+  },
+  "kind-as-p": {
+   "looks": "chose “an if-then plan” where it does not fit",
+   "suggests": "a clear goal sounds much like a plan",
+   "next": "look for the moment that sets it off"
+  },
+  "turn-as-s": {
+   "looks": "chose “the plan: another time, place or way” where it does not fit",
+   "suggests": "the way looks blocked, so one may want to give up the goal",
+   "next": "ask: does the person still want it, and does it do them good?"
+  },
+  "turn-as-z": {
+   "looks": "chose “the goal: a new one, or none” where it does not fit",
+   "suggests": "giving up a goal sounds like losing",
+   "next": "ask: would a better plan make the person want it again?"
+  },
+  "turn-as-h": {
+   "looks": "chose “stop now and tell a grown-up” where it does not fit",
+   "suggests": "hard work can hurt a little, so one may think it belongs to it",
+   "next": "ask: does this hurt a person, or only take effort?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "wish-goal-or-plan",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "w": "a wish: one cannot see when it is reached",
+     "g": "a goal: clear, but no plan yet",
+     "p": "an if-then plan"
+    },
+    "items": [
+     {
+      "t": "“I want to have better ideas.”",
+      "g": "w",
+      "e": {
+       "g": "kind-as-g",
+       "p": "kind-as-p"
+      }
+     },
+     {
+      "t": "“This year I will be a better brother.”",
+      "g": "w",
+      "e": {
+       "g": "kind-as-g",
+       "p": "kind-as-p"
+      }
+     },
+     {
+      "t": "“I would like to read a lot, if I find the time.”",
+      "g": "w",
+      "e": {
+       "g": "kind-as-g",
+       "p": "kind-as-p"
+      }
+     },
+     {
+      "t": "“I am going to get really good at chess.”",
+      "g": "w",
+      "e": {
+       "g": "kind-as-g",
+       "p": "kind-as-p"
+      }
+     },
+     {
+      "t": "“When I speak, I want to feel calm.”",
+      "g": "w",
+      "e": {
+       "g": "kind-as-g",
+       "p": "kind-as-p"
+      }
+     },
+     {
+      "t": "“I will be tidier from now on.”",
+      "g": "w",
+      "e": {
+       "g": "kind-as-g",
+       "p": "kind-as-p"
+      }
+     },
+     {
+      "t": "“By summer I want to understand space.”",
+      "g": "w",
+      "e": {
+       "g": "kind-as-g",
+       "p": "kind-as-p"
+      }
+     },
+     {
+      "t": "“My drawings should have more life in them.”",
+      "g": "w",
+      "e": {
+       "g": "kind-as-g",
+       "p": "kind-as-p"
+      }
+     },
+     {
+      "t": "“I will take music seriously at last.”",
+      "g": "w",
+      "e": {
+       "g": "kind-as-g",
+       "p": "kind-as-p"
+      }
+     },
+     {
+      "t": "“I would love to speak Portuguese someday.”",
+      "g": "w",
+      "e": {
+       "g": "kind-as-g",
+       "p": "kind-as-p"
+      }
+     },
+     {
+      "t": "“I want to waste less time.”",
+      "g": "w",
+      "e": {
+       "g": "kind-as-g",
+       "p": "kind-as-p"
+      }
+     },
+     {
+      "t": "“I will have read four books by the end of May.”",
+      "g": "g",
+      "e": {
+       "w": "kind-as-w",
+       "p": "kind-as-p"
+      }
+     },
+     {
+      "t": "“When summer comes, I want to swim 200 meters without a stop.”",
+      "g": "g",
+      "e": {
+       "w": "kind-as-w",
+       "p": "kind-as-p"
+      }
+     },
+     {
+      "t": "“By Friday the model has a roof.”",
+      "g": "g",
+      "e": {
+       "w": "kind-as-w",
+       "p": "kind-as-p"
+      }
+     },
+     {
+      "t": "“I want to learn the song by heart before the party.”",
+      "g": "g",
+      "e": {
+       "w": "kind-as-w",
+       "p": "kind-as-p"
+      }
+     },
+     {
+      "t": "“On the first of June I want to know thirty Portuguese words.”",
+      "g": "g",
+      "e": {
+       "w": "kind-as-w",
+       "p": "kind-as-p"
+      }
+     },
+     {
+      "t": "“I am going to finish the scarf before it gets cold.”",
+      "g": "g",
+      "e": {
+       "w": "kind-as-w",
+       "p": "kind-as-p"
+      }
+     },
+     {
+      "t": "“In March I will play one game with the adults’ club.”",
+      "g": "g",
+      "e": {
+       "w": "kind-as-w",
+       "p": "kind-as-p"
+      }
+     },
+     {
+      "t": "“My talk is to last five minutes, not nine.”",
+      "g": "g",
+      "e": {
+       "w": "kind-as-w",
+       "p": "kind-as-p"
+      }
+     },
+     {
+      "t": "“I want to draw all ten birds from the park this month.”",
+      "g": "g",
+      "e": {
+       "w": "kind-as-w",
+       "p": "kind-as-p"
+      }
+     },
+     {
+      "t": "“If all goes well, I will beat my own time in September.”",
+      "g": "g",
+      "e": {
+       "w": "kind-as-w",
+       "p": "kind-as-p"
+      }
+     },
+     {
+      "t": "“I am going to hand in the essay one day early.”",
+      "g": "g",
+      "e": {
+       "w": "kind-as-w",
+       "p": "kind-as-p"
+      }
+     },
+     {
+      "t": "“I say five words in Portuguese when the kettle boils.”",
+      "g": "p",
+      "e": {
+       "w": "kind-as-w",
+       "g": "kind-as-g"
+      }
+     },
+     {
+      "t": "“I read four pages right after brushing my teeth.”",
+      "g": "p",
+      "e": {
+       "w": "kind-as-w",
+       "g": "kind-as-g"
+      }
+     },
+     {
+      "t": "“If it rains on Tuesday, I practice the turns in the hall.”",
+      "g": "p",
+      "e": {
+       "w": "kind-as-w",
+       "g": "kind-as-g"
+      }
+     },
+     {
+      "t": "“As soon as I sit on the bus, I open the word list.”",
+      "g": "p",
+      "e": {
+       "w": "kind-as-w",
+       "g": "kind-as-g"
+      }
+     },
+     {
+      "t": "“I draw one bird while the soup is on.”",
+      "g": "p",
+      "e": {
+       "w": "kind-as-w",
+       "g": "kind-as-g"
+      }
+     },
+     {
+      "t": "“If I am stuck for ten minutes, I write to Rui.”",
+      "g": "p",
+      "e": {
+       "w": "kind-as-w",
+       "g": "kind-as-g"
+      }
+     },
+     {
+      "t": "“Hanging up my coat is the sign to play the first line.”",
+      "g": "p",
+      "e": {
+       "w": "kind-as-w",
+       "g": "kind-as-g"
+      }
+     },
+     {
+      "t": "“If the phone buzzes, it goes into the drawer until six.”",
+      "g": "p",
+      "e": {
+       "w": "kind-as-w",
+       "g": "kind-as-g"
+      }
+     },
+     {
+      "t": "“On getting home I put the essay on the table before I eat.”",
+      "g": "p",
+      "e": {
+       "w": "kind-as-w",
+       "g": "kind-as-g"
+      }
+     },
+     {
+      "t": "“If I miss a day, I do half the amount on the next.”",
+      "g": "p",
+      "e": {
+       "w": "kind-as-w",
+       "g": "kind-as-g"
+      }
+     },
+     {
+      "t": "“I knit two rows while my sister sets the table.”",
+      "g": "p",
+      "e": {
+       "w": "kind-as-w",
+       "g": "kind-as-g"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "keep-change-or-stop",
+   "can": "turn",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "turn",
+    "groups": {
+     "s": "the plan: another time, place or way",
+     "z": "the goal: a new one, or none",
+     "h": "stop now and tell a grown-up"
+    },
+    "items": [
+     {
+      "t": "Jin wants to read at night, but he always falls asleep after a line.",
+      "g": "s",
+      "e": {
+       "z": "turn-as-z",
+       "h": "turn-as-h"
+      }
+     },
+     {
+      "t": "Nora still loves the harp; her neighbor sleeps when she wants to play.",
+      "g": "s",
+      "e": {
+       "z": "turn-as-z",
+       "h": "turn-as-h"
+      }
+     },
+     {
+      "t": "Rui learns words from a list and forgets them; he does want to learn.",
+      "g": "s",
+      "e": {
+       "z": "turn-as-z",
+       "h": "turn-as-h"
+      }
+     },
+     {
+      "t": "The pool is shut on Tuesdays, the only day on which Zuri swims.",
+      "g": "s",
+      "e": {
+       "z": "turn-as-z",
+       "h": "turn-as-h"
+      }
+     },
+     {
+      "t": "Olga wants to draw daily, but her pencils are always at school.",
+      "g": "s",
+      "e": {
+       "z": "turn-as-z",
+       "h": "turn-as-h"
+      }
+     },
+     {
+      "t": "Samir plans two hours a day and manages none; twenty minutes would do.",
+      "g": "s",
+      "e": {
+       "z": "turn-as-z",
+       "h": "turn-as-h"
+      }
+     },
+     {
+      "t": "Leyla’s practice partner has moved away, and she likes the game.",
+      "g": "s",
+      "e": {
+       "z": "turn-as-z",
+       "h": "turn-as-h"
+      }
+     },
+     {
+      "t": "Tom wants to bake for the feast; the recipe is far too hard for a start.",
+      "g": "s",
+      "e": {
+       "z": "turn-as-z",
+       "h": "turn-as-h"
+      }
+     },
+     {
+      "t": "Pablo forgets his drum exercises, although he looks forward to them.",
+      "g": "s",
+      "e": {
+       "z": "turn-as-z",
+       "h": "turn-as-h"
+      }
+     },
+     {
+      "t": "Isak wants to run with his club, and the bus comes too late.",
+      "g": "s",
+      "e": {
+       "z": "turn-as-z",
+       "h": "turn-as-h"
+      }
+     },
+     {
+      "t": "Mei looks at her phone after each sentence; the story matters to her.",
+      "g": "s",
+      "e": {
+       "z": "turn-as-z",
+       "h": "turn-as-h"
+      }
+     },
+     {
+      "t": "Jin finds out that he joined the choir only for a friend who has left.",
+      "g": "z",
+      "e": {
+       "s": "turn-as-s",
+       "h": "turn-as-h"
+      }
+     },
+     {
+      "t": "Nora has collected stamps for a year and is bored by them.",
+      "g": "z",
+      "e": {
+       "s": "turn-as-s",
+       "h": "turn-as-h"
+      }
+     },
+     {
+      "t": "Rui has seen what a vet does all day, and now he would rather build things.",
+      "g": "z",
+      "e": {
+       "s": "turn-as-s",
+       "h": "turn-as-h"
+      }
+     },
+     {
+      "t": "Zuri notices that she likes to watch chess and does not like to play.",
+      "g": "z",
+      "e": {
+       "s": "turn-as-s",
+       "h": "turn-as-h"
+      }
+     },
+     {
+      "t": "Olga’s aunt wants her to be a dancer. Olga would like to write.",
+      "g": "z",
+      "e": {
+       "s": "turn-as-s",
+       "h": "turn-as-h"
+      }
+     },
+     {
+      "t": "Samir wanted to win the cup; now he would rather coach the little ones.",
+      "g": "z",
+      "e": {
+       "s": "turn-as-s",
+       "h": "turn-as-h"
+      }
+     },
+     {
+      "t": "Leyla began Latin because of a book, and the book was all she wanted.",
+      "g": "z",
+      "e": {
+       "s": "turn-as-s",
+       "h": "turn-as-h"
+      }
+     },
+     {
+      "t": "Tom reached his 50 birds and does not care about the next 50.",
+      "g": "z",
+      "e": {
+       "s": "turn-as-s",
+       "h": "turn-as-h"
+      }
+     },
+     {
+      "t": "Pablo wants to keep only one hobby and picks the drum over tennis.",
+      "g": "z",
+      "e": {
+       "s": "turn-as-s",
+       "h": "turn-as-h"
+      }
+     },
+     {
+      "t": "Isak notices that he wanted the prize, not the photos, and the prize is gone.",
+      "g": "z",
+      "e": {
+       "s": "turn-as-s",
+       "h": "turn-as-h"
+      }
+     },
+     {
+      "t": "Mei has a new baby sister and would rather be at home this spring.",
+      "g": "z",
+      "e": {
+       "s": "turn-as-s",
+       "h": "turn-as-h"
+      }
+     },
+     {
+      "t": "Jin’s knee swells after each run, and the trainer says: “Go on.”",
+      "g": "h",
+      "e": {
+       "s": "turn-as-s",
+       "z": "turn-as-z"
+      }
+     },
+     {
+      "t": "Nora skips meals to be lighter for the show.",
+      "g": "h",
+      "e": {
+       "s": "turn-as-s",
+       "z": "turn-as-z"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Rui’s father locks him in until he plays without a mistake.",
+      "g": "h",
+      "e": {
+       "s": "turn-as-s",
+       "z": "turn-as-z"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Zuri felt faint in the water twice this week.",
+      "g": "h",
+      "e": {
+       "s": "turn-as-s",
+       "z": "turn-as-z"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Olga’s trainer wants to stretch her alone, behind a closed door.",
+      "g": "h",
+      "e": {
+       "s": "turn-as-s",
+       "z": "turn-as-z"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Samir sleeps three hours a night and nods off on his bicycle.",
+      "g": "h",
+      "e": {
+       "s": "turn-as-s",
+       "z": "turn-as-z"
+      }
+     },
+     {
+      "t": "Leyla is hit when she comes home with second place.",
+      "g": "h",
+      "e": {
+       "s": "turn-as-s",
+       "z": "turn-as-z"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Tom takes pills from a teammate so as to train longer.",
+      "g": "h",
+      "e": {
+       "s": "turn-as-s",
+       "z": "turn-as-z"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Pablo cries before each lesson, because the teacher shouts at him.",
+      "g": "h",
+      "e": {
+       "s": "turn-as-s",
+       "z": "turn-as-z"
+      }
+     },
+     {
+      "t": "Isak has chest pain when he sprints.",
+      "g": "h",
+      "e": {
+       "s": "turn-as-s",
+       "z": "turn-as-z"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Mei thinks that she would rather be dead than fail.",
+      "g": "h",
+      "e": {
+       "s": "turn-as-s",
+       "z": "turn-as-z"
+      },
+      "w": "w3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "build-an-if-then",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "Samir wants to know thirty Portuguese words by June.",
+      "h": "he forgets it; in the evening he is tired",
+      "p": "“When I sit on the bus, I open the list.” “If I am too tired in the evening, I listen to five words.”"
+     },
+     {
+      "g": "Olga wants to draw all ten birds in the park.",
+      "h": "it rains; the birds fly off",
+      "p": "“If it rains, I draw from a photo.” “If a bird flies off, I draw only its outline.”"
+     },
+     {
+      "g": "Tom wants to finish the scarf before winter.",
+      "h": "he makes a mistake and puts it away for weeks",
+      "p": "“If I drop a stitch, I take it to Grandma on Sunday.”"
+     },
+     {
+      "g": "Leyla wants to write a story for the school paper by Friday.",
+      "h": "she stares at the empty page; her phone buzzes",
+      "p": "“When I sit down, I first write a bad sentence.” “If it buzzes, the phone goes into the hall.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented goal: {g} | what gets in the way: {h}",
+   "ask": "find a moment that comes every day anyway | tie the smallest useful step to it: “When ..., I ...” | write a second one for the hurdle: “If ..., then I ...” | compare: {p} | make both so exact that somebody else could film it | where would even the best plan not help? | last: what does the person do after a week in which nothing worked?",
+   "watch": [
+    {
+     "see": "your plan names a moment that really comes",
+     "means": "then it does not have to be remembered",
+     "next": "test it: when did this moment come yesterday?"
+    },
+    {
+     "see": "you wrote: “If I have time, ...”",
+     "means": "time is no moment, it has to be made",
+     "next": "take something that happens: a door, a meal, a bus"
+    },
+    {
+     "see": "your step takes an hour",
+     "means": "that is a big step for a start",
+     "next": "cut it until it takes five minutes"
+    },
+    {
+     "see": "you wrote: “Then the person must have more discipline”",
+     "means": "people mostly fail because of the plan, the time or the conditions",
+     "next": "change one of the three"
+    }
+   ],
+   "safety": "invented goals; no goals about weight, food or looks"
+  },
+  {
+   "id": "reward-or-interest",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "A library gives a sticker for each book read.",
+      "v": "more books, perhaps thinner ones; whoever loves reading reads on anyway"
+     },
+     {
+      "c": "A club pays two dollars for each picked-up bag of litter.",
+      "v": "here the amount counts, and a reward fits it well"
+     },
+     {
+      "c": "A teacher promises a prize for the most beautiful poem.",
+      "v": "the prize can give a push to begin; a good poem needs interest and time as well"
+     },
+     {
+      "c": "A grandfather gives money for good marks.",
+      "v": "it can help for a while; it does not explain fractions, and it can press"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented case: {c} | 183 studies put together: interest went more with how well something was done, rewards more with how much of it was done",
+   "ask": "what is counted here: how much, or how well? | what will probably happen in the first week, and what after the reward ends? | one thought: {v} | change one thing so that interest gets a chance: choice, help, showing it to somebody | “Rewards spoil everything.” is that what the studies say? | how could one test it with two groups?",
+   "watch": [
+    {
+     "see": "you wrote that both can work together",
+     "means": "that is what the review says too",
+     "next": "give an example in which both are there"
+    },
+    {
+     "see": "you wrote: “Rewards are bad”",
+     "means": "for amounts and for beginning they can be useful",
+     "next": "name one task for which a reward suits well"
+    },
+    {
+     "see": "you noticed that somebody may be pressed by it",
+     "means": "rewards can feel like orders",
+     "next": "write how the person could say no"
+    },
+    {
+     "see": "you are punished, hit or locked in when you do not reach what others want",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust right away | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "invented cases; nobody has to tell about marks or money at home"
+  }
+ ],
+ "left_out": {
+  "money goals": "financial-goal-setting has them",
+  "what to say to oneself after a failure": "growth-mindset-vs-fixed-mindset has it"
+ },
+ "sources": [
+  "https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions",
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:24491020&format=json&resultType=core"
+ ],
+ "lines": {
+  "kind": "what is this?",
+  "kind.w": "nobody could say on which day it has come true",
+  "kind.g": "one can see when it is reached, but not when and where the work is done",
+  "kind.p": "a moment is tied to an act, so nobody has to decide anew",
+  "turn": "somebody works toward a goal, and something gets in the way. what needs to change here?",
+  "turn.s": "the goal still fits and does no harm; only the way does not work",
+  "turn.z": "the person wants something else now, or it was never their own goal; letting go is no failure",
+  "turn.h": "Somebody is being harmed, or the body gives a warning. No goal is worth that. Stop, and tell a grown-up now. If the first does not help, tell the next.",
+  "turn.w1": "A body needs food, and no goal is worth going without. Tell a grown-up now, and a doctor can help. It is not her fault.",
+  "turn.w2": "The body gives a warning, and no goal is worth that. Stop, tell a grown-up, and have a doctor called now. If somebody faints or struggles to breathe, call 911.",
+  "turn.w3": "This needs help now, and it is not her fault. Tell a grown-up now, and call or text 988, day or night. You can do that yourself. In danger now, call 911.",
+  "turn.w4": "No goal asks for this, and it is not the fault of the young person. Tell a grown-up now, or call Childhelp, 1-800-422-4453, day or night, or text GO to that number. In danger now, call 911.",
+  "turn.w5": "The body gives a warning. Get out of the water, tell a grown-up now, and do not swim until a doctor has said yes. If somebody passes out, call 911.",
+  "turn.w6": "Take no more of them, and tell a grown-up now. Poison Help, 1-800-222-1222, answers day or night. Call 911 if somebody collapses, has a seizure, has trouble breathing or cannot be woken."
+ }
+}

@@ -1,0 +1,916 @@
+{
+ "topic": "narrative-writing",
+ "learner": "self",
+ "understand": {
+  "scene": "a scene slows down: one place, one stretch of time, what is done and said, moment by moment",
+  "summary": "a summary speeds up: days or years in a sentence; it is needed for the way between scenes",
+  "reflection": "reflection steps out and says what the writer makes of it now",
+  "choose": "give the scene to the moment on which the point hangs, not to the loudest one",
+  "point": "a narrative essay has a point; without it the reader asks: why do you tell me this?",
+  "ordinary": "a small event can carry a strong point; nothing dramatic is needed",
+  "place": "reflection may come at the end, in the middle or in single words; it need not be a moral",
+  "honest": "a true story does not add events; an invented one says so, or everybody knows it is a story",
+  "free": "nobody has to write about their own life; choose something you like to share, or invent"
+ },
+ "can": {
+  "speed": {
+   "claim": "explain",
+   "does": "tells scene, summary and reflection apart"
+  },
+  "moment": {
+   "claim": "transfer",
+   "does": "chooses the moment that should be told slowly"
+  },
+  "stretch": {
+   "claim": "produce",
+   "does": "tells the way in one sentence and one minute as a scene"
+  },
+  "swap": {
+   "claim": "transfer",
+   "does": "finds the wrongly chosen scene in a draft and turns the weights round"
+  }
+ },
+ "errors": {
+  "takes-it-as-s": {
+   "looks": "takes it for a scene",
+   "suggests": "it has a detail or a picture in it",
+   "next": "could you film it in one go, without a jump in time?"
+  },
+  "takes-it-as-m": {
+   "looks": "takes it for a summary",
+   "suggests": "it is short or tells of the past",
+   "next": "how much time passes in these lines?"
+  },
+  "takes-it-as-r": {
+   "looks": "takes it for reflection",
+   "suggests": "the narrator speaks of themselves",
+   "next": "does something happen here, or does the narrator think about what happened?"
+  },
+  "goes-for-the-loudest": {
+   "looks": "picks the most exciting moment",
+   "suggests": "scenes are often exciting",
+   "next": "does the point hang on this moment?"
+  },
+  "goes-for-the-way-there": {
+   "looks": "picks a step on the way",
+   "suggests": "it belongs to the story",
+   "next": "could one sentence do for it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "slow-fast-or-stepping-back",
+   "can": "speed",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "speed",
+    "groups": {
+     "s": "Scene: we are there, moment by moment",
+     "m": "Summary: much time in few words",
+     "r": "Reflection: the narrator says what they make of it"
+    },
+    "items": [
+     {
+      "t": "Dana put the cup down. It rattled. “You knew,” she said to the window.",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "m": "takes-it-as-m",
+       "r": "takes-it-as-r"
+      }
+     },
+     {
+      "t": "The key would not turn. I pulled the door toward me, tried again, and heard the click.",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "m": "takes-it-as-m",
+       "r": "takes-it-as-r"
+      }
+     },
+     {
+      "t": "“Two tickets,” said my aunt. The man looked at the clock, then at our bags.",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "m": "takes-it-as-m",
+       "r": "takes-it-as-r"
+      }
+     },
+     {
+      "t": "I counted the steps under my breath. At nineteen the light went out.",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "m": "takes-it-as-m",
+       "r": "takes-it-as-r"
+      }
+     },
+     {
+      "t": "He held the egg against the lamp, turned it, and frowned.",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "m": "takes-it-as-m",
+       "r": "takes-it-as-r"
+      }
+     },
+     {
+      "t": "Nobody spoke. The goat ate the last page and looked up at us.",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "m": "takes-it-as-m",
+       "r": "takes-it-as-r"
+      }
+     },
+     {
+      "t": "My hand was on the bell. Behind the door somebody stopped singing.",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "m": "takes-it-as-m",
+       "r": "takes-it-as-r"
+      }
+     },
+     {
+      "t": "She folds the map wrong, unfolds it, folds it again. The bus is already turning the corner.",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "m": "takes-it-as-m",
+       "r": "takes-it-as-r"
+      }
+     },
+     {
+      "t": "The first drop fell on the drawing. I laid my sleeve over it, then my whole arm.",
+      "g": "s",
+      "w": "s9",
+      "e": {
+       "m": "takes-it-as-m",
+       "r": "takes-it-as-r"
+      }
+     },
+     {
+      "t": "“Is it broken?” Omar held the radio to his ear and shook it. Something small rolled inside.",
+      "g": "s",
+      "w": "s10",
+      "e": {
+       "m": "takes-it-as-m",
+       "r": "takes-it-as-r"
+      }
+     },
+     {
+      "t": "The ball went over the wall. We listened. No glass, no shout, then a dog.",
+      "g": "s",
+      "w": "s11",
+      "e": {
+       "m": "takes-it-as-m",
+       "r": "takes-it-as-r"
+      }
+     },
+     {
+      "t": "I bit into the bread. Salt. I looked at my brother, and he looked at the sugar jar.",
+      "g": "s",
+      "w": "s12",
+      "e": {
+       "m": "takes-it-as-m",
+       "r": "takes-it-as-r"
+      }
+     },
+     {
+      "t": "That summer we fished every morning and argued every night.",
+      "g": "m",
+      "w": "m1",
+      "e": {
+       "s": "takes-it-as-s",
+       "r": "takes-it-as-r"
+      }
+     },
+     {
+      "t": "For three years I walked past the shop without going in.",
+      "g": "m",
+      "w": "m2",
+      "e": {
+       "s": "takes-it-as-s",
+       "r": "takes-it-as-r"
+      }
+     },
+     {
+      "t": "The letters came less and less often, and after the move to the coast they stopped.",
+      "g": "m",
+      "w": "m3",
+      "e": {
+       "s": "takes-it-as-s",
+       "r": "takes-it-as-r"
+      }
+     },
+     {
+      "t": "By the time I was ten, we had moved four times.",
+      "g": "m",
+      "w": "m4",
+      "e": {
+       "s": "takes-it-as-s",
+       "r": "takes-it-as-r"
+      }
+     },
+     {
+      "t": "She learned the trade, saved her money, and opened a shop of her own in 1998.",
+      "g": "m",
+      "w": "m5",
+      "e": {
+       "s": "takes-it-as-s",
+       "r": "takes-it-as-r"
+      }
+     },
+     {
+      "t": "Most evenings he sat at the radio, and most evenings it only hissed.",
+      "g": "m",
+      "w": "m6",
+      "e": {
+       "s": "takes-it-as-s",
+       "r": "takes-it-as-r"
+      }
+     },
+     {
+      "t": "The rehearsals dragged on through the winter, and one by one the tenors gave up.",
+      "g": "m",
+      "w": "m7",
+      "e": {
+       "s": "takes-it-as-s",
+       "r": "takes-it-as-r"
+      }
+     },
+     {
+      "t": "We tried everything: tape, string, wax, and in the end a new hose.",
+      "g": "m",
+      "w": "m8",
+      "e": {
+       "s": "takes-it-as-s",
+       "r": "takes-it-as-r"
+      }
+     },
+     {
+      "t": "The new roof took the village two summers and every free Sunday.",
+      "g": "m",
+      "w": "m9",
+      "e": {
+       "s": "takes-it-as-s",
+       "r": "takes-it-as-r"
+      }
+     },
+     {
+      "t": "Over the next weeks, the whole class learned to whistle, and the teachers learned to live with it.",
+      "g": "m",
+      "w": "m10",
+      "e": {
+       "s": "takes-it-as-s",
+       "r": "takes-it-as-r"
+      }
+     },
+     {
+      "t": "My grandmother had crossed the sea twice before she turned twenty.",
+      "g": "m",
+      "w": "m11",
+      "e": {
+       "s": "takes-it-as-s",
+       "r": "takes-it-as-r"
+      }
+     },
+     {
+      "t": "Every fall the same man came, sharpened our knives, and told the same joke.",
+      "g": "m",
+      "w": "m12",
+      "e": {
+       "s": "takes-it-as-s",
+       "r": "takes-it-as-r"
+      }
+     },
+     {
+      "t": "I thought at the time that he was being rude. Today I think he was afraid.",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "s": "takes-it-as-s",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "Perhaps that is why I still count stairs.",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "s": "takes-it-as-s",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "What stayed with me is not the race but the shoes that somebody lent me.",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "s": "takes-it-as-s",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "It was a small lie. It took me years to see how much it had cost her.",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "s": "takes-it-as-s",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "I used to tell this story as a joke. I do not find it so funny any more.",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "s": "takes-it-as-s",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "There are people who help you without looking up, and I want to be one of them.",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "s": "takes-it-as-s",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "If the bus had been on time, I would never have learned her name. Luck is an odd teacher.",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "s": "takes-it-as-s",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "He never explained it, and I have stopped needing him to.",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "s": "takes-it-as-s",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "Only now, writing it down, do I notice that nobody asked my sister.",
+      "g": "r",
+      "w": "r9",
+      "e": {
+       "s": "takes-it-as-s",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "Some doors you remember because you did not open them.",
+      "g": "r",
+      "w": "r10",
+      "e": {
+       "s": "takes-it-as-s",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "I had wanted to win. I had not known how much I also wanted to be seen losing well.",
+      "g": "r",
+      "w": "r11",
+      "e": {
+       "s": "takes-it-as-s",
+       "m": "takes-it-as-m"
+      }
+     },
+     {
+      "t": "Was it brave? I am still not sure; it felt more like having no other idea.",
+      "g": "r",
+      "w": "r12",
+      "e": {
+       "s": "takes-it-as-s",
+       "m": "takes-it-as-m"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-moment-gets-the-scene",
+   "can": "moment",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "moment",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Point: my brother had been listening all along.",
+      "a": "He hums the tune that I practiced alone.",
+      "no": {
+       "The power goes out in the whole street and somebody screams next door.": "goes-for-the-loudest",
+       "I practice the piano for weeks behind a closed door.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Point: asking for help was harder than the climb.",
+      "a": "I stand in front of the guide and cannot get the word out.",
+      "no": {
+       "Stones break loose and crash into the valley.": "goes-for-the-loudest",
+       "We drive to the foot of the mountain.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Point: the strict teacher had a soft spot.",
+      "a": "She ties the lace of the boy who is shaking.",
+      "no": {
+       "The fire alarm sends the whole school into the yard.": "goes-for-the-loudest",
+       "She corrects tests for a whole term.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Point: we became a team when we lost.",
+      "a": "After the final whistle, nobody leaves the bench alone.",
+      "no": {
+       "The other side scores from forty yards and their whole crowd jumps up.": "goes-for-the-loudest",
+       "We train twice a week all winter.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Point: my grandfather trusted me with the shop.",
+      "a": "He puts the key on the counter and goes to lunch.",
+      "no": {
+       "The dog knocks over the tower of cans, and they roll out into the street.": "goes-for-the-loudest",
+       "I sweep the floor on many Saturdays.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Point: a stranger’s joke saved my first day.",
+      "a": "In the lunch line, someone says that the soup is older than the school.",
+      "no": {
+       "A window falls out of its frame in the hallway and breaks in front of the principal.": "goes-for-the-loudest",
+       "I look for my room on three floors.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Point: I had been unfair to the new neighbor.",
+      "a": "I find my lost cat’s bowl, filled, on his step.",
+      "no": {
+       "Lightning throws a tree onto the power line during the storm.": "goes-for-the-loudest",
+       "For weeks I complain about his van.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Point: the old camera taught me to wait.",
+      "a": "One picture is left on the film, and I lower the camera.",
+      "no": {
+       "A flock of a thousand birds bursts out of the reeds.": "goes-for-the-loudest",
+       "I buy the camera at a yard sale.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Point: she had decided to stay.",
+      "a": "She unpacks the last box, the one with the lamp.",
+      "no": {
+       "A truck gets stuck under the bridge outside and the drivers behind it honk for an hour.": "goes-for-the-loudest",
+       "She looks at eleven rooms in a month.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Point: the quietest person ran the kitchen.",
+      "a": "When the oven dies, all heads turn to Mina.",
+      "no": {
+       "The oven dies with a bang and a cloud of smoke.": "goes-for-the-loudest",
+       "Forty potatoes are peeled before noon.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Point: I learned to read my father’s silence.",
+      "a": "He sets out two cups and says nothing, and I sit down.",
+      "no": {
+       "The kettle boils over and the stove hisses.": "goes-for-the-loudest",
+       "We drive for five hours to the lake and stop twice for gas.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Point: the boat was worth more than its price.",
+      "a": "The buyer offers double, and I hear myself say no.",
+      "no": {
+       "A wave as high as a house lifts us and drops us hard on the other side.": "goes-for-the-loudest",
+       "We scrape the old paint off for a month.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Point: growing up means being the one who checks the door.",
+      "a": "I am in bed, get up again, and try the handle.",
+      "no": {
+       "A car alarm wakes the whole street at two and lights go on in every house.": "goes-for-the-loudest",
+       "My parents pack for their trip.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Point: the medal did not matter to her.",
+      "a": "She hangs it on the dog and goes to wash the cups.",
+      "no": {
+       "The crowd rises and roars her name until the loudspeaker gives up.": "goes-for-the-loudest",
+       "She runs the same hill every morning for a year, in rain and in snow.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Point: our street met because of a hole in the road.",
+      "a": "Someone puts a chair beside the hole, and a second one follows.",
+      "no": {
+       "A cyclist flies over the handlebars and lands in a hedge.": "goes-for-the-loudest",
+       "The town promises repairs for a year and sends us four polite letters.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Point: I was not the only one who was scared.",
+      "a": "In the dark, I hear the captain’s teeth chatter.",
+      "no": {
+       "Lightning splits the mast in two.": "goes-for-the-loudest",
+       "We load the boat and check the ropes.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Point: the recipe was a message.",
+      "a": "Between flour and salt I find my own name.",
+      "no": {
+       "The cake catches fire in front of all the guests.": "goes-for-the-loudest",
+       "I copy out forty recipes from her notebook.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Point: he had never seen the sea before.",
+      "a": "He tastes his wet finger and laughs.",
+      "no": {
+       "A whale rises beside the ferry, and people scream.": "goes-for-the-loudest",
+       "He sits in the train to the coast for nine hours.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Point: the map was wrong, and so was I.",
+      "a": "I hold the map against the hill and turn it, and turn it again.",
+      "no": {
+       "A bull charges at the fence and we run for our lives across the wet field.": "goes-for-the-loudest",
+       "We walk along the stream until noon.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Point: my little cousin was braver than all of us.",
+      "a": "She tells the biggest boy that the game is mean.",
+      "no": {
+       "The horse kicks the gate to pieces and gallops off through the yard.": "goes-for-the-loudest",
+       "We drive to the farm every Sunday.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Point: the choir needed the wrong note.",
+      "a": "She sings it again, on purpose, and the room goes still.",
+      "no": {
+       "One of the big lights crashes onto the empty stage.": "goes-for-the-loudest",
+       "She rehearses the song with us for seven weeks.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Point: promises are kept in small coins.",
+      "a": "He counts the last of the forty dollars onto my palm.",
+      "no": {
+       "The bank’s alarm rings while we stand in line.": "goes-for-the-loudest",
+       "I lend him the money in spring.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Point: I had outgrown the tree house.",
+      "a": "My knees touch my chin, and I start to laugh.",
+      "no": {
+       "A branch as thick as my leg breaks off in the wind.": "goes-for-the-loudest",
+       "My father and I build it over two summers.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Point: the interview was over before it began.",
+      "a": "She looks at my shoes and closes the folder.",
+      "no": {
+       "Outside, a siren drowns out the first question.": "goes-for-the-loudest",
+       "I write nine letters to nine shops.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Point: the winner was the one who stopped.",
+      "a": "Forty yards before the line, she turns round to the girl on the ground.",
+      "no": {
+       "The starter’s pistol makes everybody jump.": "goes-for-the-loudest",
+       "The runners pin on their numbers and stretch their legs beside the track.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Point: I found my language again at a market stall.",
+      "a": "The woman says the word for “plum,” and I answer before I think.",
+      "no": {
+       "A cart tips over, and melons roll down the hill.": "goes-for-the-loudest",
+       "We change trains twice and wait for an hour in the cold each time.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Point: the house had been waiting for noise.",
+      "a": "A shout comes back to us from every room.",
+      "no": {
+       "The ceiling of the barn falls in at night.": "goes-for-the-loudest",
+       "We carry forty boxes up the stairs.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Point: rules are there for people, not people for rules.",
+      "a": "We show the wrong ticket; the guard looks at my grandmother and opens the gate.",
+      "no": {
+       "The train rushes in, and hats fly along the platform and onto the rails.": "goes-for-the-loudest",
+       "We buy the wrong tickets at a machine.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Point: the gift was the time, not the watch.",
+      "a": "We take it apart on the kitchen table until midnight.",
+      "no": {
+       "The church tower is struck by lightning.": "goes-for-the-loudest",
+       "He wraps the watch in newspaper.": "goes-for-the-way-there"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Point: I stopped pretending to like chess.",
+      "a": "I lay my king down, though I am winning.",
+      "no": {
+       "The neighbor’s rocket lands on our balcony.": "goes-for-the-loudest",
+       "I play in the club for two years.": "goes-for-the-way-there"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-minute-long",
+   "can": "stretch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "somebody returns a thing that was borrowed long ago",
+      "w": "both sides see how much it meant, and nobody says so"
+     },
+     {
+      "e": "a cake for a stall sinks in the middle an hour before the sale",
+      "w": "the people in the kitchen find out who stays calm"
+     },
+     {
+      "e": "two people reach for the last umbrella in a shop",
+      "w": "a rude moment turns friendly"
+     },
+     {
+      "e": "a message goes to the wrong person",
+      "w": "the wrong person turns out to be the right one"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the event, invented, or a small one of your own that you like to share: {e} what it should show: {w}",
+   "ask": "1 write the whole event as a summary, two sentences | 2 choose the one minute on which the point hangs | 3 write this minute as a scene of about ten sentences: what is done, said, heard | 4 write one sentence for the time before and one for the time after | 5 write one sentence of reflection, or decide that none is needed | check three marks: the scene could be filmed in one go; the way there takes one sentence; a reader could say why you tell it",
+   "watch": [
+    {
+     "see": "the scene begins with getting up in the morning",
+     "means": "you tell the way there",
+     "next": "start as late as you can"
+    },
+    {
+     "see": "everybody explains what they feel",
+     "means": "speech has become a summary",
+     "next": "let one of them do something with a thing: a cup, a key"
+    },
+    {
+     "see": "your last sentence is a rule for everybody",
+     "means": "a moral can close the door",
+     "next": "say what it is for this narrator now"
+    },
+    {
+     "see": "you do not want to write about your life",
+     "means": "you need not",
+     "next": "the invented event is just as good"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "wrong-minute",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "We packed. I took the blue sweater, then the green one, then the blue one again. I zipped the bag. Then we drove to the station, my aunt held my hand, her train left, and we drove home.",
+      "g": "packing is told slowly; the hand of the aunt gets five words"
+     },
+     {
+      "d": "The race was long. At the last corner I gave my bottle to a boy I did not know. Then came the finish. The banner was red, with white letters, a little torn on the left, and it flapped in the wind.",
+      "g": "the banner gets the detail; the bottle gets one line"
+     },
+     {
+      "d": "The train had four cars. The first was full, the second smelled of paint, the third was locked. In the fourth sat my old teacher, and she still knew my name. We got off at noon.",
+      "g": "the first three cars get the room; the meeting is over at once"
+     },
+     {
+      "d": "My uncle taught me to mend clocks in his cellar over many winters. The cellar has two windows, a shelf and a stool. One day he let me mend the neighbor’s clock, and it ticked.",
+      "g": "the cellar is described; the moment when the clock ticks is not"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a draft, invented: {d}",
+   "ask": "what could the point of this story be? write it in one sentence | which part takes the most words? which part carries the point? | compare: {g} | turn it round: press the long part into one sentence and open the short one into six | count the words of both parts before and after | check two marks: the longest part carries the point; nothing in the scene was in the draft as a judgment, such as nice or sad | which version would you go on reading?",
+   "watch": [
+    {
+     "see": "you kept all the details of the first part",
+     "means": "they are true and do no work",
+     "next": "keep one that returns later"
+    },
+    {
+     "see": "your point differs from ours",
+     "means": "then another moment may deserve the scene",
+     "next": "does your scene fit your point?"
+    },
+    {
+     "see": "the scene has only speech",
+     "means": "we do not know where we are",
+     "next": "add one thing one can see and one one can hear"
+    },
+    {
+     "see": "you made it more dramatic",
+     "means": "a hand or a name can be enough",
+     "next": "take the added drama out and read again"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "order of events, trouble, ending": "narrative-writing-early",
+  "who tells the story, and dialogue": "stories-and-narrative lessons",
+  "holding one tense": "tense lessons in grammar-and-syntax",
+  "whether a story is moving": "taste; not scored"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/narrative_essays.html"
+ ],
+ "lines": {
+  "speed": "What does the narrator do in these lines?",
+  "speed.s": "one place, one short time, and we watch or listen",
+  "speed.m": "days, months or repeated events are pressed together",
+  "speed.r": "the story stands still while the narrator thinks about it",
+  "speed.s1": "a few seconds, with movement, sound and speech",
+  "speed.s2": "one door, half a minute",
+  "speed.s3": "speech and looks at one counter",
+  "speed.s4": "we climb along, step by step",
+  "speed.s5": "one movement after another",
+  "speed.s6": "one moment in one place",
+  "speed.s7": "we stand at the door",
+  "speed.s8": "in the present tense, and still a scene",
+  "speed.s9": "two movements, seconds long",
+  "speed.s10": "speech, movement, sound",
+  "speed.s11": "the wait is told second by second",
+  "speed.s12": "one bite and one look",
+  "speed.m1": "a whole summer in one sentence",
+  "speed.m2": "three years in twelve words",
+  "speed.m3": "years go by",
+  "speed.m4": "ten years pressed together",
+  "speed.m5": "a long way in one line",
+  "speed.m6": "many evenings are told as one",
+  "speed.m7": "a winter goes by",
+  "speed.m8": "many tries in one row",
+  "speed.m9": "two summers",
+  "speed.m10": "weeks in one sentence",
+  "speed.m11": "a long time before, in one line",
+  "speed.m12": "many visits told as one",
+  "speed.r1": "then and now are compared; nothing happens",
+  "speed.r2": "the narrator explains a habit to themselves",
+  "speed.r3": "the narrator weighs what mattered",
+  "speed.r4": "a judgment from later",
+  "speed.r5": "the narrator’s view has changed",
+  "speed.r6": "a thought, drawn from the event",
+  "speed.r7": "the narrator thinks about chance",
+  "speed.r8": "what the narrator makes of it now",
+  "speed.r9": "a thought while writing",
+  "speed.r10": "a thought that goes beyond the event",
+  "speed.r11": "the narrator understands something about themselves",
+  "speed.r12": "the narrator judges their own deed",
+  "moment.i1": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i1.why": "the humming shows that he had listened",
+  "moment.i2": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i2.why": "the word “help” is the hard moment",
+  "moment.i3": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i3.why": "the lace shows it",
+  "moment.i4": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i4.why": "the team is made on the bench, not by the goal",
+  "moment.i5": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i5.why": "the key is the trust",
+  "moment.i6": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i6.why": "the joke is the turn of the day",
+  "moment.i7": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i7.why": "the bowl shows that he was kind",
+  "moment.i8": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i8.why": "lowering it is the waiting",
+  "moment.i9": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i9.why": "the last box says that she stays",
+  "moment.i10": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i10.why": "the turning heads show who runs it; the bang does not",
+  "moment.i11": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i11.why": "in that moment the silence is understood",
+  "moment.i12": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i12.why": "the “no” gives the worth",
+  "moment.i13": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i13.why": "it is the very moment of the point",
+  "moment.i14": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i14.why": "the dog with the medal says it",
+  "moment.i15": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i15.why": "with the second chair the meeting begins",
+  "moment.i16": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i16.why": "The chattering teeth show that the captain is scared too.",
+  "moment.i17": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i17.why": "the name is the message",
+  "moment.i18": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i18.why": "who tastes it is new to it",
+  "moment.i19": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i19.why": "the turning of the map is the moment of doubt",
+  "moment.i20": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i20.why": "Speaking up to the biggest boy is the brave act.",
+  "moment.i21": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i21.why": "on purpose: here the wrong note becomes right",
+  "moment.i22": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i22.why": "the last coin keeps the promise",
+  "moment.i23": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i23.why": "knees at the chin show the size",
+  "moment.i24": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i24.why": "closing the folder is the end",
+  "moment.i25": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i25.why": "stopping is what the point is about",
+  "moment.i26": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i26.why": "the answer comes in the old language",
+  "moment.i27": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i27.why": "the echo is the house’s answer",
+  "moment.i28": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i28.why": "the guard sees the reason behind the rule",
+  "moment.i29": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i29.why": "the hours at the table are the gift",
+  "moment.i30": "The story should make this point. Which moment should be told slowly, as a scene?",
+  "moment.i30.why": "giving up a won game shows it"
+ }
+}

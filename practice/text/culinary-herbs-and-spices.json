@@ -1,0 +1,237 @@
+{
+ "title": "Herbs and spices",
+ "intro": "You are learning where seasonings come from, when they go into the pot, and how a blend keeps its parts.",
+ "errors": {
+  "one-for-one": {
+   "means": "You may swap fresh and dried spoon for spoon, since it is the same plant.",
+   "next": "Ask yourself: what has left the leaf in drying?"
+  },
+  "any-time-will-do": {
+   "means": "You may put them all in at once, since they are all seasoning.",
+   "next": "Ask yourself: is it tender or hard, fresh or dry?"
+  },
+  "all-are-leaves": {
+   "means": "You may think they are all leaves or all seeds, since powders look alike.",
+   "next": "Ask yourself: what did it look like before it was ground?"
+  },
+  "one-true-recipe": {
+   "means": "You may take one version of a blend as right, since a jar shows one list.",
+   "next": "Ask yourself: who mixes it, and where?"
+  },
+  "loses-the-parts": {
+   "means": "You may change one amount and not the others, since one more spoon seems enough.",
+   "next": "Write the parts first, then multiply all of them."
+  },
+  "price-is-quality": {
+   "means": "You may judge taste by price or color, since expensive things look better.",
+   "next": "Ask yourself: how old is it, and does it smell?"
+  },
+  "took-it-for-hrb-l": {
+   "means": "You may have chosen leaf because many seasonings look like green or brown bits of tea.",
+   "next": "Picture it whole: is it flat, with veins?"
+  },
+  "took-it-for-hrb-s": {
+   "means": "You may have chosen seed or fruit because many small round things are seeds.",
+   "next": "Ask yourself: would a new plant come out of it, or did it hold seeds?"
+  },
+  "took-it-for-hrb-b": {
+   "means": "You may have chosen bark or root because it is hard and brown.",
+   "next": "Ask yourself: was it peeled off a trunk or dug out?"
+  },
+  "took-it-for-hrb-f": {
+   "means": "You may have chosen flower because it smells sweet or looks fine.",
+   "next": "Ask yourself: does it sit at the top, where the plant blooms?"
+  }
+ },
+ "tasks": {
+  "which-part-of-the-plant": {
+   "title": "Which part of the plant?",
+   "about": "This checks that you know where a seasoning comes from."
+  },
+  "when-and-how-much": {
+   "title": "When and how much?",
+   "about": "This checks that you can choose form, time and amount, and keep the parts of a blend."
+  },
+  "mix-in-parts": {
+   "title": "Mix in parts",
+   "materials": "Paper and a pencil. Colored squares help.",
+   "setup": "The blend, in parts: {mix}\nWanted: {amount}\nThe wish: {wish}",
+   "say": "Draw one square for each part.\nHow many parts are there in all? How large is one part?\nWrite the amount of each spice.\nNow change the blend for the wish. What goes down, and what comes in?\nDo your parts still give the wanted amount?\nCompare with this answer:\n{key}\nName your blend and write a label. Say what is in it, for whom, the date, and foods people can be allergic to.",
+   "watch": [
+    {
+     "see": "If the amounts do not add up to what was wanted:",
+     "means": "One part was worked out wrong.",
+     "next": "Divide the whole by all the parts first."
+    },
+    {
+     "see": "If you took half of everything to make it milder:",
+     "means": "Then the taste stays the same.",
+     "next": "Change one spice, not all."
+    },
+    {
+     "see": "If you want to smell the spices:",
+     "means": "That is a good idea, done with care.",
+     "next": "Hold the jar a hand away. Keep chili and powder away from your nose."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "4 paprika, 2 cumin, 1 oregano, 1 chili": "4 paprika, 2 cumin, 1 oregano, 1 chili",
+    "without any heat": "without any heat",
+    "8 parts, 2 teaspoons each: 8, 4, 2, 2; without heat: chili out, one more part of paprika": "8 parts, 2 teaspoons each: 8, 4, 2, 2.\nWithout heat: chili out, one more part of paprika.",
+    "3 cinnamon, 2 ginger, 1 clove": "3 cinnamon, 2 ginger, 1 clove",
+    "less clove": "less clove",
+    "6 parts of 1½: 4½, 3, 1½; with half a part of clove there are 5½ parts, so one part is a little over 1½": "6 parts of 1½ teaspoons: 4½, 3, 1½.\nWith half a part of clove there are 5½ parts.\nThen one part is a little over 1½.",
+    "2 thyme, 2 oregano, 1 rosemary, 1 sage": "2 thyme, 2 oregano, 1 rosemary, 1 sage",
+    "fresh instead of dried": "fresh instead of dried",
+    "6 parts of ½: 1, 1, ½, ½ tablespoon; fresh: about three times each": "6 parts of ½ tablespoon: 1, 1, ½, ½ tablespoon.\nFresh: about three times each.",
+    "3 coriander, 2 cumin, 1 turmeric": "3 coriander, 2 cumin, 1 turmeric",
+    "only 1 tablespoon of coriander is there": "only 1 tablespoon of coriander is there",
+    "4 tablespoons are 12 teaspoons, 2 for each part: 6, 4, 2; with 3 teaspoons of coriander half of all: 3, 2, 1": "4 tablespoons are 12 teaspoons, 2 for each part: 6, 4, 2.\nWith 3 teaspoons of coriander, make half of all: 3, 2, 1.",
+    "2 sesame, 2 dried thyme, 1 sumac": "2 sesame, 2 dried thyme, 1 sumac",
+    "a guest is allergic to sesame": "a guest is allergic to sesame",
+    "5 parts of 2: 4, 4, 2; without any sesame, in a clean bowl: 2 thyme to 1 sumac": "5 parts of 2 teaspoons: 4, 4, 2.\nWithout any sesame, in a clean bowl: 2 thyme to 1 sumac."
+   }
+  },
+  "one-pot-three-herbs": {
+   "title": "One pot, a few seasonings",
+   "materials": "Paper and a pencil",
+   "setup": "The dish: {dish}\nThere is: {there}",
+   "say": "Draw a line from the start to the table, with minutes.\nSet a mark for each seasoning. Write the amount and your reason.\nWhich one would you set apart on the table, for people who do not like it?\nOne is missing. What could do its job?\nCompare with this answer:\n{key}\nExplain your line in three sentences, using “because”.",
+   "watch": [
+    {
+     "see": "If all your marks stand at the start:",
+     "means": "Tender leaves lose their smell.",
+     "next": "Look for the soft and fresh ones."
+    },
+    {
+     "see": "If all your marks stand at the end:",
+     "means": "Dry and hard ones need time.",
+     "next": "Ask which would feel like straw in your mouth."
+    },
+    {
+     "see": "If you have five seasonings for one dish:",
+     "means": "They may cover each other.",
+     "next": "Pick the one you would miss most."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "lentil soup, 40 minutes, for 4": "lentil soup, 40 minutes, for 4",
+    "dried thyme, a bay leaf, fresh parsley, whole cumin": "dried thyme, a bay leaf, fresh parsley, whole cumin",
+    "cumin, thyme and bay early; bay out at the end; parsley at the table": "Cumin, thyme and bay go in early.\nThe bay leaf comes out at the end.\nParsley goes on at the table.",
+    "potatoes on a tray, 45 minutes": "potatoes on a tray, 45 minutes",
+    "fresh rosemary, fresh chives, paprika": "fresh rosemary, fresh chives, paprika",
+    "rosemary and paprika with the oil at the start; chives raw at the end": "Rosemary and paprika go in with the oil at the start.\nChives go on raw at the end.",
+    "tomato sauce, 25 minutes": "tomato sauce, 25 minutes",
+    "dried oregano, fresh basil, a little chili": "dried oregano, fresh basil, a little chili",
+    "oregano early, chili in tiny steps, basil off the heat": "Oregano early.\nChili in tiny steps.\nBasil off the heat.",
+    "cucumber and yogurt, no cooking": "cucumber and yogurt, no cooking",
+    "dried mint, fresh dill, ground cumin": "dried mint, fresh dill, ground cumin",
+    "dried mint and cumin half an hour ahead, so that they soften; dill at the end": "Dried mint and cumin half an hour ahead, so that they soften.\nDill at the end.",
+    "rice with peas, 20 minutes": "rice with peas, 20 minutes",
+    "cardamom pods, turmeric, fresh cilantro": "cardamom pods, turmeric, fresh cilantro",
+    "pods and turmeric with the rice; pods out before eating; cilantro apart, since some people taste soap": "Pods and turmeric cook with the rice.\nThe pods come out before eating.\nCilantro stands apart, since some people taste soap."
+   }
+  }
+ },
+ "lines": {
+  "hrb.l": "The green, flat part.",
+  "hrb.s": "It could grow, or it held seeds.",
+  "hrb.b": "From the trunk or from under the ground.",
+  "hrb.f": "From the bloom, open or closed.",
+  "hrb.r1": "It grows on the twigs of a tree.",
+  "hrb.r2": "Small green ones, dried.",
+  "hrb.r3": "Narrow, but it grows green along the twig.",
+  "hrb.r4": "Tender and flat, on a square stem.",
+  "hrb.r5": "Large and soft.",
+  "hrb.r6": "Tiny, but green and flat.",
+  "hrb.r7": "The fur grows on both sides of it.",
+  "hrb.r8": "The green top of the coriander plant.",
+  "hrb.r9": "It sprouts if you plant it.",
+  "hrb.r10": "Berries that were dried.",
+  "hrb.r11": "Ground, they become the paste in the jar.",
+  "hrb.r12": "From the same plant as cilantro, but later in the year.",
+  "hrb.r13": "The kernel inside a yellow fruit.",
+  "hrb.r14": "Sweet peppers, dried and ground.",
+  "hrb.r15": "Long, and it could be sown.",
+  "hrb.r16": "The pod is a dry fruit.",
+  "hrb.r17": "Peeled from a tree and rolled up as it dried.",
+  "hrb.r18": "It creeps through the soil.",
+  "hrb.r19": "Dug up, boiled, dried and ground.",
+  "hrb.r20": "Pulled out of the ground like a carrot.",
+  "hrb.r21": "Dug up, dried and ground like a spice.",
+  "hrb.r22": "Dug from the earth in Southeast Asia.",
+  "hrb.r23": "Peeled off as well, from another tree.",
+  "hrb.r24": "They lie deep in the soil.",
+  "hrb.r25": "Buds that never opened.",
+  "hrb.r26": "Three threads from each purple crocus.",
+  "hrb.r27": "Buds, picked before they open.",
+  "hrb.r28": "Picked when it blooms.",
+  "hrb.r29": "The red cup around the petals.",
+  "hrb.r30": "Small heads like daisies.",
+  "hrb.r31": "Made from white petals of the tree.",
+  "hrb.r32": "Dried and crumbled.",
+  "hrb": "Which part of a plant is this? Tap one. Then tap the check mark.",
+  "whn.i1": "How much is a good start? Tap one. Then tap the check mark.",
+  "whn.i1.why": "About a third.",
+  "whn.i2": "How much is a good start? Tap one. Then tap the check mark.",
+  "whn.i2.why": "Fresh holds water, so three times as much; 3 teaspoons are 1 tablespoon.",
+  "whn.i3": "What goes in when? Tap one. Then tap the check mark.",
+  "whn.i3.why": "Dry leaves need time, tender ones lose their smell in the heat.",
+  "whn.i4": "When does the basil go in? Tap one. Then tap the check mark.",
+  "whn.i4.why": "Heat drives the smell off and darkens the leaves.",
+  "whn.i5": "Can it go in early? Tap one. Then tap the check mark.",
+  "whn.i5.why": "Tender or tough matters more than fresh or dry.",
+  "whn.i6": "What does the cook do? Tap one. Then tap the check mark.",
+  "whn.i6.why": "It stays stiff and can get stuck in the throat.",
+  "whn.i7": "How much cumin? Tap one. Then tap the check mark.",
+  "whn.i7.why": "There are 6 parts, and 12 ÷ 6 = 2 for each. 3 × 2 = 6.",
+  "whn.i8": "How much chili goes with it? Tap one. Then tap the check mark.",
+  "whn.i8.why": "Coriander has 2 parts, so one part is ½.",
+  "whn.i9": "What do you change? Tap one. Then tap the check mark.",
+  "whn.i9.why": "Half of all is the same blend, only less of it.",
+  "whn.i10": "Which one is the real one? Tap one. Then tap the check mark.",
+  "whn.i10.why": "The name covers many mixes.",
+  "whn.i11": "What do you say? Tap one. Then tap the check mark.",
+  "whn.i11.why": "Blends belong to people, and people differ.",
+  "whn.i12": "What is in most of these powders? Tap one. Then tap the check mark.",
+  "whn.i12.why": "Turmeric, coriander and cumin are common; curry leaves are another thing.",
+  "whn.i13": "Does the price tell which tastes better in your dish? Tap one. Then tap the check mark.",
+  "whn.i13.why": "Saffron is expensive because each flower gives three threads.",
+  "whn.i14": "Which will season more? Tap one. Then tap the check mark.",
+  "whn.i14.why": "Smell tells more than the price; do not sniff powder up close.",
+  "whn.i15": "What does he get? Tap one. Then tap the check mark.",
+  "whn.i15.why": "What is gone does not come back by the spoon.",
+  "whn.i16": "Which gives its taste sooner? Tap one. Then tap the check mark.",
+  "whn.i16.why": "Small grains let go of it faster.",
+  "whn.i17": "What will it taste of? Tap one. Then tap the check mark.",
+  "whn.i17.why": "Powder burns in seconds; this is work for a grown-up.",
+  "whn.i18": "What comes first now? Tap one. Then tap the check mark.",
+  "whn.i18.why": "The hot stuff sticks to skin; wear gloves next time.",
+  "whn.i19": "What do you say? Tap one. Then tap the check mark.",
+  "whn.i19.why": "It can cause choking; use it in food only.",
+  "whn.i20": "Into the soup with it? Tap one. Then tap the check mark.",
+  "whn.i20.why": "Use herbs from the store or from a garden that a grown-up knows.",
+  "whn.i21": "What do you do? Tap one. Then tap the check mark.",
+  "whn.i21.why": "In the US mustard need not be named by itself.",
+  "whn.i22": "What do you check first? Tap one. Then tap the check mark.",
+  "whn.i22.why": "Mixes hide things, so read them.",
+  "whn.i23": "How much does the sum say? Tap one. Then tap the check mark.",
+  "whn.i23.why": "10 ÷ 4 = 2½, and 2 × 2½ = 5. Start with a little less and taste.",
+  "whn.i24": "What did A lose? Tap one. Then tap the check mark.",
+  "whn.i24.why": "Tender leaves let go quickly.",
+  "whn.i25": "Who is right? Tap one. Then tap the check mark.",
+  "whn.i25.why": "Tongues and noses differ; put it on the table apart.",
+  "whn.i26": "What does that mean for the pot? Tap one. Then tap the check mark.",
+  "whn.i26.why": "You pay for salt, and it adds up.",
+  "whn.i27": "Which try is fair? Tap one. Then tap the check mark.",
+  "whn.i27.why": "One difference, side by side.",
+  "whn.i28": "From which week on is the pot cheaper? Tap one. Then tap the check mark.",
+  "whn.i28.why": "2 × 3 = 6, more than 4, if the plant keeps up.",
+  "whn.i29": "What is a good first step? Tap one. Then tap the check mark.",
+  "whn.i29.why": "A few clear tastes are easier to steer.",
+  "whn.i30": "What is different? Tap one. Then tap the check mark.",
+  "whn.i30.why": "Not every fresh leaf has a good dry twin."
+ }
+}

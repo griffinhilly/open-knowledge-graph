@@ -1,0 +1,1205 @@
+{
+ "topic": "liquidity-and-asset-liquidity-spectrum",
+ "learner": "self",
+ "understand": {
+  "liquid": "liquidity: how fast something becomes money, and without losing much of its worth",
+  "both": "two things count: the time and the loss; almost everything can be sold fast at a low price",
+  "line": "cash at once; an account the same day or in a few days; a fixed-term deposit (CD) against a penalty; shares in days at the price of that day; a car in days or weeks; a house in weeks or months",
+  "worth": "something can be worth much and still not pay a bill tomorrow",
+  "price": "ready money has a cost too: prices rise, and other things may bring more, but that is not sure",
+  "small": "even a small amount of ready money helps (CFPB); who has none is not careless, and there are other ways: asking for time, help from an office or a friend"
+ },
+ "can": {
+  "how": {
+   "claim": "recognize",
+   "does": "tells how fast something becomes money"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out what is in hand by a day, after fees and a low price"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds the slip in what is said about ready money"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "lets an invented household meet a sudden bill"
+  }
+ },
+ "errors": {
+  "counts-what-comes-later": {
+   "looks": "counts money that is not there by that day",
+   "suggests": "it does belong to the person",
+   "next": "what has arrived by the day in the question?"
+  },
+  "leaves-out-ready-money": {
+   "looks": "leaves out something that is ready",
+   "suggests": "may have looked at one line only",
+   "next": "go through all lines and mark those in time"
+  },
+  "late-money-only": {
+   "looks": "gives the late part",
+   "suggests": "the other side of the sum",
+   "next": "what is there in time?"
+  },
+  "forgets-the-loss": {
+   "looks": "takes the full worth",
+   "suggests": "that is what it could bring with time",
+   "next": "what does speed cost here?"
+  },
+  "gives-the-loss": {
+   "looks": "gives what is lost",
+   "suggests": "the other side of the sum",
+   "next": "what is left in the hand?"
+  },
+  "forgets-one-cost": {
+   "looks": "takes off only one of two costs",
+   "suggests": "the second one stands at the end",
+   "next": "tick each number in the text"
+  },
+  "one-month-only": {
+   "looks": "counts one month of the penalty",
+   "suggests": "it is given for a month",
+   "next": "for how many months is it due?"
+  },
+  "worth-is-cash": {
+   "looks": "takes worth for ready money",
+   "suggests": "it is a large number",
+   "next": "could it pay a bill tomorrow?"
+  },
+  "fast-is-all": {
+   "looks": "looks at the time only",
+   "suggests": "it can be sold today",
+   "next": "at what price?"
+  },
+  "cash-only-is-best": {
+   "looks": "thinks that ready money has no cost",
+   "suggests": "it feels safest",
+   "next": "what do rising prices do to it?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by the sound of it",
+   "next": "read the scene again: what follows from it?"
+  },
+  "howfastisitmoney-as-n": {
+   "looks": "puts something else under “now or today”",
+   "suggests": "may think that whatever is one’s own is ready at once",
+   "next": "does somebody have to buy it or send it first?"
+  },
+  "howfastisitmoney-as-d": {
+   "looks": "puts something else under “in some days”",
+   "suggests": "may think that everything can be sold or sent within some days",
+   "next": "is there a market that buys it each day, or a day when it arrives?"
+  },
+  "howfastisitmoney-as-w": {
+   "looks": "puts something else under “in weeks or months”",
+   "suggests": "may think that everything has to wait for a buyer",
+   "next": "who would pay the fair price for it, and how soon?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-fast-is-it-money",
+   "can": "how",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "howfastisitmoney",
+    "groups": {
+     "n": "now or today",
+     "d": "in some days",
+     "w": "in weeks or months"
+    },
+    "items": [
+     {
+      "t": "The bills in the wallet",
+      "g": "n",
+      "e": {
+       "d": "howfastisitmoney-as-d",
+       "w": "howfastisitmoney-as-w"
+      }
+     },
+     {
+      "t": "A checking account with a card, next to the machine",
+      "g": "n",
+      "e": {
+       "d": "howfastisitmoney-as-d",
+       "w": "howfastisitmoney-as-w"
+      }
+     },
+     {
+      "t": "Coins in the kitchen drawer",
+      "g": "n",
+      "e": {
+       "d": "howfastisitmoney-as-d",
+       "w": "howfastisitmoney-as-w"
+      }
+     },
+     {
+      "t": "Money on a prepaid card, for a store that takes it",
+      "g": "n",
+      "e": {
+       "d": "howfastisitmoney-as-d",
+       "w": "howfastisitmoney-as-w"
+      }
+     },
+     {
+      "t": "The cash box of the lemonade stand",
+      "g": "n",
+      "e": {
+       "d": "howfastisitmoney-as-d",
+       "w": "howfastisitmoney-as-w"
+      }
+     },
+     {
+      "t": "A 50-dollar bill in a book",
+      "g": "n",
+      "e": {
+       "d": "howfastisitmoney-as-d",
+       "w": "howfastisitmoney-as-w"
+      }
+     },
+     {
+      "t": "Pay that landed in the account this morning",
+      "g": "n",
+      "e": {
+       "d": "howfastisitmoney-as-d",
+       "w": "howfastisitmoney-as-w"
+      }
+     },
+     {
+      "t": "An envelope with rent money at home",
+      "g": "n",
+      "e": {
+       "d": "howfastisitmoney-as-d",
+       "w": "howfastisitmoney-as-w"
+      }
+     },
+     {
+      "t": "The money for lunch in a coat pocket",
+      "g": "n",
+      "e": {
+       "d": "howfastisitmoney-as-d",
+       "w": "howfastisitmoney-as-w"
+      }
+     },
+     {
+      "t": "An account that the phone can pay from at once",
+      "g": "n",
+      "e": {
+       "d": "howfastisitmoney-as-d",
+       "w": "howfastisitmoney-as-w"
+      }
+     },
+     {
+      "t": "Shares of a large company that are traded each working day",
+      "g": "d",
+      "e": {
+       "n": "howfastisitmoney-as-n",
+       "w": "howfastisitmoney-as-w"
+      }
+     },
+     {
+      "t": "Pay that comes on Friday; today is Tuesday",
+      "g": "d",
+      "e": {
+       "n": "howfastisitmoney-as-n",
+       "w": "howfastisitmoney-as-w"
+      }
+     },
+     {
+      "t": "A transfer from an online savings bank",
+      "g": "d",
+      "e": {
+       "n": "howfastisitmoney-as-n",
+       "w": "howfastisitmoney-as-w"
+      }
+     },
+     {
+      "t": "A check that has to clear",
+      "g": "d",
+      "e": {
+       "n": "howfastisitmoney-as-n",
+       "w": "howfastisitmoney-as-w"
+      }
+     },
+     {
+      "t": "A fund that is sold today and pays out this week",
+      "g": "d",
+      "e": {
+       "n": "howfastisitmoney-as-n",
+       "w": "howfastisitmoney-as-w"
+      }
+     },
+     {
+      "t": "A refund that the store sends back to the card",
+      "g": "d",
+      "e": {
+       "n": "howfastisitmoney-as-n",
+       "w": "howfastisitmoney-as-w"
+      }
+     },
+     {
+      "t": "A government bond that is traded each day",
+      "g": "d",
+      "e": {
+       "n": "howfastisitmoney-as-n",
+       "w": "howfastisitmoney-as-w"
+      }
+     },
+     {
+      "t": "Money that a cousin sends by a service that takes three days",
+      "g": "d",
+      "e": {
+       "n": "howfastisitmoney-as-n",
+       "w": "howfastisitmoney-as-w"
+      }
+     },
+     {
+      "t": "A mailed check that is already on its way",
+      "g": "d",
+      "e": {
+       "n": "howfastisitmoney-as-n",
+       "w": "howfastisitmoney-as-w"
+      }
+     },
+     {
+      "t": "Sold on a web page; the money is let go when the parcel arrives",
+      "g": "d",
+      "e": {
+       "n": "howfastisitmoney-as-n",
+       "w": "howfastisitmoney-as-w"
+      }
+     },
+     {
+      "t": "The house in which they live",
+      "g": "w",
+      "e": {
+       "n": "howfastisitmoney-as-n",
+       "d": "howfastisitmoney-as-d"
+      }
+     },
+     {
+      "t": "A field behind the village",
+      "g": "w",
+      "e": {
+       "n": "howfastisitmoney-as-n",
+       "d": "howfastisitmoney-as-d"
+      }
+     },
+     {
+      "t": "A painting by somebody hardly known",
+      "g": "w",
+      "e": {
+       "n": "howfastisitmoney-as-n",
+       "d": "howfastisitmoney-as-d"
+      }
+     },
+     {
+      "t": "Half of a small bakery",
+      "g": "w",
+      "e": {
+       "n": "howfastisitmoney-as-n",
+       "d": "howfastisitmoney-as-d"
+      }
+     },
+     {
+      "t": "A cabin that needs a new roof",
+      "g": "w",
+      "e": {
+       "n": "howfastisitmoney-as-n",
+       "d": "howfastisitmoney-as-d"
+      }
+     },
+     {
+      "t": "A rare stamp collection, at the price of a true fan",
+      "g": "w",
+      "e": {
+       "n": "howfastisitmoney-as-n",
+       "d": "howfastisitmoney-as-d"
+      }
+     },
+     {
+      "t": "A deposit with the landlord, who pays it back after they move out",
+      "g": "w",
+      "e": {
+       "n": "howfastisitmoney-as-n",
+       "d": "howfastisitmoney-as-d"
+      }
+     },
+     {
+      "t": "A grand piano on the third floor",
+      "g": "w",
+      "e": {
+       "n": "howfastisitmoney-as-n",
+       "d": "howfastisitmoney-as-d"
+      }
+     },
+     {
+      "t": "A horse, sold into good hands",
+      "g": "w",
+      "e": {
+       "n": "howfastisitmoney-as-n",
+       "d": "howfastisitmoney-as-d"
+      }
+     },
+     {
+      "t": "A fixed-term deposit that ends in November; now it is June",
+      "g": "w",
+      "e": {
+       "n": "howfastisitmoney-as-n",
+       "d": "howfastisitmoney-as-d"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "in-hand-by-friday",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "inhandbyfriday",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Uma: cash $100; account $320; shares worth $2,000, paid out in three days; a bike worth $650, sold in about a month.",
+      "a": "$2,420",
+      "no": {
+       "$2,650": "late-money-only",
+       "$3,070": "counts-what-comes-later"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Worth $2,200 with time. Whoever buys today gives 40% less. Bringing it there costs Tia $35.",
+      "a": "$1,285",
+      "no": {
+       "$2,165": "forgets-one-cost",
+       "$2,200": "forgets-the-loss"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Chloe has $2,300 in a fixed-term deposit. Whoever takes it out early pays the interest of 2 months, $7 each.",
+      "a": "$2,286",
+      "no": {
+       "$2,300": "forgets-the-loss",
+       "$2,293": "one-month-only"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "List of Viktor: in the account $820, in the purse $50. A fund of $700 takes three days, a guitar for $900 about four weeks.",
+      "a": "$870",
+      "no": {
+       "$50": "leaves-out-ready-money",
+       "$2,470": "counts-what-comes-later"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Priya must sell today: 25% below the worth of $5,800, and a fee of $15.",
+      "a": "$4,335",
+      "no": {
+       "$1,450": "gives-the-loss",
+       "$5,800": "forgets-the-loss"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A CD of $2,900. Early withdrawal costs 4 months of interest; a month is $15. Rosa needs the money now.",
+      "a": "$2,840",
+      "no": {
+       "$2,900": "forgets-the-loss",
+       "$2,780": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Zoe: cash $160; account $720; shares worth $800, paid out in three days; a bike worth $800, sold in about a month.",
+      "a": "$880",
+      "no": {
+       "$720": "leaves-out-ready-money",
+       "$160": "leaves-out-ready-money"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A quick sale takes 25% off. Priya’s old motorbike is worth $5,200; the ad costs $20.",
+      "a": "$3,880",
+      "no": {
+       "$1,320": "gives-the-loss",
+       "$3,860": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Penalty for leaving early: 3 times $6. Tia’s term deposit holds $1,200.",
+      "a": "$1,182",
+      "no": {
+       "$18": "gives-the-loss",
+       "$1,164": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "List of Ben: in the account $880, in the purse $30. A fund of $1,200 takes three days, a guitar for $300 about four weeks.",
+      "a": "$910",
+      "no": {
+       "$2,410": "counts-what-comes-later",
+       "$2,110": "counts-what-comes-later"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Worth $2,700 with time. Whoever buys today gives 25% less. Bringing it there costs Goran $15.",
+      "a": "$2,010",
+      "no": {
+       "$2,025": "forgets-one-cost",
+       "$2,700": "forgets-the-loss"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Chloe has $2,000 in a fixed-term deposit. Whoever takes it out early pays the interest of 2 months, $15 each.",
+      "a": "$1,970",
+      "no": {
+       "$1,985": "one-month-only",
+       "$2,030": "forgets-the-loss"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Priya: cash $210; account $720; shares worth $900, paid out in three days; a bike worth $600, sold in about a month.",
+      "a": "$930",
+      "no": {
+       "$720": "leaves-out-ready-money",
+       "$1,620": "counts-what-comes-later"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Ivo must sell today: 40% below the worth of $4,000, and a fee of $5.",
+      "a": "$2,395",
+      "no": {
+       "$2,390": "does-not-fit-the-scene",
+       "$3,995": "forgets-one-cost"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A CD of $1,100. Early withdrawal costs 4 months of interest; a month is $12. Farah needs the money now.",
+      "a": "$1,052",
+      "no": {
+       "$1,004": "does-not-fit-the-scene",
+       "$1,088": "one-month-only"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "List of Amara: in the account $180, in the purse $160. A fund of $600 takes three days, a guitar for $800 about four weeks.",
+      "a": "$940",
+      "no": {
+       "$340": "leaves-out-ready-money",
+       "$160": "leaves-out-ready-money"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A quick sale takes 30% off. Farah’s old motorbike is worth $2,700; the ad costs $20.",
+      "a": "$1,870",
+      "no": {
+       "$1,850": "does-not-fit-the-scene",
+       "$830": "gives-the-loss"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Penalty for leaving early: 2 times $3. Goran’s term deposit holds $4,400.",
+      "a": "$4,394",
+      "no": {
+       "$4,364": "does-not-fit-the-scene",
+       "$6": "gives-the-loss"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Nia: cash $40; account $340; shares worth $400, paid out in three days; a bike worth $800, sold in about a month.",
+      "a": "$380",
+      "no": {
+       "$780": "counts-what-comes-later",
+       "$1,200": "late-money-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Worth $3,300 with time. Whoever buys today gives 20% less. Bringing it there costs Oren $10.",
+      "a": "$2,630",
+      "no": {
+       "$3,300": "forgets-the-loss",
+       "$2,640": "forgets-one-cost"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Ivo has $5,000 in a fixed-term deposit. Whoever takes it out early pays the interest of 3 months, $2 each.",
+      "a": "$4,994",
+      "no": {
+       "$4,998": "one-month-only",
+       "$5,006": "forgets-the-loss"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "List of Emre: in the account $520, in the purse $300. A fund of $1,800 takes three days, a guitar for $550 about four weeks.",
+      "a": "$820",
+      "no": {
+       "$520": "leaves-out-ready-money",
+       "$3,170": "counts-what-comes-later"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Diego must sell today: 40% below the worth of $3,300, and a fee of $40.",
+      "a": "$1,940",
+      "no": {
+       "$1,320": "gives-the-loss",
+       "$3,300": "forgets-the-loss"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A CD of $5,400. Early withdrawal costs 6 months of interest; a month is $13. Tia needs the money now.",
+      "a": "$5,322",
+      "no": {
+       "$5,244": "does-not-fit-the-scene",
+       "$5,478": "forgets-the-loss"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Chloe: cash $210; account $700; shares worth $1,400, paid out in three days; a bike worth $550, sold in about a month.",
+      "a": "$910",
+      "no": {
+       "$700": "leaves-out-ready-money",
+       "$210": "leaves-out-ready-money"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A quick sale takes 25% off. Yara’s old motorbike is worth $2,400; the ad costs $20.",
+      "a": "$1,780",
+      "no": {
+       "$620": "gives-the-loss",
+       "$1,760": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Penalty for leaving early: 6 times $7. Emre’s term deposit holds $1,000.",
+      "a": "$958",
+      "no": {
+       "$916": "does-not-fit-the-scene",
+       "$42": "gives-the-loss"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "List of Viktor: in the account $180, in the purse $280. A fund of $1,600 takes three days, a guitar for $250 about four weeks.",
+      "a": "$460",
+      "no": {
+       "$2,060": "counts-what-comes-later",
+       "$1,850": "late-money-only"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Worth $3,600 with time. Whoever buys today gives 10% less. Bringing it there costs Zoe $45.",
+      "a": "$3,195",
+      "no": {
+       "$3,555": "forgets-one-cost",
+       "$3,600": "forgets-the-loss"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Emre has $2,900 in a fixed-term deposit. Whoever takes it out early pays the interest of 6 months, $6 each.",
+      "a": "$2,864",
+      "no": {
+       "$2,936": "forgets-the-loss",
+       "$2,894": "one-month-only"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Diego: cash $230; account $360; shares worth $1,200, paid out in three days; a bike worth $750, sold in about a month.",
+      "a": "$590",
+      "no": {
+       "$360": "leaves-out-ready-money",
+       "$2,540": "counts-what-comes-later"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Jamal must sell today: 20% below the worth of $1,000, and a fee of $50.",
+      "a": "$750",
+      "no": {
+       "$250": "gives-the-loss",
+       "$800": "forgets-one-cost"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "A CD of $1,700. Early withdrawal costs 4 months of interest; a month is $2. Mina needs the money now.",
+      "a": "$1,692",
+      "no": {
+       "$1,700": "forgets-the-loss",
+       "$8": "gives-the-loss"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "List of Yara: in the account $580, in the purse $160. A fund of $900 takes three days, a guitar for $900 about four weeks.",
+      "a": "$740",
+      "no": {
+       "$580": "leaves-out-ready-money",
+       "$160": "leaves-out-ready-money"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "A quick sale takes 25% off. Zoe’s old motorbike is worth $2,600; the ad costs $35.",
+      "a": "$1,915",
+      "no": {
+       "$1,880": "does-not-fit-the-scene",
+       "$650": "gives-the-loss"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Penalty for leaving early: 6 times $6. Nia’s term deposit holds $5,500.",
+      "a": "$5,464",
+      "no": {
+       "$5,428": "does-not-fit-the-scene",
+       "$36": "gives-the-loss"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rich-and-out-of-cash",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "richandoutofcash",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The Moores own a house without a loan and have 40 dollars in the bank. The heater breaks: 900.",
+      "a": "Their worth is in the walls.",
+      "no": {
+       "They own far too little in all.": "worth-is-cash",
+       "Their house is worth less than 900.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Anything can be sold in a day, so everything is liquid.”",
+      "a": "the price one gets for it",
+      "no": {
+       "the color of the sign in the window": "does-not-fit-the-scene",
+       "that some shops close at night": "fast-is-all"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A guitar worth 400 brings 180 at a shop that pays at once.",
+      "a": "220",
+      "no": {
+       "180": "gives-the-loss",
+       "580": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Vera keeps all she has in cash for ten years. Prices rise each year.",
+      "a": "It buys less than before.",
+      "no": {
+       "It buys the same as before.": "cash-only-is-best",
+       "It grows along with the prices.": "cash-only-is-best"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Rent is due on the 1st. The shares would be paid out on the 3rd.",
+      "a": "the days, not the worth",
+      "no": {
+       "the worth, for shares count as nothing": "worth-is-cash",
+       "the rent, for it is always too high": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A family lives from payday to payday and has nothing set aside.",
+      "a": "There was nothing left to set aside.",
+      "no": {
+       "They do not know what money is for.": "does-not-fit-the-scene",
+       "They should sell the kitchen.": "fast-is-all"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A CD pays more interest than the savings account.",
+      "a": "getting at the money at any time",
+      "no": {
+       "the insurance of the bank for the money": "does-not-fit-the-scene",
+       "a small part of the money each month": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Shares can be sold on any working day. “So they are as good as cash.”",
+      "a": "The price of that day may be low.",
+      "no": {
+       "They are made of paper.": "does-not-fit-the-scene",
+       "They can be sold only once a year.": "worth-is-cash"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Leah sells her concert ticket an hour before the start for a third of the price.",
+      "a": "There was no time left to look for buyers.",
+      "no": {
+       "Tickets are always worth a third.": "does-not-fit-the-scene",
+       "The band had asked for it.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Two people own 5,000. Sam: all in an account. Ada: a used car. A bill of 600 comes today.",
+      "a": "Sam",
+      "no": {
+       "Ada": "worth-is-cash",
+       "both in the same way": "worth-is-cash"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“I need 300 today.” An ad: “Cash at once, bring the papers of your car!”",
+      "a": "What does it cost, and what can I lose?",
+      "no": {
+       "How fast can I be there?": "fast-is-all",
+       "May I bring two cars?": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A landlord holds a deposit of 800. Omar needs 800 tomorrow.",
+      "a": "No, it comes back after he moves out.",
+      "no": {
+       "Yes, it is his own money.": "worth-is-cash",
+       "Yes, if he asks loudly.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Which one keeps more of its worth in a sale by tonight?",
+      "a": "the gold coin",
+      "no": {
+       "the wedding dress": "fast-is-all",
+       "both keep all of it": "fast-is-all"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Mei puts money for the dentist next week into a term of twelve months.",
+      "a": "the term and the day of the bill",
+      "no": {
+       "the bank and the dentist": "does-not-fit-the-scene",
+       "the sum and the interest": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A shop has shelves full of goods and no cash for the power bill.",
+      "a": "selling some goods at a lower price",
+      "no": {
+       "counting all of the goods once more": "worth-is-cash",
+       "ordering more goods": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A bank account shows 500; 200 of it is a check that has not cleared.",
+      "a": "300",
+      "no": {
+       "500": "counts-what-comes-later",
+       "700": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Houses are always a safe place for money.” The roof leaks, and they need 2,000 by Monday.",
+      "a": "that one cannot sell a corner of it",
+      "no": {
+       "that houses have no worth": "does-not-fit-the-scene",
+       "that roofs are for free": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Nico has 60 dollars in a jar. “60 is too little to help.” A bus pass for work costs 45.",
+      "a": "It pays the pass this week.",
+      "no": {
+       "It will be 600 by next week.": "cash-only-is-best",
+       "A jar is worth more than a bank.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A stamp is “worth 1,000” in a catalog. Three dealers offer 350, 400 and 380.",
+      "a": "at most 400",
+      "no": {
+       "1,000": "forgets-the-loss",
+       "1,130, all three together": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A gift card for 50 dollars, only for one shoe store.",
+      "a": "no, it works in one place only",
+      "no": {
+       "yes, 50 are 50": "worth-is-cash",
+       "yes, if one calls the store first": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A savings account at a bank on the web; a transfer takes two days.",
+      "a": "a little cash or a card account",
+      "no": {
+       "nothing, two days are now": "counts-what-comes-later",
+       "the whole savings, under the bed": "cash-only-is-best"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "An uncle says: “Put everything into land. Land is real.”",
+      "a": "the week when the car breaks down",
+      "no": {
+       "the year when it rains all summer long": "does-not-fit-the-scene",
+       "the day when a neighbor buys land": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Someone keeps 8,000 in cash at home.",
+      "a": "Fire or theft can take it.",
+      "no": {
+       "Banks may be closed by noon.": "does-not-fit-the-scene",
+       "Cash cannot be counted.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A quick sale brings 700 instead of 1,000. The late fee for the bill would be 25.",
+      "a": "whether the bill can wait two weeks",
+      "no": {
+       "whether 700 may be more than 1,000": "fast-is-all",
+       "whether the buyer has a car": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“Liquid” sounds like water.",
+      "a": "It can quickly become cash.",
+      "no": {
+       "It is kept in a bottle or a jar.": "does-not-fit-the-scene",
+       "It is lost more easily than a coin.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Jo has a share in a cabin with four cousins.",
+      "a": "The others and a buyer are needed.",
+      "no": {
+       "Cabins may not be sold under the law.": "does-not-fit-the-scene",
+       "Cousins never have any money ready.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A higher return is offered for money that is locked away for five years.",
+      "a": "No, it is only offered as a trade.",
+      "no": {
+       "Yes, the longer, the more.": "does-not-fit-the-scene",
+       "Yes, a lock makes money.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Two boxes: “for this month” and “for some day.” The fridge dies today.",
+      "a": "“for this month”",
+      "no": {
+       "“for some day”": "worth-is-cash",
+       "neither, a box is a box": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A family sends 150 home by a service: 12 fee, and it takes three days. Another: 20 fee, ten minutes.",
+      "a": "speed",
+      "no": {
+       "safety from all mistakes": "fast-is-all",
+       "a better exchange for all times": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“My collection made me rich.” There is no buyer in sight.",
+      "a": "It could be worth much, once somebody buys.",
+      "no": {
+       "It is the same as cash in the hand.": "worth-is-cash",
+       "It is worth nothing, for nobody has asked.": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-sudden-bill",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper, scissors, pencil",
+   "setup": "an invented household: {p}",
+   "ask": "cut a strip of paper; the left end is “now,” the right end “in months” | write each thing they have on a small card and lay it on the strip | now a bill comes: {b} | which cards could pay it in time, and what would be lost by the hurry? | find two ways that sell nothing: who could be asked for time or help? | compare: {k} | move one card to the left: what would have to be true for it to turn into money faster?",
+   "watch": [
+    {
+     "see": "you sold the most valuable thing first",
+     "means": "worth and speed are two questions",
+     "next": "which card gives money by the day of the bill?"
+    },
+    {
+     "see": "you wrote “they should have saved”",
+     "means": "that may not have been possible",
+     "next": "write what can be done today"
+    },
+    {
+     "see": "the price of the quick sale is the full worth",
+     "means": "hurry mostly costs something",
+     "next": "take a part off and see whether it is still enough"
+    },
+    {
+     "see": "nobody was asked for time",
+     "means": "that is the way most people forget",
+     "next": "write one friendly sentence to the one who sent the bill"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "the Reyes family: 120 in cash, 300 in an account, a van worth 5,000 that they need for work",
+      "b": "380 for the vet, tomorrow",
+      "k": "cash and account make 420, so it can be paid; then 40 are left, and the vet may take it in two parts"
+     },
+     {
+      "p": "Old Mr. Aske: a house without a loan, 90 in the bank, a pension on the 1st",
+      "b": "600 for the heater, now, on the 20th",
+      "k": "the house is no help in time; paying in parts from the 1st on, or an office that helps with heating"
+     },
+     {
+      "p": "Lin: 40 in cash, a flute worth 500, pay on Friday",
+      "b": "75 for the phone, by Thursday",
+      "k": "one day is missing: ask the phone company for a day; a quick sale of the flute would lose far more"
+     },
+     {
+      "p": "two students: 200 in an account, a sofa, a deposit of 700 with the landlord",
+      "b": "450 for a broken window, in ten days",
+      "k": "the deposit is not ready money, but the landlord may take it in parts; the sofa brings little"
+     },
+     {
+      "p": "Femi: 1,500 in a CD with a penalty of 30, 60 in cash",
+      "b": "900 to mend the car for work, today",
+      "k": "the CD can be opened: 30 are lost, which is less than days without work"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "how much to keep ready": "no fixed sum fits everybody (CFPB)",
+  "where to put money that can wait": "no advice",
+  "day by day in one month": "cash-flow-analysis-and-management",
+  "saving against investing": "saving-versus-investing-fundamental-distinction"
+ },
+ "sources": [
+  "https://www.consumerfinance.gov/ask-cfpb/what-is-a-certificate-of-deposit-cd-en-917/",
+  "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+  "https://www.consumerfinance.gov/ask-cfpb/what-is-a-remittance-transfer-en-1161/"
+ ],
+ "lines": {
+  "howfastisitmoney": "an ordinary case, sold at a fair price: how soon is it money in the hand?",
+  "howfastisitmoney.n": "it is money already, or the machine gives it out",
+  "howfastisitmoney.d": "it has to be sold or sent, and that takes a few working days",
+  "howfastisitmoney.w": "a buyer has to be found, or a term has to end",
+  "inhandbyfriday.i1": "How much is in hand in a week?",
+  "inhandbyfriday.i1.why": "the bike takes longer; 100 plus 320 is 420; 420 plus 2,000 is 2,420",
+  "inhandbyfriday.i2": "How much is left in the hand?",
+  "inhandbyfriday.i2.why": "40% of 2,200 is 880; 2,200 less 880 is 1,320; 1,320 less 35 is 1,285",
+  "inhandbyfriday.i3": "How much comes out?",
+  "inhandbyfriday.i3.why": "2 times 7 is 14; 2,300 less 14 is 2,286",
+  "inhandbyfriday.i4": "How much is in hand tomorrow?",
+  "inhandbyfriday.i4.why": "only cash and account are ready; 50 plus 820 is 870",
+  "inhandbyfriday.i5": "How much is left in the hand?",
+  "inhandbyfriday.i5.why": "25% of 5,800 is 1,450; 5,800 less 1,450 is 4,350; 4,350 less 15 is 4,335",
+  "inhandbyfriday.i6": "How much comes out?",
+  "inhandbyfriday.i6.why": "4 times 15 is 60; 2,900 less 60 is 2,840",
+  "inhandbyfriday.i7": "How much is in hand tomorrow?",
+  "inhandbyfriday.i7.why": "only cash and account are ready; 160 plus 720 is 880",
+  "inhandbyfriday.i8": "How much is left in the hand?",
+  "inhandbyfriday.i8.why": "25% of 5,200 is 1,300; 5,200 less 1,300 is 3,900; 3,900 less 20 is 3,880",
+  "inhandbyfriday.i9": "How much comes out?",
+  "inhandbyfriday.i9.why": "3 times 6 is 18; 1,200 less 18 is 1,182",
+  "inhandbyfriday.i10": "How much is in hand tomorrow?",
+  "inhandbyfriday.i10.why": "only cash and account are ready; 30 plus 880 is 910",
+  "inhandbyfriday.i11": "How much is left in the hand?",
+  "inhandbyfriday.i11.why": "25% of 2,700 is 675; 2,700 less 675 is 2,025; 2,025 less 15 is 2,010",
+  "inhandbyfriday.i12": "How much comes out?",
+  "inhandbyfriday.i12.why": "2 times 15 is 30; 2,000 less 30 is 1,970",
+  "inhandbyfriday.i13": "How much is in hand tomorrow?",
+  "inhandbyfriday.i13.why": "only cash and account are ready; 210 plus 720 is 930",
+  "inhandbyfriday.i14": "How much is left in the hand?",
+  "inhandbyfriday.i14.why": "40% of 4,000 is 1,600; 4,000 less 1,600 is 2,400; 2,400 less 5 is 2,395",
+  "inhandbyfriday.i15": "How much comes out?",
+  "inhandbyfriday.i15.why": "4 times 12 is 48; 1,100 less 48 is 1,052",
+  "inhandbyfriday.i16": "How much is in hand in a week?",
+  "inhandbyfriday.i16.why": "the guitar takes longer; 160 plus 180 is 340; 340 plus 600 is 940",
+  "inhandbyfriday.i17": "How much is left in the hand?",
+  "inhandbyfriday.i17.why": "30% of 2,700 is 810; 2,700 less 810 is 1,890; 1,890 less 20 is 1,870",
+  "inhandbyfriday.i18": "How much comes out?",
+  "inhandbyfriday.i18.why": "2 times 3 is 6; 4,400 less 6 is 4,394",
+  "inhandbyfriday.i19": "How much is in hand tomorrow?",
+  "inhandbyfriday.i19.why": "only cash and account are ready; 40 plus 340 is 380",
+  "inhandbyfriday.i20": "How much is left in the hand?",
+  "inhandbyfriday.i20.why": "20% of 3,300 is 660; 3,300 less 660 is 2,640; 2,640 less 10 is 2,630",
+  "inhandbyfriday.i21": "How much comes out?",
+  "inhandbyfriday.i21.why": "3 times 2 is 6; 5,000 less 6 is 4,994",
+  "inhandbyfriday.i22": "How much is in hand tomorrow?",
+  "inhandbyfriday.i22.why": "only cash and account are ready; 300 plus 520 is 820",
+  "inhandbyfriday.i23": "How much is left in the hand?",
+  "inhandbyfriday.i23.why": "40% of 3,300 is 1,320; 3,300 less 1,320 is 1,980; 1,980 less 40 is 1,940",
+  "inhandbyfriday.i24": "How much comes out?",
+  "inhandbyfriday.i24.why": "6 times 13 is 78; 5,400 less 78 is 5,322",
+  "inhandbyfriday.i25": "How much is in hand tomorrow?",
+  "inhandbyfriday.i25.why": "only cash and account are ready; 210 plus 700 is 910",
+  "inhandbyfriday.i26": "How much is left in the hand?",
+  "inhandbyfriday.i26.why": "25% of 2,400 is 600; 2,400 less 600 is 1,800; 1,800 less 20 is 1,780",
+  "inhandbyfriday.i27": "How much comes out?",
+  "inhandbyfriday.i27.why": "6 times 7 is 42; 1,000 less 42 is 958",
+  "inhandbyfriday.i28": "How much is in hand tomorrow?",
+  "inhandbyfriday.i28.why": "only cash and account are ready; 280 plus 180 is 460",
+  "inhandbyfriday.i29": "How much is left in the hand?",
+  "inhandbyfriday.i29.why": "10% of 3,600 is 360; 3,600 less 360 is 3,240; 3,240 less 45 is 3,195",
+  "inhandbyfriday.i30": "How much comes out?",
+  "inhandbyfriday.i30.why": "6 times 6 is 36; 2,900 less 36 is 2,864",
+  "inhandbyfriday.i31": "How much is in hand tomorrow?",
+  "inhandbyfriday.i31.why": "only cash and account are ready; 230 plus 360 is 590",
+  "inhandbyfriday.i32": "How much is left in the hand?",
+  "inhandbyfriday.i32.why": "20% of 1,000 is 200; 1,000 less 200 is 800; 800 less 50 is 750",
+  "inhandbyfriday.i33": "How much comes out?",
+  "inhandbyfriday.i33.why": "4 times 2 is 8; 1,700 less 8 is 1,692",
+  "inhandbyfriday.i34": "How much is in hand tomorrow?",
+  "inhandbyfriday.i34.why": "only cash and account are ready; 160 plus 580 is 740",
+  "inhandbyfriday.i35": "How much is left in the hand?",
+  "inhandbyfriday.i35.why": "25% of 2,600 is 650; 2,600 less 650 is 1,950; 1,950 less 35 is 1,915",
+  "inhandbyfriday.i36": "How much comes out?",
+  "inhandbyfriday.i36.why": "6 times 6 is 36; 5,500 less 36 is 5,464",
+  "richandoutofcash.i1": "What is their trouble?",
+  "richandoutofcash.i1.why": "a house cannot pay a bill this week",
+  "richandoutofcash.i2": "What does this forget?",
+  "richandoutofcash.i2.why": "fast and at a fair price: both belong to the word",
+  "richandoutofcash.i3": "What did the speed cost?",
+  "richandoutofcash.i3.why": "400 less 180 is 220",
+  "richandoutofcash.i4": "What happens to her cash?",
+  "richandoutofcash.i4.why": "the number stays, the buying power falls",
+  "richandoutofcash.i5": "What is the problem?",
+  "richandoutofcash.i5.why": "the money comes two days late",
+  "richandoutofcash.i6": "What is fair to say?",
+  "richandoutofcash.i6.why": "that is a matter of pay and prices; an office, a clinic or the landlord can be asked for time",
+  "richandoutofcash.i7": "What does one give up for it?",
+  "richandoutofcash.i7.why": "leaving early costs a penalty",
+  "richandoutofcash.i8": "What is different?",
+  "richandoutofcash.i8.why": "one can sell, but not choose the price",
+  "richandoutofcash.i9": "Why so little?",
+  "richandoutofcash.i9.why": "hurry lowers the price",
+  "richandoutofcash.i10": "Who can pay it today?",
+  "richandoutofcash.i10.why": "a car needs a buyer",
+  "richandoutofcash.i11": "Which question comes first?",
+  "richandoutofcash.i11.why": "such loans are expensive, and the car can be taken; asking for time or help may cost nothing",
+  "richandoutofcash.i12": "Can he count on it?",
+  "richandoutofcash.i12.why": "it is his, but not now",
+  "richandoutofcash.i13": "A or B: A is a gold coin, B is a wedding dress.",
+  "richandoutofcash.i13.why": "many dealers buy gold at a known price each day",
+  "richandoutofcash.i14": "What does not fit?",
+  "richandoutofcash.i14.why": "money for next week should be ready next week",
+  "richandoutofcash.i15": "What could help within days?",
+  "richandoutofcash.i15.why": "speed costs a part of the worth",
+  "richandoutofcash.i16": "How much is safe to use now?",
+  "richandoutofcash.i16.why": "500 less 200 is 300; a check can still bounce",
+  "richandoutofcash.i17": "What is overlooked?",
+  "richandoutofcash.i17.why": "a house is sold as a whole, and that takes weeks",
+  "richandoutofcash.i18": "What shows that he is wrong?",
+  "richandoutofcash.i18.why": "even a small amount of ready money can stop a bad day from growing",
+  "richandoutofcash.i19": "What could be in hand today?",
+  "richandoutofcash.i19.why": "the catalog does not buy",
+  "richandoutofcash.i20": "Can it pay the phone bill?",
+  "richandoutofcash.i20.why": "that makes it less useful than cash",
+  "richandoutofcash.i21": "What should be kept nearer for tonight?",
+  "richandoutofcash.i21.why": "then two days do no harm",
+  "richandoutofcash.i22": "Which case tests this?",
+  "richandoutofcash.i22.why": "land does not turn into money in a week",
+  "richandoutofcash.i23": "Which risk is not about prices?",
+  "richandoutofcash.i23.why": "in an insured account it would be protected up to a limit",
+  "richandoutofcash.i24": "What could one ask first?",
+  "richandoutofcash.i24.why": "1,000 less 700 is 300; that is far more than 25",
+  "richandoutofcash.i25": "What does the word mean for money?",
+  "richandoutofcash.i25.why": "without losing much of its worth",
+  "richandoutofcash.i26": "Why is it hard to turn into money?",
+  "richandoutofcash.i26.why": "one fifth of a cabin has few buyers",
+  "richandoutofcash.i27": "Is it sure that such things bring more?",
+  "richandoutofcash.i27.why": "less freedom may be paid for, but nobody can promise a gain",
+  "richandoutofcash.i28": "Which box should be the liquid one?",
+  "richandoutofcash.i28.why": "what may be needed soon has to be ready",
+  "richandoutofcash.i29": "What are the 8 dollars more for?",
+  "richandoutofcash.i29.why": "sometimes that is worth it, sometimes not",
+  "richandoutofcash.i30": "How would one say it more exactly?",
+  "richandoutofcash.i30.why": "until then it is a hope"
+ }
+}

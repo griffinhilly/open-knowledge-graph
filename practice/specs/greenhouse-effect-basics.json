@@ -1,0 +1,999 @@
+{
+ "topic": "greenhouse-effect-basics",
+ "learner": "self",
+ "understand": {
+  "in-out": "sunlight comes in, mostly passes the air and warms the ground; the warm ground sends out infrared",
+  "catch": "some gases (water vapor, carbon dioxide, methane, nitrous oxide, ozone) let most sunlight through but take up infrared and send it out again in all directions, also down; nitrogen and oxygen hardly do",
+  "warmer": "so the ground gets energy from the sun and from the air, and is warmer: about +15 °C on average, not −18",
+  "balance": "in the long run as much energy leaves as comes in; more greenhouse gas lets less out for a while, so the Earth warms until the two are even again",
+  "not-roof": "no glass roof and no lid: a real greenhouse is warm mainly since its warm air cannot rise away; the gases do not stop the air",
+  "natural": "the natural effect makes life as we know it possible",
+  "stronger": "burning coal, oil and gas has raised carbon dioxide from about 280 to about 430 parts in a million; the Earth has warmed by about 1.4 °C (2025, WMO) since the late 1800s; people are the main cause",
+  "feedback": "warmer air holds more water vapor, and that warms further",
+  "choice": "how much warmer it gets depends mostly on how much is burned from now on"
+ },
+ "can": {
+  "budget": {
+   "claim": "produce",
+   "does": "adds up what comes in, goes out and comes back"
+  },
+  "which": {
+   "claim": "recognize",
+   "does": "keeps the natural effect, its strengthening and other things apart"
+  },
+  "model": {
+   "claim": "explain",
+   "does": "runs a simple model until it settles"
+  },
+  "answer": {
+   "claim": "transfer",
+   "does": "answers a common claim fairly with evidence"
+  }
+ },
+ "errors": {
+  "leaves-one-part-out": {
+   "looks": "uses only a part",
+   "suggests": "one number is missing",
+   "next": "draw one arrow for each number"
+  },
+  "adds-instead": {
+   "looks": "adds",
+   "suggests": "one of them goes the other way",
+   "next": "which arrow points out?"
+  },
+  "doubles-or-halves": {
+   "looks": "is off by two",
+   "suggests": "a factor of two went astray",
+   "next": "put each step on its own line, and look for a 2 that the question does not give."
+  },
+  "thinks-nothing-leaves": {
+   "looks": "lets nothing out",
+   "suggests": "then it would get hotter for ever",
+   "next": "what must be equal when the temperature stays?"
+  },
+  "forgets-the-start": {
+   "looks": "gives only the change",
+   "suggests": "the start counts too",
+   "next": "begin at the cold number"
+  },
+  "loses-the-minus": {
+   "looks": "drops the minus sign",
+   "suggests": "it began below zero",
+   "next": "use a number line"
+  },
+  "turns-the-direction": {
+   "looks": "goes the wrong way",
+   "suggests": "the gases warm; the amount rises",
+   "next": "up or down?"
+  },
+  "forgets-the-gases": {
+   "looks": "leaves the gases out",
+   "suggests": "they are in the text",
+   "next": "what do they do?"
+  },
+  "gives-the-difference": {
+   "looks": "gives parts, not percent",
+   "suggests": "percent compares with the start",
+   "next": "divide by the start"
+  },
+  "compares-with-the-end": {
+   "looks": "divides by the new number",
+   "suggests": "the start is the whole",
+   "next": "which came first?"
+  },
+  "gives-the-new-share": {
+   "looks": "gives the new amount in percent",
+   "suggests": "the question is about the rise",
+   "next": "take 100 away"
+  },
+  "slips-a-place": {
+   "looks": "is off by ten",
+   "suggests": "a zero has slipped",
+   "next": "a million has six zeros"
+  },
+  "forgets-that-half-goes-up": {
+   "looks": "sends all of it down",
+   "suggests": "gases send it out in all directions",
+   "next": "which half goes down?"
+  },
+  "counts-what-slips-through": {
+   "looks": "gives what was never caught",
+   "suggests": "that part goes straight out",
+   "next": "now the part that was caught"
+  },
+  "counts-what-leaves": {
+   "looks": "gives what goes to space",
+   "suggests": "the question is what comes back",
+   "next": "follow the arrow down"
+  },
+  "counts-one-year-only": {
+   "looks": "counts one year",
+   "suggests": "the years add up",
+   "next": "times the years"
+  },
+  "forgets-the-rate": {
+   "looks": "leaves out the yearly step",
+   "suggests": "the rate is given",
+   "next": "step × years"
+  },
+  "calls-nature-man-made": {
+   "looks": "blames people for it",
+   "suggests": "this went on long before people",
+   "next": "would it happen without engines?"
+  },
+  "calls-man-made-natural": {
+   "looks": "takes it for nature only",
+   "suggests": "the sudden rise comes from burning and farming",
+   "next": "what has changed since 1800?"
+  },
+  "puts-it-in-the-wrong-box": {
+   "looks": "ties it to the greenhouse effect",
+   "suggests": "another thing is at work here",
+   "next": "does a gas take up infrared here?"
+  },
+  "misses-the-greenhouse": {
+   "looks": "sees no greenhouse effect",
+   "suggests": "a gas takes up infrared here",
+   "next": "follow the infrared"
+  }
+ },
+ "tasks": [
+  {
+   "id": "energy-in-energy-out",
+   "can": "budget",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "240 units",
+      "no": {
+       "340 units": "leaves-one-part-out",
+       "440 units": "adds-instead"
+      },
+      "show": "About 340 units of sunlight reach the Earth, and 100 are sent straight back."
+     },
+     {
+      "id": "i2",
+      "a": "70 units",
+      "no": {
+       "35 units": "doubles-or-halves",
+       "100 units": "leaves-one-part-out"
+      },
+      "show": "Of 100 units of sunlight 30 are reflected by clouds, ice and ground."
+     },
+     {
+      "id": "i3",
+      "a": "150 units",
+      "no": {
+       "50 units": "leaves-one-part-out",
+       "75 units": "doubles-or-halves"
+      },
+      "show": "On a cloudier planet 50 of 200 units are reflected."
+     },
+     {
+      "id": "i4",
+      "a": "89 units",
+      "no": {
+       "111 units": "adds-instead",
+       "100 units": "leaves-one-part-out"
+      },
+      "show": "On the airless Moon 11 of 100 units are reflected."
+     },
+     {
+      "id": "i5",
+      "a": "15 °C",
+      "no": {
+       "33 °C": "forgets-the-start",
+       "51 °C": "loses-the-minus"
+      },
+      "show": "Without greenhouse gases the Earth would be at about −18 °C. The gases make it 33 degrees warmer."
+     },
+     {
+      "id": "i6",
+      "a": "−55 °C",
+      "no": {
+       "−60 °C": "forgets-the-gases",
+       "−65 °C": "turns-the-direction"
+      },
+      "show": "A planet with thin air would be at −60 °C without its gases. The gases make it 5 degrees warmer."
+     },
+     {
+      "id": "i7",
+      "a": "460 °C",
+      "no": {
+       "506 °C": "forgets-the-start",
+       "552 °C": "loses-the-minus"
+      },
+      "show": "A planet with very thick air would be at −46 °C without its gases. The gases make it 506 degrees warmer."
+     },
+     {
+      "id": "i8",
+      "a": "10 °C",
+      "no": {
+       "30 °C": "loses-the-minus",
+       "20 °C": "forgets-the-start"
+      },
+      "show": "A made-up planet would be at −10 °C without its gases. The gases make it 20 degrees warmer."
+     },
+     {
+      "id": "i9",
+      "a": "25 %",
+      "no": {
+       "12.5 %": "doubles-or-halves",
+       "20 %": "compares-with-the-end"
+      },
+      "show": "The carbon dioxide in the air goes from 280 to 350 parts in a million."
+     },
+     {
+      "id": "i10",
+      "a": "50 %",
+      "no": {
+       "150 %": "gives-the-new-share",
+       "140 %": "gives-the-difference"
+      },
+      "show": "The carbon dioxide in the air goes from 280 to 420 parts in a million."
+     },
+     {
+      "id": "i11",
+      "a": "20 %",
+      "no": {
+       "10 %": "doubles-or-halves",
+       "120 %": "gives-the-new-share"
+      },
+      "show": "The carbon dioxide in the air goes from 300 to 360 parts in a million."
+     },
+     {
+      "id": "i12",
+      "a": "25 %",
+      "no": {
+       "12.5 %": "doubles-or-halves",
+       "20 %": "compares-with-the-end"
+      },
+      "show": "The carbon dioxide in the air goes from 320 to 400 parts in a million."
+     },
+     {
+      "id": "i13",
+      "a": "42",
+      "no": {
+       "4.2": "slips-a-place",
+       "420": "leaves-one-part-out"
+      },
+      "show": "Air holds 420 parts of carbon dioxide in a million."
+     },
+     {
+      "id": "i14",
+      "a": "4",
+      "no": {
+       "2": "doubles-or-halves",
+       "400": "leaves-one-part-out"
+      },
+      "show": "Air holds 400 parts of carbon dioxide in a million."
+     },
+     {
+      "id": "i15",
+      "a": "28",
+      "no": {
+       "14": "doubles-or-halves",
+       "2.8": "slips-a-place"
+      },
+      "show": "Air holds 280 parts of carbon dioxide in a million."
+     },
+     {
+      "id": "i16",
+      "a": "430",
+      "no": {
+       "215": "doubles-or-halves",
+       "4,300": "slips-a-place"
+      },
+      "show": "Air holds 430 parts of carbon dioxide in a million."
+     },
+     {
+      "id": "i17",
+      "a": "40 units",
+      "no": {
+       "20 units": "counts-what-slips-through",
+       "60 units": "counts-what-leaves"
+      },
+      "show": "Think simply: warm ground sends up 100 units of infrared. The gases catch 80 of them and send half up, half down."
+     },
+     {
+      "id": "i18",
+      "a": "45 units",
+      "no": {
+       "30 units": "counts-what-slips-through",
+       "22.5 units": "doubles-or-halves"
+      },
+      "show": "Think simply: warm ground sends up 120 units of infrared. The gases catch 90 of them and send half up, half down."
+     },
+     {
+      "id": "i19",
+      "a": "20 units",
+      "no": {
+       "40 units": "forgets-that-half-goes-up",
+       "30 units": "counts-what-leaves"
+      },
+      "show": "Think simply: warm ground sends up 50 units of infrared. The gases catch 40 of them and send half up, half down."
+     },
+     {
+      "id": "i20",
+      "a": "80 units",
+      "no": {
+       "40 units": "counts-what-slips-through",
+       "120 units": "counts-what-leaves"
+      },
+      "show": "Think simply: warm ground sends up 200 units of infrared. The gases catch 160 of them and send half up, half down."
+     },
+     {
+      "id": "i21",
+      "a": "60 units",
+      "no": {
+       "40 units": "leaves-one-part-out",
+       "20 units": "counts-what-slips-through"
+      },
+      "show": "Warm ground sends up 100 units of infrared; the gases catch 80, then send half of that up and half down."
+     },
+     {
+      "id": "i22",
+      "a": "75 units",
+      "no": {
+       "165 units": "adds-instead",
+       "120 units": "forgets-the-gases"
+      },
+      "show": "Warm ground sends up 120 units of infrared; the gases catch 90, then send half of that up and half down."
+     },
+     {
+      "id": "i23",
+      "a": "30 units",
+      "no": {
+       "20 units": "leaves-one-part-out",
+       "70 units": "adds-instead"
+      },
+      "show": "Warm ground sends up 50 units of infrared; the gases catch 40, then send half of that up and half down."
+     },
+     {
+      "id": "i24",
+      "a": "120 units",
+      "no": {
+       "40 units": "counts-what-slips-through",
+       "80 units": "leaves-one-part-out"
+      },
+      "show": "Warm ground sends up 200 units of infrared; the gases catch 160, then send half of that up and half down."
+     },
+     {
+      "id": "i25",
+      "a": "480",
+      "no": {
+       "450": "forgets-the-rate",
+       "530": "doubles-or-halves"
+      },
+      "show": "The air holds 430 parts of carbon dioxide in a million. Suppose it rises by 2.5 each year."
+     },
+     {
+      "id": "i26",
+      "a": "450",
+      "no": {
+       "440": "forgets-the-rate",
+       "470": "doubles-or-halves"
+      },
+      "show": "The air holds 430 parts of carbon dioxide in a million. Suppose it rises by 2 each year."
+     },
+     {
+      "id": "i27",
+      "a": "460",
+      "no": {
+       "431": "counts-one-year-only",
+       "490": "doubles-or-halves"
+      },
+      "show": "The air holds 430 parts of carbon dioxide in a million. Suppose it rises by 1 each year."
+     },
+     {
+      "id": "i28",
+      "a": "450",
+      "no": {
+       "410": "turns-the-direction",
+       "470": "forgets-the-rate"
+      },
+      "show": "The air holds 430 parts of carbon dioxide in a million. Suppose it rises by 0.5 each year."
+     },
+     {
+      "id": "i29",
+      "a": "10 units",
+      "no": {
+       "20 units": "doubles-or-halves",
+       "2,400 units": "leaves-one-part-out"
+      },
+      "show": "Each year 240 units come in and 239 go out."
+     },
+     {
+      "id": "i30",
+      "a": "10 units",
+      "no": {
+       "1,200 units": "leaves-one-part-out",
+       "20 units": "doubles-or-halves"
+      },
+      "show": "Each year 240 units come in and 238 go out."
+     },
+     {
+      "id": "i31",
+      "a": "0 units",
+      "no": {
+       "238 units": "leaves-one-part-out",
+       "476 units": "adds-instead"
+      },
+      "show": "Each year 238 units come in and 238 go out."
+     },
+     {
+      "id": "i32",
+      "a": "6 units",
+      "no": {
+       "2 units": "counts-one-year-only",
+       "723 units": "leaves-one-part-out"
+      },
+      "show": "Each year 241 units come in and 239 go out."
+     }
+    ]
+   }
+  },
+  {
+   "id": "natural-stronger-or-something-else",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "which",
+    "groups": {
+     "n": "the natural greenhouse effect",
+     "e": "its strengthening by people",
+     "x": "something else"
+    },
+    "items": [
+     {
+      "t": "Water vapor in the air keeps nights in wet lands milder than in deserts.",
+      "g": "n",
+      "e": {
+       "e": "calls-nature-man-made",
+       "x": "misses-the-greenhouse"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The Earth is at about 15 °C on average, not at −18.",
+      "g": "n",
+      "e": {
+       "e": "calls-nature-man-made",
+       "x": "misses-the-greenhouse"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Dinosaurs lived in a world warmed by carbon dioxide from volcanoes.",
+      "g": "n",
+      "e": {
+       "e": "calls-nature-man-made",
+       "x": "misses-the-greenhouse"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Without it the seas would be frozen nearly everywhere.",
+      "g": "n",
+      "e": {
+       "e": "calls-nature-man-made",
+       "x": "misses-the-greenhouse"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Volcanoes and rotting leaves gave off carbon dioxide for ages, and rocks and plants took it back.",
+      "g": "n",
+      "e": {
+       "e": "calls-nature-man-made",
+       "x": "misses-the-greenhouse"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Venus is hot enough to melt lead under its thick carbon dioxide.",
+      "g": "n",
+      "e": {
+       "e": "calls-nature-man-made",
+       "x": "misses-the-greenhouse"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Swamps have always given off some methane.",
+      "g": "n",
+      "e": {
+       "e": "calls-nature-man-made",
+       "x": "misses-the-greenhouse"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "In the ice ages there were about 190 parts of carbon dioxide in a million.",
+      "g": "n",
+      "e": {
+       "e": "calls-nature-man-made",
+       "x": "misses-the-greenhouse"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The ground gets energy from the sun and also from the air above it.",
+      "g": "n",
+      "e": {
+       "e": "calls-nature-man-made",
+       "x": "misses-the-greenhouse"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A clear, dry night cools the ground faster than a damp one.",
+      "g": "n",
+      "e": {
+       "e": "calls-nature-man-made",
+       "x": "misses-the-greenhouse"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Clouds and gases sent infrared down onto the first forests.",
+      "g": "n",
+      "e": {
+       "e": "calls-nature-man-made",
+       "x": "misses-the-greenhouse"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Carbon dioxide has gone from 280 to about 430 parts in a million since about 1750.",
+      "g": "e",
+      "e": {
+       "n": "calls-man-made-natural",
+       "x": "misses-the-greenhouse"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A power plant burns coal, and its carbon goes into the air.",
+      "g": "e",
+      "e": {
+       "n": "calls-man-made-natural",
+       "x": "misses-the-greenhouse"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Forests are burned to make fields.",
+      "g": "e",
+      "e": {
+       "n": "calls-man-made-natural",
+       "x": "misses-the-greenhouse"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "More cattle give off more methane.",
+      "g": "e",
+      "e": {
+       "n": "calls-man-made-natural",
+       "x": "misses-the-greenhouse"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Leaky gas wells let methane out.",
+      "g": "e",
+      "e": {
+       "n": "calls-man-made-natural",
+       "x": "misses-the-greenhouse"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Fertilizer on fields sets free nitrous oxide.",
+      "g": "e",
+      "e": {
+       "n": "calls-man-made-natural",
+       "x": "misses-the-greenhouse"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The upper air cools while the air near the ground warms.",
+      "g": "e",
+      "e": {
+       "n": "calls-man-made-natural",
+       "x": "misses-the-greenhouse"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The Earth now takes in slightly more energy than it sends out.",
+      "g": "e",
+      "e": {
+       "n": "calls-man-made-natural",
+       "x": "misses-the-greenhouse"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Cement works give off carbon dioxide from heated limestone.",
+      "g": "e",
+      "e": {
+       "n": "calls-man-made-natural",
+       "x": "misses-the-greenhouse"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The kind of carbon in the air shows more and more of old fuel.",
+      "g": "e",
+      "e": {
+       "n": "calls-man-made-natural",
+       "x": "misses-the-greenhouse"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Since the late 1800s the world has warmed by more than 1 °C.",
+      "g": "e",
+      "e": {
+       "n": "calls-man-made-natural",
+       "x": "misses-the-greenhouse"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A glass house is warm because its warm air cannot rise away.",
+      "g": "x",
+      "e": {
+       "n": "puts-it-in-the-wrong-box",
+       "e": "puts-it-in-the-wrong-box"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The ozone hole lets more ultraviolet light through.",
+      "g": "x",
+      "e": {
+       "n": "puts-it-in-the-wrong-box",
+       "e": "puts-it-in-the-wrong-box"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "It is hotter in July than in January in Canada.",
+      "g": "x",
+      "e": {
+       "n": "puts-it-in-the-wrong-box",
+       "e": "puts-it-in-the-wrong-box"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A black road burns your feet at noon.",
+      "g": "x",
+      "e": {
+       "n": "puts-it-in-the-wrong-box",
+       "e": "puts-it-in-the-wrong-box"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A down jacket keeps you warm.",
+      "g": "x",
+      "e": {
+       "n": "puts-it-in-the-wrong-box",
+       "e": "puts-it-in-the-wrong-box"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A city is warmer than the fields around it.",
+      "g": "x",
+      "e": {
+       "n": "puts-it-in-the-wrong-box",
+       "e": "puts-it-in-the-wrong-box"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Last Tuesday was hot.",
+      "g": "x",
+      "e": {
+       "n": "puts-it-in-the-wrong-box",
+       "e": "puts-it-in-the-wrong-box"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Soot makes snow gray, so it melts sooner.",
+      "g": "x",
+      "e": {
+       "n": "puts-it-in-the-wrong-box",
+       "e": "puts-it-in-the-wrong-box"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Plastic bags drift in the sea.",
+      "g": "x",
+      "e": {
+       "n": "puts-it-in-the-wrong-box",
+       "e": "puts-it-in-the-wrong-box"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A valley is foggy in the morning.",
+      "g": "x",
+      "e": {
+       "n": "puts-it-in-the-wrong-box",
+       "e": "puts-it-in-the-wrong-box"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "The Earth is a little nearer to the sun in January.",
+      "g": "x",
+      "e": {
+       "n": "puts-it-in-the-wrong-box",
+       "e": "puts-it-in-the-wrong-box"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "run-the-model",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "none, as there is no greenhouse gas",
+      "g": "8, from the start"
+     },
+     {
+      "c": "a quarter",
+      "g": "about 9.1"
+     },
+     {
+      "c": "half",
+      "g": "about 10.7"
+     },
+     {
+      "c": "three quarters",
+      "g": "12.8"
+     },
+     {
+      "c": "nine tenths",
+      "g": "about 14.5"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a calculator",
+   "setup": "rules, over and over: the sun gives the ground 8 units each round | the ground sends up all it has | the gases catch this share of it: {c} | half of what they caught goes to space, half comes back to the ground",
+   "ask": "round 1: the ground has 8 | round 2: 8 plus what came back; go on for six rounds | write the number of the ground each time | when does it stop changing? compare: {g} | add up what goes to space in the last round: what slips through and what the gases send up; what do you notice? it is 8 again | so do the gases “trap” the energy for ever? say it better | what does this model leave out? clouds, seas, wind, many layers of air",
+   "watch": [
+    {
+     "see": "your numbers grow for ever",
+     "means": "you may forget that half goes up",
+     "next": "check round 2 with the rule"
+    },
+    {
+     "see": "you find that 8 go out in the end, as many as come in",
+     "means": "the heart of it: balance is back, but the ground is warmer",
+     "next": "what happens in the rounds just after more gas is added?"
+    },
+    {
+     "see": "you say that the gases make energy",
+     "means": "they only send back a part",
+     "next": "where did each unit come from first?"
+    }
+   ],
+   "safety": "paper only; no jar, no vinegar and baking soda in a closed jar (it can burst), nobody sits in a parked car"
+  },
+  {
+   "id": "a-fair-answer",
+   "can": "answer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "The greenhouse effect is bad and must be stopped.",
+      "t": "more of it causes harm",
+      "e": "without the natural one the Earth would be frozen; the problem is the fast strengthening"
+     },
+     {
+      "x": "Carbon dioxide is only 0.04 percent of the air, so it cannot matter.",
+      "t": "the share is that small",
+      "e": "nitrogen and oxygen hardly take up infrared at all; so the small rest does the work; a few drops of ink darken a glass of water"
+     },
+     {
+      "x": "The climate has always changed.",
+      "t": "yes, with ice ages and warm times",
+      "e": "each change had a cause; this one is fast, and measurements point to added gases, not to the sun"
+     },
+     {
+      "x": "The gases are a glass roof above us.",
+      "t": "both keep a place warmer",
+      "e": "no roof and no layer: the gases are mixed into all the air, and air rises freely; they take up infrared and send it out again"
+     },
+     {
+      "x": "It is the sun that has become stronger.",
+      "t": "the sun is where the energy comes from",
+      "e": "measured since 1978 from space, its output has not risen; the upper air has cooled, which a stronger sun would not do"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "write first what is true in it: {t} | then what is missing or wrong: {e} | how do people know? name one measurement | write an answer of three sentences that does not make fun of anybody | what should be done about it is a question of values and costs too: write down one thing that people may see differently",
+   "watch": [
+    {
+     "see": "you begin with “that is stupid”",
+     "means": "then nobody listens",
+     "next": "begin with the true part"
+    },
+    {
+     "see": "you say the world will end",
+     "means": "that is not what the evidence says; every tenth of a degree less helps",
+     "next": "say what is measured"
+    },
+    {
+     "see": "you worry about it",
+     "means": "many people do, and many work on it",
+     "next": "talk with somebody you trust; one person does not carry this alone"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "jobs": {
+  "number": "energy-in-energy-out",
+  "new place": "natural-stronger-or-something-else (Venus)",
+  "find the error and counterexample": "a-fair-answer",
+  "general rule": "run-the-model"
+ },
+ "left_out": {
+  "climate and weather": "climate-vs-weather",
+  "where the fuel comes from": "fossil-fuels-basics"
+ },
+ "sources": [
+  "https://science.nasa.gov/climate-change/faq/what-is-the-greenhouse-effect/",
+  "https://science.nasa.gov/climate-change/causes/",
+  "https://gml.noaa.gov/ccgg/trends/",
+  "https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget",
+  "https://www.noaa.gov/education/resource-collections/climate/climate-change-impacts"
+ ],
+ "lines": {
+  "num.i1": "how much must leave as infrared, so that the temperature stays the same?",
+  "num.i1.why": "what is taken in must go out again: 340 − 100 = 240",
+  "num.i2": "how much must leave as infrared, so that the temperature stays the same?",
+  "num.i2.why": "what is taken in must go out again: 100 − 30 = 70",
+  "num.i3": "how much must leave as infrared, so that the temperature stays the same?",
+  "num.i3.why": "what is taken in must go out again: 200 − 50 = 150",
+  "num.i4": "how much must leave as infrared, so that the temperature stays the same?",
+  "num.i4.why": "what is taken in must go out again: 100 − 11 = 89",
+  "num.i5": "how warm is it at the ground on average?",
+  "num.i5.why": "−18 + 33 = 15",
+  "num.i6": "how warm is it at the ground on average?",
+  "num.i6.why": "−60 + 5 = −55",
+  "num.i7": "how warm is it at the ground on average?",
+  "num.i7.why": "−46 + 506 = 460",
+  "num.i8": "how warm is it at the ground on average?",
+  "num.i8.why": "−10 + 20 = 10",
+  "num.i9": "by how many percent has it risen?",
+  "num.i9.why": "350 − 280 = 70; 70 / 280 = 0.25",
+  "num.i10": "by how many percent has it risen?",
+  "num.i10.why": "420 − 280 = 140; 140 / 280 = 0.5",
+  "num.i11": "by how many percent has it risen?",
+  "num.i11.why": "360 − 300 = 60; 60 / 300 = 0.2",
+  "num.i12": "by how many percent has it risen?",
+  "num.i12.why": "400 − 320 = 80; 80 / 320 = 0.25",
+  "num.i13": "how many are that among 100,000 molecules of air?",
+  "num.i13.why": "420 × 100,000 / 1,000,000 = 42",
+  "num.i14": "how many are that among 10,000 molecules of air?",
+  "num.i14.why": "400 × 10,000 / 1,000,000 = 4",
+  "num.i15": "how many are that among 100,000 molecules of air?",
+  "num.i15.why": "280 × 100,000 / 1,000,000 = 28",
+  "num.i16": "how many are that among 1,000,000 molecules of air?",
+  "num.i16.why": "430 × 1,000,000 / 1,000,000 = 430",
+  "num.i17": "how much comes back to the ground?",
+  "num.i17.why": "half of 80 is 40",
+  "num.i18": "how much comes back to the ground?",
+  "num.i18.why": "half of 90 is 45",
+  "num.i19": "how much comes back to the ground?",
+  "num.i19.why": "half of 40 is 20",
+  "num.i20": "how much comes back to the ground?",
+  "num.i20.why": "half of 160 is 80",
+  "num.i21": "how much gets out to space in all?",
+  "num.i21.why": "20 slip through and 40 are sent up: 60",
+  "num.i22": "how much gets out to space in all?",
+  "num.i22.why": "30 slip through and 45 are sent up: 75",
+  "num.i23": "how much gets out to space in all?",
+  "num.i23.why": "10 slip through and 20 are sent up: 30",
+  "num.i24": "how much gets out to space in all?",
+  "num.i24.why": "40 slip through and 80 are sent up: 120",
+  "num.i25": "what is it after 20 years?",
+  "num.i25.why": "2.5 × 20 = 50; 430 + 50 = 480; slower burning means a smaller step",
+  "num.i26": "what is it after 10 years?",
+  "num.i26.why": "2 × 10 = 20; 430 + 20 = 450; slower burning means a smaller step",
+  "num.i27": "what is it after 30 years?",
+  "num.i27.why": "1 × 30 = 30; 430 + 30 = 460; slower burning means a smaller step",
+  "num.i28": "what is it after 40 years?",
+  "num.i28.why": "0.5 × 40 = 20; 430 + 20 = 450; slower burning means a smaller step",
+  "num.i29": "how many units have piled up after 10 years, mostly in the sea?",
+  "num.i29.why": "240 − 239 = 1 a year; × 10 = 10",
+  "num.i30": "how many units have piled up after 5 years, mostly in the sea?",
+  "num.i30.why": "240 − 238 = 2 a year; × 5 = 10",
+  "num.i31": "how many units have piled up after 20 years, mostly in the sea?",
+  "num.i31.why": "238 − 238 = 0 a year; × 20 = 0; in balance nothing piles up",
+  "num.i32": "how many units have piled up after 3 years, mostly in the sea?",
+  "num.i32.why": "241 − 239 = 2 a year; × 3 = 6",
+  "which": "what does this sentence belong to?",
+  "which.r1": "vapor takes up infrared from the ground",
+  "which.r2": "the 33 degrees come from gases that were there all along",
+  "which.r3": "no people, but the same gases",
+  "which.r4": "life as we know it needs it",
+  "which.r5": "the old round, roughly even",
+  "which.r6": "the same effect, very strong, on another planet",
+  "which.r7": "wet soil makes it with no help",
+  "which.r8": "natural swings, slow ones",
+  "which.r9": "that second part is the effect itself",
+  "which.r10": "less vapor sends less back down",
+  "which.r11": "long before any chimney",
+  "which.r12": "mostly from coal, oil and gas",
+  "which.r13": "carbon that lay in the ground for ages",
+  "which.r14": "their stored carbon goes into the air",
+  "which.r15": "the herds are ours",
+  "which.r16": "wells are made by people",
+  "which.r17": "a gas that takes up infrared",
+  "which.r18": "that is the mark of added gas; a stronger sun would warm both",
+  "which.r19": "added gas lets less out until it is warmer",
+  "which.r20": "a part of the rise that is not from fuel",
+  "which.r21": "carbon atoms carry a mark of their source",
+  "which.r22": "faster than nature alone explains",
+  "which.r23": "the glass stops the wind and the rising air",
+  "which.r24": "another problem, another gas, other light",
+  "which.r25": "the tilt of the Earth",
+  "which.r26": "it takes up more sunlight",
+  "which.r27": "trapped air slows touch and flow",
+  "which.r28": "stone, engines and little shade",
+  "which.r29": "weather of one day",
+  "which.r30": "darker snow takes up more sunlight",
+  "which.r31": "harmful, but not a matter of infrared",
+  "which.r32": "water drops after a cool night",
+  "which.r33": "it changes sunlight a little, not the gases",
+  "which.n": "it went on long before people burned coal",
+  "which.e": "more greenhouse gas from burning, farming and clearing",
+  "which.x": "no greenhouse gas is at work, or it is another problem"
+ }
+}

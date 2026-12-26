@@ -1,0 +1,920 @@
+{
+ "topic": "secondary-sources",
+ "learner": "self",
+ "understand": {
+  "what": "a secondary source is a work about the past, written later by somebody who used traces from that time",
+  "parts": "take it apart: the claim (thesis), the evidence, the thought that links the two, and the limits that the author admits",
+  "carry": "then ask whether the evidence carries the claim: is it enough, does it fit the time and the people, could it also mean something else?",
+  "assume": "each work also assumes something, chooses a question, and leaves something out",
+  "differ": "two good historians can use the same traces and reach different views: another question, other weights; but not each view is equally good, for some do not fit the traces",
+  "use": "it depends on the question: a history book of 1890 is secondary for the war that it tells of, and a trace for how people thought in 1890"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "finds claim, evidence, link and limit in a work of history"
+  },
+  "carry": {
+   "claim": "transfer",
+   "does": "tests whether the evidence carries the claim"
+  },
+  "apart": {
+   "claim": "produce",
+   "does": "takes a page of history apart"
+  },
+  "two": {
+   "claim": "explain",
+   "does": "explains why two historians differ"
+  }
+ },
+ "errors": {
+  "evidence-for-claim": {
+   "looks": "takes a single finding for the claim",
+   "suggests": "the claim says more than one finding",
+   "next": "ask: what is all the rest there to show?"
+  },
+  "claim-for-evidence": {
+   "looks": "takes the claim for a finding",
+   "suggests": "nobody can find a claim in a box; one has to argue for it",
+   "next": "ask: could one point to it in an archive?"
+  },
+  "link-overlooked": {
+   "looks": "overlooks the step from the finding to its meaning",
+   "suggests": "the author says here what the finding is taken to show",
+   "next": "look for: this shows, which means, probably because"
+  },
+  "limit-overlooked": {
+   "looks": "overlooks that the author holds back",
+   "suggests": "honest books say what they do not know",
+   "next": "look for: we cannot tell, only, no source"
+  },
+  "too-few-for-so-much": {
+   "looks": "lets a few cases stand for all",
+   "suggests": "five letters are not a whole land",
+   "next": "ask: how many, and who is missing?"
+  },
+  "other-reading-overlooked": {
+   "looks": "overlooks that the evidence can mean something else",
+   "suggests": "one finding, two readings",
+   "next": "write a second reading"
+  },
+  "newer-is-righter": {
+   "looks": "judges by date, title or fame",
+   "suggests": "what counts is how it is argued",
+   "next": "ask: what does it rest on?"
+  },
+  "goes-beyond-the-text": {
+   "looks": "says more than the text gives",
+   "suggests": "it may be true, but the text does not show it",
+   "next": "point to the words that say it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "parts-of-a-page",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "part",
+    "groups": {
+     "t": "it states what the whole book wants to show",
+     "e": "it brings a trace from the time",
+     "i": "it says what a trace is taken to mean",
+     "g": "it admits what is not known"
+    },
+    "items": [
+     {
+      "t": "“I will argue that Bellport grew rich by salt and not, as is often said, by fish.”",
+      "g": "t",
+      "w": "r1",
+      "e": {
+       "e": "claim-for-evidence",
+       "i": "link-overlooked",
+       "g": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“This book shows how a plague made the weavers of Arn stronger.”",
+      "g": "t",
+      "w": "r2",
+      "e": {
+       "e": "claim-for-evidence",
+       "i": "link-overlooked",
+       "g": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“The strike of 1902 failed because of the quarrel among its leaders. That is the subject of these pages.”",
+      "g": "t",
+      "w": "r3",
+      "e": {
+       "e": "claim-for-evidence",
+       "i": "link-overlooked",
+       "g": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“Against the older view I hold that the monks of Selm were traders first and farmers second.”",
+      "g": "t",
+      "w": "r4",
+      "e": {
+       "e": "claim-for-evidence",
+       "i": "link-overlooked",
+       "g": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“Taken together, the five chapters make one case: the wall was built to tax people, not to defend them.”",
+      "g": "t",
+      "w": "r5",
+      "e": {
+       "e": "claim-for-evidence",
+       "i": "link-overlooked",
+       "g": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“Women ran the harbor trade of Bellport, far more than the town's own histories have said.”",
+      "g": "t",
+      "w": "r6",
+      "e": {
+       "e": "claim-for-evidence",
+       "i": "link-overlooked",
+       "g": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“In short: without the canal there would have been no Arn.”",
+      "g": "t",
+      "w": "r7",
+      "e": {
+       "e": "claim-for-evidence",
+       "i": "link-overlooked",
+       "g": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“The central point of the book is that the school came from below, from the parents.”",
+      "g": "t",
+      "w": "r8",
+      "e": {
+       "e": "claim-for-evidence",
+       "i": "link-overlooked",
+       "g": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“The toll book of 1412 lists 340 barrels of salt and 25 of herring.”",
+      "g": "e",
+      "w": "r9",
+      "e": {
+       "t": "evidence-for-claim",
+       "i": "evidence-for-claim",
+       "g": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“In a letter of May 3, the weaver Hanna Roth asks for double pay.”",
+      "g": "e",
+      "w": "r10",
+      "e": {
+       "t": "evidence-for-claim",
+       "i": "evidence-for-claim",
+       "g": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“Under the floor lay eleven weights, two of them from a foreign land.”",
+      "g": "e",
+      "w": "r11",
+      "e": {
+       "t": "evidence-for-claim",
+       "i": "evidence-for-claim",
+       "g": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“A photo of 1902 shows two crowds at two ends of the square.”",
+      "g": "e",
+      "w": "r12",
+      "e": {
+       "t": "evidence-for-claim",
+       "i": "evidence-for-claim",
+       "g": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“The abbey sold wool on 41 market days in 1380, says its own account roll.”",
+      "g": "e",
+      "w": "r13",
+      "e": {
+       "t": "evidence-for-claim",
+       "i": "evidence-for-claim",
+       "g": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“Of 212 ship papers of the harbor, 97 carry a woman's name.”",
+      "g": "e",
+      "w": "r14",
+      "e": {
+       "t": "evidence-for-claim",
+       "i": "evidence-for-claim",
+       "g": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“The mason's bill mentions six gates and only one tower.”",
+      "g": "e",
+      "w": "r15",
+      "e": {
+       "t": "evidence-for-claim",
+       "i": "evidence-for-claim",
+       "g": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“In the first school book there is a note in another hand: 'We parents have paid for the stove.'”",
+      "g": "e",
+      "w": "r16",
+      "e": {
+       "t": "evidence-for-claim",
+       "i": "evidence-for-claim",
+       "g": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“So much salt can hardly have been for the town alone; it must have been sold on.”",
+      "g": "i",
+      "w": "r17",
+      "e": {
+       "t": "claim-for-evidence",
+       "e": "link-overlooked",
+       "g": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“To ask for double pay one has to know that one is needed.”",
+      "g": "i",
+      "w": "r18",
+      "e": {
+       "t": "claim-for-evidence",
+       "e": "link-overlooked",
+       "g": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“Foreign weights point to foreign buyers.”",
+      "g": "i",
+      "w": "r19",
+      "e": {
+       "t": "claim-for-evidence",
+       "e": "link-overlooked",
+       "g": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“That they stood apart in the photo suggests that they no longer trusted each other.”",
+      "g": "i",
+      "w": "r20",
+      "e": {
+       "t": "claim-for-evidence",
+       "e": "link-overlooked",
+       "g": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“Whoever goes to market 41 times a year does not live by prayer and turnips.”",
+      "g": "i",
+      "w": "r21",
+      "e": {
+       "t": "claim-for-evidence",
+       "e": "link-overlooked",
+       "g": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“A name on a ship's paper most likely means a right to the cargo.”",
+      "g": "i",
+      "w": "r22",
+      "e": {
+       "t": "claim-for-evidence",
+       "e": "link-overlooked",
+       "g": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“Six gates are poor defense but a good place to collect money.”",
+      "g": "i",
+      "w": "r23",
+      "e": {
+       "t": "claim-for-evidence",
+       "e": "link-overlooked",
+       "g": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“Who pays for the stove has probably also pushed for the school.”",
+      "g": "i",
+      "w": "r24",
+      "e": {
+       "t": "claim-for-evidence",
+       "e": "link-overlooked",
+       "g": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“For the years 1420 to 1450 all toll books are lost.”",
+      "g": "g",
+      "w": "r25",
+      "e": {
+       "t": "limit-overlooked",
+       "e": "limit-overlooked",
+       "i": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“How many weavers could not write, and so left no letter, we cannot tell.”",
+      "g": "g",
+      "w": "r26",
+      "e": {
+       "t": "limit-overlooked",
+       "e": "limit-overlooked",
+       "i": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“One cellar is not a town. More digging may change the picture.”",
+      "g": "g",
+      "w": "r27",
+      "e": {
+       "t": "limit-overlooked",
+       "e": "limit-overlooked",
+       "i": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“Who took the photo, and at what hour, remains open.”",
+      "g": "g",
+      "w": "r28",
+      "e": {
+       "t": "limit-overlooked",
+       "e": "limit-overlooked",
+       "i": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“I read the Latin rolls, but not those in the old local tongue.”",
+      "g": "g",
+      "w": "r29",
+      "e": {
+       "t": "limit-overlooked",
+       "e": "limit-overlooked",
+       "i": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“Some of the 97 may have signed for a husband who was at sea; the papers do not say.”",
+      "g": "g",
+      "w": "r30",
+      "e": {
+       "t": "limit-overlooked",
+       "e": "limit-overlooked",
+       "i": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“On the builders themselves I have found nothing.”",
+      "g": "g",
+      "w": "r31",
+      "e": {
+       "t": "limit-overlooked",
+       "e": "limit-overlooked",
+       "i": "limit-overlooked"
+      }
+     },
+     {
+      "t": "“This chapter leans on a single witness who was a child at the time.”",
+      "g": "g",
+      "w": "r32",
+      "e": {
+       "t": "limit-overlooked",
+       "e": "limit-overlooked",
+       "i": "limit-overlooked"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-it-carry",
+   "can": "carry",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "carry",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“All people of Arn hated the tax.” The author quotes three angry letters.",
+      "a": "Three letters do not speak for all.",
+      "no": {
+       "Letters are never traces of a time.": "goes-beyond-the-text",
+       "Anger cannot be written down.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“In 1500 the poor ate well.” The proof is a menu from the duke's wedding.",
+      "a": "It shows other people.",
+      "no": {
+       "It is too long ago.": "newer-is-righter",
+       "It is only about food and drink.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“The village was happy in 1850.” The source is an old man's memory, told in 1920.",
+      "a": "how memory changes in 70 years",
+      "no": {
+       "whether 1920 was a good year": "goes-beyond-the-text",
+       "whether he liked to talk to strangers": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“The mill burned because of the miller's enemies.” The trace: the miller had enemies, and the mill burned.",
+      "a": "anything that links the two",
+      "no": {
+       "the name of the mill and its owner": "goes-beyond-the-text",
+       "a second fire": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Trade grew after the bridge was built, so the bridge made it grow.” Trade also grew in towns without a bridge.",
+      "a": "Something else may be behind it.",
+      "no": {
+       "The bridge must have hurt the trade.": "goes-beyond-the-text",
+       "Towns need no bridges.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Two books use the same toll lists. One asks who got rich, the other who went hungry.",
+      "a": "They ask different questions.",
+      "no": {
+       "One of them lies.": "newer-is-righter",
+       "The lists must have been false.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "One historian counts all 900 wills. Another picks four and tells them in detail.",
+      "a": "closeness to single lives",
+      "no": {
+       "a firm proof for the whole town": "too-few-for-so-much",
+       "more numbers": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“No source mentions a school, so there was none.” Half of the archive burned in 1700.",
+      "a": "that traces can be lost",
+      "no": {
+       "that schools are old": "goes-beyond-the-text",
+       "that fires are dangerous": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A book of 1890 calls the hill people “childish” and gives no example.",
+      "a": "how its author thought in 1890",
+      "no": {
+       "how the hill people really were then": "goes-beyond-the-text",
+       "how children lived then": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You want to know what happened in the siege of 1410. You have a book written in 1995.",
+      "a": "a work about it from later",
+      "no": {
+       "a trace from the siege": "goes-beyond-the-text",
+       "useless, since it is far too late": "newer-is-righter"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You want to know how people in 1995 looked at sieges. You have the same book.",
+      "a": "a trace from the time you ask about",
+      "no": {
+       "still only a work from later, as before": "goes-beyond-the-text",
+       "a trace from 1410": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The newer book says that the older one is wrong.",
+      "a": "what it brings as evidence",
+      "no": {
+       "that it is newer": "newer-is-righter",
+       "that it sounds very sure of itself": "newer-is-righter"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A famous professor writes a sentence without any note on where it comes from.",
+      "a": "look for what it rests on",
+      "no": {
+       "believe it, for the name is known": "newer-is-righter",
+       "throw the book away": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“The queen was cruel,” writes the scribe of the king who defeated her. Three later books copy it.",
+      "a": "one",
+      "no": {
+       "four": "too-few-for-so-much",
+       "three": "too-few-for-so-much"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A film about the siege shows the hero giving a long speech. The notes say: invented.",
+      "a": "to see how it is retold",
+      "no": {
+       "to quote the speech": "goes-beyond-the-text",
+       "to know the weather that day": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The author writes “must have” five times on one page.",
+      "a": "guesses where traces are missing",
+      "no": {
+       "a very strong proof": "newer-is-righter",
+       "five different witnesses": "too-few-for-so-much"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“The workers alone were to blame for the strike,” says the factory’s own report. The author takes it over.",
+      "a": "who wrote the report, and what for",
+      "no": {
+       "that workers can write": "goes-beyond-the-text",
+       "that reports from factories are mostly old": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A historian writes about a village and spoke with nobody whose family lives there.",
+      "a": "what is handed down in the families",
+      "no": {
+       "the distance to the village": "goes-beyond-the-text",
+       "the year in which it was founded": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“They stopped painting, so they had lost the skill.” Wood was then used for houses, and paint faded.",
+      "a": "whether paintings have just not lasted",
+      "no": {
+       "whether painting is hard": "goes-beyond-the-text",
+       "whether other peoples painted better ones": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "One book says 2,000 dead, one 20,000. The first uses burial lists, the second a song.",
+      "a": "the first",
+      "no": {
+       "the second, for it is larger": "newer-is-righter",
+       "both the same": "other-reading-overlooked"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The author says in the introduction: “I write as a friend of the miners.”",
+      "a": "You know from where the author looks.",
+      "no": {
+       "The book is worthless for a historian now.": "goes-beyond-the-text",
+       "All it says is true.": "newer-is-righter"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The introduction promises to show why the town was founded. The chapters tell only what happened there later.",
+      "a": "The promise is not kept.",
+      "no": {
+       "The town has no founder.": "goes-beyond-the-text",
+       "The chapters are false.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“Most shoes from the well are small, so mostly children fell in.” People threw old shoes into wells.",
+      "a": "a second reading of the find",
+      "no": {
+       "a second find": "goes-beyond-the-text",
+       "a proof that no child ever fell in": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "In the notes the author writes: “See my own earlier book.” The earlier book says: “See my next book.”",
+      "a": "It rests on nothing outside itself.",
+      "no": {
+       "It has been checked twice.": "too-few-for-so-much",
+       "It has too many notes.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A page says: “In 1348 a third of the town died.” The note names the tax lists of 1347 and 1350.",
+      "a": "check how it was worked out",
+      "no": {
+       "skip the page": "goes-beyond-the-text",
+       "be quite sure that it is right": "newer-is-righter"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A book on the harbor has eight chapters on merchants and half a page on porters.",
+      "a": "whether porters left few traces or were forgotten",
+      "no": {
+       "whether porters were rich": "goes-beyond-the-text",
+       "whether merchants wrote the book": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“The old people say that the wall was built in a night by giants.”",
+      "a": "as a trace of how the wall was seen",
+      "no": {
+       "as a true report on how it was built": "goes-beyond-the-text",
+       "not at all": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Two teams date the same boat. One says about 900, the other about 930.",
+      "a": "“It was built around 900 to 930.”",
+      "no": {
+       "“It was built in 915.”": "goes-beyond-the-text",
+       "“Nobody knows anything.”": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A summary in an encyclopedia tells you in ten lines what is known about the siege.",
+      "a": "to begin and to find the names of books",
+      "no": {
+       "to quote as the last word on the siege": "newer-is-righter",
+       "to replace the traces": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“As everybody knows, the lords were greedy.”",
+      "a": "It stands where evidence should be.",
+      "no": {
+       "It gives the evidence for the greed.": "claim-for-evidence",
+       "It admits a gap.": "limit-overlooked"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "take-a-page-apart",
+   "can": "apart",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "src": "a history book from the library",
+      "look": "find out from the notes where one of the traces lies today"
+     },
+     {
+      "src": "a school book, on an event long ago",
+      "look": "is any trace named at all? if not, write which one you would ask for"
+     },
+     {
+      "src": "a page on the history of your town",
+      "look": "who wrote it, and is there somebody who would have told it otherwise?"
+     },
+     {
+      "src": "a long article on an old mystery",
+      "look": "does it name a second reading of the evidence?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "one or two pages from {src}",
+   "ask": "write in one sentence what the author wants to show | copy two traces that are named: what are they, from when, from whom? | write for each: what does the author take it to mean? | look for a sentence that admits a gap; if there is none, write one | {look} | last: what would you have to find in order to doubt the claim?",
+   "watch": [
+    {
+     "see": "you retell what happened",
+     "means": "that is the content, not the claim",
+     "next": "begin with: “The author wants me to believe that ...”"
+    },
+    {
+     "see": "you find no evidence",
+     "means": "short books often leave it out",
+     "next": "write a question mark beside each sentence that needs one"
+    },
+    {
+     "see": "all is evidence for you",
+     "means": "sentences with “so” and “probably” are steps",
+     "next": "underline them in a second color"
+    },
+    {
+     "see": "the author seems right in everything",
+     "means": "that may be",
+     "next": "still write what would change your mind"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-books-one-box",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "box": "a bill for 40 lamps; a letter “we work until midnight now”; a photo of a new mill; a doctor’s list with 30 cough cases; a song about the lamplight",
+      "qa": "why did the town grow rich?",
+      "qb": "what did the riches cost, and whom?"
+     },
+     {
+      "box": "a map with a new road; a law against begging; a diary “at last a doctor comes”; a list of 12 houses torn down; a coin from a far land",
+      "qa": "what did the road bring?",
+      "qb": "who did not want the road?"
+     },
+     {
+      "box": "a school register with 8 girls and 31 boys; a bill for a second stove; a note “Ina stays home for the harvest”; a prize for spelling; a broken slate",
+      "qa": "how did the school get better?",
+      "qb": "for whom was the school?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a box with five traces (made up): {box}",
+   "ask": "write as historian A, in six sentences; your question: {qa} | write as historian B, in six sentences, from the same box; your question: {qb} | each must use at least three of the five and may invent no new ones | lay both side by side: where do they contradict each other, where do they only look at something else? | which trace does each of them leave out, and does the reader learn of it? | write a sentence that both would sign",
+   "watch": [
+    {
+     "see": "A and B say the same",
+     "means": "then the questions are too close",
+     "next": "let one look at money and the other at people"
+    },
+    {
+     "see": "one of them invents a sixth trace",
+     "means": "without it the story gets thin",
+     "next": "write: “On this the box is silent”"
+    },
+    {
+     "see": "you say that both are equally right",
+     "means": "perhaps on this box",
+     "next": "ask: which sentence has the least support? strike it out"
+    },
+    {
+     "see": "one of them turns nasty about the other",
+     "means": "historians argue about evidence",
+     "next": "write: “My colleague overlooks the bill for the stove”"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "five kinds of traces": "source-and-evidence-classification",
+  "is a school book secondary or tertiary": "guides differ; not scored",
+  "real disputes on wars": "would need many facts; made-up towns are enough"
+ },
+ "sources": [
+  "https://infoguides.gmu.edu/hist125/sources"
+ ],
+ "lines": {
+  "part.r1": "the book as a whole is meant to show this",
+  "part.r2": "the task of all its chapters",
+  "part.r3": "one answer to why, for the whole book",
+  "part.r4": "it takes a stand against other books",
+  "part.r5": "all parts are bound into one case",
+  "part.r6": "a broad statement for which the book has to argue",
+  "part.r7": "the answer in one line, at the end of it all",
+  "part.r8": "it names its central point",
+  "part.r9": "numbers from the time itself",
+  "part.r10": "a voice from the time",
+  "part.r11": "things from the ground",
+  "part.r12": "a picture taken at the time",
+  "part.r13": "the abbey's own paper of that year",
+  "part.r14": "counted from old papers",
+  "part.r15": "a bill from the building years",
+  "part.r16": "a note from the days of the founding",
+  "part.r17": "a step from the number to the trade",
+  "part.r18": "the letter is made to speak",
+  "part.r19": "from thing to people",
+  "part.r20": "what the picture is taken to mean",
+  "part.r21": "a conclusion from the account roll",
+  "part.r22": "the author explains how the names are read",
+  "part.r23": "the bill gets its meaning from this thought",
+  "part.r24": "from the note to those behind it",
+  "part.r25": "a gap in the traces",
+  "part.r26": "a voice that is missing is named",
+  "part.r27": "the author holds back",
+  "part.r28": "an open point is left open",
+  "part.r29": "the author names an own limit",
+  "part.r30": "a doubt about the own reading",
+  "part.r31": "nothing found, and it is said",
+  "part.r32": "the footing is said to be thin",
+  "part": "four books about made-up towns. What does this sentence do?",
+  "part.t": "it states what the whole book wants to show",
+  "part.e": "it brings a trace from the time",
+  "part.i": "it says what a trace is taken to mean",
+  "part.g": "it admits what is not known",
+  "carry.i1": "where is it weak?",
+  "carry.i1.why": "those who did not mind the tax had no reason to write",
+  "carry.i2": "what does not fit?",
+  "carry.i2.why": "a duke's feast says nothing about poor people's days",
+  "carry.i3": "what should one ask first?",
+  "carry.i3.why": "he may be right, but the time between has worked on it too",
+  "carry.i4": "what is missing?",
+  "carry.i4.why": "mills burned without enemies as well",
+  "carry.i5": "what follows?",
+  "carry.i5.why": "a comparison with other towns tests the cause",
+  "carry.i6": "why do they tell different stories?",
+  "carry.i6.why": "what one asks decides what one sees in a list",
+  "carry.i7": "what does the second one win?",
+  "carry.i7.why": "both ways are good for something; four wills cannot show how usual a thing was",
+  "carry.i8": "what does the author overlook?",
+  "carry.i8.why": "silence of the papers can mean many things",
+  "carry.i9": "what is this sentence a good trace of?",
+  "carry.i9.why": "the question decides what the book is good for; here it tells about its author's time",
+  "carry.i10": "what is the book for this question?",
+  "carry.i10.why": "it leans on traces and tells which ones in its notes",
+  "carry.i11": "what is it now?",
+  "carry.i11.why": "same book, other question",
+  "carry.i12": "what makes you believe it?",
+  "carry.i12.why": "newer books often know more traces, but the date alone proves nothing",
+  "carry.i13": "what do you do?",
+  "carry.i13.why": "fame is a reason to listen, not a proof",
+  "carry.i14": "how many witnesses are that?",
+  "carry.i14.why": "copies add no knowledge; and the one had a reason to speak ill of her",
+  "carry.i15": "what can you use the film for?",
+  "carry.i15.why": "the makers say it themselves, which is fair",
+  "carry.i16": "what is that a sign of?",
+  "carry.i16.why": "guesses are allowed, as long as one sees them",
+  "carry.i17": "what did the author forget?",
+  "carry.i17.why": "the owner had a reason to say so; the workers' letters may tell it otherwise",
+  "carry.i18": "what may be missing?",
+  "carry.i18.why": "told memory is a source too, and has to be tested like others",
+  "carry.i19": "what should the author check?",
+  "carry.i19.why": "what is not found was not always absent",
+  "carry.i20": "which number has the better footing?",
+  "carry.i20.why": "lists can have gaps too, but songs like round, large numbers",
+  "carry.i21": "what does that change?",
+  "carry.i21.why": "each author stands somewhere; it helps to know where, and one still tests the evidence",
+  "carry.i22": "what does a careful reader note?",
+  "carry.i22.why": "compare what is promised with what is shown",
+  "carry.i23": "what is this?",
+  "carry.i23.why": "good books name such other readings and say why they prefer one",
+  "carry.i24": "what is the matter?",
+  "carry.i24.why": "a chain of notes must end at a trace",
+  "carry.i25": "what does the note let you do?",
+  "carry.i25.why": "people may also have moved away between the lists; now you can ask",
+  "carry.i26": "what do you ask?",
+  "carry.i26.why": "gaps can lie in the traces or in the question",
+  "carry.i27": "how can a historian use this?",
+  "carry.i27.why": "it does not date the wall, but it tells how later people wondered about it",
+  "carry.i28": "what is the best sentence?",
+  "carry.i28.why": "the two nearly agree; one gives the span and no false point",
+  "carry.i29": "what is it good for?",
+  "carry.i29.why": "from there one goes on to the works and to what they rest on",
+  "carry.i30": "what does the phrase “as everybody knows” do?",
+  "carry.i30.why": "what everybody knows is just what one should test"
+ }
+}

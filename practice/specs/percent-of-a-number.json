@@ -1,0 +1,554 @@
+{
+ "topic": "percent-of-a-number",
+ "learner": "self",
+ "understand": {
+  "of": "p% of a number is that many hundredths of it: 35% of 80 = 35/100 × 80 = 28",
+  "steps": "benchmarks: 10% is a tenth, 1% a hundredth, 50% half, 25% a quarter; others are built from these",
+  "swap": "a% of b is the same as b% of a, because both are a × b ÷ 100",
+  "size": "under 100% of a positive number is less than it, 100% is all of it, over 100% is more",
+  "whole": "the percent always belongs to a whole; when the whole changes, the amount changes"
+ },
+ "can": {
+  "part": {
+   "claim": "produce",
+   "does": "finds a percent of a number"
+  },
+  "kinds": {
+   "claim": "produce",
+   "does": "tells apart: find the part, the whole or the percent"
+  },
+  "judge": {
+   "claim": "transfer",
+   "does": "estimates, builds from benchmarks, chooses the whole, finds slips"
+  },
+  "bar": {
+   "claim": "explain",
+   "does": "shows a percent on a bar and explains two ways to one result"
+  }
+ },
+ "errors": {
+  "takes-the-wrong-whole": {
+   "looks": "takes the percent of another number than the one named",
+   "suggests": "the word after “of” names the whole",
+   "next": "which number is 100%?"
+  },
+  "adds-percents-of-different-wholes": {
+   "looks": "adds or takes away percents that belong to different wholes",
+   "suggests": "the second percent is taken from a new number",
+   "next": "work out the amount after each step"
+  },
+  "builds-it-from-wrong-pieces": {
+   "looks": "puts benchmark parts together wrongly",
+   "suggests": "5% is half of 10%, 1% a tenth of 10%",
+   "next": "write 10%, 5% and 1% down first"
+  },
+  "answers-another-kind-of-question": {
+   "looks": "finds the part where the whole or the percent is asked, or the other way around",
+   "suggests": "three numbers belong together: part, whole, percent",
+   "next": "which of the three is missing?"
+  },
+  "doubles-where-half-fits": {
+   "looks": "doubles where half is right",
+   "suggests": "the answer must be smaller than the given number",
+   "next": "should it be larger or smaller?"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "gives-another-number-from-the-story": {
+   "looks": "gives a number from the question that was not asked for",
+   "suggests": "may have stopped at the first number that fits",
+   "next": "read the question again and name its unit"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "misses-the-reason": {
+   "looks": "names something true or likely that is not the reason",
+   "suggests": "a reason must make the answer certain",
+   "next": "ask: would the answer change if this were different?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "percent-of-it",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "part"
+    ]
+   }
+  },
+  {
+   "id": "part-whole-or-percent",
+   "can": "kinds",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "part",
+     "whole",
+     "rate"
+    ]
+   }
+  },
+  {
+   "id": "percent-with-sense",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "pctof",
+    "items": [
+     {
+      "id": "i1",
+      "show": "10% of 70 is 7.",
+      "a": "28",
+      "no": {
+       "47": "adds-instead-of-multiplying",
+       "1.75": "divides-by-the-percent"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "10% of 360 is 36.",
+      "a": "18",
+      "no": {
+       "72": "doubles-where-half-fits",
+       "31": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "1% of 250 is 2.5.",
+      "a": "7.5",
+      "no": {
+       "5.5": "adds-instead-of-multiplying",
+       "75": "decimal-point-off"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "10% of 80 is 8, 5% is 4, 1% is 0.8.",
+      "a": "8 + 4 + 0.8",
+      "no": {
+       "8 + 0.8 + 0.8": "builds-it-from-wrong-pieces",
+       "8 + 8 + 0.8": "builds-it-from-wrong-pieces"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "25% of 48",
+      "a": "48 ÷ 4",
+      "no": {
+       "48 ÷ 25": "divides-by-the-percent",
+       "48 × 25": "multiplies-without-the-hundred"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "75% of 24",
+      "a": "3 quarters of 24, so 18",
+      "no": {
+       "a quarter of 24, so 6": "gives-the-rest",
+       "24 − 7.5, so 16.5": "takes-the-percent-as-an-amount"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "4% of 75 looks hard.",
+      "a": "75% of 4",
+      "no": {
+       "7% of 45": "may-be-guessing",
+       "96% of 75": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "18% of 50 looks hard.",
+      "a": "50% of 18",
+      "no": {
+       "50% of 100": "may-be-guessing",
+       "18% of 100": "takes-the-wrong-whole"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "120% of 45",
+      "a": "It is between 45 and 90.",
+      "no": {
+       "It is less than 45.": "may-be-guessing",
+       "It is more than 100.": "gives-the-percent-itself"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "0.5% of 600",
+      "a": "3",
+      "no": {
+       "300": "decimal-point-off",
+       "30": "decimal-point-off"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "100% of 37",
+      "a": "37",
+      "no": {
+       "100": "gives-the-percent-itself",
+       "3,700": "multiplies-without-the-hundred"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A meal costs 40 dollars. The tip is 15%.",
+      "a": "6 dollars",
+      "no": {
+       "15 dollars": "gives-the-percent-itself",
+       "46 dollars": "gives-another-number-from-the-story"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A jacket costs 120 dollars and is 25% off.",
+      "a": "90 dollars",
+      "no": {
+       "30 dollars": "gives-the-change-only",
+       "95 dollars": "takes-the-percent-as-an-amount"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "30% of the 200 children came by bus, the others walked.",
+      "a": "140",
+      "no": {
+       "60": "gives-another-number-from-the-story",
+       "170": "takes-the-percent-as-an-amount"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "20% of 50",
+      "a": "10",
+      "no": {
+       "40": "gives-the-rest",
+       "2.5": "divides-by-the-percent"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "20 of 50 seats are taken.",
+      "a": "40%",
+      "no": {
+       "10%": "answers-another-kind-of-question",
+       "20%": "takes-the-amount-as-the-percent"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "20 is 50% of a number.",
+      "a": "40",
+      "no": {
+       "10": "takes-the-percent-of-the-part",
+       "70": "adds-the-percent-instead"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "30% of a class play chess. That is 9 students.",
+      "a": "30",
+      "no": {
+       "2.7": "takes-the-percent-of-the-part",
+       "39": "adds-the-percent-instead"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "50% of the 20 cats and 50% of the 60 dogs in a shelter are young.",
+      "a": "10 cats and 30 dogs are young.",
+      "no": {
+       "As many cats as dogs are young.": "takes-the-wrong-whole",
+       "More cats than dogs are young.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A price of 100 dollars goes up 10%, then down 10%.",
+      "a": "99 dollars",
+      "no": {
+       "100 dollars": "adds-percents-of-different-wholes",
+       "101 dollars": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "50% off, then 20% off the new price.",
+      "a": "40%",
+      "no": {
+       "30%": "adds-percents-of-different-wholes",
+       "10%": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A town has 5,000 people. 60% are adults, and 40% of the adults cycle.",
+      "a": "1,200",
+      "no": {
+       "2,000": "takes-the-wrong-whole",
+       "1,000": "adds-percents-of-different-wholes"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A bottle says: 30% more, now 650 ml.",
+      "a": "500 ml",
+      "no": {
+       "455 ml": "takes-the-percent-of-the-new-number",
+       "620 ml": "takes-the-percent-as-an-amount"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: 35% of 80\nLine 2: = 35 × 80\nLine 3: = 2,800",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "multiplies-without-the-hundred"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: 8% of 25\nLine 2: = 0.8 × 25\nLine 3: = 20",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: 60% of 90\nLine 2: 10% of 90 = 9\nLine 3: 60% = 6 + 9\nLine 4: = 15",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Someone finds 40% of 70 = 1.75.",
+      "a": "10% is already 7.",
+      "no": {
+       "40 does not go into 70.": "misses-the-reason",
+       "1.75 has a decimal point.": "misses-the-reason"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "65% of 198",
+      "a": "about 130",
+      "no": {
+       "about 65": "gives-the-percent-itself",
+       "about 70": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "p% of 200 is 14.",
+      "a": "7",
+      "no": {
+       "28": "answers-another-kind-of-question",
+       "14": "takes-the-amount-as-the-percent"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Of 80 trees 15% are oaks. Later 20 pines are planted.",
+      "a": "no, 12 of 100 are 12%",
+      "no": {
+       "yes, no oak was planted": "takes-the-wrong-whole",
+       "no, now it is 35%": "adds-percents-of-different-wholes"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A battery holds 4,000 units. It shows 35%.",
+      "a": "1,400",
+      "no": {
+       "2,600": "gives-the-rest",
+       "35": "gives-the-percent-itself"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-bar-for-everything",
+   "can": "bar",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "80",
+      "p": "35%",
+      "x": "28",
+      "t": "8",
+      "m": "3 tenths and half a tenth: 24 + 4"
+     },
+     {
+      "w": "60",
+      "p": "45%",
+      "x": "27",
+      "t": "6",
+      "m": "4 tenths and half a tenth: 24 + 3"
+     },
+     {
+      "w": "140",
+      "p": "15%",
+      "x": "21",
+      "t": "14",
+      "m": "1 tenth and half a tenth: 14 + 7"
+     },
+     {
+      "w": "240",
+      "p": "65%",
+      "x": "156",
+      "t": "24",
+      "m": "6 tenths and half a tenth: 144 + 12"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a ruler",
+   "setup": "draw a bar 10 cm long; it stands for {w}; write 0% and 100% at the ends, and 0 and {w} below",
+   "ask": "mark every tenth: 10%, 20% and so on, and write the amounts below (one tenth is {t}) | show {p} on the bar and read off the amount | say it as a sum: {m} | now the other way: turn {p} into a decimal and multiply; do you get {x} again? | where on your bar would 120% be? what would stand below? | write a short story in which {p} of {w} is needed, and one in which {x} is known and the whole is asked",
+   "watch": [
+    {
+     "see": "decimal and bar do not agree",
+     "means": "one of them has a slip",
+     "next": "compare with 50%: is your amount above or below half of {w}?"
+    },
+    {
+     "see": "120% “does not exist”",
+     "means": "the bar can go on",
+     "next": "add two more tenths at the right end"
+    },
+    {
+     "see": "the story asks for the wrong thing",
+     "means": "part, whole and percent are easily swapped",
+     "next": "underline the word after “of”"
+    },
+    {
+     "see": "both ways agree and the reason is clear",
+     "means": "then try it without drawing",
+     "next": "find 5% and 1% of {w} in your head"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "tax, discount and percent change with fresh numbers": "percent-increase-decrease",
+  "percents above 100 and under 1 with fresh numbers": "the form uses 5% to 90%; the list has them"
+ },
+ "sources": [
+  "https://openstax.org/books/prealgebra-2e/pages/6-5-solve-proportions-and-their-applications",
+  "https://par.nsf.gov/servlets/purl/10583655 (summary only)"
+ ],
+ "lines": {
+  "pctof.i1": "What is 40% of 70?",
+  "pctof.i1.why": "40% is 4 times 10%.",
+  "pctof.i2": "What is 5% of 360?",
+  "pctof.i2.why": "5% is half of 10%.",
+  "pctof.i3": "What is 3% of 250?",
+  "pctof.i3.why": "3% is 3 times 1%.",
+  "pctof.i4": "How do you build 16% of 80?",
+  "pctof.i4.why": "16% = 10% + 5% + 1%. That is 12.8.",
+  "pctof.i5": "What is the quickest way?",
+  "pctof.i5.why": "25% is a quarter: 12.",
+  "pctof.i6": "Which one is right?",
+  "pctof.i6.why": "6 is one quarter. Three of them make 18.",
+  "pctof.i7": "Which easier one gives the same?",
+  "pctof.i7.why": "Both are 4 × 75 ÷ 100 = 3. 7% of 45 only has the same digits.",
+  "pctof.i8": "Which one gives the same?",
+  "pctof.i8.why": "Both are 18 × 50 ÷ 100 = 9.",
+  "pctof.i9": "What can you say before you calculate?",
+  "pctof.i9.why": "100% is 45, and 20% more is 9: 54.",
+  "pctof.i10": "What is it?",
+  "pctof.i10.why": "1% is 6, and half of that is 3.",
+  "pctof.i11": "What is it?",
+  "pctof.i11.why": "100% is the whole.",
+  "pctof.i12": "How large is the tip?",
+  "pctof.i12.why": "10% is 4 and 5% is 2. 46 dollars is meal and tip together.",
+  "pctof.i13": "What do you pay?",
+  "pctof.i13.why": "25% of 120 is 30, and 120 − 30 = 90.",
+  "pctof.i14": "How many walked?",
+  "pctof.i14.why": "70% of 200 are left.",
+  "pctof.i15": "How many is that?",
+  "pctof.i15.why": "A fifth of 50.",
+  "pctof.i16": "What percent is that?",
+  "pctof.i16.why": "20/50 = 40/100.",
+  "pctof.i17": "Which number is it?",
+  "pctof.i17.why": "20 is half of it.",
+  "pctof.i18": "How many are in the class?",
+  "pctof.i18.why": "10% are 3 students, so 100% are 30.",
+  "pctof.i19": "How do the numbers compare?",
+  "pctof.i19.why": "The same percent of a larger whole is a larger amount.",
+  "pctof.i20": "What is it now?",
+  "pctof.i20.why": "Up to 110. Then 10% of 110 is 11: 110 − 11.",
+  "pctof.i21": "How much of the old price do you pay?",
+  "pctof.i21.why": "Half is left, and 80% of a half is 40%.",
+  "pctof.i22": "How many adults cycle?",
+  "pctof.i22.why": "60% of 5,000 is 3,000, and 40% of 3,000 is 1,200.",
+  "pctof.i23": "How much was in it before?",
+  "pctof.i23.why": "130% are 650, so 10% are 50 and 100% are 500.",
+  "pctof.i24": "Where is the first mistake?",
+  "pctof.i24.why": "35% is 35 hundredths: 0.35 × 80 = 28.",
+  "pctof.i25": "Where is the first mistake?",
+  "pctof.i25.why": "8% is 0.08, and 0.08 × 25 = 2.",
+  "pctof.i26": "Where is the first mistake?",
+  "pctof.i26.why": "Six times 10%: 6 × 9 = 54.",
+  "pctof.i27": "How do you see at once that it is wrong?",
+  "pctof.i27.why": "40% must be 4 times as much as 10%.",
+  "pctof.i28": "Which estimate is best?",
+  "pctof.i28.why": "65% of 200 is 130.",
+  "pctof.i29": "What is p?",
+  "pctof.i29.why": "14 of 200 are 7 of 100.",
+  "pctof.i30": "Are still 15% of the trees oaks?",
+  "pctof.i30.why": "The whole changed from 80 to 100, the 12 oaks did not.",
+  "pctof.i31": "How many units are left?",
+  "pctof.i31.why": "10% is 400, so 30% is 1,200 and 5% is 200."
+ }
+}

@@ -23,65 +23,95 @@ status: draft
 # Structural Analysis of Myth: Lévi-Strauss and Binary Opposition
 
 ## Core Idea
-Claude Lévi-Strauss argued that myths communicate through recurring binary oppositions (nature/culture, male/female, raw/cooked) that, while never fully resolved, allow cultures to work through logical contradictions. Rather than seeking meaning through plot or character, structuralism reads myths as systems organized by deep binary patterns. Though challenged as universalizing and reductive, structural analysis reveals how myths repeat, transform, and combine basic conceptual pairs.
+Claude Lévi-Strauss, an anthropologist, proposed in 1955 to read myths by their structure. Structure means how the parts stand to each other: what is set against what, and what goes between. To find it, one cuts a tale into short sentences and sorts them into columns. It is one way of reading. Critics say that it finds what it looks for and forgets the teller.
 
 ## How It's Best Learned
-Select a myth and conduct structural analysis—identify key binary oppositions and trace how they recur and transform. Compare structural analysis to other interpretive methods to assess what each reveals and elides.
+You can do this alone or with any partner.
+
+1. Write a tale in about ten short sentences, one deed in each.
+2. Cut them apart, and lay them in the order of the story.
+3. Find sentences that are alike, and put them one below the other.
+4. Give each column a name. Which columns are opposites?
+5. Look for a figure or thing that has a share in both sides.
+6. Compare a second version. Do the columns stay?
+7. Write down what your chart leaves out.
+
+If you are stuck, ask what must not come together in this tale.
 
 ## Common Misconceptions
-Structural analysis finds the hidden truth in myths. (Structuralism is one interpretive method that reveals formal patterns; it doesn't exhaust meaning.) All myths use the same binary oppositions. (While some oppositions recur, cultures prioritize different binary pairs.)
+- “Structure means beginning, middle and end.” Here it means how the parts stand to each other, in whatever order they are told.
+- “One has to find the original version first.” For this method all versions count.
+- “The method proves what a myth means.” Two careful readers can make two charts.
+- “Everything is black and white for him.” What goes between the opposites matters just as much.
+- “It has been refuted, so forget it.” Much is disputed, but looking for pairs still helps many readers to see more.
 
 ## Questions
 
 ```yaml
-- question: According to Lévi-Strauss's structural analysis, what is the primary function of binary opposition in myths?
+- question: "What did Lévi-Strauss mean by the structure of a myth?"
   type: multiple-choice
   options:
-  - Binary oppositions are errors in mythic thinking that modern rational analysis should correct
-  - Binary oppositions allow cultures to work through logical contradictions that cannot be fully resolved, mediating between conceptual extremes
-  - Binary oppositions are primarily decorative elements with no functional significance
-  - Binary oppositions are remnants of primitive thinking that have no use in modern societies
-  answer: 1
-  explanation: Lévi-Strauss argued that myths don't resolve contradictions but work through them using binary pairs. A myth might present nature/culture, male/female, or raw/cooked, and the mythic narrative traces how these oppositions relate and transform. The myth doesn't resolve the contradiction but provides a space for cultures to contemplate it.
+  - "The first version of it"
+  - "The lesson at the end of it"
+  - "The order of beginning, middle and end"
+  - "How its parts stand to each other"
+  answer: 3
+  explanation: "He looked for opposites and for what goes between them. The order of the story was only one part of it."
 
-- question: How does structural analysis of myth differ from interpreting myths through plot or character?
+- question: "“We hear nothing about the woman who told the tale, nor about why she told it that night.” What is this sentence?"
   type: multiple-choice
   options:
-  - Structural analysis ignores the narrative entirely and focuses only on literary style
-  - Structural analysis seeks meaning through formal patterns and binary oppositions rather than through plot development or psychological character development
-  - Structural analysis is a newer method that has completely replaced all other interpretive approaches
-  - There is no meaningful difference—structural and narrative analysis ask identical questions
+  - "A step of the method"
+  - "An objection to it"
+  - "A chart of a tale"
+  - "A version of the myth"
   answer: 1
-  explanation: Structuralism is a fundamentally different approach. Rather than asking 'what happens to the hero?' or 'what does the character feel?', structural analysis asks 'what binary concepts organize this myth?' and 'how do oppositions recur and transform?' This reveals patterns that character or plot analysis might miss.
+  explanation: "It says what the method leaves out: the teller and the occasion. Many critics have said so."
 
-- question: Lévi-Strauss argued that all human cultures use identical binary oppositions in their myths.
+- question: "In this method a late version of a myth counts as well as an early one."
+  type: true-false
+  answer: true
+  explanation: "All versions belong to the myth. One compares them to see which pairs stay."
+
+- question: "If two readers make different charts of one tale, one of them must have made a mistake."
   type: true-false
   answer: false
-  explanation: While some binary oppositions recur across cultures (nature/culture appears frequently), Lévi-Strauss recognized that different cultures prioritize and elaborate different binary pairs. The method is universal, but the specific oppositions are culturally variable.
+  explanation: "The method does not lead to one result only. For critics this is a weakness, and it is a good reason to compare the charts."
 
-- question: Structural analysis of myth reveals the single, true, hidden meaning of a myth that other interpretive methods fail to uncover.
-  type: true-false
-  answer: false
-  explanation: Structural analysis is one valuable interpretive method that reveals formal patterns, but it doesn't exhaust meaning. A myth has multiple layers—psychological, social, cosmological, textual—and structuralism illuminates the formal/oppositional dimension while other methods illuminate different dimensions.
-
-- question: Explain what Lévi-Strauss meant by saying that myths work to 'mediate' binary oppositions and why this is significant for understanding how myths function.
+- question: "A house on stilts stands in the sea. The mother comes at high tide, the father at low tide. What is the pair of opposites, and what stands between?"
   type: short-answer
-  answer: "Lévi-Strauss held that myths cannot resolve basic contradictions such as nature versus culture or life versus death, so they bring in intermediate terms or figures that share features of both poles. This matters because it treats myth as a form of thinking: a culture uses narrative to work through tensions it cannot settle by logic."
-  explanation: 'Lévi-Strauss observed that myths don''t resolve logical contradictions between binary opposites (nature/culture, raw/cooked, male/female)—these contradictions cannot be resolved. Instead, myths ''mediate'' between opposites by introducing intermediate terms or by showing how opposites depend on or transform into each other. For example, cooking turns the raw (nature) into the cooked (culture), so myths about the origin of cooking fire can address the nature/culture boundary. This is significant because it reveals why myths are necessary: cultures face logical or social contradictions that cannot be rationally resolved. Myths provide a narrative space to work through these contradictions. The myth doesn''t eliminate the contradiction but allows the culture to contemplate it, potentially discovering new meanings or relationships between the opposing terms.'
+  answer: "Wet and dry, or sea and land. The house stands between them: its legs are in the water, its floor is dry."
+  explanation: "Something that goes between has a share in both sides. The daughter who builds the house can be named as well."
 ```
 
 ## Explainer
 
-Claude Lévi-Strauss revolutionized myth analysis by approaching myths not as repositories of meaning or as historical documents but as formal systems organized by deep structural patterns. His central insight was that myths communicate through recurring binary oppositions—fundamental conceptual pairs like nature/culture, male/female, raw/cooked, life/death—and that these oppositions, rather than being arbitrary, reveal how cultures conceptually organize the world.
+A woman of the sea marries a man of the land. She may not get dry, and he may not get wet. Their daughter builds a house on stilts. At high tide the mother visits, at low tide the father. This tale is our own.
 
-What makes Lévi-Strauss's approach distinctive is that he is not interested in the plot of the myth or the psychology of characters—the traditional focus of literary analysis. Instead, he asks: What conceptual oppositions does the myth employ? How do these oppositions recur across different myths? How do mythic narratives transform and combine these binary pairs? By abstracting myths into systems of opposition, Lévi-Strauss reveals patterns that narrative analysis might miss.
+One can ask what the sea means. Claude Lévi-Strauss asks something else. What is the sea set against?
 
-Consider an example from his work: the nature/culture opposition. Nature represents what is given, non-human, universal; culture represents what is made, human, particular. This opposition is fundamental to human thought—how do we relate to nature? How do we separate human culture from nature? Yet this opposition creates a logical tension: humans are natural beings who create culture, so the boundary between nature and culture is always unstable. Lévi-Strauss argued that myths mediate this instability through intermediate terms. Cooking, for example, marks the passage from raw (nature) to cooked (culture). In "The Structural Study of Myth," carrion-eating tricksters such as Coyote and Raven mediate between plant-eaters and predators, and through them between life and death. By introducing intermediate terms, myths allow cultures to work through logical contradictions that cannot be rationally resolved.
+Lévi-Strauss (1908 to 2009) was a French anthropologist. Anthropologists study how people live. An essay of 1955 made this way of reading known.
 
-Importantly, Lévi-Strauss did not claim that myths resolve oppositions. Rather, they mediate and contemplate them. A myth about cooking might not tell us which side of the nature/culture boundary we should choose; instead, it explores the boundary itself. This insight reveals a crucial function of myths: they allow cultures to think about and work through conceptual contradictions through narrative rather than rational argument. The myth provides a space where logical contradictions become livable.
+You cut the tale into short sentences and sort them into columns. Then you read it like a musical score: across for the story, down for the pattern.
 
-The structural method is powerful, but it has limitations. By focusing on binary patterns, structuralism can abstract away from the historical, social, and psychological specificity of myths. A myth is not merely a system of oppositions—it is embedded in a culture, influenced by specific historical circumstances, and engaged by individuals who bring their own psychology to the narrative. Additionally, the emphasis on universal binary structures can obscure cultural variation. While some oppositions (nature/culture) appear across cultures, the specific oppositions that matter vary by culture. Some cultures prioritize nature/culture; others emphasize order/chaos or sacred/profane more centrally.
+Here is the tale worked through.
 
-Despite these limitations, structural analysis has proven extraordinarily productive. It reveals patterns of recurrence and transformation that help explain why certain myths endure and recombine. It shows how myths function cognitively—how they allow cultures to think through contradictions. And it demonstrates that mythic logic is not primitive or irrational but a distinct mode of thought organized by deep formal principles.
+Step 1: write the sentences. She is from the sea. He is from the land. She may not get dry. He may not get wet. They marry. The daughter builds on stilts. The mother comes at high tide. The father comes at low tide.
+
+Step 2: the first column is wet: from the sea, not dry, high tide. The second is dry: from the land, not wet, low tide.
+
+Step 3: between them are the wedding, the daughter and the stilts. The stilts stand in the water and carry a dry floor.
+
+Step 4: the pattern is two that cannot be together, and a third that makes it possible for a time.
+
+Step 5: see what is left out. Do they love each other? Who tells it, and to whom?
+
+In another version the daughter may be a crab. The pattern can still be the same.
+
+Critics say that another reader would sort differently. The teller, the occasion and history drop out. They also say that he chose myths that suited it. It is hard to say when a chart would be wrong.
+
+In its favor, it makes one read slowly and compare versions. It does not call the myths of other peoples childish.
+
+There are other ways to read. What is the tale used for? What does it explain? What does it mean to those who believe in it? Each sees something that the others miss.
 
 

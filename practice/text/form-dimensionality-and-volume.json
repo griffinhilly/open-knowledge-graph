@@ -1,0 +1,211 @@
+{
+ "title": "Form and volume",
+ "intro": "You are learning about forms, things that take up room. You cut them, turn them and show them on paper.",
+ "errors": {
+  "pictures-the-outside": {
+   "means": "The outside is what you see every day, so you may picture it instead of the cut.",
+   "next": "Imagine a sheet of glass in the solid and see where they touch."
+  },
+  "misses-the-slant": {
+   "means": "Both cuts go through something round, so a slant is easy to miss.",
+   "next": "Ask if the cut is as long as it is wide."
+  },
+  "area-for-volume": {
+   "means": "Area and volume grow at the same time, so they are easy to swap.",
+   "next": "Ask if it is a skin or a filling."
+  },
+  "just-doubles": {
+   "means": "Twice as tall sounds like twice as much.",
+   "next": "Count small cubes along the length, width and height."
+  },
+  "outline-is-form": {
+   "means": "You often see a thing from one side, so one view can seem enough.",
+   "next": "Walk round it in your head."
+  },
+  "forgets-inside": {
+   "means": "Only the outside shows, so the inside is easy to forget.",
+   "next": "Ask what is in the middle."
+  },
+  "mixes-carve-and-build": {
+   "means": "Both ways end in a figure, so they are easy to mix.",
+   "next": "Ask if there is more or less material than at the start."
+  },
+  "says-too-much": {
+   "means": "A guess can fill the gap where the view shows nothing.",
+   "next": "Name what can be seen, and no more."
+  }
+ },
+ "tasks": {
+  "one-straight-cut": {
+   "title": "One straight cut",
+   "about": "This checks that you can picture the face that a flat cut makes."
+  },
+  "how-much-room": {
+   "title": "How much room?",
+   "about": "This checks that you can reason about volume, surface and views."
+  },
+  "guess-the-cut": {
+   "title": "Guess the cut",
+   "materials": "Modeling clay or playdough, a piece of string about 30 cm long or an old plastic card, paper and pencil",
+   "setup": "Your form: {o}.\nThree cuts: {x}.",
+   "say": "Make the form as large as your fist. Before each cut, draw the face that you expect. Pull the string through the clay, or press the card through. Press the cut face on paper and trace it. Put the form together again before the next cut. Which tracing surprised you? Say in one sentence why that cut has this shape.",
+   "watch": [
+    {
+     "see": "If the clay bends and the cut is not flat:",
+     "means": "Soft clay gives way.",
+     "next": "Cool the clay for a while, or pull the string slowly and tight."
+    },
+    {
+     "see": "If you drew the outside of the form:",
+     "means": "The outside and the cut are two different things.",
+     "next": "Imagine a sheet of glass in the clay and see where it touches."
+    },
+    {
+     "see": "If you drew a circle for a slanting cut:",
+     "means": "The slant stretches the round face.",
+     "next": "Measure the tracing in two directions."
+    },
+    {
+     "see": "If all three guesses fit:",
+     "means": "You can turn the form in your head.",
+     "next": "Find a cut through a cube that gives six sides."
+    }
+   ],
+   "safety": "No knife is needed. Playdough with flour and clay are not food. Wash your hands afterward."
+  },
+  "form-from-three-views": {
+   "title": "A form from three views",
+   "materials": "Modeling clay, or stiff paper with tape; paper, pencil and a lamp",
+   "setup": "Three outlines of one form: {v}.",
+   "say": "Build a form that has these three outlines. Check each view with one eye shut, or by its shadow on a wall. Draw your form so that three sides show. Add tone from light to dark, so that flat and curved parts differ. If you can, carve or bend it into a new form with the same three outlines. Write one sentence on what three outlines leave open.",
+   "watch": [
+    {
+     "see": "If two views fit and the third does not:",
+     "means": "You built from one outline only.",
+     "next": "Turn the wrong view toward you, and change only what sticks out."
+    },
+    {
+     "see": "If the shadow on the wall is stretched:",
+     "means": "The lamp stands at a slant.",
+     "next": "Hold the form close to the wall and set the lamp straight in front."
+    },
+    {
+     "see": "If your drawing looks flat:",
+     "means": "All sides have the same tone.",
+     "next": "Choose where the lamp is, and make the side that turns away darkest."
+    },
+    {
+     "see": "If another form comes out than a friend’s:",
+     "means": "More than one form can fit.",
+     "next": "Find where they differ although the outlines agree."
+    }
+   ],
+   "safety": "A lamp can get hot. Do not touch the bulb, and lay no paper on it."
+  }
+ },
+ "lines": {
+  "cut": "A saw makes one flat cut. What shape is the new face? Tap one. Then tap the check mark.",
+  "cut.c": "All points on the rim of the cut are equally far from its middle.",
+  "cut.t": "The cut meets three flat or straight limits.",
+  "cut.r": "The cut has two pairs of parallel sides and square corners.",
+  "cut.o": "The cut runs at a slant or along a long round body.",
+  "cut.r1": "Every flat cut through a ball is round, large or small.",
+  "cut.r2": "Level layers of an upright can are all like its lid.",
+  "cut.r3": "Each level layer of a cone is round. Near the tip it is small.",
+  "cut.r4": "From above, an upright egg is round at every height.",
+  "cut.r5": "It is still a ball there, so the layer is round.",
+  "cut.r6": "Straight across means parallel to its round ends.",
+  "cut.r7": "It is a cone without its tip. Its level layers are round.",
+  "cut.r8": "Through the middle or not, a ball gives a round face.",
+  "cut.r9": "A hanging drop is round when you look up at it from below.",
+  "cut.r10": "The two slanting sides and the base give three straight edges.",
+  "cut.r11": "The cut goes through two sloping faces and the base.",
+  "cut.r12": "It repeats the front of the tent.",
+  "cut.r13": "The cut meets the three faces that form this corner.",
+  "cut.r14": "Each level layer is a smaller copy of the base.",
+  "cut.r15": "It repeats the side of the wedge.",
+  "cut.r16": "Three faces meet at a corner, and the cut crosses all three.",
+  "cut.r17": "Every slice straight across is like the end of the bar.",
+  "cut.r18": "Two sloping edges and the line across the base make three sides.",
+  "cut.r19": "Two straight walls, the line across the lid and the line across the floor.",
+  "cut.r20": "It is narrower than through the middle, but the corners are still square.",
+  "cut.r21": "The cut repeats the small end of the brick.",
+  "cut.r22": "Two sides are edges of the cube. The other two are longer.",
+  "cut.r23": "Each level layer is a smaller copy of the base.",
+  "cut.r24": "The layer is as long as the tent and narrower than its floor.",
+  "cut.r25": "The cut runs from the ridge to the floor, and its ends are upright.",
+  "cut.r26": "The wick lies in the middle of a tall face with straight sides.",
+  "cut.r27": "The cut is as wide as the wedge, and its sides are upright.",
+  "cut.r28": "The slant makes the round face longer in one direction.",
+  "cut.r29": "Its width stays the same, but the slant adds length.",
+  "cut.r30": "The cut is level in no direction but one, so it is stretched.",
+  "cut.r31": "The melon is longer than it is wide, and the cut shows this.",
+  "cut.r32": "You see its outline: long, and round at both ends.",
+  "cut.r33": "A slanting cut through a round body is longer than it is wide.",
+  "cut.r34": "The slices are longer than straight slices, though the carrot is the same.",
+  "cut.r35": "The break is as wide as the column and longer than wide.",
+  "cut.r36": "The cut follows the longest way through a round body.",
+  "room.i1": "How many small cubes of clay do you need? Tap one. Then tap the check mark.",
+  "room.i1.why": "Two in length, two in width and two in height: 2 × 2 × 2.",
+  "room.i2": "How many times as much clay will it need? Tap one. Then tap the check mark.",
+  "room.i2.why": "5 × 5 × 5. Each of the three directions grows.",
+  "room.i3": "How many times as much gold leaf will cover it? Tap one. Then tap the check mark.",
+  "room.i3.why": "Leaf covers a surface, and that has two directions: 5 × 5.",
+  "room.i4": "What has stayed the same? Tap one. Then tap the check mark.",
+  "room.i4.why": "The outline and the surface change. The room that the clay fills does not.",
+  "room.i5": "Which one has more room inside? Tap one. Then tap the check mark.",
+  "room.i5.why": "A holds 24 small cubes, B holds 27.",
+  "room.i6": "What does a viewer see from outside? Tap one. Then tap the check mark.",
+  "room.i6.why": "The middle cube touches no outer face. Form has an inside that no view shows.",
+  "room.i7": "How many small cubes have no paint? Tap one. Then tap the check mark.",
+  "room.i7.why": "Only the one in the very middle touches no outer face.",
+  "room.i8": "How many small cubes have three red faces? Tap one. Then tap the check mark.",
+  "room.i8.why": "They are the corners. A cube has eight.",
+  "room.i9": "How many of its faces can you see at most? Tap one. Then tap the check mark.",
+  "room.i9.why": "Opposite faces never show together. Of three pairs you see one each.",
+  "room.i10": "Which form fits both views? Tap one. Then tap the check mark.",
+  "room.i10.why": "Its round end faces you, and its long wall shows from the side.",
+  "room.i11": "Which form is it? Tap one. Then tap the check mark.",
+  "room.i11.why": "The round view from above rules out the pyramids.",
+  "room.i12": "What can you say for sure? Tap one. Then tap the check mark.",
+  "room.i12.why": "You can carve a cube in ways that keep all three outlines.",
+  "room.i13": "What does the sculptor do to the volume? Tap one. Then tap the check mark.",
+  "room.i13.why": "Carving takes away. What is gone does not come back.",
+  "room.i14": "How does this way of working differ from carving? Tap one. Then tap the check mark.",
+  "room.i14.why": "Building up adds and allows changes. Carved stone cannot be put back.",
+  "room.i15": "What tells them apart? Tap one. Then tap the check mark.",
+  "room.i15.why": "The outline is the same. The bowl has an inside space that the half ball lacks.",
+  "room.i16": "What grows? Tap one. Then tap the check mark.",
+  "room.i16.why": "The same clay now goes round more space.",
+  "room.i17": "What does the hole do for the form? Tap one. Then tap the check mark.",
+  "room.i17.why": "You see through it, and the inner walls catch light. Empty space can be shaped too.",
+  "room.i18": "What is the face on the coin? Tap one. Then tap the check mark.",
+  "room.i18.why": "It has real depth, but little, and no back.",
+  "room.i19": "What do these lines tell? Tap one. Then tap the check mark.",
+  "room.i19.why": "Lines that wrap a form follow its hills and valleys.",
+  "room.i20": "What is the difference? Tap one. Then tap the check mark.",
+  "room.i20.why": "A straight ring lies at eye level. A ring that bends down is seen from above.",
+  "room.i21": "Is the drawing wrong? Tap one. Then tap the check mark.",
+  "room.i21.why": "This is called foreshortening. The pencil keeps its length, and the picture of it does not.",
+  "room.i22": "What does A tell that B does not? Tap one. Then tap the check mark.",
+  "room.i22.why": "The tone tells how the surface turns to the light.",
+  "room.i23": "What is the weak step? Tap one. Then tap the check mark.",
+  "room.i23.why": "A form has many outlines. A maker of chairs checks them all.",
+  "room.i24": "What happens to the height of the cone? Tap one. Then tap the check mark.",
+  "room.i24.why": "The heap gets wider too. Twice the sand spreads over three directions.",
+  "room.i25": "Which question separates shape from form here? Tap one. Then tap the check mark.",
+  "room.i25.why": "The cutout shrinks to a line from the side. The clay horse shows a new view at each step.",
+  "room.i26": "How much more does the second box hold? Tap one. Then tap the check mark.",
+  "room.i26.why": "Only one direction is doubled here, so the room doubles too.",
+  "room.i27": "What has grown? Tap one. Then tap the check mark.",
+  "room.i27.why": "The cheese is the same, but new faces lie open. So small cubes dry out faster.",
+  "room.i28": "Why do many drawing books start with boxes and cylinders? Tap one. Then tap the check mark.",
+  "room.i28.why": "A finger is no cylinder, but the cylinder shows where light, dark and overlap go.",
+  "room.i29": "What is right? Tap one. Then tap the check mark.",
+  "room.i29.why": "Ten along the length, ten along the width, ten up: 10 × 10 × 10.",
+  "room.i30": "Which thing breaks this argument? Tap one. Then tap the check mark.",
+  "room.i30.why": "Its view from above is a square too, with two crossing lines at most.",
+  "room.i31": "What is different now? Tap one. Then tap the check mark.",
+  "room.i31.why": "The clay fills the same amount of room as before."
+ }
+}

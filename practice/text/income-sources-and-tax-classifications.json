@@ -1,0 +1,264 @@
+{
+ "title": "Where the money comes from",
+ "intro": "You are learning that money comes from many sources. For income tax in the United States, the source decides how it counts.",
+ "errors": {
+  "counts-everything": {
+   "means": "You may have counted every sum that came in.",
+   "next": "Which of it is a gift, a loan or help for people in need?"
+  },
+  "wages-only": {
+   "means": "You may have counted the wages and nothing else.",
+   "next": "What else was earned?"
+  },
+  "leaves-one-out": {
+   "means": "You may have left out a small sum, or one that came without a paper.",
+   "next": "Go through the list once more."
+  },
+  "gives-the-rest": {
+   "means": "You may have given the other side of the list.",
+   "next": "Which part is asked for?"
+  },
+  "one-part-only": {
+   "means": "You may have taken off only one of the two parts.",
+   "next": "What was held back, and what was paid ahead?"
+  },
+  "tax-on-all-due": {
+   "means": "You may have given the whole tax as still due.",
+   "next": "How much of it is paid already?"
+  },
+  "adds-the-paid": {
+   "means": "You may have added what was already paid.",
+   "next": "Does it make the rest larger or smaller?"
+  },
+  "no-paper-no-tax": {
+   "means": "You may think that money counts only when a paper comes.",
+   "next": "What does the paper report: the money, or the duty?"
+  },
+  "cash-is-free": {
+   "means": "You may think that cash does not count.",
+   "next": "Does the way of paying change the source?"
+  },
+  "all-the-same": {
+   "means": "You may think that all dollars are taxed alike.",
+   "next": "From which source does it come?"
+  },
+  "help-is-shame": {
+   "means": "You may have judged the person instead of reading the rule about the source.",
+   "next": "What does the source say about the person?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again: what follows from it?"
+  },
+  "whichpapercomes-as-w": {
+   "means": "You may think that all paid work comes with this paper.",
+   "next": "Is there an employer who sets the work and holds back tax?"
+  },
+  "whichpapercomes-as-n": {
+   "means": "You may think that all pay from a firm comes with this paper.",
+   "next": "Does a firm pay somebody who works on their own?"
+  },
+  "whichpapercomes-as-o": {
+   "means": "You may think that a 1099 paper is always about work.",
+   "next": "Does it come from a bank, a fund or an office, and not for work?"
+  },
+  "whichpapercomes-as-z": {
+   "means": "You may think that money you did not work for is never income.",
+   "next": "Was it earned, or given, lent or meant for a child?"
+  }
+ },
+ "tasks": {
+  "which-paper-comes": {
+   "title": "Which paper comes?",
+   "about": "This checks that you can tell which tax paper belongs to which money."
+  },
+  "what-counts-and-what-is-due": {
+   "title": "What counts, what is due",
+   "about": "This checks that you can add up what counts and work out what is still due."
+  },
+  "same-dollars-other-rules": {
+   "title": "Same dollars, other rules",
+   "about": "This checks that you can tell what a rule says about money from different sources."
+  },
+  "sort-the-money-of-a-year": {
+   "title": "Sort a year of money",
+   "materials": "Paper and pencil.",
+   "setup": "The invented year of one person:\n{p}",
+   "say": "1. Write each sum on a slip of paper.\n2. Make three rows: wages, other income that counts, and no income. Use the rules of the United States.\n3. Write beside each slip whether tax was held back.\n4. Compare:\n{k}\n5. Now one more slip comes:\n{e}\n6. Put it into a row and say why. The reason matters more than the row.\n7. Write one sentence for a friend who says “Money is money.”",
+   "watch": [
+    {
+     "see": "If gifts lie in the row with the wages:",
+     "means": "They came in, but they were not earned.",
+     "next": "Ask who gave each one, and for what."
+    },
+    {
+     "see": "If cash lies in the row without income:",
+     "means": "The way of paying does not count.",
+     "next": "Ask what the cash was paid for."
+    },
+    {
+     "see": "If you made a remark about somebody who gets help:",
+     "means": "The source says nothing about the person.",
+     "next": "Write only what the rule says."
+    },
+    {
+     "see": "If you are unsure about one slip:",
+     "means": "That is good to notice.",
+     "next": "Write a question that somebody could ask at the tax office."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "Noa: wages 18,000; interest 40; a gift 300; pay for drawing 700, no costs": "Noa: wages 18,000.\nInterest 40.\nA gift 300.\nPay for drawing 700, no costs.",
+    "wages 18,000; other 740; none 300; it counts: 18,740": "Wages 18,000.\nOther 740.\nNone 300.\nIt counts: 18,740.",
+    "Emil: unemployment pay 5,000; food help 1,800; wages 9,000": "Emil: unemployment pay 5,000.\nFood help 1,800.\nWages 9,000.",
+    "wages 9,000; other 5,000; none 1,800; it counts: 14,000": "Wages 9,000.\nOther 5,000.\nNone 1,800.\nIt counts: 14,000.",
+    "Rita: profit from her stand 16,000; child support 3,600; dividends 90": "Rita: profit from her stand 16,000.\nThe child support 3,600.\nDividends 90.",
+    "wages 0; other 16,090; none 3,600; it counts: 16,090": "Wages 0.\nOther 16,090.\nNone 3,600.\nIt counts: 16,090.",
+    "Joon: wages 24,000; an inheritance 5,000; interest on it 110": "Joon: wages 24,000.\nAn inheritance 5,000.\nInterest on it 110.",
+    "wages 24,000; other 110; none 5,000; it counts: 24,110": "Wages 24,000.\nOther 110.\nNone 5,000.\nIt counts: 24,110.",
+    "Ada: two jobs, 7,000 and 6,500; a loan 2,000; rent for a room 1,200, costs left aside": "Ada: two jobs, 7,000 and 6,500.\nA loan 2,000.\nRent for a room 1,200, costs left aside.",
+    "wages 13,500; other 1,200; none 2,000; it counts: 14,700": "Wages 13,500.\nOther 1,200.\nNone 2,000.\nIt counts: 14,700."
+   }
+  }
+ },
+ "lines": {
+  "whichpapercomes": "In the United States, in an ordinary case, which paper belongs to this money? Tap one. Then tap the check mark.",
+  "whichpapercomes.w": "An employer pays wages and holds back tax.",
+  "whichpapercomes.n": "A firm pays somebody who is not its employee, above a yearly sum.",
+  "whichpapercomes.o": "A bank, a fund or an office reports money that is no pay for work.",
+  "whichpapercomes.z": "It is a gift, a loan or support.",
+  "whatcountsandwhatisdue.i1": "US: how much counts as income? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i1.why": "What the aunt left does not count. 1,500 plus 2,800 is 4,300.",
+  "whatcountsandwhatisdue.i2": "How much is still due? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i2.why": "1,950 plus 1,200 is 3,150.\n3,450 less 3,150 is 300.",
+  "whatcountsandwhatisdue.i3": "US: which sum counts as income? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i3.why": "Money that is paid back does not count. 170 plus 280 is 450. 450 plus 2,000 is 2,450.",
+  "whatcountsandwhatisdue.i4": "US: how much counts as income? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i4.why": "Child support does not count. 16,000 plus 3,500 is 19,500.",
+  "whatcountsandwhatisdue.i5": "How much is still due? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i5.why": "2,300 plus 250 is 2,550.\n3,100 less 2,550 is 550.",
+  "whatcountsandwhatisdue.i6": "US: which sum counts as income? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i6.why": "Money that is paid back does not count. 335 plus 480 is 815. 815 plus 1,500 is 2,315.",
+  "whatcountsandwhatisdue.i7": "US: how much counts as income? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i7.why": "What the aunt left does not count. 5,100 plus 1,800 is 6,900.",
+  "whatcountsandwhatisdue.i8": "How much is still due? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i8.why": "800 plus 2,050 is 2,850.\n7,800 less 2,850 is 4,950.",
+  "whatcountsandwhatisdue.i9": "US: which sum counts as income? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i9.why": "Money that is paid back does not count. 390 plus 230 is 620. 620 plus 600 is 1,220.",
+  "whatcountsandwhatisdue.i10": "US: how much counts as income? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i10.why": "Gifts do not count. 800 plus 1,900 is 2,700.",
+  "whatcountsandwhatisdue.i11": "How much is still due? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i11.why": "2,800 plus 100 is 2,900.\n5,650 less 2,900 is 2,750.",
+  "whatcountsandwhatisdue.i12": "US: which sum counts as income? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i12.why": "Money that is paid back does not count. 365 plus 140 is 505. 505 plus 3,100 is 3,605.",
+  "whatcountsandwhatisdue.i13": "US: how much counts as income? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i13.why": "What the aunt left does not count. 23,400 plus 4,900 is 28,300.",
+  "whatcountsandwhatisdue.i14": "How much is still due? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i14.why": "2,050 plus 1,900 is 3,950.\n4,000 less 3,950 is 50.",
+  "whatcountsandwhatisdue.i15": "US: which sum counts as income? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i15.why": "Money that is paid back does not count. 235 plus 130 is 365. 365 plus 3,800 is 4,165.",
+  "whatcountsandwhatisdue.i16": "US: how much counts as income? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i16.why": "Child support does not count. 20,500 plus 3,400 is 23,900.",
+  "whatcountsandwhatisdue.i17": "How much is still due? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i17.why": "1,000 plus 700 is 1,700.\n3,600 less 1,700 is 1,900.",
+  "whatcountsandwhatisdue.i18": "US: which sum counts as income? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i18.why": "Money that is paid back does not count. 115 plus 80 is 195. 195 plus 3,500 is 3,695.",
+  "whatcountsandwhatisdue.i19": "US: how much counts as income? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i19.why": "What the aunt left does not count. 18,300 plus 800 is 19,100.",
+  "whatcountsandwhatisdue.i20": "How much is still due? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i20.why": "300 plus 100 is 400.\n2,000 less 400 is 1,600.",
+  "whatcountsandwhatisdue.i21": "US: which sum counts as income? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i21.why": "Money that is paid back does not count. 70 plus 530 is 600. 600 plus 3,700 is 4,300.",
+  "whatcountsandwhatisdue.i22": "US: how much counts as income? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i22.why": "Child support does not count. 1,500 plus 200 is 1,700.",
+  "whatcountsandwhatisdue.i23": "How much is still due? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i23.why": "2,250 plus 1,700 is 3,950.\n6,650 less 3,950 is 2,700.",
+  "whatcountsandwhatisdue.i24": "US: which sum counts as income? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i24.why": "Money that is paid back does not count. 75 plus 70 is 145. 145 plus 800 is 945.",
+  "whatcountsandwhatisdue.i25": "US: how much counts as income? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i25.why": "Child support does not count. 25,400 plus 2,200 is 27,600.",
+  "whatcountsandwhatisdue.i26": "How much is still due? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i26.why": "1,450 plus 350 is 1,800.\n6,600 less 1,800 is 4,800.",
+  "whatcountsandwhatisdue.i27": "US: which sum counts as income? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i27.why": "Money that is paid back does not count. 110 plus 440 is 550. 550 plus 1,500 is 2,050.",
+  "whatcountsandwhatisdue.i28": "US: how much counts as income? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i28.why": "What the aunt left does not count. 23,200 plus 700 is 23,900.",
+  "whatcountsandwhatisdue.i29": "How much is still due? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i29.why": "600 plus 600 is 1,200.\n2,850 less 1,200 is 1,650.",
+  "whatcountsandwhatisdue.i30": "US: which sum counts as income? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i30.why": "Money that is paid back does not count. 325 plus 90 is 415. 415 plus 1,400 is 1,815.",
+  "whatcountsandwhatisdue.i31": "US: how much counts as income? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i31.why": "Child support does not count. 3,400 plus 1,200 is 4,600.",
+  "whatcountsandwhatisdue.i32": "How much is still due? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i32.why": "2,400 plus 2,100 is 4,500.\n5,850 less 4,500 is 1,350.",
+  "whatcountsandwhatisdue.i33": "US: which sum counts as income? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i33.why": "Money that is paid back does not count. 60 plus 590 is 650. 650 plus 2,200 is 2,850.",
+  "whatcountsandwhatisdue.i34": "US: how much counts as income? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i34.why": "Child support does not count. 13,300 plus 1,000 is 14,300.",
+  "whatcountsandwhatisdue.i35": "How much is still due? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i35.why": "1,250 plus 300 is 1,550.\n6,050 less 1,550 is 4,500.",
+  "whatcountsandwhatisdue.i36": "US: which sum counts as income? Tap one. Then tap the check mark.",
+  "whatcountsandwhatisdue.i36.why": "Money that is paid back does not count. 235 plus 110 is 345. 345 plus 3,500 is 3,845.",
+  "samedollarsotherrules.i1": "What is right? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i1.why": "A paper reports the money. It does not make the duty.",
+  "samedollarsotherrules.i2": "What does the US rule say? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i2.why": "A gift is usually no income for the one who gets it.",
+  "samedollarsotherrules.i3": "What may explain it? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i3.why": "Wages have it held back, money from a business does not.",
+  "samedollarsotherrules.i4": "What is the US rule? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i4.why": "A paper called 1099-G comes with it.",
+  "samedollarsotherrules.i5": "Which sum counts? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i5.why": "Help for people in need is usually no income for tax.",
+  "samedollarsotherrules.i6": "What is missing? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i6.why": "He may ask for them. Cash is allowed, hiding it is not.",
+  "samedollarsotherrules.i7": "What will surprise her? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i7.why": "The worth of the car is added.",
+  "samedollarsotherrules.i8": "What is wrong? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i8.why": "As a rule it is no income. She hides nothing.",
+  "samedollarsotherrules.i9": "Does it count? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i9.why": "Small sums count as well.",
+  "samedollarsotherrules.i10": "What gets lost that way? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i10.why": "A business has rules of its own.",
+  "samedollarsotherrules.i11": "Why is it no income? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i11.why": "Nothing was earned.",
+  "samedollarsotherrules.i12": "What counts as income? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i12.why": "That is what the loan has earned.",
+  "samedollarsotherrules.i13": "What did she forget? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i13.why": "Money that is owed is no gain.",
+  "samedollarsotherrules.i14": "What is the kind of income called? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i14.why": "In the United States it is called long-term from more than a year on.",
+  "samedollarsotherrules.i15": "What can one answer? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i15.why": "Illness is no choice, and most paid in before.",
+  "samedollarsotherrules.i16": "Who sends money four times a year? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i16.why": "Nobody holds tax back there.",
+  "samedollarsotherrules.i17": "Is that income? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i17.why": "Nothing was gained.",
+  "samedollarsotherrules.i18": "Does it count although no money moved? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i18.why": "A trade is a way of being paid.",
+  "samedollarsotherrules.i19": "What is it really? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i19.why": "One copy goes to the person, one to the IRS.",
+  "samedollarsotherrules.i20": "What should he ask the second firm? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i20.why": "It depends on who sets hours, place and tools. The tax office can check it.",
+  "samedollarsotherrules.i21": "Does he owe income tax? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i21.why": "It counts as income, but it lies far below the standard deduction.",
+  "samedollarsotherrules.i22": "What is he proposing? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i22.why": "The source counts, not the way of paying.",
+  "samedollarsotherrules.i23": "What are the lines good for? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i23.why": "What is held back, which costs come off, which rate.",
+  "samedollarsotherrules.i24": "What does the tax office look at? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i24.why": "Pay for a room is rent.",
+  "samedollarsotherrules.i25": "What is the answer in the US? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i25.why": "And it is no deduction for him.",
+  "samedollarsotherrules.i26": "How does it usually count in the US? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i26.why": "The interest on it would count.",
+  "samedollarsotherrules.i27": "What do six papers show? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i27.why": "They can all be small.",
+  "samedollarsotherrules.i28": "What does the US rule say about found money? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i28.why": "As a rule it does, even though no paper comes.",
+  "samedollarsotherrules.i29": "How much is still to be sent? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i29.why": "2,000 less 1,700 is 300.",
+  "samedollarsotherrules.i30": "What is the trouble? Tap one. Then tap the check mark.",
+  "samedollarsotherrules.i30.why": "The kinds are alike, the rules are not."
+ }
+}

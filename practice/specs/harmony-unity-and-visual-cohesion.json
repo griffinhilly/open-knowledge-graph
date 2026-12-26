@@ -1,0 +1,949 @@
+{
+ "topic": "harmony-unity-and-visual-cohesion",
+ "learner": "self",
+ "understand": {
+  "unity": "unity: the parts of a work belong together, since one theme runs through nearly all of them",
+  "theme": "a theme can be a color, a kind of mark, a shape, a direction, a material or a subject",
+  "harmony": "harmony is one road to unity: parts that are alike and do not clash; unity can also come from a contrast that is kept up all over",
+  "exception": "an exception that does a job makes the theme easier to see; an exception with no job is a stray",
+  "test": "the cover test: cover a part; do the others hold together, and what would be lost without it?",
+  "taste": "whether the theme is kept can be checked against the plan; whether you like it is another question",
+  "twin": "this page: one theme and its exceptions; the four ties are on unity-harmony-and-consistency; what stays and what changes in a set is on unity-and-variety-complementary-balance"
+ },
+ "can": {
+  "theme": {
+   "claim": "recognize",
+   "does": "finds the theme of a group, its one exception and the change that mends it"
+  },
+  "job": {
+   "claim": "explain",
+   "does": "tells a planned exception from a stray by the job that it does; error hunt"
+  },
+  "cover": {
+   "claim": "transfer",
+   "does": "tests a real page with the cover test"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes one exception that earns its place"
+  }
+ },
+ "errors": {
+  "theme-from-a-few": {
+   "looks": "takes a feature that two or three share for the theme",
+   "suggests": "two alike pieces catch the eye",
+   "next": "count: which feature do four of them share?"
+  },
+  "mends-the-wrong-thing": {
+   "looks": "changes a feature that was never part of the theme",
+   "suggests": "any change can look like a repair",
+   "next": "say what the other four share, then change only that"
+  },
+  "every-difference-counts": {
+   "looks": "calls a part an exception though the plan leaves this feature free",
+   "suggests": "it does look different",
+   "next": "read what the plan names; all else is free"
+  },
+  "misses-the-break": {
+   "looks": "does not see that the named feature is missing",
+   "suggests": "something else about the part fits",
+   "next": "check the one feature that the plan names"
+  },
+  "exception-is-error": {
+   "looks": "takes an exception with a job for a stray",
+   "suggests": "breaking a rule sounds wrong",
+   "next": "ask what the part does for the viewer"
+  },
+  "any-reason-is-a-job": {
+   "looks": "takes any explanation for a job",
+   "suggests": "a cause was given",
+   "next": "ask: does it help the work, or does it only tell how it came about?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "find-the-exception",
+   "can": "theme",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "theme",
+    "items": [
+     {
+      "id": "i1",
+      "show": "1  middle-sized, dark, soft-edged, slanted leaf\n2  middle-sized, gray, sharp-edged, lying bell\n3  middle-sized, gray, frayed, lying leaf\n4  large, pale, soft-edged, lying star\n5  middle-sized, gray, frayed, slanted leaf",
+      "a": "piece 4",
+      "no": {
+       "piece 5": "theme-from-a-few",
+       "piece 2": "theme-from-a-few"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "1  large, gray, soft-edged, slanted leaf\n2  tiny, gray, soft-edged, upright bell\n3  middle-sized, gray, frayed, lying leaf\n4  large, dark, sharp-edged, slanted star\n5  tiny, gray, sharp-edged, upright bell",
+      "a": "the tone",
+      "no": {
+       "the shape": "theme-from-a-few",
+       "the size": "theme-from-a-few"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "1  middle-sized, gray, frayed, upright fish\n2  middle-sized, pale, frayed, upright fish\n3  large, gray, frayed, slanted fish\n4  large, gray, sharp-edged, slanted star\n5  tiny, pale, frayed, slanted bell",
+      "a": "make it frayed",
+      "no": {
+       "make it pale": "mends-the-wrong-thing",
+       "make it soft-edged": "mends-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "1  tiny, gray, soft-edged, upright star\n2  tiny, pale, frayed, lying leaf\n3  middle-sized, pale, sharp-edged, upright leaf\n4  middle-sized, dark, frayed, upright fish\n5  large, gray, frayed, upright fish",
+      "a": "piece 2",
+      "no": {
+       "piece 1": "theme-from-a-few",
+       "piece 3": "theme-from-a-few"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "1  middle-sized, gray, soft-edged, lying bell\n2  middle-sized, pale, sharp-edged, slanted bell\n3  tiny, gray, sharp-edged, slanted bell\n4  middle-sized, pale, soft-edged, upright star\n5  large, dark, sharp-edged, slanted bell",
+      "a": "the shape",
+      "no": {
+       "the direction": "theme-from-a-few",
+       "the size": "theme-from-a-few"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "1  middle-sized, gray, frayed, lying fish\n2  tiny, gray, sharp-edged, slanted bell\n3  middle-sized, dark, frayed, lying star\n4  middle-sized, pale, frayed, upright fish\n5  middle-sized, gray, sharp-edged, slanted leaf",
+      "a": "make it middle-sized",
+      "no": {
+       "make it dark": "mends-the-wrong-thing",
+       "make it large": "mends-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "1  middle-sized, gray, sharp-edged, lying fish\n2  tiny, pale, sharp-edged, upright star\n3  middle-sized, pale, frayed, lying star\n4  large, pale, soft-edged, upright star\n5  large, pale, sharp-edged, upright bell",
+      "a": "piece 1",
+      "no": {
+       "piece 5": "theme-from-a-few",
+       "piece 2": "theme-from-a-few"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "1  tiny, gray, sharp-edged, upright star\n2  middle-sized, pale, frayed, upright star\n3  large, dark, frayed, slanted leaf\n4  large, gray, frayed, upright star\n5  tiny, dark, frayed, lying fish",
+      "a": "the edge",
+      "no": {
+       "the direction": "theme-from-a-few",
+       "the shape": "theme-from-a-few"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "1  tiny, pale, sharp-edged, upright fish\n2  tiny, dark, frayed, slanted fish\n3  middle-sized, gray, soft-edged, upright bell\n4  middle-sized, pale, frayed, upright star\n5  middle-sized, pale, soft-edged, upright fish",
+      "a": "make it upright",
+      "no": {
+       "make it gray": "mends-the-wrong-thing",
+       "make it lying": "mends-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "1  middle-sized, gray, frayed, upright star\n2  large, gray, soft-edged, lying bell\n3  large, dark, frayed, slanted star\n4  middle-sized, pale, frayed, slanted star\n5  tiny, dark, sharp-edged, lying star",
+      "a": "piece 2",
+      "no": {
+       "piece 4": "theme-from-a-few",
+       "piece 5": "theme-from-a-few"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "1  large, dark, sharp-edged, upright fish\n2  large, pale, soft-edged, slanted star\n3  tiny, pale, frayed, upright star\n4  large, pale, soft-edged, slanted leaf\n5  large, dark, sharp-edged, slanted leaf",
+      "a": "the size",
+      "no": {
+       "the tone": "theme-from-a-few",
+       "the direction": "theme-from-a-few"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "1  large, gray, sharp-edged, upright leaf\n2  tiny, gray, sharp-edged, slanted leaf\n3  tiny, gray, frayed, lying bell\n4  large, pale, soft-edged, lying star\n5  tiny, gray, frayed, lying star",
+      "a": "make it gray",
+      "no": {
+       "make it middle-sized": "mends-the-wrong-thing",
+       "make it dark": "mends-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "1  large, gray, sharp-edged, lying leaf\n2  large, gray, sharp-edged, upright bell\n3  tiny, dark, soft-edged, lying fish\n4  tiny, pale, sharp-edged, lying bell\n5  middle-sized, dark, sharp-edged, upright bell",
+      "a": "piece 3",
+      "no": {
+       "piece 2": "theme-from-a-few",
+       "piece 1": "theme-from-a-few"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "1  large, pale, frayed, slanted leaf\n2  tiny, gray, soft-edged, slanted star\n3  large, pale, frayed, slanted star\n4  middle-sized, pale, sharp-edged, upright fish\n5  large, dark, frayed, slanted fish",
+      "a": "the direction",
+      "no": {
+       "the tone": "theme-from-a-few",
+       "the edge": "theme-from-a-few"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "1  large, gray, frayed, slanted leaf\n2  large, pale, sharp-edged, lying star\n3  large, gray, frayed, lying leaf\n4  middle-sized, dark, sharp-edged, lying leaf\n5  middle-sized, dark, sharp-edged, slanted leaf",
+      "a": "make it a leaf",
+      "no": {
+       "make it tiny": "mends-the-wrong-thing",
+       "make it a bell": "mends-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "1  tiny, dark, frayed, slanted leaf\n2  tiny, pale, frayed, upright bell\n3  tiny, dark, frayed, slanted fish\n4  tiny, pale, soft-edged, upright leaf\n5  middle-sized, pale, sharp-edged, upright leaf",
+      "a": "piece 5",
+      "no": {
+       "piece 1": "theme-from-a-few",
+       "piece 2": "theme-from-a-few"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "1  tiny, dark, frayed, upright star\n2  middle-sized, dark, soft-edged, lying star\n3  tiny, dark, frayed, lying fish\n4  middle-sized, gray, soft-edged, slanted star\n5  tiny, dark, frayed, slanted bell",
+      "a": "the tone",
+      "no": {
+       "the shape": "theme-from-a-few",
+       "the size": "theme-from-a-few"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "1  large, dark, sharp-edged, lying star\n2  large, gray, soft-edged, lying fish\n3  middle-sized, pale, sharp-edged, lying fish\n4  tiny, pale, sharp-edged, slanted star\n5  large, pale, sharp-edged, slanted bell",
+      "a": "make it sharp-edged",
+      "no": {
+       "make it slanted": "mends-the-wrong-thing",
+       "make it frayed": "mends-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "1  large, dark, sharp-edged, slanted fish\n2  middle-sized, gray, soft-edged, lying star\n3  tiny, pale, soft-edged, lying leaf\n4  tiny, dark, frayed, lying fish\n5  large, dark, soft-edged, lying star",
+      "a": "piece 1",
+      "no": {
+       "piece 2": "theme-from-a-few",
+       "piece 3": "theme-from-a-few"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "1  large, pale, frayed, upright star\n2  tiny, gray, soft-edged, upright star\n3  tiny, dark, frayed, slanted star\n4  middle-sized, pale, frayed, lying star\n5  middle-sized, dark, sharp-edged, upright bell",
+      "a": "the shape",
+      "no": {
+       "the direction": "theme-from-a-few",
+       "the edge": "theme-from-a-few"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "1  large, gray, frayed, upright leaf\n2  large, gray, frayed, lying leaf\n3  large, pale, frayed, upright star\n4  middle-sized, pale, sharp-edged, lying fish\n5  large, gray, sharp-edged, slanted bell",
+      "a": "make it large",
+      "no": {
+       "make it gray": "mends-the-wrong-thing",
+       "make it tiny": "mends-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "1  middle-sized, dark, soft-edged, slanted star\n2  tiny, gray, sharp-edged, upright bell\n3  middle-sized, dark, soft-edged, lying star\n4  large, dark, soft-edged, slanted bell\n5  middle-sized, dark, frayed, upright star",
+      "a": "piece 2",
+      "no": {
+       "piece 3": "theme-from-a-few",
+       "piece 5": "theme-from-a-few"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "1  tiny, dark, frayed, slanted star\n2  middle-sized, gray, frayed, lying bell\n3  middle-sized, dark, soft-edged, lying fish\n4  tiny, gray, frayed, slanted leaf\n5  tiny, dark, frayed, lying bell",
+      "a": "the edge",
+      "no": {
+       "the tone": "theme-from-a-few",
+       "the size": "theme-from-a-few"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "1  large, dark, sharp-edged, upright leaf\n2  tiny, pale, frayed, upright leaf\n3  tiny, gray, frayed, upright star\n4  large, pale, soft-edged, slanted fish\n5  tiny, pale, soft-edged, upright fish",
+      "a": "make it upright",
+      "no": {
+       "make it tiny": "mends-the-wrong-thing",
+       "make it lying": "mends-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "1  middle-sized, dark, frayed, slanted leaf\n2  large, dark, sharp-edged, lying leaf\n3  tiny, pale, sharp-edged, upright leaf\n4  large, gray, soft-edged, slanted star\n5  middle-sized, dark, soft-edged, lying leaf",
+      "a": "piece 4",
+      "no": {
+       "piece 2": "theme-from-a-few",
+       "piece 5": "theme-from-a-few"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "1  tiny, pale, soft-edged, slanted fish\n2  tiny, gray, soft-edged, upright leaf\n3  tiny, pale, frayed, upright bell\n4  large, pale, soft-edged, lying fish\n5  tiny, gray, sharp-edged, slanted bell",
+      "a": "the size",
+      "no": {
+       "the edge": "theme-from-a-few",
+       "the tone": "theme-from-a-few"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "1  tiny, gray, sharp-edged, slanted fish\n2  tiny, gray, soft-edged, upright star\n3  middle-sized, gray, sharp-edged, upright bell\n4  large, dark, frayed, slanted bell\n5  large, gray, frayed, slanted bell",
+      "a": "make it gray",
+      "no": {
+       "make it upright": "mends-the-wrong-thing",
+       "make it pale": "mends-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "1  large, pale, sharp-edged, lying leaf\n2  tiny, gray, frayed, upright bell\n3  tiny, dark, sharp-edged, lying leaf\n4  tiny, gray, sharp-edged, upright bell\n5  middle-sized, dark, sharp-edged, slanted fish",
+      "a": "piece 2",
+      "no": {
+       "piece 1": "theme-from-a-few",
+       "piece 4": "theme-from-a-few"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "1  tiny, gray, frayed, lying bell\n2  large, gray, frayed, slanted star\n3  tiny, pale, soft-edged, lying star\n4  middle-sized, pale, frayed, lying leaf\n5  large, dark, sharp-edged, lying bell",
+      "a": "the direction",
+      "no": {
+       "the edge": "theme-from-a-few",
+       "the tone": "theme-from-a-few"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "1  tiny, gray, soft-edged, upright bell\n2  middle-sized, dark, frayed, upright star\n3  middle-sized, dark, frayed, lying star\n4  tiny, dark, soft-edged, lying star\n5  tiny, pale, sharp-edged, lying star",
+      "a": "make it a star",
+      "no": {
+       "make it pale": "mends-the-wrong-thing",
+       "make it a leaf": "mends-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "1  middle-sized, gray, soft-edged, upright bell\n2  tiny, pale, sharp-edged, upright leaf\n3  middle-sized, gray, soft-edged, slanted leaf\n4  middle-sized, dark, sharp-edged, lying fish\n5  middle-sized, gray, frayed, slanted fish",
+      "a": "piece 2",
+      "no": {
+       "piece 4": "theme-from-a-few",
+       "piece 3": "theme-from-a-few"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "1  middle-sized, pale, soft-edged, upright star\n2  tiny, dark, frayed, lying bell\n3  large, pale, frayed, lying bell\n4  large, pale, sharp-edged, slanted fish\n5  middle-sized, pale, frayed, slanted bell",
+      "a": "the tone",
+      "no": {
+       "the edge": "theme-from-a-few",
+       "the shape": "theme-from-a-few"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "1  large, dark, soft-edged, upright star\n2  large, dark, soft-edged, lying fish\n3  large, dark, soft-edged, lying star\n4  middle-sized, pale, frayed, lying bell\n5  tiny, pale, soft-edged, upright star",
+      "a": "make it soft-edged",
+      "no": {
+       "make it tiny": "mends-the-wrong-thing",
+       "make it sharp-edged": "mends-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "1  tiny, pale, sharp-edged, upright leaf\n2  tiny, gray, frayed, upright fish\n3  middle-sized, gray, frayed, upright leaf\n4  tiny, pale, sharp-edged, upright bell\n5  middle-sized, gray, soft-edged, slanted fish",
+      "a": "piece 5",
+      "no": {
+       "piece 1": "theme-from-a-few",
+       "piece 3": "theme-from-a-few"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "1  middle-sized, gray, sharp-edged, upright fish\n2  tiny, dark, soft-edged, slanted star\n3  large, gray, sharp-edged, slanted fish\n4  middle-sized, dark, sharp-edged, upright fish\n5  large, pale, soft-edged, lying fish",
+      "a": "the shape",
+      "no": {
+       "the edge": "theme-from-a-few",
+       "the direction": "theme-from-a-few"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "1  large, pale, frayed, slanted bell\n2  large, gray, soft-edged, slanted leaf\n3  tiny, gray, frayed, lying bell\n4  large, pale, soft-edged, lying fish\n5  large, gray, sharp-edged, lying bell",
+      "a": "make it large",
+      "no": {
+       "make it a leaf": "mends-the-wrong-thing",
+       "make it middle-sized": "mends-the-wrong-thing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "theme-job-or-stray",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "job",
+    "groups": {
+     "e": "it follows the theme",
+     "p": "it breaks the theme and does a job",
+     "s": "it breaks the theme and does no job"
+    },
+    "items": [
+     {
+      "t": "Plan: only thin blue lines. Part: a huge fish in thin blue lines.",
+      "g": "e",
+      "e": {
+       "p": "every-difference-counts",
+       "s": "every-difference-counts"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Plan: everything has round corners. Part: a red button with round corners among gray ones.",
+      "g": "e",
+      "e": {
+       "p": "every-difference-counts",
+       "s": "every-difference-counts"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Plan: cut paper only. Part: a torn paper cloud, cut out along one side.",
+      "g": "e",
+      "e": {
+       "p": "every-difference-counts",
+       "s": "every-difference-counts"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Plan: all things lean to the right. Part: a tiny lamp that leans to the right.",
+      "g": "e",
+      "e": {
+       "p": "every-difference-counts",
+       "s": "every-difference-counts"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Plan: brown and cream. Part: a cream moon with a rough edge.",
+      "g": "e",
+      "e": {
+       "p": "every-difference-counts",
+       "s": "every-difference-counts"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Plan: each picture shows hands. Part: a photo of two hands in work gloves.",
+      "g": "e",
+      "e": {
+       "p": "every-difference-counts",
+       "s": "every-difference-counts"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Plan: every page starts with one big letter. Part: a page that starts with a big Q.",
+      "g": "e",
+      "e": {
+       "p": "every-difference-counts",
+       "s": "every-difference-counts"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Plan: shapes made of squares. Part: a dog built from forty small squares.",
+      "g": "e",
+      "e": {
+       "p": "every-difference-counts",
+       "s": "every-difference-counts"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Plan: all lamps hang low. Part: a green glass lamp that hangs low, the only green one.",
+      "g": "e",
+      "e": {
+       "p": "every-difference-counts",
+       "s": "every-difference-counts"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Plan: loose brush marks everywhere. Part: a calm gray wall in loose brush marks.",
+      "g": "e",
+      "e": {
+       "p": "every-difference-counts",
+       "s": "every-difference-counts"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Plan: signs in white on blue. Part: the exit sign, white on blue, twice as wide.",
+      "g": "e",
+      "e": {
+       "p": "every-difference-counts",
+       "s": "every-difference-counts"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Plan: only thin blue lines. Part: one thick red line that shows where to start.",
+      "g": "p",
+      "e": {
+       "e": "misses-the-break",
+       "s": "exception-is-error"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Plan: all names in small letters. Part: the name of the winner in capitals.",
+      "g": "p",
+      "e": {
+       "e": "misses-the-break",
+       "s": "exception-is-error"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Plan: loose brush marks. Part: one eye, painted sharp, where the viewer should look first.",
+      "g": "p",
+      "e": {
+       "e": "misses-the-break",
+       "s": "exception-is-error"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Plan: gray photos. Part: a yellow coat, so that you can follow one girl through the book.",
+      "g": "p",
+      "e": {
+       "e": "misses-the-break",
+       "s": "exception-is-error"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Plan: round buttons. Part: a square button for “delete”, so that no thumb takes it for the others.",
+      "g": "p",
+      "e": {
+       "e": "misses-the-break",
+       "s": "exception-is-error"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Plan: every verse has four lines. Part: a last verse of one line, where the voice breaks off.",
+      "g": "p",
+      "e": {
+       "e": "misses-the-break",
+       "s": "exception-is-error"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Plan: all chairs face the stage. Part: one chair faces the door, for the person who takes tickets.",
+      "g": "p",
+      "e": {
+       "e": "misses-the-break",
+       "s": "exception-is-error"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Plan: a row of closed doors. Part: one open door, through which the hero will leave.",
+      "g": "p",
+      "e": {
+       "e": "misses-the-break",
+       "s": "exception-is-error"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Plan: soft pencil all over. Part: the hard black crack in the cup that the text speaks of.",
+      "g": "p",
+      "e": {
+       "e": "misses-the-break",
+       "s": "exception-is-error"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Plan: a quilt of brown squares. Part: one white square with the date and the maker’s name.",
+      "g": "p",
+      "e": {
+       "e": "misses-the-break",
+       "s": "exception-is-error"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Plan: slow film scenes. Part: one very fast scene, the moment of the accident.",
+      "g": "p",
+      "e": {
+       "e": "misses-the-break",
+       "s": "exception-is-error"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Plan: only thin blue lines. Part: a photo of a cat that was left over from last week.",
+      "g": "s",
+      "e": {
+       "e": "misses-the-break",
+       "p": "any-reason-is-a-job"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Plan: brown and cream. Part: a pink corner, since the brown paint ran out.",
+      "g": "s",
+      "e": {
+       "e": "misses-the-break",
+       "p": "any-reason-is-a-job"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Plan: cut paper. Part: a plastic star that came free with the glue.",
+      "g": "s",
+      "e": {
+       "e": "misses-the-break",
+       "p": "any-reason-is-a-job"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Plan: one typeface. Part: line 7 in another typeface. It says nothing special.",
+      "g": "s",
+      "e": {
+       "e": "misses-the-break",
+       "p": "any-reason-is-a-job"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Plan: all lamps hang low. Part: the fourth lamp hangs high, since its cord was cut too short.",
+      "g": "s",
+      "e": {
+       "e": "misses-the-break",
+       "p": "any-reason-is-a-job"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Plan: only plants. Part: a small car in the corner. The painter had just learned to draw cars.",
+      "g": "s",
+      "e": {
+       "e": "misses-the-break",
+       "p": "any-reason-is-a-job"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Plan: round corners. Part: two cards with sharp corners. Nobody had noticed.",
+      "g": "s",
+      "e": {
+       "e": "misses-the-break",
+       "p": "any-reason-is-a-job"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Plan: slow, quiet music in the film. Part: a loud pop song in one quiet scene, as it was popular.",
+      "g": "s",
+      "e": {
+       "e": "misses-the-break",
+       "p": "any-reason-is-a-job"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Plan: gray photos. Part: one photo in color, in the middle of the book, of the same street as before.",
+      "g": "s",
+      "e": {
+       "e": "misses-the-break",
+       "p": "any-reason-is-a-job"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Plan: every page has a wide edge. Part: on page 9 the text runs into the edge by mistake.",
+      "g": "s",
+      "e": {
+       "e": "misses-the-break",
+       "p": "any-reason-is-a-job"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Plan: a row of clay animals. Part: a wooden spoon that somebody laid down there.",
+      "g": "s",
+      "e": {
+       "e": "misses-the-break",
+       "p": "any-reason-is-a-job"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cover-test",
+   "can": "cover",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a poster or the cover of a book"
+     },
+     {
+      "p": "a page of a comic"
+     },
+     {
+      "p": "the front of a food package"
+     },
+     {
+      "p": "a page of a website, printed or on a screen"
+     }
+    ]
+   },
+   "materials": "{p}; a sheet of paper; pencil",
+   "setup": "your work: {p}. You test its unity with a sheet of paper",
+   "ask": "write one sentence: what runs through nearly all of it? a color, a kind of line, a shape, a subject | cover one part with the sheet; do the other parts still belong together? | ask about the covered part: does it follow the theme, break it for a job, or is it a stray? | do this with five parts and keep a list: follows, job, stray | choose one part that breaks the theme; say what would be lost if it followed | if you found a stray, say how you would bring it into the family with one change",
+   "watch": [
+    {
+     "see": "names a theme that only two parts share",
+     "means": "two alike parts do not hold a page together",
+     "next": "count: the theme should show in most of the parts"
+    },
+    {
+     "see": "calls every odd part a mistake",
+     "means": "an exception can do a job",
+     "next": "ask what the odd part shows first or explains"
+    },
+    {
+     "see": "calls every odd part planned",
+     "means": "a job must be named",
+     "next": "finish the sentence: “It breaks the theme so that ...”"
+    },
+    {
+     "see": "finds no theme at all",
+     "means": "some works hold together by subject or story and not by look",
+     "next": "ask what all parts are about"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-exception-paid-for",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "all lines slanted",
+      "s": "a row of six houses"
+     },
+     {
+      "t": "only round shapes",
+      "s": "a shelf with eight things"
+     },
+     {
+      "t": "only two colors",
+      "s": "a street with five people"
+     },
+     {
+      "t": "everything built from triangles",
+      "s": "a harbor with boats"
+     }
+    ]
+   },
+   "materials": "three sheets of paper, pencil, colored pencils or felt pens",
+   "setup": "theme: {t}. Scene: {s}",
+   "ask": "sheet 1: draw the scene; every part follows the theme | sheet 2: the same scene with one exception. Decide first what job it has: show the main person, mark danger, tell the time | sheet 3: the same scene with five exceptions | lay the three side by side, step back, and look at each for three seconds | where does your eye go first on each sheet? | write under sheet 2: “The exception is ... Its job is ...”",
+   "watch": [
+    {
+     "see": "the exception on sheet 2 does not show",
+     "means": "it breaks the theme only a little",
+     "next": "let it differ in two ways, for example in color and in size"
+    },
+    {
+     "see": "sheet 3 looks livelier, and you like it more",
+     "means": "liking is yours to decide",
+     "next": "ask another question: can a stranger still say what the theme is?"
+    },
+    {
+     "see": "sheet 1 looks dull to you",
+     "means": "sameness can be calm or dull",
+     "next": "name the place where such calm would be useful"
+    },
+    {
+     "see": "another person looks somewhere else first",
+     "means": "faces, words and the center pull the eye as well",
+     "next": "move the exception, and ask again"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "repetition, likeness, nearness, line": "unity-harmony-and-consistency",
+  "a rule for a whole set": "repetition-and-visual-unity",
+  "colors that belong together": "contrast-harmony-and-color-relationship",
+  "which work is better": "taste is not scored"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Composition_(visual_arts)"
+ ],
+ "lines": {
+  "theme.i1": "Four of the five share one theme. Which piece is the exception?",
+  "theme.i1.why": "Four pieces are middle-sized. Piece 4 is large.",
+  "theme.i2": "One feature holds four of the five together. Which one?",
+  "theme.i2.why": "Four pieces are gray. Piece 4 is dark.",
+  "theme.i3": "Piece 4 breaks the theme. Which one change brings it into the family?",
+  "theme.i3.why": "Four pieces are frayed. Piece 4 is sharp-edged.",
+  "theme.i4": "Four of the five share one theme. Which piece is the exception?",
+  "theme.i4.why": "Four pieces are upright. Piece 2 is lying.",
+  "theme.i5": "One feature holds four of the five together. Which one?",
+  "theme.i5.why": "Four pieces are bells. Piece 4 is a star.",
+  "theme.i6": "Piece 2 breaks the theme. Which one change brings it into the family?",
+  "theme.i6.why": "Four pieces are middle-sized. Piece 2 is tiny.",
+  "theme.i7": "Four of the five share one theme. Which piece is the exception?",
+  "theme.i7.why": "Four pieces are pale. Piece 1 is gray.",
+  "theme.i8": "One feature holds four of the five together. Which one?",
+  "theme.i8.why": "Four pieces are frayed. Piece 1 is sharp-edged.",
+  "theme.i9": "Piece 2 breaks the theme. Which one change brings it into the family?",
+  "theme.i9.why": "Four pieces are upright. Piece 2 is slanted.",
+  "theme.i10": "Four of the five share one theme. Which piece is the exception?",
+  "theme.i10.why": "Four pieces are stars. Piece 2 is a bell.",
+  "theme.i11": "One feature holds four of the five together. Which one?",
+  "theme.i11.why": "Four pieces are large. Piece 3 is tiny.",
+  "theme.i12": "Piece 4 breaks the theme. Which one change brings it into the family?",
+  "theme.i12.why": "Four pieces are gray. Piece 4 is pale.",
+  "theme.i13": "Four of the five share one theme. Which piece is the exception?",
+  "theme.i13.why": "Four pieces are sharp-edged. Piece 3 is soft-edged.",
+  "theme.i14": "One feature holds four of the five together. Which one?",
+  "theme.i14.why": "Four pieces are slanted. Piece 4 is upright.",
+  "theme.i15": "Piece 2 breaks the theme. Which one change brings it into the family?",
+  "theme.i15.why": "Four pieces are leaves. Piece 2 is a star.",
+  "theme.i16": "Four of the five share one theme. Which piece is the exception?",
+  "theme.i16.why": "Four pieces are tiny. Piece 5 is middle-sized.",
+  "theme.i17": "One feature holds four of the five together. Which one?",
+  "theme.i17.why": "Four pieces are dark. Piece 4 is gray.",
+  "theme.i18": "Piece 2 breaks the theme. Which one change brings it into the family?",
+  "theme.i18.why": "Four pieces are sharp-edged. Piece 2 is soft-edged.",
+  "theme.i19": "Four of the five share one theme. Which piece is the exception?",
+  "theme.i19.why": "Four pieces are lying. Piece 1 is slanted.",
+  "theme.i20": "One feature holds four of the five together. Which one?",
+  "theme.i20.why": "Four pieces are stars. Piece 5 is a bell.",
+  "theme.i21": "Piece 4 breaks the theme. Which one change brings it into the family?",
+  "theme.i21.why": "Four pieces are large. Piece 4 is middle-sized.",
+  "theme.i22": "Four of the five share one theme. Which piece is the exception?",
+  "theme.i22.why": "Four pieces are dark. Piece 2 is gray.",
+  "theme.i23": "One feature holds four of the five together. Which one?",
+  "theme.i23.why": "Four pieces are frayed. Piece 3 is soft-edged.",
+  "theme.i24": "Piece 4 breaks the theme. Which one change brings it into the family?",
+  "theme.i24.why": "Four pieces are upright. Piece 4 is slanted.",
+  "theme.i25": "Four of the five share one theme. Which piece is the exception?",
+  "theme.i25.why": "Four pieces are leaves. Piece 4 is a star.",
+  "theme.i26": "One feature holds four of the five together. Which one?",
+  "theme.i26.why": "Four pieces are tiny. Piece 4 is large.",
+  "theme.i27": "Piece 4 breaks the theme. Which one change brings it into the family?",
+  "theme.i27.why": "Four pieces are gray. Piece 4 is dark.",
+  "theme.i28": "Four of the five share one theme. Which piece is the exception?",
+  "theme.i28.why": "Four pieces are sharp-edged. Piece 2 is frayed.",
+  "theme.i29": "One feature holds four of the five together. Which one?",
+  "theme.i29.why": "Four pieces are lying. Piece 2 is slanted.",
+  "theme.i30": "Piece 1 breaks the theme. Which one change brings it into the family?",
+  "theme.i30.why": "Four pieces are stars. Piece 1 is a bell.",
+  "theme.i31": "Four of the five share one theme. Which piece is the exception?",
+  "theme.i31.why": "Four pieces are middle-sized. Piece 2 is tiny.",
+  "theme.i32": "One feature holds four of the five together. Which one?",
+  "theme.i32.why": "Four pieces are pale. Piece 2 is dark.",
+  "theme.i33": "Piece 4 breaks the theme. Which one change brings it into the family?",
+  "theme.i33.why": "Four pieces are soft-edged. Piece 4 is frayed.",
+  "theme.i34": "Four of the five share one theme. Which piece is the exception?",
+  "theme.i34.why": "Four pieces are upright. Piece 5 is slanted.",
+  "theme.i35": "One feature holds four of the five together. Which one?",
+  "theme.i35.why": "Four pieces are fish. Piece 2 is a star.",
+  "theme.i36": "Piece 3 breaks the theme. Which one change brings it into the family?",
+  "theme.i36.why": "Four pieces are large. Piece 3 is tiny.",
+  "job": "Judge by the plan. What is this part?",
+  "job.e": "It has the feature that the plan names.",
+  "job.p": "It lacks the feature, and the plan or the page gives it something to do.",
+  "job.s": "It lacks the feature, and nothing in the work needs that.",
+  "job.r1": "Size is free in this plan. The line is what counts.",
+  "job.r2": "Color was left open. The corners are round like all others.",
+  "job.r3": "It is paper like the rest. Torn or neat was not settled.",
+  "job.r4": "It is small, but it leans as the plan asks.",
+  "job.r5": "The plan speaks of color, and cream is in it.",
+  "job.r6": "Gloved hands are hands. The theme is the subject.",
+  "job.r7": "Another letter, the same habit.",
+  "job.r8": "A dog is a new figure, but it is built as the plan says.",
+  "job.r9": "Only the height was fixed. Green is allowed.",
+  "job.r10": "Calm or lively, the marks are loose.",
+  "job.r11": "White on blue holds. Width was not part of the plan.",
+  "job.r12": "It is neither thin nor blue, and it marks the start.",
+  "job.r13": "The capitals tell you who won.",
+  "job.r14": "The sharp spot catches the first look.",
+  "job.r15": "The color is the thread of the story.",
+  "job.r16": "The other shape warns.",
+  "job.r17": "The missing lines are the ending.",
+  "job.r18": "Its place follows from its use.",
+  "job.r19": "The open door carries the next step of the story.",
+  "job.r20": "The crack is the point of the picture.",
+  "job.r21": "It holds what the brown squares cannot show.",
+  "job.r22": "The sudden speed lets us feel the shock.",
+  "job.r23": "Left over is where it came from, not what it does here.",
+  "job.r24": "An empty jar explains it but gives it no task.",
+  "job.r25": "Being free is no use for this picture.",
+  "job.r26": "The change makes us look for a meaning that is not there.",
+  "job.r27": "That is an accident with the cord.",
+  "job.r28": "Practice is a fine thing, but the picture has no use for it.",
+  "job.r29": "Unnoticed means unplanned.",
+  "job.r30": "Popular elsewhere is not a job in this scene.",
+  "job.r31": "The color points, and there is nothing to point to.",
+  "job.r32": "A slip breaks the plan and adds nothing.",
+  "job.r33": "It was laid down, not put into the row."
+ }
+}

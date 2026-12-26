@@ -1,0 +1,922 @@
+{
+ "topic": "gdp-and-national-income",
+ "learner": "self",
+ "understand": {
+  "what": "GDP (gross domestic product) = the market value of all final goods and services produced inside a country in a period, for example a year",
+  "final": "final: bought to be used, not to be worked into something else that is sold; flour for a bakery is already in the price of the bread",
+  "three": "three ways lead to one sum: add up what is spent on final goods (C + I + G + exports - imports), add up the incomes that production pays, or add up the value added at each stage",
+  "notin": "not counted: money that only changes hands (a gift, a pension, a used bike, a share), and work without a price (cooking at home, care, volunteering)",
+  "silent": "GDP does not say who gets how much, how people feel, or what was used up or damaged; Simon Kuznets, who built the American numbers, warned of that in the 1930s",
+  "use": "it is still useful: it shows whether an economy makes more or less, and countries reckon it by common rules",
+  "place": "GDP goes by place (made inside the borders); gross national income goes by the people who live there, also for what they earn abroad"
+ },
+ "can": {
+  "in-out": {
+   "claim": "recognize",
+   "does": "decides what goes into GDP and what does not, and why"
+  },
+  "sum": {
+   "claim": "transfer",
+   "does": "finds the sum in three ways"
+  },
+  "silent": {
+   "claim": "explain",
+   "does": "says what a GDP figure does not tell"
+  },
+  "village": {
+   "claim": "produce",
+   "does": "works out the GDP of a small invented place"
+  }
+ },
+ "errors": {
+  "counts-it-twice": {
+   "looks": "counts a part and then again the whole",
+   "suggests": "the price of the last product holds the earlier stages",
+   "next": "ask: is this sold on as a part of something else?"
+  },
+  "money-moved-is-made": {
+   "looks": "takes each payment for new production",
+   "suggests": "money can change hands and nothing new is made",
+   "next": "ask: what was produced for this money, this year?"
+  },
+  "no-price-no-count": {
+   "looks": "overlooks that work without a price is left out",
+   "suggests": "useful work can be missing from GDP",
+   "next": "ask: did anybody pay for it?"
+  },
+  "price-overlooked": {
+   "looks": "leaves out something that was made and sold",
+   "suggests": "services count like things",
+   "next": "ask: was it produced now and sold to its user?"
+  },
+  "forgets-a-part": {
+   "looks": "leaves out one part of the sum",
+   "suggests": "there are several to add",
+   "next": "tick off each number in the text"
+  },
+  "sign-of-imports": {
+   "looks": "adds what has to be taken off, or the other way round",
+   "suggests": "imports were made elsewhere",
+   "next": "ask: was it produced here?"
+  },
+  "more-is-better": {
+   "looks": "takes a higher GDP for a better life",
+   "suggests": "it may be so, but GDP alone does not say it",
+   "next": "ask: who got it, and what did it cost?"
+  },
+  "goes-beyond-the-text": {
+   "looks": "says more than the text gives",
+   "suggests": "it may be true, but the text does not show it",
+   "next": "point to the words that say it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "in-or-out-of-gdp",
+   "can": "in-out",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gdp",
+    "groups": {
+     "f": "yes, as a final good or service",
+     "p": "not by itself: it is part of a later price",
+     "m": "no: nothing new was made for it",
+     "n": "no: it was made, but not for sale"
+    },
+    "items": [
+     {
+      "t": "Ana gets a haircut for $25.",
+      "g": "f",
+      "w": "r1",
+      "e": {
+       "p": "price-overlooked",
+       "m": "price-overlooked",
+       "n": "price-overlooked"
+      }
+     },
+     {
+      "t": "A family buys a new refrigerator from a factory in their country.",
+      "g": "f",
+      "w": "r2",
+      "e": {
+       "p": "price-overlooked",
+       "m": "price-overlooked",
+       "n": "price-overlooked"
+      }
+     },
+     {
+      "t": "The city has a bridge built.",
+      "g": "f",
+      "w": "r3",
+      "e": {
+       "p": "price-overlooked",
+       "m": "price-overlooked",
+       "n": "price-overlooked"
+      }
+     },
+     {
+      "t": "A bakery buys a new oven that will last ten years.",
+      "g": "f",
+      "w": "r4",
+      "e": {
+       "p": "price-overlooked",
+       "m": "price-overlooked",
+       "n": "price-overlooked"
+      }
+     },
+     {
+      "t": "A foreign airline buys a plane that was made here.",
+      "g": "f",
+      "w": "r5",
+      "e": {
+       "p": "price-overlooked",
+       "m": "price-overlooked",
+       "n": "price-overlooked"
+      }
+     },
+     {
+      "t": "A tourist from abroad pays for a night in a hotel here.",
+      "g": "f",
+      "w": "r6",
+      "e": {
+       "p": "price-overlooked",
+       "m": "price-overlooked",
+       "n": "price-overlooked"
+      }
+     },
+     {
+      "t": "A dentist fills a tooth and is paid by the insurance.",
+      "g": "f",
+      "w": "r7",
+      "e": {
+       "p": "price-overlooked",
+       "m": "price-overlooked",
+       "n": "price-overlooked"
+      }
+     },
+     {
+      "t": "A Japanese firm builds cars in Ohio. A car goes to a customer in Texas.",
+      "g": "f",
+      "w": "r8",
+      "e": {
+       "p": "price-overlooked",
+       "m": "price-overlooked",
+       "n": "price-overlooked"
+      }
+     },
+     {
+      "t": "A pizzeria buys tomatoes from a grower.",
+      "g": "p",
+      "w": "r9",
+      "e": {
+       "f": "counts-it-twice",
+       "m": "counts-it-twice",
+       "n": "counts-it-twice"
+      }
+     },
+     {
+      "t": "A mill sells flour to a bread factory.",
+      "g": "p",
+      "w": "r10",
+      "e": {
+       "f": "counts-it-twice",
+       "m": "counts-it-twice",
+       "n": "counts-it-twice"
+      }
+     },
+     {
+      "t": "A steel plant delivers sheets to a car maker.",
+      "g": "p",
+      "w": "r11",
+      "e": {
+       "f": "counts-it-twice",
+       "m": "counts-it-twice",
+       "n": "counts-it-twice"
+      }
+     },
+     {
+      "t": "A publisher buys paper for its books.",
+      "g": "p",
+      "w": "r12",
+      "e": {
+       "f": "counts-it-twice",
+       "m": "counts-it-twice",
+       "n": "counts-it-twice"
+      }
+     },
+     {
+      "t": "A tailor orders two hundred buttons for coats.",
+      "g": "p",
+      "w": "r13",
+      "e": {
+       "f": "counts-it-twice",
+       "m": "counts-it-twice",
+       "n": "counts-it-twice"
+      }
+     },
+     {
+      "t": "A restaurant has its napkins washed by a laundry every night.",
+      "g": "p",
+      "w": "r14",
+      "e": {
+       "f": "counts-it-twice",
+       "m": "counts-it-twice",
+       "n": "counts-it-twice"
+      }
+     },
+     {
+      "t": "A phone maker buys screens from a firm in the next town.",
+      "g": "p",
+      "w": "r15",
+      "e": {
+       "f": "counts-it-twice",
+       "m": "counts-it-twice",
+       "n": "counts-it-twice"
+      }
+     },
+     {
+      "t": "A chair factory gets twelve truckloads of oak.",
+      "g": "p",
+      "w": "r16",
+      "e": {
+       "f": "counts-it-twice",
+       "m": "counts-it-twice",
+       "n": "counts-it-twice"
+      }
+     },
+     {
+      "t": "Grandma gives Lea $100 for her birthday.",
+      "g": "m",
+      "w": "r17",
+      "e": {
+       "f": "money-moved-is-made",
+       "p": "money-moved-is-made",
+       "n": "money-moved-is-made"
+      }
+     },
+     {
+      "t": "Omar sells his old bike to a neighbor for $80.",
+      "g": "m",
+      "w": "r18",
+      "e": {
+       "f": "money-moved-is-made",
+       "p": "money-moved-is-made",
+       "n": "money-moved-is-made"
+      }
+     },
+     {
+      "t": "The state pays a pension to a retired miner.",
+      "g": "m",
+      "w": "r19",
+      "e": {
+       "f": "money-moved-is-made",
+       "p": "money-moved-is-made",
+       "n": "money-moved-is-made"
+      }
+     },
+     {
+      "t": "Somebody buys shares of a company on the stock market for $5,000.",
+      "g": "m",
+      "w": "r20",
+      "e": {
+       "f": "money-moved-is-made",
+       "p": "money-moved-is-made",
+       "n": "money-moved-is-made"
+      }
+     },
+     {
+      "t": "Mr. Diaz wins $1,000 in the lottery.",
+      "g": "m",
+      "w": "r21",
+      "e": {
+       "f": "money-moved-is-made",
+       "p": "money-moved-is-made",
+       "n": "money-moved-is-made"
+      }
+     },
+     {
+      "t": "A family sells its house, built in 1950, for $300,000.",
+      "g": "m",
+      "w": "r22",
+      "e": {
+       "f": "money-moved-is-made",
+       "p": "money-moved-is-made",
+       "n": "money-moved-is-made"
+      }
+     },
+     {
+      "t": "Two brothers swap their savings from dollars into euros.",
+      "g": "m",
+      "w": "r23",
+      "e": {
+       "f": "money-moved-is-made",
+       "p": "money-moved-is-made",
+       "n": "money-moved-is-made"
+      }
+     },
+     {
+      "t": "A student gets a scholarship of $2,000 from a fund.",
+      "g": "m",
+      "w": "r24",
+      "e": {
+       "f": "money-moved-is-made",
+       "p": "money-moved-is-made",
+       "n": "money-moved-is-made"
+      }
+     },
+     {
+      "t": "Dad cooks dinner for five.",
+      "g": "n",
+      "w": "r25",
+      "e": {
+       "f": "no-price-no-count",
+       "p": "no-price-no-count",
+       "m": "no-price-no-count"
+      }
+     },
+     {
+      "t": "A neighbor looks after three children for free.",
+      "g": "n",
+      "w": "r26",
+      "e": {
+       "f": "no-price-no-count",
+       "p": "no-price-no-count",
+       "m": "no-price-no-count"
+      }
+     },
+     {
+      "t": "Volunteers clean the beach on Sunday.",
+      "g": "n",
+      "w": "r27",
+      "e": {
+       "f": "no-price-no-count",
+       "p": "no-price-no-count",
+       "m": "no-price-no-count"
+      }
+     },
+     {
+      "t": "Mina repairs her own roof on the weekend.",
+      "g": "n",
+      "w": "r28",
+      "e": {
+       "f": "no-price-no-count",
+       "p": "no-price-no-count",
+       "m": "no-price-no-count"
+      }
+     },
+     {
+      "t": "A daughter nurses her sick father for a year at home.",
+      "g": "n",
+      "w": "r29",
+      "e": {
+       "f": "no-price-no-count",
+       "p": "no-price-no-count",
+       "m": "no-price-no-count"
+      }
+     },
+     {
+      "t": "People write articles for an online encyclopedia without pay.",
+      "g": "n",
+      "w": "r30",
+      "e": {
+       "f": "no-price-no-count",
+       "p": "no-price-no-count",
+       "m": "no-price-no-count"
+      }
+     },
+     {
+      "t": "A choir sings for the sick in the hospital and takes no money for it.",
+      "g": "n",
+      "w": "r31",
+      "e": {
+       "f": "no-price-no-count",
+       "p": "no-price-no-count",
+       "m": "no-price-no-count"
+      }
+     },
+     {
+      "t": "A teenager mows the lawn for his aunt as a favor.",
+      "g": "n",
+      "w": "r32",
+      "e": {
+       "f": "no-price-no-count",
+       "p": "no-price-no-count",
+       "m": "no-price-no-count"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-sum-three-ways",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "sum",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A farmer sells wheat to a mill for $20. The mill sells flour to a baker for $50. The baker sells the bread for $120.",
+      "a": "$120",
+      "no": {
+       "$190": "counts-it-twice",
+       "$70": "forgets-a-part"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A forester sells wood to a sawmill for $30. The sawmill sells boards to a carpenter for $70. The carpenter sells the tables for $100.",
+      "a": "$40",
+      "no": {
+       "$70": "counts-it-twice",
+       "$100": "counts-it-twice"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A sheep farmer sells wool to a spinner for $100. The spinner sells yarn to a knitter for $180. The knitter sells the sweaters for $400.",
+      "a": "$400",
+      "no": {
+       "$680": "counts-it-twice",
+       "$300": "forgets-a-part"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A farmer sells wheat to a mill for $15. The mill sells flour to a baker for $40. The baker sells the bread for $90.",
+      "a": "$90",
+      "no": {
+       "$145": "counts-it-twice",
+       "$130": "counts-it-twice"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A forester sells wood to a sawmill for $60. The sawmill sells boards to a carpenter for $100. The carpenter sells the tables for $250.",
+      "a": "$40",
+      "no": {
+       "$100": "counts-it-twice",
+       "$160": "counts-it-twice"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A sheep farmer sells wool to a spinner for $200. The spinner sells yarn to a knitter for $260. The knitter sells the sweaters for $500.",
+      "a": "$500",
+      "no": {
+       "$960": "counts-it-twice",
+       "$760": "counts-it-twice"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A farmer sells wheat to a mill for $10. The mill sells flour to a baker for $35. The baker sells the bread for $80.",
+      "a": "$80",
+      "no": {
+       "$125": "counts-it-twice",
+       "$115": "counts-it-twice"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A forester sells wood to a sawmill for $50. The sawmill sells boards to a carpenter for $140. The carpenter sells the tables for $200.",
+      "a": "$90",
+      "no": {
+       "$140": "counts-it-twice",
+       "$190": "counts-it-twice"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A sheep farmer sells wool to a spinner for $80. The spinner sells yarn to a knitter for $110. The knitter sells the sweaters for $300.",
+      "a": "$300",
+      "no": {
+       "$490": "counts-it-twice",
+       "$410": "counts-it-twice"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "An island (made up), in millions: households spend $600, firms invest $150, the state buys for $200. Exports $100, imports $50.",
+      "a": "$1,000 million",
+      "no": {
+       "$1,100 million": "sign-of-imports",
+       "$950 million": "forgets-a-part"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "An island (made up), in millions: households spend $700, firms invest $200, the state buys for $250. Exports $80, imports $130.",
+      "a": "$1,100 million",
+      "no": {
+       "$900 million": "forgets-a-part",
+       "$1,360 million": "sign-of-imports"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "An island (made up), in millions: households spend $400, firms invest $100, the state buys for $100. Exports $150, imports $50.",
+      "a": "$700 million",
+      "no": {
+       "$600 million": "forgets-a-part",
+       "$750 million": "forgets-a-part"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A mountain land (made up) has a GDP of $1,300 million. Households spend $900 million, the state buys for $300 million. Exports $100 million, imports $200 million.",
+      "a": "$200 million",
+      "no": {
+       "$400 million": "forgets-a-part",
+       "$100 million": "forgets-a-part"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A mountain land (made up) has a GDP of $820 million. Households spend $500 million, the state buys for $180 million. Exports $60 million, imports $40 million.",
+      "a": "$120 million",
+      "no": {
+       "$40 million": "sign-of-imports",
+       "$140 million": "forgets-a-part"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "An island (made up), in millions: households spend $300, firms invest $80, the state buys for $70. Exports $20, imports $70.",
+      "a": "$400 million",
+      "no": {
+       "$540 million": "sign-of-imports",
+       "$470 million": "forgets-a-part"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "In a small land (made up) production pays wages of $500 million, rent of $80 million, interest of $40 million and profits of $180 million. There are no taxes on goods and no wear.",
+      "a": "$800 million",
+      "no": {
+       "$620 million": "forgets-a-part",
+       "$680 million": "forgets-a-part"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "In a small land (made up) production pays wages of $320 million, rent of $60 million, interest of $20 million and profits of $100 million. There are no taxes on goods and no wear.",
+      "a": "$500 million",
+      "no": {
+       "$400 million": "forgets-a-part",
+       "$420 million": "forgets-a-part"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In a small land (made up) production pays wages of $900 million, rent of $150 million, interest of $50 million and profits of $300 million. There are no taxes on goods and no wear.",
+      "a": "$1,400 million",
+      "no": {
+       "$1,100 million": "forgets-a-part",
+       "$1,200 million": "forgets-a-part"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A cow gives milk that a dairy buys for $30. The dairy sells cheese to a shop for $70, the shop sells it for $100. The shop adds nothing but service.",
+      "a": "$30",
+      "no": {
+       "$100": "counts-it-twice",
+       "$0": "price-overlooked"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In one year an island makes 100 kites at $10. In the next it makes the same 100 kites, at $12.",
+      "a": "It stayed the same.",
+      "no": {
+       "It rose by a fifth.": "more-is-better",
+       "It rose by two kites.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A land has a GDP of $900 million. Foreign owners of its mines take home $200 million; its own people earn $50 million abroad.",
+      "a": "$750 million",
+      "no": {
+       "$1,150 million": "sign-of-imports",
+       "$900 million": "forgets-a-part"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A land makes nothing but tourist rooms and boat rides. Its neighbor makes steel. Both have a GDP of $2 billion.",
+      "a": "Services count as much as steel.",
+      "no": {
+       "The land of steel makes more.": "price-overlooked",
+       "Boat rides do not count.": "price-overlooked"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "In land A one family gets half of all the income. In land B it is spread evenly. Both have the same GDP and the same number of people.",
+      "a": "nothing",
+      "no": {
+       "that A is richer": "more-is-better",
+       "that B is happier": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A storm wrecks a town. Next year builders have much work, and GDP goes up.",
+      "a": "the houses that were lost",
+      "no": {
+       "the wages of the builders": "price-overlooked",
+       "the price of the bricks": "counts-it-twice"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A land pumps its last oil and sells it. GDP is high this year.",
+      "a": "that a store has been used up",
+      "no": {
+       "that the oil was paid for": "price-overlooked",
+       "that workers were paid": "price-overlooked"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Two fathers stop cooking at home. Each now cooks for the other family for pay.",
+      "a": "It rises, though no more food is cooked.",
+      "no": {
+       "It stays as it was.": "no-price-no-count",
+       "It falls by two dinners.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "In 2010 the home work of Americans was valued by government statisticians. With it GDP would have been about 26 percent larger.",
+      "a": "Much work has no price.",
+      "no": {
+       "People should work less.": "more-is-better",
+       "GDP was reckoned wrongly.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "GDP per person is $40,000 on an island with ten people. Nine earn $10,000 each.",
+      "a": "$310,000",
+      "no": {
+       "$40,000": "goes-beyond-the-text",
+       "$30,000": "forgets-a-part"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A nurse from land A works in land B and sends money home.",
+      "a": "in that of land B",
+      "no": {
+       "in that of land A": "goes-beyond-the-text",
+       "in neither of them": "no-price-no-count"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“GDP says nothing about life, so nobody needs it.” A state wants to know whether fewer things are made this year than last.",
+      "a": "It shows whether output rose or fell.",
+      "no": {
+       "It shows who is content.": "more-is-better",
+       "It shows what is fair.": "more-is-better"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-village-year",
+   "can": "village",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a farmer, a miller, a baker, a teacher paid by the village",
+      "event": "the baker's sister now bakes at home for free for ten families"
+     },
+     {
+      "who": "a shepherd, a weaver, a tailor, a doctor",
+      "event": "the tailor sells a coat that she made three years ago and wore herself"
+     },
+     {
+      "who": "a fisher, a smokehouse, an inn, a boat builder",
+      "event": "the inn is sold to a new owner for $50,000"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "an invented village for one year: {who}",
+   "ask": "write for each what is sold, to whom and for how much | strike out all that is sold on as part of something else | add up the final sales: that is GDP by spending | check by a second way: add up the value added by each | then {event}: does GDP change, and by how much? | list three useful things done in the village that your figure does not see",
+   "watch": [
+    {
+     "see": "your two sums differ",
+     "means": "then something was counted twice or left out",
+     "next": "go through the chain: what did each pay for material?"
+    },
+    {
+     "see": "the teacher is missing",
+     "means": "paid services count, also if the village pays",
+     "next": "add the pay"
+    },
+    {
+     "see": "the gift, the old coat or the sale of the inn is in the sum",
+     "means": "only new production counts",
+     "next": "ask: was it made this year?"
+    },
+    {
+     "see": "you find three things that the figure does not see",
+     "means": "so do those who reckon it for whole countries",
+     "next": "say whether you would add them, and how you would find a price"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-the-number-keeps-quiet",
+   "can": "silent",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "Our GDP grew by 5 percent!",
+      "hint": "did prices or the number of people grow too?"
+     },
+     {
+      "h": "We are ten times as rich as our neighbor!",
+      "hint": "how many people live in each?"
+     },
+     {
+      "h": "The dam has raised GDP by 2 percent!",
+      "hint": "what was there before the lake?"
+     },
+     {
+      "h": "Growth is back after the fire!",
+      "hint": "what was lost?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a headline: “{h}”",
+   "ask": "write what is certainly true if the headline is right | write three questions that it leaves open; one hint: {hint} | invent two stories behind the same number: one in which most people are better off, one in which most are not | choose one more figure that you would print beside it, and say why | answer somebody who says: “GDP is useless”, and somebody who says: “GDP is all that counts”",
+   "watch": [
+    {
+     "see": "both stories sound alike",
+     "means": "the number is the same, the lives are not",
+     "next": "write who has more in each story"
+    },
+    {
+     "see": "you write that GDP lies",
+     "means": "it answers one question and is silent on others",
+     "next": "write which question it answers"
+    },
+    {
+     "see": "your second figure is an average too",
+     "means": "an average hides who gets how much",
+     "next": "add one that shows the spread"
+    },
+    {
+     "see": "you stop at money",
+     "means": "health, time, clean water and safety count for many people",
+     "next": "add one that has no price"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "growth and development": "economic-development-definition",
+  "the loop of money": "circular-flow-model",
+  "real and nominal": "next page",
+  "whether a country should grow": "people disagree; not scored",
+  "food grown for oneself": "left out of the game: many countries do add an estimate for it"
+ },
+ "sources": [
+  "https://www.bea.gov/resources/learning-center/what-to-know-gdp",
+  "https://en.wikipedia.org/wiki/Gross_domestic_product",
+  "https://apps.bea.gov/scb/pdf/2012/05%20May/0512_household.pdf (summary only)"
+ ],
+ "lines": {
+  "gdp.r1": "a service, done now and sold to the one who uses it",
+  "gdp.r2": "made this year and bought to be used",
+  "gdp.r3": "the state is the final user here",
+  "gdp.r4": "tools that stay in the shop count as investment",
+  "gdp.r5": "sold abroad, but produced inside the country",
+  "gdp.r6": "the service was produced here, whoever pays for it",
+  "gdp.r7": "the treatment is a service that was sold",
+  "gdp.r8": "GDP goes by the place of production, not by the owner",
+  "gdp.r9": "their cost comes back in the price of the pizza",
+  "gdp.r10": "it is counted when the loaf is sold",
+  "gdp.r11": "the car's price holds the steel",
+  "gdp.r12": "paper comes back in the price of the book",
+  "gdp.r13": "the buttons are sold again with the coats",
+  "gdp.r14": "what the laundry gets is hidden in the bill of the guests",
+  "gdp.r15": "each screen is counted inside the phone",
+  "gdp.r16": "the oak is sold on in the form of chairs",
+  "gdp.r17": "the money has a new owner; nothing was produced",
+  "gdp.r18": "it was counted in the year when it was new",
+  "gdp.r19": "he does not deliver anything for it now",
+  "gdp.r20": "a piece of ownership changes hands",
+  "gdp.r21": "the prize was paid in by others",
+  "gdp.r22": "the house is not new; only the agent's fee would count",
+  "gdp.r23": "one kind of money is changed for another",
+  "gdp.r24": "it is a gift of money, not a sale",
+  "gdp.r25": "a restaurant meal would count; this one has no price",
+  "gdp.r26": "the care is real, but nobody paid",
+  "gdp.r27": "the beach is cleaner, and GDP does not see it",
+  "gdp.r28": "with a paid roofer it would have counted",
+  "gdp.r29": "much work, no price, so no trace in the figure",
+  "gdp.r30": "millions use them, but they are not sold",
+  "gdp.r31": "the singing has no price, though a hired choir would count",
+  "gdp.r32": "the same work for $20 would count",
+  "gdp": "does this go into this year's GDP of the country where it happens?",
+  "gdp.f": "yes, as a final good or service",
+  "gdp.p": "not by itself: it is part of a later price",
+  "gdp.m": "no: nothing new was made for it",
+  "gdp.n": "no: it was made, but not for sale",
+  "sum.i1": "how much does all this add to GDP?",
+  "sum.i1.why": "Only the final sale counts: $120. By value added: 20 + 30 + 70 gives the same.",
+  "sum.i2": "how much value does the sawmill add?",
+  "sum.i2.why": "What comes in minus what was paid for the material: 70 - 30 = 40.",
+  "sum.i3": "you add up the value added at all three stages: what do you get?",
+  "sum.i3.why": "100 + 80 + 220 = 400, just the price of the final product.",
+  "sum.i4": "how much does all this add to GDP?",
+  "sum.i4.why": "Only the final sale counts: $90. By value added: 15 + 25 + 50 gives the same.",
+  "sum.i5": "how much value does the sawmill add?",
+  "sum.i5.why": "What comes in minus what was paid for the material: 100 - 60 = 40.",
+  "sum.i6": "you add up the value added at all three stages: what do you get?",
+  "sum.i6.why": "200 + 60 + 240 = 500, just the price of the final product.",
+  "sum.i7": "how much does all this add to GDP?",
+  "sum.i7.why": "Only the final sale counts: $80. By value added: 10 + 25 + 45 gives the same.",
+  "sum.i8": "how much value does the sawmill add?",
+  "sum.i8.why": "What comes in minus what was paid for the material: 140 - 50 = 90.",
+  "sum.i9": "you add up the value added at all three stages: what do you get?",
+  "sum.i9.why": "80 + 30 + 190 = 300, just the price of the final product.",
+  "sum.i10": "how large is GDP?",
+  "sum.i10.why": "600 + 150 + 200 + 100 - 50 = 1000. Imports come off, since they were made elsewhere.",
+  "sum.i11": "how large is GDP?",
+  "sum.i11.why": "700 + 200 + 250 + 80 - 130 = 1100. Imports come off, since they were made elsewhere.",
+  "sum.i12": "how large is GDP?",
+  "sum.i12.why": "400 + 100 + 100 + 150 - 50 = 700. Imports come off, since they were made elsewhere.",
+  "sum.i13": "how much do firms invest?",
+  "sum.i13.why": "Without them there are 900 + 300 + 100 - 200 = 1100; up to 1300 that leaves 200.",
+  "sum.i14": "how much do firms invest?",
+  "sum.i14.why": "Without them there are 500 + 180 + 60 - 40 = 700; up to 820 that leaves 120.",
+  "sum.i15": "how large is GDP?",
+  "sum.i15.why": "300 + 80 + 70 + 20 - 70 = 400. Imports come off, since they were made elsewhere.",
+  "sum.i16": "how large is GDP by the incomes?",
+  "sum.i16.why": "500 + 80 + 40 + 180 = 800. What buyers spend is what somebody earns.",
+  "sum.i17": "how large is GDP by the incomes?",
+  "sum.i17.why": "320 + 60 + 20 + 100 = 500. What buyers spend is what somebody earns.",
+  "sum.i18": "how large is GDP by the incomes?",
+  "sum.i18.why": "900 + 150 + 50 + 300 = 1400. What buyers spend is what somebody earns.",
+  "sum.i19": "how much value does the shop add?",
+  "sum.i19.why": "to have it ready for the buyer is a service: 100 - 70 = 30",
+  "sum.i20": "what happened to the number of things made?",
+  "sum.i20.why": "GDP at the prices of the day rises from $1,000 to $1,200, but only the prices grew",
+  "sum.i21": "what is its gross national income?",
+  "sum.i21.why": "900 - 200 + 50 = 750; GDP goes by place, national income by who earns it",
+  "sum.i22": "what can you say?",
+  "sum.i22.why": "GDP adds up prices, whether it is a thing or a service",
+  "sum.i23": "what does the GDP figure show of the difference?",
+  "sum.i23.why": "GDP is a sum; it does not say who gets what",
+  "sum.i24": "what does the rise leave out?",
+  "sum.i24.why": "the new work counts; the loss of what stood there is not taken off",
+  "sum.i25": "what does the figure not show?",
+  "sum.i25.why": "it counts the sale and is silent about what is left",
+  "sum.i26": "what happens to GDP?",
+  "sum.i26.why": "work that gets a price enters the figure",
+  "sum.i27": "what does this show?",
+  "sum.i27.why": "GDP leaves home work out on purpose; the extra figure shows how large it is",
+  "sum.i28": "how much does the tenth earn?",
+  "sum.i28.why": "ten times $40,000 is $400,000; minus nine times $10,000 leaves $310,000",
+  "sum.i29": "in whose GDP is her work?",
+  "sum.i29.why": "GDP goes by the place of work; gross national income of A may count her pay if she still lives in A",
+  "sum.i30": "what does the figure do well?",
+  "sum.i30.why": "for this question it was made"
+ }
+}

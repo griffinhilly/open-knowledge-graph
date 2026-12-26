@@ -1,0 +1,844 @@
+{
+ "topic": "information-architecture-fundamentals",
+ "learner": "self",
+ "understand": {
+  "ia": "information architecture (IA): how things are grouped, named and linked, so that people can find them; the menu you see is only its tip",
+  "order": "four common orders: by alphabet (you know the exact name), by time (you know when), by subject (you know what it is about), by task (you know what you want to do); many places offer more than one",
+  "whose": "groups should follow the way users think, not the departments of the maker",
+  "sort": "card sorting: people put cards with names of things into groups and name them; open: they make the groups, closed: the groups are given; it shows how they think, not whether they can find it",
+  "tree": "tree test: people look for a thing in the bare list of groups, without pictures; it shows where they take a wrong turn",
+  "label": "each group needs a name that tells what is in it; a group called “Other” that grows is a warning",
+  "two": "a thing that fits two groups may stand in one and be linked from the other"
+ },
+ "can": {
+  "order": {
+   "claim": "recognize",
+   "does": "tells by which order things are arranged"
+  },
+  "tree": {
+   "claim": "explain",
+   "does": "follows a tree of groups and reads the results of card sorts"
+  },
+  "cards": {
+   "claim": "produce",
+   "does": "runs a card sort and builds a tree from it"
+  },
+  "walk": {
+   "claim": "transfer",
+   "does": "tests a tree by looking for things in it"
+  }
+ },
+ "errors": {
+  "mixes-up-the-orders": {
+   "looks": "takes one order for another",
+   "suggests": "many lists are mixed",
+   "next": "what do you have to know to find a thing here?"
+  },
+  "thinks-like-the-maker": {
+   "looks": "groups by the maker’s departments",
+   "suggests": "the maker knows them well",
+   "next": "would a stranger know this word?"
+  },
+  "slips-with-the-count": {
+   "looks": "counts steps, cards or people wrongly",
+   "suggests": "trees and tables need care",
+   "next": "how many of how many?"
+  },
+  "empty-label": {
+   "looks": "accepts names that say nothing",
+   "suggests": "“Other” holds everything",
+   "next": "what would you expect to find there?"
+  },
+  "sort-proves-all": {
+   "looks": "takes a card sort for a test of finding",
+   "suggests": "cards were used in both",
+   "next": "did people make groups, or did they look for something?"
+  },
+  "order-as-a": {
+   "looks": "thinks of names where another order rules",
+   "suggests": "each entry has a name, too",
+   "next": "do the first letters run from A to Z?"
+  },
+  "order-as-t": {
+   "looks": "thinks of time where another order rules",
+   "suggests": "things often happen in some order",
+   "next": "is there a date, an age or a before and after?"
+  },
+  "order-as-s": {
+   "looks": "thinks of kinds where another order rules",
+   "suggests": "groups always look like kinds",
+   "next": "is the group named after a thing, or after something you want to do?"
+  },
+  "order-as-k": {
+   "looks": "thinks of tasks where another order rules",
+   "suggests": "each thing is good for something",
+   "next": "does the name of the group answer “I want to …”?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "by-which-order",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "order",
+    "groups": {
+     "a": "by the alphabet",
+     "t": "by time",
+     "s": "by subject: what a thing is about",
+     "k": "by task: what people want to do"
+    },
+    "items": [
+     {
+      "t": "Fern, Finch, Flint, Fox, Fungus: the end of a book about the forest.",
+      "g": "a",
+      "e": {
+       "t": "order-as-t",
+       "s": "order-as-s",
+       "k": "order-as-k"
+      }
+     },
+     {
+      "t": "Coats at a theater: Adams, Baker, Cole, Diaz.",
+      "g": "a",
+      "e": {
+       "t": "order-as-t",
+       "s": "order-as-s",
+       "k": "order-as-k"
+      }
+     },
+     {
+      "t": "Songs on a player: “Amber”, “Bend”, “Cold Tea”, “Drums”.",
+      "g": "a",
+      "e": {
+       "t": "order-as-t",
+       "s": "order-as-s",
+       "k": "order-as-k"
+      }
+     },
+     {
+      "t": "The streets at the edge of a town map, with Acorn Lane on top.",
+      "g": "a",
+      "e": {
+       "t": "order-as-t",
+       "s": "order-as-s",
+       "k": "order-as-k"
+      }
+     },
+     {
+      "t": "A wall of small drawers in a pharmacy, from aspirin to zinc.",
+      "g": "a",
+      "e": {
+       "t": "order-as-t",
+       "s": "order-as-s",
+       "k": "order-as-k"
+      }
+     },
+     {
+      "t": "Countries at an opening parade: Albania, Algeria, Andorra …",
+      "g": "a",
+      "e": {
+       "t": "order-as-t",
+       "s": "order-as-s",
+       "k": "order-as-k"
+      }
+     },
+     {
+      "t": "Bells of a large house: Abel, Busch, Cruz, Dorn, whoever lives on which floor.",
+      "g": "a",
+      "e": {
+       "t": "order-as-t",
+       "s": "order-as-s",
+       "k": "order-as-k"
+      }
+     },
+     {
+      "t": "Words in a dictionary, where “mouse” stands near “mountain”.",
+      "g": "a",
+      "e": {
+       "t": "order-as-t",
+       "s": "order-as-s",
+       "k": "order-as-k"
+      }
+     },
+     {
+      "t": "Letters in a box; the newest lies in front.",
+      "g": "t",
+      "e": {
+       "a": "order-as-a",
+       "s": "order-as-s",
+       "k": "order-as-k"
+      }
+     },
+     {
+      "t": "The rooms of a museum lead from the Stone Age to the steam engine.",
+      "g": "t",
+      "e": {
+       "a": "order-as-a",
+       "s": "order-as-s",
+       "k": "order-as-k"
+      }
+     },
+     {
+      "t": "A diary of a year at sea, page after page.",
+      "g": "t",
+      "e": {
+       "a": "order-as-a",
+       "s": "order-as-s",
+       "k": "order-as-k"
+      }
+     },
+     {
+      "t": "The list of trains in the hall: 8:04, 8:11, 8:20.",
+      "g": "t",
+      "e": {
+       "a": "order-as-a",
+       "s": "order-as-s",
+       "k": "order-as-k"
+      }
+     },
+     {
+      "t": "Photos of a trip, the way they came out of the camera.",
+      "g": "t",
+      "e": {
+       "a": "order-as-a",
+       "s": "order-as-s",
+       "k": "order-as-k"
+      }
+     },
+     {
+      "t": "The minutes of the club from the first meeting to the last.",
+      "g": "t",
+      "e": {
+       "a": "order-as-a",
+       "s": "order-as-s",
+       "k": "order-as-k"
+      }
+     },
+     {
+      "t": "A board of births at a hospital, the latest at the top.",
+      "g": "t",
+      "e": {
+       "a": "order-as-a",
+       "s": "order-as-s",
+       "k": "order-as-k"
+      }
+     },
+     {
+      "t": "Milk on a shelf: what must be drunk soonest stands in front.",
+      "g": "t",
+      "e": {
+       "a": "order-as-a",
+       "s": "order-as-s",
+       "k": "order-as-k"
+      }
+     },
+     {
+      "t": "Shelves in a library: stars here, birds there, bridges upstairs.",
+      "g": "s",
+      "e": {
+       "a": "order-as-a",
+       "t": "order-as-t",
+       "k": "order-as-k"
+      }
+     },
+     {
+      "t": "A market hall with one row for fish, one for cheese and one for flowers.",
+      "g": "s",
+      "e": {
+       "a": "order-as-a",
+       "t": "order-as-t",
+       "k": "order-as-k"
+      }
+     },
+     {
+      "t": "Stamps in an album: ships, sports, flowers.",
+      "g": "s",
+      "e": {
+       "a": "order-as-a",
+       "t": "order-as-t",
+       "k": "order-as-k"
+      }
+     },
+     {
+      "t": "A zoo with a house for reptiles and a house for apes.",
+      "g": "s",
+      "e": {
+       "a": "order-as-a",
+       "t": "order-as-t",
+       "k": "order-as-k"
+      }
+     },
+     {
+      "t": "A newspaper: World, City, Sports, Weather.",
+      "g": "s",
+      "e": {
+       "a": "order-as-a",
+       "t": "order-as-t",
+       "k": "order-as-k"
+      }
+     },
+     {
+      "t": "The rock collection: sandstones, granites, marbles.",
+      "g": "s",
+      "e": {
+       "a": "order-as-a",
+       "t": "order-as-t",
+       "k": "order-as-k"
+      }
+     },
+     {
+      "t": "Videos of a school: music, chemistry, history.",
+      "g": "s",
+      "e": {
+       "a": "order-as-a",
+       "t": "order-as-t",
+       "k": "order-as-k"
+      }
+     },
+     {
+      "t": "A seed catalog with the parts Lettuces, Beans and Herbs.",
+      "g": "s",
+      "e": {
+       "a": "order-as-a",
+       "t": "order-as-t",
+       "k": "order-as-k"
+      }
+     },
+     {
+      "t": "A town’s page: “Pay a fine”, “Get a passport”, “Report a broken lamp”.",
+      "g": "k",
+      "e": {
+       "a": "order-as-a",
+       "t": "order-as-t",
+       "s": "order-as-s"
+      }
+     },
+     {
+      "t": "Phone menu: “To cancel a booking, press 2.”",
+      "g": "k",
+      "e": {
+       "a": "order-as-a",
+       "t": "order-as-t",
+       "s": "order-as-s"
+      }
+     },
+     {
+      "t": "Counters at the post office: “Send”, “Pick up”, “Change your address”.",
+      "g": "k",
+      "e": {
+       "a": "order-as-a",
+       "t": "order-as-t",
+       "s": "order-as-s"
+      }
+     },
+     {
+      "t": "A tool shop whose aisles are called “Hang a shelf”, “Fix a leak”, “Paint a room”.",
+      "g": "k",
+      "e": {
+       "a": "order-as-a",
+       "t": "order-as-t",
+       "s": "order-as-s"
+      }
+     },
+     {
+      "t": "The help page asks: “Lost your card? Can’t log in? Want to leave?”",
+      "g": "k",
+      "e": {
+       "a": "order-as-a",
+       "t": "order-as-t",
+       "s": "order-as-s"
+      }
+     },
+     {
+      "t": "Chapters of a cookbook: “Use up old bread”, “Feed ten guests”.",
+      "g": "k",
+      "e": {
+       "a": "order-as-a",
+       "t": "order-as-t",
+       "s": "order-as-s"
+      }
+     },
+     {
+      "t": "Drawers in a workshop: for joining, for cutting, for measuring.",
+      "g": "k",
+      "e": {
+       "a": "order-as-a",
+       "t": "order-as-t",
+       "s": "order-as-s"
+      }
+     },
+     {
+      "t": "Four buttons on a machine: “Buy a ticket”, “Get a refund”, “Ask for help”.",
+      "g": "k",
+      "e": {
+       "a": "order-as-a",
+       "t": "order-as-t",
+       "s": "order-as-s"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "paths-cards-and-names",
+   "can": "tree",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tree",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Home\n– Swim\n– – Times\n– – Lessons\n– Borrow\n– – Boats\n– – Bikes",
+      "a": "2",
+      "no": {
+       "3": "slips-with-the-count",
+       "5": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Home\n– Animals\n– – Birds\n– – – Owls\n– Plants\n– – Trees",
+      "a": "5",
+      "no": {
+       "2": "slips-with-the-count",
+       "4": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A menu has 5 groups. Each group has 6 pages.",
+      "a": "30",
+      "no": {
+       "11": "slips-with-the-count",
+       "56": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Tree A: 4 groups, each with 25 pages.\nTree B: 10 groups, each with 10 pages.",
+      "a": "a long list after the first tap",
+      "no": {
+       "many more taps than tree B": "slips-with-the-count",
+       "a long list before the first tap": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Card sort with 20 people. 17 put “Lost keys” with “Lost and found”. 3 put it with “Rooms”.",
+      "a": "under “Lost and found”",
+      "no": {
+       "under “Rooms”, for keys open rooms": "thinks-like-the-maker",
+       "in a group of its own": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Card sort with 20 people. 10 put “Bike helmets” with “Sports”, 10 with “Clothes”.",
+      "a": "put them in one and link from the other",
+      "no": {
+       "throw a coin and say nothing about it": "thinks-like-the-maker",
+       "call the group “Other” and put them there": "empty-label"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "People get 40 cards with the names of things. They make heaps and give each heap a name.",
+      "a": "an open one",
+      "no": {
+       "a closed one": "mixes-up-the-orders",
+       "a tree test": "sort-proves-all"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A card sort shows neat groups. The maker says: “So now everybody will find everything.”",
+      "a": "a test in which people look for things",
+      "no": {
+       "a second sort with prettier cards": "sort-proves-all",
+       "a rule that forbids other groups": "thinks-like-the-maker"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Tree test: 10 people look for “Return a book”. 7 go to “Borrow” first, 2 to “Opening hours”, 1 to “Contact”. It stands under “Contact”.",
+      "a": "move it to “Borrow”",
+      "no": {
+       "print “Contact” in larger type": "empty-label",
+       "explain the tree to the seven": "thinks-like-the-maker"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Menu of a hospital: “Cardiology”, “Oncology”, “Radiology”. A visitor has a cough.",
+      "a": "the hospital’s",
+      "no": {
+       "the visitor’s": "thinks-like-the-maker",
+       "the alphabet’s, and so everyone’s": "mixes-up-the-orders"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Menu of a school: “Office A”, “Office B”, “Office C”.",
+      "a": "The names do not say who does what.",
+      "no": {
+       "There are too few offices in it.": "slips-with-the-count",
+       "The three names are too long.": "empty-label"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You know that the song is called “Marmalade”.",
+      "a": "by the alphabet",
+      "no": {
+       "by the year it was made": "mixes-up-the-orders",
+       "by the mood of the song": "mixes-up-the-orders"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You remember a photo from last August, but no name.",
+      "a": "by time",
+      "no": {
+       "by the alphabet": "mixes-up-the-orders",
+       "by the size of the file": "mixes-up-the-orders"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“I want something to read about volcanoes, I don’t know what.”",
+      "a": "by subject",
+      "no": {
+       "by the names of the writers": "mixes-up-the-orders",
+       "by the day of purchase": "mixes-up-the-orders"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A group of the menu is called “Other”. After a year it holds 48 of 90 pages.",
+      "a": "The groups no longer fit.",
+      "no": {
+       "“Other” is a popular subject.": "empty-label",
+       "The 48 pages are not needed.": "empty-label"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Groups: “Cats”, “Dogs”, “Pets”, “Food”.",
+      "a": "They overlap.",
+      "no": {
+       "They are too short.": "empty-label",
+       "They lack an alphabet.": "mixes-up-the-orders"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Groups: “Birds”, “Fish”, “Things to feed”, “New in May”.",
+      "a": "It mixes subjects, tasks and time.",
+      "no": {
+       "It has fewer than seven groups.": "slips-with-the-count",
+       "It does not begin with the letter A.": "mixes-up-the-orders"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "On the way to a page it says: Home > Garden > Tools > Rakes",
+      "a": "at Rakes; above it Tools",
+      "no": {
+       "at Home; above it Garden": "slips-with-the-count",
+       "at Tools; above it Rakes": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The shop sells lamps under “Light solutions”. Buyers type “lamp” and find nothing.",
+      "a": "use the buyers’ word",
+      "no": {
+       "explain “solutions” on a page of its own": "thinks-like-the-maker",
+       "take the search box away": "thinks-like-the-maker"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two people sort the same 12 cards. Ann makes 3 heaps, Bo makes 6.",
+      "a": "neither: they think in other groups",
+      "no": {
+       "Bo, for fewer heaps are tidier": "thinks-like-the-maker",
+       "Ann, for each heap has four cards": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Cards: apple, pear, spoon, fork, plum. In a sort by 10 people, “apple” and “pear” lay together 9 times, “apple” and “fork” once.",
+      "a": "apple and pear",
+      "no": {
+       "apple and fork": "slips-with-the-count",
+       "spoon and plum": "sort-proves-all"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A museum is laid out by the year in which things were bought.",
+      "a": "for the people who keep the books",
+      "no": {
+       "for families who look for dinosaurs": "thinks-like-the-maker",
+       "for school classes with one subject": "thinks-like-the-maker"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“Good order cannot be seen: you just find what you want.”",
+      "a": "that nobody has to stop and think about it",
+      "no": {
+       "that signs and menus should be taken down": "empty-label",
+       "that the order is kept a secret": "thinks-like-the-maker"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The word “Resources” stands in a school’s menu. Five pupils are asked what is behind it. They name five different things.",
+      "a": "The name does not tell what is there.",
+      "no": {
+       "All five need a lesson on the menu.": "thinks-like-the-maker",
+       "The page behind it is a rich one.": "empty-label"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A list of 200 plants, by the alphabet. A gardener has a yellow flower in the hand and no name.",
+      "a": "a second way in: by color",
+      "no": {
+       "larger type for the 200 names": "mixes-up-the-orders",
+       "the same list from Z to A": "mixes-up-the-orders"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Tap 1: “Services”. Tap 2: “More services”. Tap 3: “All services”.",
+      "a": "No step brings you nearer to a choice.",
+      "no": {
+       "Three taps are never allowed.": "slips-with-the-count",
+       "The word is too hard to spell.": "empty-label"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“What stands in the menu is the architecture.”",
+      "a": "the groups, names and links behind it",
+      "no": {
+       "the color and shape of the menu": "empty-label",
+       "the people who drew the menu": "thinks-like-the-maker"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Closed sort: the heaps are “Eat”, “See”, “Sleep”. The card “Night walk with a lantern” lands 6 times in “See” and 6 times in “Sleep”.",
+      "a": "This card or the names need work.",
+      "no": {
+       "Six people were not paying attention.": "thinks-like-the-maker",
+       "Night walks should be stopped.": "sort-proves-all"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You keep a box of 300 recipes on cards. You cook by what is in the refrigerator.",
+      "a": "by main thing: eggs, beans, rice …",
+      "no": {
+       "by title: Aunt May’s Pie, Best Soup …": "mixes-up-the-orders",
+       "by date: March, April, May …": "mixes-up-the-orders"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Home\n– Rent a room\n– Rooms\n– Room rules\n– – Rent",
+      "a": "Three names could mean the same.",
+      "no": {
+       "There are too few levels below.": "slips-with-the-count",
+       "“Home” should stand at the end.": "mixes-up-the-orders"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sort-your-own-cards",
+   "can": "cards",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "all that a school’s page should offer"
+     },
+     {
+      "x": "the things in a kitchen, for somebody who has never been there"
+     },
+     {
+      "x": "what a town library has and does"
+     },
+     {
+      "x": "games you know, on screens, boards and in the yard"
+     }
+    ]
+   },
+   "materials": "24 slips of paper, pencil",
+   "setup": "collection: {x}",
+   "ask": "write one thing on each slip; no slip may name a group | mix them | alone: sort them into heaps, write down the groups, mix them and sort them quite differently a second time | with a partner: each one sorts, without talking; then compare | which slips always lie together? which ones wander? | give each group a name that a stranger would understand | draw the tree: collection, groups, things; put a dotted line where a thing should be linked from a second group",
+   "watch": [
+    {
+     "see": "one heap is called “Other”",
+     "means": "some things have found no place",
+     "next": "Which three slips in it are related?"
+    },
+    {
+     "see": "your groups are rooms or departments",
+     "means": "that is the order of the house, not of the seeker",
+     "next": "What would somebody say who needs the thing?"
+    },
+    {
+     "see": "both sorts look the same",
+     "means": "the first idea still holds you",
+     "next": "Try it by task: “I want to …”"
+    }
+   ],
+   "safety": "Test only with people you know and who agree. No photos, no film, no names in the notes, nothing posted online."
+  },
+  {
+   "id": "lost-in-the-tree",
+   "can": "walk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Garden shop: Plants / Tools / Advice; under Plants: Trees, Herbs, Seeds; under Tools: Cut, Dig, Water; under Advice: Pests, Seasons"
+     },
+     {
+      "x": "Swimming pool: Visit / Learn / Rules; under Visit: Times, Prices, Way here; under Learn: Children, Adults; under Rules: Diving, Food"
+     },
+     {
+      "x": "Radio station: Listen / Take part / About us; under Listen: Live, Older shows; under Take part: Call us, Wishes; under About us: People, Jobs"
+     }
+    ]
+   },
+   "materials": "paper, pencil, seven slips",
+   "setup": "tree to test: {x}",
+   "ask": "write five things people might look for that do not repeat a word from the tree, such as “My tomato has holes in its leaves” | write each on a slip and mix them | draw a slip; show only the top row, and let your partner, or yourself after a day, say where to go; then show the next row | write down each turn: right at once, right after going back, not found | which name led most often astray? | change that one name and try again with new slips",
+   "watch": [
+    {
+     "see": "your five things use the words of the tree",
+     "means": "then the test is only a search for the same word",
+     "next": "Say it as somebody would who has the trouble."
+    },
+    {
+     "see": "everybody finds everything",
+     "means": "the slips may be too easy",
+     "next": "Write one that could fit two groups."
+    },
+    {
+     "see": "the seeker asks you for help",
+     "means": "that is a finding",
+     "next": "Note where, and say only: “What would you do if I were not here?”"
+    }
+   ],
+   "safety": "Test only with people you know and who agree. No photos, no film, no names in the notes, nothing posted online."
+  }
+ ],
+ "left_out": {
+  "signs in buildings": "information-hierarchy-and-wayfinding",
+  "what to show first on a page": "progressive-disclosure",
+  "searching the web": "effective-web-searching"
+ },
+ "sources": [
+  "https://www.nngroup.com/articles/card-sorting-definition/ (opened: open and closed sorts, at least 15 people, tree testing for finding)",
+  "https://www.nngroup.com/articles/ia-vs-navigation/ (opened: navigation as the tip of the iceberg)",
+  "counts and trees checked by hand"
+ ],
+ "lines": {
+  "order": "By which order is this arranged?",
+  "order.a": "You must know the name. What the thing is about does not matter.",
+  "order.t": "Earlier and later decide.",
+  "order.s": "Things of one kind stand together, whatever they are called and whenever they came.",
+  "order.k": "Each group begins with something you want to get done.",
+  "tree.i1": "You start at Home and want to rent a boat. How many taps does it take?",
+  "tree.i1.why": "Borrow, then Boats. Home is where you already are.",
+  "tree.i2": "You are at Owls and want to get to Trees, step by step up and down. How many steps is it?",
+  "tree.i2.why": "Birds, Animals, Home, Plants, Trees. A link across would save the way.",
+  "tree.i3": "How many pages can be reached with two taps?",
+  "tree.i3.why": "5 times 6 is 30.",
+  "tree.i4": "Both hold 100 pages. What does tree A ask of you?",
+  "tree.i4.why": "Both need two taps. In A you choose among 4 and then among 25, in B twice among 10.",
+  "tree.i5": "Where does it go?",
+  "tree.i5.why": "17 of 20 put it there. A link from “Rooms” would help the other three.",
+  "tree.i6": "What is a good answer to this?",
+  "tree.i6.why": "Both ways of thinking are common. A link costs little.",
+  "tree.i7": "What kind of card sort is this?",
+  "tree.i7.why": "The groups were not given. In a closed one the names of the heaps are already there.",
+  "tree.i8": "What is still missing?",
+  "tree.i8.why": "Making groups and finding things are two tasks. A tree test checks the second.",
+  "tree.i9": "What would you do?",
+  "tree.i9.why": "Seven of ten expect it there. The tree should follow them.",
+  "tree.i10": "Whose way of thinking does this menu follow?",
+  "tree.i10.why": "These are departments. “I have a cough” or “See a doctor today” would be the visitor’s words.",
+  "tree.i11": "You want to report that you are ill. What makes it hard?",
+  "tree.i11.why": "Only the school knows its offices. “Report an absence” would lead you there.",
+  "tree.i12": "Which order leads you there fastest?",
+  "tree.i12.why": "You have the exact name, and that is just what the alphabet needs.",
+  "tree.i13": "Which order helps?",
+  "tree.i13.why": "What you know about it decides which order is good for you.",
+  "tree.i14": "Which order serves this visitor?",
+  "tree.i14.why": "There is a subject and no title. On the shelf for volcanoes, one can look around.",
+  "tree.i15": "What does this tell you?",
+  "tree.i15.why": "More than half found no place. Sort the 48 anew, and new groups will show up.",
+  "tree.i16": "You want to know what a kitten eats. What is wrong with these groups?",
+  "tree.i16.why": "Three of them fit. A good set of groups leaves you with one best guess.",
+  "tree.i17": "What makes this menu hard to read?",
+  "tree.i17.why": "Each level is easier to use if one order rules it.",
+  "tree.i18": "Where are you, and what lies one step above you?",
+  "tree.i18.why": "The last name is where you are. Such a line is called breadcrumbs.",
+  "tree.i19": "What is the simplest cure?",
+  "tree.i19.why": "Names are for those who seek. The search should also know both words.",
+  "tree.i20": "Who is wrong?",
+  "tree.i20.why": "In an open sort there is no wrong heap. With many people you see which cards often go together.",
+  "tree.i21": "Which two belong close together in the menu?",
+  "tree.i21.why": "Nine of ten saw them as one kind. For spoon and plum no number is given.",
+  "tree.i22": "For whom is this order useful?",
+  "tree.i22.why": "Visitors do not know when a thing was bought. The list can stay in the office.",
+  "tree.i23": "What is meant?",
+  "tree.i23.why": "Signs are still needed. The order feels natural when it follows what people expect.",
+  "tree.i24": "What do you learn?",
+  "tree.i24.why": "Ask before you print it: “What would you expect here?”",
+  "tree.i25": "What would help?",
+  "tree.i25.why": "The alphabet helps only those who have the name. One collection can have several ways in.",
+  "tree.i26": "What is the worst part of this path?",
+  "tree.i26.why": "Three clear steps are better than one riddle. Here each name is as empty as the last one.",
+  "tree.i27": "What is left out by this sentence?",
+  "tree.i27.why": "A menu shows a part of the order. The order was there before and holds much more.",
+  "tree.i28": "What does this tell the maker?",
+  "tree.i28.why": "“Tours after dark” or a group “Do” might settle it. Try again.",
+  "tree.i29": "Which order fits your way?",
+  "tree.i29.why": "You come with eggs in your hand. The order should begin with what you know.",
+  "tree.i30": "Why will people take a wrong turn here?",
+  "tree.i30.why": "“Rent” can be found in two places, and “Rooms” in three. Say plainly what each one holds."
+ }
+}

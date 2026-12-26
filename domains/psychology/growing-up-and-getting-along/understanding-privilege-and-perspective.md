@@ -20,63 +20,85 @@ status: draft
 # Understanding Privilege and Perspective
 
 ## Core Idea
-Privilege refers to unearned advantages that some people have because of their membership in certain groups — based on factors like race, gender, economic status, ability, or nationality. Having privilege does not mean your life is easy; it means there are specific obstacles you do not face that others do. Understanding privilege is not about guilt — it is about awareness. When you understand how different starting points affect outcomes, you can work toward fairer systems and treat people with more insight.
+A privilege, as the word is used here, is a head start or a missing hurdle that somebody did not earn. You can work hard and have a head start as well, and both can be true. A hurdle is hard to see if you never meet it. Nobody is guilty of a head start, and nobody is to blame for a hurdle. The useful question is whether the rule or the place could be changed to suit more people.
 
 ## How It's Best Learned
-Use the 'backpack' metaphor: privilege is like an invisible backpack of tools that some people carry without realizing it. Discuss specific examples of how privilege operates in everyday life (school, housing, media representation). Emphasize that the goal is awareness and action, not guilt or blame. Explore what you can do with privilege — amplify marginalized voices, challenge unfairness, advocate for equity.
+You can do this alone or with any partner. Stay with the place. You need not say anything about yourself or your family.
+
+1. Choose a place: a library, a bus or a sports club.
+2. Write what one needs in order to take part: steps, a language, money, time, good eyes.
+3. For each, ask who has it without thinking about it, and who does not.
+4. Choose one hurdle and write how it could be taken away for everybody.
+5. Write what this would cost, and who decides.
+6. Ask whether it makes things harder for somebody else.
+
+If you are stuck, imagine going there with a broken leg, or without knowing the language.
+
+If somebody insults, threatens or attacks you because of a group, tell a grown-up you trust now. If somebody hurts you, tell a grown-up now. If the first does not help, tell the next. You can also call Childhelp, 1-800-422-4453, day or night, or text GO to that number. If it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.
 
 ## Common Misconceptions
-- Thinking that having privilege means you have not worked hard; privilege and personal effort are not mutually exclusive.
-- Believing that acknowledging privilege means you should feel guilty; awareness is about understanding systems, not assigning blame.
-- Assuming privilege is an all-or-nothing concept; most people have privilege in some areas and face disadvantage in others.
+- “A head start means that somebody did not work.” Both can be true.
+- “To talk about it is to blame somebody.” One can name a hurdle without a guilty person.
+- You may hear “I had a hard time, so I had no head start.” Somebody can have both, and the one does not cancel the other.
+- “Nothing can be done.” Ramps, captions, longer lines on a form and names left off do change something.
+- “People of one group all have the same life.” It differs much from person to person.
+- Some people think, “Everybody agrees about the word.” They do not. Some find it helpful, and others would rather speak of fairness or of single hurdles.
 
 ## Questions
 
 ```yaml
-- question: "What does privilege mean?"
+- question: "Which of these is a head start that nobody earned?"
   type: multiple-choice
   options:
-    - "Being rich"
-    - "Having advantages that come from your identity or background, not just from hard work"
-    - "Something only white people have"
-    - "Not real or not important"
-  answer: 1
-  explanation: "Privilege means certain aspects of your identity (race, economic status, gender, family, ability, etc.) give you advantages that others don't have."
+    - "Having a desk that fits your hand"
+    - "Training before school every day"
+    - "Finding a coin on the way home"
+    - "Learning the rules by heart"
+  answer: 0
+  explanation: "The desk suits right-handers again and again, without their doing anything. The coin is luck, and the other two are effort."
 
-- question: "If you have privilege, that means you didn't work hard or don't deserve what you have."
+- question: "Somebody can have worked hard for a prize and still have had fewer hurdles than others."
+  type: true-false
+  answer: true
+  explanation: "The two do not cancel each other. The work was real, and so was the missing hurdle."
+
+- question: "If nobody means any harm, a rule cannot be a hurdle for anybody."
   type: true-false
   answer: false
-  explanation: "False. Having privilege doesn't erase your effort or accomplishments. It just means some doors are easier to open, some barriers don't apply to you."
+  explanation: "A flight of stairs means no harm and still keeps a wheelchair out. One can ask what a rule does, not only what was meant."
 
-- question: "Understanding privilege means you should feel guilty about things that aren't your fault."
-  type: true-false
-  answer: false
-  explanation: "False. Understanding privilege is about awareness and empathy, not guilt. You can't change your background, but you can use your advantages to help others."
-
-- question: "Why is understanding different people's perspectives important?"
+- question: "Two boys carry Nora up the steps to the library. What would help the next person too?"
   type: multiple-choice
   options:
-    - "Because everyone thinks the same way"
-    - "Because people have different experiences and what's true for you might not be true for everyone else"
-    - "It's not important"
-    - "Because some people are better than others"
+    - "Thanking the two boys"
+    - "Building a ramp there"
+    - "Saying sorry to Nora"
+    - "Asking two more boys"
   answer: 1
-  explanation: "Different backgrounds and identities create different experiences. Understanding this helps you have empathy and see the world more fully."
+  explanation: "With a ramp nobody has to ask or be carried. The help of the two is kind, and it is needed again tomorrow."
 
-- question: "Give an example of a situation where two people might have different experiences because of their backgrounds."
+- question: "A club trains at seven in the evening; the last bus leaves at six. Who has a head start here, and what could the club change?"
   type: short-answer
-  answer: "Examples: Walking in a neighborhood, being stopped by police, being called on in class, feeling represented in media, being able to talk about your family, accessing certain spaces, being taken seriously."
-  explanation: "Good answers show specific situations where identity affects experience and how one person's normal might be another person's challenge."
+  answer: "Those who live near or are driven by somebody. The club could train earlier, share rides or change the place."
+  explanation: "A good answer names the hurdle, not the character of the people. There is more than one good change."
 ```
 
 ## Explainer
 
-**Privilege is real, and it's not about blame**. Everyone has some privileges and some areas where they face barriers. Maybe you're white and people don't follow you in stores; that's privilege. Maybe you're a boy and people assume you're good at math; that's privilege. Maybe you're rich and you never worried about food; that's privilege. But maybe you're all those things and you have anxiety, or your parents are divorced, or you're bullied. Everyone has a mix.
+**The word.** A privilege, in this sense, is a head start or a missing hurdle that somebody did not earn. People also use the word for a special right, such as leaving early.
 
-**Privilege doesn't mean you didn't work hard**. You might have built something amazing and earned your success. That's real. Privilege just means some doors were already open for you, some barriers didn't apply, some people believed in you right away. Someone equally talented and hard-working without those advantages might not reach the same place — not because they're less capable, but because the path is harder.
+**An example.** A chess club plays on the second floor, and there is no lift. Most members have never noticed the stairs. Nora, in a wheelchair, is carried up twice. Then the club asks who else cannot come. A father with a baby carriage cannot. Neither can a man with a bad knee. They move to the ground floor. Nobody was guilty, nobody worked less, and still something had been unfair.
 
-**Understanding privilege builds empathy**. When you realize that someone's experience is different from yours because of who they are or where they come from, you stop assuming everyone has it as easy as you do. You stop judging people for struggles you don't face. You start seeing barriers that aren't visible to you. That's when you can actually be an ally — understanding, listening, using your advantages to help.
+**Three different things.** Effort, luck and a head start can all come together.
 
-**Perspective matters**. What feels safe and normal to you might feel scary or wrong to someone else. What you take for granted might be something someone else is fighting for. What sounds fair to you might feel unfair to someone with a different experience. None of this means you're bad — it just means the world is more complicated than your one perspective can see.
+**Why it is hard to see.** A hurdle that you never meet makes no noise.
 
-**You can use your advantages**. You can't change the privilege you were born with, but you can be aware of it. You can listen to people whose experiences are different. You can speak up when you see unfairness. You can use whatever advantages you have — visibility, voice, access — to help others. That's what real allyship looks like.
+**A real study.** Researchers sent over 83,000 invented applications to large US companies. They were alike, except for the names. The companies with the worst mark favored names common among White Americans over names common among Black Americans by about 24 percent. Those with the best mark did so by about 3 percent. So the size differs, and it can be small.
+
+**People argue about the word.** Some say it opens the eyes. Others say it sounds like blame or forgets effort. Both sides can still agree to take away a hurdle.
+
+**Both at once.** Most people have head starts in some things and hurdles in others. Do not count them against each other.
+
+**If you are treated worse.** If you are treated worse or attacked because of a group, it is not your fault. It is not your task to explain it to anybody. Tell a grown-up you trust now.
+
+If somebody hurts you, tell a grown-up now. If the first does not help, tell the next. You can also call Childhelp, 1-800-422-4453, day or night, or text GO to that number. If it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.

@@ -1,0 +1,518 @@
+{
+ "topic": "scale-drawings-and-maps",
+ "learner": "self",
+ "understand": {
+  "scale": "a scale tells how lengths in the drawing go with real lengths: 1 inch for 20 feet, or 1 : 50,000 in equal units",
+  "way": "from drawing to real multiply by the scale, from real to drawing divide",
+  "units": "1 : 50,000 means 1 cm for 50,000 cm, that is 500 m",
+  "area": "when lengths grow 3 times, areas grow 3 × 3 = 9 times",
+  "angles": "angles stay the same; all lengths change by the same factor",
+  "large": "1 : 100 shows more detail than 1 : 100,000"
+ },
+ "can": {
+  "length": {
+   "claim": "produce",
+   "does": "goes from drawing to real length and back"
+  },
+  "area": {
+   "claim": "produce",
+   "does": "finds how an area changes with the scale"
+  },
+  "judge": {
+   "claim": "transfer",
+   "does": "reads scales with units, compares maps, chooses a scale, finds slips"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws a plan to scale"
+  }
+ },
+ "errors": {
+  "forgets-the-units": {
+   "looks": "mixes centimeters, meters and kilometers",
+   "suggests": "1 : 50,000 uses the same unit on both sides",
+   "next": "write both lengths in centimeters first"
+  },
+  "takes-the-larger-number-for-more-detail": {
+   "looks": "thinks 1 : 100,000 shows more than 1 : 100",
+   "suggests": "the second number tells how many times smaller the drawing is",
+   "next": "how long is a 100 m street on each map?"
+  },
+  "scales-the-angles-too": {
+   "looks": "changes angles by the scale",
+   "suggests": "the shape stays the same, so its angles do",
+   "next": "is a square corner still square on the map?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "gives-another-number-from-the-story": {
+   "looks": "gives a number from the question that was not asked for",
+   "suggests": "may have stopped at the first number that fits",
+   "next": "read the question again and name its unit"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "map-and-real",
+   "can": "length",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "mapToReal",
+     "realToMap"
+    ]
+   }
+  },
+  {
+   "id": "how-areas-grow",
+   "can": "area",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "similar",
+   "items": 8,
+   "params": {
+    "forms": [
+     "area"
+    ]
+   }
+  },
+  {
+   "id": "read-the-scale",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "scal",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Scale 1 : 50,000",
+      "a": "500 m",
+      "no": {
+       "50 m": "forgets-the-units",
+       "50 km": "forgets-the-units"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Scale 1 : 25,000. Two huts are 8 cm apart on the map.",
+      "a": "2 km",
+      "no": {
+       "200 m": "decimal-point-off",
+       "20 km": "decimal-point-off"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Scale 1 : 100. A room is 5 m long.",
+      "a": "5 cm",
+      "no": {
+       "500 cm": "scales-the-wrong-way",
+       "0.5 cm": "decimal-point-off"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Scale 1 : 20. A table is 6 cm long in the drawing.",
+      "a": "120 cm",
+      "no": {
+       "26 cm": "adds-instead-of-scaling",
+       "12 cm": "decimal-point-off"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "One map has 1 : 10,000, another 1 : 1,000,000.",
+      "a": "the one with 1 : 10,000",
+      "no": {
+       "the one with 1 : 1,000,000": "takes-the-larger-number-for-more-detail",
+       "both the same": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A plan has 1 inch for 8 feet.",
+      "a": "1 : 96",
+      "no": {
+       "1 : 8": "forgets-the-units",
+       "1 : 12": "gives-another-number-from-the-story"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "1 cm stands for 5 km.",
+      "a": "1 : 500,000",
+      "no": {
+       "1 : 5,000": "forgets-the-units",
+       "1 : 50,000": "decimal-point-off"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "An ant is 4 mm long. In a book it is drawn 6 cm long.",
+      "a": "15 : 1",
+      "no": {
+       "1 : 15": "scales-the-wrong-way",
+       "6 : 4": "forgets-the-units"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A garden is 12 m by 8 m. It must fit on a page 20 cm wide.",
+      "a": "1 : 100",
+      "no": {
+       "1 : 10": "may-be-guessing",
+       "1 : 10,000": "takes-the-larger-number-for-more-detail"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Scale 1 : 200. A square room is 3 cm by 3 cm on the plan.",
+      "a": "36 square meters",
+      "no": {
+       "18 square meters": "scales-the-area-like-a-length",
+       "6 square meters": "gives-another-number-from-the-story"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A drawing is made 4 times as long and wide.",
+      "a": "16 times as much",
+      "no": {
+       "4 times as much": "scales-the-area-like-a-length",
+       "8 times as much": "scales-the-area-like-a-length"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A plan is copied at half its size (every length is halved).",
+      "a": "It becomes a quarter.",
+      "no": {
+       "It becomes half.": "scales-the-area-like-a-length",
+       "It stays the same.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "On a plan two walls meet at 90°. The scale is 1 : 50.",
+      "a": "90°",
+      "no": {
+       "1.8°": "scales-the-angles-too",
+       "4,500°": "scales-the-angles-too"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Two roads cross at 40° on a map. The map is enlarged 2 times.",
+      "a": "40°",
+      "no": {
+       "80°": "scales-the-angles-too",
+       "20°": "scales-the-angles-too"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "3 inches on a map are 60 miles.",
+      "a": "140",
+      "no": {
+       "64": "adds-instead-of-scaling",
+       "420": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "3 inches on a map are 60 miles.",
+      "a": "2.5",
+      "no": {
+       "1,000": "scales-the-wrong-way",
+       "6": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A model car has the scale 1 : 18. The real car is 4.5 m long.",
+      "a": "25 cm",
+      "no": {
+       "81 cm": "scales-the-wrong-way",
+       "2.5 cm": "decimal-point-off"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A road on the map bends.",
+      "a": "follow it with a string, then use the scale",
+      "no": {
+       "measure straight from end to end": "may-be-guessing",
+       "multiply the straight length by 2": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A scale bar is printed on a map. The map is copied smaller.",
+      "a": "the scale bar",
+      "no": {
+       "the text “1 : 50,000”": "takes-the-larger-number-for-more-detail",
+       "neither of them": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Line 1: 1 : 40,000, 5 cm on the map\nLine 2: 5 × 40,000 = 200,000\nLine 3: so 200,000 m",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "forgets-the-units"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: 1 inch is 15 miles; the way is 90 miles\nLine 2: 90 × 15 = 1,350\nLine 3: 1,350 inches on the map",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "scales-the-wrong-way"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: plan 1 : 100, a room is 4 cm by 3 cm\nLine 2: its area on the plan is 12 square cm\nLine 3: 12 × 100 = 1,200 square cm in reality",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "scales-the-area-like-a-length"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A tower is 60 m high. In a drawing it is 15 cm high, a tree beside it is 3 cm.",
+      "a": "12 m",
+      "no": {
+       "48 m": "adds-instead-of-scaling",
+       "20 m": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Two maps show the same lake. On map A it is 2 cm long, on map B 10 cm.",
+      "a": "map B",
+      "no": {
+       "map A": "takes-the-larger-number-for-more-detail",
+       "It cannot be known.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Scale 1 : 1",
+      "a": "The drawing is as large as the real thing.",
+      "no": {
+       "The drawing has one part.": "may-be-guessing",
+       "One cm stands for one meter.": "forgets-the-units"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A plan has 1 cm for 2 m. A sofa is 1.6 m wide.",
+      "a": "0.8 cm",
+      "no": {
+       "3.2 cm": "scales-the-wrong-way",
+       "1.6 cm": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A photo of a poster is 10 cm wide, the poster is 80 cm. A letter is 0.5 cm high in the photo.",
+      "a": "4 cm",
+      "no": {
+       "70.5 cm": "adds-instead-of-scaling",
+       "40 cm": "decimal-point-off"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A drawing of a triangle has sides 3, 4 and 5 cm. The real one has 6 m on the shortest side.",
+      "a": "8 m and 10 m",
+      "no": {
+       "7 m and 8 m": "adds-instead-of-scaling",
+       "4 m and 5 m": "forgets-the-units"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You enlarge a plan from 1 : 100 to 1 : 50.",
+      "a": "They become twice as long.",
+      "no": {
+       "They become half as long.": "takes-the-larger-number-for-more-detail",
+       "They stay the same.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A walk of 6 km takes 15 cm on a map.",
+      "a": "400 m",
+      "no": {
+       "90 m": "multiplies-instead-of-dividing",
+       "2.5 km": "turns-the-fraction-upside-down"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "plan-of-a-room",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "your room or a corner of it",
+      "s": "1 cm for 50 cm",
+      "k": "50",
+      "e": "a wall of 3 m becomes 6 cm"
+     },
+     {
+      "w": "the floor of a living room or hall, or part of it",
+      "s": "1 cm for 40 cm",
+      "k": "40",
+      "e": "a carpet of 2 m becomes 5 cm"
+     },
+     {
+      "w": "a desk with the things on it",
+      "s": "1 cm for 10 cm",
+      "k": "10",
+      "e": "a desk of 120 cm becomes 12 cm"
+     },
+     {
+      "w": "a table and its chairs, seen from above",
+      "s": "1 cm for 20 cm",
+      "k": "20",
+      "e": "a table of 160 cm becomes 8 cm"
+     }
+    ]
+   },
+   "materials": "a tape measure or a ruler, squared paper, a pencil",
+   "setup": "choose {w}; the scale is {s}",
+   "ask": "measure at least six real lengths and write them in centimeters | divide each by {k} (check: {e}) | draw the plan; write the scale on it, and also as 1 : {k} | measure one length on the plan that you did not measure before; what should it be in reality? go and check | how many times larger is the real area than the area on paper? | say what stays the same in plan and reality, and what changes",
+   "watch": [
+    {
+     "see": "one piece does not fit into the plan",
+     "means": "one length may be in another unit or misread",
+     "next": "write all lengths in centimeters again"
+    },
+    {
+     "see": "the check is off by a few centimeters",
+     "means": "a millimeter on paper is {k} millimeters in reality",
+     "next": "how exactly can you read your ruler?"
+    },
+    {
+     "see": "the area is said to be {k} times larger",
+     "means": "that is the factor for lengths",
+     "next": "one square centimeter on paper: how long and how wide is it in reality?"
+    },
+    {
+     "see": "the plan fits well",
+     "means": "then add one thing that is not there yet, a shelf for example",
+     "next": "does it leave room to walk?"
+    }
+   ],
+   "safety": "stay on the floor when you measure; leave high things out"
+  }
+ ],
+ "left_out": {
+  "scales such as 1 : 50,000 with a change of units, fresh numbers": "no form of ratioOf; the list has them",
+  "how maps bend a round Earth to flat paper": "another subject"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/2/1/6/preparation.html"
+ ],
+ "lines": {
+  "scal.i1": "How long is 1 cm on the map in reality?",
+  "scal.i1.why": "50,000 cm are 500 m.",
+  "scal.i2": "How far is that in reality?",
+  "scal.i2.why": "8 × 25,000 = 200,000 cm = 2,000 m.",
+  "scal.i3": "How long is it on the plan?",
+  "scal.i3.why": "500 cm ÷ 100 = 5 cm.",
+  "scal.i4": "How long is it really?",
+  "scal.i4.why": "6 × 20 = 120 cm, or 1.2 m.",
+  "scal.i5": "Which shows single houses better?",
+  "scal.i5.why": "100 m are 1 cm on the first map and 0.1 mm on the other.",
+  "scal.i6": "Which scale is that in equal units?",
+  "scal.i6.why": "8 feet are 96 inches.",
+  "scal.i7": "Which scale is that?",
+  "scal.i7.why": "5 km = 5,000 m = 500,000 cm.",
+  "scal.i8": "What is the scale?",
+  "scal.i8.why": "60 mm against 4 mm: the drawing is 15 times as large.",
+  "scal.i9": "Which scale fits best?",
+  "scal.i9.why": "It becomes 12 cm by 8 cm. The others give 120 cm and 0.12 cm.",
+  "scal.i10": "How large is its real floor?",
+  "scal.i10.why": "Each side is 6 m, and 6 × 6 = 36.",
+  "scal.i11": "How much paper does it cover now?",
+  "scal.i11.why": "Length and width both grow 4 times.",
+  "scal.i12": "What happens to the area of a room on it?",
+  "scal.i12.why": "1/2 × 1/2 = 1/4.",
+  "scal.i13": "At what angle do the real walls meet?",
+  "scal.i13.why": "A scale changes lengths, never angles.",
+  "scal.i14": "At what angle do they cross now?",
+  "scal.i14.why": "The shape stays the same, only larger.",
+  "scal.i15": "How many miles are 7 inches?",
+  "scal.i15.why": "One inch is 20 miles.",
+  "scal.i16": "How many inches are 50 miles?",
+  "scal.i16.why": "One inch is 20 miles, and 50 ÷ 20 = 2.5.",
+  "scal.i17": "How long is the model?",
+  "scal.i17.why": "450 cm ÷ 18 = 25 cm.",
+  "scal.i18": "How do you find its real length?",
+  "scal.i18.why": "The scale fits every small piece of the road.",
+  "scal.i19": "Which one is still right on the copy?",
+  "scal.i19.why": "The bar shrinks with the map. The text does not.",
+  "scal.i20": "Where is the first mistake?",
+  "scal.i20.why": "These are centimeters: 2,000 m or 2 km.",
+  "scal.i21": "Where is the first mistake?",
+  "scal.i21.why": "From real to map you divide: 90 ÷ 15 = 6 inches.",
+  "scal.i22": "Where is the first mistake?",
+  "scal.i22.why": "Areas grow 100 × 100 times: 120,000 square cm, or 12 square meters.",
+  "scal.i23": "How high is the real tree?",
+  "scal.i23.why": "1 cm stands for 4 m.",
+  "scal.i24": "Which has the scale 1 : 20,000, if the other has 1 : 100,000?",
+  "scal.i24.why": "The lake is 2 km long. 200,000 cm ÷ 20,000 = 10 cm.",
+  "scal.i25": "What does it mean?",
+  "scal.i25.why": "Both sides use the same unit.",
+  "scal.i26": "How wide is it on the plan?",
+  "scal.i26.why": "1.6 ÷ 2 = 0.8.",
+  "scal.i27": "How high is it on the poster?",
+  "scal.i27.why": "Every length is 8 times as large.",
+  "scal.i28": "How long are the others?",
+  "scal.i28.why": "1 cm stands for 2 m on every side.",
+  "scal.i29": "What happens to the lengths on paper?",
+  "scal.i29.why": "1 m is 1 cm at 1 : 100, and 2 cm at 1 : 50.",
+  "scal.i30": "What does 1 cm stand for?",
+  "scal.i30.why": "6,000 m ÷ 15 = 400 m."
+ }
+}

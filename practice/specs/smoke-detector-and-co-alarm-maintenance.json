@@ -34,7 +34,7 @@
   "runs-from-a-chirp": {
    "looks": "leaves home for a small job",
    "suggests": "fair: it is loud and strange",
-   "next": "say: one chirp now and then is the battery; tell a grown-up today"
+   "next": "say: one chirp now and then is the battery; tell a grown-up right away"
   },
   "silences-the-warning": {
    "looks": "takes the warning away and leaves the cause",
@@ -115,7 +115,7 @@
     "ask": "beep",
     "groups": {
      "out": "get out now, call from outside",
-     "tell": "tell a grown-up today"
+     "tell": "tell a grown-up right away"
     },
     "items": [
      {

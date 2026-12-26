@@ -1,0 +1,230 @@
+{
+  "title": "Kings, queens and crowns",
+  "intro": "You are learning who gets a crown, how much power it brings and how it differs from a republic.",
+  "errors": {
+    "eldest-always": {
+      "means": "Age is the rule many people know, so the eldest can come to mind first.",
+      "next": "Read the rule once more, then list the names in order."
+    },
+    "one-place-off": {
+      "means": "The first and second in line are close together on the list.",
+      "next": "Number the names from one: the first is the heir."
+    },
+    "line-forgotten": {
+      "means": "A dead heir can seem to be out of the story, along with the children.",
+      "next": "Draw the tree and follow the first branch to its end."
+    },
+    "sex-rule-swapped": {
+      "means": "Rules about daughters and sons differ, so a familiar one can slip in.",
+      "next": "Underline the words: whatever the sex, sons first, or males only."
+    },
+    "brother-before-child": {
+      "means": "Many stories pass a crown straight down, though some rules go sideways first.",
+      "next": "Ask whether this rule goes down or sideways."
+    },
+    "crown-means-power": {
+      "means": "A crown looks like power, though it does not tell how much its wearer may decide.",
+      "next": "Ask who decides on laws and money, and who can say no."
+    },
+    "no-crown-seen": {
+      "means": "Elections and governments can hold the eye, so the question of a crown can slip past.",
+      "next": "Ask who is head of state and how they got the post."
+    },
+    "one-man-rule-means-crown": {
+      "means": "Strong rule by one person and a monarch’s rule can look much alike.",
+      "next": "Ask whether there is a throne."
+    },
+    "overlooks-a-brake": {
+      "means": "A king or queen in the story can seem to decide everything.",
+      "next": "Look for who can say no."
+    },
+    "supposes-a-brake": {
+      "means": "Councils, courts and petitions can sound like limits.",
+      "next": "Ask whether anybody can say no so that it counts."
+    }
+  },
+  "tasks": {
+    "who-is-next": {
+      "title": "Who is next?",
+      "about": "This checks whether you can find the next ruler by a given rule."
+    },
+    "crown-and-power": {
+      "title": "Crown and power",
+      "about": "This checks whether you can tell two kinds of monarchy and a republic apart."
+    },
+    "write-the-law": {
+      "title": "Write the law",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "A made-up realm, meaning a land with a ruler:\n{r}",
+      "say": "Write its law of succession in four sentences at most.\nSay who comes first, how daughters and sons count, and what if an heir dies first or nobody is left.\nDraw three generations with at least eight people. Mark the first five in line.\nNow the hard case:\n{hard}\nDoes your law give one clear answer? Mend it.\nWhat can your law not do, whatever you write? Think of an heir who is not able or does not want it.",
+      "watch": [
+        {
+          "see": "If two people think they are next:",
+          "means": "The sentence has two readings.",
+          "next": "Give it to a partner and see whether they name the same person."
+        },
+        {
+          "see": "If nobody is next:",
+          "means": "That happens in long wars and small families.",
+          "next": "Write who may choose then."
+        },
+        {
+          "see": "If your law asks who is able:",
+          "means": "Someone has to judge that.",
+          "next": "Name the judges, and ask what the losers will do."
+        },
+        {
+          "see": "If the heir says no:",
+          "means": "You have to decide whether anyone may be forced.",
+          "next": "Write how somebody can step back."
+        }
+      ],
+      "values": {
+        "an island that has just crowned its first queen": "An island has just crowned its first queen.",
+        "a mountain realm where two families share the crown": "Two families share the crown of a mountain realm.",
+        "a desert realm in which the crown went to the brothers until now": "In a desert realm the crown has gone to brothers until now.",
+        "a realm that wants daughters and sons to be equal from now on": "A realm wants daughters and sons to be equal from now on.",
+        "the eldest child died and left a daughter; the second child is a grown son": "The eldest has died and left a daughter. The next in age is a grown son.",
+        "both eldest are born in the same night": "Both eldest are born in the same night.",
+        "the last brother dies, and there are eleven nephews": "The last brother dies, and there are eleven nephews.",
+        "the son of ten years has been called heir since his birth; his sister is twelve": "A son of ten has been called heir since birth. His sister is twelve."
+      }
+    },
+    "for-and-against-the-crown": {
+      "title": "Keep the crown?",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "A made-up land has a crown that only represents. The question comes up because {why}.",
+      "say": "Letter A wants to keep the crown. Give two best reasons. One is:\n{a}\nLetter B wants a republic. Give two best reasons. One is:\n{b}\nEach answers the strongest point of the other.\nWrite one question that facts can answer, and one about what people hold dear.\nThen give your view, or why you leave it open.",
+      "watch": [
+        {
+          "see": "If letter A praises one kind person:",
+          "means": "The next one may be different.",
+          "next": "Write reasons that hold for anybody on the throne."
+        },
+        {
+          "see": "If letter B speaks only of cruel kings:",
+          "means": "This crown does not govern.",
+          "next": "Write against the crown as it is here."
+        },
+        {
+          "see": "If you are thinking of a land you know:",
+          "means": "People of both views live in many lands.",
+          "next": "Keep to the made-up one."
+        },
+        {
+          "see": "If everything is about money:",
+          "means": "For many people it is about signs and belonging.",
+          "next": "Ask what would be missing."
+        }
+      ],
+      "values": {
+        "the old queen has died": "the old queen has died",
+        "a new constitution is being written": "a new constitution is being written",
+        "the palace needs a new roof": "the palace needs a new roof",
+        "somebody who was never elected stands above the parties": "Somebody who was never elected stands above the parties.",
+        "what is old and does no harm holds people together": "What is old and does no harm holds people together.",
+        "visitors come, and the head of state of a republic costs money too": "Visitors come, and a republic’s head of state costs money too.",
+        "nobody should be born into an office": "Nobody should be born into an office.",
+        "an elected head can be voted out": "An elected head can be voted out.",
+        "the money comes from people who had no choice": "The money comes from people who had no choice."
+      }
+    }
+  },
+  "lines": {
+    "next.i1.why": "Ada is the eldest child, and sex does not count here.",
+    "next.i2.why": "Nils is a son, and sons come before daughters here.",
+    "next.i3.why": "Georg is the only male, and this rule leaves daughters out.",
+    "next.i4.why": "Tilda steps into the place of her dead parent, the eldest child.",
+    "next.i5.why": "Berta steps into the place of her father, since sons’ lines come first.",
+    "next.i6.why": "Udo is next, since daughters are left out and Emil left no son.",
+    "next.i7.why": "Sven is second after Olga, because age alone sets the order.",
+    "next.i8.why": "Greta is second after Carl, because sons’ lines come before daughters.",
+    "next.i9.why": "Otto steps into the place of his father, and daughters are left out.",
+    "next.i10.why": "Mina is second after Hugo, since both stand in their mother’s place.",
+    "next.i11.why": "Georg comes first as the son of Udo, a son.",
+    "next.i12.why": "Selma is now first, as the elder child of Tom, the eldest.",
+    "next.i13.why": "Emma steps into the place of her father, the eldest child.",
+    "next.i14.why": "Mina is now first, since she is the eldest child.",
+    "next.i15.why": "Paul is now first, since sons come before daughters.",
+    "next.i16.why": "Udo is second after Max, since this rule leaves daughters out.",
+    "next.i17.why": "Berta is now first, since she is the eldest child.",
+    "next.i18.why": "Ulla steps into the place of her mother, the eldest child.",
+    "next.i19.why": "Paul is the eldest living brother, and brothers come first.",
+    "next.i20.why": "By the new rule the children come first, and Franz is the eldest.",
+    "next.i21.why": "No brother is left, so Wim, the eldest son, is next.",
+    "next.i22.why": "Franz is the eldest living brother, and brothers come first.",
+    "next.i23.why": "Nils is Dirk’s eldest living brother, and brothers come before children.",
+    "next.i24.why": "The son is the eldest, and no younger child can pass him.",
+    "next.i25.why": "The new rule counts only for those born later, so her brother stays next.",
+    "next.i26.why": "A council that picks among cousins chooses within one family.",
+    "next.i27.why": "An elected king is still a monarch, as in Malaysia.",
+    "next.i28.why": "A rule with two readings invites a fight, even between cousins.",
+    "next.i29.why": "A person who governs for a child heir is called a regent.",
+    "next.i30.why": "The rule looks only at birth, so that nobody fights over who is abler.",
+    "next.i1": "Who is next? Tap one. Then tap the check mark.",
+    "next.i2": "Who is next? Tap one. Then tap the check mark.",
+    "next.i3": "Who is next? Tap one. Then tap the check mark.",
+    "next.i4": "Who is next? Tap one. Then tap the check mark.",
+    "next.i5": "Who is next? Tap one. Then tap the check mark.",
+    "next.i6": "Who is next? Tap one. Then tap the check mark.",
+    "next.i7": "Who is second in line? Tap one. Then tap the check mark.",
+    "next.i8": "Who is second in line? Tap one. Then tap the check mark.",
+    "next.i9": "Who is next? Tap one. Then tap the check mark.",
+    "next.i10": "Who is second in line? Tap one. Then tap the check mark.",
+    "next.i11": "Who is next? Tap one. Then tap the check mark.",
+    "next.i12": "Who becomes first in line by the new rule? Tap one. Then tap the check mark.",
+    "next.i13": "Who is next? Tap one. Then tap the check mark.",
+    "next.i14": "Who becomes first in line by the new rule? Tap one. Then tap the check mark.",
+    "next.i15": "Who becomes first in line by the new rule? Tap one. Then tap the check mark.",
+    "next.i16": "Who is second in line? Tap one. Then tap the check mark.",
+    "next.i17": "Who becomes first in line by the new rule? Tap one. Then tap the check mark.",
+    "next.i18": "Who is next? Tap one. Then tap the check mark.",
+    "next.i19": "Who is next? Tap one. Then tap the check mark.",
+    "next.i20": "Who is next? Tap one. Then tap the check mark.",
+    "next.i21": "Who is next? Tap one. Then tap the check mark.",
+    "next.i22": "Who is next? Tap one. Then tap the check mark.",
+    "next.i23": "Who is next after Dirk? Tap one. Then tap the check mark.",
+    "next.i24": "Who is next in line today? Tap one. Then tap the check mark.",
+    "next.i25": "Who is next? Tap one. Then tap the check mark.",
+    "next.i26": "How is the crown passed on here? Tap one. Then tap the check mark.",
+    "next.i27": "What is this? Tap one. Then tap the check mark.",
+    "next.i28": "What made this dangerous? Tap one. Then tap the check mark.",
+    "next.i29": "What do many laws provide for? Tap one. Then tap the check mark.",
+    "next.i30": "What does the rule look at? Tap one. Then tap the check mark.",
+    "crown": "What is this made-up land? Tap one. Then tap the check mark.",
+    "crown.a": "a monarchy in which the monarch governs alone",
+    "crown.c": "a monarchy with a constitution that binds the monarch",
+    "crown.r": "a republic",
+    "crown.r1": "The monarch governs alone, since nothing can stop a change to the constitution.",
+    "crown.r2": "The monarch governs alone, since advice does not hold the queen back.",
+    "crown.r3": "The monarch governs alone, since even the courts follow one will.",
+    "crown.r4": "The monarch governs alone, since there is no vote and no other power.",
+    "crown.r5": "The monarch governs alone, since nothing stands above the king’s word.",
+    "crown.r6": "The monarch governs alone, since the empress may send the assembly home.",
+    "crown.r7": "The monarch governs alone, since the inherited power is whole.",
+    "crown.r8": "The monarch governs alone, since no other place can overrule the king.",
+    "crown.r9": "The monarch governs alone, since nobody holds a post against the king’s will.",
+    "crown.r10": "The monarch governs alone, since the duke answers to nobody.",
+    "crown.r11": "The monarch is bound, since the king reads what the government wrote.",
+    "crown.r12": "The monarch is bound, since the queen signs what parliament decides.",
+    "crown.r13": "The monarch is bound, since the elected assembly holds the money.",
+    "crown.r14": "The monarch is bound, since an elected parliament governs.",
+    "crown.r15": "The monarch is bound, since the assembly can pass a law over the prince.",
+    "crown.r16": "The monarch is bound, since the throne has no say in politics.",
+    "crown.r17": "The monarch is bound, since a court keeps the crown under the law.",
+    "crown.r18": "The monarch is bound, since the court holds the king to his part.",
+    "crown.r19": "The monarch is bound, since the people left the crown little power.",
+    "crown.r20": "The monarch is bound, since the queen must name whom the majority backs.",
+    "crown.r21": "The monarch is bound, since the king keeps a written promise.",
+    "crown.r22": "This is a republic, since the head is elected for a term.",
+    "crown.r23": "This is a republic, since there is no line and no throne.",
+    "crown.r24": "This is a republic by form, since there is no crown, even under a dictator.",
+    "crown.r25": "This is a republic, since two people hold an office for a time.",
+    "crown.r26": "This is a republic, since the throne is gone and a head is elected.",
+    "crown.r27": "This is a republic, since the head of state is elected, even without power.",
+    "crown.r28": "This is a republic, since the son won an election and no law makes him follow.",
+    "crown.r29": "This is a republic, since nobody is the monarch.",
+    "crown.r30": "This is a republic, since long rule alone does not make a throne.",
+    "crown.r31": "This is a republic, since the head is elected and sons may not follow."
+  }
+}

@@ -1,0 +1,535 @@
+{
+ "topic": "dividing-integers",
+ "learner": "self",
+ "understand": {
+  "back": "dividing undoes multiplying: −24 ÷ 6 = −4, because −4 × 6 = −24",
+  "signs": "so the signs work as in products: same signs give a positive answer, different signs a negative one",
+  "zero": "0 divided by a number (not 0) is 0; dividing by 0 has no answer, because no number times 0 gives 5",
+  "order": "a ÷ b and b ÷ a are different numbers",
+  "frac": "a minus sign may stand on top, below or in front: −6/3 = 6/−3 = −(6/3)"
+ },
+ "can": {
+  "quot": {
+   "claim": "produce",
+   "does": "divides integers with any signs"
+  },
+  "mix": {
+   "claim": "produce",
+   "does": "chooses the right sign rule in all four operations"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses quotients in means and stories, checks by multiplying, treats zero, finds slips"
+  },
+  "check": {
+   "claim": "explain",
+   "does": "explains each sign rule by going back to a product"
+  }
+ },
+ "errors": {
+  "divides-by-zero-anyway": {
+   "looks": "gives 0 or the number itself for a division by 0",
+   "suggests": "test with multiplying: what times 0 gives the number?",
+   "next": "can any number times 0 be 7?"
+  },
+  "uses-the-rule-for-sums": {
+   "looks": "takes the sign rule of a sum for a quotient, or the other way around",
+   "suggests": "signs in sums depend on the sizes, in quotients on same or different",
+   "next": "name the operation first"
+  },
+  "rounds-the-wrong-way-below-zero": {
+   "looks": "misjudges what lies below a negative number",
+   "suggests": "−3 is less than −2.5",
+   "next": "mark it on a number line"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "misses-the-reason": {
+   "looks": "names something true or likely that is not the reason",
+   "suggests": "a reason must make the answer certain",
+   "next": "ask: would the answer change if this were different?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "share-with-signs",
+   "can": "quot",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "signed",
+   "items": 8,
+   "params": {
+    "forms": [
+     "int"
+    ],
+    "ops": [
+     "÷"
+    ],
+    "max": 12
+   }
+  },
+  {
+   "id": "all-four-with-signs",
+   "can": "mix",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "signed",
+   "items": 8,
+   "params": {
+    "forms": [
+     "int"
+    ],
+    "ops": [
+     "÷",
+     "×",
+     "+",
+     "−"
+    ],
+    "max": 15
+   }
+  },
+  {
+   "id": "back-to-a-product",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "quot",
+    "items": [
+     {
+      "id": "i1",
+      "show": "−36 ÷ 4",
+      "a": "−9 × 4 = −36",
+      "no": {
+       "9 × 4 = 36": "loses-the-minus",
+       "−36 × 4 = −144": "multiplies-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "−42 ÷ (−7)",
+      "a": "6 × (−7) = −42",
+      "no": {
+       "42 is larger than 7.": "misses-the-reason",
+       "Two minus signs always make a plus.": "misses-the-reason"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "0 ÷ (−8)",
+      "a": "0",
+      "no": {
+       "−8": "may-be-guessing",
+       "It has no answer.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "−8 ÷ 0",
+      "a": "It has no answer.",
+      "no": {
+       "0": "divides-by-zero-anyway",
+       "−8": "divides-by-zero-anyway"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "0 ÷ 0",
+      "a": "Any number times 0 gives 0, so none is the one.",
+      "no": {
+       "No number times 0 gives 0.": "may-be-guessing",
+       "Zero is not a number.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "−15 ÷ 3 and 15 ÷ (−3)",
+      "a": "Both are −5.",
+      "no": {
+       "They are −5 and 5.": "loses-the-minus",
+       "They are 5 and −5.": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "−20/4, 20/−4 and −(20/4)",
+      "a": "All three are −5.",
+      "no": {
+       "Only the first is −5.": "may-be-guessing",
+       "The last one is 5.": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "−20/−4",
+      "a": "20/4",
+      "no": {
+       "−20/4": "takes-the-wrong-sign",
+       "20/−4": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Four nights: −6, −2, 1 and −5 °C.",
+      "a": "−3 °C",
+      "no": {
+       "3 °C": "loses-the-minus",
+       "−3.5 °C": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Five days: 4, −3, −8, 0 and −3 °C.",
+      "a": "−2 °C",
+      "no": {
+       "−2.5 °C": "divides-by-the-wrong-count",
+       "2 °C": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A lake sinks 48 cm in 6 weeks, evenly.",
+      "a": "−8 cm",
+      "no": {
+       "8 cm": "loses-the-minus",
+       "−54 cm": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A game: 9 equal penalties took a team from 0 to −63 points.",
+      "a": "−7 points",
+      "no": {
+       "−72 points": "subtracts-instead-of-dividing",
+       "7 points": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A diver sinks 5 m each minute, from 0 to −35 m.",
+      "a": "−35 ÷ (−5) = 7",
+      "no": {
+       "−35 ÷ 5 = −7": "takes-the-wrong-sign",
+       "−5 ÷ (−35) = 7": "turns-the-fraction-upside-down"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "? ÷ (−6) = 5",
+      "a": "−30",
+      "no": {
+       "30": "takes-the-wrong-sign",
+       "−1": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "−54 ÷ ? = 9",
+      "a": "−6",
+      "no": {
+       "6": "takes-the-wrong-sign",
+       "−63": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "−3 · x = 21",
+      "a": "−7",
+      "no": {
+       "7": "takes-the-wrong-sign",
+       "24": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "x is negative.",
+      "a": "x ÷ (−2)",
+      "no": {
+       "x ÷ 2": "loses-the-minus",
+       "−2 ÷ (−x)": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "a ÷ b is negative.",
+      "a": "a and b have different signs.",
+      "no": {
+       "Both are negative.": "uses-the-rule-for-sums",
+       "a is less than b.": "misses-the-reason"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "−7 ÷ 2",
+      "a": "−3.5",
+      "no": {
+       "−3": "may-be-guessing",
+       "−14": "multiplies-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "−7 ÷ 2 = −3.5",
+      "a": "−4 and −3",
+      "no": {
+       "−3 and −2": "rounds-the-wrong-way-below-zero",
+       "3 and 4": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "12 ÷ (−3) and (−3) ÷ 12",
+      "a": "They are −4 and −1/4.",
+      "no": {
+       "Both are −4.": "may-be-guessing",
+       "They are −4 and 1/4.": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: −24 ÷ (−4) ÷ (−2)\nLine 2: = 6 ÷ (−2)\nLine 3: = 3",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: −40 ÷ (4 − 9)\nLine 2: = −40 ÷ (−5)\nLine 3: = −8",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: −18 ÷ 3 − 4\nLine 2: = −6 − 4\nLine 3: = −10",
+      "a": "All lines are right.",
+      "no": {
+       "Line 2 is wrong.": "does-not-test-the-claim",
+       "Line 3 is wrong.": "uses-the-rule-for-sums"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: −9 + (−3) = 12\nLine 2: −9 × (−3) = 27\nLine 3: −9 ÷ (−3) = 3",
+      "a": "line 1",
+      "no": {
+       "line 2": "does-not-test-the-claim",
+       "line 3": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "−72 ÷ 8",
+      "a": "The signs differ, so it is −9.",
+      "no": {
+       "The size is wrong, it is −8.": "may-be-guessing",
+       "Nothing went wrong.": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“A quotient is always smaller than the first number.”",
+      "a": "−12 ÷ 3",
+      "no": {
+       "12 ÷ 3": "does-not-test-the-claim",
+       "12 ÷ (−3)": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A debt of 90 dollars is shared equally by 6 people.",
+      "a": "−15 dollars",
+      "no": {
+       "15 dollars": "loses-the-minus",
+       "−84 dollars": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A number divided by itself (not zero)",
+      "a": "1",
+      "no": {
+       "−1": "takes-the-wrong-sign",
+       "0": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "−6 × 5 = −30",
+      "a": "−30 ÷ 5 = −6",
+      "no": {
+       "−30 ÷ 6 = 5": "takes-the-wrong-sign",
+       "5 ÷ (−6) = −30": "turns-the-fraction-upside-down"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-the-sign",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "20 ÷ 5",
+      "b": "−20 ÷ 5",
+      "c": "20 ÷ (−5)",
+      "d": "−20 ÷ (−5)",
+      "r": "4, −4, −4, 4",
+      "z": "−20"
+     },
+     {
+      "a": "18 ÷ 3",
+      "b": "−18 ÷ 3",
+      "c": "18 ÷ (−3)",
+      "d": "−18 ÷ (−3)",
+      "r": "6, −6, −6, 6",
+      "z": "−18"
+     },
+     {
+      "a": "28 ÷ 7",
+      "b": "−28 ÷ 7",
+      "c": "28 ÷ (−7)",
+      "d": "−28 ÷ (−7)",
+      "r": "4, −4, −4, 4",
+      "z": "−28"
+     },
+     {
+      "a": "45 ÷ 9",
+      "b": "−45 ÷ 9",
+      "c": "45 ÷ (−9)",
+      "d": "−45 ÷ (−9)",
+      "r": "5, −5, −5, 5",
+      "z": "−45"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the four questions: {a}, {b}, {c} and {d}",
+   "ask": "write each division as a gap: ? × second number = first number | fill the gaps with what you know about products ({r}) | sort the four into same signs and different signs; what do you see? | now try {z} ÷ 0 as a gap: which number fits? | try 0 ÷ 0 as a gap: how many numbers fit? | write to a younger student: why do signs in divisions follow the same rule as in products, and why may you never divide by 0?",
+   "watch": [
+    {
+     "see": "the sign is right but the reason is “it is the rule”",
+     "means": "the gap shows a reason",
+     "next": "read the gap aloud and test both signs in it"
+    },
+    {
+     "see": "0 is written for a division by 0",
+     "means": "test it: 0 times 0 is 0, not the first number",
+     "next": "try 1, 100 and −3 in the gap as well"
+    },
+    {
+     "see": "0 ÷ 0 is given as 1",
+     "means": "1 fits, but so does every other number",
+     "next": "put 5 into the gap, then 8"
+    },
+    {
+     "see": "all four are right and explained",
+     "means": "then invent a story for {b}",
+     "next": "what is shared, and what does the minus mean there?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "quotients that are not whole, fresh each time": "signed int gives whole ones; rational-numbers-operations has the others",
+  "chains of three": "no form of signed; the list has two"
+ },
+ "sources": [
+  "https://www.wits.ac.za/media/wits-university/faculties-and-schools/humanities/wits-school-of-education/documents/maths-connect/learner-errors-in-integers.pdf"
+ ],
+ "lines": {
+  "quot.i1": "Which product checks the answer?",
+  "quot.i1.why": "The answer times 4 must give −36. So the answer is −9.",
+  "quot.i2": "Which reason fits the answer 6?",
+  "quot.i2.why": "Only the product shows it. The saying fails for −42 + (−7).",
+  "quot.i3": "What is it?",
+  "quot.i3.why": "0 × (−8) = 0.",
+  "quot.i4": "What is it?",
+  "quot.i4.why": "No number times 0 gives −8.",
+  "quot.i5": "Why does it have no answer?",
+  "quot.i5.why": "5 would fit, and 7 as well. A division must have exactly one answer.",
+  "quot.i6": "What is true?",
+  "quot.i6.why": "One minus sign each time, so different signs.",
+  "quot.i7": "What is true?",
+  "quot.i7.why": "One minus sign: it may stand on top, below or in front.",
+  "quot.i8": "Which one is equal to it?",
+  "quot.i8.why": "Both signs are the same, so the answer is 5.",
+  "quot.i9": "What is the mean?",
+  "quot.i9.why": "The sum is −12, and −12 ÷ 4 = −3.",
+  "quot.i10": "What is the mean?",
+  "quot.i10.why": "The sum is −10. The day with 0 counts too: −10 ÷ 5.",
+  "quot.i11": "Which number shows the change each week?",
+  "quot.i11.why": "−48 ÷ 6 = −8.",
+  "quot.i12": "What does one penalty count?",
+  "quot.i12.why": "−63 ÷ 9 = −7.",
+  "quot.i13": "Which division gives the minutes?",
+  "quot.i13.why": "Total change divided by change in a minute. A time of −7 minutes makes no sense here.",
+  "quot.i14": "Which number is missing?",
+  "quot.i14.why": "5 × (−6) = −30.",
+  "quot.i15": "Which number is missing?",
+  "quot.i15.why": "9 × (−6) = −54.",
+  "quot.i16": "What is x?",
+  "quot.i16.why": "Divide both sides by −3: 21 ÷ (−3).",
+  "quot.i17": "Which one is surely positive?",
+  "quot.i17.why": "Same signs give a positive answer. In the last one −x is positive.",
+  "quot.i18": "What do you know?",
+  "quot.i18.why": "For example 8 ÷ (−2) = −4, and 8 is more than −2.",
+  "quot.i19": "What is it?",
+  "quot.i19.why": "−3.5 × 2 = −7. Not every quotient is whole.",
+  "quot.i20": "Which whole numbers is it between?",
+  "quot.i20.why": "On the number line −4 lies left of −3.5, and −3 lies right.",
+  "quot.i21": "What is true?",
+  "quot.i21.why": "Order matters. The second one is a small part.",
+  "quot.i22": "Where is the first mistake?",
+  "quot.i22.why": "6 and −2 have different signs: −3.",
+  "quot.i23": "Where is the first mistake?",
+  "quot.i23.why": "Same signs: 8. Check: 8 × (−5) = −40.",
+  "quot.i24": "What is true?",
+  "quot.i24.why": "Divide first. Then two steps left: −6 − 4 = −10.",
+  "quot.i25": "Which line is wrong?",
+  "quot.i25.why": "A sum of two negative numbers is negative: −12.",
+  "quot.i26": "Someone says 9. What went wrong?",
+  "quot.i26.why": "9 × 8 = 72, not −72.",
+  "quot.i27": "Which one breaks this?",
+  "quot.i27.why": "−4 is larger than −12.",
+  "quot.i28": "What is the balance of each?",
+  "quot.i28.why": "−90 ÷ 6 = −15.",
+  "quot.i29": "What is −17 ÷ (−17)?",
+  "quot.i29.why": "1 × (−17) = −17.",
+  "quot.i30": "Which division belongs to it?",
+  "quot.i30.why": "Dividing the product by one factor gives the other. −30 ÷ 6 is −5."
+ }
+}

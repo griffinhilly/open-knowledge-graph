@@ -1,0 +1,211 @@
+{
+ "title": "Perpendicular bisectors",
+ "intro": "You are learning about the line that is equally far from two points.",
+ "errors": {
+  "takes-close-for-equal-distance": {
+   "means": "On the line both distances are exactly equal, not just close.",
+   "next": "Compare the squares of both distances."
+  },
+  "mixes-up-near-and-far": {
+   "means": "The smaller distance belongs to the nearer point.",
+   "next": "Find which of the two numbers is smaller."
+  },
+  "misses-equal-distances": {
+   "means": "Both distances may be equal even when the steps look different.",
+   "next": "Work out the steps across and up for both ends."
+  },
+  "thinks-between-is-enough": {
+   "means": "Only the points of one line are equally far from both ends.",
+   "next": "Measure from your point to both ends."
+  },
+  "thinks-only-the-middle-is-equally-far": {
+   "means": "All points on the perpendicular line through the middle are equally far.",
+   "next": "Go straight up from the middle and compare the distances."
+  },
+  "forgets-the-right-angle": {
+   "means": "The line must cross the middle at a right angle.",
+   "next": "Check what angle it makes with the segment."
+  },
+  "mixes-up-sides-and-corners": {
+   "means": "Perpendicular bisectors give equal distances to corners, angle bisectors to sides.",
+   "next": "Say what the distance is measured to."
+  },
+  "gives-half-the-way": {
+   "means": "Half the way must be counted from one end.",
+   "next": "Find where the segment begins."
+  },
+  "keeps-the-same-slope": {
+   "means": "A line with the same slope would be parallel.",
+   "next": "Work out the slope at a right angle."
+  },
+  "takes-half-without-reason": {
+   "means": "Nothing here is cut in half.",
+   "next": "Find a rule in the words that says something is halved."
+  },
+  "doubles-without-reason": {
+   "means": "Nothing here counts twice.",
+   "next": "Check what the words say about the two lengths."
+  },
+  "takes-nearly-for-exactly": {
+   "means": "Close is not the same as equal.",
+   "next": "Say what the exact value has to be."
+  },
+  "uses-one-fact-only": {
+   "means": "Your answer has to fit both facts.",
+   "next": "Test your answer against each sentence."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  },
+  "misses-the-reason": {
+   "means": "A reason must make the answer certain, and this one does not.",
+   "next": "Ask if the answer would change without this fact."
+  }
+ },
+ "tasks": {
+  "nearer-to-whom": {
+   "title": "Nearer to whom?",
+   "about": "This checks that you can tell if a point is nearer to A, to B or neither."
+  },
+  "equally-far-from-two": {
+   "title": "Equally far from two",
+   "about": "This checks that you can use equal distance in places and figures, and find slips."
+  },
+  "fair-meeting-point": {
+   "title": "A fair meeting point",
+   "materials": "paper, a ruler, a pencil, and a compass if you have one",
+   "setup": "Mark three homes A, B and C on the paper: {t}.",
+   "say": "1. Guess a point equally far from all three. Measure how good your guess was.\n2. Fold A onto B so they cover each other. Open it. The fold holds all points equally far from A and B.\n3. Do the same for B and C.\n4. Where do the folds cross? Check: {w}.\n5. Measure to all three homes.\n6. Draw a circle around this point through A, on a firm pad, since a compass point is sharp. What else does it pass?\n7. Test the fold for A and C.\n8. Is this always the best place to meet? Try another place near {q}. Who must walk farther there?",
+   "watch": [
+    {
+     "see": "If the three distances differ by more than 2 mm:",
+     "means": "A fold missed its points.",
+     "next": "Hold the paper against the light when you fold."
+    },
+    {
+     "see": "If the folds cross off the paper:",
+     "means": "The angle at A is very wide.",
+     "next": "Choose homes closer to a triangle with equal sides."
+    },
+    {
+     "see": "If you drew a fold line through a corner:",
+     "means": "The line goes through the middle of a side, at a right angle.",
+     "next": "Check which two points lie on each other."
+    },
+    {
+     "see": "If you say equally far is not always best:",
+     "means": "You are right, since far outside everybody walks far.",
+     "next": "Decide what you would count instead."
+    }
+   ],
+   "safety": "A compass has a sharp point: work on a firm pad and close it when you finish."
+  }
+ },
+ "lines": {
+  "near": "Which of the two points is P nearer to? Tap one. Then tap the check mark.",
+  "near.a": "P is nearer to A when the distance from P to A is smaller.",
+  "near.on": "Equal distances put P on the perpendicular bisector of AB.",
+  "near.b": "P is nearer to B when the distance from P to B is smaller.",
+  "near.w1": "The squared distances are 34 to A and 34 to B, so they are equal.",
+  "near.w2": "The squared distances are 65 to A and 65 to B, so they are equal.",
+  "near.w3": "The squared distances are 73 to A and 73 to B, so they are equal.",
+  "near.w4": "The squared distances are 10 to A and 10 to B, so they are equal.",
+  "near.w5": "The squared distances are 40 to A and 40 to B, so they are equal.",
+  "near.w6": "The squared distances are 10 to A and 10 to B, so they are equal.",
+  "near.w7": "The squared distances are 10 to A and 10 to B, so they are equal.",
+  "near.w8": "The squared distances are 65 to A and 65 to B, so they are equal.",
+  "near.w9": "The squared distances are 20 to A and 20 to B, so they are equal.",
+  "near.w10": "The squared distances are 10 to A and 10 to B, so they are equal.",
+  "near.w11": "The squared distances are 25 to A and 25 to B, so they are equal.",
+  "near.w12": "The squared distances are 10 to A and 10 to B, so they are equal.",
+  "near.w13": "The squared distances are 29 to A and 41 to B, so A is nearer.",
+  "near.w14": "The squared distances are 58 to A and 74 to B, so A is nearer.",
+  "near.w15": "The squared distances are 68 to A and 80 to B, so A is nearer.",
+  "near.w16": "The squared distances are 5 to A and 13 to B, so A is nearer.",
+  "near.w17": "The squared distances are 29 to A and 37 to B, so A is nearer.",
+  "near.w18": "The squared distances are 9 to A and 17 to B, so A is nearer.",
+  "near.w19": "The squared distances are 2 to A and 10 to B, so A is nearer.",
+  "near.w20": "The squared distances are 58 to A and 74 to B, so A is nearer.",
+  "near.w21": "The squared distances are 13 to A and 17 to B, so A is nearer.",
+  "near.w22": "The squared distances are 5 to A and 13 to B, so A is nearer.",
+  "near.w23": "The squared distances are 20 to A and 32 to B, so A is nearer.",
+  "near.w24": "The squared distances are 5 to A and 13 to B, so A is nearer.",
+  "near.w25": "The squared distances are 41 to A and 29 to B, so B is nearer.",
+  "near.w26": "The squared distances are 74 to A and 58 to B, so B is nearer.",
+  "near.w27": "The squared distances are 80 to A and 68 to B, so B is nearer.",
+  "near.w28": "The squared distances are 18 to A and 2 to B, so B is nearer.",
+  "near.w29": "The squared distances are 37 to A and 29 to B, so B is nearer.",
+  "near.w30": "The squared distances are 13 to A and 5 to B, so B is nearer.",
+  "near.w31": "The squared distances are 9 to A and 5 to B, so B is nearer.",
+  "near.w32": "The squared distances are 74 to A and 58 to B, so B is nearer.",
+  "near.w33": "The squared distances are 25 to A and 13 to B, so B is nearer.",
+  "near.w34": "The squared distances are 17 to A and 9 to B, so B is nearer.",
+  "near.w35": "The squared distances are 32 to A and 20 to B, so B is nearer.",
+  "near.w36": "The squared distances are 13 to A and 5 to B, so B is nearer.",
+  "per.i1": "How long is PB? Tap one. Then tap the check mark.",
+  "per.i1.why": "Every point on the perpendicular bisector is equally far from both ends.",
+  "per.i2": "How long is PA? Tap one. Then tap the check mark.",
+  "per.i2.why": "From 2x + 3 = 5x − 9 you get x = 4, so PA = 11.",
+  "per.i3": "How far is P from A? Tap one. Then tap the check mark.",
+  "per.i3.why": "Half of 16 is 8, and 8² + 6² = 100.",
+  "per.i4": "How far is P from the middle of AB? Tap one. Then tap the check mark.",
+  "per.i4.why": "Half of AB is 12, and 13² − 12² = 25.",
+  "per.i5": "What do you know for sure? Tap one. Then tap the check mark.",
+  "per.i5.why": "Equal distances put P on the line, but not always on AB itself.",
+  "per.i6": "How many points are there? Tap one. Then tap the check mark.",
+  "per.i6.why": "Every point of the perpendicular bisector is equally far from both.",
+  "per.i7": "How many points are there? Tap one. Then tap the check mark.",
+  "per.i7.why": "The three perpendicular bisectors meet in just one point.",
+  "per.i8": "Is there a point equally far from all three? Tap one. Then tap the check mark.",
+  "per.i8.why": "The two perpendicular bisectors are parallel, so they never meet.",
+  "per.i9": "Which line is the perpendicular bisector? Tap one. Then tap the check mark.",
+  "per.i9.why": "The segment lies flat, so the line stands upright through (5, 1).",
+  "per.i10": "Which line is the perpendicular bisector? Tap one. Then tap the check mark.",
+  "per.i10.why": "The segment stands upright, so the line lies flat through (3, 3).",
+  "per.i11": "What slope has its perpendicular bisector? Tap one. Then tap the check mark.",
+  "per.i11.why": "A quarter turn makes 1 across and 2 up into 2 left and 1 up.",
+  "per.i12": "Which point does the perpendicular bisector pass? Tap one. Then tap the check mark.",
+  "per.i12.why": "It passes through the middle of AB, which is (2, 1).",
+  "per.i13": "Which point is on the perpendicular bisector too? Tap one. Then tap the check mark.",
+  "per.i13.why": "The point (1, 3) is √10 from A and √10 from B.",
+  "per.i14": "Where can it stand? Tap one. Then tap the check mark.",
+  "per.i14.why": "Every point of the perpendicular bisector of AB is equally far from both.",
+  "per.i15": "Which lines help? Tap one. Then tap the check mark.",
+  "per.i15.why": "The villages are corners, and these lines give equal distances to corners.",
+  "per.i16": "Which point is it? Tap one. Then tap the check mark.",
+  "per.i16.why": "Angle bisectors give equal distances to sides, not to corners.",
+  "per.i17": "Where do its perpendicular bisectors meet? Tap one. Then tap the check mark.",
+  "per.i17.why": "With an angle over 90°, the meeting point lies beyond the longest side.",
+  "per.i18": "How far is each corner from the point where the perpendicular bisectors meet? Tap one. Then tap the check mark.",
+  "per.i18.why": "The point is the middle of the side 10, so each distance is 5.",
+  "per.i19": "Is it the perpendicular bisector? Tap one. Then tap the check mark.",
+  "per.i19.why": "It halves AB, but without 90° its points are not equally far.",
+  "per.i20": "Is it the perpendicular bisector? Tap one. Then tap the check mark.",
+  "per.i20.why": "It needs both middle and right angle, and 3 cm is not the middle.",
+  "per.i21": "What is the fold line? Tap one. Then tap the check mark.",
+  "per.i21.why": "Points on the fold stay put, so they are equally far from A and B.",
+  "per.i22": "Why do the two crossing points lie on the perpendicular bisector? Tap one. Then tap the check mark.",
+  "per.i22.why": "Each crossing is equally far from A and B, and two points fix the line.",
+  "per.i23": "What happens? Tap one. Then tap the check mark.",
+  "per.i23.why": "The radii add to 4 + 4 = 8, which is less than 10.",
+  "per.i24": "Which triangles prove PA = PB? Tap one. Then tap the check mark.",
+  "per.i24.why": "MA = MB, there are right angles at M, and PM is shared.",
+  "per.i25": "Which corner lies on the perpendicular bisector of BC? Tap one. Then tap the check mark.",
+  "per.i25.why": "A is equally far from B and C.",
+  "per.i26": "How many of its corners lie on a perpendicular bisector of the opposite side? Tap one. Then tap the check mark.",
+  "per.i26.why": "A corner lies on one only when two sides are equal.",
+  "per.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "per.i27.why": "At a right angle to the slope 2/3, the slope is −3/2.",
+  "per.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "per.i28.why": "P can lie anywhere on the line, not just at the middle.",
+  "per.i29": "Where does it change from A to B? Tap one. Then tap the check mark.",
+  "per.i29.why": "On one side of this line A is nearer, on the other side B.",
+  "per.i30": "Where is its center? Tap one. Then tap the check mark.",
+  "per.i30.why": "The center must be equally far from all three corners."
+ }
+}

@@ -1,0 +1,547 @@
+{
+ "topic": "exponents-intro",
+ "learner": "self",
+ "understand": {
+  "count": "in 3⁴ the base 3 is used as a factor 4 times: 3 × 3 × 3 × 3 = 81",
+  "notTimes": "3⁴ is not 3 × 4; the exponent counts factors",
+  "order": "powers come before times, divided by, plus and minus, unless parentheses say otherwise",
+  "base": "the exponent belongs only to what it touches: (−2)⁴ = 16, −2⁴ = −16",
+  "one": "a number to the power 1 is the number itself",
+  "shape": "5² is the area of a square with side 5, 5³ the volume of a cube with side 5"
+ },
+ "can": {
+  "value": {
+   "claim": "produce",
+   "does": "works out powers"
+  },
+  "neg": {
+   "claim": "produce",
+   "does": "works out powers with negative signs, with and without parentheses"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "reads, compares and uses powers, finds slips"
+  },
+  "fold": {
+   "claim": "explain",
+   "does": "shows with folded paper how doubling grows"
+  }
+ },
+ "errors": {
+  "gives-the-base-or-the-exponent": {
+   "looks": "gives one of the two numbers of the power",
+   "suggests": "the exponent is a count, the base is the factor",
+   "next": "write out the factors"
+  },
+  "lets-the-exponent-reach-too-far": {
+   "looks": "uses the exponent for a number it does not touch",
+   "suggests": "in 2 × 3² only the 3 is squared",
+   "next": "circle what stands right beside the small number"
+  },
+  "thinks-growth-is-even": {
+   "looks": "expects the same increase at each step",
+   "suggests": "each step multiplies, so the steps grow",
+   "next": "write the first five values"
+  },
+  "leaves-a-factor-without-the-power": {
+   "looks": "uses the power for one factor in the parentheses only",
+   "suggests": "the exponent belongs to everything in the parentheses",
+   "next": "work out the parentheses first"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-it-worth",
+   "can": "value",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "power",
+   "items": 8,
+   "params": {
+    "forms": [
+     "value"
+    ]
+   }
+  },
+  {
+   "id": "where-the-minus-belongs",
+   "can": "neg",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "power",
+   "items": 8,
+   "params": {
+    "forms": [
+     "negBase"
+    ]
+   }
+  },
+  {
+   "id": "factors-in-a-row",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "powr",
+    "items": [
+     {
+      "id": "i1",
+      "show": "6 · 6 · 6 · 6 · 6",
+      "a": "6⁵",
+      "no": {
+       "5⁶": "swaps-base-and-exponent",
+       "6 · 5": "multiplies-base-and-exponent"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "2⁵",
+      "a": "2 · 2 · 2 · 2 · 2",
+      "no": {
+       "2 · 5": "multiplies-base-and-exponent",
+       "5 · 5": "swaps-base-and-exponent"
+      }
+     },
+     {
+      "id": "i3",
+      "a": "2⁵",
+      "no": {
+       "5²": "swaps-base-and-exponent",
+       "Both are equal.": "multiplies-base-and-exponent"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "2⁴ and 4²",
+      "a": "They are equal.",
+      "no": {
+       "2⁴ is larger.": "may-be-guessing",
+       "4² is larger.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“aᵇ and bᵃ are always equal.”",
+      "a": "2³ and 3²",
+      "no": {
+       "2⁴ and 4²": "does-not-test-the-claim",
+       "3³ and 3³": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "7¹",
+      "a": "7",
+      "no": {
+       "1": "gives-the-base-or-the-exponent",
+       "0": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "1⁸",
+      "a": "1",
+      "no": {
+       "8": "multiplies-base-and-exponent",
+       "0": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "0⁵",
+      "a": "0",
+      "no": {
+       "5": "gives-the-base-or-the-exponent",
+       "1": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "10⁴",
+      "a": "10,000",
+      "no": {
+       "40": "multiplies-base-and-exponent",
+       "1,000": "one-factor-too-few"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "3 · 2⁴",
+      "a": "48",
+      "no": {
+       "1,296": "lets-the-exponent-reach-too-far",
+       "24": "multiplies-base-and-exponent"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "(3 · 2)²",
+      "a": "36",
+      "no": {
+       "12": "leaves-a-factor-without-the-power",
+       "18": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "5 + 2³",
+      "a": "13",
+      "no": {
+       "343": "lets-the-exponent-reach-too-far",
+       "11": "multiplies-base-and-exponent"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "(−1)⁹",
+      "a": "−1",
+      "no": {
+       "1": "loses-the-minus",
+       "−9": "multiplies-base-and-exponent"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "(−1)¹⁰⁰",
+      "a": "1",
+      "no": {
+       "−1": "keeps-a-square-negative",
+       "−100": "multiplies-base-and-exponent"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "−5²",
+      "a": "−25",
+      "no": {
+       "25": "squares-the-minus-too",
+       "−10": "multiplies-base-and-exponent"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "(−2)³ and −2³",
+      "a": "Both are −8.",
+      "no": {
+       "They are −8 and 8.": "squares-the-minus-too",
+       "They are 8 and −8.": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“(−a)ⁿ and −aⁿ are always the same.”",
+      "a": "4",
+      "no": {
+       "3": "does-not-test-the-claim",
+       "5": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A square has a side of 9 inches.",
+      "a": "9²",
+      "no": {
+       "2⁹": "swaps-base-and-exponent",
+       "9⁴": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A cube has edges of 4 cm.",
+      "a": "4³",
+      "no": {
+       "3⁴": "swaps-base-and-exponent",
+       "4²": "squares-instead-of-cubing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "One message goes to 3 people. Each of them sends it to 3 new people, and so on.",
+      "a": "81",
+      "no": {
+       "12": "thinks-growth-is-even",
+       "27": "one-factor-too-few"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A cell splits into two every hour. You start with one cell.",
+      "a": "64",
+      "no": {
+       "12": "thinks-growth-is-even",
+       "32": "one-factor-too-few"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A pond plant doubles its area each day. On day 20 it covers the pond.",
+      "a": "day 19",
+      "no": {
+       "day 10": "thinks-growth-is-even",
+       "day 5": "thinks-growth-is-even"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "2¹⁰ = 1,024",
+      "a": "2,048",
+      "no": {
+       "1,026": "adds-instead-of-multiplying",
+       "1,048,576": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "5⁴ = 625",
+      "a": "125",
+      "no": {
+       "620": "thinks-growth-is-even",
+       "624": "thinks-growth-is-even"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: 4 + 3 · 2³\nLine 2: = 4 + 3 · 8\nLine 3: = 7 · 8\nLine 4: = 56",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: 2 · 5²\nLine 2: = 10²\nLine 3: = 100",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "lets-the-exponent-reach-too-far"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: (−3)²\nLine 2: = (−3) · (−3)\nLine 3: = −9",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "keeps-a-square-negative"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "xⁿ = 32 and x = 2",
+      "a": "5",
+      "no": {
+       "16": "may-be-guessing",
+       "4": "one-factor-too-few"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "x² = 49",
+      "a": "7 and −7",
+      "no": {
+       "only 7": "misses-the-second-answer",
+       "only 24.5": "halves-instead-of-taking-the-root"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "(1/2)³",
+      "a": "1/8",
+      "no": {
+       "1/6": "multiplies-base-and-exponent",
+       "3/2": "multiplies-base-and-exponent"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "“A power is always at least as large as its base.”",
+      "a": "(1/2)²",
+      "no": {
+       "1²": "does-not-test-the-claim",
+       "10¹": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "2³ · 2⁴",
+      "a": "7",
+      "no": {
+       "12": "multiplies-the-exponents",
+       "1": "subtracts-the-exponents"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fold-it-again",
+   "can": "fold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "half",
+      "b": "2",
+      "n": "7",
+      "v": "128",
+      "t": "1, 2, 4, 8, 16"
+     },
+     {
+      "w": "three equal parts",
+      "b": "3",
+      "n": "5",
+      "v": "243",
+      "t": "1, 3, 9, 27"
+     },
+     {
+      "w": "half",
+      "b": "2",
+      "n": "10",
+      "v": "1,024",
+      "t": "1, 2, 4, 8, 16"
+     },
+     {
+      "w": "three equal parts",
+      "b": "3",
+      "n": "6",
+      "v": "729",
+      "t": "1, 3, 9, 27"
+     }
+    ]
+   },
+   "materials": "a sheet of thin paper, a pencil, a calculator if you like",
+   "setup": "you will fold in {w} again and again, count the layers, and ask about {n} folds",
+   "ask": "guess how many layers {n} folds would make; write it down | fold, count the layers, and write a table: folds and layers, from 0 folds on | stop when it gets too thick; how does the table go on? ({t} …) | write each row as a power of {b} | work out {n} folds: {v}; compare with your guess | 500 thin sheets are about 2 inches high; how high would {v} layers be? | explain in two sentences why this grows so differently from adding {b} each time",
+   "watch": [
+    {
+     "see": "the guess was far too low",
+     "means": "almost everybody expects even steps",
+     "next": "look at how much each fold adds: more every time"
+    },
+    {
+     "see": "{b} times {n} is taken for the number of layers",
+     "means": "that would be adding, not folding",
+     "next": "count the layers after 3 folds and compare"
+    },
+    {
+     "see": "the row for 0 folds looks odd",
+     "means": "no fold, one layer",
+     "next": "that row gives a first look at the power 0; you will meet it later"
+    },
+    {
+     "see": "the paper will not go further",
+     "means": "real paper gets too thick after a few folds",
+     "next": "go on with the table, not with the paper"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "powers inside longer sums, fresh each time": "evaluate has them mixed with other cases; the list has them here",
+  "rules for joining powers, power 0, negative exponents": "later topics"
+ },
+ "sources": [
+  "https://ijres.net/index.php/ijres/article/view/328/pdf"
+ ],
+ "lines": {
+  "powr.i1": "How is it written as a power?",
+  "powr.i1.why": "The factor 6 is there 5 times.",
+  "powr.i2": "What does it mean?",
+  "powr.i2.why": "Five factors, each of them 2. The value is 32.",
+  "powr.i3": "Which is larger?",
+  "powr.i3.why": "2⁵ = 32 and 5² = 25.",
+  "powr.i4": "What is true?",
+  "powr.i4.why": "Both are 16. That is a rare case: 2³ and 3² differ.",
+  "powr.i5": "Which pair breaks this?",
+  "powr.i5.why": "8 is not 9. In the other pairs both values agree.",
+  "powr.i6": "What is it?",
+  "powr.i6.why": "The factor 7 stands there once.",
+  "powr.i7": "What is it?",
+  "powr.i7.why": "1 times 1 stays 1, however often.",
+  "powr.i8": "What is it?",
+  "powr.i8.why": "A product with a factor 0 is 0.",
+  "powr.i9": "How is it written out?",
+  "powr.i9.why": "10 × 10 × 10 × 10: a 1 with four zeros.",
+  "powr.i10": "What is it?",
+  "powr.i10.why": "Power first: 16. Then 3 · 16.",
+  "powr.i11": "What is it?",
+  "powr.i11.why": "Parentheses first: 6² = 36. 3 · 2² would be 12.",
+  "powr.i12": "What is it?",
+  "powr.i12.why": "Power first: 8. Then 5 + 8.",
+  "powr.i13": "What is it?",
+  "powr.i13.why": "Nine factors −1: an odd number, so the sign stays negative.",
+  "powr.i14": "What is it?",
+  "powr.i14.why": "The factors −1 make 50 pairs, and each pair gives 1.",
+  "powr.i15": "What is it?",
+  "powr.i15.why": "The 2 touches only the 5: the opposite of 5².",
+  "powr.i16": "What is true?",
+  "powr.i16.why": "Three negative factors give a negative product, so here both agree.",
+  "powr.i17": "Which exponent n breaks this for a = 2?",
+  "powr.i17.why": "(−2)⁴ = 16, but −2⁴ = −16. For odd exponents they agree.",
+  "powr.i18": "Which power gives its area?",
+  "powr.i18.why": "Side times side: 81 square inches.",
+  "powr.i19": "Which power gives its volume?",
+  "powr.i19.why": "Length times width times height: 64 cubic centimeters.",
+  "powr.i20": "How many people get it in round 4?",
+  "powr.i20.why": "3, 9, 27, 81: each round multiplies by 3.",
+  "powr.i21": "How many are there after 6 hours?",
+  "powr.i21.why": "2⁶ = 64.",
+  "powr.i22": "On which day did it cover half?",
+  "powr.i22.why": "One doubling before “all” is “half”.",
+  "powr.i23": "What is 2¹¹?",
+  "powr.i23.why": "One more factor 2 doubles it.",
+  "powr.i24": "What is 5³?",
+  "powr.i24.why": "One factor 5 fewer: 625 ÷ 5.",
+  "powr.i25": "Where is the first mistake?",
+  "powr.i25.why": "Times comes before plus: 4 + 24 = 28.",
+  "powr.i26": "Where is the first mistake?",
+  "powr.i26.why": "Only the 5 is squared: 2 · 25 = 50.",
+  "powr.i27": "Where is the first mistake?",
+  "powr.i27.why": "Two negative factors give 9.",
+  "powr.i28": "What is n?",
+  "powr.i28.why": "2 · 2 · 2 · 2 · 2 = 32.",
+  "powr.i29": "Which numbers can x be?",
+  "powr.i29.why": "(−7) · (−7) is 49 too.",
+  "powr.i30": "What is it?",
+  "powr.i30.why": "1/2 · 1/2 · 1/2. The value gets smaller.",
+  "powr.i31": "Which one breaks this?",
+  "powr.i31.why": "1/4 is less than 1/2. In the other two, power and base are equal.",
+  "powr.i32": "How many factors 2 are there in all?",
+  "powr.i32.why": "Three and four more. So it is 2⁷."
+ }
+}

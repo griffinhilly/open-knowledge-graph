@@ -18,16 +18,26 @@ status: validated
 # Inside the Atom: Protons, Neutrons, and Electrons
 
 ## Core Idea
-Every atom is made of three types of subatomic particles: protons, neutrons, and electrons. Protons carry a positive charge and neutrons carry no charge — together they form the dense central core called the nucleus. Electrons carry a negative charge and move rapidly in the space surrounding the nucleus. In a neutral atom, the number of protons equals the number of electrons, so the charges balance out.
+An atom has a tiny, heavy nucleus of protons (plus) and neutrons (no charge). Ordinary hydrogen has just one proton there. Around the nucleus are electrons (minus), which are very light. The number of protons decides which element it is. With equal numbers of protons and electrons, the atom is neutral.
 
 ## How It's Best Learned
-Use a hands-on model (even colored beads or clay) to build a few different atoms, placing protons and neutrons in the center and electrons on the outside. Comparing a hydrogen atom (1 proton, 0 neutrons, 1 electron) to a carbon atom (6 protons, 6 neutrons, 6 electrons) makes the pattern concrete.
+Work alone or with any partner.
+
+1. Make a table with columns for protons, neutrons, electrons, charge and mass number.
+2. Fill in hydrogen (1, 0, 1) and carbon (6, 6, 6).
+3. Lay out carbon with two kinds of beans and some rice, or draw it.
+4. Change one thing at a time: one more neutron, one electron less, one more proton. What happens to the name, charge and mass?
+5. Say what your model shows wrongly: the sizes.
+6. If you get stuck, remember: the name comes from protons. Charge is protons minus electrons, and mass number is protons plus neutrons.
+
+Keep the beans away from small children.
 
 ## Common Misconceptions
-- Electrons do not orbit the nucleus in neat circular paths like planets — they exist in a cloud-like region around the nucleus.
-- The nucleus is incredibly tiny compared to the whole atom, but it contains nearly all of the atom's mass.
-- Neutrons are not unimportant just because they have no charge — they help hold the nucleus together.
-- Protons and electrons do not have the same mass — a proton is roughly 1,836 times heavier than an electron.
+- “Electrons circle like planets.” They have no path; one can say only where they are likely to be.
+- “Every atom has neutrons.” Ordinary hydrogen has none.
+- “All atoms of an element are alike.” They may differ in neutrons, and these kinds are isotopes.
+- “Losing an electron makes another element.” Only a change of protons does; the atom is now an ion.
+- “Neutrons do nothing.” They add mass and help to hold the nucleus together.
 
 ## Questions
 
@@ -38,10 +48,10 @@ Use a hands-on model (even colored beads or clay) to build a few different atoms
   answer: 2
   explanation: "Neutrons are located in the nucleus alongside protons. Unlike protons (positive charge) and electrons (negative charge), neutrons carry no electrical charge. Photons are particles of light, not parts of an atom."
 
-- question: "In a neutral atom, the number of protons equals the number of electrons."
+- question: "An atom of sodium with 11 protons and 10 electrons is no longer sodium."
   type: true-false
-  answer: true
-  explanation: "Each proton carries a +1 charge and each electron carries a -1 charge. For the atom to have no overall charge (neutral), these must be equal in number. If the counts are unequal, the particle is called an ion, not a neutral atom."
+  answer: false
+  explanation: "11 protons means sodium. One electron is missing, so it has a charge of +1 and is a sodium ion."
 
 - question: "Where is almost all of the mass of an atom concentrated?"
   type: short-answer
@@ -50,12 +60,22 @@ Use a hands-on model (even colored beads or clay) to build a few different atoms
 ```
 
 ## Explainer
-Now that you know matter is made of atoms, the next question is: what are atoms themselves made of? It turns out that every atom contains three kinds of **subatomic particles** — particles smaller than an atom. These are **protons**, **neutrons**, and **electrons**.
+A gold atom is made of parts that are not gold. They are the same three kinds of parts as in everything else. What are they?
 
-At the center of every atom is a dense core called the **nucleus**. The nucleus contains protons, which carry a positive electrical charge (+1 each), and neutrons, which carry no charge at all. Despite being incredibly small — if an atom were the size of a football stadium, the nucleus would be about the size of a marble on the 50-yard line — the nucleus holds almost all of the atom's mass. That is because protons and neutrons are relatively heavy particles.
+In the middle is the nucleus. It holds protons, which have a plus charge, and neutrons, which have none. Ordinary hydrogen has just one proton and no neutron. Protons and neutrons weigh about the same, and nearly all the mass of the atom is here. Neutrons help to hold the protons together, since plus pushes away plus.
 
-Surrounding the nucleus is a much larger region where **electrons** move. Electrons carry a negative electrical charge (-1 each) and have very little mass compared to protons and neutrons. You might see diagrams showing electrons traveling in neat rings around the nucleus, like planets orbiting the sun. In reality, electrons move so fast and unpredictably that scientists describe their location as a "cloud" of probability rather than a fixed path. What matters most right now is that electrons are on the outside of the atom, and their arrangement determines how atoms interact with each other.
+Around it are electrons, with a minus charge. A proton weighs about 1,836 times as much as an electron. Yet the electrons take up nearly all the room.
 
-In a **neutral atom** — one that has no overall electrical charge — the number of electrons exactly equals the number of protons. For example, a carbon atom has 6 protons in its nucleus and 6 electrons surrounding it. The 6 positive charges and 6 negative charges cancel out, leaving the atom electrically neutral. If an atom gains or loses electrons, it becomes charged and is called an ion, but that is a topic for later.
+Atoms are some 10,000 to 100,000 times as wide as their nucleus. If the nucleus were a pea of half a centimeter, an atom could be 100 meters wide.
 
-Here is a helpful comparison: imagine a basketball court. Place a bag of heavy marbles at center court — that is your nucleus, holding protons and neutrons. Now imagine a few gnats flying around somewhere in the building — those are your electrons. The gnats weigh almost nothing compared to the marbles, but they take up a huge amount of space. That size difference between the nucleus and the electron cloud is what makes atoms mostly empty space, even though we experience solid matter all around us.
+Electrons do not circle on rings like planets. One can only say where they are likely to be, and that makes a cloud.
+
+With as many electrons as protons, an atom is neutral.
+
+The number of protons is the atomic number, and it gives the element its name.
+
+Here is an example. An atom has 17 protons, a mass number of 37 and 18 electrons. The mass number counts protons and neutrons together. So it has 37 − 17 = 20 neutrons. Its charge is 17 − 18 = −1. Its name is chlorine, since it has 17 protons. An atom with a charge like this is called an ion.
+
+Chlorine also comes with 18 neutrons, as chlorine-35. Atoms of one element with different numbers of neutrons are called isotopes.
+
+Now change one thing. A neutron more makes the atom heavier, with the same name. An electron less adds +1 to the charge, with the same name. A proton more gives another element: argon.

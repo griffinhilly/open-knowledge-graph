@@ -1,0 +1,206 @@
+{
+ "title": "Descriptive writing",
+ "intro": "You are learning to describe: give details that one could perceive, and let your reader draw the conclusion. The places and things here are invented.",
+ "errors": {
+  "reads-it-as-d": {
+   "means": "You may have chosen “only details” because the words are concrete or no feeling is named.",
+   "next": "Look for a word that a visitor could disagree with."
+  },
+  "reads-it-as-j": {
+   "means": "You may have chosen “only a verdict” because a judging word stood out.",
+   "next": "Look for something that one could photograph, record or touch."
+  },
+  "reads-it-as-b": {
+   "means": "You may have chosen “both” because the sentence has two parts or strong words.",
+   "next": "Name the detail, then the verdict, and see whether one is missing."
+  },
+  "cuts-a-helper": {
+   "means": "You may have taken out this detail because it is small or sounds ordinary.",
+   "next": "Say the impression and then the detail. Do they pull the same way?"
+  },
+  "cuts-the-loudest": {
+   "means": "You may have taken out this detail because it is unusual and stands out.",
+   "next": "An unusual detail is fine as long as it fits the impression."
+  }
+ },
+ "tasks": {
+  "detail-or-verdict": {
+   "title": "Detail or verdict?",
+   "about": "This checks that you can tell a thing one could perceive from what the writer thinks of it."
+  },
+  "the-detail-that-breaks-it": {
+   "title": "The detail that breaks it",
+   "about": "This checks that you can find the detail that works against an impression."
+  },
+  "four-steps-closer": {
+   "title": "Four steps closer",
+   "materials": "paper, a pencil, and a place that you can see now or an invented one",
+   "setup": "The place: {p}.",
+   "say": "Write four sentences. The first shows the whole place from far away. The second goes closer, to one part. The third goes closer still, to one thing. The fourth gives one mark, sound or smell on that thing.\nOne rule: use {n}.\nCover your text and write one word for the impression it gives.\nCheck three marks: each sentence is nearer, everything can be perceived, and every detail serves your word.\nSwap one adjective for a more exact noun or verb.",
+   "watch": [
+    {
+     "see": "If you jumped back out in the third sentence:",
+     "means": "Your reader loses the direction there.",
+     "next": "Swap two sentences."
+    },
+    {
+     "see": "If a verdict slipped in, such as “nice” or “strange”:",
+     "means": "You drew the conclusion for your reader.",
+     "next": "Ask what made you think so, and write that."
+    },
+    {
+     "see": "If your last detail could be in any place:",
+     "means": "It is true, but it says little.",
+     "next": "Look for a scratch, a label or a thing that should not be there."
+    },
+    {
+     "see": "If you used only your eyes:",
+     "means": "That is fine when the picture is clear.",
+     "next": "Try one sound, smell or touch if you know one."
+    }
+   ],
+   "values": {
+    "no word such as messy, dirty or chaotic": "no word such as “messy,” “dirty” or “chaotic”",
+    "no word such as wet, miserable or gray": "no word such as “wet,” “miserable” or “gray”",
+    "no word such as busy, tidy or interesting": "no word such as “busy,” “tidy” or “interesting”",
+    "no word such as quiet, empty or peaceful": "no word such as “quiet,” “empty” or “peaceful”"
+   }
+  },
+  "one-bag-two-readers": {
+   "title": "One thing, two readers",
+   "materials": "paper and a pencil",
+   "setup": "The thing: {t}.\nPicture it, and write a short list of its color, size and marks. For this task, that list is the truth.",
+   "say": "Text 1 is for a lost-and-found office, 40 words at most. Give {a}.\nText 2 is for a story, 60 words at most. Let your reader sense this without being told: {b}.\nUnderline what stands in both. Which detail in the story would the office laugh about? Which in the report would bore a story reader?\nCheck three marks: the report picks the thing out of ten. The story never says its message. No detail stays just for being true.\nRead the story to a partner, or reread it tomorrow.",
+   "watch": [
+    {
+     "see": "If your report says “beautiful” or “old-looking”:",
+     "means": "The office cannot search for that.",
+     "next": "Give what somebody can check."
+    },
+    {
+     "see": "If your story explains itself in the last sentence:",
+     "means": "You may not trust your details yet.",
+     "next": "Cut the last sentence and read it again."
+    },
+    {
+     "see": "If both texts are alike:",
+     "means": "One purpose has taken over.",
+     "next": "Ask what each reader will do with the text."
+    },
+    {
+     "see": "If your report has a detail that is not on your list:",
+     "means": "A report may hold only what is really there.",
+     "next": "Keep what you add for the story."
+    }
+   ],
+   "values": {
+    "whoever owns it left in a hurry": "the owner left in a hurry",
+    "somebody loved it once": "somebody once loved it",
+    "it believes that the street belongs to it": "the cat believes that it owns the street",
+    "it has been through a storm": "the umbrella has been through a storm"
+   }
+  }
+ },
+ "lines": {
+  "seen": "What does the writer give you here? Tap one. Then tap the check mark.",
+  "seen.d": "An eye, ear, nose, tongue or hand could find all of it there.",
+  "seen.j": "The sentence says what the writer concluded and hides the reason.",
+  "seen.b": "One part can be perceived, and another part judges it.",
+  "seen.d1": "The bulb, the wire and the sink can all be seen there.",
+  "seen.d2": "Floor wax and oranges are smells that you could meet there.",
+  "seen.d3": "The gate, the knot and the scarf can all be seen.",
+  "seen.d4": "The ear can hear each drop hit the bucket.",
+  "seen.d5": "The hand can feel the warm bread through the bag.",
+  "seen.d6": "Somebody could count the coats and the hooks.",
+  "seen.d7": "Somebody could look and see where the map ends.",
+  "seen.d8": "The moss and the covered names can be seen and touched.",
+  "seen.d9": "Both clocks can be read, and you may conclude that one had stopped.",
+  "seen.d10": "The length of the pencil and the tooth marks can be checked.",
+  "seen.d11": "The brown ring is there to see on the music.",
+  "seen.d12": "The waltz can be heard two floors up.",
+  "seen.j1": "The word “disaster” judges, and the sentence does not say what was wrong.",
+  "seen.j2": "The word “impressive” judges, and no wall, door or height is given.",
+  "seen.j3": "The words “sad” and “forgotten” give a mood but not what caused it.",
+  "seen.j4": "The word “wonderful” judges, and “everything” names no thing.",
+  "seen.j5": "The word “strange” judges, and the strange thing is not named.",
+  "seen.j6": "The word “interesting” judges, and no reason is given.",
+  "seen.j7": "The word “beautiful” praises a view that is never described.",
+  "seen.j8": "The word “depressing” is a conclusion, and you do not learn from what.",
+  "seen.j9": "The words “not cozy” are a careful verdict, but still a verdict.",
+  "seen.j10": "The word “charm” praises without a stall, a sound or a smell.",
+  "seen.j11": "The word “unpleasant” judges, and what the man does stays unsaid.",
+  "seen.j12": "The word “better” judges, and no taste or heat is given.",
+  "seen.b1": "The nails can be seen, and “creepy” is what the writer thinks.",
+  "seen.b2": "The hanging ship can be seen, and “lovely” judges the hall.",
+  "seen.b3": "The stamping can be seen, and “just to annoy us” is a guess about the clerk.",
+  "seen.b4": "The fish shape can be seen, and “ugly” judges the lamp.",
+  "seen.b5": "The sleeping place can be seen, and “rude” is a verdict.",
+  "seen.b6": "The twelve jars can be counted, and “ridiculous” judges the number.",
+  "seen.b7": "The color and the heat can be perceived, and “disgusting” judges them.",
+  "seen.b8": "The missing string can be seen, and “fine” is a verdict.",
+  "seen.b9": "The gravel can be seen, and “too narrow for my taste” is a view.",
+  "seen.b10": "The rain inside can be seen, and “miserable” judges the cabin.",
+  "seen.b11": "The fog can be seen, and “perfect” judges the morning.",
+  "seen.b12": "The bell can be heard at five, and “awful” judges its sound.",
+  "select.i1": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i1.why": "A kettle stays warm only if somebody has heated it a short while ago.",
+  "select.i2": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i2.why": "Folding napkins into swans takes time that people in a hurry lack.",
+  "select.i3": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i3.why": "A fan is used against heat, not against bitter cold.",
+  "select.i4": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i4.why": "A house full of children would hardly keep a white carpet clean.",
+  "select.i5": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i5.why": "A shop that is about to close does not order new goods.",
+  "select.i6": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i6.why": "Wheat on all sides leaves no room for the sea.",
+  "select.i7": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i7.why": "Mail comes by day, not in the middle of the night.",
+  "select.i8": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i8.why": "Somebody who is careful with money asks the price first.",
+  "select.i9": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i9.why": "A crowd that is bored does not ask for one more song.",
+  "select.i10": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i10.why": "A ring of jam on the table is a spot in a spotless kitchen.",
+  "select.i11": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i11.why": "A chain saw is loud, so the forest is not silent.",
+  "select.i12": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i12.why": "Plastic on the chairs says that they are new.",
+  "select.i13": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i13.why": "On a dangerously full boat, no bench would be empty.",
+  "select.i14": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i14.why": "Frost needs cold, but the desert is hot at noon.",
+  "select.i15": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i15.why": "Four trunks are luggage for a long journey.",
+  "select.i16": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i16.why": "Close friends already know each other’s names.",
+  "select.i17": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i17.why": "After a storm with heavy rain, the ground would be wet.",
+  "select.i18": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i18.why": "Taking the stairs in twos shows energy, not tiredness.",
+  "select.i19": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i19.why": "Cards that nobody uses suggest a library that nobody visits.",
+  "select.i20": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i20.why": "Heat and lemonade make a reader think of summer, not early spring.",
+  "select.i21": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i21.why": "A musician would hardly ask for no music in the room.",
+  "select.i22": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i22.why": "After one minute, no train is very late.",
+  "select.i23": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i23.why": "An old poster suggests that nobody cared to change it.",
+  "select.i24": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i24.why": "Joggers who have to squeeze past show that the path is busy.",
+  "select.i25": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i25.why": "Putting her feet up shows that the guest is at ease.",
+  "select.i26": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i26.why": "Paper turns soft in damp air, so dry papers do not fit.",
+  "select.i27": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i27.why": "A team carries its goalkeeper high after a win, not after a loss.",
+  "select.i28": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i28.why": "Reading a letter aloud is the opposite of keeping it secret.",
+  "select.i29": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i29.why": "A bridge that carries trucks all day seems firm.",
+  "select.i30": "One detail works against this impression. Which? Tap one. Then tap the check mark.",
+  "select.i30.why": "A keeper with a house full of guests does not seem lonely."
+ }
+}

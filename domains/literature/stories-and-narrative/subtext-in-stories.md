@@ -19,61 +19,92 @@ status: draft
 # Subtext: Meaning Below the Surface
 
 ## Core Idea
-Subtext is the unspoken, implicit layer of meaning beneath dialogue and action. Characters may say one thing while meaning another; dialogue can convey tension, desire, or conflict without stating it directly. Skilled authors use subtext to create complexity, realism, and emotional depth.
+Subtext is what people in a story mean or feel and do not say. You find it by signs. A deed does not go with the words, or an answer goes round the question. Or talk about a thing stands for something else. A good reading names its sign, and without one it is a guess. Not every sentence has a subtext.
 
 ## How It's Best Learned
-Read a dialogue scene and identify what's really being communicated beneath the surface words. What do the characters really want? What aren't they saying directly? How would you rewrite the scene to make the subtext explicit, and what would be lost?
+You can do this alone or with any partner.
+
+1. Write what the words say.
+2. Look at hands, eyes and deeds. Do they go with the words?
+3. Look at the questions. Which one is not answered?
+4. Ask whether they talk about a thing more than the thing deserves.
+5. Write “Probably …, because …” and name the sign.
+6. Cross out everything for which you have no sign.
+
+If you are stuck, read the lines aloud twice, once as meant literally and once not. Which fits the scene better?
 
 ## Common Misconceptions
-- Thinking subtext is hidden meaning that requires decoding; it's layered meaning that careful readers can access.
-- Confusing subtext with symbols; subtext is about implicit communication, symbols are concrete objects representing ideas.
-- Assuming all writing has rich subtext; some writing is direct and literal by design.
+- “Subtext is a secret code that only teachers can read.” You read it whenever a friend says “fine” and slams the door.
+- “Whatever I feel while reading is the subtext.” A reading needs a sign in the text.
+- “Each sentence has a deeper meaning.” “It is raining,” said Ute and shut the window, and that may be all.
+- “If it is not said, it is not there.” Two plates for three people say a good deal.
+- “A text without subtext is bad.” Clear words can be just right in a manual, a law or a farewell.
 
 ## Questions
 
 ```yaml
-- question: 'In dialogue, one character says to another: ''I''m fine. Really, everything is fine.'' But their voice is quiet, they avoid eye contact, and their hands are trembling. What is the subtext?'
+- question: "“Did you like my poem?” “The paper is very good,” said Ole. By which sign do you notice the subtext?"
   type: multiple-choice
   options:
-  - The character is actually fine
-  - The subtext is that the character is NOT fine. They're saying the opposite of what they're feeling. The gap between the words and the behavior reveals what's really happening. Subtext is this gap between surface meaning and underlying reality
-  - Words always mean what they say
-  - Nonverbal communication doesn't matter
+  - "His body says something quite different"
+  - "The answer goes round the question"
+  - "The paper stands for a person"
+  - "There is no sign at all"
   answer: 1
-  explanation: Subtext is often the gap between what's said and what's shown through behavior, tone, or unspoken action. Skilled authors use this gap to communicate emotional truth beneath surface words.
+  explanation: "He was asked about the poem and speaks of the paper. So he most likely did not like it and does not want to say so."
 
-- question: 'Two long-time colleagues meet after a company restructuring. One says: ''Congratulations on the promotion. I knew you''d get it.'' The speaker smiles, but their smile doesn''t reach their eyes. What is the subtext?'
+- question: "“I will take the stairs,” said Milo when he saw who was in the elevator. Which reading do the lines carry?"
   type: multiple-choice
   options:
-  - The speaker is genuinely happy
-  - The subtext suggests jealousy, disappointment, or bitterness beneath the surface congratulation. The words say 'I'm happy for you,' but the tone and body language suggest the speaker is struggling with their own feelings. Readers understand both the surface congratulation and the underlying emotional truth
-  - The smile has no meaning
-  - Tone doesn't communicate subtext
-  answer: 1
-  explanation: 'Subtext often involves mixed messages: characters say things that are technically true or polite while their tone or body language reveals deeper feelings. This creates psychological complexity.'
+  - "He likes to climb stairs"
+  - "He owes that person money"
+  - "He wants to avoid that person"
+  - "He is afraid of all elevators"
+  answer: 2
+  explanation: "He decides when he sees who it is. Why he does so is not said."
 
-- question: 'True or False: Subtext is hidden in a way that readers can''t be expected to understand.'
+- question: "A reading of subtext can be supported by what a character does not say."
+  type: true-false
+  answer: true
+  explanation: "An unanswered question is a sign as well. You should be able to point to it."
+
+- question: "Every line of talk in a good story means something other than what it says."
   type: true-false
   answer: false
-  explanation: Subtext is layered, not hidden. Careful readers can access it through paying attention to tone, body language, what's not said, and the gap between words and behavior. It's not invisible; it's unspoken. Good authors make subtext accessible to attentive readers.
+  explanation: "Often people mean just what they say. If everything were a riddle, no sign would stand out."
 
-- question: 'True or False: All good writing has rich subtext.'
-  type: true-false
-  answer: false
-  explanation: Some writing uses direct, explicit communication by design. Children's books often make meaning explicit. Some genres prioritize plot clarity. Subtext is a tool authors use strategically, not a requirement for quality writing.
-
-- question: 'A character asks another: ''Did you go to the concert last night?'' The other responds: ''I had a lot of work.'' The first character says: ''Right, you mentioned that.'' There''s a long pause. What might the subtext be, and what isn''t being said directly?'
+- question: "“It is only a cup,” said Mrs. Ito. She kept the smallest piece. What is the subtext, and what would go too far?"
   type: short-answer
-  answer: 'The subtext suggests disappointment, hurt, or accusation beneath the surface question. The first character is asking if the other attended the concert—implicitly, a concert they invited the other to. The response about work avoids answering directly and deflects. The pause suggests the first character understood the deflection and feels the hurt of the avoidance. What isn''t being said: ''You didn''t come even though I wanted you there. I feel hurt. You prioritized work over our relationship.'' The surface dialogue is polite and indirect, but the subtext communicates emotional reality. Understanding subtext means reading both what''s said and what''s meant but unspoken.'
-  explanation: This tests understanding that subtext is often about emotional communication beneath polite or evasive surface communication. Characters say one thing while meaning another, and skilled readers understand both layers.
+  answer: "Probably the cup meant a lot to her, because she keeps a piece of it. That it came from her dead husband would go too far, for no sign shows it."
+  explanation: "A good reading names its sign and stops where the signs stop."
 ```
 
 ## Explainer
 
-Subtext is the unspoken layer of meaning. Characters may say one thing while meaning another, or communicate through tone and behavior rather than words. This is how humans actually communicate: we rarely say exactly what we mean. We hint, deflect, communicate through tone and body language, and let others infer our meaning. Stories that include rich subtext feel psychologically true because they mirror real human communication.
+“We are so glad you are here!” says Aunt Lu. On the table there are two plates, and with the guest they are three. Her mouth says welcome. The table says something else.
 
-Subtext operates through multiple channels. Dialogue can carry subtext when characters say the opposite of what they mean, or when they state something true that hides a deeper feeling. Body language carries subtext when a character smiles while saying something painful, or avoids eye contact while claiming everything is fine. Silence carries subtext: what's not said sometimes reveals more than what is said. A character who won't discuss a topic is revealing something through that avoidance.
+Subtext is what is meant or felt and not said. “Sub” means under.
 
-The gap between surface meaning and underlying meaning is where subtext lives. A character says "I'm happy for you" while their tone suggests jealousy. The surface says congratulation; the subtext says I'm struggling. Skilled readers recognize this gap and understand both layers. This creates the complexity that makes fiction feel true—people are contradictory, and well-written characters reflect that contradiction.
+Three signs can show it. A deed can go against a word, like the plates. An answer can go round a question. “Did you like my poem?” “The paper is very good.” Or a thing can stand for something else. Two people quarrel about the garden that nobody watered, and mean their marriage.
 
-Subtext makes stories powerful because it honors readers' intelligence. Rather than explaining everything directly, authors trust readers to read between the lines, to notice tone, to understand what's meant beneath what's said. This requires active reading and creates the satisfying experience of discovery: realizing what a character really meant, understanding the unspoken conflict, seeing what the surface words were hiding. Stories rich in subtext reward careful attention and create emotional depth that direct communication sometimes cannot achieve.
+People do this from fear, pride, politeness or love. Writers do it so that the reader works it out and is in the middle of it.
+
+Here is an example.
+
+“‘Keep the umbrella,’ said Ute. ‘You can bring it back some time.’ Outside the sun was shining.”
+
+Step 1: the words say that she lends an umbrella.
+
+Step 2: the sign is the sun. It is shining, and nobody needs an umbrella.
+
+Step 3: what is left is “bring it back some time”. He is to come again.
+
+Step 4: probably Ute wants to see him again, because she lends him something he does not need.
+
+Step 5: that she is in love is possible, but no sign shows it.
+
+A reading reaches as far as its signs. “Probably” is an honest word.
+
+Sometimes there is nothing below. “It is raining,” said Ute and shut the window.
+
+With real people you can be wrong, even if you read stories well. There you have a better way: ask.

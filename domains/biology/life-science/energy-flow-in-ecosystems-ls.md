@@ -28,42 +28,65 @@ status: validated
 # Energy Flow in Ecosystems
 
 ## Core Idea
-Energy flows through an ecosystem in one direction: from the sun to producers, then to consumers at each level. At every transfer, most energy (about 90%) is lost as heat — used by organisms for life processes like movement, growth, and maintaining body temperature. Only about 10% of the energy at one level is passed to the next. This is why ecosystems have fewer top predators than herbivores and fewer herbivores than producers — there simply is not enough energy to support large numbers at higher levels. Unlike nutrients, which are recycled, energy must be continuously supplied by the sun.
+Energy enters most ecosystems (living things and their surroundings) as sunlight. Producers, such as plants, store a little of it in food. Eaters pass it on, but only about a tenth gets stored in the next level. The rest is not eaten, leaves as droppings or is used for living. In the end all of it leaves as warmth, so energy is not recycled, while matter is. That is why there are few top hunters.
 
 ## How It's Best Learned
-Use an energy pyramid diagram with producers at the base, primary consumers above, secondary consumers next, and top predators at the peak. Show the numbers: if producers capture 10,000 units of energy, only about 1,000 transfer to herbivores, 100 to secondary consumers, and 10 to top predators. Connect to the real world: this is why a field of grass supports many mice but only a few hawks. A physical activity where 10 students represent producers, passing 1 token each to 1 "herbivore," then that herbivore passes 1 token to 1 "carnivore" makes the loss tangible.
+Work alone or with any partner.
+
+1. Take a sheet with 100 squares. It stands for what the grass has stored.
+2. Color 10 squares for the mice and 1 for the snakes. What would be left for a hawk?
+3. On the other 90, write where they went: not eaten, droppings or living.
+4. Draw arrows to the decomposers, the living things that break down remains. At last, draw arrows to warmth.
+5. Now draw the way of the carbon in another color. It goes round.
+6. If you get stuck, ask of each arrow: does it come back?
 
 ## Common Misconceptions
-- Thinking energy is recycled in ecosystems like nutrients — energy flows in one direction and is eventually lost as heat; it is not recycled.
-- Believing top predators get the most energy — they get the least, which is why they are the rarest organisms in an ecosystem.
-- Assuming the 10% rule means 90% of food is wasted — the 90% is used by each organism for its own life processes; it is not wasted, just converted to heat.
+- “Energy goes round like minerals.” It passes through once, so new light must come in every day.
+- “90 percent is lost at the moment of eating.” Most was used for living, was not eaten or left as droppings, and feeds decomposers.
+- “Exactly 10 percent.” This is a rough middle; measured values run from about 1 to 20 and more.
+- “Top hunters get most, since they are strongest.” There is least left for them.
+- “Lost energy is gone.” It has become warmth, spread out in the air.
 
 ## Questions
 
 ```yaml
-- question: "Why are there typically fewer top predators than herbivores in an ecosystem?"
+- question: "A lake has many small fish and few pike, which eat them. What explains it best?"
   type: multiple-choice
-  options: ["Because predators are naturally rarer due to genetics", "Because 90% of energy is lost at each level, so less energy is available to support organisms at higher levels", "Because herbivores reproduce faster than predators", "Because predators need less food"]
+  options:
+    - "Pike lay fewer eggs than small fish."
+    - "Little energy is left for pike."
+    - "Pike need less food than small fish."
+    - "Small fish hide well from pike."
   answer: 1
-  explanation: "At each level of the food chain, about 90% of the energy is used for life processes and lost as heat. Only about 10% is stored in body tissue and available to the next level. This means each successive level has far less energy to support its organisms. A large base of producers supports a smaller number of herbivores, which supports an even smaller number of predators."
+  explanation: "About a tenth of what the small fish take in is stored in their bodies. Pike can use only that. A pike lays very many eggs and needs more food, not less."
 
 - question: "Energy is recycled in ecosystems just like nutrients are."
   type: true-false
   answer: false
   explanation: "Nutrients (like nitrogen and phosphorus) are recycled — decomposers return them to the soil, and producers take them up again. But energy is NOT recycled. It enters the ecosystem as sunlight, is converted to chemical energy by producers, and is gradually lost as heat at each trophic level. The ecosystem must receive a continuous supply of new energy from the sun."
 
-- question: "If a field of grass captures 10,000 kcal of energy from the sun, approximately how much energy is available to secondary consumers (like snakes that eat mice)?"
+- question: "Grass stores 10,000 units of energy. Mice eat grass, snakes eat mice. About how much gets stored in the snakes, and where is the rest?"
   type: short-answer
-  answer: "About 100 kcal. The grass passes about 10% (1,000 kcal) to primary consumers (mice). The mice pass about 10% of that (100 kcal) to secondary consumers (snakes). Each level loses about 90% of the energy as heat."
-  explanation: "Applying the 10% rule across two transfers: 10,000 → 1,000 → 100. This dramatic reduction explains why ecosystems are shaped like pyramids — wide at the base (many producers) and narrow at the top (few top predators)."
+  answer: "About 100 units. The rest was not eaten, left as droppings or was used for living. In the end it leaves as warmth."
+  explanation: "A tenth each time: 10,000 → 1,000 → 100. Dead grass and droppings feed decomposers, which also give off warmth."
 ```
 
 ## Explainer
 
-Energy is the currency of life, and understanding how it flows through an ecosystem explains some of the most visible patterns in nature — like why there are millions of insects but only a few lions in any given area.
+A grassland has thousands of mice but only a few hawks. Why? It is not that hawks are lazy or rare by nature. Count the energy.
 
-All energy in an ecosystem begins with the sun. Producers — mainly plants and algae — capture about 1% of the sunlight that hits them and convert it into chemical energy stored in glucose through photosynthesis. When a herbivore eats a plant, it takes in that stored energy. But the herbivore does not get to keep all of it. Most of the energy the plant stored was already used by the plant itself — for growing, maintaining cells, and carrying out life processes. Of the energy the herbivore absorbs, it uses most for its own movement, growth, body heat, and digestion. Only about 10% of the energy consumed at one level becomes stored in body tissue that the next level can eat. The rest is lost as heat.
+It starts with light. Leaves store about one percent of the sunlight as food. Plants are called producers, since they make this food. Then they use much of it themselves, for their own life.
 
-This pattern repeats at every level. If producers in an ecosystem capture 10,000 kilocalories of energy, primary consumers (herbivores) receive about 1,000 kcal, secondary consumers receive about 100 kcal, and top predators receive about 10 kcal. This is called the 10% rule, and while the exact percentage varies, the principle holds: energy decreases dramatically at each step. Scientists represent this with an energy pyramid — a triangle widest at the base (producers) and narrowest at the top (top predators).
+Animals eat some of the plants. Take a caterpillar. Of 100 units it eats, 50 leave as droppings, 33 go into living and 17 into growing. A squirrel puts only about 2 into growing, since it keeps itself warm. Only the part that went into growing can feed the next eater.
 
-This energy math explains real-world patterns. A grassland can support millions of grass plants, which support thousands of mice, which support dozens of snakes, which support a few hawks. There simply is not enough energy at the top to support large numbers. It also explains why food chains rarely have more than four or five levels — by the fifth transfer, there is almost no energy left. And it explains why eating plants is more energy-efficient for humans than eating meat: you get more of the original solar energy by eating the producer directly rather than eating an animal that ate the producer. Energy flows one way — from sun to producers to consumers to heat — and it never comes back. That is why ecosystems depend on a constant supply of sunlight to keep running.
+So each step stores much less than the one before. Say the grass stores 50,000 units in a year. The mice might store about 5,000, the snakes 500 and the hawks 50. Each number is a tenth of the one before.
+
+Ten percent is a rough middle. In a spring in Florida, plants stored about 7,600 units and plant eaters about 1,100. That is about 14 percent. At the last step it was only about 5.
+
+Where is the rest? Dead leaves and droppings feed fungi, bacteria and worms. These are decomposers, and they break down what is left. They too give off warmth, which is why a compost heap steams.
+
+In the end all the energy leaves as warmth. Matter such as carbon goes round and round. Energy does not. It has not vanished, but warmth spread out in the air can no longer feed anybody. A few chains in the dark deep sea start from chemicals instead of light.
+
+An energy pyramid is a drawing with one block for each step, and it is always wide below. A pyramid of numbers can stand on its tip, though. One oak can feed ten thousand caterpillars.
+
+With so little left at the top, food chains mostly have only 3 to 5 steps.

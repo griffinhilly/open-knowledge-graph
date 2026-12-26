@@ -1,0 +1,1264 @@
+{
+ "topic": "self-employment-tax-basics",
+ "learner": "self",
+ "understand": {
+  "what": "US: self-employment tax is how people who run a business of their own pay for Social Security and Medicare; 15.3% in all: 12.4% and 2.9% (IRS)",
+  "both": "it is both halves together, for nobody else pays the second one",
+  "base": "it is counted on 92.35% of the profit, usually from about 400 dollars of profit a year on (400 dollars of net earnings, IRS topic 554); the Social Security part ends at a yearly limit, 184,500 dollars in 2026 (IRS)",
+  "income": "income tax is a second, separate tax; half of the self-employment tax comes off the income before income tax is worked out",
+  "when": "nobody holds it back; whoever expects to owe 1,000 dollars or more usually pays in four parts during the year (IRS)",
+  "any": "it holds at any age, also for a teenager with a small business"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells which of two taxes a sentence is about"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works from profit to tax to one of four parts"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds the slip in what is said about self-employment tax"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "takes an invented small business through a year"
+  }
+ },
+ "errors": {
+  "on-the-revenue": {
+   "looks": "counts the tax on all that came in",
+   "suggests": "it is the first number",
+   "next": "what did the work cost?"
+  },
+  "skips-the-base-step": {
+   "looks": "counts on all of the profit",
+   "suggests": "one step is easy to miss",
+   "next": "only a part of the profit is counted; which one?"
+  },
+  "stops-early": {
+   "looks": "stops one step too soon",
+   "suggests": "the number is right so far",
+   "next": "what does the question ask for in the end?"
+  },
+  "takes-off-all-of-it": {
+   "looks": "takes off the whole tax",
+   "suggests": "half is easy to overlook",
+   "next": "which half would an employer have paid?"
+  },
+  "half-only": {
+   "looks": "gives the half itself",
+   "suggests": "half of the way",
+   "next": "now take it off the profit"
+  },
+  "adds-the-half": {
+   "looks": "adds the half to the profit",
+   "suggests": "a sign may be turned",
+   "next": "does it make the income larger or smaller?"
+  },
+  "twelve-parts": {
+   "looks": "shares by twelve",
+   "suggests": "most bills come monthly",
+   "next": "how many parts does the year have here?"
+  },
+  "one-tax-only": {
+   "looks": "takes the two taxes for one",
+   "suggests": "both are due in April",
+   "next": "what is each of them for?"
+  },
+  "untaxed-if-small": {
+   "looks": "thinks that small or cash income does not count",
+   "suggests": "nobody sends a form for it",
+   "next": "from which profit on does it count?"
+  },
+  "all-in-april": {
+   "looks": "thinks that April is early enough",
+   "suggests": "the return is due then",
+   "next": "what happens during the year?"
+  },
+  "punished": {
+   "looks": "takes the rate for a penalty",
+   "suggests": "15.3 is twice 7.65",
+   "next": "who pays the other half in a job?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by the sound of it",
+   "next": "read the scene again: what follows from it?"
+  },
+  "whichtaxismeant-as-s": {
+   "looks": "puts something else under “self-employment tax”",
+   "suggests": "may think that every tax of a business is this one",
+   "next": "is it about Social Security and Medicare, or about all income?"
+  },
+  "whichtaxismeant-as-i": {
+   "looks": "puts something else under “income tax”",
+   "suggests": "may think that every tax in the return is income tax",
+   "next": "would the sentence fit for wages and interest, too?"
+  },
+  "whichtaxismeant-as-b": {
+   "looks": "puts something else under “both of them”",
+   "suggests": "may have seen that one fits and stopped there",
+   "next": "does it hold for one of them only?"
+  },
+  "whichtaxismeant-as-n": {
+   "looks": "puts something else under “neither of them”",
+   "suggests": "may think that a payment like this belongs to no yearly tax",
+   "next": "is it paid on the profit of the year?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-tax-is-meant",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "whichtaxismeant",
+    "groups": {
+     "s": "self-employment tax",
+     "i": "income tax",
+     "b": "both of them",
+     "n": "neither of them"
+    },
+    "items": [
+     {
+      "t": "It pays into Social Security and Medicare",
+      "g": "s",
+      "e": {
+       "i": "whichtaxismeant-as-i",
+       "b": "whichtaxismeant-as-b",
+       "n": "whichtaxismeant-as-n"
+      }
+     },
+     {
+      "t": "15.3% in all",
+      "g": "s",
+      "e": {
+       "i": "whichtaxismeant-as-i",
+       "b": "whichtaxismeant-as-b",
+       "n": "whichtaxismeant-as-n"
+      }
+     },
+     {
+      "t": "12.4 plus 2.9 percent",
+      "g": "s",
+      "e": {
+       "i": "whichtaxismeant-as-i",
+       "b": "whichtaxismeant-as-b",
+       "n": "whichtaxismeant-as-n"
+      }
+     },
+     {
+      "t": "In a job, an employer would pay the other half",
+      "g": "s",
+      "e": {
+       "i": "whichtaxismeant-as-i",
+       "b": "whichtaxismeant-as-b",
+       "n": "whichtaxismeant-as-n"
+      }
+     },
+     {
+      "t": "It is counted on 92.35% of the profit",
+      "g": "s",
+      "e": {
+       "i": "whichtaxismeant-as-i",
+       "b": "whichtaxismeant-as-b",
+       "n": "whichtaxismeant-as-n"
+      }
+     },
+     {
+      "t": "It begins at about 400 dollars of profit a year",
+      "g": "s",
+      "e": {
+       "i": "whichtaxismeant-as-i",
+       "b": "whichtaxismeant-as-b",
+       "n": "whichtaxismeant-as-n"
+      }
+     },
+     {
+      "t": "One part of it stops above a yearly limit",
+      "g": "s",
+      "e": {
+       "i": "whichtaxismeant-as-i",
+       "b": "whichtaxismeant-as-b",
+       "n": "whichtaxismeant-as-n"
+      }
+     },
+     {
+      "t": "Half of it comes off when the other tax is worked out",
+      "g": "s",
+      "e": {
+       "i": "whichtaxismeant-as-i",
+       "b": "whichtaxismeant-as-b",
+       "n": "whichtaxismeant-as-n"
+      }
+     },
+     {
+      "t": "It has brackets that go up with the income",
+      "g": "i",
+      "e": {
+       "s": "whichtaxismeant-as-s",
+       "b": "whichtaxismeant-as-b",
+       "n": "whichtaxismeant-as-n"
+      }
+     },
+     {
+      "t": "The standard deduction makes it smaller",
+      "g": "i",
+      "e": {
+       "s": "whichtaxismeant-as-s",
+       "b": "whichtaxismeant-as-b",
+       "n": "whichtaxismeant-as-n"
+      }
+     },
+     {
+      "t": "Interest from the bank counts in as well",
+      "g": "i",
+      "e": {
+       "s": "whichtaxismeant-as-s",
+       "b": "whichtaxismeant-as-b",
+       "n": "whichtaxismeant-as-n"
+      }
+     },
+     {
+      "t": "It can be zero in a year with a low income",
+      "g": "i",
+      "e": {
+       "s": "whichtaxismeant-as-s",
+       "b": "whichtaxismeant-as-b",
+       "n": "whichtaxismeant-as-n"
+      }
+     },
+     {
+      "t": "A credit for a child is taken off here",
+      "g": "i",
+      "e": {
+       "s": "whichtaxismeant-as-s",
+       "b": "whichtaxismeant-as-b",
+       "n": "whichtaxismeant-as-n"
+      }
+     },
+     {
+      "t": "10% on the first part, 12% on the next (2026)",
+      "g": "i",
+      "e": {
+       "s": "whichtaxismeant-as-s",
+       "b": "whichtaxismeant-as-b",
+       "n": "whichtaxismeant-as-n"
+      }
+     },
+     {
+      "t": "It is counted on what is left after half of the other tax came off",
+      "g": "i",
+      "e": {
+       "s": "whichtaxismeant-as-s",
+       "b": "whichtaxismeant-as-b",
+       "n": "whichtaxismeant-as-n"
+      }
+     },
+     {
+      "t": "A married couple can work it out together",
+      "g": "i",
+      "e": {
+       "s": "whichtaxismeant-as-s",
+       "b": "whichtaxismeant-as-b",
+       "n": "whichtaxismeant-as-n"
+      }
+     },
+     {
+      "t": "It gets smaller when a real cost of the work is written down",
+      "g": "b",
+      "e": {
+       "s": "whichtaxismeant-as-s",
+       "i": "whichtaxismeant-as-i",
+       "n": "whichtaxismeant-as-n"
+      }
+     },
+     {
+      "t": "Nobody holds it back from a customer’s payment",
+      "g": "b",
+      "e": {
+       "s": "whichtaxismeant-as-s",
+       "i": "whichtaxismeant-as-i",
+       "n": "whichtaxismeant-as-n"
+      }
+     },
+     {
+      "t": "It is part of what is sent in four times a year",
+      "g": "b",
+      "e": {
+       "s": "whichtaxismeant-as-s",
+       "i": "whichtaxismeant-as-i",
+       "n": "whichtaxismeant-as-n"
+      }
+     },
+     {
+      "t": "It is higher after a year with more profit",
+      "g": "b",
+      "e": {
+       "s": "whichtaxismeant-as-s",
+       "i": "whichtaxismeant-as-i",
+       "n": "whichtaxismeant-as-n"
+      }
+     },
+     {
+      "t": "It has to be paid on cash as well",
+      "g": "b",
+      "e": {
+       "s": "whichtaxismeant-as-s",
+       "i": "whichtaxismeant-as-i",
+       "n": "whichtaxismeant-as-n"
+      }
+     },
+     {
+      "t": "It is settled with the yearly return",
+      "g": "b",
+      "e": {
+       "s": "whichtaxismeant-as-s",
+       "i": "whichtaxismeant-as-i",
+       "n": "whichtaxismeant-as-n"
+      }
+     },
+     {
+      "t": "Leaving out a customer makes it too low, and that is not allowed",
+      "g": "b",
+      "e": {
+       "s": "whichtaxismeant-as-s",
+       "i": "whichtaxismeant-as-i",
+       "n": "whichtaxismeant-as-n"
+      }
+     },
+     {
+      "t": "Setting money aside after each job helps to pay it",
+      "g": "b",
+      "e": {
+       "s": "whichtaxismeant-as-s",
+       "i": "whichtaxismeant-as-i",
+       "n": "whichtaxismeant-as-n"
+      }
+     },
+     {
+      "t": "The rent for the workshop",
+      "g": "n",
+      "e": {
+       "s": "whichtaxismeant-as-s",
+       "i": "whichtaxismeant-as-i",
+       "b": "whichtaxismeant-as-b"
+      }
+     },
+     {
+      "t": "The town charges a fee: a permit to sell cakes",
+      "g": "n",
+      "e": {
+       "s": "whichtaxismeant-as-s",
+       "i": "whichtaxismeant-as-i",
+       "b": "whichtaxismeant-as-b"
+      }
+     },
+     {
+      "t": "Tax added at the cash register when somebody buys a cake",
+      "g": "n",
+      "e": {
+       "s": "whichtaxismeant-as-s",
+       "i": "whichtaxismeant-as-i",
+       "b": "whichtaxismeant-as-b"
+      }
+     },
+     {
+      "t": "Interest that the bank takes on the oven loan",
+      "g": "n",
+      "e": {
+       "s": "whichtaxismeant-as-s",
+       "i": "whichtaxismeant-as-i",
+       "b": "whichtaxismeant-as-b"
+      }
+     },
+     {
+      "t": "The tax on the house that the owner lives in",
+      "g": "n",
+      "e": {
+       "s": "whichtaxismeant-as-s",
+       "i": "whichtaxismeant-as-i",
+       "b": "whichtaxismeant-as-b"
+      }
+     },
+     {
+      "t": "A fine, since the van stood in the wrong place",
+      "g": "n",
+      "e": {
+       "s": "whichtaxismeant-as-s",
+       "i": "whichtaxismeant-as-i",
+       "b": "whichtaxismeant-as-b"
+      }
+     },
+     {
+      "t": "What a customer pays for the finished table",
+      "g": "n",
+      "e": {
+       "s": "whichtaxismeant-as-s",
+       "i": "whichtaxismeant-as-i",
+       "b": "whichtaxismeant-as-b"
+      }
+     },
+     {
+      "t": "The price of insurance for the workshop",
+      "g": "n",
+      "e": {
+       "s": "whichtaxismeant-as-s",
+       "i": "whichtaxismeant-as-i",
+       "b": "whichtaxismeant-as-b"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-profit-to-four-parts",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fromprofittofourparts",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Made-up rule: 15% on 90% of the profit. Mina took in $11,400 and had costs of $1,400.",
+      "a": "$1,350",
+      "no": {
+       "$1,539": "on-the-revenue",
+       "$9,000": "stops-early"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Half of the self-employment tax comes off before income tax is worked out. Ivo: profit $20,000 this tax $2,700.",
+      "a": "$18,650",
+      "no": {
+       "$20,000": "stops-early",
+       "$21,350": "adds-the-half"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Viktor expects $580 of self-employment tax and $1,100 of income tax. Four equal parts are paid in the year.",
+      "a": "$420",
+      "no": {
+       "$1,680": "stops-early",
+       "$840": "stops-early"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Wen’s stand took in $9,000. Costs: $1,000. The tax in this country is 15%, counted on 90% of the profit.",
+      "a": "$1,080",
+      "no": {
+       "$540": "half-only",
+       "$1,215": "on-the-revenue"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Profit of Ivo: $10,000. Self-employment tax: $1,350. Half of it may be taken off for the income tax.",
+      "a": "$9,325",
+      "no": {
+       "$10,675": "adds-the-half",
+       "$8,650": "takes-off-all-of-it"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Two taxes of the year: $620 and $1,060. Amara pays them in four equal parts.",
+      "a": "$420",
+      "no": {
+       "$140": "twelve-parts",
+       "$560": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Rule: 90% of the profit is counted, at 15%. Revenue of Nia: $7,800, costs: $1,800.",
+      "a": "$810",
+      "no": {
+       "$270": "does-not-fit-the-scene",
+       "$405": "half-only"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Goran worked out $540 of self-employment tax on a profit of $4,000. Now comes the income tax, after half of the first tax is taken off.",
+      "a": "$3,730",
+      "no": {
+       "$3,460": "takes-off-all-of-it",
+       "$270": "half-only"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "For the whole year: self-employment tax $520, income tax $560. Jamal sends the same sum four times.",
+      "a": "$270",
+      "no": {
+       "$140": "one-tax-only",
+       "$130": "one-tax-only"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Made-up rule: 15% on 90% of the profit. Uma took in $14,500 and had costs of $2,500.",
+      "a": "$1,620",
+      "no": {
+       "$10,800": "stops-early",
+       "$1,957.50": "on-the-revenue"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Half of the self-employment tax comes off before income tax is worked out. Uma: profit $22,000 this tax $2,970.",
+      "a": "$20,515",
+      "no": {
+       "$23,485": "adds-the-half",
+       "$22,000": "stops-early"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Uma expects $480 of self-employment tax and $3,720 of income tax. Four equal parts are paid in the year.",
+      "a": "$1,050",
+      "no": {
+       "$1,400": "does-not-fit-the-scene",
+       "$2,100": "stops-early"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Zoe’s stand took in $11,200. Costs: $2,200. The tax in this country is 15%, counted on 90% of the profit.",
+      "a": "$1,215",
+      "no": {
+       "$330": "does-not-fit-the-scene",
+       "$8,100": "stops-early"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Profit of Priya: $26,000. Self-employment tax: $3,510. Half of it may be taken off for the income tax.",
+      "a": "$24,245",
+      "no": {
+       "$22,490": "takes-off-all-of-it",
+       "$27,755": "adds-the-half"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two taxes of the year: $3,900 and $660. Emre pays them in four equal parts.",
+      "a": "$1,140",
+      "no": {
+       "$4,560": "stops-early",
+       "$380": "twelve-parts"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Rule: 90% of the profit is counted, at 15%. Revenue of Leo: $4,500, costs: $1,500.",
+      "a": "$405",
+      "no": {
+       "$202.50": "half-only",
+       "$225": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Oren worked out $1,620 of self-employment tax on a profit of $12,000. Now comes the income tax, after half of the first tax is taken off.",
+      "a": "$11,190",
+      "no": {
+       "$10,380": "takes-off-all-of-it",
+       "$810": "half-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "For the whole year: self-employment tax $680, income tax $1,360. Chloe sends the same sum four times.",
+      "a": "$510",
+      "no": {
+       "$340": "one-tax-only",
+       "$170": "twelve-parts"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Made-up rule: 15% on 90% of the profit. Priya took in $10,000 and had costs of $1,000.",
+      "a": "$1,215",
+      "no": {
+       "$8,100": "stops-early",
+       "$1,350": "on-the-revenue"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Half of the self-employment tax comes off before income tax is worked out. Mina: profit $16,000 this tax $2,160.",
+      "a": "$14,920",
+      "no": {
+       "$17,080": "adds-the-half",
+       "$16,000": "stops-early"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Emre expects $540 of self-employment tax and $1,380 of income tax. Four equal parts are paid in the year.",
+      "a": "$480",
+      "no": {
+       "$640": "does-not-fit-the-scene",
+       "$1,920": "stops-early"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Oren’s stand took in $2,600. Costs: $600. The tax in this country is 15%, counted on 90% of the profit.",
+      "a": "$270",
+      "no": {
+       "$300": "skips-the-base-step",
+       "$90": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Profit of Emre: $24,000. Self-employment tax: $3,240. Half of it may be taken off for the income tax.",
+      "a": "$22,380",
+      "no": {
+       "$1,620": "half-only",
+       "$25,620": "adds-the-half"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Two taxes of the year: $820 and $740. Amara pays them in four equal parts.",
+      "a": "$390",
+      "no": {
+       "$780": "stops-early",
+       "$205": "one-tax-only"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Rule: 90% of the profit is counted, at 15%. Revenue of Hana: $10,400, costs: $2,400.",
+      "a": "$1,080",
+      "no": {
+       "$540": "half-only",
+       "$360": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Viktor worked out $810 of self-employment tax on a profit of $6,000. Now comes the income tax, after half of the first tax is taken off.",
+      "a": "$5,595",
+      "no": {
+       "$405": "half-only",
+       "$5,190": "takes-off-all-of-it"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "For the whole year: self-employment tax $3,940, income tax $1,100. Wen sends the same sum four times.",
+      "a": "$1,260",
+      "no": {
+       "$420": "twelve-parts",
+       "$275": "one-tax-only"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Made-up rule: 15% on 90% of the profit. Sami took in $5,200 and had costs of $1,200.",
+      "a": "$540",
+      "no": {
+       "$3,600": "stops-early",
+       "$702": "on-the-revenue"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Half of the self-employment tax comes off before income tax is worked out. Goran: profit $14,000 this tax $1,890.",
+      "a": "$13,055",
+      "no": {
+       "$14,945": "adds-the-half",
+       "$14,000": "stops-early"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Priya expects $1,800 of self-employment tax and $1,560 of income tax. Four equal parts are paid in the year.",
+      "a": "$840",
+      "no": {
+       "$1,120": "does-not-fit-the-scene",
+       "$3,360": "stops-early"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Leo’s stand took in $3,500. Costs: $1,500. The tax in this country is 15%, counted on 90% of the profit.",
+      "a": "$270",
+      "no": {
+       "$472.50": "on-the-revenue",
+       "$135": "half-only"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Profit of Tia: $18,000. Self-employment tax: $2,430. Half of it may be taken off for the income tax.",
+      "a": "$16,785",
+      "no": {
+       "$19,215": "adds-the-half",
+       "$1,215": "half-only"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Two taxes of the year: $1,060 and $4,940. Chloe pays them in four equal parts.",
+      "a": "$1,500",
+      "no": {
+       "$500": "twelve-parts",
+       "$2,000": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Rule: 90% of the profit is counted, at 15%. Revenue of Amara: $7,100, costs: $2,100.",
+      "a": "$675",
+      "no": {
+       "$337.50": "half-only",
+       "$315": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Amara worked out $4,050 of self-employment tax on a profit of $30,000. Now comes the income tax, after half of the first tax is taken off.",
+      "a": "$27,975",
+      "no": {
+       "$25,950": "takes-off-all-of-it",
+       "$2,025": "half-only"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "For the whole year: self-employment tax $1,440, income tax $3,240. Viktor sends the same sum four times.",
+      "a": "$1,170",
+      "no": {
+       "$390": "twelve-parts",
+       "$810": "one-tax-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-was-left-out-of-the-plan",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatwasleftoutoftheplan",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“I am 14, so my dog-walking business owes no such tax.” Profit last year: 900 dollars.",
+      "a": "the profit, not the age",
+      "no": {
+       "the age, up to 18": "untaxed-if-small",
+       "how many dogs she walks": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“My income tax is zero, so I am done.” Uma’s profit was 6,000.",
+      "a": "the other tax",
+      "no": {
+       "a second zero for next year": "one-tax-only",
+       "nothing at all": "one-tax-only"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“15.3% against 7.65%: they punish me for having my own firm.”",
+      "a": "In a job the employer pays the other half.",
+      "no": {
+       "It is a fee that one pays for working without a boss.": "punished",
+       "It is a rate for people who file late.": "punished"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Rafa pays all of his tax of 4,000 on April 15 and is proud of it.",
+      "a": "a penalty for paying late in the year",
+      "no": {
+       "a refund of one half": "does-not-fit-the-scene",
+       "nothing, April is the day": "all-in-april"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A customer pays 500 in cash and winks.",
+      "a": "500",
+      "no": {
+       "0": "untaxed-if-small",
+       "250, the half that shows": "untaxed-if-small"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Tess took in 8,000 and spent 3,000 on cloth and thread.",
+      "a": "on 5,000, less a small part",
+      "no": {
+       "on 8,000, all that came in": "on-the-revenue",
+       "on 3,000, the cloth and thread": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Half of this tax is deductible, so I pay only half of it.”",
+      "a": "It lowers income tax.",
+      "no": {
+       "It cuts the tax to 7.65%.": "takes-off-all-of-it",
+       "It comes back as cash in May each year.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The rate is 15.3%. Oskar works out 15.3% of 10,000 and gets 1,530. The form says 1,413.",
+      "a": "It counts 92.35% of the profit.",
+      "no": {
+       "It gives a prize for a first year.": "does-not-fit-the-scene",
+       "It forgot the second half of the tax.": "half-only"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Vic writes his private phone, his bed and his lunch at home on the list of costs.",
+      "a": "Those are not costs of the work.",
+      "no": {
+       "Costs never come off.": "on-the-revenue",
+       "They must be listed in cents, not dollars.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A wedding singer earns 300 in the whole year and has no costs.",
+      "a": "Most likely none is due.",
+      "no": {
+       "15.3% of 400 is due.": "does-not-fit-the-scene",
+       "It is due twice, for two halves.": "punished"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“I will save for the tax when the bill comes.” His pay comes in June and is spent by July.",
+      "a": "putting a part aside after each job",
+      "no": {
+       "asking for a higher tax rate": "does-not-fit-the-scene",
+       "waiting until next April": "all-in-april"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Ana works in a store and sells pictures on weekends.",
+      "a": "both income and self-employment tax",
+      "no": {
+       "none, since she has a job": "untaxed-if-small",
+       "only the tax that the store already holds back": "one-tax-only"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In a job with a W-2, 7.65% come off. Bea starts her own firm and plans with 7.65%.",
+      "a": "about half is missing",
+      "no": {
+       "she plans too much by half": "half-only",
+       "not at all, the rate is the same": "one-tax-only"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“Quarterly means every three months.” The dates are April, June, September and January.",
+      "a": "The gaps are not equal.",
+      "no": {
+       "Only January is a real date.": "all-in-april",
+       "The four parts are paid in one week.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Fay’s firm made a loss of 700 this year.",
+      "a": "none",
+      "no": {
+       "15.3% of 700": "on-the-revenue",
+       "half of 700": "half-only"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Two bakers have the same revenue. Kai has high costs, Lou almost none.",
+      "a": "Lou",
+      "no": {
+       "Kai, since costs are taxed": "on-the-revenue",
+       "both the same": "on-the-revenue"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“What do I get for this tax? Nothing.”",
+      "a": "a claim to Social Security later",
+      "no": {
+       "a savings account with her name": "does-not-fit-the-scene",
+       "the right to skip income tax": "one-tax-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A web shop owner pays nothing in April, June and September. In January she pays all at once.",
+      "a": "a charge for the earlier parts",
+      "no": {
+       "thanks for one single payment": "all-in-april",
+       "that January counts four times": "all-in-april"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Milo asks: “Is there a rule how much I should put aside?”",
+      "a": "It depends on profit, family and state.",
+      "no": {
+       "Always exactly 7.65%.": "one-tax-only",
+       "Nothing is needed below 10,000.": "untaxed-if-small"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A page says: “In 2026 the first 184,500 dollars count.”",
+      "a": "for the Social Security part",
+      "no": {
+       "for the income tax of the whole year": "one-tax-only",
+       "for the costs of the business": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Lia sold her old bicycle for 80, less than she once paid for it.",
+      "a": "No, she sold a thing of her own.",
+      "no": {
+       "Yes, since some money came in for it.": "on-the-revenue",
+       "Yes, from the first dollar on.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“I paid the four parts, so I need no return.”",
+      "a": "to compare the parts with the real tax",
+      "no": {
+       "to pay the same tax again": "does-not-fit-the-scene",
+       "to cancel the self-employment tax": "one-tax-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Income in spring 400 a month, in summer 3,000 a month.",
+      "a": "lower in spring, higher later",
+      "no": {
+       "the highest part in spring": "does-not-fit-the-scene",
+       "no parts at all, for it changes": "all-in-april"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Dina’s helper gets paid by Dina and uses Dina’s tools at hours that Dina sets.",
+      "a": "whether the helper is her employee",
+      "no": {
+       "whether the helper likes cash": "untaxed-if-small",
+       "whether the helper pays Dina’s tax": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“Medicare tax is for old people. I am 20, so I skip it.”",
+      "a": "It is paid while one works.",
+      "no": {
+       "It starts at 65, with the care.": "untaxed-if-small",
+       "It is a choice that one makes each year.": "one-tax-only"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Teo has 1,200 of tax due for the year. The IRS line for paying ahead is 1,000.",
+      "a": "pay in parts during the year",
+      "no": {
+       "pay it in ten years": "does-not-fit-the-scene",
+       "wait, since it is just above": "all-in-april"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A friend: “Write no bill, then no tax.”",
+      "a": "hiding income, which is against the law",
+      "no": {
+       "a clever deduction": "untaxed-if-small",
+       "a rule for small firms": "untaxed-if-small"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Profit 20,000. “After self-employment tax I keep all the rest.”",
+      "a": "income tax",
+      "no": {
+       "the costs once more": "on-the-revenue",
+       "the employer’s half once more": "half-only"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Nell’s first year goes well: 9,000 of profit, and all of it is spent on new tools in January of the next year.",
+      "a": "It is due all the same.",
+      "no": {
+       "The new tools wipe it out.": "does-not-fit-the-scene",
+       "It moves on to the tool shop.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A teen earns 700 by mowing lawns with a mower of their own and has 100 of costs.",
+      "a": "look at the form with a parent",
+      "no": {
+       "forget it, it is pocket money": "untaxed-if-small",
+       "write to the customers for the tax": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-first-year-in-four-parts",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper, pencil, a calculator",
+   "setup": "a made-up country: this tax is 15% on 90% of the profit. An invented business: {p}",
+   "ask": "work out the profit | work out the tax in two steps: 90% first, then 15% | compare: {k} | draw a jar and write: how much of each 100 dollars of profit has to go into it for this tax? | now this happens: {e} | say first whether the tax goes up, down or stays, then work it out again | write three sentences for a friend who says “nobody took anything off, so it is all mine”",
+   "watch": [
+    {
+     "see": "you used what came in and not the profit",
+     "means": "costs come off first",
+     "next": "revenue less costs, then go on"
+    },
+    {
+     "see": "you got 15 dollars for each 100",
+     "means": "the 90% step is missing",
+     "next": "90% of 100 is 90; 15% of 90 is 13.50"
+    },
+    {
+     "see": "the change made no difference to your tax",
+     "means": "sometimes that is right",
+     "next": "does the change touch the profit of this year?"
+    },
+    {
+     "see": "you blamed the friend",
+     "means": "nearly everybody is surprised in the first year",
+     "next": "write what nobody had told them"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Bao repairs bikes: 6,000 came in, parts cost 2,000",
+      "k": "profit 4,000, counted 3,600, tax 540",
+      "e": "he finds a forgotten bill for parts: 200"
+     },
+     {
+      "p": "Edda sells soap: 2,500 came in, costs 500",
+      "k": "profit 2,000, counted 1,800, tax 270",
+      "e": "a customer paid 100 in cash that was not written down"
+     },
+     {
+      "p": "Kwame gives music lessons: 9,000 came in, costs 1,000",
+      "k": "profit 8,000, counted 7,200, tax 1,080",
+      "e": "he buys strings for 200 for his students"
+     },
+     {
+      "p": "Suri walks dogs: 1,300 came in, costs 300",
+      "k": "profit 1,000, counted 900, tax 135",
+      "e": "she gives 50 dollars of her money to a friend"
+     },
+     {
+      "p": "Ansel paints houses: 24,000 came in, costs 4,000",
+      "k": "profit 20,000, counted 18,000, tax 2,700",
+      "e": "a job for 1,000 falls away"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "price, log, reserve": "gig-economy-and-side-income-management",
+  "who counts as self-employed": "w2-vs-1099-income",
+  "exact forms and dates": "named once; irs.gov has the ones of the year"
+ },
+ "sources": [
+  "https://www.irs.gov/taxtopics/tc554",
+  "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+  "https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes"
+ ],
+ "lines": {
+  "whichtaxismeant": "US, somebody who runs a small business: which tax is this about?",
+  "whichtaxismeant.s": "this belongs to Social Security and Medicare, counted on the profit",
+  "whichtaxismeant.i": "this belongs to the tax on all income, after deductions",
+  "whichtaxismeant.b": "this is true for both taxes",
+  "whichtaxismeant.n": "this is another payment, or no tax at all",
+  "fromprofittofourparts.i1": "How much is this tax?",
+  "fromprofittofourparts.i1.why": "11,400 less 1,400 is 10,000; 90% of 10,000 is 9,000; 15% of 9,000 is 1,350",
+  "fromprofittofourparts.i2": "What is left of the profit for the next step?",
+  "fromprofittofourparts.i2.why": "2,700 shared by 2 is 1,350; 20,000 less 1,350 is 18,650",
+  "fromprofittofourparts.i3": "How much is one part?",
+  "fromprofittofourparts.i3.why": "580 plus 1,100 is 1,680; 1,680 shared by 4 is 420",
+  "fromprofittofourparts.i4": "How much is this tax?",
+  "fromprofittofourparts.i4.why": "9,000 less 1,000 is 8,000; 90% of 8,000 is 7,200; 15% of 7,200 is 1,080",
+  "fromprofittofourparts.i5": "What is left of the profit for the next step?",
+  "fromprofittofourparts.i5.why": "1,350 shared by 2 is 675; 10,000 less 675 is 9,325",
+  "fromprofittofourparts.i6": "How much is one part?",
+  "fromprofittofourparts.i6.why": "620 plus 1,060 is 1,680; 1,680 shared by 4 is 420",
+  "fromprofittofourparts.i7": "How much is this tax?",
+  "fromprofittofourparts.i7.why": "7,800 less 1,800 is 6,000; 90% of 6,000 is 5,400; 15% of 5,400 is 810",
+  "fromprofittofourparts.i8": "What is left of the profit for the next step?",
+  "fromprofittofourparts.i8.why": "540 shared by 2 is 270; 4,000 less 270 is 3,730",
+  "fromprofittofourparts.i9": "How much is one part?",
+  "fromprofittofourparts.i9.why": "520 plus 560 is 1,080; 1,080 shared by 4 is 270",
+  "fromprofittofourparts.i10": "How much is this tax?",
+  "fromprofittofourparts.i10.why": "14,500 less 2,500 is 12,000; 90% of 12,000 is 10,800; 15% of 10,800 is 1,620",
+  "fromprofittofourparts.i11": "What is left of the profit for the next step?",
+  "fromprofittofourparts.i11.why": "2,970 shared by 2 is 1,485; 22,000 less 1,485 is 20,515",
+  "fromprofittofourparts.i12": "How much is one part?",
+  "fromprofittofourparts.i12.why": "480 plus 3,720 is 4,200; 4,200 shared by 4 is 1,050",
+  "fromprofittofourparts.i13": "How much is this tax?",
+  "fromprofittofourparts.i13.why": "11,200 less 2,200 is 9,000; 90% of 9,000 is 8,100; 15% of 8,100 is 1,215",
+  "fromprofittofourparts.i14": "What is left of the profit for the next step?",
+  "fromprofittofourparts.i14.why": "3,510 shared by 2 is 1,755; 26,000 less 1,755 is 24,245",
+  "fromprofittofourparts.i15": "How much is one part?",
+  "fromprofittofourparts.i15.why": "3,900 plus 660 is 4,560; 4,560 shared by 4 is 1,140",
+  "fromprofittofourparts.i16": "How much is this tax?",
+  "fromprofittofourparts.i16.why": "4,500 less 1,500 is 3,000; 90% of 3,000 is 2,700; 15% of 2,700 is 405",
+  "fromprofittofourparts.i17": "What is left of the profit for the next step?",
+  "fromprofittofourparts.i17.why": "1,620 shared by 2 is 810; 12,000 less 810 is 11,190",
+  "fromprofittofourparts.i18": "How much is one part?",
+  "fromprofittofourparts.i18.why": "680 plus 1,360 is 2,040; 2,040 shared by 4 is 510",
+  "fromprofittofourparts.i19": "How much is this tax?",
+  "fromprofittofourparts.i19.why": "10,000 less 1,000 is 9,000; 90% of 9,000 is 8,100; 15% of 8,100 is 1,215",
+  "fromprofittofourparts.i20": "What is left of the profit for the next step?",
+  "fromprofittofourparts.i20.why": "2,160 shared by 2 is 1,080; 16,000 less 1,080 is 14,920",
+  "fromprofittofourparts.i21": "How much is one part?",
+  "fromprofittofourparts.i21.why": "540 plus 1,380 is 1,920; 1,920 shared by 4 is 480",
+  "fromprofittofourparts.i22": "How much is this tax?",
+  "fromprofittofourparts.i22.why": "2,600 less 600 is 2,000; 90% of 2,000 is 1,800; 15% of 1,800 is 270",
+  "fromprofittofourparts.i23": "What is left of the profit for the next step?",
+  "fromprofittofourparts.i23.why": "3,240 shared by 2 is 1,620; 24,000 less 1,620 is 22,380",
+  "fromprofittofourparts.i24": "How much is one part?",
+  "fromprofittofourparts.i24.why": "820 plus 740 is 1,560; 1,560 shared by 4 is 390",
+  "fromprofittofourparts.i25": "How much is this tax?",
+  "fromprofittofourparts.i25.why": "10,400 less 2,400 is 8,000; 90% of 8,000 is 7,200; 15% of 7,200 is 1,080",
+  "fromprofittofourparts.i26": "What is left of the profit for the next step?",
+  "fromprofittofourparts.i26.why": "810 shared by 2 is 405; 6,000 less 405 is 5,595",
+  "fromprofittofourparts.i27": "How much is one part?",
+  "fromprofittofourparts.i27.why": "3,940 plus 1,100 is 5,040; 5,040 shared by 4 is 1,260",
+  "fromprofittofourparts.i28": "How much is this tax?",
+  "fromprofittofourparts.i28.why": "5,200 less 1,200 is 4,000; 90% of 4,000 is 3,600; 15% of 3,600 is 540",
+  "fromprofittofourparts.i29": "What is left of the profit for the next step?",
+  "fromprofittofourparts.i29.why": "1,890 shared by 2 is 945; 14,000 less 945 is 13,055",
+  "fromprofittofourparts.i30": "How much is one part?",
+  "fromprofittofourparts.i30.why": "1,800 plus 1,560 is 3,360; 3,360 shared by 4 is 840",
+  "fromprofittofourparts.i31": "How much is this tax?",
+  "fromprofittofourparts.i31.why": "3,500 less 1,500 is 2,000; 90% of 2,000 is 1,800; 15% of 1,800 is 270",
+  "fromprofittofourparts.i32": "What is left of the profit for the next step?",
+  "fromprofittofourparts.i32.why": "2,430 shared by 2 is 1,215; 18,000 less 1,215 is 16,785",
+  "fromprofittofourparts.i33": "How much is one part?",
+  "fromprofittofourparts.i33.why": "1,060 plus 4,940 is 6,000; 6,000 shared by 4 is 1,500",
+  "fromprofittofourparts.i34": "How much is this tax?",
+  "fromprofittofourparts.i34.why": "7,100 less 2,100 is 5,000; 90% of 5,000 is 4,500; 15% of 4,500 is 675",
+  "fromprofittofourparts.i35": "What is left of the profit for the next step?",
+  "fromprofittofourparts.i35.why": "4,050 shared by 2 is 2,025; 30,000 less 2,025 is 27,975",
+  "fromprofittofourparts.i36": "How much is one part?",
+  "fromprofittofourparts.i36.why": "1,440 plus 3,240 is 4,680; 4,680 shared by 4 is 1,170",
+  "whatwasleftoutoftheplan.i1": "What decides?",
+  "whatwasleftoutoftheplan.i1.why": "from about 400 dollars of profit a year on, at any age; a parent helps with the form",
+  "whatwasleftoutoftheplan.i2": "What may she have missed?",
+  "whatwasleftoutoftheplan.i2.why": "self-employment tax is worked out on its own",
+  "whatwasleftoutoftheplan.i3": "What explains the difference?",
+  "whatwasleftoutoftheplan.i3.why": "the programs get 15.3% in both cases",
+  "whatwasleftoutoftheplan.i4": "What may still come?",
+  "whatwasleftoutoftheplan.i4.why": "the tax is due in parts while the money comes in",
+  "whatwasleftoutoftheplan.i5": "What does the painter write in the log?",
+  "whatwasleftoutoftheplan.i5.why": "cash counts like any other pay",
+  "whatwasleftoutoftheplan.i6": "On what is her tax counted?",
+  "whatwasleftoutoftheplan.i6.why": "8,000 less 3,000 is 5,000; 92.35% of it is used",
+  "whatwasleftoutoftheplan.i7": "What does the half really do?",
+  "whatwasleftoutoftheplan.i7.why": "the tax itself is still paid in full",
+  "whatwasleftoutoftheplan.i8": "Why is the form lower?",
+  "whatwasleftoutoftheplan.i8.why": "92.35% of 10,000 is 9,235; 15.3% of 9,235 is about 1,413",
+  "whatwasleftoutoftheplan.i9": "What is wrong with it?",
+  "whatwasleftoutoftheplan.i9.why": "only what the work needs comes off",
+  "whatwasleftoutoftheplan.i10": "What about self-employment tax?",
+  "whatwasleftoutoftheplan.i10.why": "the line is about 400 dollars of profit; the 300 still count as income",
+  "whatwasleftoutoftheplan.i11": "What would have helped?",
+  "whatwasleftoutoftheplan.i11.why": "the money is there when the due date comes",
+  "whatwasleftoutoftheplan.i12": "Which tax falls on the picture money?",
+  "whatwasleftoutoftheplan.i12.why": "the store has nothing to do with that income",
+  "whatwasleftoutoftheplan.i13": "How far off is she?",
+  "whatwasleftoutoftheplan.i13.why": "7.65 plus 7.65 is 15.3",
+  "whatwasleftoutoftheplan.i14": "What is true?",
+  "whatwasleftoutoftheplan.i14.why": "two, three, four and three months lie between the dates",
+  "whatwasleftoutoftheplan.i15": "How much self-employment tax falls on it?",
+  "whatwasleftoutoftheplan.i15.why": "the tax is counted on a profit",
+  "whatwasleftoutoftheplan.i16": "Who pays more of this tax?",
+  "whatwasleftoutoftheplan.i16.why": "the profit is what counts",
+  "whatwasleftoutoftheplan.i17": "What does it build up?",
+  "whatwasleftoutoftheplan.i17.why": "years of work and pay count for old age, disability and family",
+  "whatwasleftoutoftheplan.i18": "What should she expect?",
+  "whatwasleftoutoftheplan.i18.why": "each part has its own date",
+  "whatwasleftoutoftheplan.i19": "What is the best answer?",
+  "whatwasleftoutoftheplan.i19.why": "no single share fits everybody; last year’s return is a good start",
+  "whatwasleftoutoftheplan.i20": "For which part is this a limit?",
+  "whatwasleftoutoftheplan.i20.why": "Medicare has no such limit",
+  "whatwasleftoutoftheplan.i21": "Is that a business?",
+  "whatwasleftoutoftheplan.i21.why": "no profit, and it is not her work",
+  "whatwasleftoutoftheplan.i22": "What is the return for?",
+  "whatwasleftoutoftheplan.i22.why": "the parts were an estimate",
+  "whatwasleftoutoftheplan.i23": "What may the plan for the four parts look like?",
+  "whatwasleftoutoftheplan.i23.why": "the IRS lets people pay by when the income came in",
+  "whatwasleftoutoftheplan.i24": "What should Dina ask?",
+  "whatwasleftoutoftheplan.i24.why": "then Dina holds back taxes and pays a half",
+  "whatwasleftoutoftheplan.i25": "What is right?",
+  "whatwasleftoutoftheplan.i25.why": "the care comes later, mostly from 65 on",
+  "whatwasleftoutoftheplan.i26": "What will he usually do?",
+  "whatwasleftoutoftheplan.i26.why": "1,200 is more than 1,000",
+  "whatwasleftoutoftheplan.i27": "What is that?",
+  "whatwasleftoutoftheplan.i27.why": "the income counts with or without a bill",
+  "whatwasleftoutoftheplan.i28": "What may still come off?",
+  "whatwasleftoutoftheplan.i28.why": "it is counted on nearly the same profit",
+  "whatwasleftoutoftheplan.i29": "What about last year’s tax?",
+  "whatwasleftoutoftheplan.i29.why": "the tools belong to the new year",
+  "whatwasleftoutoftheplan.i30": "What is the next good step?",
+  "whatwasleftoutoftheplan.i30.why": "700 less 100 is 600, more than 400"
+ }
+}

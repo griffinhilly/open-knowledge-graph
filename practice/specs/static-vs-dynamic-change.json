@@ -1,0 +1,858 @@
+{
+ "topic": "static-vs-dynamic-change",
+ "learner": "self",
+ "understand": {
+  "what": "a dynamic character is another person within at the end: a belief, a value or a habit of the heart has changed; a static character is the same within",
+  "tested": "to stay the same can be a feat: a tested static character is pressed to change and holds; an untested one is never pressed",
+  "job": "unchanged characters do work in a story: a fixed point against which we see others change, a force that changes the others, or an example of what it costs not to change",
+  "notflat": "static is not the same as flat: flat means few sides, static means no change; a character with many sides can stay the same",
+  "notgood": "neither word is praise or blame; one can also change for the worse"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells dynamic, static and tested, static and never tested apart"
+  },
+  "job": {
+   "claim": "recognize",
+   "does": "says what an unchanged character does for the story"
+  },
+  "claims": {
+   "claim": "explain",
+   "does": "corrects mix-ups of static with flat, bad or boring"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes the same story with the change in two different characters"
+  }
+ },
+ "errors": {
+  "picks-kind-d": {
+   "looks": "sees a change within where only the situation has changed",
+   "suggests": "much has happened, so the person seems to be different",
+   "next": "what does the character believe now that he or she did not believe before?"
+  },
+  "picks-kind-t": {
+   "looks": "sees a test where nothing pushes against the belief",
+   "suggests": "trouble looks like a test",
+   "next": "is the trouble aimed at this belief at all?"
+  },
+  "picks-kind-n": {
+   "looks": "overlooks that somebody or something pushes hard",
+   "suggests": "the end is like the beginning, so nothing seems to have happened",
+   "next": "was there a moment at which it would have been easy to give in?"
+  },
+  "picks-job-f": {
+   "looks": "sees a fixed point where the unchanged one causes the change or pays for it",
+   "suggests": "whoever stays the same can look like a fixed point",
+   "next": "does this person do anything to bring the change about?"
+  },
+  "picks-job-m": {
+   "looks": "sees a force where the change has other causes",
+   "suggests": "somebody changes nearby, so it looks like an effect",
+   "next": "what made the other change? look for the link in the text"
+  },
+  "picks-job-c": {
+   "looks": "sees a loss where the character is well",
+   "suggests": "to stay behind sounds sad",
+   "next": "what does the character lose, and because of what?"
+  }
+ },
+ "jobs": [
+  "counterexample: a character with much trouble and no change, in game changed-held-or-never-pressed",
+  "find the error: card four-claims-about-one-man",
+  "new use: card the-one-who-stays"
+ ],
+ "left_out": {
+  "proof by details that a character has changed": "character-development-basics",
+  "how many sides a character shows": "flat-vs-round-characters"
+ },
+ "sources": [
+  "own passages",
+  "own specs: character-development-basics (twin: inside, outside or same) and flat-vs-round-characters"
+ ],
+ "lines": {
+  "kind": "compare the start with the end: which kind of character is this?",
+  "kind.d": "the character would decide otherwise today",
+  "kind.t": "something pushes against the belief, and it stays",
+  "kind.n": "nothing in the story pushes against what the character believes",
+  "kind.w1": "What he holds dear is something else now.",
+  "kind.w2": "She sees the donkey with other eyes.",
+  "kind.w3": "He can trust now.",
+  "kind.w4": "She has given up a belief.",
+  "kind.w5": "A change for the worse is a change as well.",
+  "kind.w6": "He builds for company now.",
+  "kind.w7": "What she laughed at she now does herself.",
+  "kind.w8": "She now believes that there are more ways.",
+  "kind.w9": "Winning is no longer what counts for him.",
+  "kind.w10": "She sees it the other way round.",
+  "kind.w11": "Her idea of home has moved.",
+  "kind.w12": "The offer pulls at him, and he stays honest.",
+  "kind.w13": "They press her, and she keeps hoping.",
+  "kind.w14": "Just now it would be easy to break his rule.",
+  "kind.w15": "They wanted to change her and have not done so.",
+  "kind.w16": "Hunger tests it, and he goes on sharing.",
+  "kind.w17": "He pays a high price and keeps to it.",
+  "kind.w18": "She is asked again and again and does not give way.",
+  "kind.w19": "The ban does not reach her.",
+  "kind.w20": "He could change and does not.",
+  "kind.w21": "Laughter and money push against it.",
+  "kind.w22": "Each of them was a test.",
+  "kind.w23": "Nobody asks him to stop.",
+  "kind.w24": "What she thinks of cats is never in question.",
+  "kind.w25": "Much happens, but nothing speaks against luck.",
+  "kind.w26": "He is simply there and does his work.",
+  "kind.w27": "All that happens agrees with him.",
+  "kind.w28": "The quarrel does not touch what he cares about.",
+  "kind.w29": "The name changes, not her, and nobody minds.",
+  "kind.w30": "We see her twice, and nothing happens to her.",
+  "kind.w31": "A new place, and no reason to think otherwise.",
+  "kind.w32": "His fear is never put to the test.",
+  "kind.w33": "Nothing comes between them.",
+  "job": "one character in this summary does not change: what does the story use that for?",
+  "job.f": "the same scene comes twice, and only one of the two is different",
+  "job.m": "the others would not have moved without this person",
+  "job.c": "we see what is lost",
+  "job.w1": "He sweeps as ever, and so we notice what is new in her.",
+  "job.w2": "Her question is the same, his ear is not.",
+  "job.w3": "The painted man bows on and shows how they have changed.",
+  "job.w4": "The joke is the same. The soldier hears it differently.",
+  "job.w5": "The price stays, and the prince has learned what work is.",
+  "job.w6": "The hats have not changed, Vera has.",
+  "job.w7": "The dog does as always, and we see that her fear is gone.",
+  "job.w8": "The invitation is the same, the answer is new.",
+  "job.w9": "The roll measures how far he has come.",
+  "job.w10": "She asks the same, and the class is another one.",
+  "job.w11": "The trust moved the thief.",
+  "job.w12": "Her good morning wore him down.",
+  "job.w13": "They join in because he does not stop.",
+  "job.w14": "Her firm no has forced him to find another way.",
+  "job.w15": "Jo’s question has brought him to it.",
+  "job.w16": "His stubbornness makes them speak.",
+  "job.w17": "It was the sister’s trust that did it.",
+  "job.w18": "Her steady no has changed the class.",
+  "job.w19": "The gardener’s example has won the mayor over.",
+  "job.w20": "Her open gate has changed the knight.",
+  "job.w21": "He holds on to the coins, and it costs him his customers.",
+  "job.w22": "His rule has made him lonely.",
+  "job.w23": "He lives in a time that is over.",
+  "job.w24": "He would not learn, and he has lost the house.",
+  "job.w25": "His habit hurts nobody but him.",
+  "job.w26": "She waits, and so she misses the visit she could have.",
+  "job.w27": "What helped him once now makes him lose.",
+  "job.w28": "Neither moves, and the years are gone.",
+  "job.w29": "Her habit has cost her the feast.",
+  "job.w30": "Alone he was too slow."
+ },
+ "tasks": [
+  {
+   "id": "changed-held-or-never-pressed",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "d": "dynamic: a belief or value has changed",
+     "t": "static, and tested: pressed to change, and holds",
+     "n": "static, and never tested on this point"
+    },
+    "items": [
+     {
+      "t": "At first Edwin counts every coin that he gives away. In the end he has forgotten what the roof of the school cost him.",
+      "g": "d",
+      "e": {
+       "t": "picks-kind-t",
+       "n": "picks-kind-n"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“Animals are for work,” Dunja says in spring. In the fall she sits up all night with the old donkey.",
+      "g": "d",
+      "e": {
+       "t": "picks-kind-t",
+       "n": "picks-kind-n"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The captain trusted nobody. On the last page he hands the wheel to the cabin boy and goes to sleep.",
+      "g": "d",
+      "e": {
+       "t": "picks-kind-t",
+       "n": "picks-kind-n"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "She had come to the island to prove that ghosts exist. She leaves with three notebooks full of drafts and loose boards, and she is content.",
+      "g": "d",
+      "e": {
+       "t": "picks-kind-t",
+       "n": "picks-kind-n"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "As a boy he told the truth, whatever it cost. As a minister he tells everybody what they like to hear.",
+      "g": "d",
+      "e": {
+       "t": "picks-kind-t",
+       "n": "picks-kind-n"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“I need no one,” says Pavel, and builds his hut alone. The second hut has two doors and a long table.",
+      "g": "d",
+      "e": {
+       "t": "picks-kind-t",
+       "n": "picks-kind-n"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Once Salome laughed at people who cry at the theater. Tonight she passes a handkerchief to the stranger and keeps one for herself.",
+      "g": "d",
+      "e": {
+       "t": "picks-kind-t",
+       "n": "picks-kind-n"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The old teacher has always said that there is one right way. “Show me yours,” she says to the last pupil.",
+      "g": "d",
+      "e": {
+       "t": "picks-kind-t",
+       "n": "picks-kind-n"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "He used to win and look round for applause. Now he slows down before the finish, so that his friend can come up.",
+      "g": "d",
+      "e": {
+       "t": "picks-kind-t",
+       "n": "picks-kind-n"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Before the flood Ana thought that the river belonged to the mill. After it she says that the mill belongs to the river.",
+      "g": "d",
+      "e": {
+       "t": "picks-kind-t",
+       "n": "picks-kind-n"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "In the first letter she calls the new country “over there.” In the last one she writes “here at home.”",
+      "g": "d",
+      "e": {
+       "t": "picks-kind-t",
+       "n": "picks-kind-n"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "They offer Edwin the post of director if he forgets what he saw. He thinks of the big house. “I saw it,” he says.",
+      "g": "t",
+      "e": {
+       "d": "picks-kind-d",
+       "n": "picks-kind-n"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "All her friends have given up looking for the dog. They call Dunja stubborn. On the ninetieth day she fills his bowl again.",
+      "g": "t",
+      "e": {
+       "d": "picks-kind-d",
+       "n": "picks-kind-n"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The captain has never left a man behind. The ice closes in, and the crew begs him to go. He waits for the last two.",
+      "g": "t",
+      "e": {
+       "d": "picks-kind-d",
+       "n": "picks-kind-n"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Two winters in prison were to teach her not to write. The first thing she asks for is paper.",
+      "g": "t",
+      "e": {
+       "d": "picks-kind-d",
+       "n": "picks-kind-n"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "He gives his share to those who have less. In the year of hunger he is hungry himself, and he divides the bread as before.",
+      "g": "t",
+      "e": {
+       "d": "picks-kind-d",
+       "n": "picks-kind-n"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Pavel does not lie. His best friend begs him for one single lie. It costs him the friendship.",
+      "g": "t",
+      "e": {
+       "d": "picks-kind-d",
+       "n": "picks-kind-n"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "“Forgive him, or you will get no peace,” they tell Salome for years. On his last day she shakes her head, as on the first.",
+      "g": "t",
+      "e": {
+       "d": "picks-kind-d",
+       "n": "picks-kind-n"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The teacher laughs with everybody. The new head forbids it. At the end of the year there is laughter behind her door.",
+      "g": "t",
+      "e": {
+       "d": "picks-kind-d",
+       "n": "picks-kind-n"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "They have shown him the fastest machine. He runs his hand over it. Then he takes up the old plane and goes on.",
+      "g": "t",
+      "e": {
+       "d": "picks-kind-d",
+       "n": "picks-kind-n"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "“There are no dragons,” Ana says, and all the wise people laugh at her. She is still saying so when they pay her to be silent.",
+      "g": "t",
+      "e": {
+       "d": "picks-kind-d",
+       "n": "picks-kind-n"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "She has promised to wait. Three men with better prospects have come and gone. The lamp is in the window.",
+      "g": "t",
+      "e": {
+       "d": "picks-kind-d",
+       "n": "picks-kind-n"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Edwin whistles while he works. The war goes past the valley, the mill gets new owners, and Edwin whistles.",
+      "g": "n",
+      "e": {
+       "d": "picks-kind-d",
+       "t": "picks-kind-t"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Dunja’s aunt comes for coffee on Sundays. She knows all about cats. She comes once more on the last page.",
+      "g": "n",
+      "e": {
+       "d": "picks-kind-d",
+       "t": "picks-kind-t"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The captain changes ships twice, grows a beard and finds a treasure. He believes in luck before, and he believes in it after.",
+      "g": "n",
+      "e": {
+       "d": "picks-kind-d",
+       "t": "picks-kind-t"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "At each stop the conductor calls out the name twice. He does so in chapter one and in chapter twenty.",
+      "g": "n",
+      "e": {
+       "d": "picks-kind-d",
+       "t": "picks-kind-t"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "He loves the sea. He travels on it for thirty years, and each day gives him a reason to.",
+      "g": "n",
+      "e": {
+       "d": "picks-kind-d",
+       "t": "picks-kind-t"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Pavel’s brother collects stamps. While the village splits in two, he finds a rare blue one.",
+      "g": "n",
+      "e": {
+       "d": "picks-kind-d",
+       "t": "picks-kind-t"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Three times the hotel changes its name. The porter Salome says “Good evening” in the same voice to all.",
+      "g": "n",
+      "e": {
+       "d": "picks-kind-d",
+       "t": "picks-kind-t"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The teacher in the tale is old and kind. The hero asks her the way. On the way back he greets her, and she is old and kind.",
+      "g": "n",
+      "e": {
+       "d": "picks-kind-d",
+       "t": "picks-kind-t"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "She moves from the attic to the palace. She thought well of everybody, and in the palace all are nice to her.",
+      "g": "n",
+      "e": {
+       "d": "picks-kind-d",
+       "t": "picks-kind-t"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "He is afraid of geese. No goose appears in the whole story. At the end he is glad of that.",
+      "g": "n",
+      "e": {
+       "d": "picks-kind-d",
+       "t": "picks-kind-t"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "The twins agree on everything. They inherit a shop, sell it well, and agree on everything.",
+      "g": "n",
+      "e": {
+       "d": "picks-kind-d",
+       "t": "picks-kind-t"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-the-unchanged-one-for",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "job",
+    "groups": {
+     "f": "a fixed point: next to it we see how another has changed",
+     "m": "a force: because he or she stays firm, others change",
+     "c": "a warning: not changing costs this character something"
+    },
+    "items": [
+     {
+      "t": "Mr. Kim sweeps his step each morning. In chapter one Ella runs past. Then she has a job of her own and sore hands. In the last chapter she stops and holds the dustpan.",
+      "g": "f",
+      "e": {
+       "m": "picks-job-m",
+       "c": "picks-job-c"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Grandmother asks the same question at each visit: “Have you eaten?” At ten Omar rolls his eyes. At thirty it makes him cry.",
+      "g": "f",
+      "e": {
+       "m": "picks-job-m",
+       "c": "picks-job-c"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The clock in the hall has a painted man who bows. Before the war the children bow back. After it nobody looks up.",
+      "g": "f",
+      "e": {
+       "m": "picks-job-m",
+       "c": "picks-job-c"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Old Benno tells the joke with the two bakers again. The first time the soldier laughs. After he has come home he only looks at him.",
+      "g": "f",
+      "e": {
+       "m": "picks-job-m",
+       "c": "picks-job-c"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "At both ends of the book the ferryman says, “One coin.” The first time the prince throws him a whole purse. The second time he works it off with an oar.",
+      "g": "f",
+      "e": {
+       "m": "picks-job-m",
+       "c": "picks-job-c"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The aunt has always loved bright hats. At the start Vera is ashamed to walk beside her. After a year among the actors she asks where one can buy them.",
+      "g": "f",
+      "e": {
+       "m": "picks-job-m",
+       "c": "picks-job-c"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The dog greets everybody at the gate. The first time the girl climbs over the fence. Then she helps at a stable all summer. The last time she kneels down to him.",
+      "g": "f",
+      "e": {
+       "m": "picks-job-m",
+       "c": "picks-job-c"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Every New Year the neighbor invites the whole house. In the first year Mr. Rossi sends regrets. Then he is ill, and people he hardly knows bring him soup. In the ninth year he brings the chairs.",
+      "g": "f",
+      "e": {
+       "m": "picks-job-m",
+       "c": "picks-job-c"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The baker puts a roll on the sill for the gulls. As a child Tarek steals it. Later he goes hungry far from home. As a man he puts a second one beside it.",
+      "g": "f",
+      "e": {
+       "m": "picks-job-m",
+       "c": "picks-job-c"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Twice the teacher asks, “Any questions?” In September the class is silent. Then they dig up a mammoth tooth behind the gym. In June they do not want to go home.",
+      "g": "f",
+      "e": {
+       "m": "picks-job-m",
+       "c": "picks-job-c"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Mr. Kim never locks his shop. The thief comes back with the radio, because nobody has ever trusted him like that before.",
+      "g": "m",
+      "e": {
+       "f": "picks-job-f",
+       "c": "picks-job-c"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Each day Ines says good morning to the man who hates everybody. On day two hundred he says it first.",
+      "g": "m",
+      "e": {
+       "f": "picks-job-f",
+       "c": "picks-job-c"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The whole town throws its trash into the river. Old Benno fishes it out, year after year. First his grandson helps, then a class, then the town.",
+      "g": "m",
+      "e": {
+       "f": "picks-job-f",
+       "c": "picks-job-c"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The queen will not sign the order for war. Her general shouts. In the end he sits down and learns to write letters of peace.",
+      "g": "m",
+      "e": {
+       "f": "picks-job-f",
+       "c": "picks-job-c"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Little Jo asks “Why?” after each sentence. On the last page the wise man closes his book and says, “I do not know.”",
+      "g": "m",
+      "e": {
+       "f": "picks-job-f",
+       "c": "picks-job-c"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The donkey does not go a step farther. So the two brothers, who had not spoken for a year, have to talk.",
+      "g": "m",
+      "e": {
+       "f": "picks-job-f",
+       "c": "picks-job-c"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Vera’s sister believes every word Vera says. After a week of lies Vera cannot stand it and tells the truth.",
+      "g": "m",
+      "e": {
+       "f": "picks-job-f",
+       "c": "picks-job-c"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "“I will not laugh about that,” says the new girl. She says it quietly each time. By winter the joke has died out.",
+      "g": "m",
+      "e": {
+       "f": "picks-job-f",
+       "c": "picks-job-c"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The gardener plants a tree on every birthday, also in the years without rain. The mayor, who wanted a parking lot, now holds the spade.",
+      "g": "m",
+      "e": {
+       "f": "picks-job-f",
+       "c": "picks-job-c"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Abbess Clara opens the gate to whoever knocks. The proud knight scrubs pots there for a year and leaves without his armor.",
+      "g": "m",
+      "e": {
+       "f": "picks-job-f",
+       "c": "picks-job-c"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Mr. Kim takes no cards, only coins. In the last chapter he sits behind full shelves, and the street shops elsewhere.",
+      "g": "c",
+      "e": {
+       "f": "picks-job-f",
+       "m": "picks-job-m"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "“I never apologize,” says the painter. At his great exhibition the rooms are full of pictures and empty of friends.",
+      "g": "c",
+      "e": {
+       "f": "picks-job-f",
+       "m": "picks-job-m"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The count still dresses for dinner at eight. The palace has been sold, and the new owners eat behind closed doors.",
+      "g": "c",
+      "e": {
+       "f": "picks-job-f",
+       "m": "picks-job-m"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "“The sea has never come this far,” says Benno for the tenth time. The others carry their beds uphill. In the morning his house is gone.",
+      "g": "c",
+      "e": {
+       "f": "picks-job-f",
+       "m": "picks-job-m"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The prince insists that others tie his shoes. On the island there are no others, and he goes barefoot over the stones.",
+      "g": "c",
+      "e": {
+       "f": "picks-job-f",
+       "m": "picks-job-m"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The aunt sets the table for her son, who has long had a home of his own. Each evening she throws the soup away and does not call him.",
+      "g": "c",
+      "e": {
+       "f": "picks-job-f",
+       "m": "picks-job-m"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The goalkeeper has always jumped to the left. By the final everybody knows it.",
+      "g": "c",
+      "e": {
+       "f": "picks-job-f",
+       "m": "picks-job-m"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "“I will wait until he asks,” says Mr. Rossi. His brother is waiting for the same thing. They grow old in two villages.",
+      "g": "c",
+      "e": {
+       "f": "picks-job-f",
+       "m": "picks-job-m"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "She has kept every letter shut, for she wants no bad news. In the ninth one was the invitation.",
+      "g": "c",
+      "e": {
+       "f": "picks-job-f",
+       "m": "picks-job-m"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The inventor will let nobody help him. The bell of the fair rings, and the wing lies on the grass, half finished.",
+      "g": "c",
+      "e": {
+       "f": "picks-job-f",
+       "m": "picks-job-m"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-claims-about-one-man",
+   "can": "claims",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Anton repairs shoes. He is short with rich customers, sings when he is alone, and has never charged a child. A chain of shops offers him a lot of money for his workshop. His daughter begs him to take it. He refuses. At the end he repairs shoes.",
+      "c": "1 “He is flat, because he does not change.”\n2 “The story is about nothing.”\n3 “The writer has forgotten to develop him.”\n4 “He should have changed; then it would be a better story.”",
+      "x": "he has several sides, he is tested, and he holds"
+     },
+     {
+      "s": "Captain Ruiz has lost her ship, two teeth and her good name. At the start she trusts nobody. At the end she eats alone, with her back to the wall.",
+      "c": "1 “She is dynamic, because so much happens to her.”\n2 “She is weak, because she has not changed.”\n3 “It must be a happy end, or nothing has changed.”\n4 “The story shows that people cannot change.”",
+      "x": "all that is outside has changed; within she is the same; one person proves nothing about all"
+     },
+     {
+      "s": "At first young Nils cannot bear injustice. He becomes an assistant, a secretary, a director. On the last page a young woman complains to him. “One gets used to it,” he says.",
+      "c": "1 “He is static, because he did not become better.”\n2 “He is dynamic, because he got a new job.”\n3 “He has not changed, because he does not notice it.”\n4 “Only the main character can change.”",
+      "x": "what he believes has changed, for the worse; the job alone would not count"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the story: {s} | four claims:\n{c}",
+   "ask": "take one claim after the other: what does it mix up? | write a better sentence in place of each | say in your own words what kind of character this is; one view: {x} | change one sentence of the story so that claim 1 would be right | find a character in a book, film or game who stays the same and is not dull",
+   "watch": [
+    {
+     "see": "you say “static” as if it were a bad mark",
+     "means": "it only means: the same within",
+     "next": "ask what was tried in order to change this person"
+    },
+    {
+     "see": "you count events",
+     "means": "events are outside",
+     "next": "ask what the character would say today to the question of page one"
+    },
+    {
+     "see": "you call a change for the worse no change",
+     "means": "the direction does not matter",
+     "next": "write the belief before and after"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-one-who-stays",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "an old lighthouse keeper",
+      "b": "a girl who is only waiting for the next ship",
+      "k": "whether the lamp is still needed"
+     },
+     {
+      "a": "a cook who has made the same soup for years",
+      "b": "a new cook who is ashamed of it",
+      "k": "whether the soup should stay on the menu"
+     },
+     {
+      "a": "a boy who greets everybody on the stairs by name",
+      "b": "his sister, who finds that embarrassing",
+      "k": "whether one has to know the neighbors"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "two people: {a} and {b} | it is about: {k}",
+   "ask": "write version one in 120 words: the first of them stays the same, and the second one changes because of it | write version two: this time the first one changes, and the second one stays | keep the same place and the same end of the day | which sentence shows the change? underline it | which version was harder to write, and what does the unchanged one do in each?",
+   "watch": [
+    {
+     "see": "the unchanged one only stands about",
+     "means": "then the story does not need this person",
+     "next": "give him or her one deed that the other has to answer"
+    },
+    {
+     "see": "the change comes in one sentence from nowhere",
+     "means": "something must have brought it about",
+     "next": "put in one small step before it"
+    },
+    {
+     "see": "both of them change",
+     "means": "then nobody is left to measure the change by",
+     "next": "decide who stays"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

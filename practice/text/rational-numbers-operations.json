@@ -1,0 +1,150 @@
+{
+ "title": "Operations with rational numbers",
+ "intro": "You are learning to calculate with fractions and decimals that have signs.",
+ "errors": {
+  "uses-the-sum-rule-for-products": {
+   "means": "Sums look at sizes, but products look at same or different signs.",
+   "next": "Name the operation first."
+  },
+  "takes-the-larger-size-for-the-larger-number": {
+   "means": "Below zero the larger size lies farther left.",
+   "next": "Mark both numbers on a number line."
+  },
+  "thinks-a-rational-must-be-less-than-one": {
+   "means": "Numbers like 5 and −7/2 are rational too.",
+   "next": "Check if you can write it as a fraction of integers."
+  },
+  "estimates-with-the-wrong-sign": {
+   "means": "Look at the sizes before you calculate.",
+   "next": "Find which of the two numbers is farther from zero."
+  },
+  "takes-nearly-for-exactly": {
+   "means": "Close is not the same as equal.",
+   "next": "Work with fractions and find the exact value."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim sounded right but was not tried out.",
+   "next": "Put in numbers, or try one case."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "fractions-plus-and-minus": {
+   "title": "Add and subtract",
+   "about": "This checks that you can add and subtract fractions with signs."
+  },
+  "fractions-times-and-divided": {
+   "title": "Times and divided by",
+   "about": "This checks that you can multiply and divide fractions with signs."
+  },
+  "decimals-with-signs": {
+   "title": "Decimals with signs",
+   "about": "This checks that you can calculate with decimals and signs."
+  },
+  "sign-and-size-first": {
+   "title": "Sign and size first",
+   "about": "This checks that you can estimate, compare, choose a form and find slips."
+  },
+  "walk-around-zero": {
+   "title": "A walk around zero",
+   "materials": "paper laid sideways, a ruler, a pencil",
+   "setup": "Mark a number line from −2 to 2 with every fourth ({u}). Your walk: {w}.",
+   "say": "1. Guess if you will end left or right of zero.\n2. Walk it with your finger and mark each stop.\n3. Write it as one sum, with fractions and once with decimals. Check: {r}.\n4. Change the order of the two moves. Do you end at the same place? Why?\n5. Double your end number, then take half of it. Show this on the line.\n6. Write your own walk with three moves that ends at −3/4.",
+   "watch": [
+    {
+     "see": "If your line and your sum do not agree:",
+     "means": "One sign may be lost.",
+     "next": "Say each move aloud: right is plus, left is minus."
+    },
+    {
+     "see": "If the order seems to matter:",
+     "means": "The start belongs to the walk too.",
+     "next": "Write everything as adding, so the parts may change places."
+    },
+    {
+     "see": "If your decimals and fractions differ:",
+     "means": "Remember that 1/4 is 0.25 and 3/4 is 0.75.",
+     "next": "Change each number on its own, then add again."
+    },
+    {
+     "see": "If everything fits:",
+     "means": "You can now try thirds on a new line.",
+     "next": "Say why decimals are less handy there."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "rat.i1": "What can you say before you calculate? Tap one. Then tap the check mark.",
+  "rat.i1.why": "−3/4 is farther from zero than 1/2, so the sum is −1/4.",
+  "rat.i2": "What is it? Tap one. Then tap the check mark.",
+  "rat.i2.why": "Both moves go left: −4/6 − 1/6.",
+  "rat.i3": "What is it? Tap one. Then tap the check mark.",
+  "rat.i3.why": "Subtracting −3/8 is adding 3/8, so 4/8 + 3/8.",
+  "rat.i4": "What is it? Tap one. Then tap the check mark.",
+  "rat.i4.why": "The signs are the same, so the product is positive, 30/20.",
+  "rat.i5": "What is it? Tap one. Then tap the check mark.",
+  "rat.i5.why": "Flip the second number: −3/8 × 4/3 = −12/24.",
+  "rat.i6": "What is it? Tap one. Then tap the check mark.",
+  "rat.i6.why": "Dividing by 2/3 is multiplying by 3/2, and signs match.",
+  "rat.i7": "Which is larger? Tap one. Then tap the check mark.",
+  "rat.i7.why": "On a number line −1/2 lies farther to the right.",
+  "rat.i8": "Which list goes from small to large? Tap one. Then tap the check mark.",
+  "rat.i8.why": "As decimals they are −0.8, −0.75 and −0.7.",
+  "rat.i9": "Which one is not a rational number? Tap one. Then tap the check mark.",
+  "rat.i9.why": "The square root of 2 is no fraction of integers.",
+  "rat.i10": "Is 7/2 a rational number? Tap one. Then tap the check mark.",
+  "rat.i10.why": "7/2 is a fraction of two integers, whatever its size.",
+  "rat.i11": "Which form gives an exact answer? Tap one. Then tap the check mark.",
+  "rat.i11.why": "1/3 has no ending decimal, but 3/12 − 4/12 is exact.",
+  "rat.i12": "What is it? Tap one. Then tap the check mark.",
+  "rat.i12.why": "3/4 is 0.75, and −1.5 + 0.75 = −0.75.",
+  "rat.i13": "What is it? Tap one. Then tap the check mark.",
+  "rat.i13.why": "In fourths it is −10/4 + 7/4.",
+  "rat.i14": "What is it? Tap one. Then tap the check mark.",
+  "rat.i14.why": "Three negative factors give a negative product.",
+  "rat.i15": "What is it? Tap one. Then tap the check mark.",
+  "rat.i15.why": "3 tenths of 2 tenths are 6 hundredths, with a minus.",
+  "rat.i16": "What is it? Tap one. Then tap the check mark.",
+  "rat.i16.why": "0.6 × 7 = 4.2, and the signs differ.",
+  "rat.i17": "What is the change in all? Tap one. Then tap the check mark.",
+  "rat.i17.why": "−3/4 + 1/4 = −1/2, and then −1/2 − 1/2 = −1.",
+  "rat.i18": "What is it in 4 hours? Tap one. Then tap the check mark.",
+  "rat.i18.why": "The fall is 4 × 1.5 = 6, and 2 − 6 = −4.",
+  "rat.i19": "What is your balance? Tap one. Then tap the check mark.",
+  "rat.i19.why": "You owe more than you pay back: −12.50 + 8.75.",
+  "rat.i20": "What is x? Tap one. Then tap the check mark.",
+  "rat.i20.why": "x is −1/6 + 4/6, which is 3/6.",
+  "rat.i21": "What is x? Tap one. Then tap the check mark.",
+  "rat.i21.why": "6 ÷ (−3/5) is the same as 6 × (−5/3).",
+  "rat.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "rat.i22.why": "Both moves go left, so −4/12 − 3/12 = −7/12.",
+  "rat.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "rat.i23.why": "The signs are the same, so the product is positive.",
+  "rat.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "rat.i24.why": "Only the second number is flipped: 5/6 × (−2).",
+  "rat.i25": "What is true? Tap one. Then tap the check mark.",
+  "rat.i25.why": "4/6 is larger than 3/6, so the sum is negative.",
+  "rat.i26": "What is true? Tap one. Then tap the check mark.",
+  "rat.i26.why": "Two moves to the left of zero end left of zero.",
+  "rat.i27": "Which one breaks this? Tap one. Then tap the check mark.",
+  "rat.i27.why": "A half fits six times into 3, so the answer is larger.",
+  "rat.i28": "Which two numbers? Tap one. Then tap the check mark.",
+  "rat.i28.why": "−5/8 lies between −8/8 and −4/8.",
+  "rat.i29": "Which fraction is the same number? Tap one. Then tap the check mark.",
+  "rat.i29.why": "The minus covers both parts: −(6/3 + 1/3).",
+  "rat.i30": "What is it? Tap one. Then tap the check mark.",
+  "rat.i30.why": "−0.25 is −1/4, and its reciprocal is −4."
+ }
+}

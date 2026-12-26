@@ -1,0 +1,231 @@
+{
+ "title": "Pictures as sources",
+ "intro": "You are learning to read pictures as evidence. You ask where a hand came in, and what each picture is good for.",
+ "errors": {
+  "choosing-or-arranging": {
+   "means": "Both choosing a view and moving things happen before the picture is taken.",
+   "next": "Ask if anything was touched."
+  },
+  "before-or-after": {
+   "means": "Changes before and after both alter what you see.",
+   "next": "Ask if the picture was already finished."
+  },
+  "overlooks-the-words": {
+   "means": "You take in picture and words at once, so they blur.",
+   "next": "Cover the words and see what is left."
+  },
+  "picture-as-window": {
+   "means": "A picture looks real, so it can seem to be a view of the past.",
+   "next": "Ask what the maker knew and wanted."
+  },
+  "against-the-text": {
+   "means": "You chose a short answer that the text rules out.",
+   "next": "Read it again."
+  },
+  "says-too-much": {
+   "means": "One case can seem enough for a bold claim.",
+   "next": "Sort what is certain from what is likely."
+  },
+  "makes-up-a-story": {
+   "means": "Your answer could be so, but nothing supports it.",
+   "next": "Point to where the text says it."
+  },
+  "overlooks-a-given-fact": {
+   "means": "There are several facts, and one may have slipped.",
+   "next": "Read it again."
+  },
+  "beside-the-question": {
+   "means": "Your choice is near the topic but does not help.",
+   "next": "Ask if it would change the answer."
+  },
+  "purpose-means-lie": {
+   "means": "A lie makes you angry, so an aim can seem to spoil everything.",
+   "next": "Ask what one can still learn from it."
+  },
+  "one-side-only": {
+   "means": "One side is easier to listen to.",
+   "next": "Ask who else had something to say."
+  },
+  "missing-means-absent": {
+   "means": "You see only what is shown, so the missing can seem not there.",
+   "next": "Ask who could have been left out."
+  },
+  "fixed-code": {
+   "means": "A list of signs is handy, so it can seem to work like a code.",
+   "next": "Check if it holds for this time and place."
+  },
+  "trusts-the-caption": {
+   "means": "Captions, the words under pictures, sound official.",
+   "next": "Ask if the picture fits the words."
+  },
+  "trust-all-or-nothing": {
+   "means": "Trusting or rejecting a whole source is simpler.",
+   "next": "Ask for which question it is good."
+  },
+  "same-source-twice": {
+   "means": "Two copies sound like more than one witness.",
+   "next": "Look for someone who had another reason to speak."
+  },
+  "picks-a-case-that-agrees": {
+   "means": "Your case belongs to the topic and fits the claim, so it cannot test it.",
+   "next": "Ask for a case that would trouble the claim."
+  }
+ },
+ "tasks": {
+  "where-the-hand-came-in": {
+   "title": "Where did a hand come in?",
+   "about": "This checks that you can tell how a picture was shaped."
+  },
+  "what-may-i-take-from-it": {
+   "title": "What may I take from it?",
+   "about": "This checks that you can say what a picture is good evidence for."
+  },
+  "two-true-photos": {
+   "title": "Two true pictures",
+   "materials": "A phone or camera, or a small cardboard frame to look through with paper; a pencil",
+   "setup": "Place: {p}.\nOne picture says “{a}.” The other says “{b}.”",
+   "say": "Move nothing. Choose only the spot, the edge and the moment. Make both pictures by photo or drawing. Write a true caption for each. Swap the captions and see what happens. Write down what lies just outside the frame in both. Which picture would a historian need to understand the place?",
+   "watch": [
+    {
+     "see": "If something was moved after all:",
+     "means": "It is quicker.",
+     "next": "Put it back and look for another spot."
+    },
+    {
+     "see": "If the captions do the work, not the pictures:",
+     "means": "Words are strong.",
+     "next": "Cover the words and check if you still see a difference."
+    },
+    {
+     "see": "If you say that one of them is the true one:",
+     "means": "One of them fits your view.",
+     "next": "Write what each one leaves out."
+    }
+   ],
+   "safety": "Put no people in a picture without asking them, and keep the pictures to yourself."
+  },
+  "picture-file": {
+   "title": "A picture file",
+   "materials": "A free picture collection of a library or museum, paper and pencil",
+   "setup": "Your question: {q}",
+   "say": "Find one picture, at least a hundred years old, that could answer it. Before you read the caption, write what you see, corner by corner. Then read who made it, when and for whom. Decide where the maker’s hand came in: view, arranging, later change or words. Write one thing you may take from it and one you may not. Name another source that could test it.",
+   "watch": [
+    {
+     "see": "If your list begins with a meaning:",
+     "means": "Meanings come faster than things.",
+     "next": "Cross it out and write the thing itself."
+    },
+    {
+     "see": "If you find no maker:",
+     "means": "That is common.",
+     "next": "Write “maker not given” and be more careful."
+    },
+    {
+     "see": "If you treat everything in it as true, or nothing:",
+     "means": "All or nothing is easier.",
+     "next": "Find what nobody had a reason to change."
+    }
+   ],
+   "safety": "Use the pages of libraries and museums."
+  }
+ },
+ "lines": {
+  "hand": "Where was this picture shaped the most? Tap one. Then tap the check mark.",
+  "hand.v": "Nothing was moved or altered. The maker chose where to stand and when.",
+  "hand.s": "People or things were put in place first.",
+  "hand.l": "The finished picture was changed.",
+  "hand.w": "The picture stayed the same. The words tell you what to think.",
+  "hand.r1": "The place to stand made the square look full.",
+  "hand.r2": "One moment out of forty was picked.",
+  "hand.r3": "The edge of the frame cuts the highway off.",
+  "hand.r4": "Near things look large. The view does it.",
+  "hand.r5": "The high place takes the faces away.",
+  "hand.r6": "She chose the moment and moved nothing.",
+  "hand.r7": "The choice of what to include shaped the map.",
+  "hand.r8": "Another hour would have shown another rally.",
+  "hand.r9": "He moved the skull, not only the camera.",
+  "hand.r10": "Clothes and garden were arranged for the picture.",
+  "hand.r11": "The fairies were put there.",
+  "hand.r12": "The act was done again for the camera.",
+  "hand.r13": "The table was arranged to be painted.",
+  "hand.r14": "Somebody put them in a row.",
+  "hand.r15": "The scene was made ready.",
+  "hand.r16": "The armor was put on for the picture.",
+  "hand.r17": "He was taken out afterward.",
+  "hand.r18": "The negative was altered later.",
+  "hand.r19": "The smoke came in later.",
+  "hand.r20": "Someone painted over it later.",
+  "hand.r21": "The colors were added later.",
+  "hand.r22": "The picture was cut after it was made.",
+  "hand.r23": "The two were put together later.",
+  "hand.r24": "The picture was altered before it went out.",
+  "hand.r25": "One picture, two titles.",
+  "hand.r26": "The caption accuses. The photo does not.",
+  "hand.r27": "The false date sits in the text.",
+  "hand.r28": "The name puts a story into your head.",
+  "hand.r29": "The claim is in the text.",
+  "hand.r30": "The title tells you whose side to take.",
+  "hand.r31": "Beside this text the calm looks sinister.",
+  "hand.r32": "The label made him a pirate.",
+  "use.i1": "For what is the print good evidence? Tap one. Then tap the check mark.",
+  "use.i1.why": "He worked from a letter and a sketch. The print was copied for over two hundred years.",
+  "use.i2": "What does this teach about pictures? Tap one. Then tap the check mark.",
+  "use.i2.why": "Copyists copied the print and not the animal.",
+  "use.i3": "What is certain without any more research? Tap one. Then tap the check mark.",
+  "use.i3.why": "Which came first and why had to be studied. Stones that had slipped gave the clue.",
+  "use.i4": "What is still open? Tap one. Then tap the check mark.",
+  "use.i4.why": "Fenton may have wanted a stronger picture. Soldiers also gathered balls for use.",
+  "use.i5": "Why did many people believe the photos in 1920? Tap one. Then tap the check mark.",
+  "use.i5.why": "Experts looked for tricks in the negative. The trick stood in front of the lens.",
+  "use.i6": "What did this not prove? Tap one. Then tap the check mark.",
+  "use.i6.why": "A true photo of a paper fairy is still a photo of paper.",
+  "use.i7": "What did the caption leave out for decades? Tap one. Then tap the check mark.",
+  "use.i7.why": "Florence Owens Thompson was Cherokee. She said that parts of the story were wrong.",
+  "use.i8": "What follows for her photos? Tap one. Then tap the check mark.",
+  "use.i8.why": "A purpose does not make a photo false. It tells you why this one was picked.",
+  "use.i9": "What do his notes add? Tap one. Then tap the check mark.",
+  "use.i9.why": "A name can be found in a school list or a census. A face alone cannot.",
+  "use.i10": "What is the fairest use? Tap one. Then tap the check mark.",
+  "use.i10.why": "Both sides wanted something. Records from another source help to weigh them.",
+  "use.i11": "Is the map wrong? Tap one. Then tap the check mark.",
+  "use.i11.why": "No flat map keeps everything. Ask what it was drawn for.",
+  "use.i12": "A scene shows Harold swearing an oath to William. What is it good evidence for? Tap one. Then tap the check mark.",
+  "use.i12.why": "If Harold broke an oath, William was in the right. English sources tell it differently.",
+  "use.i13": "Why can these be more reliable than the oath? Tap one. Then tap the check mark.",
+  "use.i13.why": "What stands in the background is often drawn from daily life. Check it against finds.",
+  "use.i14": "For what is the print strong evidence? Tap one. Then tap the check mark.",
+  "use.i14.why": "It was sold within weeks and stirred people up. The design was by Henry Pelham.",
+  "use.i15": "What can a historian learn from the changed print? Tap one. Then tap the check mark.",
+  "use.i15.why": "The lie is a source, too: it shows what was dangerous to show.",
+  "use.i16": "What can you say about the merchant’s house? Tap one. Then tap the check mark.",
+  "use.i16.why": "He wanted to look learned and rich. The things came from the studio.",
+  "use.i17": "What do you conclude? Tap one. Then tap the check mark.",
+  "use.i17.why": "Look for the porters in tax lists, court records and tools.",
+  "use.i18": "Where are the people? Tap one. Then tap the check mark.",
+  "use.i18.why": "Who walked on was too quick for the slow plate.",
+  "use.i19": "A student writes: “They were unhappy.” What else could it be? Tap one. Then tap the check mark.",
+  "use.i19.why": "Smiling was not yet a habit for portraits. Diaries tell more about moods.",
+  "use.i20": "What does the size tell? Tap one. Then tap the check mark.",
+  "use.i20.why": "The picture follows a rule that viewers knew. It is no record of his height.",
+  "use.i21": "You find a list: “dog = loyalty”. What do you still have to do? Tap one. Then tap the check mark.",
+  "use.i21.why": "She may also have had this very dog. Some tombs give its name.",
+  "use.i22": "What should you add to the card? Tap one. Then tap the check mark.",
+  "use.i22.why": "The people did not choose this title. Some museums now look for their names.",
+  "use.i23": "What do you now know? Tap one. Then tap the check mark.",
+  "use.i23.why": "A true photo with a false caption is a very common kind of fake.",
+  "use.i24": "What does the picture prove about 1890? Tap one. Then tap the check mark.",
+  "use.i24.why": "It was put together from many pictures. It can show what we imagine today.",
+  "use.i25": "Which one do you trust? Tap one. Then tap the check mark.",
+  "use.i25.why": "The first may know the ground, the second the uniforms and the wishes of the court. Compare.",
+  "use.i26": "What is the best next step? Tap one. Then tap the check mark.",
+  "use.i26.why": "The sun may have come out for five minutes. Do not vote, check the times.",
+  "use.i27": "What other source would test this best? Tap one. Then tap the check mark.",
+  "use.i27.why": "They had another reason to speak. The album was made to impress buyers.",
+  "use.i28": "What is the use of this? Tap one. Then tap the check mark.",
+  "use.i28.why": "The eye jumps to the middle. The corners often hold the surprise.",
+  "use.i29": "What do you do first? Tap one. Then tap the check mark.",
+  "use.i29.why": "Archives mix up labels. The back of the print or the film number may help.",
+  "use.i30": "Which case speaks against this? Tap one. Then tap the check mark.",
+  "use.i30.why": "Even a picture with an aim holds things that nobody thought of hiding."
+ }
+}

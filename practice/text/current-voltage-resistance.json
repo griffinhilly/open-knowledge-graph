@@ -1,0 +1,261 @@
+{
+ "title": "Current, voltage, resistance",
+ "intro": "You are learning three ideas about electric circuits: how much charge flows, what pushes it and what holds it back.",
+ "errors": {
+  "multiplies-instead": {
+   "means": "You may have multiplied where the rule needs a division.",
+   "next": "Check that more ohms give you less current."
+  },
+  "divides-instead": {
+   "means": "You may have divided where the rule needs a multiplication.",
+   "next": "Start from volts = amperes × ohms."
+  },
+  "divides-the-wrong-way": {
+   "means": "The two numbers may have swapped places.",
+   "next": "Put the volts on top."
+  },
+  "adds-instead": {
+   "means": "You may have added numbers with different units.",
+   "next": "Write the rule first, then put the numbers in."
+  },
+  "subtracts-instead": {
+   "means": "You may have subtracted numbers with different units.",
+   "next": "Write the rule first, then put the numbers in."
+  },
+  "halves-it": {
+   "means": "You may have shared something that is not shared here.",
+   "next": "Ask what is divided, if anything."
+  },
+  "doubles-it": {
+   "means": "You may have counted a factor of two that is not there.",
+   "next": "Read again what is there only once."
+  },
+  "thinks-current-is-used-up": {
+   "means": "You may think a lamp eats up some of the current.",
+   "next": "Ask where the missing charge could have gone."
+  },
+  "forgets-the-time": {
+   "means": "You may have given all the charge, not the charge each second.",
+   "next": "Share the charge over the seconds."
+  },
+  "turns-the-rule-round": {
+   "means": "You may have turned the rule the wrong way.",
+   "next": "Try 12 volts with easy numbers of ohms."
+  },
+  "thinks-nothing-changes": {
+   "means": "You may have left the current as it was, although one thing changed.",
+   "next": "Find which side of the rule the change is on."
+  },
+  "slips-a-place": {
+   "means": "A decimal point may have slipped.",
+   "next": "Remember that 1,000 milliamperes make 1 ampere."
+  },
+  "mixes-up-the-three": {
+   "means": "You may have picked by a feeling of strength, not by the meaning.",
+   "next": "Ask whether it is the flow, the push or the hindrance."
+  },
+  "mixes-up-direct-and-inverse": {
+   "means": "You may have used the wrong kind of link between the two.",
+   "next": "Voltage and current grow together, but resistance and current do not."
+  }
+ },
+ "tasks": {
+  "volts-amperes-ohms": {
+   "title": "Volts, amperes, ohms",
+   "about": "This checks that you can work out current, voltage and resistance."
+  },
+  "twice-the-push": {
+   "title": "Twice the push",
+   "about": "This checks that you can tell which quantities grow together and which move in opposite ways."
+  },
+  "who-is-meant": {
+   "title": "Which is meant?",
+   "about": "This checks that you can tell current, voltage and resistance apart."
+  },
+  "the-crowd-in-the-hall": {
+   "title": "Paper bits in a loop",
+   "materials": "paper and a pencil; about 20 small paper bits as the charge; a ruler as the narrow place",
+   "setup": "Draw a loop as wide as your hand, with a battery, a lamp and wires. Lay the bits all along the wires, since they are there before anything is switched on.\nThe change:\n{c}",
+   "say": "1. Move all bits one step around, all at the same time, never one alone.\n2. Say what one bit does and what the whole loop does.\n3. Now make the change. How must the bits move now?\n4. Compare:\n{r}\n5. Say it with the words current, voltage and resistance.\n6. What does this model show badly?\n{m}\n7. Explain why a far lamp goes on at once, although each electron drifts more slowly than a snail.",
+   "watch": [
+    {
+     "see": "If you send bits out of the battery into an empty wire:",
+     "means": "The wire is full of electrons from the start.",
+     "next": "Lay bits everywhere first."
+    },
+    {
+     "see": "If fewer bits come back than went out:",
+     "means": "That would mean charge was used up.",
+     "next": "Say what the lamp takes, if not bits: energy."
+    },
+    {
+     "see": "If you say that the electrons race around at the speed of light:",
+     "means": "The push spreads that fast, but each electron drifts less than a millimeter a second in an ordinary wire.",
+     "next": "Move all bits together, so the last one starts with the first."
+    },
+    {
+     "see": "When you use all three words, each with its own job:",
+     "means": "You have sorted the three.",
+     "next": "Say what happens when two of them change at once."
+    }
+   ],
+   "safety": "Use paper only: no battery, wire or lamp is needed. Nobody tries anything at an outlet, a cord or a charger.",
+   "values": {
+    "the battery gives twice the voltage": "The battery gives twice the voltage.",
+    "every bit moves twice as fast: twice the current": "Every bit moves twice as fast, so the current is twice as large.",
+    "the paper does not show where the energy goes": "The paper does not show where the energy goes.",
+    "a second equal lamp joins the same loop": "A second equal lamp joins the same loop.",
+    "every bit in the whole loop moves half as fast, also before the first lamp": "Every bit in the whole loop moves half as fast, also before the first lamp.",
+    "it looks as if the battery had to know about the second lamp; in truth the slow-down spreads almost at once": "It looks as if the battery had to know about the second lamp. In truth the slow-down spreads almost at once.",
+    "the wire is cut at one place": "The wire is cut at one place.",
+    "all bits stop, also far from the cut": "All bits stop, also far from the cut.",
+    "real air can be crossed by a spark if the voltage is very high": "A spark can cross real air if the voltage is very high.",
+    "one part of the wire becomes half as wide": "One part of the wire becomes half as wide.",
+    "the whole loop slows down; in the narrow part the bits go faster than elsewhere, but as many pass each second": "The whole loop slows down. In the narrow part the bits go faster than elsewhere, but as many pass each second.",
+    "the bits are far too few and too large": "The bits are far too few and too large.",
+    "the lamp is swapped for one with a third of the resistance": "The lamp is swapped for one with a third of the resistance.",
+    "every bit moves three times as fast": "Every bit moves three times as fast.",
+    "nothing on paper gets hot, and a real wire can": "Nothing on paper gets hot, but a real wire can."
+   }
+  },
+  "mend-the-circuit-claim": {
+   "title": "Mend the claim",
+   "materials": "paper and a pencil",
+   "setup": "Somebody writes:\n“{x}”",
+   "say": "1. Say which word is used wrongly.\n2. Give a case with numbers that breaks the claim.\n3. Compare:\n{e}\n4. Write it again with the right word.\n5. Explain it to somebody with water in pipes. Then say where the water picture fails: water runs out of a cut pipe, but charge does not run out of a cut wire.",
+   "watch": [
+    {
+     "see": "If you swap the word but cannot give numbers:",
+     "means": "The new word may be a guess.",
+     "next": "Choose easy ones: 12 volts and 4 ohms."
+    },
+    {
+     "see": "If you say that voltage flows:",
+     "means": "Voltage is between two points, and it is charge that flows.",
+     "next": "Read voltage as a difference in height."
+    },
+    {
+     "see": "If your new sentence would convince somebody else:",
+     "means": "You see where the mistake comes from.",
+     "next": "Find such a sentence in an advertisement or a film."
+    }
+   ],
+   "safety": "Use paper only. Real circuits belong to the lesson on simple circuits, with a grown-up. Do nothing at an outlet.",
+   "values": {
+    "The lamp uses up half of the current.": "The lamp uses up half of the current.",
+    "12 volts flow through the wire.": "12 volts flow through the wire.",
+    "A battery is a can full of current.": "A battery is a can full of current.",
+    "A thick wire gives more resistance, for there is more metal in the way.": "A thick wire gives more resistance, for there is more metal in the way.",
+    "More ohms, more current: 12 volts and 6 ohms give more than 12 volts and 3 ohms.": "More ohms, more current: 12 volts and 6 ohms give more than 12 volts and 3 ohms.",
+    "as much comes out as goes in; the lamp takes energy: each coulomb leaves with less of it": "As much comes out as goes in. The lamp takes energy, so each coulomb leaves with less of it.",
+    "voltage does not flow; say: 12 volts between the ends drive a current of so many amperes": "Voltage does not flow. Say that 12 volts between the ends drive a current of so many amperes.",
+    "it stores chemical energy; the charge is in the wires already; how much flows depends on the loop": "It stores chemical energy. The charge is in the wires already, and how much flows depends on the loop.",
+    "more metal is more room: the thick wire has less resistance": "More metal is more room, so the thick wire has less resistance.",
+    "12 / 6 = 2 amperes, 12 / 3 = 4 amperes: more ohms, less current": "12 / 6 = 2 amperes and 12 / 3 = 4 amperes, so more ohms give less current."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How large is the current? Tap one. Then tap the check mark.",
+  "num.i1.why": "Current = volts / ohms, so 6 / 3 = 2.",
+  "num.i2": "How large is the current? Tap one. Then tap the check mark.",
+  "num.i2.why": "Current = volts / ohms, so 12 / 4 = 3.",
+  "num.i3": "How large is the current? Tap one. Then tap the check mark.",
+  "num.i3.why": "Current = volts / ohms, so 9 / 3 = 3.",
+  "num.i4": "How large is the current? Tap one. Then tap the check mark.",
+  "num.i4.why": "Current = volts / ohms, so 12 / 2 = 6.",
+  "num.i5": "How large is the current? Tap one. Then tap the check mark.",
+  "num.i5.why": "Current = volts / ohms, so 24 / 8 = 3.",
+  "num.i6": "Which voltage drives it? Tap one. Then tap the check mark.",
+  "num.i6.why": "Volts = amperes × ohms, so 2 × 5 = 10.",
+  "num.i7": "Which voltage drives it? Tap one. Then tap the check mark.",
+  "num.i7.why": "Volts = amperes × ohms, so 3 × 4 = 12.",
+  "num.i8": "Which voltage drives it? Tap one. Then tap the check mark.",
+  "num.i8.why": "Volts = amperes × ohms, so 0.5 × 12 = 6.",
+  "num.i9": "Which voltage drives it? Tap one. Then tap the check mark.",
+  "num.i9.why": "Volts = amperes × ohms, so 4 × 3 = 12.",
+  "num.i10": "What is its resistance now? Tap one. Then tap the check mark.",
+  "num.i10.why": "Ohms = volts / amperes, so 12 / 3 = 4.",
+  "num.i11": "What is its resistance now? Tap one. Then tap the check mark.",
+  "num.i11.why": "Ohms = volts / amperes, so 6 / 0.5 = 12.",
+  "num.i12": "What is its resistance now? Tap one. Then tap the check mark.",
+  "num.i12.why": "Ohms = volts / amperes, so 9 / 1.5 = 6.",
+  "num.i13": "What is its resistance now? Tap one. Then tap the check mark.",
+  "num.i13.why": "Ohms = volts / amperes, so 12 / 2.5 = 4.8.",
+  "num.i14": "How much flows out of lamp B? Tap one. Then tap the check mark.",
+  "num.i14.why": "In one loop the current is the same everywhere. The lamps take energy, not charge.",
+  "num.i15": "How much flows out of lamp B? Tap one. Then tap the check mark.",
+  "num.i15.why": "In one loop the current is the same everywhere. The lamps take energy, not charge.",
+  "num.i16": "How much flows out of lamp B? Tap one. Then tap the check mark.",
+  "num.i16.why": "In one loop the current is the same everywhere. The lamps take energy, not charge.",
+  "num.i17": "How large is the current? Tap one. Then tap the check mark.",
+  "num.i17.why": "One ampere is one coulomb each second, so 12 / 4 = 3.",
+  "num.i18": "How large is the current? Tap one. Then tap the check mark.",
+  "num.i18.why": "One ampere is one coulomb each second, so 30 / 5 = 6.",
+  "num.i19": "How large is the current? Tap one. Then tap the check mark.",
+  "num.i19.why": "One ampere is one coulomb each second, so 2 / 10 = 0.2.",
+  "num.i20": "How large is the current? Tap one. Then tap the check mark.",
+  "num.i20.why": "One ampere is one coulomb each second, so 18 / 3 = 6.",
+  "num.i21": "How large is the current now? Tap one. Then tap the check mark.",
+  "num.i21.why": "3 times the push gives 3 times the flow: 6.",
+  "num.i22": "How large is the current now? Tap one. Then tap the check mark.",
+  "num.i22.why": "2 times the push gives 2 times the flow: 3.",
+  "num.i23": "How large is the current now? Tap one. Then tap the check mark.",
+  "num.i23.why": "2 times the push gives 2 times the flow: 8.",
+  "num.i24": "How large is the current now? Tap one. Then tap the check mark.",
+  "num.i24.why": "4 times the push gives 4 times the flow: 12.",
+  "num.i25": "How large is the current now? Tap one. Then tap the check mark.",
+  "num.i25.why": "2 times the resistance leaves 1/2 of the flow: 3.",
+  "num.i26": "How large is the current now? Tap one. Then tap the check mark.",
+  "num.i26.why": "3 times the resistance leaves 1/3 of the flow: 4.",
+  "num.i27": "How large is the current now? Tap one. Then tap the check mark.",
+  "num.i27.why": "4 times the resistance leaves 1/4 of the flow: 2.",
+  "num.i28": "How large is the current now? Tap one. Then tap the check mark.",
+  "num.i28.why": "3 times the resistance leaves 1/3 of the flow: 3.",
+  "num.i29": "How many amperes is that? Tap one. Then tap the check mark.",
+  "num.i29.why": "A thousand milliamperes make one ampere: 200 / 1,000 = 0.2.",
+  "num.i30": "How many amperes is that? Tap one. Then tap the check mark.",
+  "num.i30.why": "A thousand milliamperes make one ampere: 500 / 1,000 = 0.5.",
+  "num.i31": "How many amperes is that? Tap one. Then tap the check mark.",
+  "num.i31.why": "A thousand milliamperes make one ampere: 350 / 1,000 = 0.35.",
+  "num.i32": "How many amperes is that? Tap one. Then tap the check mark.",
+  "num.i32.why": "A thousand milliamperes make one ampere: 250 / 1,000 = 0.25.",
+  "which": "Which of the three is meant? Tap one. Then tap the check mark.",
+  "which.r1": "The ampere belongs to the flow.",
+  "which.r2": "Charge cannot pile up or vanish on the way.",
+  "which.r3": "One coulomb of charge each second is one ampere.",
+  "which.r4": "Twice the resistance lets half the flow through.",
+  "which.r5": "Without a closed loop nothing flows.",
+  "which.r6": "Liters each second stand for charge each second.",
+  "which.r7": "The drift of the electrons is the flow.",
+  "which.r8": "What flows must pass through the meter.",
+  "which.r9": "More push drives more flow.",
+  "which.r10": "The sliding string stands for charge that flows.",
+  "which.r11": "Too much flow heats the thin wire.",
+  "which.r12": "The push is there also when nothing flows.",
+  "which.r13": "It is a difference, like a difference in height.",
+  "which.r14": "The difference in height drives the water.",
+  "which.r15": "The pushes of the two cells add up.",
+  "which.r16": "The push can be there without any flow.",
+  "which.r17": "One volt is one joule for each coulomb.",
+  "which.r18": "The pull stands for the push of the battery.",
+  "which.r19": "To drive the same flow through more ohms takes more push.",
+  "which.r20": "Between two points of one wire there is almost none. Between wire and ground there is very much, so people stay far away.",
+  "which.r21": "The number is in volts and tells how strongly the battery can push.",
+  "which.r22": "Too much push drives too much flow, and the thread burns out.",
+  "which.r23": "A longer way and less room make it harder to pass.",
+  "which.r24": "Copper lets charge pass easily.",
+  "which.r25": "A narrow pipe holds the flow back.",
+  "which.r26": "Ohms count volts for each ampere.",
+  "which.r27": "The charge has twice the way through the metal.",
+  "which.r28": "A thicker wire is like more lanes side by side.",
+  "which.r29": "The grip slows the whole loop.",
+  "which.r30": "Charge gives off much energy where it is hard to pass.",
+  "which.r31": "The more volts each ampere needs, the harder it is to pass.",
+  "which.r32": "This is the rule read from the other side.",
+  "which.r33": "Hot atoms shake more and get in the way more.",
+  "which.i": "How much charge flows past each second.",
+  "which.v": "How strong the push is between two points.",
+  "which.r": "How hard it is for charge to pass."
+ }
+}

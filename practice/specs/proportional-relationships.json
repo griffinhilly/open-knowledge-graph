@@ -1,0 +1,525 @@
+{
+ "topic": "proportional-relationships",
+ "learner": "self",
+ "understand": {
+  "ratio": "y is proportional to x when y divided by x is the same number for every pair (x not zero)",
+  "k": "that number is the constant of proportionality k, the same as the unit rate: how much y goes with 1 of x",
+  "forms": "a table with equal ratios, a straight line through (0, 0) and the equation y = kx say the same thing",
+  "start": "a straight line that misses (0, 0) has a start amount, so the ratio is not constant",
+  "point": "the point (1, k) lies on the line; every point (x, y) on it tells one matching pair"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "finds the constant of proportionality in a table"
+  },
+  "use": {
+   "claim": "produce",
+   "does": "finds a missing value in a proportional relationship"
+  },
+  "judge": {
+   "claim": "transfer",
+   "does": "tells from tables, graphs, equations and stories whether a relationship is proportional"
+  },
+  "three": {
+   "claim": "explain",
+   "does": "shows one relationship as table, graph and equation and says where k is in each"
+  }
+ },
+ "errors": {
+  "takes-every-line-for-proportional": {
+   "looks": "takes any straight line or any steady growth for proportional",
+   "suggests": "the line must also go through (0, 0)",
+   "next": "what is y when x is 0?"
+  },
+  "checks-one-pair-only": {
+   "looks": "tests one or two pairs and stops",
+   "suggests": "one pair that does not fit is enough to spoil it",
+   "next": "divide y by x in every row"
+  },
+  "needs-zero-in-the-table": {
+   "looks": "says no because the table does not show 0",
+   "suggests": "the rows shown can all have the same ratio without it",
+   "next": "divide y by x in the rows you have"
+  },
+  "takes-the-start-for-k": {
+   "looks": "takes the start amount for the constant",
+   "suggests": "k tells how much y is added for each 1 of x",
+   "next": "which number is multiplied by x?"
+  },
+  "reads-a-point-as-a-total": {
+   "looks": "mixes up what the two numbers of a point stand for",
+   "suggests": "the first number belongs to x, the second to y",
+   "next": "say the point as a sentence with both units"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "gives-another-number-from-the-story": {
+   "looks": "gives a number from the question that was not asked for",
+   "suggests": "may have stopped at the first number that fits",
+   "next": "read the question again and name its unit"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "k-from-a-table",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "table"
+    ]
+   }
+  },
+  {
+   "id": "from-one-pair-to-another",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "direct"
+    ]
+   }
+  },
+  {
+   "id": "same-ratio-everywhere",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "same",
+    "items": [
+     {
+      "id": "i1",
+      "show": "x: 2, 5, 8\ny: 6, 15, 24",
+      "a": "yes, y/x is 3 each time",
+      "no": {
+       "yes, both rows go up": "claims-too-much",
+       "no, x = 0 is missing": "needs-zero-in-the-table"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "x: 1, 2, 3\ny: 4, 8, 13",
+      "a": "no, 13/3 is not 4",
+      "no": {
+       "yes, the first ratios are both 4": "checks-one-pair-only",
+       "no, y grows faster than x": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "x: 1, 2, 3\ny: 7, 9, 11",
+      "a": "no, 7/1 and 9/2 differ",
+      "no": {
+       "yes, y goes up by 2 each time": "takes-every-line-for-proportional",
+       "yes, the points lie on a line": "takes-every-line-for-proportional"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "x: 4, 6, 10\ny: 2, 3, 5",
+      "a": "1/2",
+      "no": {
+       "2": "divides-the-wrong-way-around",
+       "−2": "subtracts-instead"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A graph is a straight line through (3, 6) and (5, 10).",
+      "a": "yes, both points have y/x = 2",
+      "no": {
+       "yes, because it is a straight line": "takes-every-line-for-proportional",
+       "no, the point (0, 0) is not named": "needs-zero-in-the-table"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A graph is a straight line through (0, 0) and (4, 10).",
+      "a": "2.5",
+      "no": {
+       "0.4": "divides-the-wrong-way-around",
+       "6": "subtracts-instead"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A straight line goes through (0, 0) and (3, 12).",
+      "a": "(5, 20)",
+      "no": {
+       "(5, 14)": "adds-instead-of-scaling",
+       "(6, 15)": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "y = 0.4x",
+      "no": {
+       "y = x + 4": "takes-every-line-for-proportional",
+       "y = 4/x": "mixes-up-direct-and-inverse"
+      }
+     },
+     {
+      "id": "i9",
+      "a": "y = 2x + 1",
+      "no": {
+       "y = x": "claims-too-much",
+       "y = x/7": "claims-too-much"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "y = 6x tells the pay y in dollars for x hours of work.",
+      "a": "6 dollars for each hour",
+      "no": {
+       "6 hours for each dollar": "divides-the-wrong-way-around",
+       "6 dollars before the work begins": "takes-the-start-for-k"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A graph shows gallons of gas across and miles up. The point (3, 96) is on it.",
+      "a": "3 gallons are enough for 96 miles",
+      "no": {
+       "96 gallons are enough for 3 miles": "reads-a-point-as-a-total",
+       "each gallon is enough for 96 miles": "reads-a-point-as-a-total"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A graph shows pounds of rice across and dollars up. It is a line through (0, 0).",
+      "a": "(1, 1.6)",
+      "no": {
+       "(0, 0)": "may-be-guessing",
+       "(5, 8)": "reads-a-point-as-a-total"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A gym costs 20 dollars to join and 10 dollars each month.",
+      "a": "no, 20 dollars come before month one",
+      "no": {
+       "yes, 10 dollars are added each month": "takes-every-line-for-proportional",
+       "no, the price of a month changes": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A gym costs nothing to join and 15 dollars each month.",
+      "a": "yes, cost = 15 × months",
+      "no": {
+       "no, the total cost keeps on growing": "may-be-guessing",
+       "no, you must first pay something to join": "gives-another-number-from-the-story"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A candle is 20 cm tall and burns down 2 cm each hour.",
+      "a": "no, at the start it is 20 cm, not 0",
+      "no": {
+       "yes, it loses the same length each hour": "takes-every-line-for-proportional",
+       "no, because it does not burn steadily": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A candle burns down 2 cm each hour.",
+      "a": "yes, it is 2 × hours",
+      "no": {
+       "no, the candle gets shorter": "may-be-guessing",
+       "no, it was tall at the start": "takes-the-start-for-k"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The side of a square is x. Its area is y.",
+      "a": "no, twice the side gives 4 times the area",
+      "no": {
+       "yes, a longer side gives a larger area": "claims-too-much",
+       "yes, y is 0 when x is 0": "checks-one-pair-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The side of a square is x. The distance around it is y.",
+      "a": "4",
+      "no": {
+       "2": "may-be-guessing",
+       "1/4": "divides-the-wrong-way-around"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "3 inches on a map stand for 45 miles.",
+      "a": "y = 15x",
+      "no": {
+       "y = 45x": "reads-a-point-as-a-total",
+       "y = x + 42": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Eight tickets cost 60 dollars, all at the same price.",
+      "a": "c = 7.5t",
+      "no": {
+       "t = 7.5c": "divides-the-wrong-way-around",
+       "c = t + 52": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two trains: A has y = 80x. B is in a table: 2 hours, 170 miles; 4 hours, 340 miles.",
+      "a": "B, at 85 miles an hour",
+      "no": {
+       "A, at 80 miles an hour": "may-be-guessing",
+       "B, at 170 miles an hour": "reads-a-point-as-a-total"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Two lines start at (0, 0). Line P is steeper than line Q.",
+      "a": "P has the larger k.",
+      "no": {
+       "Q has the larger k.": "divides-the-wrong-way-around",
+       "Both have the same k.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "y is proportional to x. When x is 6, y is 9.",
+      "a": "15",
+      "no": {
+       "13": "adds-instead-of-scaling",
+       "6 2/3": "divides-the-wrong-way-around"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "y is proportional to x.",
+      "a": "It becomes 3 times as large.",
+      "no": {
+       "It becomes 3 larger.": "adds-instead-of-scaling",
+       "It becomes 9 times as large.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Mia: y/x is 5 in the first row, so the table is proportional.",
+      "a": "the other rows",
+      "no": {
+       "the row for zero": "needs-zero-in-the-table",
+       "the graph on paper": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Sam’s table: x is 3, 5, 9 and y is 4.5, 7.5, 13.5.\nSam: there is no row for 0, so I cannot tell.",
+      "a": "no, all three ratios are 1.5",
+      "no": {
+       "yes, the row for 0 decides": "needs-zero-in-the-table",
+       "no, both columns go up": "claims-too-much"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: the graph goes through (2, 5)\nLine 2: k = 5 − 2\nLine 3: k = 3\nLine 4: y = 3x",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A phone uses 12% of its battery in 3 hours, always at the same rate.",
+      "a": "p = 4h",
+      "no": {
+       "p = 12h": "reads-a-point-as-a-total",
+       "p = 100 − 4h": "gives-another-number-from-the-story"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "y = kx, and k is 0.25.",
+      "a": "Each y is a quarter of its x.",
+      "no": {
+       "Each y is 0.25 more than its x.": "adds-instead-of-scaling",
+       "Each x is a quarter of its y.": "divides-the-wrong-way-around"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Miles: 5, 10, 25\nKilometers, rounded: 8, 16, 40",
+      "a": "yes, 1.6 for each mile",
+      "no": {
+       "no, the gap grows: 3, 6, 15": "may-be-guessing",
+       "no, there is no row for 0": "needs-zero-in-the-table"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-story-three-ways",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a printer prints 6 pages in 2 minutes, always at the same speed",
+      "k": "3 pages a minute",
+      "e": "y = 3x",
+      "b": "2 pages were already in the tray"
+     },
+     {
+      "s": "4 pounds of pears cost 6 dollars",
+      "k": "1.5 dollars a pound",
+      "e": "y = 1.5x",
+      "b": "the bag costs 1 dollar"
+     },
+     {
+      "s": "a tap fills 10 cups in 4 minutes, always at the same speed",
+      "k": "2.5 cups a minute",
+      "e": "y = 2.5x",
+      "b": "there were already 5 cups in the bowl"
+     },
+     {
+      "s": "a hiker walks 5 miles in 2 hours without changing speed",
+      "k": "2.5 miles an hour",
+      "e": "y = 2.5x",
+      "b": "the hiker began at mile marker 3"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil, a ruler",
+   "setup": "the story: {s}",
+   "ask": "make a table with x = 1, 2, 4 and 6 | draw the points and the line; does it go through (0, 0)? | write the equation y = kx | circle k in all three: in the table it is y/x, on the graph the height at x = 1, in the equation the number in front of x (here {k}, so {e}) | now change the story: {b}; draw the new line in the same picture | say in two sentences what changed and what stayed",
+   "watch": [
+    {
+     "see": "the new line is just as steep but higher",
+     "means": "the start changed, the rate did not",
+     "next": "divide y by x in two rows of the new story: the ratios are no longer equal"
+    },
+    {
+     "see": "k came out upside down",
+     "means": "x and y may have changed places",
+     "next": "say what 1 of x brings, with its unit"
+    },
+    {
+     "see": "the points do not lie on one line",
+     "means": "one pair may be off",
+     "next": "divide y by x in each row and look for the odd one"
+    },
+    {
+     "see": "the new line is steeper",
+     "means": "the start was perhaps counted again for each x",
+     "next": "add the extra amount only once"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fresh tables that are or are not proportional": "no generator form; the statement game has 30",
+  "slope, y = mx + b, inverse variation": "later topics"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/2/2/10/preparation.html",
+  "https://cpalms.org/PreviewStandard/Preview/15468 (summary only)"
+ ],
+ "lines": {
+  "same.i1": "Is y proportional to x?",
+  "same.i1.why": "6/2, 15/5 and 24/8 are all 3.",
+  "same.i2": "Is y proportional to x?",
+  "same.i2.why": "One row that does not fit is enough: 13/3 is more than 4.",
+  "same.i3": "Is y proportional to x?",
+  "same.i3.why": "Equal steps make a straight line. It starts at (0, 5), not at (0, 0).",
+  "same.i4": "What is k in y = kx?",
+  "same.i4.why": "Divide y by x: 2/4, 3/6 and 5/10 are all 1/2.",
+  "same.i5": "Is y proportional to x?",
+  "same.i5.why": "Go on down by 2 for each 1 of x: from (3, 6) you reach (0, 0).",
+  "same.i6": "What is k?",
+  "same.i6.why": "Divide y by x: 10/4 = 2.5.",
+  "same.i7": "Which point also lies on it?",
+  "same.i7.why": "Every point has y = 4x, and 4 × 5 = 20.",
+  "same.i8": "Which equation is a proportional relationship?",
+  "same.i8.why": "It has the form y = kx, here with k = 0.4.",
+  "same.i9": "Which equation is not a proportional relationship?",
+  "same.i9.why": "At x = 0 it gives 1, not 0. In the others k is 1 and 1/7.",
+  "same.i10": "What does the 6 mean?",
+  "same.i10.why": "The number in front of x is the unit rate: the pay for 1 hour.",
+  "same.i11": "What does this point say?",
+  "same.i11.why": "The first number is x, the gallons. The second is y, the miles.",
+  "same.i12": "Which point shows the price of one pound?",
+  "same.i12.why": "At x = 1 the height of the line is the unit rate, k.",
+  "same.i13": "Is the total cost proportional to the months?",
+  "same.i13.why": "After 1 month you paid 30 dollars, after 2 months 40. Twice the time is not twice the cost.",
+  "same.i14": "Is the total cost proportional to the months?",
+  "same.i14.why": "With 0 months the cost is 0, and each month adds the same 15.",
+  "same.i15": "Is its height proportional to the hours?",
+  "same.i15.why": "A steady change is not enough. The ratio of height to hours is not constant.",
+  "same.i16": "Is the length that has burned away proportional to the hours?",
+  "same.i16.why": "After 0 hours nothing is gone. After 3 hours 6 cm are gone, after 6 hours 12 cm.",
+  "same.i17": "Is y proportional to x?",
+  "same.i17.why": "Sides 1, 2, 3 give areas 1, 4, 9. The ratios 1, 2, 3 differ.",
+  "same.i18": "What is k in y = kx?",
+  "same.i18.why": "The distance around is 4 times the side, for every square.",
+  "same.i19": "Which equation gives the miles y for x inches?",
+  "same.i19.why": "45 ÷ 3 = 15 miles for each inch.",
+  "same.i20": "Which equation gives the cost c for t tickets?",
+  "same.i20.why": "One ticket costs 60 ÷ 8 = 7.50 dollars.",
+  "same.i21": "Which train is faster?",
+  "same.i21.why": "170 ÷ 2 = 85, and 340 ÷ 4 = 85.",
+  "same.i22": "What do you know about k?",
+  "same.i22.why": "At x = 1 the steeper line is higher, and that height is k.",
+  "same.i23": "What is y when x is 10?",
+  "same.i23.why": "k = 9/6 = 1.5, and 1.5 × 10 = 15.",
+  "same.i24": "What happens to y when x becomes three times as large?",
+  "same.i24.why": "In y = kx one factor is tripled, so the product is tripled.",
+  "same.i25": "What is missing in her check?",
+  "same.i25.why": "One pair always has some ratio. Only equal ratios in every row show it.",
+  "same.i26": "Is Sam right?",
+  "same.i26.why": "The rows shown agree with y = 1.5x.",
+  "same.i27": "Where is the first mistake?",
+  "same.i27.why": "k is the ratio y/x, so it is 5/2 = 2.5.",
+  "same.i28": "Which equation gives the percent p used after h hours?",
+  "same.i28.why": "12 ÷ 3 = 4 percent for each hour. The last one gives what is left.",
+  "same.i29": "What does that say about the pairs?",
+  "same.i29.why": "y is x multiplied by 0.25, which is 1/4.",
+  "same.i30": "Are the kilometers proportional to the miles?",
+  "same.i30.why": "8/5, 16/10 and 40/25 are all 1.6. A growing gap is normal when you multiply."
+ }
+}

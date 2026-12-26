@@ -1,0 +1,226 @@
+{
+  "title": "What maps show and hide",
+  "intro": "You are learning why each map bends or leaves out something, and how to choose one for a job.",
+  "errors": {
+    "projection-for-choice": {
+      "means": "Every part of a map can look as if it follows from flattening.",
+      "next": "Ask whether it would also be so on a globe."
+    },
+    "choice-for-projection": {
+      "means": "A strange size or shape can look as if somebody wanted it so.",
+      "next": "Ask whether it is about size, shape, distance or direction."
+    },
+    "names-and-lines": {
+      "means": "A printed name or border can look like plain fact.",
+      "next": "Ask who would write another name or draw another line."
+    },
+    "scale-overlooked": {
+      "means": "How much land fits on the sheet is easy to forget while reading it.",
+      "next": "Ask how much land lies on one inch."
+    },
+    "one-right-map": {
+      "means": "A careful map can seem right for everything.",
+      "next": "Ask which error does no harm for this job."
+    },
+    "gap-is-empty": {
+      "means": "White space looks like empty space.",
+      "next": "Ask what people who live there would draw in."
+    },
+    "maker-is-liar": {
+      "means": "A big gap can feel like a trick.",
+      "next": "Ask whether the choice misleads for this use."
+    },
+    "goes-beyond-the-text": {
+      "means": "The answer may sound sensible or true, though these words do not show it.",
+      "next": "Point to the words that say it."
+    }
+  },
+  "tasks": {
+    "where-does-it-come-from": {
+      "title": "Where does it come from?",
+      "about": "This checks whether you can tell flattening from the maker’s choices."
+    },
+    "right-map-for-the-job": {
+      "title": "The right map for the job",
+      "about": "This checks whether you can match a map to a job and see its limits."
+    },
+    "peel-the-globe": {
+      "title": "Peel the globe",
+      "materials": "the round thing, a pen and paper; wash your hands before you eat fruit",
+      "setup": "You will turn a round thing into a flat one:\n{thing}",
+      "say": "Draw a small circle near the middle, one near the top and a dot at the very top.\nBet first: what will happen to them when the skin lies flat?\nTake the skin off by hand in large pieces and press them flat.\nWhat went wrong?\nDraw it all on paper without any gap. What did you have to stretch?\nThen do this:\n{look}\nWhy is no flat map free of error? What does yours keep and give up?",
+      "watch": [
+        {
+          "see": "If the skin tears at the rim:",
+          "means": "The outer edge has to grow when it is pressed flat.",
+          "next": "Leave the gaps, as some real maps do."
+        },
+        {
+          "see": "If your drawing has no gap:",
+          "means": "Then something has been stretched.",
+          "next": "Measure both circles again."
+        },
+        {
+          "see": "If you say a computer could do it without error:",
+          "means": "No method can, as Carl Friedrich Gauss proved in the 1820s.",
+          "next": "Ask which error the computer should choose."
+        },
+        {
+          "see": "If a circle stays round but gets larger:",
+          "means": "Your map keeps shapes and gives up sizes, like Mercator’s.",
+          "next": "Name a job for which that is good."
+        }
+      ],
+      "safety": "No knife is needed. Do not eat fruit that you drew on with ink.",
+      "values": {
+        "an orange or a mandarin that is easy to peel": "an orange or a mandarin that is easy to peel",
+        "a ball of clay with a thin sheet of clay around it": "a ball of clay with a thin sheet of clay around it",
+        "a ball wrapped tightly in paper": "a ball wrapped tightly in paper",
+        "look at the circle near the top": "Look at the circle near the top.",
+        "measure the two circles": "Measure the two circles.",
+        "count the folds near the top and at the middle": "Count the folds near the top and at the middle."
+      }
+    },
+    "one-place-two-maps": {
+      "title": "One place, two maps",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "The place is this:\n{place}\nThe first user is {a}. The second is {b}.",
+      "say": "Write three things that each user needs.\nDraw map 1 for the first and map 2 for the second. Give each a title, a key and a north arrow.\nLeave out what the user does not need.\nWhat is on both, and what is on only one?\nWhich gap could mislead somebody? Write a note for it.\nShow both to a partner, or look tomorrow. Can the maps alone tell who each user is?",
+      "watch": [
+        {
+          "see": "If both maps show nearly the same:",
+          "means": "You drew the place, not the use.",
+          "next": "Cross out half of map 1."
+        },
+        {
+          "see": "If one map is full to the edge:",
+          "means": "More signs do not mean more help.",
+          "next": "Keep the five that the user needs."
+        },
+        {
+          "see": "If you had to choose a name or a line:",
+          "means": "That is where maps take sides.",
+          "next": "Write both names, or add a note."
+        },
+        {
+          "see": "If you wanted to draw your own street:",
+          "means": "An invented place is safer to share.",
+          "next": "Change the names."
+        }
+      ],
+      "values": {
+        "a made-up village by a river": "a made-up village by a river",
+        "a school in a story": "a school in a story",
+        "an island with two peoples who have different names for the same hill": "an island with two peoples who have different names for the same hill",
+        "a shopping street that you make up": "a shopping street that you make up",
+        "a truck driver": "a truck driver",
+        "a new pupil": "a new pupil",
+        "a visitor": "a visitor",
+        "somebody in a wheelchair": "somebody in a wheelchair",
+        "a duck": "a duck",
+        "somebody who mends the pipes": "somebody who mends the pipes",
+        "a school on the island": "a school on the island",
+        "somebody who plants trees": "somebody who plants trees"
+      }
+    }
+  },
+  "lines": {
+    "src": "What makes the map look like this? Tap one. Then tap the check mark.",
+    "src.p": "flattening the globe (projection)",
+    "src.s": "how large an area it shows (scale)",
+    "src.o": "what was picked and left out",
+    "src.n": "which names and borders were used",
+    "src.r1": "Flattening the globe stretches land more and more toward the poles here.",
+    "src.r2": "Keeping areas true when flattening means bending the shapes.",
+    "src.r3": "Flattening pulls the region around the pole into a long strip.",
+    "src.r4": "The shortest way on a round earth can look bent on flat paper.",
+    "src.r5": "Flattening makes lands far from the equator look too large.",
+    "src.r6": "A sheet has an edge and a globe has none, so it must be cut.",
+    "src.r7": "A flat sheet can keep distances true from one point only.",
+    "src.r8": "This way of flattening draws the meeting lines side by side.",
+    "src.r9": "A whole country on one sheet leaves a town as a dot.",
+    "src.r10": "A small area fills the sheet, so the wide view is gone.",
+    "src.r11": "With much land on each inch, small bays vanish.",
+    "src.r12": "One sheet shows less land than the other, so it has more detail.",
+    "src.r13": "On this scale three miles are smaller than a pinhead.",
+    "src.r14": "The sheet covers a single park, so the next city is not on it.",
+    "src.r15": "One inch stands for thousands of miles, so your street cannot show.",
+    "src.r16": "A road atlas has too much land on a page for small turns.",
+    "src.r17": "The maker picked lines and stops and left the rest out.",
+    "src.r18": "Someone decided which places visitors should see.",
+    "src.r19": "A chart for captains picks depths and leaves the shops out.",
+    "src.r20": "The maker had skiers in mind and left the farms out.",
+    "src.r21": "The maker knew of the villages and did not put them in.",
+    "src.r22": "The maker put in places and left out waiting times.",
+    "src.r23": "The maker picked roads and left out footpaths.",
+    "src.r24": "The maker gave one use of the land a sign and not another.",
+    "src.r25": "The maps use different names for the same rock.",
+    "src.r26": "The map marks a border as claimed by both sides.",
+    "src.r27": "Each book draws the border as its own side claims it.",
+    "src.r28": "Each coast has its own name for the same water.",
+    "src.r29": "The two maps draw the border for different owners.",
+    "src.r30": "The name changed with the state and the language in use.",
+    "src.r31": "Each atlas follows the line that one of the two states claims.",
+    "src.r32": "The words for places were changed on purpose.",
+    "job.i1.why": "Length and width both double, and 2 x 2 = 4.",
+    "job.i2.why": "Length and width both grow threefold, and 3 x 3 = 9.",
+    "job.i3.why": "Mercator made it in 1569 so that a steady heading is straight.",
+    "job.i4.why": "If some lands are drawn too large, their forests look too large too.",
+    "job.i5.why": "A tight string follows the round earth, while a ruler follows the paper.",
+    "job.i6.why": "Every flat map errs somewhere, and the job decides whether it matters.",
+    "job.i7.why": "People lived there and knew their land well.",
+    "job.i8.why": "Both maps can be true, and each makes you think of something else.",
+    "job.i9.why": "This note says what is so without choosing a side.",
+    "job.i10.why": "The eye sees how much land is colored, not how many people live there.",
+    "job.i11.why": "The plan keeps the order of the stops and gives up distance.",
+    "job.i12.why": "Up on a map is a custom, and space has no up.",
+    "job.i13.why": "A globe’s surface has no middle, so somebody chose it.",
+    "job.i14.why": "A map shows one time, and places change.",
+    "job.i15.why": "The map says it is for navigation, and classroom use came later.",
+    "job.i16.why": "It shows homes and paths that had no sign.",
+    "job.i17.why": "Tax, war and road building each need another map.",
+    "job.i18.why": "Most web maps use a form of Mercator, which enlarges the north.",
+    "job.i19.why": "Better means better for something.",
+    "job.i20.why": "Leaving out is normal, but hiding what the reader needs is not.",
+    "job.i21.why": "There is too much land on each inch for a walk.",
+    "job.i22.why": "Straight lines like this were often drawn far away, without the people there.",
+    "job.i23.why": "The choice of signs decides what can be seen at all.",
+    "job.i24.why": "A globe is truer, but it does not fit in a pocket.",
+    "job.i25.why": "The style shows what each maker thinks important.",
+    "job.i26.why": "Color and arrows speak too, so look at the numbers.",
+    "job.i27.why": "A gap can mean nothing is there or nobody looked.",
+    "job.i28.why": "Each keeps one thing and gives up another, so the job matters.",
+    "job.i29.why": "A sign for a place says nothing about the seasons.",
+    "job.i30.why": "One color per area makes people look more alike than they are.",
+    "job.i1": "How much too large does the area of a lake there look? Tap one. Then tap the check mark.",
+    "job.i2": "How much too large does an island there look? Tap one. Then tap the check mark.",
+    "job.i3": "Which map helps? Tap one. Then tap the check mark.",
+    "job.i4": "Which map do you take? Tap one. Then tap the check mark.",
+    "job.i5": "What do you use? Tap one. Then tap the check mark.",
+    "job.i6": "What is the best answer? Tap one. Then tap the check mark.",
+    "job.i7": "Not yet explored by whom? Tap one. Then tap the check mark.",
+    "job.i8": "What has changed between them? Tap one. Then tap the check mark.",
+    "job.i9": "Which note would be honest? Tap one. Then tap the check mark.",
+    "job.i10": "What does the eye get wrong? Tap one. Then tap the check mark.",
+    "job.i11": "Is the plan bad? Tap one. Then tap the check mark.",
+    "job.i12": "What is wrong with it? Tap one. Then tap the check mark.",
+    "job.i13": "What does this show? Tap one. Then tap the check mark.",
+    "job.i14": "What must you ask? Tap one. Then tap the check mark.",
+    "job.i15": "What do we know of his aim? Tap one. Then tap the check mark.",
+    "job.i16": "What does their map add? Tap one. Then tap the check mark.",
+    "job.i17": "Which question tests this? Tap one. Then tap the check mark.",
+    "job.i18": "What is the reason? Tap one. Then tap the check mark.",
+    "job.i19": "Who has the better one? Tap one. Then tap the check mark.",
+    "job.i20": "What makes this different from a subway plan? Tap one. Then tap the check mark.",
+    "job.i21": "What is the trouble? Tap one. Then tap the check mark.",
+    "job.i22": "What can the line tell us? Tap one. Then tap the check mark.",
+    "job.i23": "What would you write to the maker? Tap one. Then tap the check mark.",
+    "job.i24": "Why do we still use flat maps? Tap one. Then tap the check mark.",
+    "job.i25": "What follows? Tap one. Then tap the check mark.",
+    "job.i26": "What does the style do? Tap one. Then tap the check mark.",
+    "job.i27": "What are the two readings? Tap one. Then tap the check mark.",
+    "job.i28": "What does the poster forget to ask? Tap one. Then tap the check mark.",
+    "job.i29": "What does the map not tell? Tap one. Then tap the check mark.",
+    "job.i30": "What does the color hide? Tap one. Then tap the check mark."
+  }
+}

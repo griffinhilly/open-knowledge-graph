@@ -1,0 +1,942 @@
+{
+ "topic": "isostasy-density-equilibrium",
+ "learner": "self",
+ "understand": {
+  "float": "the crust rests on denser mantle rock much as a block floats in water: it sinks in until it has pushed aside its own weight (isostasy)",
+  "share": "the share below the mantle level is crust density divided by mantle density: 2.7 / 3.3 = 9/11, about 82 percent",
+  "thick": "thicker crust stands higher and reaches deeper: mountains have roots; crust under the Himalayas and Tibet is about 70 km thick in all, 35 is usual",
+  "dense": "denser crust stands lower: sea floor is thinner and denser than land",
+  "slow": "the mantle is solid but creeps, so balance takes thousands of years",
+  "ice": "ice sheets pressed land down; it still rises: the fastest parts, around Hudson Bay and in Scandinavia, by about 1 cm a year",
+  "erosion": "wear 1.1 km off a wide region and it rises by 0.9: deep rock comes to light",
+  "limits": "not all heights come from thick crust: hot rock is lighter and stands high too, as at the mid-ocean ridges; a small hill is simply carried by the stiff plate"
+ },
+ "can": {
+  "numbers": {
+   "claim": "produce",
+   "does": "works out what is below, above, risen and lowered"
+  },
+  "way": {
+   "claim": "recognize",
+   "does": "says whether land will rise, sink or stay"
+  },
+  "model": {
+   "claim": "explain",
+   "does": "builds a floating model and names what it lacks"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a claim about mountains, ice or sea level"
+  }
+ },
+ "errors": {
+  "gives-the-other-part": {
+   "looks": "gives the other part",
+   "suggests": "both belong to the whole",
+   "next": "which part is asked?"
+  },
+  "forgets-that-a-part-stands-out": {
+   "looks": "puts all of it below",
+   "suggests": "what floats stands out a little",
+   "next": "what share is below?"
+  },
+  "puts-half-under": {
+   "looks": "takes half",
+   "suggests": "the share depends on the densities",
+   "next": "divide density by density"
+  },
+  "doubles-or-halves": {
+   "looks": "is off by two",
+   "suggests": "a factor of two went astray",
+   "next": "put each step on its own line, and look for a 2 that the question does not give."
+  },
+  "mixes-up-ice-and-rock": {
+   "looks": "uses the share for ice",
+   "suggests": "crust in mantle is 9 in 11",
+   "next": "look at the rule given"
+  },
+  "forgets-the-rate": {
+   "looks": "uses the bare height",
+   "suggests": "each km has 4.5 km of root",
+   "next": "times 4.5"
+  },
+  "adds-the-top": {
+   "looks": "adds the part above",
+   "suggests": "only the depth is asked",
+   "next": "which way is down?"
+  },
+  "counts-one-step-only": {
+   "looks": "counts one km",
+   "suggests": "it is more than one",
+   "next": "times the height"
+  },
+  "leaves-one-part-out": {
+   "looks": "leaves out a part",
+   "suggests": "top, old thickness and root all count",
+   "next": "draw it"
+  },
+  "forgets-the-start": {
+   "looks": "gives only what is added",
+   "suggests": "the plain already has 35 km",
+   "next": "add it"
+  },
+  "turns-the-direction": {
+   "looks": "goes the wrong way",
+   "suggests": "higher land has thicker crust here",
+   "next": "draw it"
+  },
+  "forgets-that-the-land-rises": {
+   "looks": "takes the whole loss",
+   "suggests": "a lighter region rises",
+   "next": "take off what it rises"
+  },
+  "thinks-nothing-changes": {
+   "looks": "says 0",
+   "suggests": "the mantle gives way slowly",
+   "next": "what does a boat do when you unload it?"
+  },
+  "forgets-the-density": {
+   "looks": "uses the full thickness",
+   "suggests": "ice is much lighter than mantle rock",
+   "next": "times 3/11"
+  },
+  "slips-a-place": {
+   "looks": "is off by ten or more",
+   "suggests": "a zero has slipped",
+   "next": "100 cm make 1 m"
+  },
+  "swaps-up-and-down": {
+   "looks": "takes the opposite way",
+   "suggests": "more load: down; less load: up",
+   "next": "think of a boat"
+  },
+  "sees-no-change": {
+   "looks": "says it stays",
+   "suggests": "the load has changed over a wide area",
+   "next": "what was added or taken away?"
+  },
+  "sees-a-change": {
+   "looks": "has it move",
+   "suggests": "the load is small, or already in balance, or time is too short",
+   "next": "how wide, how heavy, how long?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-deep-how-high",
+   "can": "numbers",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "27 km",
+      "no": {
+       "29.7 km": "mixes-up-ice-and-rock",
+       "33 km": "forgets-that-a-part-stands-out"
+      },
+      "show": "Of a block of crust 9 parts in 11 lie below the level of the mantle beside it (2.7 / 3.3 = 9 / 11). This block is 33 km thick."
+     },
+     {
+      "id": "i2",
+      "a": "36 km",
+      "no": {
+       "18 km": "doubles-or-halves",
+       "44 km": "forgets-that-a-part-stands-out"
+      },
+      "show": "Of a block of crust 9 parts in 11 lie below the level of the mantle beside it (2.7 / 3.3 = 9 / 11). This block is 44 km thick."
+     },
+     {
+      "id": "i3",
+      "a": "54 km",
+      "no": {
+       "27 km": "doubles-or-halves",
+       "12 km": "gives-the-other-part"
+      },
+      "show": "Of a block of crust 9 parts in 11 lie below the level of the mantle beside it (2.7 / 3.3 = 9 / 11). This block is 66 km thick."
+     },
+     {
+      "id": "i4",
+      "a": "45 km",
+      "no": {
+       "55 km": "forgets-that-a-part-stands-out",
+       "49.5 km": "mixes-up-ice-and-rock"
+      },
+      "show": "Of a block of crust 9 parts in 11 lie below the level of the mantle beside it (2.7 / 3.3 = 9 / 11). This block is 55 km thick."
+     },
+     {
+      "id": "i5",
+      "a": "9 km",
+      "no": {
+       "2 km": "forgets-the-rate",
+       "11 km": "adds-the-top"
+      },
+      "show": "For each km that a mountain region stands above the plain, the crust reaches 4.5 km deeper than under the plain. This region stands 2 km above it."
+     },
+     {
+      "id": "i6",
+      "a": "18 km",
+      "no": {
+       "4 km": "forgets-the-rate",
+       "4.5 km": "counts-one-step-only"
+      },
+      "show": "For each km that a mountain region stands above the plain, the crust reaches 4.5 km deeper than under the plain. This region stands 4 km above it."
+     },
+     {
+      "id": "i7",
+      "a": "4.5 km",
+      "no": {
+       "9 km": "doubles-or-halves",
+       "5.5 km": "adds-the-top"
+      },
+      "show": "For each km that a mountain region stands above the plain, the crust reaches 4.5 km deeper than under the plain. This region stands 1 km above it."
+     },
+     {
+      "id": "i8",
+      "a": "13.5 km",
+      "no": {
+       "4.5 km": "counts-one-step-only",
+       "16.5 km": "adds-the-top"
+      },
+      "show": "For each km that a mountain region stands above the plain, the crust reaches 4.5 km deeper than under the plain. This region stands 3 km above it."
+     },
+     {
+      "id": "i9",
+      "a": "46 km",
+      "no": {
+       "44 km": "leaves-one-part-out",
+       "37 km": "leaves-one-part-out"
+      },
+      "show": "Crust under a plain is 35 km thick. A mountain region beside it stands 2 km higher and has a root that reaches 9 km deeper."
+     },
+     {
+      "id": "i10",
+      "a": "57 km",
+      "no": {
+       "39 km": "leaves-one-part-out",
+       "71 km": "doubles-or-halves"
+      },
+      "show": "Crust under a plain is 35 km thick. A mountain region beside it stands 4 km higher and has a root that reaches 18 km deeper."
+     },
+     {
+      "id": "i11",
+      "a": "40.5 km",
+      "no": {
+       "5.5 km": "forgets-the-start",
+       "44 km": "doubles-or-halves"
+      },
+      "show": "Crust under a plain is 35 km thick. A mountain region beside it stands 1 km higher and has a root that reaches 4.5 km deeper."
+     },
+     {
+      "id": "i12",
+      "a": "51.5 km",
+      "no": {
+       "32 km": "turns-the-direction",
+       "48.5 km": "leaves-one-part-out"
+      },
+      "show": "Crust under a plain is 35 km thick. A mountain region beside it stands 3 km higher and has a root that reaches 13.5 km deeper."
+     },
+     {
+      "id": "i13",
+      "a": "200 m",
+      "no": {
+       "550 m": "puts-half-under",
+       "900 m": "gives-the-other-part"
+      },
+      "show": "Rain and rivers wear 1,100 m off a wide mountain region. In time the crust rises by 9/11 of that."
+     },
+     {
+      "id": "i14",
+      "a": "100 m",
+      "no": {
+       "550 m": "forgets-that-the-land-rises",
+       "200 m": "doubles-or-halves"
+      },
+      "show": "Rain and rivers wear 550 m off a wide mountain region. In time the crust rises by 9/11 of that."
+     },
+     {
+      "id": "i15",
+      "a": "400 m",
+      "no": {
+       "800 m": "doubles-or-halves",
+       "1,100 m": "puts-half-under"
+      },
+      "show": "Rain and rivers wear 2,200 m off a wide mountain region. In time the crust rises by 9/11 of that."
+     },
+     {
+      "id": "i16",
+      "a": "600 m",
+      "no": {
+       "1,650 m": "puts-half-under",
+       "2,700 m": "gives-the-other-part"
+      },
+      "show": "Rain and rivers wear 3,300 m off a wide mountain region. In time the crust rises by 9/11 of that."
+     },
+     {
+      "id": "i17",
+      "a": "300 m",
+      "no": {
+       "0 m": "thinks-nothing-changes",
+       "1,100 m": "forgets-the-density"
+      },
+      "show": "An ice sheet 1,100 m thick lies on the land for many thousand years. Ice has 3/11 of the density of mantle rock."
+     },
+     {
+      "id": "i18",
+      "a": "600 m",
+      "no": {
+       "1,200 m": "doubles-or-halves",
+       "1,100 m": "puts-half-under"
+      },
+      "show": "An ice sheet 2,200 m thick lies on the land for many thousand years. Ice has 3/11 of the density of mantle rock."
+     },
+     {
+      "id": "i19",
+      "a": "900 m",
+      "no": {
+       "1,800 m": "doubles-or-halves",
+       "1,650 m": "puts-half-under"
+      },
+      "show": "An ice sheet 3,300 m thick lies on the land for many thousand years. Ice has 3/11 of the density of mantle rock."
+     },
+     {
+      "id": "i20",
+      "a": "150 m",
+      "no": {
+       "0 m": "thinks-nothing-changes",
+       "400 m": "gives-the-other-part"
+      },
+      "show": "An ice sheet 550 m thick lies on the land for many thousand years. Ice has 3/11 of the density of mantle rock."
+     },
+     {
+      "id": "i21",
+      "a": "5 m",
+      "no": {
+       "50 m": "slips-a-place",
+       "10 m": "doubles-or-halves"
+      },
+      "show": "Land that once lay under ice rises by 1 cm a year."
+     },
+     {
+      "id": "i22",
+      "a": "9 m",
+      "no": {
+       "18 m": "doubles-or-halves",
+       "900 m": "slips-a-place"
+      },
+      "show": "Land that once lay under ice rises by 0.9 cm a year."
+     },
+     {
+      "id": "i23",
+      "a": "6 m",
+      "no": {
+       "0 m": "thinks-nothing-changes",
+       "600 m": "slips-a-place"
+      },
+      "show": "Land that once lay under ice rises by 2 cm a year."
+     },
+     {
+      "id": "i24",
+      "a": "1 m",
+      "no": {
+       "100 m": "slips-a-place",
+       "10 m": "slips-a-place"
+      },
+      "show": "Land that once lay under ice rises by 0.5 cm a year."
+     },
+     {
+      "id": "i25",
+      "a": "90 cm",
+      "no": {
+       "50 cm": "puts-half-under",
+       "100 cm": "forgets-that-a-part-stands-out"
+      },
+      "show": "Ice in the sea: the block is 100 cm thick. Its density is 0.9, that of the liquid 1."
+     },
+     {
+      "id": "i26",
+      "a": "12 cm",
+      "no": {
+       "10 cm": "puts-half-under",
+       "20 cm": "forgets-that-a-part-stands-out"
+      },
+      "show": "A board in water: the block is 20 cm thick. Its density is 0.6, that of the liquid 1."
+     },
+     {
+      "id": "i27",
+      "a": "2 cm",
+      "no": {
+       "4 cm": "puts-half-under",
+       "8 cm": "forgets-that-a-part-stands-out"
+      },
+      "show": "A cork sheet in water: the block is 8 cm thick. Its density is 0.25, that of the liquid 1."
+     },
+     {
+      "id": "i28",
+      "a": "18 cm",
+      "no": {
+       "11 cm": "puts-half-under",
+       "22 cm": "forgets-that-a-part-stands-out"
+      },
+      "show": "A plastic block in salty water: the block is 22 cm thick. Its density is 0.9, that of the liquid 1.1."
+     }
+    ]
+   }
+  },
+  {
+   "id": "up-down-or-steady",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "way",
+    "groups": {
+     "u": "it slowly rises",
+     "d": "it slowly sinks",
+     "s": "it practically stays"
+    },
+    "items": [
+     {
+      "t": "Hudson Bay, 8,000 years after its ice melted.",
+      "g": "u",
+      "e": {
+       "d": "swaps-up-and-down",
+       "s": "sees-no-change"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Beaches in Sweden lie high above today's sea.",
+      "g": "u",
+      "e": {
+       "d": "swaps-up-and-down",
+       "s": "sees-no-change"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Rivers carry a mountain range away grain by grain for 50 million years.",
+      "g": "u",
+      "e": {
+       "d": "swaps-up-and-down",
+       "s": "sees-no-change"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Greenland's rim, as its ice gets thinner.",
+      "g": "u",
+      "e": {
+       "d": "swaps-up-and-down",
+       "s": "sees-no-change"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A lake as large as a state dries up for good.",
+      "g": "u",
+      "e": {
+       "d": "swaps-up-and-down",
+       "s": "sees-no-change"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Granite made 15 km down now lies open to the sky.",
+      "g": "u",
+      "e": {
+       "d": "swaps-up-and-down",
+       "s": "sees-no-change"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Scotland in our time, once under thick ice.",
+      "g": "u",
+      "e": {
+       "d": "swaps-up-and-down",
+       "s": "sees-no-change"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A thick glacier in Alaska shrinks away.",
+      "g": "u",
+      "e": {
+       "d": "swaps-up-and-down",
+       "s": "sees-no-change"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A harbor in Finland gets shallower year by year.",
+      "g": "u",
+      "e": {
+       "d": "swaps-up-and-down",
+       "s": "sees-no-change"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Hot rock spreads out under a wide plateau.",
+      "g": "u",
+      "e": {
+       "d": "swaps-up-and-down",
+       "s": "sees-no-change"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The dense underside of a mountain range breaks off and is gone.",
+      "g": "u",
+      "e": {
+       "d": "swaps-up-and-down",
+       "s": "sees-no-change"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "An ice sheet grows over Canada at the start of an ice age.",
+      "g": "d",
+      "e": {
+       "u": "swaps-up-and-down",
+       "s": "sees-no-change"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The Mississippi has piled up kilometers of mud at its mouth.",
+      "g": "d",
+      "e": {
+       "u": "swaps-up-and-down",
+       "s": "sees-no-change"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Sea floor cools as it moves away from the ridge.",
+      "g": "d",
+      "e": {
+       "u": "swaps-up-and-down",
+       "s": "sees-no-change"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Volcanoes heap up the island of Hawaii.",
+      "g": "d",
+      "e": {
+       "u": "swaps-up-and-down",
+       "s": "sees-no-change"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Rivers from the Himalayas pile up kilometers of sand and mud in the Bay of Bengal.",
+      "g": "d",
+      "e": {
+       "u": "swaps-up-and-down",
+       "s": "sees-no-change"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A sea spreads over a wide plain and stays for ages.",
+      "g": "d",
+      "e": {
+       "u": "swaps-up-and-down",
+       "s": "sees-no-change"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Lava floods an area as large as France, layer on layer.",
+      "g": "d",
+      "e": {
+       "u": "swaps-up-and-down",
+       "s": "sees-no-change"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Sand and lime have settled on a shelf for 100 million years.",
+      "g": "d",
+      "e": {
+       "u": "swaps-up-and-down",
+       "s": "sees-no-change"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The land around the old ice sheet, which had bulged up, as at Chesapeake Bay.",
+      "g": "d",
+      "e": {
+       "u": "swaps-up-and-down",
+       "s": "sees-no-change"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "For ages more snow falls on Antarctica than is lost, and the ice gets thicker.",
+      "g": "d",
+      "e": {
+       "u": "swaps-up-and-down",
+       "s": "sees-no-change"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A dead volcano far out in the Pacific, now flat and below the waves.",
+      "g": "d",
+      "e": {
+       "u": "swaps-up-and-down",
+       "s": "sees-no-change"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A builder puts up a tower of 80 floors.",
+      "g": "s",
+      "e": {
+       "u": "sees-a-change",
+       "d": "sees-a-change"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A plain whose crust is in balance, with nothing added or removed.",
+      "g": "s",
+      "e": {
+       "u": "sees-a-change",
+       "d": "sees-a-change"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "One day of heavy rain on a county.",
+      "g": "s",
+      "e": {
+       "u": "sees-a-change",
+       "d": "sees-a-change"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "You dig a cellar.",
+      "g": "s",
+      "e": {
+       "u": "sees-a-change",
+       "d": "sees-a-change"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A sand dune wanders across a desert.",
+      "g": "s",
+      "e": {
+       "u": "sees-a-change",
+       "d": "sees-a-change"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A parking lot is full on Saturday and empty on Sunday.",
+      "g": "s",
+      "e": {
+       "u": "sees-a-change",
+       "d": "sees-a-change"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A quarry of 100 meters across is dug in firm granite.",
+      "g": "s",
+      "e": {
+       "u": "sees-a-change",
+       "d": "sees-a-change"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "An old, worn, flat land with no ice, rivers of clear water, no volcano.",
+      "g": "s",
+      "e": {
+       "u": "sees-a-change",
+       "d": "sees-a-change"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "An iceberg that floats beside the coast melts.",
+      "g": "s",
+      "e": {
+       "u": "sees-a-change",
+       "d": "sees-a-change"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A stadium fills with 70,000 people.",
+      "g": "s",
+      "e": {
+       "u": "sees-a-change",
+       "d": "sees-a-change"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "A hill of 50 meters is taken away for a road.",
+      "g": "s",
+      "e": {
+       "u": "sees-a-change",
+       "d": "sees-a-change"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "A lake freezes over in winter.",
+      "g": "s",
+      "e": {
+       "u": "sees-a-change",
+       "d": "sees-a-change"
+      },
+      "w": "r34"
+     }
+    ]
+   }
+  },
+  {
+   "id": "float-a-mountain",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "lay 10 coins on the floating lid, then take them off",
+      "r": "it sinks deeper with each coin and comes up again",
+      "q": "an ice sheet that grows and melts"
+     },
+     {
+      "d": "lay 12 coins on it, then take them off by threes",
+      "r": "after each three it comes up a little",
+      "q": "rivers that carry away a mountain range"
+     },
+     {
+      "d": "lay 8 coins in the middle, then spread them evenly",
+      "r": "about as deep on the whole, but more even",
+      "q": "a high range that crumbles onto the plains around it"
+     },
+     {
+      "d": "let 2 lids float side by side, one with 10 coins and one with none",
+      "r": "the loaded one lies deeper",
+      "q": "heavy sea floor beside light land"
+     },
+     {
+      "d": "press the empty lid down with a finger, then let go",
+      "r": "it comes up at once",
+      "q": "Scandinavia, which has been coming up for more than 10,000 years: what makes the difference?"
+     }
+    ]
+   },
+   "materials": "a wide bowl half full of water; one or two light plastic lids; 20 equal coins; a pencil or a strip of tape",
+   "setup": "do this: {d}",
+   "ask": "mark the water line on the rim of the lid, or look at it closely from the side | say first what will happen | do it slowly, one coin at a time | usual result: {r} | compare with {q} | name two things in the model that are wrong for the Earth: water runs in a second, rock creeps for thousands of years; the plate is stiff and bends; and what else?",
+   "watch": [
+    {
+     "see": "you say that the crust swims on liquid rock",
+     "means": "the model misleads: the mantle is solid and creeps",
+     "next": "which words would you write on the bowl to make that clear?"
+    },
+    {
+     "see": "the lid tips over",
+     "means": "the load is not in the middle",
+     "next": "spread the coins; where in the world does a load lie on one side?"
+    },
+    {
+     "see": "you notice that the water rises a little as the lid sinks",
+     "means": "well seen: what is pushed aside must go somewhere",
+     "next": "what does the mantle around an ice sheet do?"
+    }
+   ],
+   "safety": "coins away from children under 3 or who mouth things; empty the bowl as soon as you are done, and leave no water standing where small children are; wipe up drips"
+  },
+  {
+   "id": "mend-the-mountain-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Mountains lie on top of the crust like a pile on a table.",
+      "e": "under a wide range the crust reaches much deeper; that root holds it up"
+     },
+     {
+      "x": "If rivers take 1 km off a mountain range, it is 1 km lower.",
+      "e": "it comes up by about 0.8 km, so it is only about 0.2 km lower, in the long run"
+     },
+     {
+      "x": "High land always has thick crust.",
+      "e": "often, but a mid-ocean ridge stands high with thin crust, since the rock below is hot and light"
+     },
+     {
+      "x": "The ice age is over, so it no longer matters for the land.",
+      "e": "land around Hudson Bay still comes up, and Chesapeake Bay still sinks"
+     },
+     {
+      "x": "The root of the Himalayas goes 70 km down into the mantle.",
+      "e": "the crust there is about 70 km thick in all, twice the usual 35; about 5 km of that stand above the plain, so the root reaches some 30 km deeper than the crust of the plain"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "draw a slice through the ground that shows what is meant | what does the drawing need so that it can stay up? | compare: {e} | mend the sentence | which measurement could show who is right?",
+   "watch": [
+    {
+     "see": "you draw mountains that lie on a flat crust like sugar on a cake",
+     "means": "their weight would press them in",
+     "next": "draw the crust thicker downward too"
+    },
+    {
+     "see": "you say “always”",
+     "means": "think of the ridges in the sea: high, and the crust is thin",
+     "next": "what else can make a region light?"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "jobs": {
+  "number": "how-deep-how-high",
+  "new place": "float-a-mountain",
+  "find the error and counterexample": "mend-the-mountain-claim"
+ },
+ "left_out": {
+  "why things float": "floating-and-sinking",
+  "density": "density-intro",
+  "bending of plates": "too hard at this age; named as a limit",
+  "4.5 and 9/11": "follow from the densities 2.7 and 3.3, own reckoning"
+ },
+ "sources": [
+  "https://geo.libretexts.org/Bookshelves/Geology/Physical_Geology_(Earle)/09%3A_Earths_Interior/9.04%3A_Isostasy",
+  "https://oceanservice.noaa.gov/facts/glacial-adjustment.html"
+ ],
+ "lines": {
+  "num.i1": "how many km lie below that level?",
+  "num.i1.why": "33 / 11 = 3; × 9 = 27; only 6 stand out",
+  "num.i2": "how many km lie below that level?",
+  "num.i2.why": "44 / 11 = 4; × 9 = 36; only 8 stand out",
+  "num.i3": "how many km lie below that level?",
+  "num.i3.why": "66 / 11 = 6; × 9 = 54; only 12 stand out",
+  "num.i4": "how many km lie below that level?",
+  "num.i4.why": "55 / 11 = 5; × 9 = 45; only 10 stand out",
+  "num.i5": "how much deeper does the crust reach there?",
+  "num.i5.why": "4.5 × 2 = 9: the root is far larger than the part one sees",
+  "num.i6": "how much deeper does the crust reach there?",
+  "num.i6.why": "4.5 × 4 = 18: the root is far larger than the part one sees",
+  "num.i7": "how much deeper does the crust reach there?",
+  "num.i7.why": "4.5 × 1 = 4.5: the root is far larger than the part one sees",
+  "num.i8": "how much deeper does the crust reach there?",
+  "num.i8.why": "4.5 × 3 = 13.5: the root is far larger than the part one sees",
+  "num.i9": "how thick is the crust there in all?",
+  "num.i9.why": "35 + 9 + 2 = 46",
+  "num.i10": "how thick is the crust there in all?",
+  "num.i10.why": "35 + 18 + 4 = 57",
+  "num.i11": "how thick is the crust there in all?",
+  "num.i11.why": "35 + 4.5 + 1 = 40.5",
+  "num.i12": "how thick is the crust there in all?",
+  "num.i12.why": "35 + 13.5 + 3 = 51.5",
+  "num.i13": "how much lower is the land in the end?",
+  "num.i13.why": "1,100 worn off, 900 risen: 200 lower",
+  "num.i14": "how much lower is the land in the end?",
+  "num.i14.why": "550 worn off, 450 risen: 100 lower",
+  "num.i15": "how much lower is the land in the end?",
+  "num.i15.why": "2,200 worn off, 1,800 risen: 400 lower",
+  "num.i16": "how much lower is the land in the end?",
+  "num.i16.why": "3,300 worn off, 2,700 risen: 600 lower",
+  "num.i17": "how far does it press the land down in the end?",
+  "num.i17.why": "mantle rock with the same weight must move aside: 1,100 × 3 / 11 = 300",
+  "num.i18": "how far does it press the land down in the end?",
+  "num.i18.why": "mantle rock with the same weight must move aside: 2,200 × 3 / 11 = 600",
+  "num.i19": "how far does it press the land down in the end?",
+  "num.i19.why": "mantle rock with the same weight must move aside: 3,300 × 3 / 11 = 900",
+  "num.i20": "how far does it press the land down in the end?",
+  "num.i20.why": "mantle rock with the same weight must move aside: 550 × 3 / 11 = 150",
+  "num.i21": "how far does it rise in 500 years at this rate?",
+  "num.i21.why": "1 × 500 = 500 cm = 5 m",
+  "num.i22": "how far does it rise in 1,000 years at this rate?",
+  "num.i22.why": "0.9 × 1,000 = 900 cm = 9 m",
+  "num.i23": "how far does it rise in 300 years at this rate?",
+  "num.i23.why": "2 × 300 = 600 cm = 6 m",
+  "num.i24": "how far does it rise in 200 years at this rate?",
+  "num.i24.why": "0.5 × 200 = 100 cm = 1 m",
+  "num.i25": "how many cm are under the surface?",
+  "num.i25.why": "0.9 / 1 = 0.9; × 100 = 90",
+  "num.i26": "how many cm are under the surface?",
+  "num.i26.why": "0.6 / 1 = 0.6; × 20 = 12",
+  "num.i27": "how many cm are under the surface?",
+  "num.i27.why": "0.25 / 1 = 0.25; × 8 = 2",
+  "num.i28": "how many cm are under the surface?",
+  "num.i28.why": "0.9 / 1.1 = 0.818; × 22 = 18",
+  "way": "what does the crust itself do here?",
+  "way.r1": "the mantle is still creeping back",
+  "way.r2": "the coast has come up since the ice left",
+  "way.r3": "a lighter range comes up again in part",
+  "way.r4": "GPS stations there show it",
+  "way.r5": "that is what happened to old Lake Bonneville in Utah",
+  "way.r6": "rock above was worn off, and the land came up",
+  "way.r7": "still coming up a little",
+  "way.r8": "the ground is relieved",
+  "way.r9": "the sea floor there is coming up",
+  "way.r10": "it is lighter than the cold rock it replaced",
+  "way.r11": "what is left is lighter",
+  "way.r12": "a wide new load",
+  "way.r13": "the load presses on the crust there",
+  "way.r14": "cold rock is denser",
+  "way.r15": "the heavy heap bends the plate below it",
+  "way.r16": "The pile presses on the crust, as near every great river mouth.",
+  "way.r17": "the water is a new load",
+  "way.r18": "the pile weighs on the crust",
+  "way.r19": "that is how 5 km of layers can fit in a shallow sea",
+  "way.r20": "the bulge flows back now",
+  "way.r21": "the load grows",
+  "way.r22": "its plate has cooled and gone down",
+  "way.r23": "the stiff plate carries such a small load",
+  "way.r24": "that is what balance means",
+  "way.r25": "too little, too short",
+  "way.r26": "far too small a hole to matter",
+  "way.r27": "the load is only shifted a bit",
+  "way.r28": "tiny and short",
+  "way.r29": "the plate does not notice so small a hole",
+  "way.r30": "nothing is carried in or out",
+  "way.r31": "it never rested on the land",
+  "way.r32": "their weight is nothing to a plate 100 km thick",
+  "way.r33": "too narrow a load",
+  "way.r34": "the water is still there, only hard",
+  "way.u": "a wide load has been taken away, or the rock below has become lighter",
+  "way.d": "a wide load has been added, or the rock has become denser",
+  "way.s": "no wide load has changed, or there was no time"
+ }
+}

@@ -1,0 +1,820 @@
+{
+ "topic": "stage-blocking-movement",
+ "learner": "self",
+ "understand": {
+  "idea": "blocking: who stands where, who moves when and where to",
+  "word": "the word probably comes from directors in the 1800s who tried moves out with small blocks on a model stage",
+  "means": "distance, height, the way one faces, and who stands apart",
+  "reads": "a move can say the same as the words, the opposite, or something that the words leave out",
+  "context": "one move has several meanings; the scene decides",
+  "free": "other directors find other moves; the printed ones are one possibility",
+  "safe": "nobody is touched, grabbed or lifted without having agreed; no wild moves"
+ },
+ "can": {
+  "means": {
+   "claim": "recognize",
+   "does": "names the means that a move uses"
+  },
+  "says": {
+   "claim": "explain",
+   "does": "compares a move with the words"
+  },
+  "line": {
+   "claim": "produce",
+   "does": "changes the sense of a line by a move"
+  },
+  "silent": {
+   "claim": "transfer",
+   "does": "draws a silent scene so that others can play it"
+  }
+ },
+ "errors": {
+  "means-as-d": {
+   "looks": "chose “distance” where it does not fit",
+   "suggests": "some space changes in nearly every move",
+   "next": "ask: would it still work if they stayed equally far apart?"
+  },
+  "means-as-h": {
+   "looks": "chose “height” where it does not fit",
+   "suggests": "whoever sits down or gets up also changes the distance a little",
+   "next": "ask: what would a photo from the side show?"
+  },
+  "means-as-f": {
+   "looks": "chose “the way somebody faces” where it does not fit",
+   "suggests": "looking away can feel like distance",
+   "next": "ask: do the feet stay where they are?"
+  },
+  "means-as-o": {
+   "looks": "chose “one apart from a group” where it does not fit",
+   "suggests": "whoever is apart is also far away",
+   "next": "ask: is there a group from which one is missing?"
+  },
+  "says-as-s": {
+   "looks": "chose “it says the same” where it does not fit",
+   "suggests": "the move is clear and strong, so it may seem to add something",
+   "next": "ask: would one know it from the words alone?"
+  },
+  "says-as-o": {
+   "looks": "chose “it says the opposite” where it does not fit",
+   "suggests": "the move does not fit at first sight, but does it really contradict?",
+   "next": "ask: is one of the two a lie or a mistake?"
+  },
+  "says-as-m": {
+   "looks": "chose “it adds something the words leave out” where it does not fit",
+   "suggests": "something in it surprises, as with an opposite",
+   "next": "ask: can both be true at the same time?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-means",
+   "can": "means",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "sortInto",
+   "params": {
+    "ask": "means",
+    "groups": {
+     "d": "distance",
+     "h": "height",
+     "f": "the way somebody faces",
+     "o": "one apart from a group"
+    },
+    "items": [
+     {
+      "t": "Step by step, Uma comes closer to the stranger.",
+      "g": "d",
+      "e": {
+       "h": "means-as-h",
+       "f": "means-as-f",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "At “good night” he already stands at the other end of the room.",
+      "g": "d",
+      "e": {
+       "h": "means-as-h",
+       "f": "means-as-f",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "With every question she moves one chair nearer.",
+      "g": "d",
+      "e": {
+       "h": "means-as-h",
+       "f": "means-as-f",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "Between them lies the whole length of the table.",
+      "g": "d",
+      "e": {
+       "h": "means-as-h",
+       "f": "means-as-f",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "He backs off as she holds out the letter.",
+      "g": "d",
+      "e": {
+       "h": "means-as-h",
+       "f": "means-as-f",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "They now sit so close that their elbows touch.",
+      "g": "d",
+      "e": {
+       "h": "means-as-h",
+       "f": "means-as-f",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "She crosses the empty stage to reach her brother.",
+      "g": "d",
+      "e": {
+       "h": "means-as-h",
+       "f": "means-as-f",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "He keeps three meters away from the dog.",
+      "g": "d",
+      "e": {
+       "h": "means-as-h",
+       "f": "means-as-f",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "At the end one step would do, and neither takes it.",
+      "g": "d",
+      "e": {
+       "h": "means-as-h",
+       "f": "means-as-f",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "The queen speaks from the third stair.",
+      "g": "h",
+      "e": {
+       "d": "means-as-d",
+       "f": "means-as-f",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "He kneels to tie his shoe while she goes on shouting.",
+      "g": "h",
+      "e": {
+       "d": "means-as-d",
+       "f": "means-as-f",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "The small clerk climbs on a stool in order to hang the map.",
+      "g": "h",
+      "e": {
+       "d": "means-as-d",
+       "f": "means-as-f",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "The judge gets up, and the man in front of her stays seated.",
+      "g": "h",
+      "e": {
+       "d": "means-as-d",
+       "f": "means-as-f",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "She sinks onto the floor beside the broken jar.",
+      "g": "h",
+      "e": {
+       "d": "means-as-d",
+       "f": "means-as-f",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "The boy sits on the wall, and his teacher looks up at him.",
+      "g": "h",
+      "e": {
+       "d": "means-as-d",
+       "f": "means-as-f",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "At the news the king slides from the throne to the lowest step.",
+      "g": "h",
+      "e": {
+       "d": "means-as-d",
+       "f": "means-as-f",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "The mother squats down to talk with the little one.",
+      "g": "h",
+      "e": {
+       "d": "means-as-d",
+       "f": "means-as-f",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "The guard stays standing beside the sleeping prisoner.",
+      "g": "h",
+      "e": {
+       "d": "means-as-d",
+       "f": "means-as-f",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "She turns her back on him and folds the cloth.",
+      "g": "f",
+      "e": {
+       "d": "means-as-d",
+       "h": "means-as-h",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "His chair stays put, but he swings around to the window.",
+      "g": "f",
+      "e": {
+       "d": "means-as-d",
+       "h": "means-as-h",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "Both look straight ahead, not at one another.",
+      "g": "f",
+      "e": {
+       "d": "means-as-d",
+       "h": "means-as-h",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "At the word “money” his head turns to the door.",
+      "g": "f",
+      "e": {
+       "d": "means-as-d",
+       "h": "means-as-h",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "She talks to him and looks at the clock.",
+      "g": "f",
+      "e": {
+       "d": "means-as-d",
+       "h": "means-as-h",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "He sits with his shoulder toward the guests.",
+      "g": "f",
+      "e": {
+       "d": "means-as-d",
+       "h": "means-as-h",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "The daughter turns around to her father at last.",
+      "g": "f",
+      "e": {
+       "d": "means-as-d",
+       "h": "means-as-h",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "The two stand back to back and count.",
+      "g": "f",
+      "e": {
+       "d": "means-as-d",
+       "h": "means-as-h",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "While he sings, she faces the wall.",
+      "g": "f",
+      "e": {
+       "d": "means-as-d",
+       "h": "means-as-h",
+       "o": "means-as-o"
+      }
+     },
+     {
+      "t": "Six dance; Vito stays by the door.",
+      "g": "o",
+      "e": {
+       "d": "means-as-d",
+       "h": "means-as-h",
+       "f": "means-as-f"
+      }
+     },
+     {
+      "t": "The family is at the table, and Zoe eats on the stairs.",
+      "g": "o",
+      "e": {
+       "d": "means-as-d",
+       "h": "means-as-h",
+       "f": "means-as-f"
+      }
+     },
+     {
+      "t": "All the soldiers march off; one remains.",
+      "g": "o",
+      "e": {
+       "d": "means-as-d",
+       "h": "means-as-h",
+       "f": "means-as-f"
+      }
+     },
+     {
+      "t": "The girls huddle over the photo, and Pia reads alone.",
+      "g": "o",
+      "e": {
+       "d": "means-as-d",
+       "h": "means-as-h",
+       "f": "means-as-f"
+      }
+     },
+     {
+      "t": "On the left the whole village, on the right one old man.",
+      "g": "o",
+      "e": {
+       "d": "means-as-d",
+       "h": "means-as-h",
+       "f": "means-as-f"
+      }
+     },
+     {
+      "t": "Everybody laughs in the circle, except the boy outside it.",
+      "g": "o",
+      "e": {
+       "d": "means-as-d",
+       "h": "means-as-h",
+       "f": "means-as-f"
+      }
+     },
+     {
+      "t": "Five wear their coats and wait together; Wes sits by himself.",
+      "g": "o",
+      "e": {
+       "d": "means-as-d",
+       "h": "means-as-h",
+       "f": "means-as-f"
+      }
+     },
+     {
+      "t": "The choir stands in a block, the singer in front of it, alone.",
+      "g": "o",
+      "e": {
+       "d": "means-as-d",
+       "h": "means-as-h",
+       "f": "means-as-f"
+      }
+     },
+     {
+      "t": "The others share a blanket; Cleo has a bench to herself.",
+      "g": "o",
+      "e": {
+       "d": "means-as-d",
+       "h": "means-as-h",
+       "f": "means-as-f"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-opposite-or-more",
+   "can": "says",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "says",
+    "groups": {
+     "s": "it says the same",
+     "o": "it says the opposite",
+     "m": "it adds something the words leave out"
+    },
+    "items": [
+     {
+      "t": "“Come here!” She waves him over with both hands.",
+      "g": "s",
+      "e": {
+       "o": "says-as-o",
+       "m": "says-as-m"
+      }
+     },
+     {
+      "t": "“I am leaving.” He takes his hat and goes to the door.",
+      "g": "s",
+      "e": {
+       "o": "says-as-o",
+       "m": "says-as-m"
+      }
+     },
+     {
+      "t": "“Look, a comet!” She points at the sky.",
+      "g": "s",
+      "e": {
+       "o": "says-as-o",
+       "m": "says-as-m"
+      }
+     },
+     {
+      "t": "“I am so tired.” He drops onto the bed.",
+      "g": "s",
+      "e": {
+       "o": "says-as-o",
+       "m": "says-as-m"
+      }
+     },
+     {
+      "t": "“After you.” She steps aside and holds the door.",
+      "g": "s",
+      "e": {
+       "o": "says-as-o",
+       "m": "says-as-m"
+      }
+     },
+     {
+      "t": "“Hush!” He lays a finger on his lips.",
+      "g": "s",
+      "e": {
+       "o": "says-as-o",
+       "m": "says-as-m"
+      }
+     },
+     {
+      "t": "“It is cold in here.” She pulls the blanket up to her chin.",
+      "g": "s",
+      "e": {
+       "o": "says-as-o",
+       "m": "says-as-m"
+      }
+     },
+     {
+      "t": "“Yes, yes, yes!” He jumps around the table.",
+      "g": "s",
+      "e": {
+       "o": "says-as-o",
+       "m": "says-as-m"
+      }
+     },
+     {
+      "t": "“There it lies.” She bends down and picks up the ring.",
+      "g": "s",
+      "e": {
+       "o": "says-as-o",
+       "m": "says-as-m"
+      }
+     },
+     {
+      "t": "“I do not want to hear it.” He covers his ears.",
+      "g": "s",
+      "e": {
+       "o": "says-as-o",
+       "m": "says-as-m"
+      }
+     },
+     {
+      "t": "“Have a seat.” She pulls out the chair.",
+      "g": "s",
+      "e": {
+       "o": "says-as-o",
+       "m": "says-as-m"
+      }
+     },
+     {
+      "t": "“I am not in a hurry.” He runs to the coat stand.",
+      "g": "o",
+      "e": {
+       "s": "says-as-s",
+       "m": "says-as-m"
+      }
+     },
+     {
+      "t": "“I have all the time in the world.” She is already putting out the light.",
+      "g": "o",
+      "e": {
+       "s": "says-as-s",
+       "m": "says-as-m"
+      }
+     },
+     {
+      "t": "“I am not afraid of mice.” He climbs onto the table.",
+      "g": "o",
+      "e": {
+       "s": "says-as-s",
+       "m": "says-as-m"
+      }
+     },
+     {
+      "t": "“I will not wait for you.” She sits down on her suitcase and stays.",
+      "g": "o",
+      "e": {
+       "s": "says-as-s",
+       "m": "says-as-m"
+      }
+     },
+     {
+      "t": "“I am fast asleep.” He sits up and reaches for the cake.",
+      "g": "o",
+      "e": {
+       "s": "says-as-s",
+       "m": "says-as-m"
+      }
+     },
+     {
+      "t": "“Nobody is here.” She answers the knock with her own voice.",
+      "g": "o",
+      "e": {
+       "s": "says-as-s",
+       "m": "says-as-m"
+      }
+     },
+     {
+      "t": "“I never touch sweets.” He wipes the chocolate off his chin.",
+      "g": "o",
+      "e": {
+       "s": "says-as-s",
+       "m": "says-as-m"
+      }
+     },
+     {
+      "t": "“I do not care about the letter.” She fishes it out of the basket.",
+      "g": "o",
+      "e": {
+       "s": "says-as-s",
+       "m": "says-as-m"
+      }
+     },
+     {
+      "t": "“I have nothing to hide.” He pushes the box under the rug.",
+      "g": "o",
+      "e": {
+       "s": "says-as-s",
+       "m": "says-as-m"
+      }
+     },
+     {
+      "t": "“I know the way.” She turns the map around for the third time.",
+      "g": "o",
+      "e": {
+       "s": "says-as-s",
+       "m": "says-as-m"
+      }
+     },
+     {
+      "t": "“The door is open to everybody.” He turns the key twice.",
+      "g": "o",
+      "e": {
+       "s": "says-as-s",
+       "m": "says-as-m"
+      }
+     },
+     {
+      "t": "“Dinner is ready.” She lays one plate too many.",
+      "g": "m",
+      "e": {
+       "s": "says-as-s",
+       "o": "says-as-o"
+      }
+     },
+     {
+      "t": "“Good morning.” He puts on two different shoes.",
+      "g": "m",
+      "e": {
+       "s": "says-as-s",
+       "o": "says-as-o"
+      }
+     },
+     {
+      "t": "“It will rain.” She takes down a child’s coat and holds it for a long time.",
+      "g": "m",
+      "e": {
+       "s": "says-as-s",
+       "o": "says-as-o"
+      }
+     },
+     {
+      "t": "“The train goes at six.” He slips her a second ticket.",
+      "g": "m",
+      "e": {
+       "s": "says-as-s",
+       "o": "says-as-o"
+      }
+     },
+     {
+      "t": "“Thank you for the tea.” She pockets the spoon.",
+      "g": "m",
+      "e": {
+       "s": "says-as-s",
+       "o": "says-as-o"
+      }
+     },
+     {
+      "t": "“The key hangs there.” He counts the keys once more.",
+      "g": "m",
+      "e": {
+       "s": "says-as-s",
+       "o": "says-as-o"
+      }
+     },
+     {
+      "t": "“I will read to you.” She fetches her glasses from another man’s jacket.",
+      "g": "m",
+      "e": {
+       "s": "says-as-s",
+       "o": "says-as-o"
+      }
+     },
+     {
+      "t": "“The soup needs salt.” He draws the curtain and looks out through the gap.",
+      "g": "m",
+      "e": {
+       "s": "says-as-s",
+       "o": "says-as-o"
+      }
+     },
+     {
+      "t": "“My name is Weber.” She hides her suitcase behind the bench.",
+      "g": "m",
+      "e": {
+       "s": "says-as-s",
+       "o": "says-as-o"
+      }
+     },
+     {
+      "t": "“It is five o’clock.” He takes off his ring and puts it in the drawer.",
+      "g": "m",
+      "e": {
+       "s": "says-as-s",
+       "o": "says-as-o"
+      }
+     },
+     {
+      "t": "“Nice garden.” She buries something with her foot.",
+      "g": "m",
+      "e": {
+       "s": "says-as-s",
+       "o": "says-as-o"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-line-three-moves",
+   "can": "line",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "“You can keep the umbrella.”",
+      "p": "hands it over and stays: a gift; lays it down and leaves: an ending; holds on to it: they would rather not"
+     },
+     {
+      "l": "“We should go now.”",
+      "p": "gets up at once: means it; sits down again: does not want to; goes to the window first: fears somebody outside"
+     },
+     {
+      "l": "“That is my chair.”",
+      "p": "stands close: a threat; points from far away: shy; sits down beside it on the floor: a joke or a peace offer"
+     },
+     {
+      "l": "“I knew that you would come.”",
+      "p": "runs up: joy; does not turn around: knew it by the steps; steps behind the table: a trap or fear"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, two coins, a line for the door",
+   "setup": "two people, two coins | a line: {l}",
+   "ask": "lay the coins for the beginning of the scene | move only one coin and say the line; do this three times, each time in another way | write what one would believe each time | compare: {p} | which of your moves fits only this line, which would fit any? | show the three to somebody without a word of explanation and have them say what is going on",
+   "watch": [
+    {
+     "see": "your three moves gave three different stories",
+     "means": "then the move carries the sense, not the voice",
+     "next": "write down which means you used: distance, height, facing, apart"
+    },
+    {
+     "see": "the other one read a move differently",
+     "means": "a move has no fixed meaning",
+     "next": "ask what they saw; change one thing, not all of it"
+    },
+    {
+     "see": "all three moves are steps nearer or away",
+     "means": "distance is what one thinks of first",
+     "next": "try only turning, or only sitting down"
+    }
+   ],
+   "safety": "with coins | whoever tries it with people: walk, clear floor, nobody is touched, pushed or blocked who has not agreed"
+  },
+  {
+   "id": "a-scene-without-words",
+   "can": "silent",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Somebody comes to give back a borrowed book and finds the door open and nobody there.",
+      "p": "in at the door; stops; two steps to the table; looks at the back door; lays the book down, takes it up again; out faster than in"
+     },
+     {
+      "s": "Two people want the last free seat in a waiting room; in the end both stand.",
+      "p": "both see the seat from two sides; both start; both stop and offer it; both stay beside it"
+     },
+     {
+      "s": "A guard has to stay in place although something interesting is going on behind.",
+      "p": "stands; one glance; half a turn; back; one step; back; at the end faces fully the wrong way"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil, coins",
+   "setup": "scene, thirty seconds, without words: {s}",
+   "ask": "draw the room from above: doors, furniture, the side of the audience | mark each person with a letter, each move with a numbered arrow | beside it, write for each number one line: what, not why | one way: {p} | give the plan to somebody; they move the coins by it | what did they understand differently? mend one arrow or one line",
+   "watch": [
+    {
+     "see": "the other one played it as you meant it",
+     "means": "then your plan is exact enough",
+     "next": "take out one note and see if it still works"
+    },
+    {
+     "see": "you wrote: “She is sad”",
+     "means": "one cannot draw that; what does she do?",
+     "next": "write the act: “sits down with her back to the door”"
+    },
+    {
+     "see": "two arrows cross at the same number",
+     "means": "two people would collide",
+     "next": "give one of them the next number"
+    },
+    {
+     "see": "nobody can say where the audience sits",
+     "means": "then one does not know who sees what",
+     "next": "draw a line and write “house” there"
+    }
+   ],
+   "safety": "on paper; if it is played: walk, no running, nothing to climb on"
+  }
+ ],
+ "left_out": {
+  "why a speaker moves": "posture-movement-presence has it",
+  "what a printed direction gives": "stage-directions-and-performance-text has it"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Blocking_(stage)"
+ ],
+ "lines": {
+  "means": "a move on the stage. what does it work with above all?",
+  "means.d": "the space between two people gets larger or smaller",
+  "means.h": "Somebody is higher or lower than before, or than another person.",
+  "means.f": "turned toward, away or past: only the direction changes",
+  "means.o": "several are together, and one is not among them",
+  "says": "words and move together. how does the move stand to the words?",
+  "says.s": "it underlines what the words say",
+  "says.o": "words and move cannot both be meant; that is what one notices",
+  "says.m": "the words stay true; the move tells one thing more"
+ }
+}

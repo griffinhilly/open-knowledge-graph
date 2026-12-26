@@ -20,61 +20,84 @@ status: validated
 # Triangle Congruence: SAS
 
 ## Core Idea
-The Side-Angle-Side (SAS) Congruence Postulate states that if two sides and the included angle of one triangle are congruent to two sides and the included angle of another, the triangles are congruent. The angle must be between (included by) the two sides. SAS is often the most commonly used congruence criterion in proofs.
+When two sides and the angle between them match, two triangles are **congruent**: same shape and same size. This is the **SAS** test.
+“Between” means the angle is at the corner where the two sides meet.
+The angle fixes how far the sides open, so the third side is fixed too.
+Two sides and another angle (SSA) can fit two different triangles.
 
 ## How It's Best Learned
-Demonstrate with compass and straightedge: draw two sides of fixed length with a fixed angle between them, and the third side is forced. Contrast with SSA (which does NOT guarantee congruence) to emphasize the importance of the included angle. Practice two-column proofs using SAS.
+1. Draw sides of 7 cm and 10 cm with 60° between them, and join the ends. Let a partner do the same, or draw it twice. The triangles match.
+2. Now try SSA. Draw a ray from A at 40°, with AB = 8 cm. From B, a side of 6 cm must reach the ray. It does so at two places, which gives two triangles.
+3. Take 9 cm instead of 6 cm. There is only one place, since the side across from the angle is now the longer one.
+4. In a drawing, mark the two sides first, then the corner they share.
+5. List the tests. SSS, SAS, ASA and AAS work. AAA and SSA do not in general.
+
+If you are stuck, find the letter both sides share. The angle is there.
 
 ## Common Misconceptions
-- Forgetting the "included" requirement and trying to use SSA (Side-Side-Angle), which is not a valid congruence criterion.
-- Marking the wrong angle as included when it is actually adjacent to only one of the two sides.
-- Confusing SAS congruence with SAS similarity.
+- “Two sides and any angle will do.” The angle must be between them.
+- “SSA never works.” With a right angle, or when the side across from the angle is longer, only one triangle fits.
+- “AAA is enough.” It gives the same shape, but the size is open.
+- “The triangles are congruent, so angle C equals angle E.” Match by order: in ABC and DEF, C goes with F.
 
 ## Questions
 
 ```yaml
-- question: "In triangle ABC, AB = 5, BC = 8, and angle A = 40°. Can you conclude that any triangle with AB = 5, BC = 8, and angle A = 40° is congruent to triangle ABC?"
+- question: "In two triangles AB = 8, BC = 6 and the angle at A is 40°. Must they be congruent?"
   type: multiple-choice
   options:
-    - "Yes — two sides and an angle are enough to determine a unique triangle"
-    - "No — angle A is not the included angle between sides AB and BC, so this is SSA, which does not guarantee congruence"
-    - "Yes — SAS applies because we have two sides and one angle"
-    - "No — you would need all three sides to prove congruence"
+    - "yes, two sides and an angle are SAS"
+    - "no, BC can reach the ray at two places"
+    - "yes, all SSA cases give one triangle"
+    - "no, two sides never tell anything"
   answer: 1
-  explanation: "This is the classic SSA trap. Angle A is adjacent to side AB, but it is not between AB and BC — the included angle between those two sides would be angle B (at the vertex where AB and BC meet). With the angle at the far end of one of the sides rather than between them, two different triangles can satisfy these conditions (the ambiguous case). SAS requires the angle to be sandwiched between the two known sides. The arrangement here is SSA — not a valid congruence criterion."
+  explanation: "The angle at A is not between AB and BC. The side of 6 is less than 8, but long enough to reach the ray twice."
 
-- question: "In triangle XYZ, sides XY and YZ are congruent to the corresponding sides in triangle PQR, and angle Y = angle Q. Which congruence criterion justifies concluding the triangles are congruent?"
+- question: "You know PQ and QR. Which angle completes SAS?"
   type: multiple-choice
   options:
-    - "SSS — because we know two sides and can infer the third"
-    - "SSA — because we have two sides and the angle at Q"
-    - "SAS — because angle Y is the included angle between sides XY and YZ, and angle Q is the included angle between the corresponding sides"
-    - "No valid criterion applies — we need more information"
+    - "the angle at P"
+    - "the angle at R"
+    - "the angle at Q"
+    - "any of the three"
   answer: 2
-  explanation: "Angle Y sits at the vertex where sides XY and YZ meet, making it the included angle between those two sides. The same is true of angle Q in triangle PQR. Two sides and the included (sandwiched) angle satisfy the SAS postulate, which guarantees triangle congruence. If the known angle were at a different vertex — not between the two known sides — we would have SSA, which is not a valid congruence criterion. Identifying the included angle correctly is the critical step."
+  explanation: "Both sides meet at Q."
 
-- question: "If two sides and the included angle of one triangle are congruent to two sides and the included angle of another triangle, the triangles are congruent."
+- question: "Two sides and the angle between them fix the third side."
   type: true-false
   answer: true
-  explanation: "This is the SAS (Side-Angle-Side) Congruence Postulate, and it is valid. The key is that the angle must be included — sandwiched between the two known sides. When you fix two sides of specified lengths and the angle between them, the triangle's shape is completely determined: the third vertex has no freedom to move, forcing the third side to a unique length. This geometric rigidity is why SAS works."
+  explanation: "The angle fixes how far the two sides open, so the distance between their ends is fixed."
 
-- question: "SSA (Side-Side-Angle) is a valid congruence criterion when the given angle is acute."
+- question: "Two sides and an angle that is not between them always fix the triangle."
   type: true-false
   answer: false
-  explanation: "SSA is not a valid congruence criterion regardless of whether the angle is acute, right, or obtuse (with one exception: a right angle with the right angle as the given angle, which is covered by HL). The 'ambiguous case' occurs precisely with acute angles — given two sides and a non-included acute angle, two different triangles may satisfy the conditions. The angle must be included (between the two known sides) to eliminate this ambiguity. No qualification about angle type makes SSA valid in general."
+  explanation: "AB = 8, BC = 6 and 40° at A fit two triangles. When the side across from the angle is the longer one, such as BC = 9, there is just one."
 
-- question: "Why does the 'included' requirement matter in SAS? What goes wrong geometrically when you use SSA instead?"
+- question: "AC and BD cross at M, with MA = MC and MB = MD. Why is AB as long as CD?"
   type: short-answer
-  answer: "The included angle controls how the two known sides meet each other, leaving no freedom for the third vertex to vary. When the angle is between the two sides, fixing both sides and the angle between them uniquely determines the triangle. In SSA, the angle is at the far end of one side rather than between the two sides — so the opposite end of the shorter side can swing to two different positions that both satisfy the given measurements. This 'ambiguous case' means SSA does not guarantee a unique triangle, making it invalid as a congruence criterion."
-  explanation: "Visualize it physically: pin two sticks together at a specific angle (SAS). The third vertex is locked in place. Now instead, hold two sticks of fixed length with a fixed angle at the far end of one stick — the other end of the shorter stick can arc to two positions that satisfy the constraint. That freedom is exactly what makes SSA fail. The SAS postulate works because the included angle eliminates all geometric ambiguity."
+  answer: "The angles at M are equal because they lie opposite at a crossing. They lie between the equal sides, so MAB and MCD are congruent by SAS. Matching sides are equal."
+  explanation: "This is how you can measure across a pond."
 ```
 
 ## Explainer
 
-You already know **SSS** — if all three sides of one triangle match all three sides of another, the triangles are congruent. **SAS** (Side-Angle-Side) gets you congruence from less information: two sides and the **included angle** between them. Think of it physically: fix two sticks of given lengths and pin them together at a specific angle. The position of the far endpoints is now determined — you have no freedom in where the third vertex lands, and the third side is forced to a unique length. Two sides and their included angle completely determine the shape of the triangle.
+Open a book a little, then wide. The covers stay the same size, but the angle between them changes. So the distance between their outer edges changes too.
 
-Why does the angle have to be *included*? Consider what happens with SSA — two sides and a non-included angle. Given two sides of lengths 5 and 8 and an angle of 30° at the end of the side of length 5, two different triangles may satisfy those conditions. The angle isn't "sandwiched" between the two sides, so it doesn't constrain the triangle to a unique shape. This is the **ambiguous case**, and it's why SSA is not a valid congruence criterion. The SAS postulate works precisely because the included angle controls how the two sides meet, leaving no geometric ambiguity.
+Now fix the angle as well. Then the outer edges stay at one distance, and the whole triangle is fixed. This is the **SAS** test: side, angle, side. If two sides and the angle between them match, two triangles are **congruent**, with the same shape and the same size.
 
-In two-column proofs, SAS plays out in two stages. First, establish that two pairs of sides are congruent — often from given information, a midpoint definition, or the **reflexive property** (a side shared by both triangles is congruent to itself). Then establish the included angle — often through vertical angles, an angle bisector, or given congruent angles. The conclusion "triangles congruent by SAS" then opens the door to **CPCTC**: Corresponding Parts of Congruent Triangles are Congruent. CPCTC lets you conclude that any remaining parts — the third side, the other angles — are also congruent. Most geometric proofs involving midpoints, bisectors, and parallel lines follow this pattern: prove congruence via SAS, then use CPCTC to extract the part you actually need.
+Here is a worked example. The lines AC and BD cross at M. MA = MC = 5, MB = MD = 7 and AB = 9. How long is CD?
 
-A reliable way to identify the included angle: it is the angle *at the vertex where the two sides meet*. In triangle ABC, sides AB and BC share vertex B, so the included angle is ∠B. Sides AB and CA share vertex A, so their included angle is ∠A. If you name two sides and the angle is not at their shared vertex, you have SSA — not SAS — and the proof is invalid. Marking the congruent parts on a diagram before writing any steps will almost always reveal whether the angle is truly included.
+Name the equal sides:
+MA = MC and MB = MD
+The angles at M are equal, since they lie opposite each other at a crossing. Each one is between the named sides. So the triangles MAB and MCD are congruent by SAS. Matching sides are equal:
+CD = 9
+
+Why must the angle be between? Draw a 30° angle at A and mark AB = 8. Now BC should be 5. From B, a side of 5 reaches the other ray at two places. So there are two different triangles. With BC = 9 there is only one.
+
+Here are the tests in short. SSS, SAS, ASA and AAS show that triangles are congruent. AAA does not, since it leaves the size open. SSA, two sides and an angle not between them, works only in special cases.
+
+You can use this to measure across something that you cannot cross. Build a matching triangle on dry ground and measure its side instead.
+
+Two other tests use angles. ASA has two angles and the side between them. AAS has two angles and another side, and it works because the angles of a triangle add to 180°.
+
+When you write that two triangles are congruent, put the corners in matching order.

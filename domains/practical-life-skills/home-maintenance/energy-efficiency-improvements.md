@@ -21,55 +21,94 @@ status: validated
 # Energy Efficiency Assessment and Improvement Priorities
 
 ## Core Idea
-Energy-efficient homes use less fuel for heating and cooling, reducing utility bills and environmental impact. Common improvements include adding insulation, sealing air leaks, upgrading to ENERGY STAR appliances, installing a programmable thermostat, and replacing old windows. Priorities should be based on energy audits and return-on-investment calculations. Some improvements (like air sealing) are inexpensive but highly effective, while others (like window replacement) are expensive but provide long-term savings.
+A home loses warmth through leaks and through its walls, roof and glass. Free habits come first, then small jobs, then the large ones. Payback time is the cost divided by the saving of one year. A tighter home still needs air for its flames, and working CO alarms. Nobody should freeze or overheat to save money.
+
+## How It's Best Learned
+
+1. With a grown-up, look at one energy bill. How much was it, and for which month?
+2. On a windy day, hold a tissue near window and door frames. Use no candle and no match.
+3. Write down each place where it flutters. Vents and air openings are not leaks.
+4. List five ideas: two habits, two small jobs and one large one.
+5. Find the cost and the saving a year. Divide cost by saving.
+6. Write who does each one: you, a grown-up or a professional.
+7. Choose one, and look again in a year.
+
+Never seal a vent or an air opening of a furnace, water heater or fireplace. Working CO alarms on every floor. Nothing, not mesh and not foam, goes over or into a dryer vent, a flue, a chimney or an air opening for a flame. It could start a fire or keep carbon monoxide in the home.
+
+Carbon monoxide alarm: everyone goes out to fresh air at once, also when nobody feels ill. Then call 911 from outside. Go back only when the responders say so.
+
+An attic with loose, pebble-like insulation may hold asbestos, so stay out. A grown-up does all sealing. Outlets and wires are for an electrician, and gas is for a professional.
+
+If you are stuck, ask: how many years until the money is back? You can work alone or with any partner.
+
+## Common Misconceptions
+
+- “New windows come first.” They often take decades to pay back. A door strip takes months.
+- “Divide the saving by the cost.” It is the other way round: $1,500 ÷ $250 a year is 6 years.
+- “Every draft is a leak.” A furnace, a water heater and a fireplace need air and vents.
+- “Up to 40% means 40%.” It means 40% at best.
+- “Less heating is always good.” Not for old people, babies or people who are ill.
 
 ## Questions
 
 ```yaml
-- question: "A homeowner wants to improve energy efficiency and has a limited budget. Which improvement should they prioritize first?"
+- question: "A family has $60. Which idea pays back first?"
   type: multiple-choice
   options:
-    - "Replace old single-pane windows with double-pane windows"
-    - "Install a new high-efficiency furnace"
-    - "Seal air leaks around window and door frames, attic hatches, and plumbing penetrations"
-    - "Add solar panels to offset electricity consumption"
-  answer: 2
-  explanation: "Air sealing is the highest-ROI improvement: it costs $50–$200 in materials and can reduce heating and cooling costs by 10–20%. Window replacement (option A) is typically last to pencil out, costing $300–$1,000 per window with a 20–30 year payback. Furnace replacement and solar are significant investments that assume you've already minimized losses through the building envelope."
+    - "New windows for $9,000, saving $300 a year"
+    - "A door strip for $12, saving $24 a year"
+    - "A new refrigerator for $800, saving $60 a year"
+    - "Attic insulation for $1,500, saving $250 a year"
+  answer: 1
+  explanation: "Divide cost by yearly saving. The strip takes half a year and the attic 6 years. The refrigerator takes more than 13, and the windows 30."
 
-- question: "Why is window replacement typically recommended last in an energy efficiency upgrade sequence, even though windows are often what homeowners think of first?"
+- question: "Attic insulation costs $1,500 and saves $250 a year. When is the money back?"
   type: multiple-choice
   options:
-    - "Windows don't significantly affect energy use because glass is a good insulator"
-    - "Building codes prohibit window replacement before other improvements"
-    - "The payback period for window replacement is often 20–30 years, making it a poor financial return compared to cheaper envelope improvements"
-    - "New windows reduce natural light, increasing artificial lighting costs"
-  answer: 2
-  explanation: "New double-pane windows cost $300–$1,000 per window installed and the energy savings rarely justify this cost quickly — payback periods of 20–30 years are common. Meanwhile, window film, interior storm inserts, or heavy curtains provide 70–80% of the thermal benefit at 5–10% of the cost. Air sealing and insulation deliver far more savings per dollar spent."
+    - "After 2 months"
+    - "After 6 years"
+    - "After 15 years"
+    - "After 250 years"
+  answer: 1
+  explanation: "1,500 ÷ 250 = 6."
 
-- question: "Adding window film to existing windows provides almost no thermal benefit compared to full window replacement."
+- question: "“Save up to 40%” means that each home saves 40%."
   type: true-false
   answer: false
-  explanation: "Window film and interior storm inserts actually provide approximately 70–80% of the thermal benefit of full window replacement at just 5–10% of the cost. The marginal gain from replacing the entire window unit is relatively small compared to the large additional cost — which is why window replacement has such long payback periods."
+  explanation: "It names the best case. Ask what homes like yours saved."
 
-- question: "Air sealing is typically the highest-ROI energy efficiency improvement because air convection accounts for a surprisingly large share of heating and cooling loss, and the materials cost is very low."
+- question: "The air opening beside a gas furnace should be taped shut, since cold air comes in there."
   type: true-false
-  answer: true
-  explanation: "Air leakage (convection) is responsible for a large portion of energy loss in many homes, and sealing gaps with caulk, spray foam, and weatherstripping costs only $50–$200 in materials (chimneys, flues, vents and electrical boxes are not sealed with foam or caulk). This combination — high impact, low cost — produces a payback period measured in months rather than years or decades, making it the best starting point before investing in more expensive improvements."
+  answer: false
+  explanation: "The flame needs that air. Without it carbon monoxide can build up, a gas that nobody can see or smell."
 
-- question: "Explain why the correct order of energy efficiency improvements (audit → air sealing → insulation → HVAC → appliances/windows) maximizes the return on investment."
+- question: "Why do most plans begin with sealing small leaks and not with a new furnace?"
   type: short-answer
-  answer: "Each improvement in the sequence has a shorter payback period and lower upfront cost than the ones that follow. Air sealing is cheap and directly addresses one of the largest sources of energy loss; insulation follows because it's next most impactful per dollar; HVAC improvements only deliver full value once the envelope is tight; windows and appliances cost the most per unit of savings achieved. Doing the sequence out of order wastes money — improving your furnace in a leaky house means conditioning air that immediately escapes."
-  explanation: "ROI-driven sequencing works because the interventions are interdependent: a tight envelope (air sealing + insulation) reduces the load on HVAC systems, making HVAC upgrades more effective and less expensive. Jumping to expensive improvements before foundational ones means spending more for less gain. The energy audit first ensures you're targeting actual problem areas rather than guessing."
+  answer: "Sealing is cheap and pays back soon. A home that loses less warmth also needs a smaller furnace later."
+  explanation: "A professional checks the gas appliances before and after."
 ```
 
 ## Explainer
 
-Your work on home systems and insulation gives you the framework to think about energy efficiency systematically. A home loses energy through three mechanisms: **conduction** (heat moving through solid materials like walls, roofs, and floors), **convection** (air leaking in and out through gaps and cracks), and **radiation** (heat transferring via infrared through windows and walls). Most energy-efficiency improvements target one or more of these pathways, and the highest-ROI improvements almost always address air leakage first — because it's cheap to fix and responsible for a surprisingly large portion of heating and cooling loss.
+The bill says $210. On the table lie three ideas. Which one first?
 
-The best starting point is a **home energy audit**, either a professional blower-door test (which pressurizes the home to measure air leakage and find where it occurs) or a simple check with a tissue or strip of paper on a windy day, or an inexpensive thermal camera (no candle, match or incense). Common air leak locations are attic hatches, electrical outlets and switches on exterior walls, plumbing and HVAC penetrations, fireplace dampers, and the sill plate (where the house framing sits on the foundation). Who seals what: an adult seals window and door frames and the attic hatch from below. For outlets and switches, the only thing is a foam gasket put behind the cover by an electrician; never foam or caulk in an electrical box. Fireplace damper, flue, chimney and furnace vent: never foam or caulk there; call a chimney or heating professional. Never block a vent or the air opening of a gas appliance. A tighter house needs working CO alarms on every floor, and a check of gas appliances. Spray foam: adult only, no child near, windows open, no flame or pilot light. An attic with pebble-like loose insulation may hold asbestos: stay out.
+Warmth leaves in two ways. Moving air carries it through leaks. It also passes slowly through walls, roof and glass.
 
-Sealing typically costs $50–$200 in materials and can reduce heating and cooling costs by 10–20%. No other improvement delivers a better cost-per-dollar-saved ratio.
+To compare ideas, use payback time. Divide the cost by the saving of one year. The answer is the number of years until the money is back.
 
-After air sealing, **insulation** is the next priority — particularly in the attic, where heat loss is greatest (heat rises) and installation is most accessible. Insulation improvements in walls and floors are more expensive and disruptive, typically justified only during major renovations. **HVAC improvements** (programmable thermostats, furnace tune-ups, duct sealing) often follow because even a well-insulated home wastes energy if conditioned air leaks out of ducts before reaching living spaces. A programmable thermostat that drops the temperature 8°F for 8 hours a day saves roughly 10% on annual heating costs with no comfort tradeoff.
+**One example.** A home with a gas furnace and four people has $100.
 
-**Window replacement** is often the first improvement homeowners think of, but usually the last that pencils out financially. New double-pane windows cost $300–$1,000 per window installed and may take 20–30 years to pay back in energy savings. In most cases, adding window film, interior storm inserts, or heavy curtains provides 70–80% of the thermal benefit at 5–10% of the cost. The ROI framework is simple: estimate annual savings, divide by upfront cost, and compare payback periods. Air sealing often pays back in months; window replacement often pays back in decades. This ordering — audit first, then air sealing, insulation, HVAC, and finally appliances and windows — is the sequence that maximizes value from your energy efficiency budget.
+- Door strips cost $30 and save $60 a year: half a year.
+- LED bulbs cost $24 and save $36: 8 months.
+- Attic insulation costs $1,400 and saves $200: 7 years.
+- New windows cost $8,000 and save $250: 32 years.
+
+The strips and bulbs cost $54 together, so they come now. In the first year they save $96. That money goes toward the attic. Before any larger sealing, a professional tests the furnace. The CO alarms on every floor are tested today.
+
+Promises need care. ENERGY STAR says that sealing and insulation together save about 15% of heating and cooling, on average. Your home may differ. A thermostat set lower at night can save some heating. Heat pumps are a special case.
+
+Carbon monoxide is a gas that nobody can see or smell. A tighter home can trap it. If the alarm sounds, all go out and call 911 from outside.
+
+Who does what? Habits are yours. A grown-up does small jobs. A professional handles gas, wiring, hidden dangers and large machines.
+
+People come first. A heat wave can kill. Old people and babies can get too cold. Saving stops where health begins, and help with bills exists.

@@ -1,0 +1,598 @@
+{
+ "topic": "grocery-shopping-and-budgeting",
+ "learner": "self",
+ "understand": {
+  "unit": "the unit price is the price for one ounce, pound or piece; it makes two packs comparable",
+  "use": "a low unit price helps only if the food is used before it spoils and if the money is there today",
+  "list": "a list starts from the dinners and from what is at home",
+  "sign": "a sign tells one part; the shelf label, the size and the cash register tell the rest",
+  "tight": "many homes shop with very little; planning then means choosing what matters most, and no shame belongs to it"
+ },
+ "can": {
+  "one-of-them": {
+   "claim": "produce",
+   "does": "works out the price of one piece"
+  },
+  "the-price-after-the-sign": {
+   "claim": "produce",
+   "does": "works out a price after a cut or a rise"
+  },
+  "what-goes-into-the-cart": {
+   "claim": "transfer",
+   "does": "chooses for a certain home with a certain amount of money"
+  },
+  "forty-dollars": {
+   "claim": "produce",
+   "does": "builds a list that fits the money, the shelf and the week"
+  },
+  "read-the-sign-twice": {
+   "claim": "explain",
+   "does": "finds what a sign says, what it leaves out and what is true"
+  }
+ },
+ "errors": {
+  "looks-at-the-sticker": {
+   "looks": "goes by the price on the front",
+   "suggests": "it is the largest number",
+   "next": "divide the price by the amount"
+  },
+  "largest-is-cheapest": {
+   "looks": "takes the large pack without a sum",
+   "suggests": "it is often true, so it feels like a rule",
+   "next": "work out one ounce for both"
+  },
+  "forgets-what-gets-used": {
+   "looks": "counts the saving and not the rest in the trash",
+   "suggests": "the unit price looks so good",
+   "next": "ask: how much of it will be eaten in time?"
+  },
+  "believes-the-sign": {
+   "looks": "trusts the words on the sign",
+   "suggests": "bright signs look like a promise",
+   "next": "ask: what did it cost before, and for how much of it?"
+  },
+  "forgets-the-money-today": {
+   "looks": "spends more than there is",
+   "suggests": "the saving comes later, the bill comes now",
+   "next": "add up what is in the cart, rounded up"
+  },
+  "slips-in-the-sum": {
+   "looks": "the way is right and a number is not",
+   "suggests": "there are several steps",
+   "next": "make a rough guess and compare"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-of-them",
+   "can": "one-of-them",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "price"
+    ]
+   }
+  },
+  {
+   "id": "the-price-after-the-sign",
+   "can": "the-price-after-the-sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "down",
+     "up"
+    ]
+   }
+  },
+  {
+   "id": "what-goes-into-the-cart",
+   "can": "what-goes-into-the-cart",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "shp",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Oats: 18 ounces for $2.70, or 42 ounces for $5.04.",
+      "a": "15 cents and 12 cents",
+      "no": {
+       "12 cents and 15 cents": "slips-in-the-sum",
+       "$2.70 and $5.04": "looks-at-the-sticker"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Peanut butter: 16 ounces for $3.20, or 40 ounces for $8.80.",
+      "a": "the small jar",
+      "no": {
+       "the large jar": "largest-is-cheapest",
+       "both the same": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Yogurt: a tub of 32 ounces for $4.80, or 8 cups of 4 ounces for $4.00 on sale.",
+      "a": "the cups, today",
+      "no": {
+       "the tub, as ever": "largest-is-cheapest",
+       "both the same": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Milk: a gallon is $4.00, half a gallon is $2.40. This home drinks half a gallon before it turns.",
+      "a": "half a gallon",
+      "no": {
+       "a gallon, it is cheaper per cup": "largest-is-cheapest",
+       "two gallons, to be safe": "forgets-what-gets-used"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Rice: 2 pounds for $3, or 20 pounds for $18. There are $10 for the whole week.",
+      "a": "the small bag",
+      "no": {
+       "the large bag, at 90 cents a pound": "largest-is-cheapest",
+       "the large bag, and little else": "forgets-the-money-today"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A sign: “2 for $5”. The shelf label below: $2.50 each.",
+      "a": "nothing",
+      "no": {
+       "$5": "believes-the-sign",
+       "$2.50": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Buy 2, get 1 free.” One can costs $1.50.",
+      "a": "$1",
+      "no": {
+       "50 cents": "believes-the-sign",
+       "$1.50": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Buy 1, get the second at half price.” A box is $4.",
+      "a": "$6",
+      "no": {
+       "$4": "believes-the-sign",
+       "$8": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“40% off!” The old price was $5. Another shop asks $2.80 every day.",
+      "a": "the other shop",
+      "no": {
+       "the one with the sign": "believes-the-sign",
+       "they are the same": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Only 3 for each customer!”",
+      "a": "they take more than they planned",
+      "no": {
+       "it shows that the price is low": "believes-the-sign",
+       "it makes the food better": "looks-at-the-sticker"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Six items: $2.89, $4.10, $0.95, $3.49, $1.79, $5.25.",
+      "a": "$3 + 5 + 1 + 4 + 2 + 6 = $21",
+      "no": {
+       "$2 + 4 + 0 + 3 + 1 + 5 = $15": "slips-in-the-sum",
+       "only the largest: about $6": "looks-at-the-sticker"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The cart holds $46 worth. There are $40.",
+      "a": "put back what no dinner needs",
+      "no": {
+       "pay and see what happens": "forgets-the-money-today",
+       "leave it all and go home": "forgets-what-gets-used"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The list says beans, onions, rice. At home there is a full bag of rice.",
+      "a": "a look into the cupboard",
+      "no": {
+       "a look at the signs": "believes-the-sign",
+       "a larger bag of rice": "largest-is-cheapest"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Tomatoes: fresh ones in January $4 a pound, canned ones $1 a pound. For a sauce.",
+      "a": "the cans",
+      "no": {
+       "fresh, whatever they cost": "looks-at-the-sticker",
+       "whichever has a sign": "believes-the-sign"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Frozen peas: $1.60 a pound. Fresh ones in the pod: $3, and half the weight is pod.",
+      "a": "$6",
+      "no": {
+       "$3": "looks-at-the-sticker",
+       "$1.50": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Chicken with bones $2 a pound, a third is bone. Without bones $4 a pound.",
+      "a": "with bones: $3 for a pound of meat",
+      "no": {
+       "without: it is ready to use": "looks-at-the-sticker",
+       "they cost the same": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A bag of cut carrots, $3 for 1 pound. Whole ones, $1 a pound. Grandpa’s hands hurt when he cuts.",
+      "a": "the cut ones can be worth it here",
+      "no": {
+       "only the cheaper ones make sense": "largest-is-cheapest",
+       "cut ones are always a bad deal": "believes-the-sign"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Store brand flour $2, famous brand $3.50. The labels name the same single thing: wheat flour.",
+      "a": "mostly the name",
+      "no": {
+       "better flour, since it costs more": "looks-at-the-sticker",
+       "a larger bag of it": "forgets-what-gets-used"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A shelf label shows: $0.18 per ounce. The one beside it: $2.40 per pound.",
+      "a": "the second: 15 cents an ounce",
+      "no": {
+       "the first: 18 is less than 240": "slips-in-the-sum",
+       "nobody can compare them": "looks-at-the-sticker"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A coupon: 50 cents off a sauce for $3.50. The store’s own sauce costs $2, same size.",
+      "a": "the store’s own",
+      "no": {
+       "the one with the coupon": "believes-the-sign",
+       "both the same": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The register shows $3.99. The shelf said $2.99.",
+      "a": "ask, politely, and show the shelf",
+      "no": {
+       "pay, the register is right": "believes-the-sign",
+       "leave without a word": "forgets-the-money-today"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Two stores. The far one saves $3 on the list. The bus there and back costs $4.",
+      "a": "at the near one",
+      "no": {
+       "at the far one": "believes-the-sign",
+       "the same at both": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A family has $60 for the week, seven dinners and seven lunches.",
+      "a": "dinners that share foods",
+      "no": {
+       "whatever is on sale today": "believes-the-sign",
+       "the largest packs of all": "largest-is-cheapest"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "It is the last week of the month. $12 are left, and rice, oil and onions are at home.",
+      "a": "lentils, eggs, cabbage",
+      "no": {
+       "one ready dinner for $12": "looks-at-the-sticker",
+       "a sack of flour for $11": "largest-is-cheapest"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "There is a food pantry in town. Omar’s family uses it this month.",
+      "a": "first the pantry bag, then the rest",
+      "no": {
+       "as if the bag did not exist": "forgets-the-money-today",
+       "the bag last, with a bad conscience": "believes-the-sign"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Apples: $1.20 a pound loose, or a 5-pound bag for $4.50. The bag has two brown ones, about ½ pound.",
+      "a": "$1",
+      "no": {
+       "90 cents": "slips-in-the-sum",
+       "$4.50": "looks-at-the-sticker"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Snacks stand at the end of the aisle, in a tower, with a red sign.",
+      "a": "nothing",
+      "no": {
+       "that it is low today": "believes-the-sign",
+       "that it is the largest pack": "largest-is-cheapest"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A sign says “sale” in red. The old price is not shown.",
+      "a": "what it cost last week",
+      "no": {
+       "the color of the pack": "looks-at-the-sticker",
+       "how good it tastes": "forgets-what-gets-used"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Mina shops hungry and without a list. She spends $18 more than planned.",
+      "a": "a list, and a snack before",
+      "no": {
+       "a store with fewer signs": "believes-the-sign",
+       "only large packs from now on": "largest-is-cheapest"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Bread: $4 fresh, $2 from yesterday’s shelf. It will be toasted.",
+      "a": "yesterday’s",
+      "no": {
+       "the fresh one": "looks-at-the-sticker",
+       "both, just in case": "forgets-what-gets-used"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Cold food for home: the way takes 40 minutes by bus, on a hot day, 92°F.",
+      "a": "milk, meat and frozen food",
+      "no": {
+       "rice, flour and cans": "forgets-what-gets-used",
+       "whatever is on sale": "believes-the-sign"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "forty-dollars",
+   "can": "forty-dollars",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "money": "$20",
+      "shelf": "rice, oil, onions",
+      "who": "two people, four dinners",
+      "key": "lentils 2, tomatoes 2 cans 2, cabbage 2, carrots 2, eggs 3, potatoes 4, bananas 1 = $16"
+     },
+     {
+      "money": "$40",
+      "shelf": "nothing but salt",
+      "who": "four people, five dinners",
+      "key": "rice 2, beans 2 bags 4, potatoes 4, onions 3, cabbage 2, carrots 2, tomatoes 3 cans 3, eggs 3, oil 4, frozen vegetables 2, cheese 3, bananas 1 = $33"
+     },
+     {
+      "money": "$12",
+      "shelf": "noodles, oil, half a bag of lentils",
+      "who": "three people, three dinners until the next pay",
+      "key": "tomatoes 2 cans 2, carrots 2, cabbage 2, eggs 3 = $9"
+     },
+     {
+      "money": "$30",
+      "shelf": "a bag from the food pantry: beans, peanut butter, canned corn, cereal",
+      "who": "five people, four dinners; one may not eat egg",
+      "key": "rice 2, potatoes 4, onions 3, cabbage 2, tomatoes 4 cans 4, chicken 7, carrots 2 = $24; no egg, and labels are read"
+     },
+     {
+      "money": "$36",
+      "shelf": "bread, oil",
+      "who": "three people, five dinners, no refrigerator for a week: it is broken",
+      "key": "rice, lentils 2 bags, tomatoes 4 cans, potatoes, onions, carrots, bananas: 2 + 4 + 4 + 4 + 3 + 2 + 1 = $20; nothing that needs the cold; small cans, and cook only what is eaten at once"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a calculator if you like; invented prices",
+   "setup": "the money: {money} | at home already: {shelf} | who eats: {who} | prices: rice 2 lb $2, dry beans 1 lb $2, lentils 1 lb $2, eggs 12 for $3, cabbage $2, carrots 2 lb $2, onions 3 lb $3, potatoes 5 lb $4, canned tomatoes $1, frozen vegetables 1 lb $2, bread $3, milk ½ gallon $3, cheese 8 oz $3, chicken 3 lb $7, bananas 2 lb $1, noodles 1 lb $1, oil $4",
+   "ask": "write the dinners first | cross out what is at home | write amounts and prices; add up with a rough guess first, then exactly | keep about a tenth of the money for surprises | mark what is eaten first because it spoils | something costs $2 more than thought: what goes out, and which dinner changes? | one way: {key}",
+   "watch": [
+    {
+     "see": "the sum fits, but one dinner has only one thing in it",
+     "means": "the money went into something else",
+     "next": "look which dinner has three, and share"
+    },
+    {
+     "see": "you wrote “good” or “bad” beside a food",
+     "means": "a list needs no grades",
+     "next": "write quick, filling, keeps, spoils"
+    },
+    {
+     "see": "you forgot something that was at home",
+     "means": "that happens to everybody",
+     "next": "begin the list at the cupboard"
+    },
+    {
+     "see": "this sounds like your own home",
+     "means": "many families count each dollar, and that is no failing",
+     "next": "you need not tell anybody; keep the plan if it helps"
+    }
+   ],
+   "safety": "paper only; the people and prices are invented | nobody has to talk about money at home | nobody writes down or counts what people at home eat"
+  },
+  {
+   "id": "read-the-sign-twice",
+   "can": "read-the-sign-twice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sign": "“MEGA PACK! 24 rolls!”",
+      "label": "24 rolls $12.00; beside it 6 rolls $2.70",
+      "key": "50 cents against 45: the small pack is cheaper"
+     },
+     {
+      "sign": "“3 for $10”",
+      "label": "one costs $3.49",
+      "key": "3 × 3.49 = 10.47; 47 cents are saved, if you need three"
+     },
+     {
+      "sign": "“50% MORE FREE!”",
+      "label": "now 12 ounces for $4.20; last month 8 ounces for $2.80",
+      "key": "35 cents an ounce both times: nothing was free"
+     },
+     {
+      "sign": "“Family size”",
+      "label": "30 ounces $6.00; the usual box 12 ounces $2.64",
+      "key": "20 against 22 cents; good for those who eat 30 ounces before it turns stale"
+     },
+     {
+      "sign": "“Was $8, now $5!”",
+      "label": "three stores nearby ask $4.75 every day",
+      "key": "the old price may be real, but $5 is still not the lowest"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "the sign: {sign} | the small label: {label}",
+   "ask": "write what the sign wants you to think | write what it really says | work out the price for one piece or one ounce, with and without the offer | for whom is it a good deal, and for whom not? | write an honest sign in ten words or fewer | compare: {key}",
+   "watch": [
+    {
+     "see": "you trust none of the signs now",
+     "means": "some are real bargains",
+     "next": "let the unit price decide"
+    },
+    {
+     "see": "your honest sign is longer than the first",
+     "means": "truth needs numbers",
+     "next": "keep the price for one and the size"
+    },
+    {
+     "see": "it is a good deal for one home and not for another",
+     "means": "both can be right",
+     "next": "say what each home needs"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "planning the dinners": "meal-planning-basics",
+  "unit rates in general": "unit-rates",
+  "which food is good for the body": "nutrition pages; no food is good or bad here"
+ },
+ "sources": [
+  "https://consumer.ftc.gov (general shopping advice; the page on online shopping was opened)",
+  "https://www.cdc.gov/food-safety/prevention/index.html (through practice/SAFETY-FACTS.md)",
+  "that frozen vegetables are comparable to fresh ones: from memory, please check",
+  "prices and wages are invented; all sums: worked out by script"
+ ],
+ "lines": {
+  "shp.i1": "What does an ounce cost in each?",
+  "shp.i1.why": "270 ÷ 18 = 15, and 504 ÷ 42 = 12",
+  "shp.i2": "Which costs less for an ounce?",
+  "shp.i2.why": "20 cents against 22: large is not always cheaper",
+  "shp.i3": "Which costs less for an ounce?",
+  "shp.i3.why": "8 × 4 = 32 ounces in both; $4.00 is less than $4.80",
+  "shp.i4": "Which is the better buy here?",
+  "shp.i4.why": "the second half of the gallon would go down the drain: $4.00 spent for what $2.40 buys",
+  "shp.i5": "What does this home buy?",
+  "shp.i5.why": "the large bag costs more than all the money there is",
+  "shp.i6": "What do you save by taking two?",
+  "shp.i6.why": "many signs only name the usual price in another way",
+  "shp.i7": "What does each can cost if you take three?",
+  "shp.i7.why": "two are paid: $3 for three cans",
+  "shp.i8": "What do two boxes cost?",
+  "shp.i8.why": "4 + 2 = 6, so $3 for each",
+  "shp.i9": "Which is cheaper?",
+  "shp.i9.why": "40% of 5 is 2, so $3 is left; $2.80 is less",
+  "shp.i10": "What does this sign do to many people?",
+  "shp.i10.why": "a limit sounds as if it must be a bargain",
+  "shp.i11": "Which rough total helps at the shelf?",
+  "shp.i11.why": "rounding up keeps you on the safe side; the exact total is $18.47",
+  "shp.i12": "What is a calm way?",
+  "shp.i12.why": "the list shows what belongs to a dinner; the rest can wait",
+  "shp.i13": "What was forgotten?",
+  "shp.i13.why": "the list starts from what is there",
+  "shp.i14": "What fits this dinner?",
+  "shp.i14.why": "cooked for a long time, canned ones do the job for a quarter of the price",
+  "shp.i15": "What does a pound of peas cost, fresh?",
+  "shp.i15.why": "two pounds in the pod give one pound of peas",
+  "shp.i16": "Which costs less for the meat?",
+  "shp.i16.why": "two thirds of a pound cost $2, so a full pound of meat costs $3",
+  "shp.i17": "What is true?",
+  "shp.i17.why": "money is one reason, hands and time are others",
+  "shp.i18": "What are you paying for?",
+  "shp.i18.why": "read the list and the weight; both are alike here",
+  "shp.i19": "Which is cheaper?",
+  "shp.i19.why": "a pound has 16 ounces: 240 ÷ 16 = 15",
+  "shp.i20": "Which costs less?",
+  "shp.i20.why": "3.50 − 0.50 = 3, still more than 2",
+  "shp.i21": "What do you do?",
+  "shp.i21.why": "mistakes happen; stores usually correct them",
+  "shp.i22": "Where is it cheaper?",
+  "shp.i22.why": "4 − 3: one dollar more for the far store",
+  "shp.i23": "What does the plan start with?",
+  "shp.i23.why": "one cabbage or one pot of beans can serve two or three meals",
+  "shp.i24": "What stretches it best?",
+  "shp.i24.why": "they join what is there and make several dinners",
+  "shp.i25": "What does the list look like?",
+  "shp.i25.why": "such places are there to be used; look into the bag, then buy what is missing",
+  "shp.i26": "What does a good pound from the bag cost?",
+  "shp.i26.why": "4.50 ÷ 4.5 = 1: still less than loose",
+  "shp.i27": "What does the place tell you about the price?",
+  "shp.i27.why": "such places are chosen to be seen; look at the unit price",
+  "shp.i28": "What is missing?",
+  "shp.i28.why": "without the old price nobody can see a saving",
+  "shp.i29": "What would she change first?",
+  "shp.i29.why": "what is on paper is easier to follow than hunger",
+  "shp.i30": "What fits?",
+  "shp.i30.why": "Bread from yesterday is fine if there is no mold on it, and toast does not mind.",
+  "shp.i31": "What goes into the cart last?",
+  "shp.i31.why": "above 90°F cold food has one hour in all; an insulated bag with ice helps"
+ }
+}

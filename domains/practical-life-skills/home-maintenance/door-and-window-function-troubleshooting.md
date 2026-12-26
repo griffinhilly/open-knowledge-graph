@@ -28,7 +28,7 @@ A door or window sticks from damp, loose or worn parts, too much paint or a movi
 5. Compare with the other doors.
 6. Take the diary to a grown-up.
 
-Opening and closing old painted windows makes lead dust too: test first. In a home built before 1978, or if the age is not known, no cutting, sanding, scraping or power tool on old paint, filler or caulk until lead and asbestos have been tested; nobody can tell by looking. If the test finds either, or nobody tests, a certified contractor does the job, and children and pregnant women stay away. Keep fingers away from the hinge side and from under a window sash. Nobody leans out. A grown-up tightens hinge screws, one at a time, with a wedge under the door. Tell a grown-up today if a bedroom window does not open. If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.
+Opening and closing old painted windows makes lead dust too: test first. In a home built before 1978, or if the age is not known, no cutting, sanding, scraping or power tool on old paint, filler or caulk until lead and asbestos have been tested; nobody can tell by looking. If the test finds either, or nobody tests, a certified contractor does the job, and children and pregnant women stay away. Keep fingers away from the hinge side and from under a window sash. Nobody leans out. A grown-up tightens hinge screws, one at a time, with a wedge under the door. Tell a grown-up right away if a bedroom window does not open. If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.
 
 Stuck? Ask what changed just before it began.
 

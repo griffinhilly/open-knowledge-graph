@@ -23,53 +23,83 @@ status: validated
 # Spatial Composition: Foreground, Middleground, and Background
 
 ## Core Idea
-Compositions gain strength when they deliberately use three spatial zones: foreground (closest to viewer, typically bottom of image), middleground (middle distance, where important action often occurs), and background (farthest, typically top of image). This three-part structure creates depth, guides the viewer's eye through the image logically, and provides distinct areas where emphasis and narrative can operate.
+Many pictures have three zones: foreground, middle ground and background. The zones are about distance: near, between and far. What covers is nearer, and what is drawn smaller than its like is farther. Near things often stand low on the sheet, but they can also hang in from above. The main thing can be in any zone.
+
+## How It's Best Learned
+
+1. Choose a view through a closed window or from a doorway.
+2. Name one thing in each zone.
+3. Check with one question: which one covers which?
+4. Draw three frames as large as a playing card: the main thing near, in between and far.
+5. In the third frame, make sure it is still found first. Use empty space, contrast or lines.
+6. Write what each of the three tells.
+7. Or build it: a shoebox, three layers of paper and a gap in the front one.
+
+You can do this alone or ask a partner what they see first.
+
+If you are stuck, a cup, a book and a window will do.
+
+## Common Misconceptions
+
+- “Foreground means bottom.” A branch from above is near, too.
+- “The main thing belongs in the middle ground.” A portrait has it in front, a lonely sail far away.
+- “Large on the sheet means near.” A mountain is large and far.
+- “Far things are blue.” By clear day often; in the evening reddish, in fog just pale.
+- “Each picture needs all three.” A face on a plain ground does not.
 
 ## Questions
 
 ```yaml
-- question: "A landscape painter has placed a detailed rocky path in the bottom of the canvas, a shepherd with a flock in the middle distance, and distant mountains at the top. Where should the primary focal point of the composition be placed?"
+- question: "A cat covers a part of a fence. The fence covers a part of a barn. What lies in the middle ground?"
   type: multiple-choice
   options:
-    - "In the foreground, where the highest level of detail naturally draws the eye first"
-    - "In the background, because grand landscape elements like mountains command the most visual authority"
-    - "In the middleground, which benefits from foreground framing and is naturally suited to hold the composition's central narrative"
-    - "At the exact center of the canvas, equidistant from all three zones"
-  answer: 2
-  explanation: "The middleground is the natural home of the focal point precisely because it occupies the compositional center and benefits from the framing that the foreground and background provide. The foreground is the entry point — it establishes spatial presence — but it is the middleground where 'the story unfolds.' The shepherd and flock in the middle distance are the narrative subject; the rocky path draws the viewer into the scene and the mountains provide context. Placing the focal point in the foreground or background works against the spatial logic the three-zone structure creates."
+    - "the cat"
+    - "the fence"
+    - "the barn"
+    - "none of them"
+  answer: 1
+  explanation: "The cat lies before it, and the barn behind it. What covers is nearer."
 
-- question: "Why do background elements in a landscape painting typically appear lighter, cooler in color, and less detailed than foreground elements?"
+- question: "On a clear day you see three hills of the same dark woods. Which one is probably farthest away?"
   type: multiple-choice
   options:
-    - "Painters historically used cheaper, lower-quality pigments for background areas that receive less viewer attention"
-    - "Background objects are farther from the light source, so they receive less illumination"
-    - "Both atmospheric perspective (which naturally shifts distant objects toward blue-gray) and the compositional role of the background as a visual resting zone"
-    - "It is purely a stylistic convention with no optical basis in the real world"
-  answer: 2
-  explanation: "This reflects both natural optics and compositional strategy working together. Atmospheric perspective is real: particles in the air scatter light, making distant objects appear lighter, less saturated, and cooler (bluer) than nearby ones. Compositionally, the background's role is to provide context and visual rest — the eye needs somewhere to relax after the detail-rich foreground and the active middleground. Increasing detail and contrast toward the background would fight the eye's natural reading of spatial depth and disrupt the compositional rhythm."
+    - "the darkest one"
+    - "the one with the sharpest edge"
+    - "the greenest one"
+    - "the palest and bluest one"
+  answer: 3
+  explanation: "Much air lies between you and it. In the evening it could look reddish instead."
 
-- question: "The focal point of a composition is always placed in the foreground because that is where the most visual detail and highest contrast are found."
+- question: "The main thing of a picture must be in the middle ground."
   type: true-false
   answer: false
-  explanation: "The foreground is the entry point — where the viewer's eye first lands — but 'entry point' and 'focal point' are different compositional roles. The foreground establishes scale and spatial presence and draws the viewer into the image. The focal point, where the central narrative or subject lives, typically belongs in the middleground, which benefits from the framing the foreground and background provide. Placing the most important element at the very bottom (foreground) often feels cramped and doesn't allow the composition to develop spatially."
+  explanation: "It can be in any zone. Contrast, size, empty space or lines make it stand out."
 
-- question: "The foreground of a composition serves as the viewer's entry point — the zone that establishes a sense of 'being there' before the eye travels deeper into the image."
+- question: "Something near can be at the top edge of a picture."
   type: true-false
   answer: true
-  explanation: "This is the foreground's primary compositional function. Placing familiar, large, highly detailed elements at the bottom of the image (the foreground position) gives the viewer something tangible to 'stand on.' The rocks, flowers, or path in the foreground of a landscape orient the viewer spatially — 'I am here, and the world extends from here into the distance.' Without a foreground anchor, the viewer floats unmoored in the composition. This entry-point function explains why many landscape painters deliberately include a specific foreground element even in compositions that focus on distant scenery."
+  explanation: "A branch or an arch can hang in from above. The zones are about distance."
 
-- question: "Describe the distinct compositional role of each of the three spatial zones — foreground, middleground, and background — and explain how they work together to create a coherent, readable composition."
+- question: "You want to show that a dog feels lonely. In which zone could you put it, and how do you make sure that people find it?"
   type: short-answer
-  answer: "The foreground (bottom of the image, largest and most detailed elements) serves as the viewer's entry point — it establishes spatial presence and draws the eye into the scene. The middleground (middle distance) is where the primary subject and focal point typically live; it holds the narrative or main action and is framed by the other two zones. The background (top of the image, smallest and least detailed, often atmospheric) provides context, scale, and visual rest. Together they create a spatial rhythm from near to far: detail-rich entry → active story zone → simplified context. This rhythm guides the viewer's eye naturally through the composition, just as walking into a room guides attention from what's at your feet to what's ahead to what stretches into the distance."
-  explanation: "The three-zone structure is not a formula to be mechanically applied but a spatial logic that reflects how humans perceive depth. Viewers naturally read compositions from foreground to background because this mirrors embodied experience of moving through space. Artists who understand this can deliberately play against it — for instance, placing the focal point in the background to create a sense of distance and longing — but doing so effectively requires understanding the convention you're subverting."
+  answer: "I could put it far away, small, on a wide empty street. Nothing else is there, so people find it at once."
+  explanation: "Another zone can work, too, if your reason fits. The way to it must be free."
 ```
 
 ## Explainer
 
-From your study of depth perception on flat surfaces and shape-space interaction, you understand that a two-dimensional surface can suggest three-dimensional space through cues like overlapping, size variation, and placement (objects lower in the picture plane appear closer). **Spatial composition** takes these depth cues and organizes them into a deliberate structure with three distinct zones, each serving a specific role in the composition.
+You look through a gate at a yard and a tower. The gate is near, the yard is between and the tower is far.
 
-The **foreground** is the zone closest to the viewer, typically occupying the bottom portion of the image. Elements here appear largest, most detailed, and most vivid in color. The foreground serves as the viewer's entry point — it is where the eye lands first and establishes a sense of "being there." A landscape painter might place rocks, flowers, or a path in the foreground to give the viewer something tangible to stand on before their eye travels deeper. In design, the foreground equivalent is the most prominent content — the headline, the hero image, the element that greets you immediately.
+These are the three zones: foreground, middle ground and background. They are about distance, not about places on the sheet. To find them, ask one question: who covers whom?
 
-The **middleground** is the zone of primary action and narrative. It sits between the foreground and background, both spatially and in terms of detail level. In a landscape, this might be a village, a river, or figures walking along a road. Because the middleground occupies the visual center of the composition and benefits from the framing provided by foreground and background, it is often where the focal point lives. The middleground is where the "story" of the image unfolds — the foreground invites you in, and the middleground gives you a reason to stay.
+There are more signs. Say two lampposts are the same in truth. On your sheet one is 12 cm high and one 4 cm. Then the small one is three times as far away. Feet on the ground climb toward the horizon as they get farther. A ceiling comes down toward it.
 
-The **background** provides context, atmosphere, and a sense of scale. Elements here are smaller, less detailed, and often cooler or lighter in color (atmospheric perspective naturally pushes distant objects toward blue-gray). Mountains, sky, or distant architecture establish the world the composition lives in. The background also provides visual rest — after the detail-rich foreground and the active middleground, the simplified background gives the eye a place to relax. The power of the three-zone structure lies in its rhythm: complexity to simplicity, near to far, detail to suggestion. By deliberately assigning different levels of detail, contrast, and emphasis to each zone, you create a composition that the viewer can read as naturally as walking into a room — first noticing what is at their feet, then what is ahead, then what stretches into the distance.
+Here is an example with a gate, a dog and the tower. The gate hides half of the dog. The dog hides the foot of the tower. So the gate is near, the dog is between and the tower is far. The tower is the largest on your sheet, and yet it is the farthest. Then a branch hangs in at the top and covers the tower’s roof. The branch is near as well.
+
+Zones can have jobs. A near zone can lead in, frame or hide. A far zone can tell where and when.
+
+Air helps too. On a clear day, far things look paler and bluer. In the evening they can look reddish. In fog they are only pale.
+
+The main thing can be anywhere. A near dog says “it is close to me”. A dog in between says “I am watching”. A far dog says “it is lonely”, so keep that street empty.
+
+Much detail in all three zones makes them compete. Calm two of them. Some pictures need only one zone.

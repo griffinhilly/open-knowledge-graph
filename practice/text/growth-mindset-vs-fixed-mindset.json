@@ -1,0 +1,124 @@
+{
+ "title": "Growth and fixed mindset",
+ "intro": "You are learning what a belief about learning can and cannot do, and what else has to change.",
+ "errors": {
+  "say-as-x": {
+   "means": "It says something cannot be done, so it can sound final even when it is not.",
+   "next": "Look for a word or a thought that shuts the door for good."
+  },
+  "say-as-e": {
+   "means": "A hopeful sentence can sound like a plan.",
+   "next": "Ask what exactly this person would do at four o’clock tomorrow."
+  },
+  "say-as-n": {
+   "means": "Effort is named, so it can seem to be a step.",
+   "next": "Ask whether this is another way, or only more of the same."
+  },
+  "claim-as-f": {
+   "means": "Careful words can hide that a sentence says more or less than was found.",
+   "next": "Check each half of the sentence against studies A and B."
+  },
+  "claim-as-m": {
+   "means": "Study A did find a gain, so a sentence about gains can sound right.",
+   "next": "Ask how big, for whom, and how sure."
+  },
+  "claim-as-l": {
+   "means": "A small effect can sound like none.",
+   "next": "Ask what study A found for students with lower grades."
+  }
+ },
+ "tasks": {
+  "what-does-the-sentence-do": {
+   "title": "What does it do?",
+   "about": "This checks that you can tell a closed door, an empty cheer and a next step apart."
+  },
+  "too-much-too-little": {
+   "title": "Too much, too little?",
+   "about": "This checks that you can tell whether a sentence fits what two studies found."
+  },
+  "change-the-method": {
+   "title": "Change one thing",
+   "materials": "paper and pencil",
+   "setup": "An invented person:\n{w}",
+   "say": "Write what has been tried so far.\nWhat could change: the method, the amount, the time, the place or the help?\nWho can change it: this person, or a grown-up?\nOne way:\n{c}\nWrite the next step as one sentence with a day and a place.\nLast, what would go wrong if you told this person only “Believe in yourself”?",
+   "watch": [
+    {
+     "see": "If you named one thing to change and who can do it.",
+     "means": "That is worth more than any cheer.",
+     "next": "Add how the person will see after a week whether it helped."
+    },
+    {
+     "see": "If you wrote “Try harder.”",
+     "means": "More of the same often brings more of the same.",
+     "next": "Cross it out. Change the method, amount, time, place or help."
+    },
+    {
+     "see": "If you put it all on the person.",
+     "means": "With Aylin, Ben and Noor, the trouble lies outside them.",
+     "next": "Ask whether it would still happen in another room, with another teacher."
+    },
+    {
+     "see": "If you are shouted at, shamed or hit for your grades.",
+     "means": "That is not an exercise. It has to stop, and a grown-up has to stop it.",
+     "next": "It is not your fault.\nYou may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence.\nCall 911 if there is danger now.\nTell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does.\nTo find the number of child-protection services or to talk it over first, call the Childhelp hotline, 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "If you think of hurting yourself or of not being alive, or you cannot bear it any more.",
+     "means": "It is serious, it is not your fault, and you need not carry it alone.",
+     "next": "Call 911 or go to the emergency room now if you have hurt yourself or are in danger now.\nSwallowed medicine or a cleaning product: call Poison Help, 1-800-222-1222, now. Call 911 if somebody is hard to wake, has a seizure or struggles to breathe.\nGo where another person is, away from anything that could hurt you.\nCall or text 988 in the US, day or night. You can do that yourself, alone, also when you are not sure that it is bad enough.\nThen tell a grown-up you trust right away.\nOutside the US, call your country’s emergency number."
+    }
+   ],
+   "safety": "The people are invented. Nobody has to tell their grades.",
+   "values": {
+    "another method: close the notes and write down what she remembers; then look what is missing": "Another method: she closes the notes, writes down what she remembers, and looks for what is missing.",
+    "another cut: only this bar and the one before it, slowly": "Another cut: only this bar and the one before it, slowly.",
+    "another place or time, and that takes a grown-up: the library, a room at school after class; it is not her mindset": "Another place or time, such as the library or a room at school. That takes a grown-up. It is not her mindset.",
+    "a grown-up arranges an eye test; no belief replaces glasses": "A grown-up arranges an eye test. No belief replaces glasses.",
+    "the teacher has to stop that; Noor may tell a counselor or a parent; it is not her mindset": "The teacher has to stop that. Noor may tell a counselor or a parent. It is not her mindset."
+   }
+  },
+  "how-big-is-a-tenth": {
+   "title": "How big is a tenth?",
+   "materials": "paper and pencil",
+   "setup": "The grade points are invented. Five students, before and after a lesson about learning.\nBefore: {a}\nAfter: {b}",
+   "say": "Work out both averages.\nGo through the five one by one. Who went up, who went down, who stayed?\nCheck:\n{r}\nThe average gain is a tenth on every version of this card. What does it hide here?\nCould something else have changed the grades? How would you find out?\nWrite one honest sentence for the school paper.",
+   "watch": [
+    {
+     "see": "If you wrote that the same average can come from quite different changes.",
+     "means": "That is why one asks about more than the average.",
+     "next": "Write which list you would like to see beside the average."
+    },
+    {
+     "see": "If you noticed that a second group without the lesson is missing.",
+     "means": "Without it, nobody knows what would have happened anyway.",
+     "next": "Describe this second group in one sentence. Study A had one."
+    },
+    {
+     "see": "If you wrote “The lesson helped.”",
+     "means": "Perhaps. Or the test was easier, or it was spring.",
+     "next": "Write two other reasons that could give the same numbers."
+    }
+   ],
+   "safety": "The numbers are invented.",
+   "values": {
+    "averages 2.0 and 2.1; all five are a tenth higher": "The averages are 2.0 and 2.1. All five are a tenth higher.",
+    "averages 2.0 and 2.1; one is half a point higher, four are the same": "The averages are 2.0 and 2.1. One is half a point higher, and four are the same.",
+    "averages 2.0 and 2.1; three are half a point higher, two are half a point lower": "The averages are 2.0 and 2.1. Three are half a point higher, and two are half a point lower.",
+    "averages 2.0 and 2.1; one is a full point higher, one half a point lower, three the same": "The averages are 2.0 and 2.1. One is a full point higher, one is half a point lower, and three are the same."
+   }
+  }
+ },
+ "lines": {
+  "say": "After something went wrong, an invented person says this to themselves. What does the sentence do? Tap one. Then tap the check mark.",
+  "say.x": "One result, or one kind of result, is turned into something that can never change.",
+  "say.e": "It sounds good, and tomorrow morning nobody would know what to do.",
+  "say.n": "There is a step in it: another way, another time, or somebody to ask.",
+  "say.w1": "It sounds good, and tomorrow morning nobody would know what to do. “Yet” alone is not a step.",
+  "say.w2": "There is a step in it: another way, another time, or somebody to ask. The place can be the trouble, not the person.",
+  "claim": "Study A: under an hour of online lessons for over 12,000 ninth graders. Those with lower grades gained about 0.1 grade points on average.\nStudy B: 63 studies put together. A small effect, not clearly different from none.\nDoes the sentence fit? Tap one. Then tap the check mark.",
+  "claim.f": "It says what was found, and leaves open what was not.",
+  "claim.m": "Neither study found anything as big, as sure or as wide as that.",
+  "claim.l": "Something was found or left open, and the sentence wipes it away.",
+  "claim.w1": "Neither study found anything as big, as sure or as wide as that. The tenth was the whole gain, not a gain each week."
+ }
+}

@@ -1,0 +1,889 @@
+{
+ "topic": "monarchy-and-hereditary-rulers",
+ "learner": "self",
+ "understand": {
+  "what": "monarchy: one person is head of state by a crown, mostly for life; mostly the crown is inherited, but some monarchs are elected",
+  "kinds": "absolute: the monarch really governs and no parliament can stop it; constitutional: the monarch acts within a constitution, and in many such lands only represents; a republic has no crown; its head of state is mostly elected for a term",
+  "rules": "rules of succession: the eldest child whatever the sex; sons before daughters; males only; or first the brothers, then the next generation; or a choice within one family",
+  "problem": "a clear rule answers one question before it is asked: who is next? It does not answer whether that person is able; unclear rules have led to wars, and clear ones have been broken as well",
+  "now": "about forty states have a monarch today; most of these monarchs do not govern",
+  "quote": "the sentence “I am the state” is told of Louis XIV of France, but no source from his time has it"
+ },
+ "can": {
+  "next": {
+   "claim": "transfer",
+   "does": "finds the next ruler by a given rule"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells absolute monarchy, constitutional monarchy and republic apart"
+  },
+  "law": {
+   "claim": "produce",
+   "does": "writes a law of succession and tests it"
+  },
+  "pro": {
+   "claim": "explain",
+   "does": "gives the best reasons for and against a crown that is inherited"
+  }
+ },
+ "errors": {
+  "eldest-always": {
+   "looks": "goes by age alone",
+   "suggests": "the rule in the text puts sex or line first",
+   "next": "read the rule once more, then list the names in order"
+  },
+  "one-place-off": {
+   "looks": "names the first and not the second",
+   "suggests": "the first is the heir, the second comes after",
+   "next": "number the names from one"
+  },
+  "line-forgotten": {
+   "looks": "forgets that the children of a dead heir step into the place",
+   "suggests": "the line of the eldest comes first, down to the grandchildren",
+   "next": "draw the tree and follow the first branch to its end"
+  },
+  "sex-rule-swapped": {
+   "looks": "uses another rule for daughters and sons than the one given",
+   "suggests": "rules differ from land to land",
+   "next": "underline: whatever the sex, sons first, males only"
+  },
+  "brother-before-child": {
+   "looks": "mixes up brothers and children",
+   "suggests": "some rules go through the brothers first, others straight down",
+   "next": "ask: does the crown go down or sideways?"
+  },
+  "crown-means-power": {
+   "looks": "takes a crown for the power to govern",
+   "suggests": "many monarchs only represent",
+   "next": "ask: who decides on laws and money?"
+  },
+  "no-crown-seen": {
+   "looks": "overlooks the crown",
+   "suggests": "a land may elect its government and still have a king or queen",
+   "next": "ask: who is head of state, and how did they get the post?"
+  },
+  "one-man-rule-means-crown": {
+   "looks": "takes strong rule for monarchy",
+   "suggests": "a president for life has no crown, and may still hold all power",
+   "next": "ask: is there a throne and a line?"
+  },
+  "overlooks-a-brake": {
+   "looks": "overlooks that somebody else has a say",
+   "suggests": "here a parliament or a court decides",
+   "next": "look for who can say no"
+  },
+  "supposes-a-brake": {
+   "looks": "thinks that somebody can hold the monarch back",
+   "suggests": "councils, courts and petitions sound like limits",
+   "next": "ask whether anybody can say no so that it counts"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-is-next",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "next",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Rule: the eldest child comes first, whatever the sex; the line of a dead child steps into its place. The king dies. The children by age: Ada (daughter); Rolf (son).",
+      "a": "Ada",
+      "no": {
+       "Rolf": "sex-rule-swapped",
+       "Nobody is left": "sex-rule-swapped"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Rule: sons before daughters, elder before younger; the line of a dead child steps into its place. The queen dies. The children by age: Dora (daughter); Nils (son).",
+      "a": "Nils",
+      "no": {
+       "Dora": "eldest-always",
+       "Nobody is left": "sex-rule-swapped"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Rule: only males, only through males; the elder line first. The king dies. The children by age: Emma (daughter); Berta (daughter); Georg (son).",
+      "a": "Georg",
+      "no": {
+       "Emma": "eldest-always",
+       "Berta": "sex-rule-swapped"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Rule: the eldest child comes first, whatever the sex; the line of a dead child steps into its place. The queen dies. The children by age: Dirk (son, dead), who has Tilda (daughter); Ida (daughter).",
+      "a": "Tilda",
+      "no": {
+       "Ida": "line-forgotten",
+       "Nobody is left": "line-forgotten"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Rule: sons before daughters, elder before younger; the line of a dead child steps into its place. The king dies. The children by age: Emma (daughter); Franz (son, dead), who has Berta (daughter); Carl (son).",
+      "a": "Berta",
+      "no": {
+       "Emma": "eldest-always",
+       "Carl": "sex-rule-swapped"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Rule: only males, only through males; the elder line first. The king dies. The children by age: Emil (son, dead), who has Ida (daughter); Udo (son).",
+      "a": "Udo",
+      "no": {
+       "Ida": "eldest-always",
+       "Nobody is left": "line-forgotten"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Rule: the eldest child comes first, whatever the sex; the line of a dead child steps into its place. The ruler is alive. The children by age: Olga (daughter); Sven (son); Nora (daughter).",
+      "a": "Sven",
+      "no": {
+       "Olga": "one-place-off",
+       "Nora": "sex-rule-swapped"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Rule: sons before daughters, elder before younger; the line of a dead child steps into its place. The ruler is alive. The children by age: Greta (daughter); Ulla (daughter); Carl (son).",
+      "a": "Greta",
+      "no": {
+       "Carl": "one-place-off",
+       "Ulla": "sex-rule-swapped"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Rule: only males, only through males; the elder line first. The king dies. The children by age: Dora (daughter); Adam (son, dead), who has Otto (son); Max (son).",
+      "a": "Otto",
+      "no": {
+       "Dora": "eldest-always",
+       "Max": "line-forgotten"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Rule: the eldest child comes first, whatever the sex; the line of a dead child steps into its place. The ruler is alive. The children by age: Greta (daughter, dead), who has Hugo (son) and Mina (daughter); Paul (son); Otto (son).",
+      "a": "Mina",
+      "no": {
+       "Hugo": "one-place-off",
+       "Paul": "sex-rule-swapped"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Rule: sons before daughters, elder before younger; the line of a dead child steps into its place. The king dies. The children by age: Udo (son, dead), who has Hilda (daughter) and Georg (son); Ida (daughter); Rolf (son).",
+      "a": "Georg",
+      "no": {
+       "Hilda": "eldest-always",
+       "Ida": "line-forgotten"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A realm where the line of a dead child steps into its place. Until now: males only. From today: whatever the sex. The children by age: Tom (son, dead), who has Selma (daughter) and Berta (daughter); Clara (daughter); Hugo (son).",
+      "a": "Selma",
+      "no": {
+       "Hugo": "sex-rule-swapped",
+       "Clara": "line-forgotten"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Rule: the eldest child comes first, whatever the sex; the line of a dead child steps into its place. The king dies. The children by age: Leo (son, dead), who has Emma (daughter); Hilda (daughter); Franz (son).",
+      "a": "Emma",
+      "no": {
+       "Franz": "sex-rule-swapped",
+       "Hilda": "line-forgotten"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A realm where the line of a dead child steps into its place. Until now: sons first. From today: whatever the sex. The children by age: Mina (daughter); Adam (son, dead), who has Dora (daughter) and Ulla (daughter); Selma (daughter).",
+      "a": "Mina",
+      "no": {
+       "Dora": "sex-rule-swapped",
+       "Selma": "line-forgotten"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A realm where the line of a dead child steps into its place. Until now: whatever the sex. From today: sons first. The children by age: Vera (daughter, dead), who has Georg (son); Hilda (daughter); Paul (son).",
+      "a": "Paul",
+      "no": {
+       "Georg": "sex-rule-swapped",
+       "Hilda": "line-forgotten"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Rule: only males, only through males; the elder line first. The ruler is alive. The children by age: Leo (son, dead), who has Greta (daughter) and Max (son); Ida (daughter); Udo (son).",
+      "a": "Udo",
+      "no": {
+       "Max": "one-place-off",
+       "Ida": "sex-rule-swapped"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A realm where the line of a dead child steps into its place. Until now: sons first. From today: whatever the sex. The children by age: Berta (daughter); Jette (daughter); Max (son, dead), who has Lotte (daughter).",
+      "a": "Berta",
+      "no": {
+       "Lotte": "sex-rule-swapped",
+       "Jette": "line-forgotten"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Rule: the eldest child comes first, whatever the sex; the line of a dead child steps into its place. The queen dies. The children by age: Karla (daughter, dead), who has Ulla (daughter); Nils (son).",
+      "a": "Ulla",
+      "no": {
+       "Nils": "sex-rule-swapped",
+       "Nobody is left": "line-forgotten"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Rule: the brothers first, by age; only then the next generation. King Dirk dies. He leaves his brothers Paul, then Wim and his sons, by age: Karl, Georg.",
+      "a": "Paul",
+      "no": {
+       "Karl": "brother-before-child",
+       "Georg": "eldest-always"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Until now the rule said: the brothers first, by age. King Viktor changes it to: his children first, by age. Then he dies. He leaves his brother Jakob and his sons, by age: Franz, Udo.",
+      "a": "Franz",
+      "no": {
+       "Jakob": "brother-before-child",
+       "Udo": "one-place-off"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Rule: the brothers first, by age; only then the next generation. King Carl dies. His last brother is dead. He leaves his sons, by age: Wim, Jakob.",
+      "a": "Wim",
+      "no": {
+       "Jakob": "brother-before-child",
+       "Nobody is left": "eldest-always"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Rule: the brothers first, by age; only then the next generation. King Otto dies. He leaves his brothers Franz, then Hugo and his sons, by age: Adam.",
+      "a": "Franz",
+      "no": {
+       "Adam": "brother-before-child",
+       "Hugo": "eldest-always"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Rule: the brothers first, by age; only then the next generation. King Leo has died, and his last brother is dead. Dirk, the eldest of his three sons, is now king. After Dirk come Nils and Karl, by age. Dirk has a son, Wim.",
+      "a": "Nils",
+      "no": {
+       "Wim": "brother-before-child",
+       "Karl": "one-place-off"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Rule: whatever the sex, the eldest child. The queen has a son, and two years later twins are expected.",
+      "a": "the son",
+      "no": {
+       "the elder twin": "eldest-always",
+       "nobody until the twins are born": "line-forgotten"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Until last year the rule said: sons first. Now it says: the eldest, for all born from now on. Lena is 12, her brother is 9.",
+      "a": "her brother",
+      "no": {
+       "Lena": "eldest-always",
+       "both together": "sex-rule-swapped"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A family council of nine chooses a new head from all grown cousins.",
+      "a": "by choice within one family",
+      "no": {
+       "by age alone": "eldest-always",
+       "by a vote of all people": "no-crown-seen"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Nine rulers elect one of themselves king for five years. Then it is the next one's turn.",
+      "a": "a monarchy with an election",
+      "no": {
+       "a republic": "no-crown-seen",
+       "an inherited crown": "crown-means-power"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The king had no child. Two cousins each say that the rule means them. Both have soldiers.",
+      "a": "The rule had two readings.",
+      "no": {
+       "The king was too old.": "crown-means-power",
+       "Cousins never count.": "line-forgotten"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The heir is three years old.",
+      "a": "somebody who governs until the heir is grown",
+      "no": {
+       "that the throne stays empty for ever": "line-forgotten",
+       "that the child decides alone": "crown-means-power"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“The heir is lazy, his sister is able.” Rule: sons first.",
+      "a": "birth",
+      "no": {
+       "gifts": "crown-means-power",
+       "the wish of the people": "no-crown-seen"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "crown-and-power",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "crown",
+    "groups": {
+     "a": "a monarchy in which the monarch governs alone",
+     "c": "a monarchy with a constitution that binds the monarch",
+     "r": "a republic"
+    },
+    "items": [
+     {
+      "t": "The emir names the ministers, makes the laws and can change the constitution with a stroke of the pen.",
+      "g": "a",
+      "w": "r1",
+      "e": {
+       "c": "supposes-a-brake",
+       "r": "one-man-rule-means-crown"
+      }
+     },
+     {
+      "t": "There is a council. It may give advice when the queen asks for it, and she decides.",
+      "g": "a",
+      "w": "r2",
+      "e": {
+       "c": "supposes-a-brake",
+       "r": "one-man-rule-means-crown"
+      }
+     },
+     {
+      "t": "The sultan inherited the throne. Courts speak in the sultan's name and stop if told to.",
+      "g": "a",
+      "w": "r3",
+      "e": {
+       "c": "supposes-a-brake",
+       "r": "one-man-rule-means-crown"
+      }
+     },
+     {
+      "t": "The crown owns the oil, the army and the newspaper. Elections are not known.",
+      "g": "a",
+      "w": "r4",
+      "e": {
+       "c": "supposes-a-brake",
+       "r": "one-man-rule-means-crown"
+      }
+     },
+     {
+      "t": "“The law is what I say,” said the young king at his crowning, and so it was for thirty years.",
+      "g": "a",
+      "w": "r5",
+      "e": {
+       "c": "supposes-a-brake",
+       "r": "one-man-rule-means-crown"
+      }
+     },
+     {
+      "t": "The empress closed the assembly in spring. Nothing forbids it to her.",
+      "g": "a",
+      "w": "r6",
+      "e": {
+       "c": "supposes-a-brake",
+       "r": "one-man-rule-means-crown"
+      }
+     },
+     {
+      "t": "On the island the prince decides on taxes, war and marriages, as his father did.",
+      "g": "a",
+      "w": "r7",
+      "e": {
+       "c": "supposes-a-brake",
+       "r": "one-man-rule-means-crown"
+      }
+     },
+     {
+      "t": "The king listens to petitions on Fridays. What he grants is done, what he refuses is over.",
+      "g": "a",
+      "w": "r8",
+      "e": {
+       "c": "supposes-a-brake",
+       "r": "one-man-rule-means-crown"
+      }
+     },
+     {
+      "t": "Judges, governors and generals are sent home at a nod of the king.",
+      "g": "a",
+      "w": "r9",
+      "e": {
+       "c": "supposes-a-brake",
+       "r": "one-man-rule-means-crown"
+      }
+     },
+     {
+      "t": "The duke may be asked for a reason. He need not give one.",
+      "g": "a",
+      "w": "r10",
+      "e": {
+       "c": "supposes-a-brake",
+       "r": "one-man-rule-means-crown"
+      }
+     },
+     {
+      "t": "The king opens the parliament with a speech that the government has written.",
+      "g": "c",
+      "w": "r11",
+      "e": {
+       "a": "overlooks-a-brake",
+       "r": "no-crown-seen"
+      }
+     },
+     {
+      "t": "The queen signs each law. In a hundred years no signature has been refused.",
+      "g": "c",
+      "w": "r12",
+      "e": {
+       "a": "overlooks-a-brake",
+       "r": "no-crown-seen"
+      }
+     },
+     {
+      "t": "The crown costs a sum that the assembly votes on each year.",
+      "g": "c",
+      "w": "r13",
+      "e": {
+       "a": "overlooks-a-brake",
+       "r": "no-crown-seen"
+      }
+     },
+     {
+      "t": "Her face is on the coins. The prime minister was chosen by the voters' parliament.",
+      "g": "c",
+      "w": "r14",
+      "e": {
+       "a": "overlooks-a-brake",
+       "r": "no-crown-seen"
+      }
+     },
+     {
+      "t": "The prince may send a law back once. If the assembly passes it again, it counts.",
+      "g": "c",
+      "w": "r15",
+      "e": {
+       "a": "overlooks-a-brake",
+       "r": "no-crown-seen"
+      }
+     },
+     {
+      "t": "The emperor plants rice for a feast, visits the sick and has no say in politics.",
+      "g": "c",
+      "w": "r16",
+      "e": {
+       "a": "overlooks-a-brake",
+       "r": "no-crown-seen"
+      }
+     },
+     {
+      "t": "The constitution says what the grand duke may do, and a court watches over it.",
+      "g": "c",
+      "w": "r17",
+      "e": {
+       "a": "overlooks-a-brake",
+       "r": "no-crown-seen"
+      }
+     },
+     {
+      "t": "When the king took a side in the election quarrel, the court reminded him that it is not his part.",
+      "g": "c",
+      "w": "r18",
+      "e": {
+       "a": "overlooks-a-brake",
+       "r": "no-crown-seen"
+      }
+     },
+     {
+      "t": "The people voted whether to keep the crown. It stayed, with no more than the right to be asked.",
+      "g": "c",
+      "w": "r19",
+      "e": {
+       "a": "overlooks-a-brake",
+       "r": "no-crown-seen"
+      }
+     },
+     {
+      "t": "The queen names as head of the government whoever has the majority. She has no choice in it.",
+      "g": "c",
+      "w": "r20",
+      "e": {
+       "a": "overlooks-a-brake",
+       "r": "no-crown-seen"
+      }
+     },
+     {
+      "t": "Nobles forced the king to seal a paper: no tax without the council. He keeps to it.",
+      "g": "c",
+      "w": "r21",
+      "e": {
+       "a": "overlooks-a-brake",
+       "r": "no-crown-seen"
+      }
+     },
+     {
+      "t": "The head of the land is elected for five years, lives in the old palace and can be voted out.",
+      "g": "r",
+      "w": "r22",
+      "e": {
+       "a": "one-man-rule-means-crown",
+       "c": "no-crown-seen"
+      }
+     },
+     {
+      "t": "The head of state is chosen by lot from all citizens, for one year.",
+      "g": "r",
+      "w": "r23",
+      "e": {
+       "a": "one-man-rule-means-crown",
+       "c": "no-crown-seen"
+      }
+     },
+     {
+      "t": "The general made himself president for life. The assembly is closed.",
+      "g": "r",
+      "w": "r24",
+      "e": {
+       "a": "one-man-rule-means-crown",
+       "c": "no-crown-seen"
+      }
+     },
+     {
+      "t": "Two consuls lead the city together and change each year.",
+      "g": "r",
+      "w": "r25",
+      "e": {
+       "a": "one-man-rule-means-crown",
+       "c": "no-crown-seen"
+      }
+     },
+     {
+      "t": "After the last king left, the land gave itself an elected head with a term of four years.",
+      "g": "r",
+      "w": "r26",
+      "e": {
+       "a": "one-man-rule-means-crown",
+       "c": "no-crown-seen"
+      }
+     },
+     {
+      "t": "The chancellor governs. Above the chancellor stands an elected head who signs laws and gives speeches.",
+      "g": "r",
+      "w": "r27",
+      "e": {
+       "a": "one-man-rule-means-crown",
+       "c": "no-crown-seen"
+      }
+     },
+     {
+      "t": "The son of the president is now president too. He won an election; there is no law that says he must follow.",
+      "g": "r",
+      "w": "r28",
+      "e": {
+       "a": "one-man-rule-means-crown",
+       "c": "no-crown-seen"
+      }
+     },
+     {
+      "t": "A council of seven is head of state together. One of them leads the meetings, each for a year.",
+      "g": "r",
+      "w": "r29",
+      "e": {
+       "a": "one-man-rule-means-crown",
+       "c": "no-crown-seen"
+      }
+     },
+     {
+      "t": "The leader has ruled for forty years, wears no crown and is called president.",
+      "g": "r",
+      "w": "r30",
+      "e": {
+       "a": "one-man-rule-means-crown",
+       "c": "no-crown-seen"
+      }
+     },
+     {
+      "t": "The city is led by a doge whom the great families elect. Sons may not follow their fathers.",
+      "g": "r",
+      "w": "r31",
+      "e": {
+       "a": "one-man-rule-means-crown",
+       "c": "no-crown-seen"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "write-the-law",
+   "can": "law",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "an island that has just crowned its first queen",
+      "hard": "the eldest child died and left a daughter; the second child is a grown son"
+     },
+     {
+      "r": "a mountain realm where two families share the crown",
+      "hard": "both eldest are born in the same night"
+     },
+     {
+      "r": "a desert realm in which the crown went to the brothers until now",
+      "hard": "the last brother dies, and there are eleven nephews"
+     },
+     {
+      "r": "a realm that wants daughters and sons to be equal from now on",
+      "hard": "the son of ten years has been called heir since his birth; his sister is twelve"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a made-up realm: {r}",
+   "ask": "write the law of succession in at most four sentences: who comes first, what about daughters and sons, what if an heir dies before, what if there is nobody? | draw a family of three generations with at least eight people and mark the first five in line | now the hard case: {hard}; does your law give one clear answer? | mend it | then say what your law cannot do, whatever you write: what about an heir who is not able, or who does not want it?",
+   "watch": [
+    {
+     "see": "two people think they are next",
+     "means": "then the sentence has two readings",
+     "next": "give it to a partner: does the partner name the same person?"
+    },
+    {
+     "see": "nobody is next",
+     "means": "it happens in long wars and small families",
+     "next": "write who may choose then"
+    },
+    {
+     "see": "your law asks who is able",
+     "means": "who is to judge that?",
+     "next": "name the judges, and ask what the losers will do"
+    },
+    {
+     "see": "the heir says no",
+     "means": "may one be forced?",
+     "next": "write how somebody can step back"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "for-and-against-the-crown",
+   "can": "pro",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "why": "the old queen has died",
+      "a": "somebody who was never elected stands above the parties",
+      "b": "nobody should be born into an office"
+     },
+     {
+      "why": "a new constitution is being written",
+      "a": "what is old and does no harm holds people together",
+      "b": "an elected head can be voted out"
+     },
+     {
+      "why": "the palace needs a new roof",
+      "a": "visitors come, and the head of state of a republic costs money too",
+      "b": "the money comes from people who had no choice"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a made-up land with a crown that only represents: {why}",
+   "ask": "letter A wants to keep the crown: the two best reasons; one is given: {a} | letter B wants a republic: the two best reasons; one is given: {b} | each answers the strongest point of the other | write a question that facts can answer, and one that is about what people hold dear | then your own view, or the reason why you leave it open",
+   "watch": [
+    {
+     "see": "letter A praises one kind person",
+     "means": "the next one may be otherwise",
+     "next": "write reasons that hold for anybody on the throne"
+    },
+    {
+     "see": "letter B speaks only of cruel kings",
+     "means": "this crown does not govern",
+     "next": "write against the crown as it is here"
+    },
+    {
+     "see": "you think of a land that you know",
+     "means": "then you may know many facts",
+     "next": "take the made-up one; people of both views live in many lands"
+    },
+    {
+     "see": "all seems to be about money",
+     "means": "for many it is about signs and belonging",
+     "next": "ask: what would be missing?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "living monarchs": "left out on purpose",
+  "grounds of rule": "authority-and-legitimacy",
+  "whether a crown should stay": "people disagree; a card, not scored",
+  "wars of succession by name": "only the pattern"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_current_monarchies",
+  "https://en.wikipedia.org/wiki/Order_of_succession",
+  "https://en.wikipedia.org/wiki/L%27%C3%89tat,_c%27est_moi"
+ ],
+ "lines": {
+  "next.i1": "who is next?",
+  "next.i1.why": "Ada: Sex does not count here.",
+  "next.i2": "who is next?",
+  "next.i2.why": "Nils: Sons and their lines come before daughters.",
+  "next.i3": "who is next?",
+  "next.i3.why": "Georg: Daughters and their children are left out by this rule.",
+  "next.i4": "who is next?",
+  "next.i4.why": "Tilda: Sex does not count here. The line of the dead one is asked in its turn.",
+  "next.i5": "who is next?",
+  "next.i5.why": "Berta: Sons and their lines come before daughters. The line of the dead one is asked in its turn.",
+  "next.i6": "who is next?",
+  "next.i6.why": "Udo: Daughters and their children are left out by this rule. The dead son left no son, so the next line follows.",
+  "next.i7": "Who is second in line?",
+  "next.i7.why": "The line runs: Olga, Sven, Nora. Sex does not count here.",
+  "next.i8": "Who is second in line?",
+  "next.i8.why": "The line runs: Carl, Greta, Ulla. Sons and their lines come before daughters.",
+  "next.i9": "who is next?",
+  "next.i9.why": "Otto: Daughters and their children are left out by this rule. The line of the dead one is asked in its turn.",
+  "next.i10": "Who is second in line?",
+  "next.i10.why": "The line runs: Hugo, Mina, Paul, Otto. Sex does not count here. The line of the dead one is asked in its turn.",
+  "next.i11": "who is next?",
+  "next.i11.why": "Georg: Sons and their lines come before daughters. The line of the dead one is asked in its turn.",
+  "next.i12": "who becomes first in line by the new rule?",
+  "next.i12.why": "By the old rule it was Hugo, by the new one it is Selma.",
+  "next.i13": "who is next?",
+  "next.i13.why": "Emma: Sex does not count here. The line of the dead one is asked in its turn.",
+  "next.i14": "who becomes first in line by the new rule?",
+  "next.i14.why": "By the old rule it was Dora, by the new one it is Mina.",
+  "next.i15": "who becomes first in line by the new rule?",
+  "next.i15.why": "By the old rule it was Georg, by the new one it is Paul.",
+  "next.i16": "Who is second in line?",
+  "next.i16.why": "The line runs: Max, Udo. Daughters and their children are left out by this rule. The line of the dead one is asked in its turn.",
+  "next.i17": "who becomes first in line by the new rule?",
+  "next.i17.why": "By the old rule it was Lotte, by the new one it is Berta.",
+  "next.i18": "who is next?",
+  "next.i18.why": "Ulla: Sex does not count here. The line of the dead one is asked in its turn.",
+  "next.i19": "who is next?",
+  "next.i19.why": "Here the crown first goes sideways: Paul is the eldest living brother.",
+  "next.i20": "who is next?",
+  "next.i20.why": "By the new rule the children come first, and Franz is the eldest.",
+  "next.i21": "who is next?",
+  "next.i21.why": "No brother is left, so the next generation begins with the eldest, Wim.",
+  "next.i22": "who is next?",
+  "next.i22.why": "Here the crown first goes sideways: Franz is the eldest living brother.",
+  "next.i23": "Who is next after Dirk?",
+  "next.i23.why": "Nils is Dirk’s eldest living brother, and brothers come before children.",
+  "next.i24": "who is next in line today?",
+  "next.i24.why": "he is the eldest, and no younger child can pass him",
+  "next.i25": "who is next?",
+  "next.i25.why": "the new rule counts only for those born later; so it was done in some lands, others changed it at once",
+  "next.i26": "how is the crown passed on here?",
+  "next.i26.why": "something like it was known in old Ireland and Scotland as tanistry",
+  "next.i27": "what is this?",
+  "next.i27.why": "Malaysia does it in a way like this, so not each monarchy is inherited by one person",
+  "next.i28": "what made this dangerous?",
+  "next.i28.why": "a clear rule does not prevent each war, but an unclear one invites it",
+  "next.i29": "what do many laws provide for?",
+  "next.i29.why": "it is called a regent",
+  "next.i30": "what does the rule look at?",
+  "next.i30.why": "that is the oldest objection against it, and its friends answer: so nobody can fight about who is more able",
+  "crown.r1": "nobody can say no, not even the constitution",
+  "crown.r2": "advice is no brake",
+  "crown.r3": "the courts too hang on one will",
+  "crown.r4": "no vote and no other power",
+  "crown.r5": "there is a crown, and nothing stands above it",
+  "crown.r6": "an assembly that she can send home does not bind her",
+  "crown.r7": "the crown is inherited and the power is whole",
+  "crown.r8": "there is no second place to go to",
+  "crown.r9": "The monarch governs alone, since nobody holds a post against the king’s will.",
+  "crown.r10": "he answers to nobody",
+  "crown.r11": "he reads out what others decide",
+  "crown.r12": "she signs, the parliament decides",
+  "crown.r13": "the purse is with the elected",
+  "crown.r14": "the throne represents, others govern",
+  "crown.r15": "he has some power, with a limit",
+  "crown.r16": "a throne without power to govern",
+  "crown.r17": "the crown stands under the law",
+  "crown.r18": "there is a line, and he is held to it",
+  "crown.r19": "throne kept, power given away",
+  "crown.r20": "it looks like power and is a duty",
+  "crown.r21": "an early form: the king is bound by a written promise",
+  "crown.r22": "the palace is old, the post is for a term",
+  "crown.r23": "no line and no throne",
+  "crown.r24": "all power in one hand, but no crown: a dictatorship can be a republic by its form",
+  "crown.r25": "an office for a time, held by two",
+  "crown.r26": "the throne is gone",
+  "crown.r27": "also a head without power can be elected",
+  "crown.r28": "a family in power is not yet a throne",
+  "crown.r29": "nobody is the monarch",
+  "crown.r30": "long rule by one, still without a throne",
+  "crown.r31": "an elected head, as in old Venice; it called itself a republic",
+  "crown": "what is this made-up land?",
+  "crown.a": "a monarchy in which the monarch governs alone",
+  "crown.c": "a monarchy with a constitution that binds the monarch",
+  "crown.r": "a republic"
+ }
+}

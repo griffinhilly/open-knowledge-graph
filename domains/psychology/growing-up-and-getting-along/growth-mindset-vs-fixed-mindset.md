@@ -23,63 +23,91 @@ status: draft
 # Growth Mindset vs. Fixed Mindset
 
 ## Core Idea
-A fixed mindset is believing your abilities are set in stone — you are either smart or you are not, talented or you are not. A growth mindset is believing that abilities develop through effort, practice, and learning from mistakes. The mindset you hold affects how you respond to challenges: fixed-mindset thinking leads to avoidance ('I'll look dumb'), while growth-mindset thinking leads to engagement ('I haven't figured this out yet'). The word 'yet' is the bridge between the two.
+A fixed mindset says, “I am like this, and it will stay so.” A growth mindset says, “I can get better at this, at least a part of the way.” Nearly everybody has both, depending on the subject and the day. The belief alone does little: another method, time, help and a quiet place do the work. If school goes badly, that does not prove that you think the wrong way.
 
 ## How It's Best Learned
-Compare fixed-mindset statements ('I can't do math') with growth-mindset reframes ('I can't do this kind of math yet'). Study examples of people who failed many times before succeeding. Keep a 'yet' journal where you track things you cannot do yet and notice progress over time. Discuss the neuroscience: your brain literally grows new connections when you struggle with hard material.
+You can do this alone or with any partner.
+
+1. Write down one thing that an invented student cannot do yet.
+2. Write what this student has tried so far.
+3. Change one of five things: method, amount, time, place or help.
+4. Write the next step with a day and a place.
+5. Write how the student will see after a week if it helped.
+6. If it did not, change another one of the five.
+
+If you are stuck, show the task to somebody who can do it and ask how they begin.
+
+Sometimes a grown-up has to change something, such as glasses, a quiet place or a teacher who mocks. Then the step is to tell a grown-up.
+
+Grades should never bring you shouting, shaming or blows. If somebody hurts you, tell a grown-up now. If the first does not help, tell the next. You can also call Childhelp, 1-800-422-4453, day or night, or text GO to that number. If it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.
 
 ## Common Misconceptions
-- Thinking growth mindset means anyone can become anything with enough effort; effort matters enormously but so do starting points, resources, and circumstances.
-- Believing growth mindset means you should never feel frustrated or want to quit; it means you keep going despite those feelings.
-- Assuming you either have a growth mindset or a fixed mindset permanently; most people have a mix, and it varies by domain and situation.
+- “You have the one or the other.” Most people have both, and it changes with the subject.
+- “With the right mindset anybody can do anything.” Starting points, time, help, health and money count too.
+- You may hear “Yet is enough.” Saying “not yet” helps only with a next step.
+- “Bad grades show a fixed mindset.” They can come from many things that are not in your head.
+- “It has been proven to change grades greatly.” In one large study, students with lower grades gained about a tenth of a grade point. A review of 63 studies found little or nothing.
+- Some people say, “You must want to grow out of what you are.” Being quiet, or having a disability, is no fault to be trained away.
 
 ## Questions
 
 ```yaml
-- question: "What is the difference between a growth mindset and a fixed mindset?"
+- question: "Which sentence shows a growth mindset and is of use tomorrow?"
   type: multiple-choice
   options:
-    - "Growth mindset means you're always happy; fixed mindset means you're sad"
-    - "Fixed mindset: abilities are unchangeable. Growth mindset: abilities can improve with effort"
-    - "They're the same thing"
-    - "Fixed mindset is better"
-  answer: 1
-  explanation: "A growth mindset means you believe you can improve through practice; a fixed mindset means you believe your abilities are locked in place."
+    - "“I can do anything I want to.”"
+    - "“I will try really hard next time.”"
+    - "“I am simply not made for this.”"
+    - "“I will ask Kofi how he starts.”"
+  answer: 3
+  explanation: "It takes for granted that learning is possible, and it names a step. The cheerful ones name none."
 
-- question: "If you have a growth mindset, you will never struggle or fail."
+- question: "A person can have a growth mindset about cooking and a fixed one about singing."
+  type: true-false
+  answer: true
+  explanation: "Most people have a mix. It depends on the subject, on what happened before and on the day."
+
+- question: "In one large study, a short lesson about mindsets raised the grades of students with lower grades by about a tenth of a point on average. This proves that all of them got better."
   type: true-false
   answer: false
-  explanation: "False. A growth mindset means you expect challenges and failure as part of learning. You struggle *and keep trying* instead of giving up."
+  explanation: "An average can rise while some stay the same or go down. The study speaks of the group, not of each student."
 
-- question: "Talent matters more than effort in determining success."
-  type: true-false
-  answer: false
-  explanation: "False. Research shows that effort, practice, and persistence matter as much as (or more than) raw talent for reaching goals."
-
-- question: "A fixed mindset response to struggling with math would be:"
+- question: "Which sentence shows a fixed mindset?"
   type: multiple-choice
   options:
-    - "I'm just not a math person"
-    - "I don't get this yet, but I can improve with help and practice"
-    - "I'm stupid"
-    - "Everyone's better at math than me"
-  answer: 1
-  explanation: "A growth mindset response acknowledges the struggle but frames it as temporary and solvable through effort."
+    - "“I am just not a math person.”"
+    - "“This task took me an hour.”"
+    - "“I have not understood this part.”"
+    - "“I need another example.”"
+  answer: 0
+  explanation: "It makes a rule for ever out of a few results. The others say what happened or what is needed."
 
-- question: "Think of something you find difficult. Write a growth mindset statement about it."
+- question: "Ben gets headaches and guesses at the words on the board. His aunt says: “You need a growth mindset.” What is wrong with this advice?"
   type: short-answer
-  answer: "Example: If you struggle with public speaking: 'I'm nervous about speaking in front of people, AND I can get better with practice. Each time I do it, I'll improve.'"
-  explanation: "Good answers acknowledge the difficulty while adding 'yet' or 'and' — opening space for improvement rather than deciding you're just bad at it."
+  answer: "The trouble is probably his eyes, not his belief. A grown-up should arrange an eye test. Nobody can believe a blurred board into focus."
+  explanation: "A good answer says what has to change and who can change it."
 ```
 
 ## Explainer
 
-**A growth mindset is the belief that you can improve**. You're not born with a fixed level of intelligence, athletic ability, or talent. You can *grow*. You can get better at math, writing, sports, music, art, making friends — whatever — through practice, effort, learning from mistakes, and trying new strategies. This belief might sound simple, but it changes *everything* about how you approach challenges.
+**Two sentences.** A fixed mindset says, “I am like this, and it will stay so.” A growth mindset says, “This can be learned, at least in part.” The psychologist Carol Dweck made these words known. Most people have both, depending on the subject and the day.
 
-**A fixed mindset sounds like: 'I'm just not a math person' or 'I can't draw.'** You see your abilities as unchangeable. So when you struggle, it feels like proof that you can't do it. Why keep trying if trying won't change anything? So you give up. The fixed mindset tells you that failure means you're bad at something, period. Game over.
+**Why it can matter.** Whoever thinks that nothing can change stops looking for another way.
 
-**A growth mindset sounds like: 'I'm not good at this *yet*.'** That one word — *yet* — changes everything. It means the struggle is temporary. It means if you haven't figured it out, it's because you haven't figured it out *yet*, not because you can't. It means failure is information, not a judgment. You failed this test? That's data about what you need to study, not proof that you're dumb.
+**An example.** Zeynep reads her history notes five times and gets a D.
 
-**Developing a growth mindset doesn't mean everything will be easy**. You'll still struggle. You'll still fail sometimes. But your relationship to that struggle changes. Instead of thinking 'I'm not good enough,' you think 'I'm not done learning yet.' Instead of avoiding challenge, you lean into it because that's how you grow. You ask for help instead of hiding. You try again instead of quitting.
+A closed door says, “I am bad at history.”
 
-**This matters for every part of your life**. School, friendships, sports, music, your relationship with yourself — a growth mindset means you believe you can get better at any of it. You're not locked into being shy forever, or bad at math forever, or unpopular forever. You can learn, practice, and improve. That belief is actually what makes improvement possible.
+An empty cheer says, “I believe in myself.”
+
+A next step is different. She closes the notes, writes what she remembers and looks for what is missing. She does it again on Thursday. After a week, she checks whether she remembers more.
+
+**What studies found.** Over 12,000 ninth graders in the US took an online lesson of less than an hour. Students with lower grades gained about 0.1 grade points on average. Other researchers put 63 studies together. They found a small effect. After a correction for studies never published, it could not be told from none. So this is no magic, and researchers still argue.
+
+**Five things you can change.** The method, the amount, the time, the place and the help.
+
+**What is not a mindset.** Hunger, fear, bad eyes, no quiet place or a teacher who mocks are not in your head. A grown-up has to change them.
+
+You need not turn into somebody else.
+
+**If grades bring hurt.** If anybody hurts or shames you because of grades, it is not your fault. If somebody hurts you, tell a grown-up now. If the first does not help, tell the next. You can also call Childhelp, 1-800-422-4453, day or night, or text GO to that number. If it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.

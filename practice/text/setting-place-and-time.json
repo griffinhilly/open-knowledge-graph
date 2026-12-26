@@ -1,0 +1,193 @@
+{
+ "title": "Setting: place and time",
+ "intro": "You are learning to see what a setting does in a story, and to notice what does not fit its time.",
+ "errors": {
+  "picks-job-m": {
+   "means": "The place is described at length, so the plot may have seemed to hang on it.",
+   "next": "Move the scene to another place and ask whether it still works."
+  },
+  "picks-job-f": {
+   "means": "It sounds like atmosphere, so it may have looked like mood alone.",
+   "next": "Ask what would be missing without it: a step, a feeling or something about a person."
+  },
+  "picks-job-p": {
+   "means": "A person stands in the place, so it may have seemed to show them.",
+   "next": "Ask who made it so, and what it says about that person."
+  },
+  "takes-the-odd-but-right-thing": {
+   "means": "Earlier times can seem simpler than they were.",
+   "next": "Ask whether you know it is wrong, or whether it only feels too new."
+  },
+  "takes-the-everyday-thing": {
+   "means": "The clue in the time or the place may have slipped past you.",
+   "next": "Ask which of the three had to be invented later, or brought from far away."
+  }
+ },
+ "tasks": {
+  "what-does-the-place-do": {
+   "title": "What does the place do?",
+   "about": "This checks that you can name the job of a setting."
+  },
+  "what-does-not-belong": {
+   "title": "What does not belong?",
+   "about": "This checks that you can spot a thing that does not fit the time and place."
+  },
+  "move-the-story": {
+   "title": "Move the story",
+   "materials": "paper and pencil",
+   "setup": "The story:\n{s}\nThe new setting:\n{n}\nA claim:\n{c}",
+   "say": "Cross out everything that no longer works in the new setting.\nSay what the plot loses: a step, a danger or a wait.\nFind something in the new setting that can do the same job.\nWrite the story again in four sentences.\nSay what is wrong with the claim.\nDecide which version could only happen where it happens.",
+   "watch": [
+    {
+     "see": "If everything still works:",
+     "means": "Then the setting was only mood.",
+     "next": "Make it carry something: a rule, a distance or a silence."
+    },
+    {
+     "see": "If nothing works any more:",
+     "means": "Now you know what the place was doing.",
+     "next": "Look for the need below it, such as waiting or being seen."
+    },
+    {
+     "see": "If your new setting has a phone that solves everything:",
+     "means": "That happens often.",
+     "next": "Ask what a phone cannot do. It need not be broken."
+    }
+   ],
+   "values": {
+    "a big city today": "A big city today.",
+    "an airport": "An airport.",
+    "your own town, today": "Your own town, today."
+   }
+  },
+  "a-place-with-one-odd-rule": {
+   "title": "One odd rule",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "In your town this holds:\n{r}",
+   "say": "List what follows from it at school, at the market and at home.\nSay who does well out of the rule, and who does badly.\nWrite a scene of 120 words in which the rule gives somebody a problem.\nDo not explain the rule. Let the reader find it out.\nIf somebody breaks it by mistake, change it, or give that consequences.",
+   "watch": [
+    {
+     "see": "If the rule turns up once and is then forgotten:",
+     "means": "Then it is only decoration.",
+     "next": "Let the end depend on it."
+    },
+    {
+     "see": "If the narrator explains it in the first line:",
+     "means": "You can, but try it without.",
+     "next": "Begin with somebody who comes too close to the rule."
+    },
+    {
+     "see": "If you set it among a real people as “their strange custom”:",
+     "means": "That makes real people look odd.",
+     "next": "Take an invented town."
+    }
+   ],
+   "values": {
+    "at noon everybody has to say one true sentence": "At noon everybody has to say one true sentence.",
+    "nobody has a shadow, and whoever gets one has to leave": "Nobody has a shadow, and whoever gets one has to leave.",
+    "things cost what they weigh": "Things cost what they weigh.",
+    "each person may use a hundred words a day": "Each person may use a hundred words a day."
+   }
+  }
+ },
+ "lines": {
+  "job": "What does the setting do in these lines? Tap one. Then tap the check mark.",
+  "job.m": "The place or the time carries what happens.",
+  "job.f": "Weather, light or rooms color a scene.",
+  "job.p": "We learn from the place who lives or works there.",
+  "job.w1": "The thief must be on the train. In a street he would be far away.",
+  "job.w2": "In a city there would be a dentist.",
+  "job.w3": "The one telephone makes his secret public.",
+  "job.w4": "With a phone this story would be over in a minute.",
+  "job.w5": "Only here is the mistake possible.",
+  "job.w6": "The far north takes their hiding place away.",
+  "job.w7": "The wall gives them their story.",
+  "job.w8": "On land they would walk to a well.",
+  "job.w9": "The custom of the time makes the disguise necessary.",
+  "job.w10": "The snow keeps them together.",
+  "job.w11": "It could have said no in sunshine as well. The rain sets the tone.",
+  "job.w12": "The lamps make it lonely. The sum is the same.",
+  "job.w13": "The warm evening suits it, but he could ask anywhere.",
+  "job.w14": "The fog adds something dark. The cow costs the same.",
+  "job.w15": "The bells make it festive, and the glasses do not need them.",
+  "job.w16": "The hall makes one shiver. The list would be the same in another room.",
+  "job.w17": "They could say it in a kitchen. The leaves give it a fall mood.",
+  "job.w18": "The rumbling makes the silence heavier.",
+  "job.w19": "It looks lovely, and the speech does not depend on it.",
+  "job.w20": "The music makes us sad. She would be packing without it as well.",
+  "job.w21": "He loves order, down to the last knife.",
+  "job.w22": "She forgets all else over her work.",
+  "job.w23": "Somebody there does not want to see himself.",
+  "job.w24": "Somebody is still waiting for a child to visit.",
+  "job.w25": "He wants others to feel small.",
+  "job.w26": "She dreams of the sea and helps herself.",
+  "job.w27": "He starts a lot and finishes little.",
+  "job.w28": "He hides his soft side.",
+  "job.w29": "He is strict, even when nobody is looking.",
+  "job.w30": "She is rich and stingy.",
+  "time.i1": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i1.why": "Tomatoes come from the Americas and reached Europe many centuries later. Rich Romans had floors heated from below.",
+  "time.i2": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i2.why": "Printing came to Europe much later. Many people in Rome lived in houses of several stories.",
+  "time.i3": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i3.why": "Corn comes from the Americas. Board games with pieces have been found in Egyptian graves.",
+  "time.i4": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i4.why": "Coins came many centuries later. Folding stools were found in the tomb of Tutankhamun.",
+  "time.i5": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i5.why": "Coffee came to Europe some two thousand years later. The theater did have such a crane, for gods who came flying.",
+  "time.i6": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i6.why": "Potatoes come from South America. Coins from the Arab world have been found in the north in great numbers.",
+  "time.i7": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i7.why": "Cacao comes from the Americas. Chess was already known in England.",
+  "time.i8": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i8.why": "Tea reached England only much later. Mechanical clocks already struck the hours.",
+  "time.i9": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i9.why": "The first coffee houses in Paris opened centuries later. Playing cards had already come into fashion.",
+  "time.i10": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i10.why": "Chili peppers come from the Americas. Paper money was already in use in China.",
+  "time.i11": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i11.why": "The telescope was invented many centuries later. Books were already being printed in China.",
+  "time.i12": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i12.why": "Horses came later, with the Spaniards. Cacao was drunk there.",
+  "time.i13": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i13.why": "The Inca used no wheeled carts. Their rope bridges crossed deep gorges.",
+  "time.i14": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i14.why": "Horses came to the Plains only after the Spaniards had brought them. Dogs pulled loads there before.",
+  "time.i15": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i15.why": "The telescope came about a hundred years later. Glasses had been known in Italy for a long time.",
+  "time.i16": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i16.why": "Steam trains came more than two hundred years later. Women’s parts were played by boys.",
+  "time.i17": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i17.why": "Photographs came only in the nineteenth century. Microscopes were already in use.",
+  "time.i18": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i18.why": "Matches that light when struck came in the next century. Women such as Anne Bonny and Mary Read sailed as pirates then.",
+  "time.i19": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i19.why": "The telegraph came in the next century. Benjamin Franklin had already helped to start a lending library there.",
+  "time.i20": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i20.why": "Electric lamps came in the next century. People had already flown over Paris in a balloon.",
+  "time.i21": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i21.why": "Recorded sound came much later. A chess machine called the Turk had already been shown in Vienna.",
+  "time.i22": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i22.why": "Airplanes with motors came in the next century. Trains already ran under the ground in London.",
+  "time.i23": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i23.why": "The telephone came later. Food in cans was already being sold.",
+  "time.i24": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i24.why": "Radio with music came only in the next century. The telephone was already known in this town.",
+  "time.i25": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i25.why": "Films with recorded talk came to theaters later. New York already had its subway.",
+  "time.i26": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i26.why": "Television came into homes later. Berlin already had a traffic light.",
+  "time.i27": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i27.why": "The microwave oven came after the Second World War. Many kitchens already had a refrigerator.",
+  "time.i28": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i28.why": "Calculators for the pocket came years later. Many families already had a television.",
+  "time.i29": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i29.why": "Text messages came much later. In 1969, two people did walk on the moon.",
+  "time.i30": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i30.why": "The Web came later. Players for tapes, worn with headphones, were already sold.",
+  "time.i31": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i31.why": "The revolver came many centuries later. Murasaki Shikibu was writing The Tale of Genji around that time.",
+  "time.i32": "A story is set here. Which thing cannot belong to it? Tap one. Then tap the check mark.",
+  "time.i32.why": "Solar panels came much later. Books were a prized trade good in Timbuktu."
+ }
+}

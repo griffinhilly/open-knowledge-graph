@@ -1,0 +1,175 @@
+{
+ "title": "Person against nature",
+ "intro": "You are learning to tell when nature stands in somebody’s way, and how people in a story answer it.",
+ "errors": {
+  "picks-role-o": {
+   "means": "Wild weather looks like trouble, even when it stops nobody.",
+   "next": "Take the weather away and ask whether anything would get easier."
+  },
+  "picks-role-s": {
+   "means": "Nature was described quietly or in passing, so it may have looked like scenery.",
+   "next": "Ask who wants something here, and what nature does to that."
+  },
+  "picks-role-p": {
+   "means": "It sounds pleasant, or it is just there, so it may have looked like a help.",
+   "next": "Ask who gains by it, and what."
+  },
+  "picks-answer-h": {
+   "means": "Effort of any kind can look like a fight.",
+   "next": "Ask whether they press against nature or change their own plan."
+  },
+  "picks-answer-a": {
+   "means": "Something new happens, so it may have looked like a new way.",
+   "next": "Ask whether they still want the same thing, and still do it the same way."
+  },
+  "picks-answer-l": {
+   "means": "Waiting or turning aside can look like giving up.",
+   "next": "Ask what they wanted at first, and whether they will still get it."
+  }
+ },
+ "tasks": {
+  "what-is-nature-here": {
+   "title": "What is nature here?",
+   "about": "This checks that you can tell an obstacle, a setting and a help apart."
+  },
+  "how-do-they-answer": {
+   "title": "How do they answer?",
+   "about": "This checks that you can name how people answer when nature is in the way."
+  },
+  "a-storm-without-a-will": {
+   "title": "A storm without a will",
+   "materials": "paper and pencil",
+   "setup": "The passage:\n{p}\nSomebody says:\n{c}\nWords that give nature a will or a body:\n{a}",
+   "say": "Underline each word that gives nature a will or a body. Then check the list.\nWrite the passage again without them: only what happens.\nCompare the two. Say which tells more about the weather, and which about the person.\nAnswer the claim. What could a real enemy do that this force cannot?\nWrite a sentence in which the weather seems friendly, and say who sees it so.",
+   "watch": [
+    {
+     "see": "If the plain version still has a will in it, such as “the wind tried”:",
+     "means": "Such words slip in easily.",
+     "next": "Ask what the wind knows. It knows nothing."
+    },
+    {
+     "see": "If you call the first passage a mistake:",
+     "means": "Picture language is a choice.",
+     "next": "Say whose fear or anger it shows."
+    },
+    {
+     "see": "If you say that nature is the enemy:",
+     "means": "In the character’s eyes, that is so.",
+     "next": "Ask whether it would do the same if nobody were there."
+    }
+   ],
+   "values": {
+    "furious, wanted, reached, hands, laughed": "Furious, wanted, reached, hands, laughed.",
+    "liked, threw, hid, sulked": "Liked, threw, hid, sulked.",
+    "thief, feet, crept, stole": "Thief, feet, crept, stole."
+   }
+  },
+  "one-river-three-answers": {
+   "title": "One river, three answers",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Nature:\n{n}\nWho wants something:\n{w}",
+   "say": "Write three scenes of four sentences. The character holds out, then goes another way, then lets the goal go.\nNever write “brave”, “clever” or “sad”. Let the deed show it.\nSay what each scene shows about the character.\nGo on with the answer that would cost the character most.\nA partner says which scene is which. Alone, check whether the goal is still there.",
+   "watch": [
+    {
+     "see": "If all three scenes end in a victory:",
+     "means": "A story may end well without beating nature.",
+     "next": "Let nature stay as it is, and see what the character does."
+    },
+    {
+     "see": "If the third scene sounds like shame:",
+     "means": "Letting go can be wise or bitter.",
+     "next": "Write what the character does the next morning."
+    },
+    {
+     "see": "If nature talks or takes revenge:",
+     "means": "Then it is a fantasy, which is fine.",
+     "next": "Write one version in which it has no will."
+    }
+   ],
+   "safety": "This is a story, not a guide. In real danger from water, ice, heat or a storm, get away from it and call 911.",
+   "values": {
+    "a river that has taken the bridge": "A river that has taken the bridge.",
+    "a clockmaker who has to deliver a clock": "A clockmaker who has to deliver a clock.",
+    "a summer without rain": "A summer without rain.",
+    "a girl who has promised her grandfather to keep his garden": "A girl who has promised her grandfather to keep his garden.",
+    "a night in the far north that lasts for weeks": "A night in the far north that lasts for weeks.",
+    "a painter who needs light": "A painter who needs light.",
+    "birds that eat every seed": "Birds that eat every seed.",
+    "a town that wants its first cornfield": "A town that wants its first cornfield."
+   }
+  }
+ },
+ "lines": {
+  "role": "What is nature in these lines? Tap one. Then tap the check mark.",
+  "role.o": "Without it the way would be clear.",
+  "role.s": "Nobody’s goal depends on it.",
+  "role.p": "Somebody gets on because of it.",
+  "role.w1": "No wind, no way forward. A calm can stop a boat.",
+  "role.w2": "She needs frost, and it does not come.",
+  "role.w3": "The rain is gentle, and still it holds up the building.",
+  "role.w4": "The light that is so pretty hides what she needs.",
+  "role.w5": "The moss has taken the words that would show him the way.",
+  "role.w6": "A small stream is enough if it cannot be crossed.",
+  "role.w7": "The song is lovely, and it stops their work.",
+  "role.w8": "She cannot take off while the mist stays.",
+  "role.w9": "The water takes away the time they need.",
+  "role.w10": "The ice holds the ship.",
+  "role.w11": "Take the storm away, and they go on fighting.",
+  "role.w12": "The game does not care about the thunder.",
+  "role.w13": "What troubles him is in the letter, not in the sky.",
+  "role.w14": "The sea has no say in it.",
+  "role.w15": "The notebook has come between them, not the heat.",
+  "role.w16": "Her question would be the same in a city.",
+  "role.w17": "The wolf neither hides them nor finds them.",
+  "role.w18": "People silence him, not the river.",
+  "role.w19": "They vote, hail or no hail.",
+  "role.w20": "The strike has nothing to do with the mountain.",
+  "role.w21": "The gale carries them out of danger.",
+  "role.w22": "The fog hides him.",
+  "role.w23": "The noise keeps their secret.",
+  "role.w24": "Without the frost they would sink in.",
+  "role.w25": "The wind does the work.",
+  "role.w26": "The rain is what he has waited for.",
+  "role.w27": "The thicket saves the hare.",
+  "role.w28": "The flood brings her what she needs.",
+  "role.w29": "The snow shows the tracks.",
+  "role.w30": "The tide opens what was hidden, just in time.",
+  "answer": "Nature stands in the way: how do these people answer? Tap one. Then tap the check mark.",
+  "answer.h": "They set their strength against it.",
+  "answer.a": "The goal stays, the way changes.",
+  "answer.l": "What they wanted is given up.",
+  "answer.w1": "They set a wall against the water.",
+  "answer.w2": "She takes back what the sand has taken.",
+  "answer.w3": "He does not let it have the wall.",
+  "answer.w4": "Same tent, same place, more force.",
+  "answer.w5": "They drive them off.",
+  "answer.w6": "She takes away the weight as fast as it comes.",
+  "answer.w7": "She does not give in, though it never ends.",
+  "answer.w8": "He fights for every name.",
+  "answer.w9": "They keep the water out by force and stay on their course.",
+  "answer.w10": "She pushes through on the same road.",
+  "answer.w11": "They hold the runway against the green.",
+  "answer.w12": "He still wants to cross, only somewhere else.",
+  "answer.w13": "The planting goes on, at another hour.",
+  "answer.w14": "Both ports stay in the plan, in another order.",
+  "answer.w15": "He still wants a spring garden and picks another flower.",
+  "answer.w16": "She builds so that the marsh may stay as it is.",
+  "answer.w17": "They want bread and find a plant that suits the place.",
+  "answer.w18": "The pass is shut, and they take the road below.",
+  "answer.w19": "They fit their day to the sea.",
+  "answer.w20": "The road gets built, round the tree.",
+  "answer.w21": "It goes on, at night.",
+  "answer.w22": "The news arrives by a detour.",
+  "answer.w23": "They wanted to map it, and they stop.",
+  "answer.w24": "There will be no harbor here.",
+  "answer.w25": "The orchard is over for him.",
+  "answer.w26": "They wanted the peak, and they give it up.",
+  "answer.w27": "They wanted to stay, and they leave.",
+  "answer.w28": "Nobody fights for the house any more.",
+  "answer.w29": "The wish to grow them herself is dropped.",
+  "answer.w30": "He gives up the picture.",
+  "answer.w31": "He does not dig, and he does not plant again.",
+  "answer.w32": "The light is given up.",
+  "answer.w33": "The route is gone, not moved."
+ }
+}

@@ -1,0 +1,810 @@
+{
+ "topic": "figure-foreshortening-in-practice",
+ "learner": "self",
+ "understand": {
+  "what": "foreshortening: something that points toward you looks shorter on the sheet than it is, and its near end looks larger than its far end",
+  "know": "the head knows that a leg is long and draws it long; the eye sees a short shape; measure what you see",
+  "size": "twice as far away looks half as large; so a shoe at 1 meter looks three times as large as a head of the same size at 3 meters",
+  "over": "near forms cover far ones: the sole covers the ankle, the knee covers the thigh; draw the near one first",
+  "tube": "think of arms and legs as tubes: the more the end looks at you, the rounder is its ring and the shorter is the tube",
+  "unit": "measure with one unit that you see, such as the width of the shoe, all along the same outstretched arm",
+  "check": "use the joints as checks: heel, ankle, knee, hip must come in this order",
+  "near": "the closer your eye, the stronger the effect; from far away the sizes differ less",
+  "clothed": "models wear their clothes, know what is drawn, sit comfortably and may stop at any time; you can also draw your own legs"
+ },
+ "can": {
+  "source": {
+   "claim": "recognize",
+   "does": "tells knowing from seeing in what people say or do"
+  },
+  "measure": {
+   "claim": "explain",
+   "does": "works out sizes, order and faults"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "draws the own legs or a tube figure as seen"
+  },
+  "other": {
+   "claim": "transfer",
+   "does": "predicts how a pose looks from another place"
+  }
+ },
+ "errors": {
+  "trusts-the-body-chart": {
+   "looks": "puts in the length that it knows",
+   "suggests": "the length is well known",
+   "next": "how many shoe widths did you measure?"
+  },
+  "shrinks-evenly": {
+   "looks": "makes all parts smaller by the same amount",
+   "suggests": "short sounds like small",
+   "next": "which end is nearer?"
+  },
+  "wrong-in-front": {
+   "looks": "lets the far form cover the near one",
+   "suggests": "the order was not planned",
+   "next": "what would you touch first, coming from your eye?"
+  },
+  "slips-with-the-sizes": {
+   "looks": "works out size and distance wrongly",
+   "suggests": "near and far get mixed up",
+   "next": "how many times farther is it?"
+  },
+  "forgets-the-place": {
+   "looks": "forgets where the eye is",
+   "suggests": "the pose itself has not changed",
+   "next": "from where is it seen?"
+  },
+  "source-as-s": {
+   "looks": "takes knowledge for sight",
+   "suggests": "both talk about the body",
+   "next": "could one say this without looking?"
+  },
+  "source-as-k": {
+   "looks": "takes sight for knowledge",
+   "suggests": "it sounds like a rule",
+   "next": "does it hold for this seat, or for all bodies?"
+  },
+  "source-as-n": {
+   "looks": "reads something into it that is not there",
+   "suggests": "everything is said while drawing",
+   "next": "does it tell a shape, a length or an order at all?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "eye-or-head",
+   "can": "source",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "source",
+    "groups": {
+     "s": "from the eye: seen or measured here",
+     "k": "from the head: known before",
+     "n": "neither: it says nothing about that"
+    },
+    "items": [
+     {
+      "t": "“From here the shin is just as long as the shoe is wide.”",
+      "g": "s",
+      "e": {
+       "k": "source-as-k",
+       "n": "source-as-n"
+      }
+     },
+     {
+      "t": "“His knee covers half of his belt.”",
+      "g": "s",
+      "e": {
+       "k": "source-as-k",
+       "n": "source-as-n"
+      }
+     },
+     {
+      "t": "“I hold up my pencil: the arm is two thumbs long, the hand one and a half.”",
+      "g": "s",
+      "e": {
+       "k": "source-as-k",
+       "n": "source-as-n"
+      }
+     },
+     {
+      "t": "“Strange, the ear lies lower than the chin on my sheet. I look again: yes.”",
+      "g": "s",
+      "e": {
+       "k": "source-as-k",
+       "n": "source-as-n"
+      }
+     },
+     {
+      "t": "“Between elbow and shoulder I see only a small strip of sleeve.”",
+      "g": "s",
+      "e": {
+       "k": "source-as-k",
+       "n": "source-as-n"
+      }
+     },
+     {
+      "t": "“The sole hides everything up to the knee.”",
+      "g": "s",
+      "e": {
+       "k": "source-as-k",
+       "n": "source-as-n"
+      }
+     },
+     {
+      "t": "“I shut one eye. The left foot is now three times as wide as the head.”",
+      "g": "s",
+      "e": {
+       "k": "source-as-k",
+       "n": "source-as-n"
+      }
+     },
+     {
+      "t": "“The gap between arm and body looks like a small triangle.”",
+      "g": "s",
+      "e": {
+       "k": "source-as-k",
+       "n": "source-as-n"
+      }
+     },
+     {
+      "t": "“When I crouch, the thigh disappears behind the shin.”",
+      "g": "s",
+      "e": {
+       "k": "source-as-k",
+       "n": "source-as-n"
+      }
+     },
+     {
+      "t": "“The ring of the cuff is nearly a circle from this chair.”",
+      "g": "s",
+      "e": {
+       "k": "source-as-k",
+       "n": "source-as-n"
+      }
+     },
+     {
+      "t": "“Her fingers end just where her nose begins, seen from my place.”",
+      "g": "s",
+      "e": {
+       "k": "source-as-k",
+       "n": "source-as-n"
+      }
+     },
+     {
+      "t": "“Legs are about half of a person. I make them half of the figure.”",
+      "g": "k",
+      "e": {
+       "s": "source-as-s",
+       "n": "source-as-n"
+      }
+     },
+     {
+      "t": "“A hand has five fingers. All five must be on the sheet.”",
+      "g": "k",
+      "e": {
+       "s": "source-as-s",
+       "n": "source-as-n"
+      }
+     },
+     {
+      "t": "“The head comes first. I always make it the largest thing.”",
+      "g": "k",
+      "e": {
+       "s": "source-as-s",
+       "n": "source-as-n"
+      }
+     },
+     {
+      "t": "“An arm reaches down to the thigh. I need more room here.”",
+      "g": "k",
+      "e": {
+       "s": "source-as-s",
+       "n": "source-as-n"
+      }
+     },
+     {
+      "t": "“Feet are small. I will shrink this one.”",
+      "g": "k",
+      "e": {
+       "s": "source-as-s",
+       "n": "source-as-n"
+      }
+     },
+     {
+      "t": "“Both legs are equally long. Both lines get ten centimeters.”",
+      "g": "k",
+      "e": {
+       "s": "source-as-s",
+       "n": "source-as-n"
+      }
+     },
+     {
+      "t": "“That arm looks too short. Nobody has such arms. I’ll add a bit.”",
+      "g": "k",
+      "e": {
+       "s": "source-as-s",
+       "n": "source-as-n"
+      }
+     },
+     {
+      "t": "“Faces have two eyes. I’ll put in the second one.”",
+      "g": "k",
+      "e": {
+       "s": "source-as-s",
+       "n": "source-as-n"
+      }
+     },
+     {
+      "t": "“The upper arm is longer than the hand, as we learned.”",
+      "g": "k",
+      "e": {
+       "s": "source-as-s",
+       "n": "source-as-n"
+      }
+     },
+     {
+      "t": "“My figures are always seven heads high. This one, too.”",
+      "g": "k",
+      "e": {
+       "s": "source-as-s",
+       "n": "source-as-n"
+      }
+     },
+     {
+      "t": "“A knee is in the middle of the leg, so I put it in the middle.”",
+      "g": "k",
+      "e": {
+       "s": "source-as-s",
+       "n": "source-as-n"
+      }
+     },
+     {
+      "t": "“My eraser has rolled under the radiator again.”",
+      "g": "n",
+      "e": {
+       "s": "source-as-s",
+       "k": "source-as-k"
+      }
+     },
+     {
+      "t": "“We’ll take a break in five minutes, so that Sam can stretch.”",
+      "g": "n",
+      "e": {
+       "s": "source-as-s",
+       "k": "source-as-k"
+      }
+     },
+     {
+      "t": "“I like the thick pencil better than the thin one.”",
+      "g": "n",
+      "e": {
+       "s": "source-as-s",
+       "k": "source-as-k"
+      }
+     },
+     {
+      "t": "“This paper is a bit rough. It takes the charcoal well.”",
+      "g": "n",
+      "e": {
+       "s": "source-as-s",
+       "k": "source-as-k"
+      }
+     },
+     {
+      "t": "“Could you open the window? It’s getting warm in here.”",
+      "g": "n",
+      "e": {
+       "s": "source-as-s",
+       "k": "source-as-k"
+      }
+     },
+     {
+      "t": "“I’ll put today’s date on the back, as always.”",
+      "g": "n",
+      "e": {
+       "s": "source-as-s",
+       "k": "source-as-k"
+      }
+     },
+     {
+      "t": "“Last week we had twenty minutes, today we have forty.”",
+      "g": "n",
+      "e": {
+       "s": "source-as-s",
+       "k": "source-as-k"
+      }
+     },
+     {
+      "t": "“Tell me if your foot goes to sleep, and we stop.”",
+      "g": "n",
+      "e": {
+       "s": "source-as-s",
+       "k": "source-as-k"
+      }
+     },
+     {
+      "t": "“I’m going to use blue for this one, just for fun.”",
+      "g": "n",
+      "e": {
+       "s": "source-as-s",
+       "k": "source-as-k"
+      }
+     },
+     {
+      "t": "“The model has brought a cushion and a book today.”",
+      "g": "n",
+      "e": {
+       "s": "source-as-s",
+       "k": "source-as-k"
+      }
+     },
+     {
+      "t": "“Shall we hang the sheets on the wall when we are done?”",
+      "g": "n",
+      "e": {
+       "s": "source-as-s",
+       "k": "source-as-k"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sizes-order-and-places",
+   "can": "measure",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "size",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A shoe and a head, both 25 cm long. The shoe is 1 meter from your eye, the head 3 meters.",
+      "a": "3 times",
+      "no": {
+       "2 times": "slips-with-the-sizes",
+       "just as long": "trusts-the-body-chart"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A hand at 50 cm from your eye, the other hand of the same person at 1 meter.",
+      "a": "half as long",
+      "no": {
+       "just as long, for hands are alike": "trusts-the-body-chart",
+       "a quarter as long": "slips-with-the-sizes"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You measure: the shoe is 4 cm wide on your pencil, the whole leg behind it 6 cm high. On the sheet you draw the shoe 8 cm wide.",
+      "a": "12 cm",
+      "no": {
+       "10 cm": "slips-with-the-sizes",
+       "40 cm, for legs are long": "trusts-the-body-chart"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Seen from this chair, the thigh is only half as high as the shoe is wide. Of a standing person it would be two shoe widths long.",
+      "a": "half a shoe",
+      "no": {
+       "two shoes": "trusts-the-body-chart",
+       "one shoe and a quarter, the middle": "trusts-the-body-chart"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A person lies on a mat with the soles toward you.",
+      "a": "soles, knees, belly, chin",
+      "no": {
+       "chin, belly, knees, soles": "wrong-in-front",
+       "knees, soles, chin, belly": "wrong-in-front"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The same person, seen from behind the head, looking down toward the feet.",
+      "a": "the head",
+      "no": {
+       "the soles": "forgets-the-place",
+       "the knees": "forgets-the-place"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "An arm points straight at you.",
+      "a": "the hand",
+      "no": {
+       "the elbow": "wrong-in-front",
+       "the upper arm": "trusts-the-body-chart"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "An arm points at you. Someone draws the hand small and the shoulder large.",
+      "a": "as if the arm pointed away",
+      "no": {
+       "as if the arm were very strong": "shrinks-evenly",
+       "as if the arm hung down": "forgets-the-place"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“I made the whole leg smaller by the same amount. It still does not come forward.”",
+      "a": "The near end must be larger than the far end.",
+      "no": {
+       "The whole leg must be smaller still.": "shrinks-evenly",
+       "The leg needs a darker outline.": "shrinks-evenly"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A paper tube lies on the table and points straight at your eye.",
+      "a": "a circle",
+      "no": {
+       "a narrow oval": "forgets-the-place",
+       "a straight line": "forgets-the-place"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A tube turns from pointing at you to lying across.",
+      "a": "It grows.",
+      "no": {
+       "It shrinks.": "forgets-the-place",
+       "It stays the same.": "trusts-the-body-chart"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Sleeve ring 1: nearly a circle. Sleeve ring 2: a narrow oval.",
+      "a": "the one with ring 1",
+      "no": {
+       "the one with ring 2": "forgets-the-place",
+       "both alike": "trusts-the-body-chart"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You draw a knee that points at you, thigh behind it. The line of the thigh runs right over the knee.",
+      "a": "the piece of thigh line on the knee",
+      "no": {
+       "the piece of knee line on the thigh": "wrong-in-front",
+       "no line, for both are there": "trusts-the-body-chart"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Heel, ankle, knee and hip, seen from the soles. In a sketch the knee lies nearer than the ankle.",
+      "a": "The order has got mixed up.",
+      "no": {
+       "The knee is a little too dark.": "shrinks-evenly",
+       "The leg is drawn from above.": "forgets-the-place"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "From 1 meter away the sole hides the face. You move back to 6 meters.",
+      "a": "They get more alike.",
+      "no": {
+       "They differ even more.": "slips-with-the-sizes",
+       "They stay as they were.": "trusts-the-body-chart"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Sole at 2 meters, head at 4 meters. Both are 24 cm long. The sole measures 6 cm on your pencil.",
+      "a": "3 cm",
+      "no": {
+       "6 cm": "trusts-the-body-chart",
+       "12 cm": "slips-with-the-sizes"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You measure one thing with your arm stretched out, the next with your arm bent.",
+      "a": "The pencil was at two distances.",
+      "no": {
+       "The pencil has grown shorter.": "slips-with-the-sizes",
+       "The model has moved closer.": "forgets-the-place"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In your sketch the lying figure looks as if it were standing on its toes.",
+      "a": "legs as long as you know them",
+      "no": {
+       "soles as large as you see them": "shrinks-evenly",
+       "rings as round as you see them": "forgets-the-place"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two sketches of one pose. A: neat shading, all lengths from memory. B: a few rough lines, lengths measured, overlaps clear.",
+      "a": "B",
+      "no": {
+       "A": "trusts-the-body-chart",
+       "both alike": "shrinks-evenly"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“Drawing from what you know is always bad.”",
+      "a": "to check whether the joints come in order",
+      "no": {
+       "to make each leg its usual length": "trusts-the-body-chart",
+       "to leave out the look at the model": "trusts-the-body-chart"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The pose: sitting, one foot stretched toward you, the other under the chair.",
+      "a": "the stretched one",
+      "no": {
+       "the one under the chair": "wrong-in-front",
+       "both, as shoes come in pairs": "trusts-the-body-chart"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You sit on the floor and draw a standing person from below.",
+      "a": "shoes and shins",
+      "no": {
+       "head and hat": "forgets-the-place",
+       "nothing; the person stands upright": "trusts-the-body-chart"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You see a photo of the same person, taken from high above.",
+      "a": "head and shoulders",
+      "no": {
+       "the shoes and shins": "forgets-the-place",
+       "the knees and hands": "forgets-the-place"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A comic: a fist fills half of the picture, the body behind it is small.",
+      "a": "very close to the fist",
+      "no": {
+       "far off, with the fist in the middle": "slips-with-the-sizes",
+       "behind the back of the figure": "forgets-the-place"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The outline of a foreshortened leg looks “like a potato” to you.",
+      "a": "measure it, and trust it if it fits",
+      "no": {
+       "pull it longer, until it is a leg": "trusts-the-body-chart",
+       "leave the leg out of the sketch": "shrinks-evenly"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The space between two legs is a narrow wedge, wide in front.",
+      "a": "checking both legs at once",
+      "no": {
+       "showing where the light comes from": "forgets-the-place",
+       "finding out how tall the model is": "slips-with-the-sizes"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Shoe 10 cm wide on the sheet. You measured: head = one quarter of the shoe’s width.",
+      "a": "2.5 cm",
+      "no": {
+       "4 cm": "slips-with-the-sizes",
+       "10 cm": "trusts-the-body-chart"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A cat sleeps with its face toward you, the tail far behind.",
+      "a": "the back",
+      "no": {
+       "the nose": "shrinks-evenly",
+       "the front paws": "shrinks-evenly"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The model has been still for ten minutes, one leg stretched out, and says that it tingles.",
+      "a": "stop; the model moves and rests",
+      "no": {
+       "draw faster and say nothing": "forgets-the-place",
+       "ask for just five minutes more": "forgets-the-place"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You are alone and want to practice.",
+      "a": "your own legs and shoes on a chair",
+      "no": {
+       "a chart of a standing body": "trusts-the-body-chart",
+       "a leg from memory, seen from the side": "trusts-the-body-chart"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "my-own-legs",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "stretched out on a second chair without wheels"
+     },
+     {
+      "x": "stretched out on the floor, back against the wall"
+     },
+     {
+      "x": "bent, feet on the floor, seen from above"
+     }
+    ]
+   },
+   "materials": "a large sheet, a board or book under it, pencil, chair",
+   "setup": "you sit, dressed as you are, with your legs {x}",
+   "ask": "look down with one eye: what is nearest? write it down | choose a unit, such as the width of one knee as you see it; measure with the pencil and your arm stretched out: how many units long are thigh, shin, shoe? | draw the nearest form first, then what it covers | check: do knee, ankle and toes come in order? | beside it, draw the legs in one minute “as legs are”, without looking | lay a finger on the largest difference: how many units is it?",
+   "watch": [
+    {
+     "see": "the thigh fills the sheet",
+     "means": "it is near, that is right",
+     "next": "Did you leave room for the shoes?"
+    },
+    {
+     "see": "shoes and knees are equally large",
+     "means": "the head has helped",
+     "next": "Measure the shoe again with your arm straight."
+    },
+    {
+     "see": "the legs look like stumps",
+     "means": "the overlaps may be missing",
+     "next": "Where does one line stop behind another?"
+    }
+   ],
+   "safety": "Keep your clothes on, sit safely, and get up when something tingles. No photos. | do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  },
+  {
+   "id": "a-person-of-paper-tubes",
+   "can": "other",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "at the feet, close to the table"
+     },
+     {
+      "x": "behind the head, close to the table"
+     },
+     {
+      "x": "standing beside the table, looking straight down"
+     }
+    ]
+   },
+   "materials": "two sheets of paper, tape, blunt scissors, pencil",
+   "setup": "your eye: {x}",
+   "ask": "roll and tape seven tubes: two for each leg, one for each arm, a thick one for the body; crumple a ball for the head | lay the figure on its back | do not look from the new place yet: write down what will be largest, what will be hidden, which ring will be roundest | now go there, shut one eye and draw it: first the rings, then the lines between them | compare it with your bet | move back three steps: do near and far get more alike? | draw it once more from there",
+   "watch": [
+    {
+     "see": "all tubes are equally long in your drawing",
+     "means": "you drew what you built",
+     "next": "Measure one tube against its own ring."
+    },
+    {
+     "see": "the rings are all the same oval",
+     "means": "each tube points in its own direction",
+     "next": "Look into each one: how much of the hole do you see?"
+    },
+    {
+     "see": "the body hides behind the soles",
+     "means": "that is how it looks from there",
+     "next": "Good. Let it stay hidden."
+    }
+   ],
+   "safety": "scissors: cut at a table, away from your fingers | do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  }
+ ],
+ "left_out": {
+  "how a tube turns": "form-dimensionality-and-volume",
+  "the turned head": "head-construction-and-planes",
+  "lines that run to one point": "linear-perspective-renaissance"
+ },
+ "sources": [
+  "sizes by the rule “twice as far looks half as large”, worked out by hand"
+ ],
+ "lines": {
+  "source": "Somebody draws. Does this come from the eye, from what the head knows, or does it say nothing about that?",
+  "source.s": "It speaks about what can be seen or measured from this seat.",
+  "source.k": "It would be said without a look at the model. It is true of bodies in general, or a habit.",
+  "source.n": "It is about paper, time or other matters. Shapes and lengths do not come up.",
+  "size.i1": "How many times as long as the head does the shoe look?",
+  "size.i1.why": "Three times as far looks a third as large.",
+  "size.i2": "How long does the far one look beside the near one?",
+  "size.i2.why": "Twice as far, half as long. Only its area shrinks to a quarter.",
+  "size.i3": "How high is the leg on the sheet?",
+  "size.i3.why": "All is drawn twice as large as measured: 2 times 6 is 12.",
+  "size.i4": "What goes on the sheet?",
+  "size.i4.why": "You draw this view. A mean of eye and head fits neither.",
+  "size.i5": "In which order do things cover one another, from near to far?",
+  "size.i5.why": "The nearest covers what lies behind. Draw it first.",
+  "size.i6": "What is largest on the sheet now?",
+  "size.i6.why": "The pose is the same, your place is not. The head is nearest now.",
+  "size.i7": "What do you see most of?",
+  "size.i7.why": "The hand is in front and hides nearly all the rest.",
+  "size.i8": "What does it look like?",
+  "size.i8.why": "What is larger looks nearer. So the shoulder comes to the front.",
+  "size.i9": "What is missing?",
+  "size.i9.why": "Shrinking evenly gives a small leg, not one that points at you.",
+  "size.i10": "What does its near end look like?",
+  "size.i10.why": "You look right into it. Turn it to the side, and the circle turns into an oval and at last into a line.",
+  "size.i11": "What happens to its length on the sheet?",
+  "size.i11.why": "Lying across, it shows its full length. Pointing at you, almost none.",
+  "size.i12": "Which arm points more toward you?",
+  "size.i12.why": "The rounder the ring, the more you look into the sleeve.",
+  "size.i13": "What must go?",
+  "size.i13.why": "The knee is in front, so its line goes on. The thigh’s line stops behind it.",
+  "size.i14": "What does this check show?",
+  "size.i14.why": "The joints of a stretched leg come in one order. They help to check a view that looks strange.",
+  "size.i15": "What happens to the sizes of sole and head?",
+  "size.i15.why": "Sole at 1 and head at 2.5 meters: 2.5 to 1. After the move 6 and 7.5: only 1.25 to 1.",
+  "size.i16": "How much does the head measure?",
+  "size.i16.why": "Twice as far, half as large.",
+  "size.i17": "Why do the numbers not fit together?",
+  "size.i17.why": "Keep the arm straight and one eye shut, or the measure changes with you.",
+  "size.i18": "What have you most likely drawn?",
+  "size.i18.why": "Long legs under small feet mean “standing”. Measure the legs with the shoe.",
+  "size.i19": "Which one shows better that the leg comes forward?",
+  "size.i19.why": "Depth comes from size and overlap here. Shading can help afterward.",
+  "size.i20": "When does knowing help in this task?",
+  "size.i20.why": "First the eye measures, then the head asks: can this be? If not, look again.",
+  "size.i21": "Which shoe is drawn larger?",
+  "size.i21.why": "It is nearer. Measure by how much.",
+  "size.i22": "What looks larger than in a view from the front?",
+  "size.i22.why": "They are nearest to your eye. The head is farthest and gets small.",
+  "size.i23": "What is largest now?",
+  "size.i23.why": "They are nearest to the camera. The legs get short and the shoes tiny.",
+  "size.i24": "Where must your eye be for that?",
+  "size.i24.why": "Only up close is the fist so many times nearer than the shoulder.",
+  "size.i25": "What do you do?",
+  "size.i25.why": "Seen alone, many such shapes look odd. With the overlaps beside them they turn into a leg.",
+  "size.i26": "What is it good for?",
+  "size.i26.why": "Nobody knows by heart how a gap looks. So the head does not get in the way.",
+  "size.i27": "How wide is the head on the sheet?",
+  "size.i27.why": "10 divided by 4.",
+  "size.i28": "What will be small on your sheet, though it is long?",
+  "size.i28.why": "It runs away from you. What you learn from legs works for cats, boats and benches, too.",
+  "size.i29": "What do you do?",
+  "size.i29.why": "Mark the places with tape beforehand. Then the pose can be found again after a break.",
+  "size.i30": "What can you draw, just as it is?",
+  "size.i30.why": "They point away from you, so the knees are near and the shoes far. A mirror is not needed."
+ }
+}

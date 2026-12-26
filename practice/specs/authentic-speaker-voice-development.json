@@ -1,0 +1,762 @@
+{
+ "topic": "authentic-speaker-voice-development",
+ "learner": "self",
+ "understand": {
+  "idea": "your own way of speaking: words you would really use, in an order that others can follow",
+  "craft": "practice does not make it false; new tools feel odd at first and then belong to you",
+  "spoken": "written and spoken sentences differ: spoken ones are shorter and say things again",
+  "borrow": "you may borrow a tool from a speaker, such as a pause or a question; you need not become that speaker",
+  "many": "nobody has only one voice: friends, class and grandmother each hear another one, and all are yours",
+  "no-norm": "accent, dialect, a stutter, signing or a speech device are no faults; a textbook says that there is no foolproof recipe for good delivery",
+  "free": "nobody has to show their feelings or tell their own story in order to sound real"
+ },
+ "can": {
+  "sound": {
+   "claim": "recognize",
+   "does": "hears whether a sentence is spoken, written or borrowed"
+  },
+  "remark": {
+   "claim": "explain",
+   "does": "judges whether feedback helps a speaker to their own style"
+  },
+  "tell": {
+   "claim": "produce",
+   "does": "finds the spoken version of a written passage"
+  },
+  "borrow": {
+   "claim": "transfer",
+   "does": "borrows one tool from a speaker and makes it their own"
+  }
+ },
+ "errors": {
+  "sound-as-s": {
+   "looks": "chose “like somebody telling it” where it does not fit",
+   "suggests": "it is easy to understand, and still it may come from an advertisement",
+   "next": "ask: could a friend say this to you on the way home?"
+  },
+  "sound-as-w": {
+   "looks": "chose “like a page read aloud” where it does not fit",
+   "suggests": "it is correct and has facts, so it seems fine for a talk",
+   "next": "ask: did you have to go back to understand it?"
+  },
+  "sound-as-b": {
+   "looks": "chose “like an advertisement or a film hero” where it does not fit",
+   "suggests": "it is short and lively, much like speech",
+   "next": "ask: would it still work with “shoes” in place of “bees”?"
+  },
+  "remark-as-h": {
+   "looks": "chose “helps with this talk” where it does not fit",
+   "suggests": "it points out something that did not work, which can sound like blame",
+   "next": "ask: can the speaker use it tomorrow without becoming someone else?"
+  },
+  "remark-as-c": {
+   "looks": "chose “asks them to be somebody else” where it does not fit",
+   "suggests": "it sounds like good advice, since it names something to change",
+   "next": "ask: is it about being understood, or about being like others?"
+  },
+  "remark-as-n": {
+   "looks": "chose “says nothing that can be used” where it does not fit",
+   "suggests": "it is kind, and kindness feels like help",
+   "next": "ask: what would the speaker do differently tomorrow?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "said-written-or-borrowed",
+   "can": "sound",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "sound",
+    "groups": {
+     "s": "like somebody telling it",
+     "w": "like a page read aloud",
+     "b": "like an advertisement or a film hero"
+    },
+    "items": [
+     {
+      "t": "“So I stood there with honey up to my elbows.”",
+      "g": "s",
+      "e": {
+       "w": "sound-as-w",
+       "b": "sound-as-b"
+      }
+     },
+     {
+      "t": "“Guess how much one bee makes. In her whole life. Less than a teaspoon.”",
+      "g": "s",
+      "e": {
+       "w": "sound-as-w",
+       "b": "sound-as-b"
+      }
+     },
+     {
+      "t": "“You know that hum? That is about two hundred wing beats a second.”",
+      "g": "s",
+      "e": {
+       "w": "sound-as-w",
+       "b": "sound-as-b"
+      }
+     },
+     {
+      "t": "“I got that wrong for years, by the way.”",
+      "g": "s",
+      "e": {
+       "w": "sound-as-w",
+       "b": "sound-as-b"
+      }
+     },
+     {
+      "t": "“They do not hate you. They are busy.”",
+      "g": "s",
+      "e": {
+       "w": "sound-as-w",
+       "b": "sound-as-b"
+      }
+     },
+     {
+      "t": "“Now it gets a bit odd. They dance.”",
+      "g": "s",
+      "e": {
+       "w": "sound-as-w",
+       "b": "sound-as-b"
+      }
+     },
+     {
+      "t": "“My neighbor keeps four hives, and he talks to them.”",
+      "g": "s",
+      "e": {
+       "w": "sound-as-w",
+       "b": "sound-as-b"
+      }
+     },
+     {
+      "t": "“Hold on, I forgot the best part.”",
+      "g": "s",
+      "e": {
+       "w": "sound-as-w",
+       "b": "sound-as-b"
+      }
+     },
+     {
+      "t": "“What does she do then? She goes back to work.”",
+      "g": "s",
+      "e": {
+       "w": "sound-as-w",
+       "b": "sound-as-b"
+      }
+     },
+     {
+      "t": "“I will say it again, because it surprised me.”",
+      "g": "s",
+      "e": {
+       "w": "sound-as-w",
+       "b": "sound-as-b"
+      }
+     },
+     {
+      "t": "“That is all the wax. All of it, right here in my hand.”",
+      "g": "s",
+      "e": {
+       "w": "sound-as-w",
+       "b": "sound-as-b"
+      }
+     },
+     {
+      "t": "“The collection of nectar is carried out predominantly by older worker bees.”",
+      "g": "w",
+      "e": {
+       "s": "sound-as-s",
+       "b": "sound-as-b"
+      }
+     },
+     {
+      "t": "“With regard to temperature, a regulation by means of wing movement can be observed.”",
+      "g": "w",
+      "e": {
+       "s": "sound-as-s",
+       "b": "sound-as-b"
+      }
+     },
+     {
+      "t": "“Hereinafter the three functions of the dance will be presented.”",
+      "g": "w",
+      "e": {
+       "s": "sound-as-s",
+       "b": "sound-as-b"
+      }
+     },
+     {
+      "t": "“The aforementioned hive comprises approximately forty thousand individuals.”",
+      "g": "w",
+      "e": {
+       "s": "sound-as-s",
+       "b": "sound-as-b"
+      }
+     },
+     {
+      "t": "“In conclusion, it may be stated that pollination is of considerable importance.”",
+      "g": "w",
+      "e": {
+       "s": "sound-as-s",
+       "b": "sound-as-b"
+      }
+     },
+     {
+      "t": "“The hive, which is made of wood, which must be untreated, has two floors.”",
+      "g": "w",
+      "e": {
+       "s": "sound-as-s",
+       "b": "sound-as-b"
+      }
+     },
+     {
+      "t": "“Owing to the decrease of meadows, a reduction in the supply of food results.”",
+      "g": "w",
+      "e": {
+       "s": "sound-as-s",
+       "b": "sound-as-b"
+      }
+     },
+     {
+      "t": "“The production of wax takes place in glands situated on the abdomen.”",
+      "g": "w",
+      "e": {
+       "s": "sound-as-s",
+       "b": "sound-as-b"
+      }
+     },
+     {
+      "t": "“The queen, as shown in figure two, differs with respect to length.”",
+      "g": "w",
+      "e": {
+       "s": "sound-as-s",
+       "b": "sound-as-b"
+      }
+     },
+     {
+      "t": "“An assessment of the yield was undertaken at the end of the season.”",
+      "g": "w",
+      "e": {
+       "s": "sound-as-s",
+       "b": "sound-as-b"
+      }
+     },
+     {
+      "t": "“The drones, whose number declines in fall, are expelled from the colony.”",
+      "g": "w",
+      "e": {
+       "s": "sound-as-s",
+       "b": "sound-as-b"
+      }
+     },
+     {
+      "t": "“Bees: small wings, big dreams!”",
+      "g": "b",
+      "e": {
+       "s": "sound-as-s",
+       "w": "sound-as-w"
+      }
+     },
+     {
+      "t": "“Together we can change the world, one flower at a time.”",
+      "g": "b",
+      "e": {
+       "s": "sound-as-s",
+       "w": "sound-as-w"
+      }
+     },
+     {
+      "t": "“This is not just honey. This is passion.”",
+      "g": "b",
+      "e": {
+       "s": "sound-as-s",
+       "w": "sound-as-w"
+      }
+     },
+     {
+      "t": "“Unleash the power of the hive!”",
+      "g": "b",
+      "e": {
+       "s": "sound-as-s",
+       "w": "sound-as-w"
+      }
+     },
+     {
+      "t": "“They said it could not be done. The bees did it anyway.”",
+      "g": "b",
+      "e": {
+       "s": "sound-as-s",
+       "w": "sound-as-w"
+      }
+     },
+     {
+      "t": "“Get ready for the most amazing journey of your life.”",
+      "g": "b",
+      "e": {
+       "s": "sound-as-s",
+       "w": "sound-as-w"
+      }
+     },
+     {
+      "t": "“In a world without flowers, one insect dares to fly.”",
+      "g": "b",
+      "e": {
+       "s": "sound-as-s",
+       "w": "sound-as-w"
+      }
+     },
+     {
+      "t": "“Failure is not an option in the hive.”",
+      "g": "b",
+      "e": {
+       "s": "sound-as-s",
+       "w": "sound-as-w"
+      }
+     },
+     {
+      "t": "“Experience honey like never before.”",
+      "g": "b",
+      "e": {
+       "s": "sound-as-s",
+       "w": "sound-as-w"
+      }
+     },
+     {
+      "t": "“Be the bee you want to see in the world.”",
+      "g": "b",
+      "e": {
+       "s": "sound-as-s",
+       "w": "sound-as-w"
+      }
+     },
+     {
+      "t": "“Tomorrow belongs to those who buzz.”",
+      "g": "b",
+      "e": {
+       "s": "sound-as-s",
+       "w": "sound-as-w"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "own-other-or-empty",
+   "can": "remark",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "remark",
+    "groups": {
+     "h": "helps with this talk",
+     "c": "asks them to be somebody else",
+     "n": "says nothing that can be used"
+    },
+    "items": [
+     {
+      "t": "“At the part with the queen I could see it all.”",
+      "g": "h",
+      "e": {
+       "c": "remark-as-c",
+       "n": "remark-as-n"
+      }
+     },
+     {
+      "t": "“I lost you between the wax and the winter.”",
+      "g": "h",
+      "e": {
+       "c": "remark-as-c",
+       "n": "remark-as-n"
+      }
+     },
+     {
+      "t": "“Your joke about the neighbor made me listen again.”",
+      "g": "h",
+      "e": {
+       "c": "remark-as-c",
+       "n": "remark-as-n"
+      }
+     },
+     {
+      "t": "“I did not know the word drone. Say what it is.”",
+      "g": "h",
+      "e": {
+       "c": "remark-as-c",
+       "n": "remark-as-n"
+      }
+     },
+     {
+      "t": "“Put the picture on top, then you find it.”",
+      "g": "h",
+      "e": {
+       "c": "remark-as-c",
+       "n": "remark-as-n"
+      }
+     },
+     {
+      "t": "“The number was gone before I could write it down.”",
+      "g": "h",
+      "e": {
+       "c": "remark-as-c",
+       "n": "remark-as-n"
+      }
+     },
+     {
+      "t": "“On the bus you told it more clearly.”",
+      "g": "h",
+      "e": {
+       "c": "remark-as-c",
+       "n": "remark-as-n"
+      }
+     },
+     {
+      "t": "“In your pause I began to think.”",
+      "g": "h",
+      "e": {
+       "c": "remark-as-c",
+       "n": "remark-as-n"
+      }
+     },
+     {
+      "t": "“I read the captions, and two lines went by too quickly.”",
+      "g": "h",
+      "e": {
+       "c": "remark-as-c",
+       "n": "remark-as-n"
+      }
+     },
+     {
+      "t": "“The last sentence came as a surprise. Tell us that you are closing.”",
+      "g": "h",
+      "e": {
+       "c": "remark-as-c",
+       "n": "remark-as-n"
+      }
+     },
+     {
+      "t": "“Your interpreter was still signing when you went on.”",
+      "g": "h",
+      "e": {
+       "c": "remark-as-c",
+       "n": "remark-as-n"
+      }
+     },
+     {
+      "t": "“You should talk like the man in the video.”",
+      "g": "c",
+      "e": {
+       "h": "remark-as-h",
+       "n": "remark-as-n"
+      }
+     },
+     {
+      "t": "“With that accent it sounds less clever than it is.”",
+      "g": "c",
+      "e": {
+       "h": "remark-as-h",
+       "n": "remark-as-n"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“Do not say it in your way, say it properly.”",
+      "g": "c",
+      "e": {
+       "h": "remark-as-h",
+       "n": "remark-as-n"
+      }
+     },
+     {
+      "t": "“Can you not stutter just this once?”",
+      "g": "c",
+      "e": {
+       "h": "remark-as-h",
+       "n": "remark-as-n"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“You ought to smile more when you speak.”",
+      "g": "c",
+      "e": {
+       "h": "remark-as-h",
+       "n": "remark-as-n"
+      }
+     },
+     {
+      "t": "“Be louder and funnier, like your brother.”",
+      "g": "c",
+      "e": {
+       "h": "remark-as-h",
+       "n": "remark-as-n"
+      }
+     },
+     {
+      "t": "“Leave out your hands. Stand still like a statue.”",
+      "g": "c",
+      "e": {
+       "h": "remark-as-h",
+       "n": "remark-as-n"
+      }
+     },
+     {
+      "t": "“You are too calm. A real speaker is on fire.”",
+      "g": "c",
+      "e": {
+       "h": "remark-as-h",
+       "n": "remark-as-n"
+      }
+     },
+     {
+      "t": "“Speak like the people on the news.”",
+      "g": "c",
+      "e": {
+       "h": "remark-as-h",
+       "n": "remark-as-n"
+      }
+     },
+     {
+      "t": "“Get rid of the country sound, and you will be fine.”",
+      "g": "c",
+      "e": {
+       "h": "remark-as-h",
+       "n": "remark-as-n"
+      }
+     },
+     {
+      "t": "“You must look more important than you are.”",
+      "g": "c",
+      "e": {
+       "h": "remark-as-h",
+       "n": "remark-as-n"
+      }
+     },
+     {
+      "t": "“It was nice, really nice, I have to say.”",
+      "g": "n",
+      "e": {
+       "h": "remark-as-h",
+       "c": "remark-as-c"
+      }
+     },
+     {
+      "t": "“Super! I would give you ten points out of ten!”",
+      "g": "n",
+      "e": {
+       "h": "remark-as-h",
+       "c": "remark-as-c"
+      }
+     },
+     {
+      "t": "“I liked your talk and all the other talks today as well.”",
+      "g": "n",
+      "e": {
+       "h": "remark-as-h",
+       "c": "remark-as-c"
+      }
+     },
+     {
+      "t": "“Somehow it was not quite my thing, but that happens.”",
+      "g": "n",
+      "e": {
+       "h": "remark-as-h",
+       "c": "remark-as-c"
+      }
+     },
+     {
+      "t": "“You did it the way you do things.”",
+      "g": "n",
+      "e": {
+       "h": "remark-as-h",
+       "c": "remark-as-c"
+      }
+     },
+     {
+      "t": "“Great, just like last time!”",
+      "g": "n",
+      "e": {
+       "h": "remark-as-h",
+       "c": "remark-as-c"
+      }
+     },
+     {
+      "t": "“It was a talk about bees, and now I have heard one.”",
+      "g": "n",
+      "e": {
+       "h": "remark-as-h",
+       "c": "remark-as-c"
+      }
+     },
+     {
+      "t": "“I have heard better and worse.”",
+      "g": "n",
+      "e": {
+       "h": "remark-as-h",
+       "c": "remark-as-c"
+      }
+     },
+     {
+      "t": "“Keep it up, and you will go far one day!”",
+      "g": "n",
+      "e": {
+       "h": "remark-as-h",
+       "c": "remark-as-c"
+      }
+     },
+     {
+      "t": "“There was something about it, I cannot say what.”",
+      "g": "n",
+      "e": {
+       "h": "remark-as-h",
+       "c": "remark-as-c"
+      }
+     },
+     {
+      "t": "“Well, it is over now, and you can go home.”",
+      "g": "n",
+      "e": {
+       "h": "remark-as-h",
+       "c": "remark-as-c"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "tell-it-then-write-it",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "“The lighthouse, erected in 1885, was equipped with a rotating lens, by means of which ships could identify their position.”",
+      "v": "“This lighthouse is from 1885. Its lens turns. Sailors saw the flashes and knew: we are here.”"
+     },
+     {
+      "t": "“The consumption of electricity by devices in standby mode is frequently underestimated by households.”",
+      "v": "“Your television is off. It still uses power. Most people have no idea.”"
+     },
+     {
+      "t": "“Penguins, whose feathers are arranged in dense layers, are protected against the loss of warmth.”",
+      "v": "“A penguin wears thousands of small feathers, packed tight. The cold does not get in.”"
+     },
+     {
+      "t": "“The origin of the game can no longer be determined with certainty.”",
+      "v": "“Who invented this game? Nobody knows.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil; a recorder if you like",
+   "setup": "a written sentence: {t}",
+   "ask": "read it once and put it away | tell what it says to a friend, a pet or a chair, in your own words | write down exactly what you said | one spoken version: {v} | which words are yours, which would you never use? | tell it a second time for somebody of six and a third time for your teacher: what changes, what stays? | choose the version that you could say in class",
+   "watch": [
+    {
+     "see": "your three versions differ, and all sound like you",
+     "means": "nobody has only one voice",
+     "next": "underline the word that is in all three"
+    },
+    {
+     "see": "your spoken version is longer",
+     "means": "that is usual; talking repeats and explains",
+     "next": "keep one repetition and cut the rest"
+    },
+    {
+     "see": "a fact got lost",
+     "means": "it is easily done when one tells from memory",
+     "next": "look at the old sentence and put the fact back in"
+    },
+    {
+     "see": "you do not like your recorded voice",
+     "means": "nearly everybody is surprised by it at first",
+     "next": "do not judge the sound; ask only: would I say that?"
+    }
+   ],
+   "safety": "delete the recording when you like; nobody has to post it | signing, a speech device or a text read by a partner count just as well"
+  },
+  {
+   "id": "borrow-a-tool",
+   "can": "borrow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "a question that the speaker answers after a pause",
+      "e": "“How long does a bee live in summer? ... About six weeks.”"
+     },
+     {
+      "k": "three things of the same form in a row",
+      "e": "“They build, they clean, they feed.”"
+     },
+     {
+      "k": "a small scene in place of a claim",
+      "e": "“My neighbor lifts the lid. It hums. He whispers: Good morning.”"
+     },
+     {
+      "k": "the most important sentence, said twice",
+      "e": "“Without the dance they would not find it. They would not find it.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a tool that many speakers use: {k} | an example: {e} | your subject: something that you know well",
+   "ask": "write two sentences in which you use the tool for your own subject | say them five times on different days, or five times in a row | is it still odd, or does it begin to fit? | change it until you would say it at home as well | then decide: keep, change or drop | what is the difference between borrowing a tool and copying a person?",
+   "watch": [
+    {
+     "see": "it felt odd at first and less so the fifth time",
+     "means": "that is how it goes with most new tools",
+     "next": "use it once in a real talk, and only once"
+    },
+    {
+     "see": "it still feels wrong after five times",
+     "means": "not each tool suits each person",
+     "next": "drop it and take another; that is a decision, not a failure"
+    },
+    {
+     "see": "you also took over the other speaker’s words or accent",
+     "means": "then it is an imitation, and an accent is not a costume",
+     "next": "keep only the tool, and put your own words in"
+    }
+   ],
+   "safety": "no imitating of accents or of real people for a laugh"
+  }
+ ],
+ "left_out": {
+  "where it works in body and breath": "speech-anxiety-physical-techniques has it",
+  "what face and hands do": "facial-expressions-gestures and nonverbal-communication-in-speaking have it"
+ },
+ "sources": [
+  "https://courses.lumenlearning.com/suny-rockland-standupspeakout/chapter/practicing-for-successful-speech-delivery/",
+  "spoken against written sentences: plain reasoning"
+ ],
+ "lines": {
+  "sound": "a sentence from a talk about bees. how does it sound?",
+  "sound.s": "short, direct and in words one uses at a table",
+  "sound.w": "it is packed as in a report; the ear has to hold too much at once",
+  "sound.b": "a big ready-made phrase that would fit anything",
+  "remark": "after a talk somebody says this to the speaker. what does it do?",
+  "remark.h": "it says what the listener understood or missed, and leaves the speaker as they are",
+  "remark.c": "it wants to swap the person, the accent or the manner, not to make the talk clearer",
+  "remark.n": "friendly or not, the speaker does not learn what to keep or change",
+  "remark.w1": "It wants to swap the accent, not to make the talk clearer. An accent says nothing about how clever somebody is.",
+  "remark.w2": "A stutter is no fault in a talk, and nobody can switch it off on demand. The remark wants another person and does not help this one."
+ }
+}

@@ -1,0 +1,236 @@
+{
+ "title": "Cooking ahead for the week",
+ "intro": "You are learning to plan one cooking session that makes later evenings shorter.",
+ "errors": {
+  "counts-days-wrong": {
+   "means": "You may put a dish too late into the week by counting from the wrong day.",
+   "next": "Write the day of cooking, then count on your fingers."
+  },
+  "one-thing-at-a-time": {
+   "means": "You may wait beside a pot that needs little care, since finishing one thing first feels tidy.",
+   "next": "Ask yourself: whose hands are free now?"
+  },
+  "two-jobs-for-one-pair-of-hands": {
+   "means": "You may give one person two jobs in the same minute, since on paper they fit.",
+   "next": "Write a name beside each job."
+  },
+  "all-or-nothing": {
+   "means": "You may think only finished meals count, since pictures show rows of full boxes.",
+   "next": "Ask yourself: which small part would make the evening shorter?"
+  },
+  "forgets-the-eaters": {
+   "means": "You may plan boxes and not people, since the sum is easier than the week.",
+   "next": "Ask who eats it, and whether they want to."
+  },
+  "took-it-for-wait-c": {
+   "means": "You may have chosen the refrigerator because it is the usual place.",
+   "next": "Count the days from Sunday, and ask whether it would still be good to eat."
+  },
+  "took-it-for-wait-f": {
+   "means": "You may have chosen the freezer because it seems good for everything.",
+   "next": "Ask yourself: is it needed soon, and does it stand freezing?"
+  },
+  "took-it-for-wait-d": {
+   "means": "You may have left it for the day because fresh sounds best.",
+   "next": "Ask yourself: would it lose anything by waiting?"
+  }
+ },
+ "tasks": {
+  "where-does-it-wait": {
+   "title": "Where does it wait?",
+   "about": "This checks that you can decide between refrigerator, freezer and making it on the day."
+  },
+  "the-long-sunday": {
+   "title": "The long Sunday",
+   "about": "This checks that you can put the steps of a session in a clever and safe order."
+  },
+  "draw-the-session": {
+   "title": "Draw the session",
+   "materials": "Squared paper (one square for 5 minutes) and three colors",
+   "setup": "The jobs: {jobs}\nWho and what: {who}",
+   "say": "Draw a lane for each pair of hands, one for the stove and one for the oven.\nColor hands-on time dark and waiting time light.\nBegin with the longest wait.\nShift the bars until no lane does two things at once.\nWrite a name in each bar. Stove, oven, sharp blades and raw meat get a grown-up’s name.\nHow long is it now? How long would it be one after the other?\nCompare with this answer:\n{key}",
+   "watch": [
+    {
+     "see": "If two dark bars lie above each other in one lane:",
+     "means": "One pair of hands cannot do both.",
+     "next": "Shift one, or give it to someone else."
+    },
+    {
+     "see": "If the plan is as long as before:",
+     "means": "The long wait may stand at the end.",
+     "next": "Move it to the start and look again."
+    },
+    {
+     "see": "If your own name stands at the stove:",
+     "means": "Heat is for a grown-up.",
+     "next": "Take the clock, the cold jobs and the labels."
+    },
+    {
+     "see": "If there is a gap with nothing in it:",
+     "means": "A pause is allowed.",
+     "next": "Or put the washing-up there."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "beans 5 min work + 60 simmer; roots 15 work + 40 in the oven; dressing 5 work": "beans: 5 minutes of work and 60 of simmering.\nRoots: 15 minutes of work and 40 in the oven.\nDressing: 5 minutes of work.",
+    "one grown-up at the heat, and you": "one grown-up at the heat, and you",
+    "beans at 0; roots worked on from 5 to 20, oven 20 to 60; dressing meanwhile; ready at 65 in place of 125": "Beans start at 0.\nRoots are worked on from 5 to 20 and are in the oven from 20 to 60.\nDressing meanwhile.\nReady at 65 in place of 125.",
+    "soup 20 work + 30 simmer; eggs 1 work + 12 boil; salad 10 work": "soup: 20 minutes of work and 30 of simmering.\nEggs: 1 minute of work and 12 of boiling.\nSalad: 10 minutes of work.",
+    "one grown-up alone, two burners": "one grown-up alone, two burners",
+    "soup at 0; at 20 it simmers; eggs from 20 to 33; salad from 21 to 31; ready at 50 in place of 73": "Soup starts at 0, and at 20 it simmers.\nEggs from 20 to 33.\nSalad from 21 to 31.\nReady at 50 in place of 73.",
+    "stew 25 work + 90 simmer; bread dough 15 work + 60 rise + 30 oven": "stew: 25 minutes of work and 90 of simmering.\nBread dough: 15 minutes of work, 60 to rise and 30 in the oven.",
+    "one grown-up at the heat, and you at the dough": "one grown-up at the heat, and you at the dough",
+    "both start at 0; dough rises 15 to 75, bakes 75 to 105; stew ready at 115 in place of 220": "Both start at 0.\nThe dough rises from 15 to 75 and bakes from 75 to 105.\nStew is ready at 115 in place of 220.",
+    "tray one 30 in the oven at 400°F; tray two 30 at 400°F; sauce 10 work + 20 simmer": "tray one: 30 minutes in the oven at 400°F.\nTray two: 30 minutes at 400°F.\nSauce: 10 minutes of work and 20 of simmering.",
+    "one grown-up, an oven with room for two trays": "one grown-up, and an oven with room for two trays",
+    "both trays together, the sauce beside them: 30 minutes in place of 90": "Both trays together and the sauce beside them.\n30 minutes in place of 90.",
+    "chili 20 work + 60 simmer; barley 2 work + 40 simmer; carrots to wash and scrub, 10": "chili: 20 minutes of work and 60 of simmering.\nBarley: 2 minutes of work and 40 of simmering.\nCarrots to wash and scrub: 10 minutes.",
+    "one hot plate only, and you": "one hot plate only, and you",
+    "chili 0 to 80, barley after it, 80 to 122; carrots during the simmering; only the carrots save time: 122 in place of 132": "Chili from 0 to 80, then barley from 80 to 122.\nCarrots during the simmering.\nOnly the carrots save time: 122 in place of 132."
+   }
+  },
+  "five-parts-many-dinners": {
+   "title": "Five parts, many dinners",
+   "materials": "Paper and a pencil",
+   "setup": "Cooked or made ready on Sunday: {parts}\nFor: {home}",
+   "say": "Draw a table: parts across, Monday to Friday down.\nMark which parts go into which dinner.\nNo part comes on every day. At least three dinners look different.\nWrite the last day beside each part.\nWhat is frozen on Sunday, and what is made fresh?\nOne way to do it:\n{key}\nAsk somebody: which of these would you like?",
+   "watch": [
+    {
+     "see": "If every dinner is the same bowl:",
+     "means": "The parts are new, but the shape is not.",
+     "next": "Change what holds it: bread, soup or noodles."
+    },
+    {
+     "see": "If a part from Sunday is planned for Friday:",
+     "means": "That is day five.",
+     "next": "Freeze it on Sunday or move it."
+    },
+    {
+     "see": "If you wrote down how much each person should eat:",
+     "means": "That is theirs to decide.",
+     "next": "Plan what is there, not who eats what."
+    },
+    {
+     "see": "If somebody would like none of it:",
+     "means": "A plan without the eaters fails.",
+     "next": "Ask for one wish and fit it in."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.\nNobody writes down or counts what people at home eat.",
+   "values": {
+    "black beans, roasted sweet potato, washed lettuce, lime dressing, eggs boiled in the shell": "black beans, roasted sweet potato, washed lettuce, lime dressing, eggs boiled in the shell",
+    "two people, little money": "two people, little money",
+    "Monday bowl, Tuesday wraps, Wednesday egg salad, Thursday soup from the rest; Friday from the freezer": "Monday: bowl. Tuesday: wraps.\nWednesday: egg salad. Thursday: soup from the rest.\nFriday: from the freezer.",
+    "red lentils, tomato sauce, barley, raw carrots, yogurt": "red lentils, tomato sauce, barley, raw carrots, yogurt",
+    "five people, one hot plate": "five people, one hot plate",
+    "Monday barley with sauce, Tuesday lentil soup, Wednesday sauce with lentils on bread; Thursday barley salad": "Monday: barley with sauce. Tuesday: lentil soup.\nWednesday: sauce with lentils on bread.\nThursday: barley salad.",
+    "roast chicken by a grown-up, noodles, frozen peas, cabbage, peanut-free soy dressing": "roast chicken by a grown-up, noodles, frozen peas, cabbage, peanut-free soy dressing",
+    "four people, one allergic to peanuts": "four people, one allergic to peanuts",
+    "Monday chicken with cabbage, Tuesday cold noodles with peas, Wednesday chicken soup; Thursday slaw; soy sauce often holds wheat, so read labels": "Monday: chicken with cabbage. Tuesday: cold noodles with peas.\nWednesday: chicken soup. Thursday: slaw.\nSoy sauce often holds wheat, so read labels.",
+    "chickpeas, cooked beets, flat bread, cucumber, tahini sauce": "chickpeas, cooked beets, flat bread, cucumber, tahini sauce",
+    "three people; one comes home at 9 p.m.": "three people, and one comes home at 9 p.m.",
+    "Monday beet bowl, Tuesday flat bread with chickpeas, Wednesday spread from the rest; a closed box for 9 p.m.": "Monday: beet bowl. Tuesday: flat bread with chickpeas.\nWednesday: a spread from the rest.\nA closed box for 9 p.m.",
+    "nothing cooked: washed greens, cut fruit, oats, cans of beans, bread": "nothing cooked: washed greens, cut fruit, oats, cans of beans, bread",
+    "a room without a stove": "a room without a stove",
+    "Monday bean salad, Tuesday oats with fruit, Wednesday bread and spread; cut fruit by Tuesday; it counts as prep too": "Monday: bean salad. Tuesday: oats with fruit.\nWednesday: bread and spread.\nCut fruit is used by Tuesday.\nIt counts as prep too."
+   }
+  }
+ },
+ "lines": {
+  "wait.c": "Up to four days in the cold are fine for this dish.",
+  "wait.f": "Its turn comes after day four.",
+  "wait.d": "Waiting would spoil it.",
+  "wait.r1": "Two days in the cold are fine, and it warms up well.",
+  "wait.r2": "It only has to wait one day.",
+  "wait.r3": "Day three is within the limit.",
+  "wait.r4": "They are fine for two days in the cold.",
+  "wait.r5": "Three days are within the limit.",
+  "wait.r6": "It keeps in a closed box.",
+  "wait.r7": "Grains other than rice keep three to four days.",
+  "wait.r8": "Day four is the last one.",
+  "wait.r9": "They wait plain and get their dressing later.",
+  "wait.r10": "Sunday to Wednesday is three days.",
+  "wait.r11": "That would be day five in the cold.",
+  "wait.r12": "Six days are too long in the cold.",
+  "wait.r13": "Seven days: only the freezer holds it.",
+  "wait.r14": "Months are a matter for the freezer.",
+  "wait.r15": "Day five is past the limit.",
+  "wait.r16": "Cooked beans stand freezing well.",
+  "wait.r17": "Nine days are far past the limit.",
+  "wait.r18": "Smooth soup stands the frost, and Friday is past the limit.",
+  "wait.r19": "They thaw in the refrigerator the day before.",
+  "wait.r20": "One pan now, one much later.",
+  "wait.r21": "Dressed leaves go limp within hours.",
+  "wait.r22": "By our rule rice is eaten within a day.",
+  "wait.r23": "It turns soft in a box.",
+  "wait.r24": "It turns brown and soft.",
+  "wait.r25": "They lose the crust in the cold.",
+  "wait.r26": "Three days are too long for rice.",
+  "wait.r27": "Steam and time make it tough.",
+  "wait.r28": "Cut avocado turns brown.",
+  "wait.r29": "It is quick, and warming makes it rubbery.",
+  "wait.r30": "The salt pulls water out, and it swims by then.",
+  "wait": "Sunday is the day for cooking ahead. Where does this wait until its turn? Tap one. Then tap the check mark.",
+  "pre.i1": "How short can the session be? Tap one. Then tap the check mark.",
+  "pre.i1.why": "The chopping and the dressing fit into the time in which the beans simmer.",
+  "pre.i2": "How long in all? Tap one. Then tap the check mark.",
+  "pre.i2.why": "The salad fits into the simmering: 15 + 90 = 105.",
+  "pre.i3": "How long is the oven busy, at least? Tap one. Then tap the check mark.",
+  "pre.i3.why": "Two heats cannot share one oven, so they go one after the other.",
+  "pre.i4": "What should have come first? Tap one. Then tap the check mark.",
+  "pre.i4.why": "What takes longest starts, and the quick things fill the wait.",
+  "pre.i5": "What now? Tap one. Then tap the check mark.",
+  "pre.i5.why": "Nobody leaves the home while the stove is on.",
+  "pre.i6": "What would help next time? Tap one. Then tap the check mark.",
+  "pre.i6.why": "Beans, roots and a sauce can become a bowl, a wrap or a soup.",
+  "pre.i7": "What do you answer? Tap one. Then tap the check mark.",
+  "pre.i7.why": "A washed salad and cooked beans make three evenings shorter.",
+  "pre.i8": "What happens to Friday’s part? Tap one. Then tap the check mark.",
+  "pre.i8.why": "Friday is day five; it thaws in the refrigerator from Thursday on.",
+  "pre.i9": "What is missing most? Tap one. Then tap the check mark.",
+  "pre.i9.why": "Without the day nobody knows how long it has been there.",
+  "pre.i10": "Eat it? Tap one. Then tap the check mark.",
+  "pre.i10.why": "3 to 4 days; the nose does not find every germ.",
+  "pre.i11": "What is better? Tap one. Then tap the check mark.",
+  "pre.i11.why": "Flat boxes cool through quickly; they may go in warm.",
+  "pre.i12": "What now? Tap one. Then tap the check mark.",
+  "pre.i12.why": "Three and a half hours are more than two; boiling again does not take away every poison.",
+  "pre.i13": "What do you change? Tap one. Then tap the check mark.",
+  "pre.i13.why": "Our rule for rice is one day, cooled within the hour if you can.",
+  "pre.i14": "How many full dinners is that? Tap one. Then tap the check mark.",
+  "pre.i14.why": "8 ÷ 3 = 2, remainder 2.",
+  "pre.i15": "What is left? Tap one. Then tap the check mark.",
+  "pre.i15.why": "4 + 6 + 5 + 3 + 7 = 25, and 30 − 25 = 5.",
+  "pre.i16": "Which plan can work? Tap one. Then tap the check mark.",
+  "pre.i16.why": "One pot does one job after the other.",
+  "pre.i17": "What does the plan look like? Tap one. Then tap the check mark.",
+  "pre.i17.why": "Sunday reaches to Thursday at most; a second one on Wednesday covers the rest.",
+  "pre.i18": "How do the parts help? Tap one. Then tap the check mark.",
+  "pre.i18.why": "One bag of carrots, two ways, one session.",
+  "pre.i19": "What do you plan? Tap one. Then tap the check mark.",
+  "pre.i19.why": "A trace can be enough; ask the friend and read the labels.",
+  "pre.i20": "What would be kind? Tap one. Then tap the check mark.",
+  "pre.i20.why": "A plan follows the people.",
+  "pre.i21": "When does the soaking start? Tap one. Then tap the check mark.",
+  "pre.i21.why": "Soaking is the first step of the plan, on the day before.",
+  "pre.i22": "What goes on Wednesday’s line? Tap one. Then tap the check mark.",
+  "pre.i22.why": "It thaws in the cold, never on the counter.",
+  "pre.i23": "Which job is yours? Tap one. Then tap the check mark.",
+  "pre.i23.why": "The reader plans, washes, mixes cold things and writes; heat and sharp blades are for him.",
+  "pre.i24": "How long now, about? Tap one. Then tap the check mark.",
+  "pre.i24.why": "The work can be shared.",
+  "pre.i25": "What is a good use of them? Tap one. Then tap the check mark.",
+  "pre.i25.why": "The hands are free, and the cook stays in the kitchen.",
+  "pre.i26": "What do you write down? Tap one. Then tap the check mark.",
+  "pre.i26.why": "The next plan starts from the last one.",
+  "pre.i27": "What would have helped? Tap one. Then tap the check mark.",
+  "pre.i27.why": "Weeks never go quite as planned.",
+  "pre.i28": "What is true? Tap one. Then tap the check mark.",
+  "pre.i28.why": "Some people have time each evening, others work on Sunday.",
+  "pre.i29": "When do the peppers go in? Tap one. Then tap the check mark.",
+  "pre.i29.why": "45 − 20 = 25.",
+  "pre.i30": "How much time was saved? Tap one. Then tap the check mark.",
+  "pre.i30.why": "30 + 70 + 15 = 115, and 115 − 90 = 25."
+ }
+}

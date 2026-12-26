@@ -1,0 +1,263 @@
+{
+ "title": "Money set aside for care",
+ "intro": "You are learning about two accounts for the costs of care in the United States, the HSA and the FSA.",
+ "errors": {
+  "takes-all-as-saved": {
+   "means": "You may have counted the whole sum as saved.",
+   "next": "Which part of it would have been tax?"
+  },
+  "gives-the-rest": {
+   "means": "You may have given the other part of the sum.",
+   "next": "Which part is saved?"
+  },
+  "gives-the-leftover": {
+   "means": "You may have given all that is left, not the part that may stay.",
+   "next": "Which part of it may stay?"
+  },
+  "gives-what-stays": {
+   "means": "You may have given what stays, not what is lost.",
+   "next": "How much is lost?"
+  },
+  "gives-what-was-used": {
+   "means": "You may have given what was spent, not what is left.",
+   "next": "What is left?"
+  },
+  "forgets-the-start": {
+   "means": "You may have left out what was in the account before.",
+   "next": "What was in it before?"
+  },
+  "forgets-the-spending": {
+   "means": "You may have left out what was spent.",
+   "next": "What went out?"
+  },
+  "starts-from-zero": {
+   "means": "You may think that this account is empty at New Year.",
+   "next": "Does this one keep its money?"
+  },
+  "mixes-the-two": {
+   "means": "You may have swapped the HSA and the FSA.",
+   "next": "Whose account is it, and what happens at the end of the year?"
+  },
+  "any-spending": {
+   "means": "You may think that the money can be spent on anything.",
+   "next": "What was the tax rule made for?"
+  },
+  "for-everybody": {
+   "means": "You may think that everybody can have this account.",
+   "next": "Which condition is missing here?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again: what follows from it?"
+  },
+  "whichaccounthasthisrule-as-h": {
+   "means": "You may have swapped the two names, which differ by one letter.",
+   "next": "Does it stay when the job or the year ends?"
+  },
+  "whichaccounthasthisrule-as-f": {
+   "means": "You may have taken the HSA for the FSA, since the names look alike.",
+   "next": "Is it tied to a job and to a year?"
+  },
+  "whichaccounthasthisrule-as-b": {
+   "means": "You may have seen that it fits one account and stopped there.",
+   "next": "Would it be wrong for the other one?"
+  },
+  "whichaccounthasthisrule-as-n": {
+   "means": "You may think that a rule that sounds odd cannot be real.",
+   "next": "Could it be true for one of the two?"
+  }
+ },
+ "tasks": {
+  "which-account-has-this-rule": {
+   "title": "Which account is it?",
+   "about": "This checks that you can tell the two accounts apart."
+  },
+  "saved-lost-and-left": {
+   "title": "Saved, lost and left",
+   "about": "This checks that you can work out what is saved, lost or left."
+  },
+  "what-can-the-account-do": {
+   "title": "What can the account do?",
+   "about": "This checks that you know what such an account can and cannot do."
+  },
+  "a-year-of-care": {
+   "title": "A year of care",
+   "materials": "Paper, pencil and a calculator.",
+   "setup": "An invented family thinks about the next year:\n{p}",
+   "say": "1. Write what care will surely cost, and what may come as a surprise.\n2. Choose a sum to put aside before tax. Say why not more and why not less.\n3. Work out the tax saved at the rate of this family.\n4. Let the year pass:\n{y}\n5. Compare:\n{k}\n6. Do it once more as if it were the other kind of account. What is lost, and what stays?\n7. Write a sentence about what this family can do if nothing is left to put aside.",
+   "watch": [
+    {
+     "see": "If you took the sum put aside for the saving:",
+     "means": "Only the tax is saved.",
+     "next": "Take the rate’s share of the sum."
+    },
+    {
+     "see": "If everything is left in the FSA for next year:",
+     "means": "Most plans allow only a small part to go on.",
+     "next": "Look at the rule in the case."
+    },
+    {
+     "see": "If you put in as much as is allowed:",
+     "means": "The family may need that money for rent.",
+     "next": "Check what is left after food and rent."
+    },
+    {
+     "see": "If care was left out to save money:",
+     "means": "That is the wrong place to save.",
+     "next": "Ask who could help with the price."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home. Whoever is ill or hurt goes to a doctor first. Money comes later. In an emergency call 911 (US).",
+   "values": {
+    "they put in 400 and spent 350; up to 100 may go on": "They put in 400 and spent 350.\nUp to 100 may go on.",
+    "saved 40; 50 are left and may all go on": "Saved 40.\n50 are left and may all go on.",
+    "saved 72; 210 go on": "Saved 72.\n210 go on.",
+    "they put in 1,500 and spent 1,000; nothing may go on": "They put in 1,500 and spent 1,000.\nNothing may go on.",
+    "saved 330 of tax; 500 are lost": "Saved 330 of tax.\n500 are lost.",
+    "she put in 500; a tooth cost 700": "She put in 500.\nA tooth cost 700.",
+    "saved 60; 800 plus 500 is 1,300; 600 go on": "Saved 60.\n800 plus 500 is 1,300.\n600 go on.",
+    "they put in 700; the medicine got cheaper in July: 20 a month; up to 200 may go on": "They put in 700.\nThe medicine got cheaper in July: 20 a month.\nUp to 200 may go on.",
+    "saved 70; spent 360; 340 are left, 200 go on, 140 are lost": "Saved 70.\nSpent 360.\n340 are left, 200 go on, 140 are lost."
+   }
+  }
+ },
+ "lines": {
+  "whichaccounthasthisrule": "Rules in the United States: which account does this belong to? Tap one. Then tap the check mark.",
+  "whichaccounthasthisrule.h": "Only the HSA has this rule. It is the person’s own account and goes with certain health plans.",
+  "whichaccounthasthisrule.f": "It depends on the employer and on the plan year.",
+  "whichaccounthasthisrule.b": "Both have this in common.",
+  "whichaccounthasthisrule.n": "No rule of these accounts says so.",
+  "savedlostandleft.i1": "How much tax is saved? Tap one. Then tap the check mark.",
+  "savedlostandleft.i1.why": "10% of 2,350 is 235.",
+  "savedlostandleft.i2": "How much is lost? Tap one. Then tap the check mark.",
+  "savedlostandleft.i2.why": "750 less 250 is 500.\n500 less 100 is 400.",
+  "savedlostandleft.i3": "How much is there for the next year? Tap one. Then tap the check mark.",
+  "savedlostandleft.i3.why": "2,800 plus 1,650 is 4,450.\n4,450 less 400 is 4,050.",
+  "savedlostandleft.i4": "How much tax is saved? Tap one. Then tap the check mark.",
+  "savedlostandleft.i4.why": "12% of 400 is 48.",
+  "savedlostandleft.i5": "How much is lost? Tap one. Then tap the check mark.",
+  "savedlostandleft.i5.why": "600 less 375 is 225.\n225 less 100 is 125.",
+  "savedlostandleft.i6": "How much is there for the next year? Tap one. Then tap the check mark.",
+  "savedlostandleft.i6.why": "500 plus 1,250 is 1,750.\n1,750 less 175 is 1,575.",
+  "savedlostandleft.i7": "How much tax is saved? Tap one. Then tap the check mark.",
+  "savedlostandleft.i7.why": "10% of 2,500 is 250.",
+  "savedlostandleft.i8": "How much is lost? Tap one. Then tap the check mark.",
+  "savedlostandleft.i8.why": "2,000 less 375 is 1,625.\n1,625 less 400 is 1,225.",
+  "savedlostandleft.i9": "How much is there for the next year? Tap one. Then tap the check mark.",
+  "savedlostandleft.i9.why": "1,600 plus 1,050 is 2,650.\n2,650 less 700 is 1,950.",
+  "savedlostandleft.i10": "How much tax is saved? Tap one. Then tap the check mark.",
+  "savedlostandleft.i10.why": "10% of 2,650 is 265.",
+  "savedlostandleft.i11": "How much is lost? Tap one. Then tap the check mark.",
+  "savedlostandleft.i11.why": "1,600 less 775 is 825.\n825 less 300 is 525.",
+  "savedlostandleft.i12": "How much is there for the next year? Tap one. Then tap the check mark.",
+  "savedlostandleft.i12.why": "1,400 plus 1,550 is 2,950.\n2,950 less 225 is 2,725.",
+  "savedlostandleft.i13": "How much tax is saved? Tap one. Then tap the check mark.",
+  "savedlostandleft.i13.why": "12% of 1,950 is 234.",
+  "savedlostandleft.i14": "How much is lost? Tap one. Then tap the check mark.",
+  "savedlostandleft.i14.why": "2,750 less 1,050 is 1,700.\n1,700 less 500 is 1,200.",
+  "savedlostandleft.i15": "How much is there for the next year? Tap one. Then tap the check mark.",
+  "savedlostandleft.i15.why": "2,150 plus 350 is 2,500.\n2,500 less 900 is 1,600.",
+  "savedlostandleft.i16": "How much tax is saved? Tap one. Then tap the check mark.",
+  "savedlostandleft.i16.why": "12% of 750 is 90.",
+  "savedlostandleft.i17": "How much is lost? Tap one. Then tap the check mark.",
+  "savedlostandleft.i17.why": "2,150 less 800 is 1,350.\n1,350 less 400 is 950.",
+  "savedlostandleft.i18": "How much is there for the next year? Tap one. Then tap the check mark.",
+  "savedlostandleft.i18.why": "800 plus 2,800 is 3,600.\n3,600 less 975 is 2,625.",
+  "savedlostandleft.i19": "How much tax is saved? Tap one. Then tap the check mark.",
+  "savedlostandleft.i19.why": "22% of 1,300 is 286.",
+  "savedlostandleft.i20": "How much is lost? Tap one. Then tap the check mark.",
+  "savedlostandleft.i20.why": "950 less 350 is 600.\n600 less 500 is 100.",
+  "savedlostandleft.i21": "How much is there for the next year? Tap one. Then tap the check mark.",
+  "savedlostandleft.i21.why": "3,000 plus 1,200 is 4,200.\n4,200 less 2,025 is 2,175.",
+  "savedlostandleft.i22": "How much tax is saved? Tap one. Then tap the check mark.",
+  "savedlostandleft.i22.why": "10% of 600 is 60.",
+  "savedlostandleft.i23": "How much is lost? Tap one. Then tap the check mark.",
+  "savedlostandleft.i23.why": "700 less 275 is 425.\n425 less 200 is 225.",
+  "savedlostandleft.i24": "How much is there for the next year? Tap one. Then tap the check mark.",
+  "savedlostandleft.i24.why": "800 plus 1,900 is 2,700.\n2,700 less 925 is 1,775.",
+  "savedlostandleft.i25": "How much tax is saved? Tap one. Then tap the check mark.",
+  "savedlostandleft.i25.why": "30% of 2,850 is 855.",
+  "savedlostandleft.i26": "How much is lost? Tap one. Then tap the check mark.",
+  "savedlostandleft.i26.why": "1,100 less 700 is 400.\n400 less 100 is 300.",
+  "savedlostandleft.i27": "How much is there for the next year? Tap one. Then tap the check mark.",
+  "savedlostandleft.i27.why": "2,800 plus 1,300 is 4,100.\n4,100 less 1,025 is 3,075.",
+  "savedlostandleft.i28": "How much tax is saved? Tap one. Then tap the check mark.",
+  "savedlostandleft.i28.why": "30% of 450 is 135.",
+  "savedlostandleft.i29": "How much is lost? Tap one. Then tap the check mark.",
+  "savedlostandleft.i29.why": "1,400 less 600 is 800.\n800 less 300 is 500.",
+  "savedlostandleft.i30": "How much is there for the next year? Tap one. Then tap the check mark.",
+  "savedlostandleft.i30.why": "1,950 plus 2,100 is 4,050.\n4,050 less 925 is 3,125.",
+  "savedlostandleft.i31": "How much tax is saved? Tap one. Then tap the check mark.",
+  "savedlostandleft.i31.why": "20% of 550 is 110.",
+  "savedlostandleft.i32": "How much is lost? Tap one. Then tap the check mark.",
+  "savedlostandleft.i32.why": "2,950 less 225 is 2,725.\n2,725 less 500 is 2,225.",
+  "savedlostandleft.i33": "How much is there for the next year? Tap one. Then tap the check mark.",
+  "savedlostandleft.i33.why": "2,950 plus 2,150 is 5,100.\n5,100 less 1,325 is 3,775.",
+  "savedlostandleft.i34": "How much tax is saved? Tap one. Then tap the check mark.",
+  "savedlostandleft.i34.why": "25% of 250 is 62.50.",
+  "savedlostandleft.i35": "How much is lost? Tap one. Then tap the check mark.",
+  "savedlostandleft.i35.why": "1,800 less 1,250 is 550.\n550 less 100 is 450.",
+  "savedlostandleft.i36": "How much is there for the next year? Tap one. Then tap the check mark.",
+  "savedlostandleft.i36.why": "1,300 plus 2,950 is 4,250.\n4,250 less 2,075 is 2,175.",
+  "whatcantheaccountdo.i1": "What is missing? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i1.why": "9,000 less 700 is 8,300.\nThe account is a purse, not an insurance.",
+  "whatcantheaccountdo.i2": "What should she check now? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i2.why": "Glasses or a dentist’s bill, for instance. What stays is lost.",
+  "whatcantheaccountdo.i3": "What does he really save? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i3.why": "20% of 500 is 100.\nThe 400 are still his own money.",
+  "whatcantheaccountdo.i4": "What is fair to say? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i4.why": "It needs money that is left over. A clinic with sliding fees may help.",
+  "whatcantheaccountdo.i5": "What happens to it? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i5.why": "The account belongs to him, not to the firm.",
+  "whatcantheaccountdo.i6": "What should Kim ask at once? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i6.why": "Mostly the account ends with the job.",
+  "whatcantheaccountdo.i7": "What does it cost him in the US? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i7.why": "12% is 120, 20% is 200.\n120 plus 200 is 320.",
+  "whatcantheaccountdo.i8": "What is right? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i8.why": "The rules name which ones. Since 2026 more plans count.",
+  "whatcantheaccountdo.i9": "What does the rule say? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i9.why": "But her parents’ account may pay for her care.",
+  "whatcantheaccountdo.i10": "Who saves more tax? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i10.why": "100 against 300 dollars.",
+  "whatcantheaccountdo.i11": "What can the sum decide? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i11.why": "What is fair remains a question of values.",
+  "whatcantheaccountdo.i12": "What was not so safe? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i12.why": "Most of the rest can be lost.",
+  "whatcantheaccountdo.i13": "Which of them is surely nothing for the account? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i13.why": "It is no care.",
+  "whatcantheaccountdo.i14": "What is the answer? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i14.why": "What is left goes on from year to year.",
+  "whatcantheaccountdo.i15": "What should a family with many doctor visits work out? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i15.why": "Premiums and own payments together.",
+  "whatcantheaccountdo.i16": "Who decides that? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i16.why": "One can ask the plan first.",
+  "whatcantheaccountdo.i17": "What is missing? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i17.why": "Receipts belong in a folder.",
+  "whatcantheaccountdo.i18": "May it pay for the child’s dentist? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i18.why": "Care for a dependent counts.",
+  "whatcantheaccountdo.i19": "What can the account pay? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i19.why": "In most health FSAs the full sum of the year can be used from the start.",
+  "whatcantheaccountdo.i20": "What can this one pay now? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i20.why": "An HSA can pay out only what is in it. The rest can be paid back to oneself later.",
+  "whatcantheaccountdo.i21": "What is true? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i21.why": "A health center may charge by income, and in an emergency a hospital must look at her.",
+  "whatcantheaccountdo.i22": "Does it hold for her? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i22.why": "In the United States, from age 65 on only income tax is due.",
+  "whatcantheaccountdo.i23": "What does the page not know? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i23.why": "No rule about money fits everybody.",
+  "whatcantheaccountdo.i24": "What does a limit mean here? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i24.why": "And nobody has to put in anything.",
+  "whatcantheaccountdo.i25": "What is wrong with that? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i25.why": "Irs.gov has the one of this year.",
+  "whatcantheaccountdo.i26": "How much less does she really take home? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i26.why": "20% of 600 is 120.\n600 less 120 is 480.",
+  "whatcantheaccountdo.i27": "Which one is it more likely to be? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i27.why": "An FSA empties with the plan year.",
+  "whatcantheaccountdo.i28": "Whose money is it now? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i28.why": "It stays when the worker leaves.",
+  "whatcantheaccountdo.i29": "What is wrong with that? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i29.why": "It was free of tax already.",
+  "whatcantheaccountdo.i30": "What should one say first? Tap one. Then tap the check mark.",
+  "whatcantheaccountdo.i30.why": "Many countries pay for care in quite different ways."
+ }
+}

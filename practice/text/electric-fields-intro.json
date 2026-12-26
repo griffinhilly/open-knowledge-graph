@@ -1,0 +1,338 @@
+{
+ "title": "Electric fields",
+ "intro": "You are learning about the electric field. It tells how a charge would be pushed at each point near other charges.",
+ "errors": {
+  "divides-instead": {
+   "means": "You may have divided, although more charge means more force.",
+   "next": "Ask how much force 1 coulomb feels, then 2."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied, although the field is the force for one coulomb.",
+   "next": "Share the force among the coulombs."
+  },
+  "adds-instead": {
+   "means": "You may have added two different kinds of numbers.",
+   "next": "Write the rule first, then put the numbers in."
+  },
+  "subtracts-instead": {
+   "means": "You may have subtracted two different kinds of numbers.",
+   "next": "Write the rule first, then put the numbers in."
+  },
+  "gives-the-field": {
+   "means": "You may have given the force on one coulomb only.",
+   "next": "Count how many coulombs there are."
+  },
+  "gives-the-force": {
+   "means": "You may have given the force on all the coulombs.",
+   "next": "Ask how much each single coulomb gets."
+  },
+  "doubles-or-halves": {
+   "means": "Your answer is twice or half what it should be, so a step may have been done twice or left out.",
+   "next": "Put each step on its own line, and look for a 2 that the question does not give."
+  },
+  "forgets-to-square": {
+   "means": "You may have let the field change in step with the distance.",
+   "next": "Multiply the distance factor by itself."
+  },
+  "turns-the-rule-round": {
+   "means": "You may have made the field stronger where it is weaker, or the reverse.",
+   "next": "Ask which spot is nearer to the charge."
+  },
+  "thinks-the-field-stays": {
+   "means": "You may think the field is the same number everywhere.",
+   "next": "Ask what has changed: the place or the charge."
+  },
+  "thinks-the-field-ends": {
+   "means": "You may think the field stops at some distance.",
+   "next": "Divide once more and see whether it ever reaches 0."
+  },
+  "counts-one-step-too-many": {
+   "means": "You may have used one factor too many.",
+   "next": "Count them: two factors are enough."
+  },
+  "mixes-up-the-directions": {
+   "means": "You may have added where the arrows are opposite, or the reverse.",
+   "next": "Draw both arrows before you reckon."
+  },
+  "counts-one-charge-only": {
+   "means": "You may have looked at one charge only.",
+   "next": "Draw an arrow for each charge."
+  },
+  "takes-the-middle": {
+   "means": "You may have taken an average of the two fields.",
+   "next": "Make the arrow longer for the same way, shorter for opposite ways."
+  },
+  "turns-the-direction": {
+   "means": "You may have used the sign of one charge only.",
+   "next": "Do it for A, then for B: alike push away, unlike pull."
+  },
+  "thinks-they-cancel": {
+   "means": "You may think two charges always cancel each other.",
+   "next": "Draw an arrow for A and one for B, then compare."
+  },
+  "misses-the-balance": {
+   "means": "You may have picked a side where nothing is left over.",
+   "next": "Check whether the two arrows are equal and opposite."
+  },
+  "takes-the-drawing-for-the-thing": {
+   "means": "You may be taking the picture of the field for the field itself.",
+   "next": "Ask whether it would still hold if nobody drew it."
+  },
+  "takes-the-thing-for-a-drawing": {
+   "means": "You may think this is only a habit of drawing.",
+   "next": "Ask whether a tiny test charge could show it."
+  },
+  "believes-the-false-claim": {
+   "means": "It may sound right, but it does not hold for the field.",
+   "next": "Test it with a tiny plus charge at one point."
+  },
+  "doubts-a-true-claim": {
+   "means": "You may have called a true statement false.",
+   "next": "Test it with a tiny plus charge at one point."
+  }
+ },
+ "tasks": {
+  "how-strong-is-it-there": {
+   "title": "How strong there?",
+   "about": "This checks that you can work out how strong a field and its force are."
+  },
+  "which-way-is-the-push": {
+   "title": "Which way?",
+   "about": "This checks that you can tell which way two charges push a third one."
+  },
+  "field-drawing-or-false": {
+   "title": "Field or drawing?",
+   "about": "This checks that you can tell the field from the way we draw it."
+  },
+  "a-map-of-pushes": {
+   "title": "A map of pushes",
+   "materials": "a sheet of squared paper, a pencil and a ruler",
+   "setup": "Draw in the middle: {b}.\nChoose 8 points around it, some near and some far.",
+   "say": "1. At each point, ask which way a tiny plus charge would be pushed. Draw a short arrow.\n2. Where the push is stronger, make the arrow longer.\n3. Check:\n{k}\n4. Now draw smooth lines that follow the arrows.\n5. Say where the lines are crowded. Does that fit your longest arrows?\n6. Find the point asked for:\n{q}",
+   "watch": [
+    {
+     "see": "If your arrows point toward plus:",
+     "means": "That is the way for a minus charge.",
+     "next": "Remember that the test charge is plus, so alike push apart."
+    },
+    {
+     "see": "If two of your lines cross:",
+     "means": "A charge there would be pushed two ways at once.",
+     "next": "Add the two pushes to one arrow first."
+    },
+    {
+     "see": "If all your arrows are equally long:",
+     "means": "The field gets weaker with distance.",
+     "next": "Draw them a quarter as long at twice the distance from one ball."
+    }
+   ],
+   "safety": "Use paper only. No rubbed balloon, no machine and no plug is needed.",
+   "values": {
+    "one ball of +1": "one ball of +1",
+    "one ball of −1": "one ball of −1",
+    "+1 and −1, six squares apart": "balls of +1 and −1, six squares apart",
+    "+1 and +1, six squares apart": "balls of +1 and +1, six squares apart",
+    "+4 and +1, six squares apart": "balls of +4 and +1, six squares apart",
+    "all arrows point straight away from it, long near it, short far off": "All arrows point straight away from the ball, long near it and short far off.",
+    "all arrows point straight to it": "All arrows point straight to the ball.",
+    "between them all arrows point from plus to minus; farther out the lines bend round from one to the other": "Between the balls the arrows point from plus to minus. Farther out the lines bend around from one to the other.",
+    "the lines bend away from each other; none runs from ball to ball": "The lines bend away from each other, and none runs from ball to ball.",
+    "near each ball the arrows point away from it": "Near each ball the arrows point away from it.",
+    "the arrow should be a quarter as long as at 2 squares: at 4 squares": "Where is the arrow a quarter as long as at 2 squares from the ball? (At 4 squares.)",
+    "a minus speck would be pushed to the left: any point left of the ball": "Where would a minus speck be pushed to the left? (Any point left of the ball.)",
+    "both balls push the same way: anywhere on the line between them": "Where do both balls push the same way? (Anywhere on the line between them.)",
+    "there is no push at all: halfway between": "Where is there no push at all? (Halfway between.)",
+    "there is no push at all: 4 squares from the large one, 2 from the small one, since 4/16 = 1/4": "Where is there no push at all? (4 squares from the large ball and 2 from the small one, since 4/16 = 1/4.)"
+   }
+  },
+  "mend-the-field-claim": {
+   "title": "Mend the claim",
+   "materials": "paper and a pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Say what picture they may have in mind.\n2. Find one point or one test that breaks the claim. Look here:\n{t}\n3. Compare:\n{e}\n4. Write the sentence so that it holds.",
+   "watch": [
+    {
+     "see": "If you argue with the drawing only:",
+     "means": "A drawing can mislead.",
+     "next": "Think of a tiny plus charge at one point."
+    },
+    {
+     "see": "If you ask how anybody knows that the field is there:",
+     "means": "That is the best question of all: it pushes a charge put there, and changes in it travel as light does.",
+     "next": "Say what you would see if there were no field."
+    }
+   ],
+   "safety": "Use thinking and drawing only.",
+   "values": {
+    "Between two field lines there is nothing.": "Between two field lines there is nothing.",
+    "Twice as far, half the field.": "Twice as far, half the field.",
+    "A field is a glow of air around the charge.": "A field is a glow of air around the charge.",
+    "Two plus charges make a strong field everywhere, for two are more than one.": "Two plus charges make a strong field everywhere, for two are more than one.",
+    "Light needs the electric field as a substance to swim in, like waves in water.": "Light needs the electric field as a substance to swim in, like waves in water.",
+    "a tiny charge set down in the gap": "Set a tiny charge down in the gap.",
+    "it is pushed too; the lines are samples, as lines of height on a map": "It is pushed too. The lines are samples, like lines of height on a map.",
+    "2 cm and 4 cm from a small ball": "Compare 2 cm and 4 cm from a small ball.",
+    "a quarter: the same field spreads over four times the surface": "It is a quarter, since the same field spreads over four times the surface.",
+    "a charged ball in an empty jar": "Think of a charged ball in an empty jar.",
+    "it works in empty space just as well": "The field works in empty space just as well.",
+    "the point halfway between": "Look at the point halfway between.",
+    "there the pushes cancel; direction counts": "There the pushes cancel, because direction counts.",
+    "light in empty space": "Think of light in empty space.",
+    "light is made of changing electric and magnetic fields; there is no matter that it swims in": "Light is made of changing electric and magnetic fields. There is no matter that it swims in."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How strong is the force on it? Tap one. Then tap the check mark.",
+  "num.i1.why": "Each coulomb feels 5 newtons: 5 × 3 = 15.",
+  "num.i2": "How strong is the force on it? Tap one. Then tap the check mark.",
+  "num.i2.why": "Each coulomb feels 20 newtons: 20 × 4 = 80.",
+  "num.i3": "How strong is the force on it? Tap one. Then tap the check mark.",
+  "num.i3.why": "Each coulomb feels 8 newtons: 8 × 2.5 = 20.",
+  "num.i4": "How strong is the force on it? Tap one. Then tap the check mark.",
+  "num.i4.why": "Each coulomb feels 150 newtons: 150 × 2 = 300.",
+  "num.i5": "How strong is the field there, in newtons for each coulomb? Tap one. Then tap the check mark.",
+  "num.i5.why": "Share the force among the coulombs: 12 / 3 = 4.",
+  "num.i6": "How strong is the field there, in newtons for each coulomb? Tap one. Then tap the check mark.",
+  "num.i6.why": "Share the force among the coulombs: 30 / 5 = 6.",
+  "num.i7": "How strong is the field there, in newtons for each coulomb? Tap one. Then tap the check mark.",
+  "num.i7.why": "Share the force among the coulombs: 6 / 0.5 = 12.",
+  "num.i8": "How strong is the field there, in newtons for each coulomb? Tap one. Then tap the check mark.",
+  "num.i8.why": "Share the force among the coulombs: 45 / 9 = 5.",
+  "num.i9": "How strong is the field there? Tap one. Then tap the check mark.",
+  "num.i9.why": "2 times the distance leaves 1/4 of the field: 80 / 4 = 20.",
+  "num.i10": "How strong is the field there? Tap one. Then tap the check mark.",
+  "num.i10.why": "3 times the distance leaves 1/9 of the field: 90 / 9 = 10.",
+  "num.i11": "How strong is the field there? Tap one. Then tap the check mark.",
+  "num.i11.why": "4 times the distance leaves 1/16 of the field: 320 / 16 = 20.",
+  "num.i12": "How strong is the field there? Tap one. Then tap the check mark.",
+  "num.i12.why": "5 times the distance leaves 1/25 of the field: 50 / 25 = 2.",
+  "num.i13": "How strong is the field there? Tap one. Then tap the check mark.",
+  "num.i13.why": "Half the distance makes the field 2 × 2 = 4 times as strong: 4 × 7 = 28.",
+  "num.i14": "How strong is the field there? Tap one. Then tap the check mark.",
+  "num.i14.why": "A third of the distance makes the field 3 × 3 = 9 times as strong: 9 × 4 = 36.",
+  "num.i15": "How strong is the field there? Tap one. Then tap the check mark.",
+  "num.i15.why": "Half the distance makes the field 2 × 2 = 4 times as strong: 4 × 10 = 40.",
+  "num.i16": "How strong is the field there? Tap one. Then tap the check mark.",
+  "num.i16.why": "A quarter of the distance makes the field 4 × 4 = 16 times as strong: 16 × 3 = 48.",
+  "num.i17": "How strong is the field of both together? Tap one. Then tap the check mark.",
+  "num.i17.why": "The fields point opposite ways: 12 − 5 = 7.",
+  "num.i18": "How strong is the field of both together? Tap one. Then tap the check mark.",
+  "num.i18.why": "Both point the same way: 9 + 4 = 13.",
+  "num.i19": "How strong is the field of both together? Tap one. Then tap the check mark.",
+  "num.i19.why": "The fields point opposite ways: 20 − 20 = 0.",
+  "num.i20": "How strong is the field of both together? Tap one. Then tap the check mark.",
+  "num.i20.why": "The fields point opposite ways: 15 − 6 = 9.",
+  "num.i21": "How strong is the field of both together? Tap one. Then tap the check mark.",
+  "num.i21.why": "Both point the same way: 7 + 8 = 15.",
+  "num.i22": "How many lines must leave a ball of +6 in the same drawing? Tap one. Then tap the check mark.",
+  "num.i22.why": "The number of lines goes in step with the charge.",
+  "num.i23": "How many lines must leave a ball of +4 in the same drawing? Tap one. Then tap the check mark.",
+  "num.i23.why": "The number of lines goes in step with the charge.",
+  "num.i24": "How many lines must leave a ball of +6 in the same drawing? Tap one. Then tap the check mark.",
+  "num.i24.why": "The number of lines goes in step with the charge.",
+  "num.i25": "How many lines must leave a ball of +3 in the same drawing? Tap one. Then tap the check mark.",
+  "num.i25.why": "The number of lines goes in step with the charge.",
+  "dir.i1": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i1.why": "Both balls drive it to the right, so the two pushes add up.",
+  "dir.i2": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i2.why": "Both balls drive it to the left, so the two pushes add up.",
+  "dir.i3": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i3.why": "Both balls drive it to the left, so the two pushes add up.",
+  "dir.i4": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i4.why": "Both balls drive it to the right, so the two pushes add up.",
+  "dir.i5": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i5.why": "The push from A is to the right and the one from B to the left. They are equal and cancel.",
+  "dir.i6": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i6.why": "The push from A is to the left and the one from B to the right. They are equal and cancel.",
+  "dir.i7": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i7.why": "The push from A is to the left and the one from B to the right. They are equal and cancel.",
+  "dir.i8": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i8.why": "Ball B gives no push. Only ball A acts, to the right.",
+  "dir.i9": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i9.why": "Ball A gives no push. Only ball B acts, to the right.",
+  "dir.i10": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i10.why": "Ball B gives no push. Only ball A acts, to the left.",
+  "dir.i11": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i11.why": "Ball A gives no push. Only ball B acts, to the right.",
+  "dir.i12": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i12.why": "Neither ball gives a push, so there is nothing to move it.",
+  "dir.i13": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i13.why": "Both balls drive it to the right, so the two pushes add up.",
+  "dir.i14": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i14.why": "Both balls drive it to the left, so the two pushes add up.",
+  "dir.i15": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i15.why": "Both balls drive it to the left, so the two pushes add up.",
+  "dir.i16": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i16.why": "Both balls drive it to the left, so the two pushes add up.",
+  "dir.i17": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i17.why": "The push from A is to the right and the one from B to the left. The push to the left is stronger.",
+  "dir.i18": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i18.why": "The push from A is to the left and the one from B to the right. The push to the right is stronger.",
+  "dir.i19": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i19.why": "The push from A is to the left and the one from B to the right. The push to the left is stronger.",
+  "dir.i20": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i20.why": "The push from A is to the right and the one from B to the left. The push to the right is stronger.",
+  "dir.i21": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i21.why": "Ball A gives no push. Only ball B acts, to the left.",
+  "dir.i22": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i22.why": "Ball B gives no push. Only ball A acts, to the left.",
+  "dir.i23": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i23.why": "The push from A is to the right and the one from B to the left. They are equal and cancel.",
+  "dir.i24": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i24.why": "The push from A is to the left and the one from B to the right. They are equal and cancel.",
+  "dir.i25": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i25.why": "The push from A is to the right and the one from B to the left. The push to the right is stronger.",
+  "dir.i26": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i26.why": "The push from A is to the left and the one from B to the right. The push to the left is stronger.",
+  "dir.i27": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i27.why": "The push from A is to the right and the one from B to the left. The push to the left is stronger.",
+  "dir.i28": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i28.why": "The push from A is to the left and the one from B to the right. The push to the right is stronger.",
+  "dir.i29": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i29.why": "The push from A is to the right and the one from B to the left. They are equal and cancel.",
+  "dir.i30": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i30.why": "The push from A is to the right and the one from B to the left. They are equal and cancel.",
+  "dir.i31": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i31.why": "Neither ball gives a push, so there is nothing to move it.",
+  "dir.i32": "Which way is the tiny charge pushed? Tap one. Then tap the check mark.",
+  "dir.i32.why": "Neither ball gives a push, so there is nothing to move it.",
+  "drawn": "Is this true of the field itself, only of the way we draw it, or false? Tap one. Then tap the check mark.",
+  "drawn.r1": "A second charge only makes the field felt.",
+  "drawn.r2": "No matter is needed for it to reach across.",
+  "drawn.r3": "The direction is given for a plus charge, so minus goes the other way.",
+  "drawn.r4": "It spreads over four times the surface.",
+  "drawn.r5": "The two fields are equal and opposite there, so they cancel.",
+  "drawn.r6": "The gaps between lines are gaps of the drawing only.",
+  "drawn.r7": "However often you divide, you never reach zero.",
+  "drawn.r8": "The push comes at a distance.",
+  "drawn.r9": "It grows in step with the charge.",
+  "drawn.r10": "It is the force for one unit of charge.",
+  "drawn.r11": "One point has one direction, which is why lines never cross.",
+  "drawn.r12": "The number of lines is chosen, and only the ratio counts.",
+  "drawn.r13": "Colors are free to choose.",
+  "drawn.r14": "The real field fills space all around, not one flat sheet.",
+  "drawn.r15": "Crowding is an agreement, and long arrows or dark shading would do too.",
+  "drawn.r16": "Where the arrowheads sit is a habit of the artist.",
+  "drawn.r17": "Using a plus charge is an agreement, and the other choice would work too.",
+  "drawn.r18": "Longer for stronger is an agreement of arrow maps.",
+  "drawn.r19": "The paper ends, but the field does not.",
+  "drawn.r20": "Any mark would do for the charge.",
+  "drawn.r21": "Shading is one way among many.",
+  "drawn.r22": "Red and blue are a habit, not a property.",
+  "drawn.r23": "There is field between the lines too.",
+  "drawn.r24": "One charge alone is enough.",
+  "drawn.r25": "The threads are only drawn.",
+  "drawn.r26": "It crosses empty space.",
+  "drawn.r27": "A resting charge near a resting magnet feels no push from it.",
+  "drawn.r28": "The agreement is away from plus and toward minus.",
+  "drawn.r29": "The line gives the push, but a fast speck swings wide of it.",
+  "drawn.r30": "A rubbed comb has a field too.",
+  "drawn.r31": "At each point the pushes add up to one direction.",
+  "drawn.r32": "With no charge there is no such force on the whole speck, at most a weak pull.",
+  "drawn.r33": "A minus charge has a field that points toward it.",
+  "drawn.f": "A tiny test charge would show it.",
+  "drawn.d": "Another way of drawing would do just as well.",
+  "drawn.n": "It does not hold for the field."
+ }
+}

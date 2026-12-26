@@ -25,61 +25,89 @@ status: validated
 # Volume of Prisms
 
 ## Core Idea
-The volume of a prism is V = Bh, where B is the area of the base and h is the height (the perpendicular distance between the two parallel bases). For a rectangular prism, B = lw, so V = lwh. For a triangular prism, B = (1/2)bh_triangle. Volume measures the amount of space inside a 3D shape, answering "how much can it hold?" The unifying idea — base area times height — works for all prisms and extends naturally to cylinders. Volume is measured in cubic units.
+A **prism** has two equal, parallel ends, its **bases**, and the same shape all the way between them.
+Its **volume** is the area of the base times the height: V = B × h.
+A box 5 by 3 by 4 has a base of 15 and a volume of 60.
+The height is the distance between the two bases.
 
 ## How It's Best Learned
-Start with unit cubes: physically build rectangular prisms and count cubes to verify the formula. Then generalize: the base can be any shape, and stacking that shape to the given height gives the volume. Practice with rectangular and triangular prisms. Emphasize units: if dimensions are in centimeters, volume is in cubic centimeters. Include real-world problems (aquariums, shipping boxes, swimming pools).
+1. Build or draw one layer of cubes on a 5 by 3 rectangle. It takes 15 cubes.
+2. Stack 4 layers. That is 15 × 4 = 60 cubes.
+3. Take a triangle as the base, 6 wide and 4 high. Its area is 12, so 5 layers hold 60.
+4. Lay the prism on its side. The base is still the triangle.
+5. Find two boxes at home. Guess which holds more, then measure.
+6. Write the unit, cubic centimeters.
+
+If you are stuck, ask where you would cut to get equal slices. The slice is the base.
 
 ## Common Misconceptions
-- Confusing the base area with the base length (using just one dimension instead of computing the area first).
-- Confusing surface area and volume formulas.
-- Using the slant height of a triangular prism instead of the prism's height (the distance between the triangular bases).
+- “The base is what it stands on.” The base is the shape that repeats. A tent stands on a rectangle, but its base is the triangle.
+- “Length × width × height always works.” It works for boxes only. For a triangle base it is twice too large.
+- “The height of the triangle is the height of the prism.” There are two heights, one in the base and one between the bases.
+- “The volume is 60 square centimeters.” Volume counts cubes, so write cubic centimeters.
+- “Twice as long, wide and high gives twice the volume.” It gives 8 times.
 
 ## Questions
 
 ```yaml
-- question: "A triangular prism has triangular faces with base 4 cm and height 3 cm, and the prism is 10 cm long. What is its volume?"
+- question: "A tent has a triangular front 4 m wide and 3 m high. It is 5 m long. What is its volume?"
   type: multiple-choice
   options:
-    - "120 cm³"
-    - "60 cm³"
-    - "40 cm³"
-    - "30 cm³"
+    - "60 cubic meters"
+    - "30 cubic meters"
+    - "12 cubic meters"
+    - "17 cubic meters"
   answer: 1
-  explanation: "First compute the base area: B = (1/2)(4)(3) = 6 cm². Then multiply by the prism's height (the length between the two triangular faces): V = 6 × 10 = 60 cm³. The most common error is computing 4 × 3 × 10 = 120 cm³, which forgets the 1/2 in the triangle's area formula. The second most common error is using only one dimension of the triangle instead of computing its area first."
+  explanation: "The front is 4 × 3 ÷ 2 = 6 square meters, and 6 × 5 = 30. The number 60 forgets the half, and 12 comes from adding."
 
-- question: "A student calculates the volume of a rectangular prism with dimensions 5 cm × 4 cm × 3 cm as '5 × 4 = 20 cm².' What is wrong, and what is the correct volume?"
+- question: "A box is 3 cm by 4 cm by 10 cm. What has the value 120 cubic centimeters?"
   type: multiple-choice
   options:
-    - "The student used the wrong formula; they should have added all dimensions: 5 + 4 + 3 = 12 cm³"
-    - "The student only used two of the three dimensions and got a surface area instead of a volume; the correct volume is 5 × 4 × 3 = 60 cm³"
-    - "The student got the right number but the wrong units; the answer should be 20 cm³"
-    - "The student should have used V = (1/2)Bh since all prisms use that formula"
-  answer: 1
-  explanation: "The student computed the base area (B = 5 × 4 = 20 cm²) but forgot to multiply by the height (h = 3 cm). The correct volume is V = Bh = 20 × 3 = 60 cm³. The units also reveal the error: cm² is an area unit, not a volume unit. Volume must be in cubic units (cm³). The formula V = lwh requires all three dimensions."
+    - "the area of its largest side"
+    - "the area of all its sides"
+    - "its volume"
+    - "the length of all its edges"
+  answer: 2
+  explanation: "3 × 4 × 10 = 120. The largest side is 40 square cm, all sides together 164 square cm, and all edges 68 cm."
 
-- question: "The 'height' of a triangular prism and the 'height' of its triangular base are the same measurement."
+- question: "V = B × h works only when the base is a rectangle."
   type: true-false
   answer: false
-  explanation: "False — this is one of the most common errors with triangular prisms. The triangular base has its own internal height: the perpendicular distance from the base of the triangle to its opposite vertex (used in the area formula ½bh). The prism's height is a completely different measurement: the perpendicular distance between the two triangular faces (the length of the prism). You need both values separately: B = (1/2)(base of triangle)(height of triangle), then V = B × (height of prism)."
+  explanation: "One layer has as many cubes as the base has squares, for any shape."
 
-- question: "If a prism's dimensions are all measured in centimeters, its volume must be expressed in cubic centimeters (cm³)."
+- question: "When a triangular prism lies on one of its rectangles, its base is still the triangle."
   type: true-false
   answer: true
-  explanation: "True. Volume is computed by multiplying three lengths together: B (in cm²) × h (in cm) = cm² × cm = cm³. This makes physical sense — volume counts how many unit cubes fit inside, and each unit cube is 1 cm × 1 cm × 1 cm = 1 cm³. If your answer comes out in cm² or cm, you missed a dimension in your calculation. Always check units as a built-in error detector."
+  explanation: "The base is the shape that repeats. Turning the prism does not change it."
 
-- question: "Why does the formula V = Bh work for all prisms, regardless of the shape of the base?"
+- question: "Why is the volume of a prism the area of the base times the height?"
   type: short-answer
-  answer: "Any prism has the same cross-sectional shape throughout its entire length. You can think of the volume as stacking the base shape repeatedly to the given height — like stacking identical sheets of paper. The total volume is just the area of that shape (B) times how many layers tall it is (h). The base shape doesn't matter; the logic of 'stacking a flat area' is universal."
-  explanation: "This is the key conceptual generalization. Whether the base is a rectangle, triangle, hexagon, or any other shape, V = Bh applies because a prism is defined as a solid with a constant cross-section. This same logic extends to cylinders, where B = πr². Understanding why the formula works — not just that it works — lets you apply it to unfamiliar cases without memorizing separate formulas."
+  answer: "A layer 1 unit thick has as many cubic units as the base has square units. There are h such layers on top of each other."
+  explanation: "All layers are equal in a prism, so one layer times their number gives everything."
 ```
 
 ## Explainer
 
-You already know how to find the **area of a rectangle** (length × width) and the **area of a triangle** (½ × base × height). Volume extends that 2D thinking into 3D by asking: what if we stacked that flat shape upward? The formula V = Bh — base area times height — captures exactly this idea. B is the area of the flat cross-section (the "face" that gets stacked), and h is how tall the stack is.
+Picture a box filled with small cubes. The cubes lie in rows, the rows make a layer, and the layers stack up. To count them, find one layer and multiply.
 
-The clearest way to see this is with unit cubes. A rectangular prism that is 3 cm long, 2 cm wide, and 4 cm tall holds 3 × 2 = 6 cubes in the bottom layer. Stacking four such layers gives 6 × 4 = 24 cubes total, so the volume is 24 cm³. The formula V = lwh just counts this systematically: l × w computes the base area B, and multiplying by h counts the layers. For a rectangular prism, B = lw, so V = lwh. But the logic works for any prism — any shape that has the same cross-section all the way through.
+A **prism** is any solid with two equal, parallel ends and the same shape all the way between. The ends are its **bases**. Cut across anywhere, and you get that shape again.
 
-A **triangular prism** works the same way. The triangular base has area B = ½ × b × h_triangle (using the triangle's own base and height). Multiply by the prism's height (the length of the prism, the distance between the two triangular faces) and you get the volume. The key is that "height of the prism" and "height of the triangle" are two different measurements: the triangle's height is inside the triangular face, while the prism's height is the perpendicular distance between the two triangular ends.
+One layer 1 unit thick holds as many cubes as the base has squares. Some cubes may be cut, and then you count the parts. With h layers, the **volume** is V = B × h.
 
-Units are essential and follow directly from the multiplication. If dimensions are in centimeters, then B is in cm² and h is in cm, so V = B × h is in cm² × cm = cm³ — cubic centimeters. This makes physical sense: volume measures how many unit cubes fit inside, and each unit cube occupies 1 cm × 1 cm × 1 cm = 1 cm³ of space. When solving problems, always label your units at every step, and check that your final answer is in cubic units. If you end up with cm² or just cm, something went wrong in the calculation.
+Here is a worked example. A tent has a front triangle 2 m wide and 1.5 m high. It is 3 m long.
+
+The base is the triangle:
+2 × 1.5 ÷ 2 = 1.5 square meters
+The height of the prism is the length of the tent:
+1.5 × 3 = 4.5 cubic meters
+A box around the tent would hold 9 cubic meters. The tent is half of it.
+
+To find the base, look for the two equal faces that lie opposite each other. It does not matter which side the prism stands on.
+
+A stack of paper shows one more thing. Push it so that it leans. The same sheets are still there, so the volume is the same. What counts is the height straight up, not the slanted edge.
+
+You can also work backward. A prism with volume 84 and height 7 has a base of 84 ÷ 7 = 12.
+
+Watch the units. One cubic meter is 100 × 100 × 100 = 1,000,000 cubic centimeters. One liter is 1,000 cubic centimeters.
+
+A base can have any shape. An L-shaped base can be cut into two rectangles. Add their areas, then multiply by the height. For parts of 8 and 6 and a height of 5, that is 14 × 5 = 70.

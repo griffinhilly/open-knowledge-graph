@@ -1,0 +1,1002 @@
+{
+ "topic": "human-impact-on-ecosystems",
+ "learner": "self",
+ "understand": {
+  "five": "five main ways in which people change living communities; worldwide in this order of weight: changing land and sea, taking plants and animals directly, a warming climate, pollution, species brought in",
+  "share": "about three quarters of the land and two thirds of the sea have been clearly changed; about 44 percent of the land on which plants can grow well is farmed",
+  "risk": "around one million species are judged to be at risk, an estimate",
+  "chain": "one change sets off others: fertilizer → algae → rotting → no oxygen → dead zone",
+  "limit": "a stock can feed people for ever if no more is taken than grows back",
+  "back": "many places recover when the cause is removed, some slowly, some only in part; a species that has died out does not come back",
+  "good": "people also protect, plant, clean and bring back: the bald eagle",
+  "why": "people change land for food, homes and work; most decisions weigh several goods; big changes come mostly from rules, firms and communities, and single people take part in them"
+ },
+ "can": {
+  "reckon": {
+   "claim": "produce",
+   "does": "works out losses, catches and recoveries"
+  },
+  "cause": {
+   "claim": "recognize",
+   "does": "names the way in which a community was changed"
+  },
+  "plan": {
+   "claim": "explain",
+   "does": "plans a recovery: cause, steps, who gains and loses, how to check"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a one-sided claim"
+  }
+ },
+ "errors": {
+  "gives-what-is-left": {
+   "looks": "gives the rest",
+   "suggests": "the loss is asked",
+   "next": "100 minus"
+  },
+  "gives-the-difference": {
+   "looks": "gives the bare difference",
+   "suggests": "percent and times compare with the start",
+   "next": "divide by the start"
+  },
+  "compares-with-the-end": {
+   "looks": "divides by the new number",
+   "suggests": "the start is the whole",
+   "next": "which came first?"
+  },
+  "doubles-or-halves": {
+   "looks": "is off by two",
+   "suggests": "a factor of two went astray",
+   "next": "put each step on its own line, and look for a 2 that the question does not give."
+  },
+  "leaves-one-part-out": {
+   "looks": "leaves out a step",
+   "suggests": "both numbers count",
+   "next": "what is added, what is taken?"
+  },
+  "adds-percent-as-a-number": {
+   "looks": "uses percent as a number",
+   "suggests": "percent of what?",
+   "next": "reckon the share first"
+  },
+  "turns-the-direction": {
+   "looks": "goes the wrong way",
+   "suggests": "what grows adds, what is taken lowers",
+   "next": "mark plus and minus"
+  },
+  "thinks-all-may-be-taken": {
+   "looks": "takes the whole",
+   "suggests": "then nothing is left to grow",
+   "next": "only what is added"
+  },
+  "thinks-none-may-be-taken": {
+   "looks": "says 0",
+   "suggests": "what is added may be taken",
+   "next": "how much is that?"
+  },
+  "slips-a-place": {
+   "looks": "is off by ten",
+   "suggests": "a zero has slipped",
+   "next": "count the zeros"
+  },
+  "gives-the-other-part": {
+   "looks": "gives the other part",
+   "suggests": "read what is asked",
+   "next": "ask whether the question wants what is lost or what remains."
+  },
+  "counts-one-year-only": {
+   "looks": "counts one step",
+   "suggests": "it goes on",
+   "next": "times the years or days"
+  },
+  "thinks-nothing-changes": {
+   "looks": "leaves it",
+   "suggests": "something is used each day",
+   "next": "subtract"
+  },
+  "takes-another-way": {
+   "looks": "takes another way",
+   "suggests": "several may act together; ask what starts it",
+   "next": "what would have to be undone?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "losses-and-recoveries",
+   "can": "reckon",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "25 %",
+      "no": {
+       "100 %": "gives-the-difference",
+       "75 %": "gives-what-is-left"
+      },
+      "show": "A marsh shrinks from 400 to 300 hectares."
+     },
+     {
+      "id": "i2",
+      "a": "60 %",
+      "no": {
+       "30 %": "gives-the-difference",
+       "120 %": "doubles-or-halves"
+      },
+      "show": "A herd falls from 50 to 20 deer."
+     },
+     {
+      "id": "i3",
+      "a": "10 %",
+      "no": {
+       "80 %": "gives-the-difference",
+       "90 %": "gives-what-is-left"
+      },
+      "show": "A reef loses live coral: from 800 to 720 square meters."
+     },
+     {
+      "id": "i4",
+      "a": "75 %",
+      "no": {
+       "300 %": "compares-with-the-end",
+       "150 %": "doubles-or-halves"
+      },
+      "show": "Of 240 pairs of terns 60 are left."
+     },
+     {
+      "id": "i5",
+      "a": "1,050 fish",
+      "no": {
+       "850 fish": "leaves-one-part-out",
+       "1,350 fish": "turns-the-direction"
+      },
+      "show": "A lake holds 1,000 fish. In a year 20 percent are added by young ones; people catch 150."
+     },
+     {
+      "id": "i6",
+      "a": "4,700 fish",
+      "no": {
+       "4,210 fish": "adds-percent-as-a-number",
+       "4,200 fish": "leaves-one-part-out"
+      },
+      "show": "A lake holds 5,000 fish. In a year 10 percent are added by young ones; people catch 800."
+     },
+     {
+      "id": "i7",
+      "a": "2,100 fish",
+      "no": {
+       "3,100 fish": "turns-the-direction",
+       "2,600 fish": "leaves-one-part-out"
+      },
+      "show": "A lake holds 2,000 fish. In a year 30 percent are added by young ones; people catch 500."
+     },
+     {
+      "id": "i8",
+      "a": "650 fish",
+      "no": {
+       "525 fish": "adds-percent-as-a-number",
+       "750 fish": "leaves-one-part-out"
+      },
+      "show": "A lake holds 600 fish. In a year 25 percent are added by young ones; people catch 100."
+     },
+     {
+      "id": "i9",
+      "a": "200 fish",
+      "no": {
+       "100 fish": "doubles-or-halves",
+       "20 fish": "adds-percent-as-a-number"
+      },
+      "show": "A lake holds 1,000 fish, and 20 percent are added each year."
+     },
+     {
+      "id": "i10",
+      "a": "500 fish",
+      "no": {
+       "5,000 fish": "thinks-all-may-be-taken",
+       "1,000 fish": "doubles-or-halves"
+      },
+      "show": "A lake holds 5,000 fish, and 10 percent are added each year."
+     },
+     {
+      "id": "i11",
+      "a": "600 fish",
+      "no": {
+       "30 fish": "adds-percent-as-a-number",
+       "2,000 fish": "thinks-all-may-be-taken"
+      },
+      "show": "A lake holds 2,000 fish, and 30 percent are added each year."
+     },
+     {
+      "id": "i12",
+      "a": "150 fish",
+      "no": {
+       "0 fish": "thinks-none-may-be-taken",
+       "75 fish": "doubles-or-halves"
+      },
+      "show": "A lake holds 600 fish, and 25 percent are added each year."
+     },
+     {
+      "id": "i13",
+      "a": "23 times",
+      "no": {
+       "235 times": "slips-a-place",
+       "9,372 times": "gives-the-difference"
+      },
+      "show": "Bald eagle pairs in 48 US states: 417 in 1963, 9,789 by 2007."
+     },
+     {
+      "id": "i14",
+      "a": "23 times",
+      "no": {
+       "12 times": "doubles-or-halves",
+       "440 times": "gives-the-difference"
+      },
+      "show": "A park began with 20 wild goats and has 460 now."
+     },
+     {
+      "id": "i15",
+      "a": "9 times",
+      "no": {
+       "90 times": "slips-a-place",
+       "18 times": "doubles-or-halves"
+      },
+      "show": "A river had 30 otters and has 270 now."
+     },
+     {
+      "id": "i16",
+      "a": "6 times",
+      "no": {
+       "12 times": "doubles-or-halves",
+       "750 times": "gives-the-difference"
+      },
+      "show": "A bay had 150 seals and has 900 now."
+     },
+     {
+      "id": "i17",
+      "a": "32.5 thousand",
+      "no": {
+       "16.25 thousand": "doubles-or-halves",
+       "55 thousand": "adds-percent-as-a-number"
+      },
+      "show": "A country has 130 thousand square kilometers of land; 75 percent of it has been changed by people."
+     },
+     {
+      "id": "i18",
+      "a": "60 thousand",
+      "no": {
+       "40 thousand": "gives-the-other-part",
+       "30 thousand": "doubles-or-halves"
+      },
+      "show": "A country has 100 thousand square kilometers of land; 40 percent of it has been changed by people."
+     },
+     {
+      "id": "i19",
+      "a": "30 thousand",
+      "no": {
+       "15 thousand": "doubles-or-halves",
+       "60 thousand": "leaves-one-part-out"
+      },
+      "show": "A country has 60 thousand square kilometers of land; 50 percent of it has been changed by people."
+     },
+     {
+      "id": "i20",
+      "a": "140 thousand",
+      "no": {
+       "70 thousand": "doubles-or-halves",
+       "280 thousand": "doubles-or-halves"
+      },
+      "show": "A country has 200 thousand square kilometers of land; 30 percent of it has been changed by people."
+     },
+     {
+      "id": "i21",
+      "a": "256 hectares",
+      "no": {
+       "128 hectares": "doubles-or-halves",
+       "32 hectares": "counts-one-year-only"
+      },
+      "show": "Each year 40 hectares of forest are cut and 8 hectares are planted."
+     },
+     {
+      "id": "i22",
+      "a": "240 hectares",
+      "no": {
+       "360 hectares": "turns-the-direction",
+       "300 hectares": "leaves-one-part-out"
+      },
+      "show": "Each year 25 hectares of forest are cut and 5 hectares are planted."
+     },
+     {
+      "id": "i23",
+      "a": "240 hectares",
+      "no": {
+       "120 hectares": "doubles-or-halves",
+       "300 hectares": "leaves-one-part-out"
+      },
+      "show": "Each year 60 hectares of forest are cut and 12 hectares are planted."
+     },
+     {
+      "id": "i24",
+      "a": "240 hectares",
+      "no": {
+       "60 hectares": "gives-the-other-part",
+       "12 hectares": "counts-one-year-only"
+      },
+      "show": "Each year 15 hectares of forest are cut and 3 hectares are planted."
+     },
+     {
+      "id": "i25",
+      "a": "3 units",
+      "no": {
+       "8 units": "thinks-nothing-changes",
+       "7 units": "counts-one-year-only"
+      },
+      "show": "A bay has 8 units of oxygen in its deep water. Rotting algae use 1 a day, and none is added from above."
+     },
+     {
+      "id": "i26",
+      "a": "3 units",
+      "no": {
+       "15 units": "turns-the-direction",
+       "7 units": "counts-one-year-only"
+      },
+      "show": "A bay has 9 units of oxygen in its deep water. Rotting algae use 2 a day, and none is added from above."
+     },
+     {
+      "id": "i27",
+      "a": "3 units",
+      "no": {
+       "11 units": "turns-the-direction",
+       "4 units": "gives-the-other-part"
+      },
+      "show": "A bay has 7 units of oxygen in its deep water. Rotting algae use 1 a day, and none is added from above."
+     },
+     {
+      "id": "i28",
+      "a": "6 units",
+      "no": {
+       "10 units": "thinks-nothing-changes",
+       "8 units": "counts-one-year-only"
+      },
+      "show": "A bay has 10 units of oxygen in its deep water. Rotting algae use 2 a day, and none is added from above."
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-way-is-it",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "cause",
+    "groups": {
+     "l": "land or water changed over",
+     "x": "taking too much",
+     "p": "pollution",
+     "c": "a warming climate",
+     "i": "a species brought in"
+    },
+    "items": [
+     {
+      "t": "A marsh is drained for houses.",
+      "g": "l",
+      "e": {
+       "x": "takes-another-way",
+       "p": "takes-another-way",
+       "c": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Prairie is plowed for wheat.",
+      "g": "l",
+      "e": {
+       "x": "takes-another-way",
+       "p": "takes-another-way",
+       "c": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A dam turns a river into a lake; salmon cannot go up.",
+      "g": "l",
+      "e": {
+       "x": "takes-another-way",
+       "p": "takes-another-way",
+       "c": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A forest is cut into small patches by roads.",
+      "g": "l",
+      "e": {
+       "x": "takes-another-way",
+       "p": "takes-another-way",
+       "c": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Mangroves make way for shrimp ponds.",
+      "g": "l",
+      "e": {
+       "x": "takes-another-way",
+       "p": "takes-another-way",
+       "c": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A gravel pit takes the place of a meadow.",
+      "g": "l",
+      "e": {
+       "x": "takes-another-way",
+       "p": "takes-another-way",
+       "c": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Heavy nets are dragged over the sea floor and flatten the corals.",
+      "g": "l",
+      "e": {
+       "x": "takes-another-way",
+       "p": "takes-another-way",
+       "c": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Passenger pigeons were shot by the million until none were left.",
+      "g": "x",
+      "e": {
+       "l": "takes-another-way",
+       "p": "takes-another-way",
+       "c": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Cod off Newfoundland was fished until almost none was left.",
+      "g": "x",
+      "e": {
+       "l": "takes-another-way",
+       "p": "takes-another-way",
+       "c": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Rare orchids are dug up for sale.",
+      "g": "x",
+      "e": {
+       "l": "takes-another-way",
+       "p": "takes-another-way",
+       "c": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Whales were killed for oil in the 1800s.",
+      "g": "x",
+      "e": {
+       "l": "takes-another-way",
+       "p": "takes-another-way",
+       "c": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Elephants are shot for ivory.",
+      "g": "x",
+      "e": {
+       "l": "takes-another-way",
+       "p": "takes-another-way",
+       "c": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Sharks are caught for their fins; they bear few young.",
+      "g": "x",
+      "e": {
+       "l": "takes-another-way",
+       "p": "takes-another-way",
+       "c": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Rosewood trees are felled one by one until none old enough to seed is left.",
+      "g": "x",
+      "e": {
+       "l": "takes-another-way",
+       "p": "takes-another-way",
+       "c": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Eggshells of eagles got thin from DDT.",
+      "g": "p",
+      "e": {
+       "l": "takes-another-way",
+       "x": "takes-another-way",
+       "c": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Fertilizer runs to the Gulf; algae bloom and rot, and fish lack oxygen.",
+      "g": "p",
+      "e": {
+       "l": "takes-another-way",
+       "x": "takes-another-way",
+       "c": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Oil leaks from a ship onto a beach.",
+      "g": "p",
+      "e": {
+       "l": "takes-another-way",
+       "x": "takes-another-way",
+       "c": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Sea turtles swallow bags.",
+      "g": "p",
+      "e": {
+       "l": "takes-another-way",
+       "x": "takes-another-way",
+       "c": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Lakes in Sweden went sour from smoke far away.",
+      "g": "p",
+      "e": {
+       "l": "takes-another-way",
+       "x": "takes-another-way",
+       "c": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Bright lamps on a beach lead young turtles away from the sea.",
+      "g": "p",
+      "e": {
+       "l": "takes-another-way",
+       "x": "takes-another-way",
+       "c": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Lead shot is swallowed by ducks, and they sicken.",
+      "g": "p",
+      "e": {
+       "l": "takes-another-way",
+       "x": "takes-another-way",
+       "c": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Corals bleach after a summer of very warm water.",
+      "g": "c",
+      "e": {
+       "l": "takes-another-way",
+       "x": "takes-another-way",
+       "p": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Pikas move higher up the mountain, and the top is near.",
+      "g": "c",
+      "e": {
+       "l": "takes-another-way",
+       "x": "takes-another-way",
+       "p": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Fish that like cool water have moved north along the coast.",
+      "g": "c",
+      "e": {
+       "l": "takes-another-way",
+       "x": "takes-another-way",
+       "p": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Caterpillars now hatch weeks before the young birds need them.",
+      "g": "c",
+      "e": {
+       "l": "takes-another-way",
+       "x": "takes-another-way",
+       "p": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Beetles survive the milder winters and kill whole pine woods.",
+      "g": "c",
+      "e": {
+       "l": "takes-another-way",
+       "x": "takes-another-way",
+       "p": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Sea ice forms later, and polar bears have less time to hunt seals.",
+      "g": "c",
+      "e": {
+       "l": "takes-another-way",
+       "x": "takes-another-way",
+       "p": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A salt marsh drowns as the sea rises faster than mud can settle.",
+      "g": "c",
+      "e": {
+       "l": "takes-another-way",
+       "x": "takes-another-way",
+       "p": "takes-another-way",
+       "i": "takes-another-way"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Brown tree snakes came to Guam with cargo and ate up most forest birds.",
+      "g": "i",
+      "e": {
+       "l": "takes-another-way",
+       "x": "takes-another-way",
+       "p": "takes-another-way",
+       "c": "takes-another-way"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Zebra mussels from ships' water tanks cover the floor of the Great Lakes.",
+      "g": "i",
+      "e": {
+       "l": "takes-another-way",
+       "x": "takes-another-way",
+       "p": "takes-another-way",
+       "c": "takes-another-way"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "A fungus from Asia killed almost all chestnut trees in America.",
+      "g": "i",
+      "e": {
+       "l": "takes-another-way",
+       "x": "takes-another-way",
+       "p": "takes-another-way",
+       "c": "takes-another-way"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Rabbits were set free in Australia and stripped the pastures.",
+      "g": "i",
+      "e": {
+       "l": "takes-another-way",
+       "x": "takes-another-way",
+       "p": "takes-another-way",
+       "c": "takes-another-way"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Rats came with ships to islands and ate the eggs of seabirds.",
+      "g": "i",
+      "e": {
+       "l": "takes-another-way",
+       "x": "takes-another-way",
+       "p": "takes-another-way",
+       "c": "takes-another-way"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "Pet pythons let loose in Florida eat raccoons and deer.",
+      "g": "i",
+      "e": {
+       "l": "takes-another-way",
+       "x": "takes-another-way",
+       "p": "takes-another-way",
+       "c": "takes-another-way"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "Kudzu, planted against washed-out soil, now covers trees.",
+      "g": "i",
+      "e": {
+       "l": "takes-another-way",
+       "x": "takes-another-way",
+       "p": "takes-another-way",
+       "c": "takes-another-way"
+      },
+      "w": "r35"
+     }
+    ]
+   }
+  },
+  {
+   "id": "plan-a-recovery",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "a lake is green each summer, and fish die; around it are fields and an old sewage plant",
+      "e": "nutrients → algae → rotting → no oxygen; strips of plants along the banks, less fertilizer at better times, a better plant; measure nutrients and oxygen for ten years"
+     },
+     {
+      "n": "fishers catch less each year, and the fish are getting smaller",
+      "e": "taking too much; a limit on the catch, closed places where fish can breed; help for the fishers until the stock is back; count the fish"
+     },
+     {
+      "n": "on an island seabirds have stopped breeding since rats came",
+      "e": "the rats eat eggs; on small islands they have been removed, and birds came back; then check every boat; count nests"
+     },
+     {
+      "n": "a wood has been cut into five small pieces by roads, and the salamanders are dying out",
+      "e": "too small and cut off; tunnels under roads, strips of wood that join the pieces; count salamanders on both sides"
+     },
+     {
+      "n": "a river was dammed for a mill that has long been closed; salmon no longer come",
+      "e": "the way is blocked; take the dam away or build a fish ladder; look first at what lies in the mud behind it; count the salmon"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "you advise a town: {n}",
+   "ask": "what is the cause? what are its effects, one after the other? draw the chain | why do people do what they do there? name what they gain | write two measures: one that removes the cause, one that helps nature to come back | who pays, who gains? how could one be fair to those who lose something? | what would you measure, and when, to see whether it works? | compare: {e}",
+   "watch": [
+    {
+     "see": "you begin with cleaning up and leave the cause",
+     "means": "then it comes back",
+     "next": "what must stop first?"
+    },
+    {
+     "see": "you blame somebody",
+     "means": "people mostly have good reasons",
+     "next": "what would make the better way easy for them?"
+    },
+    {
+     "see": "you ask whether it all comes back",
+     "means": "some of it, often slowly",
+     "next": "what can never come back?"
+    }
+   ],
+   "safety": "paper only; do not touch dead or sick animals, and do not go into a pond, a river or the sea for this"
+  },
+  {
+   "id": "mend-the-one-sided-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "People only destroy nature.",
+      "e": "they also bring it back: bald eagles in 48 US states went from 417 pairs in 1963 to more than 71,000 in 2018–19"
+     },
+     {
+      "x": "Nature always recovers by itself.",
+      "e": "often, once the cause is gone, but not always, and an extinct species never"
+     },
+     {
+      "x": "It is all because of climate change.",
+      "e": "so far the change of land and sea weighs more; a warming climate adds to it and grows"
+     },
+     {
+      "x": "Fishing must stop altogether.",
+      "e": "a stock can be fished for ever if no more is taken than grows back; many people live on it"
+     },
+     {
+      "x": "One person can save the planet by recycling.",
+      "e": "it helps a little; most depends on how land, energy and catch are managed; there people act together"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "what is true in it? | what does it leave out? | compare: {e} | write it so that both sides are there, in two sentences | which number would you look up to test it, and who would have it?",
+   "watch": [
+    {
+     "see": "you go to the other extreme",
+     "means": "that is one-sided too",
+     "next": "find an example for each side"
+    },
+    {
+     "see": "you feel sad or guilty",
+     "means": "many do; nobody your age has caused this, and much is being mended",
+     "next": "look for one place near you that has recovered"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "jobs": {
+  "number": "losses-and-recoveries",
+  "new place": "plan-a-recovery",
+  "find the error and counterexample": "mend-the-one-sided-claim"
+ },
+ "left_out": {
+  "how species die out": "extinction-ls",
+  "trash": "recycling-and-sustainability",
+  "what a reader should buy or eat": "left out on purpose"
+ },
+ "sources": [
+  "https://www.ipbes.net/news/Media-Release-Global-Assessment",
+  "https://www.fws.gov/species/bald-eagle-haliaeetus-leucocephalus",
+  "https://oceanservice.noaa.gov/facts/deadzone.html",
+  "https://ourworldindata.org/global-land-for-agriculture"
+ ],
+ "lines": {
+  "num.i1": "how many percent are lost?",
+  "num.i1.why": "100 of 400: 25 percent",
+  "num.i2": "how many percent are lost?",
+  "num.i2.why": "30 of 50: 60 percent",
+  "num.i3": "how many percent are lost?",
+  "num.i3.why": "80 of 800: 10 percent",
+  "num.i4": "how many percent are lost?",
+  "num.i4.why": "180 of 240: 75 percent",
+  "num.i5": "how many are there after a year?",
+  "num.i5.why": "1,000 + 200 − 150 = 1,050: growing",
+  "num.i6": "how many are there after a year?",
+  "num.i6.why": "5,000 + 500 − 800 = 4,700: shrinking",
+  "num.i7": "how many are there after a year?",
+  "num.i7.why": "2,000 + 600 − 500 = 2,100: growing",
+  "num.i8": "how many are there after a year?",
+  "num.i8.why": "600 + 150 − 100 = 650: growing",
+  "num.i9": "how many can be caught each year so that the number stays the same?",
+  "num.i9.why": "20 percent of 1,000 is 200: exactly what is added",
+  "num.i10": "how many can be caught each year so that the number stays the same?",
+  "num.i10.why": "10 percent of 5,000 is 500: exactly what is added",
+  "num.i11": "how many can be caught each year so that the number stays the same?",
+  "num.i11.why": "30 percent of 2,000 is 600: exactly what is added",
+  "num.i12": "how many can be caught each year so that the number stays the same?",
+  "num.i12.why": "25 percent of 600 is 150: exactly what is added",
+  "num.i13": "about how many times as many is that?",
+  "num.i13.why": "9,789 / 417 is about 23",
+  "num.i14": "about how many times as many is that?",
+  "num.i14.why": "The comparison is 460 / 20 = 23.",
+  "num.i15": "about how many times as many is that?",
+  "num.i15.why": "The comparison is 270 / 30 = 9.",
+  "num.i16": "about how many times as many is that?",
+  "num.i16.why": "The comparison is 900 / 150 = 6.",
+  "num.i17": "how many thousand square kilometers are unchanged?",
+  "num.i17.why": "25 percent of 130 is 32.5",
+  "num.i18": "how many thousand square kilometers are unchanged?",
+  "num.i18.why": "60 percent of 100 is 60",
+  "num.i19": "how many thousand square kilometers are unchanged?",
+  "num.i19.why": "50 percent of 60 is 30",
+  "num.i20": "how many thousand square kilometers are unchanged?",
+  "num.i20.why": "70 percent of 200 is 140",
+  "num.i21": "how much less forest is there after 8 years?",
+  "num.i21.why": "40 − 8 = 32 a year, × 8 = 256; young trees are not yet an old forest",
+  "num.i22": "how much less forest is there after 12 years?",
+  "num.i22.why": "25 − 5 = 20 a year, × 12 = 240; young trees are not yet an old forest",
+  "num.i23": "how much less forest is there after 5 years?",
+  "num.i23.why": "60 − 12 = 48 a year, × 5 = 240; young trees are not yet an old forest",
+  "num.i24": "how much less forest is there after 20 years?",
+  "num.i24.why": "15 − 3 = 12 a year, × 20 = 240; young trees are not yet an old forest",
+  "num.i25": "how much is left after 5 days?",
+  "num.i25.why": "8 − 1 × 5 = 3; most fish flee or die below about 2",
+  "num.i26": "how much is left after 3 days?",
+  "num.i26.why": "9 − 2 × 3 = 3; most fish flee or die below about 2",
+  "num.i27": "how much is left after 4 days?",
+  "num.i27.why": "7 − 1 × 4 = 3; most fish flee or die below about 2",
+  "num.i28": "how much is left after 2 days?",
+  "num.i28.why": "10 − 2 × 2 = 6",
+  "cause": "what starts the change here?",
+  "cause.r1": "the marsh is gone",
+  "cause.r2": "few prairie plants can live in a field",
+  "cause.r3": "the river is no longer a river",
+  "cause.r4": "what is left is too small for some animals",
+  "cause.r5": "the nursery of many fish is gone",
+  "cause.r6": "nothing of the old soil is left",
+  "cause.r7": "the floor itself is altered",
+  "cause.r8": "hunting beyond all growth",
+  "cause.r9": "more caught than was born",
+  "cause.r10": "the plants themselves are taken",
+  "cause.r11": "slow to breed, soon few",
+  "cause.r12": "taken faster than they grow up",
+  "cause.r13": "few young cannot make up for it",
+  "cause.r14": "the trees are the thing that is wanted",
+  "cause.r15": "a poison went up the food chain",
+  "cause.r16": "too much of a good thing",
+  "cause.r17": "it coats feathers and gills",
+  "cause.r18": "they take them for jellyfish",
+  "cause.r19": "the acid came with the rain",
+  "cause.r20": "light in the wrong place",
+  "cause.r21": "a poison",
+  "cause.r22": "they lose the algae that feed them",
+  "cause.r23": "the cool belt climbs",
+  "cause.r24": "they follow the temperature they need",
+  "cause.r25": "spring comes early, and the timing is off",
+  "cause.r26": "hard frost used to stop them",
+  "cause.r27": "they hunt from the ice",
+  "cause.r28": "warm water swells and ice melts",
+  "cause.r29": "the birds did not know such a hunter",
+  "cause.r30": "they filter away the food of others",
+  "cause.r31": "the trees had no defense",
+  "cause.r32": "few enemies, fast breeding",
+  "cause.r33": "birds that nest on the ground have no defense",
+  "cause.r34": "a strong hunter without rivals",
+  "cause.r35": "it grows over all else",
+  "cause.l": "the place itself is no longer there",
+  "cause.x": "more is caught, hunted or cut than grows back",
+  "cause.p": "something harmful, or too much of something, gets into it",
+  "cause.c": "heat, warmer water, shifted seasons",
+  "cause.i": "a newcomer eats, crowds out or infects"
+ }
+}

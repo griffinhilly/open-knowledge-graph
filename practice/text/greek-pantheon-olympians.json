@@ -1,0 +1,166 @@
+{
+ "title": "The Greek gods of Olympus",
+ "intro": "You are learning who the chief gods of ancient Greece were, what people asked of them, and how we know.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may know the field, but not yet who does what in it.",
+   "next": "Ask what this one does that the other does not."
+  },
+  "does-not-know-it-yet": {
+   "means": "You may not have met this one yet, or you may be guessing.",
+   "next": "Read the clue again, and ask who does this in the lesson."
+  },
+  "picks-source-t": {
+   "means": "A god is named, so it may have looked like part of a tale.",
+   "next": "Ask whether a traveler could have seen it in Greece."
+  },
+  "picks-source-w": {
+   "means": "It sounds solemn, so it may have looked like worship.",
+   "next": "Ask who does something here, the gods or the people."
+  },
+  "picks-source-l": {
+   "means": "It looks familiar, so it may have seemed to be a later idea.",
+   "next": "Ask whether it could have been there before Rome ruled Greece."
+  }
+ },
+ "tasks": {
+  "whom-would-they-ask": {
+   "title": "Whom would they ask?",
+   "about": "This checks that you know which god a person would most likely call on."
+  },
+  "poem-altar-or-later": {
+   "title": "Poem, altar or later?",
+   "about": "This checks that you can tell a tale, worship and a later invention apart."
+  },
+  "twelve-or-thirteen": {
+   "title": "Twelve or thirteen?",
+   "materials": "paper and pencil",
+   "setup": "A list:\n{l}\nSomebody says:\n{c}\nA hint:\n{h}",
+   "say": "Say what the speaker takes for granted.\nAnswer in two sentences.\nSay who could have made this list, and for what place.\nCollect ideas on why people liked the number twelve so much. Nobody knows for certain.\nList the “great” ones of something you know well, and let somebody argue with it.",
+   "watch": [
+    {
+     "see": "If you look for the right list:",
+     "means": "There were several.",
+     "next": "Ask for whom a list was right, and where."
+    },
+    {
+     "see": "If you say “the Greeks could not agree”:",
+     "means": "They did not need to.",
+     "next": "Remember that there was no book that all had to follow."
+    },
+    {
+     "see": "If you know how Dionysus got the seat of Hestia:",
+     "means": "The story is often told today.",
+     "next": "Check it before you pass it on, for we have found no ancient text that tells it."
+    }
+   ],
+   "values": {
+    "Zeus, Hera, Poseidon, Demeter, Athena, Apollo, Artemis, Ares, Aphrodite, Hephaestus, Hermes, Hestia": "Zeus, Hera, Poseidon, Demeter, Athena, Apollo, Artemis, Ares, Aphrodite, Hephaestus, Hermes, Hestia.",
+    "some lists have Hestia, others Dionysus": "Some lists have Hestia, others Dionysus.",
+    "at Olympia, in six pairs: among them Cronus, Rhea and the river Alpheus": "At Olympia, in six pairs: among them Cronus, Rhea and the river Alpheus.",
+    "at this place these gods mattered": "At this place these gods mattered.",
+    "Zeus, Poseidon, Hades and nine others": "Zeus, Poseidon, Hades and nine others.",
+    "being a brother is one thing, living on Olympus another": "Being a brother is one thing, living on Olympus another."
+   }
+  },
+  "a-shrine-at-the-corner": {
+   "title": "A shrine at the corner",
+   "materials": "paper and pencil",
+   "setup": "The place:\n{p}",
+   "say": "Write five concerns that people have there.\nName the Greek god for each. One god may come twice.\nWhere two gods share a field, write what each would look after.\nFind a concern with no god. Invent a field for it, with no name from a religion of today.\nWrite one sentence that asks for something, for a small stone at the entrance.",
+   "watch": [
+    {
+     "see": "If each god gets exactly one concern:",
+     "means": "The fields overlapped.",
+     "next": "Find a concern for which two could be asked."
+    },
+    {
+     "see": "If only Zeus helps:",
+     "means": "He has a great deal, but not all.",
+     "next": "Ask who looks after roads, or the fire in the kitchen."
+    },
+    {
+     "see": "If you make fun of praying:",
+     "means": "People then meant it, and many do today.",
+     "next": "Write the sentence as if you needed the help."
+    }
+   ],
+   "values": {
+    "a big train station": "A big train station.",
+    "a hospital, seen from the kitchen": "A hospital, seen from the kitchen.",
+    "a school on the first day": "A school on the first day.",
+    "a soccer stadium an hour before the game": "A soccer stadium an hour before the game."
+   }
+  }
+ },
+ "lines": {
+  "whom": "In ancient Greece: which god would this person most likely call on? Tap one. Then tap the check mark.",
+  "whom.why": "Every clue fits one name only.",
+  "whom.w1": "Poseidon rules the sea.",
+  "whom.w2": "He was also called the earth-shaker.",
+  "whom.w3": "Demeter has to do with grain and harvest.",
+  "whom.w4": "The festival of sowing belongs to her.",
+  "whom.w5": "Wine is the gift of Dionysus.",
+  "whom.w6": "The plays in Athens were part of a festival of Dionysus.",
+  "whom.w7": "Hermes carries messages and guards travelers.",
+  "whom.w8": "Trade was his field, and thieves called on him too.",
+  "whom.w9": "Hermes leads the dead. Hades receives them.",
+  "whom.w10": "Weaving and skilled handwork belong to Athena.",
+  "whom.w11": "She stands for thinking in war, Ares for its rage.",
+  "whom.w12": "She helps with skilled work. Poseidon has the sea itself.",
+  "whom.w13": "Fire that works metal is his.",
+  "whom.w14": "In the Iliad he makes the armor of Achilles.",
+  "whom.w15": "Marriage belongs to Hera, falling in love to Aphrodite.",
+  "whom.w16": "Hera watches over marriage.",
+  "whom.w17": "Love and longing are the field of Aphrodite.",
+  "whom.w18": "Beauty belongs to her.",
+  "whom.w19": "The lyre is Apollo’s, though Hermes made the first one.",
+  "whom.w20": "The oracle at Delphi was his.",
+  "whom.w21": "In the Iliad he sends the plague and takes it away.",
+  "whom.w22": "The wild animals and the hunt are hers.",
+  "whom.w23": "Artemis watches over girls until they marry.",
+  "whom.w24": "The hearth is hers. The fire of the smith belongs to Hephaestus.",
+  "whom.w25": "The shared hearth of a town belongs to Hestia.",
+  "whom.w26": "Ares stands for the rage of war.",
+  "whom.w27": "The clever trick would be for Athena.",
+  "whom.w28": "Zeus watches over oaths.",
+  "whom.w29": "Guests and strangers are under the protection of Zeus.",
+  "whom.w30": "Rain, thunder and lightning come from Zeus.",
+  "whom.w31": "Hades rules the world below.",
+  "whom.w32": "He rules there. Hermes only shows the way.",
+  "source": "Where does this belong? Tap one. Then tap the check mark.",
+  "source.t": "It is something the gods do in a tale.",
+  "source.w": "There is an altar, a gift, a festival or a custom.",
+  "source.l": "It comes from a time after the ancient Greeks.",
+  "source.w1": "It is told in the Iliad, book 14.",
+  "source.w2": "The Hymn to Hermes tells it.",
+  "source.w3": "A scene from the Iliad.",
+  "source.w4": "The Hymn to Demeter tells it.",
+  "source.w5": "It stands at the end of the first book of the Iliad.",
+  "source.w6": "Hesiod tells of it.",
+  "source.w7": "It is told in the Iliad, book 5.",
+  "source.w8": "The hymn tells how the lyre came to be.",
+  "source.w9": "The long Hymn to Aphrodite tells it.",
+  "source.w10": "A scene from the first book of the Iliad.",
+  "source.w11": "It stood in the market, and one could touch it.",
+  "source.w12": "The games were a festival of the god.",
+  "source.w13": "It was the great festival of Athens.",
+  "source.w14": "Such pillars stood in many streets.",
+  "source.w15": "It was a custom at Brauron, near Athens.",
+  "source.w16": "People did so when they drank.",
+  "source.w17": "It was a secret festival for Demeter and her daughter.",
+  "source.w18": "People gave such gifts for being healed.",
+  "source.w19": "A sacrifice was to help on the voyage.",
+  "source.w20": "People really went there to ask.",
+  "source.w21": "Botticelli painted it in the 1480s.",
+  "source.w22": "These are the Roman names, and we use them.",
+  "source.w23": "That was in the 1960s and 1970s.",
+  "source.w24": "The ancient poems tell nothing of the kind.",
+  "source.w25": "In ancient times many statues were painted.",
+  "source.w26": "Ancient poets did not work with such tables.",
+  "source.w27": "A company of our time chose the name.",
+  "source.w28": "That is a thought of modern times.",
+  "source.w29": "The game uses the old god in its own way.",
+  "source.w30": "Operas have existed for about four hundred years."
+ }
+}

@@ -1,0 +1,887 @@
+{
+ "topic": "weekly-meal-prep-planning",
+ "learner": "self",
+ "understand": {
+  "once-for-many": "one longer session replaces several short ones: wash, cut and cook once, eat several times",
+  "parts": "single parts, such as beans, a sauce and roasted roots, can be put together in many ways",
+  "clock": "cooked food keeps 3 to 4 days in the refrigerator; what is for later is frozen on the day it is cooked; rice is eaten within a day",
+  "order": "start what takes long and needs little care; use the waiting time for work with the hands",
+  "human": "a plan fits the people, the money and the kitchen; nobody has to do it this way"
+ },
+ "can": {
+  "where-does-it-wait": {
+   "claim": "transfer",
+   "does": "decides between refrigerator, freezer and making it on the day"
+  },
+  "the-long-sunday": {
+   "claim": "transfer",
+   "does": "puts the steps of a session in a clever and safe order"
+  },
+  "draw-the-session": {
+   "claim": "produce",
+   "does": "draws a session as lanes and finds the shortest safe order"
+  },
+  "five-parts-many-dinners": {
+   "claim": "produce",
+   "does": "builds different dinners from the same parts and says when each has to be used"
+  }
+ },
+ "errors": {
+  "counts-days-wrong": {
+   "looks": "puts a dish too late into the week",
+   "suggests": "may have counted from the wrong day",
+   "next": "write the day of cooking, then count on your fingers"
+  },
+  "one-thing-at-a-time": {
+   "looks": "waits beside a pot that needs little care",
+   "suggests": "finishing one thing first feels tidy",
+   "next": "ask: whose hands are free now?"
+  },
+  "two-jobs-for-one-pair-of-hands": {
+   "looks": "gives one person two jobs in the same minute",
+   "suggests": "on paper the minutes fit",
+   "next": "write a name beside each job"
+  },
+  "all-or-nothing": {
+   "looks": "thinks that only whole finished meals count",
+   "suggests": "pictures of rows of boxes look like that",
+   "next": "ask: which small part would make the evening shorter?"
+  },
+  "forgets-the-eaters": {
+   "looks": "plans boxes and not people",
+   "suggests": "the sum is easier than the week",
+   "next": "ask who eats that, and whether they want to"
+  },
+  "took-it-for-wait-c": {
+   "looks": "puts it into the refrigerator",
+   "suggests": "the refrigerator is the usual place",
+   "next": "count the days from Sunday, and ask whether it would still be good to eat"
+  },
+  "took-it-for-wait-f": {
+   "looks": "freezes it",
+   "suggests": "the freezer seems to be good for everything",
+   "next": "ask: is it needed soon, and does it stand freezing?"
+  },
+  "took-it-for-wait-d": {
+   "looks": "leaves it for the day itself",
+   "suggests": "fresh sounds best for every dish",
+   "next": "ask: would it lose anything by waiting?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-it-wait",
+   "can": "where-does-it-wait",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "wait",
+    "groups": {
+     "c": "cooked Sunday, then the refrigerator",
+     "f": "cooked Sunday, then the freezer",
+     "d": "made fresh on its day"
+    },
+    "items": [
+     {
+      "t": "Lentil soup for Tuesday",
+      "g": "c",
+      "e": {
+       "f": "took-it-for-wait-f",
+       "d": "took-it-for-wait-d"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Tomato sauce for Monday’s noodles",
+      "g": "c",
+      "e": {
+       "f": "took-it-for-wait-f",
+       "d": "took-it-for-wait-d"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Roasted carrots for a bowl on Wednesday",
+      "g": "c",
+      "e": {
+       "f": "took-it-for-wait-f",
+       "d": "took-it-for-wait-d"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Boiled eggs for Tuesday’s lunch",
+      "g": "c",
+      "e": {
+       "f": "took-it-for-wait-f",
+       "d": "took-it-for-wait-d"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Bean chili for Wednesday",
+      "g": "c",
+      "e": {
+       "f": "took-it-for-wait-f",
+       "d": "took-it-for-wait-d"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Yogurt sauce with herbs for Monday",
+      "g": "c",
+      "e": {
+       "f": "took-it-for-wait-f",
+       "d": "took-it-for-wait-d"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A pot of cooked barley for Tuesday",
+      "g": "c",
+      "e": {
+       "f": "took-it-for-wait-f",
+       "d": "took-it-for-wait-d"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Vegetable stew for Thursday",
+      "g": "c",
+      "e": {
+       "f": "took-it-for-wait-f",
+       "d": "took-it-for-wait-d"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Cooked lentils for a salad on Tuesday",
+      "g": "c",
+      "e": {
+       "f": "took-it-for-wait-f",
+       "d": "took-it-for-wait-d"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Baked beans for Wednesday",
+      "g": "c",
+      "e": {
+       "f": "took-it-for-wait-f",
+       "d": "took-it-for-wait-d"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Lentil soup for Friday",
+      "g": "f",
+      "e": {
+       "c": "took-it-for-wait-c",
+       "d": "took-it-for-wait-d"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Bean chili for Saturday",
+      "g": "f",
+      "e": {
+       "c": "took-it-for-wait-c",
+       "d": "took-it-for-wait-d"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Tomato sauce for the Sunday after",
+      "g": "f",
+      "e": {
+       "c": "took-it-for-wait-c",
+       "d": "took-it-for-wait-d"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Vegetable stew for a week in March",
+      "g": "f",
+      "e": {
+       "c": "took-it-for-wait-c",
+       "d": "took-it-for-wait-d"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Meat sauce for Friday, cooked by Dad",
+      "g": "f",
+      "e": {
+       "c": "took-it-for-wait-c",
+       "d": "took-it-for-wait-d"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Black beans for Saturday’s wraps",
+      "g": "f",
+      "e": {
+       "c": "took-it-for-wait-c",
+       "d": "took-it-for-wait-d"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Barley soup for Tuesday of the week after",
+      "g": "f",
+      "e": {
+       "c": "took-it-for-wait-c",
+       "d": "took-it-for-wait-d"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Pumpkin soup for Friday",
+      "g": "f",
+      "e": {
+       "c": "took-it-for-wait-c",
+       "d": "took-it-for-wait-d"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Baked beans for next weekend",
+      "g": "f",
+      "e": {
+       "c": "took-it-for-wait-c",
+       "d": "took-it-for-wait-d"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A second pan of vegetable lasagna for next month",
+      "g": "f",
+      "e": {
+       "c": "took-it-for-wait-c",
+       "d": "took-it-for-wait-d"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Green salad with dressing for Wednesday",
+      "g": "d",
+      "e": {
+       "c": "took-it-for-wait-c",
+       "f": "took-it-for-wait-f"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Rice for Thursday’s bowls",
+      "g": "d",
+      "e": {
+       "c": "took-it-for-wait-c",
+       "f": "took-it-for-wait-f"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Toast for the soup on Tuesday",
+      "g": "d",
+      "e": {
+       "c": "took-it-for-wait-c",
+       "f": "took-it-for-wait-f"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Sliced banana for Wednesday’s oatmeal",
+      "g": "d",
+      "e": {
+       "c": "took-it-for-wait-c",
+       "f": "took-it-for-wait-f"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Crisp potato wedges for Thursday",
+      "g": "d",
+      "e": {
+       "c": "took-it-for-wait-c",
+       "f": "took-it-for-wait-f"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Rice for Wednesday’s curry",
+      "g": "d",
+      "e": {
+       "c": "took-it-for-wait-c",
+       "f": "took-it-for-wait-f"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Popcorn for Friday’s film",
+      "g": "d",
+      "e": {
+       "c": "took-it-for-wait-c",
+       "f": "took-it-for-wait-f"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Avocado slices for Tuesday’s wraps",
+      "g": "d",
+      "e": {
+       "c": "took-it-for-wait-c",
+       "f": "took-it-for-wait-f"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A fried egg for Thursday’s noodles",
+      "g": "d",
+      "e": {
+       "c": "took-it-for-wait-c",
+       "f": "took-it-for-wait-f"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Cucumber salad for Friday",
+      "g": "d",
+      "e": {
+       "c": "took-it-for-wait-c",
+       "f": "took-it-for-wait-f"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-long-sunday",
+   "can": "the-long-sunday",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pre",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Beans simmer for 60 minutes and get a look every ten. Chopping takes 25, a dressing 5. One cook.",
+      "a": "60 minutes",
+      "no": {
+       "90 minutes": "one-thing-at-a-time",
+       "30 minutes": "two-jobs-for-one-pair-of-hands"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Stew: 15 minutes of work, then 90 of simmering. Salad: 20 minutes of work. One cook.",
+      "a": "105 minutes",
+      "no": {
+       "125 minutes": "one-thing-at-a-time",
+       "90 minutes": "two-jobs-for-one-pair-of-hands"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Roots roast for 40 minutes at 425°F. A cake needs 40 minutes at 325°F. One oven.",
+      "a": "80 minutes",
+      "no": {
+       "40 minutes": "two-jobs-for-one-pair-of-hands",
+       "not at all, buy both": "all-or-nothing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A cook starts the dressing, then the salad, then puts the beans on. All are waiting for the beans.",
+      "a": "the beans",
+      "no": {
+       "the salad": "one-thing-at-a-time",
+       "all three at once": "two-jobs-for-one-pair-of-hands"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Barley boils while Dad has to fetch a child from practice.",
+      "a": "heat off; go on afterwards",
+      "no": {
+       "low heat, back in 20 minutes": "two-jobs-for-one-pair-of-hands",
+       "lid on, high heat, be quick": "one-thing-at-a-time"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Five boxes of the same noodles were made. By Wednesday nobody wants them.",
+      "a": "parts that can be mixed anew",
+      "no": {
+       "five boxes of another dish": "all-or-nothing",
+       "ten boxes, for two weeks": "counts-days-wrong"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“I only washed the lettuce and cooked the beans. That is no real prep.”",
+      "a": "it saves time all the same",
+      "no": {
+       "right, it needs full meals": "all-or-nothing",
+       "right, it needs more people": "forgets-the-eaters"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Soup is cooked on Sunday. Six people eat one bowl each on Monday, Wednesday and Friday.",
+      "a": "frozen on Sunday",
+      "no": {
+       "kept cold until Friday": "counts-days-wrong",
+       "eaten on Monday as well": "all-or-nothing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A box in the refrigerator says “stew”. Nothing else.",
+      "a": "the day it was cooked",
+      "no": {
+       "the name of the cook": "forgets-the-eaters",
+       "the full recipe on the lid": "all-or-nothing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Chili was cooked on Sunday. It is Friday, and it smells fine.",
+      "a": "no, it had to be used by Thursday",
+      "no": {
+       "yes, the week is not over yet": "counts-days-wrong",
+       "yes, if all of it is eaten now": "all-or-nothing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A deep pot of soup goes into the refrigerator as it is, hot and full.",
+      "a": "shallow boxes",
+      "no": {
+       "the counter until bedtime": "one-thing-at-a-time",
+       "a second night in the pot": "counts-days-wrong"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Cooked at 4:00: beans and barley. Everybody eats at 5:00. At 7:30 somebody remembers the pots.",
+      "a": "throw the rest away",
+      "no": {
+       "cool it now and use it soon": "counts-days-wrong",
+       "boil it hard and keep it": "all-or-nothing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Rice was cooked for Monday. The plan has more of it on Thursday.",
+      "a": "cook new rice on Thursday",
+      "no": {
+       "keep it four days, like beans": "counts-days-wrong",
+       "leave out Thursday’s dinner": "all-or-nothing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Three people, five dinners. The soup makes 8 bowls.",
+      "a": "2, and 2 bowls over",
+      "no": {
+       "5, with less for each": "counts-days-wrong",
+       "8, one bowl a day": "all-or-nothing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The family has $30 for the week. Beans cost $4, roots $6, eggs $5, noodles $3, fruit $7.",
+      "a": "$5",
+      "no": {
+       "$25": "counts-days-wrong",
+       "nothing": "forgets-the-eaters"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The kitchen has one hot plate and one pot.",
+      "a": "beans first, then sauce in the same pot",
+      "no": {
+       "beans and sauce at the same time": "two-jobs-for-one-pair-of-hands",
+       "no plan; it needs a large kitchen": "all-or-nothing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "No freezer at home.",
+      "a": "two smaller sessions a week",
+      "no": {
+       "one session, food for seven days": "counts-days-wrong",
+       "no cooking ahead at all": "all-or-nothing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Lena likes carrots raw, her brother likes them soft.",
+      "a": "some stay raw, some are roasted",
+      "no": {
+       "both eat what the plan says": "forgets-the-eaters",
+       "two whole meals every evening": "all-or-nothing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A friend comes to eat on Tuesday and is allergic to sesame. The sauce has tahini.",
+      "a": "a sauce without it, in a clean pan",
+      "no": {
+       "the same sauce, a small spoon only": "forgets-the-eaters",
+       "the sauce apart, on the same plate": "all-or-nothing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Your aunt works nights. The boxes are planned for 6 p.m.",
+      "a": "a box that she can warm at her hour",
+      "no": {
+       "dinner at 6, as for all others": "forgets-the-eaters",
+       "no box, she is not there": "all-or-nothing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Dried beans soak overnight. The session is on Sunday at 10.",
+      "a": "Saturday evening",
+      "no": {
+       "Sunday at 10": "one-thing-at-a-time",
+       "Wednesday": "counts-days-wrong"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Frozen chili is planned for Thursday evening.",
+      "a": "chili into the refrigerator",
+      "no": {
+       "chili onto the counter": "one-thing-at-a-time",
+       "chili back into the freezer": "counts-days-wrong"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You help on Sunday. Grandpa cooks.",
+      "a": "plan, labels and the clock",
+      "no": {
+       "the hot tray, while he is out": "two-jobs-for-one-pair-of-hands",
+       "nothing until all is cooked": "one-thing-at-a-time"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Peeling takes 12 minutes for one person. Two people have a peeler each.",
+      "a": "6 minutes",
+      "no": {
+       "0 minutes": "two-jobs-for-one-pair-of-hands",
+       "12 minutes": "one-thing-at-a-time"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Water comes to the boil in 10 minutes.",
+      "a": "open cans, set out boxes",
+      "no": {
+       "watch the pot and wait": "one-thing-at-a-time",
+       "take a walk around the block": "two-jobs-for-one-pair-of-hands"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "After the session: “The sweet potatoes were soft too early, the beans too late.”",
+      "a": "beans first, roots later",
+      "no": {
+       "never cook these two again": "all-or-nothing",
+       "one dish on each day": "one-thing-at-a-time"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The plan is full: seven dinners, all cooked on Sunday. On Tuesday the neighbors invite you.",
+      "a": "one or two open evenings",
+      "no": {
+       "a stricter plan": "all-or-nothing",
+       "eating twice on Tuesday": "counts-days-wrong"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A blog says: “Everybody should cook ahead on Sunday.”",
+      "a": "it suits some homes, not all",
+      "no": {
+       "real cooks do it every week": "all-or-nothing",
+       "those who do not are lazy": "forgets-the-eaters"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two dishes, one oven at 400°F: roots 45 minutes, peppers 20. Both should be ready together.",
+      "a": "25 minutes after the roots",
+      "no": {
+       "together with the roots": "two-jobs-for-one-pair-of-hands",
+       "when the roots are out": "one-thing-at-a-time"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "One session makes the sauce, the beans and the dressing in 90 minutes. Alone they take 30, 70 and 15.",
+      "a": "25 minutes",
+      "no": {
+       "115 minutes": "two-jobs-for-one-pair-of-hands",
+       "nothing": "one-thing-at-a-time"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "draw-the-session",
+   "can": "draw-the-session",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "jobs": "beans 5 min work + 60 simmer; roots 15 work + 40 in the oven; dressing 5 work",
+      "who": "one grown-up at the heat, and you",
+      "key": "beans at 0; roots worked on from 5 to 20, oven 20 to 60; dressing meanwhile; ready at 65 in place of 125"
+     },
+     {
+      "jobs": "soup 20 work + 30 simmer; eggs 1 work + 12 boil; salad 10 work",
+      "who": "one grown-up alone, two burners",
+      "key": "soup at 0; at 20 it simmers; eggs from 20 to 33; salad from 21 to 31; ready at 50 in place of 73"
+     },
+     {
+      "jobs": "stew 25 work + 90 simmer; bread dough 15 work + 60 rise + 30 oven",
+      "who": "one grown-up at the heat, and you at the dough",
+      "key": "both start at 0; dough rises 15 to 75, bakes 75 to 105; stew ready at 115 in place of 220"
+     },
+     {
+      "jobs": "tray one 30 in the oven at 400°F; tray two 30 at 400°F; sauce 10 work + 20 simmer",
+      "who": "one grown-up, an oven with room for two trays",
+      "key": "both trays together, the sauce beside them: 30 minutes in place of 90"
+     },
+     {
+      "jobs": "chili 20 work + 60 simmer; barley 2 work + 40 simmer; carrots to wash and scrub, 10",
+      "who": "one hot plate only, and you",
+      "key": "chili 0 to 80, barley after it, 80 to 122; carrots during the simmering; only the carrots save time: 122 in place of 132"
+     }
+    ]
+   },
+   "materials": "squared paper, one square for 5 minutes, three colors",
+   "setup": "the jobs: {jobs} | who and what: {who}",
+   "ask": "draw a lane for each pair of hands, one for the stove, one for the oven | color hands-on time dark, waiting time light | begin with the longest wait | shift the bars until no lane does two things at once | write a name in each bar; stove, oven, sharp blades and raw meat get a grown-up’s name | how long is it now? how long would it be one after the other? | compare: {key}",
+   "watch": [
+    {
+     "see": "two dark bars lie above each other in one lane",
+     "means": "one pair of hands cannot do both",
+     "next": "shift one, or give it to someone else"
+    },
+    {
+     "see": "the plan is as long as before",
+     "means": "the long wait may stand at the end",
+     "next": "move it to the start and look again"
+    },
+    {
+     "see": "your own name stands at the stove",
+     "means": "heat is for a grown-up",
+     "next": "take the clock, the cold jobs and the labels"
+    },
+    {
+     "see": "there is a gap with nothing in it",
+     "means": "a pause is allowed",
+     "next": "or put the washing-up there"
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "five-parts-many-dinners",
+   "can": "five-parts-many-dinners",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "parts": "black beans, roasted sweet potato, washed lettuce, lime dressing, eggs boiled in the shell",
+      "home": "two people, little money",
+      "key": "Monday bowl, Tuesday wraps, Wednesday egg salad, Thursday soup from the rest; Friday from the freezer"
+     },
+     {
+      "parts": "red lentils, tomato sauce, barley, raw carrots, yogurt",
+      "home": "five people, one hot plate",
+      "key": "Monday barley with sauce, Tuesday lentil soup, Wednesday sauce with lentils on bread; Thursday barley salad"
+     },
+     {
+      "parts": "roast chicken by a grown-up, noodles, frozen peas, cabbage, peanut-free soy dressing",
+      "home": "four people, one allergic to peanuts",
+      "key": "Monday chicken with cabbage, Tuesday cold noodles with peas, Wednesday chicken soup; Thursday slaw; soy sauce often holds wheat, so read labels"
+     },
+     {
+      "parts": "chickpeas, cooked beets, flat bread, cucumber, tahini sauce",
+      "home": "three people; one comes home at 9 p.m.",
+      "key": "Monday beet bowl, Tuesday flat bread with chickpeas, Wednesday spread from the rest; a closed box for 9 p.m."
+     },
+     {
+      "parts": "nothing cooked: washed greens, cut fruit, oats, cans of beans, bread",
+      "home": "a room without a stove",
+      "key": "Monday bean salad, Tuesday oats with fruit, Wednesday bread and spread; cut fruit by Tuesday; it counts as prep too"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "cooked or made ready on Sunday: {parts} | for: {home}",
+   "ask": "draw a table: parts across, Monday to Friday down | mark which parts go into which dinner | no part comes on every day; at least three dinners look different | write the last day beside each part | what is frozen on Sunday, and what is made fresh? | one way: {key} | ask somebody: which of these would you like?",
+   "watch": [
+    {
+     "see": "every dinner is the same bowl",
+     "means": "the parts are new, the shape is not",
+     "next": "change what holds it: bread, soup, noodles"
+    },
+    {
+     "see": "a part from Sunday is planned for Friday",
+     "means": "that is day five",
+     "next": "freeze it on Sunday or move it"
+    },
+    {
+     "see": "you wrote down how much each person should eat",
+     "means": "that is theirs to decide",
+     "next": "plan what is there, not who eats what"
+    },
+    {
+     "see": "somebody would like none of it",
+     "means": "a plan without the eaters fails",
+     "next": "ask for one wish and fit it in"
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food | nobody writes down or counts what people at home eat"
+  }
+ ],
+ "left_out": {
+  "choosing dinners for a week": "meal-planning-basics",
+  "one meal ready at one time": "timing-multiple-dishes-coordination",
+  "food safety in full": "food-temperature-safety"
+ },
+ "sources": [
+  "https://www.cdc.gov/food-safety/prevention/index.html, https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling and the rice row (all through practice/SAFETY-FACTS.md: 2 hours, 1 above 90°F, 40°F, 165°F, 3 to 4 days, rice within a day)",
+  "which dishes stand freezing well (soup, beans, sauce) and which do not (salad, raw cucumber, boiled potato pieces): from memory, please check",
+  "timelines and sums: worked out by script",
+  "https://nchfp.uga.edu/how/freeze/freeze-general-information/foods-that-do-not-freeze-well/ (opened: salad vegetables, boiled potatoes, cooked rice and noodles freeze badly)"
+ ],
+ "lines": {
+  "wait.c": "up to four days in the cold are fine for this dish",
+  "wait.f": "its turn comes after day four",
+  "wait.d": "waiting would spoil it",
+  "wait.r1": "two days in the cold are fine, and it warms up well",
+  "wait.r2": "it only has to wait one day",
+  "wait.r3": "day three is within the limit",
+  "wait.r4": "they are fine for two days in the cold",
+  "wait.r5": "three days are within the limit",
+  "wait.r6": "it keeps in a closed box",
+  "wait.r7": "grains other than rice keep three to four days",
+  "wait.r8": "day four is the last one",
+  "wait.r9": "they wait plain and get their dressing later",
+  "wait.r10": "Sunday to Wednesday is three days",
+  "wait.r11": "that would be day five in the cold",
+  "wait.r12": "six days are too long in the cold",
+  "wait.r13": "seven days: only the freezer holds it",
+  "wait.r14": "months are a matter for the freezer",
+  "wait.r15": "day five is past the limit",
+  "wait.r16": "cooked beans stand freezing well",
+  "wait.r17": "nine days are far past the limit",
+  "wait.r18": "smooth soup stands the frost, and Friday is past the limit",
+  "wait.r19": "they thaw in the refrigerator the day before",
+  "wait.r20": "one pan now, one much later",
+  "wait.r21": "dressed leaves go limp within hours",
+  "wait.r22": "by our rule rice is eaten within a day",
+  "wait.r23": "it turns soft in a box",
+  "wait.r24": "it turns brown and soft",
+  "wait.r25": "they lose the crust in the cold",
+  "wait.r26": "three days are too long for rice",
+  "wait.r27": "steam and time make it tough",
+  "wait.r28": "cut avocado turns brown",
+  "wait.r29": "it is quick, and warming makes it rubbery",
+  "wait.r30": "the salt pulls water out, and it swims by then",
+  "wait": "Sunday is the day for cooking ahead. Where does this wait until its turn?",
+  "pre.i1": "How short can the session be?",
+  "pre.i1.why": "the chopping and the dressing fit into the time in which the beans simmer",
+  "pre.i2": "How long in all?",
+  "pre.i2.why": "the salad fits into the simmering: 15 + 90 = 105",
+  "pre.i3": "How long is the oven busy, at least?",
+  "pre.i3.why": "two heats cannot share one oven, so they go one after the other",
+  "pre.i4": "What should have come first?",
+  "pre.i4.why": "what takes longest starts, and the quick things fill the wait",
+  "pre.i5": "What now?",
+  "pre.i5.why": "nobody leaves the home while the stove is on",
+  "pre.i6": "What would help next time?",
+  "pre.i6.why": "beans, roots and a sauce can become a bowl, a wrap or a soup",
+  "pre.i7": "What do you answer?",
+  "pre.i7.why": "a washed salad and cooked beans make three evenings shorter",
+  "pre.i8": "What happens to Friday’s part?",
+  "pre.i8.why": "Friday is day five; it thaws in the refrigerator from Thursday on",
+  "pre.i9": "What is missing most?",
+  "pre.i9.why": "without the day nobody knows how long it has been there",
+  "pre.i10": "Eat it?",
+  "pre.i10.why": "3 to 4 days; the nose does not find every germ",
+  "pre.i11": "What is better?",
+  "pre.i11.why": "flat boxes cool through quickly; they may go in warm",
+  "pre.i12": "What now?",
+  "pre.i12.why": "three and a half hours are more than two; boiling again does not take away every poison",
+  "pre.i13": "What do you change?",
+  "pre.i13.why": "our rule for rice is one day, cooled within the hour if you can",
+  "pre.i14": "How many full dinners is that?",
+  "pre.i14.why": "8 ÷ 3 = 2, remainder 2",
+  "pre.i15": "What is left?",
+  "pre.i15.why": "4 + 6 + 5 + 3 + 7 = 25, and 30 − 25 = 5",
+  "pre.i16": "Which plan can work?",
+  "pre.i16.why": "one pot does one job after the other",
+  "pre.i17": "What does the plan look like?",
+  "pre.i17.why": "Sunday reaches to Thursday at most; a second one on Wednesday covers the rest",
+  "pre.i18": "How do the parts help?",
+  "pre.i18.why": "one bag of carrots, two ways, one session",
+  "pre.i19": "What do you plan?",
+  "pre.i19.why": "a trace can be enough; ask the friend and read the labels",
+  "pre.i20": "What would be kind?",
+  "pre.i20.why": "a plan follows the people",
+  "pre.i21": "When does the soaking start?",
+  "pre.i21.why": "soaking is the first step of the plan, on the day before",
+  "pre.i22": "What goes on Wednesday’s line?",
+  "pre.i22.why": "it thaws in the cold, never on the counter",
+  "pre.i23": "Which job is yours?",
+  "pre.i23.why": "the reader plans, washes, mixes cold things and writes; heat and sharp blades are for him",
+  "pre.i24": "How long now, about?",
+  "pre.i24.why": "the work can be shared",
+  "pre.i25": "What is a good use of them?",
+  "pre.i25.why": "the hands are free, and the cook stays in the kitchen",
+  "pre.i26": "What do you write down?",
+  "pre.i26.why": "the next plan starts from the last one",
+  "pre.i27": "What would have helped?",
+  "pre.i27.why": "weeks never go quite as planned",
+  "pre.i28": "What is true?",
+  "pre.i28.why": "some people have time each evening, others work on Sunday",
+  "pre.i29": "When do the peppers go in?",
+  "pre.i29.why": "45 − 20 = 25",
+  "pre.i30": "How much time was saved?",
+  "pre.i30.why": "30 + 70 + 15 = 115, and 115 − 90 = 25"
+ }
+}

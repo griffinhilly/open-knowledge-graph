@@ -22,62 +22,92 @@ status: draft
 # The Iliad: Narrative of the Trojan War and Heroic Code
 
 ## Core Idea
-Homer's Iliad narrates a portion of the Trojan War, focusing on Achilles' wrath and its consequences. The epic explores the heroic code: the pursuit of kleos (glory) through excellence in war, and the tension between personal honor and communal obligation. The Iliad depicts the Trojan War as a cosmic event with gods intervening constantly, showing war as both heroic and devastating.
+The Iliad is an old Greek poem about a few weeks in the tenth year of the war for Troy. It begins with the anger of Achilles and ends with the funeral of Hector, his enemy. The wooden horse is not in it. It lets us see both sides, and what the war takes from them. In Turkey the walls of a city have been dug up, but no find tells of Achilles or Helen.
 
 ## How It's Best Learned
-Read the Iliad with close attention to similes, divine interventions, and the characterization of multiple heroes. Study how the epic constructs heroism and mortality through contrasting characters.
+You can do this alone or with any partner.
+
+1. Read the first ten lines of the poem in English, and then the last page.
+2. Write down with what it begins and with what it ends.
+3. List the famous scenes of Troy that you know. Ask of each: before, in or after?
+4. Read one scene in full: Hector and Andromache in book 6, or Priam and Achilles in book 24.
+5. Write what each side wants there.
+6. For the war itself, make three columns: found, disputed and only told.
+
+If you are stuck, read aloud. The poem was made for the ear.
 
 ## Common Misconceptions
-The Iliad tells the whole story of the Trojan War. (It covers only a few months; key events like the Trojan Horse don't appear.) The Iliad presents the Greeks as unambiguously heroic. (The epic treats Greeks and Trojans with complex sympathy.)
+- “The Iliad tells the whole Trojan War.” It tells a few weeks of it.
+- “The wooden horse is in the Iliad.” The Odyssey mentions it, and Virgil tells it in full, much later.
+- “The Greeks are the good ones.” The poem ends with the funeral of a Trojan, and it mourns him.
+- “Troy has been found, so the poem is true.” Walls have been found, but no Achilles.
+- “Homer wrote it at his desk.” It grew out of songs. Who gave it its form, and when, is debated.
 
 ## Questions
 
 ```yaml
-- question: "The Iliad presents the Trojan War primarily as:"
+- question: "Which of these scenes is told in the Iliad?"
   type: multiple-choice
   options:
-    - "A straightforward historical account of an actual military conflict"
-    - "An epic narrative exploring themes of honor, mortality, and fate through heroic combat"
-    - "A purely fictional entertainment with no connection to historical events"
-    - "A technical manual for ancient warfare"
-  answer: 1
-  explanation: "The Iliad is epic poetry, not history. It depicts heroic values (honor, courage, loyalty), explores mortality through fallen warriors, and enacts conflicts between human will and divine fate. Whether or not a historical Trojan War occurred, the Iliad's function is theological and philosophical, not historical documentation."
+  - "Priam goes to Achilles by night"
+  - "The wooden horse is pulled into the city"
+  - "An arrow kills the great Achilles"
+  - "Paris judges the three goddesses"
+  answer: 0
+  explanation: "Priam’s visit is told in the last book. The other scenes lie before or after the poem."
 
-- question: "In the Iliad, divine intervention in human combat serves to:"
+- question: "A layer from about 1180 BC at Hisarlik shows traces of fire and arrowheads. What may one say?"
   type: multiple-choice
   options:
-    - "Make clear that mortals have no agency or responsibility"
-    - "Establish that human honor and effort matter even when divine forces shape outcomes—a negotiation between human and divine agency"
-    - "Provide entertainment without philosophical meaning"
-    - "Prove Greek gods existed"
-  answer: 1
-  explanation: "Divine intervention complicates agency. Achilles acts heroically, but divine forces (Apollo, Athena) shape outcomes. This establishes that heroism is not determined solely by human effort but exists within networks of cosmic relationship. Mortals remain responsible for their conduct, but outcomes depend on divine will."
+  - "Achilles fought and won his fame there"
+  - "The Greeks won the war in that year"
+  - "The city burned, perhaps in a fight"
+  - "Homer saw the city burn himself"
+  answer: 2
+  explanation: "The finds show fire and weapons. Who fought against whom, and why, they do not say."
 
-- question: "The Iliad is best understood as a historical document that accurately reports events from the Trojan War."
+- question: "The Iliad ends with the fall of Troy."
   type: true-false
   answer: false
-  explanation: "The Iliad is epic poetry with theological and philosophical functions. Whether influenced by historical events, it is literature, not history. Understanding the Iliad requires reading it as poetry and philosophy, not historical reporting."
+  explanation: "It ends with the funeral of Hector. The city is still standing then."
 
-- question: "The Iliad explores themes of mortality, honor, and the limits of human power through the fates of warriors like Achilles and Hector."
+- question: "The Iliad shows the people of Troy with sympathy, too."
   type: true-false
   answer: true
-  explanation: "These themes are central to the Iliad. The epic is fundamentally concerned with how mortals face death, achieve honor, and navigate between human will and fate."
+  explanation: "Hector says goodbye to his wife and child, and Priam weeps for his son. The poem ends with mourning in Troy."
 
-- question: "Explain how the Iliad functions as an exploration of mortality and human limitation through the lens of heroic warfare."
+- question: "“Troy has been found, so the Trojan War is a fact.” What do you say to that?"
   type: short-answer
-  answer: "The Iliad depicts heroic warriors (Achilles, Hector, Ajax) pursuing honor and glory through combat, fully aware that mortality awaits them. Glory, honor, and legacy are the only permanence available to mortals facing inevitable death. Heroism is not escape from mortality but meaningful action in the face of it. Hector fights knowing he will die. Achilles chooses a short glorious life over a long obscure one. The epic explores what it means to be human—aware of mortality yet striving for meaning, honor, and legacy. Divine forces shape events, but mortals remain responsible for courage and conduct."
-  explanation: "This existential theme is why the Iliad endures. It addresses fundamental human concerns about mortality, meaning, and how to live knowingly facing death."
+  answer: "A city with walls has been found, and one of its layers burned. No find speaks of Helen, Achilles or a war of ten years. Whether there was such a war is disputed."
+  explanation: "A real place does not make every event of a poem real. One has to ask what exactly was found."
 ```
 
 ## Explainer
 
+“Sing, O goddess, the anger of Achilles son of Peleus, that brought countless ills upon the Achaeans.” The first line does not name the war or Helen. It names one man’s anger.
 
-The Iliad is an epic poem depicting the Greek siege of Troy during the Trojan War. But it is not primarily a historical or military document; it is an exploration of heroism, mortality, and the relationship between human agency and divine will.
+The Iliad is a poem of more than fifteen thousand lines in 24 books. It was made for hearing. It was probably written down in the eighth or seventh century BC. The Greeks called its poet Homer. We know nothing certain about him.
 
-**The Iliad explores mortality through heroic combat.** Warriors like Achilles and Hector know they will die; their pursuit of honor and glory is meaningful precisely because it stands against mortality. The epic traces how mortals achieve meaning and legacy not through escape from death but through heroic action in the face of it. Hector fights knowing he will be killed. Achilles chooses a short glorious life over a long obscure one. This is the central insight: heroism is how mortals respond to mortality.
+Agamemnon, the leader of the Greeks, insults Achilles. Achilles stops fighting. His friend Patroclus goes out in his armor and is killed by Hector. Achilles goes back and kills Hector. Then Hector’s father, King Priam, goes by night to his enemy. Both weep, and Achilles gives him the body. The last line is “Thus, then, did they celebrate the funeral of Hector tamer of horses.”
 
-**Divine forces intervene throughout, complicating human agency.** Gods favor particular warriors, shape outcomes, appear in dreams and visions. Yet mortals remain responsible for their conduct. The interplay of human effort and divine will establishes the theological framework the epic operates within—one where both matter and neither is autonomous.
+Other poems tell how the war began, how Achilles died, and about the horse and the end of the city.
 
-**The Iliad uses heroic warfare to explore universal human concerns.** Combat provides a lens for examining courage, honor, justice, and mortality. The detailed similes comparing warriors to natural forces emphasize both the beauty and horror of human mortality. The epic does not glorify war but explores its meaning for those who fight it.
+Here is an example, the farewell in book 6.
 
-**Whether a historical Trojan War occurred is philosophically secondary.** The Iliad's function is literary and theological, not historical documentation. We read it for its exploration of human limitations and heroic response, not for factual accuracy about ancient warfare.
+Step 1: Hector and Andromache speak on the wall.
+
+Step 2: she wants him to stay. “Your valour will bring you to destruction,” she says.
+
+Step 3: he wants to protect them, and not to stand there as a coward.
+
+Step 4: he knows that “the day will surely come when mighty Ilius shall be destroyed.” Ilius is Troy.
+
+Step 5: the poem shows the enemy of the Greeks as a father whose helmet frightens his little boy.
+
+Step 6: so it is a poem about war that takes both sides seriously.
+
+At Hisarlik, in Turkey, lie nine main layers of cities. Schliemann dug there from 1870 on. The gold that he took for Priam’s was a thousand years too old. A layer from about 1180 BC shows fire and arrowheads. Letters of the Hittites name a place Wilusa, which many take for Troy.
+
+Digging cannot show why somebody was angry. Whether there was one great war is disputed.
+
+The war in the poem also takes women and children as captives. The poem does not hide their grief.

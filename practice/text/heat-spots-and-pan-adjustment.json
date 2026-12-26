@@ -1,0 +1,230 @@
+{
+ "title": "Hot spots in the pan",
+ "intro": "You are learning to read a pattern of browning, find its cause and share the heat fairly.",
+ "errors": {
+  "blames-the-food": {
+   "means": "You may look for the cause in the food only, since the food is what you see.",
+   "next": "Ask yourself: is the same place dark each time?"
+  },
+  "turns-a-ring": {
+   "means": "You may turn the pan against a ring, since turning is the best-known trick.",
+   "next": "Draw the ring and turn it: does it look any different?"
+  },
+  "more-heat-mends-it": {
+   "means": "You may turn up the heat because pale parts seem to need more.",
+   "next": "Ask yourself: what happens to the dark parts then?"
+  },
+  "iron-is-even": {
+   "means": "You may think heavy iron heats evenly because it holds heat well.",
+   "next": "Ask yourself: does it hold heat, or does it pass it on?"
+  },
+  "one-look-is-enough": {
+   "means": "You may decide after a single try because the picture was so clear.",
+   "next": "Ask yourself: what would the second one look like?"
+  },
+  "slip-in-the-sum": {
+   "means": "Your way may be right and a number not, since several steps follow.",
+   "next": "Write the sum for each piece on its own line."
+  },
+  "took-it-for-spt-p": {
+   "means": "You may have looked to the pan because it is what the food touches.",
+   "next": "Ask yourself: would another pan on this burner do the same?"
+  },
+  "took-it-for-spt-b": {
+   "means": "You may have looked to the burner because the heat comes from there.",
+   "next": "Ask yourself: would it follow the pan to another burner?"
+  },
+  "took-it-for-spt-f": {
+   "means": "You may have looked to the food because it shows the result.",
+   "next": "Ask yourself: do all pieces have the same size, wetness and room?"
+  }
+ },
+ "tasks": {
+  "what-makes-the-pattern": {
+   "title": "What makes the pattern?",
+   "about": "This checks that you can tell pan, burner and food apart as causes."
+  },
+  "read-the-toast": {
+   "title": "Read the toast",
+   "about": "This checks that you can read a pattern and choose a change that fits it."
+  },
+  "map-from-a-picture": {
+   "title": "A map from toast",
+   "materials": "Squared paper and a brown pencil",
+   "setup": "Nine slices lay in a pan, three rows of three, seen from the handle. 0 is white and 5 is black.\n{grid}\nAfter a change:\n{second}",
+   "say": "Draw both squares and shade them.\nDescribe the pattern in four words.\nDoes it belong to the pan, the burner or the bread? Which number tells you?\nChoose a remedy: turn the pan, trade places, another burner, less heat or wait longer.\nSay which remedy would do nothing here, and why.\nCompare with this answer:\n{key}\nShade the square that you expect after your remedy.",
+   "watch": [
+    {
+     "see": "If you turn a round pattern:",
+     "means": "It looks the same after the turn.",
+     "next": "Cut the square out and try it with paper."
+    },
+    {
+     "see": "If you name a cause from the first square alone:",
+     "means": "Many causes give the same picture.",
+     "next": "Use the second square as proof."
+    },
+    {
+     "see": "If you want to try it at your own stove:",
+     "means": "A grown-up does it, with bread and a steel or iron pan.",
+     "next": "Stay 3 feet away and draw what comes out."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "1 2 1 / 2 5 2 / 1 2 1": "1 2 1\n2 5 2\n1 2 1",
+    "the pan was turned by a quarter: 1 2 1 / 2 5 2 / 1 2 1": "The pan was turned by a quarter:\n1 2 1\n2 5 2\n1 2 1",
+    "hot in the middle; turning does nothing, since it is round; trade places or take a larger burner": "It is hot in the middle.\nTurning does nothing, since the pattern is round.\nTrade places, or take a larger burner.",
+    "4 2 1 / 4 2 1 / 4 2 1": "4 2 1\n4 2 1\n4 2 1",
+    "the pan was turned by half a turn: 1 2 4 / 1 2 4 / 1 2 4": "The pan was turned by half a turn:\n1 2 4\n1 2 4\n1 2 4",
+    "one side is hot; seen from the handle it changed sides, so it belongs to the burner; center the pan, or turn it halfway through": "One side is hot. Seen from the handle it changed sides, so it belongs to the burner.\nCenter the pan, or turn it halfway through.",
+    "2 2 2 / 2 2 0 / 2 2 2": "2 2 2\n2 2 0\n2 2 2",
+    "the pan was turned by a quarter: 2 2 2 / 2 2 0 / 2 2 2": "The pan was turned by a quarter:\n2 2 2\n2 2 0\n2 2 2",
+    "a pale place that moves with the pan: a dent; do not put food there": "A pale place that moves with the pan: a dent.\nDo not put food there.",
+    "3 3 3 / 3 3 3 / 3 3 3": "3 3 3\n3 3 3\n3 3 3",
+    "new bread, one wet slice in the middle: 3 3 3 / 3 1 3 / 3 3 3": "New bread, with one wet slice in the middle:\n3 3 3\n3 1 3\n3 3 3",
+    "an even pan; the wet slice made the difference, so the cause is the food": "The pan is even.\nThe wet slice made the difference, so the cause is the food.",
+    "1 4 1 / 4 1 4 / 1 4 1": "1 4 1\n4 1 4\n1 4 1",
+    "medium heat and three minutes of waiting before the bread: 2 3 2 / 3 2 3 / 2 3 2": "Medium heat and three minutes of waiting before the bread:\n2 3 2\n3 2 3\n2 3 2",
+    "a ring from the flame; slow warming evened it out; then trade places": "A ring from the flame.\nSlow warming evened it out. Then trade places."
+   }
+  },
+  "fair-shares-of-heat": {
+   "title": "Fair shares of heat",
+   "materials": "Paper and a pencil. Paper circles as pieces, if you like.",
+   "setup": "The pan: {pan}\nThe pieces: {pieces}",
+   "say": "Make a table: minutes down and pieces across.\nFor each minute, write the units that each piece gets.\nChange places until all have the same sum.\nHow few changes are enough?\nCompare with this answer:\n{key}\nNow forget one change. Which piece burns, and which stays pale?\nWrite a rule in one sentence, with a reason, that holds for any number of pieces.",
+   "watch": [
+    {
+     "see": "If two pieces are equal and one is not:",
+     "means": "Two traded places, and the third stood still.",
+     "next": "Let all move on by one place."
+    },
+    {
+     "see": "If your changes come at uneven times:",
+     "means": "Then the hot place is not shared fairly.",
+     "next": "Divide the minutes by the number of pieces."
+    },
+    {
+     "see": "If you found a way with fewer changes:",
+     "means": "It may be right, so check the sums.",
+     "next": "Show it to a partner, or add it up once more."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "left 5 units a minute, right 3": "left 5 units a minute, right 3",
+    "two, 10 minutes": "two, for 10 minutes",
+    "one change after 5 minutes: 25 + 15 = 40 for both": "One change after 5 minutes: 25 + 15 = 40 for both.",
+    "middle 6, rim 3": "middle 6, rim 3",
+    "one in the middle, two at the rim, 12 minutes": "one in the middle and two at the rim, for 12 minutes",
+    "each piece 4 minutes in the middle: 24 + 8 × 3 = 48 for all; two changes": "Each piece spends 4 minutes in the middle: 24 + 8 × 3 = 48 for all.\nTwo changes.",
+    "back 4, front 2": "back 4, front 2",
+    "four, two at the back and two in front, 6 minutes": "four, two at the back and two in front, for 6 minutes",
+    "one change after 3 minutes: 12 + 6 = 18 for all": "One change after 3 minutes: 12 + 6 = 18 for all.",
+    "hot place 8, all others 4": "hot place 8, all others 4",
+    "four, one of them on the hot place, 8 minutes": "four, one of them on the hot place, for 8 minutes",
+    "each 2 minutes on the hot place: 16 + 6 × 4 = 40 for all; three changes": "Each spends 2 minutes on the hot place: 16 + 6 × 4 = 40 for all.\nThree changes.",
+    "left 5, middle 4, right 3": "left 5, middle 4, right 3",
+    "three in a row, 6 minutes": "three in a row, for 6 minutes",
+    "each 2 minutes in each place: 10 + 8 + 6 = 24 for all; two changes": "Each spends 2 minutes in each place: 10 + 8 + 6 = 24 for all.\nTwo changes."
+   }
+  }
+ },
+ "lines": {
+  "spt.p": "Metal, thickness or shape.",
+  "spt.b": "Where the heat comes in.",
+  "spt.f": "Size, water or crowding.",
+  "spt.r1": "The thin metal cannot spread the heat.",
+  "spt.r2": "The base is no longer flat.",
+  "spt.r3": "It follows the pan.",
+  "spt.r4": "Iron passes heat on slowly.",
+  "spt.r5": "Its base is warped.",
+  "spt.r6": "Copper passes heat on faster.",
+  "spt.r7": "No contact there.",
+  "spt.r8": "Another metal.",
+  "spt.r9": "The handle draws heat away, wherever it stands.",
+  "spt.r10": "The base decides.",
+  "spt.r11": "It was off center.",
+  "spt.r12": "It changes with the burner.",
+  "spt.r13": "No flame there.",
+  "spt.r14": "It does not follow the pan.",
+  "spt.r15": "The stove is not level.",
+  "spt.r16": "The coil is broken there.",
+  "spt.r17": "Shut the window and it stops.",
+  "spt.r18": "The ends have no heat below.",
+  "spt.r19": "It stays with the flame.",
+  "spt.r20": "It stays with the stove.",
+  "spt.r21": "It needs more time.",
+  "spt.r22": "Water has to boil away first.",
+  "spt.r23": "Steam cannot get out.",
+  "spt.r24": "Sugar burns sooner.",
+  "spt.r25": "It was colder.",
+  "spt.r26": "Size decides.",
+  "spt.r27": "No contact with the pan.",
+  "spt.r28": "Fat carries heat into them.",
+  "spt.r29": "Just the bumps touch the metal.",
+  "spt.r30": "It goes with the chop.",
+  "spt": "Where does this come from? Tap one. Then tap the check mark.",
+  "tst.i1": "What pattern is it? Tap one. Then tap the check mark.",
+  "tst.i1.why": "The burner is small for this pan.",
+  "tst.i2": "What does that rule out? Tap one. Then tap the check mark.",
+  "tst.i2.why": "The place stayed dark, the bread was new.",
+  "tst.i3": "What changes? Tap one. Then tap the check mark.",
+  "tst.i3.why": "Let food change places between middle and rim.",
+  "tst.i4": "What happens? Tap one. Then tap the check mark.",
+  "tst.i4.why": "Each half gets 2 minutes in the hot place.",
+  "tst.i5": "What is the easiest order? Tap one. Then tap the check mark.",
+  "tst.i5.why": "The pieces trade places.",
+  "tst.i6": "What comes next? Tap one. Then tap the check mark.",
+  "tst.i6.why": "More heat makes every place hotter.",
+  "tst.i7": "Which is more even? Tap one. Then tap the check mark.",
+  "tst.i7.why": "Slow warming gives heat time to spread; a steel or iron pan, never an empty nonstick one.",
+  "tst.i8": "What is right in it? Tap one. Then tap the check mark.",
+  "tst.i8.why": "Holding heat and spreading heat are two things.",
+  "tst.i9": "Which spreads heat fastest? Tap one. Then tap the check mark.",
+  "tst.i9.why": "That is why some pans have a core of copper or aluminum.",
+  "tst.i10": "What is the core for? Tap one. Then tap the check mark.",
+  "tst.i10.why": "Steel is tough and slow, aluminum is quick.",
+  "tst.i11": "What do you know about the pan? Tap one. Then tap the check mark.",
+  "tst.i11.why": "Look whether the next pancake is dark in the same place.",
+  "tst.i12": "What now? Tap one. Then tap the check mark.",
+  "tst.i12.why": "The same place three times is a pattern.",
+  "tst.i13": "Where does the spot belong? Tap one. Then tap the check mark.",
+  "tst.i13.why": "It stayed over the same place of the stove.",
+  "tst.i14": "Where does the spot belong? Tap one. Then tap the check mark.",
+  "tst.i14.why": "It moved along with the pan.",
+  "tst.i15": "How many units does it get? Tap one. Then tap the check mark.",
+  "tst.i15.why": "3 × 4 + 3 × 2 = 18.",
+  "tst.i16": "How long does it take? Tap one. Then tap the check mark.",
+  "tst.i16.why": "18 ÷ 2 = 9.",
+  "tst.i17": "What does each side get? Tap one. Then tap the check mark.",
+  "tst.i17.why": "4 × 5 + 4 × 3 = 32 for both.",
+  "tst.i18": "What do the two sides get? Tap one. Then tap the check mark.",
+  "tst.i18.why": "6 × 5 + 2 × 3 = 36, and 6 × 3 + 2 × 5 = 28.",
+  "tst.i19": "When do they change? Tap one. Then tap the check mark.",
+  "tst.i19.why": "12 ÷ 4 = 3.",
+  "tst.i20": "What do you expect? Tap one. Then tap the check mark.",
+  "tst.i20.why": "The flame does not reach the outer part.",
+  "tst.i21": "Why? Tap one. Then tap the check mark.",
+  "tst.i21.why": "The ring moves, so its edge is spread out.",
+  "tst.i22": "What is a good way? Tap one. Then tap the check mark.",
+  "tst.i22.why": "Hot air comes from all sides; a grown-up moves the pan, if it is made for the oven.",
+  "tst.i23": "What do you say? Tap one. Then tap the check mark.",
+  "tst.i23.why": "A coated pan never stands empty on the heat.",
+  "tst.i24": "What do you say? Tap one. Then tap the check mark.",
+  "tst.i24.why": "Water in hot oil jumps out of the pan.",
+  "tst.i25": "What does the cook do? Tap one. Then tap the check mark.",
+  "tst.i25.why": "Smoke comes before fire; no water, and a lid is at hand.",
+  "tst.i26": "What do you do? Tap one. Then tap the check mark.",
+  "tst.i26.why": "Do not fight it; if no grown-up comes at once, everyone leaves and calls 911 from outside.",
+  "tst.i27": "Who is right? Tap one. Then tap the check mark.",
+  "tst.i27.why": "A map belongs to one pan on one burner.",
+  "tst.i28": "What works like turning a pan? Tap one. Then tap the check mark.",
+  "tst.i28.why": "Ovens have hot places as well; a grown-up turns the tray.",
+  "tst.i29": "What should change? Tap one. Then tap the check mark.",
+  "tst.i29.why": "What lies over the hot place must not stay there.",
+  "tst.i30": "Why is that clever? Tap one. Then tap the check mark.",
+  "tst.i30.why": "An uneven pan can be useful."
+ }
+}

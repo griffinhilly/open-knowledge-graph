@@ -1,0 +1,827 @@
+{
+ "topic": "meaning-and-reference-basics",
+ "learner": "self",
+ "understand": {
+  "ref": "reference: the thing in the world that an expression picks out",
+  "sense": "sense: the way in which the expression picks it out (Gottlob Frege, 1892)",
+  "three": "two expressions can share the sense and so the thing; share the thing and differ in sense; or pick out different things",
+  "drift": "a description can pick out somebody else tomorrow, though its words mean the same: “the tallest girl in the class”",
+  "swap": "in a sentence about the thing itself you may swap two names for it and the truth stays; in a sentence about what somebody believes, wants or knows it may not stay",
+  "open": "thinkers disagree about names: for some a name has a sense, for others, such as Saul Kripke, it is tied to its bearer directly, and the puzzle about belief has to be solved in another way"
+ },
+ "can": {
+  "pair": {
+   "claim": "recognize",
+   "does": "sorts pairs by thing and by sense"
+  },
+  "swap": {
+   "claim": "transfer",
+   "does": "sees where a swap of two names can turn a truth into a falsehood"
+  },
+  "ways": {
+   "claim": "produce",
+   "does": "finds several senses for one thing and follows a description through time"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "weighs two views on what a name means"
+  }
+ },
+ "errors": {
+  "same-thing-so-same-sense": {
+   "looks": "takes the same thing for the same meaning",
+   "suggests": "two ways can lead to one thing",
+   "next": "ask: could somebody know one and not know that it is the other?"
+  },
+  "other-words-so-other-thing": {
+   "looks": "takes different words for different things",
+   "suggests": "one thing can have many labels",
+   "next": "ask: what do they point to?"
+  },
+  "same-way-in": {
+   "looks": "overlooks that both words give the thing in the same way",
+   "suggests": "some pairs differ in sound only",
+   "next": "ask: does knowing the one already tell you the other?"
+  },
+  "thinks-the-swap-is-always-safe": {
+   "looks": "swaps where somebody's view is reported",
+   "suggests": "the person may not know that both are one",
+   "next": "look for words such as believes, knows, wants, is afraid"
+  },
+  "thinks-the-swap-is-never-safe": {
+   "looks": "fears the swap where only the thing is spoken of",
+   "suggests": "the thing stays what it is",
+   "next": "ask: does anybody's view play a part here?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-thing-or-two",
+   "can": "pair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pair",
+    "groups": {
+     "s": "the thing and the sense",
+     "t": "the thing, but not the sense",
+     "d": "not even the thing"
+    },
+    "items": [
+     {
+      "t": "“twelve” and “a dozen”",
+      "g": "s",
+      "w": "r1",
+      "e": {
+       "t": "same-way-in",
+       "d": "other-words-so-other-thing"
+      }
+     },
+     {
+      "t": "“my mother's father” and “my maternal grandfather”",
+      "g": "s",
+      "w": "r2",
+      "e": {
+       "t": "same-way-in",
+       "d": "other-words-so-other-thing"
+      }
+     },
+     {
+      "t": "“Tuesday” and “the day after Monday”",
+      "g": "s",
+      "w": "r3",
+      "e": {
+       "t": "same-way-in",
+       "d": "other-words-so-other-thing"
+      }
+     },
+     {
+      "t": "“a bachelor” and “a man who has never been married”",
+      "g": "s",
+      "w": "r4",
+      "e": {
+       "t": "same-way-in",
+       "d": "other-words-so-other-thing"
+      }
+     },
+     {
+      "t": "“car” and “automobile”",
+      "g": "s",
+      "w": "r5",
+      "e": {
+       "t": "same-way-in",
+       "d": "other-words-so-other-thing"
+      }
+     },
+     {
+      "t": "“half of the cake” and “50 percent of the cake”",
+      "g": "s",
+      "w": "r6",
+      "e": {
+       "t": "same-way-in",
+       "d": "other-words-so-other-thing"
+      }
+     },
+     {
+      "t": "“snow” in English and “neige” in French",
+      "g": "s",
+      "w": "r7",
+      "e": {
+       "t": "same-way-in",
+       "d": "other-words-so-other-thing"
+      }
+     },
+     {
+      "t": "“a triangle” and “a figure with three straight sides”",
+      "g": "s",
+      "w": "r8",
+      "e": {
+       "t": "same-way-in",
+       "d": "other-words-so-other-thing"
+      }
+     },
+     {
+      "t": "“two weeks” and “a fortnight”",
+      "g": "s",
+      "w": "r9",
+      "e": {
+       "t": "same-way-in",
+       "d": "other-words-so-other-thing"
+      }
+     },
+     {
+      "t": "“an only child” and “a child without brothers or sisters”",
+      "g": "s",
+      "w": "r10",
+      "e": {
+       "t": "same-way-in",
+       "d": "other-words-so-other-thing"
+      }
+     },
+     {
+      "t": "“water” and “the liquid that fills the oceans”",
+      "g": "t",
+      "w": "r11",
+      "e": {
+       "s": "same-thing-so-same-sense",
+       "d": "other-words-so-other-thing"
+      }
+     },
+     {
+      "t": "“the capital of France” and “the city with the Eiffel Tower”",
+      "g": "t",
+      "w": "r12",
+      "e": {
+       "s": "same-thing-so-same-sense",
+       "d": "other-words-so-other-thing"
+      }
+     },
+     {
+      "t": "“the first person on the moon” and “Neil Armstrong”",
+      "g": "t",
+      "w": "r13",
+      "e": {
+       "s": "same-thing-so-same-sense",
+       "d": "other-words-so-other-thing"
+      }
+     },
+     {
+      "t": "“7 + 5” and “20 - 8”",
+      "g": "t",
+      "w": "r14",
+      "e": {
+       "s": "same-thing-so-same-sense",
+       "d": "other-words-so-other-thing"
+      }
+     },
+     {
+      "t": "“the author of Frankenstein” and “Mary Shelley”",
+      "g": "t",
+      "w": "r15",
+      "e": {
+       "s": "same-thing-so-same-sense",
+       "d": "other-words-so-other-thing"
+      }
+     },
+     {
+      "t": "“the masked singer” and “your neighbor Tom” (it is Tom)",
+      "g": "t",
+      "w": "r16",
+      "e": {
+       "s": "same-thing-so-same-sense",
+       "d": "other-words-so-other-thing"
+      }
+     },
+     {
+      "t": "“the longest river in Africa” and “the river that flows through Cairo”",
+      "g": "t",
+      "w": "r17",
+      "e": {
+       "s": "same-thing-so-same-sense",
+       "d": "other-words-so-other-thing"
+      }
+     },
+     {
+      "t": "“Tokyo” and “Edo,” the old name for the city",
+      "g": "t",
+      "w": "r18",
+      "e": {
+       "s": "same-thing-so-same-sense",
+       "d": "other-words-so-other-thing"
+      }
+     },
+     {
+      "t": "“the winner of the race” and “the girl with the green shoes,” who won",
+      "g": "t",
+      "w": "r19",
+      "e": {
+       "s": "same-thing-so-same-sense",
+       "d": "other-words-so-other-thing"
+      }
+     },
+     {
+      "t": "“the largest planet of our solar system” and “the planet with the Great Red Spot”",
+      "g": "t",
+      "w": "r20",
+      "e": {
+       "s": "same-thing-so-same-sense",
+       "d": "other-words-so-other-thing"
+      }
+     },
+     {
+      "t": "“Earth's moon” and “the first planet from the sun”",
+      "g": "d",
+      "w": "r21",
+      "e": {
+       "s": "same-thing-so-same-sense",
+       "t": "same-thing-so-same-sense"
+      }
+     },
+     {
+      "t": "“the father of my brother's son” and “my father”",
+      "g": "d",
+      "w": "r22",
+      "e": {
+       "s": "same-thing-so-same-sense",
+       "t": "same-thing-so-same-sense"
+      }
+     },
+     {
+      "t": "“the River Thames” and “the river that flows through Paris”",
+      "g": "d",
+      "w": "r23",
+      "e": {
+       "s": "same-thing-so-same-sense",
+       "t": "same-thing-so-same-sense"
+      }
+     },
+     {
+      "t": "“today,” said on Monday, and “today,” said on Friday",
+      "g": "d",
+      "w": "r24",
+      "e": {
+       "s": "same-thing-so-same-sense",
+       "t": "same-thing-so-same-sense"
+      }
+     },
+     {
+      "t": "“I,” said by Lena, and “I,” said by Omar",
+      "g": "d",
+      "w": "r25",
+      "e": {
+       "s": "same-thing-so-same-sense",
+       "t": "same-thing-so-same-sense"
+      }
+     },
+     {
+      "t": "“the bank” where you fish and “the bank” where you save",
+      "g": "d",
+      "w": "r26",
+      "e": {
+       "s": "same-thing-so-same-sense",
+       "t": "same-thing-so-same-sense"
+      }
+     },
+     {
+      "t": "“the present champion,” said in 1990 and in 2020, when another had won",
+      "g": "d",
+      "w": "r27",
+      "e": {
+       "s": "same-thing-so-same-sense",
+       "t": "same-thing-so-same-sense"
+      }
+     },
+     {
+      "t": "“Georgia” with its capital Atlanta and “Georgia” with its capital Tbilisi",
+      "g": "d",
+      "w": "r28",
+      "e": {
+       "s": "same-thing-so-same-sense",
+       "t": "same-thing-so-same-sense"
+      }
+     },
+     {
+      "t": "“nine” and “the number of planets that we count today”",
+      "g": "d",
+      "w": "r29",
+      "e": {
+       "s": "same-thing-so-same-sense",
+       "t": "same-thing-so-same-sense"
+      }
+     },
+     {
+      "t": "“a cup of flour” and “a cup of sugar”",
+      "g": "d",
+      "w": "r30",
+      "e": {
+       "s": "same-thing-so-same-sense",
+       "t": "same-thing-so-same-sense"
+      }
+     },
+     {
+      "t": "“Ben's twin sister” and “Ben”",
+      "g": "d",
+      "w": "r31",
+      "e": {
+       "s": "same-thing-so-same-sense",
+       "t": "same-thing-so-same-sense"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "may-you-swap",
+   "can": "swap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "swap",
+    "groups": {
+     "ok": "yes, the truth stays",
+     "no": "no, it could become false"
+    },
+    "items": [
+     {
+      "t": "The masked man limps. [the masked man / Uncle Ray]",
+      "g": "ok",
+      "w": "r1",
+      "e": {
+       "no": "thinks-the-swap-is-never-safe"
+      }
+     },
+     {
+      "t": "Mark Twain once worked on a steamboat. [Mark Twain / Samuel Clemens]",
+      "g": "ok",
+      "w": "r2",
+      "e": {
+       "no": "thinks-the-swap-is-never-safe"
+      }
+     },
+     {
+      "t": "The city by the river has 90,000 people. [the city by the river / Bellport]",
+      "g": "ok",
+      "w": "r3",
+      "e": {
+       "no": "thinks-the-swap-is-never-safe"
+      }
+     },
+     {
+      "t": "A stone hit the statue in the market. [the statue in the market / the gift of 1910]",
+      "g": "ok",
+      "w": "r4",
+      "e": {
+       "no": "thinks-the-swap-is-never-safe"
+      }
+     },
+     {
+      "t": "The girl in the red coat is taller than Sam. [the girl in the red coat / Mia]",
+      "g": "ok",
+      "w": "r5",
+      "e": {
+       "no": "thinks-the-swap-is-never-safe"
+      }
+     },
+     {
+      "t": "Superman weighs more than Lois. [Superman / Clark Kent]",
+      "g": "ok",
+      "w": "r6",
+      "e": {
+       "no": "thinks-the-swap-is-never-safe"
+      }
+     },
+     {
+      "t": "The number of eggs in the box can be divided by four. [the number of eggs in the box / 12]",
+      "g": "ok",
+      "w": "r7",
+      "e": {
+       "no": "thinks-the-swap-is-never-safe"
+      }
+     },
+     {
+      "t": "The baker's brother was born in May. [the baker's brother / the mayor]",
+      "g": "ok",
+      "w": "r8",
+      "e": {
+       "no": "thinks-the-swap-is-never-safe"
+      }
+     },
+     {
+      "t": "Lightning struck the old mill. [the old mill / Rosa's birthplace]",
+      "g": "ok",
+      "w": "r9",
+      "e": {
+       "no": "thinks-the-swap-is-never-safe"
+      }
+     },
+     {
+      "t": "The thief dropped a glove. [the thief / the night porter]",
+      "g": "ok",
+      "w": "r10",
+      "e": {
+       "no": "thinks-the-swap-is-never-safe"
+      }
+     },
+     {
+      "t": "The winner had stood behind Ina in the line. [the winner / her cousin]",
+      "g": "ok",
+      "w": "r11",
+      "e": {
+       "no": "thinks-the-swap-is-never-safe"
+      }
+     },
+     {
+      "t": "Venus is hotter than Mercury. [Venus / the evening star]",
+      "g": "ok",
+      "w": "r12",
+      "e": {
+       "no": "thinks-the-swap-is-never-safe"
+      }
+     },
+     {
+      "t": "Whoever painted this also painted the ceiling. [this / the picture that Leo hates]",
+      "g": "ok",
+      "w": "r13",
+      "e": {
+       "no": "thinks-the-swap-is-never-safe"
+      }
+     },
+     {
+      "t": "The teacher lives next to the king's spy. [the king's spy / Dr. Moll]",
+      "g": "ok",
+      "w": "r14",
+      "e": {
+       "no": "thinks-the-swap-is-never-safe"
+      }
+     },
+     {
+      "t": "The tallest tree in the park is an oak. [the tallest tree in the park / the tree by the pond]",
+      "g": "ok",
+      "w": "r15",
+      "e": {
+       "no": "thinks-the-swap-is-never-safe"
+      }
+     },
+     {
+      "t": "The dog has buried the ring of the queen. [the ring of the queen / the ring from the well]",
+      "g": "ok",
+      "w": "r16",
+      "e": {
+       "no": "thinks-the-swap-is-never-safe"
+      }
+     },
+     {
+      "t": "Ina hopes that the masked man will win. [the masked man / Uncle Ray]",
+      "g": "no",
+      "w": "r17",
+      "e": {
+       "ok": "thinks-the-swap-is-always-safe"
+      }
+     },
+     {
+      "t": "Many readers know that Mark Twain wrote about a raft. [Mark Twain / Samuel Clemens]",
+      "g": "no",
+      "w": "r18",
+      "e": {
+       "ok": "thinks-the-swap-is-always-safe"
+      }
+     },
+     {
+      "t": "Pia doubts that Bellport is by a river. [Bellport / the city by the river]",
+      "g": "no",
+      "w": "r19",
+      "e": {
+       "ok": "thinks-the-swap-is-always-safe"
+      }
+     },
+     {
+      "t": "The police are looking for the thief. They say so on the radio. [the thief / the night porter]",
+      "g": "no",
+      "w": "r20",
+      "e": {
+       "ok": "thinks-the-swap-is-always-safe"
+      }
+     },
+     {
+      "t": "Lois says: “Superman can fly.” So she thinks that he can fly. [Superman / Clark Kent]",
+      "g": "no",
+      "w": "r21",
+      "e": {
+       "ok": "thinks-the-swap-is-always-safe"
+      }
+     },
+     {
+      "t": "Sam wants to meet the author of his favorite book. [the author of his favorite book / the grumpy man next door]",
+      "g": "no",
+      "w": "r22",
+      "e": {
+       "ok": "thinks-the-swap-is-always-safe"
+      }
+     },
+     {
+      "t": "Ravi was surprised that the winner was his cousin. [the winner / his cousin]",
+      "g": "no",
+      "w": "r23",
+      "e": {
+       "ok": "thinks-the-swap-is-always-safe"
+      }
+     },
+     {
+      "t": "It was news to the sailors that the morning star is the evening star. [the evening star / the morning star]",
+      "g": "no",
+      "w": "r24",
+      "e": {
+       "ok": "thinks-the-swap-is-always-safe"
+      }
+     },
+     {
+      "t": "Grandma is afraid of the beast in the barn. [the beast in the barn / the neighbor's cat]",
+      "g": "no",
+      "w": "r25",
+      "e": {
+       "ok": "thinks-the-swap-is-always-safe"
+      }
+     },
+     {
+      "t": "Leo has forgotten that 12 is the number of eggs in the box. [the number of eggs in the box / 12]",
+      "g": "no",
+      "w": "r26",
+      "e": {
+       "ok": "thinks-the-swap-is-always-safe"
+      }
+     },
+     {
+      "t": "The king has ordered: “Bring me the poet of this song!” He means it. [the poet of this song / my own cook]",
+      "g": "no",
+      "w": "r27",
+      "e": {
+       "ok": "thinks-the-swap-is-always-safe"
+      }
+     },
+     {
+      "t": "Tara promised to help whoever sits in seat 9. [whoever sits in seat 9 / her worst rival]",
+      "g": "no",
+      "w": "r28",
+      "e": {
+       "ok": "thinks-the-swap-is-always-safe"
+      }
+     },
+     {
+      "t": "Omar wonders whether Dr. Moll is the king's spy. [the king's spy / Dr. Moll]",
+      "g": "no",
+      "w": "r29",
+      "e": {
+       "ok": "thinks-the-swap-is-always-safe"
+      }
+     },
+     {
+      "t": "Children believe that the man in the costume brings the sweets. [the man in the costume / the bus driver]",
+      "g": "no",
+      "w": "r30",
+      "e": {
+       "ok": "thinks-the-swap-is-always-safe"
+      }
+     },
+     {
+      "t": "Everybody in town was told that the old mill would be torn down. [the old mill / Rosa's birthplace]",
+      "g": "no",
+      "w": "r31",
+      "e": {
+       "ok": "thinks-the-swap-is-always-safe"
+      }
+     },
+     {
+      "t": "Nina dreams of the lost ring of the queen. [the lost ring of the queen / the ring from the well]",
+      "g": "no",
+      "w": "r32",
+      "e": {
+       "ok": "thinks-the-swap-is-always-safe"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "five-ways-to-one-thing",
+   "can": "ways",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "the moon",
+      "t": "a second moon is caught by the earth"
+     },
+     {
+      "x": "the tallest building of an invented city",
+      "t": "a taller one is built, and the old one burns down"
+     },
+     {
+      "x": "a coat in an invented story",
+      "t": "it is sold, dyed and worn by somebody else"
+     },
+     {
+      "x": "the eldest of three brothers in a tale",
+      "t": "he leaves, and a fourth brother is found who is older still"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the thing: {x}",
+   "ask": "write five expressions that all pick out this one thing, no name used twice | write beside each: by what does it lead there: place, time, looks, use, or its story? | who knows one of these ways and not the others? invent two people and a talk in which they do not notice that they mean the same | now let time pass: {t} | which of your expressions still picks out the same thing, which picks out something else, which nothing at all? | write one sentence on what stayed the same in the words that now lead elsewhere",
+   "watch": [
+    {
+     "see": "all five say how it looks",
+     "means": "looks are one way among many",
+     "next": "add one by place and one by its story"
+    },
+    {
+     "see": "the name is among those that lead elsewhere",
+     "means": "names tend to stay with their bearer",
+     "next": "ask what makes a name stick, when a description slips off"
+    },
+    {
+     "see": "your two people notice at once",
+     "means": "then they know too much",
+     "next": "take away what one of them knows"
+    },
+    {
+     "see": "you say that the words have changed their meaning",
+     "means": "the thing has changed, the words lead there by the same rule",
+     "next": "write the rule: the tallest means ..."
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-is-in-a-name",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "“Mark Twain”",
+      "e": "Mark Twain is Samuel Clemens",
+      "b": "even if he had never written a line, he would have been Mark Twain's bearer, that very man"
+     },
+     {
+      "n": "“Everest”",
+      "e": "Everest is Chomolungma",
+      "b": "if another mountain turned out to be higher, Everest would still be this one"
+     },
+     {
+      "n": "“Edo”",
+      "e": "Edo is Tokyo",
+      "b": "people who know nothing true about Edo can still speak of it"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the question: does the name {n} mean more than the one who bears it?",
+   "ask": "voice A says: yes, there is a sense in it, a way of thinking of the bearer; its best argument: you can learn something new from “{e}” | voice B says: no, a name just points; its best argument: {b} | write a talk of eight lines between them; both must answer once | one answer for A: different people may link different ways to one name | one answer for B: what you learned was a fact about how the words are used | which question did neither of them answer? | your own view may come last",
+   "watch": [
+    {
+     "see": "voice B sounds foolish",
+     "means": "many philosophers of today hold a view like it",
+     "next": "let B begin"
+    },
+    {
+     "see": "both say the same twice",
+     "means": "each argument deserves an answer",
+     "next": "write: “but how do you explain that ...?”"
+    },
+    {
+     "see": "you want to know who won",
+     "means": "the matter is open",
+     "next": "write which argument you would like to hear more about"
+    },
+    {
+     "see": "you mix up the name and the bearer",
+     "means": "put the name in quotation marks and the bearer without",
+     "next": "count: how many letters has “Everest”? how many feet has Everest?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the label picture": "philosophy-of-language-intro",
+  "whether names have a sense": "open; told on a card, not scored",
+  "russell and putnam by name": "later pages",
+  "heroes with two names in todays films": "one old story is enough"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/names/"
+ ],
+ "lines": {
+  "pair.r1": "knowing the one number word tells you the other",
+  "pair.r2": "both lead to him by the same family path",
+  "pair.r3": "what a Tuesday is, is just this place in the week",
+  "pair.r4": "the second only says what the first means",
+  "pair.r5": "two words with one and the same content",
+  "pair.r6": "the same share, given in the same way by two spellings",
+  "pair.r7": "a translation keeps the content",
+  "pair.r8": "nobody has to look anything up in the world to join them",
+  "pair.r9": "a fortnight is nothing but two weeks",
+  "pair.r10": "The second only says what the first expression means.",
+  "pair.r11": "someone may know water from the tap only and never have heard of a sea",
+  "pair.r12": "one way goes by government, the other by a tower",
+  "pair.r13": "that they are one man stands in history books, not in the words",
+  "pair.r14": "one number, reached by two different sums",
+  "pair.r15": "the book first came out without her name, so readers could know one and not the other",
+  "pair.r16": "you may cheer the one and not know that he is the other",
+  "pair.r17": "length and place are two different ways to the Nile",
+  "pair.r18": "someone may read of Edo in an old story and not know it is Tokyo",
+  "pair.r19": "the shoes do not tell you who came in first",
+  "pair.r20": "one goes by size, one by its looks; both lead to Jupiter",
+  "pair.r21": "one goes around us, the other is Mercury",
+  "pair.r22": "the first is my brother",
+  "pair.r23": "one runs through London, the other is the Seine",
+  "pair.r24": "the same word, and it picks out another day",
+  "pair.r25": "the word is one, the persons are two",
+  "pair.r26": "they only sound alike",
+  "pair.r27": "the description is the same, the person has changed",
+  "pair.r28": "a state in America and a country at the Black Sea share the letters only",
+  "pair.r29": "today eight are counted; it once was nine",
+  "pair.r30": "the measure is one, what is in it is not",
+  "pair.r31": "twins are two people",
+  "pair": "what do the two expressions share?",
+  "pair.s": "the thing and the sense",
+  "pair.t": "the thing, but not the sense",
+  "pair.d": "not even the thing",
+  "swap.r1": "the leg is his, whatever you call him",
+  "swap.r2": "he did it under any name",
+  "swap.r3": "the number belongs to the town",
+  "swap.r4": "the stone does not care for words",
+  "swap.r5": "height is measured, not thought",
+  "swap.r6": "in the story it is one body on the scale",
+  "swap.r7": "the number has this property under any description",
+  "swap.r8": "his birthday is his, as a brother and as a mayor",
+  "swap.r9": "where lightning strikes has nothing to do with names",
+  "swap.r10": "who drops a glove drops it under each name",
+  "swap.r11": "who stood where is a fact about people",
+  "swap.r12": "the heat is there, whatever one calls the planet",
+  "swap.r13": "who painted it is a fact about the picture",
+  "swap.r14": "the houses stand side by side in any case",
+  "swap.r15": "it stays an oak under each description",
+  "swap.r16": "it lies in the ground, whatever it is called",
+  "swap.r17": "she may not know that it is her uncle, and may want him to lose",
+  "swap.r18": "they may never have heard of Samuel Clemens",
+  "swap.r19": "nobody doubts that the city by the river is by a river",
+  "swap.r20": "they do not yet know that it is the porter; they would not say so",
+  "swap.r21": "in the story she does not know that Clark is Superman",
+  "swap.r22": "he does not guess that they are one, and he avoids his neighbor",
+  "swap.r23": "nobody is surprised that his cousin is his cousin",
+  "swap.r24": "that the morning star is the morning star was news to nobody",
+  "swap.r25": "she likes the cat and has not seen that it is the beast",
+  "swap.r26": "he has not forgotten that 12 is 12",
+  "swap.r27": "he does not know that his cook wrote it, so he gave no such order about the cook",
+  "swap.r28": "she did not know who sat there; that was not her promise",
+  "swap.r29": "whether Dr. Moll is Dr. Moll is nothing to wonder about",
+  "swap.r30": "they may not know who is inside the costume",
+  "swap.r31": "nobody told them that Rosa was born there",
+  "swap.r32": "in her dream there is no well; she does not know that they are one",
+  "swap": "the two names in brackets stand for one and the same. If the sentence is true, does it have to stay true after the swap?",
+  "swap.ok": "yes, the truth stays",
+  "swap.no": "no, it could become false"
+ }
+}

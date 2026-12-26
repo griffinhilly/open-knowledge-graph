@@ -1,0 +1,216 @@
+{
+ "title": "Explaining in writing",
+ "intro": "You are learning to explain so that somebody new can follow. That means the right order and no unexplained words.",
+ "errors": {
+  "reads-it-as-p": {
+   "means": "You may have chosen a process because things happen one after another or it sounds like directions.",
+   "next": "Ask whether these are steps toward one end, in an order that must be kept."
+  },
+  "reads-it-as-c": {
+   "means": "You may have chosen cause and effect because one thing seems to lead to another.",
+   "next": "Ask whether the passage answers “why?” or “what comes of it?”"
+  },
+  "reads-it-as-k": {
+   "means": "You may have chosen a comparison because more than one thing is named.",
+   "next": "Ask whether two things are measured against each other."
+  },
+  "reads-it-as-d": {
+   "means": "You may have chosen a definition because something is described.",
+   "next": "Ask whether it could stand in a dictionary or in a list of kinds."
+  },
+  "stops-too-early": {
+   "means": "You may have stopped at a sentence that is still clear, perhaps at a hard-looking word or number.",
+   "next": "Check whether everything in it is explained or known from daily life."
+  },
+  "stops-too-late": {
+   "means": "You may have read past the first gap and started guessing without noticing.",
+   "next": "Go back and find the first thing that you had to guess."
+  },
+  "finds-a-gap-in-a-clear-text": {
+   "means": "You may have expected a gap and found one where there is none.",
+   "next": "Say what exactly is missing. If you cannot, the text is clear."
+  },
+  "overlooks-the-gap": {
+   "means": "You may have found no gap because you already know the subject.",
+   "next": "Read it again as somebody who has never seen it."
+  }
+ },
+ "tasks": {
+  "which-way-of-explaining": {
+   "title": "Which way of explaining?",
+   "about": "This checks that you can tell how a passage explains."
+  },
+  "where-does-the-newcomer-stop": {
+   "title": "Where does the newcomer stop?",
+   "about": "This checks that you can find the first gap in an explanation."
+  },
+  "exactly-as-written": {
+   "title": "Exactly as written",
+   "materials": "paper and a pencil, and for some tasks coins, buttons or cards",
+   "setup": "Your task: {j}.",
+   "say": "Do it once, and write each movement as a numbered step. Think about {t}.\nExplain each word a newcomer cannot know, right where you use it.\nThe next day, follow your directions exactly, or let a partner do it. Add nothing that is not written. Mark the step where it goes wrong, and mend it in few words.\nCheck three marks. No step uses a thing that has not been named. Each step can be done without asking. The end is said.",
+   "watch": [
+    {
+     "see": "If your partner guesses right although a step is missing:",
+     "means": "Friendly readers fill gaps.",
+     "next": "Ask them to do only what is written."
+    },
+    {
+     "see": "If you begin with how you learned it:",
+     "means": "That is your way and may not be theirs.",
+     "next": "Begin with what one needs on the table."
+    },
+    {
+     "see": "If two actions stand in one step:",
+     "means": "The second one gets lost.",
+     "next": "Split the step."
+    },
+    {
+     "see": "If the pattern came out as a mirror image:",
+     "means": "Left and right depend on where one sits.",
+     "next": "Say from whose side you mean."
+    }
+   ],
+   "values": {
+    "draw a house with a door, two windows and a chimney, without naming the word house": "draw a house with a door, two windows and a chimney, without ever writing the word “house”",
+    "how large, where on the sheet, what touches what": "how large, where on the sheet and what touches what",
+    "which edge, which side up, how far": "which edge, which side up and how far",
+    "left or right of what, touching or apart": "left or right of what, and touching or apart",
+    "who begins, what one may do in a turn, when it is over": "who begins, what one may do in a turn and when it is over"
+   }
+  },
+  "for-someone-who-knows-nothing": {
+   "title": "For a newcomer",
+   "materials": "paper and a pencil",
+   "setup": "Choose {x}.\nThink about this: {n}",
+   "say": "Write your main sentence: “After this, you will understand why or how ...”\nList the words that a newcomer does not know. Choose steps, cause, comparison or definition. Write 100 to 150 words. Then explain it a second way in three sentences.\nRead both as the newcomer and mark where you first have to guess.\nCheck: each special word is explained at first use. Nothing says what to think or buy. Your main sentence came true.\nWhat would somebody ask who does not know it?",
+   "watch": [
+    {
+     "see": "If you explain everything about the subject:",
+     "means": "Your reader asked for one thing.",
+     "next": "Go back to your main sentence."
+    },
+    {
+     "see": "If your text says “best,” “should” or “sadly”:",
+     "means": "You have begun to argue.",
+     "next": "Cut it, or write an argument on another sheet."
+    },
+    {
+     "see": "If the second way is clearer:",
+     "means": "It should come first.",
+     "next": "Change the order."
+    },
+    {
+     "see": "If the thing works by electricity, gas or hot parts:",
+     "means": "It is not safe to open.",
+     "next": "Do not open it. Explain it from the outside or from a drawing."
+    }
+   ],
+   "values": {
+    "offside, castling, a free throw: what must one know before the rule makes sense?": "Offside, castling or a free throw: what must one know before the rule makes sense?",
+    "what it means, where it comes from, what it is not": "What does it mean, where does it come from and what is it not?",
+    "which part moves which": "Which part moves which?",
+    "what is the same, what is the one sure difference?": "What is the same, and what is the one sure difference?"
+   }
+  }
+ },
+ "lines": {
+  "way": "How does this passage explain? Tap one. Then tap the check mark.",
+  "way.p": "The passage says what is done or happens, one step after another.",
+  "way.c": "The passage says why something is so, or what comes of it.",
+  "way.k": "The passage sets two things side by side.",
+  "way.d": "The passage says what something is, or which kinds there are.",
+  "way.p1": "The passage gives steps with the beans in a fixed order.",
+  "way.p2": "The passage follows the way of a letter step by step.",
+  "way.p3": "The passage goes from note to vote in order.",
+  "way.p4": "The passage gives directions for folding in order.",
+  "way.p5": "The passage names the stages of one change in order.",
+  "way.p6": "The passage names four steps of a craft in order.",
+  "way.p7": "The passage tells what is done to a book, one thing after another.",
+  "way.p8": "The passage takes one breath through three steps.",
+  "way.c1": "The passage answers why the bread stayed flat.",
+  "way.c2": "The passage says what came of the closing of the shop.",
+  "way.c3": "The passage gives the reason for something that one can see.",
+  "way.c4": "The passage names the bare walls as the cause of the echo.",
+  "way.c5": "The passage shows how one change leads to the next.",
+  "way.c6": "The passage names light as the cause and eggs as the effect.",
+  "way.c7": "The passage says why the word died out.",
+  "way.c8": "The passage names dry summers as the cause of small rings.",
+  "way.k1": "The passage says what frogs and toads share and where they differ.",
+  "way.k2": "The passage asks one question of two instruments.",
+  "way.k3": "The passage sets a diary against a logbook.",
+  "way.k4": "The passage asks how each of two maps shows the roads.",
+  "way.k5": "The passage puts two games side by side.",
+  "way.k6": "The passage sets paper against a screen.",
+  "way.k7": "The passage measures two flours by the same points.",
+  "way.k8": "The passage compares two ways of getting to one place.",
+  "way.d1": "The passage says what a fable is.",
+  "way.d2": "The passage names three kinds of knots.",
+  "way.d3": "The passage says what the word “regulars” covers.",
+  "way.d4": "The passage says what an archipelago is.",
+  "way.d5": "The passage sorts the members into two kinds.",
+  "way.d6": "The passage says what a legend on a map is.",
+  "way.d7": "The passage says what the word “percussion” covers.",
+  "way.d8": "The passage explains what the name “ghost sign” means.",
+  "gap.i1": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i1.why": "The words “harden them off” are used before anybody has said what they mean.",
+  "gap.i2": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i2.why": "The word “castle,” as a move in chess, is not explained.",
+  "gap.i3": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i3.why": "The crease is made in sentence 2 before it is used in sentence 3.",
+  "gap.i4": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i4.why": "The text skips that seeds sprout and never says what second leaves are.",
+  "gap.i5": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i5.why": "The word “neap” comes without a word of explanation.",
+  "gap.i6": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i6.why": "The word “treasurer” is explained in the same sentence that brings it in.",
+  "gap.i7": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i7.why": "In baking, a “mother” is a sour starter, and a newcomer thinks of a person.",
+  "gap.i8": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i8.why": "Each step can be done, and a filter that you can see and swap needs no more.",
+  "gap.i9": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i9.why": "The word “volta” is used before it is explained, and sentence 3 comes too late.",
+  "gap.i10": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i10.why": "Nobody has said what a “power play” is.",
+  "gap.i11": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i11.why": "The letters, the line, the frame and the paper are each there before they are used.",
+  "gap.i12": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i12.why": "The words “blind-bake” and “case” are both new and not explained.",
+  "gap.i13": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i13.why": "The pile is named before anybody takes a card from it.",
+  "gap.i14": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i14.why": "The step about falling water is missing, so held water seems to turn the turbine.",
+  "gap.i15": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i15.why": "Sentence 2 gives the fact, and sentence 3 says what it is good for.",
+  "gap.i16": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i16.why": "The “third box” is named, but the boxes were never mentioned.",
+  "gap.i17": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i17.why": "The word “ward” is not explained.",
+  "gap.i18": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i18.why": "Each step says what to do and how you can tell.",
+  "gap.i19": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i19.why": "The word “pedal,” here a long low note, is not explained.",
+  "gap.i20": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i20.why": "The text says what the dance is for and how it is read.",
+  "gap.i21": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i21.why": "The text never says that it is about photographs, so the paper and bath are unclear.",
+  "gap.i22": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i22.why": "The hard words “contour line” are explained at once.",
+  "gap.i23": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i23.why": "The word “squeeze-out,” the glue pushed out at the edge, is new.",
+  "gap.i24": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i24.why": "The stick and the zone are both there before the rule about them.",
+  "gap.i25": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i25.why": "Nobody has said what the “Dewey order” is.",
+  "gap.i26": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i26.why": "Each sentence takes up what the one before it said.",
+  "gap.i27": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i27.why": "The word “synced” is new, so you cannot tell what happened.",
+  "gap.i28": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i28.why": "The word “weft” comes up, but that thread was never named.",
+  "gap.i29": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i29.why": "The change of the shadow is given as the reason for the clock.",
+  "gap.i30": "A newcomer reads this. At which sentence do they lose the thread first? Tap one. Then tap the check mark.",
+  "gap.i30.why": "The words “casting vote” are new: it is the vote that decides a tie."
+ }
+}

@@ -1,0 +1,193 @@
+{
+ "title": "Theater in the round",
+ "intro": "You are learning how to stage a scene when the audience sits all around.",
+ "errors": {
+  "front-for-back": {
+   "means": "You may have named the seat that the actor faces.",
+   "next": "Put a coin with a nose on a drawn clock and see where its back points."
+  },
+  "quarter-for-half": {
+   "means": "You may have gone a quarter of the clock, which shows a side, not the back.",
+   "next": "Count six seats, not three."
+  },
+  "half-for-quarter": {
+   "means": "You may have gone half a clock, which shows the back, not a side.",
+   "next": "Count three seats, not six."
+  },
+  "right-for-left": {
+   "means": "You may have gone the wrong way around.",
+   "next": "Lay a pencil on the clock, put yourself behind it and look the same way."
+  },
+  "see-as-a": {
+   "means": "The idea looks simple, so it can seem that nobody misses anything.",
+   "next": "Go around the stage in your mind. Who does not get it?"
+  },
+  "see-as-l": {
+   "means": "The idea can sound like trouble for one side, even when it reaches all.",
+   "next": "Go around the stage in your mind and stop at each side."
+  },
+  "see-as-t": {
+   "means": "At one moment somebody does miss something, so turning can seem enough.",
+   "next": "Ask whether it stays so, or the next step can change it."
+  }
+ },
+ "tasks": {
+  "the-clock-stage": {
+   "title": "The clock stage",
+   "about": "This checks that you can find who sees the face, the back or the side."
+  },
+  "who-can-see": {
+   "title": "Who can see?",
+   "about": "This checks that you can tell what every side can follow and what hides the view."
+  },
+  "coins-on-the-clock": {
+   "title": "Coins on the clock",
+   "materials": "paper, a pencil, two coins with a nose drawn on tape",
+   "setup": "Draw a clock with seats at 1 to 12. The coins are two actors, A and B. The nose shows where each one looks.\nLines:\n{s}",
+   "say": "Set the coins for line one. Which seats see A’s face, and which the back?\nMove for each line and draw numbered arrows.\nFor seats 12, 3, 6 and 9, count the lines where they see no face at all.\nOne way:\n{p}\nChange the moves until no seat goes without a face for more than two lines.\nDoes each move have a reason in the scene?",
+   "watch": [
+    {
+     "see": "If one seat saw no face for three lines or more.",
+     "means": "That is easily overlooked when you draw from one side.",
+     "next": "Turn the paper and look from that seat."
+    },
+    {
+     "see": "If the coins circle all the time.",
+     "means": "Then moving becomes a merry-go-round.",
+     "next": "Give each move a reason: fetching, dodging, looking."
+    },
+    {
+     "see": "If both stand in the middle, nose to nose.",
+     "means": "Half of the seats see only backs.",
+     "next": "Set them apart, or at a slant."
+    },
+    {
+     "see": "If you placed them at the entrances, backs to an aisle.",
+     "means": "That is a good trick, since nobody sits behind them.",
+     "next": "Note that aisles are places from which few are shut out."
+    }
+   ],
+   "safety": "Work on paper. Whoever tries it out in a room clears the floor, walks and climbs on nothing.",
+   "values": {
+    "“Did you take the key?” “No.” “Then who did?” “Look in your pocket.”": "A: “Did you take the key?”\nB: “No.”\nA: “Then who did?”\nB: “Look in your pocket.”",
+    "“The bus has gone.” “All of it?” “Buses go as a whole.” “Then we walk.”": "A: “The bus has gone.”\nB: “All of it?”\nA: “Buses go as a whole.”\nB: “Then we walk.”",
+    "both begin at 6; at line 2 A runs to 12; at line 3 B sits down in the middle; at line 4 they go out at 3": "Both begin at 6.\nAt line 2, A walks fast to 12.\nAt line 3, B sits down in the middle.\nAt line 4, they go out at 3.",
+    "“What is in the box?” “Air.” “It is heavy.” “It is a lot of air.”": "A: “What is in the box?”\nB: “Air.”\nA: “It is heavy.”\nB: “It is a lot of air.”",
+    "the box is in the middle; B walks around it, one quarter for each line; A turns along": "The box is in the middle.\nB walks around it, one quarter for each line.\nA turns along.",
+    "A begins at 12 and B at 6, face to face; at line 2 B walks to 3; at line 3 A turns to 9; at line 4 both stand at 6 and 12": "A begins at 12 and B at 6, face to face.\nAt line 2, B walks to 3.\nAt line 3, A turns to 9.\nAt line 4, the two stand at 6 and 12."
+   }
+  },
+  "which-stage-for-which-story": {
+   "title": "Which stage?",
+   "materials": "paper and pencil",
+   "setup": "A story: {t}.",
+   "say": "Write two reasons for a stage with seats all around.\nWrite two reasons for a framed stage with seats on one side.\nCompare.\nRound: {r}.\nFramed: {f}.\nWhat would be lost each time?\nDecide, and write what you would change in the story or the set.\nWhich sentence from the other side do you find strongest?",
+   "watch": [
+    {
+     "see": "If both sides have a reason that has to do with the story.",
+     "means": "Then you do not choose by taste alone.",
+     "next": "Write the strongest one into your decision."
+    },
+    {
+     "see": "If you wrote “Round is more modern.”",
+     "means": "Stages with seats all around are very old as well.",
+     "next": "Ask what the story gains from it."
+    },
+    {
+     "see": "If you wrote that no set at all is possible in the round.",
+     "means": "Low things, the floor, light and hanging things are possible.",
+     "next": "Name three things for your story that hide nobody."
+    }
+   ],
+   "safety": "Work on paper. Build nothing, climb on nothing and use no real lamps.",
+   "values": {
+    "round: the audience sits like the village and sees each other judging": "the audience sits like the village and sees each other judging",
+    "framed: the judge can sit raised at the back, and one sees all the faces at once": "the judge can sit raised at the back, and one sees all the faces at once",
+    "round: the sound comes from all sides, and the floor becomes the sea": "the sound comes from all sides, and the floor becomes the sea",
+    "framed: large pictures, sails and waves are possible, since only one side has to be served": "large pictures, sails and waves are possible, since only one side has to be served",
+    "round: one sits as near as at the table": "one sits as near as at the table",
+    "framed: one looks in through a wall that is not there, as if nobody knew": "one looks in through a wall that is not there, as if nobody knew",
+    "round: hard, someone always looks behind the trick; that can be the joke": "it is hard, since someone always looks behind the trick, and that can be the joke",
+    "framed: easy to hide things behind the frame": "it is easy to hide things behind the frame"
+   }
+  }
+ },
+ "lines": {
+  "seats.i1": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWho looks straight at the back? Tap one. Then tap the check mark.",
+  "seats.i1.why": "The back points away from seat 1, half a clock on: six seats further.",
+  "seats.i2": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWho looks straight at the back? Tap one. Then tap the check mark.",
+  "seats.i2.why": "The back points away from seat 2, half a clock on: six seats further.",
+  "seats.i3": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWho looks straight at the back? Tap one. Then tap the check mark.",
+  "seats.i3.why": "The back points away from seat 3, half a clock on: six seats further.",
+  "seats.i4": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWho looks straight at the back? Tap one. Then tap the check mark.",
+  "seats.i4.why": "The back points away from seat 4, half a clock on: six seats further.",
+  "seats.i5": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWho looks straight at the back? Tap one. Then tap the check mark.",
+  "seats.i5.why": "The back points away from seat 5, half a clock on: six seats further.",
+  "seats.i6": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWho looks straight at the back? Tap one. Then tap the check mark.",
+  "seats.i6.why": "The back points away from seat 6, half a clock on: six seats further.",
+  "seats.i7": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWho looks straight at the back? Tap one. Then tap the check mark.",
+  "seats.i7.why": "The back points away from seat 7, half a clock on: six seats further.",
+  "seats.i8": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWho looks straight at the back? Tap one. Then tap the check mark.",
+  "seats.i8.why": "The back points away from seat 8, half a clock on: six seats further.",
+  "seats.i9": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWho looks straight at the back? Tap one. Then tap the check mark.",
+  "seats.i9.why": "The back points away from seat 9, half a clock on: six seats further.",
+  "seats.i10": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWho looks straight at the back? Tap one. Then tap the check mark.",
+  "seats.i10.why": "The back points away from seat 10, half a clock on: six seats further.",
+  "seats.i11": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWho looks straight at the back? Tap one. Then tap the check mark.",
+  "seats.i11.why": "The back points away from seat 11, half a clock on: six seats further.",
+  "seats.i12": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWho looks straight at the back? Tap one. Then tap the check mark.",
+  "seats.i12.why": "The back points away from seat 12, half a clock on: six seats further.",
+  "seats.i13": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWhich seat does the arm point to? Tap one. Then tap the check mark.",
+  "seats.i13.why": "Seen from above, the right hand points a quarter of the clock further on: three seats.",
+  "seats.i14": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWhich seat does the arm point to? Tap one. Then tap the check mark.",
+  "seats.i14.why": "Seen from above, the right hand points a quarter of the clock further on: three seats.",
+  "seats.i15": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWhich seat does the arm point to? Tap one. Then tap the check mark.",
+  "seats.i15.why": "Seen from above, the right hand points a quarter of the clock further on: three seats.",
+  "seats.i16": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWhich seat does the arm point to? Tap one. Then tap the check mark.",
+  "seats.i16.why": "Seen from above, the right hand points a quarter of the clock further on: three seats.",
+  "seats.i17": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWhich seat does the arm point to? Tap one. Then tap the check mark.",
+  "seats.i17.why": "Seen from above, the right hand points a quarter of the clock further on: three seats.",
+  "seats.i18": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWhich seat does the arm point to? Tap one. Then tap the check mark.",
+  "seats.i18.why": "Seen from above, the right hand points a quarter of the clock further on: three seats.",
+  "seats.i19": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWhich seat does the arm point to? Tap one. Then tap the check mark.",
+  "seats.i19.why": "Seen from above, the right hand points a quarter of the clock further on: three seats.",
+  "seats.i20": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWhich seat does the arm point to? Tap one. Then tap the check mark.",
+  "seats.i20.why": "Seen from above, the right hand points a quarter of the clock further on: three seats.",
+  "seats.i21": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWhich seat does the arm point to? Tap one. Then tap the check mark.",
+  "seats.i21.why": "Seen from above, the right hand points a quarter of the clock further on: three seats.",
+  "seats.i22": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWhich seat does the arm point to? Tap one. Then tap the check mark.",
+  "seats.i22.why": "Seen from above, the right hand points a quarter of the clock further on: three seats.",
+  "seats.i23": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWhich seat does the arm point to? Tap one. Then tap the check mark.",
+  "seats.i23.why": "Seen from above, the right hand points a quarter of the clock further on: three seats.",
+  "seats.i24": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWhich seat does the arm point to? Tap one. Then tap the check mark.",
+  "seats.i24.why": "Seen from above, the right hand points a quarter of the clock further on: three seats.",
+  "seats.i25": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWhich seat is in front now? Tap one. Then tap the check mark.",
+  "seats.i25.why": "A quarter turn to the left goes back three seats on the clock.",
+  "seats.i26": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWhich seat is in front now? Tap one. Then tap the check mark.",
+  "seats.i26.why": "A quarter turn to the left goes back three seats on the clock.",
+  "seats.i27": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWhich seat is in front now? Tap one. Then tap the check mark.",
+  "seats.i27.why": "A quarter turn to the left goes back three seats on the clock.",
+  "seats.i28": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWhich seat is in front now? Tap one. Then tap the check mark.",
+  "seats.i28.why": "A quarter turn to the left goes back three seats on the clock.",
+  "seats.i29": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWhich seat is in front now? Tap one. Then tap the check mark.",
+  "seats.i29.why": "A quarter turn to the left goes back three seats on the clock.",
+  "seats.i30": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWhich seat is in front now? Tap one. Then tap the check mark.",
+  "seats.i30.why": "A quarter turn to the left goes back three seats on the clock.",
+  "seats.i31": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWhich seat is in front now? Tap one. Then tap the check mark.",
+  "seats.i31.why": "A quarter turn to the left goes back three seats on the clock.",
+  "seats.i32": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWhich seat is in front now? Tap one. Then tap the check mark.",
+  "seats.i32.why": "A quarter turn to the left goes back three seats on the clock.",
+  "seats.i33": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWhich seat is in front now? Tap one. Then tap the check mark.",
+  "seats.i33.why": "A quarter turn to the left goes back three seats on the clock.",
+  "seats.i34": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWhich seat is in front now? Tap one. Then tap the check mark.",
+  "seats.i34.why": "A quarter turn to the left goes back three seats on the clock.",
+  "seats.i35": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWhich seat is in front now? Tap one. Then tap the check mark.",
+  "seats.i35.why": "A quarter turn to the left goes back three seats on the clock.",
+  "seats.i36": "Twelve seats stand around the stage like the numbers of a clock, seen from above. Seat 12 is at the top.\nWhich seat is in front now? Tap one. Then tap the check mark.",
+  "seats.i36.why": "A quarter turn to the left goes back three seats on the clock.",
+  "see": "There are seats on all four sides, close to the stage. What comes of this idea? Tap one. Then tap the check mark.",
+  "see.a": "Nothing stands in the way, or it reaches every side at once.",
+  "see.l": "Something solid stays between some seats and the action, or only one side is served.",
+  "see.t": "At any moment somebody sees a back. By moving, everybody gets a turn."
+ }
+}

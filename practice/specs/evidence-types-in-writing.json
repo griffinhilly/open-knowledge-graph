@@ -1,0 +1,966 @@
+{
+ "topic": "evidence-types-in-writing",
+ "learner": "self",
+ "understand": {
+  "kinds": "four common kinds: numbers from counting or measuring; one case told (an example or an anecdote); the word of somebody who knows the field; an analogy, which compares with something known",
+  "asks": "each answers another question: how many? what is it like? who knows about it? how can I picture it?",
+  "weak": "each has a weak side: a number needs “of how many, compared with what”; one case is one case; an expert counts in their own field; an analogy ends somewhere",
+  "analogy": "an analogy explains or suggests; by itself it does not show that something is so",
+  "best": "no kind is best for everything; the claim and the reader’s doubt decide",
+  "join": "kinds that answer different questions work well side by side",
+  "words": "the exact words of a text are evidence too, above all when the text itself is the subject"
+ },
+ "can": {
+  "kind": {
+   "claim": "explain",
+   "does": "tells four kinds of evidence apart"
+  },
+  "answer": {
+   "claim": "transfer",
+   "does": "chooses the piece of evidence that answers the reader’s question, or finds its limit"
+  },
+  "swap": {
+   "claim": "produce",
+   "does": "writes one paragraph with two kinds of evidence and compares"
+  },
+  "analogy": {
+   "claim": "transfer",
+   "does": "tests an analogy and writes one with its limit"
+  }
+ },
+ "errors": {
+  "takes-it-as-n": {
+   "looks": "takes it for a number",
+   "suggests": "there is a figure or a “many” in it",
+   "next": "is the count itself the support, or only a detail in a story?"
+  },
+  "takes-it-as-c": {
+   "looks": "takes it for a single case",
+   "suggests": "a person or a place is named",
+   "next": "does it tell what happened to them, or do they speak as somebody who knows?"
+  },
+  "takes-it-as-e": {
+   "looks": "takes it for an expert’s word",
+   "suggests": "somebody is quoted, or it sounds learned",
+   "next": "what does this person know about this very subject?"
+  },
+  "takes-it-as-a": {
+   "looks": "takes it for an analogy",
+   "suggests": "it compares, or paints a picture",
+   "next": "are two different kinds of things set side by side to explain one?"
+  },
+  "answers-another-question": {
+   "looks": "picks evidence that answers another question",
+   "suggests": "it is true and strong",
+   "next": "what exactly is asked: how many, what is it like, who knows, how can I picture it?"
+  },
+  "takes-an-outsider-for-an-expert": {
+   "looks": "picks somebody whose knowledge lies elsewhere",
+   "suggests": "the name or the title impresses",
+   "next": "does this person’s work have to do with the question?"
+  },
+  "finds-another-weakness": {
+   "looks": "names a weakness that this evidence does not have",
+   "suggests": "it is a weakness of other evidence",
+   "next": "look at this piece: is that really so here?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "number-case-expert-or-comparison",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "n": "A number: counted or measured",
+     "c": "One case: somebody or something that is told about",
+     "e": "An expert: somebody who knows this field says so",
+     "a": "An analogy: it is like something known"
+    },
+    "items": [
+     {
+      "t": "Of the 60 lamps on Hill Road, 14 were out on Monday.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "c": "takes-it-as-c",
+       "e": "takes-it-as-e",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "The water rose eleven inches between noon and six.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "c": "takes-it-as-c",
+       "e": "takes-it-as-e",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Two in three members come at least once a week.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "c": "takes-it-as-c",
+       "e": "takes-it-as-e",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "The new loaf weighs a tenth less than the old one, at the same price.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "c": "takes-it-as-c",
+       "e": "takes-it-as-e",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "On average, the bus was six minutes late in May.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "c": "takes-it-as-c",
+       "e": "takes-it-as-e",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "In the vote, 212 people were for the pool and 190 against it.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "c": "takes-it-as-c",
+       "e": "takes-it-as-e",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "The bell can be heard for two miles when there is no wind.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "c": "takes-it-as-c",
+       "e": "takes-it-as-e",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Every fourth book on this shelf has not been borrowed since 2015.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "c": "takes-it-as-c",
+       "e": "takes-it-as-e",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "The room is 54 degrees at eight and 68 at noon.",
+      "g": "n",
+      "w": "n9",
+      "e": {
+       "c": "takes-it-as-c",
+       "e": "takes-it-as-e",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Last winter Mrs. Adeyemi slipped on the third step and broke her wrist.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "n": "takes-it-as-n",
+       "e": "takes-it-as-e",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "In our house, the boy from the second floor learned to read from cereal boxes.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "n": "takes-it-as-n",
+       "e": "takes-it-as-e",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "The town of Alder closed its pool; a year later the snack bar next to it shut, too.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "n": "takes-it-as-n",
+       "e": "takes-it-as-e",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "When I lost my key, three neighbors I had never met helped me look.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "n": "takes-it-as-n",
+       "e": "takes-it-as-e",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "There was a baker here who gave the last ten loaves away each night.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "n": "takes-it-as-n",
+       "e": "takes-it-as-e",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "My cousin swapped his car for a bike in March and has not looked back.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "n": "takes-it-as-n",
+       "e": "takes-it-as-e",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "At the 2019 fair, a goat ate the winning cake before the judges came.",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "n": "takes-it-as-n",
+       "e": "takes-it-as-e",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "One summer the ferry broke down, and for two weeks people waved across the river.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "n": "takes-it-as-n",
+       "e": "takes-it-as-e",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Take the lamp in our kitchen: mended four times, and it still works.",
+      "g": "c",
+      "w": "c9",
+      "e": {
+       "n": "takes-it-as-n",
+       "e": "takes-it-as-e",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "“Those cracks go deep,” says the engineer who checks our bridges.",
+      "g": "e",
+      "w": "e1",
+      "e": {
+       "n": "takes-it-as-n",
+       "c": "takes-it-as-c",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "According to the head nurse, most falls happen on the way to the bathroom at night.",
+      "g": "e",
+      "w": "e2",
+      "e": {
+       "n": "takes-it-as-n",
+       "c": "takes-it-as-c",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "The beekeeper thinks that the hive will not last until spring.",
+      "g": "e",
+      "w": "e3",
+      "e": {
+       "n": "takes-it-as-n",
+       "c": "takes-it-as-c",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "A teacher of the deaf explains that signs have a grammar of their own.",
+      "g": "e",
+      "w": "e4",
+      "e": {
+       "n": "takes-it-as-n",
+       "c": "takes-it-as-c",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "The man who tunes our organ says that the damp is ruining it.",
+      "g": "e",
+      "w": "e5",
+      "e": {
+       "n": "takes-it-as-n",
+       "c": "takes-it-as-c",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "“Do not eat this one,” warns the woman who has studied mushrooms for thirty years.",
+      "g": "e",
+      "w": "e6",
+      "e": {
+       "n": "takes-it-as-n",
+       "c": "takes-it-as-c",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "The harbor pilot advises against landing in a north wind.",
+      "g": "e",
+      "w": "e7",
+      "e": {
+       "n": "takes-it-as-n",
+       "c": "takes-it-as-c",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "In the opinion of the town’s historian, the letter is real.",
+      "g": "e",
+      "w": "e8",
+      "e": {
+       "n": "takes-it-as-n",
+       "c": "takes-it-as-c",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Our vet recommends that the two rabbits stay together.",
+      "g": "e",
+      "w": "e9",
+      "e": {
+       "n": "takes-it-as-n",
+       "c": "takes-it-as-c",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Learning a language is like clearing a path: stop walking it, and it grows over.",
+      "g": "a",
+      "w": "a1",
+      "e": {
+       "n": "takes-it-as-n",
+       "c": "takes-it-as-c",
+       "e": "takes-it-as-e"
+      }
+     },
+     {
+      "t": "A town without a library is a kitchen without a table.",
+      "g": "a",
+      "w": "a2",
+      "e": {
+       "n": "takes-it-as-n",
+       "c": "takes-it-as-c",
+       "e": "takes-it-as-e"
+      }
+     },
+     {
+      "t": "Think of the budget as a pizza: a bigger slice for one leaves less for the others.",
+      "g": "a",
+      "w": "a3",
+      "e": {
+       "n": "takes-it-as-n",
+       "c": "takes-it-as-c",
+       "e": "takes-it-as-e"
+      }
+     },
+     {
+      "t": "The heart works much as a pump does: it draws in and pushes out.",
+      "g": "a",
+      "w": "a4",
+      "e": {
+       "n": "takes-it-as-n",
+       "c": "takes-it-as-c",
+       "e": "takes-it-as-e"
+      }
+     },
+     {
+      "t": "To cut the last bus is to take the bottom step off a ladder.",
+      "g": "a",
+      "w": "a5",
+      "e": {
+       "n": "takes-it-as-n",
+       "c": "takes-it-as-c",
+       "e": "takes-it-as-e"
+      }
+     },
+     {
+      "t": "The first draft is the clay, not the pot.",
+      "g": "a",
+      "w": "a6",
+      "e": {
+       "n": "takes-it-as-n",
+       "c": "takes-it-as-c",
+       "e": "takes-it-as-e"
+      }
+     },
+     {
+      "t": "Rumors spread the way damp does: unseen, and then on every wall.",
+      "g": "a",
+      "w": "a7",
+      "e": {
+       "n": "takes-it-as-n",
+       "c": "takes-it-as-c",
+       "e": "takes-it-as-e"
+      }
+     },
+     {
+      "t": "Reading only headlines is like tasting only the menu.",
+      "g": "a",
+      "w": "a8",
+      "e": {
+       "n": "takes-it-as-n",
+       "c": "takes-it-as-c",
+       "e": "takes-it-as-e"
+      }
+     },
+     {
+      "t": "A choir with one loud singer resembles a soup with one spoon of salt too many.",
+      "g": "a",
+      "w": "a9",
+      "e": {
+       "n": "takes-it-as-n",
+       "c": "takes-it-as-c",
+       "e": "takes-it-as-e"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-piece-answers-it",
+   "can": "answer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "answer",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“How often does the elevator break down?”",
+      "a": "nine times since January, says the logbook",
+      "no": {
+       "Mr. Bell was stuck in it for an hour last week and had to miss his train": "answers-another-question",
+       "an elevator is like a street that stands upright": "answers-another-question"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“What is it like to be stuck in there?”",
+      "a": "Mr. Bell sang to himself for an hour, in the dark",
+      "no": {
+       "the elevator broke down nine times this year": "answers-another-question",
+       "the elevator carries at most six people and stops at all nine floors": "answers-another-question"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Is the elevator safe after the repair?”",
+      "a": "the inspector who tested the brakes has signed it",
+      "no": {
+       "a well-known singer uses it every day and has never been stuck": "takes-an-outsider-for-an-expert",
+       "Mr. Bell sang while he was stuck": "answers-another-question"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Do many people want the bench?”",
+      "a": "80 of 95 people asked said yes",
+      "no": {
+       "old Mr. Ito would sit there every morning": "answers-another-question",
+       "a town without benches is a book without periods": "answers-another-question"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Whom would the bench help?”",
+      "a": "Mr. Ito has to rest halfway to the shop",
+      "no": {
+       "80 of 95 people are for it": "answers-another-question",
+       "the bench would be six feet long and painted in dark green": "answers-another-question"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“Will wood last out there?”",
+      "a": "the carpenter who built the pier says oak would",
+      "no": {
+       "the mayor finds that wood looks friendly": "takes-an-outsider-for-an-expert",
+       "80 of 95 people want a bench": "answers-another-question"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“How does the valve work? I cannot picture it.”",
+      "a": "it is like a door that opens only outward",
+      "no": {
+       "valves of this kind cost nine dollars in the shop on Mill Road": "answers-another-question",
+       "three plumbers recommend it": "answers-another-question"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Is the valve worth its price?”",
+      "a": "with it, the bill fell by 40 dollars a month",
+      "no": {
+       "it is like a door that opens only outward": "answers-another-question",
+       "a chess champion has one at home": "takes-an-outsider-for-an-expert"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Has this ever worked in a real school?”",
+      "a": "the school on Pine Road has done it since 2021",
+      "no": {
+       "it would be like opening a window in a stuffy room": "answers-another-question",
+       "7 of 10 parents like the idea": "answers-another-question"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Is that a rare illness?”",
+      "a": "about one person in 2,000 has it",
+      "no": {
+       "my neighbor’s son has had it since he was four": "answers-another-question",
+       "it is like static on a phone line that nobody else can hear": "answers-another-question"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“What does the illness feel like?”",
+      "a": "“like static on the line,” says a man who has it",
+      "no": {
+       "one person in 2,000 has it": "answers-another-question",
+       "the clinic opens at eight every day except on Sundays and holidays": "answers-another-question"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“Can this mushroom be eaten?”",
+      "a": "a mushroom expert who has it in her hand says no",
+      "no": {
+       "my uncle, a fine violinist, thinks it can": "takes-an-outsider-for-an-expert",
+       "30 kinds of mushroom grow in this wood": "answers-another-question"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“Did the new rule change anything?”",
+      "a": "before it 31 came late each week, after it 12",
+      "no": {
+       "Lea came late once, because of a goose that would not leave the road": "answers-another-question",
+       "rules are like fences": "answers-another-question"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“Is the bridge getting worse?”",
+      "a": "the crack grew from two inches to five in a year",
+      "no": {
+       "the bridge is 90 years old and has two towers": "answers-another-question",
+       "an actor who lives nearby worries about it": "takes-an-outsider-for-an-expert"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“Why does one lost species matter?”",
+      "a": "pull one thread, and in time the whole sweater comes apart",
+      "no": {
+       "the beetle is half an inch long and shines green when the sun is on it": "answers-another-question",
+       "14 people in our club like beetles": "answers-another-question"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Everyone in town loves the new square: I met three people who said so.”",
+      "a": "three people are few, and they were not chosen fairly",
+      "no": {
+       "the people were not real people but only passers-by in the square": "finds-another-weakness",
+       "a square is not a subject for opinions": "finds-another-weakness"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Accidents rose by half!” (from two to three)",
+      "a": "with such small numbers, half is one single accident",
+      "no": {
+       "an accident cannot be counted": "finds-another-weakness",
+       "the person who says it is no expert on roads or on numbers": "finds-another-weakness"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“A famous heart surgeon says this wall paint is the best.”",
+      "a": "the surgeon knows hearts, not paint",
+      "no": {
+       "it is only a single wall": "finds-another-weakness",
+       "no exact number of paints is given here": "finds-another-weakness"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“A school is like a factory, so it should count what comes out per hour.”",
+      "a": "pupils are not goods, so the comparison breaks here",
+      "no": {
+       "factories do not exist any more": "finds-another-weakness",
+       "only one single factory was visited for this comparison": "finds-another-weakness"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“My plant died after I sang to it, so singing kills plants.”",
+      "a": "one plant can die for many reasons",
+      "no": {
+       "singing cannot be heard by anybody who stands farther away": "finds-another-weakness",
+       "no expert on songs was asked about it": "finds-another-weakness"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“9 of 10 users love our soap.” (asked: people who had just bought it again)",
+      "a": "those who did not like it were not asked",
+      "no": {
+       "nine is too small a share of ten to be worth talking about": "finds-another-weakness",
+       "soap is a matter for chemists": "finds-another-weakness"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“My grandfather never wore a helmet and nothing ever happened to him.”",
+      "a": "we do not hear from those who were less lucky",
+      "no": {
+       "grandfathers cannot remember such things": "finds-another-weakness",
+       "a helmet is hard to compare": "finds-another-weakness"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“The brain is a computer, so more memory can be put in.”",
+      "a": "a brain has no slot; the picture goes too far",
+      "no": {
+       "computers have never been measured": "finds-another-weakness",
+       "nobody has told us of one single person here": "finds-another-weakness"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“The average pay here is 80,000.” (nine earn 40,000, one earns 440,000)",
+      "a": "one very high pay pulls the average up",
+      "no": {
+       "an average is not a number": "finds-another-weakness",
+       "pay is a private matter, so nobody can count it": "finds-another-weakness"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“The ferry captain says that the new school timetable is bad for learning.”",
+      "a": "he knows boats, not timetables",
+      "no": {
+       "he gives us far too many numbers at once": "finds-another-weakness",
+       "he compares school with the sea": "finds-another-weakness"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“Who else has tried to mend one of these?”",
+      "a": "a woman in Alder did it with a bicycle tube",
+      "no": {
+       "four in ten of them break in the first year": "answers-another-question",
+       "it is like sewing on a button in the dark": "answers-another-question"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“Will the ice carry us today?”",
+      "a": "the ice inspector drilled at six and says no",
+      "no": {
+       "it carried a horse in the winter of 1963": "answers-another-question",
+       "a figure skater loves this lake": "takes-an-outsider-for-an-expert"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“How big is that, in things I know?”",
+      "a": "as big as two tennis courts",
+      "no": {
+       "5,600 square feet": "answers-another-question",
+       "the surveyor measured it on Friday": "answers-another-question"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“Does the poem really speak of the sea?”",
+      "a": "the words “salt” and “tide” stand in line two",
+      "no": {
+       "eight of ten readers like the poem and would read it again": "answers-another-question",
+       "the poet had a cousin who sailed": "answers-another-question"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“Is it always this loud?”",
+      "a": "the meter showed the same on 20 of 21 nights",
+      "no": {
+       "last night a baby woke up from it and cried until the morning": "answers-another-question",
+       "it is like living inside a drum": "answers-another-question"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "swap-the-kind",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "The crossing at the school is dangerous.",
+      "n": "in one hour, 17 cars did not stop",
+      "s": "on Tuesday, Emil had to jump back onto the curb"
+     },
+     {
+      "c": "Our repair table is worth keeping.",
+      "n": "in a year, 143 of 200 things left it working",
+      "s": "a woman cried because her mother’s radio played again"
+     },
+     {
+      "c": "Reading aloud should go on after first grade.",
+      "n": "20 of 24 in our class want it",
+      "s": "since the pirate book, Jo borrows a book each week"
+     },
+     {
+      "c": "The town clock should be mended.",
+      "n": "it was wrong on 88 days last year",
+      "s": "a wedding party arrived an hour late"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the claim: {c} a number: {n} a case: {s} all invented",
+   "ask": "write a paragraph of four sentences with the number: claim, evidence, what it shows | write it again with the case in its place | what does the reader know after version 1 and not after version 2? and the other way round? | write one with both; which stands first, and why? | write down what an expert could add, and who that would be | check three marks: the number says “of how many” or “in what time”; the case has one detail that one could see; after each there is a sentence that says what it shows",
+   "watch": [
+    {
+     "see": "your case says “everybody” at the end",
+     "means": "one case cannot carry that",
+     "next": "say what it shows about this one, then bring in the number"
+    },
+    {
+     "see": "the number stands alone",
+     "means": "the reader cannot tell whether it is a lot",
+     "next": "give something to compare it with"
+    },
+    {
+     "see": "you find one version always better",
+     "means": "you may be thinking of one reader",
+     "next": "who would like the other one?"
+    },
+    {
+     "see": "you want to use a real case of somebody you know",
+     "means": "ask them first, or change it and say so",
+     "next": "an invented case is fine for practice"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "where-does-the-picture-end",
+   "can": "analogy",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Learning is like filling a bucket.",
+      "g": "fits: it takes time; breaks: a bucket does nothing itself"
+     },
+     {
+      "a": "The town is a family.",
+      "g": "fits: people depend on one another; breaks: you can move away, and you pay taxes, not hugs"
+     },
+     {
+      "a": "The internet is a library.",
+      "g": "fits: you can look things up; breaks: nobody has chosen the books or put them in order"
+     },
+     {
+      "a": "A team is a clock: if one wheel stops, all stop.",
+      "g": "fits: each part counts; breaks: a player can do the work of another for a while"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the analogy: {a}",
+   "ask": "write two points in which the two things are alike | write two in which they are not | compare: {g} | which wrong conclusion could somebody draw from the picture? | write an analogy of your own for something you know well, for example a game, a tool, a dish | add a sentence that says where it ends: “Unlike a …, …” | check two marks: a stranger understands the unknown thing better; your last sentence names one real difference | what would you need if the reader says: a nice picture, but is it so?",
+   "watch": [
+    {
+     "see": "you say: it is wrong, because a town has no parents",
+     "means": "every analogy differs somewhere",
+     "next": "does the difference matter for what is claimed?"
+    },
+    {
+     "see": "your analogy compares two things that nobody knows",
+     "means": "then it explains nothing",
+     "next": "compare with something from a kitchen or a street"
+    },
+    {
+     "see": "it proves your point so well",
+     "means": "an analogy can only suggest",
+     "next": "add a count or a case"
+    },
+    {
+     "see": "you found no limit",
+     "means": "look at the smallest part of the picture",
+     "next": "what in it has no partner?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what evidence is and how to explain it": "evidence-and-support",
+  "which source deserves trust": "evaluating-source-credibility-online",
+  "how to put a quotation into a sentence": "evidence-integration-analysis"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/index.html",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/establishing_arguments/rhetorical_strategies.html"
+ ],
+ "lines": {
+  "kind": "What kind of evidence is this?",
+  "kind.n": "it rests on a count or a measurement",
+  "kind.c": "it tells of one person, place or event",
+  "kind.e": "it rests on the word of a person who knows the subject",
+  "kind.a": "it explains one thing by another one",
+  "kind.n1": "a count, with “of how many”",
+  "kind.n2": "a measurement",
+  "kind.n3": "a share that was counted",
+  "kind.n4": "weighed and compared",
+  "kind.n5": "an average of many trips",
+  "kind.n6": "votes were counted",
+  "kind.n7": "the distance was measured",
+  "kind.n8": "a share, counted by loan dates",
+  "kind.n9": "two readings of a thermometer",
+  "kind.c1": "one fall of one person",
+  "kind.c2": "one boy’s story",
+  "kind.c3": "one town is told about",
+  "kind.c4": "The sentence tells of one event in one person’s life.",
+  "kind.c5": "one baker",
+  "kind.c6": "one cousin",
+  "kind.c7": "one event, though a year is named",
+  "kind.c8": "one summer in one place",
+  "kind.c9": "one lamp as an example",
+  "kind.e1": "bridges are her field",
+  "kind.e2": "she knows it from her work",
+  "kind.e3": "hives are his field",
+  "kind.e4": "the subject is her field",
+  "kind.e5": "organs are what he knows",
+  "kind.e6": "mushrooms are her field",
+  "kind.e7": "landing ships is his job",
+  "kind.e8": "old papers are her field",
+  "kind.e9": "animals are his field",
+  "kind.a1": "a path explains a language",
+  "kind.a2": "the kitchen stands for the town",
+  "kind.a3": "a pizza explains money",
+  "kind.a4": "a pump explains the heart",
+  "kind.a5": "a ladder pictures the bus line",
+  "kind.a6": "clay and pot stand for draft and text",
+  "kind.a7": "damp pictures rumors",
+  "kind.a8": "a menu explains the headline",
+  "kind.a9": "the soup pictures the choir",
+  "answer.i1": "The reader asks a question. Which piece of evidence answers it?",
+  "answer.i1.why": "“how often” asks for a count",
+  "answer.i2": "The reader asks a question. Which piece of evidence answers it?",
+  "answer.i2.why": "“what is it like” asks for one case",
+  "answer.i3": "The reader asks a question. Which piece of evidence answers it?",
+  "answer.i3.why": "the inspector knows brakes and has tested them",
+  "answer.i4": "The reader asks a question. Which piece of evidence answers it?",
+  "answer.i4.why": "“many” asks for a number",
+  "answer.i5": "The reader asks a question. Which piece of evidence answers it?",
+  "answer.i5.why": "“whom” asks for a person",
+  "answer.i6": "The reader asks a question. Which piece of evidence answers it?",
+  "answer.i6.why": "the pier builder knows wood by the water",
+  "answer.i7": "The reader asks a question. Which piece of evidence answers it?",
+  "answer.i7.why": "a picture is asked for",
+  "answer.i8": "The reader asks a question. Which piece of evidence answers it?",
+  "answer.i8.why": "price against saving: that is a number",
+  "answer.i9": "The reader asks a question. Which piece of evidence answers it?",
+  "answer.i9.why": "“a real school” asks for a case",
+  "answer.i10": "The reader asks a question. Which piece of evidence answers it?",
+  "answer.i10.why": "“rare” is a question of number",
+  "answer.i11": "The reader asks a question. Which piece of evidence answers it?",
+  "answer.i11.why": "a person’s own picture answers it",
+  "answer.i12": "The reader asks a question. Which piece of evidence answers it?",
+  "answer.i12.why": "here only somebody who knows mushrooms counts",
+  "answer.i13": "The reader asks a question. Which piece of evidence answers it?",
+  "answer.i13.why": "before and after, counted",
+  "answer.i14": "The reader asks a question. Which piece of evidence answers it?",
+  "answer.i14.why": "“getting worse” needs two measurements",
+  "answer.i15": "The reader asks a question. Which piece of evidence answers it?",
+  "answer.i15.why": "The sweater makes the thought easy to see, though it does not prove it.",
+  "answer.i16": "What is the weak side of this evidence?",
+  "answer.i16.why": "the three may be friends of the speaker",
+  "answer.i17": "What is the weak side of this evidence?",
+  "answer.i17.why": "“by half” sounds large; it was one more",
+  "answer.i18": "What is the weak side of this evidence?",
+  "answer.i18.why": "the title is real and lies in another field",
+  "answer.i19": "What is the weak side of this evidence?",
+  "answer.i19.why": "alike in bells and rooms; not alike in what is made",
+  "answer.i20": "What is the weak side of this evidence?",
+  "answer.i20.why": "one case, and no plant beside it without singing",
+  "answer.i21": "What is the weak side of this evidence?",
+  "answer.i21.why": "who buys again likes it; the others are missing",
+  "answer.i22": "What is the weak side of this evidence?",
+  "answer.i22.why": "one lucky case says little about the danger",
+  "answer.i23": "What is the weak side of this evidence?",
+  "answer.i23.why": "the picture helps with some things and not with this one",
+  "answer.i24": "What is the weak side of this evidence?",
+  "answer.i24.why": "nobody in the room earns 80,000",
+  "answer.i25": "What is the weak side of this evidence?",
+  "answer.i25.why": "he may be right, but his job is no support for it",
+  "answer.i26": "The reader asks a question. Which piece of evidence answers it?",
+  "answer.i26.why": "“who” asks for a case",
+  "answer.i27": "The reader asks a question. Which piece of evidence answers it?",
+  "answer.i27.why": "today and here, by somebody who measured",
+  "answer.i28": "The reader asks a question. Which piece of evidence answers it?",
+  "answer.i28.why": "a known thing is asked for, not the figure",
+  "answer.i29": "The reader asks a question. Which piece of evidence answers it?",
+  "answer.i29.why": "with a text, its own words answer",
+  "answer.i30": "The reader asks a question. Which piece of evidence answers it?",
+  "answer.i30.why": "“always” asks for many nights"
+ }
+}

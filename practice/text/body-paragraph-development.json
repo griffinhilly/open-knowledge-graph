@@ -1,0 +1,207 @@
+{
+ "title": "Body paragraphs",
+ "intro": "You are learning to build a body paragraph: a point, something to check, what it shows and why it matters. The examples and their numbers are invented.",
+ "errors": {
+  "finds-lack-as-p": {
+   "means": "You may have missed the point because it stands last or sounds plain.",
+   "next": "Look for a sentence that somebody could disagree with."
+  },
+  "finds-lack-as-e": {
+   "means": "You may have missed the evidence because it is small or stands in the middle.",
+   "next": "Look for a count, a case, a date or a quotation."
+  },
+  "finds-lack-as-x": {
+   "means": "You may have missed the explanation because it can be short and need not say “this shows.”",
+   "next": "Find a sentence that says why the evidence matters for the point."
+  },
+  "finds-lack-as-n": {
+   "means": "The paragraph may have sounded complete to you, although one job is not done.",
+   "next": "Cover each sentence in turn and ask which job it does."
+  },
+  "stays-in-the-paragraph": {
+   "means": "You may have chosen this sentence because it is true and sounds like an ending.",
+   "next": "Ask whether it holds a thought from the claim of the whole text."
+  },
+  "opens-a-new-door": {
+   "means": "You may have chosen this sentence because it fits the subject, but it starts a new point.",
+   "next": "Ask whether the paragraph has shown this point."
+  }
+ },
+ "tasks": {
+  "what-is-this-paragraph-missing": {
+   "title": "What is missing?",
+   "about": "This checks that you can tell which job a paragraph leaves undone."
+  },
+  "tie-it-to-the-whole": {
+   "title": "Tie it to the whole",
+   "about": "This checks that you can link a paragraph to the claim of the whole text."
+  },
+  "grow-it-from-one-fact": {
+   "title": "Grow it from a fact",
+   "materials": "paper and a pencil",
+   "setup": "Here is one fact, invented for this task:\n“{f}”",
+   "say": "Decide what the fact could show. Two of many ways: {w}.\nWrite your point. Give the fact and one more detail that you invent. Label it as invented.\nAnswer “What does that show?” and “Could it mean something else?” If it could, say why you keep your view, or shrink your point.\nEnd with why anybody should care.\nCheck three marks: one sentence could be doubted, one could be checked, and one links the two.",
+   "watch": [
+    {
+     "see": "If you have five facts and no thought:",
+     "means": "This is a list.",
+     "next": "Cut three facts and explain two."
+    },
+    {
+     "see": "If you have a thought with nothing under it:",
+     "means": "Your reader would have to take your word.",
+     "next": "Go back to the fact and say what exactly was seen."
+    },
+    {
+     "see": "If your explanation only repeats the fact:",
+     "means": "It adds nothing yet.",
+     "next": "Begin with “Nobody would ... unless ...”"
+    },
+    {
+     "see": "If your paragraph came out in another order:",
+     "means": "That is fine when all the jobs are done.",
+     "next": "Say why your order works better here."
+    }
+   ],
+   "values": {
+    "people should care more for their things; or: a shelf at eye level would help": "“People should care more for their things,” or “A shelf at eye level would help”",
+    "she wants to waste less; or: she knows her customers": "“The baker wants to waste less,” or “The baker knows the customers”",
+    "a photo was a serious matter; or: they were told not to": "“A photo was a serious matter,” or “They were told not to smile”",
+    "people make their own ways; or: the planner forgot the bus stop": "“People make their own ways,” or “The planner forgot the bus stop”"
+   }
+  },
+  "mend-a-thin-one": {
+   "title": "Mend a thin paragraph",
+   "materials": "paper and a pencil",
+   "setup": "A thin paragraph, invented:\n“{t}”",
+   "say": "Mark the point, the evidence and the explanation. Where one is missing, write the question a reader would ask there.\nThen compare with this: {m}.\nRewrite the paragraph in four to six sentences. You may invent details, labeled as invented. Cut whatever says a thing twice.\nCheck two marks: each sentence does its own job, and a stranger could say your point after one reading.\nThen try the same with a paragraph of your own.",
+   "watch": [
+    {
+     "see": "If you made it longer by adding adjectives:",
+     "means": "It is still thin.",
+     "next": "Ask of each claim, “How do you know?”"
+    },
+    {
+     "see": "If you added a second point:",
+     "means": "Now you have two thin paragraphs.",
+     "next": "Keep one point, or split the paragraph."
+    },
+    {
+     "see": "If your paragraph is short and lacks nothing:",
+     "means": "It is done, and length is not a mark.",
+     "next": "Leave it as it is."
+    },
+    {
+     "see": "If you cannot find what it should show:",
+     "means": "The facts may belong somewhere else.",
+     "next": "Write three possible points and choose one."
+    }
+   ],
+   "values": {
+    "why sitting late matters; the last sentence only repeats": "it does not say why sitting late matters, and the last sentence only repeats",
+    "what shows that he is afraid and goes all the same; the steps do no work yet": "nothing shows that the boy is afraid and goes anyway, and the steps do no work yet",
+    "a count or a case; what pond and meadow do for people": "it needs a count or a case, and what the pond and the meadow do for people",
+    "the point: what do these numbers show about the place or the people?": "it needs a point: what the numbers show about the place or the people"
+   }
+  }
+ },
+ "lines": {
+  "missing": "What does this paragraph lack most? Tap one. Then tap the check mark.",
+  "missing.p": "The paragraph gives facts, but no sentence says what they are meant to show.",
+  "missing.e": "The paragraph only makes claims, and nothing in it can be checked.",
+  "missing.x": "The paragraph has a point and evidence, but nothing says how they hang together.",
+  "missing.n": "The paragraph has a point, evidence and an explanation, so all three jobs are done.",
+  "missing.p1": "Three facts about lamps and steps stand here, but no sentence says the park is too dark.",
+  "missing.p2": "The sandwiches are told, but no sentence says what they show about Lina.",
+  "missing.p3": "The number of shops goes down, but no sentence names a point.",
+  "missing.p4": "The captain keeps looking at the sky, but his worry is left for you to guess.",
+  "missing.p5": "Two glues are compared, but no sentence says which one the writer advises.",
+  "missing.p6": "The counts make a table in words, but no sentence gives them a point.",
+  "missing.p7": "The bell times are facts, but no sentence says what is wrong or right about them.",
+  "missing.p8": "The posters are described, but no sentence says what this is meant to show.",
+  "missing.e1": "The same claim comes three times, with no lamp and no count.",
+  "missing.e2": "Lina is praised, but not one act of hers is told.",
+  "missing.e3": "The loss is mourned, but nothing says how many shops closed or when.",
+  "missing.e4": "The worry is claimed, but no page or line is given.",
+  "missing.e5": "The glue is praised, but no test or number is given.",
+  "missing.e6": "The thought about weather repeats itself, and no day is counted.",
+  "missing.e7": "Reasons are given, but nothing that somebody saw or measured.",
+  "missing.e8": "Short words are praised, but not one poster is shown.",
+  "missing.x1": "Broken lamps are named, but nothing says what they mean for people walking there.",
+  "missing.x2": "The sandwiches are there, but nothing says why the second one shows that she is generous.",
+  "missing.x3": "The shops are counted, but no sentence links them to a center.",
+  "missing.x4": "The looks at the sky are counted, but nothing says why they show worry.",
+  "missing.x5": "The glue has held since March, but nothing says why that is worth the price.",
+  "missing.x6": "The two counts stand there, but nothing says that rain was the difference.",
+  "missing.x7": "The locked door is named, but nothing says what it does to anybody.",
+  "missing.x8": "The word on the poster is named, but nothing says why it beats a picture.",
+  "missing.n1": "The point comes first, then a count, then why the spot matters.",
+  "missing.n2": "The evidence comes first, then the explanation, and the point comes last.",
+  "missing.n3": "The closed shop is the evidence, and the last sentence says what the shop was for.",
+  "missing.n4": "The two looks are the evidence, and the last sentence says what they show.",
+  "missing.n5": "The test and the comparison are there, and the last sentence says what follows.",
+  "missing.n6": "The two days are compared, and the last sentence says why rain is the likely reason.",
+  "missing.n7": "The case of the late pupil is there, and the last sentence says what it means.",
+  "missing.n8": "The point comes first, then the poster, and the last sentence says why one word works.",
+  "tie.i1": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i1.why": "This sentence lifts the case of one street up to towns.",
+  "tie.i2": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i2.why": "This sentence names the danger of a quick promise in the tale.",
+  "tie.i3": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i3.why": "This sentence says what the twelve people have to do with opening earlier.",
+  "tie.i4": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i4.why": "This sentence links the saved water to being poor.",
+  "tie.i5": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i5.why": "This sentence compares the group with a large team, as the claim does.",
+  "tie.i6": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i6.why": "This sentence says that the river caused the shape of the town.",
+  "tie.i7": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i7.why": "This sentence says what the slip means for trusting the narrator.",
+  "tie.i8": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i8.why": "This sentence turns the two prices into a reason for repair.",
+  "tie.i9": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i9.why": "This sentence says what the maker of the map cared about.",
+  "tie.i10": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i10.why": "This sentence says what the “more” is that the market gives.",
+  "tie.i11": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i11.why": "This sentence links the bare trees to the counting of birds.",
+  "tie.i12": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i12.why": "This sentence says whom the new rule hits hardest.",
+  "tie.i13": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i13.why": "This sentence says what would be lost without the bridge.",
+  "tie.i14": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i14.why": "This sentence says what use there is in knowing something by heart.",
+  "tie.i15": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i15.why": "This sentence links the empty tent to the noise of the fair.",
+  "tie.i16": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i16.why": "This sentence compares the bottle with a can, as the claim does.",
+  "tie.i17": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i17.why": "This sentence compares the girl with the knight and says who did the deed.",
+  "tie.i18": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i18.why": "This sentence says how pictures would have helped the visitors.",
+  "tie.i19": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i19.why": "This sentence links the full barrel to saving water.",
+  "tie.i20": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i20.why": "This sentence says what the change does to the message of the book.",
+  "tie.i21": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i21.why": "This sentence names the walk as the reason for being awake.",
+  "tie.i22": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i22.why": "This sentence says what a second pier would have changed.",
+  "tie.i23": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i23.why": "This sentence draws a claim from the one test and claims no more.",
+  "tie.i24": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i24.why": "This sentence says what the stopped clock has to do with time.",
+  "tie.i25": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i25.why": "This sentence links the wall to the ball games.",
+  "tie.i26": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i26.why": "This sentence says how the many passes show patience.",
+  "tie.i27": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i27.why": "This sentence says why the contract shows that salt worked as money.",
+  "tie.i28": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i28.why": "This sentence links the forgotten visits to sending reminders.",
+  "tie.i29": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i29.why": "This sentence brings back the comparison between the two halls.",
+  "tie.i30": "Which closing sentence links this paragraph to the claim of the whole text? Tap one. Then tap the check mark.",
+  "tie.i30.why": "This sentence says what the mistake did for learning."
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "title": "Blocking and thumbnail sketches",
+ "intro": "You are learning to plan a picture in a few large areas of light, middle and dark. You try it small before you go large.",
+ "errors": {
+  "counts-things-not-masses": {
+   "means": "You may be counting squares or things instead of masses. Things have names, so they are easy to count.",
+   "next": "Ask yourself: what do you see when you squint?"
+  },
+  "joins-at-corners": {
+   "means": "You may be joining squares that only touch at a corner. They look very near to each other.",
+   "next": "Ask yourself: do the squares share a whole side?"
+  },
+  "detail-too-soon": {
+   "means": "You may be putting in details before the large areas stand. Details are the fun part.",
+   "next": "Ask yourself: would it still show from across the room?"
+  },
+  "wrong-frame": {
+   "means": "You may be overlooking that the plan has another shape or scale than the sheet.",
+   "next": "Ask yourself: how many times wider, and how many times higher?"
+  },
+  "rule-for-all": {
+   "means": "You may be taking a rule of thumb for a law, since it is in many books.",
+   "next": "Ask yourself: what is this picture meant to do?"
+  },
+  "masses-as-o": {
+   "means": "You may see only one mass because dark is dark, though there is a gap.",
+   "next": "Ask yourself: can you get from each dark square to each other without a jump?"
+  },
+  "masses-as-t": {
+   "means": "You may find two because one part looks odd, though the count is another.",
+   "next": "Ask yourself: start at one dark square and walk: what can you not reach? is that all one part?"
+  },
+  "masses-as-h": {
+   "means": "You may find three or more because it looks scattered, though some parts hang together.",
+   "next": "Ask yourself: which squares share a side? begin at the top left."
+  }
+ },
+ "tasks": {
+  "how-many-dark-masses": {
+   "title": "How many dark masses?",
+   "about": "This checks that you can count the dark masses in a small plan."
+  },
+  "from-plan-to-sheet": {
+   "title": "From plan to sheet",
+   "about": "This checks that you can carry a small plan over to a large sheet."
+  },
+  "four-plans-one-view": {
+   "title": "Four plans, one view",
+   "materials": "paper, soft pencil or gray felt pen, ruler, one of your schoolbooks to trace a corner",
+   "setup": "View: {x}",
+   "say": "Draw four frames, each 4 by 6 cm. Plan 1: squint and block the view in light, middle and dark, in two minutes. Draw no lines inside the areas. Plan 2: go closer, so that one thing touches two edges. Plan 3: let the light come from another side, made up. Plan 4: swap light and dark. Hold the plans at arm’s length and count the dark masses in each. Write what each one tells, in three words. Choose one: “This one, because the picture shall …”",
+   "watch": [
+    {
+     "see": "If there are lines and faces in the plan.",
+     "means": "The pencil is too sharp or the frame too large.",
+     "next": "Use the side of the lead."
+    },
+    {
+     "see": "If all four look alike.",
+     "means": "You changed too little.",
+     "next": "Move the frame halfway across the view."
+    },
+    {
+     "see": "If everything is middle gray.",
+     "means": "The plan has no say yet.",
+     "next": "Decide for each area: rather light or rather dark?"
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after. Sharpen with a pencil sharpener, never with a knife or a loose blade."
+  },
+  "carry-it-over": {
+   "title": "Carry it over",
+   "materials": "Your plan of 4 by 6 cm, a large sheet, ruler, pencil, eraser. No plan yet? Draw a light sky, a dark hill and one dark tree.",
+   "setup": "Sheet: {x}",
+   "say": "Check how many times wider and higher the sheet is than your plan. Both numbers must be equal. Draw a light grid of 4 by 6 boxes on both. Mark where the edges of the large areas cross the lines, and copy only these points. Join them and fill each area with one flat tone. Step back three steps. Is it still your plan? Now add one detail inside a dark area, so that the mass holds together. Then add one that breaks it, on purpose and very lightly. Step back and erase the one that you like less.",
+   "watch": [
+    {
+     "see": "If a shape is too wide.",
+     "means": "A point lies in the wrong box.",
+     "next": "Count the boxes from the left again."
+    },
+    {
+     "see": "If the grid still shows.",
+     "means": "It was too dark.",
+     "next": "Press lightly; the boxes are only helpers."
+    },
+    {
+     "see": "If the detail breaks the mass.",
+     "means": "It is too light for its place.",
+     "next": "Make it one tone darker."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after. Sharpen with a pencil sharpener, never with a knife or a loose blade."
+  }
+ },
+ "lines": {
+  "masses": "Squares that share a side join into one mass. Corners that only touch do not join. How many dark masses are there? Tap one. Then tap the check mark.",
+  "masses.o": "You can walk from each dark square to each other one, over sides.",
+  "masses.t": "There are two dark parts with light between them.",
+  "masses.h": "There are at least three dark parts.",
+  "masses.w1": "All dark squares hang together side by side.",
+  "masses.w2": "All dark squares hang together side by side.",
+  "masses.w3": "All dark squares hang together side by side.",
+  "masses.w4": "All dark squares hang together side by side.",
+  "masses.w5": "All dark squares hang together side by side.",
+  "masses.w6": "All dark squares hang together side by side.",
+  "masses.w7": "All dark squares hang together side by side.",
+  "masses.w8": "All dark squares hang together side by side.",
+  "masses.w9": "All dark squares hang together side by side.",
+  "masses.w10": "All dark squares hang together side by side.",
+  "masses.w11": "All dark squares hang together side by side.",
+  "masses.w12": "There are two dark parts. Corners that only touch do not join.",
+  "masses.w13": "There are two dark parts. Corners that only touch do not join.",
+  "masses.w14": "There are two dark parts.",
+  "masses.w15": "There are two dark parts.",
+  "masses.w16": "There are two dark parts.",
+  "masses.w17": "There are two dark parts. Corners that only touch do not join.",
+  "masses.w18": "There are two dark parts. Corners that only touch do not join.",
+  "masses.w19": "There are two dark parts. Corners that only touch do not join.",
+  "masses.w20": "There are two dark parts.",
+  "masses.w21": "There are two dark parts.",
+  "masses.w22": "There are two dark parts.",
+  "masses.w23": "There are three dark parts.",
+  "masses.w24": "There are three dark parts. Corners that only touch do not join.",
+  "masses.w25": "There are three dark parts. Corners that only touch do not join.",
+  "masses.w26": "There are four dark parts. Corners that only touch do not join.",
+  "masses.w27": "There are three dark parts. Corners that only touch do not join.",
+  "masses.w28": "There are three dark parts. Corners that only touch do not join.",
+  "masses.w29": "There are four dark parts. Corners that only touch do not join.",
+  "masses.w30": "There are three dark parts. Corners that only touch do not join.",
+  "masses.w31": "There are four dark parts. Corners that only touch do not join.",
+  "masses.w32": "There are four dark parts.",
+  "masses.w33": "There are four dark parts. Corners that only touch do not join.",
+  "sheet.i1": "How high must the picture be on it, to match the plan? Tap one. Then tap the check mark.",
+  "sheet.i1.why": "20 is four times 5, and four times 7 is 28.",
+  "sheet.i2": "What is the trouble? Tap one. Then tap the check mark.",
+  "sheet.i2.why": "You would have to stretch it or leave strips empty. Draw the frame first, in the shape of the sheet.",
+  "sheet.i3": "How large is one box on the sheet? Tap one. Then tap the check mark.",
+  "sheet.i3.why": "24 divided by 4 is 6, and 36 divided by 6 is 6. It fits both ways.",
+  "sheet.i4": "Where does the hilltop go on the sheet? Tap one. Then tap the check mark.",
+  "sheet.i4.why": "The number of boxes is the same on both. Only their size has changed.",
+  "sheet.i5": "“One dark mass”, says Finn. What is right, by our rule? Tap one. Then tap the check mark.",
+  "sheet.i5.why": "Between the two blocks no whole side is shared. A little more dark there would join them.",
+  "sheet.i6": "How much of the picture is dark? Tap one. Then tap the check mark.",
+  "sheet.i6.why": "6 of 20 squares are dark, which is 30 percent.",
+  "sheet.i7": "Which row is calmer to look at, and why? Tap one. Then tap the check mark.",
+  "sheet.i7.why": "A has four dark squares in two parts, B three in three. Calmer does not mean better.",
+  "sheet.i8": "How many dark masses do you block in? Tap one. Then tap the check mark.",
+  "sheet.i8.why": "Different things, one tone, no gap: one shape. You can part them later, softly.",
+  "sheet.i9": "What will show the cat in a plan with three tones? Tap one. Then tap the check mark.",
+  "sheet.i9.why": "White on white has no edge. The shadow draws the cat.",
+  "sheet.i10": "Which use of the time shows you more ways? Tap one. Then tap the check mark.",
+  "sheet.i10.why": "You can compare only what lies side by side.",
+  "sheet.i11": "What was missed? Tap one. Then tap the check mark.",
+  "sheet.i11.why": "Change one thing each time: crop, light, place or tones.",
+  "sheet.i12": "What gets lost? Tap one. Then tap the check mark.",
+  "sheet.i12.why": "Use a thick pencil, and windows hardly fit in.",
+  "sheet.i13": "What helps the bird? Tap one. Then tap the check mark.",
+  "sheet.i13.why": "Each strong contrast calls. If it is quiet around the bird, the bird is heard.",
+  "sheet.i14": "What do you change? Tap one. Then tap the check mark.",
+  "sheet.i14.why": "Or move the story to the corner. Eye and story should meet, unless you want people to search.",
+  "sheet.i15": "What could you do and still have daisies? Tap one. Then tap the check mark.",
+  "sheet.i15.why": "Then the hill stays dark, and the daisies make one light shape.",
+  "sheet.i16": "What is true about it? Tap one. Then tap the check mark.",
+  "sheet.i16.why": "It is a handy rule. A picture of a crowd may need forty small shapes.",
+  "sheet.i17": "What may the plan have, though it is called “restless”? Tap one. Then tap the check mark.",
+  "sheet.i17.why": "Restless fits the fair. A plan is good if it does what you want.",
+  "sheet.i18": "How do you get plan 2 in the quickest way, if you want to see something quite different? Tap one. Then tap the check mark.",
+  "sheet.i18.why": "Same shapes, other mood: day turns to night. Compare both.",
+  "sheet.i19": "What do you draw on it first? Tap one. Then tap the check mark.",
+  "sheet.i19.why": "If they are at the right place, all the rest finds its place, too.",
+  "sheet.i20": "What do you look for? Tap one. Then tap the check mark.",
+  "sheet.i20.why": "Often it is a detail that came late, such as a shiny belt. Darken it a little.",
+  "sheet.i21": "What helps you to choose for a reason? Tap one. Then tap the check mark.",
+  "sheet.i21.why": "“A shows that she is alone. C shows the big room.” What do you want to tell?",
+  "sheet.i22": "What does crop 2 do to the masses? Tap one. Then tap the check mark.",
+  "sheet.i22.why": "You come nearer. What was a small dark spot now fills half of the frame.",
+  "sheet.i23": "How many tones does the plan need at first? Tap one. Then tap the check mark.",
+  "sheet.i23.why": "Sky and sea can be one light area for now. The line between them comes later.",
+  "sheet.i24": "What happens to the figure in the plan? Tap one. Then tap the check mark.",
+  "sheet.i24.why": "Its lit side faces away from you now. Another light is the quickest way to another plan.",
+  "sheet.i25": "Where does the eye go? Tap one. Then tap the check mark.",
+  "sheet.i25.why": "It is the only light, and it is surrounded by dark: the strongest contrast.",
+  "sheet.i26": "What does it help you with? Tap one. Then tap the check mark.",
+  "sheet.i26.why": "Move it nearer to your eye or farther away, upright or lying.",
+  "sheet.i27": "What do you follow on the large sheet? Tap one. Then tap the check mark.",
+  "sheet.i27.why": "Otherwise the light comes from two sides. Or make a new plan for noon.",
+  "sheet.i28": "What has happened to the masses? Tap one. Then tap the check mark.",
+  "sheet.i28.why": "Same tone, side by side: they melt into one. Make the field lighter to part them again.",
+  "sheet.i29": "What part of the whole time do the plans take? Tap one. Then tap the check mark.",
+  "sheet.i29.why": "The whole time is 180 plus 16, so 196 minutes. 16 of 196 is about one twelfth.",
+  "sheet.i30": "What does a plan of tones really ask for? Tap one. Then tap the check mark.",
+  "sheet.i30.why": "You can even tear it from gray paper.",
+  "sheet.i31": "What is a simple way? Tap one. Then tap the check mark.",
+  "sheet.i31.why": "With a clear difference, one is the main thing and the other answers it."
+ }
+}

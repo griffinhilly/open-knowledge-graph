@@ -114,7 +114,7 @@
   }
  },
  "lines": {
-  "kind": "What does the line give you: a whole plot, one element, or one telling?",
+  "kind": "What does the line give you: a whole plot, one element, or one telling? Tap one. Then tap the check mark.",
   "kind.t": "It runs from a trouble to an end, and names no place, book or teller.",
   "kind.m": "It is a single thing, person or event that could stand in many plots.",
   "kind.v": "It names the place, the time or the book of this telling.",
@@ -154,7 +154,7 @@
   "kind.w34": "One telling, with its writer.",
   "kind.w35": "One telling; the whale is not part of the general plot.",
   "kind.w36": "One telling, with place and time.",
-  "shelf": "On which shelf of the tale type index does this tale stand?",
+  "shelf": "On which shelf of the tale type index does this tale stand? Tap one. Then tap the check mark.",
   "shelf.a": "Animals act among themselves and carry the plot.",
   "shelf.m": "A spell, a magic helper or a magic thing drives the plot.",
   "shelf.j": "People are foolish or sly, and no magic is needed.",

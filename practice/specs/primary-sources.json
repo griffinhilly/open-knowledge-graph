@@ -1,0 +1,953 @@
+{
+ "topic": "primary-sources",
+ "learner": "self",
+ "understand": {
+  "near": "a source from the time is near, not automatically right",
+  "four": "four weak spots: wants something, could not know, remembered late, changed on the way",
+  "question": "a source can be weak for one question and strong for another",
+  "fake": "a forgery is a real source for its own time",
+  "words": "“recorded” and “according to” say how far you know",
+  "silence": "what is missing may just not have been written down or kept",
+  "several": "three papers with the same words are one witness",
+  "against": "a source can show more than its maker wanted"
+ },
+ "can": {
+  "weak": {
+   "claim": "recognize",
+   "does": "finds the main weak spot of a source"
+  },
+  "conclude": {
+   "claim": "explain",
+   "does": "says what follows from sources that clash or have gaps"
+  },
+  "leave": {
+   "claim": "produce",
+   "does": "writes a source that marks what was seen and what was heard"
+  }
+ },
+ "errors": {
+  "wish-or-ignorance": {
+   "looks": "mixes up an aim and a lack of knowledge",
+   "suggests": "both lead to wrong statements",
+   "next": "does the maker gain by it, or was the maker just not there?"
+  },
+  "overlooks-the-aim": {
+   "looks": "overlooks that somebody gains",
+   "suggests": "the text sounds like a plain report",
+   "next": "who gets something if people believe it?"
+  },
+  "knowing-or-remembering": {
+   "looks": "mixes up “was not there” and “it is long ago”",
+   "suggests": "both make a report uncertain",
+   "next": "did the person see it?"
+  },
+  "overlooks-the-place": {
+   "looks": "does not ask where the maker stood",
+   "suggests": "the report sounds sure",
+   "next": "could one see that from there?"
+  },
+  "overlooks-the-years": {
+   "looks": "overlooks the time that has passed",
+   "suggests": "the story is full of life",
+   "next": "how many years lie in between?"
+  },
+  "overlooks-the-road": {
+   "looks": "does not see that others changed the source",
+   "suggests": "one thinks of the author first",
+   "next": "who has copied, cut or translated it?"
+  },
+  "memory-or-copy": {
+   "looks": "mixes up memory and copying",
+   "suggests": "both change a story",
+   "next": "one person who remembers, or many hands?"
+  },
+  "trusts-the-material": {
+   "looks": "trusts stone or old paper",
+   "suggests": "it looks solid",
+   "next": "who had it carved?"
+  },
+  "throws-it-all-out": {
+   "looks": "throws a source away after one fault",
+   "suggests": "a lie makes you angry",
+   "next": "what is it still good for?"
+  },
+  "trusts-it-all": {
+   "looks": "believes each word",
+   "suggests": "it is from the time itself",
+   "next": "who says so, and why?"
+  },
+  "against-the-text": {
+   "looks": "picks what the text rules out",
+   "suggests": "it is short",
+   "next": "read it again"
+  },
+  "makes-up-a-story": {
+   "looks": "adds something without support",
+   "suggests": "it could be so",
+   "next": "where does it say so?"
+  },
+  "beside-the-question": {
+   "looks": "picks something true that does not help",
+   "suggests": "it is near the topic",
+   "next": "would it change the answer?"
+  },
+  "says-too-much": {
+   "looks": "claims more than is known",
+   "suggests": "clear sentences sound better",
+   "next": "which word would make it honest?"
+  },
+  "trusts-the-name": {
+   "looks": "trusts a rank or a famous name",
+   "suggests": "it often helps",
+   "next": "what could this person see?"
+  },
+  "many-say-so": {
+   "looks": "takes many voices for proof",
+   "suggests": "it feels like a vote",
+   "next": "do they all have it from one place?"
+  },
+  "not-written-not-there": {
+   "looks": "takes silence for absence",
+   "suggests": "one sees only what is on paper",
+   "next": "who would have written it down?"
+  },
+  "overlooks-a-given-fact": {
+   "looks": "picks what we know anyway",
+   "suggests": "it is true",
+   "next": "what is new in this source?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "why-it-may-mislead",
+   "can": "weak",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 11,
+   "params": {
+    "ask": "weak",
+    "groups": {
+     "w": "the maker wants something",
+     "k": "the maker could not know",
+     "r": "memory after many years",
+     "c": "changed on its way to us"
+    },
+    "items": [
+     {
+      "t": "A king has his victory carved on a temple wall. The enemy tells of a draw.",
+      "g": "w",
+      "e": {
+       "k": "wish-or-ignorance",
+       "r": "overlooks-the-aim",
+       "c": "overlooks-the-aim"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A made-up ad of 1890: “Our tonic cures every cough within a day.”",
+      "g": "w",
+      "e": {
+       "k": "wish-or-ignorance",
+       "r": "overlooks-the-aim",
+       "c": "overlooks-the-aim"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The owner of a burned mill writes to the insurance company about what he lost.",
+      "g": "w",
+      "e": {
+       "k": "wish-or-ignorance",
+       "r": "overlooks-the-aim",
+       "c": "overlooks-the-aim"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A boy’s letter from camp: “Everything is great. Please send twenty dollars.”",
+      "g": "w",
+      "e": {
+       "k": "wish-or-ignorance",
+       "r": "overlooks-the-aim",
+       "c": "overlooks-the-aim"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A general reports to his ruler: “Our losses were very small.”",
+      "g": "w",
+      "e": {
+       "k": "wish-or-ignorance",
+       "r": "overlooks-the-aim",
+       "c": "overlooks-the-aim"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A town asks for a railroad: “We have ten thousand people here.” The tax list has four thousand.",
+      "g": "w",
+      "e": {
+       "k": "wish-or-ignorance",
+       "r": "overlooks-the-aim",
+       "c": "overlooks-the-aim"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Two neighbors fight over a wall. One tells the judge where it always stood.",
+      "g": "w",
+      "e": {
+       "k": "wish-or-ignorance",
+       "r": "overlooks-the-aim",
+       "c": "overlooks-the-aim"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A candidate writes the story of his life one month before the vote.",
+      "g": "w",
+      "e": {
+       "k": "wish-or-ignorance",
+       "r": "overlooks-the-aim",
+       "c": "overlooks-the-aim"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A villager writes on Tuesday what the ministers decided behind closed doors that morning.",
+      "g": "k",
+      "e": {
+       "w": "wish-or-ignorance",
+       "r": "knowing-or-remembering",
+       "c": "overlooks-the-place"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A sailor in the engine room tells how the enemy ship looked.",
+      "g": "k",
+      "e": {
+       "w": "wish-or-ignorance",
+       "r": "knowing-or-remembering",
+       "c": "overlooks-the-place"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A paper in Chicago names the winner of a vote before the votes are counted.",
+      "g": "k",
+      "e": {
+       "w": "wish-or-ignorance",
+       "r": "knowing-or-remembering",
+       "c": "overlooks-the-place"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A merchant writes home about the prayers in a temple. He was not let in and did not speak the language.",
+      "g": "k",
+      "e": {
+       "w": "wish-or-ignorance",
+       "r": "knowing-or-remembering",
+       "c": "overlooks-the-place"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A doctor in 1600 notes what caused the fever. Nobody had yet seen a germ.",
+      "g": "k",
+      "e": {
+       "w": "wish-or-ignorance",
+       "r": "knowing-or-remembering",
+       "c": "overlooks-the-place"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A soldier in one trench writes how the whole battle went, along eighty miles of front.",
+      "g": "k",
+      "e": {
+       "w": "wish-or-ignorance",
+       "r": "knowing-or-remembering",
+       "c": "overlooks-the-place"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A guard writes what a prisoner was thinking.",
+      "g": "k",
+      "e": {
+       "w": "wish-or-ignorance",
+       "r": "knowing-or-remembering",
+       "c": "overlooks-the-place"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A traveler gives the number of people in a city that he crossed in one afternoon.",
+      "g": "k",
+      "e": {
+       "w": "wish-or-ignorance",
+       "r": "knowing-or-remembering",
+       "c": "overlooks-the-place"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "At eighty she tells about the flood that she saw as a girl of six.",
+      "g": "r",
+      "e": {
+       "w": "overlooks-the-years",
+       "k": "knowing-or-remembering",
+       "c": "memory-or-copy"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "In his memoirs a sailor quotes a talk of forty years ago, word for word.",
+      "g": "r",
+      "e": {
+       "w": "overlooks-the-years",
+       "k": "knowing-or-remembering",
+       "c": "memory-or-copy"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Two sisters tell of their first day in the new country, fifty years on. In one story it snows.",
+      "g": "r",
+      "e": {
+       "w": "overlooks-the-years",
+       "k": "knowing-or-remembering",
+       "c": "memory-or-copy"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Pliny described the eruption of Vesuvius some twenty-five years after he had seen it at seventeen.",
+      "g": "r",
+      "e": {
+       "w": "overlooks-the-years",
+       "k": "knowing-or-remembering",
+       "c": "memory-or-copy"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A player tells at a dinner for old champions how the final went in his youth.",
+      "g": "r",
+      "e": {
+       "w": "overlooks-the-years",
+       "k": "knowing-or-remembering",
+       "c": "memory-or-copy"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "In 1970 a woman of ninety speaks about the farm where she grew up.",
+      "g": "r",
+      "e": {
+       "w": "overlooks-the-years",
+       "k": "knowing-or-remembering",
+       "c": "memory-or-copy"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A nurse fills in her diary for the whole war after it is over, from her head.",
+      "g": "r",
+      "e": {
+       "w": "overlooks-the-years",
+       "k": "knowing-or-remembering",
+       "c": "memory-or-copy"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A builder remembers thirty years later that the bridge was done in one summer.",
+      "g": "r",
+      "e": {
+       "w": "overlooks-the-years",
+       "k": "knowing-or-remembering",
+       "c": "memory-or-copy"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The speech was taken down by a listener, printed, shortened and printed again.",
+      "g": "c",
+      "e": {
+       "w": "overlooks-the-road",
+       "k": "overlooks-the-road",
+       "r": "memory-or-copy"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The oldest copy that we have was written nine hundred years after the author’s death.",
+      "g": "c",
+      "e": {
+       "w": "overlooks-the-road",
+       "k": "overlooks-the-road",
+       "r": "memory-or-copy"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The letter is known only in a translation of a translation.",
+      "g": "c",
+      "e": {
+       "w": "overlooks-the-road",
+       "k": "overlooks-the-road",
+       "r": "memory-or-copy"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A granddaughter had the diary printed. She left out what she found embarrassing.",
+      "g": "c",
+      "e": {
+       "w": "overlooks-the-road",
+       "k": "overlooks-the-road",
+       "r": "memory-or-copy"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The right edge of the tablet has broken off. An editor has filled in the line ends.",
+      "g": "c",
+      "e": {
+       "w": "overlooks-the-road",
+       "k": "overlooks-the-road",
+       "r": "memory-or-copy"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The song was passed on by ear in six villages before someone wrote it down.",
+      "g": "c",
+      "e": {
+       "w": "overlooks-the-road",
+       "k": "overlooks-the-road",
+       "r": "memory-or-copy"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "The interviewer wrote the answers down later, partly in his own words.",
+      "g": "c",
+      "e": {
+       "w": "overlooks-the-road",
+       "k": "overlooks-the-road",
+       "r": "memory-or-copy"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "The old recording was cut from two hours to three minutes for the radio.",
+      "g": "c",
+      "e": {
+       "w": "overlooks-the-road",
+       "k": "overlooks-the-road",
+       "r": "memory-or-copy"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-may-we-conclude",
+   "can": "conclude",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "ask": "conclude",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Ramesses II had his great victory at Kadesh carved on many temples. Hittite texts tell of an Egyptian retreat.",
+      "a": "Neither side won as clearly as it claimed.",
+      "no": {
+       "Ramesses won, for his text is on stone.": "trusts-the-material",
+       "The battle never took place at all.": "throws-it-all-out"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The same carvings show camps, chariots and a trick with false spies. Hittite sources fit the place and time.",
+      "a": "for many details of the campaign",
+      "no": {
+       "for nothing, since the king boasts": "throws-it-all-out",
+       "for each word that the king spoke": "trusts-it-all"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The Donation of Constantine gave the pope power over the West. In 1440 Lorenzo Valla showed that its Latin has words from centuries later.",
+      "a": "It was not written in Constantine’s time.",
+      "no": {
+       "The pope had written it himself in 1440.": "against-the-text",
+       "Constantine could not write Latin well.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The Donation is a forgery. A historian of the 700s wants to use it all the same.",
+      "a": "for what its makers wanted in the 700s",
+      "no": {
+       "for what Constantine gave away in the 300s": "trusts-it-all",
+       "for nothing at all": "throws-it-all-out"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "In 1983 a magazine paid millions for “Hitler’s diaries”. The paper had a whitener that was not used before the 1950s.",
+      "a": "They could not be from the 1940s.",
+      "no": {
+       "Their words were not very interesting to read.": "beside-the-question",
+       "Hitler had bought modern paper.": "against-the-text"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The magazine had shown the diaries to handwriting experts first. The samples for comparison came from the same forger.",
+      "a": "Make sure that your yardstick is real.",
+      "no": {
+       "Handwriting can never be compared by anyone.": "says-too-much",
+       "Two experts are always enough for a test.": "against-the-text"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The Chicago Tribune printed on election night, 1948: “Dewey Defeats Truman.” Truman won.",
+      "a": "It went to print before the votes were counted.",
+      "no": {
+       "It had been paid to print a false name.": "makes-up-a-story",
+       "Its writers wanted to play a trick on readers.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The wrong headline is of no use for the result of the vote.",
+      "a": "What did people expect that evening?",
+      "no": {
+       "How many people voted for Dewey?": "beside-the-question",
+       "Who became president in 1949?": "beside-the-question"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Samuel Pepys wrote in his diary during the London fire of 1666. He buried his cheese and wine in the garden.",
+      "a": "He wrote it down within days of seeing it.",
+      "no": {
+       "He was already a famous writer in those days.": "trusts-the-name",
+       "He owned a good cheese and several kinds of wine.": "beside-the-question"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "People in London in 1666 said that the French had set the fire. England was at war with them.",
+      "a": "for whom people feared and blamed",
+      "no": {
+       "for who had started the fire that night": "many-say-so",
+       "for what the French king had ordered": "many-say-so"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Official lists count only a few dead in the Great Fire. The poor were often not counted.",
+      "a": "“Few deaths were recorded.”",
+      "no": {
+       "“Only a few people died.”": "not-written-not-there",
+       "“Thousands of people died in secret.”": "says-too-much"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A letter on a thin piece of wood was found at a Roman fort. An officer’s wife, Claudia Severa, invites another officer’s wife to her birthday.",
+      "a": "that officers’ wives wrote to each other",
+      "no": {
+       "that Romans had forts in Britain": "overlooks-a-given-fact",
+       "that the fort was never attacked by anyone": "says-too-much"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Claudia Severa’s letter was written by a scribe. The last lines are in another hand.",
+      "a": "Claudia added a greeting herself.",
+      "no": {
+       "The scribe had hurt his hand.": "makes-up-a-story",
+       "A forger added them many years later.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Around 1937 more than two thousand people who had been enslaved were interviewed. Many of the interviewers were white, in the time of segregation.",
+      "a": "It was risky to speak openly.",
+      "no": {
+       "The speakers knew nothing of slavery.": "against-the-text",
+       "The years had wiped out every memory.": "throws-it-all-out"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In 1937, in hard times, very old people were asked about slavery. Some hoped that the visitor could help them to get a pension.",
+      "a": "with a note on their situation that day",
+      "no": {
+       "as the full truth about that time": "trusts-it-all",
+       "not at all, for they were much too old": "throws-it-all-out"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Some interviewers of that project were Black. Speakers told white interviewers more often than Black ones that the food in slavery had been good.",
+      "a": "Who asks changes what is told.",
+      "no": {
+       "One group must have made everything up.": "throws-it-all-out",
+       "Black writers asked longer questions.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A slaveholder’s account book lists people with prices. It says nothing about what they felt.",
+      "a": "that people were bought and sold like goods",
+      "no": {
+       "that he treated all of them very well": "against-the-text",
+       "that nobody ever ran away from him": "not-written-not-there"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In 1769 Thomas Jefferson put a notice in a newspaper. Sandy, an enslaved shoemaker, had run away. Jefferson offered a reward for his return.",
+      "a": "He resisted, and someone wanted him back.",
+      "no": {
+       "He had left once before and come back.": "makes-up-a-story",
+       "He had a brother in the next county.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Three newspapers tell the same story in the same words.",
+      "a": "one, until you find out more",
+      "no": {
+       "three, since three papers print it": "many-say-so",
+       "none, since papers always copy each other": "throws-it-all-out"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A policeman and a baker both saw a crash. The policeman names the time, the baker names the driver’s words.",
+      "a": "join both and note who said what",
+      "no": {
+       "take the policeman, since he has an office": "trusts-the-name",
+       "wait until both say the same words": "beside-the-question"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two made-up reports of one day: “The crowd sang” and “The crowd was silent.”",
+      "a": "Where and when did each of them stand?",
+      "no": {
+       "Which of the two sounds nicer?": "beside-the-question",
+       "Which of the two reports is longer?": "beside-the-question"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Darius had his story cut into a cliff in three languages. It begins: “I am Darius, the great king.” He says that his rival was a fake.",
+      "a": "He gains if his rival was a fake.",
+      "no": {
+       "The text stands on a cliff.": "beside-the-question",
+       "Kings could not read in those days.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The cliff text of Darius helped scholars to read cuneiform, since it says the same thing three times.",
+      "a": "It can be weak for one question and strong for another.",
+      "no": {
+       "It is worth less if a king has ordered it.": "throws-it-all-out",
+       "It is worth more if it is hard to climb up to it.": "beside-the-question"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Pliny wrote about Vesuvius because the historian Tacitus had asked him how his uncle died.",
+      "a": "the wish to show his uncle as brave",
+      "no": {
+       "the wish to sell more copies of his uncle’s books": "makes-up-a-story",
+       "the fear that the mountain would hear of it": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "In a made-up will of 1650, a father leaves “my second best bed” to a son.",
+      "a": "that a bed was worth naming in a will",
+      "no": {
+       "that the father disliked the son": "makes-up-a-story",
+       "that the house had only one single bed": "against-the-text"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A law of 1700 forbids playing ball in the street. It is passed again in 1710 and in 1720.",
+      "a": "People went on playing ball.",
+      "no": {
+       "Ball games had ended by 1701.": "trusts-it-all",
+       "Lawmakers had forgotten to write.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "An archive holds five hundred letters by a mayor and none by his cook.",
+      "a": "Nobody kept her papers, if there were any.",
+      "no": {
+       "She could not read or write at all.": "not-written-not-there",
+       "She had nothing to say about her life.": "not-written-not-there"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A made-up diary entry of 1914 says: “This war will be over by Christmas.”",
+      "a": "What did this writer hope or expect?",
+      "no": {
+       "How long did the war really last?": "beside-the-question",
+       "Who had wanted the war to begin?": "beside-the-question"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“A primary source is always better than a book by a historian.”",
+      "a": "A historian can weigh many sources at once.",
+      "no": {
+       "A primary source is always older.": "beside-the-question",
+       "A diary is mostly written by hand.": "beside-the-question"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You have one source, and it is by the winner. You find no other.",
+      "a": "“According to the winner, ...”",
+      "no": {
+       "“It happened just like this: ...”": "trusts-it-all",
+       "“Nothing at all is known about it.”": "throws-it-all-out"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-witnesses",
+   "can": "conclude",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "a birthday or another party"
+     },
+     {
+      "e": "a game that was lost or won"
+     },
+     {
+      "e": "the last day of school"
+     }
+    ]
+   },
+   "materials": "paper, pencil; people whom you know well, or three written sources from a book",
+   "setup": "the event: {e}. It lies at least some weeks back",
+   "ask": "write your own account first, five sentences, without asking anyone | ask two people whom you know, one after the other, and write down what they say | mark in green what all three say, in red what clashes, in blue what only one says | for each red spot: wants something, could not know, forgot, or changed on the way? | look for one trace that nobody made up: a photo, a ticket, a message | write three sentences that you would sign, and one that begins with “We do not know ...”",
+   "watch": [
+    {
+     "see": "you decide by two against one",
+     "means": "votes feel fair",
+     "next": "could the two have talked with each other before?"
+    },
+    {
+     "see": "your own account counts as the true one",
+     "means": "you were there, but so were they",
+     "next": "what could you not see from your place?"
+    },
+    {
+     "see": "no red spot at all",
+     "means": "you asked together, or in a leading way",
+     "next": "ask each one alone: “What happened then?”"
+    }
+   ],
+   "safety": "ask only family and friends, and ask if they agree that you write it down"
+  },
+  {
+   "id": "letter-to-the-future",
+   "can": "leave",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "a normal school day"
+     },
+     {
+      "d": "a normal evening at home"
+     },
+     {
+      "d": "a walk through your street"
+     }
+    ]
+   },
+   "materials": "paper, pen, an envelope",
+   "setup": "write a source for a reader in two hundred years. The subject: {d}",
+   "ask": "write ten sentences: time, place, things, prices, sounds, smells | add one thing that you saw yourself and mark one thing that you only heard | explain two words that may be forgotten by then | write one sentence on what you would rather not tell; you need not say what it is | add at the end: who you are not (whose view is missing?) | put the date on it and keep it",
+   "watch": [
+    {
+     "see": "only special events are in it",
+     "means": "normal days seem not worth telling",
+     "next": "what would nobody write down, since all know it?"
+    },
+    {
+     "see": "it praises everything",
+     "means": "one wants to look good",
+     "next": "add one thing that went wrong"
+    },
+    {
+     "see": "heard and seen are mixed",
+     "means": "that happens to all witnesses",
+     "next": "underline what you saw yourself"
+    }
+   ],
+   "safety": "leave out full names, addresses and secrets"
+  }
+ ],
+ "left_out": {
+  "which sources are primary": "source-and-evidence-classification",
+  "photos, letters and things as sources": "primary-sources-photos-letters-artifacts",
+  "pictures": "visual-and-iconographic-sources"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Primary_source",
+  "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+  "https://en.wikipedia.org/wiki/Donation_of_Constantine",
+  "https://en.wikipedia.org/wiki/Hitler_Diaries",
+  "https://en.wikipedia.org/wiki/Dewey_Defeats_Truman",
+  "https://en.wikipedia.org/wiki/Samuel_Pepys",
+  "https://en.wikipedia.org/wiki/Great_Fire_of_London",
+  "https://en.wikipedia.org/wiki/Vindolanda_tablets",
+  "https://en.wikipedia.org/wiki/Slave_Narrative_Collection",
+  "https://en.wikipedia.org/wiki/Behistun_Inscription",
+  "https://en.wikipedia.org/wiki/Pliny_the_Younger"
+ ],
+ "lines": {
+  "weak": "This source is from the time itself. What is its main weak spot?",
+  "weak.w": "The maker gains if people believe this.",
+  "weak.k": "The maker was too far away, or asked about something hidden.",
+  "weak.r": "The person was there, but told it much later.",
+  "weak.c": "What we hold is not quite what was first made.",
+  "weak.r1": "The king wanted to look like the winner.",
+  "weak.r2": "The maker wants to sell the bottle.",
+  "weak.r3": "The more he lists, the more he gets.",
+  "weak.r4": "He wants the money, so all sounds well.",
+  "weak.r5": "He wants to keep his post.",
+  "weak.r6": "A larger town gets the station sooner.",
+  "weak.r7": "He wants the judge to side with him.",
+  "weak.r8": "He wants votes.",
+  "weak.r9": "She was not in the room and heard only rumors.",
+  "weak.r10": "From down there he could not see it.",
+  "weak.r11": "Nobody could know the result yet.",
+  "weak.r12": "He could neither see nor understand it.",
+  "weak.r13": "The cause could not be known at that time.",
+  "weak.r14": "He saw only his own small part.",
+  "weak.r15": "Thoughts cannot be seen from outside.",
+  "weak.r16": "One afternoon is not enough to count a city.",
+  "weak.r17": "Seventy-four years lie in between.",
+  "weak.r18": "Nobody keeps each word for forty years.",
+  "weak.r19": "They were both there, and the years have mixed things up.",
+  "weak.r20": "He was there, but much time had passed.",
+  "weak.r21": "The match lies decades back.",
+  "weak.r22": "She was there. The memory is more than seventy years old.",
+  "weak.r23": "It looks like a diary but was written later.",
+  "weak.r24": "The time may have shrunk in his mind.",
+  "weak.r25": "Each step may have dropped or added words.",
+  "weak.r26": "Copy follows copy, and slips creep in.",
+  "weak.r27": "Two translators stand between us and the writer.",
+  "weak.r28": "The printed text is not the whole diary.",
+  "weak.r29": "A part of the words is by the editor.",
+  "weak.r30": "On such a road words change.",
+  "weak.r31": "The interviewer’s pen stands between us and the speaker.",
+  "weak.r32": "What was cut we cannot hear.",
+  "conclude.i1": "What can you say with good reason?",
+  "conclude.i1.why": "Later both made peace. Two boasts that clash point to a draw or to doubt.",
+  "conclude.i2": "What are the carvings good for in spite of the boast?",
+  "conclude.i2.why": "A boast about the end can sit on true details. Test them one by one.",
+  "conclude.i3": "What did this prove?",
+  "conclude.i3.why": "A text cannot use words that did not exist yet. Today it is dated to the 700s.",
+  "conclude.i4": "For what is it a real primary source?",
+  "conclude.i4.why": "A fake is a true witness of its own time.",
+  "conclude.i5": "What did the test of the paper decide?",
+  "conclude.i5.why": "A lab cannot say if words are true. It can say when a paper is too young.",
+  "conclude.i6": "What is the lesson?",
+  "conclude.i6.why": "The experts compared fake with fake. So all fitted well.",
+  "conclude.i7": "Why did the paper get it wrong?",
+  "conclude.i7.why": "A strike made it print early, and polls had pointed to Dewey.",
+  "conclude.i8": "For which question is it a good source?",
+  "conclude.i8.why": "A wrong forecast shows what seemed sure at that time.",
+  "conclude.i9": "What makes him strong on the fire?",
+  "conclude.i9.why": "No long memory lies between. He still saw only what was in front of him.",
+  "conclude.i10": "What is this rumor good evidence for?",
+  "conclude.i10.why": "Many wrote it down. That shows how widespread the fear was, not that it was true.",
+  "conclude.i11": "What is a careful sentence?",
+  "conclude.i11.why": "“Recorded” keeps the door open for those whom nobody listed.",
+  "conclude.i12": "What does the letter tell us that no general’s report does?",
+  "conclude.i12.why": "It wants nothing from history. It was thrown out and lay in wet soil for 1,900 years.",
+  "conclude.i13": "What is the most likely reason?",
+  "conclude.i13.why": "People still do so under a typed letter. It may be the oldest Latin in a woman’s hand.",
+  "conclude.i14": "What may have changed the answers?",
+  "conclude.i14.why": "Speakers had reason to be careful with white visitors. Silence can be a sign, too.",
+  "conclude.i15": "How do you use what they said?",
+  "conclude.i15.why": "What people need today may color what they say of then. Compare with others and with farm books.",
+  "conclude.i16": "What do the two groups show side by side?",
+  "conclude.i16.why": "The past was the same, the room was not.",
+  "conclude.i17": "What can the book show against its maker’s will?",
+  "conclude.i17.why": "He wrote it to keep order. We can read it as evidence of a great wrong.",
+  "conclude.i18": "What do we learn about Sandy from this?",
+  "conclude.i18.why": "A notice by the man who held him still shows a person who acted.",
+  "conclude.i19": "How many witnesses do you have?",
+  "conclude.i19.why": "They may have copied from one report. Look for where each one had it from.",
+  "conclude.i20": "They do not contradict each other. What do you do?",
+  "conclude.i20.why": "Different places give different pieces. The names keep the sum honest.",
+  "conclude.i21": "Which question can clear this up?",
+  "conclude.i21.why": "At ten it may have sung, at noon it may have been still.",
+  "conclude.i22": "What should make you careful?",
+  "conclude.i22.why": "If the rival was the real heir, Darius had stolen the throne. No other side speaks here.",
+  "conclude.i23": "What does this show about the worth of a source?",
+  "conclude.i23.why": "For “who was the heir?” it is weak, for the languages it is a treasure.",
+  "conclude.i24": "What may have shaped the letter?",
+  "conclude.i24.why": "The letter honors his uncle. Still, he says that he wrote down what he saw or soon heard, and his cloud fits what we know of volcanoes.",
+  "conclude.i25": "What may you conclude?",
+  "conclude.i25.why": "Each word tells about things and their value. The feeling behind it stays open.",
+  "conclude.i26": "What do the repeats suggest?",
+  "conclude.i26.why": "Nobody forbids again what has stopped. A law shows a wish, not a street.",
+  "conclude.i27": "What does this tell about the cook?",
+  "conclude.i27.why": "What is kept depends on who had power. Look for her in wage lists and court files.",
+  "conclude.i28": "For which question is this a strong source?",
+  "conclude.i28.why": "It is wrong as a forecast and honest as a hope.",
+  "conclude.i29": "What speaks against this?",
+  "conclude.i29.why": "One diary has one pair of eyes. The book may rest on two hundred, if it shows them.",
+  "conclude.i30": "What do you write?",
+  "conclude.i30.why": "You may use it, if the reader can see whose voice it is."
+ }
+}

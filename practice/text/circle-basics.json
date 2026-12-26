@@ -1,0 +1,219 @@
+{
+ "title": "Circle basics",
+ "intro": "You are learning the parts of a circle, and how radius, distance around and area belong together.",
+ "errors": {
+  "takes-inside-for-on": {
+   "means": "The circle is only the line, and every point on it is exactly one radius away.",
+   "next": "Find how far the point is from the center."
+  },
+  "uses-the-diameter-as-the-limit": {
+   "means": "The edge is one radius from the center, not one diameter.",
+   "next": "Take half of the diameter first."
+  },
+  "adds-the-two-steps": {
+   "means": "The straight way is shorter than the steps across and up added together.",
+   "next": "Use a² + b² to get the square of the distance."
+  },
+  "calls-every-chord-a-diameter": {
+   "means": "Only a chord through the center is a diameter.",
+   "next": "Check whether the line goes through the center."
+  },
+  "mixes-up-the-parts": {
+   "means": "The name of a part tells where its line begins and ends.",
+   "next": "Ask where its two ends are."
+  },
+  "squares-instead-of-doubling": {
+   "means": "The diameter is two radii end to end, not the radius times itself.",
+   "next": "Count how many radii fit across the circle."
+  },
+  "subtracts-before-squaring": {
+   "means": "A ring is the large disk with the small disk taken away.",
+   "next": "Find the area of each disk alone first."
+  },
+  "thinks-pi-depends-on-the-size": {
+   "means": "The distance around divided by the distance across is the same for all circles.",
+   "next": "Ask what stays the same when a circle grows."
+  },
+  "halves-where-double-fits": {
+   "means": "The answer must be larger than the number you were given.",
+   "next": "Ask whether the answer should be larger or smaller."
+  },
+  "doubles-where-half-fits": {
+   "means": "The answer must be smaller than the number you were given.",
+   "next": "Ask whether the answer should be larger or smaller."
+  },
+  "doubles-without-reason": {
+   "means": "Nothing here counts twice.",
+   "next": "Check what the words say about the two lengths."
+  },
+  "takes-180-for-the-whole-turn": {
+   "means": "A full turn has 360°, not 180°.",
+   "next": "Start from the degrees in a whole circle."
+  },
+  "takes-nearly-for-exactly": {
+   "means": "Close is not the same as equal.",
+   "next": "Say which number is exact and which is rounded."
+  },
+  "takes-half-twice": {
+   "means": "Only one halving is needed here.",
+   "next": "Say what is cut in half, and how often."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "gives-another-number-from-the-story": {
+   "means": "The number is in the story, but the question asks for something else.",
+   "next": "Read the question again and name what it wants."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "inside-on-outside": {
+   "title": "Inside, on or outside",
+   "about": "This checks that you can tell from a distance where a point lies."
+  },
+  "around-the-center": {
+   "title": "Around the center",
+   "about": "This checks that you can use the parts and rules of a circle, and find slips."
+  },
+  "circle-without-a-compass": {
+   "title": "Circle without a compass",
+   "materials": "a strip of cardboard about 15 cm long, two pencils, paper, a ruler, string",
+   "setup": "Make two holes in the strip, {r} cm apart, with a pencil point. Hold one pencil still in one hole and draw with the other.",
+   "say": "1. Draw the circle. Measure from the center to five points on it. What do you find?\n2. Draw a diameter ({d} cm), a {h} cm chord that misses the center, and a tangent.\n3. Measure around the circle with string (about {c} cm). Divide by the diameter.\n4. Mark a point inside and one outside. How can you tell without looking at the line?\n5. How far is the chord from the center? Check: about {k} cm.\n6. Define a circle in your own words. Use the word “distance”.",
+   "watch": [
+    {
+     "see": "If the line does not close:",
+     "means": "The still pencil moved.",
+     "next": "Hold it upright and turn the paper instead."
+    },
+    {
+     "see": "If around ÷ across is not near 3.1:",
+     "means": "The string slipped or was pulled too long.",
+     "next": "Lay the string down again, piece by piece."
+    },
+    {
+     "see": "If you wrote that a circle is a round shape:",
+     "means": "An egg shape is round too.",
+     "next": "Name the distance that is the same for every point."
+    },
+    {
+     "see": "If your chord goes through the center:",
+     "means": "Then it is a diameter, the longest chord.",
+     "next": "Move it aside until it measures {h} cm."
+    }
+   ],
+   "safety": "Make the holes on a table, with the point away from your hand."
+  }
+ },
+ "lines": {
+  "where": "Where does the point lie? Tap one. Then tap the check mark.",
+  "where.in": "A point inside is less than one radius from the center.",
+  "where.on": "A point on the circle is exactly one radius from the center.",
+  "where.out": "A point outside is more than one radius from the center.",
+  "where.w1": "The steps give 3² + 4² = 25. The radius gives 5² = 25 too.",
+  "where.w2": "The steps give 6² + 8² = 100. The radius gives 10² = 100 too.",
+  "where.w3": "The steps give 5² + 12² = 169. The radius gives 13² = 169 too.",
+  "where.w4": "The steps give 4² + 3² = 25. The radius gives 5² = 25 too.",
+  "where.w5": "The steps give 3² + 4² = 25. The radius gives 5² = 25 too.",
+  "where.w6": "The steps give 8² + 6² = 100. The radius gives 10² = 100 too.",
+  "where.w7": "The straight distance is 3, which is the same as the radius 3.",
+  "where.w8": "The steps give 3² + 3² = 18. The radius gives 5² = 25, which is more.",
+  "where.w9": "The steps give 4² + 5² = 41. The radius gives 7² = 49, which is more.",
+  "where.w10": "The steps give 7² + 7² = 98. The radius gives 10² = 100, which is more.",
+  "where.w11": "The steps give 3² + 3² = 18. The radius gives 5² = 25, which is more.",
+  "where.w12": "The steps give 4² + 4² = 32. The radius gives 6² = 36, which is more.",
+  "where.w13": "The steps give 2² + 3² = 13. The radius gives 4² = 16, which is more.",
+  "where.w14": "The straight distance is 3, which is less than the radius 4.",
+  "where.w15": "The steps give 4² + 4² = 32. The radius gives 5² = 25, which is less.",
+  "where.w16": "The steps give 3² + 3² = 18. The radius gives 4² = 16, which is less.",
+  "where.w17": "The steps give 5² + 5² = 50. The radius gives 7² = 49, which is less.",
+  "where.w18": "The steps give 3² + 5² = 34. The radius gives 5² = 25, which is less.",
+  "where.w19": "The steps give 5² + 4² = 41. The radius gives 6² = 36, which is less.",
+  "where.w20": "The steps give 2² + 3² = 13. The radius gives 3² = 9, which is less.",
+  "where.w21": "The straight distance is 6, which is more than the radius 5.",
+  "where.w22": "The steps give 4² + 3² = 25. Half of 10 is 5, and 5² = 25 too.",
+  "where.w23": "The steps give 6² + 5² = 61. Half of 10 is 5, and 5² = 25, which is less.",
+  "where.w24": "The steps give 2² + 4² = 20. Half of 10 is 5, and 5² = 25, which is more.",
+  "where.w25": "The radius is half of 12, so 6 cm is exactly one radius.",
+  "where.w26": "The radius is half of 9, so 4.5 cm is exactly one radius.",
+  "where.w27": "The point is 8 cm away, exactly one radius.",
+  "where.w28": "The radius is half of 5, so 2.5 cm is exactly one radius.",
+  "where.w29": "The distance 6.9 cm is less than the radius 7 cm.",
+  "where.w30": "The radius is half of 10, and 3 cm is less than 5 cm.",
+  "where.w31": "The distance 1 cm is less than the radius 9 cm.",
+  "where.w32": "The radius is half of 12, and 5.5 cm is less than 6 cm.",
+  "where.w33": "The radius is half of 10, and 7 cm is more than 5 cm.",
+  "where.w34": "The radius is half of 12, and 10 cm is more than 6 cm.",
+  "where.w35": "The distance 4.1 cm is more than the radius 4 cm.",
+  "where.w36": "The radius is half of 18, and 12 cm is more than 9 cm.",
+  "circ.i1": "How long is its diameter? Tap one. Then tap the check mark.",
+  "circ.i1.why": "A diameter is two radii in one line, so 2 × 7 = 14.",
+  "circ.i2": "How long is its radius? Tap one. Then tap the check mark.",
+  "circ.i2.why": "The distance across is the diameter, and half of 120 is 60.",
+  "circ.i3": "How far around is it, in terms of π? Tap one. Then tap the check mark.",
+  "circ.i3.why": "The rule is C = 2 × π × r, and 2 × 5 = 10.",
+  "circ.i4": "How large is its area, in terms of π? Tap one. Then tap the check mark.",
+  "circ.i4.why": "The rule is A = π × r × r, and 5 × 5 = 25.",
+  "circ.i5": "How large is its area, in terms of π? Tap one. Then tap the check mark.",
+  "circ.i5.why": "The radius is 4, and 4 × 4 = 16.",
+  "circ.i6": "How long is its radius? Tap one. Then tap the check mark.",
+  "circ.i6.why": "The way around is 2 × π × r, and 2 × 15 = 30.",
+  "circ.i7": "How long is its radius? Tap one. Then tap the check mark.",
+  "circ.i7.why": "The radius times itself is 49, and 7 × 7 = 49.",
+  "circ.i8": "What happens to the distance around it? Tap one. Then tap the check mark.",
+  "circ.i8.why": "The rule 2πr has the radius just once, so it doubles too.",
+  "circ.i9": "What happens to its area? Tap one. Then tap the check mark.",
+  "circ.i9.why": "The radius counts twice in the area, and 2 × 2 = 4.",
+  "circ.i10": "What do you find? Tap one. Then tap the check mark.",
+  "circ.i10.why": "All circles have the same shape, so the ratio is always π.",
+  "circ.i11": "How long is the radius? Tap one. Then tap the check mark.",
+  "circ.i11.why": "A chord through the center is a diameter, and half of 9 is 4.5.",
+  "circ.i12": "What do you know about the diameter? Tap one. Then tap the check mark.",
+  "circ.i12.why": "The diameter is the longest chord, and this chord misses the center.",
+  "circ.i13": "Which length can no chord have? Tap one. Then tap the check mark.",
+  "circ.i13.why": "No chord is longer than the diameter, which is 12 cm.",
+  "circ.i14": "What is it called? Tap one. Then tap the check mark.",
+  "circ.i14.why": "A tangent is a line that touches a circle in just one point.",
+  "circ.i15": "What is its shape called? Tap one. Then tap the check mark.",
+  "circ.i15.why": "A sector is the slice between two radii and an arc.",
+  "circ.i16": "Which part of the circle is it like? Tap one. Then tap the check mark.",
+  "circ.i16.why": "An arc is a piece of the line of the circle.",
+  "circ.i17": "What is it? Tap one. Then tap the check mark.",
+  "circ.i17.why": "A radius goes from the center to a point on the circle.",
+  "circ.i18": "What is true of them? Tap one. Then tap the check mark.",
+  "circ.i18.why": "A circle is all points at one distance from the center.",
+  "circ.i19": "Which shape can it graze? Tap one. Then tap the check mark.",
+  "circ.i19.why": "The goat reaches every point that is 4 m or less from the post.",
+  "circ.i20": "How wide is the ring between them? Tap one. Then tap the check mark.",
+  "circ.i20.why": "The width is the difference of the radii, 5 − 3 = 2.",
+  "circ.i21": "How large is the ring between them, in terms of π? Tap one. Then tap the check mark.",
+  "circ.i21.why": "The large disk minus the small one is 25π − 9π = 16π.",
+  "circ.i22": "About how far does it go? Tap one. Then tap the check mark.",
+  "circ.i22.why": "One turn covers π × 50 cm, which is about 157 cm.",
+  "circ.i23": "How large is the angle of each slice at the center? Tap one. Then tap the check mark.",
+  "circ.i23.why": "Six equal slices share 360°, and 360 ÷ 6 = 60.",
+  "circ.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "circ.i24.why": "The rule needs the radius 5, so A = 25π.",
+  "circ.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "circ.i25.why": "That line is the area rule, and C = 2 × π × 4 = 8π.",
+  "circ.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "circ.i26.why": "The radius is half of the diameter 12, which is 6.",
+  "circ.i27": "What is true? Tap one. Then tap the check mark.",
+  "circ.i27.why": "The number π = 3.14159… goes on without end.",
+  "circ.i28": "Where is it? Tap one. Then tap the check mark.",
+  "circ.i28.why": "The radius is 5 cm, and 6 cm is more than that.",
+  "circ.i29": "How long is its radius? Tap one. Then tap the check mark.",
+  "circ.i29.why": "The diameter equals the side, 10 cm, and half of it is 5.",
+  "circ.i30": "Is the circle fixed? Tap one. Then tap the check mark.",
+  "circ.i30.why": "The distance between the two points is the radius, and that fixes the circle."
+ }
+}

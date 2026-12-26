@@ -104,4 +104,4 @@ Mindfulness has roots in Buddhism and other traditions. Some do it in faith, som
 
 It does not replace help. If somebody hurts you, you need not become calm. The danger has to end.
 
-If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.
+If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO to that number. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.

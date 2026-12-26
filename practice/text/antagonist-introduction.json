@@ -1,0 +1,170 @@
+{
+ "title": "The antagonist",
+ "intro": "You are learning to find who works against the main character’s goal, and to keep that apart from doing wrong.",
+ "errors": {
+  "picks-role-b": {
+   "means": "An opponent soon looks like a bad person, and a bad person like an opponent.",
+   "next": "Ask two questions: is the goal blocked, and is something wrong done?"
+  },
+  "picks-role-a": {
+   "means": "You may have read only for the goal and passed over a lie or a theft.",
+   "next": "Ask how this person does it, and whether it is the main character’s goal at all."
+  },
+  "picks-role-v": {
+   "means": "You may have looked only at what is done, not at whom it hits.",
+   "next": "Write down the goal. Ask whether it is harder to reach now."
+  },
+  "picks-clash-s": {
+   "means": "They quarrel about one place or thing, so it may have looked like one wish.",
+   "next": "Finish the sentence for each one: “This person wants …”."
+  },
+  "picks-clash-d": {
+   "means": "Two people are there, so it may have looked like two wishes.",
+   "next": "Ask whether both could be happy with two of the thing."
+  },
+  "picks-clash-j": {
+   "means": "Somebody who says no can sound like an official.",
+   "next": "Ask whether this person would say no to anybody else as well."
+  }
+ },
+ "tasks": {
+  "role-or-badness": {
+   "title": "In the way, or in the wrong?",
+   "about": "This checks that you can tell standing in the way apart from doing wrong."
+  },
+  "why-do-they-clash": {
+   "title": "Why do they clash?",
+   "about": "This checks that you can say why an antagonist stands in the way."
+  },
+  "the-other-side-tells-it": {
+   "title": "The other side tells it",
+   "materials": "paper and pencil",
+   "setup": "The story:\n{s}\nThe other side:\n{a}\nA claim:\n{x}",
+   "say": "Write in one sentence what each side wants.\nTell the same events in 80 words, with the other side as the main character. Change nothing that happens.\nName the antagonist now.\nAnswer the claim.\nName anything done that would be wrong from both sides.\nDo the same with a film or game that you know.",
+   "watch": [
+    {
+     "see": "If you change an event so that the other side looks better:",
+     "means": "Then it is another story.",
+     "next": "Put the event back, and change only what we know and feel."
+    },
+    {
+     "see": "If both sides seem simply right:",
+     "means": "That is possible, but their actions count as well.",
+     "next": "Name one thing that each could have done in a fairer way."
+    },
+    {
+     "see": "When you say “antagonist” and mean “evil”:",
+     "means": "The word only says “against the main character”.",
+     "next": "Try the sentence “She is the antagonist, and she is right”."
+    }
+   ],
+   "values": {
+    "the ranger": "The ranger.",
+    "the people of Upper Mill, whose fields are under water": "The people of Upper Mill, whose fields are under water.",
+    "the old woman, whose village lies where the treasure is": "The old woman, whose village lies where the treasure is."
+   }
+  },
+  "a-worthy-opponent": {
+   "title": "A worthy opponent",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Your main character:\n{g}",
+   "say": "Invent somebody who stands in the way and does nothing wrong.\nGive this person a reason of their own. Begin it with “I …”.\nWrite a short scene in which both want something and both are polite.\nWrite a second one in which the opponent does one wrong thing. Say what changes for the reader.\nChoose the one that you would go on with, and say why.",
+   "watch": [
+    {
+     "see": "If the opponent’s only reason is to be in the way:",
+     "means": "Then this person is only a wall.",
+     "next": "Ask what they were doing before your main character came."
+    },
+    {
+     "see": "If odd looks, illness or a far home are meant to make the opponent sinister:",
+     "means": "Looks, illness and origin say nothing about what a person does.",
+     "next": "Take it out, and let a deed show it."
+    },
+    {
+     "see": "If your main character is right in everything:",
+     "means": "Then there is nothing to decide.",
+     "next": "Give the opponent the better argument once."
+    }
+   ],
+   "values": {
+    "wants to open a café on a boat": "Wants to open a café on a boat.",
+    "wants to bring an old carousel back to life": "Wants to bring an old carousel back to life.",
+    "wants to find out who has been writing on the wall": "Wants to find out who has been writing on the wall.",
+    "wants to be the youngest beekeeper in town": "Wants to be the youngest beekeeper in town."
+   }
+  }
+ },
+ "lines": {
+  "role": "Look at the character in quotation marks: does he or she stand in the main character’s way, and does he or she do wrong? Tap one. Then tap the check mark.",
+  "role.b": "Works against the goal by lying, stealing, cheating or threatening.",
+  "role.a": "Works against the goal by fair means or for a good reason.",
+  "role.v": "The wrong has nothing to do with the main character’s goal.",
+  "role.w1": "He spoils her pie, and he does it in secret.",
+  "role.w2": "The lie costs him the boat.",
+  "role.w3": "Without the pages there is no speech, and hiding them is wrong.",
+  "role.w4": "He blocks them, and he lies.",
+  "role.w5": "He holds back what Ravi needs and takes money for it.",
+  "role.w6": "He works against her by a cruel means.",
+  "role.w7": "He has stolen the idea, and with it Tomas’s chance.",
+  "role.w8": "He has been bought to stop her.",
+  "role.w9": "The false story may take the cat from her.",
+  "role.w10": "The master shuts the door on him unfairly.",
+  "role.w11": "He cheats, and the tree will fall by it.",
+  "role.w12": "She stands between Ama and the prize, quite fairly.",
+  "role.w13": "She stops him for good reasons.",
+  "role.w14": "He gets what she wanted in an open vote.",
+  "role.w15": "She has the right to say no, and she blocks the road.",
+  "role.w16": "She works against his plan because she cares for him.",
+  "role.w17": "He asks for what is his.",
+  "role.w18": "She holds him up because she wants it to be right.",
+  "role.w19": "The other girl has done nothing but run.",
+  "role.w20": "He keeps to his job, and it goes against her wish.",
+  "role.w21": "She beats him with arguments.",
+  "role.w22": "He says no for the bird’s sake.",
+  "role.w23": "He cheats his customers, but her pie is safe.",
+  "role.w24": "That is wrong, and it changes nothing for the stars.",
+  "role.w25": "The pencils have nothing to do with the song.",
+  "role.w26": "He is a thief of words, and the flowers bloom all the same.",
+  "role.w27": "The aunts have never met the man.",
+  "role.w28": "It is a mean trick, and it is no trick against her lessons.",
+  "role.w29": "He does wrong, but the dog goes on learning.",
+  "role.w30": "The theft does not touch the pumpkin.",
+  "role.w31": "It is ugly, and her way is free.",
+  "role.w32": "The boasting does not stop the knife or the wood.",
+  "role.w33": "He breaks a rule, and the comet comes anyway.",
+  "clash": "Why does this antagonist stand in the main character’s way? Tap one. Then tap the check mark.",
+  "clash.s": "There is one thing and two who want it.",
+  "clash.d": "Each wish makes the other impossible.",
+  "clash.j": "The antagonist would do the same to anybody.",
+  "clash.w1": "One ticket, two who want it.",
+  "clash.w2": "They want the same place in history.",
+  "clash.w3": "Both want the globe.",
+  "clash.w4": "He leaves one violin.",
+  "clash.w5": "There is one job.",
+  "clash.w6": "Both want that very board.",
+  "clash.w7": "They pull at the same thing.",
+  "clash.w8": "One crown, two who claim it.",
+  "clash.w9": "One room at one time.",
+  "clash.w10": "There is one spot.",
+  "clash.w11": "Books and bats cannot both have the quiet attic.",
+  "clash.w12": "If one gets the wish, the other loses it.",
+  "clash.w13": "It cannot be known and unknown.",
+  "clash.w14": "Noise and sleep do not go together.",
+  "clash.w15": "One raft cannot go both ways.",
+  "clash.w16": "One wants change, the other wants none.",
+  "clash.w17": "The same trees decide it, and the two want opposite things.",
+  "clash.w18": "They want different futures for one country.",
+  "clash.w19": "One film cannot end in both ways.",
+  "clash.w20": "Forgetting and writing pull apart.",
+  "clash.w21": "She would stop anybody. That is her job.",
+  "clash.w22": "He does it as a referee, not as an uncle.",
+  "clash.w23": "The guard watches over the globe for all.",
+  "clash.w24": "She judges by the task.",
+  "clash.w25": "He must keep everybody safe.",
+  "clash.w26": "She carries out what is written.",
+  "clash.w27": "It keeps an oath and has nothing against the hero.",
+  "clash.w28": "She says no to everybody.",
+  "clash.w29": "Everyone is kept out, for the patient’s sake.",
+  "clash.w30": "He would have closed for anyone."
+ }
+}

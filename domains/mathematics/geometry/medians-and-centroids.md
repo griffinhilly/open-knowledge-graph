@@ -18,61 +18,90 @@ status: validated
 # Medians and Centroids
 
 ## Core Idea
-A median of a triangle is a segment from a vertex to the midpoint of the opposite side. Every triangle has three medians, and they are concurrent at the centroid. The centroid divides each median in a 2:1 ratio from vertex to midpoint. The centroid is the triangle's center of mass (balance point). This connects geometry to physics and coordinate averaging.
+A **median** goes from a corner to the middle of the opposite side, so a triangle has three.
+They meet in one point inside, the **centroid**.
+The centroid cuts each median 2 to 1, with the longer part at the corner.
+With coordinates, it is the mean of the three x-values and the mean of the three y-values.
+A cardboard triangle balances there.
 
 ## How It's Best Learned
-Draw the three medians of a triangle and observe they meet at one point. Verify the 2:1 ratio by measurement. On the coordinate plane, show that the centroid coordinates are the average of the three vertices: ((x1+x2+x3)/3, (y1+y2+y3)/3). Use physical cutouts to demonstrate the balance point.
+1. Cut out a cardboard triangle. Mark the middle of each side and draw the medians.
+2. Balance it on the flat end of a pencil.
+3. Measure both parts of one median. They are 2 to 1.
+4. Calculate one. On a median of length 12, the parts are 8 and 4.
+5. Take the corners (0, 0), (6, 0) and (3, 9). The centroid is (3, 3).
+6. Draw a height from the same corner as a median. It is another line, unless the triangle is symmetric there.
+
+If you are stuck, find the middle of a side first.
 
 ## Common Misconceptions
-- Confusing median with midsegment or altitude.
-- Getting the 2:1 ratio backwards (the centroid is 2/3 of the way from the vertex, not from the midpoint).
-- Thinking the centroid, circumcenter, and incenter are the same point (they coincide only in equilateral triangles).
+- “A median meets the side at a right angle.” That is a height. A median ends in the middle.
+- “The centroid is the middle of the median.” It is two thirds of the way from the corner.
+- “The longer part is at the side.” The longer part is at the corner.
+- “Add the corners and divide by 2.” There are three corners, so divide by 3.
+- “A median makes one half larger.” Both halves have the same area.
 
 ## Questions
 
 ```yaml
-- question: "A median of a triangle has a total length of 12 units. How far is the centroid from the vertex, and how far is it from the midpoint of the opposite side?"
+- question: "A median is 18 cm long. How far is the centroid from the corner?"
   type: multiple-choice
   options:
-    - "6 units from the vertex, 6 units from the midpoint"
-    - "4 units from the vertex, 8 units from the midpoint"
-    - "8 units from the vertex, 4 units from the midpoint"
-    - "3 units from the vertex, 9 units from the midpoint"
+    - "9 cm"
+    - "6 cm"
+    - "12 cm"
+    - "27 cm"
   answer: 2
-  explanation: "The centroid divides each median in a 2:1 ratio measured FROM THE VERTEX. So the centroid is 2/3 of the total length from the vertex — (2/3)×12 = 8 — and 1/3 from the midpoint — (1/3)×12 = 4. Option A confuses this with a 1:1 split (the midpoint of the median), which is wrong. The centroid is closer to the midpoint side, not the vertex side."
+  explanation: "It is two thirds of 18. The number 6 cm is the part at the side, and 9 cm would be the middle."
 
-- question: "A triangle has vertices at A(0, 0), B(6, 0), and C(0, 6). What are the coordinates of the centroid?"
+- question: "Which line goes from a corner to the middle of the opposite side?"
   type: multiple-choice
   options:
-    - "(3, 3)"
-    - "(2, 2)"
-    - "(6, 6)"
-    - "(1, 1)"
+    - "a height"
+    - "a median"
+    - "an angle bisector"
+    - "a perpendicular bisector"
   answer: 1
-  explanation: "The centroid coordinates are the average of the three vertices: ((0+6+0)/3, (0+0+6)/3) = (6/3, 6/3) = (2, 2). Option A is a common error — students sometimes find the midpoint of one side rather than averaging all three vertices. The formula G = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) always gives the correct centroid."
+  explanation: "A height meets the side at a right angle, and a bisector halves the angle. A perpendicular bisector need not touch a corner."
 
-- question: "The centroid of a triangle is located one-third of the way from the vertex to the midpoint of the opposite side."
+- question: "The centroid of a triangle can lie outside the triangle."
   type: true-false
   answer: false
-  explanation: "This reverses the ratio. The centroid is TWO-THIRDS of the way from the vertex to the midpoint — not one-third. It is one-third from the midpoint side and two-thirds from the vertex. A way to remember: the centroid is the balance point, and it sits closer to the 'heavy' base than to the vertex tip."
+  explanation: "Every median runs inside, so they meet inside. Heights can meet outside."
 
-- question: "For any triangle — whether acute, obtuse, or right — the centroid always lies inside the triangle."
+- question: "A median cuts a triangle into two parts with the same area."
   type: true-false
   answer: true
-  explanation: "Unlike the circumcenter (which can fall outside an obtuse triangle) and the orthocenter (which falls outside obtuse triangles), the centroid is always inside the triangle. This follows from the fact that it is the average of the three vertices — an average of three points always lies within the convex hull of those points, and a triangle is convex."
+  explanation: "Both parts have half of the base and the same height."
 
-- question: "Why is the centroid called the 'center of mass' or 'balance point' of a triangle, and how does this physical meaning connect to the coordinate formula ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3)?"
+- question: "A triangle has the corners (0, 0), (6, 0) and (3, 9). Where is the centroid, and how can you check it with one median?"
   type: short-answer
-  answer: "If a triangle is cut from a uniform material, every point has equal mass per unit area. The center of mass is the weighted average of all those mass positions. Because the triangle is uniform, this reduces to the simple arithmetic average of the three vertices' coordinates — (x₁+x₂+x₃)/3 and (y₁+y₂+y₃)/3. This is exactly the centroid formula, so the geometric centroid and the physical balance point coincide: you could balance the triangular cutout on a pin placed exactly at this coordinate."
-  explanation: "The connection reveals why the formula works: averaging the vertex coordinates is equivalent to finding the center of mass of a uniform triangle. This also explains the 2:1 ratio — the centroid sits 2/3 of the way from each vertex because the 'mass' of the opposite half of the triangle pulls it toward the base."
+  answer: "(0 + 6 + 3)/3 = 3 and (0 + 0 + 9)/3 = 3, so it is (3, 3). The median from (3, 9) ends at (3, 0). It is 9 long, and 6 of that lies above the point."
+  explanation: "The parts 6 and 3 are 2 to 1, with the longer part at the corner."
 ```
 
 ## Explainer
 
-You know the **midpoint formula**: the midpoint of a segment from (x₁, y₁) to (x₂, y₂) is ((x₁+x₂)/2, (y₁+y₂)/2). A **median** of a triangle puts that formula to work — it is the segment connecting a vertex to the midpoint of the opposite side. Since every triangle has three vertices, every triangle has three medians. Each one is easy to draw individually. Collectively, they do something remarkable: all three meet at a single point.
+Cut a triangle out of cardboard. Where must your finger be so that it stays level?
 
-That meeting point is the **centroid**, and its existence (the three medians are concurrent) is a provable theorem. An elegant coordinate geometry proof shows that if you compute all three medians algebraically, they all pass through the point G = ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3). This is the average of the three vertices — coordinate averaging extended from two points (midpoint) to three. The centroid generalizes the midpoint: where the midpoint is the "middle" of a segment, the centroid is the "middle" of a triangle.
+The balance point lies on a **median**, a line from a corner to the middle of the opposite side. Here is why. Picture the triangle cut into thin strips, all parallel to side BC. Each strip balances at its own middle. All those middles lie on the median from A. So the whole triangle balances on that line. The same holds for the medians from B and C. The balance point is where they meet, and it is called the **centroid**.
 
-The centroid divides each median in a **2:1 ratio** measured from the vertex. If a median has total length 9, the centroid sits 6 units from the vertex and 3 units from the midpoint of the opposite side. The vertex end gets the larger share. This is the most commonly confused fact: the centroid is 2/3 of the way from the vertex, not 1/2 or 1/3. A good way to remember it — the centroid is closer to the midpoint side because the "heavy" vertex side pulls the balance point toward it.
+The centroid cuts every median in two parts, 2 to 1. The longer part is at the corner. On a median 12 long, the parts are 8 and 4.
 
-That intuition points to the deepest meaning of the centroid: it is the **center of mass** (or **balance point**) of a triangle with uniform density. If you cut a triangle from cardboard, the centroid is the one point where you can balance it on a pencil tip. Physically, the centroid is the weighted average of all the mass, just as ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3) is the arithmetic average of the vertices. Unlike the circumcenter (equidistant from the three vertices) or the incenter (equidistant from the three sides), the centroid is the only triangle center guaranteed to stay inside the triangle for any shape — and the only one with a direct physical interpretation.
+Here is a worked example. The corners are A(1, 2), B(7, 4) and C(4, 9). Where is the centroid, G?
+
+Take the mean of the x-values:
+(1 + 7 + 4)/3 = 12/3 = 4
+Take the mean of the y-values:
+(2 + 4 + 9)/3 = 15/3 = 5
+So G is (4, 5).
+
+Check it on the median from C. The middle of AB is (4, 3). From C to that point is 6. From C to G is 4, and from G to the side is 2. That is 2 to 1.
+
+A median also splits the area evenly. Both parts have half of the base and the same height.
+
+Medians always meet inside the triangle, and so do angle bisectors. Heights can meet outside.
+
+Keep four lines apart. A median goes from a corner to the middle of a side. A height goes from a corner and meets a side at a right angle. An angle bisector halves an angle. A perpendicular bisector crosses the middle of a side at a right angle.
+
+The three medians split a triangle into six small triangles. All six have the same area, even when their shapes differ.

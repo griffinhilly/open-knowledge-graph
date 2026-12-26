@@ -1,0 +1,224 @@
+{
+ "title": "Reading history books",
+ "intro": "You are learning to take a work of history apart and ask whether its evidence carries its claim.",
+ "errors": {
+  "evidence-for-claim": {
+   "means": "A striking number or letter can look like the point of the whole book.",
+   "next": "Ask what all the rest is there to show."
+  },
+  "claim-for-evidence": {
+   "means": "A firmly worded claim can sound like something that was found.",
+   "next": "Ask whether you could point to it in an archive, a store of old papers."
+  },
+  "link-overlooked": {
+   "means": "A step from a trace to its meaning can blend into the facts around it.",
+   "next": "Look for words such as “this shows,” “which means” or “probably.”"
+  },
+  "limit-overlooked": {
+   "means": "A careful sentence about a gap and a firm statement can be read as each other.",
+   "next": "Look for “we cannot tell,” “only” or “no source.”"
+  },
+  "too-few-for-so-much": {
+   "means": "A few vivid cases, or many copies, can feel like a lot of proof.",
+   "next": "Ask how many separate witnesses there are, and who is missing."
+  },
+  "other-reading-overlooked": {
+   "means": "The first meaning that comes to mind can seem like the only one.",
+   "next": "Write a second reading of the same find."
+  },
+  "newer-is-righter": {
+   "means": "A recent date, a known name or a sure voice can feel like proof.",
+   "next": "Ask what the statement rests on."
+  },
+  "goes-beyond-the-text": {
+   "means": "The answer may sound sensible or true, though these words do not show it.",
+   "next": "Point to the words that say it."
+  }
+ },
+ "tasks": {
+  "parts-of-a-page": {
+   "title": "Parts of a page",
+   "about": "This checks whether you can find claim, evidence, link and limit."
+  },
+  "does-it-carry": {
+   "title": "Does it carry?",
+   "about": "This checks whether you can test whether the evidence carries the claim."
+  },
+  "take-a-page-apart": {
+   "title": "Take a page apart",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Use one or two pages from {src}.",
+   "say": "In one sentence, write what the author wants to show.\nCopy two traces that are named. What are they, from when and from whom?\nFor each, write what the author takes it to mean.\nLook for a sentence that admits a gap. If there is none, write one.\nThen do this:\n{look}\nWhat would you have to find in order to doubt the claim?",
+   "watch": [
+    {
+     "see": "If you retell what happened:",
+     "means": "That is the content, not the claim.",
+     "next": "Begin with “The author wants me to believe that ...”"
+    },
+    {
+     "see": "If you find no evidence:",
+     "means": "Short books often leave it out.",
+     "next": "Put a question mark beside each sentence that needs some."
+    },
+    {
+     "see": "If everything looks like evidence to you:",
+     "means": "Sentences with “so” and “probably” are often steps.",
+     "next": "Underline them in a second color."
+    },
+    {
+     "see": "If the author seems right in everything:",
+     "means": "That may be so.",
+     "next": "Still write what would change your mind."
+    }
+   ],
+   "values": {
+    "a history book from the library": "a history book from the library",
+    "a school book, on an event long ago": "a school book, about an event long ago",
+    "a page on the history of your town": "a page on the history of your town",
+    "a long article on an old mystery": "a long article on an old mystery",
+    "find out from the notes where one of the traces lies today": "Find out from the notes where one of the traces is today.",
+    "is any trace named at all? if not, write which one you would ask for": "Is any trace named at all? If not, write which one you would ask for.",
+    "who wrote it, and is there somebody who would have told it otherwise?": "Who wrote it, and is there somebody who would have told it otherwise?",
+    "does it name a second reading of the evidence?": "Does it name a second reading of the evidence?"
+   }
+  },
+  "two-books-one-box": {
+   "title": "Two books, one box",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A made-up box holds five traces:\n{box}",
+   "say": "Write six sentences as historian A. Your question:\n{qa}\nWrite six sentences as historian B. Your question:\n{qb}\nEach uses at least three of the five and invents no new ones.\nWhere do they contradict each other, and where do they only look at something else?\nWhich trace does each leave out, and does the reader learn of it?\nWrite a sentence both would sign.",
+   "watch": [
+    {
+     "see": "If A and B say the same:",
+     "means": "The questions are too close.",
+     "next": "Let one look at money and the other at people."
+    },
+    {
+     "see": "If one of them invents a sixth trace:",
+     "means": "The story may feel thin without it.",
+     "next": "Write “On this the box is silent.”"
+    },
+    {
+     "see": "If you say that both are equally right:",
+     "means": "They may be, on this box.",
+     "next": "Ask which sentence has the least support, and strike it out."
+    },
+    {
+     "see": "If one of them turns nasty about the other:",
+     "means": "Historians argue about evidence.",
+     "next": "Write “My colleague overlooks the bill for the stove.”"
+    }
+   ],
+   "values": {
+    "a bill for 40 lamps; a letter “we work until midnight now”; a photo of a new mill; a doctor’s list with 30 cough cases; a song about the lamplight": "1 a bill for 40 lamps\n2 a letter: “we work until midnight now”\n3 a photo of a new mill\n4 a doctor’s list with 30 cough cases\n5 a song about the lamplight",
+    "a map with a new road; a law against begging; a diary “at last a doctor comes”; a list of 12 houses torn down; a coin from a far land": "1 a map with a new road\n2 a law against begging\n3 a diary: “at last a doctor comes”\n4 a list of 12 houses torn down\n5 a coin from a far land",
+    "a school register with 8 girls and 31 boys; a bill for a second stove; a note “Ina stays home for the harvest”; a prize for spelling; a broken slate": "1 a school register with 8 girls and 31 boys\n2 a bill for a second stove\n3 a note: “Ina stays home for the harvest”\n4 a prize for spelling\n5 a broken slate",
+    "why did the town grow rich?": "Why did the town grow rich?",
+    "what did the riches cost, and whom?": "What did the riches cost, and whom?",
+    "what did the road bring?": "What did the road bring?",
+    "who did not want the road?": "Who did not want the road?",
+    "how did the school get better?": "How did the school get better?",
+    "for whom was the school?": "For whom was the school?"
+   }
+  }
+ },
+ "lines": {
+  "part": "Four books about made-up towns. What does this sentence do? Tap one. Then tap the check mark.",
+  "part.t": "it states what the whole book wants to show",
+  "part.e": "it brings a trace from the time",
+  "part.i": "it says what a trace is taken to mean",
+  "part.g": "it admits what is not known",
+  "part.r1": "This states the claim that the whole book is meant to show.",
+  "part.r2": "This states what all the chapters are meant to show.",
+  "part.r3": "This gives the book’s one answer to why, which is its claim.",
+  "part.r4": "This is the claim, since it takes a stand against other books.",
+  "part.r5": "This binds the chapters into one claim.",
+  "part.r6": "This is a broad claim that the book has to argue for.",
+  "part.r7": "This puts the claim of the whole book in one line.",
+  "part.r8": "This names the book’s central point, which is its claim.",
+  "part.r9": "This is evidence: numbers from the time itself.",
+  "part.r10": "This is evidence: a letter with a voice from the time.",
+  "part.r11": "This is evidence: things found in the ground.",
+  "part.r12": "This is evidence: a picture taken at the time.",
+  "part.r13": "This is evidence: the abbey’s own account from that year.",
+  "part.r14": "This is evidence: a count made from old papers.",
+  "part.r15": "This is evidence: a bill from the building years.",
+  "part.r16": "This is evidence: a note from the days of the founding.",
+  "part.r17": "This is a link, a step from the number to the trade.",
+  "part.r18": "This is a link, saying what the letter is taken to mean.",
+  "part.r19": "This is a link, a step from the weights to the buyers.",
+  "part.r20": "This is a link, saying what the photo is taken to mean.",
+  "part.r21": "This is a link, a conclusion drawn from the account roll.",
+  "part.r22": "This is a link, explaining how the author reads the names.",
+  "part.r23": "This is a link, giving the bill its meaning.",
+  "part.r24": "This is a link, a step from the note to the people behind it.",
+  "part.r25": "This is a limit, naming a gap in the traces.",
+  "part.r26": "This is a limit, naming a voice that is missing.",
+  "part.r27": "This is a limit, since the author holds back.",
+  "part.r28": "This is a limit, leaving a point open.",
+  "part.r29": "This is a limit that the author names about the reading done.",
+  "part.r30": "This is a limit, a doubt about the author’s own reading.",
+  "part.r31": "This is a limit, saying that nothing was found.",
+  "part.r32": "This is a limit, saying that the support is thin.",
+  "carry.i1.why": "Those who did not mind the tax had no reason to write.",
+  "carry.i2.why": "A duke’s feast says nothing about poor people’s days.",
+  "carry.i3.why": "He may be right, but the years between have worked on it too.",
+  "carry.i4.why": "Mills burned without enemies as well, so a link is needed.",
+  "carry.i5.why": "Comparing with other towns tests whether the bridge was the cause.",
+  "carry.i6.why": "What one asks decides what one sees in a list.",
+  "carry.i7.why": "Four wills show single lives, not how usual a thing was.",
+  "carry.i8.why": "The silence of the papers can mean many things.",
+  "carry.i9.why": "The sentence tells about its author’s time, which is what it is good for.",
+  "carry.i10.why": "The book was written later and leans on traces it names.",
+  "carry.i11.why": "For this question the book is a trace from the time.",
+  "carry.i12.why": "Newer books may know more, but the date alone proves nothing.",
+  "carry.i13.why": "Fame is a reason to listen, not a proof.",
+  "carry.i14.why": "Copies add no knowledge, and the one writer had a reason to speak ill.",
+  "carry.i15.why": "The speech is invented, so the film shows how people retell it.",
+  "carry.i16.why": "Guesses are allowed, as long as the reader can see them.",
+  "carry.i17.why": "The owner had a reason to say so, and workers may tell it otherwise.",
+  "carry.i18.why": "Family memory is a source too, to be tested like others.",
+  "carry.i19.why": "What is not found was not always absent.",
+  "carry.i20.why": "Lists can have gaps, but songs like round, large numbers.",
+  "carry.i21.why": "Every author stands somewhere, and the evidence still needs testing.",
+  "carry.i22.why": "A careful reader compares what is promised with what is shown.",
+  "carry.i23.why": "Good books name other readings and say why they prefer one.",
+  "carry.i24.why": "A chain of notes must end at a trace.",
+  "carry.i25.why": "The note lets you ask how it was worked out.",
+  "carry.i26.why": "Gaps can lie in the traces or in the question asked.",
+  "carry.i27.why": "It tells how later people wondered about the wall, not when it was built.",
+  "carry.i28.why": "The two nearly agree, so give the span.",
+  "carry.i29.why": "A summary is a good place to begin, not the last word.",
+  "carry.i30.why": "What “everybody knows” is just what one should test.",
+  "carry.i1": "Where is it weak? Tap one. Then tap the check mark.",
+  "carry.i2": "What does not fit? Tap one. Then tap the check mark.",
+  "carry.i3": "What should one ask first? Tap one. Then tap the check mark.",
+  "carry.i4": "What is missing? Tap one. Then tap the check mark.",
+  "carry.i5": "What follows? Tap one. Then tap the check mark.",
+  "carry.i6": "Why do they tell different stories? Tap one. Then tap the check mark.",
+  "carry.i7": "What does the second one win? Tap one. Then tap the check mark.",
+  "carry.i8": "What does the author overlook? Tap one. Then tap the check mark.",
+  "carry.i9": "What is this sentence a good trace of? Tap one. Then tap the check mark.",
+  "carry.i10": "What is the book for this question? Tap one. Then tap the check mark.",
+  "carry.i11": "What is it now? Tap one. Then tap the check mark.",
+  "carry.i12": "What makes you believe it? Tap one. Then tap the check mark.",
+  "carry.i13": "What do you do? Tap one. Then tap the check mark.",
+  "carry.i14": "How many witnesses are that? Tap one. Then tap the check mark.",
+  "carry.i15": "What can you use the film for? Tap one. Then tap the check mark.",
+  "carry.i16": "What is that a sign of? Tap one. Then tap the check mark.",
+  "carry.i17": "What did the author forget? Tap one. Then tap the check mark.",
+  "carry.i18": "What may be missing? Tap one. Then tap the check mark.",
+  "carry.i19": "What should the author check? Tap one. Then tap the check mark.",
+  "carry.i20": "Which number has the better footing? Tap one. Then tap the check mark.",
+  "carry.i21": "What does that change? Tap one. Then tap the check mark.",
+  "carry.i22": "What does a careful reader note? Tap one. Then tap the check mark.",
+  "carry.i23": "What is this? Tap one. Then tap the check mark.",
+  "carry.i24": "What is the matter? Tap one. Then tap the check mark.",
+  "carry.i25": "What does the note let you do? Tap one. Then tap the check mark.",
+  "carry.i26": "What do you ask? Tap one. Then tap the check mark.",
+  "carry.i27": "How can a historian use this? Tap one. Then tap the check mark.",
+  "carry.i28": "What is the best sentence? Tap one. Then tap the check mark.",
+  "carry.i29": "What is it good for? Tap one. Then tap the check mark.",
+  "carry.i30": "What does the phrase “as everybody knows” do? Tap one. Then tap the check mark."
+ }
+}

@@ -107,4 +107,4 @@ A large review of studies found that people who felt at home in two cultures ten
 
 If somebody mocks or threatens you for who you are, it is not your fault. Keep the messages and tell a grown-up you trust. If the first does not help, tell the next.
 
-If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.
+If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO to that number. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.

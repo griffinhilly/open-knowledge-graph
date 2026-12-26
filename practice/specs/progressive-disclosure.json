@@ -1,0 +1,819 @@
+{
+ "topic": "progressive-disclosure",
+ "learner": "self",
+ "understand": {
+  "idea": "progressive disclosure: give people first what most of them need, and let them open the rest when they want it",
+  "two": "two questions decide: what belongs in front? and can people see where the rest is and what they will find there?",
+  "front": "in front goes what nearly everybody needs to act or to decide: price, time, place, conditions, dangers",
+  "behind": "one step behind goes what only some need, under a label that names it: “Taking a dog along”, not “More”",
+  "out": "what nobody needs for the matter is left out; hiding is no cure for too much",
+  "levels": "more than two levels usually make people lose their way (advice by Nielsen Norman Group)",
+  "fair": "costs, conditions and risks must not be tucked away; that is no order but a trick",
+  "count": "if most visitors open the same closed part, it belongs in front"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "decides what goes in front, one step behind, or out"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "uses counts, labels and fairness to judge a layered text"
+  },
+  "fold": {
+   "claim": "produce",
+   "does": "turns a long text into a folded sheet with two layers"
+  },
+  "label": {
+   "claim": "transfer",
+   "does": "writes labels that tell what lies behind them"
+  }
+ },
+ "errors": {
+  "hides-what-all-need": {
+   "looks": "puts something behind that nearly all need",
+   "suggests": "it makes the page look tidy",
+   "next": "can people decide without it?"
+  },
+  "shows-everything": {
+   "looks": "puts all in front",
+   "suggests": "nothing should be missed",
+   "next": "who needs this, and how often?"
+  },
+  "empty-label": {
+   "looks": "writes labels that say nothing",
+   "suggests": "“More” seems to fit all",
+   "next": "would you know what you will find?"
+  },
+  "too-many-doors": {
+   "looks": "builds layer behind layer",
+   "suggests": "each step looks small",
+   "next": "how many steps is it to the last one?"
+  },
+  "hides-the-catch": {
+   "looks": "does not see that a cost or a risk is hidden",
+   "suggests": "the page looks friendly",
+   "next": "what would people have wanted to know before?"
+  },
+  "slips-with-the-count": {
+   "looks": "reads the counts wrongly",
+   "suggests": "parts and wholes get mixed up",
+   "next": "how many of how many?"
+  },
+  "layer-as-m": {
+   "looks": "puts in front what only some need",
+   "suggests": "it is good to know",
+   "next": "would most people miss it?"
+  },
+  "layer-as-d": {
+   "looks": "puts behind what all need, or what nobody needs",
+   "suggests": "it keeps the page tidy",
+   "next": "who looks for this, and who would never?"
+  },
+  "layer-as-x": {
+   "looks": "leaves out what some people need",
+   "suggests": "it sounds like a small matter",
+   "next": "is there a traveler who has to know it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "front-behind-or-out",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "layer",
+    "groups": {
+     "m": "in front, seen at once",
+     "d": "one step behind, under a clear label",
+     "x": "left out of this page"
+    },
+    "items": [
+     {
+      "t": "the price for one grown-up",
+      "g": "m",
+      "e": {
+       "d": "layer-as-d",
+       "x": "layer-as-x"
+      }
+     },
+     {
+      "t": "the times of the crossings today",
+      "g": "m",
+      "e": {
+       "d": "layer-as-d",
+       "x": "layer-as-x"
+      }
+     },
+     {
+      "t": "“No crossing in a storm. Today: strong wind, please call.”",
+      "g": "m",
+      "e": {
+       "d": "layer-as-d",
+       "x": "layer-as-x"
+      }
+     },
+     {
+      "t": "the place where the boat leaves",
+      "g": "m",
+      "e": {
+       "d": "layer-as-d",
+       "x": "layer-as-x"
+      }
+     },
+     {
+      "t": "that you can pay in cash only",
+      "g": "m",
+      "e": {
+       "d": "layer-as-d",
+       "x": "layer-as-x"
+      }
+     },
+     {
+      "t": "how long the crossing takes",
+      "g": "m",
+      "e": {
+       "d": "layer-as-d",
+       "x": "layer-as-x"
+      }
+     },
+     {
+      "t": "that nobody sails in January and February",
+      "g": "m",
+      "e": {
+       "d": "layer-as-d",
+       "x": "layer-as-x"
+      }
+     },
+     {
+      "t": "the last boat back in the evening",
+      "g": "m",
+      "e": {
+       "d": "layer-as-d",
+       "x": "layer-as-x"
+      }
+     },
+     {
+      "t": "that you must be there ten minutes early, or your seat is gone",
+      "g": "m",
+      "e": {
+       "d": "layer-as-d",
+       "x": "layer-as-x"
+      }
+     },
+     {
+      "t": "a change: “From Monday the boat leaves from pier 2.”",
+      "g": "m",
+      "e": {
+       "d": "layer-as-d",
+       "x": "layer-as-x"
+      }
+     },
+     {
+      "t": "that three dollars are added for each bag",
+      "g": "m",
+      "e": {
+       "d": "layer-as-d",
+       "x": "layer-as-x"
+      }
+     },
+     {
+      "t": "how to bring a horse on board",
+      "g": "d",
+      "e": {
+       "m": "layer-as-m",
+       "x": "layer-as-x"
+      }
+     },
+     {
+      "t": "the price for a group of 25 and more",
+      "g": "d",
+      "e": {
+       "m": "layer-as-m",
+       "x": "layer-as-x"
+      }
+     },
+     {
+      "t": "what to do if you have left an umbrella on the boat",
+      "g": "d",
+      "e": {
+       "m": "layer-as-m",
+       "x": "layer-as-x"
+      }
+     },
+     {
+      "t": "the way to the pier with a wheelchair, step by step",
+      "g": "d",
+      "e": {
+       "m": "layer-as-m",
+       "x": "layer-as-x"
+      }
+     },
+     {
+      "t": "whether a piano can be carried",
+      "g": "d",
+      "e": {
+       "m": "layer-as-m",
+       "x": "layer-as-x"
+      }
+     },
+     {
+      "t": "how to get a bill for your company",
+      "g": "d",
+      "e": {
+       "m": "layer-as-m",
+       "x": "layer-as-x"
+      }
+     },
+     {
+      "t": "the rule for bicycles with three wheels",
+      "g": "d",
+      "e": {
+       "m": "layer-as-m",
+       "x": "layer-as-x"
+      }
+     },
+     {
+      "t": "how to change a ticket that was bought for a wedding party",
+      "g": "d",
+      "e": {
+       "m": "layer-as-m",
+       "x": "layer-as-x"
+      }
+     },
+     {
+      "t": "which seats are best if you get seasick",
+      "g": "d",
+      "e": {
+       "m": "layer-as-m",
+       "x": "layer-as-x"
+      }
+     },
+     {
+      "t": "how a school class can visit the engine room",
+      "g": "d",
+      "e": {
+       "m": "layer-as-m",
+       "x": "layer-as-x"
+      }
+     },
+     {
+      "t": "where a baby can be fed on board",
+      "g": "d",
+      "e": {
+       "m": "layer-as-m",
+       "x": "layer-as-x"
+      }
+     },
+     {
+      "t": "the captain’s favorite soup",
+      "g": "x",
+      "e": {
+       "m": "layer-as-m",
+       "d": "layer-as-d"
+      }
+     },
+     {
+      "t": "the number of screws in the railing",
+      "g": "x",
+      "e": {
+       "m": "layer-as-m",
+       "d": "layer-as-d"
+      }
+     },
+     {
+      "t": "a poem by the office about teamwork",
+      "g": "x",
+      "e": {
+       "m": "layer-as-m",
+       "d": "layer-as-d"
+      }
+     },
+     {
+      "t": "what the old coffee machine in the office cost",
+      "g": "x",
+      "e": {
+       "m": "layer-as-m",
+       "d": "layer-as-d"
+      }
+     },
+     {
+      "t": "the names of the printer’s cats",
+      "g": "x",
+      "e": {
+       "m": "layer-as-m",
+       "d": "layer-as-d"
+      }
+     },
+     {
+      "t": "how many e-mails the office wrote last year",
+      "g": "x",
+      "e": {
+       "m": "layer-as-m",
+       "d": "layer-as-d"
+      }
+     },
+     {
+      "t": "a photo of the meeting at which the page was planned",
+      "g": "x",
+      "e": {
+       "m": "layer-as-m",
+       "d": "layer-as-d"
+      }
+     },
+     {
+      "t": "which pencil the timetable was drawn with",
+      "g": "x",
+      "e": {
+       "m": "layer-as-m",
+       "d": "layer-as-d"
+      }
+     },
+     {
+      "t": "the birthday of the man who sold them the desk",
+      "g": "x",
+      "e": {
+       "m": "layer-as-m",
+       "d": "layer-as-d"
+      }
+     },
+     {
+      "t": "a sentence that says how happy the office is to have a page",
+      "g": "x",
+      "e": {
+       "m": "layer-as-m",
+       "d": "layer-as-d"
+      }
+     },
+     {
+      "t": "the color of the office carpet before the repair",
+      "g": "x",
+      "e": {
+       "m": "layer-as-m",
+       "d": "layer-as-d"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-lies-behind-the-label",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "behind",
+    "items": [
+     {
+      "id": "i1",
+      "show": "100 people visit the page of a bus line. 84 of them open the closed part “Times”.",
+      "a": "put the times in front",
+      "no": {
+       "close the other parts as well": "hides-what-all-need",
+       "give “Times” a prettier frame": "empty-label"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "100 visitors. “Lost and found” is opened by 6.",
+      "a": "one step behind, as it is now",
+      "no": {
+       "in front, in large type": "shows-everything",
+       "nowhere, since 94 do not need it": "hides-what-all-need"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A page about a swimming pool has a button “More”.",
+      "a": "nobody can tell",
+      "no": {
+       "the prices, for sure": "empty-label",
+       "the rules, for sure": "empty-label"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Somebody wants to bring a dog on the ferry.",
+      "a": "Animals on board",
+      "no": {
+       "Further information": "empty-label",
+       "Good to know": "empty-label"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Free gift!” In front: nothing else. Behind “Details”: you pay 9 dollars a month from week two.",
+      "a": "a hidden cost",
+      "no": {
+       "a well-ordered page": "hides-the-catch",
+       "a matter for a few only": "hides-the-catch"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“May cause drowsiness. Do not ride a bicycle after taking it.”",
+      "a": "on the outside, in plain sight",
+      "no": {
+       "only in the folded sheet, page 3": "hides-the-catch",
+       "behind a code to be scanned": "hides-the-catch"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A leaflet says: “Dogs: see page 4.” Page 4 says: “See page 9.” Page 9 says: “See the last page.”",
+      "a": "too many doors",
+      "no": {
+       "too few pictures of dogs": "shows-everything",
+       "labels that are too clear": "empty-label"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A text of 12 pages in one piece. Most readers want one answer from it.",
+      "a": "a short answer on top and clear headings",
+      "no": {
+       "a smaller typeface, so that it fits on six": "shows-everything",
+       "twelve buttons with the numbers 1 to 12": "empty-label"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Page A shows all 60 questions with their answers.\nPage B shows 60 questions; a tap opens the answer.",
+      "a": "running your eye over the questions",
+      "no": {
+       "reading all sixty answers in a row": "hides-what-all-need",
+       "printing the page for your wall": "hides-what-all-need"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You want to print page B, where the answers open with a tap.",
+      "a": "On paper all answers must be open.",
+      "no": {
+       "Paper has no room for questions.": "shows-everything",
+       "Nobody prints anything today.": "hides-what-all-need"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A label says: “Taking a dog along: see inside.” Inside you find only the price for cats.",
+      "a": "The label does not keep its word.",
+      "no": {
+       "The label says too clearly what it is about.": "empty-label",
+       "The price for cats belongs in front.": "shows-everything"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A game’s rules: 3 sentences you need to begin, 40 rules for rare cases.",
+      "a": "the 3 sentences",
+      "no": {
+       "the 40 rare cases": "shows-everything",
+       "every tenth rule": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The first card of a game says: “Begin. All else later.” After ten minutes you lose, by a rule on card 9.",
+      "a": "the rule by which you can lose",
+      "no": {
+       "a list of all rare cases": "shows-everything",
+       "the names of the makers": "shows-everything"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "50 readers. 5 open “Sources”.",
+      "a": "Keep them: those five want to check.",
+      "no": {
+       "Put them in front, for sources are noble.": "shows-everything",
+       "Take out half of them.": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Front: “Yes, you can come by train.”\nBehind: “Except on Sundays.”",
+      "a": "The front misleads those who come on Sunday.",
+      "no": {
+       "The front should not speak of trains at all.": "hides-what-all-need",
+       "The back part should be longer.": "shows-everything"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Four steps for a trip in a rowboat stand in front. Behind “Tips” it says: “First put on the life jacket.”",
+      "a": "move it to the front, before step 1",
+      "no": {
+       "leave it, as tips are extra": "hides-the-catch",
+       "print it in a friendly color": "empty-label"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Of 200 visitors 120 open “Prices”.",
+      "a": "60 percent",
+      "no": {
+       "80 percent": "slips-with-the-count",
+       "120 percent": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“Read on” is tapped by 30 of 40 people.\n“Our story” is tapped by 2 of 40.",
+      "a": "the one behind “Read on”",
+      "no": {
+       "the one behind “Our story”": "slips-with-the-count",
+       "both, to be fair to each": "shows-everything"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Front of a leaflet: “We care about you.” Inside: when, where, how much.",
+      "a": "nothing they can act on",
+      "no": {
+       "everything that matters": "hides-what-all-need",
+       "the price, in a way": "hides-what-all-need"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A recipe. In front: things needed, seven steps. Behind a label: “Why the dough must rest”.",
+      "a": "You can cook without the reason.",
+      "no": {
+       "The reason is not true anyway.": "hides-what-all-need",
+       "Nobody ever wants reasons.": "hides-what-all-need"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A recipe hides one line behind “Notes”: “Contains nuts.”",
+      "a": "people with an allergy to nuts",
+      "no": {
+       "people who cook too slowly": "hides-the-catch",
+       "people who dislike long notes": "shows-everything"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Before opening: “Swimming lessons +”\nAfter opening: “Swimming lessons –”",
+      "a": "They show whether it is open or shut.",
+      "no": {
+       "They show what a lesson costs.": "empty-label",
+       "They show how many people are there.": "empty-label"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A museum label: 20 words on the wall, 200 words on a card in a pocket below it.",
+      "a": "those who glance and those who stay",
+      "no": {
+       "only those who read every word": "shows-everything",
+       "only those who never read": "hides-what-all-need"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The wall text says: “A boat.” The card says who built it, when and why it sank.",
+      "a": "Nothing pointed to the card.",
+      "no": {
+       "The boat was not large enough.": "empty-label",
+       "The card was too thick.": "shows-everything"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A sheet for new players: front 6 lines, back 30 lines. Newcomers do well with the front. After a month many ask for more.",
+      "a": "The layers fit two times of need.",
+      "no": {
+       "The back should have been thrown away.": "hides-what-all-need",
+       "The front should have had all 36 lines.": "shows-everything"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“I folded away everything that looked ugly.”",
+      "a": "Who needs it, and when?",
+      "no": {
+       "Which color do the folds have?": "empty-label",
+       "How many folds are allowed?": "too-many-doors"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A form for a library card. In front: name, address. Behind “Privacy”: “We sell your address.”",
+      "a": "It stands in front, and you can say no.",
+      "no": {
+       "It stays: the label is honest.": "hides-the-catch",
+       "It moves one layer deeper.": "hides-the-catch"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A page has 4 closed parts: “Info”, “Details”, “More” and “Service”.",
+      "a": "up to 4",
+      "no": {
+       "always 1": "empty-label",
+       "never more than 2": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Version A: all on one page, 900 words.\nVersion B: 90 words in front, the rest behind five labels.\nTest: people find the answer in 40 seconds with A, in 15 with B.",
+      "a": "In this test B was quicker.",
+      "no": {
+       "Short pages are always quicker.": "slips-with-the-count",
+       "People like B better.": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Three levels: front, details, details of the details.",
+      "a": "make the matter itself simpler",
+      "no": {
+       "add a fourth to balance it": "too-many-doors",
+       "call all three “Details”": "empty-label"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-folded-sheet",
+   "can": "fold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "the rules of a game you know well"
+     },
+     {
+      "x": "how to look after a plant or a pet you know"
+     },
+     {
+      "x": "how to use the washing machine or another machine in your home: from memory, without starting it"
+     },
+     {
+      "x": "what a guest should know who sleeps at your home for one night"
+     }
+    ]
+   },
+   "materials": "a sheet of paper, pencil, blunt scissors for slips",
+   "setup": "long text: {x}",
+   "ask": "write everything down, one fact on each slip, at least fifteen | sort: nearly everybody needs it; some need it; nobody needs it | throw the third pile away | fold the sheet in half like a card: front for pile one, inside for pile two | inside, group the slips and write a label over each group; the labels also go on the front, so that people know what is inside | check pile two: is there a danger, a cost or a condition in it? move it to the front | test: ask a partner three questions, or take three yourself tomorrow: where do you look first?",
+   "watch": [
+    {
+     "see": "the front has more than eight lines",
+     "means": "then nothing stands out",
+     "next": "Which lines could most people do without?"
+    },
+    {
+     "see": "a label could stand over anything",
+     "means": "“Tips” or “More” names nothing",
+     "next": "Use the word that the reader is looking for."
+    },
+    {
+     "see": "the danger is inside",
+     "means": "nobody has to open the card",
+     "next": "Put it in front, before the step where it counts."
+    }
+   ],
+   "safety": "scissors: cut at a table, away from your fingers | write only, start no machine, and leave stove, medicine and cleaning products alone"
+  },
+  {
+   "id": "labels-that-keep-their-word",
+   "can": "label",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "how to get your money back; how to bring a friend; what happens if it rains"
+     },
+     {
+      "x": "what to do if a key is lost; when the hall is heated; how to rent it for a party"
+     },
+     {
+      "x": "how to feed the fish on weekends; what to do if one is ill; where the food is kept"
+     }
+    ]
+   },
+   "materials": "paper and pencil, a book with headings",
+   "setup": "what lies behind: {x}",
+   "ask": "write a label of one to four words for each | cover the facts; read only the labels aloud: what would somebody expect? | now somebody asks: “{x}” in their own words; does one label catch each question? | change labels that catch none or two | open a real book at its table of contents: find one label that tells you much and one that tells you nothing | rewrite the empty one",
+   "watch": [
+    {
+     "see": "two labels could both be right",
+     "means": "readers will open the wrong one half of the time",
+     "next": "Say what tells them apart."
+    },
+    {
+     "see": "the label is funny",
+     "means": "a joke seldom says what is there",
+     "next": "Put the plain word first."
+    },
+    {
+     "see": "the label uses the maker’s own word",
+     "means": "readers look for theirs",
+     "next": "What would your neighbor call it?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "tools and steps instead of texts": "progressive-disclosure-in-design",
+  "groups and order of a whole site": "information-architecture-fundamentals",
+  "signs on the way": "information-hierarchy-and-wayfinding"
+ },
+ "sources": [
+  "https://www.nngroup.com/articles/progressive-disclosure/ (opened: right split, obvious way to the second level, more than two levels rarely work well)",
+  "https://www.deceptive.design/types (opened: hidden costs, hidden subscription, sneaking)",
+  "counts in the game: made up"
+ ],
+ "lines": {
+  "layer": "The page of a small ferry. Visitors want to know if, when and for how much they can cross. Where does this go?",
+  "layer.m": "Nearly everybody needs it to decide or to cross safely.",
+  "layer.d": "Only some need it, but to them it matters. A label that names it leads them there.",
+  "layer.x": "Nobody needs it for crossing. Behind a label it would still be in the way.",
+  "behind.i1": "What do you change?",
+  "behind.i1.why": "If nearly everybody opens it, the closed door only costs them a step.",
+  "behind.i2": "Where does it belong?",
+  "behind.i2.why": "Six people have lost something. For them it has to be there, and the label tells them where.",
+  "behind.i3": "What will people find behind it?",
+  "behind.i3.why": "A label should name what is there, such as “Swimming lessons”.",
+  "behind.i4": "Which label helps them best?",
+  "behind.i4.why": "It names the matter. The other two could stand over anything.",
+  "behind.i5": "What is this?",
+  "behind.i5.why": "Everybody needs it before saying yes. Tucking it away counts on people who do not look.",
+  "behind.i6": "Where does this stand on a medicine box?",
+  "behind.i6.why": "It concerns all who take it, and it is about danger. The chemistry can stand on the sheet.",
+  "behind.i7": "What is the trouble with this way?",
+  "behind.i7.why": "Three jumps for one answer. The front should give the right page at once.",
+  "behind.i8": "What helps first?",
+  "behind.i8.why": "The hurried get their answer, and the others see where to go on.",
+  "behind.i9": "You look for one question. What is easier with B?",
+  "behind.i9.why": "Sixty lines can be scanned. Whoever wants to read or print everything is better off with A.",
+  "behind.i10": "What should the maker think of?",
+  "behind.i10.why": "You cannot tap on paper. Some people take the page along or read it out.",
+  "behind.i11": "What is wrong here?",
+  "behind.i11.why": "A label is a promise. What it names must be there.",
+  "behind.i12": "What goes on the first card?",
+  "behind.i12.why": "You can play at once. The rest is there when a rare case turns up.",
+  "behind.i13": "What should have been in front?",
+  "behind.i13.why": "What decides the game is not a detail. The rest may wait.",
+  "behind.i14": "Someone says: “Take the sources out.” What do you answer?",
+  "behind.i14.why": "Few readers, but an important use. Behind a clear label they disturb nobody.",
+  "behind.i15": "What is wrong?",
+  "behind.i15.why": "A short answer still has to be true. “By train, except on Sundays” is hardly longer.",
+  "behind.i16": "What do you do with that tip?",
+  "behind.i16.why": "What keeps people safe is no extra. It stands where it is needed, before the step.",
+  "behind.i17": "What share is that?",
+  "behind.i17.why": "120 of 200 is 60 of 100. More than half: a good reason to show the prices at once.",
+  "behind.i18": "Which part would you open for everybody?",
+  "behind.i18.why": "Three of four people go on reading anyway. For the story one label is enough.",
+  "behind.i19": "What do people learn before they open it?",
+  "behind.i19.why": "The front is the best place on the sheet. Put the day and the place there.",
+  "behind.i20": "Why is this a good split?",
+  "behind.i20.why": "The curious open it, and the hungry go on.",
+  "behind.i21": "Who may be harmed?",
+  "behind.i21.why": "For them it decides whether to cook it at all. It belongs in front, beside the list.",
+  "behind.i22": "What are the plus and the minus for?",
+  "behind.i22.why": "The sign tells you that there is more, and how to fold it up again. A program that reads aloud should say it, too.",
+  "behind.i23": "Whom does this suit?",
+  "behind.i23.why": "Each visitor chooses how deep to go, picture by picture.",
+  "behind.i24": "A visitor asks: “Is there anything more to it?” What failed?",
+  "behind.i24.why": "What is hidden must announce itself: “More on the card below”.",
+  "behind.i25": "What does that show?",
+  "behind.i25.why": "At first they need little, later more. It was there when they asked.",
+  "behind.i26": "Which question should have come first?",
+  "behind.i26.why": "Need decides, not looks. An ugly timetable still belongs in front.",
+  "behind.i27": "What should happen to this line?",
+  "behind.i27.why": "It concerns everybody who fills in the form. And people must be free to refuse.",
+  "behind.i28": "You want the opening hours. How many parts might you have to open?",
+  "behind.i28.why": "With empty labels you must try your luck. With “Opening hours” one tap is enough.",
+  "behind.i29": "What may you say?",
+  "behind.i29.why": "It holds for these people and this text. Nobody asked them what they like.",
+  "behind.i30": "What would you try before you build the third?",
+  "behind.i30.why": "Beyond two levels people easily get lost. Perhaps something can go."
+ }
+}

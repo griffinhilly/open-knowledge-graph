@@ -24,60 +24,91 @@ status: validated
 # Progressive Disclosure of Information
 
 ## Core Idea
-Progressive disclosure presents information gradually, showing only essential details first and revealing additional options or details on demand. This reduces cognitive load, prevents overwhelming users, and maintains clean interfaces. The technique is essential for complex systems like advanced settings, detailed product catalogs, or documentation.
+You do not have to say everything at once. Put in front what nearly everybody needs, and the rest one step behind, under a label that names it. This is called progressive disclosure. Costs, conditions and dangers always stay in front. If most people open the same closed part, it belongs in front as well.
 
 ## How It's Best Learned
-Design a mobile menu system or settings panel using progressive disclosure. Test user comprehension and task completion times with and without the technique to measure its impact.
+1. Take a text you know, such as the rules of a game.
+2. Write each fact on a slip.
+3. Make three piles: nearly all need it, some need it, nobody needs it.
+4. Fold a sheet. Pile one goes in front, pile two inside and pile three away.
+5. Write labels that name what is inside, and repeat them on the front.
+6. Look inside for costs, conditions and dangers. Bring them to the front.
+7. Ask a partner three questions and see where the reader looks first.
+
+If you work alone, test it yourself the next day.
+
+If you are stuck, ask of each slip: who would miss this?
 
 ## Common Misconceptions
-- Progressive disclosure hides important information; it reveals on demand, which is often faster for most users.
-- All features must be visible simultaneously for discoverability; well-designed progressive disclosure aids discovery.
+- “It hides things.” It puts them one step away, with a sign that leads there.
+- “Everything has to be visible.” Then the important line drowns among the others.
+- “Any label will do.” “More” tells nobody what is there.
+- “If a price is ugly, fold it away.” Costs and risks belong in front.
+- “A third and fourth layer make it even tidier.” People get lost.
 
 ## Questions
 
 ```yaml
-- question: "A mobile banking app requires users to expand a hidden 'More Options' section every time they want to check their transaction history — which is the most-used feature. What does this reveal?"
+- question: "100 people visit a page. 84 open the closed part “Times”. What do you do?"
   type: multiple-choice
   options:
-    - "Progressive disclosure is working correctly — frequent users expect to navigate deeper"
-    - "The disclosure is working against users because primary-task content has been incorrectly hidden"
-    - "The app needs better visual hierarchy within the More Options panel"
-    - "Transaction history is advanced content that belongs behind a disclosure for security reasons"
+    - "close the other parts too"
+    - "give the part a new color"
+    - "move it one layer deeper"
+    - "show the times at once"
+  answer: 3
+  explanation: "Nearly everybody wants them. The closed door only costs them a step."
+
+- question: "Which label tells a reader best what lies behind it?"
+  type: multiple-choice
+  options:
+    - "More"
+    - "Tickets for groups"
+    - "Good to know, and much else"
+    - "Details"
   answer: 1
-  explanation: "Progressive disclosure should defer secondary or conditional content — information users rarely need or need only after completing a primary step. If users consistently expand the same hidden section to finish a core task, that content belongs in the primary layer. The test is simple: can users complete their main task without expanding any hidden panels? If not, the disclosure is working against them."
+  explanation: "It names the matter. The others could stand over anything."
 
-- question: "A design team is reworking a settings screen with 50 options. They propose hiding all but 8 under an 'Advanced' disclosure. What is the most critical question to answer before implementing this?"
-  type: multiple-choice
-  options:
-    - "How many settings fit on screen without scrolling?"
-    - "Will expert users be annoyed by the extra click to reach advanced options?"
-    - "Which settings are needed to complete primary tasks versus serving secondary or conditional needs?"
-    - "Should the hidden panel be a modal or an inline expansion?"
-  answer: 2
-  explanation: "The core decision in progressive disclosure is which content to defer, not how to present the deferral mechanism. If any of the 42 hidden settings are required for common primary tasks, hiding them will frustrate users. The right process is to categorize settings by task relevance first, then design the disclosure structure. Getting the 'what to hide' wrong makes the 'how to hide it' irrelevant."
-
-- question: "Progressive disclosure is a technique for hiding features from novice users so that expert options stay exclusive to power users."
+- question: "The aim is to keep newcomers away from the difficult parts."
   type: true-false
   answer: false
-  explanation: "Progressive disclosure serves both audiences simultaneously — novices complete tasks without being overwhelmed by options they do not need, while experts can click through to find what they need. The goal is not exclusivity but sequencing: revealing complexity in layers so it unfolds naturally rather than arriving all at once. Both user types access the same interface; they just stop at different layers."
+  explanation: "Everybody can open everything. Newcomers just do not have to read it all first."
 
-- question: "Information revealed through progressive disclosure should only be content that serves secondary or conditional needs — never content required for a user to make a primary decision."
+- question: "A cost that comes later may be left behind a label called “Details”."
   type: true-false
-  answer: true
-  explanation: "This is the key principle that separates effective from harmful progressive disclosure. If a user cannot evaluate the thing they came to do — choose a product, understand a price, submit a form — without expanding a hidden section, the disclosure is creating friction at exactly the wrong moment. Secondary content (shipping details, terms, advanced options, edge-case specs) is appropriate to defer; primary decision content is not."
+  answer: false
+  explanation: "Everybody needs it before saying yes. Tucking it away is a trick."
 
-- question: "A colleague argues that progressive disclosure hurts discoverability because users cannot see all features at once. How would you respond?"
+- question: "A page about a pool has 40 facts. How do you decide what goes in front, what goes one step behind, and what goes out?"
   type: short-answer
-  answer: "Well-designed progressive disclosure can enhance discoverability because it reduces the cognitive load that causes users to abandon interfaces before exploring them. When content is layered sensibly, users can scan a manageable primary layer, discover that secondary layers exist through clear entry points (like 'Advanced' or 'More'), and explore at their own pace. Poor disclosure hurts discoverability; good disclosure improves it by letting users self-select depth rather than overwhelming them into disengagement."
-  explanation: "The colleague's concern is valid if disclosure is poorly implemented — hiding features without clear signaling that they exist. The solution is not to show everything but to design clear disclosure cues (labels, icons, expand indicators) that help users know more is available. The goal is to sequence the user's experience so complexity unfolds naturally, not to hide things permanently."
+  answer: "In front goes what nearly everybody needs, such as times, prices and dangers. One step behind goes what some need, under a clear label. Out goes what nobody needs for a visit."
+  explanation: "Need decides, not looks. You can count which parts people open."
 ```
 
 ## Explainer
 
-You already know from information hierarchy and visual hierarchy that not all content deserves equal prominence — some things matter more and should be seen first. **Progressive disclosure** takes this principle one step further: instead of just making secondary content smaller or less prominent, you remove it from view entirely until the user asks for it. The idea is simple — show the essential first, reveal the rest on demand — but applying it well requires judgment about what counts as "essential" for each user at each moment.
+You ask when the ferry leaves and get a talk on its history. Too much at once hides the answer.
 
-Consider a restaurant menu. A well-designed menu lists dishes with short descriptions. If you want the full ingredient list or allergen information, you ask the server or flip to a detailed section in the back. The menu does not dump every detail on the main page because that would overwhelm you and slow down ordering. Progressive disclosure works the same way in interfaces: a settings screen shows the five options most people need, with an "Advanced" section that expands for power users. A product page shows price, photos, and key specs up front, with expandable sections for full technical details, shipping information, and reviews.
+Progressive disclosure means this: give first what nearly all need. Keep the rest one step behind, for those who want it.
 
-The technique works because of how human attention operates. People scan before they read, and they abandon interfaces that look complex before they even try. By **layering information** — showing a summary first, then supporting detail, then edge-case specifics — you let users self-select their depth. Novice users accomplish their task without being confused by expert options. Expert users click through to find what they need without the interface being dumbed down. Both audiences are served by the same design, just at different layers.
+Two questions help you decide. What belongs in front? Can people see where the rest is, and what it is?
 
-The most common mistake is hiding the wrong things. Progressive disclosure should never bury information that users need to make a primary decision — it should only defer information that serves secondary or conditional needs. If a user cannot complete their main task without expanding a hidden panel, the disclosure is working against them. Test this by watching real users: if they consistently expand the same section to finish a core task, that content belongs in the primary layer. The goal is not to hide things — it is to sequence the user's experience so that complexity unfolds naturally rather than arriving all at once.
+Here is an example: a page for a small ferry, with 30 facts to place.
+
+In front go the times, the price, the pier, “cash only” and “no crossing in a storm”. Everybody needs these to decide.
+
+One step behind go “Bringing a horse”, “Groups of 25 and more” and “Lost things”. Each has its own label.
+
+Out go the captain’s favorite soup and the color of the carpet. Nobody needs them to cross.
+
+Then you count which parts people open. Say 70 of 100 people open “Bicycles”. So the facts about bicycles move to the front.
+
+A label should name the matter. “Animals on board” tells you what you will find. “More” does not.
+
+Two layers are enough for most things. With more layers, people usually get lost.
+
+Never fold away a cost, a condition or a danger. “Contains nuts” belongs beside the list of what is in a food. It does not belong under “Notes”.
+
+A short answer must still be true. “By train” is not enough if there is no train on Sundays. Write “by train, except on Sundays”.
+
+Paper can do this too. A folded card has a front and an inside.

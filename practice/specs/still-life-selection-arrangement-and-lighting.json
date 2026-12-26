@@ -1,0 +1,788 @@
+{
+ "topic": "still-life-selection-arrangement-and-lighting",
+ "learner": "self",
+ "understand": {
+  "three": "a still life has three decisions before the first line: which things, where they and you stand, where the light comes from",
+  "aim": "first ask what you want to practice; then choose things and light that show just that",
+  "things": "things that differ in form, height and surface give more to look at; a few things with one theme are enough, and nobody needs fruit or cloth",
+  "place": "overlaps show what is in front; two edges that only just touch are hard to read, so move one of them or your seat",
+  "light": "one lamp from the side and a little above gives each thing a light side, a dark side and one shadow; more lamps give shadows in many directions",
+  "shadow": "the shadow falls away from the lamp; the lower the lamp, the longer the shadow",
+  "stay": "once you draw, nothing moves: mark the feet of the things, the lamp and your chair with tape; daylight moves on by itself",
+  "other": "soft light, light from the front or from behind are no faults; they show something else"
+ },
+ "can": {
+  "cure": {
+   "claim": "recognize",
+   "does": "tells whether things, places or light must change"
+  },
+  "plan": {
+   "claim": "explain",
+   "does": "reads a plan from above and works out overlap and shadow"
+  },
+  "setup": {
+   "claim": "produce",
+   "does": "sets up a still life for one aim"
+  },
+  "foresee": {
+   "claim": "transfer",
+   "does": "predicts a view from the plan and checks it"
+  }
+ },
+ "errors": {
+  "changes-the-wrong-thing": {
+   "looks": "turns the wrong one of three knobs",
+   "suggests": "all three change the picture",
+   "next": "what exactly is hard to see or missing?"
+  },
+  "shadow-toward-the-lamp": {
+   "looks": "lets the shadow fall toward the lamp, or wrongly long",
+   "suggests": "the plan is easily turned round",
+   "next": "where is the lamp? and what lies on the other side?"
+  },
+  "forgets-the-eye": {
+   "looks": "forgets where the person who draws is sitting",
+   "suggests": "a plan shows it from above",
+   "next": "what stands between you and the thing?"
+  },
+  "more-is-more": {
+   "looks": "wants more things or more lamps",
+   "suggests": "full looks rich",
+   "next": "what does the extra one help you to see?"
+  },
+  "one-way-only": {
+   "looks": "takes one set-up for the only right one",
+   "suggests": "books show it often",
+   "next": "right for which aim?"
+  },
+  "knob-as-c": {
+   "looks": "wants other things where place or light would do",
+   "suggests": "new things always change something",
+   "next": "would the same things do, if they stood or were lit in another way?"
+  },
+  "knob-as-m": {
+   "looks": "wants to move things where something else is at fault",
+   "suggests": "moving is quickly done",
+   "next": "would it be cured if you sat elsewhere?"
+  },
+  "knob-as-l": {
+   "looks": "blames the lamp where it is innocent",
+   "suggests": "light changes everything",
+   "next": "what does the light do here that you do not want?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-knob-to-turn",
+   "can": "cure",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "knob",
+    "groups": {
+     "c": "choose other things",
+     "m": "move the things or your seat",
+     "l": "change the light"
+    },
+    "items": [
+     {
+      "t": "You want to practice shiny surfaces. On the table: a brick, a sponge, a wool sock.",
+      "g": "c",
+      "e": {
+       "m": "knob-as-m",
+       "l": "knob-as-l"
+      }
+     },
+     {
+      "t": "Three boxes of one size. You would like to draw something round as well.",
+      "g": "c",
+      "e": {
+       "m": "knob-as-m",
+       "l": "knob-as-l"
+      }
+     },
+     {
+      "t": "The plum will be soft by Friday, and you need two weeks.",
+      "g": "c",
+      "e": {
+       "m": "knob-as-m",
+       "l": "knob-as-l"
+      }
+     },
+     {
+      "t": "All five things are as high as your thumb. You want a tall one among them.",
+      "g": "c",
+      "e": {
+       "m": "knob-as-m",
+       "l": "knob-as-l"
+      }
+     },
+     {
+      "t": "You want to draw only straight edges. There are an egg, a ball and an onion.",
+      "g": "c",
+      "e": {
+       "m": "knob-as-m",
+       "l": "knob-as-l"
+      }
+     },
+     {
+      "t": "You are to tell of a day of fishing. There are a lamp, a vase and a clock.",
+      "g": "c",
+      "e": {
+       "m": "knob-as-m",
+       "l": "knob-as-l"
+      }
+     },
+     {
+      "t": "Everything on the table is white, but you want to practice dark things.",
+      "g": "c",
+      "e": {
+       "m": "knob-as-m",
+       "l": "knob-as-l"
+      }
+     },
+     {
+      "t": "The lace cloth has a thousand holes. You have twenty minutes.",
+      "g": "c",
+      "e": {
+       "m": "knob-as-m",
+       "l": "knob-as-l"
+      }
+     },
+     {
+      "t": "You want to draw see-through things. The jug is clay, the bowl is wood.",
+      "g": "c",
+      "e": {
+       "m": "knob-as-m",
+       "l": "knob-as-l"
+      }
+     },
+     {
+      "t": "The snail has left the still life twice. You need things that stay put.",
+      "g": "c",
+      "e": {
+       "m": "knob-as-m",
+       "l": "knob-as-l"
+      }
+     },
+     {
+      "t": "The cup stands right behind the jug, so that you see none of it.",
+      "g": "m",
+      "e": {
+       "c": "knob-as-c",
+       "l": "knob-as-l"
+      }
+     },
+     {
+      "t": "Bottle and pear touch at one point only, like two balloons.",
+      "g": "m",
+      "e": {
+       "c": "knob-as-c",
+       "l": "knob-as-l"
+      }
+     },
+     {
+      "t": "Four things stand in a row, with the same gap between them, like soldiers.",
+      "g": "m",
+      "e": {
+       "c": "knob-as-c",
+       "l": "knob-as-l"
+      }
+     },
+     {
+      "t": "You see only the back of the clock.",
+      "g": "m",
+      "e": {
+       "c": "knob-as-c",
+       "l": "knob-as-l"
+      }
+     },
+     {
+      "t": "The things stand so far apart that three will not fit on your sheet.",
+      "g": "m",
+      "e": {
+       "c": "knob-as-c",
+       "l": "knob-as-l"
+      }
+     },
+     {
+      "t": "The handle of the cup points straight at you and looks like a stripe.",
+      "g": "m",
+      "e": {
+       "c": "knob-as-c",
+       "l": "knob-as-l"
+      }
+     },
+     {
+      "t": "You sit so low that the edge of the table covers the plates.",
+      "g": "m",
+      "e": {
+       "c": "knob-as-c",
+       "l": "knob-as-l"
+      }
+     },
+     {
+      "t": "The spoon seems to grow out of the top of the pot behind it.",
+      "g": "m",
+      "e": {
+       "c": "knob-as-c",
+       "l": "knob-as-l"
+      }
+     },
+     {
+      "t": "You look straight down on the glasses. You see rings and no height.",
+      "g": "m",
+      "e": {
+       "c": "knob-as-c",
+       "l": "knob-as-l"
+      }
+     },
+     {
+      "t": "Your own knees keep pushing the table while you draw.",
+      "g": "m",
+      "e": {
+       "c": "knob-as-c",
+       "l": "knob-as-l"
+      }
+     },
+     {
+      "t": "Each thing throws three pale shadows in three directions.",
+      "g": "l",
+      "e": {
+       "c": "knob-as-c",
+       "m": "knob-as-m"
+      }
+     },
+     {
+      "t": "The lamp is clipped to the back of your chair. From every seat all things look flat, and their shadows hide behind them.",
+      "g": "l",
+      "e": {
+       "c": "knob-as-c",
+       "m": "knob-as-m"
+      }
+     },
+     {
+      "t": "The sun has moved on. The dark side of the jug is now its light side.",
+      "g": "l",
+      "e": {
+       "c": "knob-as-c",
+       "m": "knob-as-m"
+      }
+     },
+     {
+      "t": "Bowl and chair are marked with tape. The only lamp stands behind the bowl, so its pattern stays dark.",
+      "g": "l",
+      "e": {
+       "c": "knob-as-c",
+       "m": "knob-as-m"
+      }
+     },
+     {
+      "t": "Under the gray sky the white egg shows no dark side. You want to practice one.",
+      "g": "l",
+      "e": {
+       "c": "knob-as-c",
+       "m": "knob-as-m"
+      }
+     },
+     {
+      "t": "You sit in the best place. The room is so dim that you cannot tell the jug from its shadow.",
+      "g": "l",
+      "e": {
+       "c": "knob-as-c",
+       "m": "knob-as-m"
+      }
+     },
+     {
+      "t": "The shadows run off the table, because the lamp stands so low.",
+      "g": "l",
+      "e": {
+       "c": "knob-as-c",
+       "m": "knob-as-m"
+      }
+     },
+     {
+      "t": "The bare lamp dazzles you from every seat.",
+      "g": "l",
+      "e": {
+       "c": "knob-as-c",
+       "m": "knob-as-m"
+      }
+     },
+     {
+      "t": "The bumps on the shell do not show, however you turn it: lamps on all sides light it evenly.",
+      "g": "l",
+      "e": {
+       "c": "knob-as-c",
+       "m": "knob-as-m"
+      }
+     },
+     {
+      "t": "The light flickers, and the shadows jump.",
+      "g": "l",
+      "e": {
+       "c": "knob-as-c",
+       "m": "knob-as-m"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "plans-from-above",
+   "can": "plan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "plan",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A plan from above. You sit at the bottom.\n. . . . .\n. J . . .\n. c . . .\n. . . . .\n    you\nJ = jug, 30 cm high; c = cup, 8 cm high",
+      "a": "the cup in front of the jug",
+      "no": {
+       "only the jug, for it is taller than the cup": "forgets-the-eye",
+       "only the cup, as it is in front": "forgets-the-eye"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A plan from above. You sit at the bottom.\n. . . . .\n. c . . .\n. J . . .\n. . . . .\n    you\nJ = jug, 30 cm high; c = cup, 8 cm high. Your eye is a little above the table.",
+      "a": "It is hidden by the jug.",
+      "no": {
+       "It stands out above the jug.": "forgets-the-eye",
+       "It covers half of the jug.": "forgets-the-eye"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A plan from above. The lamp is at the left.\nL . . J . . .\n    you\nThe lamp stands higher than the jug.",
+      "a": "to the right of the jug",
+      "no": {
+       "to the left of the jug": "shadow-toward-the-lamp",
+       "between you and the jug": "shadow-toward-the-lamp"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A plan from above.\n. . L . .\n. . . . .\n. . J . .\n. . . . .\n   you",
+      "a": "toward you",
+      "no": {
+       "toward the lamp": "shadow-toward-the-lamp",
+       "to the left": "shadow-toward-the-lamp"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A plan from above.\n. . s . .\n. . . . .\n. . J . .\n. . . . .\n   you\ns is the end of the jug’s shadow.",
+      "a": "on your side of the jug",
+      "no": {
+       "at the far end of the table": "shadow-toward-the-lamp",
+       "at the right end of the table": "shadow-toward-the-lamp"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A jug 20 cm high. The lamp hangs 60 cm above the table and 40 cm to the side.\nLength = side distance times height of the thing, divided by (lamp height minus height of the thing).",
+      "a": "20 cm",
+      "no": {
+       "40 cm": "shadow-toward-the-lamp",
+       "13 cm": "shadow-toward-the-lamp"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The lamp is 60 cm above the table. You lower it to 40 cm. The jug is 20 cm high, and the lamp stays 40 cm to the side.",
+      "a": "It grows from 20 to 40 cm.",
+      "no": {
+       "It shrinks from 20 to 10 cm.": "shadow-toward-the-lamp",
+       "It stays at 20 cm.": "shadow-toward-the-lamp"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Bottle 24 cm, box 12 cm, shell 4 cm. All stand equally far from a lamp that is higher than all three.",
+      "a": "the bottle",
+      "no": {
+       "the box": "shadow-toward-the-lamp",
+       "the shell": "shadow-toward-the-lamp"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Two lamps, one at the left and one at the right. One pear.",
+      "a": "2, in two directions",
+      "no": {
+       "1, straight to the front": "shadow-toward-the-lamp",
+       "none, as they cancel out": "more-is-more"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Aim: to practice light side, dark side and shadow.",
+      "a": "one lamp from the side, a little above",
+      "no": {
+       "one lamp right beside your own head, at eye height": "changes-the-wrong-thing",
+       "four lamps, one at each corner": "more-is-more"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Aim: to practice outlines, clear and dark like cut paper.",
+      "a": "a bright window behind the things",
+      "no": {
+       "a lamp close to your own head": "changes-the-wrong-thing",
+       "two lamps from left and right": "more-is-more"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“Light from the front is wrong.”",
+      "a": "It depends on what you want to show.",
+      "no": {
+       "True: only light from the side is allowed.": "one-way-only",
+       "True: light from the front harms the things.": "one-way-only"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Aim: to practice different surfaces. You may choose three things.",
+      "a": "a spoon, a brick, a wool sock",
+      "no": {
+       "three white cups of different sizes": "changes-the-wrong-thing",
+       "a spoon, a fork, a knife of steel": "changes-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Aim: to practice overlaps.",
+      "a": "one thing partly in front of another",
+      "no": {
+       "all things side by side with gaps": "changes-the-wrong-thing",
+       "each thing on a table of its own": "changes-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Set A: apple, apple, apple.\nSet B: tall bottle, low bowl, crumpled paper.",
+      "a": "how to relate very different forms",
+      "no": {
+       "how light and shadow fall on a round thing": "more-is-more",
+       "how three things share one table": "more-is-more"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "On Monday the jug’s shadow lies on the spoon, on Tuesday it does not. Nobody touched table or things. The light comes from a window.",
+      "a": "the time of day or the weather",
+      "no": {
+       "the height of the jug": "changes-the-wrong-thing",
+       "the place where you sit": "forgets-the-eye"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You get up for a drink. When you sit down again, the cup no longer covers the jug’s foot.",
+      "a": "Your chair stands in another place.",
+      "no": {
+       "The lamp has become weaker.": "changes-the-wrong-thing",
+       "The cup has shrunk a little.": "changes-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You move your chair to the right. A bottle stands near you, a jug far behind it.",
+      "a": "to the left",
+      "no": {
+       "to the right": "forgets-the-eye",
+       "It stays where it was.": "forgets-the-eye"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Bottle and jug seem to touch at just one point.",
+      "a": "let them overlap",
+      "no": {
+       "make both exactly equally dark": "changes-the-wrong-thing",
+       "add a third thing on the far side": "more-is-more"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Your paper is tall and narrow.",
+      "a": "a bottle with a cup in front of it",
+      "no": {
+       "four cups that stand side by side in a row": "forgets-the-eye",
+       "a flat plate with a spoon beside it": "forgets-the-eye"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Three things: 24, 12 and 11 cm high.",
+      "a": "11 for 5",
+      "no": {
+       "24 for 13": "more-is-more",
+       "12 for 23": "more-is-more"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You have 40 minutes. In a first try, one simple thing took you 12 minutes.",
+      "a": "3",
+      "no": {
+       "5": "more-is-more",
+       "8": "more-is-more"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The shadow of the bottle and the bottle together form an L on the paper.",
+      "a": "a shape that you plan like any other",
+      "no": {
+       "a leftover that you add at the very end": "changes-the-wrong-thing",
+       "a fault that a second lamp removes": "more-is-more"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You want the shell to be what people see first.",
+      "a": "clear away the things close to it",
+      "no": {
+       "add five other shells round it": "more-is-more",
+       "put the tall jug in front of it": "forgets-the-eye"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A plan from above. You sit at the bottom.\n. A . . .\n. . B . .\n. . . C .\n    you",
+      "a": "C, B, A",
+      "no": {
+       "A, B, C": "forgets-the-eye",
+       "B, A, C": "forgets-the-eye"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "In your drawing the foot of the cup lies higher on the sheet than the foot of the jug. Both stand on the same table, and you look down a little.",
+      "a": "the cup",
+      "no": {
+       "the jug": "forgets-the-eye",
+       "Both are equally far.": "forgets-the-eye"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You want to draw the same still life for three evenings.",
+      "a": "the feet of things, lamp and chair",
+      "no": {
+       "the prices of the things": "changes-the-wrong-thing",
+       "the names of all the colors": "changes-the-wrong-thing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A lamp hangs straight above an egg on the table.",
+      "a": "right under and around its foot",
+      "no": {
+       "far out to the left of the egg": "shadow-toward-the-lamp",
+       "far out to the right of the egg": "shadow-toward-the-lamp"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Your friend says: “A real still life has fruit, a cloth and a skull.” On your table lie a phone cable, a mug and a glove.",
+      "a": "things that somebody chose and placed",
+      "no": {
+       "the great age of the things on the table": "one-way-only",
+       "at least one thing that can be eaten": "one-way-only"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You take one thing away, and the picture lacks nothing.",
+      "a": "The thing was not needed.",
+      "no": {
+       "You should add two more.": "more-is-more",
+       "The light was too weak.": "changes-the-wrong-thing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-table-for-one-aim",
+   "can": "setup",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "round forms: light side, dark side, shadow"
+     },
+     {
+      "x": "surfaces: shiny, dull, rough"
+     },
+     {
+      "x": "overlaps: what is in front of what"
+     },
+     {
+      "x": "outlines: dark shapes against a light window"
+     }
+    ]
+   },
+   "materials": "things from your home that nobody misses for an hour, a box or tray as a stage, a flashlight or cool LED lamp, paper, pencil",
+   "setup": "aim: practice {x}",
+   "ask": "write the aim at the top of the sheet | choose three things that serve it; for each one, say why | place them; sit down; look with one eye: do any edges just touch? is one thing hidden? | move the lamp to three places and watch the shadows; stop where the aim is served best | mark the feet of things, lamp and chair | make two small quick sketches from two seats | choose one and write a sentence: “I take this, because for my aim …”",
+   "watch": [
+    {
+     "see": "all things were chosen because they are pretty",
+     "means": "that is allowed, but does it serve the aim?",
+     "next": "Swap one thing and compare."
+    },
+    {
+     "see": "the shadows cross",
+     "means": "a second light is on",
+     "next": "Turn off the lamp on the ceiling, but keep your way free."
+    },
+    {
+     "see": "everything stands in the middle in a row",
+     "means": "the things do not speak to each other yet",
+     "next": "Push one half behind another."
+    }
+   ],
+   "safety": "a flashlight or a cool LED lamp, never into eyes; no candle, no bulb that gets hot; no cloth or paper laid over a lamp; clear the floor before you darken the room; put the cord where nobody trips | Take nothing of glass, nothing sharp and nothing hot. Ask before you take what belongs to others. Never look at the sun. | do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  },
+  {
+   "id": "draw-it-before-you-see-it",
+   "can": "foresee",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "the tallest at the back left, the middle one in the center, the smallest in front on the right; lamp at the left"
+     },
+     {
+      "x": "the tallest in front on the right, the middle one behind it, the smallest at the left; lamp at the right"
+     },
+     {
+      "x": "all three in one line from near to far, the smallest in front; lamp at the left"
+     }
+    ]
+   },
+   "materials": "three things of different heights, none of glass, sharp or hot, paper, pencil, ruler, a flashlight or cool LED lamp",
+   "setup": "plan: {x}",
+   "ask": "do not set it up yet; draw the plan from above, with yourself at the bottom | draw what you think you will see: what covers what? whose foot stands highest on the sheet? | draw in where the three shadows will lie | now set it up and sit down | compare: tick what was right, circle what was not | where were you wrong: overlap, place on the sheet, or shadow? | turn the plan by a quarter and predict once more",
+   "watch": [
+    {
+     "see": "the shadow lies on the side of the lamp",
+     "means": "you drew it toward the light",
+     "next": "Draw a line from the lamp through the thing, and go on."
+    },
+    {
+     "see": "all feet stand at the same height on your sheet",
+     "means": "you forgot that you look down a little",
+     "next": "What is farther away stands higher."
+    },
+    {
+     "see": "everything was right",
+     "means": "then make it harder",
+     "next": "Take a fourth thing that is only half hidden."
+    }
+   ],
+   "safety": "a flashlight or a cool LED lamp, never into eyes; no candle, no bulb that gets hot; no cloth or paper laid over a lamp; clear the floor before you darken the room; put the cord where nobody trips | do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  }
+ ],
+ "left_out": {
+  "where to crop and what goes on the sheet": "compositional-blocking-and-thumbnails",
+  "the names of light and shadow on a ball": "form-dimensionality-and-volume",
+  "measuring by eye with a pencil": "basic-facial-proportions-and-measuring"
+ },
+ "sources": [
+  "shadow length by similar triangles, plans checked by hand"
+ ],
+ "lines": {
+  "knob": "One change is enough. Which one cures it?",
+  "knob.c": "Wherever these things stand, and whatever the lamp does, what is missing stays missing.",
+  "knob.m": "Things and lamp may stay. Only the places are at fault.",
+  "knob.l": "Things and places may stay. The lamp is at fault.",
+  "plan.i1": "What do you see, if your eye is a little above the table?",
+  "plan.i1.why": "The cup is nearer and covers a part of the jug. The jug rises above it.",
+  "plan.i2": "What happens to the cup?",
+  "plan.i2.why": "The tall jug stands between you and the cup. Move one of them to the side.",
+  "plan.i3": "Where does the jug’s shadow lie?",
+  "plan.i3.why": "It falls away from the lamp.",
+  "plan.i4": "Where does the jug’s shadow lie?",
+  "plan.i4.why": "The lamp is behind the jug, so the shadow comes to the front.",
+  "plan.i5": "Where is the lamp?",
+  "plan.i5.why": "The shadow points away from you, so the light comes from your side.",
+  "plan.i6": "How long is the shadow?",
+  "plan.i6.why": "40 times 20 is 800, and 800 divided by 40 is 20.",
+  "plan.i7": "What happens to the shadow?",
+  "plan.i7.why": "40 times 20, divided by 20, is 40. A low lamp makes long shadows.",
+  "plan.i8": "Which one throws the longest shadow?",
+  "plan.i8.why": "With the same lamp and the same distance, the tallest thing throws the longest shadow.",
+  "plan.i9": "How many shadows does the pear throw on the table?",
+  "plan.i9.why": "Each lamp makes its own. Where one shadow lies, the other lamp still sends some light.",
+  "plan.i10": "Which light suits this aim best?",
+  "plan.i10.why": "From your side you see mainly lit parts. With four lamps, light and dark get mixed up.",
+  "plan.i11": "Which light helps?",
+  "plan.i11.why": "Against the light you see dark shapes with little inside. For this aim that is just right.",
+  "plan.i12": "What do you say to that?",
+  "plan.i12.why": "It shows colors and patterns evenly and hides shadows. For a pattern on a plate it may be the best.",
+  "plan.i13": "Which three?",
+  "plan.i13.why": "Smooth and shiny, rough and dull, soft and hairy: three quite different ways to answer the light.",
+  "plan.i14": "Which arrangement helps?",
+  "plan.i14.why": "Without a thing in front there is nothing to overlap.",
+  "plan.i15": "What can B teach that A cannot?",
+  "plan.i15.why": "A can teach much, too: three apples are never alike. But height and form hardly change there.",
+  "plan.i16": "What has changed?",
+  "plan.i16.why": "The sun moves on. Draw daylight pictures at the same hour, or use a lamp.",
+  "plan.i17": "What is the most likely cause?",
+  "plan.i17.why": "What covers what depends on your eye. Mark the feet of the chair with tape.",
+  "plan.i18": "Which way does the bottle seem to slide, compared with the jug?",
+  "plan.i18.why": "Try it with your thumb against a door: move your head to the right, and the thumb slides to the left.",
+  "plan.i19": "What makes it clear which one is in front?",
+  "plan.i19.why": "An edge that only touches says neither “in front” nor “beside”.",
+  "plan.i20": "Which group fills it with the least empty space?",
+  "plan.i20.why": "The sheet is higher than wide, and so is the group. You can also turn the sheet.",
+  "plan.i21": "If you could swap one for a different height, which swap gives three clear steps?",
+  "plan.i21.why": "24, 12, 5: each one about half of the last. The other two swaps leave heights that are nearly alike.",
+  "plan.i22": "How many such things do you put on the table?",
+  "plan.i22.why": "3 times 12 is 36, and four minutes remain for the shadows.",
+  "plan.i23": "What is the shadow in the picture?",
+  "plan.i23.why": "It takes room and joins things. Move the lamp, and the L gets another arm.",
+  "plan.i24": "Which change helps, without touching the shell?",
+  "plan.i24.why": "What stands alone, with a contrast around it, is easy to find.",
+  "plan.i25": "Which row goes from near to far?",
+  "plan.i25.why": "The lowest row of the plan is nearest to you. In the drawing, C’s foot stands lowest.",
+  "plan.i26": "Which one is farther away?",
+  "plan.i26.why": "On a table seen from above, what is farther away stands higher on the sheet.",
+  "plan.i27": "What do you write down or mark?",
+  "plan.i27.why": "Small pieces of tape do it. Then each evening begins with the same view.",
+  "plan.i28": "Where is the egg’s shadow?",
+  "plan.i28.why": "There is no side to which it could fall. The shadow is short and lies beneath the egg.",
+  "plan.i29": "What makes it a still life?",
+  "plan.i29.why": "Painters have used fish, books, bottles and shoes. What the things mean is up to you.",
+  "plan.i30": "What does this test tell you?",
+  "plan.i30.why": "Try it with each thing in turn. What stays has a reason."
+ }
+}

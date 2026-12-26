@@ -25,53 +25,93 @@ status: validated
 # Exterior Siding, Trim, and Weather Barrier Maintenance
 
 ## Core Idea
-Exterior siding, trim, caulking, and weatherproofing create a barrier that protects your home's structure from rain, wind, and temperature extremes. Common siding materials include wood, vinyl, brick, and fiber cement, each with specific maintenance needs. Gaps in caulking, damaged trim, and deteriorating siding allow water to enter the home, leading to rot, mold, and structural damage. Regular inspection and maintenance of these weather barriers is far less expensive than structural repairs.
+A wall sheds rain in layers: the siding outside and a second layer behind it. Most trouble starts where two things meet, at windows, doors and corners. Some openings at the bottom have to stay open, so that water can get out. Walk around twice a year, look from the ground, and write down what changes. Repairs are for grown-ups.
+
+## How It's Best Learned
+
+1. Ask a grown-up to walk around the building with you.
+2. Stay on the ground. Use the zoom of a phone.
+3. Go side by side: windows, doors, corners, pipes and the lowest row.
+4. Write place, size and date, and take a photo.
+5. Sort each finding: now, this season, watch or leave open.
+6. Show the list to the grown-up who takes care of the home, or to the landlord.
+7. Do it again in half a year and compare.
+
+Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.
+
+Hard gray cement siding on an older house may hold asbestos. Nobody can tell by looking. Do not cut, break, drill, sand or wash it with pressure; a trained professional takes a sample.
+
+If you see loose parts, wires or broken old boards, stay away and tell somebody at once.
+
+If you are stuck, ask: could water get in here, or out? You can do the sorting alone or with any partner.
+
+## Common Misconceptions
+
+- “Dry room, dry wall.” Wood can be wet inside for months before a stain shows.
+- “Every gap has to be closed.” Slots in the lowest row of bricks and the lower edges of boards stay open.
+- “Peeling paint is only ugly.” Bare wood drinks water, and old paint may hold lead.
+- “Vinyl needs nothing.” It needs no paint, but it comes unhooked, and its joints age.
+- “The worst-looking thing comes first.” First comes what may fall or hurt, then water, then looks.
 
 ## Questions
 
 ```yaml
-- question: "A homeowner notices a small gap where caulk has pulled away from a window frame, but the interior walls look completely dry. What should they do?"
+- question: "Sealant has pulled away from a window frame. The room inside is dry. What is a good plan?"
   type: multiple-choice
   options:
-    - "Wait until water stains appear indoors before repairing — that signals real damage has occurred"
-    - "Repair the caulk gap immediately, regardless of whether interior damage is visible"
-    - "Only repair it if the gap is wider than half an inch, since smaller gaps don't let in meaningful water"
-    - "Replace the entire window frame, since pulled caulk indicates the frame has already rotted"
+    - "Wait until a stain shows"
+    - "Have it closed this season"
+    - "Buy a new window"
+    - "Forget it, it is small"
   answer: 1
-  explanation: "The absence of interior water stains does not mean water isn't entering. Water soaks into wood framing behind the walls, feeding rot and mold that remain invisible until damage is extensive and expensive. Caulk costs a few dollars and takes minutes to apply; the structural repair it prevents can cost thousands. The key insight is that the damage from small gaps is cumulative and hidden — by the time it's visible indoors, the structural damage is already serious."
+  explanation: "Water can wet the wood inside the wall long before a stain shows. A grown-up closes the joint in dry weather."
 
-- question: "What is the primary function of the weather-resistant barrier (housewrap or felt paper) installed behind exterior siding?"
+- question: "Behind the siding lies a second layer. What is it for?"
   type: multiple-choice
   options:
-    - "It provides the main structural support for the siding and prevents it from sagging"
-    - "It serves as a secondary water defense — redirecting any moisture that gets past the siding downward and out before it reaches the wood structure"
-    - "It acts as the primary insulation layer, keeping heat from escaping through the walls"
-    - "It seals the wall permanently so that no maintenance of the outer siding is needed"
-  answer: 1
-  explanation: "The weather-resistant barrier is not the primary defense — the siding is. It is the secondary line of defense. The system is designed so that even if small amounts of water bypass the siding, the barrier redirects it downward and out without letting it reach the structural wood. Understanding this layered design reveals why maintenance matters: keeping each layer intact protects the layers behind it."
+    - "It carries the weight of the boards"
+    - "It keeps the room warm"
+    - "It leads water down and out"
+    - "It makes looking after the wall needless"
+  answer: 2
+  explanation: "Some rain always gets behind the siding. The second layer keeps it off the wood."
 
-- question: "Vinyl siding is essentially maintenance-free because it doesn't absorb water, so a homeowner with vinyl siding can skip exterior inspections."
+- question: "A house with vinyl siding never needs a walk around."
   type: true-false
   answer: false
-  explanation: "While vinyl does not rot or absorb moisture the way wood does, it still requires periodic inspection. If vinyl panels buckle or separate, they can create channels that direct water behind the panels — into the weather-resistant barrier and potentially the wall structure. Inspections should check that panels are seated properly and that caulk at penetrations (vents, pipes, outlets) remains intact. 'Largely maintenance-free' is not the same as 'inspection-free.'"
+  explanation: "Strips come unhooked or bulge, and the joints at windows and pipes age like any others."
 
-- question: "Even a small gap in caulk at a window frame can cause serious structural damage because water entering through the gap soaks into framing lumber where it feeds rot and mold that remain invisible until the damage is extensive."
+- question: "The small slots in the lowest row of a brick wall should be left open."
   type: true-false
   answer: true
-  explanation: "This is the central principle of exterior maintenance: damage from water infiltration is hidden and cumulative. The framing behind walls is not visible during a routine inspection — by the time rot becomes visible (soft spots, paint bubbling, interior stains), the wood may be significantly compromised. The cost asymmetry is extreme: a tube of caulk versus thousands in framing repair. Annual inspection catching gaps early is overwhelmingly cost-effective."
+  explanation: "Water that got behind the bricks runs out there."
 
-- question: "Why is caulking considered the most critical maintenance point on a home's exterior, even more than the siding itself?"
+- question: "Why do walls mostly leak at windows, doors and corners and not in the middle?"
   type: short-answer
-  answer: "Caulk seals the joints where two different materials meet — around window and door frames, trim edges, and penetrations. These joints are the most vulnerable because different materials expand and contract at different rates with temperature changes, gradually opening gaps over time. The siding itself is relatively continuous, but joints are inherent weak points. Old caulk cracks, shrinks, and pulls away from surfaces, creating entry points for water that leads directly to hidden structural rot."
-  explanation: "The underlying insight is that it's not the large flat surfaces of siding that fail first — it's the joints. Any location where two materials or components meet is a dynamic interface subject to movement, and caulk is the only thing bridging that gap. This is why the annual inspection checklist specifically targets these joints rather than the siding panels themselves."
+  answer: "Different materials meet there. Heat and cold make them change size at different rates, so the joint opens with time."
+  explanation: "That is why the walk follows the joints."
 ```
 
 ## Explainer
 
-Think of your home's exterior as a layered system — an onion of protection. The outermost layer is whatever is visible: siding, brick, or stucco. Behind that is a **weather-resistant barrier** (often housewrap or felt paper), which provides a secondary line of defense against water infiltration. Behind that is the structural sheathing and framing. The entire system is designed so that even if a small amount of water gets past the siding, the barrier behind it redirects it downward and out without ever reaching the wood structure. Maintenance of siding and trim is primarily about keeping this layered system intact.
+The room inside is dry. Is the wall dry too? Not always. Wood can stay wet for months before a stain shows.
 
-**Caulking** is the flexible sealant applied wherever two different materials meet — around window frames, door frames, trim edges, and at any penetrations (pipes, vents, electrical boxes). These joints are the most vulnerable points in the envelope because different materials expand and contract at different rates with temperature changes, which creates gaps over time. Old caulk cracks, shrinks, and pulls away from surfaces. Water entering through these joints doesn't just cause a surface stain; it soaks into the framing behind, where it can feed wood rot and mold that remain invisible until the damage is extensive. A tube of caulk costs a few dollars; replacing rotted sill framing can cost thousands.
+A wall works in layers. Outside is the siding. Behind it lie a small gap, a second layer and then the wood. A drop that slips past the siding runs down the second layer. It gets out at the bottom.
 
-Different **siding materials** have different failure modes and maintenance intervals. Wood siding needs periodic painting or staining to protect against moisture absorption — once paint begins to peel or crack, water entry accelerates. Vinyl siding is largely maintenance-free except for cleaning and checking that it hasn't buckled (which can create water channels behind panels). Fiber cement is highly durable but requires periodic painting. Brick and stone are robust but require attention to **mortar joints** — the material between units that can erode and crack over decades. Any crack or gap, regardless of material, is a potential entry point.
+So some places stay open: slots in the lowest row of bricks, lower edges of boards, and vent flaps. Nothing goes over or into a dryer vent, since that can cause a fire. The same holds for a chimney, flue or air opening, where carbon monoxide can build up.
 
-The annual inspection habit is simple: walk the perimeter of your home once a year (spring is ideal, after winter stress) and look for four things — peeling or cracked paint, gaps in caulk at any joint, damaged or missing caulk around penetrations, and any area where trim or siding has pulled away from the structure. These are all small, inexpensive repairs if caught early. The pattern of neglect that leads to major structural damage is almost always a series of ignored small issues that progressively allow more water in over years. Keeping the exterior envelope tight is the most cost-effective form of home protection available.
+Trouble mostly starts at joints. Wood, metal and plastic change size differently in heat and cold, so the joint opens.
+
+**One example.** In October you walk around a house from 1950 with a grown-up. You stay on the ground.
+
+- On the north side there is a green film. Watch it.
+- A west window joint is open by a coin’s edge. That is for this season.
+- There are slots in the bricks. Leave them.
+- Flakes of paint lie below the porch rail. They may hold lead, so do not touch them. Tell the grown-up.
+- Trim above the door hangs by a nail. That is for now, and nobody goes under it.
+
+The order is trim, flakes, joint, film. The grown-up calls a carpenter and a lead-safe firm.
+
+Small repairs are cheap. A tube of sealant costs $8, and rotten wood under a window costs $900. Two photos half a year apart say more than one.
+
+Who does what? You look, write and tell. Ladders, old paint, gray cement boards and wires are not for you.

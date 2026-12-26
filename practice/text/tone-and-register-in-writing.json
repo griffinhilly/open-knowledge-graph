@@ -1,0 +1,195 @@
+{
+ "title": "Tone and register",
+ "intro": "You are learning to match how formal you write to your reader and to hear the attitude in single words. The examples are invented.",
+ "errors": {
+  "calls-it-as-f": {
+   "means": "You may have thought it fits because the content is fine.",
+   "next": "Ask who reads it and how well they know you."
+  },
+  "calls-it-as-t": {
+   "means": "You may have called it too stiff because it has long words or is polite.",
+   "next": "Ask whether the reader would stumble over it or simply nod."
+  },
+  "calls-it-as-l": {
+   "means": "You may have called it too loose because it is short or friendly.",
+   "next": "Ask how close the two are and what is at stake."
+  },
+  "reads-the-fact": {
+   "means": "You may have read only the fact, which stays the same in all versions.",
+   "next": "Leave the word out and ask what is gone."
+  },
+  "hears-the-opposite": {
+   "means": "You may have heard the opposite attitude, since a word can be used in many ways.",
+   "next": "Put in a word with that attitude and compare."
+  },
+  "hears-too-much": {
+   "means": "You may have heard more than the word says, since it gives only a hint.",
+   "next": "Ask which part of that stands in the sentence."
+  }
+ },
+ "tasks": {
+  "fits-stiff-or-loose": {
+   "title": "Fits, too stiff or too loose?",
+   "about": "This checks that you can judge whether the level of a sentence fits the occasion."
+  },
+  "what-does-this-word-let-on": {
+   "title": "What does this word let on?",
+   "about": "This checks that you can hear the attitude in one word."
+  },
+  "one-message-three-doors": {
+   "title": "One message, three doors",
+   "materials": "paper and a pencil",
+   "setup": "The message, invented: “{m}”",
+   "say": "Write it to {a}. Then write it to {b}. Then write it to {c}.\nMark the facts that stay the same. Mark what changes: greeting, length, words and what you explain.\nCheck three marks. Each has the facts its reader needs. The third would not puzzle a stranger. None is too stiff.\nRead them aloud. Which sounds most like you?\nIf you use another language or dialect at home, write the first in it.",
+   "watch": [
+    {
+     "see": "If the third is full of words you never use:",
+     "means": "Formal is not the same as swollen.",
+     "next": "Say it plainly and politely."
+    },
+    {
+     "see": "If a fact is missing in the first:",
+     "means": "Friends often know it already.",
+     "next": "Ask whether this friend does."
+    },
+    {
+     "see": "If all three sound the same:",
+     "means": "One of them does not fit.",
+     "next": "Ask what each reader knows about you."
+    },
+    {
+     "see": "If you think your home speech is wrong:",
+     "means": "It is right at home and has its own polite forms.",
+     "next": "Pick the version for the reader, not the better language."
+    }
+   ]
+  },
+  "turn-the-tone": {
+   "title": "Turn the tone",
+   "materials": "paper and a pencil",
+   "setup": "Invented fact: {f}\nA text that jumps: {p}",
+   "say": "Write the fact three times: annoyed, amused and dry, like a report. Do not write “I am annoyed.” Underline each word that carries the tone.\nWhich sentence in the text jumps? Then compare: {j}. Make it fit.\nCheck two marks: the fact stays the same, and a stranger could tell your three apart.\nWhen could that jump be a joke?",
+   "watch": [
+    {
+     "see": "If you added new facts to change the tone:",
+     "means": "You have changed the event.",
+     "next": "Change words and order only."
+    },
+    {
+     "see": "If you used three exclamation points:",
+     "means": "The sign shouts, but the word does not.",
+     "next": "Find one word that does it."
+    },
+    {
+     "see": "If your mended sentence is stiffer than its neighbors:",
+     "means": "You jumped to the other side.",
+     "next": "Read the sentences around it aloud."
+    },
+    {
+     "see": "If you like the jump:",
+     "means": "It may be good.",
+     "next": "Ask whether your reader will see that you meant it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "register": "Does the sentence fit this occasion? Tap one. Then tap the check mark.",
+  "register.f": "Its level is about what this reader expects here.",
+  "register.t": "It sounds like an office where people are close or the matter is small.",
+  "register.l": "It sounds like a chat where the reader expects care or does not know you.",
+  "register.f1": "Close people and a small matter allow a little wink.",
+  "register.f2": "It is clear, polite and direct, which suits the council.",
+  "register.f3": "It says what was seen, with no chat.",
+  "register.f4": "It is warm and careful, as a thank-you to a teacher should be.",
+  "register.f5": "A short message is right between friends.",
+  "register.f6": "It is polite and quick to read.",
+  "register.f7": "It is friendly and says all that is needed.",
+  "register.f8": "It is plain and formal at once.",
+  "register.f9": "It is warm without being too close.",
+  "register.f10": "It gives all that somebody at home needs.",
+  "register.f11": "It is as festive and easy as the evening.",
+  "register.t1": "“Hereby” is far too official for a note to a sister.",
+  "register.t2": "It is office talk for a delay of a few minutes.",
+  "register.t3": "“The above occasion” sounds like a file, not a birthday card.",
+  "register.t4": "The game would be over before the sentence is.",
+  "register.t5": "It sounds like a court letter, unless it is meant as a joke.",
+  "register.t6": "“Pursuant to” is far too formal for chips.",
+  "register.t7": "It reads like a stamp, not like thanks to a grandpa.",
+  "register.t8": "It sounds like a police report about a cat.",
+  "register.t9": "“The undersigned” is odd for a neighbor you see daily.",
+  "register.t10": "The soup would get cold before the salt arrives.",
+  "register.t11": "It sounds like the attendance office, not a friend.",
+  "register.l1": "The council does not know you, and you want something from it.",
+  "register.l2": "It is fun to read but does not say what was seen.",
+  "register.l3": "The reader expects a reason, not only a liking.",
+  "register.l4": "A new clerk hardly knows the judge and should not be so familiar.",
+  "register.l5": "Strangers need a greeting and a full question.",
+  "register.l6": "A report needs to say how many lamps and what is wrong.",
+  "register.l7": "The shop should check the bill, not get a quarrel.",
+  "register.l8": "Everybody must see at once that the bridge is closed and that this is serious.",
+  "register.l9": "A big gift from strangers needs more than this.",
+  "register.l10": "Rules need to say what counts and what happens.",
+  "register.l11": "The reader wants to know what she can do.",
+  "attitude.i1": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i1.why": "“Finally” tells that they had been waiting.",
+  "attitude.i2": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i2.why": "“Only” makes forty seem small.",
+  "attitude.i3": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i3.why": "“As many as” makes the same number seem large.",
+  "attitude.i4": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i4.why": "“Even” marks somebody who was not expected to do it.",
+  "attitude.i5": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i5.why": "“Claims” keeps a distance, where “says” would not.",
+  "attitude.i6": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i6.why": "One admits a fault, not a success.",
+  "attitude.i7": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i7.why": "Praise for something one did not want is a joke.",
+  "attitude.i8": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i8.why": "“Allowed” for something nobody wants is dry.",
+  "attitude.i9": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i9.why": "“Slim” is a kind word, where “skinny” would not be.",
+  "attitude.i10": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i10.why": "“Outdated” says that the house no longer fits our time.",
+  "attitude.i11": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i11.why": "“Historic” shows respect for its age.",
+  "attitude.i12": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i12.why": "“Still” suggests that one might have expected him to stop.",
+  "attitude.i13": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i13.why": "“Another” counts the meetings before and says no more.",
+  "attitude.i14": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i14.why": "“Scribbled” says it was done fast or carelessly.",
+  "attitude.i15": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i15.why": "“Unfortunately” carries regret.",
+  "attitude.i16": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i16.why": "“Let us say” hunts for a polite word.",
+  "attitude.i17": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i17.why": "“Surely” asks you to nod and proves nothing.",
+  "attitude.i18": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i18.why": "“Insisted” tells that others said no.",
+  "attitude.i19": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i19.why": "“Full” lets you feel every minute.",
+  "attitude.i20": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i20.why": "“Barely” makes the hour seem small.",
+  "attitude.i21": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i21.why": "“Managed” tells of effort, not of records.",
+  "attitude.i22": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i22.why": "“Brave” is said of people, so said of a hat, it winks.",
+  "attitude.i23": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i23.why": "Nine weeks and “kind enough” do not go together.",
+  "attitude.i24": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i24.why": "“Our little” sounds warm and gives no count.",
+  "attitude.i25": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i25.why": "“Ambitious” can praise or warn, but it does not refuse.",
+  "attitude.i26": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i26.why": "“Remembered” with “this time” points back to a lapse.",
+  "attitude.i27": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i27.why": "“Deigned” is a word for queens.",
+  "attitude.i28": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i28.why": "“Merely” defends against blame.",
+  "attitude.i29": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i29.why": "“Of course” sighs as if nothing better was expected.",
+  "attitude.i30": "What does the word in capitals let on about the writer? Tap one. Then tap the check mark.",
+  "attitude.i30.why": "“Thoughtfully” means the opposite here."
+ }
+}

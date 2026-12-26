@@ -1,0 +1,231 @@
+{
+ "title": "Linear perspective",
+ "intro": "You are learning how painters drew depth with lines that meet. You also sort what you can measure, read and interpret.",
+ "errors": {
+  "takes-a-measurement-for-a-report": {
+   "means": "Many facts come from books, so you may look for a text where a ruler would do.",
+   "next": "Ask if you could see it on a photo of the picture."
+  },
+  "takes-a-measurement-for-a-reading": {
+   "means": "Art can seem all opinion, even where lines can be measured.",
+   "next": "Ask if two rulers would disagree."
+  },
+  "takes-a-report-for-a-measurement": {
+   "means": "A report can sound exact, as if you could measure it.",
+   "next": "Ask if it is in the picture at all."
+  },
+  "takes-a-report-for-a-reading": {
+   "means": "Reports can be doubtful, so they can seem like opinions.",
+   "next": "Ask if someone wrote it down."
+  },
+  "takes-a-reading-for-a-measurement": {
+   "means": "Lines or doors are named in it, so a meaning can look like a fact.",
+   "next": "Ask if you can measure the meaning."
+  },
+  "takes-a-reading-for-a-report": {
+   "means": "A meaning can sound learned, as if it came from an old text.",
+   "next": "Ask who wrote it, and when."
+  },
+  "makes-up-a-story": {
+   "means": "Your answer could be so, but nothing supports it.",
+   "next": "Point to where the text says it."
+  },
+  "against-the-facts": {
+   "means": "The details are easy to mix up.",
+   "next": "Picture the scene once more."
+  },
+  "mirror-mixed-up": {
+   "means": "Mirrors are tricky, so it is easy to mix up what they turn.",
+   "next": "Hold up your right hand in front of one."
+  },
+  "trust-all-or-nothing": {
+   "means": "Yes or no is easier than weighing a source.",
+   "next": "Ask what the writer saw, and what the writer wanted."
+  },
+  "says-too-much": {
+   "means": "Large claims sound good.",
+   "next": "Ask what this one case shows."
+  },
+  "overlooks-the-dates": {
+   "means": "The names are famous, so the dates can slip past.",
+   "next": "Check who came first."
+  },
+  "picks-a-case-that-agrees": {
+   "means": "Your case belongs to the topic but does not trouble the claim.",
+   "next": "Ask if the case shows space."
+  },
+  "beside-the-question": {
+   "means": "You chose something near the topic that does not answer.",
+   "next": "Read the question again."
+  },
+  "trusts-a-good-story": {
+   "means": "A good story is easy to pass on, even without a source.",
+   "next": "Ask who was there."
+  },
+  "size-turned-round": {
+   "means": "Both answers are about size, so the rule can turn round.",
+   "next": "Remember that far things are drawn smaller."
+  },
+  "overlooks-a-given-fact": {
+   "means": "There are several facts, and one word may have slipped.",
+   "next": "Read it again."
+  },
+  "horizon-turned-round": {
+   "means": "The word horizon sounds like far away, so the eye gets forgotten.",
+   "next": "Ask how high the eye is that looks."
+  }
+ },
+ "tasks": {
+  "ruler-source-or-reading": {
+   "title": "Ruler, source or reading?",
+   "about": "This checks that you can tell how a sentence about a picture could be tested."
+  },
+  "what-perspective-shows": {
+   "title": "What perspective shows",
+   "about": "This checks that you can judge claims about perspective from the evidence."
+  },
+  "window-test": {
+   "title": "The window test",
+   "materials": "A shut window or a clear plastic sheet, a washable marker, a ruler and tape",
+   "setup": "The view: {v}.",
+   "say": "Close one eye and rest your chin, so your head stays still. Trace the main edges on the pane or sheet. Draw two edges that run into the depth until they meet. Is this point as high as your eye? Test it with a level stick. Move your head a hand’s width. What does not fit now? Write what this rule needs from the viewer.",
+   "watch": [
+    {
+     "see": "If the lines wobble and nothing meets:",
+     "means": "Your head moved, or both eyes were open.",
+     "next": "Rest your chin and take one long edge first."
+    },
+    {
+     "see": "If the point lies outside the pane:",
+     "means": "The view is at a slant.",
+     "next": "Tape paper beside it and go on."
+    },
+    {
+     "see": "If you say that the drawing is what you see:",
+     "means": "It fits one eye that does not move.",
+     "next": "Open the other eye and see what changes."
+    }
+   ],
+   "safety": "Do this only at a shut window that you can reach from the floor. Wipe the marker off."
+  },
+  "break-the-rule": {
+   "title": "Break the rule",
+   "materials": "Paper, ruler and pencil",
+   "setup": "Draw {r}.\nThen break the rule: {w}.",
+   "say": "Draw the scene once with one meeting point. Test that the lines into the depth meet there. Draw it again and break the rule in just that one way. Look at both, alone or with a partner. What does the second one tell better? Write a title for the second one.",
+   "watch": [
+    {
+     "see": "If the second one looks like a mistake:",
+     "means": "The break is too small.",
+     "next": "Make it so clear that it must be meant."
+    },
+    {
+     "see": "If the first one is already off:",
+     "means": "The ruler slipped.",
+     "next": "Draw two edges on until they meet, and correct the others."
+    },
+    {
+     "see": "If you find the first one duller:",
+     "means": "You may have that opinion.",
+     "next": "Say what the break adds."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "How could you check this sentence? Tap one. Then tap the check mark.",
+  "kind.r": "You could lay a ruler on a good photo of the picture and see.",
+  "kind.s": "Somebody wrote it down. You can look it up and ask how much the writer knew.",
+  "kind.i": "It tells what the picture may mean. You can give reasons, but not measure it.",
+  "kind.r1": "Draw the edges on, and see where they meet.",
+  "kind.r2": "A ruler finds the meeting point.",
+  "kind.r3": "You can measure the rows.",
+  "kind.r4": "Two rulers show two points.",
+  "kind.r5": "Two heights can be measured.",
+  "kind.r6": "That is a test with one straight line.",
+  "kind.r7": "You can draw a level line and look.",
+  "kind.r8": "Two angles can be compared.",
+  "kind.r9": "Compare them with the frame.",
+  "kind.r10": "Draw them on, and you will see.",
+  "kind.r11": "His biographer Manetti tells this. The panel is lost.",
+  "kind.r12": "You can read it in the book itself.",
+  "kind.r13": "Vasari tells it a hundred years later.",
+  "kind.r14": "A contract or a pay book would say this.",
+  "kind.r15": "You would have to find the monk’s words.",
+  "kind.r16": "The book exists and can be read.",
+  "kind.r17": "The sentence stands in his book of 1435.",
+  "kind.r18": "Records of the rebuilding tell of it.",
+  "kind.r19": "A letter or a report must tell it.",
+  "kind.r20": "You can look for it in his notebooks.",
+  "kind.r21": "One viewer may feel small, another curious.",
+  "kind.r22": "A large thought. You can argue for it, not measure it.",
+  "kind.r23": "The square is there. Its meaning is a proposal.",
+  "kind.r24": "The order can be seen, the message is read into it.",
+  "kind.r25": "A door can mean many things.",
+  "kind.r26": "That may be so. You would need reasons from outside, too.",
+  "kind.r27": "Calm is an effect on you.",
+  "kind.r28": "That is an idea about looking.",
+  "kind.r29": "The curtain is there. The “because” is a reading.",
+  "kind.r30": "Another viewer may just find it steep.",
+  "shows.i1": "What was the hole for? Tap one. Then tap the check mark.",
+  "shows.i1.why": "Perspective works for one place of the eye. The hole made sure you stood there.",
+  "shows.i2": "What could the viewer now do? Tap one. Then tap the check mark.",
+  "shows.i2.why": "That is a real test: picture and building from one point.",
+  "shows.i3": "What did the painter have to do so that it fitted? Tap one. Then tap the check mark.",
+  "shows.i3.why": "The mirror then turned it back.",
+  "shows.i4": "How good is he as a source? Tap one. Then tap the check mark.",
+  "shows.i4.why": "He saw the panel. He also wanted Brunelleschi to look great.",
+  "shows.i5": "What does it do to “perspective was invented in one day”? Tap one. Then tap the check mark.",
+  "shows.i5.why": "Painters came close by trial. In the 1400s a rule for the whole picture was worked out.",
+  "shows.i6": "What does this add to the story of Florence? Tap one. Then tap the check mark.",
+  "shows.i6.why": "Greek, Arabic and Latin writers studied sight first. Florence turned it into a way to draw.",
+  "shows.i7": "Which case corrects this? Tap one. Then tap the check mark.",
+  "shows.i7.why": "They show space for an eye that travels. One fixed point is one way among several.",
+  "shows.i8": "What happens? Tap one. Then tap the check mark.",
+  "shows.i8.why": "From farther off, the same lines suggest a longer room.",
+  "shows.i9": "Why is that? Tap one. Then tap the check mark.",
+  "shows.i9.why": "The lens has one place, like the one eye at the hole. The math is the same.",
+  "shows.i10": "What is missing in this sentence? Tap one. Then tap the check mark.",
+  "shows.i10.why": "Rays and lines can be calculated. The habit lies in choosing one fixed eye.",
+  "shows.i11": "What is missing in this sentence? Tap one. Then tap the check mark.",
+  "shows.i11.why": "The rule holds for one eye that keeps still. That is why it is a choice, too.",
+  "shows.i12": "What does that do? Tap one. Then tap the check mark.",
+  "shows.i12.why": "The painted chapel seems to go on from the real church.",
+  "shows.i13": "What do you do with the guide’s sentence? Tap one. Then tap the check mark.",
+  "shows.i13.why": "Stories grow. Vasari himself was not there in 1427.",
+  "shows.i14": "What can you say safely? Tap one. Then tap the check mark.",
+  "shows.i14.why": "You can test it by covering the walls: he stands out less.",
+  "shows.i15": "What did the painter do? Tap one. Then tap the check mark.",
+  "shows.i15.why": "He could use the rule and break it where another aim counted more.",
+  "shows.i16": "What is the first thing to ask? Tap one. Then tap the check mark.",
+  "shows.i16.why": "Several points can be a slip, or they can keep a face or a plate easy to see.",
+  "shows.i17": "Where do the edges of the table run? Tap one. Then tap the check mark.",
+  "shows.i17.why": "Lines that are parallel in the room share one meeting point.",
+  "shows.i18": "Where do its edges meet now? Tap one. Then tap the check mark.",
+  "shows.i18.why": "Each direction has its own point. Level lines keep to the height of the eye.",
+  "shows.i19": "What changes for the viewer? Tap one. Then tap the check mark.",
+  "shows.i19.why": "The horizon stands at the height of the eye that looks.",
+  "shows.i20": "Where does it pass through the far one? Tap one. Then tap the check mark.",
+  "shows.i20.why": "On level ground the horizon cuts equal people at one height.",
+  "shows.i21": "Alberti warns against such a simple rule. How can you test the floor? Tap one. Then tap the check mark.",
+  "shows.i21.why": "In a true floor one straight line passes through corner after corner.",
+  "shows.i22": "How can this be? Tap one. Then tap the check mark.",
+  "shows.i22.why": "Light, texture and size can make deep space, even without an exact point.",
+  "shows.i23": "What is the leap? Tap one. Then tap the check mark.",
+  "shows.i23.why": "A city can be ahead in one thing. “Most advanced” needs a yardstick.",
+  "shows.i24": "What rule does the trick use? Tap one. Then tap the check mark.",
+  "shows.i24.why": "Most pictures fit an eye in front. This part fits an eye at the edge.",
+  "shows.i25": "What would Brunelleschi recognize? Tap one. Then tap the check mark.",
+  "shows.i25.why": "His hole in the panel did the same job.",
+  "shows.i26": "By strict rule a globe at the side would be an oval. Why a circle? Tap one. Then tap the check mark.",
+  "shows.i26.why": "Painters knew this and gave in to the eye.",
+  "shows.i27": "What does the Italian one suggest? Tap one. Then tap the check mark.",
+  "shows.i27.why": "Painters learned in workshops, and few of them read Latin.",
+  "shows.i28": "Which drawing is right? Tap one. Then tap the check mark.",
+  "shows.i28.why": "For lengths take the manual, for the look from one spot take the points.",
+  "shows.i29": "What may the nail have been for? Tap one. Then tap the check mark.",
+  "shows.i29.why": "A string from the nail gives every line into the depth. It fits what we see in the picture.",
+  "shows.i30": "What does the screen not know? Tap one. Then tap the check mark.",
+  "shows.i30.why": "It draws for one place. With a tracker for the head it could follow you."
+ }
+}

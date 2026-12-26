@@ -19,62 +19,95 @@ status: validated
 # Circle Basics: Radius, Diameter, and Chord
 
 ## Core Idea
-A circle is the set of all points equidistant from a center point. The radius is the distance from the center to any point on the circle. The diameter is a chord passing through the center, equal to twice the radius. A chord is any segment with both endpoints on the circle. A secant is a line that intersects the circle at two points. These definitions are the foundation for all circle theorems.
+A circle is all the points at one fixed distance, the **radius**, from the **center**.
+The **diameter** goes across through the center and is twice the radius.
+A **chord** joins two points of the circle, and an **arc** is a piece of its line.
+A **tangent** touches it in one point.
+The distance around is C = 2πr, and the area inside is A = πr².
 
 ## How It's Best Learned
-Draw and label parts of a circle. Emphasize that a circle is a set of points (a curve), not the region inside it (that is a disk). Practice identifying radii, diameters, chords, and secants. Introduce the standard equation of a circle: (x-h)^2 + (y-k)^2 = r^2.
+1. Draw a circle with a string or a strip of cardboard. Measure from the center to five points on it.
+2. Draw a radius, a diameter and another chord. Measure them. The chord through the center is the longest.
+3. Lay a string around three round things. Divide the distance around by the distance across. It is always a little over 3.
+4. Use it. With radius 5, the way around is 10π, about 31.4. The area is 25π, about 78.5.
+5. Is a point 6 away from the center inside a circle with diameter 10? The radius is 5, so no.
+6. Take center (1, 2), radius 5 and point (5, 5). It is 4 across and 3 up. 4² + 3² = 25 = 5², so it lies on the circle. Under 25 is inside, over 25 is outside.
+
+If you are stuck, write down the radius first, whatever you are given.
 
 ## Common Misconceptions
-- Confusing radius and diameter (diameter = 2r).
-- Thinking a circle includes its interior (a circle is just the boundary curve).
-- Not recognizing that every diameter is a chord but not every chord is a diameter.
-- Confusing chord and secant (a chord is a segment; a secant is a line).
+- “The diameter is 10, so the area is 100π.” Halve first: the radius is 5, and the area is 25π.
+- “Every line across is a diameter.” Only a chord through the center is one.
+- “The circle is the whole round area.” The circle is the line. The inside is called the disk.
+- “π is larger for large circles.” Around divided by across is the same for all circles.
+- “C = πr².” That is the area. The distance around is a length, 2πr.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following statements about the diameter of a circle is correct?"
+- question: "A chord goes through the center of a circle. What else is it called?"
   type: multiple-choice
   options:
-    - "The diameter is any chord with both endpoints on the circle"
-    - "The diameter is the longest possible chord and must pass through the center"
-    - "The diameter equals twice the radius only when the circle is centered at the origin"
-    - "The diameter is a segment from the center to any point on the circle"
-  answer: 1
-  explanation: "The diameter is uniquely defined as the chord that passes through the center — this makes it the longest possible chord, since any chord that doesn't pass through the center is shorter. Option A incorrectly describes all chords, not just diameters. Option C is wrong because d = 2r is true for every circle regardless of position. Option D describes the radius, not the diameter."
-
-- question: "A chord is drawn in a circle that does not pass through the center. Which statement must be true about this chord?"
-  type: multiple-choice
-  options:
-    - "It is equal in length to the radius"
-    - "It divides the circle into two equal arcs"
-    - "It is shorter than the diameter"
-    - "It is the same as a secant"
+    - "a semicircle"
+    - "a tangent"
+    - "a diameter"
+    - "an arc"
   answer: 2
-  explanation: "The diameter is the longest possible chord because it stretches across the widest point of the circle (through the center). Any chord that doesn't pass through the center is shorter. Option B is false — only a diameter divides a circle into two equal halves. Option D confuses chord (a segment with endpoints on the circle) with secant (a line that extends through those points infinitely)."
+  explanation: "A diameter is a chord through the center, and it is the longest of all chords. A semicircle is half of the line of the circle."
 
-- question: "The equation (x − 3)² + (y + 2)² = 25 represents a circle with center (3, −2) and radius 5."
-  type: true-false
-  answer: true
-  explanation: "The standard form of a circle is (x − h)² + (y − k)² = r², where (h, k) is the center and r is the radius. Here h = 3, k = −2 (note the sign flip: y + 2 = y − (−2)), and r² = 25, so r = 5. This equation is the distance formula in disguise: it says every point (x, y) on the circle is exactly 5 units from (3, −2)."
+- question: "A circle has a diameter of 10 cm. What is its area?"
+  type: multiple-choice
+  options:
+    - "100π square cm"
+    - "25π square cm"
+    - "10π square cm"
+    - "20π square cm"
+  answer: 1
+  explanation: "The radius is 5, and π × 5 × 5 = 25π. The number 100π squares the diameter, and 10π is the distance around."
 
-- question: "A circle is the set of all points inside and on a boundary curve that are equidistant from a center point."
+- question: "The center of a circle is at (0, 0) and its radius is 5. Which point lies on the circle?"
+  type: multiple-choice
+  options:
+    - "(3, 4)"
+    - "(5, 5)"
+    - "(2, 3)"
+    - "(4, 4)"
+  answer: 0
+  explanation: "On the circle means exactly 5 away. For (3, 4), 9 + 16 = 25 = 5 × 5. The points (5, 5) and (4, 4) are farther, and (2, 3) is nearer."
+
+- question: "Around ÷ across gives a larger number for a larger circle."
   type: true-false
   answer: false
-  explanation: "A circle is only the boundary curve — the set of points at exactly r units from the center. The filled-in region (including the interior) is called a disk, not a circle. This distinction matters in geometry: circle theorems apply to the curve, and equations like (x−h)² + (y−k)² = r² describe the boundary only. A common error is treating 'circle' and 'disk' interchangeably."
+  explanation: "It is π, about 3.14, for every circle."
 
-- question: "Explain why the diameter is always the longest chord in a circle."
+- question: "What is the difference between a chord and a diameter?"
   type: short-answer
-  answer: "The diameter passes through the center — it connects two points on opposite sides of the circle with the center in between. Any other chord must 'miss' the center, meaning its two endpoints are not as far apart as possible. By the equidistance definition, every point on the circle is exactly r units from the center; a chord's length is maximized when the center lies on the chord, giving length 2r. Any chord that doesn't go through the center subtends a shorter distance."
-  explanation: "This follows directly from the definition: if the center is on the chord, the chord consists of two radii laid end-to-end, giving total length 2r. If the center is not on the chord, the chord is like the base of a triangle whose other two sides are radii — and the third side of a triangle is always shorter than the sum of the other two sides (triangle inequality), confirming the chord is shorter than 2r."
+  answer: "A chord joins any two points of the circle. A diameter is a chord that passes through the center, so it is the longest one, twice the radius."
+  explanation: "Every diameter is a chord, but not every chord is a diameter."
 ```
 
 ## Explainer
 
-A **circle** is defined by a single idea: equidistance. Pick a center point and a positive distance r. The circle is the set of all points in the plane that are exactly r units from the center — not closer, not farther. This makes a circle fundamentally different from a filled-in region (which is called a **disk**). The circle is the boundary curve alone.
+Why is a wheel round? Every point of the rim is equally far from the axle, so the axle rides at one height.
 
-From your prerequisite on segments and distance, you know how to measure the length between two points. The **radius** is the segment from the center to any point on the circle, and every radius of the same circle has the same length — that's the whole point of the equidistance definition. The **diameter** is a special chord: it passes through the center and connects two points on opposite sides of the circle. Because it consists of two radii laid end to end, the diameter is always exactly twice the radius: d = 2r. This relationship is worth memorizing because it appears in every circle formula you'll encounter.
+That is the whole idea of a circle. A **circle** is all the points at one fixed distance, the **radius**, from the **center**. A point closer than the radius is inside. A point farther away is outside. The circle itself is only the line, and the space inside is called the disk.
 
-A **chord** is any segment whose two endpoints both lie on the circle. The diameter is the longest possible chord — no chord can stretch farther than across the center. Every other chord is shorter, because straying from the center means the two endpoints are "closer together" along the circle. A **secant** generalizes the chord to a full line: where a chord is a segment that begins and ends on the circle, a secant is the infinite line that passes through those same two points, extending beyond the circle in both directions.
+The parts have names. A radius is a straight piece from the center to the line. A **chord** joins two points of the line. A **diameter** is a chord through the center. An **arc** is a curved piece of the line. A **sector** is a slice between two radii. A **tangent** is a straight line that touches the circle in one point only.
 
-These definitions are not just vocabulary — they are the foundation for every theorem that follows. The circle's equation in coordinate geometry, (x − h)² + (y − k)² = r², is just the distance formula in disguise: any point (x, y) on a circle centered at (h, k) must satisfy the condition that its distance from the center equals r. When you see this equation later, recognize it as the definition of a circle restated algebraically. Every angle theorem, arc theorem, and tangent theorem you'll study builds directly on the precise meaning of radius, diameter, and chord established here.
+The diameter is the longest chord. It is two radii in one straight line. For any other chord, two radii reach its ends and make a bend. The straight chord is shorter than that bent way.
+
+Divide the distance around by the distance across. You get the same number for every circle: **pi**, written π. The value 3.14 is only rounded. So the distance around is C = 2πr. The area of the disk is A = πr².
+
+Here is a worked example. A round pool is 8 m across.
+
+The radius is half of that:
+8 ÷ 2 = 4 m
+The distance around is:
+2 × π × 4 = 8π, about 25.1 m
+The area is:
+π × 4 × 4 = 16π, about 50.3 square meters
+Check the units. The way around is a length, in meters. The area is in square meters.
+
+What if the radius were twice as long? The distance around would double. The area would be four times as large, since both directions grow.
+
+The radius is half the diameter, so you can write the way around in two ways: π × d or 2 × π × r.

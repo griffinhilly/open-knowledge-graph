@@ -1,0 +1,281 @@
+{
+ "title": "How fast heat flows",
+ "intro": "You are learning to work out how fast heat gets through a wall, a lid or a window. You also learn how moving air and waves carry it.",
+ "errors": {
+  "turns-the-rule-round": {
+   "means": "You may have turned a part of the rule the wrong way.",
+   "next": "Ask whether a thicker coat would let out more."
+  },
+  "thinks-nothing-changes": {
+   "means": "You may have left the number as it was, although a part of the rule changed.",
+   "next": "Ask which of the four parts is different now."
+  },
+  "subtracts-instead": {
+   "means": "You may have subtracted where the rule works with times and shares.",
+   "next": "Ask how many times as thick or as large it is."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied where the question asks how many times.",
+   "next": "Divide one number by the other."
+  },
+  "divides-instead": {
+   "means": "You may have divided, although each second adds the same amount.",
+   "next": "Ask how much passes in 2 seconds."
+  },
+  "halves-it": {
+   "means": "Your answer is too small, so you may have divided once too often.",
+   "next": "Ask which part of the rule changed, and count that change only once."
+  },
+  "doubles-it": {
+   "means": "Your answer is twice too large, so you may have doubled once too often.",
+   "next": "Ask which part of the rule changed, and count that change only once."
+  },
+  "adds-degrees-to-joules": {
+   "means": "You may have added different kinds of numbers, such as degrees and joules.",
+   "next": "Compare how many times as large the difference is."
+  },
+  "forgets-the-time": {
+   "means": "You may have given the flow of one second only.",
+   "next": "Multiply by the number of seconds."
+  },
+  "leaves-one-part-out": {
+   "means": "You may have used only some of the numbers.",
+   "next": "Tick off each number as you use it."
+  },
+  "slips-a-place": {
+   "means": "A decimal point may have slipped, so the answer is ten times off.",
+   "next": "Remember that dividing by 0.1 makes a number ten times larger."
+  },
+  "counts-one-step-too-many": {
+   "means": "You may have gone one step too far.",
+   "next": "Write down each step."
+  },
+  "takes-it-in-step": {
+   "means": "You may think twice the temperature gives twice the waves.",
+   "next": "Use the temperature ratio four times over."
+  },
+  "multiplies-by-four": {
+   "means": "You may have multiplied by 4 where the factor is used four times.",
+   "next": "Compare 2 × 2 × 2 × 2 with 2 × 4."
+  },
+  "stops-too-early": {
+   "means": "You may have used too few factors.",
+   "next": "Count them: there should be four."
+  },
+  "thinks-nothing-is-left": {
+   "means": "You may think the two parts fill the whole.",
+   "next": "Add the two parts, then take them from the whole."
+  },
+  "thinks-it-hinders": {
+   "means": "You may think this change slows the heat, but it helps it.",
+   "next": "Ask what happens to area, difference, material or motion."
+  },
+  "thinks-it-helps": {
+   "means": "You may think this change speeds the heat, but it hinders it.",
+   "next": "Ask what happens to area, difference, material or motion."
+  },
+  "sees-a-change-that-is-none": {
+   "means": "You may be expecting a change where the rule has none.",
+   "next": "Compare difference, area, thickness and material before and after."
+  },
+  "misses-the-change": {
+   "means": "You may have missed that one part of the rule is different now.",
+   "next": "Go through the parts one by one."
+  }
+ },
+ "tasks": {
+  "joules-each-second": {
+   "title": "Joules each second",
+   "about": "This checks that you can work out heat flows with the rules."
+  },
+  "more-less-or-the-same": {
+   "title": "Faster, slower or same?",
+   "about": "This checks that you can tell what a change does to the flow of heat."
+  },
+  "find-the-leak": {
+   "title": "Find the leak",
+   "materials": "paper and a pencil; a calculator if you like",
+   "setup": "The place: {p}.\nJoules passing each second: {l}.",
+   "say": "1. Work out the total, and roughly the share of each part in percent.\n2. Say which part you would mend first.\n3. Your friend wants to double the thickness of {q}. How many joules a second does that save?\n4. Compare:\n{r}\n5. Say which way your plan slows: touch, moving air or waves.\n6. Explain why no plan brings the loss to zero while the difference stays.",
+   "watch": [
+    {
+     "see": "If you mend the poorest material although little passes there:",
+     "means": "The size of the loss decides, not the look.",
+     "next": "Put the parts in order by joules a second."
+    },
+    {
+     "see": "If you halve the total instead of one part:",
+     "means": "Only that one part gets thicker.",
+     "next": "Write the other parts down unchanged."
+    },
+    {
+     "see": "If you say it depends on cost and use as well:",
+     "means": "You are right, since a cheap small step may come first.",
+     "next": "Name what you would need to know."
+    }
+   ],
+   "safety": "Use paper only. Nobody opens a wall or touches insulation: old insulation can hold asbestos.",
+   "values": {
+    "a small house in winter": "a small house in winter",
+    "a cooler with ice (here the heat comes in, so the numbers are gains)": "a cooler with ice (here the heat comes in, so the numbers are gains)",
+    "a mug of tea": "a mug of tea",
+    "a school room": "a school room",
+    "a tent at night": "a tent at night",
+    "roof 900, walls 1,200, windows 800, gaps with moving air 600": "roof 900, walls 1,200, windows 800 and gaps with moving air 600",
+    "lid 12, sides 20, bottom 4, a gap at the lid 14": "lid 12, sides 20, bottom 4 and a gap at the lid 14",
+    "open top 60, sides 25, bottom 5": "open top 60, sides 25 and bottom 5",
+    "windows 1,500, outer wall 500, roof 700, open door 300": "windows 1,500, outer wall 500, roof 700 and open door 300",
+    "cloth by waves and wind 200, ground under the mat 80, open flap 120": "cloth by waves and wind 200, ground under the mat 80 and open flap 120",
+    "the walls": "the walls",
+    "the bottom": "the bottom",
+    "the sides": "the sides",
+    "the roof insulation": "the roof insulation",
+    "the mat": "the mat",
+    "total 3,500; walls from 1,200 to 600: saves 600, a sixth of all; closing the gaps could save as much": "The total is 3,500. Walls go from 1,200 to 600, which saves 600, a sixth of all. Closing the gaps could save as much.",
+    "total 50; bottom from 4 to 2: saves 2; the gap is the better place to begin": "The total is 50. The bottom goes from 4 to 2, which saves 2. The gap is the better place to begin.",
+    "total 90; sides from 25 to 12.5: saves 12.5; a lid does far more": "The total is 90. The sides go from 25 to 12.5, which saves 12.5. A lid does far more.",
+    "total 3,000; roof from 700 to 350: saves 350; windows lose half of all": "The total is 3,000. The roof goes from 700 to 350, which saves 350. The windows lose half of all.",
+    "total 400; mat from 80 to 40: saves 40; close the flap first, but leave a vent open for fresh air": "The total is 400. The mat goes from 80 to 40, which saves 40. Close the flap first, but leave a vent open for fresh air."
+   }
+  },
+  "break-it-with-a-number": {
+   "title": "Break it with numbers",
+   "materials": "paper and a pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Look for a number or a case that breaks it.\n2. Compare:\n{e}\n3. Write the sentence again so that it holds.\n4. Say for whom the false sentence would be a costly mistake.",
+   "watch": [
+    {
+     "see": "If you answer with a feeling only:",
+     "means": "A number convinces more.",
+     "next": "Use the conductivities: copper 390, glass 0.84, wood 0.1, still air 0.023."
+    },
+    {
+     "see": "If you say that cold comes in:",
+     "means": "Heat goes out, and it is one stream with one direction.",
+     "next": "Draw one arrow from warm to cold."
+    },
+    {
+     "see": "If you ask what else plays a part:",
+     "means": "That is a good question, since most cases mix two or three ways.",
+     "next": "Name the largest one first."
+    }
+   ],
+   "safety": "Think and write only. Do not try it on a stove, an oven, ice or metal in frost.",
+   "values": {
+    "Insulation makes warmth.": "Insulation makes warmth.",
+    "Radiation only matters for very hot things such as the Sun.": "Radiation only matters for very hot things such as the Sun.",
+    "A metal bench is colder than a wooden one beside it.": "A metal bench is colder than a wooden one beside it.",
+    "Heat rises.": "Heat rises.",
+    "Black things always send out more heat than white ones.": "Black things always send out more heat than white ones.",
+    "a blanket round an ice cube keeps the ice longer; it slows the flow, whichever way it goes": "A blanket around an ice cube keeps the ice longer. It slows the flow, whichever way the heat goes.",
+    "a person sitting still indoors gives off more by waves than in most other ways, often about half; a clear night cools the ground by waves": "A person sitting still indoors often gives off about half by waves, more than in any other single way. A clear night cools the ground by waves.",
+    "after a night outdoors both have the same temperature; metal conducts heat hundreds of times better, so it takes heat from your skin faster": "After a night outdoors both have the same temperature. Metal conducts heat hundreds of times better, so it takes heat from your skin faster.",
+    "heat goes from warm to cold in every direction, also down; warm air rises because cooler, denser air pushes it up": "Heat goes from warm to cold in every direction, also down. Warm air rises because cooler, denser air pushes it up.",
+    "color tells about visible light only; at room temperature most paints, black or white, send out infrared about equally well; bare shiny metal sends out little": "Color tells about visible light only. At room temperature most paints, black or white, send out infrared about equally well. Bare shiny metal sends out little."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How many joules a second now, with the same temperatures? Tap one. Then tap the check mark.",
+  "num.i1.why": "A thicker wall lets less through, in step: 120 / 2 = 60.",
+  "num.i2": "How many joules a second now, with the same temperatures? Tap one. Then tap the check mark.",
+  "num.i2.why": "A thicker wall lets less through, in step: 90 / 3 = 30.",
+  "num.i3": "How many joules a second now, with the same temperatures? Tap one. Then tap the check mark.",
+  "num.i3.why": "A thicker wall lets less through, in step: 200 / 4 = 50.",
+  "num.i4": "How many joules a second now, with the same temperatures? Tap one. Then tap the check mark.",
+  "num.i4.why": "A thicker wall lets less through, in step: 60 / 2 = 30.",
+  "num.i5": "And when it is 0 °C outside? Tap one. Then tap the check mark.",
+  "num.i5.why": "The difference grows from 10 to 20 degrees, 2 times as much, so the answer is 100.",
+  "num.i6": "And when it is 5 °C outside? Tap one. Then tap the check mark.",
+  "num.i6.why": "The difference grows from 5 to 15 degrees, 3 times as much, so the answer is 90.",
+  "num.i7": "And when it is −8 °C outside? Tap one. Then tap the check mark.",
+  "num.i7.why": "The difference grows from 10 to 30 degrees, 3 times as much, so the answer is 240.",
+  "num.i8": "And when it is 10 °C outside? Tap one. Then tap the check mark.",
+  "num.i8.why": "The difference grows from 4 to 8 degrees, 2 times as much, so the answer is 50.",
+  "num.i9": "How much passes in 60 seconds? Tap one. Then tap the check mark.",
+  "num.i9.why": "Each second adds 50 J: 50 × 60 = 3,000.",
+  "num.i10": "How much passes in 30 seconds? Tap one. Then tap the check mark.",
+  "num.i10.why": "Each second adds 80 J: 80 × 30 = 2,400.",
+  "num.i11": "How much passes in 100 seconds? Tap one. Then tap the check mark.",
+  "num.i11.why": "Each second adds 12 J: 12 × 100 = 1,200.",
+  "num.i12": "How much passes in 15 seconds? Tap one. Then tap the check mark.",
+  "num.i12.why": "Each second adds 200 J: 200 × 15 = 3,000.",
+  "num.i13": "Joules a second = conductivity × area × difference / thickness. How many? Tap one. Then tap the check mark.",
+  "num.i13.why": "The rule gives 0.8 × 10 × 20 / 0.2 = 800.",
+  "num.i14": "Joules a second = conductivity × area × difference / thickness. How many? Tap one. Then tap the check mark.",
+  "num.i14.why": "The rule gives 0.1 × 10 × 20 / 0.1 = 200.",
+  "num.i15": "Joules a second = conductivity × area × difference / thickness. How many? Tap one. Then tap the check mark.",
+  "num.i15.why": "The rule gives 0.04 × 20 × 25 / 0.1 = 200.",
+  "num.i16": "Joules a second = conductivity × area × difference / thickness. How many? Tap one. Then tap the check mark.",
+  "num.i16.why": "The rule gives 0.8 × 5 × 15 / 0.3 = 200.",
+  "num.i17": "How many times as fast does heat pass the brick? Tap one. Then tap the check mark.",
+  "num.i17.why": "The comparison is 0.8 / 0.1 = 8.",
+  "num.i18": "How many times as fast does heat pass the copper? Tap one. Then tap the check mark.",
+  "num.i18.why": "The comparison is 392 / 14 = 28.",
+  "num.i19": "How many times as fast does heat pass the water? Tap one. Then tap the check mark.",
+  "num.i19.why": "The comparison is 0.6 / 0.04 = 15.",
+  "num.i20": "How many times as fast does heat pass the ice? Tap one. Then tap the check mark.",
+  "num.i20.why": "The comparison is 2.2 / 0.1 = 22.",
+  "num.i21": "How many times as much does it radiate? (The temperature counts four times over: × itself, again and again.) Tap one. Then tap the check mark.",
+  "num.i21.why": "The temperature counts four times: 2 × 2 × 2 × 2 = 16.",
+  "num.i22": "How many times as much does it radiate? (The temperature counts four times over: × itself, again and again.) Tap one. Then tap the check mark.",
+  "num.i22.why": "The temperature counts four times: 3 × 3 × 3 × 3 = 81.",
+  "num.i23": "How many times as much does it radiate? (The temperature counts four times over: × itself, again and again.) Tap one. Then tap the check mark.",
+  "num.i23.why": "The temperature counts four times: 4 × 4 × 4 × 4 = 256.",
+  "num.i24": "How many times as much does it radiate? (The temperature counts four times over: × itself, again and again.) Tap one. Then tap the check mark.",
+  "num.i24.why": "The temperature counts four times: 1.5 × 1.5 × 1.5 × 1.5 = 5.0625.",
+  "num.i25": "How much is left for all other ways? Tap one. Then tap the check mark.",
+  "num.i25.why": "What is left is 100 − 60 − 30 = 10. At rest indoors, waves carry a large share.",
+  "num.i26": "How much is left for all other ways? Tap one. Then tap the check mark.",
+  "num.i26.why": "What is left is 120 − 65 − 40 = 15. At rest indoors, waves carry a large share.",
+  "num.i27": "How much is left for all other ways? Tap one. Then tap the check mark.",
+  "num.i27.why": "What is left is 90 − 50 − 25 = 15. At rest indoors, waves carry a large share.",
+  "num.i28": "How much is left for all other ways? Tap one. Then tap the check mark.",
+  "num.i28.why": "What is left is 150 − 85 − 45 = 20. At rest indoors, waves carry a large share.",
+  "num.i29": "And a window of 2 square meters of the same kind? Tap one. Then tap the check mark.",
+  "num.i29.why": "More area means more flow: 2 × 60 = 120.",
+  "num.i30": "And a window of 3 square meters of the same kind? Tap one. Then tap the check mark.",
+  "num.i30.why": "More area means more flow: 3 × 45 = 135.",
+  "num.i31": "And a window of 4 square meters of the same kind? Tap one. Then tap the check mark.",
+  "num.i31.why": "More area means more flow: 4 × 30 = 120.",
+  "num.i32": "And a window of 5 square meters of the same kind? Tap one. Then tap the check mark.",
+  "num.i32.why": "More area means more flow: 5 × 20 = 100.",
+  "more": "Does heat flow faster, slower or as before, right after this change? Tap one. Then tap the check mark.",
+  "more.r1": "The difference between inside and outside grows.",
+  "more.r2": "Moving air carries off more than still air.",
+  "more.r3": "Water conducts many times better than the trapped air did.",
+  "more.r4": "Silver conducts thousands of times better than wood.",
+  "more.r5": "There is more area for the heat to pass.",
+  "more.r6": "The layer of still air in the cushion is gone.",
+  "more.r7": "There is less trapped air and a thinner layer.",
+  "more.r8": "Hotter things radiate far more.",
+  "more.r9": "The warmed layer at your skin is carried off.",
+  "more.r10": "The soup now has far more surface.",
+  "more.r11": "A wall half as thick lets through twice the flow.",
+  "more.r12": "The layer is thicker and holds more trapped air.",
+  "more.r13": "With no matter there, touch and flow cannot carry heat.",
+  "more.r14": "The difference between inside and outside shrinks.",
+  "more.r15": "There is another layer with still air behind it.",
+  "more.r16": "The difference to the room is much smaller now.",
+  "more.r17": "Foam is a poor conductor.",
+  "more.r18": "The foil sends most of the waves back.",
+  "more.r19": "Still air takes less from your face than moving air.",
+  "more.r20": "Argon conducts less than air.",
+  "more.r21": "Less surface of each bird meets the wind.",
+  "more.r22": "Wood conducts hundreds of times worse.",
+  "more.r23": "The difference is still 20 degrees, exact only for heat going through by touch.",
+  "more.r24": "The area is the same, if the kind of glass is too.",
+  "more.r25": "Another scale does not change the flow.",
+  "more.r26": "A steady difference gives a steady flow.",
+  "more.r27": "Thickness, material and difference all stay.",
+  "more.r28": "A word changes no conductivity.",
+  "more.r29": "The wall does not know where the warmth comes from.",
+  "more.r30": "Material, thickness and difference are all the same as before.",
+  "more.r31": "The difference has the same size, only the direction changes.",
+  "more.r32": "Once the lid is back, nothing is different.",
+  "more.r33": "The real wall is the same as before.",
+  "more.m": "Something that helps the flow has grown.",
+  "more.l": "Something now holds the flow back more.",
+  "more.s": "Difference, area, thickness, material and motion have not changed."
+ }
+}

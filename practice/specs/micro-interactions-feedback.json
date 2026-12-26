@@ -1,0 +1,848 @@
+{
+ "topic": "micro-interactions-feedback",
+ "learner": "self",
+ "understand": {
+  "small": "micro-interaction: one small thing with one task: something sets it off, and the machine answers, such as a switch that clicks and lights up",
+  "parts": "four parts: the trigger sets it off; the rule says what happens, and when not; the feedback is what you see, hear or feel; the loop says how long it lasts, whether it repeats, and what changes the next time",
+  "trigger": "a trigger can come from you (a tap, a turn, a word) or from the machine itself (a time, a full tank, a low battery)",
+  "not": "a picture that only stands there is none, for nothing sets it off; a long task of many steps is more than one",
+  "time": "an answer within about 0.1 second feels immediate; a small motion of a tenth to three tenths of a second is enough; what is seen often should be short",
+  "use": "it says what is going on, prevents slips and lets you undo them; added only to please or to keep people tapping, it costs time or serves the maker",
+  "all": "the same news in two ways, seen and heard or felt; never by flashing, never by color alone"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "tells which of the four parts a sentence describes"
+  },
+  "case": {
+   "claim": "explain",
+   "does": "plans rules, times and answers of small things"
+  },
+  "four": {
+   "claim": "produce",
+   "does": "writes one small thing in four lines and plays it"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds a small thing at home and improves one part"
+  }
+ },
+ "errors": {
+  "forgets-the-rule": {
+   "looks": "plans what is seen and not when it happens",
+   "suggests": "the picture is in the mind",
+   "next": "what happens if it is done twice, or too late?"
+  },
+  "forgets-the-end": {
+   "looks": "leaves open how it stops",
+   "suggests": "beginnings are more fun",
+   "next": "who or what ends it?"
+  },
+  "slips-with-the-times": {
+   "looks": "mixes up units or adds wrongly",
+   "suggests": "tenths of a second are unfamiliar",
+   "next": "how many fit into one second?"
+  },
+  "more-is-better": {
+   "looks": "adds motion or sound without need",
+   "suggests": "small shows are charming",
+   "next": "what would be missing without it?"
+  },
+  "one-sense-only": {
+   "looks": "trusts one color, one sound or one light",
+   "suggests": "the maker notices it",
+   "next": "who cannot see or hear it?"
+  },
+  "part-as-t": {
+   "looks": "calls something a trigger that comes later",
+   "suggests": "everything seems to set off the next thing",
+   "next": "has the machine done anything yet?"
+  },
+  "part-as-r": {
+   "looks": "takes a sign or a start for a rule",
+   "suggests": "rules hide behind what one sees",
+   "next": "does it say “if”, “only” or “how many”, in one way or another?"
+  },
+  "part-as-f": {
+   "looks": "takes a rule or a start for the answer",
+   "suggests": "an answer also follows a rule",
+   "next": "could you notice it with eyes, ears or skin?"
+  },
+  "part-as-l": {
+   "looks": "thinks of time where one answer is meant",
+   "suggests": "each thing happens in time",
+   "next": "is it about the first answer, or about what comes after it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-of-the-four-parts",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "part",
+    "groups": {
+     "t": "the trigger: what sets it off",
+     "r": "the rule: what counts, and when",
+     "f": "the feedback: the answer you notice",
+     "l": "the loop: how long, how often, what changes later"
+    },
+    "items": [
+     {
+      "t": "You turn the egg timer to six minutes.",
+      "g": "t",
+      "e": {
+       "r": "part-as-r",
+       "f": "part-as-f",
+       "l": "part-as-l"
+      }
+     },
+     {
+      "t": "The refrigerator door has been standing open for a minute.",
+      "g": "t",
+      "e": {
+       "r": "part-as-r",
+       "f": "part-as-f",
+       "l": "part-as-l"
+      }
+     },
+     {
+      "t": "A drop of rain falls on the sensor of the car.",
+      "g": "t",
+      "e": {
+       "r": "part-as-r",
+       "f": "part-as-f",
+       "l": "part-as-l"
+      }
+     },
+     {
+      "t": "You clap your hands beside the lamp.",
+      "g": "t",
+      "e": {
+       "r": "part-as-r",
+       "f": "part-as-f",
+       "l": "part-as-l"
+      }
+     },
+     {
+      "t": "The battery drops below ten percent.",
+      "g": "t",
+      "e": {
+       "r": "part-as-r",
+       "f": "part-as-f",
+       "l": "part-as-l"
+      }
+     },
+     {
+      "t": "Somebody steps on the mat in front of the shop door.",
+      "g": "t",
+      "e": {
+       "r": "part-as-r",
+       "f": "part-as-f",
+       "l": "part-as-l"
+      }
+     },
+     {
+      "t": "You pull the cord on the bus.",
+      "g": "t",
+      "e": {
+       "r": "part-as-r",
+       "f": "part-as-f",
+       "l": "part-as-l"
+      }
+     },
+     {
+      "t": "It gets dark outside, and the porch light has an eye for that.",
+      "g": "t",
+      "e": {
+       "r": "part-as-r",
+       "f": "part-as-f",
+       "l": "part-as-l"
+      }
+     },
+     {
+      "t": "The kettle heats only with at least one cup of water in it.",
+      "g": "r",
+      "e": {
+       "t": "part-as-t",
+       "f": "part-as-f",
+       "l": "part-as-l"
+      }
+     },
+     {
+      "t": "Two pulls on the cord count as one.",
+      "g": "r",
+      "e": {
+       "t": "part-as-t",
+       "f": "part-as-f",
+       "l": "part-as-l"
+      }
+     },
+     {
+      "t": "A name with fewer than two letters is not accepted.",
+      "g": "r",
+      "e": {
+       "t": "part-as-t",
+       "f": "part-as-f",
+       "l": "part-as-l"
+      }
+     },
+     {
+      "t": "A code with one wrong digit does not open the lock.",
+      "g": "r",
+      "e": {
+       "t": "part-as-t",
+       "f": "part-as-f",
+       "l": "part-as-l"
+      }
+     },
+     {
+      "t": "The scale takes the weight of the bowl away from the total.",
+      "g": "r",
+      "e": {
+       "t": "part-as-t",
+       "f": "part-as-f",
+       "l": "part-as-l"
+      }
+     },
+     {
+      "t": "The car window closes only if nothing is in its way.",
+      "g": "r",
+      "e": {
+       "t": "part-as-t",
+       "f": "part-as-f",
+       "l": "part-as-l"
+      }
+     },
+     {
+      "t": "Taps on the pocket side of the phone are ignored during a call.",
+      "g": "r",
+      "e": {
+       "t": "part-as-t",
+       "f": "part-as-f",
+       "l": "part-as-l"
+      }
+     },
+     {
+      "t": "Before nine in the evening the night light does not react, however dark it is.",
+      "g": "r",
+      "e": {
+       "t": "part-as-t",
+       "f": "part-as-f",
+       "l": "part-as-l"
+      }
+     },
+     {
+      "t": "A soft click that you feel under your finger.",
+      "g": "f",
+      "e": {
+       "t": "part-as-t",
+       "r": "part-as-r",
+       "l": "part-as-l"
+      }
+     },
+     {
+      "t": "“Stopping” lights up in large letters beside the driver.",
+      "g": "f",
+      "e": {
+       "t": "part-as-t",
+       "r": "part-as-r",
+       "l": "part-as-l"
+      }
+     },
+     {
+      "t": "The letters of the word you misspelled get a wavy line.",
+      "g": "f",
+      "e": {
+       "t": "part-as-t",
+       "r": "part-as-r",
+       "l": "part-as-l"
+      }
+     },
+     {
+      "t": "The seat belt sign goes out with a gong.",
+      "g": "f",
+      "e": {
+       "t": "part-as-t",
+       "r": "part-as-r",
+       "l": "part-as-l"
+      }
+     },
+     {
+      "t": "The handle shakes a little in your hand.",
+      "g": "f",
+      "e": {
+       "t": "part-as-t",
+       "r": "part-as-r",
+       "l": "part-as-l"
+      }
+     },
+     {
+      "t": "A check mark appears beside the task you have done.",
+      "g": "f",
+      "e": {
+       "t": "part-as-t",
+       "r": "part-as-r",
+       "l": "part-as-l"
+      }
+     },
+     {
+      "t": "The oven sings three notes, high, low, high.",
+      "g": "f",
+      "e": {
+       "t": "part-as-t",
+       "r": "part-as-r",
+       "l": "part-as-l"
+      }
+     },
+     {
+      "t": "The key on the screen turns darker as you touch it.",
+      "g": "f",
+      "e": {
+       "t": "part-as-t",
+       "r": "part-as-r",
+       "l": "part-as-l"
+      }
+     },
+     {
+      "t": "The alarm is silent for nine minutes and then starts again.",
+      "g": "l",
+      "e": {
+       "t": "part-as-t",
+       "r": "part-as-r",
+       "f": "part-as-f"
+      }
+     },
+     {
+      "t": "From the tenth time on, the hint stays away.",
+      "g": "l",
+      "e": {
+       "t": "part-as-t",
+       "r": "part-as-r",
+       "f": "part-as-f"
+      }
+     },
+     {
+      "t": "It beeps every minute until the door is shut.",
+      "g": "l",
+      "e": {
+       "t": "part-as-t",
+       "r": "part-as-r",
+       "f": "part-as-f"
+      }
+     },
+     {
+      "t": "The turn signal goes on ticking until the wheel is straight again.",
+      "g": "l",
+      "e": {
+       "t": "part-as-t",
+       "r": "part-as-r",
+       "f": "part-as-f"
+      }
+     },
+     {
+      "t": "Next morning it begins with the volume you chose yesterday.",
+      "g": "l",
+      "e": {
+       "t": "part-as-t",
+       "r": "part-as-r",
+       "f": "part-as-f"
+      }
+     },
+     {
+      "t": "The reminder comes back each week, until you say “done”.",
+      "g": "l",
+      "e": {
+       "t": "part-as-t",
+       "r": "part-as-r",
+       "f": "part-as-f"
+      }
+     },
+     {
+      "t": "After an hour without a touch, the iron stops keeping warm.",
+      "g": "l",
+      "e": {
+       "t": "part-as-t",
+       "r": "part-as-r",
+       "f": "part-as-f"
+      }
+     },
+     {
+      "t": "The little lamp stays lit for two hours and then goes out by itself.",
+      "g": "l",
+      "e": {
+       "t": "part-as-t",
+       "r": "part-as-r",
+       "f": "part-as-f"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "plan-the-small-thing",
+   "can": "case",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "small",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A photo of a sunset hangs on the start page. Nothing sets it off, and nothing changes.",
+      "a": "no: it has no trigger",
+      "no": {
+       "yes: it is small and pretty": "more-is-better",
+       "yes: everything on a screen is one": "more-is-better"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Booking a trip: choose, compare, fill in, pay.",
+      "a": "no: it is a long task of many steps",
+      "no": {
+       "yes: each trip has a beginning and an end": "forgets-the-end",
+       "yes: it happens on one screen": "more-is-better"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A lamp goes on when you clap once and off when you clap again. In a theater, people clap for a minute.",
+      "a": "the rule",
+      "no": {
+       "the color of the lamp": "more-is-better",
+       "the feedback": "forgets-the-rule"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A kitchen timer rings and rings. Its owner has gone out.",
+      "a": "the loop: when it stops by itself",
+      "no": {
+       "the trigger: how it is started": "forgets-the-end",
+       "the feedback: that it can be heard": "forgets-the-end"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A hand dryer starts when a hand is under it.",
+      "a": "stop after 30 seconds, whatever lies there",
+      "no": {
+       "start with a louder sound than before": "more-is-better",
+       "show a green light while it runs": "forgets-the-rule"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A switch answers after 50 milliseconds.",
+      "a": "immediate",
+      "no": {
+       "slow": "slips-with-the-times",
+       "like half a second": "slips-with-the-times"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Each “like” shows a dance of 2 seconds, and you must wait for its end. Sam taps 30 times a day.",
+      "a": "1 minute",
+      "no": {
+       "15 seconds": "slips-with-the-times",
+       "6 minutes": "slips-with-the-times"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A small motion takes 200 milliseconds.",
+      "a": "5",
+      "no": {
+       "2": "slips-with-the-times",
+       "20": "slips-with-the-times"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Deleted. Undo?” stands there for 1 second.",
+      "a": "let it stay longer",
+      "no": {
+       "let it hop in": "more-is-better",
+       "let it vanish even sooner": "slips-with-the-times"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You type a new password. The page needs eight letters.",
+      "a": "while you type",
+      "no": {
+       "after you have sent the form": "forgets-the-rule",
+       "in a letter the next day": "forgets-the-end"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "After the very first letter of your name, red words appear: “Name too short!”",
+      "a": "It judges before you have finished.",
+      "no": {
+       "It judges too late to be of any help.": "slips-with-the-times",
+       "It should shake the box as well.": "more-is-better"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A toothbrush hums evenly. Every 30 seconds it stops for a blink.",
+      "a": "Move on to the next part.",
+      "no": {
+       "The battery is empty.": "one-sense-only",
+       "You are brushing too hard.": "one-sense-only"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A door opener shows red for “locked” and green for “open”. Same place, same form, no sound.",
+      "a": "people who see red and green alike",
+      "no": {
+       "people who have very quick hands": "forgets-the-rule",
+       "people who have a key": "forgets-the-rule"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The phone lies in a bag. A message arrives, and only the screen lights up.",
+      "a": "something to hear or feel",
+      "no": {
+       "a brighter picture": "one-sense-only",
+       "a second message": "more-is-better"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "An app lets a flame “die” if you do not open it each day. A child gets up at night to save it.",
+      "a": "the maker, who wants daily visits",
+      "no": {
+       "the child, who needs the flame": "more-is-better",
+       "the phone, which stays charged": "forgets-the-end"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Pull down to see more” brings a new surprise each time, and it never ends.",
+      "a": "a clear end: “You have seen it all”",
+      "no": {
+       "a louder sound for each surprise": "more-is-better",
+       "a shorter way to pull it down": "more-is-better"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Washing machine: finished. It sings a long song that cannot be turned off, at eleven at night.",
+      "a": "let them choose the sound, or none",
+      "no": {
+       "choose a merrier song for them": "more-is-better",
+       "let it sing twice, but not so loud": "more-is-better"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A game’s button sparkles, hops, rings and buzzes at each tap.",
+      "a": "one clear answer",
+      "no": {
+       "all four, for more is richer": "more-is-better",
+       "none, for buttons need no answer": "forgets-the-rule"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A thermostat: you turn the wheel to 68 degrees Fahrenheit, and the room gets warm only after half an hour.",
+      "a": "the number: “68, heating”",
+      "no": {
+       "the room itself": "slips-with-the-times",
+       "nothing before it is warm": "slips-with-the-times"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A box says “Saved” in green words. Then it turns out that nothing was saved.",
+      "a": "feedback that is not true",
+      "no": {
+       "feedback in plain words": "more-is-better",
+       "feedback in small type": "one-sense-only"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Trigger: you hold the button for 3 seconds.\nEffect: all data on the camera are deleted.",
+      "a": "so that no slip can do it",
+      "no": {
+       "since cameras are slow machines": "slips-with-the-times",
+       "to give the picture time to dance": "more-is-better"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A voice says “Door closing” at the moment when the door hits your bag.",
+      "a": "the moment: it comes too late",
+      "no": {
+       "the voice: a deeper one is better": "more-is-better",
+       "the words: they are not polite": "more-is-better"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A counter shows how many letters are left: “12 left … 3 left … 0 left”.",
+      "a": "finding out at the end that it is too long",
+      "no": {
+       "thinking about what you want to write": "more-is-better",
+       "reading the text once more": "forgets-the-end"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "First visit: “Swipe left to delete.” On the 50th visit it still says so and covers half of the page.",
+      "a": "the loop: show it a few times only",
+      "no": {
+       "the trigger: swipe right instead": "forgets-the-end",
+       "the feedback: a larger hint": "more-is-better"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A scale shows 0.0 grams, then dots, then 252 grams.",
+      "a": "They say: I am still measuring.",
+      "no": {
+       "They say: something is broken.": "one-sense-only",
+       "They make the bowl lighter.": "forgets-the-rule"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Four lines about a door bell:\n1 You press.\n2 It rings once, however long you press.\n3 You hear it inside, and a lamp blinks slowly once.\n4 ?",
+      "a": "It is ready again after two seconds.",
+      "no": {
+       "You press the button with one finger.": "forgets-the-end",
+       "The bell has a clear, high tone.": "forgets-the-end"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A small lamp flashes ten times a second when the printer is out of paper.",
+      "a": "the flashing: it can harm some people",
+      "no": {
+       "the color: yellow is easier to see": "more-is-better",
+       "the place: it should sit on top": "one-sense-only"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A light switch in the hall clicks when pressed. The lamp is up in the attic.",
+      "a": "whether the lamp is on",
+      "no": {
+       "whether the switch has moved": "one-sense-only",
+       "whether you have pressed it": "one-sense-only"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two plans for “task done”:\nA: a check mark, 0.2 seconds.\nB: a parade over the whole screen, 3 seconds.\nYou finish 20 tasks a day.",
+      "a": "56 seconds",
+      "no": {
+       "2.8 seconds": "slips-with-the-times",
+       "60 seconds": "slips-with-the-times"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A tester says about the new switch: “What animation? It just worked.”",
+      "a": "It did its job and kept out of the way.",
+      "no": {
+       "It failed, for nobody admired it at all.": "more-is-better",
+       "It needs a second color to be seen.": "more-is-better"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-lines-and-a-partner",
+   "can": "four",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a lamp that you can turn on with a hum"
+     },
+     {
+      "x": "a jar of cookies that says who is opening it"
+     },
+     {
+      "x": "a plant pot that asks for water"
+     },
+     {
+      "x": "a school bag that notices a missing book"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "small thing: {x}",
+   "ask": "write four lines: 1 what sets it off; 2 the rule: when does it answer, and when not? 3 what do you see, hear or feel? 4 how does it stop, and what happens next time? | act it: your partner, or your other hand, does the trigger; you are the machine and do only what is written | now try three odd triggers: twice in a row, by accident, not at all for a week | mend the line that failed | say it once more for somebody who cannot see, and once for somebody who cannot hear",
+   "watch": [
+    {
+     "see": "you help out with something that is not written",
+     "means": "you know what you meant, the machine does not",
+     "next": "Write that sentence into line 2."
+    },
+    {
+     "see": "nothing ends it",
+     "means": "line 4 is missing",
+     "next": "Who or what makes it stop?"
+    },
+    {
+     "see": "it answers with sound only",
+     "means": "some people get nothing from it",
+     "next": "Add something to see or to feel."
+    }
+   ],
+   "safety": "Only act and write; build nothing with wires. No flashing lights: fast flashing can set off a seizure in some people."
+  },
+  {
+   "id": "one-small-thing-in-use",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "an alarm clock or the alarm on a phone"
+     },
+     {
+      "x": "the button for pedestrians at a crossing you know: from memory, at your desk"
+     },
+     {
+      "x": "the volume keys of a radio, computer or phone"
+     },
+     {
+      "x": "the bell or door opener of a house"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "look at: {x}",
+   "ask": "write its four parts as you know them: trigger, rule, feedback, loop | which part do you have to guess? | when did it last annoy or mislead you? which part was it? | change only that part, in one sentence | draw it as a strip of three boxes: before, the moment, after | who gains by your change, and who might lose?",
+   "watch": [
+    {
+     "see": "all your changes are new pictures or sounds",
+     "means": "the rule can be at fault as well",
+     "next": "Ask what counts and when."
+    },
+    {
+     "see": "the change helps you and disturbs others",
+     "means": "a small thing also lives among people",
+     "next": "Let each person choose, or make it quieter."
+    },
+    {
+     "see": "you cannot name a loop",
+     "means": "many small things simply stop after one time",
+     "next": "Write “once, then ready again”."
+    }
+   ],
+   "safety": "Look only at things you use every day. Leave switches in the wall, smoke alarms and emergency buttons alone. Do not go to the road for this card."
+  }
+ ],
+ "left_out": {
+  "feedback in a whole program": "feedback-and-interaction-design",
+  "how things move": "motion-design-and-animation-principles",
+  "states of a button": "ui-design-fundamentals"
+ },
+ "sources": [
+  "https://www.nngroup.com/articles/microinteractions/ (opened: trigger and feedback; user or system can be the trigger; a static picture and a whole flow are none)",
+  "https://www.nngroup.com/articles/response-times-3-important-limits/ (opened by teen44)",
+  "https://blog.adobe.com/en/publish/2016/04/19/microinteractions-and-their-macro-effect-on-user-experience-part-1 (opened by the first checker: Dan Saffer’s four parts: trigger, rules, feedback, loops and modes; loops: how long, whether it repeats, how it changes)",
+  "https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html (opened by teen44)"
+ ],
+ "lines": {
+  "part": "Small things with one task. Which part does this sentence tell you about?",
+  "part.t": "Up to here nothing has happened yet. This is what gets it going.",
+  "part.r": "Nobody sees this sentence. It decides what the machine does and what it leaves alone.",
+  "part.f": "You can see, hear or feel it. It tells you that something has happened.",
+  "part.l": "It speaks of the time after the first answer: going on, repeating, stopping, or getting used to you.",
+  "small.i1": "Is it a micro-interaction?",
+  "small.i1.why": "Something must set it off, and something must answer.",
+  "small.i2": "Is it a micro-interaction?",
+  "small.i2.why": "Inside it there are many small ones, such as the check mark behind a date.",
+  "small.i3": "Which part has to be thought over?",
+  "small.i3.why": "The light answers rightly to each clap. The rule should say what counts, such as “two claps, then silence”.",
+  "small.i4": "Which part was forgotten?",
+  "small.i4.why": "It started and it can be heard. No one said how long. Five minutes of ringing might be enough.",
+  "small.i5": "What keeps it from running all night because of a fallen towel?",
+  "small.i5.why": "The towel looks like a hand. A longest time ends it in any case.",
+  "small.i6": "How does that feel?",
+  "small.i6.why": "50 milliseconds are half of a tenth of a second. Up to about a tenth feels immediate.",
+  "small.i7": "How long does Sam wait in a day?",
+  "small.i7.why": "30 times 2 seconds are 60 seconds.",
+  "small.i8": "How many of them would fit into one second, one after the other?",
+  "small.i8.why": "One second has 1,000 milliseconds, and 1,000 divided by 200 is 5.",
+  "small.i9": "What would you change?",
+  "small.i9.why": "People have to notice it, read it and decide. That takes several seconds, and for some people more.",
+  "small.i10": "When should it tell you?",
+  "small.i10.why": "An early hint prevents the slip. Later you would have to come back and do it again.",
+  "small.i11": "What went wrong with the rule?",
+  "small.i11.why": "Wait until the person leaves the field. Nobody can type a whole name in one stroke.",
+  "small.i12": "What does the short stop tell you?",
+  "small.i12.why": "It is felt in the hand, so you need no screen. Of course the maker must tell you once what it means.",
+  "small.i13": "Who gets no answer from it?",
+  "small.i13.why": "Two forms, two words or a click would tell them as well.",
+  "small.i14": "What is missing?",
+  "small.i14.why": "A light in a bag helps nobody. A short buzz does.",
+  "small.i15": "Whom does this small thing serve?",
+  "small.i15.why": "Nothing real is lost if it goes out. A fair app lets you rest without a threat.",
+  "small.i16": "What would a fair maker add?",
+  "small.i16.why": "Without an end nothing tells you to stop. You should decide, and not the loop.",
+  "small.i17": "Which change respects the people in the house?",
+  "small.i17.why": "They live with it. A small lamp can carry the news as well.",
+  "small.i18": "What would you keep?",
+  "small.i18.why": "One sign that the tap has arrived is enough. The other three get in the way by the tenth tap.",
+  "small.i19": "What should answer at once?",
+  "small.i19.why": "The room is slow. The sign that your wish has arrived must not be.",
+  "small.i20": "What is worse than no feedback?",
+  "small.i20.why": "You rely on it and close the page. The rule must be: say “Saved” only after it is done.",
+  "small.i21": "Why is the trigger so slow here?",
+  "small.i21.why": "A quick touch happens by accident. Holding for three seconds hardly does.",
+  "small.i22": "What is wrong?",
+  "small.i22.why": "A warning must leave time to act. Two or three seconds before would help.",
+  "small.i23": "What does it spare you?",
+  "small.i23.why": "It tells you while you can still change the sentence.",
+  "small.i24": "Which part should change?",
+  "small.i24.why": "What helps a newcomer is in the way of somebody who has known it for weeks.",
+  "small.i25": "What are the dots good for?",
+  "small.i25.why": "Without them you might read off a number that is not yet settled.",
+  "small.i26": "Which line 4 completes the plan?",
+  "small.i26.why": "Line 4 is the loop: what happens afterward and next time.",
+  "small.i27": "What is the first thing to change?",
+  "small.i27.why": "Fast flashing can set off a seizure in some people. A lamp that simply stays on says the same.",
+  "small.i28": "What does the click not tell you?",
+  "small.i28.why": "The click answers for the switch only. A tiny light beside it could answer for the lamp.",
+  "small.i29": "How much longer does B take you in a day?",
+  "small.i29.why": "B takes 60 seconds, A takes 4. The difference is 56.",
+  "small.i30": "What does the maker learn?",
+  "small.i30.why": "Nobody comes to a switch to admire it. The task is what counts."
+ }
+}

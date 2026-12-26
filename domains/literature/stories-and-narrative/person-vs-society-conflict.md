@@ -17,61 +17,90 @@ status: draft
 # Person vs. Society: Conflict With Social Systems
 
 ## Core Idea
-Person vs. society conflict occurs when a character opposes or is oppressed by their social environment—laws, customs, prejudice, institutions, or cultural norms. The character may resist unjust rules, fight discrimination, or struggle to fit in, while society (or its representatives) resists their challenge or refuses to accommodate them.
+In person against society, something that many people share stands in a character’s way. It can be a written rule, a custom that nobody has written down or a fixed opinion about certain people. One person often speaks for it, so ask whether the next one would say the same. In the end the community may change, or the character may give way or leave. Both may also stay as they are.
 
 ## How It's Best Learned
-Identify stories involving characters who clash with their society or social norms. What aspect of society does the character oppose or challenge? How does society respond? Is the conflict resolved through the character changing, society changing, or both remaining in tension?
+You can do this alone or with any partner.
+
+1. Write what the character wants, or who the character is.
+2. Find what many people share: a rule, a custom or an opinion.
+3. Find the person who speaks for it. Swap them for somebody friendly. Does anything change?
+4. Name the form. Could one look it up? Do all keep to it without a law? Is it about certain people?
+5. Look for the reason behind the rule, and for the person it hits.
+6. Look at the end. Who has moved?
+
+If you are stuck, ask what would happen if the character did it on the market square at noon.
 
 ## Common Misconceptions
-- Thinking person-vs-society conflict must be overtly political; it can involve social expectations, conformity, or fitting in.
-- Confusing society with individual characters; society conflict is about systems and collective norms, even if represented through individual characters.
-- Assuming the character must be fighting against society; sometimes the conflict is about finding one's place within society's rules.
+- “It needs a revolution.” To eat soup too early or to wear the wrong color can be enough.
+- “The aunt is the opponent.” If all the aunts say the same, it is the custom.
+- “The community is always wrong.” A rule against fire on a dry hill protects people, and still it stands in somebody’s way.
+- “A custom is a law.” Nobody can look a custom up, and it can be stronger than a law.
+- “In the end one hero changes everybody.” Mostly a second and a third person have to join, and sometimes nothing changes.
 
 ## Questions
 
 ```yaml
-- question: In a story, a young person has an unconventional career dream that their entire family, community, and culture consider frivolous and shameful. Every institution around them—family, school, media, peers—sends the message that this dream is foolish and they should abandon it. The character experiences loneliness, pressure, and constant discouragement. Is this person vs. society conflict?
+- question: "In the harbor sons learn the trade of their fathers. Joost wants to make clocks. “And the nets?” everybody asks. What stands in his way?"
   type: multiple-choice
   options:
-  - No, because it's just about family pressure
-  - Yes, this is person vs. society conflict. While represented through family and individuals, the conflict is really about social norms and expectations. Society (through multiple channels—family, peers, culture) collectively pressures conformity. The character opposes not individual people but a system of beliefs and expectations
-  - This is just normal disagreement
-  - Person vs. society requires government
+  - "A written law"
+  - "A custom"
+  - "His father’s hatred"
+  - "The sea"
   answer: 1
-  explanation: Person vs. society conflict is about systems and collective norms, even when represented through individual characters. A character resisting cultural expectations or social pressure is fighting society, not just individuals. Understanding this distinction shows how personal stories can reflect larger social forces.
+  explanation: "Nobody has written it down, and everybody expects it. That is a custom."
 
-- question: A character lives in a society with strict rules about behavior, dress, and social role. Rather than actively rebelling, the character carefully navigates these rules, eventually finding spaces where they can be themselves within acceptable boundaries. They don't revolutionize society, but they find their place. Is this person vs. society conflict?
+- question: "How can you test whether the guard at the gate or the rule is the obstacle?"
   type: multiple-choice
   options:
-  - No, because they don't rebel openly
-  - Yes, this is person vs. society conflict. The character is in tension with social expectations, though they resolve it through adaptation and navigation rather than rebellion. Not all person vs. society conflict involves overthrowing systems. Sometimes it's about finding authentic expression within constraints, or about gradual change from within
-  - Conflict requires confrontation
-  - The character must reject society
-  answer: 1
-  explanation: Person vs. society conflict doesn't require overt rebellion. A character can resist society's norms subtly, navigate constraints creatively, or find ways to maintain identity within social boundaries. All of these are person vs. society conflict because the character is in tension with social expectations.
+  - "Ask whether the guard is friendly"
+  - "Ask whether the rule is fair"
+  - "Look at how the story ends"
+  - "Put another guard there and see"
+  answer: 3
+  explanation: "If the next guard would do the same, the rule is in the way. A friendly guard can still have to say no."
 
-- question: 'True or False: Person vs. society conflict is always about an individual fighting against an unjust system.'
+- question: "In a story of person against society, the community must be in the wrong."
   type: true-false
   answer: false
-  explanation: Not all person vs. society conflicts are about justice. A character might conflict with society because they don't fit in, or because they have unconventional values, or because they're trying to understand their place in the world. The conflict can be about injustice, but it can also be about identity, belonging, or individual difference.
+  explanation: "A ban on fires on a dry hill protects the village. It can still stand between a character and what she wants."
 
-- question: 'True or False: In person vs. society conflict, the society must be the villain or clearly wrong.'
+- question: "The village still walks to the right, and Rosa now lives in another country. In this ending the community has not changed."
   type: true-false
-  answer: false
-  explanation: Society's norms can be reasonable, even if they conflict with a character's desires. A society might have rules that protect people but limit individual freedom. A character might have legitimate dreams that conflict with reasonable social expectations. The conflict is genuine even if neither side is simply 'right' or 'wrong.'
+  answer: true
+  explanation: "She has gone elsewhere. The next person who walks to the left will have the same trouble."
 
-- question: A character from a marginalized group experiences discrimination, prejudice, and barriers in every institution—schools reject them, employers won't hire them, laws restrict them, media portrays them stereotypically. Throughout the story, the character cannot overcome these systemic obstacles through individual effort. By the end, they haven't changed society or 'won,' but they've found community with others facing the same barriers and are working collectively for change. How does this resolution reflect the nature of person vs. society conflict?
+- question: "How does a custom differ from a law? Give an example of your own."
   type: short-answer
-  answer: 'This shows that person vs. society conflict often can''t be resolved by an individual alone. The character can''t change society through personal effort or willpower—the barriers are systemic and collective. However, recognizing that others face the same obstacles and building community leads to a different kind of resolution: moving from individual struggle to collective action. This reflects reality: people oppressed by society find power through connection and solidarity. The resolution isn''t victory but transformation of the struggle from individual burden to shared work.'
-  explanation: This tests understanding that person vs. society conflict reflects real power dynamics. When a person fights entrenched social systems, individual heroism often can't solve the problem. Meaningful resolution often involves recognizing limits of individual action and moving toward collective change. This is more sophisticated than simple 'hero defeats villain' storytelling.
+  answer: "A law is written down, and somebody checks it. A custom is what everybody does without a law, for example taking off one’s shoes at the door."
+  explanation: "Both can stand in a character’s way. One can look up a law, but one learns a custom by breaking it."
 ```
 
 ## Explainer
 
-Person vs. society conflict places a character against forces larger than any individual—cultural norms, laws, institutions, prejudice, and collective expectations. These forces are powerful precisely because they're systemic and collective. A character can win against an individual antagonist; winning against society is far harder because society is dispersed, defended by multiple institutions, and often accepted without question by most people.
+After a month, Minh takes the yellow scarf out of the drawer. One wears black for a year, say the aunts. No law forbids yellow.
 
-Importantly, society in this conflict isn't abstract. It's represented through concrete institutions and individuals who enforce its norms. A teacher upholding unfair rules, a boss refusing to hire based on prejudice, family members enforcing expectations—these represent society's power. Yet society itself is larger than these individuals. The character might escape one unfair teacher but encounter the same system elsewhere. This is what makes person vs. society conflict difficult: you can resist individuals, but the system that created them persists.
+In person against society, something that many people share stands in the way of a character. “Society” here means the rules, customs and opinions of a community.
 
-Person vs. society conflict explores what happens when individual desires or identity conflict with collective norms. The character might be fighting injustice (resisting discrimination, opposing unjust laws), or they might simply be different (wanting unconventional things, having unconventional identity). Either way, the conflict shows what it costs to resist or not fit in. Some characters rebel openly; some navigate carefully within constraints; some find subtler ways to express difference. All of these are valid responses to person vs. society conflict.
+It takes three forms. One is a written rule: no boats before the first of May. One is a custom: black for a year. One is a fixed opinion about certain people, also called prejudice. They count the spoons when a pirate’s granddaughter comes aboard.
 
-Resolutions to person vs. society conflict vary widely. Sometimes society changes, sometimes the character adapts, sometimes they remain in tension. Some stories show individual characters changing society (though this often underestimates how entrenched systems are); others show characters finding community and solidarity; others show characters accepting limits while maintaining dignity; still others show irreconcilable tension. Each resolution teaches something about how individuals relate to social systems, what change requires, and what it costs to maintain authenticity under pressure to conform.
+A rule needs somebody to speak for it. So there is often a face at the gate. To test this, swap the person. If the next one says the same, the rule is in the way.
+
+Here is an example.
+
+“The jury reads the names before it looks at the pictures. Greta’s name sounds like the wrong side of the river.”
+
+Step 1: she wants her picture to be seen.
+
+Step 2: the jury stands in the way.
+
+Step 3: another jury from the same town would do the same.
+
+Step 4: no rule says so, and it is about certain people. So it is an opinion.
+
+Step 5: it could end in several ways. The jury covers the names: the community changes. She signs with another name: she gives way. She shows the picture in another town: she leaves. She sends it in a fifth time: nothing is settled.
+
+Who is right? The kind of conflict does not tell. A rule can protect, can be old or can be unjust. Ask for its reason, and ask whom it hits.
+
+Such stories can come close to what real people live through. In history many have been shut out by law and custom. One person alone could seldom change it, and many together sometimes did.

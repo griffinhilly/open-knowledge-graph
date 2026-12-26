@@ -1,0 +1,127 @@
+{
+ "title": "Empathy",
+ "intro": "You are learning how to understand somebody unlike you by asking and listening, not only by imagining.",
+ "errors": {
+  "tell-as-a": {
+   "means": "A friendly tone can hide an answer that is already made.",
+   "next": "Ask whether the other one could still say something that surprises the listener."
+  },
+  "tell-as-s": {
+   "means": "It can sound understanding, since the listener talks about feelings.",
+   "next": "Look for the place where the listener could have asked."
+  },
+  "tell-as-p": {
+   "means": "A remark about something hard can sound like pity even when it is not.",
+   "next": "Ask whether the listener would say it like this to somebody they look up to."
+  },
+  "source-as-h": {
+   "means": "The sentence is about Teo, so it can seem to come from him.",
+   "next": "Ask when Teo said or showed it."
+  },
+  "source-as-i": {
+   "means": "Knowledge that is short or a bit vague can feel like a guess.",
+   "next": "Ask whether somebody else told it or wrote it."
+  },
+  "source-as-m": {
+   "means": "A general report can sound as if it were about one person.",
+   "next": "Ask whether the sentence would be the same if Teo had never moved in."
+  }
+ },
+ "tasks": {
+  "ask-assume-or-pity": {
+   "title": "Ask, assume, or pity?",
+   "about": "This checks that you can hear whether a listener asks, assumes or looks down."
+  },
+  "how-do-they-know": {
+   "title": "How do you know?",
+   "about": "This checks that you can tell where a piece of knowledge about a person comes from."
+  },
+  "guess-then-ask": {
+   "title": "Guess, then ask",
+   "materials": "paper and pencil",
+   "setup": "Subject: {t}\nQuestions such as: {q}\nAlone, use these invented results of Sami, who guessed for his cousin:\n{n}",
+   "say": "Write ten small questions with two answers each, nothing private.\nBefore asking, write what your partner will say. Note how many guesses you are sure of.\nNow ask, and count.\nCompare the two numbers: how sure, how right?\nWhere did you guess wrong because you would have chosen it yourself?\nFinish the sentence: “Imagining is good for ..., asking is good for ...”",
+   "watch": [
+    {
+     "see": "If you were right less often than you were sure.",
+     "means": "That is the usual result. In a study with couples, those who only imagined were the most overconfident.",
+     "next": "Mark the two guesses that surprised you most and ask why."
+    },
+    {
+     "see": "If you got nearly all right.",
+     "means": "You may know this person well, or the questions were easy.",
+     "next": "Try questions that you have never talked about."
+    },
+    {
+     "see": "If your partner does not want to answer one.",
+     "means": "That is allowed, and it is not rude.",
+     "next": "Cross it out and take another one."
+    },
+    {
+     "see": "If you were sure of few and right in few.",
+     "means": "Then you judged your own knowledge well.",
+     "next": "Write which one question would have told you most."
+    }
+   ],
+   "safety": "Ask about tastes and habits only. Ask nothing about family, faith, body, money or grief.",
+   "values": {
+    "guessed right 5 of 10; was sure of 9": "Sami guessed right 5 of 10 and was sure of 9.",
+    "guessed right 6 of 10; was sure of 8": "Sami guessed right 6 of 10 and was sure of 8.",
+    "guessed right 4 of 10; was sure of 8": "Sami guessed right 4 of 10 and was sure of 8.",
+    "guessed right 5 of 10; was sure of 10": "Sami guessed right 5 of 10 and was sure of 10."
+   }
+  },
+  "a-question-with-a-way-out": {
+   "title": "Leave a way out",
+   "materials": "paper and pencil",
+   "setup": "An invented scene:\n{s}",
+   "say": "What do you know, and what would you only be guessing?\nWrite one question that leaves room for “no.”\nOne way:\n{q}\nNot like this:\n{x}\nWhat makes the difference: the place, the words or who hears it?\nThen change sides. Write what you would like to be asked, and what not.",
+   "watch": [
+    {
+     "see": "If your question can be answered with “I would rather not say.”",
+     "means": "Then the other one is free to choose.",
+     "next": "Add what you will do if the answer is no: you stay friendly."
+    },
+    {
+     "see": "If your question begins with “Why do you people.”",
+     "means": "It asks one person to answer for many.",
+     "next": "Ask about this person: “What is it like for you?”"
+    },
+    {
+     "see": "If you wrote about yourself first: “I had that, too.”",
+     "means": "It can bring you closer, or push the other story aside.",
+     "next": "Put the question first. Tell your own story after, if they want it."
+    },
+    {
+     "see": "If the scene with Rosa is like yours, or somebody wants you to understand why they hurt you.",
+     "means": "That is not an exercise. It has to stop, and a grown-up has to stop it.",
+     "next": "It is not your fault.\nYou may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence.\nCall 911 if there is danger now.\nTell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does.\nTo find the number of child-protection services or to talk it over first, call the Childhelp hotline, 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "If you think of hurting yourself or of not being alive, or you cannot bear it any more.",
+     "means": "It is serious, it is not your fault, and you need not carry it alone.",
+     "next": "Call 911 or go to the emergency room now if you have hurt yourself or are in danger now.\nSwallowed medicine or a cleaning product: call Poison Help, 1-800-222-1222, now. Call 911 if somebody is hard to wake, has a seizure or struggles to breathe.\nGo where another person is, away from anything that could hurt you.\nCall or text 988 in the US, day or night. You can do that yourself, alone, also when you are not sure that it is bad enough.\nThen tell a grown-up you trust right away.\nOutside the US, call your country’s emergency number."
+    }
+   ],
+   "safety": "The people are invented. Nobody has to tell about themselves.",
+   "values": {
+    "you look at him, not at the interpreter: “What is the best way to get your attention?”": "Look at him, not at the interpreter: “What is the best way to get your attention?”",
+    "“Can he read?” said to the interpreter": "Saying to the interpreter, “Can he read?”",
+    "“Are you safe at home? You need not tell me all of it. I will come with you to somebody who can help.”; then a grown-up is told now, also if she asks for silence": "“Are you safe at home? You need not tell me all of it. I will come with you to somebody who can help.”\nThen tell a grown-up now, also if she asks you to keep quiet.",
+     "“Strict parents are normal.”": "Saying, “Strict parents are normal.”"
+   }
+  }
+ },
+ "lines": {
+  "tell": "Somebody tells about their life. What does the listener do with it? Tap one. Then tap the check mark.",
+  "tell.a": "The listener does not know the answer yet and lets the other one tell it.",
+  "tell.s": "The listener puts their own picture in the place of the other one’s story.",
+  "tell.p": "The sentence makes the other one small, as if there were nothing to them but the hard part.",
+  "tell.w1": "The listener puts their own picture in the place of the other one’s story. Some who get up early are cross and some are not. One could ask.",
+  "tell.w2": "The sentence makes the other one small, as if there were nothing to them but the hard part. Shopping is an ordinary thing to do.",
+  "source": "Nadia wants to understand her new neighbor, Teo. Where does this knowledge come from? Tap one. Then tap the check mark.",
+  "source.h": "Teo said, wrote or showed it himself, so it is about him.",
+  "source.i": "Nadia worked it out from herself. It may be right, and nobody has checked it.",
+  "source.m": "It is about people in general. Teo may be like that or quite different."
+ }
+}

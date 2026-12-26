@@ -23,40 +23,77 @@ status: validated
 # Meaning and Reference: Core Distinctions
 
 ## Core Idea
-The core puzzle of meaning is that words seem to stand for things in the world (reference), yet the meaning of a word is not simply its referent—the word 'morning star' and 'evening star' refer to the same object but have different meanings. We must distinguish between what a word refers to and what the word means.
+An expression can pick out a thing, and that thing is its reference. It does so in some way, which is called its sense. “The capital of France” goes by government, and “the city with the Eiffel Tower” goes by a building. So two expressions can lead to one thing and still tell you different things. That is why you can learn something when you hear that both are one.
+
+## How It's Best Learned
+
+You can do this alone or with any partner.
+
+1. Take one thing, such as your street or the moon.
+2. Write three expressions for it.
+3. Write beside each which way it gets there.
+4. Make a sentence about the thing and swap the expressions. Is it still true?
+5. Make a sentence that begins “Sam believes that” and swap again. Sam does not know that they are one.
+6. Say in your own words what changed.
+
+If you are stuck, imagine a detective who looks for the masked man and has tea with the same man every day.
+
+## Common Misconceptions
+
+- “Same thing, same meaning.” “7 + 5” and “20 - 8” lead to one number in two ways.
+- “Other words, other thing.” “Car” and “automobile” differ in sound only.
+- “You may always swap two names for one thing.” Not after “believes,” “knows,” “hopes” or “is afraid of.”
+- Some say “If a description picks out somebody else today, its meaning has changed.” The rule is the same, and the world has moved.
+- You may hear “It is settled that names have a sense.” Philosophers still argue about it.
 
 ## Questions
 
 ```yaml
-- question: "'Morning star' and 'evening star' both refer to Venus. What does Frege's puzzle about these expressions show?"
+- question: "Which pair leads to one thing in two different ways?"
   type: multiple-choice
   options:
-    - "That proper names are ambiguous and should be avoided in philosophical argument"
-    - "That two expressions can refer to the same object while differing in meaning, so meaning cannot simply be reference"
-    - "That astronomical terms have no precise meaning without empirical verification"
-    - "That co-referring expressions are always interchangeable in any context"
-  answer: 1
-  explanation: "If meaning were just reference, 'morning star = evening star' would be as trivially uninformative as 'Venus = Venus.' But it was a substantive discovery that these expressions pick out the same planet. This shows that expressions can share a referent while conveying different information — meaning must involve more than reference alone."
+    - "“car” and “automobile”"
+    - "“the bank” beside a river and “the bank” that holds your money"
+    - "“the capital of France” and “the city with the Eiffel Tower”"
+    - "“my brother” and “my sister”"
+  answer: 2
+  explanation: "Both lead to Paris, one by the government, one by a tower. “Car” and “automobile” do not differ in the way, only in sound."
 
-- question: "The meaning of a proper name like 'Aristotle' is simply the individual it picks out in the world."
+- question: "“The tallest girl in the class” can pick out another girl next year, although the words mean the same."
   type: true-false
-  answer: false
-  explanation: "This is the 'direct reference' view, which many philosophers reject on grounds of Frege's puzzle and related problems. If meaning were just reference, then 'Aristotle' and any other term referring to Aristotle would be semantically identical, and 'Aristotle is Aristotle' would be just as informative as 'Aristotle was a philosopher' — clearly they aren't. Frege argued we need sense (mode of presentation) in addition to reference to explain informational content."
+  answer: true
+  explanation: "The words give a rule. Who fits the rule can change."
 
-- question: "Why does the fact that 'Lois believes Superman can fly' can be true while 'Lois believes Clark Kent can fly' is false matter for the theory of meaning?"
+- question: "Lois believes that Superman can fly. She does not know that Clark Kent is Superman. Does she believe that Clark Kent can fly?"
   type: short-answer
-  answer: "If meaning were just reference, substituting co-referring terms should always preserve truth. But 'Superman' and 'Clark Kent' refer to the same person, yet substituting one for the other in belief contexts changes truth value. This shows that meaning involves more than reference — cognitive or descriptive content (how an expression presents its referent) must also be part of meaning."
-  explanation: "This is the problem of substitution failure in intensional (belief, desire, knowledge) contexts. It is one of the strongest arguments that we need a notion of meaning beyond reference — something like Frege's sense or a descriptive content — to explain why co-referring terms are not always interchangeable."
+  answer: "She would not say so. The two names lead to one man, but in different ways, and she does not know that they meet."
+  explanation: "In a sentence about what somebody believes, the way in which a thing is given matters."
 ```
 
 ## Explainer
 
-Philosophy of language begins with an observation that seems obvious but turns out to be puzzling: words stand for things. "Paris" stands for a city, "red" applies to red things, "runs" is true of things that run. This relationship between language and world is called reference. But if you examine it carefully, reference alone cannot be all there is to meaning — and the morning star/evening star example makes this vivid.
+A detective is hunting the masked thief. Each evening the detective plays chess with the night porter. The detective does not know that these two are one man.
 
-"Morning star" and "evening star" both refer to the planet Venus. If meaning just *were* reference, these two phrases would mean exactly the same thing, and the statement "the morning star is the evening star" would be as trivially true as "Venus is Venus." But that's not how it seems. Ancient astronomers who discovered that the bright object visible in the pre-dawn sky and the bright object visible after sunset were the same planet were learning something — it was a real discovery, not a verbal tautology. Two expressions, one referent, different meanings. Frege's conclusion: meaning and reference are distinct.
+Here are two expressions, meaning words that pick something out: “the masked thief” and “the night porter.” Both pick out one man.
 
-The distinction Frege drew — between *sense* (how an expression presents its referent, its mode of presentation) and *reference* (the object picked out) — will become central when you study his Sinn und Bedeutung. For now, the key intuition is that the sense of "morning star" is something like *the celestial body visible in the morning sky*, while the sense of "evening star" is *the celestial body visible in the evening sky*. They present the same object under different descriptions. Knowing both senses and knowing that they refer to the same thing is knowing something extra.
+What an expression picks out is called its reference. The way in which it picks it out is called its sense. Gottlob Frege proposed this in 1892.
 
-This distinction has cascading consequences. If meaning were just reference, substituting one co-referring term for another should never change truth value. But consider: "Lois believes Superman can fly" can be true while "Lois believes Clark Kent can fly" is false, even though Superman and Clark Kent are the same person. Substituting co-referring names inside belief reports can change whether the report is true. This *substitution failure* is one of the most powerful arguments that meaning involves more than reference — some further descriptive or cognitive content that tracks how the referent is presented to the believer.
+Watch what happens when you swap one expression for the other.
 
-Reference works differently for different kinds of expressions, and distinguishing them is part of the foundational toolkit for philosophy of language. Singular terms (proper names, definite descriptions like "the tallest building") pick out individual objects. General terms ("human," "red") apply to or are true of many things. Predicates express properties. These all "refer" in different senses of that word, and getting clear on the distinctions is the groundwork for everything that follows — Frege's full theory, Russell's puzzles about "the present King of France," and eventually Kripke's challenge to the whole descriptivist tradition.
+First, start with “The thief limps.” Swap, and you get “The night porter limps.” It is still true, because it is one leg.
+
+Second, start with “The detective wants to catch the thief.” Swap, and you get “The detective wants to catch the night porter.” The detective would shake his head.
+
+Third, what is different? The second sentence reports how he sees things. In such a sentence the way counts, and not only the man.
+
+This gives three kinds of pairs.
+
+Some have the same way and the same thing, such as “twelve” and “a dozen.”
+
+Some have two ways and one thing, such as “7 + 5” and “20 - 8.”
+
+Some have two things, such as “I” said by Lena and “I” said by Omar.
+
+Descriptions can also wander. “The tallest girl in the class” may be Ana today and Kim next year. The rule in the words has stayed the same, but somebody else fits it.
+
+Are names like that? Some thinkers say that a name, too, has a sense of its own. Others, among them Saul Kripke, say that a name is tied to its bearer, the one who has it. Even if Everest were not the highest mountain, it would still be Everest. The matter is open.

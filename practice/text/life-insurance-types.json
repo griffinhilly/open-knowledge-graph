@@ -1,0 +1,262 @@
+{
+ "title": "Kinds of life insurance",
+ "intro": "You are learning what life insurance pays for and how three kinds differ. You also learn who may not need it at all.",
+ "errors": {
+  "needs-only": {
+   "means": "You may have left out what is there already.",
+   "next": "What is there already?"
+  },
+  "forgets-the-debts": {
+   "means": "You may have left out the debts.",
+   "next": "What else has to be paid?"
+  },
+  "adds-the-savings": {
+   "means": "You may have added the savings instead of taking them off.",
+   "next": "Do savings make the gap larger or smaller?"
+  },
+  "one-year-only": {
+   "means": "You may have counted one year or one month only.",
+   "next": "For how many years?"
+  },
+  "month-for-year": {
+   "means": "You may have given the price of a month for a whole year.",
+   "next": "How many months has a year?"
+  },
+  "forgets-the-loan": {
+   "means": "You may have left out the loan on the policy.",
+   "next": "What comes off before it is paid?"
+  },
+  "gives-the-loan": {
+   "means": "You may have given the loan, not what is left for the family.",
+   "next": "What is left for the family?"
+  },
+  "takes-off-too-much": {
+   "means": "You may have used a number that has nothing to do with the payout.",
+   "next": "Which of them has to do with the payout?"
+  },
+  "mixes-the-types": {
+   "means": "You may have swapped two kinds of policy with names that sound alike.",
+   "next": "How long does it last, and can the price change?"
+  },
+  "money-back": {
+   "means": "You may think that the money paid in comes back.",
+   "next": "What was bought: a sum, or cover for a time?"
+  },
+  "everybody-needs-it": {
+   "means": "You may think that everybody needs a policy.",
+   "next": "Who would lack money if this person were gone?"
+  },
+  "worth-of-a-person": {
+   "means": "You may think that the sum says what a person is worth.",
+   "next": "What is the money for?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again: what follows from it?"
+  },
+  "whichkindofpolicy-as-t": {
+   "means": "You may take every policy with an end for term life.",
+   "next": "Is the end fixed from the start, and is nothing saved?"
+  },
+  "whichkindofpolicy-as-w": {
+   "means": "You may take every policy with a saved part for whole life.",
+   "next": "Is the price fixed for good?"
+  },
+  "whichkindofpolicy-as-u": {
+   "means": "You may take every policy that is meant for life for universal life.",
+   "next": "Can the owner change what is paid in?"
+  },
+  "whichkindofpolicy-as-a": {
+   "means": "You may have thought of one kind and not checked the other two.",
+   "next": "Would it be wrong for one of the others?"
+  }
+ },
+ "tasks": {
+  "which-kind-of-policy": {
+   "title": "Which kind of policy?",
+   "about": "This checks that you can tell the three kinds apart."
+  },
+  "gap-price-payout": {
+   "title": "Gap, price and payout",
+   "about": "This checks that you can work out a gap, a price or what a family gets."
+  },
+  "who-leans-on-whom": {
+   "title": "Who leans on whom?",
+   "about": "This checks that you can tell when money would be missing, and what a policy does."
+  },
+  "who-leans-on-whom-map": {
+   "title": "Draw who helps whom",
+   "materials": "Paper and pencil.",
+   "setup": "An invented family, all alive and well:\n{p}",
+   "say": "1. Write each name in a circle.\n2. Draw an arrow from each person to the ones they help with money. Use another color for help with work or care.\n3. Look for the circle with the most arrows going out. What would be missing for a while without this help?\n4. Work out the gap with this sheet. It is yearly need times years, plus debts and other costs, less savings.\n{s}\n5. Compare:\n{k}\n6. Now this happens:\n{e}\n7. Draw the arrows anew. Does the gap get larger or smaller?\n8. Write one kind of help on the map that no insurance could replace.",
+   "watch": [
+    {
+     "see": "If only pay has arrows:",
+     "means": "Care and work at home help as well.",
+     "next": "Draw them in the second color."
+    },
+    {
+     "see": "If the savings made the gap larger:",
+     "means": "The savings are there already.",
+     "next": "Take them off."
+    },
+    {
+     "see": "If somebody with no arrows got a policy:",
+     "means": "Maybe you gave one because everybody else had one.",
+     "next": "Ask who would lack money without this person."
+    },
+    {
+     "see": "If the map makes you sad:",
+     "means": "That can happen, and it is all right.",
+     "next": "Stop, and talk with somebody you trust."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home. Take an invented family, never your own. Whoever has lost somebody, or feels sad, may skip this and talk with a person they trust.",
+   "values": {
+    "Mara drives a truck; Jon looks after their two small children": "Mara drives a truck.\nJon looks after their two small children.",
+    "Teo lives alone; he sends his parents 200 dollars a month": "Teo lives alone.\nHe sends his parents 200 dollars a month.",
+    "Gran Ada, 77; her children earn, her apartment is paid for": "Gran Ada, 77.\nHer children earn, her apartment is paid for.",
+    "Rui and Sam both earn; they pay off a house": "Rui and Sam both earn.\nThey pay off a house."
+   }
+  }
+ },
+ "lines": {
+  "whichkindofpolicy": "An ordinary life insurance policy. Which kind does this sentence belong to? Tap one. Then tap the check mark.",
+  "whichkindofpolicy.t": "It covers a set number of years and saves nothing.",
+  "whichkindofpolicy.w": "It is meant for life, with a fixed price and savings that grow by a rule.",
+  "whichkindofpolicy.u": "Price and benefit can be moved within limits.",
+  "whichkindofpolicy.a": "It holds for every life insurance.",
+  "gappricepayout.i1": "How large is the gap? Tap one. Then tap the check mark.",
+  "gappricepayout.i1.why": "5 times 11,000 is 55,000.\n55,000 plus 7,000 is 62,000.\n62,000 less 7,000 is 55,000.",
+  "gappricepayout.i2": "How much is paid in over the whole term? Tap one. Then tap the check mark.",
+  "gappricepayout.i2.why": "12 times 64 is 768.\n10 times 768 is 7,680.",
+  "gappricepayout.i3": "How much is paid out? Tap one. Then tap the check mark.",
+  "gappricepayout.i3.why": "10,500 plus 400 is 10,900.\n30,000 less 10,900 is 19,100.",
+  "gappricepayout.i4": "How large is the gap? Tap one. Then tap the check mark.",
+  "gappricepayout.i4.why": "10 times 10,000 is 100,000.\n100,000 plus 13,000 is 113,000.\n113,000 less 14,000 is 99,000.",
+  "gappricepayout.i5": "How much is paid in over the whole term? Tap one. Then tap the check mark.",
+  "gappricepayout.i5.why": "12 times 40 is 480.\n20 times 480 is 9,600.",
+  "gappricepayout.i6": "How much is paid out? Tap one. Then tap the check mark.",
+  "gappricepayout.i6.why": "8,500 plus 750 is 9,250.\n200,000 less 9,250 is 190,750.",
+  "gappricepayout.i7": "How large is the gap? Tap one. Then tap the check mark.",
+  "gappricepayout.i7.why": "4 times 12,000 is 48,000.\n48,000 plus 17,000 is 65,000.\n65,000 less 17,000 is 48,000.",
+  "gappricepayout.i8": "How much is paid in over the whole term? Tap one. Then tap the check mark.",
+  "gappricepayout.i8.why": "12 times 51 is 612.\n20 times 612 is 12,240.",
+  "gappricepayout.i9": "How much is paid out? Tap one. Then tap the check mark.",
+  "gappricepayout.i9.why": "9,500 plus 650 is 10,150.\n190,000 less 10,150 is 179,850.",
+  "gappricepayout.i10": "How large is the gap? Tap one. Then tap the check mark.",
+  "gappricepayout.i10.why": "6 times 8,000 is 48,000.\n48,000 plus 11,000 is 59,000.\n59,000 less 20,000 is 39,000.",
+  "gappricepayout.i11": "How much is paid in over the whole term? Tap one. Then tap the check mark.",
+  "gappricepayout.i11.why": "12 times 78 is 936.\n30 times 936 is 28,080.",
+  "gappricepayout.i12": "How much is paid out? Tap one. Then tap the check mark.",
+  "gappricepayout.i12.why": "12,000 plus 300 is 12,300.\n140,000 less 12,300 is 127,700.",
+  "gappricepayout.i13": "How large is the gap? Tap one. Then tap the check mark.",
+  "gappricepayout.i13.why": "3 times 19,000 is 57,000.\n57,000 plus 17,000 is 74,000.\n74,000 less 19,000 is 55,000.",
+  "gappricepayout.i14": "How much is paid in over the whole term? Tap one. Then tap the check mark.",
+  "gappricepayout.i14.why": "12 times 42 is 504.\n10 times 504 is 5,040.",
+  "gappricepayout.i15": "How much is paid out? Tap one. Then tap the check mark.",
+  "gappricepayout.i15.why": "14,000 plus 300 is 14,300.\n135,000 less 14,300 is 120,700.",
+  "gappricepayout.i16": "How large is the gap? Tap one. Then tap the check mark.",
+  "gappricepayout.i16.why": "8 times 8,000 is 64,000.\n64,000 plus 27,000 is 91,000.\n91,000 less 3,000 is 88,000.",
+  "gappricepayout.i17": "How much is paid in over the whole term? Tap one. Then tap the check mark.",
+  "gappricepayout.i17.why": "12 times 53 is 636.\n15 times 636 is 9,540.",
+  "gappricepayout.i18": "How much is paid out? Tap one. Then tap the check mark.",
+  "gappricepayout.i18.why": "1,000 plus 650 is 1,650.\n120,000 less 1,650 is 118,350.",
+  "gappricepayout.i19": "How large is the gap? Tap one. Then tap the check mark.",
+  "gappricepayout.i19.why": "5 times 17,000 is 85,000.\n85,000 plus 10,000 is 95,000.\n95,000 less 14,000 is 81,000.",
+  "gappricepayout.i20": "How much is paid in over the whole term? Tap one. Then tap the check mark.",
+  "gappricepayout.i20.why": "12 times 62 is 744.\n10 times 744 is 7,440.",
+  "gappricepayout.i21": "How much is paid out? Tap one. Then tap the check mark.",
+  "gappricepayout.i21.why": "7,000 plus 400 is 7,400.\n45,000 less 7,400 is 37,600.",
+  "gappricepayout.i22": "How large is the gap? Tap one. Then tap the check mark.",
+  "gappricepayout.i22.why": "6 times 10,000 is 60,000.\n60,000 plus 25,000 is 85,000.\n85,000 less 24,000 is 61,000.",
+  "gappricepayout.i23": "How much is paid in over the whole term? Tap one. Then tap the check mark.",
+  "gappricepayout.i23.why": "12 times 30 is 360.\n30 times 360 is 10,800.",
+  "gappricepayout.i24": "How much is paid out? Tap one. Then tap the check mark.",
+  "gappricepayout.i24.why": "8,000 plus 150 is 8,150.\n105,000 less 8,150 is 96,850.",
+  "gappricepayout.i25": "How large is the gap? Tap one. Then tap the check mark.",
+  "gappricepayout.i25.why": "13 times 18,000 is 234,000.\n234,000 plus 25,000 is 259,000.\n259,000 less 21,000 is 238,000.",
+  "gappricepayout.i26": "How much is paid in over the whole term? Tap one. Then tap the check mark.",
+  "gappricepayout.i26.why": "12 times 27 is 324.\n30 times 324 is 9,720.",
+  "gappricepayout.i27": "How much is paid out? Tap one. Then tap the check mark.",
+  "gappricepayout.i27.why": "13,000 plus 300 is 13,300.\n90,000 less 13,300 is 76,700.",
+  "gappricepayout.i28": "How large is the gap? Tap one. Then tap the check mark.",
+  "gappricepayout.i28.why": "11 times 18,000 is 198,000.\n198,000 plus 15,000 is 213,000.\n213,000 less 7,000 is 206,000.",
+  "gappricepayout.i29": "How much is paid in over the whole term? Tap one. Then tap the check mark.",
+  "gappricepayout.i29.why": "12 times 75 is 900.\n10 times 900 is 9,000.",
+  "gappricepayout.i30": "How much is paid out? Tap one. Then tap the check mark.",
+  "gappricepayout.i30.why": "5,000 plus 700 is 5,700.\n155,000 less 5,700 is 149,300.",
+  "gappricepayout.i31": "How large is the gap? Tap one. Then tap the check mark.",
+  "gappricepayout.i31.why": "11 times 12,000 is 132,000.\n132,000 plus 28,000 is 160,000.\n160,000 less 2,000 is 158,000.",
+  "gappricepayout.i32": "How much is paid in over the whole term? Tap one. Then tap the check mark.",
+  "gappricepayout.i32.why": "12 times 85 is 1,020.\n5 times 1,020 is 5,100.",
+  "gappricepayout.i33": "How much is paid out? Tap one. Then tap the check mark.",
+  "gappricepayout.i33.why": "9,000 plus 600 is 9,600.\n55,000 less 9,600 is 45,400.",
+  "gappricepayout.i34": "How large is the gap? Tap one. Then tap the check mark.",
+  "gappricepayout.i34.why": "14 times 6,000 is 84,000.\n84,000 plus 19,000 is 103,000.\n103,000 less 12,000 is 91,000.",
+  "gappricepayout.i35": "How much is paid in over the whole term? Tap one. Then tap the check mark.",
+  "gappricepayout.i35.why": "12 times 82 is 984.\n5 times 984 is 4,920.",
+  "gappricepayout.i36": "How much is paid out? Tap one. Then tap the check mark.",
+  "gappricepayout.i36.why": "9,000 plus 100 is 9,100.\n70,000 less 9,100 is 60,900.",
+  "wholeansonwhom.i1": "What did he get? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i1.why": "Like a fire insurance without a fire.",
+  "wholeansonwhom.i2": "Who would lack money if he died? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i2.why": "So the question can wait, whatever an ad says.",
+  "wholeansonwhom.i3": "Would money be missing without him? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i3.why": "Care, cooking and driving cost money when somebody else does them.",
+  "wholeansonwhom.i4": "What is the sum for? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i4.why": "Nobody can put a price on a person.",
+  "wholeansonwhom.i5": "Who will most likely get the money? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i5.why": "The form counts. One should look at it after a wedding or a birth.",
+  "wholeansonwhom.i6": "What does it pay? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i6.why": "Whole life would be meant for that case, at a higher price.",
+  "wholeansonwhom.i7": "What may happen later? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i7.why": "Wrong answers can cost the family the money.",
+  "wholeansonwhom.i8": "What does the letter warn of? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i8.why": "Costs come out of the saved part each month.",
+  "wholeansonwhom.i9": "What should they think of first? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i9.why": "Mostly nobody lives on a child’s pay.",
+  "wholeansonwhom.i10": "What is wrong? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i10.why": "So the family gets less.",
+  "wholeansonwhom.i11": "What may help the children in the United States? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i11.why": "Many children of a worker who died get a monthly sum. A grown-up can ask.",
+  "wholeansonwhom.i12": "What explains most of the difference? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i12.why": "Whole life is meant to last until death, and it saves a part.",
+  "wholeansonwhom.i13": "What should one ask him? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i13.why": "Then one knows what may pull at his advice.",
+  "wholeansonwhom.i14": "What could speak for it in some cases? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i14.why": "Such as a grown child with a disability who is cared for.",
+  "wholeansonwhom.i15": "What should she find out? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i15.why": "Often it does.",
+  "wholeansonwhom.i16": "Which kind of policy has the same shape? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i16.why": "Cover for as long as the debt lasts.",
+  "wholeansonwhom.i17": "What has happened to the need? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i17.why": "Fewer people live on his money.",
+  "wholeansonwhom.i18": "What about the gap that a policy should fill? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i18.why": "Fewer years and fewer people.",
+  "wholeansonwhom.i19": "What is true? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i19.why": "And if it frightens you, tell her so.",
+  "wholeansonwhom.i20": "What is it most likely? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i20.why": "Real insurers do not ask the family for a fee first. Hang up and tell a grown-up now.",
+  "wholeansonwhom.i21": "What may be possible? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i21.why": "Many have a time and rules for that, sometimes with new questions about health.",
+  "wholeansonwhom.i22": "What counts most here? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i22.why": "The price follows the risk.",
+  "wholeansonwhom.i23": "What does he not see? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i23.why": "Years of pay, care and a person.",
+  "wholeansonwhom.i24": "Why is that not allowed? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i24.why": "Otherwise it would be a bet on a life.",
+  "wholeansonwhom.i25": "What do most whole life policies pay? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i25.why": "Mostly the cash value is a part of the benefit, not something on top.",
+  "wholeansonwhom.i26": "Why so little? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i26.why": "The saved part grows slowly at first.",
+  "wholeansonwhom.i27": "What is fair to say? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i27.why": "A policy is one kind of help among others.",
+  "wholeansonwhom.i28": "What does it give? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i28.why": "Nobody knows the years ahead.",
+  "wholeansonwhom.i29": "Which one? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i29.why": "Within limits.",
+  "wholeansonwhom.i30": "What helps? Tap one. Then tap the check mark.",
+  "wholeansonwhom.i30.why": "The insurer often does not know that somebody has died."
+ }
+}

@@ -1,0 +1,221 @@
+{
+ "title": "Rhetorical devices",
+ "intro": "You are learning to notice and use anaphora, epistrophe and rhetorical questions, and to find the claim a question hides. The examples are invented.",
+ "errors": {
+  "takes-it-as-a": {
+   "means": "You may have called it anaphora because a word is repeated or the parts look alike.",
+   "next": "Ask whether the returning words are the first ones of each part."
+  },
+  "takes-it-as-e": {
+   "means": "You may have called it epistrophe because a word is repeated or the lines close strongly.",
+   "next": "Ask whether the returning words are the last ones of each part."
+  },
+  "takes-it-as-q": {
+   "means": "You may have called it a rhetorical question because of a question mark or a challenge.",
+   "next": "Ask whether it is a question and whether the writer already has the answer in mind."
+  },
+  "takes-it-as-n": {
+   "means": "You may have found none of the three because each sentence looks ordinary alone.",
+   "next": "Put the parts under one another and compare first words, then last words."
+  },
+  "turns-the-claim-round": {
+   "means": "You may have taken the words at face value and picked the opposite of the claim.",
+   "next": "Ask which answer the writer expects, yes or no."
+  },
+  "hears-more-than-is-said": {
+   "means": "You may have picked a claim that goes further than the question does.",
+   "next": "Ask whether the writer would have to defend this too."
+  },
+  "takes-another-subject": {
+   "means": "You may have picked a remark because it mentions the same things.",
+   "next": "Ask what the question is about."
+  },
+  "agrees-with-the-writer": {
+   "means": "You may have picked a reply that sounds firm but supports the question.",
+   "next": "Look for a reply that makes the expected answer doubtful."
+  }
+ },
+ "tasks": {
+  "same-start-same-end-or-no-answer-wanted": {
+   "title": "Same start, same end or no answer wanted?",
+   "about": "This checks that you can name anaphora, epistrophe and rhetorical questions."
+  },
+  "the-claim-inside-the-question": {
+   "title": "The claim inside the question",
+   "about": "This checks that you can find the hidden claim and a reply that breaks it."
+  },
+  "one-point-three-ways": {
+   "title": "One point, three ways",
+   "materials": "paper and a pencil",
+   "setup": "The point, invented: {p}",
+   "say": "Write it as two plain sentences. Then write three short ones that open with the same words.\nWrite it again, ending in a rhetorical question, with its hidden claim underneath.\nTest it. {d} Does it survive?\nPick a version for a wall notice and one for a letter, with reasons.\nCheck three marks: the same words open all three, each adds something new, and you would sign the claim.",
+   "watch": [
+    {
+     "see": "If your three sentences say one thing three times:",
+     "means": "The opening returns, but nothing is added.",
+     "next": "Let each sentence bring a new fact."
+    },
+    {
+     "see": "If a fair reader could answer your question differently:",
+     "means": "The question can turn against you.",
+     "next": "State the claim plainly, or add a fact that answers the doubt."
+    },
+    {
+     "see": "If the plain version is strongest:",
+     "means": "That happens often, and plain is a choice too.",
+     "next": "Say what the device took away."
+    },
+    {
+     "see": "If only the first word returns:",
+     "means": "That is still anaphora.",
+     "next": "Try a longer opening and hear what changes."
+    }
+   ],
+   "values": {
+    "somebody could say: take the other road": "Somebody could say, “Take the other road.”",
+    "somebody could say: who wants to sit beside a road?": "Somebody could say, “Who wants to sit beside a road?”",
+    "somebody could say: perhaps it is dull": "Somebody could say, “Perhaps it is dull.”",
+    "somebody could say: the old ones are broken": "Somebody could say, “The old ones are broken.”"
+   }
+  },
+  "keep-one": {
+   "title": "Keep one",
+   "materials": "paper and a pencil",
+   "setup": "Invented: “{t}”",
+   "say": "Number every device. Write the point plainly, then compare: {m}.\nKeep only the device that carries it. Write the rest plainly. Count words before and after.\nCheck: a stranger gets the point at once, and one device is left.\nThen write four sentences about something you made, with one device.",
+   "watch": [
+    {
+     "see": "If you want to keep three:",
+     "means": "Each is good alone.",
+     "next": "Ask which one stands beside the main point."
+    },
+    {
+     "see": "If it sounds flat after cutting:",
+     "means": "The plain sentences are now the ground.",
+     "next": "Read it again tomorrow, and put one back if you miss it."
+    },
+    {
+     "see": "If you count a list as a device:",
+     "means": "A list can simply inform.",
+     "next": "Ask whether the words return on purpose."
+    },
+    {
+     "see": "If you find a device without a name:",
+     "means": "Names are only handles.",
+     "next": "Describe what returns or turns."
+    }
+   ],
+   "values": {
+    "new singers may come on Tuesday, with or without experience": "new singers may come Tuesday, trained or not",
+    "they baked all night, and the neighbors helped": "they baked all night, and the neighbors helped"
+   }
+  }
+ },
+ "lines": {
+  "device": "Which device is at work in these lines? Tap one. Then tap the check mark.",
+  "device.a": "The parts open with the same words.",
+  "device.e": "The parts end with the same words.",
+  "device.q": "The writer does not want to be told anything.",
+  "device.n": "No opening or ending returns, and no question is asked for effect.",
+  "device.a1": "Each sentence opens with “The mill.”",
+  "device.a2": "Each part opens with “some came.”",
+  "device.a3": "“We tested it” opens all three sentences.",
+  "device.a4": "“Not a” opens all three parts.",
+  "device.a5": "Both sentences open with “If the well is,” although the ends differ.",
+  "device.a6": "“Here” opens each part.",
+  "device.a7": "“Every page was” returns at the start.",
+  "device.a8": "“With one rope they” opens both parts.",
+  "device.a9": "“Time to” opens each part.",
+  "device.a10": "“Somewhere a” opens both sentences.",
+  "device.e1": "Each part ends with “was borrowed” or “were borrowed.”",
+  "device.e2": "All three parts end with “about parking.”",
+  "device.e3": "Each part ends with “the music.”",
+  "device.e4": "Both sentences end with “so we waited.”",
+  "device.e5": "“Needs time” closes each sentence.",
+  "device.e6": "“Said no” closes both sentences.",
+  "device.e7": "“Can’t swim” closes each part.",
+  "device.e8": "Both sentences close with “was the wind.”",
+  "device.e9": "“And they complain” returns at each ending.",
+  "device.e10": "“Is mud” closes both halves.",
+  "device.q1": "The writer is not after a name but means that nobody thought about it.",
+  "device.q2": "It means that the writers have been patient long enough.",
+  "device.q3": "The writer wants you to say no.",
+  "device.q4": "It claims that a park nobody can enter is no use.",
+  "device.q5": "Everybody knows the answer, so it says the hours are too short.",
+  "device.q6": "It says that one button does not ruin a coat.",
+  "device.q7": "The answer “no” is built in.",
+  "device.q8": "It makes fun of an excuse and asks for no facts.",
+  "device.q9": "The writer has said enough and asks for nothing.",
+  "device.q10": "It claims that hardly anybody has the time.",
+  "device.n1": "The writer really needs a name.",
+  "device.n2": "The writer really wants the time.",
+  "device.n3": "This is one plain statement, and no words return.",
+  "device.n4": "These are two plain sentences with different openings and endings.",
+  "device.n5": "This is a picture, but no words return.",
+  "device.n6": "This is a real question about an address.",
+  "device.n7": "There is no pattern of openings or endings.",
+  "device.n8": "This is a plain direction.",
+  "device.n9": "The writer hopes for an answer.",
+  "device.n10": "This is a plain contrast with no repeated words.",
+  "hidden.i1": "Which claim is hidden in the question? Tap one. Then tap the check mark.",
+  "hidden.i1.why": "The expected answer is “nobody,” and it is about this map only.",
+  "hidden.i2": "Which claim is hidden in the question? Tap one. Then tap the check mark.",
+  "hidden.i2.why": "The writer expects “no,” and the “if” part limits the claim.",
+  "hidden.i3": "Which claim is hidden in the question? Tap one. Then tap the check mark.",
+  "hidden.i3.why": "The question sets a small cost against a danger.",
+  "hidden.i4": "Which claim is hidden in the question? Tap one. Then tap the check mark.",
+  "hidden.i4.why": "The expected answer is that it is not much of a library.",
+  "hidden.i5": "Which claim is hidden in the question? Tap one. Then tap the check mark.",
+  "hidden.i5.why": "It asks you to be kind about one common slip.",
+  "hidden.i6": "Which claim is hidden in the question? Tap one. Then tap the check mark.",
+  "hidden.i6.why": "The one who knows most has failed, so others cannot be blamed.",
+  "hidden.i7": "Which claim is hidden in the question? Tap one. Then tap the check mark.",
+  "hidden.i7.why": "It says loudness is no reason, not that loud people are wrong.",
+  "hidden.i8": "Which claim is hidden in the question? Tap one. Then tap the check mark.",
+  "hidden.i8.why": "The price inside the question gives the reason.",
+  "hidden.i9": "Which claim is hidden in the question? Tap one. Then tap the check mark.",
+  "hidden.i9.why": "“Who has never” expects the answer “nobody.”",
+  "hidden.i10": "Which claim is hidden in the question? Tap one. Then tap the check mark.",
+  "hidden.i10.why": "The question doubts this choice and no more.",
+  "hidden.i11": "Which claim is hidden in the question? Tap one. Then tap the check mark.",
+  "hidden.i11.why": "The expected answer is that it is not too much.",
+  "hidden.i12": "Which claim is hidden in the question? Tap one. Then tap the check mark.",
+  "hidden.i12.why": "“Except rust” leaves nothing useful that the sign did.",
+  "hidden.i13": "Which claim is hidden in the question? Tap one. Then tap the check mark.",
+  "hidden.i13.why": "The two lost bicycles are the reason.",
+  "hidden.i14": "Which claim is hidden in the question? Tap one. Then tap the check mark.",
+  "hidden.i14.why": "“Don’t they deserve” expects “yes.”",
+  "hidden.i15": "Which claim is hidden in the question? Tap one. Then tap the check mark.",
+  "hidden.i15.why": "The writer sees no way in which such a report can be fair.",
+  "hidden.i16": "Which reply breaks the question? Tap one. Then tap the check mark.",
+  "hidden.i16.why": "It names people who do need one, so “nobody” no longer holds.",
+  "hidden.i17": "Which reply breaks the question? Tap one. Then tap the check mark.",
+  "hidden.i17.why": "It gives a reason that the question said did not exist.",
+  "hidden.i18": "Which reply breaks the question? Tap one. Then tap the check mark.",
+  "hidden.i18.why": "One person who did learn is enough against “nobody.”",
+  "hidden.i19": "Which reply breaks the question? Tap one. Then tap the check mark.",
+  "hidden.i19.why": "It shows that a ten-year-old may know a lot.",
+  "hidden.i20": "Which reply breaks the question? Tap one. Then tap the check mark.",
+  "hidden.i20.why": "The question expects “never,” and one date answers it.",
+  "hidden.i21": "Which reply breaks the question? Tap one. Then tap the check mark.",
+  "hidden.i21.why": "What half the choir doubts is not obvious.",
+  "hidden.i22": "Which reply breaks the question? Tap one. Then tap the check mark.",
+  "hidden.i22.why": "People do swim there.",
+  "hidden.i23": "Which reply breaks the question? Tap one. Then tap the check mark.",
+  "hidden.i23.why": "It names the harm.",
+  "hidden.i24": "Which reply breaks the question? Tap one. Then tap the check mark.",
+  "hidden.i24.why": "One case of regret answers it.",
+  "hidden.i25": "Which reply breaks the question? Tap one. Then tap the check mark.",
+  "hidden.i25.why": "It shows what a knot can do and tape cannot.",
+  "hidden.i26": "Which claim is hidden in the question? Tap one. Then tap the check mark.",
+  "hidden.i26.why": "It does not ask for a date but says the wait has no good reason.",
+  "hidden.i27": "Which claim is hidden in the question? Tap one. Then tap the check mark.",
+  "hidden.i27.why": "The ferryman compares himself with a fish, so rain is nothing to him.",
+  "hidden.i28": "Which claim is hidden in the question? Tap one. Then tap the check mark.",
+  "hidden.i28.why": "What everybody knows is not secret.",
+  "hidden.i29": "Which claim is hidden in the question? Tap one. Then tap the check mark.",
+  "hidden.i29.why": "The writer does not ask for a name but finds the place poor.",
+  "hidden.i30": "Which claim is hidden in the question? Tap one. Then tap the check mark.",
+  "hidden.i30.why": "The question is about this hidden clock in this place."
+ }
+}

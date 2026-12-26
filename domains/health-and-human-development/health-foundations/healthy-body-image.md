@@ -97,4 +97,4 @@ About remarks: say something that has nothing to do with looks. You may say, “
 
 **An eating disorder** is an illness, not a choice, and it can hit anybody. Signs are thoughts about food or the body that take up much of the day, eating in secret, or hardly eating. Tell a grown-up you trust and ask a doctor this week. If you are faint or very weak, or your heart races, call 911 or go to the emergency room.
 
-If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.
+If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO to that number. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.

@@ -23,60 +23,91 @@ status: validated
 # Marriage Exchange Systems and Alliance
 
 ## Core Idea
-Marriage is not simply a personal relationship but a social transaction creating alliances between groups. Bride-price (bridewealth), dowry, and bride-service represent transfers of wealth or labor linking families. Through marriage rules—exogamy (marrying out), endogamy (marrying in), and preferences for particular cousins—societies create networks of obligation and alliance that structure politics and trade.
+When two people marry, often two families are tied as well, and many mark it with gifts or work. Bridewealth goes from his side to her family, and dowry comes with her from her own. Bride service is work he does for her family. Dower belongs to her alone. Nobody is bought by any of it. By human rights, both have to be grown up and both have to want it.
 
 ## How It's Best Learned
-Examine specific systems: Islamic mahr (dower), African bridewealth practices, European dowry traditions, and prescriptive marriage rules (preferential cousin marriage). Track how marriages create affinal relationships.
+You can do this alone or with any partner.
+
+1. Draw two circles: her family and his family.
+2. Draw one arrow for each of bridewealth, dowry, bride service and dower. The last one ends at her, not at her family.
+3. Write at each arrow what the giver may say with it.
+4. Write a rule, such as “outside your own clan,” and test it on four made-up people.
+5. Ask what the rule does not say: whether they like each other, and whether they are asked.
+6. Ask at home, if you like, who paid for which feast and why.
+
+If you are stuck, put your finger on the one who gives and move it to the one who gets.
 
 ## Common Misconceptions
-- Bride-price equals purchasing a woman; it establishes exchange relationships and transfers reproductive rights to the groom's group.
-- All societies with bride-price are equally patriarchal; the institution's meaning and women's agency vary significantly.
+- “He bought her.” A person cannot be bought, and she keeps her family, her name and her rights.
+- “Then all is well with it.” Some women say that a high sum presses them to stay, while others are proud of it.
+- Some think “Dowry is the same the other way round.” It is often her share of her own family’s goods.
+- “Dower is a gift to her parents.” It belongs to her alone.
+- You may hear “They marry by rules, we do not.” Most people marry within their own religion, land or school without any law.
+- “It is their custom, so a girl of fourteen may be married.” No. Under 18 it is a violation of human rights, and so is force at any age.
 
 ## Questions
 
 ```yaml
-- question: "In many East African societies, cattle are transferred from the groom's family to the bride's family at marriage. What is the primary anthropological function of this practice?"
+- question: "His uncles bring cattle to her family. What is this called?"
   type: multiple-choice
   options:
-    - "Compensating the bride's family for the economic loss of a productive worker"
-    - "Establishing a legitimate alliance between lineages and defining the group affiliation of future children"
-    - "Demonstrating the groom's personal wealth to prove he can provide for the bride"
-    - "Purchasing ownership of the bride as a form of property transfer"
+    - "dowry"
+    - "bridewealth"
+    - "bride service"
+    - "dower"
   answer: 1
-  explanation: "Bridewealth is not a purchase price or personal proof of wealth — it is a social transaction between groups. The transfer validates the marriage alliance between two lineages, establishes that children born of the marriage belong to the husband's patrilineage, and creates ongoing obligations and connections. If the marriage dissolves, bridewealth is typically returned, which makes no sense if it were simply a purchase."
+  explanation: "It goes from his side to her family. Dowry comes from her own family, and dower goes to her alone."
 
-- question: "A South Indian community practices preferential cross-cousin marriage (marrying mother's brother's daughter). What structural problem does this practice solve?"
+- question: "A rule says: marry outside your clan; clans go by the mother. Mela’s mother is Pine, her father Bear. Which clan is closed to her?"
   type: multiple-choice
   options:
-    - "It prevents inbreeding by ensuring marriage within the same genetic pool"
-    - "It keeps property from leaving the family by ensuring marriage between close relatives"
-    - "It renews the alliance between two lineages in alternating generations, maintaining ongoing inter-group ties"
-    - "It consolidates wealth within a single patrilineage by avoiding marriage with outsiders"
-  answer: 2
-  explanation: "Cross-cousin marriage links two different lineages in a recurring exchange relationship. If lineage A marries lineage B in generation 1, cross-cousin rules mean lineage B marries back into lineage A in generation 2, renewing the alliance. This creates a stable network of inter-group obligations — a solution to the problem of maintaining political and economic ties across generations."
+    - "Bear"
+    - "Pine"
+    - "both"
+    - "none"
+  answer: 1
+  explanation: "By this rule she is Pine, like her mother. Her father’s clan is another one."
 
-- question: "Dowry and bridewealth both involve material transfers at marriage, but they flow in opposite directions and reflect different social logics."
+- question: "Dower, such as mahr, belongs to the wife herself and not to her parents."
   type: true-false
   answer: true
-  explanation: "Bridewealth flows from the groom's family to the bride's family, establishing the groom's lineage's claim over future children and validating the alliance. Dowry flows with the bride from her natal family to her husband's household, functioning as an advance on her inheritance. The direction of transfer reflects different social arrangements: bridewealth emphasizes inter-group alliance and patrilineal claims; dowry emphasizes the bride's individual endowment and integration into the husband's household."
+  explanation: "She may decide on it alone. Bridewealth goes to her family instead."
 
-- question: "Societies that practice exogamy (marrying outside one's own group) are primarily motivated by genetic concerns about inbreeding."
+- question: "If a custom allows it, a fourteen-year-old may be married."
   type: true-false
   answer: false
-  explanation: "According to Lévi-Strauss's analysis, the prohibition that underlies exogamy is not fundamentally about genetics — it is about creating social exchange. If you must marry outside your group, you must form alliances with other groups. The incest taboo enforces exogamy, and exogamy forces the creation of affinal networks of obligation and cooperation. The social and political function (alliance creation) is anthropologically prior to any genetic rationale."
+  explanation: "Marriage under 18 is a violation of human rights by the standards of the United Nations. Custom is no excuse, and force is wrong at any age. The end of this page says who can help now."
 
-- question: "Explain what Lévi-Strauss meant by saying the prohibition on incest is not fundamentally about genetics but about the creation of exchange."
+- question: "A traveler in a made-up land writes: “Here men buy their wives with cows.” What is wrong with this sentence?"
   type: short-answer
-  answer: "By prohibiting marriage within one's own group, societies force individuals to marry outsiders, which creates alliances between descent groups. These alliances involve material transfers (bridewealth, dowry), labor obligations (bride-service), and ongoing kinship connections. Marriage exchange is therefore a political and economic institution: it builds the networks of obligation that hold societies together across group boundaries. Without the incest prohibition, groups could remain internally isolated; with it, they are forced to create and maintain ties with other groups."
-  explanation: "This insight reframes marriage rules as solutions to a social coordination problem. 'Why can't you marry your sister?' is not primarily answered by genetics (though that's a modern rationalization) but by: 'Because then your family wouldn't need anyone else.' The restriction creates demand for inter-group alliances, and marriage exchange is the mechanism that meets that demand."
+  answer: "The cattle go to her family and tie the two families. She is not owned: she keeps her family, her name and her rights."
+  explanation: "One can still ask whether a large gift puts pressure on her. Ask the women who live there; they do not all say the same."
 ```
 
 ## Explainer
 
-Your work on kinship and descent established that societies organize themselves around shared ancestry — through patrilineal, matrilineal, or bilateral groups. Marriage exchange systems are what happen when those descent groups interact with each other. The key move is to see marriage not as a private relationship between two individuals but as a **political and economic transaction between groups**. When a son of lineage A marries a daughter of lineage B, the two lineages are now connected by an **affinal** (in-law) relationship. That connection carries obligations, creates channels for future cooperation, and often involves material transfers that formalize and cement the alliance.
+In a made-up story, Themba’s uncles arrive with eleven cattle. Nomsa’s aunts stand at the gate and joke with them. What is going on?
 
-**Bridewealth** (or bride-price) is the transfer of goods or cattle from the groom's family to the bride's family. In many East and Southern African societies, cattle move from husband's lineage to wife's lineage at marriage, validating the union and establishing that children born of the marriage belong to the husband's patrilineage. The cattle are not a purchase price — they are a statement of legitimate alliance and an acknowledgment that the bride's lineage is giving up her reproductive capacity and labor. If the marriage dissolves, bridewealth is often returned. **Dowry**, by contrast, moves with the bride from her natal family to her husband's household. Common in many Eurasian societies, dowry can be understood as an early inheritance — the bride's share of her family's property, transferred at marriage rather than at death. **Bride-service** is a third variant: instead of goods, the groom provides labor to his in-laws for a period, common in foraging societies with little portable wealth to transfer.
+It is not a sale. Themba and Nomsa are grown up and have chosen each other. The cattle say that from now on these families belong together.
 
-**Marriage rules** create social structure at the group level. **Exogamy** — the requirement to marry outside one's own group — forces descent groups to form alliances with outsiders. This is Lévi-Strauss's insight in *The Elementary Structures of Kinship*: the prohibition on incest is not fundamentally about genetics but about the creation of exchange. If you must marry out, you must form ties with other groups. **Endogamy** — marrying within the group — has the opposite logic: it keeps wealth and identity consolidated. Many Middle Eastern societies practice preferential **parallel cousin marriage** (father's brother's daughter), which keeps property within the patrilineage. South Indian societies often prefer **cross-cousin marriage** (mother's brother's daughter or father's sister's daughter), which renews the alliance between two groups in alternating generations.
+Four words name such gifts and work, and each has its own arrow.
 
-The systems perspective inherited from your descent studies is essential here. Marriage rules, bridewealth levels, and cousin preferences are not arbitrary customs — they are solutions to problems of social reproduction: how to create political alliances, how to manage property transfer across generations, how to anchor children to the right group. When you encounter a marriage practice that seems strange, trace the logic: what problem does this arrangement solve for the groups involved? That question — rather than moral evaluation — is the anthropological starting point.
+Bridewealth goes from his side to her family.
+
+Dowry goes from her family, with her, into the new home.
+
+Bride service is his work for her family.
+
+Dower goes from him to her alone, such as mahr in Islam.
+
+Many marriages also follow rules. Try a made-up one: marry outside your clan, and clans go by the mother. A clan is a group of relatives.
+
+Tavi’s mother is Bear and the father is Heron, so Tavi is Bear. Suri’s mother is Bear too, so this rule does not allow Suri. Mela’s mother is Pine, so the rule allows Mela.
+
+The rule does not say whether Mela likes Tavi. That has to be asked, and Mela may say no.
+
+What are such rules good for? In a drought, a family can ask its in-laws for help. Claude Lévi-Strauss saw in these rules a great exchange between groups. Critics answered that he wrote as if women were passed around, while in fact they plan, choose and refuse.
+
+People argue about these customs, and explaining one is not the same as approving it. Some women are proud of the gift, and others say a large sum makes it hard to leave. India has banned dowry since 1961, and people there still fight violence over it. South Africa’s law of 1998 says that both must be over 18 and both must agree. It also lets an official allow exceptions under 18. By the standards of the United Nations, a marriage under 18 still breaks human rights.
+
+Everywhere, both must be grown up and free to say no. A forced marriage or a child marriage does harm. If one is planned for you or a friend, do not wait, even if no date is set. It is not your fault. Tell a grown-up you trust. If your own family plans it, choose somebody outside the family, such as a teacher, a nurse or a doctor. Tell them before any trip where it might happen. In the US, call 911 if there is danger now. The Childhelp hotline, a line in the US, is 1-800-422-4453: call day or night, or text GO to that number. It gives advice and does not take reports. You do not need proof. In another country, call the emergency number there if there is danger now.

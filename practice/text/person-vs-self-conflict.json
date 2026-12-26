@@ -1,0 +1,179 @@
+{
+ "title": "Person against self",
+ "intro": "You are learning to find two things that pull within one character, and to see how that pull ends.",
+ "errors": {
+  "picks-pull-f": {
+   "means": "Anybody who hesitates looks afraid, so it may have looked like fear.",
+   "next": "Ask what would happen if the character did it. Is that feared, or only not allowed?"
+  },
+  "picks-pull-d": {
+   "means": "It can feel as if one ought to choose well, so it may have looked like a duty.",
+   "next": "Ask who would be let down, and whether something was promised."
+  },
+  "picks-pull-t": {
+   "means": "Both sides are strong, so both may have looked like wishes.",
+   "next": "Ask whether the character would be glad of both, if both were possible."
+  },
+  "picks-end-c": {
+   "means": "A firm sentence can sound like a decision.",
+   "next": "Ask what the character has done, and whether they could have done otherwise."
+  },
+  "picks-end-o": {
+   "means": "A feeling that stays can look like an open question.",
+   "next": "Ask whether the character can still do both, or has taken one way."
+  },
+  "picks-end-x": {
+   "means": "Something else happens in the scene, so it may have looked like the cause.",
+   "next": "Ask who made the last move: the character, or somebody or something else."
+  }
+ },
+ "tasks": {
+  "which-two-things-pull": {
+   "title": "Which two things pull?",
+   "about": "This checks that you can name the two sides of an inner conflict."
+  },
+  "settled-or-not": {
+   "title": "Settled or not?",
+   "about": "This checks that you can tell a choice from an open question and an outside event."
+  },
+  "the-hand-on-the-door": {
+   "title": "The hand on the door",
+   "materials": "paper and pencil",
+   "setup": "Version one:\n{s}\nVersion two:\n{g}\nOne view of version two:\n{x}",
+   "say": "Write the two things that pull as “wants …” and “but …”.\nSay how version two shows both.\nSomebody says it has no inner conflict, since nobody says so. Say what is wrong with that.\nWrite a third version with another deed, begun and stopped or done in two directions.\nFind such a deed in a book, film or game.",
+   "watch": [
+    {
+     "see": "If your version names the feeling, for example “torn”:",
+     "means": "That tells it.",
+     "next": "Take the word out and see what is left."
+    },
+    {
+     "see": "If your deed shows only one side:",
+     "means": "Then it looks like a decision.",
+     "next": "Let the hand do one thing and then another."
+    },
+    {
+     "see": "If a partner reads something else in the deed:",
+     "means": "A deed can be read in more than one way.",
+     "next": "Add one detail that points to the second wish."
+    }
+   ],
+   "values": {
+    "she has stood here before and gone away again": "She has stood here before and gone away again.",
+    "he keeps it and cannot look at it": "He keeps it and cannot look at it.",
+    "she has begun to ask him in and stopped": "She has begun to ask him in and stopped."
+   }
+  },
+  "two-voices": {
+   "title": "Two voices",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The character:\n{c}\nOne voice speaks for:\n{a}\nThe other speaks for:\n{b}",
+   "say": "Write a talk between two voices within this character.\nGive each voice six lines. Neither may be stupid.\nLet each voice say one thing that the other cannot answer.\nEnd with a deed, not with a sentence.\nWrite a second ending in which something outside takes the choice away.\nSay which ending tells more about the character.",
+   "watch": [
+    {
+     "see": "If one voice wins every line:",
+     "means": "Then there was no real pull.",
+     "next": "Give the loser the best argument."
+    },
+    {
+     "see": "If the end is “and so she decided”:",
+     "means": "That is still a thought.",
+     "next": "Show what she picks up, puts down or leaves."
+    },
+    {
+     "see": "If both voices sound the same:",
+     "means": "They want different things and would talk differently.",
+     "next": "Let one ask only questions."
+    }
+   ],
+   "safety": "Take an invented character. You do not have to write about yourself.",
+   "values": {
+    "a detective who has found out that her best friend took the painting": "A detective who has found out that her best friend took the painting.",
+    "the friend": "The friend.",
+    "the job": "The job.",
+    "a dragon who has fallen in love with books and is meant to guard the library by fire": "A dragon who has fallen in love with books and is meant to guard the library by fire.",
+    "the books": "The books.",
+    "the oath": "The oath.",
+    "a boy who has been invited to play for the rival team": "A boy who has been invited to play for the rival team.",
+    "the better team": "The better team.",
+    "the old friends": "The old friends.",
+    "a robot that may not lie and has been asked whether the soup tastes good": "A robot that may not lie and has been asked whether the soup tastes good.",
+    "the cook’s joy": "The cook’s joy.",
+    "the truth": "The truth."
+   }
+  }
+ },
+ "lines": {
+  "pull": "Which two things pull within this character? Tap one. Then tap the check mark.",
+  "pull.f": "One side wants it, the other is afraid of it.",
+  "pull.d": "One side wants it, the other has given its word or has a task.",
+  "pull.t": "Both are wanted, and one shuts out the other.",
+  "pull.w1": "He wants to sing, and he fears the laughter.",
+  "pull.w2": "She wants to know, and she dreads it.",
+  "pull.w3": "The sea draws him, and its depth scares him.",
+  "pull.w4": "She wants to ask, and she fears a no.",
+  "pull.w5": "He wants to get out, and he is scared of what is there.",
+  "pull.w6": "She wants it seen, and she fears being seen.",
+  "pull.w7": "He longs for it, and he is afraid of what he will find.",
+  "pull.w8": "She would like to ride, and the fall is still in her bones.",
+  "pull.w9": "He wants to say it, and he fears another mistake.",
+  "pull.w10": "She wants to know, and it frightens her.",
+  "pull.w11": "He wants to go in, and he is afraid that they will not want him.",
+  "pull.w12": "The concert calls, and so does his word.",
+  "pull.w13": "She wants to dance, and she has a post to keep.",
+  "pull.w14": "He wants to speak, and he has sworn not to.",
+  "pull.w15": "She is hungry, and the fish is meant for another.",
+  "pull.w16": "He wants to paint, and others rely on the bell.",
+  "pull.w17": "She wants to enter, and her promise forbids it.",
+  "pull.w18": "His liking pulls one way, his oath the other.",
+  "pull.w19": "The book pulls, and so do the goats.",
+  "pull.w20": "He wants it, and it is his duty to give it back.",
+  "pull.w21": "Sleep pulls, and the watch holds her.",
+  "pull.w22": "He wants to run, and he has been trusted with the baby.",
+  "pull.w23": "Each of them would make him happy, and he has time for one.",
+  "pull.w24": "She would like to live in both places.",
+  "pull.w25": "He would be glad of either.",
+  "pull.w26": "Both are her own wishes, and they do not go together.",
+  "pull.w27": "If he gets one wish, the other is gone.",
+  "pull.w28": "She enjoys both, but not in the same evening.",
+  "pull.w29": "He longs for both, and the ticket goes one way.",
+  "pull.w30": "She wants the lap and the respect.",
+  "pull.w31": "Worn every day, it will not stay as it is.",
+  "pull.w32": "Both parts tempt her, and she can play one.",
+  "pull.w33": "If he tells her, there is no surprise.",
+  "end": "How does the inner conflict stand at the end of these lines? Tap one. Then tap the check mark.",
+  "end.c": "A deed shows which side has won.",
+  "end.o": "Nothing has been done that decides it.",
+  "end.x": "The choice is gone, and the character has not made it.",
+  "end.w1": "She has brought it back and shows her face.",
+  "end.w2": "It hurts, and he has gone.",
+  "end.w3": "The money can be spent once, and she has spent it.",
+  "end.w4": "He is still afraid, and he has said it.",
+  "end.w5": "She has left the ring behind.",
+  "end.w6": "He has chosen his post.",
+  "end.w7": "She has turned it down.",
+  "end.w8": "He did the other thing, and it cannot be undone.",
+  "end.w9": "By moving he has taken her side.",
+  "end.w10": "She has written and sent it.",
+  "end.w11": "She has done neither: not kept it gladly, not returned it.",
+  "end.w12": "He only puts it off.",
+  "end.w13": "Nothing has been spent.",
+  "end.w14": "He was about to say it, and he has not.",
+  "end.w15": "She goes back and forth.",
+  "end.w16": "He has not sent either, and only one can be true.",
+  "end.w17": "She gets ready for both.",
+  "end.w18": "Oaths in both directions decide nothing.",
+  "end.w19": "He has not knocked, and he has not let it go.",
+  "end.w20": "She begins again and again.",
+  "end.w21": "She has been found out before she chose.",
+  "end.w22": "There is nothing left to stay for.",
+  "end.w23": "Now only the roof is left, and she did not choose it.",
+  "end.w24": "His brother has said it for him.",
+  "end.w25": "The drain has decided.",
+  "end.w26": "The question has gone away by itself.",
+  "end.w27": "There is no part to take or refuse.",
+  "end.w28": "The power cut has ended the matter.",
+  "end.w29": "She is gone before he has got there.",
+  "end.w30": "He has taken the first step in her place."
+ }
+}

@@ -1,0 +1,231 @@
+{
+ "title": "Modern art movements",
+ "intro": "You are learning what questions new groups of artists asked from about 1905 to 1930. The look alone does not tell the aim.",
+ "errors": {
+  "broken-form-for-feeling": {
+   "means": "Many views and bent forms both change how a thing looks.",
+   "next": "Ask if it shows several sides, or a strong feeling."
+  },
+  "pasted-means-dada": {
+   "means": "Both groups used glue and scraps.",
+   "next": "Ask if the scraps build a thing, or make fun."
+  },
+  "corners-mean-no-subject": {
+   "means": "Edges and planes can hide a thing, or seem to make one.",
+   "next": "Ask if you can name a thing."
+  },
+  "loud-means-dada": {
+   "means": "Strong feeling and mockery are both loud.",
+   "next": "Ask if it feels, or if it laughs."
+  },
+  "color-means-no-subject": {
+   "means": "Strong color and free lines can make you overlook the things.",
+   "next": "Look for a person, an animal or a place."
+  },
+  "odd-means-abstract": {
+   "means": "Odd works puzzle you, so they can seem to show nothing real.",
+   "next": "Ask if there is a real object in it."
+  },
+  "against-the-dates": {
+   "means": "The story sounds good, even when the years do not fit.",
+   "next": "Put the years in a row."
+  },
+  "against-the-text": {
+   "means": "You chose a short answer that the text rules out.",
+   "next": "Read it again."
+  },
+  "makes-up-a-story": {
+   "means": "Your answer could be so, but nothing supports it.",
+   "next": "Point to the words that say it."
+  },
+  "fits-already": {
+   "means": "Your sentence is on the same topic, but the fact does not trouble it.",
+   "next": "Ask which sentence would have to change."
+  },
+  "likeness-is-proof": {
+   "means": "One work follows the other in time, or looks alike.",
+   "next": "Ask if the painter could have seen it."
+  },
+  "trusts-the-name": {
+   "means": "Names and slogans stick.",
+   "next": "Ask who gave the name, and why."
+  },
+  "one-side-only": {
+   "means": "One answer is easier than a debate.",
+   "next": "Ask what speaks for the other side."
+  },
+  "beside-the-question": {
+   "means": "Your choice is near the topic but does not help.",
+   "next": "Ask if it would change the answer."
+  },
+  "mixes-up-aims": {
+   "means": "There are many names, so aims can swap.",
+   "next": "Ask what each group wanted."
+  },
+  "look-for-aim": {
+   "means": "Forms are easy to see, so the look can stand in for the aim.",
+   "next": "Ask what it was made for."
+  },
+  "says-too-much": {
+   "means": "A sure answer is more fun than doubt.",
+   "next": "Ask what you know for certain."
+  }
+ },
+ "tasks": {
+  "which-question-drove-it": {
+   "title": "Which question drove it?",
+   "about": "This checks that you can match a way of working to its question."
+  },
+  "dates-and-claims": {
+   "title": "Dates and claims",
+   "about": "This checks that you can test a claim against dates and facts."
+  },
+  "one-thing-four-questions": {
+   "title": "One thing, four questions",
+   "materials": "Four sheets, pencils, colors, old magazines, scissors and glue",
+   "setup": "Draw the same thing four times: {o}.",
+   "say": "On sheet 1, join views from three sides in one drawing. On sheet 2, draw it as you feel about it on a bad day, bending size and color. On sheet 3, let chance help: tear, drop and glue, or give it an upsetting title. On sheet 4, keep only its lines and one color until nobody can name it. Under each sheet, write your question.",
+   "watch": [
+    {
+     "see": "If sheet 1 is one view with corners:",
+     "means": "Corners are easier than views.",
+     "next": "Turn the thing and add what you see now."
+    },
+    {
+     "see": "If someone can still name sheet 4:",
+     "means": "A typical line is left.",
+     "next": "Take away the line that gives it away."
+    },
+    {
+     "see": "If sheet 3 looks tidy:",
+     "means": "You corrected chance.",
+     "next": "Drop the pieces once more and leave them."
+    }
+   ],
+   "safety": "Cut away from your hand."
+  },
+  "write-a-manifesto": {
+   "title": "Write a manifesto",
+   "materials": "Paper and pencil",
+   "setup": "Your field: {w}.",
+   "say": "A manifesto is a loud public statement of aims. Write three sentences that begin with “We are against ...” and three with “We want ...” Make or sketch a small work that follows them. Does it do what your text demands? Read a real manifesto on a museum website, or its summary. What does it leave open? Cross out one sentence of yours that only sounds loud.",
+   "watch": [
+    {
+     "see": "If you have only “against” sentences:",
+     "means": "It is easier to tear down.",
+     "next": "Write what should be there instead."
+    },
+    {
+     "see": "If your work does not match the text:",
+     "means": "That happened to real groups too.",
+     "next": "Change one of the two."
+    },
+    {
+     "see": "If people are attacked in it:",
+     "means": "Manifestos can be rude.",
+     "next": "Be against habits, not against persons."
+    }
+   ],
+   "safety": "Keep it on paper, and do not paint on real walls."
+  }
+ },
+ "lines": {
+  "move": "Which way of working fits this note best? Tap one. Then tap the check mark.",
+  "move.c": "A thing is still there. It is taken apart and seen from several sides.",
+  "move.e": "People and places are bent and colored to carry a feeling.",
+  "move.d": "Chance, nonsense or a found thing pokes at the rules of art.",
+  "move.a": "Nothing from the world is shown. Lines and colors stand for themselves.",
+  "move.r1": "Two views of one mug are joined.",
+  "move.r2": "The guitar is still there, in parts.",
+  "move.r3": "Side view and front view meet.",
+  "move.r4": "The scrap plays a part in a still life.",
+  "move.r5": "Houses remain, but they do not share one view.",
+  "move.r6": "One thing, seen on a walk round it.",
+  "move.r7": "That was the work of Braque and Picasso: things broken into planes.",
+  "move.r8": "Things can be found in the web.",
+  "move.r9": "Color and tilt speak of being alone in a crowd.",
+  "move.r10": "Rough cuts give the head its mood.",
+  "move.r11": "Horses are still there. The color carries a feeling.",
+  "move.r12": "They speak of an inner drive.",
+  "move.r13": "“Felt like that” is the key.",
+  "move.r14": "Size is bent to serve a feeling.",
+  "move.r15": "The bent faces carry fright.",
+  "move.r16": "The fire is a feeling, not a report.",
+  "move.r17": "Chance writes the poem.",
+  "move.r18": "A found thing asks what art is.",
+  "move.r19": "Chance is said to have decided.",
+  "move.r20": "Photo pieces make fun of public life.",
+  "move.r21": "Nonsense is set against serious art.",
+  "move.r22": "A found thing takes the place of a sculpture.",
+  "move.r23": "It makes fun of its own form.",
+  "move.r24": "The show attacks the respect for art.",
+  "move.r25": "Lines and boxes stand for nothing but themselves.",
+  "move.r26": "A numbered title and no things.",
+  "move.r27": "There is nothing but the square.",
+  "move.r28": "The forms show ideas, not things from the world.",
+  "move.r29": "The circles are circles.",
+  "move.r30": "At the end the tree is gone.",
+  "move.r31": "Color is the subject here.",
+  "move.r32": "A picture without an object: that is the point.",
+  "claim.i1": "“These movements came out of the war.” What is right? Tap one. Then tap the check mark.",
+  "claim.i1.why": "Dada, founded in 1916, was an answer to the war. The others were not.",
+  "claim.i2": "Why does the place matter? Tap one. Then tap the check mark.",
+  "claim.i2.why": "Artists from several countries met in a small theater, the Cabaret Voltaire.",
+  "claim.i3": "Which sentence must change? Tap one. Then tap the check mark.",
+  "claim.i3.why": "“One of the first” is safer. Works that nobody saw can change a story later.",
+  "claim.i4": "Could they have influenced Mondrian around 1912? Tap one. Then tap the check mark.",
+  "claim.i4.why": "First does not mean influential. These are two questions.",
+  "claim.i5": "What did he learn, as he tells it? Tap one. Then tap the check mark.",
+  "claim.i5.why": "He wrote this down years later. It is his own story of a start.",
+  "claim.i6": "Which story does this correct? Tap one. Then tap the check mark.",
+  "claim.i6.why": "From 1908 to 1914 they saw each other nearly every day.",
+  "claim.i7": "What does the name tell you about the aim? Tap one. Then tap the check mark.",
+  "claim.i7.why": "Names from outside catch one feature. The aim was to show a thing more fully.",
+  "claim.i8": "What is a fair sentence? Tap one. Then tap the check mark.",
+  "claim.i8.why": "Say which people made the masks, if it is known. “Africa” is not one style.",
+  "claim.i9": "What did the piece test? Tap one. Then tap the check mark.",
+  "claim.i9.why": "“No jury” was the rule. The board still judged. That is what people argued about.",
+  "claim.i10": "What should a label say? Tap one. Then tap the check mark.",
+  "claim.i10.why": "Some think of Elsa von Freytag-Loringhoven. The proof is not complete.",
+  "claim.i11": "What is the most useful question? Tap one. Then tap the check mark.",
+  "claim.i11.why": "The hand is not the point here. The step was to call this enough for a picture.",
+  "claim.i12": "Which belief does this correct? Tap one. Then tap the check mark.",
+  "claim.i12.why": "You can like it or not. There were rules, and he worked by them.",
+  "claim.i13": "What does this show? Tap one. Then tap the check mark.",
+  "claim.i13.why": "The show said nothing true about the pictures. It showed what the rulers feared.",
+  "claim.i14": "“Photography caused Cubism.” What is missing? Tap one. Then tap the check mark.",
+  "claim.i14.why": "Painters went on painting likenesses for decades. A cause that waits so long needs help.",
+  "claim.i15": "What does this tell about the group? Tap one. Then tap the check mark.",
+  "claim.i15.why": "She did show there. Later books often left her out.",
+  "claim.i16": "What sets them apart? Tap one. Then tap the check mark.",
+  "claim.i16.why": "Surrealists hoped to find something hidden in us. Dada enjoyed that nothing had to be found.",
+  "claim.i17": "Why do people call it Surrealist? Tap one. Then tap the check mark.",
+  "claim.i17.why": "You know the cup and the fur. Together you can almost feel them on your lips.",
+  "claim.i18": "Is it abstract art for its own sake? Tap one. Then tap the check mark.",
+  "claim.i18.why": "The look alone does not tell the aim. Ask what it was made for.",
+  "claim.i19": "What would make it Cubist? Tap one. Then tap the check mark.",
+  "claim.i19.why": "Corners are only the outside. Cubism takes a subject apart.",
+  "claim.i20": "A label says: “He painted the horror of the war in the streets.” What is wrong for the early ones? Tap one. Then tap the check mark.",
+  "claim.i20.why": "He may have felt unease in the big city. That is another cause.",
+  "claim.i21": "The title names a street and a music. What may you conclude? Tap one. Then tap the check mark.",
+  "claim.i21.why": "He had moved to New York in 1940 and loved the music. It is still no map.",
+  "claim.i22": "What does the usual list “Cubism, Dada, Surrealism” miss? Tap one. Then tap the check mark.",
+  "claim.i22.why": "There were movements in Harlem, Mexico City, Tokyo and São Paulo, too.",
+  "claim.i23": "What is the best next question? Tap one. Then tap the check mark.",
+  "claim.i23.why": "Schools and lamps, walls for everyone, pure balance: one wish, three ways.",
+  "claim.i24": "What does such a line hide? Tap one. Then tap the check mark.",
+  "claim.i24.why": "In 1917 you could see Cubists, Expressionists, Dada and pure abstraction in one year.",
+  "claim.i25": "What does this teach about manifestos? Tap one. Then tap the check mark.",
+  "claim.i25.why": "A manifesto is a source for hopes and for the wish to be noticed.",
+  "claim.i26": "What can you say? Tap one. Then tap the check mark.",
+  "claim.i26.why": "Try it yourself: real falls make heaps and gaps. The title can still be part of the game.",
+  "claim.i27": "Which fact helps against this? Tap one. Then tap the check mark.",
+  "claim.i27.why": "Early works and sketches show it. The green was chosen.",
+  "claim.i28": "Which clue speaks for Cubism and against Dada? Tap one. Then tap the check mark.",
+  "claim.i28.why": "In a Dada piece the scraps would clash or mock. And Dada began in 1916.",
+  "claim.i29": "For which of these is it at least partly true? Tap one. Then tap the check mark.",
+  "claim.i29.why": "Dada wanted to shake people up. Mondrian hoped for harmony.",
+  "claim.i30": "Why is “had to” doubtful? Tap one. Then tap the check mark.",
+  "claim.i30.why": "Picasso himself never gave up the object. Paths that were taken look needed afterward."
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "title": "Egypt and the world of the dead",
+ "intro": "You are learning which spells the ancient Egyptians wrote for the dead, for whom, and what they hoped.",
+ "errors": {
+  "picks-which-p": {
+   "means": "Egypt makes one think of pyramids.",
+   "next": "Ask who the owner is, and what the text is written on."
+  },
+  "picks-which-c": {
+   "means": "All of these texts are about the dead, so it may have seemed to be a coffin.",
+   "next": "Ask whether it is wood, stone or papyrus, and how old it is."
+  },
+  "picks-which-b": {
+   "means": "This is the best-known name, so it may have come to mind first.",
+   "next": "Ask whether there is a roll, with pictures, or the scales."
+  },
+  "mixes-up-near-ones": {
+   "means": "You may know the field, but not yet who does what in it.",
+   "next": "Ask what this one does that the other does not."
+  },
+  "does-not-know-it-yet": {
+   "means": "You may not have met this one yet, or you may be guessing.",
+   "next": "Read the clue again, and ask who does this in the lesson."
+  }
+ },
+ "tasks": {
+  "wall-coffin-or-roll": {
+   "title": "Wall, coffin or roll?",
+   "about": "This checks that you can tell the three collections of spells apart."
+  },
+  "who-or-what-is-it": {
+   "title": "Who or what is it?",
+   "about": "This checks that you know the figures and things of the Egyptian world of the dead."
+  },
+  "not-heaven-not-hell": {
+   "title": "Not heaven, not hell",
+   "materials": "paper and pencil",
+   "setup": "From a homework paper:\n{s}\nWhat the sources say:\n{f}",
+   "say": "Underline the words that come from another belief or from a movie.\nWrite the sentence again so that it is right. Add for which time and which people.\nThe dead person says, “I have not stolen.”\nSome scholars say a good life counted. Others say one had to know the words. Give a reason for each.\nSay what such texts cannot tell us.",
+   "watch": [
+    {
+     "see": "If you use the word “soul”:",
+     "means": "It is handy, but it does not fit well.",
+     "next": "Write “heart”, “ka” or “ba”."
+    },
+    {
+     "see": "If you find it all strange:",
+     "means": "People were afraid for those they loved and wanted to help them.",
+     "next": "Look at the spell for bread and water."
+    },
+    {
+     "see": "If a partner believes something else about death:",
+     "means": "That is not the question here.",
+     "next": "Talk about what the Egyptians wrote."
+    }
+   ],
+   "values": {
+    "the good place is the Field of Reeds, with work in the fields; at the scales a failed heart is eaten, and this person is gone; some other texts tell of lakes of fire": "The good place is the Field of Reeds, with work in the fields; at the scales a failed heart is eaten, and this person is gone; some other texts tell of lakes of fire.",
+    "it is the heart; the scales should balance; a person has several parts, the ka and the ba among them": "It is the heart; the scales should balance; a person has several parts, the ka and the ba among them.",
+    "a roll cost about half a year of a worker’s pay; most went without; in tombs one sees parties, geese and games, for people wanted all that to go on": "A roll cost about half a year of a worker’s pay; most went without; in tombs one sees parties, geese and games, for people wanted all that to go on."
+   }
+  },
+  "a-map-for-a-hard-place": {
+   "title": "A map for a hard place",
+   "materials": "paper and pencil, colors if you like",
+   "setup": "The place:\n{p}\nOne of the gates:\n{g}",
+   "say": "Egyptian spells name gates and guards, so that nobody is helpless. Make such a guide.\nDraw the way with at least four gates.\nName each gate for what is difficult there.\nWrite a short sentence that one says at each.\nPut a good place at the end, and draw what it has.\nWrite two sentences on why knowing the names might calm somebody.",
+   "watch": [
+    {
+     "see": "If your gates are only monsters:",
+     "means": "The guards in the old texts let through whoever knows the name.",
+     "next": "Write what each of them wants to hear."
+    },
+    {
+     "see": "If you make a guide for a dangerous dare:",
+     "means": "Leave that.",
+     "next": "Take a place where one has to go anyway."
+    },
+    {
+     "see": "If it becomes a joke:",
+     "means": "That is fine.",
+     "next": "Read it once more as if you were going there tomorrow for the first time."
+    }
+   ],
+   "values": {
+    "the first day at a new school": "The first day at a new school.",
+    "the corridor with three stairs that all look the same": "The corridor with three stairs that all look the same.",
+    "a huge airport": "A huge airport.",
+    "the gate where one has to take one’s shoes off": "The gate where one has to take one’s shoes off.",
+    "an old library with a cellar": "An old library with a cellar.",
+    "the door that opens only if one asks politely": "The door that opens only if one asks politely."
+   }
+  }
+ },
+ "lines": {
+  "which": "To which collection does this belong? Tap one. Then tap the check mark.",
+  "which.p": "Signs carved in the walls of a royal pyramid, from about 2350 BC.",
+  "which.c": "Spells on the coffins of people who could pay for one, from about 2100 BC.",
+  "which.b": "Spells on papyrus rolls, often with pictures, from about 1550 BC.",
+  "which.w1": "The oldest of these texts stand in his pyramid.",
+  "which.w2": "King Teti is spoken to in his pyramid.",
+  "which.w3": "The king goes to the sky, and there are no drawings.",
+  "which.w4": "Gaston Maspero found the texts in the pyramids.",
+  "which.w5": "It is the earliest of the three.",
+  "which.w6": "The spell is about a king and his way to the sky.",
+  "which.w7": "A few queens had them in their pyramids.",
+  "which.w8": "It is a king’s name, on the wall of his own room.",
+  "which.w9": "They stood in the closed burial room of a king.",
+  "which.w10": "It is the way to the sky, for a king.",
+  "which.w11": "He is no king, and it is written on wood.",
+  "which.w12": "It is the Book of Two Ways, found on coffins.",
+  "which.w13": "The spells stand on her coffin.",
+  "which.w14": "The writing is on the inside of a coffin.",
+  "which.w15": "The circle of owners has grown, and it is on wood.",
+  "which.w16": "The planks are those of coffins.",
+  "which.w17": "On coffins there was little room.",
+  "which.w18": "It was found on a coffin.",
+  "which.w19": "Ink on wood close to the body means a coffin.",
+  "which.w20": "It is written on the lid of a coffin.",
+  "which.w21": "It is the Papyrus of Ani.",
+  "which.w22": "Rolls were made for stock and then sold.",
+  "which.w23": "No two rolls are the same.",
+  "which.w24": "The spell with the scales belongs to these rolls.",
+  "which.w25": "That is the old name of this collection.",
+  "which.w26": "Papyrus with pictures.",
+  "which.w27": "The strip is a papyrus roll.",
+  "which.w28": "A roll was wrapped up with the dead person.",
+  "which.w29": "The numbers belong to this collection.",
+  "which.w30": "Spell 30 asks the heart not to speak against its owner.",
+  "name": "Who or what is it? Tap one. Then tap the check mark.",
+  "name.why": "Every clue fits one name only.",
+  "name.w1": "The heart was held to be the seat of thought and memory.",
+  "name.w2": "So it is what gets weighed.",
+  "name.w3": "It is the sign of Maat, right order.",
+  "name.w4": "By it one knows her.",
+  "name.w5": "Offerings were laid down for the ka.",
+  "name.w6": "The ka is the life force that needs feeding.",
+  "name.w7": "In the evening it returns to the body.",
+  "name.w8": "So people drew the part that can move about.",
+  "name.w9": "Whoever is an akh lives among the gods.",
+  "name.w10": "The Pyramid Texts already have this goal.",
+  "name.w11": "He is shown with the head of a dog or jackal.",
+  "name.w12": "He sees to it that the weighing is right.",
+  "name.w13": "The scribe of the gods has the head of an ibis.",
+  "name.w14": "It is the ibis, not the falcon.",
+  "name.w15": "He is the ruler of the dead.",
+  "name.w16": "One hoped to live on as he did.",
+  "name.w17": "So he is shown in the Papyrus of Ani.",
+  "name.w18": "The falcon is his sign.",
+  "name.w19": "She eats the heart that fails.",
+  "name.w20": "Whoever loses the heart to her is no more.",
+  "name.w21": "In the morning the sun god rises again.",
+  "name.w22": "The sun god takes him along.",
+  "name.w23": "The great snake stands for disorder.",
+  "name.w24": "For the sun has risen, so the snake did not win.",
+  "name.w25": "It is the world below through which the sun travels too.",
+  "name.w26": "The spells give the names.",
+  "name.w27": "It is the good place for those who have passed.",
+  "name.w28": "It is a life with fields and canals.",
+  "name.w29": "It answers in place of its owner.",
+  "name.w30": "They are to do the work in the Field of Reeds.",
+  "name.w31": "It is to protect the heart, and is shaped like a beetle.",
+  "name.w32": "Spell 30 is often written on it.",
+  "name.w33": "The pictures provide for the ka.",
+  "name.w34": "Here the living came to bring food."
+ }
+}

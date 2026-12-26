@@ -1,0 +1,280 @@
+{
+ "title": "Two kinds of waves",
+ "intro": "You are learning the two ways a medium (the matter that carries a wave) can swing, and how to tell them apart.",
+ "errors": {
+  "divides-instead": {
+   "means": "You may have divided although the rule multiplies.",
+   "next": "Use distance = speed × time."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied where the length must be shared out.",
+   "next": "Ask how much room each one gets."
+  },
+  "adds-instead": {
+   "means": "You may have added two numbers, but meters per second and seconds cannot be added.",
+   "next": "Say the sum in words first."
+  },
+  "doubles-or-halves": {
+   "means": "A factor of two may have gone astray.",
+   "next": "Check for a way back, or for a pair of speeds."
+  },
+  "copies-a-number": {
+   "means": "You may have given a number from the text, with the last step missing.",
+   "next": "Read what is asked for."
+  },
+  "counts-one-too-many": {
+   "means": "You may have counted the start as a step.",
+   "next": "Count only the seconds that pass."
+  },
+  "gives-one-time-only": {
+   "means": "You may have given the time of one wave, but the gap is asked.",
+   "next": "Work out both times, then subtract."
+  },
+  "adds-the-times": {
+   "means": "You may have added where a difference is needed.",
+   "next": "Ask which wave comes later, and by how much."
+  },
+  "loses-a-step": {
+   "means": "You may have got the time of one of the two waves wrong.",
+   "next": "Write distance / speed for each wave, then subtract."
+  },
+  "counts-the-places-not-the-gaps": {
+   "means": "You may have divided by the number of places.",
+   "next": "Draw them and count the gaps between."
+  },
+  "thinks-the-stuff-travels": {
+   "means": "You may have let the medium ride along with the wave.",
+   "next": "Watch one spot."
+  },
+  "mixes-up-swing-and-path": {
+   "means": "You may have given the swing, which goes to the side.",
+   "next": "Ask only about the way east."
+  },
+  "forgets-the-way-back": {
+   "means": "You may have given the whole way, there and back.",
+   "next": "Halve it."
+  },
+  "mixes-up-the-two-kinds": {
+   "means": "You may have swapped the two kinds.",
+   "next": "Ask which way the medium swings and which way the wave runs."
+  },
+  "does-not-use-the-direction": {
+   "means": "You may not have used the direction, which is given or known here.",
+   "next": "Find the word that tells it."
+  },
+  "thinks-a-shared-trait-decides": {
+   "means": "You may have picked one kind for something that fits both.",
+   "next": "Think of a rope and of sound, and test both."
+  }
+ },
+ "tasks": {
+  "time-the-waves": {
+   "title": "Time the waves",
+   "about": "This checks that you can work out distances, times and wavelengths for waves."
+  },
+  "across-along-or-either": {
+   "title": "Across, along or either?",
+   "about": "This checks that you can tell how the medium swings in a wave."
+  },
+  "one-wave-two-hands": {
+   "title": "One wave, two hands",
+   "materials": "a shoelace or piece of string about 1 meter long; 6 books of the same size; a smooth table",
+   "setup": "You will send {a}.\nDo it with {b}.",
+   "say": "1. Before you start, draw an arrow for the way the wave will go.\n2. Do it five times and watch one spot only: {c}.\n3. Draw a second arrow for the way that spot moved.\n4. Compare the arrows:\n{d}\n5. Which kind of wave is it? Write the reason in one sentence.\n6. Try to make the other kind with the same things: {e}.\n7. Where is the spot after the wave has passed?",
+   "watch": [
+    {
+     "see": "If your two arrows lie on one line although you flicked the string to the side:",
+     "means": "You may have drawn the path twice.",
+     "next": "Watch one spot, not the bump."
+    },
+    {
+     "see": "If the spot ends up away from where it started:",
+     "means": "A hand can drag the whole thing along, but in a true wave the medium comes back.",
+     "next": "Hold one end still and use a smaller flick."
+    },
+    {
+     "see": "If you say that a string cannot carry a push:",
+     "means": "That is right: a slack string bends and does not squeeze.",
+     "next": "Name things that can be squeezed and spring back."
+    },
+    {
+     "see": "When both arrows are right and you give the reason with them:",
+     "means": "You can tell the kinds apart by direction.",
+     "next": "Find one example of each kind that nobody can see."
+    }
+   ],
+   "safety": "Keep the string on the table and never put it around a neck. Put it away after. Push gently, with fingers out of the gaps between the books.",
+   "values": {
+    "a bump along a string": "a bump along a string",
+    "the string laid straight on the table, one end held down with a finger; flick the other end quickly to the side": "the string laid straight on the table, one end held down with a finger, while you flick the other end quickly to the side",
+    "a spot in the middle, marked with a pen dot or a clip": "a spot in the middle, marked with a pen dot or a clip",
+    "the bump runs along, the spot moves to the side: right angles": "The bump runs along and the spot moves to the side, so they are at right angles.",
+    "push the end toward the middle: the string only crumples": "push the end toward the middle, and see that the string only crumples",
+    "a nudge through a row of books": "a nudge through a row of books",
+    "the books upright in a row, one finger-width apart; tip the first one lightly toward the next and hold the last one": "the books upright in a row, one finger-width apart, while you tip the first one lightly toward the next and hold the last one",
+    "the top edge of the third book": "the top edge of the third book",
+    "the nudge goes along the row, the edge moves on the same line": "The nudge goes along the row, and the edge moves on the same line.",
+    "slide one book to the side: the next one hardly follows, since nothing joins them": "slide one book to the side; the next one hardly follows, since nothing joins them",
+    "a string of three quick bumps": "a string of three quick bumps",
+    "the string laid straight; flick the end left and right three times without a pause": "the string laid straight, while you flick the end left and right three times without a pause",
+    "a dot one hand from your fingers": "a dot one hand from your fingers",
+    "right angles, and the dot moves three times": "The swing is at right angles to the path, and the dot moves three times.",
+    "flick faster: the bumps lie closer together, still at right angles": "flick faster; the bumps lie closer together, still at right angles",
+    "a wave with the string standing up": "a wave with the string standing up",
+    "one end tied to a chair leg, the string lifted a little off the floor; move your hand up and down once": "one end tied to a chair leg and the string lifted a little off the floor, while you move your hand up and down once",
+    "a dot in the middle": "a dot in the middle",
+    "the bump runs to the chair, the dot goes up and down: right angles": "The bump runs to the chair and the dot goes up and down, so they are at right angles.",
+    "pull the string tight and tug it: the tug arrives at once, too fast to see": "pull the string tight and tug it; the tug arrives at once, too fast to see",
+    "a nudge through flat books": "a nudge through flat books",
+    "the books flat on the table in a row, edges touching; tap the first one toward the others": "the books flat on the table in a row, edges touching, while you tap the first one toward the others",
+    "the last book": "the last book",
+    "the tap goes along the row, the last book slips forward on the same line": "The tap goes along the row, and the last book slips forward on the same line.",
+    "tap the first one to the side: it slides past its neighbor": "tap the first one to the side; it slides past its neighbor"
+   }
+  },
+  "mend-the-wave-claim": {
+   "title": "Mend the claim",
+   "materials": "paper and a pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. What may have made them think so?\n2. Draw the case that breaks the claim: {c}.\n3. Compare:\n{e}\n4. Write the claim anew so that it always holds.\n5. Make up one more false claim about waves and mend it.",
+   "watch": [
+    {
+     "see": "If you say only “that is wrong”:",
+     "means": "A mended sentence shows more than a no.",
+     "next": "Find the word that must go, or the word that is missing."
+    },
+    {
+     "see": "If you mend it by adding “sometimes”:",
+     "means": "That is true, but it does not say when.",
+     "next": "Name the medium or the direction it depends on."
+    },
+    {
+     "see": "When you use the direction of the swing in your answer:",
+     "means": "That is the one thing that sorts the two kinds.",
+     "next": "Use it on sound in steel, which can be both."
+    }
+   ],
+   "safety": "Use paper and pencil only. Make no loud sound near an ear.",
+   "values": {
+    "Sound is drawn as a wavy line, so air moves up and down.": "Sound is drawn as a wavy line, so air moves up and down.",
+    "A longitudinal wave has no wavelength, for it has no crests.": "A longitudinal wave has no wavelength, for it has no crests.",
+    "Transverse waves can never pass through air or water.": "Transverse waves can never pass through air or water.",
+    "The kind of wave never matters for its speed.": "The kind of wave never matters for its speed.",
+    "The wave carries the water to the beach, so the sea would empty.": "The wave carries the water to the beach, so the sea would empty.",
+    "air in front of a drum": "air in front of a drum",
+    "a spring with three crowded places": "a spring with three crowded places",
+    "light in a glass of water": "light in a glass of water",
+    "P and S waves in one and the same rock": "P and S waves in one and the same rock",
+    "a floating duck far from the beach": "a floating duck far from the beach",
+    "the wavy line is a graph: it shows how crowded the air is; the air itself moves to and fro along the path": "The wavy line is a graph of how crowded the air is. The air itself moves to and fro along the path.",
+    "measure from one crowded place, a compression, to the next": "Measure from one crowded place, a compression, to the next.",
+    "a wave of the medium itself cannot be sheared through air or deep water; light is transverse and passes, since it needs no medium": "A wave of the medium itself cannot be sheared through air or deep water. Light is transverse and passes, since it needs no medium.",
+    "in the same rock the P wave always runs faster: squeezing rock is harder than shearing it, so it springs back faster": "In the same rock the P wave always runs faster. Squeezing rock is harder than shearing it, so it springs back faster.",
+    "the water goes round in circles and stays nearly in place; energy goes to the beach": "The water goes round in circles and stays nearly in place, while energy goes to the beach."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How far does it get? Tap one. Then tap the check mark.",
+  "num.i1.why": "Distance is speed times time: 340 × 3 = 1,020 m.",
+  "num.i2": "How far does it get? Tap one. Then tap the check mark.",
+  "num.i2.why": "Distance is speed times time: 340 × 5 = 1,700 m.",
+  "num.i3": "How far does it get? Tap one. Then tap the check mark.",
+  "num.i3.why": "Distance is speed times time: 1,500 × 4 = 6,000 m.",
+  "num.i4": "How far does it get? Tap one. Then tap the check mark.",
+  "num.i4.why": "Distance is speed times time: 5,000 × 3 = 15,000 m.",
+  "num.i5": "How far is it from one squeezed place to the next? Tap one. Then tap the check mark.",
+  "num.i5.why": "The sum is 12 / 4 = 3. A longitudinal wave has a wavelength too.",
+  "num.i6": "How far is it from one squeezed place to the next? Tap one. Then tap the check mark.",
+  "num.i6.why": "The sum is 6 / 3 = 2. A longitudinal wave has a wavelength too.",
+  "num.i7": "How far is it from one squeezed place to the next? Tap one. Then tap the check mark.",
+  "num.i7.why": "The sum is 20 / 5 = 4. A longitudinal wave has a wavelength too.",
+  "num.i8": "How far is it from one squeezed place to the next? Tap one. Then tap the check mark.",
+  "num.i8.why": "The sum is 24 / 8 = 3. A longitudinal wave has a wavelength too.",
+  "num.i9": "How many seconds after the P wave does the S wave come? Tap one. Then tap the check mark.",
+  "num.i9.why": "S needs 30/3 = 10 s and P needs 30/6 = 5 s. The gap is 5 s.",
+  "num.i10": "How many seconds after the P wave does the S wave come? Tap one. Then tap the check mark.",
+  "num.i10.why": "S needs 60/3 = 20 s and P needs 60/6 = 10 s. The gap is 10 s.",
+  "num.i11": "How many seconds after the P wave does the S wave come? Tap one. Then tap the check mark.",
+  "num.i11.why": "S needs 90/3 = 30 s and P needs 90/6 = 15 s. The gap is 15 s.",
+  "num.i12": "How many seconds after the P wave does the S wave come? Tap one. Then tap the check mark.",
+  "num.i12.why": "S needs 150/3 = 50 s and P needs 150/6 = 25 s. The gap is 25 s.",
+  "num.i13": "How far away was the quake? (The gap grows by 1 second for each 6 km.) Tap one. Then tap the check mark.",
+  "num.i13.why": "Each second of gap means 6 km: 4 × 6 = 24.",
+  "num.i14": "How far away was the quake? (The gap grows by 1 second for each 6 km.) Tap one. Then tap the check mark.",
+  "num.i14.why": "Each second of gap means 6 km: 7 × 6 = 42.",
+  "num.i15": "How far away was the quake? (The gap grows by 1 second for each 6 km.) Tap one. Then tap the check mark.",
+  "num.i15.why": "Each second of gap means 6 km: 20 × 6 = 120.",
+  "num.i16": "How far away was the quake? (The gap grows by 1 second for each 6 km.) Tap one. Then tap the check mark.",
+  "num.i16.why": "Each second of gap means 6 km: 30 × 6 = 180.",
+  "num.i17": "What is the wavelength? Tap one. Then tap the check mark.",
+  "num.i17.why": "There are 5 places with 4 gaps: 20 / 4 = 5.",
+  "num.i18": "What is the wavelength? Tap one. Then tap the check mark.",
+  "num.i18.why": "There are 4 places with 3 gaps: 15 / 3 = 5.",
+  "num.i19": "What is the wavelength? Tap one. Then tap the check mark.",
+  "num.i19.why": "There are 6 places with 5 gaps: 30 / 5 = 6.",
+  "num.i20": "What is the wavelength? Tap one. Then tap the check mark.",
+  "num.i20.why": "There are 3 places with 2 gaps: 16 / 2 = 8.",
+  "num.i21": "How far to the east has the knot moved when the wave has passed? Tap one. Then tap the check mark.",
+  "num.i21.why": "The knot swings and comes back to its place. Only the wave moves on.",
+  "num.i22": "How far to the east has the knot moved when the wave has passed? Tap one. Then tap the check mark.",
+  "num.i22.why": "The knot swings and comes back to its place. Only the wave moves on.",
+  "num.i23": "How far to the east has the knot moved when the wave has passed? Tap one. Then tap the check mark.",
+  "num.i23.why": "The knot swings and comes back to its place. Only the wave moves on.",
+  "num.i24": "How far to the east has the knot moved when the wave has passed? Tap one. Then tap the check mark.",
+  "num.i24.why": "The knot swings and comes back to its place. Only the wave moves on.",
+  "num.i25": "How far away is the cliff? Tap one. Then tap the check mark.",
+  "num.i25.why": "There and back is 340 × 2 = 680. One way is half of it.",
+  "num.i26": "How far away is the cliff? Tap one. Then tap the check mark.",
+  "num.i26.why": "There and back is 340 × 4 = 1,360. One way is half of it.",
+  "num.i27": "How far away is the sea floor? Tap one. Then tap the check mark.",
+  "num.i27.why": "There and back is 1,500 × 2 = 3,000. One way is half of it.",
+  "num.i28": "How far away is the sea floor? Tap one. Then tap the check mark.",
+  "num.i28.why": "There and back is 1,500 × 6 = 9,000. One way is half of it.",
+  "num.i29": "How many crowded places pass this spot in 4 seconds? Tap one. Then tap the check mark.",
+  "num.i29.why": "Each full swing matches one crowded place: 5 × 4 = 20.",
+  "num.i30": "How many crowded places pass this spot in 7 seconds? Tap one. Then tap the check mark.",
+  "num.i30.why": "Each full swing matches one crowded place: 2 × 7 = 14.",
+  "num.i31": "How many crowded places pass this spot in 3 seconds? Tap one. Then tap the check mark.",
+  "num.i31.why": "Each full swing matches one crowded place: 10 × 3 = 30.",
+  "num.i32": "How many crowded places pass this spot in 6 seconds? Tap one. Then tap the check mark.",
+  "num.i32.why": "Each full swing matches one crowded place: 4 × 6 = 24.",
+  "kind": "How does the medium, or the field, swing in this wave? Tap one. Then tap the check mark.",
+  "kind.r1": "The rope goes up and down while the bump goes along.",
+  "kind.r2": "No medium swings here, but electric and magnetic fields do, at right angles to the path.",
+  "kind.r3": "The string moves sideways as the wave runs along it.",
+  "kind.r4": "Shear waves are the transverse waves of a quake.",
+  "kind.r5": "Up and down is at right angles to the way round.",
+  "kind.r6": "Radio is an electromagnetic wave like light.",
+  "kind.r7": "Left and right is at right angles to the length of the spring.",
+  "kind.r8": "X-rays are the same kind of wave as light.",
+  "kind.r9": "Each spot of the ribbon swings to the side.",
+  "kind.r10": "Only a swing across the path can point different ways and be filtered.",
+  "kind.r11": "A liquid does not spring back when sheared, so S waves end there.",
+  "kind.r12": "The air is squeezed and thinned along the way.",
+  "kind.r13": "Water inside the sea carries sound only by squeezing.",
+  "kind.r14": "Pressure waves swing in line with the path.",
+  "kind.r15": "The coils bunch up and spread along the spring.",
+  "kind.r16": "Each person moves forward and back on the line.",
+  "kind.r17": "The air swings the same way the sound goes.",
+  "kind.r18": "In soft, wet tissue it is a wave of squeezing.",
+  "kind.r19": "Each car moves a little on the line of the track.",
+  "kind.r20": "The air swings in line with the tube.",
+  "kind.r21": "The water is squeezed along the pipe.",
+  "kind.r22": "Crowded places belong to this kind.",
+  "kind.r23": "The water moves up and down and to and fro at once.",
+  "kind.r24": "P waves, S waves and surface waves all arrive.",
+  "kind.r25": "Both kinds have an amplitude.",
+  "kind.r26": "That is true of every wave through matter.",
+  "kind.r27": "Both kinds have a frequency.",
+  "kind.r28": "A solid can be squeezed and sheared, so it carries both.",
+  "kind.r29": "The speed alone does not tell the kind.",
+  "kind.r30": "Both kinds can be reflected.",
+  "kind.r31": "Water waves at the surface mix both.",
+  "kind.r32": "It depends on which way the hand moves.",
+  "kind.r33": "Sound, light and quakes all grow weaker as they spread.",
+  "kind.t": "The medium, or the field, swings at right angles to the path.",
+  "kind.l": "The medium swings to and fro on the line of the path.",
+  "kind.b": "This fits both kinds, or both happen at once."
+ }
+}

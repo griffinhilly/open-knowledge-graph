@@ -22,61 +22,88 @@ status: validated
 # Scale Drawings and Maps
 
 ## Core Idea
-A scale drawing is a proportional representation of an object or space, where every length in the drawing corresponds to a real length by a fixed ratio called the scale factor. If a map uses a scale of 1 cm = 50 km, then 3 cm on the map represents 150 km in reality. Scale drawings apply proportional reasoning to geometry — they are the practical application of equivalent ratios. This topic connects to the concept of similar figures in geometry, where corresponding lengths are proportional and corresponding angles are equal.
+A **scale drawing** shows something in the right shape but at another size.
+The **scale** tells how lengths go together: 1 inch for 50 miles, or 1 : 50,000 with equal units.
+From drawing to real you multiply, and from real to drawing you divide.
+Areas grow by the factor times itself: lengths 3 times larger give an area 9 times larger.
 
 ## How It's Best Learned
-Have students create scale drawings of their classroom or bedroom. Use maps to calculate real distances. Practice setting up and solving proportions with the scale factor. Emphasize that the scale factor applies to all lengths uniformly but not to areas (area scales by the square of the scale factor).
+1. Take a map with 1 inch for 20 miles. 3 inches are 60 miles.
+2. Go back. 50 miles are 50 ÷ 20 = 2.5 inches.
+3. Read 1 : 50,000. 1 cm is 50,000 cm. Take two zeros off for meters: 500 m.
+4. Draw a square of 2 cm and one of 6 cm. How many small ones fit in the big one? 9.
+5. Draw a plan of your desk with 1 cm for 10 cm.
+6. Before each step, ask if the answer should be larger or smaller.
+
+If you are stuck, write down what 1 cm stands for.
 
 ## Common Misconceptions
-- Applying the scale factor to area (a 2x scale doubles lengths but quadruples area).
-- Setting up the proportion with mismatched units (mixing drawing units with real units incorrectly).
-- Confusing "scale up" and "scale down" — the scale factor can be greater than or less than 1.
+- “Lengths are 4 times, so the area is 4 times.” It is 4 × 4 = 16 times.
+- “1 : 100,000 shows more than 1 : 1,000.” It shows more land but less detail, since everything is drawn smaller.
+- “1 : 50,000 means 1 cm for 50,000 m.” Both units are equal: 50,000 cm, which is 500 m.
+- “From real to map I multiply.” Then the map would be larger than the land. Divide.
+- “The angles grow too.” Shapes stay the same, so angles stay the same.
 
 ## Questions
 
 ```yaml
-- question: "A floor plan uses a scale of 1 cm = 4 m. A room measures 3 cm × 5 cm on the plan. What is the room's actual area?"
+- question: "A map has 1 inch for 50 miles. Two cities are 3.5 inches apart. How far is that?"
   type: multiple-choice
   options:
-    - "60 m² — multiply the drawing area (15 cm²) by the scale factor (4)"
-    - "240 m² — the actual dimensions are 12 m × 20 m, so area = 240 m²"
-    - "15 m² — area in the drawing equals area in reality when scale is applied"
-    - "120 m² — multiply the drawing area by the scale factor squared divided by 2"
+    - "53.5 miles"
+    - "175 miles"
+    - "14.3 miles"
+    - "350 miles"
   answer: 1
-  explanation: "The actual dimensions are 3 × 4 = 12 m and 5 × 4 = 20 m, giving an actual area of 12 × 20 = 240 m². The most tempting wrong answer is option A: students often multiply the drawing area (15 cm²) directly by the scale factor (4), getting 60 m². But area scales by the square of the scale factor — k = 4 means area scales by k² = 16. So 15 × 16 = 240 m². Lengths scale linearly; area does not."
+  explanation: "3.5 × 50 = 175. The number 53.5 adds the two, and 14.3 divides 50 by 3.5."
 
-- question: "A scale model of a car is built at 1:20 (every 1 cm on the model = 20 cm on the real car). If it takes 1 can of paint to cover the model, approximately how many cans would be needed to paint the real car's surface?"
+- question: "A drawing is enlarged so that all lengths are 4 times as long. How does its area change?"
   type: multiple-choice
   options:
-    - "20 cans — the real car is 20 times larger, so it needs 20 times as much paint"
-    - "40 cans — double the scale factor to account for both dimensions"
-    - "400 cans — surface area scales by the square of the scale factor (20² = 400)"
-    - "8,000 cans — volume scales by the cube of the scale factor"
+    - "It is 4 times as large."
+    - "It is 8 times as large."
+    - "It is 16 times as large."
+    - "It is 64 times as large."
   answer: 2
-  explanation: "Paint covers surface area, and area scales by k² where k is the linear scale factor. Here k = 20, so area scales by 400. The real car needs 400 times as much paint as the model. Option A (×20) is the classic misconception — applying the linear scale factor to area. The scale factor of 20 applies to each linear dimension; since area = length × width, the scale factor applies twice: 20 × 20 = 400."
+  explanation: "Length and width both grow 4 times, and 4 × 4 = 16."
 
-- question: "On a map with scale 1:50,000, a distance of 3 cm represents 1.5 km in reality."
-  type: true-false
-  answer: true
-  explanation: "At 1:50,000, every 1 cm on the map represents 50,000 cm = 500 m = 0.5 km in reality. So 3 cm represents 3 × 0.5 = 1.5 km. This is correct. The proportion is straightforward: 1 cm → 0.5 km, so multiply both sides of the ratio by 3."
-
-- question: "If a scale drawing is enlarged by a factor of 3 (all lengths become 3 times as long), the total area of the drawing also becomes 3 times as large."
+- question: "To go from a real length to a length on the map, you multiply by the scale factor."
   type: true-false
   answer: false
-  explanation: "When lengths scale by a factor of 3, area scales by 3² = 9. A rectangle that is 2 × 4 has area 8; scaled up by 3, it becomes 6 × 12 = area 72 — nine times larger, not three times. Area is length × length, so the scale factor applies twice. Students commonly assume area scales linearly with lengths, but the exponent changes for different dimensions: lengths scale by k, areas by k², volumes by k³."
+  explanation: "You divide. At 1 : 100, a wall of 500 cm becomes 5 cm."
 
-- question: "Why doesn't the scale factor for lengths also apply directly to areas? Explain the mathematical reason."
+- question: "When a plan is enlarged, its angles stay the same."
+  type: true-false
+  answer: true
+  explanation: "The shape stays and only the lengths change. A square corner is still 90 degrees."
+
+- question: "A map says 1 : 50,000. How far is 6 cm on this map in reality? Give the answer in kilometers."
   type: short-answer
-  answer: "Area is calculated by multiplying two lengths together (e.g., length × width). When you scale both lengths by a factor of k, the area becomes (k × length) × (k × width) = k² × (length × width). So the area is multiplied by k², not k. For example, if you double all lengths (k = 2), a 3 m × 4 m room becomes 6 m × 8 m, and the area goes from 12 m² to 48 m² — four times as large, not twice."
-  explanation: "This is not a special rule — it follows directly from the definition of area as a product of two lengths. Any time you have a quantity formed by multiplying dimensions together, the scale factor applies once per dimension: lengths scale by k¹, areas (two dimensions) by k², volumes (three dimensions) by k³. Recognizing this pattern prevents the persistent error of applying the linear scale factor to areas."
+  answer: "6 × 50,000 cm = 300,000 cm = 3,000 m = 3 km."
+  explanation: "Both sides of the ratio have the same unit, so 1 cm is 500 m."
 ```
 
 ## Explainer
 
-You already know how to work with proportions: two ratios that are equal, like 3/6 = 1/2. A scale drawing is simply the physical application of that idea — every length in the drawing is in the same ratio to the corresponding real length. If the scale on a map says "1 inch = 50 miles," then 3 inches represents 150 miles, 0.5 inches represents 25 miles, and so on. The **scale factor** is that constant ratio: drawing length / real length (or equivalently real length / drawing length, as long as you're consistent). Once you know the scale factor, any measurement problem becomes a proportion.
+A map is much smaller than the land, but it has the same shape. The **scale** is a ratio that links the two, and you use it again and again.
 
-Setting up the proportion correctly is the practical skill. Suppose a floor plan uses a scale of 1 cm = 4 m, and a room measures 3.5 cm on the plan. To find the real length, write: (1 cm)/(4 m) = (3.5 cm)/(? m). Cross-multiply: ? = 3.5 × 4 = 14 m. You can also think of it as: real length = drawing length × scale factor (where the scale factor here means "4 m per 1 cm"). The key is that the units must match within each ratio — drawing units on top in both fractions, real units on the bottom in both. Mismatching units is the most common error, and it always produces nonsensical answers.
+You will see it written in two ways. One names two units, such as 1 inch for 50 miles. The other is a bare ratio, such as 1 : 25,000. It means that 1 unit on the map is 25,000 of the same unit in reality. So 1 cm is 25,000 cm, which is 250 m.
 
-The most important concept beyond basic conversions is how scaling affects **area**. If every length doubles (scale factor of 2), then a room that is 3 m × 4 m becomes 6 m × 8 m. The original area is 12 m², and the scaled area is 48 m² — it quadrupled. Lengths scale by the scale factor, but areas scale by the square of the scale factor. A scale factor of k multiplies every length by k and every area by k². This is not an exception or a trick — it follows directly from the definition of area as length × length, so applying k to each length gives k × k = k² applied to the area. A model car built at 1:20 scale has bodywork panels that are 1/20 the size in length, but only 1/400 the area.
+Here is a worked example. A map has the scale 1 : 25,000. Two huts are 8 cm apart on it.
 
-Scale drawings appear everywhere: architectural blueprints, topographic maps, scientific diagrams of cells or solar systems, and model kits. In each case, the same logic applies — a fixed scale ratio links the representation to reality, and proportional reasoning unlocks every measurement. This topic connects forward to **similar figures** in geometry, where two shapes are similar when all corresponding lengths are in the same ratio. Scale drawings are, in effect, similar figures: the drawing and the real object have the same shape (corresponding angles equal) with all lengths in proportion.
+Find what 1 cm stands for:
+25,000 cm = 250 m
+Multiply by the length on the map:
+8 × 250 = 2,000 m = 2 km
+
+Now go back. A path is 3 km long. How long is it on the map?
+3,000 ÷ 250 = 12 cm
+From drawing to real you multiply. From real to drawing you divide.
+
+A **proportion**, two equal ratios, does the same job: 1/250 = 8/x, with x in meters.
+
+Areas behave differently. On a plan with scale 1 : 100, a room is 4 cm by 3 cm. The real room is 4 m by 3 m. The 12 square centimeters stand for 12 square meters. That is 100 × 100 times as much.
+
+Angles do not change at all, and neither does the shape. A square corner on the plan is a square corner in the room.
+
+When you compare maps, look at the second number. The smaller it is, the less things are shrunk. So 1 : 10,000 shows more detail than 1 : 1,000,000.

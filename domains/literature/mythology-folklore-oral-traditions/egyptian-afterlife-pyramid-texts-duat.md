@@ -20,63 +20,100 @@ status: draft
 # The Egyptian Afterlife: Pyramid Texts, Duat, and Judgment
 
 ## Core Idea
-Egyptian afterlife mythology depicts the dead journeying through the Duat (underworld), facing judgment before Osiris and the divine tribunal. The deceased's heart is weighed against the feather of maat (truth/order); if the soul is worthy, it enters the afterlife in the Field of Reeds. This conception of judgment based on ethical conduct represents one of the earliest articulations of moral accountability after death.
+The people of ancient Egypt wrote spells to help the dead on their way. The oldest stand in the pyramids of kings, and later ones are on coffins and then on papyrus rolls. Over a thousand years the circle of owners grew, and the ideas changed. They went from a king who rises to the sky to a judgment before Osiris. Most people could never afford such texts.
 
 ## How It's Best Learned
-Read Egyptian funerary texts and track the deceased's journey and challenges faced. Compare Egyptian afterlife conceptions to Greek Hades and Christian heaven/hell to identify cultural variations in afterlife theology.
+You can do this alone or with any partner.
+
+1. Draw a time line with three points: about 2350, 2100 and 1550 BC.
+2. Write at each what it was written on, for whom, and where the dead person goes.
+3. Look at a picture of the weighing of the heart, such as the one in the Papyrus of Ani.
+4. Name the figures one by one. What is each of them doing?
+5. Write down what the picture does not show: no fire, and no soul on the scales.
+6. With each sentence, ask for which time and for which people.
+
+If you are stuck, ask what the dead person is afraid of here, and what the spell does about it.
 
 ## Common Misconceptions
-Egyptians believed in literal resurrection of the body. (Egyptians understood the afterlife as spiritual; the body's preservation supported the ka/spirit's journey.) The afterlife was accessible to all Egyptians. (Afterlife theology evolved; earliest texts address mainly pharaohs.)
+- “The Book of the Dead is one book.” It is a collection of spells, and each roll had its own choice.
+- “The soul is weighed.” It is the heart, against the feather of Maat.
+- “Whoever fails goes to hell.” At the scales Ammit eats the heart, and this person is gone. Other texts do tell of lakes of fire, but not of a hell for everyone who fails.
+- “The pyramids tell of the weighing.” The Pyramid Texts are more than eight hundred years older than the first known picture-spell of the scales.
+- “All could have eternal life.” Hopes were many, but such rolls and coffins cost a great deal.
 
 ## Questions
 
 ```yaml
-- question: "In Egyptian afterlife theology, the judgment of the heart before Osiris primarily serves to:"
+- question: "About 2000 BC an official has spells written in ink on the inside of his wooden coffin. To which collection do they belong?"
   type: multiple-choice
   options:
-    - "Determine social status in the afterlife based on wealth and birth"
-    - "Establish moral accountability: the deceased's heart is weighed against the feather of maat (truth/order), and only the ethically worthy enter the Field of Reeds"
-    - "Measure physical strength to determine who can fight demons in the underworld"
-    - "Punish everyone equally regardless of conduct during life"
-  answer: 1
-  explanation: "The weighing of the heart is a mechanism of moral judgment—not based on social position but on ethical conduct. This represents one of the earliest articulations of the principle that moral accountability extends beyond death. The individual is judged by their adherence to maat (cosmic order, truth, justice), not by earthly status. This theological innovation ties afterlife fate to ethical responsibility."
-
-- question: "Which statement best describes the relationship between the Egyptian understanding of the body's preservation and the afterlife journey:"
-  type: multiple-choice
-  options:
-    - "Egyptians believed the mummified body would literally resurrect and live in the afterlife as a physical being"
-    - "Body preservation was purely practical and had no religious significance; the afterlife was entirely spiritual"
-    - "The preserved body supported the ka (spirit) during the journey through the Duat; preservation enabled spiritual continuity and the soul's access to the afterlife"
-    - "Mummification was a wealthy ritual with no actual theological purpose; ordinary Egyptians did not believe in afterlife"
+  - "The Pyramid Texts"
+  - "The Book of the Dead"
+  - "The Coffin Texts"
+  - "None of the three"
   answer: 2
-  explanation: "The ka (life force/spirit) required the body as an anchor for the journey through the Duat. Mummification preserved the body to serve as that anchor, enabling the deceased's spiritual persistence. This is not literal resurrection but a theological understanding that spiritual continuity depends on bodily preservation. Understanding mummification requires grasping this integration of body and spirit."
+  explanation: "The wood, the time and the owner, who is no king, fit the Coffin Texts."
 
-- question: "Egyptian afterlife mythology depicts a judgment process where the ethically unworthy face annihilation, representing one of history's first articulations of moral accountability extending beyond death."
-  type: true-false
-  answer: true
-  explanation: "The weighing of the heart establishes that actions during life determine afterlife fate, not arbitrary divine whim or worldly status. Those who fail the judgment (whose hearts are heavy with wrongdoing) face annihilation or punishment. This principle—that ethical conduct matters eternally—is foundational to later monotheistic afterlife conceptions."
+- question: "In Spell 125 something is weighed against the feather of Maat. What is it?"
+  type: multiple-choice
+  options:
+  - "The heart"
+  - "The soul"
+  - "The whole body"
+  - "The gold"
+  answer: 0
+  explanation: "The heart stood for what a person had thought and done. The scales should balance."
 
-- question: "Egyptian afterlife theology was uniform across all time periods; the conception of the Duat and judgment remained identical from the Old Kingdom through Ptolemaic times."
+- question: "In Spell 125, a person whose heart fails at the scales burns in hell forever."
   type: true-false
   answer: false
-  explanation: "Egyptian afterlife theology evolved significantly. Early texts addressed mainly pharaohs; later conceptions democratized the afterlife, making it accessible to all. Conceptions of the Duat, the specific threats faced, and the judgment process developed and changed. Egyptian religion was not static but historically dynamic."
+  explanation: "At the scales Ammit eats the heart, and this person is no more. That is an end there, not a place of fire."
 
-- question: "Explain how the Egyptian judgment of the heart represents a theological innovation in how cultures conceptualize the relationship between morality and eternity."
+- question: "The oldest of these texts were written for kings."
+  type: true-false
+  answer: true
+  explanation: "They stand in the pyramid of Unas, from about 2350 BC. Coffins and rolls for others came later."
+
+- question: "Somebody says, “All ancient Egyptians had a Book of the Dead.” What is wrong with this?"
   type: short-answer
-  answer: "The judgment of the heart establishes that ethical conduct during life determines afterlife fate—not arbitrarily but through weighing the heart against the feather of maat (truth/order). This ties moral responsibility to eternal consequence: the unethical face annihilation; the worthy enter the Field of Reeds. This principle—that morality matters eternally—becomes foundational to later monotheistic religions. The innovation is using ethical judgment as the mechanism by which finite lives connect to infinite eternity."
-  explanation: "This theological breakthrough makes morality cosmically significant. Unlike mythologies where the afterlife is a static realm unconnected to earthly conduct, Egyptian theology makes ethics determinative of eternity. This represents a sophisticated integration of personal responsibility and cosmic order."
+  answer: "The rolls came only from about 1550 BC on, and they were expensive. Most people were buried without one."
+  explanation: "With such a sentence ask two things: for which time, and for which people?"
 ```
 
 ## Explainer
 
-Egyptian afterlife mythology depicts a complex journey through the **Duat** (underworld) to the **Field of Reeds** (afterlife paradise). Unlike simpler afterlife conceptions that portray an undifferentiated realm, Egyptian theology specifies a process: the dead travel through perilous regions, face demons and challenges, and undergo **judgment before Osiris** and the divine tribunal.
+In 1881 a scholar crawls into a pyramid at Saqqara. The walls are covered with signs. “Rise up, O Teti, you shall not die!” The words are more than four thousand years old, and they were meant for a dead king.
 
-**The centerpiece of Egyptian afterlife theology is the judgment of the heart.** Upon reaching the Hall of Two Truths, the deceased's heart is weighed against the feather of **maat**—cosmic order, truth, justice. If the heart is heavy with wrongdoing, it is consumed by Ammit (the devourer); if light (ethically worthy), the soul enters the afterlife in the Field of Reeds. This mechanism establishes that **moral conduct during life determines afterlife fate.** The judgment is not arbitrary; it is based on ethical accountability.
+The spells for the dead came in three stages.
 
-**This principle represents a theological innovation** in how cultures conceptualize the connection between morality and eternity. In many mythologies, the afterlife is a separate realm—interesting but disconnected from earthly conduct. Egyptian theology integrates them: your actions in life weigh your heart in death. This makes morality cosmically significant, not merely socially useful.
+The Pyramid Texts, from about 2350 BC, are cut into the walls for kings and a few queens. They have no pictures. The king is to rise to the sky, by ladder or on wings, and travel with the sun god Ra.
 
-**Body preservation supports the spiritual journey.** The **ka** (life force/spirit) requires continuity with the body to sustain itself through the Duat's perils. Mummification preserves the body to serve as that anchor. This is not literal resurrection (the living do not walk among the dead), but an integration of body and spirit: both are necessary for the afterlife journey. Without body preservation, the ka cannot persist.
+The Coffin Texts, from about 2100 BC, are in ink on wood, for people who could pay for a coffin. There is even a map of the other world.
 
-**The Duat itself is not a unified realm but a perilous geography** of gates, lakes, and demons that the soul must navigate. Early funerary texts (Pyramid Texts) and later texts (Book of the Dead) describe spells and passwords needed to traverse these regions safely. The journey is not automatic; it requires knowledge and magical protection.
+The Book of the Dead, from about 1550 BC, is on papyrus rolls, often with pictures. It has about 192 spells, with a different choice in every roll.
 
-**Egyptian afterlife theology varied and evolved across time.** Early conceptions addressed mainly pharaohs; later theology democratized the afterlife, making it accessible to all who were properly buried and whose hearts were worthy. This historical development shows that religious conceptions change and expand, becoming more inclusive over centuries. The theology was not static but dynamically responsive to cultural and political changes.
+The dead person goes through the Duat, the world below, with gates and guards. The spells give their names.
+
+Here is an example, the scales in the Papyrus of Ani, from about 1250 BC.
+
+Step 1: on the left, Ani and his wife bow.
+
+Step 2: on one pan lies his heart. On the other lies the feather of Maat, which means right order.
+
+Step 3: Anubis checks the scales.
+
+Step 4: Thoth writes it down.
+
+Step 5: Ammit waits, part crocodile, part lion, part hippopotamus.
+
+Step 6: the scales balance, and Horus leads Ani to Osiris.
+
+Step 7: what follows for him is the Field of Reeds. It is a land like that by the Nile, with work and harvest. Small figures called shabtis are to do the work.
+
+If it goes wrong, the heart is eaten, and this person is no more. At the scales there is no fire. Some other texts do tell of lakes of fire in the Duat.
+
+A person has several parts. The ka stays by the grave and needs food. The ba, a bird with a human head, flies out by day. The akh is the blessed dead.
+
+The dead person says, “I have not stolen.” Some scholars see in this that a good life counted. Others see that one had to know the right words.
+
+Officials in the time of the pyramids had tombs with offerings for their ka. So they too seem to have hoped for life after death. Most people were buried without such texts. What they hoped for we can hardly know.

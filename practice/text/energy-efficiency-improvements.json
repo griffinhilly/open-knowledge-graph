@@ -1,0 +1,236 @@
+{
+ "title": "Saving energy at home",
+ "intro": "You are learning which ideas pay for themselves, who may do them, and how a tighter home stays safe.",
+ "errors": {
+  "biggest-saving-first": {
+   "means": "You may go for the largest saving and overlook the cost, since the big number stands out.",
+   "next": "Divide the cost by the saving of one year."
+  },
+  "payback-upside-down": {
+   "means": "You may have divided the saving by the cost, since the order can seem not to matter.",
+   "next": "Ask yourself: after how many years is the money back?"
+  },
+  "seals-the-air-away": {
+   "means": "You may treat every opening as a leak. A flame needs some of them.",
+   "next": "Ask yourself: does anything burn in this home, and where does it get air?"
+  },
+  "believes-the-promise": {
+   "means": "You may take an advertised number as sure because it is printed.",
+   "next": "Ask yourself: up to what, for which home, and who says so?"
+  },
+  "saves-at-peoples-cost": {
+   "means": "You may think less use is always good, even where it hurts somebody.",
+   "next": "Ask yourself: who lives here, and what do they need?"
+  },
+  "slip-with-the-units": {
+   "means": "You may have mixed months with years, or cents with dollars.",
+   "next": "Write the unit behind each number."
+  },
+  "took-it-for-nrg-h": {
+   "means": "You may have called it a free habit because it sounds easy.",
+   "next": "Ask yourself: does it need a tool, a purchase or a grown-up?"
+  },
+  "took-it-for-nrg-g": {
+   "means": "You may have called it a small job because many home jobs are small.",
+   "next": "Ask yourself: does it touch gas, wiring or things nobody can see?"
+  },
+  "took-it-for-nrg-p": {
+   "means": "You may have called a professional because being careful is good.",
+   "next": "Ask yourself: is there really gas, a wire or old material involved?"
+  },
+  "took-it-for-nrg-n": {
+   "means": "You may have called it dangerous because it sounds risky.",
+   "next": "Ask yourself: what could burn, or fill the room with gas?"
+  }
+ },
+ "tasks": {
+  "who-does-it": {
+   "title": "Who does it?",
+   "about": "This checks that you can tell habits, small jobs, professional work and dangerous ideas apart."
+  },
+  "what-pays-first": {
+   "title": "What pays first?",
+   "about": "This checks that you can work out payback times and weigh money, safety and people."
+  },
+  "the-bill-afterwards": {
+   "title": "The bill afterwards",
+   "about": "Work out what is left after a saving, and how much was saved."
+  },
+  "order-by-payback": {
+   "title": "Order by payback",
+   "materials": "Paper, a pencil, and a calculator if you like",
+   "setup": "The home: {home}\nThe ideas, with cost and saving a year:\n{ideas}\nThe money now: {money}",
+   "say": "Make a table: idea, cost, saving a year, payback time and who does it.\nDivide cost by saving.\nWrite the order. What fits into the money you have now?\nWhat happens with the savings of the first year?\nWrite the safety line for this home.\nCompare with this answer:\n{key}\nSuppose one number was too rosy by half. Does your order change?",
+   "watch": [
+    {
+     "see": "If your payback times are below 1 for the expensive things:",
+     "means": "The division stands upside down.",
+     "next": "Put the cost on top."
+    },
+    {
+     "see": "If the safety work is at the end because it saves nothing:",
+     "means": "It keeps people alive.",
+     "next": "Put it first. It has no payback time."
+    },
+    {
+     "see": "If somebody in the home would have to freeze:",
+     "means": "That is no saving.",
+     "next": "Ask them what they need."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.\nNever seal a vent or an air opening of a furnace, water heater or fireplace. Carbon monoxide or fire could follow. Working CO alarms on every floor.\nCarbon monoxide alarm: everyone goes out to fresh air at once, also when nobody feels ill. Then call 911 from outside. Go back only when the responders say so.\nNothing, not mesh and not foam, goes over or into a dryer vent, a flue, a chimney or an air opening for a flame. It could start a fire or keep carbon monoxide in the home.",
+   "values": {
+    "gas furnace, old doors, four people": "gas furnace, old doors, four people",
+    "door strips $30, $60; LED bulbs $24, $36; attic insulation $1,400, $200; new windows $8,000, $250": "Door strips: $30, saves $60.\nLED bulbs: $24, saves $36.\nAttic insulation: $1,400, saves $200.\nNew windows: $8,000, saves $250.",
+    "half a year, 8 months, 7 years, 32 years; strips and bulbs now; CO alarms tested, no vent closed": "Payback: half a year, 8 months, 7 years, 32 years.\nStrips and bulbs now.\nTest the CO alarms and close no vent.",
+    "rented apartment, electric heat": "rented apartment, electric heat",
+    "window film $25, $30; new windows $5,000, $180; shower head $15, $45; thermostat program $0, $40": "Window film: $25, saves $30.\nNew windows: $5,000, saves $180.\nShower head: $15, saves $45.\nThermostat program: $0, saves $40.",
+    "program at once, shower head 4 months, film 10 months; windows are a matter for the owner": "The program at once, then the shower head at 4 months and the film at 10 months.\nWindows are a matter for the owner.",
+    "wood stove and gas water heater": "wood stove and gas water heater",
+    "chimney check $150, no saving; door strip $20, $25; pipe foam $20, $10; heat pump $6,000, $500": "Chimney check: $150, no saving.\nDoor strip: $20, saves $25.\nPipe foam: $20, saves $10.\nHeat pump: $6,000, saves $500.",
+    "the check comes first although it saves nothing; strip 10 months, foam 2 years, heat pump 12 years": "The check comes first, although it saves nothing.\nStrip 10 months, foam 2 years, heat pump 12 years.",
+    "two old people who feel cold easily": "two old people who feel cold easily",
+    "curtains $60, $30; attic insulation $900, $180; cooler nights $0, $80; furnace check $120, $20": "Curtains: $60, saves $30.\nAttic insulation: $900, saves $180.\nCooler nights: $0, saves $80.\nFurnace check: $120, saves $20.",
+    "furnace check and curtains; insulation in 5 years, ask about grants; not cooler where they sleep": "Furnace check and curtains.\nInsulation pays back in 5 years: ask about grants.\nNo cooler rooms where they sleep.",
+    "a flat in a hot town, air conditioner": "a flat in a hot town, with an air conditioner",
+    "shades outside $90, $60; LED bulbs $20, $30; new air conditioner $3,600, $300; filter $10, $20": "Shades outside: $90, saves $60.\nLED bulbs: $20, saves $30.\nNew air conditioner: $3,600, saves $300.\nFilter: $10, saves $20.",
+    "filter half a year, bulbs 8 months, shades a year and a half; the machine 12 years, so when it fails; $120 in all": "Filter half a year, bulbs 8 months, shades a year and a half.\nThe machine takes 12 years, so replace it when it fails.\n$120 in all."
+   }
+  },
+  "read-the-report": {
+   "title": "Read the report",
+   "materials": "Paper and a pencil",
+   "setup": "An invented report says: {text}",
+   "say": "Underline each number. Is it measured, guessed or promised?\nWhich number does not say for whom, or compared with what?\nCheck one sum.\nWhat is missing about safety: vents, flames, alarms or old materials?\nWrite three questions that a grown-up could ask the firm.\nCompare with this answer:\n{key}\nWrite one honest sentence in place of the boldest one.",
+   "watch": [
+    {
+     "see": "If you find nothing wrong:",
+     "means": "The sum may hide it.",
+     "next": "Divide cost by saving yourself."
+    },
+    {
+     "see": "If you trust no number at all:",
+     "means": "Some of them can be checked.",
+     "next": "Ask where each one comes from."
+    },
+    {
+     "see": "If a flame and a tight room stand in one plan:",
+     "means": "That is the most urgent point.",
+     "next": "Write it at the top."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.\nNothing, not mesh and not foam, goes over or into a dryer vent, a flue, a chimney or an air opening for a flame. It could start a fire or keep carbon monoxide in the home.",
+   "values": {
+    "10,000 ÷ 400 = 25 years; who measured the $400?": "10,000 ÷ 400 = 25 years.\nWho measured the $400?",
+    "every opening is too many: the furnace needs air; ask for a test before and after, and for CO alarms": "“Every opening” is too many, since the furnace needs air.\nAsk for a test before and after, and for CO alarms.",
+    "up to: the best one; ask for the average and for homes like this one": "“Up to” means the best one.\nAsk for the average and for homes like this one.",
+    "it may hold asbestos; nobody sweeps; a trained person takes a sample": "It may hold asbestos.\nNobody sweeps.\nA trained person takes a sample.",
+    "January and April differ in weather; compare January with January, and by how cold it was": "January and April differ in weather.\nCompare January with January, and by how cold it was.",
+    "“New windows cost $10,000 and save $400 a year: paid back in 4 years!”": "“New windows cost $10,000 and save $400 a year: paid back in 4 years!”",
+    "“We seal every opening in your basement. Gas furnace on site.”": "“We seal every opening in your basement. Gas furnace on site.”",
+    "“Our customers save up to 50%.”": "“Our customers save up to 50%.”",
+    "“Attic from 1958: loose gray pebbles, to be swept aside, then new insulation.”": "“Attic from 1958: loose gray pebbles, to be swept aside, then new insulation.”",
+    "“Bill before: January $240. Bill after: April $120. Saving: half.”": "“Bill before: January $240. Bill after: April $120. Saving: half.”"
+   }
+  }
+ },
+ "lines": {
+  "nrg.h": "A habit that needs no tool.",
+  "nrg.g": "Cheap, done in an hour or two.",
+  "nrg.p": "Gas, wiring, hidden dangers or large machines.",
+  "nrg.n": "Fire, or air that nobody can breathe.",
+  "nrg.r1": "Cloth keeps some of the warm air inside. It must not touch a heater.",
+  "nrg.r2": "A lamp for nobody.",
+  "nrg.r3": "Most of the energy goes into warm water.",
+  "nrg.r4": "Half a load takes nearly as much.",
+  "nrg.r5": "The sun stays out.",
+  "nrg.r6": "Less water to warm.",
+  "nrg.r7": "Fewer rooms to warm.",
+  "nrg.r8": "It draws power while it waits.",
+  "nrg.r9": "A few dollars and a clean frame.",
+  "nrg.r10": "A drill or a screwdriver, and done.",
+  "nrg.r11": "A stool, a steady hand.",
+  "nrg.r12": "A dirty one makes the fan work harder.",
+  "nrg.r13": "It also keeps people from being scalded.",
+  "nrg.r14": "A kit and an hour.",
+  "nrg.r15": "Cut to length and clip on.",
+  "nrg.r16": "The manual, ten minutes.",
+  "nrg.r17": "Drills, a machine, and what is in there already?",
+  "nrg.r18": "It may hold asbestos; nobody goes near.",
+  "nrg.r19": "The test can pull exhaust gas into the rooms.",
+  "nrg.r20": "There are live wires behind it.",
+  "nrg.r21": "Gas, refrigerant and wiring.",
+  "nrg.r22": "A flame has to burn right.",
+  "nrg.r23": "Tight space, and exhaust close by.",
+  "nrg.r24": "It gets hot; only certain material may touch it.",
+  "nrg.r25": "The exhaust gas stays in the home.",
+  "nrg.r26": "Burns, fire, and gas in the air.",
+  "nrg.r27": "It gives off carbon monoxide.",
+  "nrg.r28": "Then nobody is warned. Loud beeps again and again: all go out at once and call 911 from outside. One chirp now and then: a grown-up puts in a new battery.",
+  "nrg.r29": "The flame gets too little air.",
+  "nrg.r30": "The gas creeps into the home all the same.",
+  "nrg.r31": "Cloth catches fire; 3 feet stay free.",
+  "nrg.r32": "The hood has to carry fumes away.",
+  "nrg": "An idea for a home with a gas furnace and a small budget. What is it? Tap one. Then tap the check mark.",
+  "pay.i1": "When has it paid for itself? Tap one. Then tap the check mark.",
+  "pay.i1.why": "12 ÷ 24 = 0.5.",
+  "pay.i2": "How long is the payback time? Tap one. Then tap the check mark.",
+  "pay.i2.why": "9,000 ÷ 300 = 30.",
+  "pay.i3": "Which comes first? Tap one. Then tap the check mark.",
+  "pay.i3.why": "It is half a year against 8 years, and B is beyond the budget.",
+  "pay.i4": "How long is the payback time? Tap one. Then tap the check mark.",
+  "pay.i4.why": "1,500 ÷ 250 = 6.",
+  "pay.i5": "When has it paid for itself? Tap one. Then tap the check mark.",
+  "pay.i5.why": "3 ÷ 0.50 = 6, counted in months.",
+  "pay.i6": "What is sensible? Tap one. Then tap the check mark.",
+  "pay.i6.why": "800 ÷ 60 is more than 13 years.",
+  "pay.i7": "Which is cheaper over 10 years? Tap one. Then tap the check mark.",
+  "pay.i7.why": "A 700 + 900 = 1,600; B 760 + 600 = 1,360.",
+  "pay.i8": "What does “up to” mean? Tap one. Then tap the check mark.",
+  "pay.i8.why": "Ask what a home like yours got.",
+  "pay.i9": "Which number goes into your plan? Tap one. Then tap the check mark.",
+  "pay.i9.why": "With the lower number you will not be disappointed.",
+  "pay.i10": "How much is that? Tap one. Then tap the check mark.",
+  "pay.i10.why": "0.15 × 1,200 = 180.",
+  "pay.i11": "How much is that? Tap one. Then tap the check mark.",
+  "pay.i11.why": "Half is 1,200, and 15% of it is 180.",
+  "pay.i12": "What now? Tap one. Then tap the check mark.",
+  "pay.i12.why": "At once, also if nobody feels ill.",
+  "pay.i13": "What might it be? Tap one. Then tap the check mark.",
+  "pay.i13.why": "The gas has no smell and no color. Do not wait: everyone goes out at once.",
+  "pay.i14": "Why twice? Tap one. Then tap the check mark.",
+  "pay.i14.why": "The draft can turn around.",
+  "pay.i15": "What is it probably? Tap one. Then tap the check mark.",
+  "pay.i15.why": "It has to stay open.",
+  "pay.i16": "What do you say? Tap one. Then tap the check mark.",
+  "pay.i16.why": "Saving ends where health begins.",
+  "pay.i17": "What matters more? Tap one. Then tap the check mark.",
+  "pay.i17.why": "Heat can kill; ask about cooling centers and help with bills.",
+  "pay.i18": "Who decides about a new window? Tap one. Then tap the check mark.",
+  "pay.i18.why": "A renter can add film or a strip; the window belongs to the owner.",
+  "pay.i19": "What does that show about the new strip at the door? Tap one. Then tap the check mark.",
+  "pay.i19.why": "Compare months that were equally cold.",
+  "pay.i20": "How much is that? Tap one. Then tap the check mark.",
+  "pay.i20.why": "10% of 900 is 90, and the $900 are for a year.",
+  "pay.i21": "What did you find? Tap one. Then tap the check mark.",
+  "pay.i21.why": "A tissue shows moving air; no candle, no match.",
+  "pay.i22": "What does heat do here? Tap one. Then tap the check mark.",
+  "pay.i22.why": "Heat has more than one way out.",
+  "pay.i23": "What does the usual order say? Tap one. Then tap the check mark.",
+  "pay.i23.why": "Air that streams through takes the warmth along; a professional does it.",
+  "pay.i24": "Where is the money? Tap one. Then tap the check mark.",
+  "pay.i24.why": "800 times as much.",
+  "pay.i25": "How much is that in 10 days? Tap one. Then tap the check mark.",
+  "pay.i25.why": "60 × 5 × 10 = 3,000 watt-hours, that is 3 kilowatt-hours.",
+  "pay.i26": "What does it cost? Tap one. Then tap the check mark.",
+  "pay.i26.why": "1.5 × 4 = 6 kilowatt-hours, and 6 × 17 = 102 cents.",
+  "pay.i27": "What is a good answer? Tap one. Then tap the check mark.",
+  "pay.i27.why": "A real offer can be read tomorrow; a grown-up compares.",
+  "pay.i28": "Which one is more likely to last? Tap one. Then tap the check mark.",
+  "pay.i28.why": "What runs by itself is not forgotten.",
+  "pay.i29": "What do you say? Tap one. Then tap the check mark.",
+  "pay.i29.why": "Blankets, one room, or a warm public place.",
+  "pay.i30": "What do you add? Tap one. Then tap the check mark.",
+  "pay.i30.why": "A tighter home has to stay safe."
+ }
+}

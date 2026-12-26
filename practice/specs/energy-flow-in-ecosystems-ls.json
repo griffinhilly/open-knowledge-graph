@@ -1,0 +1,909 @@
+{
+ "topic": "energy-flow-in-ecosystems-ls",
+ "learner": "self",
+ "understand": {
+  "way": "energy comes in as light, is stored in food by producers, passes from eaten to eater, and in the end leaves as warmth",
+  "not-recycled": "matter such as carbon and nitrogen goes round; energy does not",
+  "tenth": "roughly a tenth of what one level stores gets stored in the next; measured values run from about 1 to 20 percent and more",
+  "where": "the rest is not eaten, leaves as droppings, or is used for living; dead bodies and droppings feed the decomposers; in the end all of it leaves as warmth",
+  "kept": "energy does not vanish; warmth spread out in the air can no longer feed anybody",
+  "pyramid": "an energy pyramid is always wide below; a pyramid of numbers or weight can stand upside down: one oak feeds thousands of caterpillars",
+  "why-few": "so there is little left for top hunters, and chains are mostly 3 to 5 steps long",
+  "other-start": "in the dark deep sea some chains begin with chemical energy instead of light"
+ },
+ "can": {
+  "reckon": {
+   "claim": "produce",
+   "does": "works out what is passed on and what is not"
+  },
+  "which": {
+   "claim": "recognize",
+   "does": "tells the way of energy from the way of matter"
+  },
+  "trace": {
+   "claim": "explain",
+   "does": "accounts for every part of a meal"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a claim about pyramids and food chains"
+  }
+ },
+ "errors": {
+  "stops-a-level-too-early": {
+   "looks": "stops one level below",
+   "suggests": "one more step up",
+   "next": "count the arrows"
+  },
+  "goes-a-level-too-far": {
+   "looks": "goes one step too far",
+   "suggests": "fewer steps",
+   "next": "count the arrows"
+  },
+  "gives-what-is-not-passed-on": {
+   "looks": "gives the other part",
+   "suggests": "the question asks for what stays",
+   "next": "which part can be eaten?"
+  },
+  "doubles-or-halves": {
+   "looks": "is off by two",
+   "suggests": "a factor of two went astray",
+   "next": "put each step on its own line, and look for a 2 that the question does not give."
+  },
+  "divides-only-once": {
+   "looks": "divides by 20 or 30",
+   "suggests": "each step divides by ten anew",
+   "next": "go step by step"
+  },
+  "leaves-one-part-out": {
+   "looks": "leaves out a part",
+   "suggests": "both parts go off",
+   "next": "subtract both"
+  },
+  "thinks-nothing-is-left": {
+   "looks": "says 0",
+   "suggests": "then nobody could grow",
+   "next": "subtract"
+  },
+  "takes-the-rule-for-exact": {
+   "looks": "uses ten percent",
+   "suggests": "it is only a rough rule; here numbers are given",
+   "next": "use the numbers"
+  },
+  "slips-a-place": {
+   "looks": "is off by ten",
+   "suggests": "a zero has slipped",
+   "next": "one percent is a hundredth"
+  },
+  "turns-the-direction": {
+   "looks": "goes the wrong way",
+   "suggests": "plants must store more, not less",
+   "next": "up or down the chain?"
+  },
+  "adds-instead": {
+   "looks": "adds",
+   "suggests": "the used part is gone",
+   "next": "subtract"
+  },
+  "thinks-energy-is-recycled": {
+   "looks": "says that none leaves",
+   "suggests": "matter goes round, energy does not",
+   "next": "where does the warmth of your body go?"
+  },
+  "gives-the-other-part": {
+   "looks": "gives what stays",
+   "suggests": "the question asks what leaves",
+   "next": "subtract"
+  },
+  "mixes-up-energy-and-stuff": {
+   "looks": "takes one for the other",
+   "suggests": "matter goes round, energy passes through",
+   "next": "does it come back?"
+  },
+  "forgets-that-it-holds-for-both": {
+   "looks": "sees one side only",
+   "suggests": "food holds both",
+   "next": "what is in a bite of food?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "follow-the-units",
+   "can": "reckon",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "100 units",
+      "no": {
+       "500 units": "divides-only-once",
+       "9,000 units": "gives-what-is-not-passed-on"
+      },
+      "show": "Plants store 10,000 units of energy. Use the rough rule: a tenth gets into the bodies of the next level."
+     },
+     {
+      "id": "i2",
+      "a": "50 units",
+      "no": {
+       "5 units": "goes-a-level-too-far",
+       "100 units": "doubles-or-halves"
+      },
+      "show": "Plants store 50,000 units of energy. Use the rough rule: a tenth gets into the bodies of the next level."
+     },
+     {
+      "id": "i3",
+      "a": "800 units",
+      "no": {
+       "7,200 units": "gives-what-is-not-passed-on",
+       "1,600 units": "doubles-or-halves"
+      },
+      "show": "Plants store 8,000 units of energy. Use the rough rule: a tenth gets into the bodies of the next level."
+     },
+     {
+      "id": "i4",
+      "a": "200 units",
+      "no": {
+       "400 units": "doubles-or-halves",
+       "2,000 units": "stops-a-level-too-early"
+      },
+      "show": "Plants store 200,000 units of energy. Use the rough rule: a tenth gets into the bodies of the next level."
+     },
+     {
+      "id": "i5",
+      "a": "30 units",
+      "no": {
+       "0 units": "thinks-nothing-is-left",
+       "140 units": "leaves-one-part-out"
+      },
+      "show": "An animal eats 200 units. 110 leave as droppings, 60 are used to move, breathe and keep warm."
+     },
+     {
+      "id": "i6",
+      "a": "100 units",
+      "no": {
+       "200 units": "doubles-or-halves",
+       "900 units": "gives-what-is-not-passed-on"
+      },
+      "show": "An animal eats 1,000 units. 600 leave as droppings, 300 are used to move, breathe and keep warm."
+     },
+     {
+      "id": "i7",
+      "a": "5 units",
+      "no": {
+       "10 units": "doubles-or-halves",
+       "25 units": "leaves-one-part-out"
+      },
+      "show": "An animal eats 50 units. 20 leave as droppings, 25 are used to move, breathe and keep warm."
+     },
+     {
+      "id": "i8",
+      "a": "30 units",
+      "no": {
+       "0 units": "thinks-nothing-is-left",
+       "60 units": "doubles-or-halves"
+      },
+      "show": "An animal eats 400 units. 250 leave as droppings, 120 are used to move, breathe and keep warm."
+     },
+     {
+      "id": "i9",
+      "a": "15 %",
+      "no": {
+       "85 %": "gives-what-is-not-passed-on",
+       "150 %": "slips-a-place"
+      },
+      "show": "One level stores 7,600 units in a year; the next level stores 1,140."
+     },
+     {
+      "id": "i10",
+      "a": "12 %",
+      "no": {
+       "88 %": "gives-what-is-not-passed-on",
+       "120 %": "slips-a-place"
+      },
+      "show": "One level stores 400 units in a year; the next level stores 48."
+     },
+     {
+      "id": "i11",
+      "a": "8 %",
+      "no": {
+       "10 %": "takes-the-rule-for-exact",
+       "16 %": "doubles-or-halves"
+      },
+      "show": "One level stores 2,500 units in a year; the next level stores 200."
+     },
+     {
+      "id": "i12",
+      "a": "15 %",
+      "no": {
+       "150 %": "slips-a-place",
+       "85 %": "gives-what-is-not-passed-on"
+      },
+      "show": "One level stores 60 units in a year; the next level stores 9."
+     },
+     {
+      "id": "i13",
+      "a": "100 units",
+      "no": {
+       "200 units": "doubles-or-halves",
+       "1,000 units": "goes-a-level-too-far"
+      },
+      "show": "The mice of a meadow store 10 units in a year. Rough rule: a tenth is passed on at each step."
+     },
+     {
+      "id": "i14",
+      "a": "200 units",
+      "no": {
+       "2 units": "turns-the-direction",
+       "2,000 units": "goes-a-level-too-far"
+      },
+      "show": "The mice that the snakes live on store 20 units in a year. Rough rule: a tenth is passed on at each step."
+     },
+     {
+      "id": "i15",
+      "a": "500 units",
+      "no": {
+       "5 units": "stops-a-level-too-early",
+       "0.5 units": "turns-the-direction"
+      },
+      "show": "The snakes that the hawks live on store 5 units in a year. The snakes eat mice. Rough rule: a tenth is passed on at each step."
+     },
+     {
+      "id": "i16",
+      "a": "40 units",
+      "no": {
+       "400 units": "goes-a-level-too-far",
+       "80 units": "doubles-or-halves"
+      },
+      "show": "The mice of a meadow store 4 units in a year. Rough rule: a tenth is passed on at each step."
+     },
+     {
+      "id": "i17",
+      "a": "300 units",
+      "no": {
+       "30 units": "slips-a-place",
+       "1,700 units": "adds-instead"
+      },
+      "show": "In a year a meadow takes in 1,000 units as sugar. Plants use 700 of them for their own life."
+     },
+     {
+      "id": "i18",
+      "a": "6,800 units",
+      "no": {
+       "13,600 units": "doubles-or-halves",
+       "13,200 units": "gives-what-is-not-passed-on"
+      },
+      "show": "In a year a meadow takes in 20,000 units as sugar. Plants use 13,200 of them for their own life."
+     },
+     {
+      "id": "i19",
+      "a": "160 units",
+      "no": {
+       "840 units": "adds-instead",
+       "500 units": "leaves-one-part-out"
+      },
+      "show": "In a year a meadow takes in 500 units as sugar. Plants use 340 of them for their own life."
+     },
+     {
+      "id": "i20",
+      "a": "20 units",
+      "no": {
+       "2 units": "slips-a-place",
+       "40 units": "doubles-or-halves"
+      },
+      "show": "In a year a meadow takes in 80 units as sugar. Plants use 60 of them for their own life."
+     },
+     {
+      "id": "i21",
+      "a": "50 units",
+      "no": {
+       "500 units": "slips-a-place",
+       "4,950 units": "gives-what-is-not-passed-on"
+      },
+      "show": "5,000 units of sunlight fall on leaves. They store 1 percent of it as sugar."
+     },
+     {
+      "id": "i22",
+      "a": "400 units",
+      "no": {
+       "800 units": "doubles-or-halves",
+       "2,000 units": "takes-the-rule-for-exact"
+      },
+      "show": "20,000 units of sunlight fall on leaves. They store 2 percent of it as sugar."
+     },
+     {
+      "id": "i23",
+      "a": "60 units",
+      "no": {
+       "6 units": "slips-a-place",
+       "300 units": "takes-the-rule-for-exact"
+      },
+      "show": "3,000 units of sunlight fall on leaves. They store 2 percent of it as sugar."
+     },
+     {
+      "id": "i24",
+      "a": "8 units",
+      "no": {
+       "80 units": "slips-a-place",
+       "16 units": "doubles-or-halves"
+      },
+      "show": "800 units of sunlight fall on leaves. They store 1 percent of it as sugar."
+     },
+     {
+      "id": "i25",
+      "a": "1,000 units",
+      "no": {
+       "900 units": "takes-the-rule-for-exact",
+       "0 units": "thinks-energy-is-recycled"
+      },
+      "show": "A forest takes in 1,000 units of energy in a year. It does not gain or lose any living matter over the year."
+     },
+     {
+      "id": "i26",
+      "a": "480 units",
+      "no": {
+       "20 units": "gives-the-other-part",
+       "50 units": "takes-the-rule-for-exact"
+      },
+      "show": "A forest takes in 500 units of energy in a year. It grows, and 20 stay in new wood and soil."
+     },
+     {
+      "id": "i27",
+      "a": "850 units",
+      "no": {
+       "0 units": "thinks-energy-is-recycled",
+       "90 units": "takes-the-rule-for-exact"
+      },
+      "show": "A forest takes in 900 units of energy in a year. It grows, and 50 stay in new wood and soil."
+     },
+     {
+      "id": "i28",
+      "a": "300 units",
+      "no": {
+       "0 units": "thinks-energy-is-recycled",
+       "270 units": "takes-the-rule-for-exact"
+      },
+      "show": "A forest takes in 300 units of energy in a year. It does not gain or lose any living matter over the year."
+     }
+    ]
+   }
+  },
+  {
+   "id": "energy-or-stuff",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "which",
+    "groups": {
+     "e": "energy only",
+     "s": "matter only (atoms)",
+     "b": "both"
+    },
+    "items": [
+     {
+      "t": "It reaches a meadow as sunlight.",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-energy-and-stuff",
+       "b": "mixes-up-energy-and-stuff"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "It leaves a running deer as warmth.",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-energy-and-stuff",
+       "b": "mixes-up-energy-and-stuff"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A new supply must come from outside every day.",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-energy-and-stuff",
+       "b": "mixes-up-energy-and-stuff"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "About a tenth of it moves up one step.",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-energy-and-stuff",
+       "b": "mixes-up-energy-and-stuff"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "It is counted in kilocalories or joules.",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-energy-and-stuff",
+       "b": "mixes-up-energy-and-stuff"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Its pyramid can never stand on its tip.",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-energy-and-stuff",
+       "b": "mixes-up-energy-and-stuff"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A compost heap steams in winter: this is what is getting out.",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-energy-and-stuff",
+       "b": "mixes-up-energy-and-stuff"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "After a leaf has made sugar, it is in the bonds, no longer in the light.",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-energy-and-stuff",
+       "b": "mixes-up-energy-and-stuff"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "If the sun went out, living things would run short of it first.",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-energy-and-stuff",
+       "b": "mixes-up-energy-and-stuff"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "It cannot be used a second time by a plant once a mouse has breathed it off as warmth.",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-energy-and-stuff",
+       "b": "mixes-up-energy-and-stuff"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "In the end every bit of what came in has flowed off to space.",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-energy-and-stuff",
+       "b": "mixes-up-energy-and-stuff"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Carbon that a dinosaur breathed out may be in your arm.",
+      "g": "s",
+      "e": {
+       "e": "mixes-up-energy-and-stuff",
+       "b": "mixes-up-energy-and-stuff"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Nitrogen goes from soil to grass to cow and back to soil.",
+      "g": "s",
+      "e": {
+       "e": "mixes-up-energy-and-stuff",
+       "b": "mixes-up-energy-and-stuff"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Worms and fungi give it back to the roots.",
+      "g": "s",
+      "e": {
+       "e": "mixes-up-energy-and-stuff",
+       "b": "mixes-up-energy-and-stuff"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The Earth gets practically no new supply of it, and does not need any.",
+      "g": "s",
+      "e": {
+       "e": "mixes-up-energy-and-stuff",
+       "b": "mixes-up-energy-and-stuff"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Plants take it from air as carbon dioxide.",
+      "g": "s",
+      "e": {
+       "e": "mixes-up-energy-and-stuff",
+       "b": "mixes-up-energy-and-stuff"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "It is counted in grams.",
+      "g": "s",
+      "e": {
+       "e": "mixes-up-energy-and-stuff",
+       "b": "mixes-up-energy-and-stuff"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Farmers bring it to the field as phosphate because harvests carried it off.",
+      "g": "s",
+      "e": {
+       "e": "mixes-up-energy-and-stuff",
+       "b": "mixes-up-energy-and-stuff"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "It is breathed out as a gas and taken in by leaves.",
+      "g": "s",
+      "e": {
+       "e": "mixes-up-energy-and-stuff",
+       "b": "mixes-up-energy-and-stuff"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Rain washes it from the rock, and roots drink it.",
+      "g": "s",
+      "e": {
+       "e": "mixes-up-energy-and-stuff",
+       "b": "mixes-up-energy-and-stuff"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Oxygen from a leaf is breathed by a cat, and comes back in water.",
+      "g": "s",
+      "e": {
+       "e": "mixes-up-energy-and-stuff",
+       "b": "mixes-up-energy-and-stuff"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A shell on the sea floor locks it up for millions of years as lime.",
+      "g": "s",
+      "e": {
+       "e": "mixes-up-energy-and-stuff",
+       "b": "mixes-up-energy-and-stuff"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A caterpillar takes a bite of a leaf.",
+      "g": "b",
+      "e": {
+       "e": "forgets-that-it-holds-for-both",
+       "s": "forgets-that-it-holds-for-both"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A hawk catches a mouse.",
+      "g": "b",
+      "e": {
+       "e": "forgets-that-it-holds-for-both",
+       "s": "forgets-that-it-holds-for-both"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Droppings still feed beetles.",
+      "g": "b",
+      "e": {
+       "e": "forgets-that-it-holds-for-both",
+       "s": "forgets-that-it-holds-for-both"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A seed holds a supply for the seedling.",
+      "g": "b",
+      "e": {
+       "e": "forgets-that-it-holds-for-both",
+       "s": "forgets-that-it-holds-for-both"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A dead log feeds fungi for years.",
+      "g": "b",
+      "e": {
+       "e": "forgets-that-it-holds-for-both",
+       "s": "forgets-that-it-holds-for-both"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A bear grows fat in autumn.",
+      "g": "b",
+      "e": {
+       "e": "forgets-that-it-holds-for-both",
+       "s": "forgets-that-it-holds-for-both"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Leaves fall into a stream and are eaten by insects there.",
+      "g": "b",
+      "e": {
+       "e": "forgets-that-it-holds-for-both",
+       "s": "forgets-that-it-holds-for-both"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Milk passes from a whale to her calf.",
+      "g": "b",
+      "e": {
+       "e": "forgets-that-it-holds-for-both",
+       "s": "forgets-that-it-holds-for-both"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Much of the grass in a field is never eaten by cattle.",
+      "g": "b",
+      "e": {
+       "e": "forgets-that-it-holds-for-both",
+       "s": "forgets-that-it-holds-for-both"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A salmon swims up a river, dies and is eaten in the forest.",
+      "g": "b",
+      "e": {
+       "e": "forgets-that-it-holds-for-both",
+       "s": "forgets-that-it-holds-for-both"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Algae in a pond are eaten by tiny animals.",
+      "g": "b",
+      "e": {
+       "e": "forgets-that-it-holds-for-both",
+       "s": "forgets-that-it-holds-for-both"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "account-for-a-meal",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "a caterpillar: 50 in droppings, 33 for living, 17 for growing",
+      "w": "cold-blooded, it does not heat itself; and leaves are hard to digest"
+     },
+     {
+      "n": "a squirrel: 20 in droppings, 78 for living, about 2 for growing",
+      "w": "warm-blooded: most goes for warmth and moving"
+     },
+     {
+      "n": "a grazing cow (rounded): 60 in droppings and gas, 36 for living, 4 for growing",
+      "w": "grass is hard to digest, and the cow is warm"
+     },
+     {
+      "n": "a fish that eats fish (rounded): 20 in droppings, 60 for living, 20 for growing",
+      "w": "its food is easy to digest, and it does not heat its body"
+     },
+     {
+      "n": "a small songbird (rounded): 25 in droppings, 74 for living, 1 for growing",
+      "w": "small and warm: it loses warmth fast and flies"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a calculator",
+   "setup": "rounded figures; of each 100 units eaten: {n}",
+   "ask": "draw one wide arrow that splits into three: droppings, living, growing | write the numbers on them: do they add up to 100? | what does each arrow feed? droppings feed decomposers; growth can feed the next eater; living ends as warmth | why does this animal stand where it does? compare: {w} | where is all of it after 10 years? | now another animal of the same kind eats 10 units: how much of that goes into growing?",
+   "watch": [
+    {
+     "see": "you write that energy is used up or gone",
+     "means": "it is never gone; it has become warmth",
+     "next": "write where each unit went"
+    },
+    {
+     "see": "you wonder what holds the animal warm",
+     "means": "the same warmth that it gives off",
+     "next": "why does a mammal need so much more?"
+    },
+    {
+     "see": "you see that a tenth is only a middle",
+     "means": "cold-blooded animals pass on much more",
+     "next": "which would you farm to get most food from the least feed?"
+    }
+   ],
+   "safety": "paper only; this is about animals in nature, not about how much a person should eat"
+  },
+  {
+   "id": "mend-the-pyramid",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "90 percent of the energy is lost as heat when a rabbit is eaten.",
+      "e": "much was never eaten or left as droppings, and feeds decomposers; warmth comes from living, all day long, not from the moment of eating"
+     },
+     {
+      "x": "There are always more plants than plant eaters.",
+      "e": "one oak can feed ten thousand caterpillars; by energy the oak is still the wide step"
+     },
+     {
+      "x": "Decomposers send the energy back to the plants.",
+      "e": "they send back minerals; the energy leaves as warmth"
+     },
+     {
+      "x": "All life lives on sunlight.",
+      "e": "nearly all; at hot springs in the dark deep sea bacteria live on chemicals and feed worms and crabs"
+     },
+     {
+      "x": "Exactly 10 percent goes to the next level.",
+      "e": "in a spring in Florida it was about 14 percent at the first step and about 5 at the last"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a sentence from a poster: “{x}”",
+   "ask": "draw it | find a case in which it fails, or a part that is left out | compare: {e} | write a better poster line of at most 15 words",
+   "watch": [
+    {
+     "see": "you look for one more exact number",
+     "means": "the rule is rough",
+     "next": "write from … to …"
+    },
+    {
+     "see": "you mix up a pyramid of numbers and one of energy",
+     "means": "count heads, or count energy?",
+     "next": "what about one oak and its caterpillars?"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "jobs": {
+  "number": "follow-the-units",
+  "new place": "account-for-a-meal",
+  "find the error and counterexample": "mend-the-pyramid"
+ },
+ "left_out": {
+  "who eats whom": "food-webs-ls, producers-consumers-decomposers",
+  "what people should eat": "left out on purpose"
+ },
+ "sources": [
+  "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems"
+ ],
+ "lines": {
+  "num.i1": "about how much gets into the animals that eat plant eaters?",
+  "num.i1.why": "divide by 10, 2 times: 100",
+  "num.i2": "about how much gets into the third level of eaters?",
+  "num.i2.why": "divide by 10, 3 times: 50",
+  "num.i3": "about how much gets into plant eaters?",
+  "num.i3.why": "divide by 10, 1 time: 800",
+  "num.i4": "about how much gets into the third level of eaters?",
+  "num.i4.why": "divide by 10, 3 times: 200",
+  "num.i5": "how much is left for growing?",
+  "num.i5.why": "200 − 110 − 60 = 30: only this can feed the next eater",
+  "num.i6": "how much is left for growing?",
+  "num.i6.why": "1,000 − 600 − 300 = 100: only this can feed the next eater",
+  "num.i7": "how much is left for growing?",
+  "num.i7.why": "50 − 20 − 25 = 5: only this can feed the next eater",
+  "num.i8": "how much is left for growing?",
+  "num.i8.why": "400 − 250 − 120 = 30: only this can feed the next eater",
+  "num.i9": "what percent was passed on?",
+  "num.i9.why": "1,140 / 7,600 = 0.15; ten percent is only a rough middle",
+  "num.i10": "what percent was passed on?",
+  "num.i10.why": "48 / 400 = 0.12; ten percent is only a rough middle",
+  "num.i11": "what percent was passed on?",
+  "num.i11.why": "200 / 2,500 = 0.08; ten percent is only a rough middle",
+  "num.i12": "what percent was passed on?",
+  "num.i12.why": "9 / 60 = 0.15; ten percent is only a rough middle",
+  "num.i13": "how much must the plants store for that?",
+  "num.i13.why": "Go down 1 step, and multiply by 10: 10 × 10 = 100.",
+  "num.i14": "how much must the plants store for that?",
+  "num.i14.why": "go down 1 step, times 10 each: 200",
+  "num.i15": "how much must the plants store for that?",
+  "num.i15.why": "go down 2 steps, times 10 each: 500",
+  "num.i16": "how much must the plants store for that?",
+  "num.i16.why": "Go down 1 step, and multiply by 10: 4 × 10 = 40.",
+  "num.i17": "how much is stored and can feed others?",
+  "num.i17.why": "1,000 − 700 = 300; the rest left as warmth",
+  "num.i18": "how much is stored and can feed others?",
+  "num.i18.why": "20,000 − 13,200 = 6,800; the rest left as warmth",
+  "num.i19": "how much is stored and can feed others?",
+  "num.i19.why": "500 − 340 = 160; the rest left as warmth",
+  "num.i20": "how much is stored and can feed others?",
+  "num.i20.why": "80 − 60 = 20; the rest left as warmth",
+  "num.i21": "how much is that?",
+  "num.i21.why": "5,000 / 100 × 1 = 50",
+  "num.i22": "how much is that?",
+  "num.i22.why": "20,000 / 100 × 2 = 400",
+  "num.i23": "how much is that?",
+  "num.i23.why": "3,000 / 100 × 2 = 60",
+  "num.i24": "how much is that?",
+  "num.i24.why": "800 / 100 × 1 = 8",
+  "num.i25": "how much leaves it as warmth?",
+  "num.i25.why": "what comes in goes out again: all of it; eaters and decomposers together give it off",
+  "num.i26": "how much leaves it as warmth?",
+  "num.i26.why": "500 − 20 = 480; eaters and decomposers together give it off",
+  "num.i27": "how much leaves it as warmth?",
+  "num.i27.why": "900 − 50 = 850; eaters and decomposers together give it off",
+  "num.i28": "how much leaves it as warmth?",
+  "num.i28.why": "what comes in goes out again: all of it; eaters and decomposers together give it off",
+  "which": "what does this sentence speak about?",
+  "which.r1": "light carries no atoms",
+  "which.r2": "warmth in the air feeds nobody",
+  "which.r3": "what has left does not come back",
+  "which.r4": "the rough rule",
+  "which.r5": "units of energy",
+  "which.r6": "less at each step, always",
+  "which.r7": "the work of tiny decomposers sets it free",
+  "which.r8": "light has become chemical energy",
+  "which.r9": "the supply would stop",
+  "which.r10": "leaves need light, not warmth",
+  "which.r11": "through infrared from the ground and air",
+  "which.r12": "atoms go round for ages",
+  "which.r13": "a round",
+  "which.r14": "minerals that plants take up again",
+  "which.r15": "the same atoms again and again",
+  "which.r16": "atoms, not yet food",
+  "which.r17": "that is mass",
+  "which.r18": "plants need the mineral",
+  "which.r19": "carbon in carbon dioxide",
+  "which.r20": "minerals",
+  "which.r21": "the same atoms in new company",
+  "which.r22": "calcium and carbon",
+  "which.r23": "atoms and what is stored in their bonds",
+  "which.r24": "food passes on the two together",
+  "which.r25": "not all was taken out",
+  "which.r26": "building material and fuel",
+  "which.r27": "wood is material and fuel",
+  "which.r28": "fat is made of atoms and is a store of fuel",
+  "which.r29": "food comes in from outside",
+  "which.r30": "she builds and fuels it",
+  "which.r31": "what is not eaten goes to the decomposers, whole",
+  "which.r32": "it brings food from the sea",
+  "which.r33": "the first step of a food chain",
+  "which.e": "it passes through and leaves as warmth",
+  "which.s": "it is used again and again",
+  "which.b": "food carries atoms and energy together"
+ }
+}

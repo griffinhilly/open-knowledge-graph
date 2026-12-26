@@ -23,61 +23,97 @@ status: validated
 # Operations with Rational Numbers
 
 ## Core Idea
-Rational numbers include all integers, fractions, and terminating or repeating decimals — any number that can be expressed as a ratio of two integers. This topic extends integer operations to fractions and decimals with negative signs. For example, −3/4 + 1/2 requires finding a common denominator and applying integer addition rules to the numerators. Similarly, −2.5 × 1.4 = −3.5 using decimal multiplication with sign rules. Fluency with rational number operations is essential because most real-world quantities are not whole numbers, and algebra constantly requires manipulating fractions and decimals.
+A **rational number** can be written as a fraction of two integers, with the bottom not 0.
+Whole numbers and ending decimals belong to them: 5 = 5/1 and −0.6 = −3/5.
+You calculate as with positive fractions, and you find the sign as with integers.
+So −3/4 + 1/2 = −1/4, and −2/3 × 3/5 = −2/5.
+First guess the sign and size, then calculate.
 
 ## How It's Best Learned
-Review fraction operations (common denominators for addition/subtraction, multiply straight across, flip and multiply for division) and layer on the integer sign rules. Practice mixed problems that combine fractions and decimals. Use number line placement to verify reasonableness of answers. Include word problems with real-world measurements.
+1. Put −3/4, 1/2, −0.6 and 1 1/4 on a number line.
+2. Add −3/4 + 1/2. Make equal bottoms: −3/4 + 2/4. The signs differ, so take 3 − 2 = 1. The larger size is negative: −1/4.
+3. Subtract 1/2 − (−3/8). It is 1/2 + 3/8 = 7/8.
+4. Multiply sizes first, then find the sign: −2/3 × (−3/5) = 2/5.
+5. Divide by flipping the second number only: −3/8 ÷ 3/4 = −3/8 × 4/3 = −1/2.
+6. For fractions mixed with decimals, choose one form. Thirds stay fractions.
+
+If you are stuck, try it with integers of similar size first.
 
 ## Common Misconceptions
-- Applying different sign rules for fractions than for integers (the rules are the same).
-- Adding fractions by adding numerators and denominators separately without finding a common denominator.
-- Forgetting to simplify results or convert improper fractions.
+- “−3/4 is more than −1/2.” 3/4 is the larger size, but it lies farther left.
+- “−1/3 − 1/4 = −1/12.” Both moves go left, so it is −7/12.
+- “−1/2 + (−1/4) = 3/4, since same signs give plus.” That is the rule for products. The sum is −3/4.
+- “To divide, flip both numbers.” Flip only the second.
+- “7/2 is not a proper answer.” It is the same number as 3 1/2, and both forms are right.
 
 ## Questions
 
 ```yaml
-- question: "A student computes (−3/4) + (−1/4). They reason that 'two negatives make a positive' and write the answer as 1. What error did they make?"
+- question: "Four students multiply −3/4 by 2/5. Whose answer is right?"
   type: multiple-choice
   options:
-    - "They forgot to find a common denominator before adding"
-    - "They confused the addition rule with the multiplication rule — two negatives multiply to a positive, but adding two negatives gives a more negative result"
-    - "They should have converted to decimals before adding fractions"
-    - "The answer is actually positive because both fractions are between −1 and 0"
-  answer: 1
-  explanation: "The 'two negatives make a positive' rule applies to multiplication and division, not addition. Adding two negative numbers moves further in the negative direction: −3/4 + (−1/4) = −4/4 = −1. The sign rules for fractions are identical to those for integers — you just apply them at the numerator level after finding the common denominator. There is no separate rule to learn."
+    - "3/10"
+    - "−1/9"
+    - "−3/10"
+    - "−7/20"
+  answer: 2
+  explanation: "3 × 2 = 6 and 4 × 5 = 20, and 6/20 = 3/10. The signs differ, so it is negative. The number −7/20 is the sum, and −1/9 adds tops and bottoms."
 
-- question: "What is (−2/3) ÷ (1/4)?"
+- question: "What is −1/2 − 1/3?"
   type: multiple-choice
   options:
-    - "−2/12, which simplifies to −1/6"
-    - "−8/3"
-    - "8/3"
-    - "−3/8"
+    - "−1/6"
+    - "−5/6"
+    - "5/6"
+    - "−2/5"
   answer: 1
-  explanation: "Division means multiply by the reciprocal: (−2/3) ÷ (1/4) = (−2/3) × (4/1) = −8/3. The sign rule: negative divided by positive equals negative. Option A multiplies denominators without flipping (a common error). Option C forgets the negative sign. Option D flips the wrong fraction (the dividend instead of the divisor)."
+  explanation: "In sixths it is −3/6 − 2/6, and both moves go left. The number −1/6 is −1/2 + 1/3, and −2/5 adds tops and bottoms."
 
-- question: "The sign rule for multiplying two negative fractions is identical to the sign rule for multiplying two negative integers."
+- question: "−5 is a rational number."
   type: true-false
   answer: true
-  explanation: "Correct. A negative fraction like −3/4 is simply a negative number that happens to sit between −1 and 0. The sign rules operate on the sign, not on whether the number is a fraction or integer. Negative × negative = positive in both cases. This is the key insight of rational number operations: fractions do not require a separate sign system."
+  explanation: "−5 = −5/1, a fraction of two integers."
 
-- question: "To compute −1/3 + (−1/4), you should find the common denominator and then subtract the numerators because the fractions are negative."
+- question: "−3/4 is greater than −1/2, because 3/4 is greater than 1/2."
   type: true-false
   answer: false
-  explanation: "You still add the numerators — the sign is part of each numerator. With LCD = 12: −4/12 + (−3/12) = −7/12. You add −4 and −3 (both negative integers) to get −7, applying the same integer addition rule: same sign, add magnitudes, keep the sign. Subtracting the numerators would give −4/12 − (−3/12) = −1/12, which is wrong. The denominator process is unchanged; only the numerators carry sign information."
+  explanation: "Below zero the larger size lies farther left, so −3/4 is less than −1/2."
 
-- question: "Why is it incorrect to apply different sign rules for fractions than for integers, and where in a fractional computation do the sign rules actually apply?"
+- question: "Work out −5/6 + 3/4. Say first whether the answer is above or below zero."
   type: short-answer
-  answer: "Fractions are just numbers, and negative fractions are just negative numbers. The sign rules (same signs → positive product; opposite signs → negative product; same signs → sum with same sign; etc.) apply to the signed numerators during computation — after finding a common denominator for addition, or during numerator multiplication for multiplication/division. The denominators are always treated as positive magnitudes."
-  explanation: "The explainer states explicitly: 'fractions obey the same sign rules as integers because a negative fraction like −3/4 is just a negative number that happens to sit between −1 and 0.' Understanding this prevents students from inventing phantom rules. The fraction form p/q just describes the magnitude; the sign in front (or attached to the numerator) determines whether the value is positive or negative, and all sign arithmetic proceeds from there."
+  answer: "−10/12 + 9/12 = −1/12, a little below zero."
+  explanation: "5/6 is larger than 3/4, so the negative number wins. You need equal bottoms before you add."
 ```
 
 ## Explainer
 
-A **rational number** is any number that can be written as a fraction p/q, where p and q are integers and q ≠ 0. This family is larger than it might first appear: every integer is rational (3 = 3/1), every terminating decimal is rational (0.75 = 3/4), and every repeating decimal is rational (0.333… = 1/3). The word "rational" comes from "ratio" — it simply means expressible as a ratio of two integers.
+Two skills you already have come together here: fractions and signs. A **rational number** is one you can write as a fraction of two integers, such as −3/4 or 5.
 
-You already know how to add fractions with unlike denominators (find the LCD, rewrite each fraction, add numerators) and how to apply sign rules to integers (same signs → positive, opposite signs → negative). Rational number operations combine both skills. For addition and subtraction, the denominator process is unchanged — you still need a common denominator — but now numerators can be negative. For example, −3/4 + 1/2: the LCD is 4, so rewrite as −3/4 + 2/4 = −1/4. The integer rule kicks in at the numerator level: −3 + 2 = −1, applying the same rule you use for negative integers on a number line.
+For adding, look at the signs. With the same signs, add the sizes and keep the sign: −1/2 + (−1/4) = −3/4. With different signs, take the smaller size from the larger. Keep the sign of the number with the larger size.
 
-Multiplication is simpler: multiply numerators together, multiply denominators together, then apply the sign. (−2/3) × (5/7) = −10/21 — negative times positive gives negative. Division means "multiply by the reciprocal": (−3/4) ÷ (1/2) = (−3/4) × (2/1) = −6/4 = −3/2. The key insight is that **fractions obey the same sign rules as integers** because a negative fraction like −3/4 is just a negative number that happens to sit between −1 and 0. There is no separate rule to learn; the sign lives with the numerator.
+To subtract, add the opposite.
 
-Decimals follow the same logic. −2.5 × 1.4: ignore signs to get 2.5 × 1.4 = 3.5, then apply the sign rule (negative × positive = negative), giving −3.5. For mixed expressions combining fractions and decimals, convert to a common form first — usually fractions, since decimals can introduce rounding. Fluency with these operations is the foundation for everything in algebra: nearly every equation you will encounter has rational coefficients, and manipulating those coefficients correctly requires exactly these skills.
+Multiplying and dividing have their own rule. Same signs give a positive answer. Different signs give a negative one.
+
+Here is a worked example. Find −5/6 + 3/4.
+
+Guess first. 5/6 is a bit more than 3/4, so the answer is a little below zero.
+Make equal bottoms:
+−10/12 + 9/12
+The sizes are 10 and 9 twelfths. The difference is 1, and the larger size is negative:
+−1/12
+This fits the guess.
+
+Now a division. Find −2 1/2 ÷ (−5/8).
+
+Write the mixed number as a fraction: −5/2. To divide, multiply by the **reciprocal**, the second number turned upside down:
+−5/2 × (−8/5) = 40/10 = 4
+Check it: 4 × (−5/8) = −5/2.
+
+Which form should you use? For 0.25 − 1/3 choose fractions, because 1/3 has no ending decimal: 3/12 − 4/12 = −1/12. For −1.5 + 0.75, decimals go well, and the answer is −0.75.
+
+Before every calculation, guess the sign and the size. Then check your answer against the guess.
+
+Here is a product. What is −2/3 × 3/5? One factor is negative, so the answer is negative. Multiply the tops and the bottoms: 6/15, which is 2/5. So the answer is −2/5.
+
+The number line helps with size. −3/4 lies left of −1/2, so −3/4 is the smaller number, although 3/4 is larger than 1/2. The same holds for two temperatures below zero.

@@ -24,63 +24,90 @@ status: draft
 # Rising Action: Building Toward Crisis
 
 ## Core Idea
-Rising action consists of events and developments that build tension and move toward the climax. Each event typically complicates the main character's situation, raises the stakes, or deepens the conflict, keeping readers engaged and curious about what will happen next.
+Rising action is the stretch between the set-up and the turning point. Two things can rise in it: how hard the goal is to reach, and how much depends on it. The steps grow out of each other, so you can put “therefore” or “but” between them. Quiet scenes belong to it too, if they prepare something.
 
 ## How It's Best Learned
-Pick a story and list the major events of the middle section in order. For each event, identify: What problem or complication does it introduce? How does it make things harder for the protagonist? How does it move us closer to the climax?
+You can do this alone or with any partner.
+
+1. Write the goal of the main character.
+2. List the events between the start and the turning point, one line each.
+3. Mark each one: harder (H), more at stake (S) or a pause (P).
+4. Put “therefore” or “but” between the lines. Mark each place where only “and then” fits.
+5. At each mark, ask what the event is for.
+6. Find the step after which there is no way back.
+
+If you are stuck, compare the goal before and after one event. What is different?
 
 ## Common Misconceptions
-- Thinking rising action is just 'things that happen'—events should escalate tension or deepen conflict.
-- Confusing pacing with rising action; a well-paced rising action may have slow and fast moments, but the overall arc builds tension.
-- Assuming all events are equally important; rising action selects and arranges events strategically.
+- “Rising action means fast action.” A sentence in a letter can raise the stakes more than a chase.
+- “Whatever is loud belongs to it.” Two cars bump, and the radio is still broken as before.
+- “Harder and more important are the same.” His dance steps stay the same when his mother says she will come. What they mean has changed.
+- “Each event has to be worse than the last.” Plots have pauses and small wins.
+- “Every story has it.” Many are built this way, but some go in circles or stay calm.
 
 ## Questions
 
 ```yaml
-- question: 'In a story about a student trying to raise their grades, the rising action includes: the student starts studying, a friend invites them to party, the student goes anyway and misses an exam, the teacher offers a makeup test, the student has a health crisis. Which events are most important to the rising action?'
+- question: "Goal: to finish the boat before winter. The village decides to sail in it to the island where the grain is. What has risen?"
   type: multiple-choice
   options:
-  - All events are equally important
-  - Only the studying event matters because the goal is raising grades
-  - 'Events that complicate the student''s goal and raise stakes: friend''s invitation, missing the exam, health crisis. These escalate the difficulty'
-  - Only events where the student studies
-  answer: 2
-  explanation: Rising action selects events strategically—those that complicate the situation and raise stakes. Studying alone doesn't build tension. Events that create obstacles (temptation, missed test, health problem) escalate the challenge and keep readers wondering if the student will succeed.
-
-- question: 'A horror story has a slow, quiet first section where characters are introduced. Then the rising action accelerates: strange sounds at night, an intruder is glimpsed, the power goes out, one character is injured. Why might an author arrange events this way?'
-  type: multiple-choice
-  options:
-  - To bore readers in the beginning and excite them later
-  - To establish normalcy first, then escalate danger and tension, building suspense toward the climax
-  - Because events must happen in order of importance
-  - To confuse readers about what's happening
+  - "The difficulty, not the stakes"
+  - "The stakes, not the difficulty"
+  - "Both of them at once"
+  - "Neither of them"
   answer: 1
-  explanation: 'Rising action builds toward climax. Starting with relative calm and escalating danger creates contrast and increases tension. Each event raises stakes: sounds are creepy, intruders are threatening, power loss is isolating, injury is real harm. This escalation is what makes rising action work.'
+  explanation: "The work on the boat is the same as before. Now a whole village depends on it."
 
-- question: 'True or False: Rising action must be very fast-paced and action-packed to work well.'
-  type: true-false
-  answer: false
-  explanation: Rising action builds tension, but it doesn't require constant action. A slowly unfolding mystery builds tension through uncertainty. A relationship drama builds tension through emotional complications. Pacing varies, but overall arc moves toward climax by escalating stakes or deepening conflict.
+- question: "Goal: to find the owner of a ring. In the harbor a ship burns, and nobody on it has to do with the ring. Is that rising action?"
+  type: multiple-choice
+  options:
+  - "Yes, for a fire is dramatic"
+  - "Yes, for it stands in the middle"
+  - "Yes, for people are in danger"
+  - "No, for the goal is untouched"
+  answer: 3
+  explanation: "An event can be loud and still change nothing. Ask what is different for the goal."
 
-- question: 'True or False: Every event in rising action must move the plot closer to the climax.'
+- question: "A quiet conversation can be part of the rising action."
   type: true-false
   answer: true
-  explanation: Rising action consists of events that develop the central conflict and move toward the climax. Unrelated subplots or random events that don't contribute to rising tension are typically not part of true rising action—they're distractions from the main arc.
+  explanation: "If somebody says in it that a brother’s freedom hangs on the letter, more is at stake than before."
 
-- question: 'Analyze the rising action in a story you know: What are three major events, and how does each escalate tension or complicate the protagonist''s situation? How do these events work together to build toward the climax?'
+- question: "Each event in the rising action has to be more exciting than the one before."
+  type: true-false
+  answer: false
+  explanation: "Plots have pauses and small wins. They let the reader breathe and often prepare the next step."
+
+- question: "Put “therefore” or “but” between these events: Theo borrows his sister’s violin. A string snaps. She wants to play tonight. What does the test show?"
   type: short-answer
-  answer: 'A strong answer identifies three events, shows how each raises stakes or deepens conflict, and explains how they work together. For example, in a heist story: Event 1 (team assembles, stakes are established), Event 2 (security is revealed to be more complex, obstacle increases), Event 3 (personal conflict among team members, internal complication). Together, they escalate from preparation to difficulty to near-failure, building toward the attempted heist.'
-  explanation: This tests whether students can identify rising action as a structural element—not just any events, but events that strategically escalate tension and deepen conflict toward the climax.
+  answer: "Theo plays the violin, therefore a string snaps. He could buy a new one, but she wants to play tonight. The events hang together."
+  explanation: "If only “and then” fits, an event has no link with what went before. Here each step makes the next one matter."
 ```
 
 ## Explainer
 
-Rising action is the engine of storytelling in the middle section of a narrative. While exposition sets up the world and characters, and the climax delivers the crucial moment, rising action does the essential work of building tension, complicating the protagonist's situation, and making readers increasingly invested in the outcome.
+Zoe wants to mend the old radio by Sunday. First a tube breaks. Then she learns that her grandfather’s voice is on the tape inside. Both events pull us on, but in different ways.
 
-Rising action does not mean constant action or fast pacing. It means events and developments that escalate the central conflict. In a mystery, rising action might be slow and gradual as clues accumulate and the investigation deepens. In an action story, events might accelerate and multiply. In a psychological drama, rising action might consist of conversations and realizations that deepen emotional stakes. What unites all these is that each event makes the situation harder or the stakes higher.
+Rising action is the part of a plot between the set-up and the turning point. In it, the way to the goal gets harder, or more comes to depend on it. How hard it is, is called the difficulty. The broken tube adds to that. What can be lost or won is called the stakes. The voice raises them.
 
-The architecture of rising action is strategic selection and arrangement. An author doesn't include every possible event—they choose events that complicate matters, that raise stakes, that deepen conflict or develop character. Each event should move the narrative closer to the climax. Events are typically arranged to escalate: early obstacles are overcome or work around leads to bigger obstacles. Early complications raise stakes that are then complicated further. This escalation creates the sense of building tension that defines rising action.
+Here is an example.
 
-Understanding rising action helps you appreciate how authors control pacing and engagement. As readers, we're constantly asking "What will happen next?" Rising action keeps us asking this because each event creates new questions and complications. A well-crafted rising action makes it impossible to put the book down because we need to know how the protagonist will handle the ever-mounting challenges.
+“Mila has told the class that she knows a famous singer. She does not. The class asks for a photo. She cuts one out and pastes herself in. The photo gets into the school paper. The singer reads it and announces a visit.”
 
-The relationship between rising action and climax is crucial. Everything in rising action is moving toward the climax. The obstacles characters face, the choices they make, the information they discover—all of this sets up the climactic moment where everything comes to a head. Without effective rising action, the climax feels unearned or unmotivated. With it, the climax feels inevitable and powerful.
+Step 1: the goal is that she does not want to be found out.
+
+Step 2: the class asks for a photo, so it gets harder.
+
+Step 3: the photo is in the school paper. More is at stake, for now the whole school knows.
+
+Step 4: the singer is coming. Only one way is left, to tell the truth. That is the one she fears.
+
+Step 5: test the links. The class believes her, therefore it asks. She has no photo, therefore she makes one. It looks real, therefore it gets printed.
+
+“Therefore” and “but” hold a plot together. “And then” only puts things in a row.
+
+Here is a case that does not count. Two cars bump into each other in the street. It is loud, and it changes nothing for Zoe’s radio.
+
+A plot also has pauses. A quiet evening can prepare the next step, and it lets the reader breathe.
+
+Many stories are built this way, but not all.

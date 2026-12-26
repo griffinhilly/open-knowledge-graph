@@ -1,0 +1,252 @@
+{
+ "title": "Tax on your own business",
+ "intro": "You are learning about the tax that people who run a small business pay for Social Security and Medicare. You also learn when they pay it.",
+ "errors": {
+  "on-the-revenue": {
+   "means": "You may have counted the tax on all that came in.",
+   "next": "What did the work cost?"
+  },
+  "skips-the-base-step": {
+   "means": "You may have left out the step that counts only a part of the profit.",
+   "next": "Only a part of the profit is counted; which one?"
+  },
+  "stops-early": {
+   "means": "You may have stopped one step before the end.",
+   "next": "What does the question ask for in the end?"
+  },
+  "takes-off-all-of-it": {
+   "means": "You may have taken off the whole tax instead of half.",
+   "next": "Which half would an employer have paid?"
+  },
+  "half-only": {
+   "means": "You may have stopped at the half.",
+   "next": "Now take it off the profit."
+  },
+  "adds-the-half": {
+   "means": "You may have added the half instead of taking it off.",
+   "next": "Does it make the income larger or smaller?"
+  },
+  "twelve-parts": {
+   "means": "You may have shared the tax by months.",
+   "next": "How many parts does the year have here?"
+  },
+  "one-tax-only": {
+   "means": "You may have counted only one of the two taxes.",
+   "next": "What is each of them for?"
+  },
+  "untaxed-if-small": {
+   "means": "You may think that small sums are free of tax because no form comes.",
+   "next": "From which profit on does it count?"
+  },
+  "all-in-april": {
+   "means": "You may think that nothing is paid before April.",
+   "next": "What happens during the year?"
+  },
+  "punished": {
+   "means": "You may think that the higher rate is a punishment for having no boss.",
+   "next": "Who pays the other half in a job?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again: what follows from it?"
+  },
+  "whichtaxismeant-as-s": {
+   "means": "You may think that every tax of a business is self-employment tax.",
+   "next": "Is it about Social Security and Medicare, or about all income?"
+  },
+  "whichtaxismeant-as-i": {
+   "means": "You may think that every tax on the return is income tax.",
+   "next": "Would the sentence fit for wages and interest, too?"
+  },
+  "whichtaxismeant-as-b": {
+   "means": "You may have seen that one tax fits and stopped there.",
+   "next": "Does it hold for one of them only?"
+  },
+  "whichtaxismeant-as-n": {
+   "means": "You may think that a payment like this belongs to no yearly tax.",
+   "next": "Is it paid on the profit of the year?"
+  }
+ },
+ "tasks": {
+  "which-tax-is-meant": {
+   "title": "Which tax is meant?",
+   "about": "This checks that you can tell self-employment tax and income tax apart."
+  },
+  "from-profit-to-four-parts": {
+   "title": "From profit to four parts",
+   "about": "This checks that you can work out the tax step by step."
+  },
+  "what-was-left-out-of-the-plan": {
+   "title": "What was left out?",
+   "about": "This checks that you can find what a plan for the tax has missed."
+  },
+  "a-first-year-in-four-parts": {
+   "title": "A first year of tax",
+   "materials": "Paper, pencil and a calculator.",
+   "setup": "A made-up country. There this tax is 15% on 90% of the profit.\nAn invented business:\n{p}",
+   "say": "1. Work out the profit, which is what is left after costs.\n2. Work out the tax in two steps: 90% first, then 15% of that.\n3. Compare:\n{k}\n4. Draw a jar. How much of each 100 dollars of profit has to go into it for this tax?\n5. Now this happens:\n{e}\n6. Say first whether the tax goes up, down or stays. Then work it out again.\n7. Write three sentences for a friend who says “Nobody took anything off, so it is all mine.”",
+   "watch": [
+    {
+     "see": "If you used what came in and not the profit:",
+     "means": "Costs come off first.",
+     "next": "Take the costs off what came in, then go on."
+    },
+    {
+     "see": "If you got 15 dollars for each 100:",
+     "means": "The 90% step is missing.",
+     "next": "Take 90% of 100 first, which is 90, then 15% of that, which is 13.50."
+    },
+    {
+     "see": "If the change made no difference to your tax:",
+     "means": "Sometimes that is right.",
+     "next": "Check whether the change touches the profit of this year."
+    },
+    {
+     "see": "If you blamed the friend:",
+     "means": "Nearly everybody is surprised in the first year.",
+     "next": "Write what nobody had told the friend."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home."
+  }
+ },
+ "lines": {
+  "whichtaxismeant": "In the United States, somebody runs a small business. Which tax is this about? Tap one. Then tap the check mark.",
+  "whichtaxismeant.s": "This belongs to Social Security and Medicare, counted on the profit.",
+  "whichtaxismeant.i": "This belongs to the tax on all income, after deductions.",
+  "whichtaxismeant.b": "This is true for both taxes.",
+  "whichtaxismeant.n": "This is another payment, or no tax at all.",
+  "fromprofittofourparts.i1": "How much is this tax? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i1.why": "11,400 less 1,400 is 10,000.\n90% of 10,000 is 9,000.\n15% of 9,000 is 1,350.",
+  "fromprofittofourparts.i2": "What is left of the profit for the next step? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i2.why": "2,700 shared by 2 is 1,350. 20,000 less 1,350 is 18,650.",
+  "fromprofittofourparts.i3": "How much is one part? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i3.why": "580 plus 1,100 is 1,680.\n1,680 shared by 4 is 420.",
+  "fromprofittofourparts.i4": "How much is this tax? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i4.why": "9,000 less 1,000 is 8,000.\n90% of 8,000 is 7,200.\n15% of 7,200 is 1,080.",
+  "fromprofittofourparts.i5": "What is left of the profit for the next step? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i5.why": "1,350 shared by 2 is 675. 10,000 less 675 is 9,325.",
+  "fromprofittofourparts.i6": "How much is one part? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i6.why": "620 plus 1,060 is 1,680.\n1,680 shared by 4 is 420.",
+  "fromprofittofourparts.i7": "How much is this tax? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i7.why": "7,800 less 1,800 is 6,000.\n90% of 6,000 is 5,400.\n15% of 5,400 is 810.",
+  "fromprofittofourparts.i8": "What is left of the profit for the next step? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i8.why": "540 shared by 2 is 270. 4,000 less 270 is 3,730.",
+  "fromprofittofourparts.i9": "How much is one part? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i9.why": "520 plus 560 is 1,080.\n1,080 shared by 4 is 270.",
+  "fromprofittofourparts.i10": "How much is this tax? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i10.why": "14,500 less 2,500 is 12,000.\n90% of 12,000 is 10,800.\n15% of 10,800 is 1,620.",
+  "fromprofittofourparts.i11": "What is left of the profit for the next step? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i11.why": "2,970 shared by 2 is 1,485. 22,000 less 1,485 is 20,515.",
+  "fromprofittofourparts.i12": "How much is one part? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i12.why": "480 plus 3,720 is 4,200.\n4,200 shared by 4 is 1,050.",
+  "fromprofittofourparts.i13": "How much is this tax? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i13.why": "11,200 less 2,200 is 9,000.\n90% of 9,000 is 8,100.\n15% of 8,100 is 1,215.",
+  "fromprofittofourparts.i14": "What is left of the profit for the next step? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i14.why": "3,510 shared by 2 is 1,755. 26,000 less 1,755 is 24,245.",
+  "fromprofittofourparts.i15": "How much is one part? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i15.why": "3,900 plus 660 is 4,560.\n4,560 shared by 4 is 1,140.",
+  "fromprofittofourparts.i16": "How much is this tax? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i16.why": "4,500 less 1,500 is 3,000.\n90% of 3,000 is 2,700.\n15% of 2,700 is 405.",
+  "fromprofittofourparts.i17": "What is left of the profit for the next step? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i17.why": "1,620 shared by 2 is 810. 12,000 less 810 is 11,190.",
+  "fromprofittofourparts.i18": "How much is one part? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i18.why": "680 plus 1,360 is 2,040.\n2,040 shared by 4 is 510.",
+  "fromprofittofourparts.i19": "How much is this tax? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i19.why": "10,000 less 1,000 is 9,000.\n90% of 9,000 is 8,100.\n15% of 8,100 is 1,215.",
+  "fromprofittofourparts.i20": "What is left of the profit for the next step? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i20.why": "2,160 shared by 2 is 1,080. 16,000 less 1,080 is 14,920.",
+  "fromprofittofourparts.i21": "How much is one part? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i21.why": "540 plus 1,380 is 1,920.\n1,920 shared by 4 is 480.",
+  "fromprofittofourparts.i22": "How much is this tax? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i22.why": "2,600 less 600 is 2,000.\n90% of 2,000 is 1,800.\n15% of 1,800 is 270.",
+  "fromprofittofourparts.i23": "What is left of the profit for the next step? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i23.why": "3,240 shared by 2 is 1,620. 24,000 less 1,620 is 22,380.",
+  "fromprofittofourparts.i24": "How much is one part? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i24.why": "820 plus 740 is 1,560.\n1,560 shared by 4 is 390.",
+  "fromprofittofourparts.i25": "How much is this tax? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i25.why": "10,400 less 2,400 is 8,000.\n90% of 8,000 is 7,200.\n15% of 7,200 is 1,080.",
+  "fromprofittofourparts.i26": "What is left of the profit for the next step? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i26.why": "810 shared by 2 is 405. 6,000 less 405 is 5,595.",
+  "fromprofittofourparts.i27": "How much is one part? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i27.why": "3,940 plus 1,100 is 5,040.\n5,040 shared by 4 is 1,260.",
+  "fromprofittofourparts.i28": "How much is this tax? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i28.why": "5,200 less 1,200 is 4,000.\n90% of 4,000 is 3,600.\n15% of 3,600 is 540.",
+  "fromprofittofourparts.i29": "What is left of the profit for the next step? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i29.why": "1,890 shared by 2 is 945. 14,000 less 945 is 13,055.",
+  "fromprofittofourparts.i30": "How much is one part? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i30.why": "1,800 plus 1,560 is 3,360.\n3,360 shared by 4 is 840.",
+  "fromprofittofourparts.i31": "How much is this tax? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i31.why": "3,500 less 1,500 is 2,000.\n90% of 2,000 is 1,800.\n15% of 1,800 is 270.",
+  "fromprofittofourparts.i32": "What is left of the profit for the next step? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i32.why": "2,430 shared by 2 is 1,215. 18,000 less 1,215 is 16,785.",
+  "fromprofittofourparts.i33": "How much is one part? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i33.why": "1,060 plus 4,940 is 6,000.\n6,000 shared by 4 is 1,500.",
+  "fromprofittofourparts.i34": "How much is this tax? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i34.why": "7,100 less 2,100 is 5,000.\n90% of 5,000 is 4,500.\n15% of 4,500 is 675.",
+  "fromprofittofourparts.i35": "What is left of the profit for the next step? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i35.why": "4,050 shared by 2 is 2,025. 30,000 less 2,025 is 27,975.",
+  "fromprofittofourparts.i36": "How much is one part? Tap one. Then tap the check mark.",
+  "fromprofittofourparts.i36.why": "1,440 plus 3,240 is 4,680.\n4,680 shared by 4 is 1,170.",
+  "whatwasleftoutoftheplan.i1": "What decides? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i1.why": "In the United States in 2026 it usually starts at about 400 dollars of profit a year, at any age. A parent helps with the form.",
+  "whatwasleftoutoftheplan.i2": "What may she have missed? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i2.why": "Self-employment tax is worked out on its own.",
+  "whatwasleftoutoftheplan.i3": "What explains the difference? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i3.why": "In the United States in 2026 the programs get 15.3% in both cases.",
+  "whatwasleftoutoftheplan.i4": "What may still come? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i4.why": "The tax is due in parts while the money comes in.",
+  "whatwasleftoutoftheplan.i5": "What does the painter write in the log? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i5.why": "Cash counts like any other pay.",
+  "whatwasleftoutoftheplan.i6": "On what is her tax counted? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i6.why": "8,000 less 3,000 is 5,000.\n92.35% of it is used.",
+  "whatwasleftoutoftheplan.i7": "What does the half really do? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i7.why": "The tax itself is still paid in full.",
+  "whatwasleftoutoftheplan.i8": "Why is the form lower? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i8.why": "92.35% of 10,000 is 9,235.\n15.3% of 9,235 is about 1,413.",
+  "whatwasleftoutoftheplan.i9": "What is wrong with it? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i9.why": "Only what the work needs comes off.",
+  "whatwasleftoutoftheplan.i10": "What about self-employment tax? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i10.why": "In the United States in 2026 the line is about 400 dollars of profit a year. The 300 still count as income.",
+  "whatwasleftoutoftheplan.i11": "What would have helped? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i11.why": "The money is there when the due date comes.",
+  "whatwasleftoutoftheplan.i12": "Which tax falls on the picture money? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i12.why": "The store has nothing to do with that income.",
+  "whatwasleftoutoftheplan.i13": "How far off is she? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i13.why": "7.65 plus 7.65 is 15.3.",
+  "whatwasleftoutoftheplan.i14": "What is true? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i14.why": "Two, three, four and three months lie between the dates.",
+  "whatwasleftoutoftheplan.i15": "How much self-employment tax falls on it? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i15.why": "The tax is counted on a profit.",
+  "whatwasleftoutoftheplan.i16": "Who pays more of this tax? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i16.why": "The profit is what counts.",
+  "whatwasleftoutoftheplan.i17": "What does it build up? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i17.why": "Years of work and pay count for old age, disability and family.",
+  "whatwasleftoutoftheplan.i18": "What should she expect? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i18.why": "Each part has its own date.",
+  "whatwasleftoutoftheplan.i19": "What is the best answer? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i19.why": "No single share fits everybody. Last year’s return is a good start.",
+  "whatwasleftoutoftheplan.i20": "For which part is this a limit? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i20.why": "Medicare has no such limit.",
+  "whatwasleftoutoftheplan.i21": "Is that a business? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i21.why": "No profit, and it is not her work.",
+  "whatwasleftoutoftheplan.i22": "What is the return for? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i22.why": "The parts were an estimate.",
+  "whatwasleftoutoftheplan.i23": "What may the plan for the four parts look like? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i23.why": "The IRS lets people pay by when the income came in.",
+  "whatwasleftoutoftheplan.i24": "What should Dina ask? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i24.why": "Then Dina holds back taxes and pays a half.",
+  "whatwasleftoutoftheplan.i25": "What is right? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i25.why": "The care comes later, mostly from 65 on.",
+  "whatwasleftoutoftheplan.i26": "What will he usually do? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i26.why": "In the United States in 2026, parts are usually due from 1,000 dollars on. 1,200 is more than 1,000.",
+  "whatwasleftoutoftheplan.i27": "What is that? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i27.why": "The income counts with or without a bill.",
+  "whatwasleftoutoftheplan.i28": "What may still come off? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i28.why": "It is counted on nearly the same profit.",
+  "whatwasleftoutoftheplan.i29": "What about last year’s tax? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i29.why": "The tools belong to the new year.",
+  "whatwasleftoutoftheplan.i30": "What is the next good step? Tap one. Then tap the check mark.",
+  "whatwasleftoutoftheplan.i30.why": "700 less 100 is 600, more than 400."
+ }
+}

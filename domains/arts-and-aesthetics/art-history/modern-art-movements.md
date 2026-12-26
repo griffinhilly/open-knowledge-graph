@@ -29,47 +29,73 @@ status: validated
 # Modern Art Movements: Cubism, Expressionism, Abstraction
 
 ## Core Idea
-The early 20th century saw an explosion of movements each rejecting different inherited assumptions: Cubism (Picasso, Braque) shattered single-viewpoint perspective to show multiple facets simultaneously; German Expressionism distorted form and color to externalize psychological states; Kandinsky pursued pure abstraction by treating color and line as music for the eye. These movements were inseparable from historical trauma — World War I and its aftermath produced Dada's nihilistic anti-art gestures and Surrealism's excavation of the unconscious. Mondrian's De Stijl reduced painting to primary colors and right angles in pursuit of universal harmony. Each movement proposed a different answer to the same question: what is painting actually for, now that photography exists?
+From about 1905 to 1930, groups of artists asked new questions about pictures. Cubism asked how one picture can hold many views, and Expressionism how it can carry a feeling. Dada asked who decides what art is. Abstraction asked if a picture can do without things, and Surrealism what dreams know. Cubism and Expressionism began before the war of 1914, and Dada answered it. The groups ran side by side in many cities.
 
 ## How It's Best Learned
-Read the manifestos alongside the art — Kandinsky's Concerning the Spiritual in Art, the Dada Manifesto, Breton's Surrealist Manifesto. Movements were theoretical positions made visible, not just stylistic choices.
+1. Choose one work each from Cubism, Expressionism, Dada and abstraction in a museum’s online collection.
+2. Write what you see before you read the label.
+3. Ask which question the maker worked on.
+4. Check the year against 1914, 1916 and 1924.
+5. Draw your own cup in the four ways.
+6. Look in your book for one maker who is missing from it, such as Höch, af Klint or Douglas.
+
+If you are stuck and cannot find any thing in a picture, ask if the title names one.
 
 ## Common Misconceptions
-- Abstract art is not simply 'anything goes' — most early abstractionists had rigorous theoretical frameworks for every formal decision.
-- Picasso did not 'invent' Cubism alone; it emerged from collaboration with Braque and from the shared influence of Cézanne and African sculpture.
+- “These movements came out of the First World War.” Cubism and the German group Die Brücke are older. Dada and Surrealism came during and after it.
+- “Picasso made Cubism alone.” Braque said that the two were like climbers on one rope.
+- “Abstract art is anything goes.” Mondrian moved his lines for weeks.
+- “Many corners make a picture Cubist.” Cubism shows one thing from several sides.
+- “Kandinsky was the first.” Hilma af Klint painted abstract works from 1906, but hardly anyone knew it.
 
 ## Questions
 
 ```yaml
-- question: "What formal problem did Cubism specifically address that distinguished it from prior Western painting traditions?"
+- question: "Die Brücke was founded in 1905, Dada in 1916. The First World War began in 1914. Which group can have been an answer to the war?"
   type: multiple-choice
   options:
-    - "The use of color to express emotion rather than describe reality"
-    - "The reduction of painting to pure geometric abstraction with no representational content"
-    - "The representation of multiple simultaneous viewpoints within a single image"
-    - "The rejection of all artistic technique in favor of chance and randomness"
+    - "Die Brücke"
+    - "Both of them"
+    - "Dada"
+    - "Neither of them"
   answer: 2
-  explanation: "Cubism's defining innovation was showing an object from multiple viewpoints simultaneously — shattering the single-point perspective that had dominated Western painting since the Renaissance. Options A describes Expressionism, B describes later pure abstraction (e.g., Mondrian), and D describes Dada."
+  explanation: "Only Dada came after the start; it was founded in Zurich by people who were against the war."
 
-- question: "Picasso invented Cubism independently, without significant influence from other artists or non-Western art."
+- question: "A picture made of many triangles is always Cubist."
   type: true-false
   answer: false
-  explanation: "Cubism emerged from close collaboration between Picasso and Georges Braque, who worked so similarly during the Analytic Cubism phase that their canvases were difficult to distinguish. Both were also decisively influenced by Cézanne's flattened planes and by African and Iberian sculpture's non-perspectival treatment of form. Single-inventor narratives almost always oversimplify collaborative and cross-cultural artistic development."
+  explanation: "Cubism takes a thing apart and joins several views of it; a pattern of triangles has no thing in it."
 
-- question: "Several early 20th-century movements — Dada, Surrealism, Expressionism, and abstract art — all arose in the same era but proposed very different answers. What shared historical pressure prompted them all?"
+- question: "Hilma af Klint painted abstract pictures from 1906 on, but they were not shown while she lived. Was she first? Did she influence Kandinsky? Give one sentence for each."
   type: short-answer
-  answer: "The crisis of meaning triggered by World War I, industrialization, and — more broadly — the question of what painting is for now that photography can record visual reality mechanically."
-  explanation: "Photography's invention in 1839 had gradually removed one traditional justification for painting (accurate depiction). WWI then shattered confidence in progress, rationalism, and inherited values. Each movement responded differently: Dada with nihilistic rejection of art itself, Surrealism by excavating the unconscious, Expressionism by externalizing psychological states, abstraction by pursuing spiritual or universal harmony beyond appearances."
+  answer: "She was among the first to paint abstract pictures. There is no sign that she influenced Kandinsky, since her works were not on view."
+  explanation: "Being first and being influential are two different questions."
 ```
 
 ## Explainer
 
-When you study Impressionism, you encounter painters who were still representing recognizable scenes — gardens, cafés, rivers — but using broken brushwork and direct light to capture sensation rather than academic finish. The early 20th-century movements pick up precisely where that leave-off ended, and each pushes one step further by asking: if Impressionism can abandon academic technique, what else can painting abandon?
+Think of a simple cup. How many ways are there to make a picture of it?
 
-Cubism (roughly 1907–1920) was Picasso and Braque's answer to a problem built into Western painting since the Renaissance: single-point perspective forces the painter to pretend the eye is fixed, seeing the world from one frozen position. Cubism refused that pretense. A Cubist portrait shows the subject's face from the front and the side simultaneously, an object from above and below at once. This is not distortion for its own sake — it is an attempt to paint knowledge of an object rather than a single glance at it. Cézanne's late landscapes had already begun flattening space and treating the canvas as a surface of geometric planes; Picasso and Braque took that tendency to its logical extreme, with a decisive push from African sculpture, which treated the human face as a field of planes rather than a smooth skin.
+Between about 1905 and 1930 there were trains, cameras, big cities and then a war. Artists asked new questions.
 
-German Expressionism moved in an entirely different direction. Where Cubism was analytic and intellectual, Expressionism was visceral. Artists like Ernst Ludwig Kirchner distorted figures and used acid-bright colors not to describe what the world looks like but to convey what it feels like — alienation, anxiety, urban dread. The movement gained urgency from World War I, which gave artists direct experience of industrial slaughter and the failure of European rationalism.
+Try five answers. A Cubist might show the cup from above and from the side, with the handle twice. The question is how to hold many views.
 
-Dada emerged directly from the trauma of WWI as a nihilistic refusal of all artistic and cultural conventions — including the conventions of fine art itself. Marcel Duchamp's "readymades" (a urinal submitted to an art exhibition as sculpture) asked whether anything could be art if the artist declared it so. Dada's answer was essentially: yes, and that means art as you knew it is meaningless. Surrealism grew from Dada's wreckage, replacing nihilism with psychoanalytic optimism: the unconscious, accessed through dreams and automatic writing, was a richer source of truth than rational waking life. Salvador Dalí's melting watches and René Magritte's impossible juxtapositions are visual equivalents of dream logic.
+An Expressionist might paint it huge and red, about to fall. The question is how to carry a feeling.
 
-Meanwhile, Piet Mondrian and the De Stijl movement pursued the opposite extreme: not the chaos of the unconscious but pure geometric order. Mondrian spent his career reducing painting to horizontal and vertical lines, primary colors (red, blue, yellow), and neutral tones (black, white, gray), believing this reduction would reveal the underlying universal structure behind all appearances. Kandinsky, working independently, pursued abstraction through music as his model: if music can generate profound emotional and spiritual effects without depicting anything, so could painting. Understanding these movements means reading them not as arbitrary style changes but as competing philosophical positions about what art can and should do.
+A Dada artist might show a cup with a hole and call it “Thirst.” The question is who says what art is.
+
+An abstract painter might keep only the curve and one color. The question is whether a picture needs things.
+
+Meret Oppenheim, a Surrealist, covered a real cup with fur in 1936. The question is what dreams know.
+
+Look at the dates. Die Brücke, a German group, began in 1905, and Cubism from 1907. The first abstract works came from 1906 to 1911. The war ran from 1914 to 1918. Dada began in 1916 and the Dutch group De Stijl in 1917. The Surrealists wrote their manifesto, a statement of aims, in 1924. So the war did not start it all.
+
+Picasso and Braque worked like two climbers on one rope. Kirchner and Marc were Expressionists. Höch worked with scissors, and Mondrian with his lines.
+
+These painters learned from Cézanne. They also learned from African and Iberian sculptors, whose names they often did not ask.
+
+One work is debated. “Fountain,” of 1917, carries the name of Duchamp as maker. Yet he wrote that a woman friend had sent it in.
+
+Modern art was also made in Harlem and in Mexico City.
+
+You need not like a work. First ask which question it answers.

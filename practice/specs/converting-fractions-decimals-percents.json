@@ -1,0 +1,534 @@
+{
+ "topic": "converting-fractions-decimals-percents",
+ "learner": "self",
+ "understand": {
+  "same": "a fraction, a decimal and a percent can name the same number: 3/4 = 0.75 = 75%",
+  "toDec": "a fraction is a division: top divided by bottom gives the decimal",
+  "toPct": "percent means out of 100; from decimal to percent multiply by 100, back divide by 100",
+  "toFrac": "read the decimal as tenths or hundredths, or put the percent over 100; then simplify",
+  "repeat": "some decimals never end: 1/3 = 0.333… is exact, 0.33 is rounded",
+  "size": "under 1% is a small part: 0.5% is 0.005, not one half"
+ },
+ "can": {
+  "dec": {
+   "claim": "produce",
+   "does": "turns fractions and percents into decimals"
+  },
+  "pct": {
+   "claim": "produce",
+   "does": "turns fractions and decimals into percents and into simple fractions"
+  },
+  "judge": {
+   "claim": "transfer",
+   "does": "compares, orders, estimates and finds slips across the three forms"
+  },
+  "strip": {
+   "claim": "explain",
+   "does": "shows with a folded strip why three names belong to one place"
+  }
+ },
+ "errors": {
+  "reads-the-percent-as-the-decimal": {
+   "looks": "takes 0.5% for 0.5",
+   "suggests": "the percent sign still asks for a division by 100",
+   "next": "is it more or less than 1%?"
+  },
+  "takes-the-rounded-number-for-exact": {
+   "looks": "takes a rounded decimal for the exact value",
+   "suggests": "1/3 goes on without end",
+   "next": "multiply 0.33 by 3: is it 1?"
+  },
+  "goes-by-the-digits": {
+   "looks": "compares the digits and not the size",
+   "suggests": "the forms differ, so the digits cannot be compared",
+   "next": "write all of them as percents"
+  },
+  "thinks-over-100-is-impossible": {
+   "looks": "says a percent cannot be more than 100",
+   "suggests": "100% is the whole; more than one whole is more than 100%",
+   "next": "how many percent are two wholes?"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "misses-the-reason": {
+   "looks": "names something true or likely that is not the reason",
+   "suggests": "a reason must make the answer certain",
+   "next": "ask: would the answer change if this were different?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "to-a-decimal",
+   "can": "dec",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "convert",
+   "items": 8,
+   "params": {
+    "forms": [
+     "toDecimal",
+     "fromPercent"
+    ]
+   }
+  },
+  {
+   "id": "to-percent-and-fraction",
+   "can": "pct",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "convert",
+   "items": 8,
+   "params": {
+    "forms": [
+     "toPercent",
+     "toFraction"
+    ]
+   }
+  },
+  {
+   "id": "three-names-one-number",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "names",
+    "items": [
+     {
+      "id": "i1",
+      "a": "0.6%",
+      "no": {
+       "3/5": "may-be-guessing",
+       "0.60": "goes-by-the-digits"
+      }
+     },
+     {
+      "id": "i2",
+      "a": "3/8",
+      "no": {
+       "0.35": "goes-by-the-digits",
+       "37%": "goes-by-the-digits"
+      }
+     },
+     {
+      "id": "i3",
+      "a": "9%",
+      "no": {
+       "0.1": "goes-by-the-digits",
+       "1/8": "goes-by-the-digits"
+      }
+     },
+     {
+      "id": "i4",
+      "a": "0.4, 45%, 1/2",
+      "no": {
+       "1/2, 0.4, 45%": "goes-by-the-digits",
+       "0.4, 1/2, 45%": "goes-by-the-digits"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A bank pays 0.5% interest a year on 400 dollars.",
+      "a": "2 dollars",
+      "no": {
+       "200 dollars": "reads-the-percent-as-the-decimal",
+       "20 dollars": "decimal-point-off"
+      }
+     },
+     {
+      "id": "i6",
+      "a": "1/400",
+      "no": {
+       "1/4": "reads-the-percent-as-the-decimal",
+       "1/40": "decimal-point-off"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "1/3 = 0.333…",
+      "a": "The dots mean the 3s never stop, and it is exactly 1/3.",
+      "no": {
+       "0.33 is exactly 1/3.": "takes-the-rounded-number-for-exact",
+       "1/3 has no decimal.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "7/20",
+      "no": {
+       "2/3": "may-be-guessing",
+       "5/6": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "a": "4 is less than half of 9.",
+      "no": {
+       "9 is less than 50.": "goes-by-the-digits",
+       "4/9 is less than 1.": "misses-the-reason"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "7 of 20 students walk to school.",
+      "a": "35%",
+      "no": {
+       "7%": "takes-the-amount-as-the-percent",
+       "27%": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "In one test 18 of 25 answers are right, in another 28 of 40.",
+      "a": "the first, 72% to 70%",
+      "no": {
+       "the second, 28 is more than 18": "goes-by-the-digits",
+       "the first, only 7 are wrong": "misses-the-reason"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A jar is 5/8 full.",
+      "a": "62.5%",
+      "no": {
+       "58%": "puts-the-digits-side-by-side",
+       "0.625%": "leaves-it-as-a-decimal"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Line 1: 3/20 = 3 ÷ 20\nLine 2: = 0.15\nLine 3: = 1.5%",
+      "a": "in line 3",
+      "no": {
+       "in line 1": "finds-the-wrong-slip",
+       "in line 2": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Line 1: 8% = 8/100\nLine 2: = 0.8\nLine 3: = 4/5",
+      "a": "in line 2",
+      "no": {
+       "in line 1": "finds-the-wrong-slip",
+       "in line 3": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Line 1: 0.375 = 375/100\nLine 2: = 15/4",
+      "a": "in line 1",
+      "no": {
+       "in line 2": "finds-the-slip-too-late",
+       "Nothing is wrong.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Kim: 3/5 is 0.35.",
+      "a": "wrote the digits side by side",
+      "no": {
+       "divided 5 by 3": "divides-the-wrong-way-around",
+       "rounded the answer": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Kim: 4/5 is 1.25.",
+      "a": "divided 5 by 4",
+      "no": {
+       "divided 4 by 5": "does-not-test-the-claim",
+       "wrote the digits side by side": "puts-the-digits-side-by-side"
+      }
+     },
+     {
+      "id": "i18",
+      "a": "240%",
+      "no": {
+       "24%": "decimal-point-off",
+       "2.4%": "drops-the-percent-sign"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A class wanted 50 dollars and collected 60.",
+      "a": "120%",
+      "no": {
+       "60%": "takes-the-amount-as-the-percent",
+       "100%, more is impossible": "thinks-over-100-is-impossible"
+      }
+     },
+     {
+      "id": "i20",
+      "a": "33%",
+      "no": {
+       "30%": "goes-by-the-digits",
+       "3%": "goes-by-the-digits"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A shirt is marked “1/4 off”. Another sign says “20% off” for the same price.",
+      "a": "1/4 off",
+      "no": {
+       "20% off": "goes-by-the-digits",
+       "Both are the same.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "1/8 = 12.5%",
+      "a": "37.5%",
+      "no": {
+       "15.5%": "adds-instead-of-multiplying",
+       "38%": "puts-the-digits-side-by-side"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "1/5 = 0.2",
+      "a": "0.8",
+      "no": {
+       "0.45": "puts-the-digits-side-by-side",
+       "4.2": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "1/9 = 0.111…",
+      "a": "0.555…",
+      "no": {
+       "0.5": "takes-the-rounded-number-for-exact",
+       "5.111…": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "On a calculator 2 ÷ 3 shows 0.6666667.",
+      "a": "The calculator rounded the last digit.",
+      "no": {
+       "2/3 ends with a 7.": "takes-the-rounded-number-for-exact",
+       "2/3 is a little more than 0.7.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The chance of a rare card is 0.4%.",
+      "a": "4",
+      "no": {
+       "40": "decimal-point-off",
+       "400": "reads-the-percent-as-the-decimal"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A number is between 0 and 1.",
+      "a": "between 0% and 100%",
+      "no": {
+       "between 0% and 1%": "reads-the-percent-as-the-decimal",
+       "between 1% and 10%": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i28",
+      "a": "Multiply by 100: 7%.",
+      "no": {
+       "Multiply by 1,000: 70%.": "decimal-point-off",
+       "Divide by 100: 0.0007%.": "moves-the-point-the-wrong-way"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "6% as a decimal",
+      "a": "0.06",
+      "no": {
+       "0.6": "decimal-point-off",
+       "6.0": "drops-the-percent-sign"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A recipe says 2/3 cup. The scale app wants a decimal.",
+      "a": "0.67",
+      "no": {
+       "0.23": "puts-the-digits-side-by-side",
+       "1.5": "divides-the-wrong-way-around"
+      }
+     },
+     {
+      "id": "i31",
+      "a": "Two places are a factor of 100.",
+      "no": {
+       "A percent sign has two circles.": "misses-the-reason",
+       "Decimals have two digits.": "misses-the-reason"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-names-on-a-strip",
+   "can": "strip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "4",
+      "f": "3/4",
+      "d": "0.75",
+      "p": "75%",
+      "o": "0.75%"
+     },
+     {
+      "n": "8",
+      "f": "5/8",
+      "d": "0.625",
+      "p": "62.5%",
+      "o": "0.625%"
+     },
+     {
+      "n": "8",
+      "f": "7/8",
+      "d": "0.875",
+      "p": "87.5%",
+      "o": "0.875%"
+     },
+     {
+      "n": "4",
+      "f": "1/4",
+      "d": "0.25",
+      "p": "25%",
+      "o": "0.25%"
+     }
+    ]
+   },
+   "materials": "a strip of paper about as long as your hand, a pencil",
+   "setup": "mark the left end 0 and the right end 1; you will fold the strip into {n} equal parts",
+   "ask": "fold in half, and again, until you have {n} parts; write the fraction under each fold | find {f}; work out its decimal by dividing, then its percent; write both at the same fold ({d}, {p}) | do the same for one other fold | now the trap: where on the strip would {o} be? | say why one fold can carry three names | write three numbers in three forms for a partner, or for tomorrow, to put in order",
+   "watch": [
+    {
+     "see": "{o} is put at the fold of {f}",
+     "means": "the percent sign was left out of the count",
+     "next": "it is less than 1%, a hair from the left end"
+    },
+    {
+     "see": "the decimal comes out larger than 1",
+     "means": "the division went the other way",
+     "next": "divide the top number by the bottom number"
+    },
+    {
+     "see": "the percent looks right but the reason is “move the point”",
+     "means": "true, but why two places?",
+     "next": "percent means out of 100, and two places are times 100"
+    },
+    {
+     "see": "the folds are not equal",
+     "means": "thick paper slips",
+     "next": "the numbers hold for equal parts; fold edge to edge again"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "repeating decimals and percents under 1 in fresh numbers": "the generator uses fractions with ending decimals; the list has the others",
+  "percent of a number": "next topic"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/EJ1139514.pdf (summary only)",
+  "https://par.nsf.gov/servlets/purl/10583655 (summary only)"
+ ],
+ "lines": {
+  "names.i1": "Which one is not equal to the others?",
+  "names.i1.why": "3/5 and 0.60 are 60%. 0.6% is less than one percent.",
+  "names.i2": "Which is the largest?",
+  "names.i2.why": "3/8 = 37.5%, just above 37% and 35%.",
+  "names.i3": "Which is the smallest?",
+  "names.i3.why": "They are 9%, 10% and 12.5%.",
+  "names.i4": "Which list goes from small to large?",
+  "names.i4.why": "As percents they are 40, 45 and 50.",
+  "names.i5": "How much is that?",
+  "names.i5.why": "1% of 400 is 4 dollars. Half a percent is half of that.",
+  "names.i6": "What is 0.25% as a fraction?",
+  "names.i6.why": "0.25 hundredths are 0.0025, which is 25/10,000.",
+  "names.i7": "Which statement is true?",
+  "names.i7.why": "0.33 is a little less: 3 × 0.33 = 0.99.",
+  "names.i8": "Which fraction has a decimal that ends?",
+  "names.i8.why": "7/20 = 35/100 = 0.35. In the others the bottom has a factor 3 that does not cancel.",
+  "names.i9": "How do you see that 4/9 is less than 50%?",
+  "names.i9.why": "Half of 9 is 4.5.",
+  "names.i10": "What percent is that?",
+  "names.i10.why": "7/20 = 35/100.",
+  "names.i11": "Which result is better?",
+  "names.i11.why": "Only the part of the whole can be compared: 18/25 = 72/100 and 28/40 = 70/100.",
+  "names.i12": "What percent is that?",
+  "names.i12.why": "5 ÷ 8 = 0.625, and 0.625 × 100 = 62.5.",
+  "names.i13": "Where is the first mistake?",
+  "names.i13.why": "0.15 × 100 = 15, so it is 15%.",
+  "names.i14": "Where is the first mistake?",
+  "names.i14.why": "8 hundredths are 0.08, which is 2/25.",
+  "names.i15": "Where is the first mistake?",
+  "names.i15.why": "Three digits after the point mean thousandths: 375/1,000 = 3/8.",
+  "names.i16": "What did Kim do?",
+  "names.i16.why": "3/5 is 3 ÷ 5 = 0.6.",
+  "names.i17": "What did Kim do?",
+  "names.i17.why": "Top divided by bottom is 0.8. 4/5 must be less than 1.",
+  "names.i18": "What is 2.4 as a percent?",
+  "names.i18.why": "2.4 wholes are 2.4 times 100 percent.",
+  "names.i19": "What percent of the goal is that?",
+  "names.i19.why": "60/50 = 1.2, more than the whole goal.",
+  "names.i20": "Which is closest to 1/3?",
+  "names.i20.why": "1/3 is 33.33… percent.",
+  "names.i21": "Which offer is better?",
+  "names.i21.why": "1/4 is 25%.",
+  "names.i22": "What is 3/8 as a percent?",
+  "names.i22.why": "3 eighths are 3 times 12.5%.",
+  "names.i23": "What is 4/5 as a decimal?",
+  "names.i23.why": "4 fifths are 4 times 0.2.",
+  "names.i24": "What is 5/9?",
+  "names.i24.why": "5 ninths are 5 times 0.111…",
+  "names.i25": "What does that tell you?",
+  "names.i25.why": "The 6s go on without end, but the display is full.",
+  "names.i26": "How many such cards would you expect in 1,000?",
+  "names.i26.why": "0.4 of every 100 is 4 of every 1,000.",
+  "names.i27": "What is its percent?",
+  "names.i27.why": "Multiply both ends by 100.",
+  "names.i28": "Which step turns 0.07 into a percent?",
+  "names.i28.why": "0.07 is 7 hundredths.",
+  "names.i29": "Which one is right?",
+  "names.i29.why": "6 hundredths need two places after the point.",
+  "names.i30": "Which is a good rounded value?",
+  "names.i30.why": "2 ÷ 3 = 0.666…, rounded 0.67.",
+  "names.i31": "Why does “move the point two places” work for percents?",
+  "names.i31.why": "Percent means out of 100, and each place is a factor of 10."
+ }
+}

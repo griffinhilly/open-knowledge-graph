@@ -1,0 +1,167 @@
+{
+ "title": "Information architecture",
+ "intro": "You are learning how to group, name and order things so that people can find them.",
+ "errors": {
+  "mixes-up-the-orders": {
+   "means": "You may be taking one order for another, because many lists are mixed.",
+   "next": "Ask yourself: what do you have to know to find a thing here?"
+  },
+  "thinks-like-the-maker": {
+   "means": "You may be grouping by the maker’s departments, because the maker knows them well.",
+   "next": "Ask yourself: would a stranger know this word?"
+  },
+  "slips-with-the-count": {
+   "means": "You may have counted steps, cards or people wrongly. Trees and tables need care.",
+   "next": "Ask yourself: how many of how many?"
+  },
+  "empty-label": {
+   "means": "You may be accepting a name that says nothing, because “Other” can hold everything.",
+   "next": "Ask yourself: what would you expect to find there?"
+  },
+  "sort-proves-all": {
+   "means": "You may be taking a card sort for a test of finding, because cards were used in both.",
+   "next": "Ask yourself: did people make groups, or did they look for something?"
+  },
+  "order-as-a": {
+   "means": "You may think of the alphabet because each entry has a name.",
+   "next": "Ask yourself: do the first letters run from A to Z?"
+  },
+  "order-as-t": {
+   "means": "You may think of time because things often happen in some order.",
+   "next": "Ask yourself: is there a date, an age or a before and after?"
+  },
+  "order-as-s": {
+   "means": "You may think of subjects because groups always look like kinds.",
+   "next": "Ask yourself: is the group named after a thing, or after something you want to do?"
+  },
+  "order-as-k": {
+   "means": "You may think of tasks because each thing is good for something.",
+   "next": "Ask yourself: does the name of the group answer “I want to …”?"
+  }
+ },
+ "tasks": {
+  "by-which-order": {
+   "title": "By which order?",
+   "about": "This checks that you can tell how a list or menu is ordered."
+  },
+  "paths-cards-and-names": {
+   "title": "Paths, cards and names",
+   "about": "This checks that you can follow a tree and judge groups and names."
+  },
+  "sort-your-own-cards": {
+   "title": "Sort your own cards",
+   "materials": "24 slips of paper, pencil",
+   "setup": "Collection: {x}",
+   "say": "Write one thing on each slip. No slip may name a group. Mix them. Alone: sort them into heaps, write down the groups, mix them and sort them quite differently a second time. With a partner: each one sorts without talking, then you compare. Which slips always lie together? Which ones wander? Give each group a name that a stranger would understand. Draw the tree: collection, groups, things. Put a dotted line where a thing should be linked from a second group.",
+   "watch": [
+    {
+     "see": "If one heap is called “Other”.",
+     "means": "Some things have found no place.",
+     "next": "Which three slips in it are related?"
+    },
+    {
+     "see": "If your groups are rooms or departments.",
+     "means": "That is the order of the house, not of the seeker.",
+     "next": "What would somebody say who needs the thing?"
+    },
+    {
+     "see": "If both sorts look the same.",
+     "means": "The first idea still holds you.",
+     "next": "Try it by task: “I want to …”"
+    }
+   ],
+   "safety": "Test only with people you know and who agree. No photos, no film, no names in the notes, nothing posted online."
+  },
+  "lost-in-the-tree": {
+   "title": "Lost in the tree",
+   "materials": "paper, pencil, seven slips",
+   "setup": "Tree to test: {x}",
+   "say": "Write five things people might look for that do not repeat a word from the tree. An example: “My tomato has holes in its leaves.” Write each on a slip and mix them. Draw a slip. Show only the top row, and let your partner say where to go. Alone, do this yourself after a day. Then show the next row. Write down each turn: right at once, right after going back or not found. Which name led most often astray? Change that one name and try again with new slips.",
+   "watch": [
+    {
+     "see": "If your five things use the words of the tree.",
+     "means": "Then the test is only a search for the same word.",
+     "next": "Say it as somebody would who has the trouble."
+    },
+    {
+     "see": "If everybody finds everything.",
+     "means": "The slips may be too easy.",
+     "next": "Write one that could fit two groups."
+    },
+    {
+     "see": "If the seeker asks you for help.",
+     "means": "That is a finding.",
+     "next": "Note where, and say only: “What would you do if I were not here?”"
+    }
+   ],
+   "safety": "Test only with people you know and who agree. No photos, no film, no names in the notes, nothing posted online."
+  }
+ },
+ "lines": {
+  "order": "By which order is this arranged? Tap one. Then tap the check mark.",
+  "order.a": "You must know the name. What the thing is about does not matter.",
+  "order.t": "Earlier and later decide.",
+  "order.s": "Things of one kind stand together, whatever they are called and whenever they came.",
+  "order.k": "Each group begins with something you want to get done.",
+  "tree.i1": "You start at Home and want to rent a boat. How many taps does it take? Tap one. Then tap the check mark.",
+  "tree.i1.why": "Borrow, then Boats. Home is where you already are.",
+  "tree.i2": "You are at Owls and want to get to Trees, step by step up and down. How many steps is it? Tap one. Then tap the check mark.",
+  "tree.i2.why": "Birds, Animals, Home, Plants, Trees. A link across would save the way.",
+  "tree.i3": "How many pages can be reached with two taps? Tap one. Then tap the check mark.",
+  "tree.i3.why": "5 times 6 is 30.",
+  "tree.i4": "Both hold 100 pages. What does tree A ask of you? Tap one. Then tap the check mark.",
+  "tree.i4.why": "Both need two taps. In A you choose among 4 and then among 25, in B twice among 10.",
+  "tree.i5": "Where does it go? Tap one. Then tap the check mark.",
+  "tree.i5.why": "17 of 20 put it there. A link from “Rooms” would help the other three.",
+  "tree.i6": "What is a good answer to this? Tap one. Then tap the check mark.",
+  "tree.i6.why": "Both ways of thinking are common. A link costs little.",
+  "tree.i7": "What kind of card sort is this? Tap one. Then tap the check mark.",
+  "tree.i7.why": "The groups were not given. In a closed one the names of the heaps are already there.",
+  "tree.i8": "What is still missing? Tap one. Then tap the check mark.",
+  "tree.i8.why": "Making groups and finding things are two tasks. A tree test checks the second.",
+  "tree.i9": "What would you do? Tap one. Then tap the check mark.",
+  "tree.i9.why": "Seven of ten expect it there. The tree should follow them.",
+  "tree.i10": "Whose way of thinking does this menu follow? Tap one. Then tap the check mark.",
+  "tree.i10.why": "These are departments. “I have a cough” or “See a doctor today” would be the visitor’s words.",
+  "tree.i11": "You want to report that you are ill. What makes it hard? Tap one. Then tap the check mark.",
+  "tree.i11.why": "Only the school knows its offices. “Report an absence” would lead you there.",
+  "tree.i12": "Which order leads you there fastest? Tap one. Then tap the check mark.",
+  "tree.i12.why": "You have the exact name, and that is just what the alphabet needs.",
+  "tree.i13": "Which order helps? Tap one. Then tap the check mark.",
+  "tree.i13.why": "What you know about it decides which order is good for you.",
+  "tree.i14": "Which order serves this visitor? Tap one. Then tap the check mark.",
+  "tree.i14.why": "There is a subject and no title. On the shelf for volcanoes, one can look around.",
+  "tree.i15": "What does this tell you? Tap one. Then tap the check mark.",
+  "tree.i15.why": "More than half found no place. Sort the 48 anew, and new groups will show up.",
+  "tree.i16": "You want to know what a kitten eats. What is wrong with these groups? Tap one. Then tap the check mark.",
+  "tree.i16.why": "Three of them fit. A good set of groups leaves you with one best guess.",
+  "tree.i17": "What makes this menu hard to read? Tap one. Then tap the check mark.",
+  "tree.i17.why": "Each level is easier to use if one order rules it.",
+  "tree.i18": "Where are you, and what lies one step above you? Tap one. Then tap the check mark.",
+  "tree.i18.why": "The last name is where you are. Such a line is called breadcrumbs.",
+  "tree.i19": "What is the simplest cure? Tap one. Then tap the check mark.",
+  "tree.i19.why": "Names are for those who seek. The search should also know both words.",
+  "tree.i20": "Who is wrong? Tap one. Then tap the check mark.",
+  "tree.i20.why": "In an open sort there is no wrong heap. With many people you see which cards often go together.",
+  "tree.i21": "Which two belong close together in the menu? Tap one. Then tap the check mark.",
+  "tree.i21.why": "Nine of ten saw them as one kind. For spoon and plum no number is given.",
+  "tree.i22": "For whom is this order useful? Tap one. Then tap the check mark.",
+  "tree.i22.why": "Visitors do not know when a thing was bought. The list can stay in the office.",
+  "tree.i23": "What is meant? Tap one. Then tap the check mark.",
+  "tree.i23.why": "Signs are still needed. The order feels natural when it follows what people expect.",
+  "tree.i24": "What do you learn? Tap one. Then tap the check mark.",
+  "tree.i24.why": "Ask before you print it: “What would you expect here?”",
+  "tree.i25": "What would help? Tap one. Then tap the check mark.",
+  "tree.i25.why": "The alphabet helps only those who have the name. One collection can have several ways in.",
+  "tree.i26": "What is the worst part of this path? Tap one. Then tap the check mark.",
+  "tree.i26.why": "Three clear steps are better than one riddle. Here each name is as empty as the last one.",
+  "tree.i27": "What is left out by this sentence? Tap one. Then tap the check mark.",
+  "tree.i27.why": "A menu shows a part of the order. The order was there before and holds much more.",
+  "tree.i28": "What does this tell the maker? Tap one. Then tap the check mark.",
+  "tree.i28.why": "“Tours after dark” or a group “Do” might settle it. Try again.",
+  "tree.i29": "Which order fits your way? Tap one. Then tap the check mark.",
+  "tree.i29.why": "You come with eggs in your hand. The order should begin with what you know.",
+  "tree.i30": "Why will people take a wrong turn here? Tap one. Then tap the check mark.",
+  "tree.i30.why": "“Rent” can be found in two places, and “Rooms” in three. Say plainly what each one holds."
+ }
+}

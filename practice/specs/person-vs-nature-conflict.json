@@ -1,0 +1,859 @@
+{
+ "topic": "person-vs-nature-conflict",
+ "learner": "self",
+ "understand": {
+  "what": "person against nature: weather, water, land, plants, animals or distance stands between a character and a goal",
+  "nowill": "nature wants nothing; it cannot be talked round, insulted or thanked; that is the difference from an opponent",
+  "setting": "nature is only the setting when nothing changes for the goal if the weather is taken away; it can also help",
+  "answers": "characters answer in different ways: they hold out, they go another way, or they let the goal go; each shows who they are",
+  "picture": "words such as “angry sea” show how it feels to the character; they do not give the sea a will"
+ },
+ "can": {
+  "role": {
+   "claim": "recognize",
+   "does": "tells whether nature is an obstacle, a setting or a help in these lines"
+  },
+  "answer": {
+   "claim": "recognize",
+   "does": "names how a character answers a force of nature"
+  },
+  "will": {
+   "claim": "explain",
+   "does": "separates what nature does from what the character feels about it"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes one obstacle with three different answers"
+  }
+ },
+ "errors": {
+  "picks-role-o": {
+   "looks": "calls it an obstacle although it stops nobody",
+   "suggests": "wild weather looks like trouble",
+   "next": "take the weather away: would anything get easier?"
+  },
+  "picks-role-s": {
+   "looks": "calls it mere setting although somebody’s goal depends on it",
+   "suggests": "it is described quietly, or in passing",
+   "next": "who wants something here, and what does nature do to that?"
+  },
+  "picks-role-p": {
+   "looks": "sees a help where nobody gets on by it",
+   "suggests": "it sounds pleasant, or it is only there",
+   "next": "who gains by it, and what?"
+  },
+  "picks-answer-h": {
+   "looks": "sees a fight against nature where nobody fights it",
+   "suggests": "effort of any kind can look like a fight",
+   "next": "do they press against it, or do they change their own plan?"
+  },
+  "picks-answer-a": {
+   "looks": "sees a new way where the old way is kept or the goal is dropped",
+   "suggests": "something new happens, so it looks like a new way",
+   "next": "do they still want the same thing, and do they still do it the same way?"
+  },
+  "picks-answer-l": {
+   "looks": "thinks the goal is given up although they still work for it",
+   "suggests": "waiting or turning aside can look like giving up",
+   "next": "what did they want at first? will they still get it?"
+  }
+ },
+ "jobs": [
+  "counterexample: gentle weather that stops somebody and wild weather that stops nobody, in game what-is-nature-here",
+  "find the error: card a-storm-without-a-will",
+  "new use: card one-river-three-answers"
+ ],
+ "left_out": {
+  "the other three kinds": "their own pages",
+  "real survival skills": "a story is no guide to real danger"
+ },
+ "sources": [
+  "own passages; https://en.wikipedia.org/wiki/Conflict_(narrative) (summary only)",
+  "own spec: conflict-types-overview (twin: there which kind of conflict, here what nature does and how people answer)"
+ ],
+ "lines": {
+  "role": "what is nature in these lines?",
+  "role.o": "without it the way would be clear",
+  "role.s": "nobody’s goal depends on it",
+  "role.p": "somebody gets on because of it",
+  "role.w1": "No wind, no way forward. A calm can stop a boat.",
+  "role.w2": "She needs frost, and it does not come.",
+  "role.w3": "The rain is gentle, and still it holds up the building.",
+  "role.w4": "The light that is so pretty hides what she needs.",
+  "role.w5": "The moss has taken the words that would show him the way.",
+  "role.w6": "A small stream is enough if it cannot be crossed.",
+  "role.w7": "The song is lovely, and it stops their work.",
+  "role.w8": "She cannot take off while the mist stays.",
+  "role.w9": "The water takes away the time they need.",
+  "role.w10": "The ice holds the ship.",
+  "role.w11": "Take the storm away, and they go on fighting.",
+  "role.w12": "The game does not care about the thunder.",
+  "role.w13": "What troubles him is in the letter, not in the sky.",
+  "role.w14": "The sea has no say in it.",
+  "role.w15": "The notebook has come between them, not the heat.",
+  "role.w16": "Her question would be the same in a city.",
+  "role.w17": "The wolf neither hides them nor finds them.",
+  "role.w18": "People silence him, not the river.",
+  "role.w19": "They vote, hail or no hail.",
+  "role.w20": "The strike has nothing to do with the mountain.",
+  "role.w21": "The gale carries them out of danger.",
+  "role.w22": "The fog hides him.",
+  "role.w23": "The noise keeps their secret.",
+  "role.w24": "Without the frost they would sink in.",
+  "role.w25": "The wind does the work.",
+  "role.w26": "The rain is what he has waited for.",
+  "role.w27": "The thicket saves the hare.",
+  "role.w28": "The flood brings her what she needs.",
+  "role.w29": "The snow shows the tracks.",
+  "role.w30": "The tide opens what was hidden, just in time.",
+  "answer": "nature stands in the way: how do these people answer?",
+  "answer.h": "they set their strength against it",
+  "answer.a": "the goal stays, the way changes",
+  "answer.l": "what they wanted is given up",
+  "answer.w1": "They set a wall against the water.",
+  "answer.w2": "She takes back what the sand has taken.",
+  "answer.w3": "He does not let it have the wall.",
+  "answer.w4": "Same tent, same place, more force.",
+  "answer.w5": "They drive them off.",
+  "answer.w6": "She takes away the weight as fast as it comes.",
+  "answer.w7": "She does not give in, though it never ends.",
+  "answer.w8": "He fights for every name.",
+  "answer.w9": "They keep the water out by force and stay on their course.",
+  "answer.w10": "She pushes through on the same road.",
+  "answer.w11": "They hold the runway against the green.",
+  "answer.w12": "He still wants to cross, only somewhere else.",
+  "answer.w13": "The planting goes on, at another hour.",
+  "answer.w14": "Both ports stay in the plan, in another order.",
+  "answer.w15": "He still wants a spring garden and picks another flower.",
+  "answer.w16": "She builds so that the marsh may stay as it is.",
+  "answer.w17": "They want bread and find a plant that suits the place.",
+  "answer.w18": "The pass is shut, and they take the road below.",
+  "answer.w19": "They fit their day to the sea.",
+  "answer.w20": "The road gets built, round the tree.",
+  "answer.w21": "It goes on, at night.",
+  "answer.w22": "The news arrives by a detour.",
+  "answer.w23": "They wanted to map it, and they stop.",
+  "answer.w24": "There will be no harbor here.",
+  "answer.w25": "The orchard is over for him.",
+  "answer.w26": "They wanted the peak, and they give it up.",
+  "answer.w27": "They wanted to stay, and they leave.",
+  "answer.w28": "Nobody fights for the house any more.",
+  "answer.w29": "The wish to grow them herself is dropped.",
+  "answer.w30": "He gives up the picture.",
+  "answer.w31": "He does not dig, and he does not plant again.",
+  "answer.w32": "The light is given up.",
+  "answer.w33": "The route is gone, not moved."
+ },
+ "tasks": [
+  {
+   "id": "what-is-nature-here",
+   "can": "role",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "role",
+    "groups": {
+     "o": "an obstacle: it stands in the way",
+     "s": "only the setting: it is there",
+     "p": "a help: it makes the way easier"
+    },
+    "items": [
+     {
+      "t": "The sea lies calm and blue. Since Monday the sailing boat has not moved, and the letter is due today.",
+      "g": "o",
+      "e": {
+       "s": "picks-role-s",
+       "p": "picks-role-p"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "What a mild winter! In the ice sculptor’s yard there is nothing but water.",
+      "g": "o",
+      "e": {
+       "s": "picks-role-s",
+       "p": "picks-role-p"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Soft rain is falling, for the sixth week now. The clay bricks for the school will not dry.",
+      "g": "o",
+      "e": {
+       "s": "picks-role-s",
+       "p": "picks-role-p"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The full moon shines on the hills. Next to it the faint comet that Noor has to photograph cannot be seen.",
+      "g": "o",
+      "e": {
+       "s": "picks-role-s",
+       "p": "picks-role-p"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Green moss has grown over the signpost. Eli scratches at it, but the names are gone.",
+      "g": "o",
+      "e": {
+       "s": "picks-role-s",
+       "p": "picks-role-p"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The stream babbles along. It is one step too wide, and the cart has to get across.",
+      "g": "o",
+      "e": {
+       "s": "picks-role-s",
+       "p": "picks-role-p"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "All night the nightingale sings. The sound crew needs one minute of silence for the film.",
+      "g": "o",
+      "e": {
+       "s": "picks-role-s",
+       "p": "picks-role-p"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The mist lies over the airfield like silk. On the seat behind the pilot stands the box with the medicine.",
+      "g": "o",
+      "e": {
+       "s": "picks-role-s",
+       "p": "picks-role-p"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Quietly the tide comes in. By evening it will cover the bones that the diggers have not drawn yet.",
+      "g": "o",
+      "e": {
+       "s": "picks-role-s",
+       "p": "picks-role-p"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The harbor sparkles under the ice. Somewhere out there the ferry with the winter flour is stuck.",
+      "g": "o",
+      "e": {
+       "s": "picks-role-s",
+       "p": "picks-role-p"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The storm howls round the house. Inside, the two sisters fight over their aunt’s will.",
+      "g": "s",
+      "e": {
+       "o": "picks-role-o",
+       "p": "picks-role-p"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Thunder rolls over the roof. “Checkmate,” says Uncle Ben.",
+      "g": "s",
+      "e": {
+       "o": "picks-role-o",
+       "p": "picks-role-p"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Big flakes drift past the window. Marco reads the letter for the third time.",
+      "g": "s",
+      "e": {
+       "o": "picks-role-o",
+       "p": "picks-role-p"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The waves crash against the cliff. Up in the courthouse the judge decides who gets the farm.",
+      "g": "s",
+      "e": {
+       "o": "picks-role-o",
+       "p": "picks-role-p"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The jungle steams. In the tent the two researchers no longer speak, because of the stolen notebook.",
+      "g": "s",
+      "e": {
+       "o": "picks-role-o",
+       "p": "picks-role-p"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Sand lies on all sides. Samira wonders whether her brother has forgiven her.",
+      "g": "s",
+      "e": {
+       "o": "picks-role-o",
+       "p": "picks-role-p"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Far away a wolf howls, as on every night. Bettina is looking for her glasses.",
+      "g": "s",
+      "e": {
+       "o": "picks-role-o",
+       "p": "picks-role-p"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The river rushes past the town hall, where nobody will let the stranger speak.",
+      "g": "s",
+      "e": {
+       "o": "picks-role-o",
+       "p": "picks-role-p"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Hail drums on the roof. By nine votes to four the choir picks a new leader.",
+      "g": "s",
+      "e": {
+       "o": "picks-role-o",
+       "p": "picks-role-p"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The mountain glows red in the evening light. In the valley the strike goes into its third week.",
+      "g": "s",
+      "e": {
+       "o": "picks-role-o",
+       "p": "picks-role-p"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A gale tears at the sails. By morning it has blown the ship far away from the pirates.",
+      "g": "p",
+      "e": {
+       "o": "picks-role-o",
+       "s": "picks-role-s"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Fog swallows the road. Unseen, the messenger slips past the guards.",
+      "g": "p",
+      "e": {
+       "o": "picks-role-o",
+       "s": "picks-role-s"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The waterfall roars so loudly that no one hears the two friends whisper their plan.",
+      "g": "p",
+      "e": {
+       "o": "picks-role-o",
+       "s": "picks-role-s"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Frost has come early. The swamp is hard now, and the wagons with the winter grain can roll at last.",
+      "g": "p",
+      "e": {
+       "o": "picks-role-o",
+       "s": "picks-role-s"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A strong wind blows over the hill. For the first time in weeks the mill turns, and there is flour.",
+      "g": "p",
+      "e": {
+       "o": "picks-role-o",
+       "s": "picks-role-s"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Black clouds burst over the dry field. Old Zeno throws his hat into the air.",
+      "g": "p",
+      "e": {
+       "o": "picks-role-o",
+       "s": "picks-role-s"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The hare runs for her life. The forest is dark and dense, and in three leaps she is hidden.",
+      "g": "p",
+      "e": {
+       "o": "picks-role-o",
+       "s": "picks-role-s"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The flood has left a tree trunk on the bank. It is just the beam that the carpenter was missing.",
+      "g": "p",
+      "e": {
+       "o": "picks-role-o",
+       "s": "picks-role-s"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Snow fell in the night. Now the ranger can see which way the lynx has gone.",
+      "g": "p",
+      "e": {
+       "o": "picks-role-o",
+       "s": "picks-role-s"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The lowest tide of the year lays the old wreck bare, a week before the museum’s money runs out.",
+      "g": "p",
+      "e": {
+       "o": "picks-role-o",
+       "s": "picks-role-s"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-do-they-answer",
+   "can": "answer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "answer",
+    "groups": {
+     "h": "they hold out: they try to stop it or push through",
+     "a": "they go another way to the same goal",
+     "l": "they let this goal go"
+    },
+    "items": [
+     {
+      "t": "The river rises. All night the village piles sandbags on the dike.",
+      "g": "h",
+      "e": {
+       "a": "picks-answer-a",
+       "l": "picks-answer-l"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Sand has covered the rails again. Inés shovels them free, as she did yesterday.",
+      "g": "h",
+      "e": {
+       "a": "picks-answer-a",
+       "l": "picks-answer-l"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The ivy pulls at the chapel wall. Every Monday Brother Anselm cuts it down.",
+      "g": "h",
+      "e": {
+       "a": "picks-answer-a",
+       "l": "picks-answer-l"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The wind tears out the tent pegs. Kofi hammers them in, deeper this time.",
+      "g": "h",
+      "e": {
+       "a": "picks-answer-a",
+       "l": "picks-answer-l"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Locusts settle on the field. The whole family walks through it, beating pans, until they fly up.",
+      "g": "h",
+      "e": {
+       "a": "picks-answer-a",
+       "l": "picks-answer-l"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Snow presses on the low barn roof. Every hour Olga pulls it down with her long rake.",
+      "g": "h",
+      "e": {
+       "a": "picks-answer-a",
+       "l": "picks-answer-l"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "What the dredger scoops out of the harbor by day, the current brings back by night. In the morning Marta starts the engine.",
+      "g": "h",
+      "e": {
+       "a": "picks-answer-a",
+       "l": "picks-answer-l"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Lichen creeps over the names on the old stones. Tam scrubs them clean, letter by letter.",
+      "g": "h",
+      "e": {
+       "a": "picks-answer-a",
+       "l": "picks-answer-l"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Water seeps into the tunnel. The pumps run day and night, and the digging goes on.",
+      "g": "h",
+      "e": {
+       "a": "picks-answer-a",
+       "l": "picks-answer-l"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Head wind. Rosa bends low over the handlebars and pedals harder. She will be there at noon.",
+      "g": "h",
+      "e": {
+       "a": "picks-answer-a",
+       "l": "picks-answer-l"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Between the slabs of the runway the weeds shoot up. The ground crew pulls them out, one by one.",
+      "g": "h",
+      "e": {
+       "a": "picks-answer-a",
+       "l": "picks-answer-l"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The flood has taken the bridge. Dario walks upstream to the next one, a day farther on.",
+      "g": "a",
+      "e": {
+       "h": "picks-answer-h",
+       "l": "picks-answer-l"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "At noon the field is too hot for work. Amina now plants before sunrise.",
+      "g": "a",
+      "e": {
+       "h": "picks-answer-h",
+       "l": "picks-answer-l"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The wind blows from the west all week. The captain sails to the eastern port first and takes the western one later.",
+      "g": "a",
+      "e": {
+       "h": "picks-answer-h",
+       "l": "picks-answer-l"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The deer eat every tulip. This year Mr. Holm has planted daffodils, which they leave alone.",
+      "g": "a",
+      "e": {
+       "h": "picks-answer-h",
+       "l": "picks-answer-l"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The hut keeps sinking into the marsh. Its builder puts the next one on stilts.",
+      "g": "a",
+      "e": {
+       "h": "picks-answer-h",
+       "l": "picks-answer-l"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Up here wheat dies in the cold. The farmers sow rye, which stands it better, and bake their bread from that.",
+      "g": "a",
+      "e": {
+       "h": "picks-answer-h",
+       "l": "picks-answer-l"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Fog hides the pass. The guide leads the group round by the valley road, and by evening they are on the other side.",
+      "g": "a",
+      "e": {
+       "h": "picks-answer-h",
+       "l": "picks-answer-l"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The bird island is cut off at high tide. The counters come over at low tide and are back by three.",
+      "g": "a",
+      "e": {
+       "h": "picks-answer-h",
+       "l": "picks-answer-l"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "An old oak stands where the road was to go. The road now makes a bend.",
+      "g": "a",
+      "e": {
+       "h": "picks-answer-h",
+       "l": "picks-answer-l"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "By day the sand burns the camels’ feet. The caravan rests until dusk and travels by the stars.",
+      "g": "a",
+      "e": {
+       "h": "picks-answer-h",
+       "l": "picks-answer-l"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The hill swallows the radio signal. The station sends its news to a second hill, and from there into the valley.",
+      "g": "a",
+      "e": {
+       "h": "picks-answer-h",
+       "l": "picks-answer-l"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The glacier has closed the pass. The mapmakers go home, and the land behind it stays white on their map.",
+      "g": "l",
+      "e": {
+       "h": "picks-answer-h",
+       "a": "picks-answer-a"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Three times the sea has taken the pier. The town builds no fourth one and sells the boats.",
+      "g": "l",
+      "e": {
+       "h": "picks-answer-h",
+       "a": "picks-answer-a"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "After the great frost not one of Pavel’s cherry trees is alive. He sells the land and opens a shoe shop.",
+      "g": "l",
+      "e": {
+       "h": "picks-answer-h",
+       "a": "picks-answer-a"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "For a month cloud has lain on the peak. The climbers fly home, and none of them books another trip.",
+      "g": "l",
+      "e": {
+       "h": "picks-answer-h",
+       "a": "picks-answer-a"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The last spring has run dry. The family that wanted to stay forever locks the door and hands in the key.",
+      "g": "l",
+      "e": {
+       "h": "picks-answer-h",
+       "a": "picks-answer-a"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The dunes have reached the school. The teachers carry out the benches and leave the building to the sand.",
+      "g": "l",
+      "e": {
+       "h": "picks-answer-h",
+       "a": "picks-answer-a"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Lin wanted to grow her own dyes. For the third year rain has washed the beds away. Now she buys her colors.",
+      "g": "l",
+      "e": {
+       "h": "picks-answer-h",
+       "a": "picks-answer-a"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Nine weeks, and the whale has not come up. “There will be no picture,” says Hugo, and shuts his case.",
+      "g": "l",
+      "e": {
+       "h": "picks-answer-h",
+       "a": "picks-answer-a"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Ash lies deep on the vineyard. Rafael looks at it for a long time. Then he signs on as a ship’s cook.",
+      "g": "l",
+      "e": {
+       "h": "picks-answer-h",
+       "a": "picks-answer-a"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "The cliff is crumbling. The keeper puts out the lamp for the last time, and no other tower is built.",
+      "g": "l",
+      "e": {
+       "h": "picks-answer-h",
+       "a": "picks-answer-a"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "The river ice no longer carries the mail sled. The winter route has been struck from the timetable.",
+      "g": "l",
+      "e": {
+       "h": "picks-answer-h",
+       "a": "picks-answer-a"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-storm-without-a-will",
+   "can": "will",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "“The furious sea wanted the little boat. It reached for Jonna with a hundred hands and laughed when she bailed.”",
+      "c": "“The sea is the villain here. It hates her.”",
+      "a": "furious, wanted, reached, hands, laughed"
+     },
+     {
+      "p": "“The mountain had never liked Aram. It threw stones at him, hid the path and sulked in its cloud.”",
+      "c": "“The mountain is his enemy, so it is person against person.”",
+      "a": "liked, threw, hid, sulked"
+     },
+     {
+      "p": "“The frost was a thief. On soft feet it crept from bed to bed and stole Mrs. Oyelaran’s beans.”",
+      "c": "“If the frost had been kinder, the beans would be alive.”",
+      "a": "thief, feet, crept, stole"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the passage: {p} | somebody says: {c}",
+   "ask": "underline each word that gives nature a will or a body; one list: {a} | write the passage again without any of them: only what happens | compare the two: which one tells you more about the weather, and which one more about the person in it? | answer the claim: what would a real enemy be able to do that this force cannot do? | write one sentence of your own in which the weather seems friendly, and say who sees it so",
+   "watch": [
+    {
+     "see": "the plain version still has a will in it, such as “the wind tried”",
+     "means": "these words slip in easily",
+     "next": "ask what the wind knows; it knows nothing"
+    },
+    {
+     "see": "you call the first passage a mistake",
+     "means": "picture language is a choice",
+     "next": "say whose fear or anger it shows"
+    },
+    {
+     "see": "you say that nature is the enemy",
+     "means": "in the character’s eyes, yes",
+     "next": "ask whether it would do the same if nobody were there"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-river-three-answers",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "a river that has taken the bridge",
+      "w": "a clockmaker who has to deliver a clock"
+     },
+     {
+      "n": "a summer without rain",
+      "w": "a girl who has promised her grandfather to keep his garden"
+     },
+     {
+      "n": "a night in the far north that lasts for weeks",
+      "w": "a painter who needs light"
+     },
+     {
+      "n": "birds that eat every seed",
+      "w": "a town that wants its first cornfield"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "nature: {n} | who wants something: {w}",
+   "ask": "write three short scenes of four sentences: in the first the character holds out, in the second goes another way, in the third lets the goal go | never write “brave”, “clever” or “sad”; let the deed show it | read all three: what do you learn about the character in each? | which answer would cost this character the most? go on with that one | a partner says which scene is which; alone, check: is the goal still there at the end?",
+   "watch": [
+    {
+     "see": "all three scenes end in a victory",
+     "means": "a story may end well without beating nature",
+     "next": "let the river stay as it is, and see what the character does"
+    },
+    {
+     "see": "the third scene sounds like shame",
+     "means": "letting go can be wise or bitter",
+     "next": "write what the character does the next morning"
+    },
+    {
+     "see": "nature talks or takes revenge",
+     "means": "then it is a fantasy, which is fine",
+     "next": "write one version in which it has no will"
+    }
+   ],
+   "safety": "This is a story, not a guide. In real danger from water, ice, heat or a storm, get away from it and call 911."
+  }
+ ]
+}

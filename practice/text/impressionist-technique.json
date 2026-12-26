@@ -1,0 +1,219 @@
+{
+ "title": "Impressionist brushwork",
+ "intro": "You are learning to read paint. The surface can show how a picture was made, and what it cannot show.",
+ "errors": {
+  "wet-for-dry": {
+   "means": "One color lies on the other in both cases, so hard paint can seem soft.",
+   "next": "Check if the lower color was dragged along."
+  },
+  "dry-for-wet": {
+   "means": "One color lies on the other in both cases, so soft paint can seem hard.",
+   "next": "Check if the lower color is clean and whole."
+  },
+  "mixed-by-hand-or-by-eye": {
+   "means": "Stirred paint and side-by-side colors both give a mixed look.",
+   "next": "Step close and see if the strokes touch and streak."
+  },
+  "overlooks-the-layer": {
+   "means": "You see the upper color first, so the paint under it is easy to miss.",
+   "next": "Ask if something runs on under it."
+  },
+  "sees-a-layer-that-is-not-there": {
+   "means": "Many paintings are layered, so you may expect a layer where strokes only meet.",
+   "next": "Look for bare ground between them."
+  },
+  "goes-past-the-evidence": {
+   "means": "A bold sentence sounds complete, but the trace shows less.",
+   "next": "Ask how much of the picture the trace speaks for."
+  },
+  "makes-up-a-story": {
+   "means": "Your cause sounds like a good story, but nothing supports it.",
+   "next": "Point to the word in the text that shows it."
+  },
+  "fits-the-fact-already": {
+   "means": "Your sentence is true and on the topic, but the fact does not correct it.",
+   "next": "Ask which belief the fact would surprise."
+  },
+  "eye-mixes-like-a-palette": {
+   "means": "Both are called mixing, so the eye can seem to work like stirred paint.",
+   "next": "Remember that light is averaged, while paint takes light away."
+  },
+  "blending-adds-light": {
+   "means": "The surface looks lively, so it can seem to give more light.",
+   "next": "Ask if an average can be larger than both numbers."
+  },
+  "one-cause-does-it-all": {
+   "means": "One invention did matter, so it can seem to explain everything.",
+   "next": "Ask what else had to be there."
+  },
+  "fact-without-force": {
+   "means": "Your fact is true but does not touch the question.",
+   "next": "Ask if the answer would change without it."
+  },
+  "rule-instead-of-looking": {
+   "means": "A rule is quick, so it can take the place of looking.",
+   "next": "Ask what this shadow looks like."
+  },
+  "overlooks-a-given-fact": {
+   "means": "The text holds two facts, and one may have slipped.",
+   "next": "Read it again slowly."
+  },
+  "judges-by-effort": {
+   "means": "Smooth work can look like more work, so effort or skill seems to decide.",
+   "next": "Ask what the aim was."
+  }
+ },
+ "tasks": {
+  "read-the-paint": {
+   "title": "Read the paint",
+   "about": "This checks that you can tell how a second color got onto a picture."
+  },
+  "what-the-surface-proves": {
+   "title": "What the surface shows",
+   "about": "This checks that you can say what a trace in the paint tells you."
+  },
+  "surface-detective": {
+   "title": "Surface detective",
+   "materials": "Washable poster paint or acrylic, stiff paper, two brushes, a rag and a lamp",
+   "setup": "Make these three marks: {s}.",
+   "say": "Put all three on one sheet, and write on the back how you made each. Let the first layer dry where the mark needs it. Shine the lamp from the side and look close. Write for each mark “I see ... , so ...” Read them the next day, or with a partner, without looking at the back. Which mark could be read in two ways?",
+   "watch": [
+    {
+     "see": "If every mark looks alike:",
+     "means": "The paint was too thin or too wet.",
+     "next": "Use thicker paint and wait until the first layer feels dry."
+    },
+    {
+     "see": "If you write that the painter was in a hurry:",
+     "means": "A mark shows an order, not a mood.",
+     "next": "Say only what happened first and what second."
+    },
+    {
+     "see": "If one mark fits two stories:",
+     "means": "That is a real result.",
+     "next": "Say which extra clue would decide it."
+    }
+   ],
+   "safety": "Use washable paint and cover the table."
+  },
+  "one-spot-two-ways": {
+   "title": "One spot, two ways",
+   "materials": "Paint or oil pastels, two sheets as large as a postcard, and a clock",
+   "setup": "Your subject: {o}.",
+   "say": "On sheet 1, blend until no stroke can be seen. On sheet 2, take 15 minutes. Set short strokes side by side and do not rub. Before each stroke, look: how light, and toward which color? Leave some paper bare on purpose. Look at both from close by and from five steps away. Write what each sheet shows better.",
+   "watch": [
+    {
+     "see": "If sheet 2 looks speckled from afar:",
+     "means": "The strokes differ too much in lightness.",
+     "next": "Squint, match how light they are and let only the color vary."
+    },
+    {
+     "see": "If every shadow became violet:",
+     "means": "A rule took over.",
+     "next": "Look again and say if this shadow is warm or cool."
+    },
+    {
+     "see": "If you want to say which sheet is right:",
+     "means": "Each one does another job.",
+     "next": "Name one thing that each shows better."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "paint": "A close look at oil paint. How did the second color get there? Tap one. Then tap the check mark.",
+  "paint.w": "The two colors were pulled into each other. That works only while both are wet.",
+  "paint.d": "The lower color stayed clean and unmoved. It was dry when the upper one came.",
+  "paint.s": "The strokes do not lie on each other. The ground or a clean edge parts them.",
+  "paint.r1": "Dry red would not have come along.",
+  "paint.r2": "The brush mixed them on the canvas.",
+  "paint.r3": "Streaks of both colors show that both could move.",
+  "paint.r4": "The brush picked up paint that had not set.",
+  "paint.r5": "Only soft paint can be pushed up into a rim.",
+  "paint.r6": "Brown is what the red and green made together.",
+  "paint.r7": "You can scratch like this only into soft paint.",
+  "paint.r8": "The same hairs moved both paints.",
+  "paint.r9": "The brown came up into the white.",
+  "paint.r10": "Half stirred paint was moved while soft.",
+  "paint.r11": "The bumps were hard when the yellow passed.",
+  "paint.r12": "A soft ridge would have been flattened.",
+  "paint.r13": "The sky was finished and hard before the tree came.",
+  "paint.r14": "The white did not mix into the glaze.",
+  "paint.r15": "Paint cracks only after it has set.",
+  "paint.r16": "The stones were not smeared.",
+  "paint.r17": "The rough patch was hard already.",
+  "paint.r18": "The older strokes had become a crust.",
+  "paint.r19": "A soft boat would have stained the blue.",
+  "paint.r20": "After weeks, thin oil paint is usually hard on top.",
+  "paint.r21": "The bare gap shows that nothing lies on top.",
+  "paint.r22": "Like bricks, they lie next to one another.",
+  "paint.r23": "Bare canvas parts the strokes.",
+  "paint.r24": "They cannot mix if they do not touch.",
+  "paint.r25": "Your eye does the blending here.",
+  "paint.r26": "The thin line of ground keeps them apart.",
+  "paint.r27": "The sky goes round the leaf, not under it.",
+  "paint.r28": "Each color has its own place on the canvas.",
+  "paint.r29": "They meet but do not overlap.",
+  "paint.r30": "The spot was kept free for it.",
+  "proof.i1": "What do they show? Tap one. Then tap the check mark.",
+  "proof.i1.why": "Wind blew them onto wet paint. They do not tell where the rest was done.",
+  "proof.i2": "Which belief does this correct? Tap one. Then tap the check mark.",
+  "proof.i2.why": "He painted in Rouen in 1892 and 1893. The rest was done at home.",
+  "proof.i3": "What do you see? Tap one. Then tap the check mark.",
+  "proof.i3.why": "The eye averages the light of both. It does not stir paint into green.",
+  "proof.i4": "What is right? Tap one. Then tap the check mark.",
+  "proof.i4.why": "It is an average. It can beat a dull palette mix, but not its own brighter part.",
+  "proof.i5": "Why does the mix look dull? Tap one. Then tap the check mark.",
+  "proof.i5.why": "What is left after both have taken their share is little and dark.",
+  "proof.i6": "What does the gap suggest? Tap one. Then tap the check mark.",
+  "proof.i6.why": "For thirty years painters had tubes and no Impressionism came of it.",
+  "proof.i7": "Which job did tubes make easier? Tap one. Then tap the check mark.",
+  "proof.i7.why": "A tube can be closed again. A pierced bladder leaks and dries.",
+  "proof.i8": "Which fact corrects it best? Tap one. Then tap the check mark.",
+  "proof.i8.why": "Most of the group used little black, or mixed their darks. That is no ban.",
+  "proof.i9": "Why might a painter mix blue into the shadow? Tap one. Then tap the check mark.",
+  "proof.i9.why": "The sun is blocked there. The light of the sky is not.",
+  "proof.i10": "What makes it look violet? Tap one. Then tap the check mark.",
+  "proof.i10.why": "A strong yellow pushes the gray beside it toward its opposite.",
+  "proof.i11": "What went wrong? Tap one. Then tap the check mark.",
+  "proof.i11.why": "Monet looked at this light on this day. Gray skies give other shadows.",
+  "proof.i12": "What can the bare ground do? Tap one. Then tap the check mark.",
+  "proof.i12.why": "In the 1870s several painters used gray or beige grounds in this way.",
+  "proof.i13": "What changes for thin paint? Tap one. Then tap the check mark.",
+  "proof.i13.why": "Light goes through thin paint and comes back from the ground below.",
+  "proof.i14": "What is a careful reading? Tap one. Then tap the check mark.",
+  "proof.i14.why": "Both happened often. More clues are needed to choose.",
+  "proof.i15": "What do the signatures suggest? Tap one. Then tap the check mark.",
+  "proof.i15.why": "The two sides had different ideas of “finished”.",
+  "proof.i16": "What does that tell about time? Tap one. Then tap the check mark.",
+  "proof.i16.why": "Paint needs days or weeks to set. Layers of hard paint count the returns.",
+  "proof.i17": "What do they do when a lamp shines from the side? Tap one. Then tap the check mark.",
+  "proof.i17.why": "Thick paint is a low relief. Moving the lamp changes the look.",
+  "proof.i18": "What about the technique are you missing? Tap one. Then tap the check mark.",
+  "proof.i18.why": "A screen flattens the paint and scales each picture to its own size.",
+  "proof.i19": "Which mark do they make easily? Tap one. Then tap the check mark.",
+  "proof.i19.why": "A flat edge sets down a patch in one touch.",
+  "proof.i20": "Which question is fair to both? Tap one. Then tap the check mark.",
+  "proof.i20.why": "One wants you to forget the paint, the other lets you see it.",
+  "proof.i21": "What speaks against this? Tap one. Then tap the check mark.",
+  "proof.i21.why": "To leave a gap you must know what comes there.",
+  "proof.i22": "What did the painter have to match? Tap one. Then tap the check mark.",
+  "proof.i22.why": "The colors may vary a lot if the lightness is right.",
+  "proof.i23": "What does that tell you? Tap one. Then tap the check mark.",
+  "proof.i23.why": "Only the color parts them. That can make the sun seem to flicker.",
+  "proof.i24": "You stand at 3 meters from each. What differs? Tap one. Then tap the check mark.",
+  "proof.i24.why": "Dabs of one size blend at one distance. The copy just holds more of them.",
+  "proof.i25": "What should you do with the book’s list? Tap one. Then tap the check mark.",
+  "proof.i25.why": "The records of the shows are better evidence than a later list.",
+  "proof.i26": "Can a photo tell them apart for sure? Tap one. Then tap the check mark.",
+  "proof.i26.why": "A lab can test which pigments are there. The eye alone cannot.",
+  "proof.i27": "What would help to test this? Tap one. Then tap the check mark.",
+  "proof.i27.why": "Layers show if paint had time to set between two sessions.",
+  "proof.i28": "What is closer to the truth? Tap one. Then tap the check mark.",
+  "proof.i28.why": "“Broken” tells how the strokes lie, not how pure they are.",
+  "proof.i29": "What can you change to keep them lively? Tap one. Then tap the check mark.",
+  "proof.i29.why": "Larger dashes stay apart for the eye at this distance.",
+  "proof.i30": "Which cause has nothing to do with the painter? Tap one. Then tap the check mark.",
+  "proof.i30.why": "Some older pictures were bright once and have yellow varnish on top."
+ }
+}

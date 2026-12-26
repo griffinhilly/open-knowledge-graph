@@ -1,0 +1,161 @@
+{
+ "title": "Legibility and readability",
+ "intro": "You are learning to tell two troubles apart: letters that look alike, and lines that tire the eye.",
+ "errors": {
+  "mixes-letters-and-lines": {
+   "means": "You may be mixing up trouble with letters and trouble with lines, because both feel like “hard to read”.",
+   "next": "Ask yourself: does one sign look like another, or does the eye lose its way?"
+  },
+  "slips-with-the-count": {
+   "means": "You may have counted or divided wrongly. Spaces are easy to forget.",
+   "next": "Ask yourself: did you count the spaces, and did you divide?"
+  },
+  "goes-by-color-names": {
+   "means": "You may be judging contrast by how strong a color feels, because bright colors seem strong.",
+   "next": "Ask yourself: how light is each of the two?"
+  },
+  "makes-a-law-of-it": {
+   "means": "You may be taking a rule of thumb or one study for a law, because a number sounds sure.",
+   "next": "Ask yourself: who read what, and where?"
+  },
+  "trusts-the-look": {
+   "means": "You may think that a fine look is easy to read, because the page is pleasant.",
+   "next": "Ask yourself: could you find your place again?"
+  },
+  "kind-as-l": {
+   "means": "You may take it for trouble with single letters, because letters are what you see first.",
+   "next": "Ask yourself: which letter was taken for which?"
+  },
+  "kind-as-r": {
+   "means": "You may put it down to the lines, because long texts can seem hard in any case.",
+   "next": "Ask yourself: would shorter lines or more space cure it?"
+  },
+  "kind-as-w": {
+   "means": "You may blame the words, because a slip in reading feels like a slip in thinking.",
+   "next": "Ask yourself: would it help if somebody read it aloud to you?"
+  }
+ },
+ "tasks": {
+  "letters-lines-or-words": {
+   "title": "Letters, lines or words?",
+   "about": "This checks that you can tell where a reading trouble lies."
+  },
+  "lines-codes-and-contrast": {
+   "title": "Lines, codes and contrast",
+   "about": "This checks that you can work with line length, look-alikes and contrast."
+  },
+  "a-code-nobody-misreads": {
+   "title": "A code nobody misreads",
+   "materials": "paper, thin pencil, ruler",
+   "setup": "Make codes for: {x}",
+   "say": "Write the letters A to Z and the digits 0 to 9 by hand, small and fast. Circle all that can be taken for another one. Cross out what you will not use. Make the codes from the rest: as short as you can, and each one different in at least two places. Write them small, step back until they are hard to read, and read them aloud. Which ones did you get wrong? Change those.",
+   "watch": [
+    {
+     "see": "If O and 0 are both still there.",
+     "means": "One of them will be read as the other.",
+     "next": "Leave both out."
+    },
+    {
+     "see": "If two codes differ in one place only.",
+     "means": "One slip then opens the wrong box.",
+     "next": "Change a second sign as well."
+    },
+    {
+     "see": "If you read all of them rightly.",
+     "means": "You know them by heart, since you made them.",
+     "next": "Try again tomorrow, or ask somebody who has not seen them."
+    }
+   ],
+   "safety": "Clear the way behind you before you step back."
+  },
+  "two-widths-one-text": {
+   "title": "Two widths, one text",
+   "materials": "a book, paper, pencil, ruler, a clock with seconds",
+   "setup": "Text: {x}",
+   "say": "Copy the first five lines of page one into a column 5 centimeters wide. Copy the next five lines into one 16 centimeters wide, with the same letters and line spacing. Count the characters, with spaces, in three lines of each and write down the average. Read each aloud once and time it. Mark each place where you lost the line. Average times number of lines gives all characters. Divide that by the seconds. Which was faster? Which felt easier? Are the two answers the same? Write what else could have made the difference.",
+   "watch": [
+    {
+     "see": "If the narrow one is slower.",
+     "means": "Short lines make many jumps back.",
+     "next": "Count how many jumps each column needs."
+    },
+    {
+     "see": "If the wide one is slower.",
+     "means": "The way back to the next line is long.",
+     "next": "Try it again with more room between the lines."
+    },
+    {
+     "see": "If there is no difference.",
+     "means": "That is a result too, and one short test cannot settle it.",
+     "next": "Write “no difference for me with this text”."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "A reader complains. What is hard here? Tap one. Then tap the check mark.",
+  "kind.l": "One sign can be taken for another. Clearer or larger letters would help.",
+  "kind.r": "Each letter is clear. The eye gets lost or tired between the lines.",
+  "kind.w": "Eyes and type did their work. What was said is not clear.",
+  "num.i1": "How many characters fit in a line? Tap one. Then tap the check mark.",
+  "num.i1.why": "480 divided by 8 is 60. That lies within the rule of thumb of 45 to 75.",
+  "num.i2": "Rule of thumb: 45 to 75 characters a line. What do you do? Tap one. Then tap the check mark.",
+  "num.i2.why": "900 divided by 9 is 100. A narrower column, or larger letters, brings it down.",
+  "num.i3": "How wide does the column have to be? Tap one. Then tap the check mark.",
+  "num.i3.why": "60 times 7 is 420.",
+  "num.i4": "How many characters does this line have, with spaces and the period? Tap one. Then tap the check mark.",
+  "num.i4.why": "21 letters, six spaces and one period make 28.",
+  "num.i5": "What happens to the characters in a line? Tap one. Then tap the check mark.",
+  "num.i5.why": "600 divided by 10 is 60, divided by 15 it is 40. Larger type makes shorter lines, counted in characters.",
+  "num.i6": "What may you say? Tap one. Then tap the check mark.",
+  "num.i6.why": "Two lengths were compared, in one test. More than that it does not show.",
+  "num.i7": "What does this show? Tap one. Then tap the check mark.",
+  "num.i7.why": "What people rate and what the clock says are two measures. Good to know both.",
+  "num.i8": "Does it pass? Tap one. Then tap the check mark.",
+  "num.i8.why": "The web standard says that the ratio is not rounded. A slightly darker gray does it.",
+  "num.i9": "What does this tell you about yellow? Tap one. Then tap the check mark.",
+  "num.i9.why": "Contrast compares lightness. Yellow is very light, so it needs a dark partner.",
+  "num.i10": "You want blue words in a normal size. Which ground? Tap one. Then tap the check mark.",
+  "num.i10.why": "2.4 is less than 4.5, and 8.6 is more. This blue is a dark color.",
+  "num.i11": "Red and green are so different. Why is this hard to read? Tap one. Then tap the check mark.",
+  "num.i11.why": "The eye reads mainly by light and dark. In a gray photo the words would nearly vanish.",
+  "num.i12": "You may change one thing for the next tickets. What helps most? Tap one. Then tap the check mark.",
+  "num.i12.why": "Without O, 0, l, 1 and I nobody has to guess.",
+  "num.i13": "Which word pair can be mixed up in this way? Tap one. Then tap the check mark.",
+  "num.i13.why": "Push r and n together, and co-r-n looks like co-m.",
+  "num.i14": "What is the difference? Tap one. Then tap the check mark.",
+  "num.i14.why": "You read words as a whole and expect them to make sense. A password has no sense to help you.",
+  "num.i15": "What is likely? Tap one. Then tap the check mark.",
+  "num.i15.why": "Legible letters are only half of it. On the way back from the right edge, the eye can miss the next line.",
+  "num.i16": "You make a sign with bus numbers and names. Which font? Tap one. Then tap the check mark.",
+  "num.i16.why": "Numbers and names are just the places where you cannot guess from the rest.",
+  "num.i17": "What do the guests’ actions tell you? Tap one. Then tap the check mark.",
+  "num.i17.why": "They seek more light. Larger type or more contrast would serve them better than ornament.",
+  "num.i18": "You want to know what line length does. What is wrong? Tap one. Then tap the check mark.",
+  "num.i18.why": "Change only the lines. Otherwise text and hour may have made the difference.",
+  "num.i19": "What should the page do? Tap one. Then tap the check mark.",
+  "num.i19.why": "If lines run off the screen, one must push the page to and fro for every line.",
+  "num.i20": "“A line needs at least 45 characters.” Does the rule apply? Tap one. Then tap the check mark.",
+  "num.i20.why": "You read a title at a glance. Line length matters when the eye has to go back again and again.",
+  "num.i21": "What do you think of these short lines? Tap one. Then tap the check mark.",
+  "num.i21.why": "Two lines make only one jump back. In a whole book of such lines it would become restless.",
+  "num.i22": "What cures it best? Tap one. Then tap the check mark.",
+  "num.i22.why": "Contrast must hold where each letter stands, not on average.",
+  "num.i23": "What is the safest setting? Tap one. Then tap the check mark.",
+  "num.i23.why": "The strip keeps the contrast the same, whatever the film shows.",
+  "num.i24": "Why is the first way easier to copy? Tap one. Then tap the check mark.",
+  "num.i24.why": "Both have 16 digits. The gaps let you check four at a time.",
+  "num.i25": "What does she know? Tap one. Then tap the check mark.",
+  "num.i25.why": "To learn which change did it, she would have to try them one at a time.",
+  "num.i26": "What would you ask first? Tap one. Then tap the check mark.",
+  "num.i26.why": "It is often said, but “every text” is a big claim. Size and spacing changed with it in many tests.",
+  "num.i27": "What does this teach about contrast? Tap one. Then tap the check mark.",
+  "num.i27.why": "Sun on the glass adds light everywhere and weakens the contrast that was planned.",
+  "num.i28": "What would you change? Tap one. Then tap the check mark.",
+  "num.i28.why": "Farther away, letters look smaller and their forms run together.",
+  "num.i29": "Which lies within the rule of thumb of 45 to 75? Tap one. Then tap the check mark.",
+  "num.i29.why": "38 is under 45, and 94 is over 75.",
+  "num.i30": "Which fair test shows whether this slows people down? Tap one. Then tap the check mark.",
+  "num.i30.why": "Whoever reads the same text a second time is faster anyway. So take two groups."
+ }
+}

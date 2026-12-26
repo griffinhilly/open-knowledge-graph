@@ -22,61 +22,83 @@ status: validated
 # Script Notation and Stage Direction
 
 ## Core Idea
-Stage scripts use specific formatting and notation to communicate intent to directors and actors: stage directions indicate movement, gestures, and tone; parentheticals and italics convey subtext and delivery. Understanding these conventions allows readers to envision the performance and allows writers to communicate their vision precisely and economically.
+A script holds the spoken words and the directions. In rehearsal the stage manager adds, in short signs, how the play is really played. For example, “MIA X DL” means that Mia crosses to down left. Right and left are the actor’s own, facing the audience. A direction is worth it if it tells something that the words leave open. It must be something that one can see or hear.
 
 ## How It's Best Learned
-Take one page of a published play and sort every non-dialogue line into movement, delivery or setting. Read each line that carries a parenthetical aloud with and without it, and decide whether the words alone point to the right reading. Then block a short scene and write its moves in compact notation, such as "(crosses down left)."
+You can do this alone or with any partner.
+
+1. Take six lines from a play, or make them up.
+2. Underline each direction.
+3. Cover it. Does the line change without it? If not, strike it out.
+4. Ask whether a camera could film it. If not, turn it into an act.
+5. Invent one move and write it in signs, such as “RAJ X UR.”
+6. Put a number at the word on which the move begins.
+7. Write a key for your signs. X means cross, U up, D down, R right, C center and L left. R or L alone means halfway back, at that side.
+
+If you are stuck, begin with who walks where. If you try the moves out, walk on a clear floor.
 
 ## Common Misconceptions
-- Stage right is the audience's right. (Stage directions use the actor's view facing the audience, so stage right is the audience's left.)
-- More stage directions and parentheticals make a better script. (Heavy notation often signals dialogue that does not carry its own tone, and it leaves actors less room to interpret.)
-- Every stage direction in a printed play comes from the playwright. (Some published scripts, especially acting editions, record choices from a particular production.)
+- “Stage right is the audience’s right.” It is the actor’s right, so it is the audience’s left.
+- “X means crossed out.” In a prompt book it means cross, a walk over the stage.
+- “The more notes, the better the play.” Many notes repeat the words and leave the actors no room.
+- You may think, “All directions come from the author.” Some printed scripts keep the moves of one production.
+- “Everybody uses the same signs.” They are alike, not the same, so there is a key.
 
 ## Questions
 
 ```yaml
-- question: "From the audience's perspective, an actor standing stage right is on the audience's left. Why is this, and what is the correct reference point for all stage direction terminology?"
+- question: "The margin says: “UMA X UR”. What does Uma do?"
   type: multiple-choice
   options:
-    - "Stage right is actually the audience's right — the terminology is audience-centered"
-    - "Stage right is the actor's right when facing the audience — all stage spatial terms use the actor's perspective"
-    - "Stage right and left vary by production — there is no fixed convention"
-    - "Stage right refers to the right side of the stage as seen on a blueprint, which matches the audience's perspective"
-  answer: 1
-  explanation: "All stage direction spatial terminology uses the actor's perspective while facing the audience. Stage right = actor's right = audience's left. Stage left = actor's left = audience's right. This is a fixed convention, not a variable one. The confusion is common and consequential: telling an actor to 'cross stage right' and meaning the audience's right will block them in the wrong position. Upstage/downstage are also actor-centered: downstage = toward the audience, upstage = away from the audience."
+    - "She leaves the stage"
+    - "Her line is crossed out"
+    - "She crosses to up left"
+    - "She crosses to up right"
+  answer: 3
+  explanation: "X means cross, U is up, R is right: her own right, facing the audience."
 
-- question: "A playwright writes a line of dialogue that could plausibly be delivered as sincere or bitterly sarcastic. In what situation is adding a parenthetical like '(bitterly)' most appropriate?"
+- question: "Which direction tells the actor something that the line leaves open?"
   type: multiple-choice
   options:
-    - "Always — parentheticals should accompany every line so actors know exactly what the playwright intends"
-    - "Never — actors and directors should always determine delivery independently without authorial guidance"
-    - "When the line is genuinely ambiguous and the intended reading is not evident from the surrounding context"
-    - "Only for amateur productions where actors may not have the skill to interpret the text"
+    - "(asking) “What time is it?”"
+    - "(thanking) “Thank you.”"
+    - "(to the dog) “You are late.”"
+    - "(counting) “One, two, three.”"
   answer: 2
-  explanation: "Parentheticals do their best work when the dialogue is genuinely ambiguous without them. A line that could reasonably be sincere or sarcastic — and where getting it wrong changes the meaning of the scene — benefits from a brief parenthetical. Overusing them (Option A) undermines actors' interpretive authority and signals that the writer doesn't trust their own words to carry the scene. The skill is knowing what to specify versus what to leave open — that economy is itself a form of craft."
+  explanation: "Without it one would say the line to a person. The other three only repeat what the words do anyway."
 
-- question: "Stage directions in a professionally formatted script are typically sparse relative to the dialogue, specifying only what performers cannot infer on their own."
-  type: true-false
-  answer: true
-  explanation: "This economy reflects the division of labor between playwright, director, and actor. The playwright communicates what the text cannot: body placement in space, tonal ambiguities not evident from words, and staging requirements. What actors and directors can infer — emotional temperature, character subtext, pacing — is left open for interpretation. A script dense with stage directions often signals a playwright over-controlling a collaborative art form. The sparse professional script trusts the performers."
-
-- question: "Using detailed parentheticals on most lines of dialogue indicates careful, thorough playwriting that helps actors deliver a precise performance."
+- question: "“(She went to school in Rome.)” is a direction that an actor can show."
   type: true-false
   answer: false
-  explanation: "Overuse of parentheticals is generally considered a weakness, not a strength, of playwriting. When a parenthetical is required for almost every line, it suggests the dialogue itself isn't doing its job — the words aren't carrying enough tonal and emotional information. Well-written dialogue usually makes its register clear from context, word choice, and rhythm. Heavy parenthetical use also undermines actors' interpretive authority, turning them into instruction-followers rather than collaborators in creating meaning."
+  explanation: "It is about the past, and nobody can see it. One could show it: she sings an Italian song."
 
-- question: "Explain the 'division of labor' logic behind stage directions: what should they specify, and what should they leave open?"
+- question: "A prompt book has a key so that somebody else can read the signs."
+  type: true-false
+  answer: true
+  explanation: "If the stage manager is ill, another person must be able to run the show. Not all people use the same signs."
+
+- question: "Mend this line: ZOE: (sadly, thinking of the sea) “He is gone.” Write a direction that one can see."
   type: short-answer
-  answer: "Stage directions should specify what the dialogue alone cannot convey: body placement in space ('crosses downstage left'), a tonal register that is genuinely ambiguous from the words alone ('bitterly'), or staging requirements the text doesn't imply. They should leave open what performers can infer: general emotional tone the words already convey, specific physical gestures and expressions, character interpretation and subtext that actors develop through rehearsal. The playwright communicates vision; the director and actors interpret it. A direction should do specific work the text can't do on its own — nothing more."
-  explanation: "This division of labor is rooted in theatre's collaborative nature. A stage direction that tells an actor exactly how to move on every beat treats them as an automaton rather than a creative artist. The most respected playwrights trust their words and leave room for directorial and actor interpretation. When you read a sparse, spare script and notice how little is specified — just the essential placements and unavoidable clarifications — you're seeing confidence in the material and respect for collaborators."
+  answer: "For example: ZOE: “He is gone.” (She folds his coat.) The words say that somebody is missing; the coat shows that it matters to her."
+  explanation: "A good answer has an act in place of a feeling. There are many."
 ```
 
 ## Explainer
 
-You've already studied how stage directions function as the text surrounding and guiding spoken dialogue. Now the focus narrows to the specific conventions that make this communication precise. A **stage direction** is any instruction in the script that is not dialogue; it tells actors where to move, how to deliver a line, or what the staging environment looks like. In published scripts, these directions typically appear in italics or parentheses — a visual signal separating performative text (dialogue) from directorial text.
+**Two texts.** The script has the spoken words and the directions. The prompt book adds how the play is really played.
 
-The most fundamental spatial vocabulary uses the actor's perspective facing the audience: **stage right** is to the actor's right, **stage left** to their left, **upstage** is away from the audience, and **downstage** is toward them. These terms evolved from raked (sloped) historical stages where the back literally sat higher than the front. A direction like "(crosses down left)" is compact but complete — it specifies movement (crosses), depth (toward the audience), and lateral position (actor's left) in three words. This compression is purposeful: scripts are working documents, and notation must be instantly readable during rehearsal.
+**The signs.** A stage manager notes who, what and where. X means cross, a walk across the stage. U is up, D is down, R is right, L is left and C is center. A key at the front explains the signs, so that somebody else can take over. Numbers in the text go with arrows on a small plan of the stage.
 
-**Parentheticals** — brief notes in parentheses within or after a character's cue — convey tone and subtext that cannot be read from the dialogue alone. "(Bitterly)" before a line tells the actor how to deliver it; "(to MARY)" tells them who the line is directed at. Parentheticals do their best work when the dialogue is genuinely ambiguous without them — a line that could be sincere or sarcastic, tender or cold. Overused, they undermine actors' interpretive authority and suggest the writer doesn't trust their own words to carry the scene.
+**Whose right and left.** They are the actor’s own, facing the audience. The back is called upstage, because old stages sloped up toward it.
 
-The economy of script notation matters because it reflects a division of labor. The playwright communicates vision; the director and actors interpret it. A stage direction should do specific work that the dialogue cannot do on its own: place bodies in space, cue an emotional register not evident from the words, or signal a staging requirement. When you read a professionally formatted script and notice how spare the stage directions are relative to the dialogue, you're seeing a writer's judgment about what performers can infer on their own. That economy — knowing what to specify and what to leave open — is itself a form of craft.
+**An example.** Here are three lines: “Who left the window open?” “The cat.” “We have no cat.”
+
+The stage manager writes a 1 at the word “window.” In the margin goes “1 PIA X UL.” On a small plan, an arrow with a 1 goes to the back, to the actor’s left. At “cat” comes a 2: “2 RAJ sits C.” So another person can run the same scene tomorrow.
+
+**Directions in brackets.** “(to the dog)” helps, because the words leave that open. “(counting)” before “One, two, three” only repeats. A thought or a past event cannot be played by itself. A direction has to be something that one can see or hear. Whatever actors can find for themselves may be left out. A note is worth it when the words alone would be misread.
+
+A publisher advises authors not to prescribe the mood of each line. It also advises them not to write “we hear” or “we see.”
+
+**A feeling becomes an act.** “(sadly, thinking of the sea)” can become “(She folds his coat.)”
+
+**Printed scripts.** Some printed directions come from one production. You may play the scene differently.

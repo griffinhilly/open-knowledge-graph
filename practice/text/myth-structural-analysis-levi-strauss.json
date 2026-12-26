@@ -1,0 +1,175 @@
+{
+ "title": "Reading myths by their structure",
+ "intro": "You are learning one way of reading myths, which asks how the parts of a tale stand to each other.",
+ "errors": {
+  "picks-side-s": {
+   "means": "It is named together with one side, so it may have seemed to belong there.",
+   "next": "Ask whether it has a share in the other side as well."
+  },
+  "picks-side-g": {
+   "means": "It moves about, so it may have looked like a go-between.",
+   "next": "Ask what it has from the one side, and what from the other."
+  },
+  "picks-side-o": {
+   "means": "It is mentioned briefly, so it may have seemed to play no part.",
+   "next": "Take it away, and see whether the pair changes."
+  },
+  "picks-voice-s": {
+   "means": "The words sound learned, so they may have seemed to be about structure.",
+   "next": "Ask whether it speaks of a pair, a pattern or several versions."
+  },
+  "picks-voice-k": {
+   "means": "It sounds critical, so it may have looked like an objection.",
+   "next": "Ask whether it is about the myth, or about the way of reading."
+  },
+  "picks-voice-a": {
+   "means": "It is about the same myth, so it may have seemed to belong to the other groups.",
+   "next": "Ask what this person wants to know."
+  }
+ },
+ "tasks": {
+  "which-side-is-it-on": {
+   "title": "Which side is it on?",
+   "about": "This checks that you can place a thing on one side of a pair, between or outside."
+  },
+  "who-speaks-like-that": {
+   "title": "Who speaks like that?",
+   "about": "This checks that you can tell the method, an objection and another way of reading apart."
+  },
+  "two-readers-two-charts": {
+   "title": "Two readers, two charts",
+   "materials": "paper and pencil",
+   "setup": "A tale of our own:\n{t}\nChart of reader 1:\n{x}\nChart of reader 2:\n{y}",
+   "say": "Copy both charts.\nSay what each shows that the other does not.\nSay what neither shows.\nA critic says, “So the method proves nothing.” A friend says, “So it makes us look closely.”\nWrite one sentence for each that is fair.\nMake a third chart, or say why none fits.",
+   "watch": [
+    {
+     "see": "If you look for the right chart:",
+     "means": "There may be more than one.",
+     "next": "Ask which one explains more parts of the tale."
+    },
+    {
+     "see": "If you find the whole thing arbitrary:",
+     "means": "Critics say so too, and it is a good point.",
+     "next": "Test it: is there a chart that clearly does not fit?"
+    },
+    {
+     "see": "If you change the tale so that it fits:",
+     "means": "This is just what critics feared.",
+     "next": "Leave the tale, and change the chart."
+    }
+   ],
+   "values": {
+    "wet: the mother, high tide; dry: the father, low tide; between: the daughter, the stilts": "Wet: the mother, high tide; dry: the father, low tide; between: the daughter, the stilts.",
+    "alone: the mother, the father; together: the wedding; between: the visits": "Alone: the mother, the father; together: the wedding; between: the visits.",
+    "above: the sun; below: the gray earth; between: the bird": "Above: the sun; below: the gray earth; between: the bird.",
+    "taking: the sun, the bird; giving: the song; between: nobody": "Taking: the sun, the bird; giving: the song; between: nobody.",
+    "inside: the house; outside: the field; between: the door": "Inside: the house; outside: the field; between: the door.",
+    "to have: the mill, the donkey; to have nothing: the field; between: the door, the guests": "To have: the mill, the donkey; to have nothing: the field; between: the door, the guests."
+   }
+  },
+  "chart-a-tale": {
+   "title": "Chart a tale",
+   "materials": "paper, scissors or a pencil",
+   "setup": "Your tale:\n{t}\nIdeas for opposites:\n{p}",
+   "say": "Write it in eight to twelve short sentences, one deed in each. Cut them apart.\nPut sentences that belong together in columns, even if they do not follow each other.\nName the opposites.\nLook for somebody or something between them.\nRead across for the story, then down for the pattern.\nWrite below what your chart leaves out.",
+   "watch": [
+    {
+     "see": "If every sentence gets a column of its own:",
+     "means": "Then you have not sorted yet.",
+     "next": "Look for two sentences that tell the same kind of deed."
+    },
+    {
+     "see": "If everything fits perfectly:",
+     "means": "That is a reason to be careful.",
+     "next": "Try to find a sentence that does not fit, and keep it."
+    },
+    {
+     "see": "If you take a tale that is sacred to people today:",
+     "means": "To them it is more than a puzzle.",
+     "next": "Take a fairy tale, a film or your own."
+    }
+   ],
+   "values": {
+    "a tale you know by heart, for example “Little Red Riding Hood”": "A tale you know by heart, for example “Little Red Riding Hood”.",
+    "house and forest; to obey and not to obey": "House and forest; to obey and not to obey.",
+    "the plot of a film that you have seen twice": "The plot of a film that you have seen twice.",
+    "rich and poor; city and country; human and machine": "Rich and poor; city and country; human and machine.",
+    "a tale you make up yourself in six sentences, with a figure that belongs to two worlds": "A tale you make up yourself in six sentences, with a figure that belongs to two worlds.",
+    "above and below; old and new": "Above and below; old and new."
+   }
+  }
+ },
+ "lines": {
+  "side": "The two sides are named; where does the thing in quotation marks stand in this tale? Tap one. Then tap the check mark.",
+  "side.s": "It belongs to one side only.",
+  "side.g": "It has a share in both, or carries something across.",
+  "side.o": "The pair leaves it out.",
+  "side.w1": "It is above and stays there.",
+  "side.w2": "It touches both.",
+  "side.w3": "The name says nothing about above and below.",
+  "side.w4": "It belongs to the raw side.",
+  "side.w5": "It is neither raw nor quite cooked, and it goes from one side to the other.",
+  "side.w6": "The color has nothing to do with food.",
+  "side.w7": "It is wholly on the side of the living.",
+  "side.w8": "He is at home on both banks.",
+  "side.w9": "The squeak belongs to neither side.",
+  "side.w10": "It is dry, like its lord.",
+  "side.w11": "It has a share in both.",
+  "side.w12": "How many brothers there are is neither dry nor wet.",
+  "side.w13": "It could not be tamer.",
+  "side.w14": "It listens to both.",
+  "side.w15": "The price does not touch the pair.",
+  "side.w16": "They belong to the day.",
+  "side.w17": "Both peoples hear it.",
+  "side.w18": "The distance matters to neither of them.",
+  "side.w19": "It is on the side of silence.",
+  "side.w20": "It is stone and speech in one.",
+  "side.w21": "Left or right, it is neither silent nor does it speak.",
+  "side.w22": "She holds the side of the old.",
+  "side.w23": "White hair on a young head has a share in both.",
+  "side.w24": "The name of the hill does not matter to the pair.",
+  "side.w25": "It stands on the side of the prey.",
+  "side.w26": "It eats like a hunter and does not hunt.",
+  "side.w27": "Where it lies says nothing about hunting.",
+  "side.w28": "She is all home.",
+  "side.w29": "He carries things across the hedge.",
+  "side.w30": "The pair does not touch it.",
+  "side.w31": "It belongs to the ice.",
+  "side.w32": "It has something of both.",
+  "side.w33": "His counting is neither hot nor cold.",
+  "voice": "What kind of sentence about a myth is this? Tap one. Then tap the check mark.",
+  "voice.s": "Opposites, columns, go-betweens, comparing versions.",
+  "voice.k": "It says what the method misses, or doubts it.",
+  "voice.a": "It asks about use, history, feeling or belief.",
+  "voice.w1": "It compares versions and finds a pair.",
+  "voice.w2": "So one sorts a tale into columns.",
+  "voice.w3": "It is seen by its place between two sides.",
+  "voice.w4": "The relation counts, not the single sign.",
+  "voice.w5": "That is the picture Lévi-Strauss used.",
+  "voice.w6": "All versions belong to the myth.",
+  "voice.w7": "Two pairs are set side by side.",
+  "voice.w8": "It looks for a contradiction.",
+  "voice.w9": "The place in the pattern counts.",
+  "voice.w10": "It is the first step of the method.",
+  "voice.w11": "It doubts that the method leads to one result.",
+  "voice.w12": "The method leaves out the teller.",
+  "voice.w13": "It finds fault with the choice.",
+  "voice.w14": "It misses a test.",
+  "voice.w15": "Something is lost by the method.",
+  "voice.w16": "It doubts that pairs fit everywhere.",
+  "voice.w17": "It asks whose view counts.",
+  "voice.w18": "It says that the method finds what it looks for.",
+  "voice.w19": "It misses the history.",
+  "voice.w20": "It doubts that so much can be put into one pattern.",
+  "voice.w21": "It asks what the tale is used for.",
+  "voice.w22": "It is about history.",
+  "voice.w23": "It is about the teller and her listener.",
+  "voice.w24": "It speaks of belief.",
+  "voice.w25": "It is about one’s own feelings.",
+  "voice.w26": "It asks about words and roads.",
+  "voice.w27": "It is about what the tale explains.",
+  "voice.w28": "It asks what one learns from it.",
+  "voice.w29": "It gives a sign a meaning within a person.",
+  "voice.w30": "It asks who gains by it."
+ }
+}

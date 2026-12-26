@@ -1,0 +1,227 @@
+{
+ "title": "Galaxies",
+ "intro": "You are learning what a galaxy is, what shapes galaxies have and how far away things in space are.",
+ "errors": {
+  "slips-a-place": {
+   "means": "A zero may have slipped.",
+   "next": "Write the zeros in groups of three."
+  },
+  "doubles-or-halves": {
+   "means": "Your answer is twice or half what it should be, so a step may have been done twice or left out.",
+   "next": "Put each step on its own line, and look for a 2 that the question does not give."
+  },
+  "thinks-light-needs-no-time": {
+   "means": "You may think light arrives at once, but the way is huge.",
+   "next": "Ask how far light goes in one year."
+  },
+  "mixes-up-years-and-kilometers": {
+   "means": "You may have used the 9.5 trillion kilometers where time was asked.",
+   "next": "Remember that this is the length of a light-year."
+  },
+  "adds-instead": {
+   "means": "You may have added where each one brings the same number.",
+   "next": "Ask how much 2 of them would have."
+  },
+  "subtracts-instead": {
+   "means": "You may have subtracted where the question asks how many times.",
+   "next": "Ask how often one fits into the other."
+  },
+  "divides-instead": {
+   "means": "You may have divided, although going slower takes longer.",
+   "next": "Ask how long half the speed would take."
+  },
+  "copies-a-number": {
+   "means": "You may have copied a number from the text and skipped a step.",
+   "next": "Ask what belongs to each thing."
+  },
+  "forgets-the-slower-speed": {
+   "means": "You may have given the time that light needs.",
+   "next": "Ask how many times as slow the ship is."
+  },
+  "draws-the-circle-too-small": {
+   "means": "You may think this is nearer than it is, as points of light look alike.",
+   "next": "Ask how long light needs to get here from there."
+  },
+  "draws-the-circle-too-large": {
+   "means": "You may think this is farther than it is.",
+   "next": "Ask whether it goes around the Sun or belongs to our disk."
+  }
+ },
+ "tasks": {
+  "count-in-light-years": {
+   "title": "Count in light-years",
+   "about": "This checks that you can reckon with distances, times and counts in space."
+  },
+  "how-far-out-is-it": {
+   "title": "How far out?",
+   "about": "This checks that you can say where in space a thing belongs."
+  },
+  "sort-the-galaxy": {
+   "title": "Sort the galaxy",
+   "materials": "paper and a pencil; pictures from the NASA website if you like",
+   "setup": "An astronomer notes:\n{n}",
+   "say": "1. Draw what you think it looks like, once from above and once from the side.\n2. Decide: spiral, elliptical or irregular?\n3. Compare:\n{a}\n4. Say which note decided it, and which would fit two kinds.\n5. Are new stars being born there? How can you tell?\n6. Say which extra picture you would ask for.\n7. Draw the Milky Way and mark the Sun, about halfway out.",
+   "watch": [
+    {
+     "see": "If you go by the outline only:",
+     "means": "A disk seen from the edge and an oval can look alike.",
+     "next": "Look for dust, gas and young blue stars."
+    },
+    {
+     "see": "If you say that arms are solid things that turn like a wheel:",
+     "means": "Arms are places where stars and gas crowd, as cars do in a slow stretch of road.",
+     "next": "Follow one star through an arm."
+    },
+    {
+     "see": "If you ask whether a galaxy can change its form:",
+     "means": "It can: when two meet, stars hardly ever hit, but gravity stirs everything.",
+     "next": "Say what could become of two spirals."
+    }
+   ],
+   "safety": "Use paper only. If you look at the night sky, do it with a grown-up, away from roads. Never point a telescope or binoculars at the sun.",
+   "values": {
+    "a thin bright streak with a dark line of dust along it and a bulge in the middle": "A thin bright streak with a dark line of dust along it and a bulge in the middle.",
+    "a spiral seen from the edge: disk, dust, bulge": "It is a spiral seen from the edge, with disk, dust and bulge.",
+    "a smooth, slightly oval glow, reddish, no dust, hardly any gas": "A smooth, slightly oval, reddish glow with no dust and hardly any gas.",
+    "elliptical: mostly old stars": "It is elliptical, with mostly old stars.",
+    "small, no clear shape, many blue spots, much gas; a large neighbor pulls on it": "Small, with no clear shape, many blue spots and much gas. A large neighbor pulls on it.",
+    "irregular: young blue stars are being born": "It is irregular, and young blue stars are being born.",
+    "a bar of stars in the middle, two long arms with blue and pink spots": "A bar of stars in the middle and two long arms with blue and pink spots.",
+    "a barred spiral, as our own is thought to be; pink gas and blue stars show births": "It is a barred spiral, as ours is thought to be. Pink gas and blue stars show that stars are born.",
+    "two disks close together, long tails, many new blue stars": "Two disks close together, long tails and many new blue stars.",
+    "two spirals that meet; for now neither kind; it may end as an elliptical": "These are two spirals that meet. For now it is neither kind, and it may end as an elliptical."
+   }
+  },
+  "mend-the-sky-sentence": {
+   "title": "Mend the sentence",
+   "materials": "paper and a pencil",
+   "setup": "A sentence from a website:\n“{x}”",
+   "say": "1. Say what the writer mixes up.\n2. Break it with a number. Use this:\n{t}\n3. Compare:\n{e}\n4. Write it so that a ten-year-old and an astronomer could both sign it.",
+   "watch": [
+    {
+     "see": "If you change “is” into “may be”:",
+     "means": "Care is good, but say what is known.",
+     "next": "Say which part is measured and which is estimated."
+    },
+    {
+     "see": "If unknown numbers annoy you:",
+     "means": "An honest “we do not know yet” is science too.",
+     "next": "Say what one would have to count."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "A light-year is a very long time.": "A light-year is a very long time.",
+    "The Milky Way is a band of stars far away from us.": "The Milky Way is a band of stars far away from us.",
+    "Our galaxy is the middle of the universe, since all others fly away from it.": "Our galaxy is the middle of the universe, since all others fly away from it.",
+    "There are exactly 200 billion galaxies.": "There are exactly 200 billion galaxies.",
+    "The stars of a galaxy touch each other.": "The stars of a galaxy touch each other.",
+    "light: 300,000 kilometers each second": "Light goes 300,000 kilometers each second.",
+    "it is a distance: about 9.5 trillion kilometers, the way of light in one year": "It is a distance of about 9.5 trillion kilometers, the way of light in one year.",
+    "the Sun is 26,000 light-years from its middle, the edge is at about 50,000": "The Sun is 26,000 light-years from its middle, and the edge is at about 50,000.",
+    "we are inside; the band is our own disk seen along its flat side": "We are inside it. The band is our own disk seen along its flat side.",
+    "three dots on a rubber band that is stretched: look from each of them": "Picture three dots on a rubber band that is stretched, and look from each of them.",
+    "from every galaxy the far ones seem to move away; none is the middle": "From every galaxy the far ones seem to move away, so none is the middle.",
+    "one estimate says some hundred billion, another two trillion": "One estimate says some hundred billion, another two trillion.",
+    "nobody has counted; people count a tiny patch and multiply; faint ones are missed": "Nobody has counted them all. People count a tiny patch and multiply, and faint ones are missed.",
+    "Sun as a grain of 1 millimeter: the next star is about 29 kilometers away": "With the Sun as a grain of 1 millimeter, the next star is about 29 kilometers away.",
+    "between stars there is nearly empty space; only from far away do they melt into a glow": "Between stars there is nearly empty space. Only from far away do they melt into a glow."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How long is that in the model? Tap one. Then tap the check mark.",
+  "num.i1.why": "Each 1,000 light-years is 1 cm: 100 cm = 1 m.",
+  "num.i2": "How long is that in the model? Tap one. Then tap the check mark.",
+  "num.i2.why": "Each 1,000 light-years is 1 cm: 2,500 cm = 25 m.",
+  "num.i3": "How long is that in the model? Tap one. Then tap the check mark.",
+  "num.i3.why": "Each 1,000 light-years is 1 cm: 26 cm = 0.26 m.",
+  "num.i4": "How long is that in the model? Tap one. Then tap the check mark.",
+  "num.i4.why": "Each 1,000 light-years is 1 cm: 160 cm = 1.6 m.",
+  "num.i5": "How long ago did this light set out? Tap one. Then tap the check mark.",
+  "num.i5.why": "Light goes one light-year in a year, so 31 million light-years take 31 million years.",
+  "num.i6": "How long ago did this light set out? Tap one. Then tap the check mark.",
+  "num.i6.why": "Light goes one light-year in a year, so 2.5 million light-years take 2.5 million years.",
+  "num.i7": "How long ago did this light set out? Tap one. Then tap the check mark.",
+  "num.i7.why": "Light goes one light-year in a year, so 12 million light-years take 12 million years.",
+  "num.i8": "How long ago did this light set out? Tap one. Then tap the check mark.",
+  "num.i8.why": "Light goes one light-year in a year, so 55 million light-years take 55 million years.",
+  "num.i9": "About how many galaxies are in the photo? Tap one. Then tap the check mark.",
+  "num.i9.why": "The sum is 25 × 400 = 10,000. A sample like this gives an estimate.",
+  "num.i10": "About how many galaxies are in the photo? Tap one. Then tap the check mark.",
+  "num.i10.why": "The sum is 12 × 900 = 10,800. A sample like this gives an estimate.",
+  "num.i11": "About how many galaxies are in the photo? Tap one. Then tap the check mark.",
+  "num.i11.why": "The sum is 40 × 250 = 10,000. A sample like this gives an estimate.",
+  "num.i12": "About how many galaxies are in the photo? Tap one. Then tap the check mark.",
+  "num.i12.why": "The sum is 8 × 1,500 = 12,000. A sample like this gives an estimate.",
+  "num.i13": "How many times as wide is the first? Tap one. Then tap the check mark.",
+  "num.i13.why": "The share is 100,000 / 5,000 = 20.",
+  "num.i14": "How many times as wide is the first? Tap one. Then tap the check mark.",
+  "num.i14.why": "The share is 300,000 / 100,000 = 3.",
+  "num.i15": "How many times as wide is the first? Tap one. Then tap the check mark.",
+  "num.i15.why": "The share is 100,000 / 8,000 = 12.5.",
+  "num.i16": "How many times as wide is the first? Tap one. Then tap the check mark.",
+  "num.i16.why": "The share is 60,000 / 1,500 = 40.",
+  "num.i17": "How many trips is that? Tap one. Then tap the check mark.",
+  "num.i17.why": "Each trip takes 230 million years: 4,600 / 230 = 20.",
+  "num.i18": "How many trips is that? Tap one. Then tap the check mark.",
+  "num.i18.why": "Each trip takes 230 million years: 690 / 230 = 3.",
+  "num.i19": "How many trips is that? Tap one. Then tap the check mark.",
+  "num.i19.why": "Each trip takes 230 million years: 2,300 / 230 = 10.",
+  "num.i20": "How many trips is that? Tap one. Then tap the check mark.",
+  "num.i20.why": "Each trip takes 230 million years: 1,150 / 230 = 5.",
+  "num.i21": "How long is it on its way? Tap one. Then tap the check mark.",
+  "num.i21.why": "Light needs 4.2 years, and the ship is 10 times as slow: 42 years.",
+  "num.i22": "How long is it on its way? Tap one. Then tap the check mark.",
+  "num.i22.why": "Light needs 26 years, and the ship is 100 times as slow: 2,600 years.",
+  "num.i23": "How long is it on its way? Tap one. Then tap the check mark.",
+  "num.i23.why": "Light needs 8.6 years, and the ship is 20 times as slow: 172 years.",
+  "num.i24": "How long is it on its way? Tap one. Then tap the check mark.",
+  "num.i24.why": "Light needs 100 years, and the ship is 50 times as slow: 5,000 years.",
+  "num.i25": "How many billion stars is that? Tap one. Then tap the check mark.",
+  "num.i25.why": "The sum is 50 × 200 = 10,000.",
+  "num.i26": "How many billion stars is that? Tap one. Then tap the check mark.",
+  "num.i26.why": "The sum is 20 × 300 = 6,000.",
+  "num.i27": "How many billion stars is that? Tap one. Then tap the check mark.",
+  "num.i27.why": "The sum is 5 × 400 = 2,000.",
+  "num.i28": "How many billion stars is that? Tap one. Then tap the check mark.",
+  "num.i28.why": "The sum is 30 × 100 = 3,000.",
+  "where": "Where does it belong? Tap one. Then tap the check mark.",
+  "where.r1": "Light needs a bit more than an hour from Saturn.",
+  "where.r2": "The comet goes around the Sun.",
+  "where.r3": "Pluto goes around the Sun, about 5 hours away for light.",
+  "where.r4": "Venus is a planet, not a star.",
+  "where.r5": "A shooting star is a grain that glows in our own air.",
+  "where.r6": "These rocks circle the Sun.",
+  "where.r7": "These are moons of Jupiter, a planet of the Sun.",
+  "where.r8": "This star is the Sun itself.",
+  "where.r9": "These bodies still circle the Sun.",
+  "where.r10": "Only near things, such as Mars, wander so fast.",
+  "where.r11": "The Moon hides the Sun in an eclipse.",
+  "where.r12": "All the single stars that bare eyes see are in our galaxy.",
+  "where.r13": "It is a star some 430 light-years away.",
+  "where.r14": "At 4.2 light-years it is near for a star, but far beyond all planets.",
+  "where.r15": "These stars are mostly about 80 light-years away.",
+  "where.r16": "Nearly all planets found so far are within a few thousand light-years.",
+  "where.r17": "The cloud is about 1,300 light-years away.",
+  "where.r18": "It sits in the middle of our galaxy, 26,000 light-years away.",
+  "where.r19": "The band is the disk around us, seen from inside.",
+  "where.r20": "The remains are about 6,500 light-years away.",
+  "where.r21": "This is a small arm of our own spiral.",
+  "where.r22": "Such balls of stars belong to our own galaxy.",
+  "where.r23": "It is 2.5 million light-years away, a faint patch for bare eyes.",
+  "where.r24": "These are small neighbors, 160,000 light-years and more away.",
+  "where.r25": "It is far beyond our disk, which is only 100,000 wide.",
+  "where.r26": "Each smudge is a whole crowd of stars.",
+  "where.r27": "Its light has come more than 4,500 million light-years.",
+  "where.r28": "Our galaxy is a flat spiral with fewer stars.",
+  "where.r29": "Each spiral and oval in it is a whole galaxy, as ours is.",
+  "where.r30": "We could not see our own galaxy from outside.",
+  "where.r31": "It lies in the galaxy M87, and ours has one of 4 million.",
+  "where.r32": "Nobody can see our own spiral from above.",
+  "where.r33": "It happened in the Large Magellanic Cloud.",
+  "where.s": "It belongs to the Sun.",
+  "where.m": "It is one of the things in our own galaxy.",
+  "where.o": "It lies beyond our own galaxy."
+ }
+}

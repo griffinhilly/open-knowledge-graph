@@ -25,28 +25,37 @@ status: validated
 # Introduction to Galaxies
 
 ## Core Idea
-A galaxy is a massive collection of stars, gas, dust, and dark matter held together by gravity. Galaxies contain billions to trillions of stars. Our Sun is one star among roughly 200-400 billion in the Milky Way galaxy, which is a spiral galaxy about 100,000 light-years across. Galaxies come in three main shapes: spiral (flat disk with arms, like the Milky Way), elliptical (smooth, oval-shaped, older stars), and irregular (no defined shape). The observable universe contains roughly 200 billion galaxies. Understanding galaxies places our solar system in the larger context of the universe.
+A galaxy is a huge crowd of stars, gas, dust and unseen dark matter, held together by gravity. Ours is the Milky Way, a flat spiral about 100,000 light-years wide. It has 100 to 400 billion stars, and the Sun is one of them. Galaxies have three main shapes: spiral, elliptical (round or oval) and irregular (no clear form). Beyond ours there are at least some hundred billion others.
 
 ## How It's Best Learned
-Start from what students know — the Sun — and zoom out: the Sun is one star in a galaxy of hundreds of billions. Show Hubble/JWST photos of different galaxy types side by side. The Hubble Deep Field image (thousands of galaxies in a tiny patch of sky) is profoundly impactful. Use a dark-sky photo of the Milky Way band across the sky and explain that you are looking into the disk of your own galaxy edge-on. Distances are hard to grasp at this scale — the analogy of shrinking the Sun to a grain of sand and placing the nearest star 4 miles away helps.
+Work alone or with any partner.
+
+1. Write four lines, one inside the other: Earth, Solar System, Milky Way, all galaxies.
+2. Put ten things you know into them. The stars you see with bare eyes all belong in the third.
+3. Look at NASA pictures of galaxies and sort them into spiral, elliptical and irregular. Say what decided it.
+4. Make a model where 1 centimeter stands for 1,000 light-years. The Milky Way is 1 meter wide, and Andromeda is 25 meters away.
+5. On a dark, clear night, look for the pale band with a grown-up.
+6. If you get stuck, ask how long its light needs to reach us.
 
 ## Common Misconceptions
-- Stars are scattered randomly through space. Stars are organized into galaxies, and galaxies are organized into clusters and superclusters, creating a large-scale structure.
-- Our galaxy is at the center of the universe. There is no center — the universe is expanding everywhere equally. Every galaxy sees all other galaxies moving away from it.
-- We can see the entire universe. The observable universe (the part whose light has had time to reach us) has a radius of about 46 billion light-years. The full universe may be much larger or even infinite.
+- “A light-year is a time.” It is a distance.
+- “The Milky Way is far away.” We are inside it, and the band is our own disk.
+- “Stars are spread evenly through space.” They gather in galaxies, and galaxies in groups and clusters.
+- “Our galaxy is the middle of the universe.” From every galaxy the far ones move away.
+- “We see all there is.” We see only as far as light has had time to come.
 
 ## Questions
 
 ```yaml
-- question: "About how many stars does the Milky Way galaxy contain?"
+- question: "You look up on a dark night and see some 2,000 single stars. Where are they?"
   type: multiple-choice
   options:
-    - "A few thousand"
-    - "About one million"
-    - "200 to 400 billion"
-    - "About one trillion"
-  answer: 2
-  explanation: "Current estimates place the Milky Way's star count at roughly 200-400 billion stars. Our Sun is just one ordinary star among this vast number. The Milky Way is a large galaxy, but not the largest — some elliptical galaxies contain over a trillion stars."
+    - "all in our own galaxy"
+    - "spread over many galaxies"
+    - "all in the Solar System"
+    - "mostly in the Andromeda Galaxy"
+  answer: 0
+  explanation: "Bare eyes can pick out only stars of the Milky Way. Other galaxies show up as faint patches at best. In the Solar System there is one star, the Sun."
 
 - question: "What are the three main types of galaxies?"
   type: short-answer
@@ -60,12 +69,16 @@ Start from what students know — the Sun — and zoom out: the Sun is one star 
 ```
 
 ## Explainer
-Stars are not scattered randomly through the universe. They are organized into enormous structures called **galaxies** — gravitationally bound systems containing billions to trillions of stars, along with gas, dust, and mysterious **dark matter** that we can detect through its gravitational effects but cannot see.
+On a dark night you may see a pale band across the sky. What is it? It is billions of stars in the disk of our own galaxy, seen from inside. It is like standing in a flat forest, with trees all round and open sky above.
 
-Our home galaxy is the **Milky Way**. It is a **spiral galaxy** — shaped like a flat disk with a central bulge, surrounded by sweeping arms of stars, gas, and dust that spiral outward. If you could see the Milky Way from above, it would look like a cosmic pinwheel about 100,000 light-years across. (A light-year is the distance light travels in one year — about 9.5 trillion kilometers.) Our Sun sits in one of the spiral arms, about two-thirds of the way out from the center. On a clear, dark night, you can see the Milky Way as a pale band of light stretching across the sky — that is the combined glow of billions of stars you are looking through when you gaze along the plane of our galaxy's disk.
+A galaxy is a huge crowd of stars, gas and dust, with unseen dark matter, held together by gravity. Ours is the Milky Way. It is about 100,000 light-years wide. A light-year is the way light goes in a year, about 9.5 trillion kilometers. The Sun sits about 26,000 light-years from the middle, roughly halfway out, in a small arm. One trip around the middle takes about 230 million years.
 
-Galaxies come in three main shapes. **Spiral galaxies** like the Milky Way have active star formation in their arms, where gas and dust are abundant. **Elliptical galaxies** are smooth, oval-shaped collections of mostly older, reddish stars — they have used up most of their gas and produce few new stars. They range from nearly spherical to elongated footballs and can be enormous — the largest contain trillions of stars. **Irregular galaxies** have no defined shape. Many are small and are being gravitationally disrupted by larger neighbors — the Magellanic Clouds, visible from the Southern Hemisphere, are irregular galaxies being pulled apart by the Milky Way's gravity.
+Galaxies come in three main shapes. A spiral is a flat disk with arms, gas, and young and old stars. An elliptical is round or oval, with hardly any gas and mostly old stars. An irregular has no clear form and is often small and rich in gas. Most galaxies are far smaller than ours.
 
-The scale of the universe beyond our galaxy is staggering. The nearest large galaxy, **Andromeda**, is about 2.5 million light-years away — meaning the light you see from it left 2.5 million years ago, when early human ancestors were just beginning to walk upright. The observable universe contains roughly **200 billion galaxies**, each with billions of stars. The Hubble Deep Field image, taken by pointing the telescope at a seemingly empty patch of sky no larger than a grain of sand held at arm's length, revealed over 10,000 galaxies in that tiny area alone — each one a vast island of hundreds of billions of stars.
+Try a model. Let 1 centimeter stand for 1,000 light-years. The Milky Way is then 100 cm, which is 1 meter. The Andromeda Galaxy is 2,500 cm away, which is 25 meters. So these galaxies are only some 25 widths apart. Stars are very different. Shrink the Sun to a grain of 1 millimeter, and the next star is about 29 kilometers away.
 
-These numbers place our existence in humbling perspective. Earth is one planet orbiting one star among 200-400 billion stars in one galaxy among 200 billion galaxies. Yet this is also empowering: every atom in your body was forged inside one of those stars, scattered by supernova explosions, gathered by gravity into our solar system, and assembled by chemistry and biology into you. Understanding galaxies is understanding our cosmic address — and our cosmic origin.
+Looking far is looking back. Andromeda’s light set out 2.5 million years ago.
+
+How many galaxies are there? The Hubble telescope photographed a tiny patch and found about 10,000. From such patches, people estimate. The answers run from some hundred billion to two trillion, and the matter is not settled.
+
+The carbon, oxygen and iron in you were made in stars. Your hydrogen is as old as the universe.

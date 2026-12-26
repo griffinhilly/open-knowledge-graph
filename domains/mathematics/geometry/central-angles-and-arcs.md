@@ -20,61 +20,88 @@ status: validated
 # Central Angles and Arcs
 
 ## Core Idea
-A central angle has its vertex at the center of the circle. The arc intercepted by a central angle has the same degree measure as the angle. A minor arc (less than 180 degrees) and a major arc (greater than 180 degrees) together comprise the full circle (360 degrees). A semicircle is an arc of exactly 180 degrees. The Arc Addition Postulate states that adjacent arcs can be added. Central angles and arcs connect angle measurement to arc measurement.
+A **central angle** has its corner at the center of a circle.
+The piece of the circle between its sides is its **arc**, with the same number of degrees. The whole circle has 360°.
+Under 180° is a minor arc, 180° a semicircle, over 180° a major arc.
+The length of an arc depends on the radius too: angle/360 × 2πr.
 
 ## How It's Best Learned
-Draw central angles and identify their intercepted arcs. Practice finding arc measures given central angles and vice versa. Introduce three-letter arc notation for major arcs. Use the Arc Addition Postulate to find unknown arc measures. Connect to pie charts and clock angles for real-world context.
+1. Draw a circle. Draw two radii with 60° between them. The arc between them has 60°.
+2. Find the other arc: 360 − 60 = 300°.
+3. Ask which part the small arc is: 60/360 = 1/6.
+4. Find a length. With radius 9, the arc is 1/6 of 18π, which is 3π, about 9.4.
+5. Draw a larger circle around the same center. The degrees stay the same, but the arc is longer.
+6. Use a clock. One hour mark is 30°, and one minute is 6°.
+
+If you are stuck, write the arc as a fraction of the whole circle.
 
 ## Common Misconceptions
-- Confusing arc measure (in degrees) with arc length (a linear measurement that depends on the radius).
-- Using two letters for a major arc (three letters are needed to specify which arc is meant).
-- Thinking all arcs of the same degree measure have the same length (they do only in circles of the same radius).
+- “An arc of 60° is 60 cm long.” Degrees tell the part of the circle, not the length.
+- “The larger circle has more degrees.” Every circle has 360°.
+- “The rest is 180 − 110.” Both arcs make 360°, so the rest is 250°.
+- “Arc length is a part of πr².” It is a part of 2πr. The area is πr².
+- “Arc AB is always the short one.” People often mean that, but make it clear: name a point on the arc.
 
 ## Questions
 
 ```yaml
-- question: "Two circles have the same center. One has radius 3 cm and the other has radius 6 cm. Each has a central angle of 60°. Which statement is true?"
+- question: "A circle has a radius of 9 cm. How long is an arc of 40°?"
   type: multiple-choice
   options:
-    - "Both arcs have the same measure (60°) and the same length"
-    - "The larger circle's arc has a greater degree measure because its radius is larger"
-    - "Both arcs have the same degree measure (60°), but the larger circle's arc is longer"
-    - "The smaller circle's arc is longer because it curves more sharply"
-  answer: 2
-  explanation: "Arc measure (in degrees) equals the central angle — 60° in both cases — regardless of radius. But arc length is a linear distance that depends on radius: a larger circle has a longer circumference, so the same 60° represents a longer physical arc. This is the critical distinction between arc measure and arc length. Two arcs can have identical degree measures yet completely different lengths if their circles have different radii."
+    - "9π cm"
+    - "2π cm"
+    - "40 cm"
+    - "18π cm"
+  answer: 1
+  explanation: "40/360 is 1/9, and 1/9 of 18π is 2π. The number 9π is a ninth of the area, 18π is the whole way around, and 40 counts degrees."
 
-- question: "In a circle, points A, B, and C lie on the circle with C on the minor arc from A to B. The measure of arc AC is 40° and the measure of arc CB is 75°. What is the measure of central angle AOB (where O is the center)?"
+- question: "The minor arc AB has 110°. How many degrees does the major arc have?"
   type: multiple-choice
   options:
-    - "35°"
-    - "75°"
-    - "115°"
-    - "245°"
+    - "70°"
+    - "110°"
+    - "250°"
+    - "290°"
   answer: 2
-  explanation: "By the Arc Addition Postulate, arc AB = arc AC + arc CB = 40° + 75° = 115°. The central angle AOB equals the measure of its intercepted arc, so the central angle is also 115°. The Arc Addition Postulate works just like the Segment Addition Postulate: if C is between A and B on the arc, the pieces add to the whole."
+  explanation: "Both arcs make the whole circle, so 360 − 110 = 250."
 
-- question: "A central angle of 90° always intercepts an arc of 90°, no matter the size of the circle."
-  type: true-false
-  answer: true
-  explanation: "Arc measure equals the central angle, always — this relationship is independent of the circle's radius. A 90° central angle cuts off exactly one quarter of the circle (since 90/360 = 1/4), so the arc measures 90° whether the circle has radius 2 cm or radius 200 km. The proportional relationship between central angle and arc is what makes arc measure useful: it depends only on the angle, not on the circle's size."
-
-- question: "If two arcs have the same degree measure, they must have the same arc length."
+- question: "Two arcs of 60° always have the same length."
   type: true-false
   answer: false
-  explanation: "This is the most common misconception about arc measure. Arc measure (degrees) and arc length (a linear distance) are different quantities. Two arcs with the same degree measure have the same arc length only if they belong to circles of the same radius. A 90° arc on a circle of radius 10 cm is much longer than a 90° arc on a circle of radius 1 cm, even though both arcs measure 90°. Arc length formula (which you'll study next) shows that arc length = (θ/360°) × 2πr — the radius r appears in the formula for length but not for measure."
+  explanation: "They are the same part of their circles, but on a larger circle the arc is longer."
 
-- question: "A diameter divides a circle into two semicircles. Explain why each semicircle measures exactly 180°, using the relationship between central angles and arc measures."
+- question: "The degrees of an arc are the same as the degrees of its central angle."
+  type: true-false
+  answer: true
+  explanation: "That is how the measure of an arc is defined."
+
+- question: "A pizza is cut into 8 equal slices and has a radius of 16 cm. How large is the angle of a slice, and how long is its crust?"
   type: short-answer
-  answer: "A diameter passes through the center, so it forms a central angle of 180° (a straight angle). By the central angle-arc measure relationship, the intercepted arc equals the central angle — so each semicircle measures 180°. Alternatively: a full circle is 360°, and a diameter divides it into two equal arcs (since the diameter is a line of symmetry through the center), so each arc is 360° ÷ 2 = 180°."
-  explanation: "Both approaches reach the same answer. The first uses the definition directly: the central angle formed by a diameter is a straight angle (180°), and arc measure equals central angle. The second uses the symmetry of a diameter plus the fact that the full circle is 360°. Understanding why the arc is 180° — not just that it is — requires connecting the straight-angle property of a diameter to the arc measure theorem."
+  answer: "The angle is 360 ÷ 8 = 45°. The crust is 1/8 of 32π = 4π, about 12.6 cm."
+  explanation: "The angle and the crust are the same part, one eighth, of the full turn and of the way around."
 ```
 
 ## Explainer
 
-From your study of circle basics, you know that a circle is defined by its center and radius, and that all points on the circle are equidistant from the center. A **central angle** is simply an angle whose vertex sits exactly at that center. Because the center is the "hub" of the circle, a central angle has a uniquely direct relationship with the arc it cuts off: the arc's degree measure equals the angle's degree measure, exactly.
+Cut a round pizza into slices. Each slice has an angle at the tip, a curved crust and an area. This page is about how the three belong together.
 
-Why is this true? Imagine the circle as a full rotation of 360°. A central angle that opens to 90° claims exactly one quarter of that full rotation — and the arc it intercepts is exactly one quarter of the circle. The fraction of the full angle equals the fraction of the full circle. This proportionality is what makes arc measure so clean: a 60° central angle cuts off a 60° arc, always, regardless of the radius. You're dividing the circle proportionally, and both the angle and the arc share the same proportion.
+A **central angle** has its corner at the center of a circle. Its two sides cut off a piece of the circle, called an **arc**. The arc has the same number of degrees as the angle. That is useful, because it does not depend on the size of the circle.
 
-This leads directly to the vocabulary you need. A **minor arc** is the smaller of the two arcs formed by two points on the circle — it corresponds to a central angle less than 180°. The **major arc** is the larger piece, corresponding to a reflex angle greater than 180°. Together they sum to 360°. A **semicircle** is the special case where both arcs are equal — exactly 180° each, cut by a diameter. Because two-letter arc notation (arc AB) is ambiguous for major arcs (it could refer to either arc), you use three letters to specify the path: arc ACB traces from A through point C to B, leaving no ambiguity about which arc is meant.
+A full circle has 360°. An arc under 180° is a **minor arc**. An arc of exactly 180° is a **semicircle**, or half circle. An arc over 180° is a **major arc**.
 
-The **Arc Addition Postulate** mirrors the Segment Addition Postulate you already know from angle basics. If C is a point on arc AB (between A and B), then the measure of arc AC plus the measure of arc CB equals the measure of arc AB. This additive structure lets you build up unknown arc measures from known pieces, just as you add angle measures to find totals. One important clarification before moving on: arc *measure* (in degrees) and arc *length* (in centimeters or meters) are different quantities. Two arcs can have the same 90° measure but very different lengths if they come from circles of different radii. Arc length depends on radius; arc measure does not. That distinction becomes essential when you study arc length formulas next.
+Degrees do not tell how long an arc is. For length, take the same part of the way around, which is 2πr.
+
+Here is a worked example. A circle has a radius of 9 cm, and a central angle is 40°. How long is the arc?
+
+First find the part of the circle:
+40/360 = 1/9
+Then find the whole way around:
+2 × π × 9 = 18π cm
+So the arc is 1/9 of 18π, which is 2π cm, about 6.3 cm.
+Check it with the other arc. It has 320° and is 16π cm long. Together the two make 18π, so they fit.
+
+The slice with its two straight edges is called a **sector**. Its area is the same part of the whole area: 1/9 of 81π is 9π square centimeters.
+
+Now take two circles with radius 2 and radius 10, and give each an angle of 60°. Both arcs have 60°. But the arc on the larger circle is 5 times as long.
+
+You meet this on a clock and in a circle graph. If 35% of a class chose soccer, the angle for soccer is 0.35 × 360 = 126°.

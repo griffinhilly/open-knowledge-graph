@@ -21,53 +21,90 @@ status: validated
 # Spatial Representation, Maps, and Cartography
 
 ## Core Idea
-Maps are powerful tools for representing space, but they are never neutral—they necessarily select, simplify, and interpret reality. Map-making involves political choices about what to show, how to show it, and from whose perspective. Critical cartography examines how representations shape geographic understanding and serve particular interests.
+The earth is round and paper is flat, so each flat map gets something wrong. It may be size, shape, distance or direction. Each map also leaves out most of what is there, and somebody chose its names and borders. A good map fits its job. So ask who made it, for what, and what is missing.
+
+## How It's Best Learned
+
+You can do this alone or with any partner.
+
+1. Find Greenland and Africa on a flat world map, then on a globe or a web page with a globe view. What is different?
+2. Write what the flat map keeps and what it gives up.
+3. Look for the maker, the year and the purpose.
+4. Name three things that are there in life and not on the map.
+5. Look at one name and one border. Would everybody write and draw them so?
+6. Say for which job you would use this map, and for which you would not.
+
+If you are stuck, imagine that you live in the blank part of the map. What would you add?
+
+## Common Misconceptions
+
+- “Somewhere there is a map without errors.” Only a globe comes close, and flat maps choose their error.
+- “Mercator wanted to make Europe big.” He made a map for sailors in 1569, and hanging it in classrooms was a later choice.
+- Some think “A blank means that nothing is there.” It can mean not known, not asked or not wanted.
+- “Leaving out is lying.” A subway plan leaves out nearly all, and misleads only if you need what is missing.
+- You may hear “North is up.” That is a custom.
 
 ## Questions
 
 ```yaml
-- question: "The Mercator projection has been standard in Western classrooms for centuries. Which of the following best explains why critical cartographers consider this problematic?"
+- question: "You want to compare how large countries are. Which map suits?"
   type: multiple-choice
   options:
-    - "The Mercator projection is mathematically incorrect and should be replaced with accurate ones"
-    - "It exaggerates the size of high-latitude areas, making Europe and North America appear much larger than they are, encoding a Eurocentric worldview as objective fact"
-    - "The Mercator projection is valid only for navigation and should never be used in educational contexts"
-    - "Modern digital maps have corrected for Mercator distortion, so the historical problem no longer applies"
+    - "one that keeps angles"
+    - "one that keeps areas"
+    - "one with straight ship routes"
+    - "the most colorful one"
   answer: 1
-  explanation: "The explainer notes that Greenland appears roughly equal in size to Africa on Mercator maps, while Africa is actually about 14 times larger. This isn't just a technical inaccuracy — Mercator preserves navigational angles correctly for its stated purpose. The problem is that it aligned conveniently with colonial powers who wanted the world organized around their perspective, and presenting it as the default 'objective' map encodes that perspective invisibly."
+  explanation: "Only an equal-area map keeps sizes. Mercator keeps angles, which is good for steering a ship, and blows up land far from the equator."
 
-- question: "Colonial-era maps of densely populated indigenous territories frequently depicted them as 'terra nullius' (empty land). What does this illustrate about mapmaking?"
+- question: "On an old map the inland is white, although the maker had been told of villages there. What does the white tell us?"
   type: multiple-choice
   options:
-    - "Mapmakers lacked the technology to survey population density in distant territories accurately"
-    - "Maps are political arguments about what exists and matters — inclusion and omission are never neutral choices"
-    - "Indigenous peoples did not have established territorial boundaries that could be represented cartographically"
-    - "Maps serve purely descriptive functions and cannot make claims about territory or ownership"
-  answer: 1
-  explanation: "The explainer states: 'What a map includes defines what exists and matters; what it omits is rendered invisible or marginal.' Terra nullius maps weren't neutral descriptions — they were arguments that provided cartographic justification for seizure and settlement. The populations were erased from the map before being displaced from the land. This is critical cartography's central insight: maps are instruments of power, not mirrors of reality."
+    - "that nobody at all lived there then"
+    - "that the paper had run out of ink"
+    - "that the maker left something out"
+    - "that the whole map is very flat"
+  answer: 2
+  explanation: "He knew and did not draw it. Readers could take the gap for empty land. In law, too, land was treated as belonging to nobody; Australia’s highest court rejected that idea for Australia in 1992."
 
-- question: "Every map projection necessarily distorts at least one spatial property — area, shape, distance, or direction — because a sphere cannot be perfectly flattened."
+- question: "Each flat map of the whole earth distorts size, shape, distance or direction."
   type: true-false
   answer: true
-  explanation: "This is the fundamental geometric constraint of cartography. Flattening a sphere without tearing or compressing it is mathematically impossible — every projection must make tradeoffs. Mercator preserves angles (useful for navigation) but distorts area. Equal-area projections preserve area but distort shape. There is no perfect projection, only choices about which distortion to accept — and those choices encode values about what matters."
+  explanation: "A round surface cannot be pressed flat without stretching or tearing. Try it with the peel of an orange."
 
-- question: "The choice of map scale is a purely technical decision with no political implications."
+- question: "If a map leaves something out, its maker wanted to deceive."
   type: true-false
   answer: false
-  explanation: "The explainer explicitly addresses this: scale is 'simultaneously a technical parameter and a political choice.' Large-scale maps reveal granular detail — block-by-block demographic variation, informal settlements, fine-grained community structure — that vanishes at national scale. Decisions about scale shape what solutions become thinkable: urban renewal plans made from national-scale maps can miss community structure visible up close; global climate agreements made without local-scale maps can miss who is actually at risk."
+  explanation: "Each map must leave out nearly everything. Ask whether the gap misleads for this use."
 
-- question: "Why is asking 'who made this map and for what purpose' just as important as asking 'is this map accurate'?"
+- question: "Two exact maps of one valley look quite different. How can that be, and what do you ask of each?"
   type: short-answer
-  answer: "Because technical accuracy is only one dimension of how a map can mislead. A map can be geometrically accurate while still omitting populations, using politically loaded place names, applying a projection that inflates certain territories, or framing a scale that makes some problems visible while hiding others. The maker's purpose shapes all these choices — and a map made to justify colonial land seizure and a map made for indigenous rights advocacy might both use accurate coordinates while telling opposite stories about the same territory."
-  explanation: "Critical cartography's central insight is that 'a map that appears objective is always an argument about what matters in space.' Geographic literacy therefore requires reading both the map and the conditions of its production — projection, scale, inclusion, omission, naming, and perspective. Treating a map as a neutral mirror rather than a situated argument is itself a political act."
+  answer: "They show different things for different uses. Ask who made each one, for what, when, and what is missing."
+  explanation: "Exact means that what is shown is in its place. It does not mean that all that matters is shown."
 ```
 
 ## Explainer
 
-You've already learned how the choice of spatial scale shapes what geographic patterns become visible. Maps are the technology that makes spatial representation shareable — but every technical decision in mapmaking is also an interpretive decision, and interpretation is never neutral. Understanding this is the gateway from reading maps to reading maps *critically*.
+Peel an orange and press the peel flat. It tears. No way of pressing helps.
 
-Start with the unavoidable technical constraint: **projection**. A projection is a method of representing Earth's curved surface on a flat plane, and every projection distorts something — area, shape, distance, or direction — because you cannot flatten a sphere without tearing or compressing it. The Mercator projection, standard in Western classrooms for centuries and still the default for many web maps, preserves navigational angles but dramatically exaggerates the size of high-latitude areas. Greenland appears roughly equal in size to Africa on a Mercator map; Africa is actually about fourteen times larger. This wasn't a neutral technical choice — it also placed Europe visually at the center and made it appear large, which aligned conveniently with colonial powers who were the map's primary users and who wanted the world organized around their perspective.
+The earth has the same trouble. A way to put the round globe on flat paper is called a map projection. Each one distorts, or gets wrong, size, shape, distance or direction.
 
-**Critical cartography** examines these choices as political acts rather than neutral conventions. What a map includes defines what exists and matters; what it omits is rendered invisible or marginal. Colonial-era maps of Africa and the Americas frequently depicted vast territories as "terra nullius" — empty land — even when densely populated, providing a cartographic justification for seizure and settlement. Contemporary maps encode political choices too: whether to show contested borders as settled, which place names to use (the colonizer's names or indigenous names), whose infrastructure appears (highways yes; informal settlements often no), and which hazards or resources are emphasized for whose benefit.
+Look at Greenland and Africa.
 
-**Scale** is simultaneously a technical parameter and a political choice. Mapping a neighborhood at large scale reveals granular detail — individual streets, buildings, block-by-block demographic variation — that disappears at national scale. Decisions about which scale to use for which problem shape what solutions become thinkable: urban renewal decisions made from national-scale maps can miss the fine-grained community structure that would be visible up close; global climate agreements made without local-scale vulnerability maps can miss who is actually at risk. Geographic literacy therefore requires asking, of every map: who made this, for what purpose, using what projection and scale, and what has been left off? A map that appears objective is always an argument about what matters in space — and like all arguments, it can be contested.
+On a Mercator map they look about equal. In truth Africa is about fourteen times as large.
+
+Why? Mercator stretches land more and more toward the poles. At 60 degrees north, lengths are doubled, so areas are four times too large.
+
+Was it a mistake? No. Gerardus Mercator made this map in 1569 for sailors. A steady compass heading is a straight line on it.
+
+So use it for steering, and use an equal-area map, one that keeps sizes true, for comparing sizes.
+
+Flattening is only the first trouble. After that the maker chooses. How large an area should the sheet show? What goes in, and what is left out? Which names and borders are used?
+
+A subway plan, for example, leaves out hills and streets, and that is good. Riders only need the lines and stops. A blank on an old map of a continent can mislead, because people lived there and knew their land well.
+
+Names carry choices too. In Australia, “Uluru” is the name of the Anangu people. A surveyor called the rock “Ayers Rock” in 1873.
+
+A border can be a choice too. Where two countries both claim a valley, the border is in dispute. An honest map then uses a dashed line and a note. A map that draws one plain line has taken a side, even if its maker did not mean to.
+
+Some scholars say that each map serves somebody’s interest. Others answer that a map can still be more or less exact. Ask both questions. Is it exact, and what is it for?

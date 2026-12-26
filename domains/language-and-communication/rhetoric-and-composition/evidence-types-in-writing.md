@@ -23,62 +23,86 @@ status: validated
 # Evidence Types in Writing
 
 ## Core Idea
-Writers draw on several categories of evidence — statistics and data, direct quotations, illustrative examples, expert testimony, personal anecdotes, and analogies — each with distinct rhetorical strengths and limitations. Statistics lend empirical weight but can obscure context; quotations preserve an author's exact language but require interpretation; examples make abstractions concrete but may not generalize; expert testimony invokes authority but depends on the expert's relevance. Choosing the right type of evidence for a given claim and audience is itself a rhetorical decision, and strong essays typically layer multiple evidence types to address different dimensions of a claim.
+Evidence comes in kinds: a number, one case, the word of somebody who knows the field, an analogy or the words of a text. Each answers another question: how many, what is it like, who knows or how can I picture it? Each has a weak side, so a number needs “of how many,” and one case is only one. An expert counts in their own field, and an analogy ends somewhere. Choose by the question that your reader will ask.
 
 ## How It's Best Learned
-Catalog the evidence types in a published argument and evaluate which are most persuasive and why. Then revise a draft paragraph by swapping one evidence type for another — replacing a statistic with a narrative example, or an example with expert testimony — to see how the paragraph's persuasive character changes.
+1. Write your claim.
+2. Write the question that a doubting reader will ask first.
+3. Is it “How many?”, “What is it like?”, “Who knows?” or “How can I picture it?”
+4. Look for that kind of evidence.
+5. Write down its weak side and add what helps: “of how many,” “this is one case,” or “she has checked bridges for years.”
+6. Add a second kind that answers another question.
+7. Say after each one what it shows.
+8. Take one piece out. Which question is open again?
+
+If you are stuck, take a newspaper page and write the kind beside each piece of evidence. For practice you may invent, and label it so. In a real essay, use only what you can show. You can do this alone or with any partner.
 
 ## Common Misconceptions
-- Statistics are the strongest form of evidence in all contexts; in narrative or humanistic arguments, a well-chosen example or quotation may be far more persuasive than a number.
-- Personal anecdotes are never appropriate in academic writing; they are inappropriate as sole evidence for general claims, but they can effectively illustrate a phenomenon or establish exigence.
+- “Numbers are the best evidence.” They answer “how many,” but they cannot tell what it is like.
+- “A single case proves nothing.” It shows that something can happen and what it is like, not how often.
+- You may think “An expert is somebody famous.” An expert knows this very field, and a heart surgeon is no expert on paint.
+- “A good comparison proves the point.” It helps you picture it, but whether it is so must be shown another way.
+- “My own experience does not count.” It can show one case, so say that it is one.
 
 ## Questions
 
 ```yaml
-- question: "A student writing about homelessness opens with the statistic: '500,000 people are homeless in the U.S. on any given night.' A classmate suggests opening instead with a brief personal narrative about one person's experience. Why might the narrative be MORE effective as an opening?"
+- question: "A reader asks: “How often does the elevator break down?” Which piece of evidence answers?"
   type: multiple-choice
   options:
-    - "Statistics are only appropriate in scientific writing, not essays about social issues"
-    - "The statistic is likely inaccurate, making the narrative a safer choice"
-    - "The narrative answers 'has this happened to a real person?' and creates human stakes that make readers care before the argument begins"
-    - "Personal narratives are inherently more persuasive than statistics in all contexts"
-  answer: 2
-  explanation: "An essay's opening establishes exigence — why the reader should care. A personal anecdote answers 'has this happened to a real person?' and creates emotional stakes, which is the job an opening typically needs to do. This doesn't make the statistic wrong or inappropriate later in the essay; it makes it the wrong tool for this particular rhetorical moment. Statistics answer 'how widespread?' which is a question readers will want answered after they already care, not before."
+    - "The logbook shows nine times this year."
+    - "Mr. Bell sat in it for an hour."
+    - "An elevator is a street that stands up."
+    - "The inspector knows a lot about elevators."
+  answer: 0
+  explanation: "“How often” asks for a count. The story of Mr. Bell tells what it is like."
 
-- question: "An essayist arguing that social media harms teenagers' mental health supports her claim with only peer-reviewed statistics. Her essay receives feedback that it is 'technically correct but strangely unconvincing.' What is most likely missing?"
+- question: "“A famous heart surgeon says that this paint is the best.” What is weak here?"
   type: multiple-choice
   options:
-    - "More statistics from additional studies to build cumulative empirical weight"
-    - "Expert testimony from therapists confirming the statistics' interpretation"
-    - "Illustrative examples or anecdotes that make the abstract pattern concrete and emotionally real"
-    - "An analogy comparing social media to a more familiar substance addiction"
-  answer: 2
-  explanation: "Statistics establish scale and empirical weight, but they answer 'how widespread?' not 'what does this actually look like?' Without examples or narrative, a pattern remains abstract — the reader understands the claim without feeling it. The missing layer is evidence that makes the statistics concrete. This illustrates the key insight: evidence types complement each other rather than substitute. The misconception is that statistics alone are sufficient because they are 'strongest'; in humanistic and persuasive writing, a well-chosen example may do more persuasive work than a pile of numbers."
+    - "One wall is not enough for a test."
+    - "The surgeon’s field is not paint."
+    - "A surgeon can never be an expert."
+    - "The price of the paint is missing."
+  answer: 1
+  explanation: "The title is real, but it lies in another field. On hearts, the surgeon would be a good witness."
 
-- question: "Expert testimony is most persuasive when the expert's specific area of expertise is directly relevant to the claim being made."
+- question: "“Accidents rose by half” can mean that there was one accident more."
   type: true-false
   answer: true
-  explanation: "Expert testimony borrows credibility from recognized authority — but that authority only transfers within the expert's actual domain. A neuroscientist's testimony about rhetoric, or an economist's opinion on nutritional science, is opinion from outside the relevant field, not expert testimony. The specific domain relevance is what makes the evidence type work. A writer invoking 'a Harvard professor' without verifying the professor's relevant specialty has confused credential with expertise."
+  explanation: "A rise from two to three is a rise by half. Always ask for the numbers behind it."
 
-- question: "Personal anecdotes are seldom appropriate in academic writing because they cannot support general empirical claims."
+- question: "One person’s story can show how often something happens."
   type: true-false
   answer: false
-  explanation: "Personal anecdotes are inappropriate as the sole support for general empirical claims — one person's experience cannot prove universal truth. But they serve legitimate rhetorical functions in academic writing: establishing exigence, making an abstract pattern concrete, or illustrating why a question matters. Strong essays often open with an anecdote and immediately follow with statistical or expert evidence. The misconception overgeneralizes a real limitation (anecdotes can't prove universals) into a blanket prohibition (anecdotes are never appropriate)."
+  explanation: "It can show that something happens and what it is like. “How often” needs a count."
 
-- question: "Why is choosing which type of evidence to use itself a rhetorical decision, rather than simply a practical one?"
+- question: "“Learning is like filling a bucket.” Name one point in which this fits and one in which it breaks."
   type: short-answer
-  answer: "Because different evidence types answer different reader doubts — statistics answer 'how widespread?', anecdotes answer 'has this happened to a real person?', expert testimony answers 'who authoritative agrees?' — and the right choice depends on which doubt your specific audience is most likely to have about your specific claim."
-  explanation: "Evidence effectiveness is relative to audience and claim. A skeptical empiricist needs data; a skeptical humanist may need a well-chosen example; a general audience may need a narrative to care before they'll engage with numbers. Treating evidence selection as purely practical — any evidence counts the same — leads to technically supported but rhetorically ineffective arguments. The discipline of rhetorical analysis begins by asking: what doubt is my reader most likely to have, and which evidence type dissolves exactly that doubt?"
+  answer: "For example: it fits because both take time. It breaks because a bucket only takes in, while a learner asks, forgets and tries things out."
+  explanation: "An analogy is useful up to the point where the two things part."
 ```
 
 ## Explainer
 
-You already understand that claims require support — that writing without evidence remains mere assertion. The next layer is that not all evidence does the same work. Each evidence type addresses a different question a skeptical reader might ask, and choosing poorly means your claim may technically be supported without being believed.
+When you claim something, your reader may doubt it. Evidence answers the doubt, and different kinds answer different doubts.
 
-**Statistics and data** answer the question "how widespread or measurable is this?" They carry the authority of empirical observation and lend precision to claims about scale, frequency, or change over time. But a statistic stripped of context can mislead — a 50% increase sounds dramatic until you learn the base was two cases. **Quotation** answers "what exactly did the source say?" Quoting preserves an author's specific language, which matters when the precise wording is itself the subject of analysis or when paraphrase would blur the meaning. Quotation alone, however, is not interpretation — every quotation needs a sentence before it and after it: context, then the quote, then your reading of what it shows.
+Here is an example with invented facts. Your claim is this: “The crossing at our school is dangerous.”
 
-**Illustrative examples** answer "can you show me one case?" They make abstractions tangible and help readers understand how a principle operates in practice. A well-chosen example can do more persuasive work than a paragraph of abstract reasoning, especially for readers encountering a concept for the first time. The risk is overgeneralization: one vivid example does not prove a universal claim. **Expert testimony** answers "who authoritative agrees?" It invokes credibility borrowed from a recognized specialist, but its strength depends entirely on the expert's relevance to the specific claim. A neuroscientist's testimony about rhetoric is not expert testimony — it is an opinion from someone outside the relevant field.
+Step 1: your reader asks, “Is it really that bad?” You give a number: “In one hour, 17 of 60 cars did not stop.” Its weak side is that this was one hour on one day. So count again on another day.
 
-**Personal anecdote** answers "has this actually happened to a real person?" It creates immediate connection and establishes human stakes, making it effective for introducing a problem or establishing why a reader should care. Its limitation is the same as the example: one person's experience cannot support a general empirical claim. The anecdote builds interest and opens inquiry; it does not close the argument. **Analogy** is different in kind from the others — it does not add new evidence but clarifies the logical structure of a claim by mapping it onto a familiar domain. Analogies can illuminate and persuade, but they can also mislead when the two domains differ in important ways.
+Step 2: the reader asks, “What does that look like?” You give a case: “On Tuesday, Emil had to jump back onto the curb.” This is one boy on one day.
 
-Strong essays don't pick a single evidence type and stay there. They layer: a statistic establishes scale, a quotation locates the problem in an authoritative source, an example makes it concrete, and a brief analogy connects it to what the reader already understands. The decision about which to use where is itself a **rhetorical decision** — it depends on your claim, your audience's expectations, and the kind of doubt you are trying to dissolve. Analyzing evidence choices in published writing trains you to see this architecture clearly before building your own.
+Step 3: the reader asks, “Who says that a light would help?” You give an expert: “The woman who plans the town’s crossings would put one here.” She counts because it is her field. A singer would not.
+
+Step 4: the reader asks, “It is only a few seconds, isn’t it?” You give an analogy: “It is like a stair with one loose step: most days it holds.” This makes your reader see the danger, but it does not measure it.
+
+Step 5 puts them together: number, case and expert. Add the picture only if there is room. After each piece, say what it shows.
+
+Notice what chose each kind. It was your reader’s question, not the kind that you like best. No kind is best for everything.
+
+Two kinds that answer different questions work well side by side. A number tells how often cars fail to stop. A case shows what that means for one child.
+
+When your subject is a poem or a story, the words of the text are the first evidence. Quote them, and say what you see.
+
+For a real crossing, you would need real numbers. Ask the school or the town whether somebody has counted the cars.

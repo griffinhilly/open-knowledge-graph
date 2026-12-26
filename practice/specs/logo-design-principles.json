@@ -1,0 +1,850 @@
+{
+ "topic": "logo-design-principles",
+ "learner": "self",
+ "understand": {
+  "logo": "a logo is a mark by which a group is recognized: a written name (wordmark), its initials (lettermark), a picture or form (symbol), or name and symbol together (combination mark)",
+  "job": "it has to tell this group from others; it does not have to show what the group does, and it cannot say all about it",
+  "work": "it is used large and tiny, in one color, light on dark, on cloth, in stone and on screens; so test it there before you decide",
+  "small": "when a mark shrinks, every line and gap shrinks with it; a line that gets thinner than the pen, the needle or the pixel is lost",
+  "new": "a new group is not known by a symbol alone, so most put the name beside it",
+  "own": "it must be your own: one that looks like the mark of another group misleads people, and may break the law",
+  "rule": "“simple” is a means, not a law: old, rich coats of arms are known too; what counts is whether it is recognized where it is used",
+  "read": "in the web standard, words in a logo have no contrast rule, but weak contrast still shuts readers out; a logo on a page needs its name in words for screen readers"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells the four kinds of logo apart"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "works out what happens to a mark when it is small, one-colored, turned or beside another"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws one idea in three kinds, in black only"
+  },
+  "stress": {
+   "claim": "transfer",
+   "does": "puts a mark through hard places and mends it"
+  }
+ },
+ "errors": {
+  "mixes-up-the-kinds": {
+   "looks": "takes one kind of logo for another",
+   "suggests": "many marks have letters and pictures",
+   "next": "which letters can you read, and is there a picture beside them?"
+  },
+  "slips-with-the-size": {
+   "looks": "works out the small size wrongly",
+   "suggests": "sizes shrink in all parts",
+   "next": "how many times smaller is it?"
+  },
+  "color-does-the-work": {
+   "looks": "relies on color",
+   "suggests": "the sketch looks good in color",
+   "next": "what is left in one color?"
+  },
+  "says-everything": {
+   "looks": "wants the mark to tell the whole story",
+   "suggests": "the group does many things",
+   "next": "would it still be known at a glance?"
+  },
+  "comes-too-near": {
+   "looks": "copies or comes close to another mark",
+   "suggests": "known marks seem to work",
+   "next": "could a hurried person mix them up?"
+  },
+  "makes-a-law-of-it": {
+   "looks": "takes advice for a law",
+   "suggests": "the advice is often repeated",
+   "next": "is there a case where the opposite works?"
+  },
+  "kind-as-w": {
+   "looks": "takes letters or a mark with two parts for the written name alone",
+   "suggests": "there are letters to read",
+   "next": "is each word of the name there, and nothing else?"
+  },
+  "kind-as-l": {
+   "looks": "takes a name or a picture for initials",
+   "suggests": "the name is short, or a drawing looks like a letter",
+   "next": "which letters stand there, and what is the whole name?"
+  },
+  "kind-as-s": {
+   "looks": "overlooks letters, or takes a drawn letter for a picture",
+   "suggests": "a mark is often called a symbol",
+   "next": "could you read anything aloud?"
+  },
+  "kind-as-c": {
+   "looks": "sees a symbol and a name where there is only one of them",
+   "suggests": "a letter can look like a picture, or a picture can stand for the name",
+   "next": "cover one part: is there another one left?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-kind-of-logo",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "w": "wordmark: the name in letters",
+     "l": "lettermark: initials only",
+     "s": "symbol: a picture or a form alone",
+     "c": "combination: symbol and name"
+    },
+    "items": [
+     {
+      "t": "The choir Low Tide writes LOW TIDE in fat, wavy capitals.",
+      "g": "w",
+      "e": {
+       "l": "kind-as-l",
+       "s": "kind-as-s",
+       "c": "kind-as-c"
+      }
+     },
+     {
+      "t": "On the van it says “Pepperfield”, in letters like handwriting.",
+      "g": "w",
+      "e": {
+       "l": "kind-as-l",
+       "s": "kind-as-s",
+       "c": "kind-as-c"
+      }
+     },
+     {
+      "t": "The band Nine is known by the word “nine”, all in small letters.",
+      "g": "w",
+      "e": {
+       "l": "kind-as-l",
+       "s": "kind-as-s",
+       "c": "kind-as-c"
+      }
+     },
+     {
+      "t": "The shop Loop writes its name with two rings for the two o’s: L, ring, ring, p.",
+      "g": "w",
+      "e": {
+       "l": "kind-as-l",
+       "s": "kind-as-s",
+       "c": "kind-as-c"
+      }
+     },
+     {
+      "t": "“Mill & Moss” in thin type, with the “&” in green.",
+      "g": "w",
+      "e": {
+       "l": "kind-as-l",
+       "s": "kind-as-s",
+       "c": "kind-as-c"
+      }
+     },
+     {
+      "t": "The film club Backwards sets its whole name in mirror writing.",
+      "g": "w",
+      "e": {
+       "l": "kind-as-l",
+       "s": "kind-as-s",
+       "c": "kind-as-c"
+      }
+     },
+     {
+      "t": "Cut into the wood above the door: HARBOR BOOKS.",
+      "g": "w",
+      "e": {
+       "l": "kind-as-l",
+       "s": "kind-as-s",
+       "c": "kind-as-c"
+      }
+     },
+     {
+      "t": "“tumble” with a tilted b, on all the shirts of the gym Tumble.",
+      "g": "w",
+      "e": {
+       "l": "kind-as-l",
+       "s": "kind-as-s",
+       "c": "kind-as-c"
+      }
+     },
+     {
+      "t": "Two letters, R and K, in a square. The firm is called Riverside Kites.",
+      "g": "l",
+      "e": {
+       "w": "kind-as-w",
+       "s": "kind-as-s",
+       "c": "kind-as-c"
+      }
+     },
+     {
+      "t": "“N.C.L.” on every wagon of the North Coast Line.",
+      "g": "l",
+      "e": {
+       "w": "kind-as-w",
+       "s": "kind-as-s",
+       "c": "kind-as-c"
+      }
+     },
+     {
+      "t": "The Open Sky School has O, S and S knotted into one another.",
+      "g": "l",
+      "e": {
+       "w": "kind-as-w",
+       "s": "kind-as-s",
+       "c": "kind-as-c"
+      }
+     },
+     {
+      "t": "A large H made of two ladders, for the painters Hanley and Sons.",
+      "g": "l",
+      "e": {
+       "w": "kind-as-w",
+       "s": "kind-as-s",
+       "c": "kind-as-c"
+      }
+     },
+     {
+      "t": "On the cap: “GG”. The team is the Greenford Gulls.",
+      "g": "l",
+      "e": {
+       "w": "kind-as-w",
+       "s": "kind-as-s",
+       "c": "kind-as-c"
+      }
+     },
+     {
+      "t": "A round seal with a T and a V, for Tanner Valley.",
+      "g": "l",
+      "e": {
+       "w": "kind-as-w",
+       "s": "kind-as-s",
+       "c": "kind-as-c"
+      }
+     },
+     {
+      "t": "The bakery Old Oven signs its bread with two O’s.",
+      "g": "l",
+      "e": {
+       "w": "kind-as-w",
+       "s": "kind-as-s",
+       "c": "kind-as-c"
+      }
+     },
+     {
+      "t": "The museum of Port Ellery is “PE” in stripes.",
+      "g": "l",
+      "e": {
+       "w": "kind-as-w",
+       "s": "kind-as-s",
+       "c": "kind-as-c"
+      }
+     },
+     {
+      "t": "A blue whale and nothing else, on the door of the Harbor Museum.",
+      "g": "s",
+      "e": {
+       "w": "kind-as-w",
+       "l": "kind-as-l",
+       "c": "kind-as-c"
+      }
+     },
+     {
+      "t": "Three slanting bars, for the bank Dunmore.",
+      "g": "s",
+      "e": {
+       "w": "kind-as-w",
+       "l": "kind-as-l",
+       "c": "kind-as-c"
+      }
+     },
+     {
+      "t": "The rowing club Tern shows a bird in flight.",
+      "g": "s",
+      "e": {
+       "w": "kind-as-w",
+       "l": "kind-as-l",
+       "c": "kind-as-c"
+      }
+     },
+     {
+      "t": "A circle with a bite of light at the top, for the lamp maker Alba.",
+      "g": "s",
+      "e": {
+       "w": "kind-as-w",
+       "l": "kind-as-l",
+       "c": "kind-as-c"
+      }
+     },
+     {
+      "t": "Just a green leaf on the lid. The name stands inside the box.",
+      "g": "s",
+      "e": {
+       "w": "kind-as-w",
+       "l": "kind-as-l",
+       "c": "kind-as-c"
+      }
+     },
+     {
+      "t": "A paper boat, folded once, is all that the ferry line prints on its flags.",
+      "g": "s",
+      "e": {
+       "w": "kind-as-w",
+       "l": "kind-as-l",
+       "c": "kind-as-c"
+      }
+     },
+     {
+      "t": "The running club Early Birds wears a rising sun on the sleeve.",
+      "g": "s",
+      "e": {
+       "w": "kind-as-w",
+       "l": "kind-as-l",
+       "c": "kind-as-c"
+      }
+     },
+     {
+      "t": "A knot of two ropes on the sail, for a school called Westwind.",
+      "g": "s",
+      "e": {
+       "w": "kind-as-w",
+       "l": "kind-as-l",
+       "c": "kind-as-c"
+      }
+     },
+     {
+      "t": "A fox, and beside it “Foxglove Radio”.",
+      "g": "c",
+      "e": {
+       "w": "kind-as-w",
+       "l": "kind-as-l",
+       "s": "kind-as-s"
+      }
+     },
+     {
+      "t": "Under three waves stands SALTMARSH SWIM CLUB.",
+      "g": "c",
+      "e": {
+       "w": "kind-as-w",
+       "l": "kind-as-l",
+       "s": "kind-as-s"
+      }
+     },
+     {
+      "t": "“Kettle & Co.” with a steaming pot to its left.",
+      "g": "c",
+      "e": {
+       "w": "kind-as-w",
+       "l": "kind-as-l",
+       "s": "kind-as-s"
+      }
+     },
+     {
+      "t": "The tent stands over the words “Camp Juniper”.",
+      "g": "c",
+      "e": {
+       "w": "kind-as-w",
+       "l": "kind-as-l",
+       "s": "kind-as-s"
+      }
+     },
+     {
+      "t": "Half a sun, and below it the word “Matinee”, the name of the theater.",
+      "g": "c",
+      "e": {
+       "w": "kind-as-w",
+       "l": "kind-as-l",
+       "s": "kind-as-s"
+      }
+     },
+     {
+      "t": "Tile and Stone, written out in full under a square of four tiles.",
+      "g": "c",
+      "e": {
+       "w": "kind-as-w",
+       "l": "kind-as-l",
+       "s": "kind-as-s"
+      }
+     },
+     {
+      "t": "A key lies in front of the words “Lantern Locks”.",
+      "g": "c",
+      "e": {
+       "w": "kind-as-w",
+       "l": "kind-as-l",
+       "s": "kind-as-s"
+      }
+     },
+     {
+      "t": "The sign shows a bridge, with “Arch Street Market” below its arch.",
+      "g": "c",
+      "e": {
+       "w": "kind-as-w",
+       "l": "kind-as-l",
+       "s": "kind-as-s"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "will-it-survive",
+   "can": "test",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "survive",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A mark is 96 pixels wide. Its thinnest line is 6 pixels. It is shown 16 pixels wide.",
+      "a": "1 pixel",
+      "no": {
+       "6 pixels": "slips-with-the-size",
+       "2.7 pixels": "slips-with-the-size"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A sketch is 12 cm wide, with a gap of 6 mm. On a pencil the mark is 1 cm wide.",
+      "a": "half a millimeter",
+      "no": {
+       "6 millimeters": "slips-with-the-size",
+       "5 millimeters": "slips-with-the-size"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A needle can stitch no line thinner than 1 mm. The mark on the cap is 5 cm wide; the sketch is 20 cm wide.",
+      "a": "4 mm",
+      "no": {
+       "1 mm": "slips-with-the-size",
+       "15 mm": "slips-with-the-size"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "■□■□■\n■■■■■\n■□■□■\n\n■■■■■\n■■■■■\n■■■■■",
+      "a": "the gaps",
+      "no": {
+       "the size": "slips-with-the-size",
+       "the outer edge": "slips-with-the-size"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "□□■□□\n□■■■□\n■■■■■",
+      "a": "the same",
+      "no": {
+       "upside down": "slips-with-the-size",
+       "pointing to the left": "slips-with-the-size"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "■■■■□\n■□□□□\n■■■□□\n■□□□□\n■■■■□",
+      "a": "like an E that faces left",
+      "no": {
+       "just like the E from outside": "slips-with-the-size",
+       "like an E lying on its back": "slips-with-the-size"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "■■■\n□□■\n□□■\n\nTurned by half a turn:\n■□□\n■□□\n■■■",
+      "a": "Upside down it is another form.",
+      "no": {
+       "It has fewer squares when turned.": "slips-with-the-size",
+       "It gets smaller when it is turned.": "slips-with-the-size"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Red half, green half, both equally dark. The mark is copied in black and white.",
+      "a": "one gray shape",
+      "no": {
+       "a black half and a white half": "color-does-the-work",
+       "two clear halves, side by side": "color-does-the-work"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A mark needs four colors to be known. The town prints its bus tickets in black.",
+      "a": "change the form so that black will do",
+      "no": {
+       "print the colors’ names beside it": "color-does-the-work",
+       "ask riders to imagine the colors": "color-does-the-work"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Yellow mark on white paper: contrast about 1.1 to 1.\nYellow mark on black: about 19.6 to 1.",
+      "a": "Use yellow on dark ground only.",
+      "no": {
+       "Use yellow on white, only larger.": "color-does-the-work",
+       "Never use yellow for anything.": "makes-a-law-of-it"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A new bakery with no customers yet shows only a spiral on its sign.",
+      "a": "not even that it is a bakery",
+      "no": {
+       "the name, for a spiral is easy to say": "says-everything",
+       "that it is open early": "says-everything"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“Our logo must show the bus, the lake, the school, our 40 years and our kindness.”",
+      "a": "Choose one thing people can recall.",
+      "no": {
+       "Take a wider sign for all five.": "says-everything",
+       "Make each of the five smaller.": "says-everything"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A tailor uses a round mark. A second tailor in the same street now has nearly the same one.",
+      "a": "Customers may take one for the other.",
+      "no": {
+       "Round forms are only for bakers.": "makes-a-law-of-it",
+       "The street gets too colorful.": "color-does-the-work"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“Just take the famous one and change a corner. Then everyone will trust us.”",
+      "a": "It borrows trust that others have earned.",
+      "no": {
+       "One corner is too little; change two.": "comes-too-near",
+       "Famous marks are always badly drawn.": "makes-a-law-of-it"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You have drawn a mark and want to know whether one like it exists.",
+      "a": "look at the marks of similar groups",
+      "no": {
+       "trust that nobody had the same idea": "comes-too-near",
+       "ask only your best friend": "comes-too-near"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Test: people see the mark for 5 seconds. A day later they draw it from memory.\nEight of ten draw the bent handle.",
+      "a": "The bent handle sticks.",
+      "no": {
+       "All ten like the mark.": "says-everything",
+       "The mark needs more parts.": "says-everything"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "In the same test nine of ten leave out the little stars.",
+      "a": "the mark without the stars",
+      "no": {
+       "more stars, so that they are noticed": "says-everything",
+       "a smaller mark with the same stars": "slips-with-the-size"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“All good logos are simple.” An old town uses a shield with a lion, a gate and seven keys, and all know it.",
+      "a": "Simple is good advice, but no law.",
+      "no": {
+       "The shield is a bad logo after all.": "makes-a-law-of-it",
+       "Seven keys are the right number.": "makes-a-law-of-it"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A coat of arms with a lion and seven keys must fit on a tiny app sign.",
+      "a": "They use one part of it.",
+      "no": {
+       "They keep all of it, only paler.": "says-everything",
+       "They give up the app.": "makes-a-law-of-it"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The word “minimum” is set in very thin, tight letters as a wordmark.",
+      "a": "a row of strokes",
+      "no": {
+       "a clear word, as it is long": "says-everything",
+       "seven round letters": "mixes-up-the-kinds"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A name of 27 letters must stand on the side of a pen.",
+      "a": "initials",
+      "no": {
+       "the full name in capitals": "mixes-up-the-kinds",
+       "the name twice": "says-everything"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "On a web page the logo is a picture. A program reads the page aloud to a blind visitor.",
+      "a": "the name of the group in words",
+      "no": {
+       "a list of all its colors": "color-does-the-work",
+       "the size in pixels": "slips-with-the-size"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Ten designs for one club. A member says: “Number 4, because blue is my favorite color.”",
+      "a": "“Number 4 can still be read on the caps.”",
+      "no": {
+       "“Number 4 is what I would have drawn.”": "color-does-the-work",
+       "“Number 4 has the most blue in it.”": "color-does-the-work"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The mark: a white bird on a dark ground. It shall be embossed: pressed into leather, with no color at all.",
+      "a": "the edge between high and low",
+      "no": {
+       "the white of the bird": "color-does-the-work",
+       "the dark of the ground": "color-does-the-work"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Version A: name and symbol side by side, 6 to 1.\nVersion B: symbol above the name, 1 to 1.",
+      "a": "B for the square, A for the front",
+      "no": {
+       "A for the square, B for the front": "slips-with-the-size",
+       "A for both, since one form is enough": "makes-a-law-of-it"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A soft shadow and a shine make the mark look like glass. The stamp maker calls.",
+      "a": "a version with flat areas",
+      "no": {
+       "a version with more shine": "color-does-the-work",
+       "a version in two sizes of glass": "slips-with-the-size"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A river club has used its heron for 30 years. The new head wants a new mark “because I am new”.",
+      "a": "what people have learned to recognize",
+      "no": {
+       "the river, which needs its heron": "says-everything",
+       "the right to have a mark at all": "makes-a-law-of-it"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A health tea has a mark with a cross, like the sign of a hospital. It is ordinary tea.",
+      "a": "It promises care that is not there.",
+      "no": {
+       "A cross is hard to print small.": "slips-with-the-size",
+       "Tea should have a round mark.": "makes-a-law-of-it"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Printed in one color, 5 mm wide:\nA: a ring with one gap.\nB: a ship with 12 ropes.",
+      "a": "A",
+      "no": {
+       "B, as ships are well known": "says-everything",
+       "neither, as 5 mm is too small for all": "makes-a-law-of-it"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "□■■■□\n■□□□■\n■□□□■\n■□□□■\n□■■■□\n\n□■■■□\n■□□□■\n■□□□□\n■□□□■\n□■■■□",
+      "a": "1",
+      "no": {
+       "3": "slips-with-the-size",
+       "5": "slips-with-the-size"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-idea-three-kinds",
+   "can": "draw",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "“Night Bus”, a library on wheels"
+     },
+     {
+      "g": "“Second Row”, a theater club for shy people"
+     },
+     {
+      "g": "“Mudlark”, people who clean the river bank"
+     },
+     {
+      "g": "“Seven Hills Radio”, a station run by students"
+     }
+    ]
+   },
+   "materials": "paper, pencil, one black pen",
+   "setup": "made-up group: {g}",
+   "ask": "write one sentence: by what should people know them again? | sketch twelve tiny marks in ten minutes, each as large as a thumbnail, black only | look for one idea you can say in one line, such as “a moon as the wheel of a bus” | draw this idea three times: as the written name, as initials, as a symbol with the name | say for each where it would work best: pen, shirt, sign, app | lay them away; draw the best one from memory tomorrow: what has your hand left out?",
+   "watch": [
+    {
+     "see": "all three tell different ideas",
+     "means": "then you have three clubs",
+     "next": "Take one idea and change only the kind."
+    },
+    {
+     "see": "the idea takes three sentences to explain",
+     "means": "it holds too much",
+     "next": "Which part would people draw from memory?"
+    },
+    {
+     "see": "it reminds you of a mark you know",
+     "means": "that happens quickly with simple forms",
+     "next": "Change the form itself, not only a corner."
+    }
+   ],
+   "safety": "Made-up groups only. Do not copy or change the mark of a real one."
+  },
+  {
+   "id": "the-hard-places",
+   "can": "stress",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "a teapot with a leaf on it"
+     },
+     {
+      "m": "a tent under three stars"
+     },
+     {
+      "m": "a snail whose shell is a clock"
+     }
+    ]
+   },
+   "materials": "paper, black pen, ruler, a mirror that hangs on the wall",
+   "setup": "mark: {m}",
+   "ask": "draw it 12 centimeters wide, in black only | draw it again 3 centimeters wide, then 1 centimeter, with the same pen | circle each place where lines run together or vanish | turn it round: white on black; do not just change the pen, but fill the ground | look at it in a mirror and upside down: what else could it be? | leave out what failed: draw a second version with fewer and thicker parts | go through the same places again | write which part you could never leave out",
+   "watch": [
+    {
+     "see": "the small one is only a dark spot",
+     "means": "the gaps closed first",
+     "next": "Make each gap at least as wide as your line."
+    },
+    {
+     "see": "white on black looks thicker or thinner",
+     "means": "the eye and the ink both play a part",
+     "next": "Adjust it until the two look alike to you."
+    },
+    {
+     "see": "nothing had to change",
+     "means": "then the places were not hard enough",
+     "next": "Try 5 millimeters."
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what the group stands for": "branding-and-identity-design",
+  "small signs for actions": "icon-and-symbol-design",
+  "moods of color and form": "emotional-tone-and-visual-personality"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Logo (opened: name, initials, abstract and pictorial forms; heavy lines and solid shapes for small sizes)",
+  "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html (opened: words in a logo have no contrast rule)",
+  "sizes and squares counted by script; contrast from the WCAG formula"
+ ],
+ "lines": {
+  "kind": "All groups here are made up. Which kind of logo do they use?",
+  "kind.w": "You can read the name in full, and there is no picture beside it.",
+  "kind.l": "You see only first letters. Whoever does not know the group cannot read its name.",
+  "kind.s": "No letter of the name can be read. It must be learned before it says who it is.",
+  "kind.c": "A form and the name stand together. One day each may be used without the other.",
+  "survive.i1": "How thick is that line now?",
+  "survive.i1.why": "96 divided by 16 is 6. So everything gets six times smaller, and 6 divided by 6 is 1.",
+  "survive.i2": "How wide is the gap on the pencil?",
+  "survive.i2.why": "It is 12 times smaller, and 6 divided by 12 is 0.5.",
+  "survive.i3": "How thick must the thinnest line of the sketch be?",
+  "survive.i3.why": "The cap is four times smaller. So the sketch needs lines four times as thick.",
+  "survive.i4": "At the top the mark, below the same mark after a bad print. What has been lost?",
+  "survive.i4.why": "Ink ran into the four white squares. Wider gaps would have helped.",
+  "survive.i5": "What does this mark look like in a mirror?",
+  "survive.i5.why": "Left half and right half are alike. That is handy on a glass door, which is read from both sides.",
+  "survive.i6": "This E is the mark on a glass door. How does it look from inside?",
+  "survive.i6.why": "Glass turns left and right round. For a letter, a second sign on the inside helps.",
+  "survive.i7": "The mark is printed on a round coaster. What should the maker know?",
+  "survive.i7.why": "Both have five squares, but one hangs down and the other stands. On a round thing no side is up.",
+  "survive.i8": "What comes out of the copier?",
+  "survive.i8.why": "Only light and dark are left. A gap between the halves would save the form.",
+  "survive.i9": "What is the best cure?",
+  "survive.i9.why": "Color may be added where it can be had. The form has to stand without it.",
+  "survive.i10": "A club loves its yellow. What should its rules say?",
+  "survive.i10.why": "On white it nearly vanishes at any size. On dark ground it is as clear as can be.",
+  "survive.i11": "What can people passing by learn from it?",
+  "survive.i11.why": "A symbol has to be learned. Until then the name helps.",
+  "survive.i12": "What do you answer?",
+  "survive.i12.why": "A page can tell the rest. A mark only has to be known again.",
+  "survive.i13": "What is the real trouble?",
+  "survive.i13.why": "A mark is there to tell two groups apart. If it does not, it misleads.",
+  "survive.i14": "What is wrong with that?",
+  "survive.i14.why": "People would be misled. It can also break the law.",
+  "survive.i15": "What do you do?",
+  "survive.i15.why": "Two people often find the same simple form. Look first at groups that do the same as yours.",
+  "survive.i16": "What do you know now?",
+  "survive.i16.why": "Drawing shows what they kept, not whether they like it.",
+  "survive.i17": "What would you try?",
+  "survive.i17.why": "What nobody keeps can perhaps go. Test the version without them.",
+  "survive.i18": "What does this case show?",
+  "survive.i18.why": "After so many years people know it. For a new club that must fit on a pen, simple is still the easier way.",
+  "survive.i19": "What do many towns do in such a case?",
+  "survive.i19.why": "The lion’s head or one key can stand for the whole.",
+  "survive.i20": "What will readers see?",
+  "survive.i20.why": "m, i, n and u are all made of upright strokes. More room between the letters helps.",
+  "survive.i21": "Which kind of mark helps here?",
+  "survive.i21.why": "A lettermark is short. The full name can stand where there is room.",
+  "survive.i22": "What must the picture carry?",
+  "survive.i22.why": "Otherwise the visitor hears only “image” and does not know where they are.",
+  "survive.i23": "Which reason would help more?",
+  "survive.i23.why": "It names a place of use and what happens there. A favorite color says something about the member.",
+  "survive.i24": "What carries the form then?",
+  "survive.i24.why": "Only light and shade at the edge remain. A clear outline works, soft shading does not.",
+  "survive.i25": "Which one for a square app sign, and which for a long shop front?",
+  "survive.i25.why": "A square is 1 to 1, and a shop front is long. Two fixed versions save each printer from making a third one.",
+  "survive.i26": "What does the stamp maker ask for?",
+  "survive.i26.why": "A stamp prints ink or no ink. It knows no shades.",
+  "survive.i27": "What would be lost?",
+  "survive.i27.why": "A change can be right, but it needs a reason that is worth 30 years of learning.",
+  "survive.i28": "What is the trouble?",
+  "survive.i28.why": "People may think that doctors stand behind it. A mark can mislead without one word.",
+  "survive.i29": "Which is more likely to be known again?",
+  "survive.i29.why": "Twelve ropes in 5 mm are far finer than a pen line. One gap in a ring stays visible.",
+  "survive.i30": "Two clubs use these marks, O and C. How many squares tell them apart?",
+  "survive.i30.why": "Only the square in the middle of the right edge. On a tiny sign the two clubs will be mixed up."
+ }
+}

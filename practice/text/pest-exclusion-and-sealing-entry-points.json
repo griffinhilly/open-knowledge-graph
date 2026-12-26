@@ -1,0 +1,237 @@
+{
+ "title": "Keeping pests out",
+ "intro": "You are learning how animals get in, what closes a hole, and which openings must stay free.",
+ "errors": {
+  "judges-by-the-eye": {
+   "means": "You may think such a small hole does not matter, since a mouse looks bigger than a pencil.",
+   "next": "Hold a pencil to it."
+  },
+  "soft-stuff-will-do": {
+   "means": "You may close it with something that can be gnawed, since it looks shut.",
+   "next": "Ask yourself: could teeth get through?"
+  },
+  "closes-what-must-breathe": {
+   "means": "You may close a vent or a way out for water, since it looks like any hole.",
+   "next": "Ask yourself: what comes out of here: air, water or exhaust?"
+  },
+  "shuts-them-in": {
+   "means": "You may close the hole while something is inside, since speed seems good.",
+   "next": "Ask yourself: who may be behind it?"
+  },
+  "goes-near-it-alone": {
+   "means": "You may want to touch, sweep or chase, since you want to help.",
+   "next": "Step back and tell a grown-up."
+  },
+  "holes-are-all": {
+   "means": "You may forget food and water, since the hole is where they come in.",
+   "next": "Ask yourself: why do they want to come in?"
+  },
+  "took-it-for-pst-m": {
+   "means": "You may pack metal in because metal stops teeth.",
+   "next": "Ask yourself: does it have to open, breathe or drain?"
+  },
+  "took-it-for-pst-d": {
+   "means": "You may use a strip or screen because it closes without shutting for good.",
+   "next": "Ask yourself: does anything open here, or is it a plain hole?"
+  },
+  "took-it-for-pst-f": {
+   "means": "You may leave it free because being careful with openings is right.",
+   "next": "Ask yourself: does something really have to get out here?"
+  },
+  "took-it-for-pst-a": {
+   "means": "You may think of an animal inside because holes and animals belong together.",
+   "next": "Ask yourself: is there a sign of one, such as noise or droppings?"
+  }
+ },
+ "tasks": {
+  "which-kind-of-closing": {
+   "title": "Which kind of closing?",
+   "about": "This checks that you can match an opening with the right way to close it, or not."
+  },
+  "think-like-a-mouse": {
+   "title": "Think like a mouse",
+   "about": "This checks that you can reason about size, material, order and safety."
+  },
+  "mouse-on-a-floor-plan": {
+   "title": "A mouse on a floor plan",
+   "materials": "Paper, a pencil and a ruler",
+   "setup": "The home: {home}\nFindings:\n{finds}",
+   "say": "Draw the home from above and number the findings.\nHold each size against a pencil, ¼ inch. Could a mouse pass?\nBeside each, write: metal and seal, strip or screen, keep free, or first the animal.\nWrite who does it. Droppings, animals, wires, gas and ladders are not your jobs.\nWhat in the kitchen or yard invites them? Write two changes that cost nothing.\nCompare with this answer:\n{key}\nWhat would you check four weeks later?",
+   "watch": [
+    {
+     "see": "If you closed all of them the same way:",
+     "means": "Each place has its own job.",
+     "next": "Ask what opens, breathes or drips."
+    },
+    {
+     "see": "If you closed an opening that has to stay free:",
+     "means": "Look at what comes out of it.",
+     "next": "Write “keep free” in red."
+    },
+    {
+     "see": "If you found something at home while drawing:",
+     "means": "You have good eyes.",
+     "next": "Do not touch it. Show it to a grown-up."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.\nBats, wasps, mice, rats, nests and droppings: you never touch, sweep or chase them. Tell a grown-up. After any contact with a bat, alive or dead, a grown-up calls a doctor or the health department.\nBait, traps and sprays are for grown-ups, by the label, in their own container, locked up. Swallowed, breathed in, on skin or in an eye: call Poison Help 1-800-222-1222 at once; 911 if somebody collapses, has a seizure, has trouble breathing or cannot be woken.\nNever seal a vent or an air opening of a furnace, water heater or fireplace. Working CO alarms on every floor.\nNothing, not mesh and not foam, goes over or into a dryer vent, a flue, a chimney or an air opening for a flame. It could start a fire or keep carbon monoxide in the home.",
+   "values": {
+    "a small house with a garage": "a small house with a garage",
+    "1: ring of ⅜ inch around the tap pipe; 2: garage rubber torn; 3: dryer flap stuck open; 4: bird seed in a paper bag": "1: a ring of ⅜ inch around the tap pipe.\n2: the garage door rubber is torn.\n3: the dryer flap is stuck open.\n4: bird seed in a paper bag.",
+    "metal and seal; new rubber; keep free, new flap; seed into a tin with a lid": "1: metal and seal.\n2: new rubber.\n3: keep free and fit a new flap.\n4: seed into a tin with a lid.",
+    "an apartment on the second floor": "an apartment on the second floor",
+    "1: gap of ½ inch around the sink pipes; 2: slit under the door to the hall; 3: air grille in the bathroom; 4: trash without a lid": "1: a gap of ½ inch around the sink pipes.\n2: a slit under the door to the hall.\n3: an air grille in the bathroom.\n4: trash without a lid.",
+    "metal and seal, through the landlord; door sweep; keep free; a lid": "1: metal and seal, through the landlord.\n2: a door sweep.\n3: keep free.\n4: a lid.",
+    "an old farmhouse": "an old farmhouse",
+    "1: scratching above the ceiling and a gap at the gutter; 2: hole of 1 inch in the pantry; 3: furnace grille; 4: firewood at the wall": "1: scratching above the ceiling and a gap at the gutter.\n2: a hole of 1 inch in the pantry.\n3: the furnace grille.\n4: firewood at the wall.",
+    "first the animal, a professional; metal and seal; keep free; move the wood": "1: first the animal, with a professional.\n2: metal and seal.\n3: keep free.\n4: move the wood.",
+    "a school kitchen": "a school kitchen",
+    "1: screen with a tear; 2: old cable hole of ¼ inch; 3: droppings under a shelf; 4: crumbs under the bread table": "1: a screen with a tear.\n2: an old cable hole of ¼ inch.\n3: droppings under a shelf.\n4: crumbs under the bread table.",
+    "a mobile home": "a mobile home",
+    "1: torn mesh in the skirt, ½ inch holes; 2: gap at the water line, ⅛ inch; 3: water heater’s vent; 4: dripping tap outside": "1: torn mesh in the skirt, with ½ inch holes.\n2: a gap of ⅛ inch at the water line.\n3: the water heater’s vent.\n4: a dripping tap outside.",
+    "new ¼-inch mesh; too small for a mouse, seal against insects; keep free; mend the tap": "1: new wire mesh of ¼ inch, which keeps mice out.\n2: too small for a mouse, so seal it against insects.\n3: keep free.\n4: mend the tap.",
+    "new screen; metal and seal, since ¼ inch is enough for a mouse; do not touch, tell the caretaker; sweep where there are no droppings": "1: a new screen.\n2: metal and seal, since ¼ inch is enough for a mouse.\n3: do not touch, tell the caretaker.\n4: sweep where there are no droppings."
+   }
+  },
+  "in-which-order": {
+   "title": "In which order?",
+   "materials": "Slips of paper and a pencil",
+   "setup": "The case: {case}\nSomebody’s order: {order}",
+   "say": "Write each step on a slip.\nWhich step can hurt an animal or people if it comes too early?\nLay your own order.\nWrite “because” between two slips.\nWhat is the sign that the last step may begin?\nCompare with this answer:\n{key}\nWrite a friendly, clear note of four lines to the person who made the first order.",
+   "watch": [
+    {
+     "see": "If closing comes first in your order:",
+     "means": "Somebody may be behind it.",
+     "next": "Put listening and looking before."
+    },
+    {
+     "see": "If the alarm is at the end:",
+     "means": "Then the danger comes before the warning.",
+     "next": "Put it first."
+    },
+    {
+     "see": "If you gave yourself the step with the animal:",
+     "means": "That is for a professional.",
+     "next": "Write “tell” on your slip."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.\nBats, wasps, mice, rats, nests and droppings: you never touch, sweep or chase them. Tell a grown-up. After any contact with a bat, alive or dead, a grown-up calls a doctor or the health department.",
+   "values": {
+    "a squirrel in the attic": "a squirrel in the attic",
+    "close the gap, put food away, call somebody, listen for noise": "close the gap, put food away, call somebody, listen for noise",
+    "listen, call a professional, animal out, close the gap with metal, trim the branch, check": "Listen, call a professional, get the animal out.\nClose the gap with metal, trim the branch and check.",
+    "mice in the kitchen wall": "mice in the kitchen wall",
+    "foam, foam, clean up, look for holes": "foam, foam, clean up, look for holes",
+    "bats under the roof in June": "bats under the roof in June",
+    "mesh today, look in August whether they are gone": "mesh today, look in August whether they are gone",
+    "nobody touches them, a wildlife professional, wait until the young ones fly, a one-way way out, then close": "Nobody touches them.\nA wildlife professional waits until the young ones fly.\nThen a one-way way out, and then closing.",
+    "an old basement with a gas furnace, holes everywhere": "an old basement with a gas furnace, with holes everywhere",
+    "close all holes in one weekend, buy an alarm later": "close all holes in one weekend, buy an alarm later",
+    "alarm first, a professional marks what stays free, then metal and seal for the rest": "The alarm comes first.\nA professional marks what stays free.\nThen metal and seal for the rest.",
+    "ants along the window every spring": "ants along the window every spring",
+    "spray, spray again, wipe the counter": "spray, spray again, wipe the counter",
+    "wipe the trail and the counter, find the crack, seal it in dry weather; spray is hardly needed and never yours": "Wipe the trail and the counter.\nFind the crack and seal it in dry weather.\nSpray is hardly needed and never your job.",
+    "tell a grown-up, look for holes, food into tins, a grown-up or professional closes the holes with metal and seal and in the same days catches those inside, check for four weeks": "Tell a grown-up, look for holes, put food into tins.\nA grown-up or professional closes the holes with metal and seal.\nIn the same days they catch those inside.\nCheck for four weeks."
+   }
+  }
+ },
+ "lines": {
+  "pst.m": "It can stay shut for good.",
+  "pst.d": "It has to open, or let air in.",
+  "pst.f": "Exhaust or water has to get out.",
+  "pst.a": "Somebody may be inside.",
+  "pst.r1": "The pipe never moves.",
+  "pst.r2": "It serves nobody now.",
+  "pst.r3": "Wide enough for a mouse.",
+  "pst.r4": "Nothing opens there.",
+  "pst.r5": "Plain wood, plain hole.",
+  "pst.r6": "Left over from the last kitchen.",
+  "pst.r7": "Mesh and cement hold there.",
+  "pst.r8": "The drain itself stays as it is.",
+  "pst.r9": "It has to swing.",
+  "pst.r10": "It goes up and down each day.",
+  "pst.r11": "That window is open all summer.",
+  "pst.r12": "It slides in a track.",
+  "pst.r13": "It has to be lifted now and then.",
+  "pst.r14": "The cat needs it.",
+  "pst.r15": "Both halves open.",
+  "pst.r16": "The attic needs its air. Wire mesh of ¼ inch lets it in and keeps mice out.",
+  "pst.r17": "Mesh would catch lint and can start a fire.",
+  "pst.r18": "Exhaust; a professional checks the cap.",
+  "pst.r19": "The wall drains and dries through them, so nobody plugs them.",
+  "pst.r20": "The flame takes its air from there.",
+  "pst.r21": "It drips all summer.",
+  "pst.r22": "It has to stay open. Only a chimney sweep puts a proper cap on it.",
+  "pst.r23": "Damp air has to leave; the flap can be renewed.",
+  "pst.r24": "It is its exhaust.",
+  "pst.r25": "Whoever scratches is still in there.",
+  "pst.r26": "Bats; a wildlife professional, and never in the weeks with young ones.",
+  "pst.r27": "It lives there at the moment.",
+  "pst.r28": "Closed in, they find a way into the rooms.",
+  "pst.r29": "A nest is being built.",
+  "pst.r30": "Step back; a grown-up calls animal control.",
+  "pst.r31": "The gap is also its way out.",
+  "pst.r32": "It may have young ones up there.",
+  "pst": "What does this place need? Tap one. Then tap the check mark.",
+  "mse.i1": "Can a mouse get in? Tap one. Then tap the check mark.",
+  "mse.i1.why": "A hole ¼ inch wide is enough.",
+  "mse.i2": "What happens to somebody who believes that? Tap one. Then tap the check mark.",
+  "mse.i2.why": "A pencil’s width is enough, and a quarter is nearly four times as wide.",
+  "mse.i3": "What had been missing? Tap one. Then tap the check mark.",
+  "mse.i3.why": "Teeth go through foam.",
+  "mse.i4": "What does the seal around it do? Tap one. Then tap the check mark.",
+  "mse.i4.why": "Otherwise it is pulled out.",
+  "mse.i5": "What draws animals here? Tap one. Then tap the check mark.",
+  "mse.i5.why": "Closing holes and tidying up belong together.",
+  "mse.i6": "What do you say? Tap one. Then tap the check mark.",
+  "mse.i6.why": "Doors open each day, and insects need hardly any gap.",
+  "mse.i7": "What is wrong with that? Tap one. Then tap the check mark.",
+  "mse.i7.why": "A new flap that shuts by itself; a professional checks the duct.",
+  "mse.i8": "What do you do first? Tap one. Then tap the check mark.",
+  "mse.i8.why": "Then a professional finds the closed vent.",
+  "mse.i9": "What is wrong with closing it now? Tap one. Then tap the check mark.",
+  "mse.i9.why": "It may die there or gnaw its way into a room.",
+  "mse.i10": "What do you do? Tap one. Then tap the check mark.",
+  "mse.i10.why": "Bats can carry rabies, and a bite can be too small to see. After any contact, or a bat in a room with somebody asleep, a grown-up calls a doctor at once.",
+  "mse.i11": "What do you do? Tap one. Then tap the check mark.",
+  "mse.i11.why": "Dust from droppings can make people ill; a grown-up wets them first.",
+  "mse.i12": "What is your part? Tap one. Then tap the check mark.",
+  "mse.i12.why": "A professional or a grown-up deals with it.",
+  "mse.i13": "What might they be? Tap one. Then tap the check mark.",
+  "mse.i13.why": "Bait can look like candy. Touched or swallowed: call Poison Help, 1-800-222-1222, at once.",
+  "mse.i14": "What closes it so that the door still opens? Tap one. Then tap the check mark.",
+  "mse.i14.why": "It moves with the door.",
+  "mse.i15": "What gets through? Tap one. Then tap the check mark.",
+  "mse.i15.why": "A mouse needs only ¼ inch, and these holes are twice as wide.",
+  "mse.i16": "What still gets through? Tap one. Then tap the check mark.",
+  "mse.i16.why": "“¼-inch mesh” is measured from wire to wire. The wire takes up room, so its holes are a little smaller, and mice stay out. The attic can still breathe.",
+  "mse.i17": "What did you find? Tap one. Then tap the check mark.",
+  "mse.i17.why": "Mark it on the plan.",
+  "mse.i18": "Why do it again? Tap one. Then tap the check mark.",
+  "mse.i18.why": "Two looks find more than one.",
+  "mse.i19": "How many rolls? Tap one. Then tap the check mark.",
+  "mse.i19.why": "6 × 2 = 12 inches. One roll has only 9, so it takes two.",
+  "mse.i20": "What is easy to change? Tap one. Then tap the check mark.",
+  "mse.i20.why": "Piles are shelter and a ladder.",
+  "mse.i21": "What does that have to do with animals? Tap one. Then tap the check mark.",
+  "mse.i21.why": "A grown-up or a tree service trims them.",
+  "mse.i22": "What does it help with? Tap one. Then tap the check mark.",
+  "mse.i22.why": "Nothing can hide there.",
+  "mse.i23": "What else is needed? Tap one. Then tap the check mark.",
+  "mse.i23.why": "They walk along pipes from flat to flat.",
+  "mse.i24": "What is a good first step? Tap one. Then tap the check mark.",
+  "mse.i24.why": "The gas line is close; the owner has to act.",
+  "mse.i25": "What do you ask? Tap one. Then tap the check mark.",
+  "mse.i25.why": "A promise without a test is only a promise.",
+  "mse.i26": "Why wait? Tap one. Then tap the check mark.",
+  "mse.i26.why": "They would die inside; many places protect them by law.",
+  "mse.i27": "What do you do? Tap one. Then tap the check mark.",
+  "mse.i27.why": "Mice climb well, and ladders are for grown-ups.",
+  "mse.i28": "Who should know? Tap one. Then tap the check mark.",
+  "mse.i28.why": "Insects may be eating the wood.",
+  "mse.i29": "What does that suggest? Tap one. Then tap the check mark.",
+  "mse.i29.why": "A check after the work is part of the work.",
+  "mse.i30": "What is true? Tap one. Then tap the check mark.",
+  "mse.i30.why": "Metal first, or metal mesh with cement."
+ }
+}

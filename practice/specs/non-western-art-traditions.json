@@ -1,0 +1,902 @@
+{
+ "topic": "non-western-art-traditions",
+ "learner": "self",
+ "understand": {
+  "name": "“non-Western” says only what something is not; it comes from a European view; name peoples, places and dates",
+  "change": "every tradition has a history, with new forms, quarrels and names",
+  "yardstick": "to judge by one tradition’s goals makes the others look like failed tries",
+  "own": "many traditions have their own words for good work, such as Xie He’s six points",
+  "both": "ideas went both ways between Europe, Asia and Africa",
+  "taken": "some works were taken by force; the label should say it",
+  "unknown": "“artist unknown” often means that nobody wrote the name down"
+ },
+ "can": {
+  "label": {
+   "claim": "recognize",
+   "does": "sees what a label sentence does to a work, and writes a better one"
+  },
+  "terms": {
+   "claim": "explain",
+   "does": "asks what the makers looked for and what a claim rests on"
+  },
+  "try": {
+   "claim": "produce",
+   "does": "judges own work by a measure from another tradition"
+  }
+ },
+ "errors": {
+  "suspects-a-fair-sentence": {
+   "looks": "finds a fault where facts are given",
+   "suggests": "the topic makes one careful",
+   "next": "does it say who, where, when or what for?"
+  },
+  "overlooks-the-yardstick": {
+   "looks": "does not see that Europe is the measure",
+   "suggests": "the sentence sounds like praise",
+   "next": "would you say this about a French work?"
+  },
+  "overlooks-the-stopped-clock": {
+   "looks": "does not notice that change is left out",
+   "suggests": "“always” sounds respectful",
+   "next": "is there a date?"
+  },
+  "yardstick-or-clock": {
+   "looks": "mixes up two faults",
+   "suggests": "both make a people small",
+   "next": "does it compare with Europe, or leave out time?"
+  },
+  "makes-up-a-story": {
+   "looks": "adds something without support",
+   "suggests": "it could be so",
+   "next": "where does it say so?"
+  },
+  "misreads-the-word": {
+   "looks": "takes a word for more than it says",
+   "suggests": "it is used every day",
+   "next": "what does the word itself tell?"
+  },
+  "beside-the-question": {
+   "looks": "picks something true that does not answer",
+   "suggests": "it is about the same thing",
+   "next": "read the question again"
+  },
+  "fits-already": {
+   "looks": "picks a belief that the fact does not trouble",
+   "suggests": "it is about the same thing",
+   "next": "which belief would be surprised?"
+  },
+  "overlooks-a-given-fact": {
+   "looks": "misses a fact in the text",
+   "suggests": "there are several",
+   "next": "read it again"
+  },
+  "against-the-facts": {
+   "looks": "picks what the text contradicts",
+   "suggests": "it sounds familiar",
+   "next": "hold it against the text"
+  },
+  "trusts-the-traveler": {
+   "looks": "believes an outsider because he was there",
+   "suggests": "he sounds sure",
+   "next": "what could he know, and what did he expect?"
+  },
+  "stops-the-clock": {
+   "looks": "thinks that only the oldest form is real",
+   "suggests": "old things feel more real",
+   "next": "did not each form once start as something new?"
+  },
+  "says-too-much": {
+   "looks": "makes a rule out of one case",
+   "suggests": "it is short",
+   "next": "all, or some?"
+  },
+  "own-code-first": {
+   "looks": "judges by one’s own habits",
+   "suggests": "they feel like common sense",
+   "next": "what do the makers say?"
+  },
+  "one-way-street": {
+   "looks": "sees one side as giver only",
+   "suggests": "one direction is told more often",
+   "next": "who learned from whom, each time?"
+  },
+  "trusts-the-count": {
+   "looks": "takes the amount of pages or words for worth",
+   "suggests": "more looks more important",
+   "next": "who decided how much to write?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-the-label-does",
+   "can": "label",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "label",
+    "groups": {
+     "n": "gives facts about makers and times",
+     "e": "measures by Europe",
+     "t": "acts as if time stood still"
+    },
+    "items": [
+     {
+      "t": "Carved by Olowe of Ise, about 1910 to 1914, for the palace at Ikere in Nigeria.",
+      "g": "n",
+      "e": {
+       "e": "suspects-a-fair-sentence",
+       "t": "suspects-a-fair-sentence"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Maria Martinez formed this black jar at San Ildefonso Pueblo. Her husband Julian painted it.",
+      "g": "n",
+      "e": {
+       "e": "suspects-a-fair-sentence",
+       "t": "suspects-a-fair-sentence"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "From about 1880 the railroad brought new wool and dyes. Diné weavers tried out new patterns.",
+      "g": "n",
+      "e": {
+       "e": "suspects-a-fair-sentence",
+       "t": "suspects-a-fair-sentence"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Cast in Benin City in the 1500s for the palace of the Oba. British troops took it in 1897.",
+      "g": "n",
+      "e": {
+       "e": "suspects-a-fair-sentence",
+       "t": "suspects-a-fair-sentence"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The painter Guo Xi signed and dated this scroll in 1072.",
+      "g": "n",
+      "e": {
+       "e": "suspects-a-fair-sentence",
+       "t": "suspects-a-fair-sentence"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "In the 1760s Edo printers learned to line up ten or more blocks for one color print.",
+      "g": "n",
+      "e": {
+       "e": "suspects-a-fair-sentence",
+       "t": "suspects-a-fair-sentence"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The name of the potter is not known. The jar was made on the north coast of Peru, about 500.",
+      "g": "n",
+      "e": {
+       "e": "suspects-a-fair-sentence",
+       "t": "suspects-a-fair-sentence"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Basawan drew this scene for Emperor Akbar. Another painter filled in the colors.",
+      "g": "n",
+      "e": {
+       "e": "suspects-a-fair-sentence",
+       "t": "suspects-a-fair-sentence"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The elders of Papunya painted on boards from 1971 on. They left out what outsiders should not see.",
+      "g": "n",
+      "e": {
+       "e": "suspects-a-fair-sentence",
+       "t": "suspects-a-fair-sentence"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A weaver in Bonwire made this kente. It was worn at a chief’s feast in 1960.",
+      "g": "n",
+      "e": {
+       "e": "suspects-a-fair-sentence",
+       "t": "suspects-a-fair-sentence"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "This African head is so fine that it could almost be Greek.",
+      "g": "e",
+      "e": {
+       "n": "overlooks-the-yardstick",
+       "t": "yardstick-or-clock"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The painter had not yet discovered correct perspective.",
+      "g": "e",
+      "e": {
+       "n": "overlooks-the-yardstick",
+       "t": "yardstick-or-clock"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Hokusai was the Rembrandt of Japan.",
+      "g": "e",
+      "e": {
+       "n": "overlooks-the-yardstick",
+       "t": "yardstick-or-clock"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "For a work from outside Europe, the carving is amazingly skillful.",
+      "g": "e",
+      "e": {
+       "n": "overlooks-the-yardstick",
+       "t": "yardstick-or-clock"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "These masks matter because Picasso saw them.",
+      "g": "e",
+      "e": {
+       "n": "overlooks-the-yardstick",
+       "t": "yardstick-or-clock"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The figures lack the lifelike muscles that a sculptor in Florence would give them.",
+      "g": "e",
+      "e": {
+       "n": "overlooks-the-yardstick",
+       "t": "yardstick-or-clock"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "At last the Mughal painters learned to shade like real artists.",
+      "g": "e",
+      "e": {
+       "n": "overlooks-the-yardstick",
+       "t": "yardstick-or-clock"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The scroll is only ink. It has not reached the stage of oil painting.",
+      "g": "e",
+      "e": {
+       "n": "overlooks-the-yardstick",
+       "t": "yardstick-or-clock"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The bronze casting is as good as anything from a Renaissance workshop, and that makes it art.",
+      "g": "e",
+      "e": {
+       "n": "overlooks-the-yardstick",
+       "t": "yardstick-or-clock"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The potter had no wheel, so the jar is a first step toward real pottery.",
+      "g": "e",
+      "e": {
+       "n": "overlooks-the-yardstick",
+       "t": "yardstick-or-clock"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The tribe has always carved such figures, and always will.",
+      "g": "t",
+      "e": {
+       "n": "overlooks-the-stopped-clock",
+       "e": "yardstick-or-clock"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Here lives an ancient art, untouched by history.",
+      "g": "t",
+      "e": {
+       "n": "overlooks-the-stopped-clock",
+       "e": "yardstick-or-clock"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The weaver’s hands follow the same pattern as in the dawn of time.",
+      "g": "t",
+      "e": {
+       "n": "overlooks-the-stopped-clock",
+       "e": "yardstick-or-clock"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "This is what the African makes. He carves as his fathers did.",
+      "g": "t",
+      "e": {
+       "n": "overlooks-the-stopped-clock",
+       "e": "yardstick-or-clock"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Desert people paint dots, as they did thousands of years ago.",
+      "g": "t",
+      "e": {
+       "n": "overlooks-the-stopped-clock",
+       "e": "yardstick-or-clock"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Chinese painting stayed as it was from the first dynasty to the last.",
+      "g": "t",
+      "e": {
+       "n": "overlooks-the-stopped-clock",
+       "e": "yardstick-or-clock"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A mask, Africa. Date: traditional.",
+      "g": "t",
+      "e": {
+       "n": "overlooks-the-stopped-clock",
+       "e": "yardstick-or-clock"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The Maya, a vanished people, left these pots behind.",
+      "g": "t",
+      "e": {
+       "n": "overlooks-the-stopped-clock",
+       "e": "yardstick-or-clock"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "In the village nothing changes, and so its art needs no dates.",
+      "g": "t",
+      "e": {
+       "n": "overlooks-the-stopped-clock",
+       "e": "yardstick-or-clock"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "These pots come from a simple people who live outside of time.",
+      "g": "t",
+      "e": {
+       "n": "overlooks-the-stopped-clock",
+       "e": "yardstick-or-clock"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "on-its-own-terms",
+   "can": "terms",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "ask": "terms",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A gallery has rooms for France, Italy and Spain, and one room called “Non-Western Art”.",
+      "a": "It says only what the art is not.",
+      "no": {
+       "It is a name that people in China chose.": "makes-up-a-story",
+       "It means that the art is from the east.": "misreads-the-word"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The word “non-Western” is still used for school courses.",
+      "a": "say that it is a makeshift, then name peoples and dates",
+      "no": {
+       "use it on each label, since it covers all the rest": "misreads-the-word",
+       "pretend that nobody has ever used the word": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Chinese scholar painters judged a bamboo picture by the life in its brush lines.",
+      "a": "what the painters themselves looked for",
+      "no": {
+       "that the paper has turned yellow with age": "beside-the-question",
+       "that bamboo has no leaves in winter": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Xie He wrote six points for judging paintings around the year 500. The first is a kind of life or spirit.",
+      "a": "“Only Europe thought about what makes art good.”",
+      "no": {
+       "“Chinese painters used brushes and ink on silk.”": "beside-the-question",
+       "“People argued about pictures in many places.”": "fits-already"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Dong Qichang divided painters into a Northern and a Southern school. He liked the Southern one better.",
+      "a": "as the view of one painter with a favorite",
+      "no": {
+       "as a map of where each painter was born": "misreads-the-word",
+       "as a neutral list that takes no side": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Olowe of Ise carved doors and posts for several kings. One of his doors went to London in 1924.",
+      "a": "that African carvers were nameless",
+      "no": {
+       "that kings in Africa had palaces": "fits-already",
+       "that doors were carved from wood": "fits-already"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A mask has the label “artist unknown”.",
+      "a": "that the collector did not write the name down",
+      "no": {
+       "that the people had no word for a carver": "makes-up-a-story",
+       "that the mask was made by nobody in particular": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The Benin plaques were taken in a British attack in 1897. Some museums have given pieces back, others have not.",
+      "a": "how it was taken, and who asks for it",
+      "no": {
+       "only its height, its weight and its metal": "overlooks-a-given-fact",
+       "that it was a gift from the Oba": "against-the-facts"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A scholar of 1900 thought that Benin’s casters had learned from the Portuguese. Casting there is older than their arrival.",
+      "a": "He did not expect such skill in Africa.",
+      "no": {
+       "He had found a letter by a Portuguese caster.": "makes-up-a-story",
+       "He knew that the casting was older.": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Heads of copper alloy from Ife look very lifelike. A German traveler claimed about 1910 that Greeks had made such works.",
+      "a": "that a wish can beat the evidence",
+      "no": {
+       "that Greeks had a colony in Nigeria": "trusts-the-traveler",
+       "that lifelike heads are always Greek": "overlooks-the-yardstick"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Kente cloth is worn on great days. Many patterns have names and sayings.",
+      "a": "who wears it, when, and what its name says",
+      "no": {
+       "how many colors there are in the cloth": "beside-the-question",
+       "that it is made from long, narrow strips": "beside-the-question"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Diné weavers changed their rugs for buyers from the railroad after 1880. A dealer says: “So these are not real Navajo rugs.”",
+      "a": "Traditions stay alive by changing.",
+      "no": {
+       "Right, only the oldest one is real.": "stops-the-clock",
+       "Rugs cannot belong to any people.": "says-too-much"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Aboriginal art goes back tens of thousands of years. Acrylic paintings with fields of dots began in the desert in the 1970s.",
+      "a": "It is an old culture with new forms.",
+      "no": {
+       "The dots have always been painted on canvas.": "stops-the-clock",
+       "The old culture ended in the 1970s.": "against-the-facts"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Some desert painters covered secret signs with dots before a picture was sold.",
+      "a": "that not everything is meant for them",
+      "no": {
+       "that the painters had made some mistakes": "own-code-first",
+       "that the picture has no meaning at all": "own-code-first"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Moche potters in Peru shaped jars like the heads of certain men, some of them shown at several ages.",
+      "a": "the idea that portraits belong to Europe",
+      "no": {
+       "the idea that people in Peru made pottery": "against-the-facts",
+       "the idea that a jar can hold a drink": "beside-the-question"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Inca masons fitted huge stones without mortar. Most houses were built of rough stones or mud bricks.",
+      "a": "The finest walls were kept for special places.",
+      "no": {
+       "All Inca walls fit without the smallest gap.": "says-too-much",
+       "The Inca built with mud bricks only.": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Hokusai used perspective from Dutch pictures and a blue pigment from Europe. Later, painters in Paris learned from him.",
+      "a": "a road with traffic both ways",
+      "no": {
+       "a teacher in Europe and his pupils": "one-way-street",
+       "two houses without any doors": "against-the-facts"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A Mughal painter used European shading in one figure and flat gold in the sky.",
+      "a": "He chose what suited each part.",
+      "no": {
+       "He forgot to shade the sky.": "overlooks-the-yardstick",
+       "He could not finish the work.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Garima Gospels: painted books in an Ethiopian monastery, made between about 330 and 650.",
+      "a": "that its early books all come from Europe",
+      "no": {
+       "that Christians had gospels at all": "beside-the-question",
+       "that monks lived in monasteries": "beside-the-question"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A book has 500 pages on Europe and 20 on “the rest”.",
+      "a": "nothing; it tells about the book",
+      "no": {
+       "that there was not much of it": "trusts-the-count",
+       "that it was not studied anywhere": "says-too-much"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "An Oba’s head from Benin and a bust of a French king stand side by side.",
+      "a": "What did each one do at its court?",
+      "no": {
+       "Which one is closer to a photo?": "overlooks-the-yardstick",
+       "Which one would cost more today?": "beside-the-question"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A film shows “the African style” with one drum and one zebra pattern.",
+      "a": "to ask: which people, where and when?",
+      "no": {
+       "to add a second zebra and a lion": "own-code-first",
+       "to make the drum a little louder": "own-code-first"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Paris painters of 1907 took ideas from African masks. They seldom asked who had made them, or why.",
+      "a": "They learned much and gave little credit.",
+      "no": {
+       "They owed nothing to anybody else.": "overlooks-a-given-fact",
+       "They made the masks famous, so it is even.": "one-way-street"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The word “primitive” was used for this art for a long time.",
+      "a": "It ranks people from low to high.",
+      "no": {
+       "It is too hard for visitors to spell.": "makes-up-a-story",
+       "It means the same as “very old”.": "misreads-the-word"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A Tlingit weaver makes a dancing blanket. She learned from an older weaver, and she adds a sign of her own time.",
+      "a": "a tradition",
+      "no": {
+       "a copy": "stops-the-clock",
+       "a break with the past": "stops-the-clock"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You want to know what a Yoruba carving meant. You have a travel book of 1890 and an essay by a Yoruba scholar.",
+      "a": "read both, and ask what each writer could know",
+      "no": {
+       "read only the older one, for old is true": "trusts-the-traveler",
+       "read neither, for all writers have a view": "says-too-much"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“To respect a tradition, one must never criticize anything in it.”",
+      "a": "People inside it argue all the time.",
+      "no": {
+       "Outsiders are always right about it.": "one-way-street",
+       "Traditions have no opinions in them.": "stops-the-clock"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Tocapu are small squares full of patterns on Inca cloth. Scholars do not agree on what they mean.",
+      "a": "“Their meaning is not certain.”",
+      "no": {
+       "“They are pure decoration.”": "says-too-much",
+       "“They are an alphabet.”": "says-too-much"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A class makes a wall: “Art of the World”. Europe hangs in the middle, everything else round the edge.",
+      "a": "that Europe is the center",
+      "no": {
+       "that the wall is too small": "beside-the-question",
+       "that the art is all from one year": "misreads-the-word"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two pots, one from Greece, one from Peru. The label for Greece names the painter, the gods and the feast. The label for Peru says “pot, clay”.",
+      "a": "the amount of work put into the labels",
+      "no": {
+       "the skill of the two potters": "trusts-the-count",
+       "the age of the two pots": "makes-up-a-story"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "relabel",
+   "can": "label",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "“Mask, Africa, traditional. Primitive but powerful.”"
+     },
+     {
+      "b": "“Rug by Indians. Such patterns have always been woven.”"
+     },
+     {
+      "b": "“Japanese print. The artist did not know shading.”"
+     },
+     {
+      "b": "“Pot by a vanished people.”"
+     }
+    ]
+   },
+   "materials": "the online collection of a museum, paper, pencil",
+   "setup": "a bad label from an old shelf: {b}",
+   "ask": "underline the words that rank, or that stop the clock | find a real object of this kind in the collection and open its page | write down the people, the place, the date, the maker if known, and the use | write a new label with four sentences | add one sentence on how the object came to the museum, or write that the page does not say",
+   "watch": [
+    {
+     "see": "the new label only sounds kinder",
+     "means": "the bad word is gone, but nothing took its place",
+     "next": "which fact could stand there?"
+    },
+    {
+     "see": "maker “unknown”",
+     "means": "nobody wrote the name down",
+     "next": "write: “The collector did not record the name.” if the page says so"
+    },
+    {
+     "see": "you found five peoples in one “Africa”",
+     "means": "that is the point",
+     "next": "choose one, and name the town or region"
+    }
+   ],
+   "safety": "stay on the museum’s own pages"
+  },
+  {
+   "id": "own-words-of-an-art",
+   "can": "try",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "life in the brush line (a point from Chinese painting)",
+      "d": "one stalk of grass, with a soft brush and thin black paint, in ten strokes"
+     },
+     {
+      "q": "a pattern with a saying (as in kente cloth)",
+      "d": "four paper strips with a pattern of your own, set side by side"
+     },
+     {
+      "q": "one color print from several blocks (as in Edo)",
+      "d": "a leaf in three colors, each printed from its own piece of cardboard"
+     }
+    ]
+   },
+   "materials": "paper, brush, water, washable paint, scissors, cardboard",
+   "setup": "try this measure: {q}. Make: {d}",
+   "ask": "make three tries | judge them by this measure alone, not by “does it look real?” | mark the best one and say why, in the words of this measure | write what you noticed that you had not seen before | write one line on where the measure comes from",
+   "watch": [
+    {
+     "see": "you judge by likeness after all",
+     "means": "it is the habit you know",
+     "next": "say the measure aloud before you look"
+    },
+    {
+     "see": "you copy a pattern that belongs to someone",
+     "means": "it looks good",
+     "next": "invent your own; keep the idea, not the sign"
+    },
+    {
+     "see": "all three tries look alike",
+     "means": "you were careful",
+     "next": "change speed or pressure on purpose"
+    }
+   ],
+   "safety": "use washable paint; cut away from your hand"
+  }
+ ],
+ "left_out": {
+  "works of the same years side by side": "concurrent-art-movements-comparison",
+  "signs of faith": "religious-imagery-in-artistic-tradition"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Olowe_of_Ise",
+  "https://en.wikipedia.org/wiki/Maria_Martinez",
+  "https://en.wikipedia.org/wiki/Navajo_weaving",
+  "https://en.wikipedia.org/wiki/Benin_Bronzes",
+  "https://en.wikipedia.org/wiki/Benin_Expedition_of_1897",
+  "https://en.wikipedia.org/wiki/Bronze_Head_from_Ife",
+  "https://en.wikipedia.org/wiki/Kente_cloth",
+  "https://en.wikipedia.org/wiki/Papunya_Tula",
+  "https://en.wikipedia.org/wiki/Indigenous_Australian_art",
+  "https://en.wikipedia.org/wiki/Moche_portrait_vessel",
+  "https://en.wikipedia.org/wiki/Inca_architecture",
+  "https://en.wikipedia.org/wiki/Tocapu",
+  "https://en.wikipedia.org/wiki/Six_principles_of_Chinese_painting",
+  "https://en.wikipedia.org/wiki/Dong_Qichang",
+  "https://en.wikipedia.org/wiki/Literati_painting",
+  "https://en.wikipedia.org/wiki/Ukiyo-e",
+  "https://en.wikipedia.org/wiki/Hokusai",
+  "https://en.wikipedia.org/wiki/Mughal_painting",
+  "https://en.wikipedia.org/wiki/Ethiopian_art",
+  "https://en.wikipedia.org/wiki/Primitivism"
+ ],
+ "lines": {
+  "label": "A sentence from a museum label. What does it do?",
+  "label.n": "It tells who, where, when or what for.",
+  "label.e": "European art is the yardstick here.",
+  "label.t": "It leaves out change, as if a people had no history.",
+  "label.r1": "Name, place, time and patron are given.",
+  "label.r2": "Both makers are named, with their place.",
+  "label.r3": "It names a time and a change.",
+  "label.r4": "It gives the origin and tells how it left.",
+  "label.r5": "Name and year stand on the work itself.",
+  "label.r6": "It tells what changed, when and where.",
+  "label.r7": "It says honestly what is known and what is not.",
+  "label.r8": "It shows how work was shared at the court.",
+  "label.r9": "Place, time and the makers’ own choice are named.",
+  "label.r10": "Place, year and use are given.",
+  "label.r11": "Greece is used as the top mark.",
+  "label.r12": "“Correct” means here: as in Italy.",
+  "label.r13": "He is made great by a European name.",
+  "label.r14": "The surprise shows what was expected.",
+  "label.r15": "Their worth is tied to a painter in Paris.",
+  "label.r16": "It lists what is missing if you wish for Florence.",
+  "label.r17": "Shading in the European way is made the goal.",
+  "label.r18": "Oil painting is treated as the next step up.",
+  "label.r19": "It is allowed to be art only after this test.",
+  "label.r20": "It takes one way of making as the only full one.",
+  "label.r21": "“Always” wipes out every change.",
+  "label.r22": "No art is untouched by history.",
+  "label.r23": "Patterns have dates and makers like anything else.",
+  "label.r24": "A whole continent becomes one man without a date.",
+  "label.r25": "Dot paintings on boards and canvas began in the 1970s.",
+  "label.r26": "There were schools, quarrels and new starts.",
+  "label.r27": "“Traditional” is not a date.",
+  "label.r28": "Maya people are alive today.",
+  "label.r29": "Nobody asked when things changed.",
+  "label.r30": "Nobody lives outside of time.",
+  "terms.i1": "What is odd about this last name?",
+  "terms.i1.why": "China, Peru and Nigeria have little in common except that they are not Europe. Name the place.",
+  "terms.i2": "What is a fair way to handle it?",
+  "terms.i2.why": "The word comes from Europe’s view of the world. You can use it and still go past it.",
+  "terms.i3": "A visitor says: “The leaves are not green.” What was missed?",
+  "terms.i3.why": "Black ink can show pressure, speed and the painter’s learning.",
+  "terms.i4": "Which belief does this correct?",
+  "terms.i4.why": "His list was discussed in China for over a thousand years.",
+  "terms.i5": "How should you use his division?",
+  "terms.i5.why": "The names do not even tell where the painters lived.",
+  "terms.i6": "Which old idea does his name correct?",
+  "terms.i6.why": "Collectors often did not ask. People at home knew who had carved a door.",
+  "terms.i7": "What may this really mean?",
+  "terms.i7.why": "“Unknown to us” is more honest than “unknown”.",
+  "terms.i8": "What belongs on the label of such a piece?",
+  "terms.i8.why": "The history of the object goes on after it was made.",
+  "terms.i9": "What had shaped his mistake?",
+  "terms.i9.why": "The guess fitted what many Europeans believed at that time.",
+  "terms.i10": "What does his claim teach us?",
+  "terms.i10.why": "He could not believe that Yoruba artists had made them. They had, long before he came.",
+  "terms.i11": "What does a photo of the pattern leave out?",
+  "terms.i11.why": "Cloth like this speaks when it is worn.",
+  "terms.i12": "What is the best reply?",
+  "terms.i12.why": "The weavers chose what to take up. Italian painters worked for buyers as well.",
+  "terms.i13": "Which sentence is right?",
+  "terms.i13.why": "Both parts are true, and one does not cancel the other.",
+  "terms.i14": "What should a viewer accept?",
+  "terms.i14.why": "The makers decide what they share. You can still enjoy the picture.",
+  "terms.i15": "What does this speak against?",
+  "terms.i15.why": "The jars are over a thousand years old. We do not know the men’s names.",
+  "terms.i16": "How should a book put this?",
+  "terms.i16.why": "“All Inca walls fit perfectly” is as wrong as “they had no skill”.",
+  "terms.i17": "Which image fits best?",
+  "terms.i17.why": "Nobody in this story stayed untouched, and nobody only took.",
+  "terms.i18": "What is the fairest reading?",
+  "terms.i18.why": "A painter who can shade and does not shade has made a choice.",
+  "terms.i19": "Which idea of Christian art do they widen?",
+  "terms.i19.why": "They are among the oldest painted gospels in the world.",
+  "terms.i20": "What does this tell you about the art of “the rest”?",
+  "terms.i20.why": "The number of pages shows a choice made by the authors.",
+  "terms.i21": "Which question helps to compare them fairly?",
+  "terms.i21.why": "You can ask both the same thing. Neither one is the yardstick for the other.",
+  "terms.i22": "What is the simplest correction?",
+  "terms.i22.why": "Africa has over fifty countries and thousands of kinds of art.",
+  "terms.i23": "What is a fair sentence?",
+  "terms.i23.why": "You can value the paintings and still name what was left out.",
+  "terms.i24": "Why do museums drop it?",
+  "terms.i24.why": "It said more about those who used it. Name the makers and the time.",
+  "terms.i25": "What is this?",
+  "terms.i25.why": "Learning and adding go together. Every living art works like this.",
+  "terms.i26": "How do you use the two?",
+  "terms.i26.why": "The scholar knows the language. The old book may record what was lost since then.",
+  "terms.i27": "What speaks against this?",
+  "terms.i27.why": "Respect means knowing the arguments, not keeping silent.",
+  "terms.i28": "What do you write?",
+  "terms.i28.why": "They may be signs of rank, families or something else. Say what is open.",
+  "terms.i29": "What does the wall say without words?",
+  "terms.i29.why": "A map puts something in the middle, and that is a choice.",
+  "terms.i30": "What is unequal here?",
+  "terms.i30.why": "Research decides what we can say. The gap is not in the pots."
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "title": "Glazing: layers you can see through",
+ "intro": "You are learning to lay thin color over dry color, so that both show. You learn what each layer does to the light.",
+ "errors": {
+  "thick-is-see-through": {
+   "means": "You may expect thick paint to be see-through, because the color itself is called see-through.",
+   "next": "Ask yourself: could you read a word through it?"
+  },
+  "layers-make-lighter": {
+   "means": "You may expect a new layer to lighten a place, because light colors look bright in the box.",
+   "next": "Ask yourself: how often does the light pass the color?"
+  },
+  "does-not-wait": {
+   "means": "You may be painting on before the layer is dry, because the top looks dry.",
+   "next": "Ask yourself: is the shine gone? is it still cool to the touch?"
+  },
+  "repairs-with-glazes": {
+   "means": "You may want to hide a mistake with see-through color, because a new layer looks like a fresh start.",
+   "next": "Ask yourself: what can be seen through it?"
+  },
+  "unsafe-stuff": {
+   "means": "You may reach for mediums, thinners or oil because a book says that glazes need them.",
+   "next": "Ask yourself: what does water alone do?"
+  },
+  "below-as-s": {
+   "means": "You may think that it shows and stays, because a thin new layer often leaves it so.",
+   "next": "Ask yourself: could you read a word through it? was all dry?"
+  },
+  "below-as-h": {
+   "means": "You may think that it is hidden, because something lies over it.",
+   "next": "Ask yourself: does any light come back from it?"
+  },
+  "below-as-d": {
+   "means": "You may think that it gets stirred up, because paint seems wet by nature.",
+   "next": "Ask yourself: was it dry, and did the brush only stroke?"
+  }
+ },
+ "tasks": {
+  "what-happens-below": {
+   "title": "What happens below?",
+   "about": "This checks that you can tell what a new layer does to the one below."
+  },
+  "light-layers-and-waiting": {
+   "title": "Light, layers and waiting",
+   "about": "This checks that you can think through light, order and drying."
+  },
+  "a-chart-of-layers": {
+   "title": "A chart of layers",
+   "materials": "white cardboard, ruler, pencil, {m}",
+   "setup": "A chart of crossed stripes",
+   "say": "Draw a square of 4 by 4 boxes, each 2 cm. First direction: one stripe of each color from left to right. Let them dry. Pencils and tissue need no waiting. Second direction: the same four colors from top to bottom, thin, one stroke each. Bet first: which box will be darkest, and which one green? Compare. Write into three boxes what you see, with your own names for the colors. Find two boxes with the same two colors in the other order. Are they alike?",
+   "watch": [
+    {
+     "see": "If the stripes smear where they cross.",
+     "means": "The first ones were wet.",
+     "next": "Wait longer; the paper must not feel cool."
+    },
+    {
+     "see": "If the upper stripe hides the lower one.",
+     "means": "Too thick.",
+     "next": "More water, or press less."
+    },
+    {
+     "see": "If all boxes look brown.",
+     "means": "The colors are too dark.",
+     "next": "Use a paler mix."
+    }
+   ],
+   "safety": "Paint only with the AP seal, the words “conforms to ASTM D4236” and no warning on the label. Paint is not for eating. Cover cuts first.\nNever put the brush in your mouth or shape its tip with your lips.\nPut paint water in a wide, marked jar that nobody drinks from. Keep food and drinks off the table, and pour the water away right after.\nWash your hands with soap and water, never with thinner.\nUse no solvent or thinner at all, also none that is “odorless”. Use no powder pigments and no spray. Stir in no gels or other mediums, only water.\nReal oil paint is not used on this card, also not the kind that mixes with water.\nFor tissue paper: use a glue stick only, and sit at the table to cut with blunt scissors."
+  },
+  "the-ladder": {
+   "title": "The ladder",
+   "materials": "white cardboard, one color, {m}",
+   "setup": "One color, five steps",
+   "say": "Draw five boxes in a row, with a word in pencil in each. Lay layer 1 over all five and let it dry. Lay layer 2 over boxes 2 to 5 and let it dry. Then layer 3 over 3 to 5, layer 4 over 4 and 5, and layer 5 over the last one. From which box on can you no longer read the word? Between which two boxes is the step largest? Now use it: draw a hill, a wood and a rock in one color with one, three and five layers. Leave the moon free.",
+   "watch": [
+    {
+     "see": "If the steps are alike from box 3 on.",
+     "means": "The color is nearly full.",
+     "next": "Begin paler, and you get more steps."
+    },
+    {
+     "see": "If the paper gets rough.",
+     "means": "Too much water and rubbing.",
+     "next": "One stroke per layer, and wait."
+    },
+    {
+     "see": "If the moon is gray.",
+     "means": "It got a layer by mistake.",
+     "next": "Draw a line around what stays free."
+    }
+   ],
+   "safety": "Paint only with the AP seal, the words “conforms to ASTM D4236” and no warning on the label. Paint is not for eating. Cover cuts first.\nNever put the brush in your mouth or shape its tip with your lips.\nPut paint water in a wide, marked jar that nobody drinks from. Keep food and drinks off the table, and pour the water away right after.\nWash your hands with soap and water, never with thinner.\nUse no solvent or thinner at all, also none that is “odorless”. Use no powder pigments and no spray. Stir in no gels or other mediums, only water.\nReal oil paint is not used on this card, also not the kind that mixes with water."
+  }
+ },
+ "lines": {
+  "below": "What happens to the layer below? Tap one. Then tap the check mark.",
+  "below.s": "It is dry, and what comes over it is thin and see-through. Both can be seen.",
+  "below.h": "It lies there untouched, but nothing of it can be seen.",
+  "below.d": "It was wet or was loosened. It smears, runs or comes off.",
+  "layers.i1": "How much of it reaches your eye? Tap one. Then tap the check mark.",
+  "layers.i1.why": "Half of a half, for the light passes the film twice.",
+  "layers.i2": "How much comes back to your eye? Tap one. Then tap the check mark.",
+  "layers.i2.why": "Four passes: half, quarter, eighth, sixteenth. That is why many layers get dark so soon.",
+  "layers.i3": "Which layer makes it lighter? Tap one. Then tap the check mark.",
+  "layers.i3.why": "Each one takes some more light. Only opaque light paint or a new start would help.",
+  "layers.i4": "What do you do? Tap one. Then tap the check mark.",
+  "layers.i4.why": "The paper sends back the most light. Plan the light places before the first stroke.",
+  "layers.i5": "What do you lay over the dry yellow? Tap one. Then tap the check mark.",
+  "layers.i5.why": "Through the blue you still see the yellow, and both together look green. Thick blue would only be blue.",
+  "layers.i6": "What do you do with this finding? Tap one. Then tap the check mark.",
+  "layers.i6.why": "The order can matter, for paints are not equally see-through. Your chart knows it for your paints.",
+  "layers.i7": "How many see-through layers hide it? Tap one. Then tap the check mark.",
+  "layers.i7.why": "See-through color hides nothing. Mend the drawing before the first layer.",
+  "layers.i8": "What has Kim overlooked? Tap one. Then tap the check mark.",
+  "layers.i8.why": "Even cola looks nearly black in a deep glass and pale brown in a thin film.",
+  "layers.i9": "How long does it take until all three are dry? Tap one. Then tap the check mark.",
+  "layers.i9.why": "Three times 5 to paint and three times 20 to dry.",
+  "layers.i10": "How do you save time without painting on wet color? Tap one. Then tap the check mark.",
+  "layers.i10.why": "While one dries you work on another. The three drying times run side by side.",
+  "layers.i11": "What does that mean? Tap one. Then tap the check mark.",
+  "layers.i11.why": "Water that dries off cools the paper. Wait until it feels like the empty edge.",
+  "layers.i12": "Which one is more likely to come off? Tap one. Then tap the check mark.",
+  "layers.i12.why": "Water can loosen dry watercolor again. Dry acrylic has turned into a film that holds.",
+  "layers.i13": "What do you do? Tap one. Then tap the check mark.",
+  "layers.i13.why": "Thin washes work on paper with water alone. Mediums and thinners are for trained grown-ups.",
+  "layers.i14": "Why do you not copy this at home? Tap one. Then tap the check mark.",
+  "layers.i14.why": "Such cloths can heat up by themselves. The same idea of layers works with water and paper.",
+  "layers.i15": "What has happened? Tap one. Then tap the check mark.",
+  "layers.i15.why": "What one color lets through, the next one holds back. In the end little is left.",
+  "layers.i16": "What is a careful way? Tap one. Then tap the check mark.",
+  "layers.i16.why": "You stop when it is deep enough. A thick layer can no longer be made paler.",
+  "layers.i17": "What do you see? Tap one. Then tap the check mark.",
+  "layers.i17.why": "Light and dark show through the red. That is the use of doing the tones first.",
+  "layers.i18": "What can be said for certain? Tap one. Then tap the check mark.",
+  "layers.i18.why": "They may look different, as layers let the paper shine through. Which is nicer is up to the viewer.",
+  "layers.i19": "Why may the writing look greenish? Tap one. Then tap the check mark.",
+  "layers.i19.why": "Paper is a layer, too. On blue paper the same pen looks different again.",
+  "layers.i20": "What fits this wish? Tap one. Then tap the check mark.",
+  "layers.i20.why": "The scene stays readable, and all colors move a little toward orange. Try it on a scrap first.",
+  "layers.i21": "What about the orange layer there? Tap one. Then tap the check mark.",
+  "layers.i21.why": "What has no layer over it stays lighter than all the rest, and so it seems to shine.",
+  "layers.i22": "What went wrong? Tap one. Then tap the check mark.",
+  "layers.i22.why": "Begin with light strokes, and leave room for the later layers.",
+  "layers.i23": "What is the cheapest way to find out? Tap one. Then tap the check mark.",
+  "layers.i23.why": "A layer cannot be taken back. The scrap can be thrown away.",
+  "layers.i24": "How many boxes are there? Tap one. Then tap the check mark.",
+  "layers.i24.why": "4 times 4. Four of them have the same color twice.",
+  "layers.i25": "What do you expect in this box? Tap one. Then tap the check mark.",
+  "layers.i25.why": "Two layers of one color take more light than one.",
+  "layers.i26": "Which order makes sense? Tap one. Then tap the check mark.",
+  "layers.i26.why": "First where things are, then light and dark, then dry, then the color.",
+  "layers.i27": "What does the light look like that comes through both? Tap one. Then tap the check mark.",
+  "layers.i27.why": "Each glass holds back a part. Only what both let through reaches you.",
+  "layers.i28": "How much is left after it has passed twice? Tap one. Then tap the check mark.",
+  "layers.i28.why": "80 percent of 80 is 64. A thinner layer takes less, so you can lay more of them.",
+  "layers.i29": "What will probably come out? Tap one. Then tap the check mark.",
+  "layers.i29.why": "The spot already holds back most of the light. Better stop, and begin a new sheet.",
+  "layers.i30": "What do you do first? Tap one. Then tap the check mark.",
+  "layers.i30.why": "Food does not belong on the paint table. The brush never goes into the mouth, either."
+ }
+}

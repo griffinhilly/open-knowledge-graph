@@ -1,0 +1,786 @@
+{
+ "topic": "glazing-and-layering-in-painting",
+ "learner": "self",
+ "understand": {
+  "glaze": "glazing: a thin, see-through layer of color over a layer that is quite dry; both can be seen together",
+  "twice": "light goes through the layer, comes back from below and goes through it a second time; so each layer takes light away twice",
+  "never": "more layers make it darker or change its color, never lighter; for light places leave the paper free",
+  "three": "three things can happen to the layer below: it shows and stays, it is hidden by thick or opaque paint, or it is stirred up because it was still wet or gets rubbed",
+  "order": "which layer lies on top changes the result a little; colors are not light switches, so make a chart with your own paints",
+  "many": "many layers of many colors turn brownish or gray and dark; stop while the paper still shines through",
+  "ways": "water-thinned paint, watercolor and colored pencils can all be layered; dry acrylic no longer comes off with water, watercolor can still be loosened by rubbing",
+  "medium": "artists stir special clear mediums into the paint; learners need only water; oil, thinner and glazing mediums are for trained grown-ups"
+ },
+ "can": {
+  "below": {
+   "claim": "recognize",
+   "does": "tells what happens to the layer below"
+  },
+  "light": {
+   "claim": "explain",
+   "does": "explains layers with light and plans the order"
+  },
+  "chart": {
+   "claim": "produce",
+   "does": "makes a chart of layers with the own colors"
+  },
+  "ladder": {
+   "claim": "transfer",
+   "does": "tests how many layers a color can take and uses it"
+  }
+ },
+ "errors": {
+  "thick-is-see-through": {
+   "looks": "expects see-through color from thick paint",
+   "suggests": "the color itself is called see-through",
+   "next": "could you read a word through it?"
+  },
+  "layers-make-lighter": {
+   "looks": "expects layers to lighten or to clean a place",
+   "suggests": "light colors look bright in the box",
+   "next": "how often does the light pass the color?"
+  },
+  "does-not-wait": {
+   "looks": "paints on before the layer is dry",
+   "suggests": "the top looks dry",
+   "next": "is the shine gone? is it still cool to the touch?"
+  },
+  "repairs-with-glazes": {
+   "looks": "wants to hide mistakes with see-through color",
+   "suggests": "a new layer looks like a fresh start",
+   "next": "what can be seen through it?"
+  },
+  "unsafe-stuff": {
+   "looks": "takes mediums, thinners or oil because a book names them",
+   "suggests": "it says that glazes need it",
+   "next": "what does water alone do?"
+  },
+  "below-as-s": {
+   "looks": "thinks that it shows and stays, though it is covered or stirred up",
+   "suggests": "a new layer went on",
+   "next": "could you read a word through it? was all dry?"
+  },
+  "below-as-h": {
+   "looks": "thinks that it is hidden, though it can be seen",
+   "suggests": "something lies over it",
+   "next": "does any light come back from it?"
+  },
+  "below-as-d": {
+   "looks": "thinks that it gets stirred up, though it stays where it is",
+   "suggests": "paint is wet by nature",
+   "next": "was it dry, and did the brush only stroke?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-happens-below",
+   "can": "below",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "below",
+    "groups": {
+     "s": "it shows and stays",
+     "h": "it is hidden",
+     "d": "it is stirred up"
+    },
+    "items": [
+     {
+      "t": "Dry blue. A thin yellow wash goes over it with one soft stroke.",
+      "g": "s",
+      "e": {
+       "h": "below-as-h",
+       "d": "below-as-d"
+      }
+     },
+     {
+      "t": "A pencil drawing under thin, watery red. Each line can still be read.",
+      "g": "s",
+      "e": {
+       "h": "below-as-h",
+       "d": "below-as-d"
+      }
+     },
+     {
+      "t": "Yellow colored pencil, and a light hatching of blue pencil over it.",
+      "g": "s",
+      "e": {
+       "h": "below-as-h",
+       "d": "below-as-d"
+      }
+     },
+     {
+      "t": "Pink tissue paper glued flat over a printed page. You can read it.",
+      "g": "s",
+      "e": {
+       "h": "below-as-h",
+       "d": "below-as-d"
+      }
+     },
+     {
+      "t": "Dry acrylic in brown. Over it a drop of blue in much water.",
+      "g": "s",
+      "e": {
+       "h": "below-as-h",
+       "d": "below-as-d"
+      }
+     },
+     {
+      "t": "Last week’s wash of green. Today a pale gray, one stroke, no rubbing.",
+      "g": "s",
+      "e": {
+       "h": "below-as-h",
+       "d": "below-as-d"
+      }
+     },
+     {
+      "t": "Three sheets of colored film on a window, one on top of another.",
+      "g": "s",
+      "e": {
+       "h": "below-as-h",
+       "d": "below-as-d"
+      }
+     },
+     {
+      "t": "Tone boxes in black, dry since yesterday. A watery orange over the lower half.",
+      "g": "s",
+      "e": {
+       "h": "below-as-h",
+       "d": "below-as-d"
+      }
+     },
+     {
+      "t": "A thin coat of tea over a dry drawing in waterproof pen.",
+      "g": "s",
+      "e": {
+       "h": "below-as-h",
+       "d": "below-as-d"
+      }
+     },
+     {
+      "t": "Dry stripes in red. Thin yellow goes across them, and you count the stripes through it.",
+      "g": "s",
+      "e": {
+       "h": "below-as-h",
+       "d": "below-as-d"
+      }
+     },
+     {
+      "t": "Dry blue. White straight from the tube goes over it, thick as butter.",
+      "g": "h",
+      "e": {
+       "s": "below-as-s",
+       "d": "below-as-d"
+      }
+     },
+     {
+      "t": "A map, with cardboard glued on top.",
+      "g": "h",
+      "e": {
+       "s": "below-as-s",
+       "d": "below-as-d"
+      }
+     },
+     {
+      "t": "Brown wax crayon, pressed on hard, over a pale pencil line.",
+      "g": "h",
+      "e": {
+       "s": "below-as-s",
+       "d": "below-as-d"
+      }
+     },
+     {
+      "t": "A dry red heart. Two thick coats of opaque green. Now it is a green square.",
+      "g": "h",
+      "e": {
+       "s": "below-as-s",
+       "d": "below-as-d"
+      }
+     },
+     {
+      "t": "Your name in pencil under a bar of solid black acrylic.",
+      "g": "h",
+      "e": {
+       "s": "below-as-s",
+       "d": "below-as-d"
+      }
+     },
+     {
+      "t": "Dry yellow. Over it so much blue paint that you can feel its edge.",
+      "g": "h",
+      "e": {
+       "s": "below-as-s",
+       "d": "below-as-d"
+      }
+     },
+     {
+      "t": "A dry sketch under a coat of poster paint like cream. Not one line is left to see.",
+      "g": "h",
+      "e": {
+       "s": "below-as-s",
+       "d": "below-as-d"
+      }
+     },
+     {
+      "t": "Old wallpaper under a new one of thick brown paper.",
+      "g": "h",
+      "e": {
+       "s": "below-as-s",
+       "d": "below-as-d"
+      }
+     },
+     {
+      "t": "A dry moon. The painter covers it with solid night blue and starts again.",
+      "g": "h",
+      "e": {
+       "s": "below-as-s",
+       "d": "below-as-d"
+      }
+     },
+     {
+      "t": "Printed words under a strip of silver tape.",
+      "g": "h",
+      "e": {
+       "s": "below-as-s",
+       "d": "below-as-d"
+      }
+     },
+     {
+      "t": "The blue still shines wetly. You brush yellow into it, and green clouds spread.",
+      "g": "d",
+      "e": {
+       "s": "below-as-s",
+       "h": "below-as-h"
+      }
+     },
+     {
+      "t": "Dry watercolor, but you scrub the same spot with a wet, stiff brush.",
+      "g": "d",
+      "e": {
+       "s": "below-as-s",
+       "h": "below-as-h"
+      }
+     },
+     {
+      "t": "A wash, two minutes old. A drop of water falls in and leaves a pale flower.",
+      "g": "d",
+      "e": {
+       "s": "below-as-s",
+       "h": "below-as-h"
+      }
+     },
+     {
+      "t": "Chalk on paper. You paint water over it, and the lines float away.",
+      "g": "d",
+      "e": {
+       "s": "below-as-s",
+       "h": "below-as-h"
+      }
+     },
+     {
+      "t": "The red is dry at the rim and wet in the middle. Your brush draws red streaks.",
+      "g": "d",
+      "e": {
+       "s": "below-as-s",
+       "h": "below-as-h"
+      }
+     },
+     {
+      "t": "Damp paper. The second color creeps into the first like fur.",
+      "g": "d",
+      "e": {
+       "s": "below-as-s",
+       "h": "below-as-h"
+      }
+     },
+     {
+      "t": "You wipe over a new layer with a cloth, to see if it is dry. It was not.",
+      "g": "d",
+      "e": {
+       "s": "below-as-s",
+       "h": "below-as-h"
+      }
+     },
+     {
+      "t": "Felt pen that water can loosen. A wet wash goes over it, and the words run.",
+      "g": "d",
+      "e": {
+       "s": "below-as-s",
+       "h": "below-as-h"
+      }
+     },
+     {
+      "t": "The fifth layer in ten minutes. The paper is soaked, and small crumbs come off with the color.",
+      "g": "d",
+      "e": {
+       "s": "below-as-s",
+       "h": "below-as-h"
+      }
+     },
+     {
+      "t": "Wet gray. You put the page into a stack at once, and it prints on the next sheet.",
+      "g": "d",
+      "e": {
+       "s": "below-as-s",
+       "h": "below-as-h"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "light-layers-and-waiting",
+   "can": "light",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "layers",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A colored film lets one half of the light through. It lies on white paper that sends back all light. The light goes in, comes back from the paper and goes out again.",
+      "a": "one quarter",
+      "no": {
+       "one half": "layers-make-lighter",
+       "all of it": "layers-make-lighter"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Now two such films lie on the same white paper, each letting half through.",
+      "a": "one sixteenth",
+      "no": {
+       "one quarter": "layers-make-lighter",
+       "one eighth": "layers-make-lighter"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A dry shadow has turned out too dark.",
+      "a": "no see-through layer at all",
+      "no": {
+       "a thin layer of yellow": "layers-make-lighter",
+       "two thin layers of very pale blue": "layers-make-lighter"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You want a white cloud in watercolor.",
+      "a": "leave the paper free there",
+      "no": {
+       "paint it blue first, then see-through white": "layers-make-lighter",
+       "put five pale layers over it": "layers-make-lighter"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The box has yellow, blue and red. You need green leaves, without stirring anything in the bowl.",
+      "a": "a thin blue",
+      "no": {
+       "a thin red": "repairs-with-glazes",
+       "a thick blue": "thick-is-see-through"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Swatch A: thin blue over dry yellow. Swatch B: thin yellow over dry blue. They look a little different.",
+      "a": "write both down in your chart",
+      "no": {
+       "stir the two together for a third": "does-not-wait",
+       "say that one of them must be a mistake": "repairs-with-glazes"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "In the drawing one eye sits too low.",
+      "a": "none; it will show through",
+      "no": {
+       "three to five": "repairs-with-glazes",
+       "one, if it is dark enough": "repairs-with-glazes"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“This red is see-through”, it says on the tube. Kim paints it on as thick as jam. The stripes below cannot be seen.",
+      "a": "It must be thin as well.",
+      "no": {
+       "Red is never see-through.": "repairs-with-glazes",
+       "The stripes were too dry.": "does-not-wait"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Layer 1 needs 20 minutes to dry, layer 2 and layer 3 as well. You paint each one in 5 minutes.",
+      "a": "75 minutes",
+      "no": {
+       "35 minutes": "does-not-wait",
+       "60 minutes": "does-not-wait"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You have three swatches that each need 20 minutes to dry.",
+      "a": "paint them side by side; let them dry together",
+      "no": {
+       "paint the next layer when the first is half dry": "does-not-wait",
+       "blow hot air on them from very near": "does-not-wait"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The surface is no longer shiny, but it feels cool to the back of your clean hand.",
+      "a": "There is still water in the paper.",
+      "no": {
+       "The paint has turned out too thin.": "thick-is-see-through",
+       "You can go on right now.": "does-not-wait"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A layer of dry acrylic, a layer of dry watercolor. A wet brush rubs over both, equally hard.",
+      "a": "the watercolor",
+      "no": {
+       "the acrylic": "does-not-wait",
+       "neither, for both are dry": "does-not-wait"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In a book: “Mix the color with glazing medium.” You have water and student paint.",
+      "a": "thin it with water only",
+      "no": {
+       "stir in a little cooking oil instead": "unsafe-stuff",
+       "ask in the shop for a thinner without smell": "unsafe-stuff"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A video shows an oil painter with linseed oil, thinner and cloths.",
+      "a": "Vapors harm, and oily cloths can catch fire.",
+      "no": {
+       "Oil is too dear for a first picture.": "unsafe-stuff",
+       "Oil layers dry too fast for beginners.": "does-not-wait"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Eight layers with six colors. The spot is brown and dull.",
+      "a": "Each color took away its part of the light.",
+      "no": {
+       "The paper has become too white below.": "layers-make-lighter",
+       "The colors have dried too well.": "does-not-wait"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You want a deep blue, but the first layer is pale.",
+      "a": "two or three thin layers, dry between",
+      "no": {
+       "one thick layer over the wet one": "does-not-wait",
+       "a layer of white under the blue, still wet": "does-not-wait"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A ball in gray tones is dry: light, middle, dark. One thin red goes over all of it.",
+      "a": "a red ball that still looks round",
+      "no": {
+       "a red disk without light or shadow": "thick-is-see-through",
+       "a gray ball with a red edge": "repairs-with-glazes"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Two spots of the same green. One was stirred in the bowl, one was made of layers. Mia finds the layered one more beautiful.",
+      "a": "that they were made in different ways",
+      "no": {
+       "that layers are always more beautiful": "repairs-with-glazes",
+       "that Mia cannot see colors well": "repairs-with-glazes"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Yellow paper. Your blue felt pen writes on it.",
+      "a": "The yellow shines through the ink.",
+      "no": {
+       "The ink was made for white paper.": "repairs-with-glazes",
+       "Yellow makes each color lighter.": "layers-make-lighter"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A painter wants warm evening light over a finished, dry street scene.",
+      "a": "one thin layer of orange over all of it",
+      "no": {
+       "a new street scene in orange": "repairs-with-glazes",
+       "a thick orange over all of it": "thick-is-see-through"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The same painter wants the lamp in the window to stay bright.",
+      "a": "leave the lamp out",
+      "no": {
+       "lay it on twice": "layers-make-lighter",
+       "use a darker orange": "layers-make-lighter"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Colored pencil: the first layer was pressed on hard. The second color slides off.",
+      "a": "The paper’s small pits are full.",
+      "no": {
+       "The second pencil is too light.": "layers-make-lighter",
+       "The first color was not dry.": "does-not-wait"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "After three pencil layers you want to know whether a fourth is worth it.",
+      "a": "try it on a scrap with the same three layers",
+      "no": {
+       "put it on the whole picture, and see": "repairs-with-glazes",
+       "count how many pencils are in the box": "repairs-with-glazes"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Your chart: 4 colors in rows, the same 4 in columns. Where a row and a column cross, both lie over each other.",
+      "a": "16",
+      "no": {
+       "8": "repairs-with-glazes",
+       "4": "repairs-with-glazes"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "In that chart row blue meets column blue.",
+      "a": "a deeper blue",
+      "no": {
+       "a paler blue": "layers-make-lighter",
+       "the same blue as with one layer": "layers-make-lighter"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Order of work: A thin color, B drawing, C light and dark in one color, D waiting.",
+      "a": "B, C, D, A",
+      "no": {
+       "A, B, D, C": "repairs-with-glazes",
+       "C, A, B, D": "does-not-wait"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A window with old colored glass: red, and over it a piece of blue.",
+      "a": "dark, a deep violet or nearly black",
+      "no": {
+       "bright white, for they add up": "layers-make-lighter",
+       "just as bright as through red alone": "layers-make-lighter"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "One film lets through 80 of 100 parts of the light.",
+      "a": "64 parts",
+      "no": {
+       "60 parts": "layers-make-lighter",
+       "80 parts": "layers-make-lighter"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Someone wants to save a muddy brown spot with one more pretty color.",
+      "a": "a darker brown",
+      "no": {
+       "the pretty color": "repairs-with-glazes",
+       "the white of the paper": "layers-make-lighter"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You paint and eat grapes.",
+      "a": "put the grapes away and wash your hands",
+      "no": {
+       "eat only with the hand that holds no brush": "unsafe-stuff",
+       "rinse the grapes in the paint water": "unsafe-stuff"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-chart-of-layers",
+   "can": "chart",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "four watercolors or student paints with much water, a flat brush, a marked jar of water"
+     },
+     {
+      "m": "four colored pencils, laid on lightly"
+     },
+     {
+      "m": "four strips of colored tissue paper for each direction, glue stick"
+     }
+    ]
+   },
+   "materials": "white cardboard, ruler, pencil, {m}",
+   "setup": "stripes",
+   "ask": "draw a square of 4 by 4 boxes, each 2 cm | first direction: one stripe of each color from left to right | let them dry; pencils and tissue need no waiting | second direction: the same four colors from top to bottom, thin, one stroke each | bet first: which box will be darkest? which one green? | compare | write into three boxes what you see, with your own names for the colors | find two boxes with the same two colors in the other order: are they alike?",
+   "watch": [
+    {
+     "see": "the stripes smear where they cross",
+     "means": "the first ones were wet",
+     "next": "Wait longer; the paper must not feel cool."
+    },
+    {
+     "see": "the upper stripe hides the lower one",
+     "means": "too thick",
+     "next": "More water, or press less."
+    },
+    {
+     "see": "all boxes look brown",
+     "means": "the colors are too dark",
+     "next": "Use a paler mix."
+    }
+   ],
+   "safety": "paint only with the AP seal, the words “conforms to ASTM D4236” and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands with soap and water, never with thinner | no solvent or thinner at all, also none that is “odorless”; no powder pigments; no spray; no gels or other mediums stirred in, water only | real oil paint is not used on this card, also not the kind that mixes with water | For tissue paper: glue stick only, and cut at the table. No medium, no oil, no thinner."
+  },
+  {
+   "id": "the-ladder",
+   "can": "ladder",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "watercolor with much water, brush, marked jar of water"
+     },
+     {
+      "m": "student acrylic with much water, brush, marked jar of water"
+     },
+     {
+      "m": "one colored pencil, laid on lightly"
+     }
+    ]
+   },
+   "materials": "white cardboard, one color, {m}",
+   "setup": "one color, five steps",
+   "ask": "draw five boxes in a row and a word in pencil in each | layer 1 over all five; let it dry | layer 2 over boxes 2 to 5; dry | layer 3 over 3 to 5, layer 4 over 4 and 5, layer 5 over the last one | from which box on can you no longer read the word? | between which two boxes is the step largest? | now use it: draw a hill, a wood and a rock in one color with one, three and five layers; leave the moon free",
+   "watch": [
+    {
+     "see": "the steps are alike from box 3 on",
+     "means": "the color is nearly full",
+     "next": "Begin paler, and you get more steps."
+    },
+    {
+     "see": "the paper gets rough",
+     "means": "too much water and rubbing",
+     "next": "One stroke per layer, and wait."
+    },
+    {
+     "see": "the moon is gray",
+     "means": "it got a layer by mistake",
+     "next": "Draw a line around what stays free."
+    }
+   ],
+   "safety": "paint only with the AP seal, the words “conforms to ASTM D4236” and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands with soap and water, never with thinner | no solvent or thinner at all, also none that is “odorless”; no powder pigments; no spray; no gels or other mediums stirred in, water only | real oil paint is not used on this card, also not the kind that mixes with water"
+  }
+ ],
+ "left_out": {
+  "tone first, color later": "tonal-underpainting-for-oil-and-acrylic",
+  "opaque and see-through paints": "the page on transparency and opacity"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Glaze_(painting_technique) (opened: thin see-through layers, light passes and is sent back by the layer below, each layer dries first)",
+  "share of light worked out by arithmetic (one half times one half)",
+  "practice/SAFETY-FACTS.md for paint, mediums and oil"
+ ],
+ "lines": {
+  "below": "What happens to the layer below?",
+  "below.s": "It is dry, and what comes over it is thin and see-through. Both can be seen.",
+  "below.h": "It lies there untouched, but nothing of it can be seen.",
+  "below.d": "It was wet or was loosened. It smears, runs or comes off.",
+  "layers.i1": "How much of it reaches your eye?",
+  "layers.i1.why": "Half of a half, for the light passes the film twice.",
+  "layers.i2": "How much comes back to your eye?",
+  "layers.i2.why": "Four passes: half, quarter, eighth, sixteenth. That is why many layers get dark so soon.",
+  "layers.i3": "Which layer makes it lighter?",
+  "layers.i3.why": "Each one takes some more light. Only opaque light paint or a new start would help.",
+  "layers.i4": "What do you do?",
+  "layers.i4.why": "The paper sends back the most light. Plan the light places before the first stroke.",
+  "layers.i5": "What do you lay over the dry yellow?",
+  "layers.i5.why": "Through the blue you still see the yellow, and both together look green. Thick blue would only be blue.",
+  "layers.i6": "What do you do with this finding?",
+  "layers.i6.why": "The order can matter, for paints are not equally see-through. Your chart knows it for your paints.",
+  "layers.i7": "How many see-through layers hide it?",
+  "layers.i7.why": "See-through color hides nothing. Mend the drawing before the first layer.",
+  "layers.i8": "What has Kim overlooked?",
+  "layers.i8.why": "Even cola looks nearly black in a deep glass and pale brown in a thin film.",
+  "layers.i9": "How long does it take until all three are dry?",
+  "layers.i9.why": "Three times 5 to paint and three times 20 to dry.",
+  "layers.i10": "How do you save time without painting on wet color?",
+  "layers.i10.why": "While one dries you work on another. The three drying times run side by side.",
+  "layers.i11": "What does that mean?",
+  "layers.i11.why": "Water that dries off cools the paper. Wait until it feels like the empty edge.",
+  "layers.i12": "Which one is more likely to come off?",
+  "layers.i12.why": "Water can loosen dry watercolor again. Dry acrylic has turned into a film that holds.",
+  "layers.i13": "What do you do?",
+  "layers.i13.why": "Thin washes work on paper with water alone. Mediums and thinners are for trained grown-ups.",
+  "layers.i14": "Why do you not copy this at home?",
+  "layers.i14.why": "Such cloths can heat up by themselves. The same idea of layers works with water and paper.",
+  "layers.i15": "What has happened?",
+  "layers.i15.why": "What one color lets through, the next one holds back. In the end little is left.",
+  "layers.i16": "What is a careful way?",
+  "layers.i16.why": "You stop when it is deep enough. A thick layer can no longer be made paler.",
+  "layers.i17": "What do you see?",
+  "layers.i17.why": "Light and dark show through the red. That is the use of doing the tones first.",
+  "layers.i18": "What can be said for certain?",
+  "layers.i18.why": "They may look different, as layers let the paper shine through. Which is nicer is up to the viewer.",
+  "layers.i19": "Why may the writing look greenish?",
+  "layers.i19.why": "Paper is a layer, too. On blue paper the same pen looks different again.",
+  "layers.i20": "What fits this wish?",
+  "layers.i20.why": "The scene stays readable, and all colors move a little toward orange. Try it on a scrap first.",
+  "layers.i21": "What about the orange layer there?",
+  "layers.i21.why": "What has no layer over it stays lighter than all the rest, and so it seems to shine.",
+  "layers.i22": "What went wrong?",
+  "layers.i22.why": "Begin with light strokes, and leave room for the later layers.",
+  "layers.i23": "What is the cheapest way to find out?",
+  "layers.i23.why": "A layer cannot be taken back. The scrap can be thrown away.",
+  "layers.i24": "How many boxes are there?",
+  "layers.i24.why": "4 times 4. Four of them have the same color twice.",
+  "layers.i25": "What do you expect in this box?",
+  "layers.i25.why": "Two layers of one color take more light than one.",
+  "layers.i26": "Which order makes sense?",
+  "layers.i26.why": "First where things are, then light and dark, then dry, then the color.",
+  "layers.i27": "What does the light look like that comes through both?",
+  "layers.i27.why": "Each glass holds back a part. Only what both let through reaches you.",
+  "layers.i28": "How much is left after it has passed twice?",
+  "layers.i28.why": "80 percent of 80 is 64. A thinner layer takes less, so you can lay more of them.",
+  "layers.i29": "What will probably come out?",
+  "layers.i29.why": "The spot already holds back most of the light. Better stop, and begin a new sheet.",
+  "layers.i30": "What do you do first?",
+  "layers.i30.why": "Food does not belong on the paint table. The brush never goes into the mouth, either."
+ }
+}

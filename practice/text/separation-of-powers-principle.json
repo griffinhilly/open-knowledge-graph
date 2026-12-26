@@ -1,0 +1,221 @@
+{
+ "title": "Who can say no?",
+ "intro": "You are learning the three jobs of government and how each branch can hold back another.",
+ "errors": {
+  "job-for-check": {
+   "means": "Ordinary work by an important office can look like stopping somebody.",
+   "next": "Ask whether this reaches into the work of another branch."
+  },
+  "check-for-job": {
+   "means": "A check is often one of the tasks of the office that uses it.",
+   "next": "Ask who is stopped or watched here, and by whom."
+  },
+  "all-in-one-hand": {
+   "means": "One person may be easy to read as doing just one job.",
+   "next": "Write who makes the rule, who carries it out and who judges."
+  },
+  "sees-one-hand-too-early": {
+   "means": "A branch that acts strongly can look as if it holds all power.",
+   "next": "Ask whether another branch can still say no."
+  },
+  "wrong-branch": {
+   "means": "The three jobs often touch the same matter, so they are easy to mix.",
+   "next": "Ask: is this a rule for all, an action or a judgment on a case?"
+  },
+  "slow-means-bad": {
+   "means": "A delay is easy to feel, while what it prevented is hard to see.",
+   "next": "Ask what might have happened without the stop."
+  },
+  "paper-is-enough": {
+   "means": "A written rule or a good person can seem to settle the matter.",
+   "next": "Ask who would have to act."
+  },
+  "goes-beyond-the-text": {
+   "means": "The answer may sound sensible or true, though these words do not show it.",
+   "next": "Point to the words that say it."
+  }
+ },
+ "tasks": {
+  "own-work-or-a-brake": {
+   "title": "Own job or a check?",
+   "about": "This checks whether you can tell ordinary work, checks and joined powers apart."
+  },
+  "who-can-stop-it": {
+   "title": "Who can stop it?",
+   "about": "This checks whether you can find the branch or the tool for a case."
+  },
+  "build-a-land": {
+   "title": "Build a land",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A made-up land:\n{land}",
+   "say": "Write who makes the laws, who carries them out and who judges. How does each get the post?\nGive each of the three one tool against another, and draw arrows.\nNow somebody grabs for more:\n{grab}\nPlay it through. Who notices, who can act, with which tool, and how long does it take?\nFind the hole and mend it with one sentence.\nWhat gets slower because of your sentence?",
+   "watch": [
+    {
+     "see": "If all arrows start from one branch:",
+     "means": "Then that branch is the ruler.",
+     "next": "Give each at least one arrow out and one in."
+    },
+    {
+     "see": "If nobody can act without everybody:",
+     "means": "Little may happen in a storm.",
+     "next": "Allow quick power with an end date."
+    },
+    {
+     "see": "If your brake depends on a good person:",
+     "means": "The next one may be worse.",
+     "next": "Write the rule for the office."
+    },
+    {
+     "see": "If the hole is that people do not use their tools:",
+     "means": "No sentence can fully mend that.",
+     "next": "Ask who outside could make noise."
+    }
+   ],
+   "values": {
+    "an island of 5,000 people with one harbor": "an island of 5,000 people with one harbor",
+    "a city state with rich merchants": "a city state with rich merchants",
+    "a mountain land with nine valleys": "a mountain land with nine valleys",
+    "a colony on a ship that travels for a hundred years": "a colony on a ship that travels for a hundred years",
+    "the head of government says that a storm is coming and rules by decree": "The head of government says that a storm is coming and rules by decree, meaning by orders without a vote.",
+    "the assembly halves the pay of a judge who annoyed it": "The assembly halves the pay of a judge who annoyed it.",
+    "one party wins everything and fills all posts with friends": "One party wins everything and fills all posts with friends.",
+    "the captain says: on a ship there is only one who commands": "The captain says, “On a ship only one commands.”"
+   }
+  },
+  "fast-or-safe": {
+   "title": "Fast or safe?",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Two made-up lands face the same thing:\n{case}",
+   "say": "In land P the parliament chooses the head of government. Its majority can act within days, and can dismiss that head.\nIn land Q a president and an assembly are elected apart. Both have to agree.\nTell what happens in each in the first month.\nPraise each in two sentences.\nWrite the worst that could happen in each.\nWhich would you choose here? Would you choose it for this too?\n{other}",
+   "watch": [
+    {
+     "see": "If one land comes out as perfect:",
+     "means": "Each design has a price.",
+     "next": "Let a bad leader win the election there, and tell it again."
+    },
+    {
+     "see": "If you take P for a land without brakes:",
+     "means": "It has courts, elections and a vote of no trust.",
+     "next": "Write who can stop the majority."
+    },
+    {
+     "see": "If you take Q for a land where nothing happens:",
+     "means": "Two sides can agree, and often do.",
+     "next": "Write what would make them agree."
+    },
+    {
+     "see": "If you think of a real land of today:",
+     "means": "That would take many more facts.",
+     "next": "Stay with P and Q."
+    }
+   ],
+   "values": {
+    "a new illness spreads": "A new illness spreads.",
+    "a bank breaks down and people want their savings": "A bank breaks down and people want their savings.",
+    "the majority wants to forbid a small religion's holiday": "The majority wants to forbid a small religion’s holiday.",
+    "a law on who may vote": "a law on who may vote",
+    "a new tax for a hundred years": "a new tax for a hundred years",
+    "a dam that has to be mended this week": "a dam that has to be mended this week"
+   }
+  }
+ },
+ "lines": {
+  "pow": "What does this scene from a made-up land show? Tap one. Then tap the check mark.",
+  "pow.j": "a branch does its own work",
+  "pow.c": "one branch holds back another",
+  "pow.o": "two or three powers lie in one hand",
+  "pow.r1": "The assembly is making a law, which is its own job.",
+  "pow.r2": "The road office carries out what was decided.",
+  "pow.r3": "The judge settles a case under the law, which is a court’s job.",
+  "pow.r4": "Inspectors carry out a law for kitchens, not for another branch.",
+  "pow.r5": "The assembly is making a rule for all.",
+  "pow.r6": "The tax office puts a law into action.",
+  "pow.r7": "The court is judging one case.",
+  "pow.r8": "The minister carries out a plan that was approved.",
+  "pow.r9": "Drafting a text is part of making laws.",
+  "pow.r10": "The police enforce the law in the street.",
+  "pow.r11": "One court looks again at another court’s verdict, so no other branch is touched.",
+  "pow.r12": "The veto reaches into the making of laws.",
+  "pow.r13": "The assembly’s hold on money stops a plan of the government.",
+  "pow.r14": "The court stops what the lawmakers did.",
+  "pow.r15": "The senate holds back the president, so nobody fills the court alone.",
+  "pow.r16": "The assembly watches over the government.",
+  "pow.r17": "The court corrects what the police did.",
+  "pow.r18": "The assembly uses its strongest tool against the head of government.",
+  "pow.r19": "A judge’s permission holds back the ministry.",
+  "pow.r20": "Those who spend are checked by somebody else.",
+  "pow.r21": "The parliament can end the government, which holds it back.",
+  "pow.r22": "The assembly has the last word on the government’s treaty.",
+  "pow.r23": "The governor makes the rules, carries them out and judges.",
+  "pow.r24": "Judges who fear for their place are in the king’s hand, as are the laws.",
+  "pow.r25": "The same person acts and then decides whether it was right.",
+  "pow.r26": "The marshal makes the rules and carries them out, with no assembly.",
+  "pow.r27": "One hand steers laws, ministers and judges.",
+  "pow.r28": "The steward is the duke’s man, so making and judging are both the duke’s.",
+  "pow.r29": "The mayor makes the fee, enforces it and judges the objection.",
+  "pow.r30": "Lawmakers here judge a single case.",
+  "pow.r31": "The maker of the rule and its enforcer are one.",
+  "pow.r32": "The director holds all three jobs, and nobody outside looks on.",
+  "pow.r33": "The general, who commands the army, now judges too.",
+  "who.i1.why": "A rule for all is a law, so it belongs to the legislature.",
+  "who.i2.why": "A court settles one case under a law that exists.",
+  "who.i3.why": "Hiring and paying put the law into action.",
+  "who.i4.why": "A court can say that the order breaks the constitution.",
+  "who.i5.why": "A veto sends the law back to the assembly.",
+  "who.i6.why": "Many constitutions then ask for a larger vote, such as two thirds.",
+  "who.i7.why": "Without money granted by the assembly, the plan stands still.",
+  "who.i8.why": "A judge who fears for pay may not decide freely.",
+  "who.i9.why": "A judge who fears for the post cannot easily say no.",
+  "who.i10.why": "Madison expects people in office to want power, so offices guard each other.",
+  "who.i11.why": "Each office defends its own rights, which holds the others back.",
+  "who.i12.why": "The same party often leads both, while the courts stand apart.",
+  "who.i13.why": "The vote lets one branch hold back another.",
+  "who.i14.why": "Two elected branches can block each other, so action takes long.",
+  "who.i15.why": "Quick power is given for a time and then ends.",
+  "who.i16.why": "The brake is on paper, but nobody used it.",
+  "who.i17.why": "If one party fills all three, the paper says little about who decides.",
+  "who.i18.why": "Federalism divides power by level, such as union and region.",
+  "who.i19.why": "With two houses, one can hold back the other.",
+  "who.i20.why": "A free press holds no office, but it makes things known.",
+  "who.i21.why": "Courts guard rules agreed before, though how far is argued about.",
+  "who.i22.why": "Power that is quick for good is also quick for bad.",
+  "who.i23.why": "A tool can be misused, which does not make it useless.",
+  "who.i24.why": "A pardon changes what a court decided.",
+  "who.i25.why": "The court has no force of its own, so others must respect the rule.",
+  "who.i26.why": "Nobody should be the only one to check their own books.",
+  "who.i27.why": "Rules are made for whoever holds the office next, too.",
+  "who.i28.why": "The one who judges should not be one of the players.",
+  "who.i29.why": "Offices that join jobs call for a way to reach a court.",
+  "who.i30.why": "This one case shows that delay can pay, not that it always does.",
+  "who.i1": "Which branch does this belong to? Tap one. Then tap the check mark.",
+  "who.i2": "Who settles it? Tap one. Then tap the check mark.",
+  "who.i3": "Whose work is that? Tap one. Then tap the check mark.",
+  "who.i4": "Who can stop it, and how? Tap one. Then tap the check mark.",
+  "who.i5": "Which tool is made for this? Tap one. Then tap the check mark.",
+  "who.i6": "What do many constitutions ask for now? Tap one. Then tap the check mark.",
+  "who.i7": "What is the assembly's strongest tool? Tap one. Then tap the check mark.",
+  "who.i8": "What is in danger? Tap one. Then tap the check mark.",
+  "who.i9": "Which part of the principle is hurt? Tap one. Then tap the check mark.",
+  "who.i10": "What does he build on? Tap one. Then tap the check mark.",
+  "who.i11": "What is meant? Tap one. Then tap the check mark.",
+  "who.i12": "What is less separate there? Tap one. Then tap the check mark.",
+  "who.i13": "What is this? Tap one. Then tap the check mark.",
+  "who.i14": "Which price is paid here? Tap one. Then tap the check mark.",
+  "who.i15": "Why the thirty days? Tap one. Then tap the check mark.",
+  "who.i16": "What does this show? Tap one. Then tap the check mark.",
+  "who.i17": "What should one look at? Tap one. Then tap the check mark.",
+  "who.i18": "Which further division is that? Tap one. Then tap the check mark.",
+  "who.i19": "Against whom does this work as a brake? Tap one. Then tap the check mark.",
+  "who.i20": "Is the paper one of the three branches? Tap one. Then tap the check mark.",
+  "who.i21": "Which reply is fair? Tap one. Then tap the check mark.",
+  "who.i22": "What does Montesquieu's point answer? Tap one. Then tap the check mark.",
+  "who.i23": "What may a critic say with reason? Tap one. Then tap the check mark.",
+  "who.i24": "What is it? Tap one. Then tap the check mark.",
+  "who.i25": "On what does the court's power rest? Tap one. Then tap the check mark.",
+  "who.i26": "What is copied here from the state? Tap one. Then tap the check mark.",
+  "who.i27": "What is still wrong? Tap one. Then tap the check mark.",
+  "who.i28": "Why do people still object? Tap one. Then tap the check mark.",
+  "who.i29": "What would a friend of separation ask? Tap one. Then tap the check mark.",
+  "who.i30": "What does this case speak for? Tap one. Then tap the check mark."
+ }
+}

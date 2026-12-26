@@ -1,0 +1,867 @@
+{
+ "topic": "climate-human-geography",
+ "learner": "self",
+ "understand": {
+  "risk": "how hard a storm or a drought hits depends on three things: the hazard (what the weather does), the exposure (who and what is in its way), the means to cope (adaptive capacity)",
+  "same": "so the same water can be a nuisance in one town and a disaster in the next",
+  "share": "the lands that have put out the most carbon dioxide are mostly not the ones where people are hit hardest; one can count by country, by person, by year or over all time, and each count says something else",
+  "can": "coping can be built: warnings, shelters, dikes, savings, neighbors; in Bangladesh far fewer people died in the strong cyclone of 2007 (about 4,200) than in that of 1970 (300,000 or more); researchers name warnings, shelters and embankments as main reasons, though no two storms are alike and the counts are uncertain (Haque and others, 2012)",
+  "limits": "some losses cannot be prevented by coping alone; so people also work on putting out less",
+  "views": "that people are warming the climate is settled; who should pay how much, and what to do first, is argued about with values and numbers"
+ },
+ "can": {
+  "parts": {
+   "claim": "recognize",
+   "does": "tells hazard, exposure and means to cope apart"
+  },
+  "count": {
+   "claim": "transfer",
+   "does": "works out shares in several ways and says what each shows"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "plans for a town under a rising risk"
+  },
+  "views": {
+   "claim": "explain",
+   "does": "puts three views on who should pay in words their holders would sign"
+  }
+ },
+ "errors": {
+  "hazard-is-all": {
+   "looks": "takes the weather for the whole danger",
+   "suggests": "who is in the way and what they can do count as well",
+   "next": "ask: would it be as bad if nobody lived there, or if all had been warned?"
+  },
+  "exposure-for-means": {
+   "looks": "mixes up being in the way and being able to cope",
+   "suggests": "two towns on one shore can differ in means",
+   "next": "ask: is it about where they are, or about what they have?"
+  },
+  "means-for-exposure": {
+   "looks": "mixes up being able to cope and being in the way",
+   "suggests": "a rich town on a low shore is still in the way",
+   "next": "ask: would money change this fact?"
+  },
+  "only-money-counts": {
+   "looks": "takes wealth for the only means to cope",
+   "suggests": "warnings, skill and neighbors help too",
+   "next": "ask: what else saved people here?"
+  },
+  "total-for-person": {
+   "looks": "mixes up the sum for a country and the share per person",
+   "suggests": "a large country can have a large sum and a small share",
+   "next": "divide by the number of people"
+  },
+  "year-for-all-time": {
+   "looks": "mixes up one year and all years together",
+   "suggests": "the gas stays in the air for a very long time",
+   "next": "ask: since when is it counted?"
+  },
+  "picks-one-count": {
+   "looks": "takes one way of counting for the only one",
+   "suggests": "each count answers another question",
+   "next": "ask: what is this number good for?"
+  },
+  "goes-beyond-the-text": {
+   "looks": "says more than the text gives",
+   "suggests": "it may be true, but the text does not show it",
+   "next": "point to the words that say it"
+  },
+  "reads-the-other-land": {
+   "looks": "gives the number of the other land",
+   "suggests": "two lands with several numbers each are easy to mix up",
+   "next": "put a finger on the name in the question, then use only the numbers behind that name"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-makes-the-danger",
+   "can": "parts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "part",
+    "groups": {
+     "h": "what the weather or the sea does (hazard)",
+     "e": "who or what is in the way (exposure)",
+     "c": "what helps or keeps people from coping (capacity)"
+    },
+    "items": [
+     {
+      "t": "In the south the rains now start three weeks later than fifty years ago.",
+      "g": "h",
+      "w": "r1",
+      "e": {
+       "e": "exposure-for-means",
+       "c": "goes-beyond-the-text"
+      }
+     },
+     {
+      "t": "Nine days in a row stayed above 104°F (40°C).",
+      "g": "h",
+      "w": "r2",
+      "e": {
+       "e": "exposure-for-means",
+       "c": "goes-beyond-the-text"
+      }
+     },
+     {
+      "t": "The sea at the gauge stands eight inches higher than in 1900.",
+      "g": "h",
+      "w": "r3",
+      "e": {
+       "e": "exposure-for-means",
+       "c": "goes-beyond-the-text"
+      }
+     },
+     {
+      "t": "A storm dropped a month's rain in one night.",
+      "g": "h",
+      "w": "r4",
+      "e": {
+       "e": "exposure-for-means",
+       "c": "goes-beyond-the-text"
+      }
+     },
+     {
+      "t": "The glacier above the valley has lost a third of its ice.",
+      "g": "h",
+      "w": "r5",
+      "e": {
+       "e": "exposure-for-means",
+       "c": "goes-beyond-the-text"
+      }
+     },
+     {
+      "t": "Salt water pushes ten miles farther up the river in the dry months.",
+      "g": "h",
+      "w": "r6",
+      "e": {
+       "e": "exposure-for-means",
+       "c": "goes-beyond-the-text"
+      }
+     },
+     {
+      "t": "Hot days without wind have become twice as frequent.",
+      "g": "h",
+      "w": "r7",
+      "e": {
+       "e": "exposure-for-means",
+       "c": "goes-beyond-the-text"
+      }
+     },
+     {
+      "t": "The strongest storms of the region now bring higher waves.",
+      "g": "h",
+      "w": "r8",
+      "e": {
+       "e": "exposure-for-means",
+       "c": "goes-beyond-the-text"
+      }
+     },
+     {
+      "t": "Frost no longer kills the beetles in winter, so they spread north.",
+      "g": "h",
+      "w": "r9",
+      "e": {
+       "e": "exposure-for-means",
+       "c": "goes-beyond-the-text"
+      }
+     },
+     {
+      "t": "No rain fell between May and November.",
+      "g": "h",
+      "w": "r10",
+      "e": {
+       "e": "exposure-for-means",
+       "c": "goes-beyond-the-text"
+      }
+     },
+     {
+      "t": "Half a million people live less than six feet above the tide.",
+      "g": "e",
+      "w": "r11",
+      "e": {
+       "h": "hazard-is-all",
+       "c": "exposure-for-means"
+      }
+     },
+     {
+      "t": "The new hospital was built on the flood meadow.",
+      "g": "e",
+      "w": "r12",
+      "e": {
+       "h": "hazard-is-all",
+       "c": "exposure-for-means"
+      }
+     },
+     {
+      "t": "All the town's drinking water comes from that one glacier stream.",
+      "g": "e",
+      "w": "r13",
+      "e": {
+       "h": "hazard-is-all",
+       "c": "exposure-for-means"
+      }
+     },
+     {
+      "t": "The harvest of four villages stands in the lowest fields.",
+      "g": "e",
+      "w": "r14",
+      "e": {
+       "h": "hazard-is-all",
+       "c": "exposure-for-means"
+      }
+     },
+     {
+      "t": "Roofers and pickers work outside through the hottest hours.",
+      "g": "e",
+      "w": "r15",
+      "e": {
+       "h": "hazard-is-all",
+       "c": "exposure-for-means"
+      }
+     },
+     {
+      "t": "The only road to the island runs along the beach.",
+      "g": "e",
+      "w": "r16",
+      "e": {
+       "h": "hazard-is-all",
+       "c": "exposure-for-means"
+      }
+     },
+     {
+      "t": "Since 1980 the number of houses on this coast has tripled.",
+      "g": "e",
+      "w": "r17",
+      "e": {
+       "h": "hazard-is-all",
+       "c": "exposure-for-means"
+      }
+     },
+     {
+      "t": "Three schools lie in the path that landslides take.",
+      "g": "e",
+      "w": "r18",
+      "e": {
+       "h": "hazard-is-all",
+       "c": "exposure-for-means"
+      }
+     },
+     {
+      "t": "On the delta, land is flat for sixty miles, and families farm all of it.",
+      "g": "e",
+      "w": "r19",
+      "e": {
+       "h": "hazard-is-all",
+       "c": "exposure-for-means"
+      }
+     },
+     {
+      "t": "The top floor under the black roof is where the old people live.",
+      "g": "e",
+      "w": "r20",
+      "e": {
+       "h": "hazard-is-all",
+       "c": "exposure-for-means"
+      }
+     },
+     {
+      "t": "A siren and text messages reach each village two days ahead.",
+      "g": "c",
+      "w": "r21",
+      "e": {
+       "h": "hazard-is-all",
+       "e": "means-for-exposure"
+      }
+     },
+     {
+      "t": "The clinic has no power when the lines are down.",
+      "g": "c",
+      "w": "r22",
+      "e": {
+       "h": "hazard-is-all",
+       "e": "means-for-exposure"
+      }
+     },
+     {
+      "t": "Neighbors check on everybody who lives alone when it gets hot.",
+      "g": "c",
+      "w": "r23",
+      "e": {
+       "h": "hazard-is-all",
+       "e": "means-for-exposure"
+      }
+     },
+     {
+      "t": "The fields were insured, so there was seed for the next spring.",
+      "g": "c",
+      "w": "r24",
+      "e": {
+       "h": "hazard-is-all",
+       "e": "means-for-exposure"
+      }
+     },
+     {
+      "t": "Families without savings cannot replace a drowned cow.",
+      "g": "c",
+      "w": "r25",
+      "e": {
+       "h": "hazard-is-all",
+       "e": "means-for-exposure"
+      }
+     },
+     {
+      "t": "Farmers here know nine kinds of rice, two of which stand under water for a week.",
+      "g": "c",
+      "w": "r26",
+      "e": {
+       "h": "hazard-is-all",
+       "e": "means-for-exposure"
+      }
+     },
+     {
+      "t": "The dike was last mended in 1962, and the office for it has been closed.",
+      "g": "c",
+      "w": "r27",
+      "e": {
+       "h": "hazard-is-all",
+       "e": "means-for-exposure"
+      }
+     },
+     {
+      "t": "Volunteers on bicycles bring the old and the sick to the shelter.",
+      "g": "c",
+      "w": "r28",
+      "e": {
+       "h": "hazard-is-all",
+       "e": "means-for-exposure"
+      }
+     },
+     {
+      "t": "The leaflet with the advice was printed in a language that few there read.",
+      "g": "c",
+      "w": "r29",
+      "e": {
+       "h": "hazard-is-all",
+       "e": "means-for-exposure"
+      }
+     },
+     {
+      "t": "The city planted 5,000 trees and opened cool rooms.",
+      "g": "c",
+      "w": "r30",
+      "e": {
+       "h": "hazard-is-all",
+       "e": "means-for-exposure"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "count-it-another-way",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "count",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Made-up lands. Arla: 100 million people, 1000 million tons of CO2 a year. Bano: 5 million people, 100 million tons.",
+      "a": "20 tons",
+      "no": {
+       "10 tons": "reads-the-other-land",
+       "100 tons": "total-for-person"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Made-up lands. Cori: 40 million people, 200 million tons of CO2 a year. Dalu: 2 million people, 100 million tons.",
+      "a": "Dalu",
+      "no": {
+       "Cori": "total-for-person",
+       "both the same": "total-for-person"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Made-up lands. Esk: 300 million people, 1500 million tons of CO2 a year. Fenn: 10 million people, 200 million tons.",
+      "a": "Esk",
+      "no": {
+       "Fenn": "total-for-person",
+       "both the same": "total-for-person"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Made-up lands. Gora: 8 million people, 80 million tons of CO2 a year. Hyll: 50 million people, 250 million tons.",
+      "a": "5 tons",
+      "no": {
+       "10 tons": "reads-the-other-land",
+       "250 tons": "total-for-person"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Made-up lands. Ines: 12 million people, 48 million tons of CO2 a year. Jorv: 60 million people, 180 million tons.",
+      "a": "Ines",
+      "no": {
+       "Jorv": "total-for-person",
+       "both the same": "total-for-person"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Made-up lands. Kemi: 90 million people, 450 million tons of CO2 a year. Luma: 3 million people, 60 million tons.",
+      "a": "Kemi",
+      "no": {
+       "Luma": "total-for-person",
+       "both the same": "total-for-person"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Made-up lands, billion tons of CO2 in three periods (early, middle, recent). Orra: 10, 10, 10. Pell: 0, 5, 20.",
+      "a": "Orra",
+      "no": {
+       "Pell": "year-for-all-time",
+       "both the same": "year-for-all-time"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Made-up lands, billion tons of CO2 in three periods (early, middle, recent). Quen: 2, 4, 30. Rusk: 20, 15, 10.",
+      "a": "36 billion tons",
+      "no": {
+       "30 billion tons": "year-for-all-time",
+       "45 billion tons": "reads-the-other-land"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Made-up lands, billion tons of CO2 in three periods (early, middle, recent). Sund: 8, 8, 8. Tarn: 1, 3, 12.",
+      "a": "Sund",
+      "no": {
+       "Tarn": "year-for-all-time",
+       "both the same": "year-for-all-time"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Made-up lands, billion tons of CO2 in three periods (early, middle, recent). Ulm: 5, 9, 25. Vara: 16, 16, 9.",
+      "a": "39 billion tons",
+      "no": {
+       "25 billion tons": "year-for-all-time",
+       "41 billion tons": "reads-the-other-land"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "In 1970 a cyclone in what is now Bangladesh killed 300,000 people or more. In 2007 another very strong one killed about 4,200. No two storms are alike.",
+      "a": "Warnings and shelters save lives.",
+      "no": {
+       "Cyclones there have stopped.": "goes-beyond-the-text",
+       "The sea has gone down.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“The low country is flooded, so it must have put out much CO2.”",
+      "a": "The gas spreads around the whole earth.",
+      "no": {
+       "Low countries put out none at all.": "goes-beyond-the-text",
+       "Floods have no causes.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Two towns on one shore, one storm. In the first two people die, in the second ninety.",
+      "a": "warnings, houses and roads",
+      "no": {
+       "the height of the storm wave only": "hazard-is-all",
+       "the names of the towns": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“Our land puts out only 1 percent of the world's CO2, so what we do does not count.” Forty lands can say so.",
+      "a": "40 percent",
+      "no": {
+       "1 percent": "picks-one-count",
+       "0 percent": "picks-one-count"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A land has put out little per year but for 200 years; another much per year but for 30.",
+      "a": "the sum over all time",
+      "no": {
+       "the sum of last year": "picks-one-count",
+       "the number of its ships": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“There is nothing to argue about; science says who must pay.”",
+      "a": "how much each has put out",
+      "no": {
+       "how much each ought to pay": "goes-beyond-the-text",
+       "which party is right": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“It is all just opinion, so the warming is too.” Measurements on all continents show it.",
+      "a": "what is measured and what is fair",
+      "no": {
+       "what is hot and what is only a little warm": "goes-beyond-the-text",
+       "land and sea": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A land makes shoes for another land. The factory's CO2 is counted where it stands.",
+      "a": "the CO2 of the shoes you buy",
+      "no": {
+       "the CO2 of the trees": "goes-beyond-the-text",
+       "the price of the shoes": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "After the flood some families left for the city. The poorest stayed.",
+      "a": "Moving costs money.",
+      "no": {
+       "They like floods.": "goes-beyond-the-text",
+       "They were not hit.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A wall keeps the sea out for 80 years and costs as much as the land behind it is worth.",
+      "a": "those who live there and those who pay",
+      "no": {
+       "those who measured the wave": "goes-beyond-the-text",
+       "nobody, the sum is clear": "only-money-counts"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Dikes, pumps and warnings protect a rich, low land. A visitor says: “So it is not at risk.”",
+      "a": "It is in the way, and it can cope.",
+      "no": {
+       "It lies too high for floods.": "means-for-exposure",
+       "It has no sea.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "In a heat wave few died in a poor district with busy streets, more in a richer one where many live alone.",
+      "a": "people who look after each other",
+      "no": {
+       "higher pay and larger apartments": "only-money-counts",
+       "cooler air": "hazard-is-all"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A coral island lies three feet above the sea. The sea rises by about an inch in five years.",
+      "a": "fresh water from the wells",
+      "no": {
+       "the view of the sky": "goes-beyond-the-text",
+       "the name of the island": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“Rich lands should pay, for they began it.” “All should pay, for all put out gas now.”",
+      "a": "that somebody has to pay",
+      "no": {
+       "that rich lands owe nothing": "goes-beyond-the-text",
+       "that the past is all that counts": "picks-one-count"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A village plants mangrove trees along its shore. They slow the waves, and crabs live among the roots.",
+      "a": "a way to cope that has a second use",
+      "no": {
+       "a way to stop the wind from blowing": "goes-beyond-the-text",
+       "a way to count CO2": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A farmer changes to a rice that stands salt. In ten years the soil will be too salty even for it.",
+      "a": "Coping has limits.",
+      "no": {
+       "Coping is useless.": "goes-beyond-the-text",
+       "Salt is good for rice.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A news map paints whole continents dark red for danger.",
+      "a": "who on the continent is at risk",
+      "no": {
+       "which color was used": "goes-beyond-the-text",
+       "how large the ocean is": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Money for coping reached the capital. The fishers on the coast saw none of it.",
+      "a": "inside the country",
+      "no": {
+       "between the continents": "goes-beyond-the-text",
+       "in the air above": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A town moves away from the river, house by house. The old people miss the church by the water.",
+      "a": "the loss of a place they love",
+      "no": {
+       "the price of new houses": "only-money-counts",
+       "the cost of the trucks": "only-money-counts"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A land lies high and cold. Warm winters bring it longer summers for wheat. Its ski towns lose their snow.",
+      "a": "some gain, others lose",
+      "no": {
+       "all of it gains": "goes-beyond-the-text",
+       "all of it loses": "goes-beyond-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-things-for-one-town",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "town": "a fishing town, three feet above the tide; one road; 40 old people live alone",
+      "list": "a siren, a higher road, a dike, a team of helpers, new houses uphill"
+     },
+     {
+      "town": "a hot city with few trees; many roofs are black; some work outside",
+      "list": "trees, cool rooms, water points, longer midday breaks, white roofs"
+     },
+     {
+      "town": "a hill village; rains now come at once instead of slowly; one bridge",
+      "list": "trees on the slope, a second bridge, a radio, a store of food, a wall"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a made-up town: {town}",
+   "ask": "write in three columns: hazard, exposure, means to cope | sort in what you know and invent three facts more | you have 10 coins: spend them on {list} | say for each coin which column it changes | then the bad day comes: tell in five sentences what happens, who helps whom | which group would be forgotten? move one coin for them | last: what can this town not solve alone?",
+   "watch": [
+    {
+     "see": "all coins go into walls",
+     "means": "walls change only one column",
+     "next": "ask what helps on the day when the wall breaks"
+    },
+    {
+     "see": "the old people are not in your story",
+     "means": "whoever is alone is often reached last",
+     "next": "write who knocks at their door"
+    },
+    {
+     "see": "the hazard column gets coins",
+     "means": "a town cannot switch off a storm",
+     "next": "ask what the whole world could do about that"
+    },
+    {
+     "see": "the topic makes you feel heavy",
+     "means": "many feel so; people have already saved very many lives by such plans",
+     "next": "talk with someone you trust, and look at what has worked"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "who-should-pay",
+   "can": "views",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "who pays for dikes in land C?",
+      "hint": "by past, by wealth, by share of today, or all the same"
+     },
+     {
+      "q": "who should put out less first?",
+      "hint": "those who began, those who put out most now, those who can do it most cheaply"
+     },
+     {
+      "q": "who takes in people whose island is lost?",
+      "hint": "neighbors, those with room, those who caused most"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a made-up meeting of three lands; the question: {q}",
+   "ask": "land A has put out most since 1850; land B puts out most now but little for each person; land C has put out hardly anything and is flooded each year | write one short speech for each: the best reason, a number that you invent, and one weak point that it admits | a hint: {hint} | swap: answer land A as land C, then C as A | write a proposal that each could sign in part | your own view may come last or stay with you",
+   "watch": [
+    {
+     "see": "one land is the villain",
+     "means": "a real speaker would give good reasons",
+     "next": "write its speech so that its people would clap"
+    },
+    {
+     "see": "all three use the same number",
+     "means": "each likes another count",
+     "next": "give one the sum, one the share per person, one the sum since 1850"
+    },
+    {
+     "see": "your proposal pleases all",
+     "means": "then somebody has not read it",
+     "next": "say who gives up what"
+    },
+    {
+     "see": "you doubt that people warm the climate",
+     "means": "many studies from all over the world show it",
+     "next": "keep to the question of the card: what is fair?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "parties and politicians": "left out on purpose",
+  "how the greenhouse effect works": "science pages",
+  "what a fair share is": "not scored; three views on a card",
+  "the learners own footprint": "not asked for; no blame on a young reader"
+ },
+ "sources": [
+  "https://ourworldindata.org/contributed-most-global-co2",
+  "https://scielosp.org/article/bwho/2012.v90n2/150-156 (summary only)",
+  "https://www.thenewhumanitarian.org/investigation/2021/12/2/how-Bangladesh-is-beating-the-odds-on-climate-disaster-deaths (summary only)"
+ ],
+ "lines": {
+  "part.r1": "it tells what the rain does",
+  "part.r2": "this is the heat itself",
+  "part.r3": "it is about the water, not yet about people",
+  "part.r4": "that is the event itself",
+  "part.r5": "this is what warming does to the ice",
+  "part.r6": "that is a change in the river",
+  "part.r7": "it counts days, not people",
+  "part.r8": "waves are part of what the storm does",
+  "part.r9": "the change in cold is what lets them live",
+  "part.r10": "the dry spell is described, and nothing else",
+  "part.r11": "they are where the water would come",
+  "part.r12": "it stands where the river goes when it is high",
+  "part.r13": "if the ice goes, this is what will be hit",
+  "part.r14": "the crops are where the flood would run",
+  "part.r15": "they are out in the heat",
+  "part.r16": "the road lies in reach of the waves",
+  "part.r17": "three times as much now stands in the way",
+  "part.r18": "they are where the earth would come down",
+  "part.r19": "there is much to be hit, and nothing high nearby",
+  "part.r20": "they are where the building gets hottest",
+  "part.r21": "people have time to act",
+  "part.r22": "without power it cannot help when it is needed most",
+  "part.r23": "help comes from people, not from money",
+  "part.r24": "a loss is not the end if somebody makes it good",
+  "part.r25": "the same loss lasts longer for them",
+  "part.r26": "knowledge and seed help them through",
+  "part.r27": "what should hold the water back is not cared for",
+  "part.r28": "the plan and the helpers save lives",
+  "part.r29": "a warning that is not understood does not help",
+  "part.r30": "it has done something against the effects of heat",
+  "part": "which part of the danger does this describe?",
+  "part.h": "what the weather or the sea does (hazard)",
+  "part.e": "who or what is in the way (exposure)",
+  "part.c": "what helps or keeps people from coping (capacity)",
+  "count.i1": "how many tons is that for each person in Bano?",
+  "count.i1.why": "100 million tons shared by 5 million people make 20 tons each; in Arla it is 10.",
+  "count.i2": "which land puts out more for each person?",
+  "count.i2.why": "Per person Cori has 5 tons and Dalu 50. The sum for the whole land can point the other way.",
+  "count.i3": "which land puts out more in all?",
+  "count.i3.why": "In all it is 1500 against 200 million tons. Per person Esk has 5 tons and Fenn 20.",
+  "count.i4": "how many tons is that for each person in Hyll?",
+  "count.i4.why": "250 million tons shared by 50 million people make 5 tons each; in Gora it is 10.",
+  "count.i5": "which land puts out more for each person?",
+  "count.i5.why": "Per person Ines has 4 tons and Jorv 3. The sum for the whole land can point the other way.",
+  "count.i6": "which land puts out more in all?",
+  "count.i6.why": "In all it is 450 against 60 million tons. Per person Kemi has 5 tons and Luma 20.",
+  "count.i7": "which land has put out more over all the time?",
+  "count.i7.why": "All periods together: Orra 30, Pell 25. In the recent one the order is the other way round.",
+  "count.i8": "how much has Quen put out in all?",
+  "count.i8.why": "2 + 4 + 30 = 36. For Rusk it is 45.",
+  "count.i9": "which land has put out more over all the time?",
+  "count.i9.why": "All periods together: Sund 24, Tarn 16. In the recent one the order is the other way round.",
+  "count.i10": "how much has Ulm put out in all?",
+  "count.i10.why": "5 + 9 + 25 = 39. For Vara it is 41.",
+  "count.i11": "what does the drop suggest?",
+  "count.i11.why": "Warnings, shelters and helpers were built up in between. Researchers name them as the main reasons, though the two storms also differed.",
+  "count.i12": "what is wrong with this step?",
+  "count.i12.why": "the effects do not stay where the gas was let out",
+  "count.i13": "what should one look at first?",
+  "count.i13.why": "the hazard was the same, so the difference lies elsewhere",
+  "count.i14": "what do you get if you add them?",
+  "count.i14.why": "many small shares make a large one",
+  "count.i15": "Which count may help the second land’s case?",
+  "count.i15.why": "Two hundred years of a little can add up to more than thirty years of much.",
+  "count.i16": "what does science say here?",
+  "count.i16.why": "measures come from science; what is fair takes values as well",
+  "count.i17": "what is mixed up?",
+  "count.i17.why": "that people warm the climate is well shown; who should do what is argued about",
+  "count.i18": "what would the other count show?",
+  "count.i18.why": "one can count by maker or by buyer; the results differ",
+  "count.i19": "why might the poorest stay?",
+  "count.i19.why": "to leave, one needs money, a place to go and somebody who lets one in",
+  "count.i20": "who will argue about it?",
+  "count.i20.why": "a home is worth more than its price to those who live in it",
+  "count.i21": "what is more exact?",
+  "count.i21.why": "being in the way and being able to cope are two things; and dikes need care",
+  "count.i22": "which means to cope was at work?",
+  "count.i22.why": "company saves lives, for somebody notices",
+  "count.i23": "what will be lost long before it is under water?",
+  "count.i23.why": "salt water gets into the ground and high waves reach farther",
+  "count.i24": "what do both accept?",
+  "count.i24.why": "they differ on what makes a share fair",
+  "count.i25": "what is this?",
+  "count.i25.why": "the wave comes, but it does less harm",
+  "count.i26": "what does this show?",
+  "count.i26.why": "it wins ten years; so people also work on the cause",
+  "count.i27": "what does it hide?",
+  "count.i27.why": "two streets can differ more than two countries",
+  "count.i28": "at which level did it fail?",
+  "count.i28.why": "unequal shares exist within countries too",
+  "count.i29": "what is not in the bill?",
+  "count.i29.why": "not all losses can be counted in money",
+  "count.i30": "how is it hit?",
+  "count.i30.why": "even inside one land the effects differ"
+ }
+}

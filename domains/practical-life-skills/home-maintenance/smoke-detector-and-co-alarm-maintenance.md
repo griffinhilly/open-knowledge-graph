@@ -21,13 +21,13 @@ status: validated
 
 ## Core Idea
 
-Smoke alarms and carbon monoxide alarms warn you while there is still time. Loud beeps, three or four again and again, mean: get out at once, go to your meeting place, call 911 from outside and never go back in. Do the same if you are alone. If a door is hot or has smoke behind it, it stays shut: use another way out. One chirp now and then means the battery is low or the alarm is old, so tell a grown-up today. Carbon monoxide is a gas you cannot see or smell, and it can kill. A grown-up tests every alarm once a month and replaces a smoke alarm after 10 years. Alarms belong in every bedroom, outside the bedrooms and on every level.
+Smoke alarms and carbon monoxide alarms warn you while there is still time. Loud beeps, three or four again and again, mean: get out at once, go to your meeting place, call 911 from outside and never go back in. Do the same if you are alone. If a door is hot or has smoke behind it, it stays shut: use another way out. One chirp now and then means the battery is low or the alarm is old, so tell a grown-up right away. Carbon monoxide is a gas you cannot see or smell, and it can kill. A grown-up tests every alarm once a month and replaces a smoke alarm after 10 years. Alarms belong in every bedroom, outside the bedrooms and on every level.
 
 ## How It's Best Learned
 
 Who does what: you know the sounds, keep the plan, tell a grown-up about a chirp and practice the way out. A grown-up presses TEST, changes batteries, climbs and vacuums dust off.
 
-1. Learn the sounds. Three loud beeps mean fire, and four mean carbon monoxide: with both, get out. With one chirp, tell a grown-up today. Brands can differ, so ask a grown-up to read you the booklet.
+1. Learn the sounds. Three loud beeps mean fire, and four mean carbon monoxide: with both, get out. With one chirp, tell a grown-up right away. Brands can differ, so ask a grown-up to read you the booklet.
 2. Draw your home with two ways out of each room and a meeting place in front. Mark where alarms belong.
 3. Once a month a grown-up tests the alarms and tells you what they did. You write it on the plan.
 4. A grown-up is with you and stays. Practice the way out by day, with the lights on.
@@ -88,7 +88,7 @@ Stuck, not sure whether it is real? Go out.
 - question: "The alarm gives loud beeps again and again. What do you do?"
   type: short-answer
   answer: "I go out at once, shut doors behind me, take nothing, go to the meeting place and stay out. We call 911 from outside."
-  explanation: "One chirp now and then is different: that is the battery or an old alarm, and you tell a grown-up today."
+  explanation: "One chirp now and then is different: that is the battery or an old alarm, and you tell a grown-up right away."
 ```
 
 ## Explainer

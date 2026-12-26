@@ -43,43 +43,81 @@ status: validated
 # Grocery Shopping and Budgeting
 
 ## Core Idea
-Effective grocery shopping translates a meal plan into a prioritized, budget-conscious list and then executes that list with minimal impulse spending. Unit price (cost per ounce or gram) rather than sticker price is the correct comparison metric; store-brand items usually match national-brand quality at lower unit prices. Shopping the perimeter of a grocery store (produce, proteins, dairy) before the interior aisles tends to favor whole foods over processed ones. Seasonal and frozen produce often delivers better nutrition at lower cost than out-of-season fresh.
+A good list starts with the dinners and with a look into the cupboard. Compare packs by the unit price, which is the price for one ounce, pound or piece. The lowest unit price helps only if the food gets used and the money is there today. Signs want you to stop, and numbers tell you whether it is worth it.
 
 ## How It's Best Learned
-Compare unit prices across three sizes of the same item to identify the best value. Build a grocery list from a weekly meal plan and track total spending against a set budget for four consecutive weeks. Practice reading 'sale' signage critically — a 2-for-1 deal on a rarely-used item is not a saving.
+1. Write three dinners.
+2. Look at what is there already.
+3. Write the list with amounts.
+4. At the shelf, or with a store’s printed ad, divide price by amount for two sizes.
+5. Ask: will all of it be used in time?
+6. Round each price up and add as you go.
+7. Keep a small rest for surprises.
+8. Cold food goes into the cart last and home first.
+
+You can do all of it with invented prices, alone or with any partner. Nobody has to talk about money at home.
+
+Very little money is normal for many families. A food pantry, a store brand and dry beans are part of good planning.
+
+If you are stuck, ask: what does one ounce cost?
 
 ## Common Misconceptions
-- Larger packages always offer better value — unit price must still be checked; some bulk quantities are priced identically or higher per unit.
-- Healthy eating is inherently expensive — whole grains, dried legumes, eggs, and frozen vegetables are among the most cost-effective foods per unit of nutrition.
+- “The big pack is always cheaper.” It often is, but not always, so divide.
+- “A low price saves money.” Only if you would have bought it and will use it.
+- “2 for $5 means take two.” One often costs half of it, so read the label.
+- “Fresh is the real thing, and cans are second best.” For a sauce, soup or stew, cans and frozen vegetables do the job, often for less.
+- “People with little money plan badly.” Many plan more carefully than anybody.
 
 ## Questions
 
 ```yaml
-- question: "A 16 oz jar of peanut butter costs $3.84. A 40 oz jar of the same brand costs $8.80. Which is the better unit-price value?"
+- question: "Peanut butter: 16 ounces for $3.20 or 40 ounces for $8.80. Which costs less for an ounce?"
   type: multiple-choice
-  options: ["The 16 oz jar, because the sticker price is lower", "The 40 oz jar, because larger sizes always have better unit prices", "The 16 oz jar at $0.24/oz versus $0.22/oz for the larger jar", "The 40 oz jar at $0.22/oz versus $0.24/oz for the smaller jar"]
-  answer: 3
-  explanation: "Unit price: 16 oz = $3.84 ÷ 16 = $0.24/oz; 40 oz = $8.80 ÷ 40 = $0.22/oz. The 40 oz jar is the better value per ounce. Option C has the arithmetic right but selects the wrong winner. Option B reaches the right answer for the wrong reason — larger packages must still be checked, as they are not always cheaper per unit."
+  options:
+    - "The large jar, at 22 cents"
+    - "The small jar, at 20 cents"
+    - "The large jar, at 20 cents"
+    - "Both, at 21 cents"
+  answer: 1
+  explanation: "320 ÷ 16 = 20 and 880 ÷ 40 = 22. A large pack has to be checked like any other."
 
-- question: "A 'buy 2 get 1 free' promotion on a product you rarely use is always a money-saving opportunity."
+- question: "“Buy 2, get 1 free” saves money whatever it is on."
   type: true-false
   answer: false
-  explanation: "A promotion only saves money if you would have purchased the item anyway. Buying three units of something you don't regularly use means spending more total money than you would have, even if the per-unit cost is lower. Savings come from discounts on items already in your plan — not from buying things you don't need because the price looks attractive."
+  explanation: "It saves only on something that you would buy and use anyway. Otherwise you spend money that you had not planned to spend."
 
-- question: "You're comparing organic apples at $2.49/lb to conventional apples at $0.99/lb. Describe the decision-making process for choosing which to buy."
+- question: "Milk costs $4.00 for a gallon and $2.40 for half a gallon. When is the half gallon the better buy?"
   type: short-answer
-  answer: "Calculate the actual cost difference for the quantity you need, weigh that against your budget and personal priorities (health, environment, taste), and decide whether the premium fits within your total shopping budget for the trip."
-  explanation: "The right process is deliberate, not reflexive. Unit prices give you the comparison; your budget and priorities tell you whether the premium is worth it. This models the core skill: gathering accurate per-unit cost information and making conscious trade-offs, rather than buying impulsively or always defaulting to cheapest without considering goals."
+  answer: "When the home drinks only half a gallon before it turns sour, or when there are only $3 left. Then $4.00 would buy no more milk that is used."
+  explanation: "The unit price is lower for the gallon, but the poured-out half was paid for as well."
 ```
 
 ## Explainer
 
-Smart grocery shopping starts before you leave home. A meal plan tells you exactly what you need to cook for the week; a grocery list translates that plan into specific items and quantities. Shopping without a list is the single biggest driver of impulse purchases — you default to whatever looks appealing rather than what you planned to cook. Before writing your list, check what is already in your pantry and fridge so you avoid double-buying items you already have.
+Two bags of rice stand on the shelf. You have $10 for the whole week. Which one do you take?
 
-The most important in-store skill is comparing unit prices, not sticker prices. A 28 oz can of tomatoes at $2.10 costs $0.075 per ounce; a 14 oz can at $1.19 costs $0.085 per ounce. The larger can is the better deal — but only if you will actually use all of it before it spoils. Unit prices are usually printed on the shelf label below the product. One important exception: bulk sizes are not always cheaper per unit, so always check rather than assume. A larger package at a higher per-unit price is the opposite of a bargain.
+To compare packs, use the unit price. Divide the price by the amount. That gives the price for one ounce, pound or piece.
 
-Store layout is a subtle influence on what ends up in your cart. Most grocery stores place staples — produce, proteins, dairy — on the perimeter, while processed and packaged goods fill the interior aisles. Shopping the perimeter first helps you build your cart around whole-food ingredients before reaching the heavily marketed interior products. End-cap displays and "sale" signs are designed to trigger unplanned purchases: a "2 for $5" deal on chips you don't need is a $5 expense, not a saving. Ask yourself whether you planned to buy this item before entering the store.
+**One example.** Three people have $20, and rice and oil are at home. The dinners are lentil stew, potatoes with cabbage, noodles with tomato and egg fried rice.
 
-Nutritious eating on a tight budget is genuinely achievable, despite the widespread belief that healthy food is expensive. Some of the highest nutrition-per-dollar foods are also among the cheapest: dried beans and lentils, oats, eggs, frozen vegetables, canned fish, and seasonal produce. Frozen vegetables are nutritionally equivalent to fresh (they are frozen at peak ripeness) and often cost a fraction of out-of-season fresh alternatives. Building meals around these items and treating premium proteins or specialty ingredients as supplements — rather than defaults — is the foundation of eating well affordably.
+- lentils $2
+- potatoes $4
+- cabbage $2
+- noodles $1
+- tomatoes $2
+- eggs $3
+- onions $3
 
-Finally, give yourself a buffer when estimating your cart total. Round individual items up and aim to come in 10–15% under your stated budget. Small arithmetic errors and forgotten items add up quickly. If you track your actual spending against your meal plan over several trips, you will develop an accurate sense of your weekly food costs — and notice immediately when prices have risen or when you have drifted into habitual over-buying.
+That makes $17, so $3 stay for surprises. At the shelf, lentils cost $2 for 1 pound or $7.50 for 5 pounds. The large bag is cheaper, at $1.50 a pound. But then the list costs $22.50, more than you have. So the small bag it is, for now.
+
+Signs need a second look. “2 for $5” may only be the usual price. “Buy 2, get 1” saves money only on things you would use. “40% off” can still cost more than another store. A tower at the end of the aisle says nothing about price.
+
+Use counts. If half goes into the trash, the used part costs twice as much.
+
+Cans, frozen food, yesterday’s bread and store brands can do the job for less.
+
+Cold food stays out of the cold for at most 2 hours in all, or 1 hour above 90°F.
+
+Tight money is a normal case. Buy what makes a dinner first. If there is a pantry bag, use it first.
+
+After the trip, pick one thing to change next time.

@@ -25,60 +25,88 @@ status: validated
 # Evidence Integration and Analysis
 
 ## Core Idea
-Integrating evidence means weaving source material into your own prose so that it supports your argument without overwhelming your voice. Writers choose among three techniques — quoting (preserving exact language), paraphrasing (restating ideas in your own words at similar length), and summarizing (condensing main points) — depending on whether the original wording, the specific idea, or the overall argument matters most. Each technique requires a signal phrase introducing the source, the evidence itself, and follow-up analysis explaining its significance — a pattern often called the "evidence sandwich." Without this sandwich structure, evidence sits inert on the page, leaving the reader to guess its relevance.
+You can bring a source into your text in three ways. To quote is to give the exact words in quotation marks. To paraphrase is to give the same idea in your own sentence. To summarize is to give only the main point. All three name the source. Say who speaks before it and what you see after it, and never cut words so that the meaning turns.
 
 ## How It's Best Learned
-Take a single source passage and practice all three integration techniques on it, then write two sentences of analysis for each. Compare the rhetorical effect: when does the author's exact language matter, and when does paraphrase give you more control? Annotate published academic paragraphs to identify signal phrases, evidence, and analysis.
+1. Read the passage until you could tell it to somebody.
+2. Put it away.
+3. Write it in your own sentence.
+4. Take the passage out and compare. Is the meaning the same? Are too many words in the same order?
+5. Put quotation marks round any special words that you kept.
+6. Write the source beside it at once, with the page.
+7. Bring it in by saying who speaks. After it, say what you see.
+8. Ask whether the wording matters. If it does, quote. If not, use your paraphrase.
+
+If you are stuck, tell it aloud, or write what a six-year-old would need to know. Swapping words one by one keeps you very close to the old sentence. Do this alone or with any partner.
 
 ## Common Misconceptions
-- Paraphrasing means changing a few words in the original; genuine paraphrase requires restructuring the sentence and expressing the idea in entirely your own language, which demonstrates comprehension.
-- Block quotations are impressive and show thorough research; overuse of long quotations often signals that the writer has not processed the source material enough to select and analyze the key phrases.
+- “A paraphrase is the same sentence with other words.” That is patchwork, so build a new sentence.
+- “If I paraphrase, I need not name the source.” The idea still belongs to somebody else.
+- You may think “Long quotations show how much I have read.” They leave your reader alone with the other text.
+- “If the words stand in the source, the quotation is right.” The words “The lake is safe” stand in “The lake is safe for boats, not for swimmers.”
+- “The quotation explains itself.” Say which word you mean and what you see in it.
 
 ## Questions
 
 ```yaml
-- question: "A student writes a body paragraph where 70% of the text is a block quotation from a source, followed by one sentence: 'This shows my point is correct.' What is the fundamental problem with this paragraph?"
+- question: "Source: “The film is brilliant for about ten minutes.” Which sentence quotes it fairly?"
   type: multiple-choice
   options:
-    - "The block quotation is too long and should be broken into shorter quotes"
-    - "The student should have paraphrased instead of quoting"
-    - "The paragraph lacks follow-up analysis — the student has presented evidence but not explained its significance or connected it to the argument"
-    - "The signal phrase is missing, so the reader doesn't know who is being quoted"
-  answer: 2
-  explanation: "The deeper problem is the absence of analysis — the 'so what?' that connects evidence to the argument. 'This shows my point is correct' is circular, not analytical. Analysis explains *why* the evidence supports the claim, what it means in context, and how it advances the writer's specific argument. Without it, evidence sits inert on the page. The overuse of block quotations is also a symptom: heavy reliance on long quotes often signals that a writer hasn't processed the source enough to identify and analyze the key passages. Both problems stem from the same failure — treating evidence as a destination rather than a starting point."
+    - "He likes it “for about ten minutes.”"
+    - "He finds the film “brilliant.”"
+    - "It is “great for some ten minutes.”"
+    - "He finds it “brilliant” from start to end."
+  answer: 0
+  explanation: "The ten minutes are the point. One other option cuts them, one changes words inside the marks and one says the opposite."
 
-- question: "A writer is analyzing a poem and wants to reference the poet's unusually evocative three-word phrase. Which integration technique is most appropriate, and why?"
+- question: "You write about a poem in which the sea is called “a borrowed coat.” What do you do with these three words?"
   type: multiple-choice
   options:
-    - "Summarize — condensing the poem's main argument is always most efficient"
-    - "Paraphrase — restating the phrase in your own words demonstrates comprehension"
-    - "Quote — when the source's exact language is the object of analysis, preserving it is essential"
-    - "Summarize or paraphrase depending on the writer's preference, since the choice is arbitrary"
-  answer: 2
-  explanation: "Quote when the source's exact language matters — and in literary analysis, it almost always does, because the specific words are the evidence. If you're analyzing an 'unusually evocative phrase,' the phrase itself must appear verbatim so the reader can see what you're analyzing. Paraphrasing would destroy the evidence. Summarizing would lose the specific language entirely. The choice among quoting, paraphrasing, and summarizing is a *rhetorical* decision based on what matters: exact wording (quote), specific idea in your own framing (paraphrase), or overall argument/findings (summarize)."
+    - "quote them exactly"
+    - "paraphrase them"
+    - "summarize the poem"
+    - "leave them out"
+  answer: 0
+  explanation: "The wording is what you want to speak about, so your reader must see it."
 
-- question: "Paraphrasing correctly means replacing key words with synonyms while keeping the original sentence structure intact."
+- question: "Original: “A map can be exact and still mislead.” New: “A map can be precise and still deceive.” This is a good paraphrase."
   type: true-false
   answer: false
-  explanation: "This describes the most common form of inadequate paraphrase — sometimes called 'patchwriting' — which is typically treated as a form of plagiarism even when citations are present. Genuine paraphrase requires restructuring the sentence and expressing the idea in entirely your own language, which demonstrates that you have comprehended the source rather than just rearranged its surface features. The test of a real paraphrase: could you write it without looking at the original? If you need the original in front of you to 'change words,' you are not paraphrasing — you are copying with synonyms."
+  explanation: "Two words are swapped, but the sentence is the old one. A better one is “Even when every line is right, a map may give a false idea of a place.”"
 
-- question: "Follow-up analysis after a piece of evidence is the most critical part of the evidence sandwich because it is where the writer's voice does its real argumentative work."
+- question: "A paraphrase needs the name of its source, too."
   type: true-false
   answer: true
-  explanation: "The introduction (signal phrase) and the evidence itself are mostly transactional — they bring the source into the text. The follow-up analysis is where interpretation happens: the writer explains what the evidence means, why it supports the specific claim being made, and how it advances the argument. Without this analysis, evidence piles up as data without significance — the reader must guess the connection. With strong analysis, each piece of evidence becomes a deliberate argumentative move. This is also why evidence integration is inseparable from critical thinking: the analysis is the thinking, made visible on the page."
+  explanation: "The words are yours, but the idea is not."
 
-- question: "Why is the choice between quoting, paraphrasing, and summarizing a rhetorical and argumentative decision rather than a matter of personal preference or convenience?"
+- question: "Original: “Most visitors spend less than ten seconds in front of a painting.” Paraphrase it."
   type: short-answer
-  answer: "Each technique makes a different argumentative claim about the source. Quoting says: the exact language matters — the phrasing itself is what I need the reader to see. Paraphrasing says: I have understood the idea well enough to express it in my own terms, and my framing serves the argument better than the original wording. Summarizing says: the overall claim or finding is what matters, not the specific language or detail. These are choices about what evidence to present and how — which means they shape the argument itself. A writer who quotes when paraphrase would give more control, or who summarizes when a close quote is needed, is making a weaker argument, not just a different stylistic choice."
-  explanation: "The deeper principle is that integration IS analysis. Selecting a phrase to quote is already claiming it matters. Choosing to paraphrase rather than quote takes responsibility for the interpretation. Writing the follow-up analysis answers the reader's implicit 'so what?' Every decision about source material is an argumentative decision — there is no neutral, mechanical option."
+  answer: "For example: “Few people look at a picture for even ten seconds.”"
+  explanation: "Check three things. Is it still most people? Is it still ten seconds? Is the sentence built in a new way? Then name the source."
 ```
 
 ## Explainer
 
-You already know that evidence supports claims — that's the core principle from your prerequisite work on argumentation. But there's a gap between having evidence and using it effectively. Evidence sitting on the page without framing or explanation is like a photograph dropped into a legal brief with no caption: technically present, but doing no work. Evidence integration is the craft of making source material actively argue on your behalf, rather than leaving readers to figure out the connection themselves.
+When you write about what others wrote, you bring their work into yours. You can quote it, paraphrase it or summarize it. Quote when the wording matters. Paraphrase when the idea matters. Summarize when the whole matters.
 
-The three primary techniques — **quoting**, **paraphrasing**, and **summarizing** — each serve a different purpose. Quote when the source's exact language matters: a legal definition, a phrase too precise or evocative to rephrase, or a passage you intend to analyze word by word. Paraphrase when the idea matters more than the wording: you restate the source's point in your own sentence structure, which demonstrates you've genuinely understood it. Summarize when you need to convey the gist of a longer section — the overall argument of a chapter, the findings of a study — without reproducing its detail. The choice among these three is a rhetorical decision, not a random one. Quoting too often suggests you can't process the source; summarizing too often suggests you can't get close to the text.
+Here is an example with an invented source. Marlow writes on page 12: “For eleven years the lamp on the pier was lit by hand. The keeper never missed a night.”
 
-The **evidence sandwich** gives each use of evidence a three-part structure: introduce, present, analyze. The introduction (often a **signal phrase** naming the author and establishing context — "As Hall argues," "In her 2004 study, Morrison demonstrates") tells the reader whose voice is entering and why it's relevant. The evidence itself follows — the quote, paraphrase, or summary. Then comes the most important and most often skipped part: follow-up analysis that explains what the evidence means and connects it back to your specific argument. This analysis is where your voice does its real work. Without it, evidence piles up as data without interpretation. With it, each piece of source material becomes a brick in a structure you're consciously building.
+Your claim is this: “Some jobs were done by people nobody noticed.”
 
-The deeper principle here is that integrating evidence is a form of analysis, not just documentation. When you paraphrase instead of quoting, you're taking responsibility for the interpretation. When you select a specific phrase to quote, you're already making a claim about what matters in the source. When you write the follow-up analysis, you're answering the reader's implicit question: "So what?" Every choice about how to handle source material is an argumentative choice. That's why evidence integration is inseparable from critical thinking — the integration *is* the thinking, made visible on the page.
+Step 1 is to choose. The idea matters more than the words here, so paraphrase. One phrase is special: “never missed a night.”
+
+Step 2 shows what not to do: “For eleven years the light on the pier was lit by hand, and the keeper did not miss a night.” That is patchwork, the old sentence with a few words swapped.
+
+Step 3 is to put the text away and write: “According to Marlow, somebody walked out to the pier each evening for eleven years to light the lamp, and he ‘never missed a night’ (12).”
+
+Step 4 is already in that sentence. “According to Marlow” says who speaks.
+
+Step 5 says what you see in it: “‘Never’ is a strong word for four thousand evenings. Yet the text does not give his name.” Eleven years are about 4,000 evenings, since 11 times 365 is 4,015.
+
+Step 6 links it to your claim: “The harbor depended on a man whom nobody thought of writing down.”
+
+A special word of the source stays in quotation marks, even in a paraphrase. Before you bring in a source, ask who speaks and why they count.
+
+Inside quotation marks, change nothing. What you cut must not turn the sense.
+
+The number in brackets is the page. This is MLA style, 9th edition. Other styles write it in another way.

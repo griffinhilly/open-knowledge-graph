@@ -21,24 +21,39 @@ status: validated
 # Elements vs Compounds
 
 ## Core Idea
-An element is a pure substance made of only one type of atom. A compound is a pure substance made of two or more different types of atoms chemically bonded together in a fixed ratio. Water is a compound because every water molecule contains oxygen and hydrogen atoms bonded together. You cannot separate a compound into its elements by physical means like filtering or boiling — it takes a chemical change to break those bonds.
+An element is a pure substance with only one kind of atom, such as copper or oxygen. A compound has two or more kinds of atoms bonded in a fixed ratio. Water is one, with 2 hydrogen to 1 oxygen. Filtering or boiling does not split a compound. That takes a chemical change.
 
 ## How It's Best Learned
-Compare real examples side by side: a piece of pure copper (element) versus table salt (compound of sodium and chlorine). Discuss how the compound's properties differ completely from the properties of the elements that make it up. Use molecular models or diagrams to show the difference visually.
+Work alone or with any partner.
+
+1. Write down ten substances and mixtures from the kitchen and the news, such as copper, salt, air, water, sugar and brass.
+2. Ask of each: is there only one kind of atom? Then it is an element.
+3. Are there several kinds, in a ratio that never changes? Then it is a compound.
+4. Could there be a little more of one part? Then it is a mixture.
+5. Draw each with circles, one pattern for each kind of atom.
+6. Read a formula: the small number belongs to the symbol before it, and no number means 1.
+
+Work on paper only. Do not heat, burn or mix things to find out.
 
 ## Common Misconceptions
-- A compound is not the same as a mixture — in a compound, atoms are chemically bonded in fixed proportions, while in a mixture, substances are physically combined in any proportion.
-- The properties of a compound are usually very different from the properties of the individual elements that compose it (sodium is a reactive metal and chlorine is a toxic gas, but sodium chloride is table salt).
-- Not all molecules are compounds — a molecule of oxygen gas (O2) contains only one type of atom, so it is an element, not a compound.
+- “A compound is a kind of mixture.” Its atoms are bonded, in a fixed ratio.
+- “Every molecule is a compound.” Oxygen, O₂, has two equal atoms, so it is an element.
+- “Every compound has molecules.” Salt is a pattern without molecules.
+- “A compound acts like its elements.” Salt is neither a metal nor a green gas.
+- “Boiling splits water.” The bubbles are water as a gas.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following is a compound?"
+- question: "Which of these is a compound?"
   type: multiple-choice
-  options: ["Oxygen gas (O2)", "Gold (Au)", "Carbon dioxide (CO2)", "Helium (He)"]
+  options:
+    - "ozone, O₃"
+    - "bronze"
+    - "rust, Fe₂O₃"
+    - "diamond, C"
   answer: 2
-  explanation: "Carbon dioxide (CO2) is a compound because it contains two different elements — carbon and oxygen — chemically bonded together. Oxygen gas is a molecule but contains only one element. Gold and helium are single elements."
+  explanation: "Rust has iron and oxygen bonded in a fixed ratio. Ozone and diamond have one kind of atom. Bronze is a mixture of metals in a ratio that can vary."
 
 - question: "A compound can be separated into its elements by filtering."
   type: true-false
@@ -52,12 +67,20 @@ Compare real examples side by side: a piece of pure copper (element) versus tabl
 ```
 
 ## Explainer
-You already know that pure substances are different from mixtures, and that everything is made of atoms. Now it is time to divide pure substances into two important categories: **elements** and **compounds**.
+One substance is a soft metal that reacts fiercely with water. Another is a green poison gas. Together they make table salt. How can that be?
 
-An **element** is the simplest type of pure substance. It is made entirely of one kind of atom. A bar of pure iron contains only iron atoms. A tank of pure oxygen gas contains only oxygen atoms (paired up as O2 molecules, but still only oxygen). There are about 118 known elements, and they are all listed on the periodic table. No matter how you try — heating, filtering, dissolving — you cannot break an element down into simpler substances by ordinary chemical means.
+Everything is made of tiny atoms. An element is a pure substance with only one kind of atom. Scientists know 118 elements, and about 90 are found in nature. Copper and helium are elements. So is oxygen gas, whose atoms go in pairs.
 
-A **compound** is a pure substance made of two or more different elements chemically bonded together. The key word is "chemically" — the atoms are not just sitting next to each other; they are connected by chemical bonds in a fixed ratio. Water (H2O) always has two hydrogen atoms for every one oxygen atom. Carbon dioxide (CO2) always has one carbon atom for every two oxygen atoms. That fixed ratio is what makes a compound a compound.
+A compound has two or more kinds of atoms bonded, or joined, in a fixed ratio. It is a new substance with its own properties. Salt is neither a metal nor a green gas.
 
-One of the most surprising things about compounds is that their properties are usually nothing like the properties of the elements that form them. Consider **table salt** (sodium chloride, NaCl). Sodium is a soft, silvery metal that reacts violently with water. Chlorine is a yellow-green toxic gas. But when sodium and chlorine atoms bond together, they form white, crystalline table salt — something you sprinkle on your food. The chemical bond creates an entirely new substance with its own unique set of properties.
+Picture three drawings. In the first, two equal circles touch: that is O₂. In the second, one circle holds two smaller ones: that is H₂O, water. In the third, both kinds float side by side. That is a mixture.
 
-It is important not to confuse compounds with mixtures. A mixture of iron filings and sulfur powder can be separated with a magnet because the iron and sulfur are not chemically bonded. But if you heat that mixture enough to cause a chemical reaction, you get iron sulfide — a compound that cannot be pulled apart with a magnet. The difference is the chemical bond. Compounds require chemical reactions to form and chemical reactions to break apart; mixtures can be separated by physical means.
+Now read a formula. Grape sugar is C₆H₁₂O₆. The letters are symbols for carbon, hydrogen and oxygen, so there are 3 kinds. The small numbers count atoms: 6 + 12 + 6 = 24 atoms. Three kinds bonded together make a compound.
+
+The ratio also shows in weight. Every 9 grams of water hold 1 gram of hydrogen and 8 grams of oxygen. This is so for water from a tap or from a comet. Lemonade can be sweeter or less sweet, so it is a mixture.
+
+Mix iron powder with sulfur, and a magnet can part them. In iron sulfide, a compound of the two, it cannot, because the atoms are bonded.
+
+A molecule is another question. It is a small group of atoms held together. Some elements have molecules, and some compounds, such as salt, have none.
+
+To split water takes a chemical change, for example by electric current in a lab. Boiling is not enough, since it only turns water into a gas.

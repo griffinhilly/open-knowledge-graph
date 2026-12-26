@@ -21,61 +21,93 @@ status: validated
 # Bread Baking and Yeast Fermentation
 
 ## Core Idea
-Bread is built from four ingredients — flour, water, yeast, and salt — but the magic lies in fermentation and gluten development. Yeast (whether commercial active dry, instant, or wild sourdough cultures) consumes sugars in flour and produces CO₂ gas and alcohol, which leaven the dough and develop complex flavors. Gluten, formed when wheat proteins (glutenin and gliadin) hydrate and are worked through kneading or long resting, creates the elastic network that traps those gas bubbles. Bulk fermentation develops flavor, proofing gives the shaped loaf its final rise, and scoring controls how the crust opens during baking.
+Yeast is a tiny living thing that eats sugar from flour and makes gas. Wheat flour and water form a stretchy net, called gluten, that holds the gas. Warm dough rises fast, and cold dough rises slowly. So you watch the dough, not only the clock. A long, cool rise brings more taste than extra yeast.
 
 ## How It's Best Learned
-Start with a simple no-knead bread recipe that uses a long overnight fermentation, since time does most of the gluten development work. Learn the windowpane test (stretching dough thin enough to see light through it) to gauge gluten development. Bake the same recipe at different proofing times — underproofed, properly proofed, and overproofed — to learn what each looks and tastes like.
+1. Choose a simple bread: flour, water, yeast and salt.
+2. Stir and knead it, or let it stand overnight without kneading.
+3. Put the dough into a clear jar or bowl. Mark its height with tape.
+4. Look every 20 minutes. Note the height, the time and how warm the room is.
+5. When it is about double, shape it.
+6. Later, poke it gently with a floured finger. If it springs back at once, wait. If it comes back slowly, it is ready. If it sinks, it rose too long.
+7. A grown-up works at the hot oven.
+8. Write one line: what will you change next time?
+
+Nobody tastes raw dough or flour, since raw flour can carry germs. Wash your hands, the bowl and the table with soap. Cover the dough loosely, never with a tight lid, and keep it away from pets. If you may not eat or touch wheat, do this on paper with the cards.
+
+If you are stuck, ask: was it warm or cold, long or short? You can work alone or with any partner.
+
+Cooking is something to do with a grown-up, who does the work at the stove, with sharp knives and with raw meat.
 
 ## Common Misconceptions
-- Kneading is always required to develop gluten — time and hydration alone can develop gluten, as demonstrated by no-knead bread methods that rely on long fermentation.
-- Dough should double in size during every rise — the visual doubling rule is a rough guide; the poke test (pressing the dough and observing how quickly it springs back) is a more reliable indicator of readiness.
-- More yeast means faster, better bread — excess yeast produces rapid but shallow fermentation with less flavor development and can result in an overly yeasty, alcoholic taste.
+- “More yeast makes better bread.” It makes faster bread. Taste needs time.
+- “Without kneading there is no net.” Water and a night build it as well.
+- “The recipe says an hour, so an hour it is.” In a cold room it may take two. Look at the mark.
+- “If the poke springs back at once, it is ready.” It still needs time. It is ready when it comes back slowly.
+- “Yeast always works.” Very hot water kills it, and old yeast can be dead.
 
 ## Questions
 
 ```yaml
-- question: "A baker wants richer, more complex flavor in their bread. Which adjustment is most effective?"
+- question: "A baker wants more taste in the bread. What helps most?"
   type: multiple-choice
   options:
-    - "Add more yeast to increase CO₂ production and fermentation activity"
-    - "Knead the dough longer to develop a tighter, stronger gluten network"
-    - "Use a longer, cooler fermentation — such as overnight cold retardation — to allow more enzyme activity"
-    - "Increase oven temperature to develop a thicker crust through caramelization"
-  answer: 2
-  explanation: "Flavor in bread is built during fermentation through enzyme activity, not through yeast quantity or kneading. Slow, cool fermentation (cold retardation) gives enzymes time to break down starches and proteins into complex flavor compounds. More yeast actually produces faster but shallower fermentation with less flavor, and can result in an overly yeasty taste. Kneading affects texture (gluten structure), not flavor chemistry."
+    - "Twice as much yeast"
+    - "A long, cool rise"
+    - "Ten more minutes of kneading"
+    - "A much hotter oven"
+  answer: 1
+  explanation: "Taste builds up while the dough rests. More yeast shortens that time, and kneading builds the net."
 
-- question: "A recipe says 'wait until the dough doubles in size.' A baker waits for the visual doubling but the bread comes out dense and gummy. What is the most likely explanation?"
+- question: "The recipe says one hour. The kitchen is very warm, and the bread comes out flat and coarse. What probably happened?"
   type: multiple-choice
   options:
-    - "The dough was underproofed — doubling in size always indicates complete fermentation"
-    - "The oven was too cool — the gluten network collapses if the oven isn't hot enough at the start"
-    - "Doubling is a rough visual guideline, not a reliable endpoint — the dough may have been overproofed, exhausting the yeast before baking"
-    - "Not enough yeast was used — more yeast would have made the dough double faster and more completely"
-  answer: 2
-  explanation: "Doubling in size is a heuristic, not a precise indicator of proper proofing. A dough can look doubled but be overproofed — the yeast has consumed most available sugars and the gluten network is weakening from CO₂ saturation. Overproofed bread collapses in the oven and bakes dense. The poke test (how quickly the indentation springs back) is more reliable: full spring-back = underproofed, slow partial spring-back = properly proofed, no spring-back = overproofed."
+    - "It rose for too short a time"
+    - "It rose for too long"
+    - "The yeast was dead"
+    - "It had too little water"
+  answer: 1
+  explanation: "Warmth speeds the yeast up, so after an hour the dough was tired. Dead yeast would have made no holes at all."
 
-- question: "Fermentation in bread baking serves two distinct purposes: it produces CO₂ to leaven the dough AND builds complex flavor compounds through enzyme activity."
+- question: "Yeast makes the gas that lifts the bread, and the long rise also builds taste."
   type: true-false
   answer: true
-  explanation: "Both are correct. Yeast produces CO₂ during fermentation, which inflates the gluten network and causes the dough to rise. But during the same period, enzymes in the flour break down starches and proteins into flavor compounds that don't exist in raw dough. Long, slow fermentation prioritizes flavor development; short, fast fermentation prioritizes rise. This is why cold-retarded doughs taste more complex than quickly-fermented ones at identical ingredient ratios."
+  explanation: "Both happen while the dough stands."
 
-- question: "You can only develop strong gluten structure in bread dough by kneading it thoroughly — resting without kneading produces insufficient gluten development."
+- question: "Without kneading, dough of wheat flour cannot build a net."
   type: true-false
   answer: false
-  explanation: "Gluten development requires wheat proteins (glutenin and gliadin) to hydrate and bond — this can happen through time and water alone, without mechanical kneading. No-knead bread methods rely on long fermentation at higher hydration levels to develop the gluten network. Kneading accelerates the process but is not the only path. The windowpane test (stretching dough thin enough to see light through) confirms sufficient gluten development regardless of how it was achieved."
+  explanation: "Water and many hours build it as well. Kneading only makes it faster."
 
-- question: "Explain why using more yeast than a recipe calls for tends to produce blander, less flavorful bread rather than better bread."
+- question: "A friend uses three times the yeast so that the bread tastes better. What do you tell the friend?"
   type: short-answer
-  answer: "Flavor in bread develops during fermentation through enzyme activity — a slow process that builds complex compounds over time. When excess yeast is added, fermentation races through the available sugars quickly, leaving less time for these flavor-building enzymes to work. The rapid fermentation produces adequate CO₂ for rising but cuts short the flavor development phase. Additionally, excess yeast can produce an overly yeasty or alcoholic taste from its own metabolic byproducts. More yeast means faster fermentation, not deeper flavor."
-  explanation: "This counters the intuition that 'more yeast = more fermentation = better bread.' Flavor and rise are separate outcomes of fermentation, controlled by time and temperature rather than yeast quantity. Professional bakers often use minimal yeast (even a fraction of a teaspoon) for long overnight ferments specifically to maximize flavor development."
+  answer: "It will rise faster, but it will not taste better. Taste comes from time. Less yeast and a night in the refrigerator would help more."
+  explanation: "Pace and taste are two things."
 ```
 
 ## Explainer
 
-From baking basics, you've learned how heat transforms ingredients — how fats melt, sugars caramelize, and proteins set. Bread baking uses all of those processes, but it adds a living organism to the equation. **Yeast** is a single-celled fungus that feeds on simple sugars, and its metabolic byproducts — carbon dioxide and ethanol — do most of the work that makes bread light, chewy, and flavorful. Understanding yeast behavior is understanding why bread recipes are written the way they are.
+Picture two loaves from one recipe. One is tall and light, and one is flat. The difference was the room.
 
-The structure of bread dough depends on **gluten** — an elastic protein network formed when the two wheat proteins glutenin and gliadin hydrate and bond together. When you add water to flour and work the dough (by kneading or simply by letting it rest), these proteins link into long, stretchy chains. The more developed the gluten network, the better it traps the CO₂ bubbles produced by yeast fermentation. Think of gluten as a mesh of rubber bands: a weak mesh lets bubbles escape and produces a flat, dense loaf; a well-developed mesh stretches around every bubble and produces an open, airy crumb. The windowpane test — stretching a small piece of dough thin enough to see light through without it tearing — is the practical check for sufficient gluten development.
+Yeast is alive. It eats sugar from the flour and gives off gas. Very hot water kills it, and cold makes it sleepy. Salt slows it too.
 
-**Fermentation** has two phases: bulk fermentation (the first rise) after mixing, and **proofing** (the second rise) after shaping. These are not simply "waiting time" — they are active biological processes. During bulk fermentation, yeast multiplies and produces gas, but more importantly, enzymes develop flavor compounds that don't exist in raw dough. Long, slow fermentation at cooler temperatures produces more complex flavors; fast, warm fermentation produces blander bread. This is why professional bakers use cold retardation — slowing the process in the refrigerator overnight to build depth of flavor.
+So the minutes in a recipe are only a guess. A cool room needs longer, and a warm room less. You mark the jar and watch the dough.
 
-Temperature controls everything. Yeast is most active between about 75°F and 95°F (24–35°C). Below that range it slows; above 140°F it dies. Salt slows yeast activity, which is why salt and yeast are often added separately, but salt also tightens gluten and enhances flavor. **Hydration** — water percentage relative to flour weight — determines dough texture: a 65% hydration dough is stiff and easy to shape; an 80% hydration dough is slack and sticky but produces a more open, hole-filled crumb. Once you understand these variables — yeast activity, gluten development, fermentation time, temperature, and hydration — you can diagnose what went wrong with a loaf and adjust systematically, rather than simply following instructions without understanding why they work.
+The gas needs something to hold it. Wheat flour and water build a net called gluten. It stretches like a balloon skin made of threads. Kneading builds it, and so does time.
+
+**One example.** You want bread on Saturday at 12:30. Add up the steps:
+
+- mixing: 20 minutes
+- first rise: 90 minutes
+- shaping: 10 minutes
+- second rise: 45 minutes
+- baking: 35 minutes
+- cooling: 60 minutes
+
+That makes 260 minutes, so you start at 8:10. You put tape on the jar at 2 cups. Double means 4 cups. At 9:40 the dough stands at only 3 cups. The kitchen is cool, so you wait until 10:10. Later you poke the shaped loaf. It comes back slowly, so it is ready. The bread is 10 minutes late, and it is good.
+
+A shaped loaf gives three signs. A poke that springs back at once means wait. One that comes back slowly means ready. A loaf that sinks has risen too long.
+
+Bakers write each amount as a percent of the flour. Take 500 grams of flour. Water at 65% is 325 grams. Salt at 2% is 10 grams.
+
+A long, cool rise gives more taste. Do not taste raw flour or dough. A grown-up works at the oven, and the loaf cools before it is cut.

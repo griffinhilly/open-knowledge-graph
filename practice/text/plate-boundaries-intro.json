@@ -1,0 +1,223 @@
+{
+ "title": "Where plates meet",
+ "intro": "You are learning how the plates of the Earth move, the three ways they meet and what each way builds.",
+ "errors": {
+  "slips-a-place": {
+   "means": "A zero may have slipped.",
+   "next": "Remember that 1 cm a year is 10 km in a million years."
+  },
+  "divides-instead": {
+   "means": "You may have divided, although more time means a longer way.",
+   "next": "Ask how far it goes in 1 million years."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied where you need to see how often the yearly step fits.",
+   "next": "Try one million years first."
+  },
+  "divides-the-wrong-way": {
+   "means": "The two numbers may have swapped places.",
+   "next": "Put the kilometers on top."
+  },
+  "doubles-or-halves": {
+   "means": "A factor of two may have gone astray.",
+   "next": "Ask whether one side or both sides count."
+  },
+  "forgets-the-speed": {
+   "means": "You may have used the distance only.",
+   "next": "Work out how many km it goes in a million years."
+  },
+  "forgets-the-two-sides": {
+   "means": "You may have given the whole speed to one side.",
+   "next": "Share it between the two plates."
+  },
+  "thinks-the-ridge-pulls-none": {
+   "means": "You may think a plate at a ridge does not move.",
+   "next": "Ask where else the gap would come from."
+  },
+  "mixes-up-the-three": {
+   "means": "You may have taken another kind of edge.",
+   "next": "Ask whether they move apart, together or past each other."
+  },
+  "mixes-up-sinking-and-piling": {
+   "means": "You may have taken the other kind of meeting.",
+   "next": "Ask what the plates carry at the edge, sea floor or thick land."
+  }
+ },
+ "tasks": {
+  "centimeters-to-oceans": {
+   "title": "Centimeters to oceans",
+   "about": "This checks that you can work out how far, how fast and how long plates move."
+  },
+  "what-kind-of-edge": {
+   "title": "What kind of edge?",
+   "about": "This checks that you can tell from clues what two plates are doing."
+  },
+  "a-line-across-the-map": {
+   "title": "A line across the map",
+   "materials": "paper and a pencil; a map of the world if you have one",
+   "setup": "You travel along a straight line and note:\n{n}.",
+   "say": "1. Draw the ground from the side, with the sea level, and mark what you met.\n2. Draw the plates under it. How thick is each? Add an arrow for the way each moves.\n3. Compare:\n{a}\n4. Where would you expect earthquakes, and how deep?\n5. A real place that looks like this: {p}. Say what matches.\n6. What single extra finding would prove you wrong?",
+   "watch": [
+    {
+     "see": "If you draw the edge of a plate at the coast:",
+     "means": "Coasts and edges are different things.",
+     "next": "Ask where the row of earthquakes is."
+    },
+    {
+     "see": "If you draw a sea of lava under the plates:",
+     "means": "The mantle is solid and creeps.",
+     "next": "Draw melt only in small places where it can form."
+    },
+    {
+     "see": "If you ask how the volcanoes can be so far from the trench:",
+     "means": "That is well seen: the plate must first go down about 100 km.",
+     "next": "Draw the slanting plate and look above it."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "deep trench, 200 km farther a row of volcanoes, then high land": "a deep trench, 200 km farther a row of volcanoes, then high land",
+    "a sea plate dives under a land plate; its way slants down from the trench": "A sea plate dives under a land plate, and its way slants down from the trench.",
+    "west coast of South America": "the west coast of South America",
+    "old floor, younger floor, a ridge with a crack, younger floor, old floor": "old floor, younger floor, a ridge with a crack, younger floor, old floor",
+    "two plates move apart; mantle rises under the ridge": "Two plates move apart, and mantle rises under the ridge.",
+    "middle of the Atlantic": "the middle of the Atlantic",
+    "plain, folded hills, highest mountains, a wide high plain; no active volcano on the way": "a plain, folded hills, the highest mountains and a wide high plain, with no active volcano on the way",
+    "two land plates press together; the crust is very thick under the heights": "Two land plates press together, and the crust is very thick under the heights.",
+    "from India to Tibet": "the way from India to Tibet",
+    "hills, a long straight valley, streams that all bend the same way, hills": "hills, a long straight valley, streams that all bend the same way, hills",
+    "two plates slide past each other; the line goes straight down": "Two plates slide past each other, and the edge goes straight down.",
+    "California": "California",
+    "deep sea, a trench, a bow of volcanic islands, a shallow sea": "deep sea, a trench, a bow of volcanic islands and a shallow sea",
+    "old sea floor dives under younger sea floor": "Old sea floor dives under younger sea floor.",
+    "the Mariana Islands": "the Mariana Islands"
+   }
+  },
+  "mend-the-plate-claim": {
+   "title": "Mend the claim",
+   "materials": "paper and a pencil",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Name a place that breaks the claim.\n2. Compare:\n{e}\n3. Mend it, changing as few words as you can.\n4. What would a map of earthquakes show about it?",
+   "watch": [
+    {
+     "see": "If you know a place at once:",
+     "means": "One good place is enough to break a rule.",
+     "next": "Find a second one on another continent."
+    },
+    {
+     "see": "If you say “usually” and stop:",
+     "means": "A rule needs to say when it holds and when not.",
+     "next": "Ask what makes the difference: what the plates carry, or how they move."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "A plate is the same as a continent.": "A plate is the same as a continent.",
+    "Volcanoes stand only where plates meet.": "Volcanoes stand only where plates meet.",
+    "Where plates collide there are always volcanoes.": "Where plates collide there are always volcanoes.",
+    "The plate melts as it sinks, and that is the lava of the Andes.": "The plate melts as it sinks, and that is the lava of the Andes.",
+    "The plates swim on a sea of magma.": "The plates swim on a sea of magma.",
+    "the North American Plate reaches to the middle of the Atlantic; the Pacific Plate is nearly all sea floor": "The North American Plate reaches to the middle of the Atlantic, and the Pacific Plate is nearly all sea floor.",
+    "Hawaii lies thousands of kilometers from any edge, over a hot spot": "Hawaii lies thousands of kilometers from any edge, over a hot spot.",
+    "in the Himalayas hardly any: land against land, nothing sinks deep enough": "The Himalayas have hardly any: land presses on land, and nothing sinks deep enough.",
+    "the plate gives off water; the mantle above it melts": "The plate gives off water, and the mantle above it melts.",
+    "the rock below is solid, hot and creeps slowly; melt is there only in small amounts": "The rock below is solid, hot and creeps slowly. Melt is there only in small amounts."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How far is that in 3 million years? (1 km = 100,000 cm) Tap one. Then tap the check mark.",
+  "num.i1.why": "A plate at 1 cm a year goes 10 km in a million years: 4 × 10 × 3 = 120 km.",
+  "num.i2": "How far is that in 2 million years? (1 km = 100,000 cm) Tap one. Then tap the check mark.",
+  "num.i2.why": "A plate at 1 cm a year goes 10 km in a million years: 5 × 10 × 2 = 100 km.",
+  "num.i3": "How far is that in 8 million years? (1 km = 100,000 cm) Tap one. Then tap the check mark.",
+  "num.i3.why": "A plate at 1 cm a year goes 10 km in a million years: 2.5 × 10 × 8 = 200 km.",
+  "num.i4": "How far is that in 6 million years? (1 km = 100,000 cm) Tap one. Then tap the check mark.",
+  "num.i4.why": "A plate at 1 cm a year goes 10 km in a million years: 7 × 10 × 6 = 420 km.",
+  "num.i5": "How old is it? Tap one. Then tap the check mark.",
+  "num.i5.why": "The sum is 1,200 / 40 = 30 million years.",
+  "num.i6": "How old is it? Tap one. Then tap the check mark.",
+  "num.i6.why": "The sum is 600 / 20 = 30 million years.",
+  "num.i7": "How old is it? Tap one. Then tap the check mark.",
+  "num.i7.why": "The sum is 450 / 50 = 9 million years.",
+  "num.i8": "How old is it? Tap one. Then tap the check mark.",
+  "num.i8.why": "The sum is 3,000 / 30 = 100 million years.",
+  "num.i9": "How far does it get in 80 years, a long human life? Tap one. Then tap the check mark.",
+  "num.i9.why": "The sum is 5 × 80 = 400 cm, which is 4 m.",
+  "num.i10": "How far does it get in 70 years, a long human life? Tap one. Then tap the check mark.",
+  "num.i10.why": "The sum is 3 × 70 = 210 cm, which is 2.1 m.",
+  "num.i11": "How far does it get in 60 years, a long human life? Tap one. Then tap the check mark.",
+  "num.i11.why": "The sum is 2.5 × 60 = 150 cm, which is 1.5 m.",
+  "num.i12": "How far does it get in 75 years, a long human life? Tap one. Then tap the check mark.",
+  "num.i12.why": "The sum is 10 × 75 = 750 cm, which is 7.5 m.",
+  "num.i13": "How many years of motion does the jump make up for? Tap one. Then tap the check mark.",
+  "num.i13.why": "The jump of 6 m is 600 cm, and 600 / 4 = 150 years.",
+  "num.i14": "How many years of motion does the jump make up for? Tap one. Then tap the check mark.",
+  "num.i14.why": "The jump of 5 m is 500 cm, and 500 / 2.5 = 200 years.",
+  "num.i15": "How many years of motion does the jump make up for? Tap one. Then tap the check mark.",
+  "num.i15.why": "The jump of 3 m is 300 cm, and 300 / 5 = 60 years.",
+  "num.i16": "How many years of motion does the jump make up for? Tap one. Then tap the check mark.",
+  "num.i16.why": "The jump of 8 m is 800 cm, and 800 / 4 = 200 years.",
+  "num.i17": "How fast does each plate move away from the ridge? Tap one. Then tap the check mark.",
+  "num.i17.why": "The two sides share the 4 cm, so each gets 2.",
+  "num.i18": "How fast does each plate move away from the ridge? Tap one. Then tap the check mark.",
+  "num.i18.why": "The two sides share the 6 cm, so each gets 3.",
+  "num.i19": "How fast does each plate move away from the ridge? Tap one. Then tap the check mark.",
+  "num.i19.why": "The two sides share the 10 cm, so each gets 5.",
+  "num.i20": "How fast does each plate move away from the ridge? Tap one. Then tap the check mark.",
+  "num.i20.why": "The two sides share the 3 cm, so each gets 1.5.",
+  "num.i21": "How long does a piece of it need for 100 km of that way? Tap one. Then tap the check mark.",
+  "num.i21.why": "At 8 cm a year it goes 80 km in a million years: 100 / 80 = 1.25 million years.",
+  "num.i22": "How long does a piece of it need for 150 km of that way? Tap one. Then tap the check mark.",
+  "num.i22.why": "At 5 cm a year it goes 50 km in a million years: 150 / 50 = 3 million years.",
+  "num.i23": "How long does a piece of it need for 200 km of that way? Tap one. Then tap the check mark.",
+  "num.i23.why": "At 4 cm a year it goes 40 km in a million years: 200 / 40 = 5 million years.",
+  "num.i24": "How long does a piece of it need for 650 km of that way? Tap one. Then tap the check mark.",
+  "num.i24.why": "At 10 cm a year it goes 100 km in a million years: 650 / 100 = 6.5 million years.",
+  "num.i25": "How fast did it widen on average? Tap one. Then tap the check mark.",
+  "num.i25.why": "The sum is 6,000 / 150 = 40 km in a million years, which is 4 cm a year.",
+  "num.i26": "How fast did it widen on average? Tap one. Then tap the check mark.",
+  "num.i26.why": "The sum is 300 / 30 = 10 km in a million years, which is 1 cm a year.",
+  "num.i27": "How fast did it widen on average? Tap one. Then tap the check mark.",
+  "num.i27.why": "The sum is 900 / 30 = 30 km in a million years, which is 3 cm a year.",
+  "num.i28": "How fast did it widen on average? Tap one. Then tap the check mark.",
+  "num.i28.why": "The sum is 2,000 / 40 = 50 km in a million years, which is 5 cm a year.",
+  "which": "What are the plates doing here? Tap one. Then tap the check mark.",
+  "which.r1": "New floor is made in the middle and moves off both ways.",
+  "which.r2": "The land is being split.",
+  "which.r3": "This chain is the ridge where new floor is made.",
+  "which.r4": "Iceland lies on the ridge.",
+  "which.r5": "This happens below a ridge.",
+  "which.r6": "The Red Sea is opening.",
+  "which.r7": "New crust is filling the gap.",
+  "which.r8": "Thin young crust cracks there.",
+  "which.r9": "The plate goes down at the trench, and magma rises behind it.",
+  "which.r10": "The earthquakes follow the sinking plate.",
+  "which.r11": "This water feeds the volcanoes.",
+  "which.r12": "The sea floor goes under South America.",
+  "which.r13": "The stuck upper plate sprang back.",
+  "which.r14": "Old sea floor goes back into the mantle.",
+  "which.r15": "The older floor is denser and goes down.",
+  "which.r16": "A small sea plate goes down there.",
+  "which.r17": "Both plates carry thick, light land there.",
+  "which.r18": "The floor of a lost sea was folded up.",
+  "which.r19": "Two lands have been pushed together.",
+  "which.r20": "Nothing sinks deep enough to feed volcanoes.",
+  "which.r21": "Once the sea floor is used up, neither side sinks.",
+  "which.r22": "Land is pressed against land.",
+  "which.r23": "Light crust stays up.",
+  "which.r24": "The squeeze reaches far inland.",
+  "which.r25": "The San Andreas Fault jumped sideways.",
+  "which.r26": "The Pacific Plate slides along North America.",
+  "which.r27": "The lower part of the stream was carried along.",
+  "which.r28": "Nothing opens and nothing sinks.",
+  "which.r29": "The plates only slide on this line.",
+  "which.r30": "Between the two pieces the plates slide past.",
+  "which.r31": "The ground jumped sideways.",
+  "which.r32": "The North Anatolian Fault slides sideways.",
+  "which.d": "A gap opens and new crust fills it.",
+  "which.o": "Dense sea floor goes down.",
+  "which.h": "Two thick, light land plates push together.",
+  "which.t": "Crust is neither made nor lost."
+ }
+}

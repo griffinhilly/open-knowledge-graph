@@ -1,0 +1,918 @@
+{
+ "topic": "research-and-citation",
+ "learner": "self",
+ "understand": {
+  "why": "a citation lets the reader find the source and shows whose idea it is",
+  "when": "words, ideas, facts and pictures that you took from somebody need the source, also when you put them in your own words",
+  "quote": "exact words need quotation marks and the source",
+  "not": "what everybody knows and what you saw, did or thought yourself needs none; in doubt, name the source",
+  "pair": "a short sign in the text leads to a full entry at the end",
+  "mla": "MLA Handbook, 9th edition (2021): in the text author and page without a comma: (Rowe 41); at the end “Works Cited”: Rowe, Dana. *Lamps of the Coast*. Harbor Press, 2015.",
+  "apa": "APA Publication Manual, 7th edition: in the text author, year, page with p.: (Rowe, 2015, p. 41); at the end “References”: Rowe, D. (2015). *Lamps of the coast*. Harbor Press.",
+  "name": "if the author’s name stands in your sentence, it is not said again in the brackets",
+  "nobody": "no author: MLA uses the title, shortened; no date: APA writes n.d.; no pages on a web page: MLA leaves the page out",
+  "ai": "words made by an AI tool are not your words; if you may use the tool, say so and cite as the style asks: MLA advises against treating the tool as an author; its entry starts with a description of what the tool made, which can hold your prompt; check what it says in a real source and cite that source; tools can name sources that do not exist",
+  "friend": "a sentence or an idea from a friend is named, too",
+  "rule": "which style and whether AI tools are allowed is for the teacher or the school to say; ask"
+ },
+ "can": {
+  "need": {
+   "claim": "explain",
+   "does": "decides whether a sentence needs a source and quotation marks"
+  },
+  "form": {
+   "claim": "transfer",
+   "does": "checks citations in MLA and APA form"
+  },
+  "book": {
+   "claim": "produce",
+   "does": "writes the entry for a real book in MLA and APA form"
+  },
+  "trail": {
+   "claim": "transfer",
+   "does": "follows a claim to where it comes from and writes it down properly"
+  }
+ },
+ "errors": {
+  "says-it-as-n": {
+   "looks": "thinks it needs nothing",
+   "suggests": "it is short, or you wrote it down yourself",
+   "next": "where did you get it from? could a reader ask: who says so?"
+  },
+  "says-it-as-s": {
+   "looks": "thinks the source is enough, or needed",
+   "suggests": "it deals with facts",
+   "next": "whose words are these? and is there a source other than you?"
+  },
+  "says-it-as-q": {
+   "looks": "thinks it needs quotation marks",
+   "suggests": "it comes from outside, or somebody speaks",
+   "next": "are the exact words taken over?"
+  },
+  "mixes-the-two-styles": {
+   "looks": "takes the form of the other style",
+   "suggests": "both styles name nearly the same things",
+   "next": "MLA: author and page; APA: author, year, p. and page"
+  },
+  "loses-a-part": {
+   "looks": "accepts a form in which a part is missing or in the wrong place",
+   "suggests": "it looks finished",
+   "next": "go through the parts: who, title, publisher, year, page?"
+  },
+  "guesses-a-rule": {
+   "looks": "makes up a rule that neither style has",
+   "suggests": "it seems sensible",
+   "next": "look at the pattern: what stands there, and in which order?"
+  },
+  "cites-the-unseen": {
+   "looks": "cites something that was never opened",
+   "suggests": "the entry looks complete",
+   "next": "what did you have before you when you wrote it?"
+  },
+  "thinks-no-source-is-needed": {
+   "looks": "thinks that nothing need be named",
+   "suggests": "the words are your own, or no author is known",
+   "next": "could the reader find it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "does-it-need-a-source",
+   "can": "need",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "need",
+    "groups": {
+     "n": "No source needed",
+     "s": "Name the source",
+     "q": "Quotation marks and the source"
+    },
+    "items": [
+     {
+      "t": "A week has seven days.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "s": "says-it-as-s",
+       "q": "says-it-as-q"
+      }
+     },
+     {
+      "t": "On Friday I counted 31 bikes in front of the school.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "s": "says-it-as-s",
+       "q": "says-it-as-q"
+      }
+     },
+     {
+      "t": "I think that the second ending is stronger.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "s": "says-it-as-s",
+       "q": "says-it-as-q"
+      }
+     },
+     {
+      "t": "Ice melts when it gets warm.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "s": "says-it-as-s",
+       "q": "says-it-as-q"
+      }
+     },
+     {
+      "t": "In our test, the paper bridge held nine coins.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "s": "says-it-as-s",
+       "q": "says-it-as-q"
+      }
+     },
+     {
+      "t": "The photo on this page is one that I took in May.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "s": "says-it-as-s",
+       "q": "says-it-as-q"
+      }
+     },
+     {
+      "t": "Paris is the capital of France.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "s": "says-it-as-s",
+       "q": "says-it-as-q"
+      }
+     },
+     {
+      "t": "While reading, I noticed that the narrator never says his name.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "s": "says-it-as-s",
+       "q": "says-it-as-q"
+      }
+     },
+     {
+      "t": "Many people own a phone.",
+      "g": "n",
+      "w": "n9",
+      "e": {
+       "s": "says-it-as-s",
+       "q": "says-it-as-q"
+      }
+     },
+     {
+      "t": "My plan has three steps: ask, count, compare.",
+      "g": "n",
+      "w": "n10",
+      "e": {
+       "s": "says-it-as-s",
+       "q": "says-it-as-q"
+      }
+     },
+     {
+      "t": "Spring comes before summer.",
+      "g": "n",
+      "w": "n11",
+      "e": {
+       "s": "says-it-as-s",
+       "q": "says-it-as-q"
+      }
+     },
+     {
+      "t": "38 percent of the lamps in Alder were replaced in 2019.",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "n": "says-it-as-n",
+       "q": "says-it-as-q"
+      }
+     },
+     {
+      "t": "According to a study, crows remember faces for years.",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "n": "says-it-as-n",
+       "q": "says-it-as-q"
+      }
+     },
+     {
+      "t": "The word “ketchup” may go back to a word for fish sauce.",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "n": "says-it-as-n",
+       "q": "says-it-as-q"
+      }
+     },
+     {
+      "t": "One historian believes that the letter was written later than it says.",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "n": "says-it-as-n",
+       "q": "says-it-as-q"
+      }
+     },
+     {
+      "t": "I read this in a book and put it in my own words: the lamps went out one by one.",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "n": "says-it-as-n",
+       "q": "says-it-as-q"
+      }
+     },
+     {
+      "t": "The river was moved twice, in 1870 and in 1932.",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "n": "says-it-as-n",
+       "q": "says-it-as-q"
+      }
+     },
+     {
+      "t": "The idea of comparing the town with a clock came from a friend; I worked it out.",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "n": "says-it-as-n",
+       "q": "says-it-as-q"
+      }
+     },
+     {
+      "t": "This map is redrawn from the one in an atlas of 1998.",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "n": "says-it-as-n",
+       "q": "says-it-as-q"
+      }
+     },
+     {
+      "t": "An AI chat gave me the three headings, which I then filled myself.",
+      "g": "s",
+      "w": "s9",
+      "e": {
+       "n": "says-it-as-n",
+       "q": "says-it-as-q"
+      }
+     },
+     {
+      "t": "The coach told me in a talk that the club once had a rowing team.",
+      "g": "s",
+      "w": "s10",
+      "e": {
+       "n": "says-it-as-n",
+       "q": "says-it-as-q"
+      }
+     },
+     {
+      "t": "Most experts now think that the painting is a copy.",
+      "g": "s",
+      "w": "s11",
+      "e": {
+       "n": "says-it-as-n",
+       "q": "says-it-as-q"
+      }
+     },
+     {
+      "t": "The sea, writes Rowe, was a borrowed coat.",
+      "g": "q",
+      "w": "q1",
+      "e": {
+       "n": "says-it-as-n",
+       "s": "says-it-as-s"
+      }
+     },
+     {
+      "t": "As the report says, the bridge is tired but honest.",
+      "g": "q",
+      "w": "q2",
+      "e": {
+       "n": "says-it-as-n",
+       "s": "says-it-as-s"
+      }
+     },
+     {
+      "t": "In the interview she said, I never wanted the prize, only the piano.",
+      "g": "q",
+      "w": "q3",
+      "e": {
+       "n": "says-it-as-n",
+       "s": "says-it-as-s"
+      }
+     },
+     {
+      "t": "The poem ends with and the kettle knew it, too.",
+      "g": "q",
+      "w": "q4",
+      "e": {
+       "n": "says-it-as-n",
+       "s": "says-it-as-s"
+      }
+     },
+     {
+      "t": "The AI chat wrote: Fog is a cloud that has lost its way. I copied this sentence.",
+      "g": "q",
+      "w": "q5",
+      "e": {
+       "n": "says-it-as-n",
+       "s": "says-it-as-s"
+      }
+     },
+     {
+      "t": "My friend’s report had the sentence Rust is slow fire, and I took it over.",
+      "g": "q",
+      "w": "q6",
+      "e": {
+       "n": "says-it-as-n",
+       "s": "says-it-as-s"
+      }
+     },
+     {
+      "t": "On the sign it said, Do not feed the clock.",
+      "g": "q",
+      "w": "q7",
+      "e": {
+       "n": "says-it-as-n",
+       "s": "says-it-as-s"
+      }
+     },
+     {
+      "t": "The website calls the town a museum with traffic.",
+      "g": "q",
+      "w": "q8",
+      "e": {
+       "n": "says-it-as-n",
+       "s": "says-it-as-s"
+      }
+     },
+     {
+      "t": "Her diary for that day has just four words: Snow. No post. Bread.",
+      "g": "q",
+      "w": "q9",
+      "e": {
+       "n": "says-it-as-n",
+       "s": "says-it-as-s"
+      }
+     },
+     {
+      "t": "The rule says that members shall leave the room as they wish to find it.",
+      "g": "q",
+      "w": "q10",
+      "e": {
+       "n": "says-it-as-n",
+       "s": "says-it-as-s"
+      }
+     },
+     {
+      "t": "I liked the book’s phrase a silence with elbows so much that I used it.",
+      "g": "q",
+      "w": "q11",
+      "e": {
+       "n": "says-it-as-n",
+       "s": "says-it-as-s"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-form-is-right",
+   "can": "form",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "form",
+    "items": [
+     {
+      "id": "i1",
+      "show": "MLA, in the text, for page 41",
+      "a": "(Rowe 41)",
+      "no": {
+       "(Rowe, 2015, p. 41)": "mixes-the-two-styles",
+       "(Dana Rowe, Lamps)": "loses-a-part"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "APA, in the text, for a quotation from page 41",
+      "a": "(Rowe, 2015, p. 41)",
+      "no": {
+       "(Rowe 41)": "mixes-the-two-styles",
+       "(Rowe, p. 41)": "loses-a-part"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "MLA, in the text: Rowe calls the sea “a borrowed coat” … (page 41)",
+      "a": "(41)",
+      "no": {
+       "(2015, p. 41)": "mixes-the-two-styles",
+       "(Rowe)": "loses-a-part"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "APA, in the text: Rowe … calls the sea “a borrowed coat” …",
+      "a": "Rowe (2015) calls the sea “a borrowed coat” (p. 41).",
+      "no": {
+       "Rowe calls the sea “a borrowed coat” (41).": "mixes-the-two-styles",
+       "Rowe calls the sea “a borrowed coat” (2015).": "loses-a-part"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "MLA, entry at the end for the book",
+      "a": "Rowe, Dana. Lamps of the Coast. Harbor Press, 2015.",
+      "no": {
+       "Rowe, D. (2015). Lamps of the coast. Harbor Press.": "mixes-the-two-styles",
+       "Rowe, Dana. Harbor Press, 2015.": "loses-a-part"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "APA, entry at the end for the book",
+      "a": "Rowe, D. (2015). Lamps of the coast. Harbor Press.",
+      "no": {
+       "Rowe, Dana. Lamps of the Coast. Harbor Press, 2015.": "mixes-the-two-styles",
+       "Rowe, D. Lamps of the coast. Harbor Press.": "loses-a-part"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "MLA, a paraphrase of page 12 in your own words",
+      "a": "(Rowe 12)",
+      "no": {
+       "no source, since the words are yours": "thinks-no-source-is-needed",
+       "(Rowe, 2015)": "mixes-the-two-styles"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You counted 31 bikes yourself and write it in a report in APA style.",
+      "a": "no entry; you say when and where you counted",
+      "no": {
+       "an entry with yourself as the author": "guesses-a-rule",
+       "the brackets (Rowe, 2015), to be safe": "guesses-a-rule"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "MLA, a web page without an author: title “Night Ferries of Alder”",
+      "a": "(“Night Ferries”)",
+      "no": {
+       "(Unknown)": "guesses-a-rule",
+       "(n.a., n.d.)": "guesses-a-rule"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "APA, a web page by Ito without a date, a paraphrase",
+      "a": "(Ito, n.d.)",
+      "no": {
+       "(Ito)": "loses-a-part",
+       "(“Ito”)": "guesses-a-rule"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "MLA, in the text, for a web page by Ito without page numbers",
+      "a": "(Ito)",
+      "no": {
+       "(Ito, p. 1 of my printout)": "guesses-a-rule",
+       "(Ito 0)": "guesses-a-rule"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "APA, quoting a web page by Ito from 2021, no pages, third paragraph",
+      "a": "(Ito, 2021, para. 3)",
+      "no": {
+       "(Ito 3)": "mixes-the-two-styles",
+       "(Ito, 2021)": "loses-a-part"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Entry: Ito, Ken. “Night Ferries.” Alder Museum, 4 May 2021, www.alder.example/ferries.",
+      "a": "MLA",
+      "no": {
+       "APA": "mixes-the-two-styles",
+       "neither: the title is missing": "loses-a-part"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Entry: Ito, K. (2021, May 4). Night ferries. Alder Museum. https://www.alder.example/ferries",
+      "a": "APA",
+      "no": {
+       "MLA": "mixes-the-two-styles",
+       "neither: the date is missing": "loses-a-part"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Heading of the list at the end, MLA",
+      "a": "Works Cited",
+      "no": {
+       "References": "mixes-the-two-styles",
+       "Books I Read": "guesses-a-rule"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Entry, APA: Ito, K. (2018). Night trains. Harbor Press.",
+      "a": "nothing is missing",
+      "no": {
+       "the full first name": "mixes-the-two-styles",
+       "the number of pages in the book": "guesses-a-rule"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Entry, MLA: Rowe, Dana. Lamps of the Coast. 2015.",
+      "a": "the publisher",
+      "no": {
+       "the year in brackets": "mixes-the-two-styles",
+       "nothing is missing": "loses-a-part"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Entry, APA: Rowe, D. Lamps of the coast. Harbor Press.",
+      "a": "the year after the author",
+      "no": {
+       "the author’s full first name": "mixes-the-two-styles",
+       "nothing is missing": "loses-a-part"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Entry, MLA: Rowe, Dana. Lamps of the Coast. Harbor Press, 2015.",
+      "a": "nothing is missing",
+      "no": {
+       "the brackets round the year": "mixes-the-two-styles",
+       "the number of pages in the book": "guesses-a-rule"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Entry, APA: Ito, K. (2021, May 4). Alder Museum. https://www.alder.example/ferries",
+      "a": "the title of the page",
+      "no": {
+       "quotation marks round the museum": "guesses-a-rule",
+       "nothing is missing": "loses-a-part"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "In the text: “the lamps went out one by one” (Rowe 12). In the list: only a book by Ito.",
+      "a": "Rowe’s book is missing from the list",
+      "no": {
+       "the year in the brackets": "mixes-the-two-styles",
+       "the page number in the list": "guesses-a-rule"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "In the list: Rowe, D. (2015) … In the text the name Rowe never appears.",
+      "a": "a place in the text that uses Rowe",
+      "no": {
+       "the page number in the list": "guesses-a-rule",
+       "a second entry for the same book": "guesses-a-rule"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "An AI chat gave you a sentence, and your teacher allows the tool. MLA style.",
+      "a": "an entry that starts with your prompt or a short description",
+      "no": {
+       "an entry with the tool as the author": "guesses-a-rule",
+       "no entry: nobody wrote it": "thinks-no-source-is-needed"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "An AI chat names a book for a fact.",
+      "a": "find the book, check the fact, cite the book",
+      "no": {
+       "cite the book unseen, in MLA form": "cites-the-unseen",
+       "cite the chat, for it knows the fact": "cites-the-unseen"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Your friend Jo gave you the comparison with the clock.",
+      "a": "say in the text that it is Jo’s idea",
+      "no": {
+       "nothing, for friends share everything": "thinks-no-source-is-needed",
+       "write (Clock 1) after it": "guesses-a-rule"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You read about Rowe’s finding in a book by Ito and never saw Rowe’s book.",
+      "a": "say that you have it from Ito",
+      "no": {
+       "cite Rowe as if you had read it": "cites-the-unseen",
+       "no source, since it is old news": "thinks-no-source-is-needed"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "MLA, two authors: Dana Rowe and Ken Ito, page 7",
+      "a": "(Rowe and Ito 7)",
+      "no": {
+       "(Rowe & Ito, 7)": "mixes-the-two-styles",
+       "(Rowe 7)": "loses-a-part"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "APA, two authors: Dana Rowe and Ken Ito, 2018",
+      "a": "(Rowe & Ito, 2018)",
+      "no": {
+       "(Rowe and Ito 2018)": "mixes-the-two-styles",
+       "(Rowe, 2018)": "loses-a-part"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "MLA list with books by Rowe, Ito and Adler",
+      "a": "Adler, Ito, Rowe",
+      "no": {
+       "newest book first": "guesses-a-rule",
+       "in the order in which you read them": "guesses-a-rule"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "MLA, one sentence uses page 12 of Rowe and page 3 of Ito",
+      "a": "(Rowe 12; Ito 3)",
+      "no": {
+       "(Rowe, p. 12, and Ito, p. 3)": "mixes-the-two-styles",
+       "(Rowe 12), and Ito is left out": "loses-a-part"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "book-in-hand",
+   "can": "book",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "a nonfiction book from home, school or the library",
+      "p": "copy one short sentence that you like",
+      "l": "on the title page and its back"
+     },
+     {
+      "b": "a cookbook or a craft book",
+      "p": "copy one piece of advice",
+      "l": "look for the author on the cover, then check the title page"
+     },
+     {
+      "b": "a novel",
+      "p": "copy one line that a figure says",
+      "l": "the year is often on the back of the title page"
+     },
+     {
+      "b": "a book with two authors, if you can find one, otherwise any book",
+      "p": "copy one fact",
+      "l": "keep the order of the authors as on the title page"
+     }
+    ]
+   },
+   "materials": "paper, pencil, {b}",
+   "setup": "{b}; patterns, invented: MLA, 9th edition: Rowe, Dana. Lamps of the Coast. Harbor Press, 2015. APA, 7th edition: Rowe, D. (2015). Lamps of the coast. Harbor Press.",
+   "ask": "find author, title, publisher, year: {l} | write the MLA entry; underline the title, which stands for italics | write the APA entry; underline the title | {p}, with quotation marks and page | write the brackets for it in MLA and in APA form | check three marks: order and signs match the pattern; the name in the brackets is the first word of the entry; the copied words are exact | mark in two colors: what do both styles share, and what differs?",
+   "watch": [
+    {
+     "see": "there are several years",
+     "means": "the page lists printings",
+     "next": "take the year of the edition you hold, the newest © year as a rule"
+    },
+    {
+     "see": "you wrote the web shop as the publisher",
+     "means": "it only sells",
+     "next": "look at the title page"
+    },
+    {
+     "see": "the APA title has capitals on every word",
+     "means": "that is the MLA way",
+     "next": "APA: the first word, the first after a colon, and names"
+    },
+    {
+     "see": "a generator would do it faster",
+     "means": "it can help, and it makes mistakes",
+     "next": "then check it against the pattern"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "back-to-the-source",
+   "can": "trail",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "a surprising fact from a magazine, a museum sign or a package",
+      "s": "who says it there? whom do they name?"
+     },
+     {
+      "c": "a fact from an encyclopedia article",
+      "s": "which source is named at the end of the sentence or the page?"
+     },
+     {
+      "c": "a saying under which a famous name stands",
+      "s": "where and when is it said to have been said?"
+     },
+     {
+      "c": "a fact that somebody at home tells you",
+      "s": "where do they have it from?"
+     }
+    ]
+   },
+   "materials": "paper, pencil; a library or the web, as you have it",
+   "setup": "take {c}",
+   "ask": "write the claim in your own words | step 1: {s} | step 2: look for that source and open it | step 3: does it really say so? copy the sentence with quotation marks and page or paragraph | write one sentence for a report: who found it, what, and the brackets in the style that your school uses; if none is given, take MLA | write the entry for the source that you opened | check three marks: you name only what you had before you; the reader could find the place; your sentence says no more than the source | if the trail ends, write: “I could not find where this comes from.”",
+   "watch": [
+    {
+     "see": "the source says something smaller",
+     "means": "that is common",
+     "next": "correct the claim, not the source"
+    },
+    {
+     "see": "every page copies the same sentence",
+     "means": "many copies are one source",
+     "next": "look for the oldest, or for one that names somebody"
+    },
+    {
+     "see": "an AI chat gives a perfect-looking entry",
+     "means": "it may be made up",
+     "next": "is there such a book in a library catalog?"
+    },
+    {
+     "see": "you found nothing",
+     "means": "that is a result",
+     "next": "leave the claim out, or say that it has no source"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how to judge a source": "evaluating-source-credibility-online",
+  "paraphrase or patchwork": "evidence-integration-analysis",
+  "the grammar of quotation marks": "quotation-and-dialogue-mechanics"
+ },
+ "sources": [
+  "https://guides.library.unr.edu/mlacitation/coreelements",
+  "https://style.mla.org/in-text-citations-overview/",
+  "https://style.mla.org/citing-generative-ai-updated-revised/",
+  "https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/in_text_citations_the_basics.html",
+  "https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/reference_list_books.html",
+  "https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/reference_list_electronic_sources.html",
+  "https://owl.purdue.edu/owl/avoiding_plagiarism/plagiarism_faq.html",
+  "https://integrity.mit.edu/handbook/citing-your-sources/what-common-knowledge",
+  "https://apastyle.apa.org/blog/cite-generative-ai-references(summary-only)",
+  "https://owl.purdue.edu/owl/research_and_citation/mla_style/mla_formatting_and_style_guide/mla_in_text_citations_the_basics.html",
+  "https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/in_text_citations_author_authors.html",
+  "https://style.mla.org/works-cited/citations-by-format/"
+ ],
+ "lines": {
+  "need": "You write this sentence in a report. What does it need?",
+  "need.n": "it is known to everybody, or it is your own seeing, doing or thinking",
+  "need.s": "the fact or the idea comes from somebody, and the words are yours",
+  "need.q": "the words themselves come from somebody",
+  "need.n1": "everybody knows it",
+  "need.n2": "you counted yourself; say when and where",
+  "need.n3": "your own view",
+  "need.n4": "known without looking it up",
+  "need.n5": "your own test",
+  "need.n6": "your own picture; that you say so is enough",
+  "need.n7": "common knowledge",
+  "need.n8": "your own remark on the book; the book itself is named anyway",
+  "need.n9": "known to all, as long as no figure is given",
+  "need.n10": "your own plan",
+  "need.n11": "needs no proof",
+  "need.s1": "a figure that somebody found out",
+  "need.s2": "which study? the reader must be able to find it",
+  "need.s3": "somebody looked into it; your words, their finding",
+  "need.s4": "an idea of one person; name them",
+  "need.s5": "a paraphrase is still Rowe’s thought",
+  "need.s6": "few know this; where does it stand?",
+  "need.s7": "The idea is your friend’s, so name the friend.",
+  "need.s8": "the work behind it is another’s",
+  "need.s9": "the order came from the tool; say so, and ask whether it is allowed",
+  "need.s10": "a talk can be a source; name the person and the day",
+  "need.s11": "who are they? somebody must have said it",
+  "need.q1": "“a borrowed coat” is Rowe’s own wording",
+  "need.q2": "“tired but honest” is taken word for word",
+  "need.q3": "her exact words",
+  "need.q4": "a line of the poem",
+  "need.q5": "not your words; mark them, say where they come from, and check that the tool is allowed",
+  "need.q6": "a friend’s sentence; mark it, name the friend, ask them",
+  "need.q7": "the wording of the sign",
+  "need.q8": "a wording that somebody thought of",
+  "need.q9": "the exact words of the diary",
+  "need.q10": "the second half is copied from the rule word for word",
+  "need.q11": "a phrase of three words can be somebody’s own",
+  "form.i1": "Rowe’s book is invented: Dana Rowe, Lamps of the Coast, Harbor Press, 2015. Which form is right?",
+  "form.i1.why": "MLA: author and page, no comma, no p.",
+  "form.i2": "Rowe’s book is invented: Dana Rowe, Lamps of the Coast, Harbor Press, 2015. Which form is right?",
+  "form.i2.why": "APA: author, year, and for a quotation the page",
+  "form.i3": "Rowe’s book is invented: Dana Rowe, Lamps of the Coast, Harbor Press, 2015. Which form is right?",
+  "form.i3.why": "the name is in the sentence already, so the page is enough",
+  "form.i4": "Rowe’s book is invented: Dana Rowe, Lamps of the Coast, Harbor Press, 2015. Which form is right?",
+  "form.i4.why": "the year follows the name, the page follows the quotation",
+  "form.i5": "Rowe’s book is invented: Dana Rowe, Lamps of the Coast, Harbor Press, 2015. Which form is right?",
+  "form.i5.why": "author, title, publisher, year, in this order; in print the title is in italics",
+  "form.i6": "Rowe’s book is invented: Dana Rowe, Lamps of the Coast, Harbor Press, 2015. Which form is right?",
+  "form.i6.why": "the year comes right after the author; in print the title is in italics",
+  "form.i7": "Rowe’s book is invented: Dana Rowe, Lamps of the Coast, Harbor Press, 2015. Which form is right?",
+  "form.i7.why": "the thought is Rowe’s, whoever chose the words",
+  "form.i8": "What does the sentence need?",
+  "form.i8.why": "what you saw yourself needs no source; the reader wants to know how you counted",
+  "form.i9": "A web page, invented, names no author. Which form is right?",
+  "form.i9.why": "the title takes the place of the author, shortened in the text",
+  "form.i10": "A web page, invented, shows no date. Which form is right?",
+  "form.i10.why": "n.d. means: no date",
+  "form.i11": "A web page, invented, has no page numbers. Which form is right?",
+  "form.i11.why": "no page numbers in the source: the name alone; the pages of your printer do not count",
+  "form.i12": "A web page, invented, has no page numbers. Which form is right?",
+  "form.i12.why": "without pages APA lets you name the paragraph",
+  "form.i13": "In which style is this invented entry written?",
+  "form.i13.why": "MLA writes the full first name, the page title in quotation marks and the date near the end. In print, the name of the website is in italics.",
+  "form.i14": "In which style is this invented entry written?",
+  "form.i14.why": "APA writes the initial and puts the date in brackets after the author. In print, the title of the page is in italics.",
+  "form.i15": "What stands above the list?",
+  "form.i15.why": "MLA calls the list Works Cited",
+  "form.i16": "What is missing in this invented APA entry?",
+  "form.i16.why": "author, year, title, publisher: all four are there",
+  "form.i17": "What is missing in this MLA entry?",
+  "form.i17.why": "MLA wants the publisher before the year: Harbor Press, 2015",
+  "form.i18": "What is missing in this APA entry?",
+  "form.i18.why": "APA puts the year right after the author: (2015)",
+  "form.i19": "What is missing in this MLA entry?",
+  "form.i19.why": "Author, title, publisher and year are all there, in the order that MLA uses.",
+  "form.i20": "What is missing in this APA entry?",
+  "form.i20.why": "after the date comes the title: Night ferries.",
+  "form.i21": "The report is in MLA style. What is missing?",
+  "form.i21.why": "each name in the text leads to an entry; here the reader looks in vain",
+  "form.i22": "The report is in APA style. What is missing?",
+  "form.i22.why": "the list holds the works that the text uses, so nothing there stands alone",
+  "form.i23": "What belongs in the list at the end?",
+  "form.i23.why": "MLA does not treat the tool as an author, so the entry starts with the title part: a description or your prompt.",
+  "form.i24": "What do you do?",
+  "form.i24.why": "A tool can name books that do not exist or tell wrongly what they say, so cite the book after you have opened it.",
+  "form.i25": "What do you do?",
+  "form.i25.why": "naming Jo costs half a sentence, and it is fair",
+  "form.i26": "What do you do?",
+  "form.i26.why": "name what you had in your hands; better still, look for Rowe’s book",
+  "form.i27": "The book, invented, has two authors. Which form is right?",
+  "form.i27.why": "MLA writes “and” and no comma",
+  "form.i28": "The book, invented, has two authors. Which form is right?",
+  "form.i28.why": "in brackets APA writes & and a comma before the year",
+  "form.i29": "In what order do they stand?",
+  "form.i29.why": "the list is in alphabetical order by the first word of each entry",
+  "form.i30": "Rowe’s book is invented: Dana Rowe, Lamps of the Coast, Harbor Press, 2015. Which form is right?",
+  "form.i30.why": "two sources stand in one pair of brackets, with a semicolon between them"
+ }
+}

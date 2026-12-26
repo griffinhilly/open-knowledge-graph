@@ -1,0 +1,146 @@
+{
+ "title": "Proportional relationships",
+ "intro": "You are learning when two amounts keep the same ratio in every pair.",
+ "errors": {
+  "takes-every-line-for-proportional": {
+   "means": "A proportional line is straight and also goes through (0, 0).",
+   "next": "Find what y is when x is 0."
+  },
+  "checks-one-pair-only": {
+   "means": "One pair that does not fit is enough to spoil it.",
+   "next": "Divide y by x in every row."
+  },
+  "needs-zero-in-the-table": {
+   "means": "The rows shown can all have the same ratio without a row for 0.",
+   "next": "Divide y by x in the rows you have."
+  },
+  "takes-the-start-for-k": {
+   "means": "The constant k tells how much y is added for each 1 of x.",
+   "next": "Find the number that multiplies x."
+  },
+  "reads-a-point-as-a-total": {
+   "means": "The first number of a point belongs to x, the second to y.",
+   "next": "Say the point as a sentence with both units."
+  },
+  "claims-too-much": {
+   "means": "It is true in some cases and not in others.",
+   "next": "Look for one case that breaks the claim."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "gives-another-number-from-the-story": {
+   "means": "The number is in the story, but the question asks for something else.",
+   "next": "Read the question again and name what it wants."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "k-from-a-table": {
+   "title": "The constant k",
+   "about": "This checks that you can find the constant of proportionality in a table."
+  },
+  "from-one-pair-to-another": {
+   "title": "Pair to pair",
+   "about": "This checks that you can find a missing value."
+  },
+  "same-ratio-everywhere": {
+   "title": "Same ratio everywhere",
+   "about": "This checks that you can tell from tables, graphs, rules and stories if something is proportional."
+  },
+  "one-story-three-ways": {
+   "title": "One story, three ways",
+   "materials": "squared paper, a pencil, a ruler",
+   "setup": "Your story: {s}.",
+   "say": "1. Make a table with x = 1, 2, 4 and 6.\n2. Draw the points and the line. Does it go through (0, 0)?\n3. Write the equation y = kx.\n4. Circle k in all three. In the table it is y ÷ x. On the graph it is the height at x = 1. In the equation it stands before x. Check: {k}, so {e}.\n5. Now change the story: {b}. Draw the new line in the same picture.\n6. Say in two sentences what changed and what stayed.",
+   "watch": [
+    {
+     "see": "If the new line is just as steep but higher:",
+     "means": "The start changed, but the rate did not.",
+     "next": "Divide y by x in two new rows and compare."
+    },
+    {
+     "see": "If your k came out upside down:",
+     "means": "The x and y may have changed places.",
+     "next": "Say what 1 of x brings, with its unit."
+    },
+    {
+     "see": "If the points do not lie on one line:",
+     "means": "One pair may be off.",
+     "next": "Divide y by x in each row and find the odd one."
+    },
+    {
+     "see": "If the new line is steeper:",
+     "means": "Maybe the start was counted again for each x.",
+     "next": "Add the extra amount only once."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "same.i1": "Is y proportional to x? Tap one. Then tap the check mark.",
+  "same.i1.why": "The ratios 6/2, 15/5 and 24/8 are all 3.",
+  "same.i2": "Is y proportional to x? Tap one. Then tap the check mark.",
+  "same.i2.why": "One row that does not fit is enough, and 13/3 is more than 4.",
+  "same.i3": "Is y proportional to x? Tap one. Then tap the check mark.",
+  "same.i3.why": "The line starts at (0, 5), not at (0, 0).",
+  "same.i4": "What is k in y = kx? Tap one. Then tap the check mark.",
+  "same.i4.why": "Every row gives y ÷ x = 1/2.",
+  "same.i5": "Is y proportional to x? Tap one. Then tap the check mark.",
+  "same.i5.why": "Going down 2 for each 1 of x leads from (3, 6) to (0, 0).",
+  "same.i6": "What is k? Tap one. Then tap the check mark.",
+  "same.i6.why": "The constant is y ÷ x = 10/4 = 2.5.",
+  "same.i7": "Which point also lies on it? Tap one. Then tap the check mark.",
+  "same.i7.why": "Every point has y = 4x, and 4 × 5 = 20.",
+  "same.i8": "Which equation is a proportional relationship? Tap one. Then tap the check mark.",
+  "same.i8.why": "It has the form y = kx, with k = 0.4.",
+  "same.i9": "Which equation is not a proportional relationship? Tap one. Then tap the check mark.",
+  "same.i9.why": "At x = 0 it gives 1, not 0.",
+  "same.i10": "What does the 6 mean? Tap one. Then tap the check mark.",
+  "same.i10.why": "The number before x is the unit rate, the pay for 1 hour.",
+  "same.i11": "What does this point say? Tap one. Then tap the check mark.",
+  "same.i11.why": "The first number is x, the gallons, and the second is y, the miles.",
+  "same.i12": "Which point shows the price of one pound? Tap one. Then tap the check mark.",
+  "same.i12.why": "At x = 1 the height of the line is the unit rate.",
+  "same.i13": "Is the total cost proportional to the months? Tap one. Then tap the check mark.",
+  "same.i13.why": "You pay 20 dollars before month one, so twice the months do not cost twice as much.",
+  "same.i14": "Is the total cost proportional to the months? Tap one. Then tap the check mark.",
+  "same.i14.why": "With 0 months the cost is 0, and each month adds the same 15.",
+  "same.i15": "Is its height proportional to the hours? Tap one. Then tap the check mark.",
+  "same.i15.why": "The height starts at 20 cm, not at 0.",
+  "same.i16": "Is the length that has burned away proportional to the hours? Tap one. Then tap the check mark.",
+  "same.i16.why": "The burned length is 2 × hours, starting from 0.",
+  "same.i17": "Is y proportional to x? Tap one. Then tap the check mark.",
+  "same.i17.why": "Twice the side gives four times the area.",
+  "same.i18": "What is k in y = kx? Tap one. Then tap the check mark.",
+  "same.i18.why": "The distance around is 4 times the side, for every square.",
+  "same.i19": "Which equation gives the miles y for x inches? Tap one. Then tap the check mark.",
+  "same.i19.why": "One inch stands for 45 ÷ 3 = 15 miles.",
+  "same.i20": "Which equation gives the cost c for t tickets? Tap one. Then tap the check mark.",
+  "same.i20.why": "One ticket costs 60 ÷ 8 = 7.50 dollars.",
+  "same.i21": "Which train is faster? Tap one. Then tap the check mark.",
+  "same.i21.why": "B goes 170 ÷ 2 = 85 miles in an hour, more than 80.",
+  "same.i22": "What do you know about k? Tap one. Then tap the check mark.",
+  "same.i22.why": "At x = 1 the steeper line is higher, and that height is k.",
+  "same.i23": "What is y when x is 10? Tap one. Then tap the check mark.",
+  "same.i23.why": "The constant is 9/6 = 1.5, and 1.5 × 10 = 15.",
+  "same.i24": "What happens to y when x becomes three times as large? Tap one. Then tap the check mark.",
+  "same.i24.why": "In y = kx one factor is tripled, so the product is too.",
+  "same.i25": "What is missing in her check? Tap one. Then tap the check mark.",
+  "same.i25.why": "One pair always has some ratio, and only all rows can show equal ratios.",
+  "same.i26": "Is Sam right? Tap one. Then tap the check mark.",
+  "same.i26.why": "All three rows shown give the ratio 1.5, as in y = 1.5x.",
+  "same.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "same.i27.why": "The constant is the ratio y ÷ x, so it is 5/2.",
+  "same.i28": "Which equation gives the percent p used after h hours? Tap one. Then tap the check mark.",
+  "same.i28.why": "The phone uses 12 ÷ 3 = 4 percent each hour.",
+  "same.i29": "What does that say about the pairs? Tap one. Then tap the check mark.",
+  "same.i29.why": "Each y is x multiplied by 0.25, which is 1/4.",
+  "same.i30": "Are the kilometers proportional to the miles? Tap one. Then tap the check mark.",
+  "same.i30.why": "The ratios 8/5, 16/10 and 40/25 are all 1.6."
+ }
+}

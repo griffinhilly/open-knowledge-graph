@@ -1,0 +1,778 @@
+{
+ "topic": "stress-and-coping",
+ "learner": "self",
+ "understand": {
+  "stress": "the body gets ready for a demand: hormones, faster heart and breath, tense muscles",
+  "time": "short: useful or harmless; for weeks without rest: headaches, bad sleep, stomach trouble, less attention",
+  "two": "problem-focused coping changes the cause; emotion-focused coping makes the feeling easier to bear",
+  "fit": "what helps depends on who can change the cause; often both together",
+  "costs": "some ways bring relief now and trouble later; people who use them need help, not blame",
+  "not-yours": "when somebody hurts you, coping is not the answer: it has to stop, and grown-ups have to stop it",
+  "load": "how much stress somebody has also depends on their load, not only on their skill"
+ },
+ "can": {
+  "cope": {
+   "claim": "recognize",
+   "does": "tells the two kinds of coping and a costly relief apart"
+  },
+  "body": {
+   "claim": "explain",
+   "does": "reads whether the alarm is on, stays on or ends"
+  },
+  "lists": {
+   "claim": "transfer",
+   "does": "joins both kinds of coping and sees where neither fits"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "judges a small trial fairly"
+  }
+ },
+ "errors": {
+  "cope-as-p": {
+   "looks": "chose “works on the cause” where it does not fit",
+   "suggests": "it is active, but the cause stays the same",
+   "next": "ask: is the cause itself different afterward?"
+  },
+  "cope-as-e": {
+   "looks": "chose “makes the feeling easier” where it does not fit",
+   "suggests": "it feels good, but it may cost something tomorrow",
+   "next": "ask: is there a new trouble the next day because of it?"
+  },
+  "cope-as-t": {
+   "looks": "chose “brings relief now and trouble later” where it does not fit",
+   "suggests": "it helps for a moment, like calming does",
+   "next": "ask: what will it have changed by next week?"
+  },
+  "body-as-j": {
+   "looks": "chose “the alarm goes on for a short time” where it does not fit",
+   "suggests": "it is a sign of stress, but look how long it lasts",
+   "next": "ask: is it over when the thing is over?"
+  },
+  "body-as-l": {
+   "looks": "chose “the alarm has been on for too long” where it does not fit",
+   "suggests": "a strong sign can still be short",
+   "next": "ask: how many days or weeks has it been there?"
+  },
+  "body-as-r": {
+   "looks": "chose “the body comes to rest” where it does not fit",
+   "suggests": "a slower body can also be a tired one",
+   "next": "ask: is it better than before, or worse?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "cause-feeling-or-later",
+   "can": "cope",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "cope",
+    "groups": {
+     "p": "works on the cause",
+     "e": "makes the feeling easier",
+     "t": "brings relief now and trouble later"
+    },
+    "items": [
+     {
+      "t": "Hugo asks his teacher which chapter he has not understood.",
+      "g": "p",
+      "e": {
+       "e": "cope-as-e",
+       "t": "cope-as-t"
+      }
+     },
+     {
+      "t": "Amina tells the coach that three evenings are too many.",
+      "g": "p",
+      "e": {
+       "e": "cope-as-e",
+       "t": "cope-as-t"
+      }
+     },
+     {
+      "t": "Bea and her brother make a plan for who gets the desk when.",
+      "g": "p",
+      "e": {
+       "e": "cope-as-e",
+       "t": "cope-as-t"
+      }
+     },
+     {
+      "t": "Milo writes down all the dates and moves one of them.",
+      "g": "p",
+      "e": {
+       "e": "cope-as-e",
+       "t": "cope-as-t"
+      }
+     },
+     {
+      "t": "Yuki asks for the noise in the hall to be stopped during tests.",
+      "g": "p",
+      "e": {
+       "e": "cope-as-e",
+       "t": "cope-as-t"
+      }
+     },
+     {
+      "t": "Dara lets somebody show her how the machine works.",
+      "g": "p",
+      "e": {
+       "e": "cope-as-e",
+       "t": "cope-as-t"
+      }
+     },
+     {
+      "t": "Hugo returns the club’s key, because he cannot do two jobs.",
+      "g": "p",
+      "e": {
+       "e": "cope-as-e",
+       "t": "cope-as-t"
+      }
+     },
+     {
+      "t": "Amina looks for a bus that comes earlier.",
+      "g": "p",
+      "e": {
+       "e": "cope-as-e",
+       "t": "cope-as-t"
+      }
+     },
+     {
+      "t": "Bea talks with her friend about the thing that came between them.",
+      "g": "p",
+      "e": {
+       "e": "cope-as-e",
+       "t": "cope-as-t"
+      }
+     },
+     {
+      "t": "Milo begins with the part that is due first.",
+      "g": "p",
+      "e": {
+       "e": "cope-as-e",
+       "t": "cope-as-t"
+      }
+     },
+     {
+      "t": "Yuki’s father calls the landlord about the broken heating.",
+      "g": "p",
+      "e": {
+       "e": "cope-as-e",
+       "t": "cope-as-t"
+      }
+     },
+     {
+      "t": "Hugo listens to an old song on the way home.",
+      "g": "e",
+      "e": {
+       "p": "cope-as-p",
+       "t": "cope-as-t"
+      }
+     },
+     {
+      "t": "Amina cries on her aunt’s shoulder.",
+      "g": "e",
+      "e": {
+       "p": "cope-as-p",
+       "t": "cope-as-t"
+      }
+     },
+     {
+      "t": "Bea lets the dog pull her through the park.",
+      "g": "e",
+      "e": {
+       "p": "cope-as-p",
+       "t": "cope-as-t"
+      }
+     },
+     {
+      "t": "Milo writes a page that nobody will read.",
+      "g": "e",
+      "e": {
+       "p": "cope-as-p",
+       "t": "cope-as-t"
+      }
+     },
+     {
+      "t": "Yuki breathes out slowly a few times by the open window.",
+      "g": "e",
+      "e": {
+       "p": "cope-as-p",
+       "t": "cope-as-t"
+      }
+     },
+     {
+      "t": "Dara watches a silly film with her cousin while they wait for the news.",
+      "g": "e",
+      "e": {
+       "p": "cope-as-p",
+       "t": "cope-as-t"
+      }
+     },
+     {
+      "t": "Hugo prays with his grandmother before the operation.",
+      "g": "e",
+      "e": {
+       "p": "cope-as-p",
+       "t": "cope-as-t"
+      }
+     },
+     {
+      "t": "Amina kneads dough until her shoulders are loose.",
+      "g": "e",
+      "e": {
+       "p": "cope-as-p",
+       "t": "cope-as-t"
+      }
+     },
+     {
+      "t": "Bea tells her friend how long the days in the hospital are.",
+      "g": "e",
+      "e": {
+       "p": "cope-as-p",
+       "t": "cope-as-t"
+      }
+     },
+     {
+      "t": "Milo takes a warm shower after the bad news.",
+      "g": "e",
+      "e": {
+       "p": "cope-as-p",
+       "t": "cope-as-t"
+      }
+     },
+     {
+      "t": "Yuki sits by the river and throws leaves into it.",
+      "g": "e",
+      "e": {
+       "p": "cope-as-p",
+       "t": "cope-as-t"
+      }
+     },
+     {
+      "t": "Hugo tells everybody that he has already handed it in.",
+      "g": "t",
+      "e": {
+       "p": "cope-as-p",
+       "e": "cope-as-e"
+      }
+     },
+     {
+      "t": "Amina drinks four cans of energy drink and works all night.",
+      "g": "t",
+      "e": {
+       "p": "cope-as-p",
+       "e": "cope-as-e"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Bea shouts at her little brother until he cries.",
+      "g": "t",
+      "e": {
+       "p": "cope-as-p",
+       "e": "cope-as-e"
+      }
+     },
+     {
+      "t": "Milo throws the letter from school away unread.",
+      "g": "t",
+      "e": {
+       "p": "cope-as-p",
+       "e": "cope-as-e"
+      }
+     },
+     {
+      "t": "Yuki smokes with the older ones behind the hall.",
+      "g": "t",
+      "e": {
+       "p": "cope-as-p",
+       "e": "cope-as-e"
+      }
+     },
+     {
+      "t": "Dara promises everybody everything, so that they are quiet.",
+      "g": "t",
+      "e": {
+       "p": "cope-as-p",
+       "e": "cope-as-e"
+      }
+     },
+     {
+      "t": "Hugo copies the essay from the internet.",
+      "g": "t",
+      "e": {
+       "p": "cope-as-p",
+       "e": "cope-as-e"
+      }
+     },
+     {
+      "t": "Amina eats nothing all day.",
+      "g": "t",
+      "e": {
+       "p": "cope-as-p",
+       "e": "cope-as-e"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Bea buys shoes with the money for the trip.",
+      "g": "t",
+      "e": {
+       "p": "cope-as-p",
+       "e": "cope-as-e"
+      }
+     },
+     {
+      "t": "Milo plays until four and sleeps through the test.",
+      "g": "t",
+      "e": {
+       "p": "cope-as-p",
+       "e": "cope-as-e"
+      }
+     },
+     {
+      "t": "Yuki kicks a hole in the door.",
+      "g": "t",
+      "e": {
+       "p": "cope-as-p",
+       "e": "cope-as-e"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "now-weeks-or-rest",
+   "can": "body",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "body",
+    "groups": {
+     "j": "the alarm goes on for a short time",
+     "l": "the alarm has been on for too long",
+     "r": "the body comes to rest"
+    },
+    "items": [
+     {
+      "t": "Two minutes before the race her heart pounds.",
+      "g": "j",
+      "e": {
+       "l": "body-as-l",
+       "r": "body-as-r"
+      }
+     },
+     {
+      "t": "At the bang he jumps, and his breath stops for a moment.",
+      "g": "j",
+      "e": {
+       "l": "body-as-l",
+       "r": "body-as-r"
+      }
+     },
+     {
+      "t": "Her hands sweat while she waits for her turn.",
+      "g": "j",
+      "e": {
+       "l": "body-as-l",
+       "r": "body-as-r"
+      }
+     },
+     {
+      "t": "He feels a flutter in his stomach as the curtain goes up.",
+      "g": "j",
+      "e": {
+       "l": "body-as-l",
+       "r": "body-as-r"
+      }
+     },
+     {
+      "t": "The muscles in her legs go tight at the start.",
+      "g": "j",
+      "e": {
+       "l": "body-as-l",
+       "r": "body-as-r"
+      }
+     },
+     {
+      "t": "When the ball comes at him he is wide awake.",
+      "g": "j",
+      "e": {
+       "l": "body-as-l",
+       "r": "body-as-r"
+      }
+     },
+     {
+      "t": "Her voice shakes in the first sentence and then holds.",
+      "g": "j",
+      "e": {
+       "l": "body-as-l",
+       "r": "body-as-r"
+      }
+     },
+     {
+      "t": "During the quiz his cheeks glow.",
+      "g": "j",
+      "e": {
+       "l": "body-as-l",
+       "r": "body-as-r"
+      }
+     },
+     {
+      "t": "On the narrow bridge she sees each stone sharply.",
+      "g": "j",
+      "e": {
+       "l": "body-as-l",
+       "r": "body-as-r"
+      }
+     },
+     {
+      "t": "His mouth is dry until he has said his name.",
+      "g": "j",
+      "e": {
+       "l": "body-as-l",
+       "r": "body-as-r"
+      }
+     },
+     {
+      "t": "She shivers a little when the envelope is opened.",
+      "g": "j",
+      "e": {
+       "l": "body-as-l",
+       "r": "body-as-r"
+      }
+     },
+     {
+      "t": "Since the fall he has had a headache nearly every day.",
+      "g": "l",
+      "e": {
+       "j": "body-as-j",
+       "r": "body-as-r"
+      }
+     },
+     {
+      "t": "She lies awake until two, and that for a month now.",
+      "g": "l",
+      "e": {
+       "j": "body-as-j",
+       "r": "body-as-r"
+      }
+     },
+     {
+      "t": "His stomach hurts each morning before school, for weeks.",
+      "g": "l",
+      "e": {
+       "j": "body-as-j",
+       "r": "body-as-r"
+      }
+     },
+     {
+      "t": "All winter her neck has been tight, and she gets no rest.",
+      "g": "l",
+      "e": {
+       "j": "body-as-j",
+       "r": "body-as-r"
+      }
+     },
+     {
+      "t": "For weeks he has been so tired that he cannot read a page.",
+      "g": "l",
+      "e": {
+       "j": "body-as-j",
+       "r": "body-as-r"
+      }
+     },
+     {
+      "t": "The move was in May; in October her shoulders are still hard as stone.",
+      "g": "l",
+      "e": {
+       "j": "body-as-j",
+       "r": "body-as-r"
+      }
+     },
+     {
+      "t": "All spring he snaps at everybody, week after week.",
+      "g": "l",
+      "e": {
+       "j": "body-as-j",
+       "r": "body-as-r"
+      }
+     },
+     {
+      "t": "Her heart still pounds at night, long after the exams.",
+      "g": "l",
+      "e": {
+       "j": "body-as-j",
+       "r": "body-as-r"
+      }
+     },
+     {
+      "t": "For two months he has not enjoyed anything he used to like.",
+      "g": "l",
+      "e": {
+       "j": "body-as-j",
+       "r": "body-as-r"
+      }
+     },
+     {
+      "t": "Every day for two months she forgets her things.",
+      "g": "l",
+      "e": {
+       "j": "body-as-j",
+       "r": "body-as-r"
+      }
+     },
+     {
+      "t": "He grinds his teeth each night, the whole fall.",
+      "g": "l",
+      "e": {
+       "j": "body-as-j",
+       "r": "body-as-r"
+      }
+     },
+     {
+      "t": "After the race her breath gets slower and deeper.",
+      "g": "r",
+      "e": {
+       "j": "body-as-j",
+       "l": "body-as-l"
+      }
+     },
+     {
+      "t": "He yawns, and his shoulders sink.",
+      "g": "r",
+      "e": {
+       "j": "body-as-j",
+       "l": "body-as-l"
+      }
+     },
+     {
+      "t": "In the evening she is hungry again after the exciting day.",
+      "g": "r",
+      "e": {
+       "j": "body-as-j",
+       "l": "body-as-l"
+      }
+     },
+     {
+      "t": "An hour after the test his hands are warm and dry.",
+      "g": "r",
+      "e": {
+       "j": "body-as-j",
+       "l": "body-as-l"
+      }
+     },
+     {
+      "t": "She sleeps through the night after the last performance.",
+      "g": "r",
+      "e": {
+       "j": "body-as-j",
+       "l": "body-as-l"
+      }
+     },
+     {
+      "t": "On the third day of vacation he laughs at a small thing again.",
+      "g": "r",
+      "e": {
+       "j": "body-as-j",
+       "l": "body-as-l"
+      }
+     },
+     {
+      "t": "Her heart beats quietly while she reads under the tree.",
+      "g": "r",
+      "e": {
+       "j": "body-as-j",
+       "l": "body-as-l"
+      }
+     },
+     {
+      "t": "His jaw lets go when the call is over.",
+      "g": "r",
+      "e": {
+       "j": "body-as-j",
+       "l": "body-as-l"
+      }
+     },
+     {
+      "t": "Her stomach growls in peace once the letter is sent.",
+      "g": "r",
+      "e": {
+       "j": "body-as-j",
+       "l": "body-as-l"
+      }
+     },
+     {
+      "t": "He can listen again now that the noise has stopped.",
+      "g": "r",
+      "e": {
+       "j": "body-as-j",
+       "l": "body-as-l"
+      }
+     },
+     {
+      "t": "Her voice is steady when she tells about it at dinner.",
+      "g": "r",
+      "e": {
+       "j": "body-as-j",
+       "l": "body-as-l"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-lists-one-case",
+   "can": "lists",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "Hugo’s mother is ill, and there are three essays due.",
+      "p": "cause: ask the teacher for later dates; the illness itself he cannot change. feeling: company, music, talking with a counselor"
+     },
+     {
+      "w": "Amina moves to another town in June.",
+      "p": "cause: she can choose her room and learn the way to school; the move stays. feeling: say goodbye, be sad, write to friends"
+     },
+     {
+      "w": "Dara trains five times a week and sleeps badly.",
+      "p": "cause: leave out two evenings, talk with the coach. feeling: a warm shower, reading; without the first list this will not be enough"
+     },
+     {
+      "w": "Milo’s older brother beats him when their parents are away.",
+      "p": "neither list: it is not Milo’s job to change it or to bear it; he tells a grown-up now, and grown-ups have to stop it; Childhelp 1-800-422-4453, call day or night, or text GO to that number; danger now: 911"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented case: {w}",
+   "ask": "who could change the cause: this person, somebody else, nobody? | list one: what works on the cause; list two: what makes the feeling easier | compare: {p} | choose one step from each list for today | what would happen with only list one? with only list two? | last: when is coping the wrong word altogether?",
+   "watch": [
+    {
+     "see": "you found something for both lists",
+     "means": "most hard times need both",
+     "next": "write which of the two you would begin with, and why"
+    },
+    {
+     "see": "you wrote for Hugo: “He has to make her well”",
+     "means": "that is the doctors’ work",
+     "next": "move it out of the list and put something for his own evening there"
+    },
+    {
+     "see": "you filled in both lists for Milo",
+     "means": "then it sounds as if he could solve or stand it",
+     "next": "cross them out and write whom he tells"
+    },
+    {
+     "see": "the stress comes from somebody who hurts, threatens or touches you",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust right away | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "invented cases; nobody has to tell what weighs on them"
+  },
+  {
+   "id": "does-it-work-for-her",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "evenings with music: 3, 4, 2, 3; evenings without: 6, 5, 7, 6",
+      "r": "averages 3 and 6; music evenings were calmer",
+      "o": "perhaps she chose music on easy days"
+     },
+     {
+      "n": "evenings with a walk: 4, 7, 3, 6; evenings without: 5, 6, 4, 5",
+      "r": "averages 5 and 5; no difference to be seen",
+      "o": "on two days it helped, on two it did not"
+     },
+     {
+      "n": "evenings with slow breathing: 7, 8, 6, 7; evenings without: 5, 4, 6, 5",
+      "r": "averages 7 and 5; the breathing evenings were worse",
+      "o": "some people feel worse when they watch their breath; she may drop it"
+     },
+     {
+      "n": "evenings with a call to her cousin: 2, 3, 2, 5; evenings without: 6, 6, 5, 7",
+      "r": "averages 3 and 6; the evenings with a call were calmer",
+      "o": "the cousin may only have had time on quiet days"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "invented numbers: Bea notes each evening how tense she is, from 0, not at all, to 10 | {n}",
+   "ask": "work out both averages | compare: {r} | does this prove that it works for Bea? another reason: {o} | how could she plan the next two weeks so that she knows more? for example toss a coin for each evening | does it say anything about you or about others? | what would you advise her, in one careful sentence?",
+   "watch": [
+    {
+     "see": "you wrote that a coin would make it fairer",
+     "means": "then she does not choose by mood",
+     "next": "write what else should stay the same on all evenings"
+    },
+    {
+     "see": "you wrote: “It works for everybody”",
+     "means": "eight evenings of one person say little about others",
+     "next": "write “for Bea”, and “perhaps”"
+    },
+    {
+     "see": "you wrote that she should keep breathing exercises until they help",
+     "means": "what makes it worse may be dropped",
+     "next": "name something else that she could try"
+    },
+    {
+     "see": "the number stays high whatever she tries",
+     "means": "then a trick is not enough, and something in her load has to change",
+     "next": "write whom she could tell, and that a doctor should know if it goes on for weeks"
+    }
+   ],
+   "safety": "invented numbers; you need not measure yourself | who tries slow breathing does it gently, without holding the breath, and stops when dizzy"
+  }
+ ],
+ "left_out": {
+  "fear and small steps": "managing-anxiety-and-stress has them",
+  "situation, attention, thought, body": "emotional-regulation-strategies has it",
+  "how a tense muscle is let go": "mindfulness-and-relaxation has it"
+ },
+ "sources": [
+  "https://www.nemours.org/kidshealth/teens/articles/stress.html",
+  "https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet",
+  "https://www.doi.org/10.3389/FPSYG.2019.00694 (summary only: two kinds of coping, Lazarus and Folkman)"
+ ],
+ "lines": {
+  "cope": "an invented person is under stress. what does this do?",
+  "cope.p": "it changes the thing that makes the stress",
+  "cope.e": "the cause is still there; the person feels it less for a while, and that is good and right where the cause cannot be changed now",
+  "cope.t": "it eases the moment and adds something to the load; whoever does it is not bad, and may need help",
+  "cope.w1": "Going without food all day is harm, not a way out. Whoever does it is not bad, and it is not her fault. Tell a grown-up now, and a doctor can help.",
+  "body": "what does this show about stress in the body?",
+  "body.j": "the body gets ready for a demand and gets over it; that is usual",
+  "body.l": "It goes on for weeks or comes again and again, and rest is missing. If you know this, tell a grown-up now, and ask a doctor. If it gets too much, call or text 988, day or night.",
+  "body.r": "the alarm goes down, and the body does its quiet work again",
+  "cope.w2": "The night seems won, and the sleep is lost. So much caffeine can also be dangerous. Drink no more of it and tell a grown-up now. With a racing or uneven heartbeat, fast breathing or shaking, call 911."
+ }
+}

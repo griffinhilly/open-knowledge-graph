@@ -22,60 +22,85 @@ status: validated
 # Figure Foreshortening in Practice
 
 ## Core Idea
-Body parts pointing toward or away from the viewer appear compressed and shortened. Understanding foreshortening allows drawing convincing figures from extreme angles. Perspective principles apply directly to the human form: receding parts shrink; overlapping clarifies depth.
+Something that points toward you looks shorter than it is. Its near end looks larger than its far end. Your head knows that legs are long and wants to draw them long, but your eye sees a short shape. So measure what you see. Draw the near form first and let it cover the far one.
 
 ## How It's Best Learned
-Draw a model with limbs extending directly toward you — an arm reaching forward, a leg pointing at your eye level. Rely on what you see rather than what you know about the limb's actual proportions. Use overlapping contours and comparative measurement to override your brain's tendency to lengthen foreshortened forms.
+1. Sit on a chair, dressed as you are, and put your legs up on a second one. Neither has wheels.
+2. Shut one eye and stretch out your arm with the pencil.
+3. Measure the width of your knee as you see it. That is your unit.
+4. How many units long do thigh, shin and shoe look?
+5. Draw the nearest form first, then what it covers.
+6. Check that knee, ankle and toes come in this order.
+7. Look for the largest error. Where did your head help?
+
+You can do this alone. If a partner sits for you, they wear their clothes and have agreed. They sit comfortably and may stop at any time.
+
+If you are stuck, draw a paper tube that points at you.
 
 ## Common Misconceptions
-- Students draw what they know (a full-length arm) instead of what they see (a compressed oval). Trusting observation over knowledge is the central challenge.
-- Foreshortened forms are not simply smaller versions of the same shape; they change in proportion, with nearer parts appearing much larger than farther parts.
+- “A shortened leg is a small leg.” The near end is large, the far end small.
+- “It looks wrong, so I make it longer.” Then it lies flat on the sheet.
+- “Knowledge about the body is useless here.” It helps to check the order of the joints.
+- “It is always one third.” It depends on direction and on how close you are.
+- “The shading makes the leg come forward.” Size and overlap do most of it.
 
 ## Questions
 
 ```yaml
-- question: "You are drawing a figure lying on the floor with their feet pointing directly at you. Your sketch shows the feet taking up roughly the same proportion of the composition as they would in a standing pose. What mistake are you making?"
+- question: "Somebody lies on a mat, soles toward you. In your sketch the legs are long and the soles small. What has happened?"
   type: multiple-choice
   options:
-    - "Drawing what you know about foot-to-leg proportions rather than what you see — which shows feet as large and legs as drastically compressed"
-    - "Using too light a line weight for the foreshortened areas"
-    - "Applying the wrong type of shading to the foreshortened limbs"
-    - "Drawing the figure from too far away to observe the foreshortening effect"
+    - "you were sitting too close to the mat"
+    - "your pencil was too soft for it"
+    - "you measured with one eye shut"
+    - "you drew the legs as you know them"
+  answer: 3
+  explanation: "From this place the soles look large and the legs short. Measure the legs with the width of a shoe."
+
+- question: "A shoe is 1 meter from your eye, a head of the same length 3 meters. How long does the head look beside the shoe?"
+  type: multiple-choice
+  options:
+    - "one third as long"
+    - "just as long"
+    - "half as long"
+    - "three times as long"
   answer: 0
-  explanation: "This is the core challenge in figure foreshortening: your internal model of the body (feet are small relative to legs) overrides what your eyes actually see from an extreme angle (feet appear enormous, legs drastically compressed). The 'correct' proportions you have memorized are for a standing figure; from a head-on view, every foreshortened form has radically different proportions. The entire practice of foreshortening drawing is learning to trust observation over that internal model — students who draw from knowledge rather than sight consistently produce flat, unconvincing figures."
+  explanation: "Three times as far away looks a third as large."
 
-- question: "When drawing a foreshortened arm reaching toward you, what is the most practical tool for getting the observed proportions right rather than drawing the arm's 'true' length?"
-  type: multiple-choice
-  options:
-    - "Memorizing that the foreshortened arm should always be exactly one-third of its full length"
-    - "Using comparative measurement — holding a pencil at arm's length to measure observed ratios of foreshortened forms against each other"
-    - "Drawing from a photograph taken from the side to get accurate arm proportions first"
-    - "Applying the golden ratio to divide the arm into equal foreshortened segments"
-  answer: 1
-  explanation: "Comparative measurement directly combats the brain's tendency to rely on stored proportions. By holding a pencil at arm's length and measuring what you actually see — the foreshortened forearm might appear the same width as the hand — you capture observed reality rather than internalized anatomy. These measured ratios can be transferred directly to the drawing. Anatomical knowledge helps as a cross-check (do the landmarks line up structurally?) but cannot replace observation when actual proportions diverge sharply from the standing-figure norm."
-
-- question: "A foreshortened limb is essentially just a smaller, uniformly scaled version of the same form — the same proportions as in a standing pose, simply reduced in overall size."
+- question: "To show an arm that points at you, it is enough to draw the whole arm smaller."
   type: true-false
   answer: false
-  explanation: "Foreshortening changes proportions non-uniformly. The near end of a foreshortened limb appears much larger than normal — sometimes dramatically so — while the far end appears much smaller. A foreshortened leg doesn't just look 'shorter'; the foot may appear as wide as the torso while the thigh collapses to a few inches of depth on the page. This is fundamentally different from simply scaling a standing-pose leg down. Drawing foreshortened forms as uniformly smaller versions produces rigid, unconvincing figures."
+  explanation: "Then it is just a small arm. The hand must be larger than the shoulder, and it must cover what lies behind."
 
-- question: "Overlapping contours are one of the most reliable depth cues in a foreshortened figure drawing because they create unambiguous signals about which forms are in front."
+- question: "If the knee covers a part of the thigh, the knee is nearer to you."
   type: true-false
   answer: true
-  explanation: "Overlap works as a depth cue because it is unambiguous: when one form passes in front of another, the front form obscures part of the back form, and the viewer's visual system reads this as a clear spatial relationship. For foreshortened figures, thinking of the body as stacking cylinders — where each near cylinder's large ellipse overlaps the form behind it — helps establish depth systematically. Even a rough drawing with clear overlaps reads as three-dimensional, while a careful drawing without overlaps tends to flatten out."
+  explanation: "Near things cover far ones. So draw the near one first and stop the other line behind it."
 
-- question: "Why is 'drawing what you know' instead of 'drawing what you see' such a persistent challenge in figure foreshortening, and what strategies help overcome it?"
+- question: "You measure: the shoe looks 4 cm wide and the leg behind it 6 cm high. You draw the shoe 8 cm wide. How high is the leg on your sheet, and why must it not be longer?"
   type: short-answer
-  answer: "Our brains store a strong internal model of the human body — its 'correct' proportions based on a standing or conventionally posed figure. When confronted with an extreme angle, this model fires automatically and pulls the drawing toward familiar proportions rather than the radically compressed forms we actually see. Strategies to override it include: using comparative measurement (pencil at arm's length) to capture observed ratios directly; focusing on overlapping contours that establish spatial relationships; and deliberately questioning any form that seems too long or too recognizable."
-  explanation: "This tension between stored knowledge and direct observation is the fundamental challenge of observational drawing. Most drawing errors are not perceptual failures but cognitive ones: the brain substitutes its model for what the eye sees. Foreshortening makes this especially stark because the discrepancy between what we know (legs are long) and what we see (the leg is compressed to a few centimeters) is so dramatic. The cure is always the same: look more, assume less."
+  answer: "It is 12 cm, for all is drawn twice as large. A longer leg would be the leg that I know and not the one that I see."
+  explanation: "Keep the same factor for all measures of one view."
 ```
 
 ## Explainer
 
-You already understand foreshortening as a perspective concept — objects receding in space appear compressed along the axis pointing toward the viewer. You also know the anatomical landmarks of the human body. **Figure foreshortening** is where those two bodies of knowledge collide, and it is one of the most challenging problems in figure drawing because it forces you to override your strongest instinct: drawing what you know instead of what you see.
+Put your legs up on a second chair and look at them. The knees are large and the shoes are small, though you know better.
 
-Imagine a person lying on the ground with their feet pointing directly at you. You know their legs are roughly half their total height. But from this angle, the feet appear enormous — almost as wide as the torso — and the legs compress to a fraction of their true length. The thighs might occupy only a few inches of vertical space on your paper, while the feet loom large in the foreground. Your brain screams that this is wrong, that legs are long and feet are small. The entire challenge of figure foreshortening is learning to trust your eyes over that internal model. Every time you elongate a foreshortened limb to make it "look right," you flatten the drawing and destroy the illusion of depth.
+This is foreshortening: what points toward you looks shorter than it is. Your head says that legs are long. Your eye sees a short shape. Neither is stupid, but you draw what is seen from here.
 
-The most powerful tool for drawing foreshortened figures is **overlap**. When one form passes in front of another — a knee overlapping a thigh, a shoulder overlapping a ribcage — it creates an unambiguous depth signal. Think of the body as a series of stacking cylinders: when a cylinder points toward you, its near end (a large ellipse) overlaps the form behind it, and each successive segment appears smaller. Draw the near form first and let the far forms tuck behind it. This overlap sequence is more important than getting proportions exactly right — even a rough drawing with clear overlaps reads as three-dimensional, while a careful drawing without overlaps reads as flat.
+One rule of sizes helps. What is twice as far away looks half as large.
 
-**Comparative measurement** is your practical method for getting the proportions right. Instead of relying on your memorized proportions (the arm is three heads long), hold your pencil at arm's length and measure what you actually see: the foreshortened forearm might appear to be the same width as the hand. Note these observed ratios and transfer them directly to your drawing. The anatomical landmarks you have studied — the elbow, the wrist, the knee — serve as checkpoints to confirm that your foreshortened proportions make structural sense, even when they look radically different from a standing figure. With practice, you will develop the ability to see foreshortened forms as compressed volumes rather than distorted flat shapes, and your figures will gain a convincing sense of depth and physical presence.
+Here is an example. Somebody lies on a mat, dressed, with the soles of the shoes toward you. The soles are 1 meter from your eye and the head is 2.5 meters away. Sole and head are both about 25 cm long.
+
+So the head looks 2.5 times smaller. The sole measures 5 cm on your pencil, so the head measures 2 cm. The legs between them measure only 3 cm. You draw everything twice as large. On the sheet the sole is 10 cm, the head 4 cm and the legs 6 cm.
+
+Now think about order. Draw the sole first. Then come the knee behind it, the belly and the chin. Each line stops where something nearer begins.
+
+Think of arms and legs as tubes. Look straight into a paper tube and you see a circle. Turn it a little. The circle becomes an oval, and the tube gets longer.
+
+What you know still helps at the end. Check that heel, ankle, knee and hip come in this order.
+
+Step back from your model, and the difference in size shrinks.
+
+A model has agreed to sit, wears clothes and may stop at any time. Mark their places with tape, so that they can rest and come back.

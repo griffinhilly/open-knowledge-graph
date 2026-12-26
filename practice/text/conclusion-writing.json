@@ -1,0 +1,207 @@
+{
+ "title": "Conclusions",
+ "intro": "You are learning to end a text: say what follows, in one thought, without going too far. The examples and their facts are invented.",
+ "errors": {
+  "takes-it-as-f": {
+   "means": "You may have chosen this because the sentence sounds like an ending.",
+   "next": "Ask what it adds: a step, a new fact or only size."
+  },
+  "takes-it-as-r": {
+   "means": "You may have chosen this because the sentence uses words from the claim.",
+   "next": "Ask whether it holds a thought that the claim does not have."
+  },
+  "takes-it-as-n": {
+   "means": "You may have chosen this because the sentence says something that the claim did not.",
+   "next": "Ask whether it is a reason for the claim or something that comes out of it."
+  },
+  "takes-it-as-b": {
+   "means": "You may have chosen this because the sentence looks beyond the subject.",
+   "next": "Ask how far the text itself reaches."
+  },
+  "covers-one-point": {
+   "means": "You may have picked a sentence that rests on one point only, perhaps the last or the strongest.",
+   "next": "Cross out one point after another and ask whether the sentence still needs each."
+  },
+  "goes-beyond-the-points": {
+   "means": "You may have picked this sentence because it sounds like a grand ending, but the points cannot carry it.",
+   "next": "Ask which point speaks of that."
+  }
+ },
+ "tasks": {
+  "what-does-this-ending-do": {
+   "title": "What does it do?",
+   "about": "This checks that you can tell what the last sentence of a text does."
+  },
+  "one-thought-from-all": {
+   "title": "One thought from all",
+   "about": "This checks that you can find one thought that rests on every point."
+  },
+  "three-times-so-what": {
+   "title": "Ask “so what?” three times",
+   "materials": "paper and a pencil",
+   "setup": "A text has shown this, invented:\n“{c}”",
+   "say": "Answer “So what?” in one sentence. Ask it twice more, of each new answer.\nCompare:\n{l}\nWhich answer can the text still carry? Where does it get too big? Go one step back.\nWrite an ending of three or four sentences: a fresh short look back, your step and a last line.\nCheck: no new evidence, no copied claim, no last line bigger than the text.\nThen try an open question last.",
+   "watch": [
+    {
+     "see": "If your third answer is about the whole world:",
+     "means": "It has grown too big for the text.",
+     "next": "Take the second answer."
+    },
+    {
+     "see": "If you wrote “In conclusion, I have shown”:",
+     "means": "Your reader can already see that this is the end.",
+     "next": "Begin with what follows."
+    },
+    {
+     "see": "If a good new reason came to you while writing:",
+     "means": "That often happens at the end.",
+     "next": "Move it into the body."
+    },
+    {
+     "see": "If you end with a question:",
+     "means": "It works when your text has made the question new.",
+     "next": "Cut it if the text has already answered it."
+    }
+   ],
+   "values": {
+    "1 nurses get home; 2 the clinic can keep its hours; 3 a town without a night bus is a town without a night shift": "1. Nurses get home.\n2. The clinic can keep its hours.\n3. A town without a night bus is a town without a night shift.",
+    "1 the thanks go to the wrong one; 2 the villagers judge by looks; 3 readers are asked whether they do so, too": "1. The thanks go to the wrong one.\n2. The villagers judge by looks.\n3. Readers are asked whether they do so, too.",
+    "1 leaving it alone helped; 2 other unused corners could be left alone; 3 not every empty place needs a plan": "1. Leaving it alone helped.\n2. Other unused corners could be left alone.\n3. Not every empty place needs a plan.",
+    "1 choosing helped here; 2 one free choice a term is worth a try; 3 whether it helps with textbooks is open": "1. Choosing helped here.\n2. One free choice a term is worth a try.\n3. Whether it helps with textbooks is open."
+   }
+  },
+  "write-the-missing-end": {
+   "title": "Write the missing end",
+   "materials": "the text, a sheet to cover its end, paper and a pencil",
+   "setup": "Take {t}. Cover the last paragraph before you read.",
+   "say": "Read up to the cover. Write the points in three short lines.\nWrite an ending of three sentences: one thought that rests on all three, what follows and a last line.\nUncover and compare.\nAsk “{n}”\nCopy one thing the other ending does better, and one that yours does better.\nCheck two marks: your thought needs all three points, and your ending alone tells what the text was about.",
+   "watch": [
+    {
+     "see": "If your ending lists the three points:",
+     "means": "A list is a start.",
+     "next": "Ask what they have in common."
+    },
+    {
+     "see": "If the real ending repeats the beginning:",
+     "means": "That can help in a long text.",
+     "next": "Ask whether this text was so long."
+    },
+    {
+     "see": "If you disagree with the text:",
+     "means": "That is fine.",
+     "next": "Keep your ending true to its points, and write your own view below."
+    },
+    {
+     "see": "If the text just stops:",
+     "means": "Some texts do, such as news reports.",
+     "next": "Say what kind of text it is and whether an end is missing."
+    }
+   ],
+   "values": {
+    "what do they want the reader to do?": "What does the writer want the reader to do?",
+    "does the last line go beyond the subject?": "Does the last line go beyond the subject?",
+    "does it end with a summary, a question or a link to the next page?": "Does it end with a summary, a question or a link to the next page?",
+    "what did you not dare to say?": "What did you not dare to say?"
+   }
+  }
+ },
+ "lines": {
+  "ending": "What does this last sentence do? Tap one. Then tap the check mark.",
+  "ending.f": "The sentence goes one step on from what the text has shown.",
+  "ending.r": "The sentence says the claim again and adds nothing to it.",
+  "ending.n": "The sentence brings a reason or a fact that the reader meets for the first time.",
+  "ending.b": "The sentence speaks of far more than the text has shown.",
+  "ending.f1": "The sentence turns the claim into a step that the town can take.",
+  "ending.f2": "The sentence says what should be done now.",
+  "ending.f3": "The sentence says what the finding means for somebody who reads again.",
+  "ending.f4": "The sentence says what follows for your own day.",
+  "ending.f5": "The sentence asks a new question that the text has opened.",
+  "ending.f6": "The sentence says how far the result of the survey reaches.",
+  "ending.f7": "The sentence calls for an action that is small and possible.",
+  "ending.f8": "The sentence puts the result to use.",
+  "ending.r1": "The sentence repeats the claim word for word.",
+  "ending.r2": "The sentence puts “in conclusion” in front of the claim and adds nothing.",
+  "ending.r3": "The sentence only puts the words of the claim in a new order.",
+  "ending.r4": "The sentence says the claim again in other words.",
+  "ending.r5": "The sentence states what the claim already said at the start.",
+  "ending.r6": "The sentence sums up the claim and adds nothing to it.",
+  "ending.r7": "The sentence gives the claim a drum roll and adds nothing.",
+  "ending.r8": "The sentence turns the claim round but keeps the same thought.",
+  "ending.n1": "The sentence brings a count that the reader needed earlier.",
+  "ending.n2": "The sentence brings a new sighting that the body did not use.",
+  "ending.n3": "The sentence brings a fresh piece of evidence at the very end.",
+  "ending.n4": "The sentence brings a further reason, which needs a paragraph of its own.",
+  "ending.n5": "The sentence brings a second case, which belongs in the body.",
+  "ending.n6": "The sentence brings evidence after the place for it has passed.",
+  "ending.n7": "The sentence brings a test result, which belongs in the body.",
+  "ending.n8": "The sentence brings a new fact that the text has not weighed.",
+  "ending.b1": "The sentence claims far more than one bus line can carry.",
+  "ending.b2": "The sentence jumps from one pond to all life.",
+  "ending.b3": "The sentence jumps from one narrator to every human being.",
+  "ending.b4": "The sentence promises far more than mending a lamp can do.",
+  "ending.b5": "The sentence judges every map by one map.",
+  "ending.b6": "The sentence speaks of nations, but the text spoke of a choir.",
+  "ending.b7": "The sentence speaks of all languages, but the text spoke of signs.",
+  "ending.b8": "The sentence speaks of people everywhere, but only one school was asked.",
+  "together.i1": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i1.why": "Work, visitors and meetings are three ways in which the mill feeds the village.",
+  "together.i2": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i2.why": "The sentence needs both lies and the honest word to the dog.",
+  "together.i3": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i3.why": "The sentence brings the danger and the need together.",
+  "together.i4": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i4.why": "The sentence holds the effort, the cost and the sharing.",
+  "together.i5": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i5.why": "The shirt can be worn day after day for years only because all three points are true.",
+  "together.i6": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i6.why": "The word “perhaps” fits, because three facts suggest a reason but do not prove it.",
+  "together.i7": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i7.why": "The old time and the fresh plants are both in this sentence.",
+  "together.i8": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i8.why": "The sentence holds both the gain and the loss.",
+  "together.i9": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i9.why": "The sentence joins the length, the cutting and the readers.",
+  "together.i10": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i10.why": "Hiding, remembering and moving the food are all in this sentence.",
+  "together.i11": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i11.why": "The sentence needs both the discomfort and the full seats.",
+  "together.i12": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i12.why": "All three points are signs of haste, and the sentence says just that.",
+  "together.i13": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i13.why": "Water, soil and food all go round in the garden.",
+  "together.i14": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i14.why": "The sentence rests on who is asked and who is not.",
+  "together.i15": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i15.why": "The few words, the picture and the result are all in this sentence.",
+  "together.i16": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i16.why": "The three facts form one chain from Monday to the late bus.",
+  "together.i17": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i17.why": "The three points show the practice behind what looks easy.",
+  "together.i18": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i18.why": "The sentence joins the books, the songs and the coast.",
+  "together.i19": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i19.why": "Paying later, borrowed umbrellas and keys for the neighbors all rest on trust.",
+  "together.i20": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i20.why": "Short, simple and fair for a child all make it a game for waiting.",
+  "together.i21": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i21.why": "Three people, three places and no talk together give the weight.",
+  "together.i22": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i22.why": "No name, no place and the word “you” leave room for any reader.",
+  "together.i23": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i23.why": "The sentence needs the ugly look, the long life and the two that fell.",
+  "together.i24": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i24.why": "The vote, the missing facts and the anger hang together.",
+  "together.i25": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i25.why": "Cut pages show that something was there, and what it was stays open.",
+  "together.i26": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i26.why": "The height, the windows and the door all point to the sea.",
+  "together.i27": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i27.why": "The sentence joins the failure, the search and the success.",
+  "together.i28": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i28.why": "The sentence needs both the good will and the bad ending.",
+  "together.i29": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i29.why": "One board, no screw and a low price all show things left out.",
+  "together.i30": "Which sentence draws all three points together? Tap one. Then tap the check mark.",
+  "together.i30.why": "The languages, the waiting and the missing dates meet in one thought."
+ }
+}

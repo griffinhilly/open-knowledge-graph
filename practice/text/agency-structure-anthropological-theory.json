@@ -1,0 +1,186 @@
+{
+  "title": "What you find and what you do",
+  "intro": "You are learning to see what people find already there and what they do with it.",
+  "errors": {
+    "frame-overlooked": {
+      "means": "A person’s choice is easy to see, while what was on offer stays in the background.",
+      "next": "Ask what this person could not choose, and why."
+    },
+    "person-overlooked": {
+      "means": "Rules, prices and buildings can seem to do things by themselves.",
+      "next": "Ask who did what, and whether they could have done otherwise."
+    },
+    "change-overlooked": {
+      "means": "An act that began inside a rule can end by changing it, which is easy to miss.",
+      "next": "Ask whether the rule is still the same at the end."
+    },
+    "change-seen-too-early": {
+      "means": "A clever or bold act can feel like a new rule already.",
+      "next": "Ask what the next person will find."
+    },
+    "one-side-only": {
+      "means": "A sentence that sounds sure can seem complete.",
+      "next": "Ask what the other side would say."
+    },
+    "loop-overlooked": {
+      "means": "One half of a sentence can stick in the mind more than the other.",
+      "next": "Underline what shapes people, and then what they do with it."
+    }
+  },
+  "tasks": {
+    "frame-act-change": {
+      "title": "Frame, act or change?",
+      "about": "This checks whether you can tell the frame, a person’s act and a change apart."
+    },
+    "half-a-story": {
+      "title": "Half a story",
+      "about": "This checks whether you can find an explanation that sees only one side."
+    },
+    "who-moved-the-rule": {
+      "title": "Who moved the rule?",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "Here is a rule that is not what it once was. It is about this:\n{rule}",
+      "say": "Write what the rule was, whom it helped and whom it hindered.\nWho kept it alive each day, by which small acts?\nTell step by step how it changed. Who began, who joined and who was against it?\nAlong the way:\n{spur}\nWhat was already there to help: a word, a room, a law, friends?\nWrite the new rule and whom it hinders now.\nFinish: “The frame made ..., they did ..., since then ...”",
+      "watch": [
+        {
+          "see": "If one hero did it all alone:",
+          "means": "Somebody else opened a door for the hero.",
+          "next": "Add two people without whom it would not have worked."
+        },
+        {
+          "see": "If it “just changed”:",
+          "means": "Rules do not act by themselves.",
+          "next": "Find the first person who did it otherwise."
+        },
+        {
+          "see": "If the new rule is good for all:",
+          "means": "Hardly any rule is.",
+          "next": "Look for the one who has it harder now."
+        },
+        {
+          "see": "If it is about something that hurts at home:",
+          "means": "You do not need to take that one.",
+          "next": "Choose the field or the feast."
+        }
+      ],
+      "values": {
+        "who may play on a certain field": "who may play on a certain field",
+        "who cooks and who washes up in a family of a story": "who cooks and who washes up in a family in a story",
+        "what one wears to a certain feast": "what one wears to a certain feast",
+        "how one speaks to teachers": "how one speaks to teachers",
+        "ask somebody older how it was, or make it up": "Ask somebody older how it was, or make it up.",
+        "let nobody be simply bad in your story": "Let nobody be simply bad in your story.",
+        "look for a photo from an earlier year, or invent one": "Look for a photo from an earlier year, or invent one.",
+        "which word was used before, and which one is used now?": "Which word was used before, and which one is used now?"
+      }
+    },
+    "the-same-every-day": {
+      "title": "The same every day",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "You see this each day:\n{see}",
+      "say": "Explain it as somebody who sees only the frame: rules, rooms, prices, habits.\nThen as somebody who sees only the will.\nIn each, cross out the sentence that goes too far.\nNow build the loop. What makes the usual way easy, and who repeats it? Who does otherwise, and what happens?\n{test}\nWhat would you have to watch for a week to know more? Ask people before you write anything down about them.",
+      "watch": [
+        {
+          "see": "If you write “they just want to”:",
+          "means": "Something else may have been closed to them.",
+          "next": "Write three things that they could not choose."
+        },
+        {
+          "see": "If you write “they have to”:",
+          "means": "Ask who would stop them.",
+          "next": "Write what it would cost to do it otherwise."
+        },
+        {
+          "see": "If you blame somebody:",
+          "means": "The frame comes first.",
+          "next": "Write what this person finds each morning."
+        },
+        {
+          "see": "If you think that only you choose freely:",
+          "means": "Others choose too.",
+          "next": "Look at your own seat."
+        }
+      ],
+      "values": {
+        "the same people always sit at the same tables": "The same people always sit at the same tables.",
+        "nearly all choose the same dish": "Nearly all choose the same dish.",
+        "on the path everybody walks on the same side": "On the path everybody walks on the same side.",
+        "in the group the same three always talk": "In the group the same three always talk.",
+        "what would happen if the tables were round, or one were missing?": "What would happen if the tables were round, or one were missing?",
+        "what would happen if another stood in front?": "What would happen if another dish stood in front?",
+        "what does a visitor do in the first minute?": "What does a visitor do in the first minute?",
+        "what would happen if each had to speak once before anybody speaks twice?": "What would happen if each had to speak once before anybody speaks twice?"
+      }
+    }
+  },
+  "lines": {
+    "scene": "What does this scene show above all? Tap one. Then tap the check mark.",
+    "scene.s": "the frame that people find",
+    "scene.a": "somebody makes use of the room inside it",
+    "scene.c": "the frame itself is moved",
+    "scene.r1": "This is the frame, since the timetable was there before them.",
+    "scene.r2": "This is the frame, since the grammar decides what must be said.",
+    "scene.r3": "This is the frame, since the price sorts people before anybody chooses.",
+    "scene.r4": "This is the frame, since the building decides who can come in.",
+    "scene.r5": "This is the frame, learned so early that it feels like nature.",
+    "scene.r6": "This is the frame, a calendar made elsewhere that keeps children away.",
+    "scene.r7": "This is the frame, since each baby is born into the rule.",
+    "scene.r8": "This is the frame, since the form knows only one way to be called.",
+    "scene.r9": "This is the frame, since the way the room is made sets the pace.",
+    "scene.r10": "This is the frame, a gate that stands there for all.",
+    "scene.r11": "Lina acts inside the frame, since the timetable stays the same.",
+    "scene.r12": "Ben acts inside the frame by keeping the rule and playing with it.",
+    "scene.r13": "The women make something of a price that stays the same.",
+    "scene.r14": "Kim gives a personal answer, while the form stays as it was.",
+    "scene.r15": "Each dancer acts within steps that are given.",
+    "scene.r16": "Oma Lu keeps a duty and still makes a choice.",
+    "scene.r17": "Teo improvises within what he has learned.",
+    "scene.r18": "He moves between two ways that are given.",
+    "scene.r19": "She makes her own choice inside the given color.",
+    "scene.r20": "Mara uses an old song for her own purpose.",
+    "scene.r21": "The frame moved, since the village now has another timetable.",
+    "scene.r22": "The frame moved, since next year’s people find another form.",
+    "scene.r23": "The frame moved, since their way became a rule for all.",
+    "scene.r24": "The frame moved, since a custom faded through small steps.",
+    "scene.r25": "The frame moved, since the next meeting is open to more people.",
+    "scene.r26": "The frame moved, since the language itself changed.",
+    "scene.r27": "The frame moved, since the school calendar gave way.",
+    "scene.r28": "The frame moved, since the drum is now handed on differently.",
+    "scene.r29": "The frame moved, since the guild now lets outsiders in.",
+    "scene.r30": "The frame moved, since what began as a whim became the custom.",
+    "half": "How does this explanation see people? Tap one. Then tap the check mark.",
+    "half.s": "only the frame counts",
+    "half.c": "only a person's will counts",
+    "half.b": "both, in a loop",
+    "half.r1": "She never appears as somebody who acts, so only the frame counts.",
+    "half.r2": "The place is said to settle everything, so only the frame counts.",
+    "half.r3": "The tellers are left out, so only the frame counts.",
+    "half.r4": "The wearers are carried along, so only the frame counts.",
+    "half.r5": "People are called wheels, which decide nothing.",
+    "half.r6": "His reasons are not taken seriously, so only the valley counts.",
+    "half.r7": "Children are called wax, which does not answer back.",
+    "half.r8": "A system is said to want things, while the strikers vanish.",
+    "half.r9": "Those who live by the customs get no say in changing them.",
+    "half.r10": "Only wanting is named, and nothing about what was open to her.",
+    "half.r11": "Only choice is named, while buses, work and bad luck are missing.",
+    "half.r12": "Only the town is named, while the players’ training and luck are missing.",
+    "half.r13": "Only the people’s choice is named, while river and hills are missing.",
+    "half.r14": "Only one person’s will is named, though the words came from others.",
+    "half.r15": "Only feeling is named, not why so many feel it at one age.",
+    "half.r16": "Only his will is named, and no gate that stood before him.",
+    "half.r17": "Only taste is named, though taste is learned at a table.",
+    "half.r18": "Everyone is said to invent the custom alone, with nobody to learn from.",
+    "half.r19": "Only strength is named, and all that carries the person is left out.",
+    "half.r20": "Only the players’ wish is named, not who hands out the drums.",
+    "half.r21": "The street and her own new baking are both there.",
+    "half.r22": "The language is taken over from others and also changed.",
+    "half.r23": "The rule frames people and lives only by their acts.",
+    "half.r24": "The feast frames the dance, and the dance shapes the next feast.",
+    "half.r25": "There is the gate, and there is the one who pushed it.",
+    "half.r26": "The valley counts, and so does his arguing with it.",
+    "half.r27": "The rules make play possible, and play changes the game.",
+    "half.r28": "The land was given, their work shaped it and children found a new frame.",
+    "half.r29": "There are closed doors, and what she did with the open one.",
+    "half.r30": "Manners are learned deeply, and people can still try others."
+  }
+}

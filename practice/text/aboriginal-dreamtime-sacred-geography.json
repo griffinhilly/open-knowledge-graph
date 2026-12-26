@@ -114,7 +114,7 @@
   }
  },
  "lines": {
-  "say": "Think of what the Aṉangu say about Tjukurpa in the park’s fact sheet, as the lesson gives it. What do they say to this?",
+  "say": "Think of what the Aṉangu say about Tjukurpa in the park’s fact sheet, as the lesson gives it. What do they say to this? Tap one. Then tap the check mark.",
   "say.y": "The lesson gives this from the fact sheet.",
   "say.n": "The fact sheet speaks against it.",
   "say.q": "The fact sheet, as given here, neither says it nor denies it.",
@@ -151,7 +151,7 @@
   "say.w31": "The lesson says nothing about this.",
   "say.w32": "It names no season.",
   "say.w33": "It does not count them.",
-  "fix": "A class writes about the Dreaming. What is the matter with this sentence?",
+  "fix": "A class writes about the Dreaming. What is the matter with this sentence? Tap one. Then tap the check mark.",
   "fix.g": "It says who is meant, uses the present, and does not call it unreal.",
   "fix.p": "It says or hints that the Dreaming or the people belong to former times.",
   "fix.u": "It uses a word that people use for things they do not believe.",

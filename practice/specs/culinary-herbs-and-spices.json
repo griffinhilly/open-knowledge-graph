@@ -1,0 +1,948 @@
+{
+ "topic": "culinary-herbs-and-spices",
+ "learner": "self",
+ "understand": {
+  "parts": "herbs are green leaves and soft stems; spices come from seeds, dried fruit, bark, roots and flowers",
+  "when": "dried and hard ones go in early, tender fresh leaves late",
+  "how-much": "about a third as much dried as fresh; a guide, not a law",
+  "blend": "a blend is a set of parts; it can be made in any amount as long as the parts stay the same",
+  "people": "blends differ from home to home; no single one is the right one",
+  "care": "wash hands after chili; never breathe in powder; allergies to mustard, sesame and others count here too"
+ },
+ "can": {
+  "which-part-of-the-plant": {
+   "claim": "recognize",
+   "does": "knows where a seasoning comes from"
+  },
+  "when-and-how-much": {
+   "claim": "transfer",
+   "does": "chooses form, time and amount and keeps the parts of a blend"
+  },
+  "mix-in-parts": {
+   "claim": "produce",
+   "does": "writes a blend in parts and makes it in several amounts"
+  },
+  "one-pot-three-herbs": {
+   "claim": "transfer",
+   "does": "plans form, time and amount of seasonings on a line"
+  }
+ },
+ "errors": {
+  "one-for-one": {
+   "looks": "swaps fresh and dried spoon for spoon",
+   "suggests": "it is the same plant",
+   "next": "ask: what has left the leaf in drying?"
+  },
+  "any-time-will-do": {
+   "looks": "puts all of them in at the same moment",
+   "suggests": "they are all seasoning",
+   "next": "ask: is it tender or hard, fresh or dry?"
+  },
+  "all-are-leaves": {
+   "looks": "thinks that all of them are leaves or all are seeds",
+   "suggests": "as powder they look alike",
+   "next": "ask: what did it look like before it was ground?"
+  },
+  "one-true-recipe": {
+   "looks": "takes one version of a blend as the only right one",
+   "suggests": "the jar has one list on it",
+   "next": "ask: who mixes it, and where?"
+  },
+  "loses-the-parts": {
+   "looks": "changes one amount and not the others",
+   "suggests": "it seems enough to add a spoon",
+   "next": "write the parts first, then multiply all"
+  },
+  "price-is-quality": {
+   "looks": "takes the price or the color for the taste",
+   "suggests": "expensive things look better",
+   "next": "ask: how old is it, and does it smell?"
+  },
+  "took-it-for-hrb-l": {
+   "looks": "says leaf",
+   "suggests": "many seasonings are green or brown bits like tea",
+   "next": "picture it whole: is it flat, with veins?"
+  },
+  "took-it-for-hrb-s": {
+   "looks": "says seed or fruit",
+   "suggests": "many small round things are seeds",
+   "next": "ask: would a new plant come out of it, or did it hold seeds?"
+  },
+  "took-it-for-hrb-b": {
+   "looks": "says bark or root",
+   "suggests": "it is hard and brown",
+   "next": "ask: was it peeled off a trunk or dug out?"
+  },
+  "took-it-for-hrb-f": {
+   "looks": "says flower",
+   "suggests": "it smells sweet or looks fine",
+   "next": "ask: does it sit at the top, where the plant blooms?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-part-of-the-plant",
+   "can": "which-part-of-the-plant",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "hrb",
+    "groups": {
+     "l": "leaf",
+     "s": "seed or dried fruit",
+     "b": "bark or root",
+     "f": "part of a flower"
+    },
+    "items": [
+     {
+      "t": "Bay, stiff and flat, taken out before eating",
+      "g": "l",
+      "e": {
+       "s": "took-it-for-hrb-s",
+       "b": "took-it-for-hrb-b",
+       "f": "took-it-for-hrb-f"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Oregano, crumbled over pizza",
+      "g": "l",
+      "e": {
+       "s": "took-it-for-hrb-s",
+       "b": "took-it-for-hrb-b",
+       "f": "took-it-for-hrb-f"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Rosemary, narrow like fir needles",
+      "g": "l",
+      "e": {
+       "s": "took-it-for-hrb-s",
+       "b": "took-it-for-hrb-b",
+       "f": "took-it-for-hrb-f"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Mint in cold tea",
+      "g": "l",
+      "e": {
+       "s": "took-it-for-hrb-s",
+       "b": "took-it-for-hrb-b",
+       "f": "took-it-for-hrb-f"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Basil on tomatoes",
+      "g": "l",
+      "e": {
+       "s": "took-it-for-hrb-s",
+       "b": "took-it-for-hrb-b",
+       "f": "took-it-for-hrb-f"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Thyme, tiny, stripped from a thin twig",
+      "g": "l",
+      "e": {
+       "s": "took-it-for-hrb-s",
+       "b": "took-it-for-hrb-b",
+       "f": "took-it-for-hrb-f"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Sage, gray and furry",
+      "g": "l",
+      "e": {
+       "s": "took-it-for-hrb-s",
+       "b": "took-it-for-hrb-b",
+       "f": "took-it-for-hrb-f"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Cilantro, chopped over tacos",
+      "g": "l",
+      "e": {
+       "s": "took-it-for-hrb-s",
+       "b": "took-it-for-hrb-b",
+       "f": "took-it-for-hrb-f"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Cumin, with fine stripes, in chili",
+      "g": "s",
+      "e": {
+       "l": "took-it-for-hrb-l",
+       "b": "took-it-for-hrb-b",
+       "f": "took-it-for-hrb-f"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Black pepper, small wrinkled balls",
+      "g": "s",
+      "e": {
+       "l": "took-it-for-hrb-l",
+       "b": "took-it-for-hrb-b",
+       "f": "took-it-for-hrb-f"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Mustard, tiny yellow balls",
+      "g": "s",
+      "e": {
+       "l": "took-it-for-hrb-l",
+       "b": "took-it-for-hrb-b",
+       "f": "took-it-for-hrb-f"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Coriander, round and pale, for curry",
+      "g": "s",
+      "e": {
+       "l": "took-it-for-hrb-l",
+       "b": "took-it-for-hrb-b",
+       "f": "took-it-for-hrb-f"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Nutmeg, a hard oval that is grated",
+      "g": "s",
+      "e": {
+       "l": "took-it-for-hrb-l",
+       "b": "took-it-for-hrb-b",
+       "f": "took-it-for-hrb-f"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Paprika, a red powder",
+      "g": "s",
+      "e": {
+       "l": "took-it-for-hrb-l",
+       "b": "took-it-for-hrb-b",
+       "f": "took-it-for-hrb-f"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Fennel, green and striped, in sausage",
+      "g": "s",
+      "e": {
+       "l": "took-it-for-hrb-l",
+       "b": "took-it-for-hrb-b",
+       "f": "took-it-for-hrb-f"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Cardamom, a green pod with black grains",
+      "g": "s",
+      "e": {
+       "l": "took-it-for-hrb-l",
+       "b": "took-it-for-hrb-b",
+       "f": "took-it-for-hrb-f"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Cinnamon, a curled brown stick",
+      "g": "b",
+      "e": {
+       "l": "took-it-for-hrb-l",
+       "s": "took-it-for-hrb-s",
+       "f": "took-it-for-hrb-f"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Ginger, knobby and tan",
+      "g": "b",
+      "e": {
+       "l": "took-it-for-hrb-l",
+       "s": "took-it-for-hrb-s",
+       "f": "took-it-for-hrb-f"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Turmeric, bright orange inside",
+      "g": "b",
+      "e": {
+       "l": "took-it-for-hrb-l",
+       "s": "took-it-for-hrb-s",
+       "f": "took-it-for-hrb-f"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Horseradish, long and white, very sharp",
+      "g": "b",
+      "e": {
+       "l": "took-it-for-hrb-l",
+       "s": "took-it-for-hrb-s",
+       "f": "took-it-for-hrb-f"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Beet powder, to color noodles pink",
+      "g": "b",
+      "e": {
+       "l": "took-it-for-hrb-l",
+       "s": "took-it-for-hrb-s",
+       "f": "took-it-for-hrb-f"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Galangal, like ginger with rings",
+      "g": "b",
+      "e": {
+       "l": "took-it-for-hrb-l",
+       "s": "took-it-for-hrb-s",
+       "f": "took-it-for-hrb-f"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Cassia, thicker and rougher than its finer relative",
+      "g": "b",
+      "e": {
+       "l": "took-it-for-hrb-l",
+       "s": "took-it-for-hrb-s",
+       "f": "took-it-for-hrb-f"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Licorice, sweet yellow-brown sticks",
+      "g": "b",
+      "e": {
+       "l": "took-it-for-hrb-l",
+       "s": "took-it-for-hrb-s",
+       "f": "took-it-for-hrb-f"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Cloves, like small nails with a round head",
+      "g": "f",
+      "e": {
+       "l": "took-it-for-hrb-l",
+       "s": "took-it-for-hrb-s",
+       "b": "took-it-for-hrb-b"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Saffron, dark red threads",
+      "g": "f",
+      "e": {
+       "l": "took-it-for-hrb-l",
+       "s": "took-it-for-hrb-s",
+       "b": "took-it-for-hrb-b"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Capers, small green balls in salt water",
+      "g": "f",
+      "e": {
+       "l": "took-it-for-hrb-l",
+       "s": "took-it-for-hrb-s",
+       "b": "took-it-for-hrb-b"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Lavender, small and purple, in a French blend",
+      "g": "f",
+      "e": {
+       "l": "took-it-for-hrb-l",
+       "s": "took-it-for-hrb-s",
+       "b": "took-it-for-hrb-b"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Hibiscus, dark red, for a sour drink",
+      "g": "f",
+      "e": {
+       "l": "took-it-for-hrb-l",
+       "s": "took-it-for-hrb-s",
+       "b": "took-it-for-hrb-b"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Chamomile, white and yellow, for tea",
+      "g": "f",
+      "e": {
+       "l": "took-it-for-hrb-l",
+       "s": "took-it-for-hrb-s",
+       "b": "took-it-for-hrb-b"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Orange water, a few drops in a cake",
+      "g": "f",
+      "e": {
+       "l": "took-it-for-hrb-l",
+       "s": "took-it-for-hrb-s",
+       "b": "took-it-for-hrb-b"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Rose petals in a Persian mix",
+      "g": "f",
+      "e": {
+       "l": "took-it-for-hrb-l",
+       "s": "took-it-for-hrb-s",
+       "b": "took-it-for-hrb-b"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "when-and-how-much",
+   "can": "when-and-how-much",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whn",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A recipe asks for 3 tablespoons of fresh oregano. There is only dried.",
+      "a": "1 tablespoon",
+      "no": {
+       "3 tablespoons": "one-for-one",
+       "9 tablespoons": "one-for-one"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A recipe asks for 1 teaspoon of dried thyme. The garden has fresh thyme.",
+      "a": "1 tablespoon",
+      "no": {
+       "1 teaspoon": "one-for-one",
+       "⅓ teaspoon": "one-for-one"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Bean stew cooks for an hour. There are dried oregano and fresh cilantro.",
+      "a": "oregano early, cilantro at the end",
+      "no": {
+       "both at the start": "any-time-will-do",
+       "cilantro early, oregano at the end": "any-time-will-do"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Pasta with fresh basil.",
+      "a": "off the heat, just before eating",
+      "no": {
+       "with the water, at the start": "any-time-will-do",
+       "in the oven, for half an hour": "any-time-will-do"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Rosemary, fresh, tough as needles, with potatoes in the oven.",
+      "a": "yes, it is sturdy",
+      "no": {
+       "no, fresh always goes in last": "any-time-will-do",
+       "no, it is a seed": "all-are-leaves"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A bay leaf is still in the finished soup.",
+      "a": "takes it out",
+      "no": {
+       "crushes it like a seed": "all-are-leaves",
+       "cooks it until it melts": "any-time-will-do"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A blend: 3 parts cumin, 2 parts coriander, 1 part chili. You want 12 teaspoons.",
+      "a": "6 teaspoons",
+      "no": {
+       "3 teaspoons": "loses-the-parts",
+       "9 teaspoons": "loses-the-parts"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The same blend. Only 1 teaspoon of coriander is left.",
+      "a": "½ teaspoon",
+      "no": {
+       "1 teaspoon": "loses-the-parts",
+       "2 teaspoons": "loses-the-parts"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The same blend is too hot for Grandma.",
+      "a": "less chili, the rest stays",
+      "no": {
+       "half of all three": "loses-the-parts",
+       "nothing, the blend is fixed": "one-true-recipe"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Three jars say “curry powder”. The lists on them differ.",
+      "a": "none of them is the only one",
+      "no": {
+       "the one with the longest list": "one-true-recipe",
+       "the one that costs most": "price-is-quality"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Two families from the same town mix their own spice blend. One uses clove, the other does not.",
+      "a": "both are home recipes",
+      "no": {
+       "one of them is wrong": "one-true-recipe",
+       "clove has to be added": "loses-the-parts"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“Curry” is made from the leaves of the curry tree, says Finn, and points at yellow powder.",
+      "a": "ground seeds and roots",
+      "no": {
+       "dried curry leaves only": "all-are-leaves",
+       "one spice with that name": "one-true-recipe"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Saffron costs far more than turmeric. Both make rice yellow.",
+      "a": "no, each has its own taste",
+      "no": {
+       "yes, expensive is better": "price-is-quality",
+       "no, they are the same": "one-for-one"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "One jar costs $6 and hardly smells. One costs $2 and smells strongly.",
+      "a": "the second",
+      "no": {
+       "the first": "price-is-quality",
+       "both the same": "one-for-one"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A cook tips old, scentless paprika into the soup, four times as much.",
+      "a": "red soup, little taste",
+      "no": {
+       "four times the taste": "price-is-quality",
+       "a leafy taste": "all-are-leaves"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Whole cumin or ground cumin in a five-minute sauce.",
+      "a": "the ground one",
+      "no": {
+       "the whole one": "any-time-will-do",
+       "no difference": "one-for-one"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Ground spice is put into a dry, very hot pan and turns black.",
+      "a": "bitter",
+      "no": {
+       "stronger and better": "any-time-will-do",
+       "nothing at all": "price-is-quality"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You touched a cut chili.",
+      "a": "wash hands with soap",
+      "no": {
+       "rub your eyes, they itch": "any-time-will-do",
+       "lick it off, it is only a fruit": "all-are-leaves"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A video dares people to swallow a spoon of dry cinnamon.",
+      "a": "no: the dust can get into the lungs",
+      "no": {
+       "yes, if it is a good brand": "price-is-quality",
+       "yes, it is only bark": "all-are-leaves"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A leaf in the woods smells like garlic.",
+      "a": "no, look-alikes can be poisonous",
+      "no": {
+       "yes, a leaf is a leaf": "all-are-leaves",
+       "yes, if it cooks long enough": "any-time-will-do"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A guest is allergic to mustard. The spice blend has “spices” on the label, nothing more.",
+      "a": "leave it out, or ask the maker",
+      "no": {
+       "use half as much of it": "loses-the-parts",
+       "use it, blends hold no mustard": "one-true-recipe"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The guest cannot have sesame. The jar says za’atar.",
+      "a": "the list: it often holds sesame",
+      "no": {
+       "nothing, za’atar is one herb": "one-true-recipe",
+       "the price": "price-is-quality"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Recipe for 4: 2 teaspoons of dried dill. You cook for 10.",
+      "a": "5 teaspoons",
+      "no": {
+       "8 teaspoons": "loses-the-parts",
+       "15 teaspoons": "one-for-one"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Two pots of the same soup. A gets parsley at the start, B at the end. B smells of parsley.",
+      "a": "the smell, with the steam",
+      "no": {
+       "nothing, it is stronger": "any-time-will-do",
+       "half of its parsley": "one-for-one"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The soup tastes of soap to Rosa and of lemon to Ben. It is the cilantro.",
+      "a": "both",
+      "no": {
+       "Ben, that is how it tastes": "one-true-recipe",
+       "Rosa, it was cheap": "price-is-quality"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A mix has salt as its first item: 60 grams in 100.",
+      "a": "hold back other salt",
+      "no": {
+       "add salt as usual": "loses-the-parts",
+       "it is a finer mix": "price-is-quality"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You want to learn what one spice does.",
+      "a": "two small bowls, one with it",
+      "no": {
+       "five spices at once in one bowl": "loses-the-parts",
+       "one bowl today, one next week": "any-time-will-do"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A garden pot of mint and a bunch for $3 each week. The pot costs $4. You use one bunch a week.",
+      "a": "from week 2",
+      "no": {
+       "from week 4": "price-is-quality",
+       "never": "price-is-quality"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A recipe says “season with herbs”. The dish is lemon, fish and potatoes.",
+      "a": "choose one, taste, add a second",
+      "no": {
+       "some of each jar on the shelf": "loses-the-parts",
+       "look for the one right herb": "one-true-recipe"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Dried mint for fresh mint in a cold cucumber salad.",
+      "a": "less fresh, more like tea",
+      "no": {
+       "nothing, mint is mint": "one-for-one",
+       "better, it is stronger": "price-is-quality"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mix-in-parts",
+   "can": "mix-in-parts",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "mix": "4 paprika, 2 cumin, 1 oregano, 1 chili",
+      "amount": "16 teaspoons",
+      "wish": "without any heat",
+      "key": "8 parts, 2 teaspoons each: 8, 4, 2, 2; without heat: chili out, one more part of paprika"
+     },
+     {
+      "mix": "3 cinnamon, 2 ginger, 1 clove",
+      "amount": "9 teaspoons",
+      "wish": "less clove",
+      "key": "6 parts of 1½: 4½, 3, 1½; with half a part of clove there are 5½ parts, so one part is a little over 1½"
+     },
+     {
+      "mix": "2 thyme, 2 oregano, 1 rosemary, 1 sage",
+      "amount": "3 tablespoons",
+      "wish": "fresh instead of dried",
+      "key": "6 parts of ½: 1, 1, ½, ½ tablespoon; fresh: about three times each"
+     },
+     {
+      "mix": "3 coriander, 2 cumin, 1 turmeric",
+      "amount": "4 tablespoons",
+      "wish": "only 1 tablespoon of coriander is there",
+      "key": "4 tablespoons are 12 teaspoons, 2 for each part: 6, 4, 2; with 3 teaspoons of coriander half of all: 3, 2, 1"
+     },
+     {
+      "mix": "2 sesame, 2 dried thyme, 1 sumac",
+      "amount": "10 teaspoons",
+      "wish": "a guest is allergic to sesame",
+      "key": "5 parts of 2: 4, 4, 2; without any sesame, in a clean bowl: 2 thyme to 1 sumac"
+     }
+    ]
+   },
+   "materials": "paper and a pencil; colored squares help",
+   "setup": "the blend, in parts: {mix} | wanted: {amount} | the wish: {wish}",
+   "ask": "draw one square for each part | how many parts are there in all? how large is one part? | write the amount of each spice | now change the blend for the wish: what goes down, what comes in? | do your parts still give the amount that is wanted? | compare: {key} | give it a name and write a label: what is in it, for whom, the date, and foods that people can be allergic to",
+   "watch": [
+    {
+     "see": "the amounts do not add up to what was wanted",
+     "means": "one part was worked out wrong",
+     "next": "divide the whole by all parts first"
+    },
+    {
+     "see": "you took half of all to make it milder",
+     "means": "then the taste is the same",
+     "next": "change one, not all"
+    },
+    {
+     "see": "you would like to smell the spices for it",
+     "means": "good idea",
+     "next": "hold the jar a hand away; no chili, no powder near the nose"
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "one-pot-three-herbs",
+   "can": "one-pot-three-herbs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dish": "lentil soup, 40 minutes, for 4",
+      "there": "dried thyme, a bay leaf, fresh parsley, whole cumin",
+      "key": "cumin, thyme and bay early; bay out at the end; parsley at the table"
+     },
+     {
+      "dish": "potatoes on a tray, 45 minutes",
+      "there": "fresh rosemary, fresh chives, paprika",
+      "key": "rosemary and paprika with the oil at the start; chives raw at the end"
+     },
+     {
+      "dish": "tomato sauce, 25 minutes",
+      "there": "dried oregano, fresh basil, a little chili",
+      "key": "oregano early, chili in tiny steps, basil off the heat"
+     },
+     {
+      "dish": "cucumber and yogurt, no cooking",
+      "there": "dried mint, fresh dill, ground cumin",
+      "key": "dried mint and cumin half an hour ahead, so that they soften; dill at the end"
+     },
+     {
+      "dish": "rice with peas, 20 minutes",
+      "there": "cardamom pods, turmeric, fresh cilantro",
+      "key": "pods and turmeric with the rice; pods out before eating; cilantro apart, since some people taste soap"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the dish: {dish} | there is: {there}",
+   "ask": "draw a line from the start to the table, with minutes | set a mark for each seasoning and write amount and reason | which one would you set apart on the table, for people who do not like it? | one is missing: what could do its job? | compare: {key} | explain your line to somebody in three sentences, with “because”",
+   "watch": [
+    {
+     "see": "all marks stand at the start",
+     "means": "tender leaves lose their smell",
+     "next": "which of them are soft and fresh?"
+    },
+    {
+     "see": "all marks stand at the end",
+     "means": "dry and hard ones need time",
+     "next": "which would feel like straw in the mouth?"
+    },
+    {
+     "see": "you have five seasonings for one dish",
+     "means": "they may cover each other",
+     "next": "which one would you miss most?"
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "how long spices keep": "spice-freshness-and-storage",
+  "pairs that fit": "flavor-pairing-and-umami",
+  "healing with herbs": "no health claims here"
+ },
+ "sources": [
+  "https://www.canada.ca (best uses for fresh and dried herbs; opened: 1 teaspoon dried for 1 tablespoon fresh; dried early; delicate fresh herbs in the last 10 to 20 minutes or raw)",
+  "plant parts of the spices: from memory, please check",
+  "practice/SAFETY-FACTS.md: allergies; the sister topic spice-freshness-and-storage: no sniffing of powder up close",
+  "all sums: worked out by script",
+  "https://en.wikipedia.org/wiki/Spice (opened: seeds, bark, roots, flower buds, stigma)"
+ ],
+ "lines": {
+  "hrb.l": "the green, flat part",
+  "hrb.s": "it could grow, or it held seeds",
+  "hrb.b": "from the trunk or from under the ground",
+  "hrb.f": "from the bloom, open or closed",
+  "hrb.r1": "it grows on the twigs of a tree",
+  "hrb.r2": "small green ones, dried",
+  "hrb.r3": "narrow, but it grows green along the twig",
+  "hrb.r4": "tender and flat, on a square stem",
+  "hrb.r5": "large and soft",
+  "hrb.r6": "tiny, but green and flat",
+  "hrb.r7": "the fur grows on both sides of it",
+  "hrb.r8": "the green top of the coriander plant",
+  "hrb.r9": "it sprouts if you plant it",
+  "hrb.r10": "berries that were dried",
+  "hrb.r11": "ground, they become the paste in the jar",
+  "hrb.r12": "from the same plant as cilantro, but later in the year",
+  "hrb.r13": "the kernel inside a yellow fruit",
+  "hrb.r14": "sweet peppers, dried and ground",
+  "hrb.r15": "long, and it could be sown",
+  "hrb.r16": "the pod is a dry fruit",
+  "hrb.r17": "peeled from a tree and rolled up as it dried",
+  "hrb.r18": "it creeps through the soil",
+  "hrb.r19": "dug up, boiled, dried and ground",
+  "hrb.r20": "pulled out of the ground like a carrot",
+  "hrb.r21": "dug up, dried and ground like a spice",
+  "hrb.r22": "dug from the earth in Southeast Asia",
+  "hrb.r23": "peeled off as well, from another tree",
+  "hrb.r24": "they lie deep in the soil",
+  "hrb.r25": "buds that never opened",
+  "hrb.r26": "three threads from each purple crocus",
+  "hrb.r27": "buds, picked before they open",
+  "hrb.r28": "picked when it blooms",
+  "hrb.r29": "the red cup around the petals",
+  "hrb.r30": "small heads like daisies",
+  "hrb.r31": "made from white petals of the tree",
+  "hrb.r32": "dried and crumbled",
+  "hrb": "Which part of a plant is this?",
+  "whn.i1": "How much is a good start?",
+  "whn.i1.why": "about a third",
+  "whn.i2": "How much is a good start?",
+  "whn.i2.why": "fresh holds water, so three times as much; 3 teaspoons are 1 tablespoon",
+  "whn.i3": "What goes in when?",
+  "whn.i3.why": "dry leaves need time, tender ones lose their smell in the heat",
+  "whn.i4": "When does the basil go in?",
+  "whn.i4.why": "heat drives the smell off and darkens the leaves",
+  "whn.i5": "Can it go in early?",
+  "whn.i5.why": "tender or tough matters more than fresh or dry",
+  "whn.i6": "What does the cook do?",
+  "whn.i6.why": "it stays stiff and can get stuck in the throat",
+  "whn.i7": "How much cumin?",
+  "whn.i7.why": "6 parts in all, 12 ÷ 6 = 2 for each part, 3 × 2 = 6",
+  "whn.i8": "How much chili goes with it?",
+  "whn.i8.why": "coriander has 2 parts, so one part is ½",
+  "whn.i9": "What do you change?",
+  "whn.i9.why": "half of all is the same blend, only less of it",
+  "whn.i10": "Which one is the real one?",
+  "whn.i10.why": "the name covers many mixes",
+  "whn.i11": "What do you say?",
+  "whn.i11.why": "blends belong to people, and people differ",
+  "whn.i12": "What is in most of these powders?",
+  "whn.i12.why": "turmeric, coriander and cumin are common; curry leaves are another thing",
+  "whn.i13": "Does the price tell which tastes better in your dish?",
+  "whn.i13.why": "Saffron is expensive because each flower gives three threads.",
+  "whn.i14": "Which will season more?",
+  "whn.i14.why": "smell tells more than the price; do not sniff powder up close",
+  "whn.i15": "What does he get?",
+  "whn.i15.why": "what is gone does not come back by the spoon",
+  "whn.i16": "Which gives its taste sooner?",
+  "whn.i16.why": "small grains let go of it faster",
+  "whn.i17": "What will it taste of?",
+  "whn.i17.why": "powder burns in seconds; this is work for a grown-up",
+  "whn.i18": "What comes first now?",
+  "whn.i18.why": "the hot stuff sticks to skin; wear gloves next time",
+  "whn.i19": "What do you say?",
+  "whn.i19.why": "it can cause choking; use it in food only",
+  "whn.i20": "Into the soup with it?",
+  "whn.i20.why": "use herbs from the store or from a garden that a grown-up knows",
+  "whn.i21": "What do you do?",
+  "whn.i21.why": "in the US mustard need not be named by itself",
+  "whn.i22": "What do you check first?",
+  "whn.i22.why": "mixes hide things, so read them",
+  "whn.i23": "How much does the sum say?",
+  "whn.i23.why": "10 ÷ 4 = 2½ and 2 × 2½ = 5; start with a little less and taste",
+  "whn.i24": "What did A lose?",
+  "whn.i24.why": "tender leaves let go quickly",
+  "whn.i25": "Who is right?",
+  "whn.i25.why": "tongues and noses differ; put it on the table apart",
+  "whn.i26": "What does that mean for the pot?",
+  "whn.i26.why": "you pay for salt, and it adds up",
+  "whn.i27": "Which try is fair?",
+  "whn.i27.why": "one difference, side by side",
+  "whn.i28": "From which week on is the pot cheaper?",
+  "whn.i28.why": "2 × 3 = 6, more than 4, if the plant keeps up",
+  "whn.i29": "What is a good first step?",
+  "whn.i29.why": "a few clear tastes are easier to steer",
+  "whn.i30": "What is different?",
+  "whn.i30.why": "not every fresh leaf has a good dry twin"
+ }
+}

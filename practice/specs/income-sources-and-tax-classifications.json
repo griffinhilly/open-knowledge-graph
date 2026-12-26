@@ -1,0 +1,1266 @@
+{
+ "topic": "income-sources-and-tax-classifications",
+ "learner": "self",
+ "understand": {
+  "source": "money comes from many sources: wages, a business of one’s own, interest, rent, help from the state, gifts",
+  "count": "for US income tax some of it counts and some does not; the source decides, not the size and not whether it is cash",
+  "paper": "papers name the kind: W-2 for wages, 1099-NEC for paid work without a job, other 1099 papers for interest, dividends or unemployment pay",
+  "without": "income counts also if no paper comes",
+  "not": "US: gifts, most inheritances, child support, borrowed money and help for people in need are usually no income for the one who gets them (IRS)",
+  "held": "wages have tax held back; for most other income nobody does it, so it is due later",
+  "two": "two people with the same total can owe different sums, because their sources differ"
+ },
+ "can": {
+  "paper": {
+   "claim": "recognize",
+   "does": "tells which paper, if any, belongs to a kind of money"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "adds what counts and works out what is still due"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds the slip in what is said about kinds of income"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "sorts the money of an invented year"
+  }
+ },
+ "errors": {
+  "counts-everything": {
+   "looks": "counts all money that came in",
+   "suggests": "it all went into one purse",
+   "next": "which of it is a gift, a loan or help for people in need?"
+  },
+  "wages-only": {
+   "looks": "counts the wages only",
+   "suggests": "they are the largest part",
+   "next": "what else was earned?"
+  },
+  "leaves-one-out": {
+   "looks": "leaves out one kind that counts",
+   "suggests": "it is small or came without a paper",
+   "next": "go through the list once more"
+  },
+  "gives-the-rest": {
+   "looks": "gives the part that does not count",
+   "suggests": "the other side of the list",
+   "next": "which part is asked for?"
+  },
+  "one-part-only": {
+   "looks": "takes off only one of two payments",
+   "suggests": "the second one stands at the end",
+   "next": "what was held back, and what was paid ahead?"
+  },
+  "tax-on-all-due": {
+   "looks": "gives the whole tax",
+   "suggests": "it is the first number",
+   "next": "how much of it is paid already?"
+  },
+  "adds-the-paid": {
+   "looks": "adds what was paid",
+   "suggests": "a sign may be turned",
+   "next": "does it make the rest larger or smaller?"
+  },
+  "no-paper-no-tax": {
+   "looks": "thinks that without a paper nothing counts",
+   "suggests": "the paper is what one sees",
+   "next": "what does the paper report: the money, or the duty?"
+  },
+  "cash-is-free": {
+   "looks": "takes cash for free of tax",
+   "suggests": "nobody writes it down",
+   "next": "does the way of paying change the source?"
+  },
+  "all-the-same": {
+   "looks": "treats all kinds alike",
+   "suggests": "the dollars look the same",
+   "next": "from which source does it come?"
+  },
+  "help-is-shame": {
+   "looks": "judges people by where their money comes from",
+   "suggests": "one hears such talk",
+   "next": "what does the source say about the person?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by the sound of it",
+   "next": "read the scene again: what follows from it?"
+  },
+  "whichpapercomes-as-w": {
+   "looks": "puts something else under “W-2”",
+   "suggests": "may think that everything paid for work comes with this paper",
+   "next": "is there an employer who sets the work and holds back tax?"
+  },
+  "whichpapercomes-as-n": {
+   "looks": "puts something else under “1099-NEC”",
+   "suggests": "may think that all pay from a firm comes with this paper",
+   "next": "does a firm pay somebody who works on their own?"
+  },
+  "whichpapercomes-as-o": {
+   "looks": "puts something else under “another 1099 paper”",
+   "suggests": "may think that a 1099 is always about work",
+   "next": "does it come from a bank, a fund or an office, and not for work?"
+  },
+  "whichpapercomes-as-z": {
+   "looks": "puts something else under “none, and usually no income”",
+   "suggests": "may think that money you did not work for is never income",
+   "next": "was it earned, or given, lent or meant for a child?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-paper-comes",
+   "can": "paper",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "whichpapercomes",
+    "groups": {
+     "w": "W-2",
+     "n": "1099-NEC",
+     "o": "another 1099 paper",
+     "z": "none, and usually no income"
+    },
+    "items": [
+     {
+      "t": "Pay from the supermarket, twice a month",
+      "g": "w",
+      "e": {
+       "n": "whichpapercomes-as-n",
+       "o": "whichpapercomes-as-o",
+       "z": "whichpapercomes-as-z"
+      }
+     },
+     {
+      "t": "Tips that the restaurant adds to the pay stub",
+      "g": "w",
+      "e": {
+       "n": "whichpapercomes-as-n",
+       "o": "whichpapercomes-as-o",
+       "z": "whichpapercomes-as-z"
+      }
+     },
+     {
+      "t": "Holiday pay from the factory where he is on the staff",
+      "g": "w",
+      "e": {
+       "n": "whichpapercomes-as-n",
+       "o": "whichpapercomes-as-o",
+       "z": "whichpapercomes-as-z"
+      }
+     },
+     {
+      "t": "The school pays its own bus driver",
+      "g": "w",
+      "e": {
+       "n": "whichpapercomes-as-n",
+       "o": "whichpapercomes-as-o",
+       "z": "whichpapercomes-as-z"
+      }
+     },
+     {
+      "t": "Overtime in the hospital laundry",
+      "g": "w",
+      "e": {
+       "n": "whichpapercomes-as-n",
+       "o": "whichpapercomes-as-o",
+       "z": "whichpapercomes-as-z"
+      }
+     },
+     {
+      "t": "A summer job at the city pool, 12 hours a week on the staff plan",
+      "g": "w",
+      "e": {
+       "n": "whichpapercomes-as-n",
+       "o": "whichpapercomes-as-o",
+       "z": "whichpapercomes-as-z"
+      }
+     },
+     {
+      "t": "Bonus in December from the firm where she has a desk",
+      "g": "w",
+      "e": {
+       "n": "whichpapercomes-as-n",
+       "o": "whichpapercomes-as-o",
+       "z": "whichpapercomes-as-z"
+      }
+     },
+     {
+      "t": "Pay for the night shift as a guard on the staff",
+      "g": "w",
+      "e": {
+       "n": "whichpapercomes-as-n",
+       "o": "whichpapercomes-as-o",
+       "z": "whichpapercomes-as-z"
+      }
+     },
+     {
+      "t": "A bakery pays a painter 3,000 for its walls; he works for many shops",
+      "g": "n",
+      "e": {
+       "w": "whichpapercomes-as-w",
+       "o": "whichpapercomes-as-o",
+       "z": "whichpapercomes-as-z"
+      }
+     },
+     {
+      "t": "A firm orders a logo from Mia, who draws for many firms",
+      "g": "n",
+      "e": {
+       "w": "whichpapercomes-as-w",
+       "o": "whichpapercomes-as-o",
+       "z": "whichpapercomes-as-z"
+      }
+     },
+     {
+      "t": "A magazine buys four articles from a freelance writer, 2,500 in all",
+      "g": "n",
+      "e": {
+       "w": "whichpapercomes-as-w",
+       "o": "whichpapercomes-as-o",
+       "z": "whichpapercomes-as-z"
+      }
+     },
+     {
+      "t": "A plumber on her own mends the pipes of a law office",
+      "g": "n",
+      "e": {
+       "w": "whichpapercomes-as-w",
+       "o": "whichpapercomes-as-o",
+       "z": "whichpapercomes-as-z"
+      }
+     },
+     {
+      "t": "An office pays a cleaner who brings her own tools and helpers",
+      "g": "n",
+      "e": {
+       "w": "whichpapercomes-as-w",
+       "o": "whichpapercomes-as-o",
+       "z": "whichpapercomes-as-z"
+      }
+     },
+     {
+      "t": "A company pays a freelance coder for a program, 8,000",
+      "g": "n",
+      "e": {
+       "w": "whichpapercomes-as-w",
+       "o": "whichpapercomes-as-o",
+       "z": "whichpapercomes-as-z"
+      }
+     },
+     {
+      "t": "A dance hall hires a DJ for six evenings; next week he plays elsewhere",
+      "g": "n",
+      "e": {
+       "w": "whichpapercomes-as-w",
+       "o": "whichpapercomes-as-o",
+       "z": "whichpapercomes-as-z"
+      }
+     },
+     {
+      "t": "A shop pays an independent bookkeeper each month",
+      "g": "n",
+      "e": {
+       "w": "whichpapercomes-as-w",
+       "o": "whichpapercomes-as-o",
+       "z": "whichpapercomes-as-z"
+      }
+     },
+     {
+      "t": "Interest of 45 dollars from the savings bank",
+      "g": "o",
+      "e": {
+       "w": "whichpapercomes-as-w",
+       "n": "whichpapercomes-as-n",
+       "z": "whichpapercomes-as-z"
+      }
+     },
+     {
+      "t": "Dividends from shares",
+      "g": "o",
+      "e": {
+       "w": "whichpapercomes-as-w",
+       "n": "whichpapercomes-as-n",
+       "z": "whichpapercomes-as-z"
+      }
+     },
+     {
+      "t": "Unemployment pay from the state",
+      "g": "o",
+      "e": {
+       "w": "whichpapercomes-as-w",
+       "n": "whichpapercomes-as-n",
+       "z": "whichpapercomes-as-z"
+      }
+     },
+     {
+      "t": "Interest on a fixed-term deposit",
+      "g": "o",
+      "e": {
+       "w": "whichpapercomes-as-w",
+       "n": "whichpapercomes-as-n",
+       "z": "whichpapercomes-as-z"
+      }
+     },
+     {
+      "t": "The fund reports what it paid out in the year",
+      "g": "o",
+      "e": {
+       "w": "whichpapercomes-as-w",
+       "n": "whichpapercomes-as-n",
+       "z": "whichpapercomes-as-z"
+      }
+     },
+     {
+      "t": "A refund of state tax, reported by the state",
+      "g": "o",
+      "e": {
+       "w": "whichpapercomes-as-w",
+       "n": "whichpapercomes-as-n",
+       "z": "whichpapercomes-as-z"
+      }
+     },
+     {
+      "t": "A payment from a retirement account",
+      "g": "o",
+      "e": {
+       "w": "whichpapercomes-as-w",
+       "n": "whichpapercomes-as-n",
+       "z": "whichpapercomes-as-z"
+      }
+     },
+     {
+      "t": "Interest of 120 from an online bank",
+      "g": "o",
+      "e": {
+       "w": "whichpapercomes-as-w",
+       "n": "whichpapercomes-as-n",
+       "z": "whichpapercomes-as-z"
+      }
+     },
+     {
+      "t": "50 dollars from grandmother for a birthday",
+      "g": "z",
+      "e": {
+       "w": "whichpapercomes-as-w",
+       "n": "whichpapercomes-as-n",
+       "o": "whichpapercomes-as-o"
+      }
+     },
+     {
+      "t": "A loan of 2,000 from the bank",
+      "g": "z",
+      "e": {
+       "w": "whichpapercomes-as-w",
+       "n": "whichpapercomes-as-n",
+       "o": "whichpapercomes-as-o"
+      }
+     },
+     {
+      "t": "Child support for the two girls",
+      "g": "z",
+      "e": {
+       "w": "whichpapercomes-as-w",
+       "n": "whichpapercomes-as-n",
+       "o": "whichpapercomes-as-o"
+      }
+     },
+     {
+      "t": "An uncle left him 1,500 in a will",
+      "g": "z",
+      "e": {
+       "w": "whichpapercomes-as-w",
+       "n": "whichpapercomes-as-n",
+       "o": "whichpapercomes-as-o"
+      }
+     },
+     {
+      "t": "Food help from the state",
+      "g": "z",
+      "e": {
+       "w": "whichpapercomes-as-w",
+       "n": "whichpapercomes-as-n",
+       "o": "whichpapercomes-as-o"
+      }
+     },
+     {
+      "t": "A friend pays back 40 that he had borrowed",
+      "g": "z",
+      "e": {
+       "w": "whichpapercomes-as-w",
+       "n": "whichpapercomes-as-n",
+       "o": "whichpapercomes-as-o"
+      }
+     },
+     {
+      "t": "Her sister sends 200 because the month was hard",
+      "g": "z",
+      "e": {
+       "w": "whichpapercomes-as-w",
+       "n": "whichpapercomes-as-n",
+       "o": "whichpapercomes-as-o"
+      }
+     },
+     {
+      "t": "Parents put money for lunch on the table",
+      "g": "z",
+      "e": {
+       "w": "whichpapercomes-as-w",
+       "n": "whichpapercomes-as-n",
+       "o": "whichpapercomes-as-o"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-counts-and-what-is-due",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatcountsandwhatisdue",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Diego’s year: wages $1,500, money left by an aunt $1,650, profit from odd jobs $2,800.",
+      "a": "$4,300",
+      "no": {
+       "$4,450": "gives-the-rest",
+       "$5,950": "counts-everything"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Zoe has a job and a business on the side. Tax of the year: $3,450. Held back from wages: $1,950. Paid ahead: $1,200.",
+      "a": "$300",
+      "no": {
+       "$6,600": "adds-the-paid",
+       "$2,250": "one-part-only"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Farah: interest $170, dividends $280, unemployment pay $2,000, and $100 back from a friend who owed it.",
+      "a": "$2,450",
+      "no": {
+       "$2,550": "counts-everything",
+       "$2,650": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Three sums came in for Chloe: $3,500 profit from repairs, $16,000 in wages, $250 as child support.",
+      "a": "$19,500",
+      "no": {
+       "$3,750": "gives-the-rest",
+       "$19,750": "counts-everything"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Paid already by Yara: $2,300 from the wages and $250 in parts. The whole tax is $3,100.",
+      "a": "$550",
+      "no": {
+       "$275": "does-not-fit-the-scene",
+       "$2,550": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "No job in fall. Rosa got $1,500 of unemployment pay. The bank paid $335 of interest, a fund $480 of dividends. A friend paid back $100.",
+      "a": "$2,315",
+      "no": {
+       "$100": "gives-the-rest",
+       "$2,415": "counts-everything"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Wages $5,100; money left by an aunt $1,350; profit from lessons $1,800. That is Leo’s list.",
+      "a": "$6,900",
+      "no": {
+       "$1,800": "leaves-one-out",
+       "$6,450": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The return says: tax $7,800, held back $800, paid in the year $2,050. Mina reads on.",
+      "a": "$4,950",
+      "no": {
+       "$2,475": "does-not-fit-the-scene",
+       "$2,850": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Sami: interest $390, dividends $230, unemployment pay $600, and $100 back from a friend who owed it.",
+      "a": "$1,220",
+      "no": {
+       "$990": "leaves-one-out",
+       "$100": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Ben’s year: wages $800, birthday gifts $1,700, profit from odd jobs $1,900.",
+      "a": "$2,700",
+      "no": {
+       "$3,600": "gives-the-rest",
+       "$4,400": "counts-everything"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Yara has a job and a business on the side. Tax of the year: $5,650. Held back from wages: $2,800. Paid ahead: $100.",
+      "a": "$2,750",
+      "no": {
+       "$2,900": "gives-the-rest",
+       "$5,550": "one-part-only"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "No job in fall. Emre got $3,100 of unemployment pay. The bank paid $365 of interest, a fund $140 of dividends. A friend paid back $100.",
+      "a": "$3,605",
+      "no": {
+       "$3,705": "counts-everything",
+       "$3,805": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Three sums came in for Leo: $4,900 profit from repairs, $23,400 in wages, $1,300 as money left by an aunt.",
+      "a": "$28,300",
+      "no": {
+       "$29,600": "counts-everything",
+       "$6,200": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Paid already by Uma: $2,050 from the wages and $1,900 in parts. The whole tax is $4,000.",
+      "a": "$50",
+      "no": {
+       "$25": "does-not-fit-the-scene",
+       "$7,950": "adds-the-paid"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Oren: interest $235, dividends $130, unemployment pay $3,800, and $100 back from a friend who owed it.",
+      "a": "$4,165",
+      "no": {
+       "$4,365": "does-not-fit-the-scene",
+       "$100": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Wages $20,500; child support $650; profit from lessons $3,400. That is Uma’s list.",
+      "a": "$23,900",
+      "no": {
+       "$3,400": "leaves-one-out",
+       "$650": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The return says: tax $3,600, held back $1,000, paid in the year $700. Hana reads on.",
+      "a": "$1,900",
+      "no": {
+       "$1,700": "gives-the-rest",
+       "$950": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "No job in fall. Ivo got $3,500 of unemployment pay. The bank paid $115 of interest, a fund $80 of dividends. A friend paid back $100.",
+      "a": "$3,695",
+      "no": {
+       "$100": "gives-the-rest",
+       "$3,500": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Emre’s year: wages $18,300, money left by an aunt $1,750, profit from odd jobs $800.",
+      "a": "$19,100",
+      "no": {
+       "$20,050": "leaves-one-out",
+       "$20,850": "counts-everything"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Kiri has a job and a business on the side. Tax of the year: $2,000. Held back from wages: $300. Paid ahead: $100.",
+      "a": "$1,600",
+      "no": {
+       "$2,000": "tax-on-all-due",
+       "$1,700": "one-part-only"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Amara: interest $70, dividends $530, unemployment pay $3,700, and $100 back from a friend who owed it.",
+      "a": "$4,300",
+      "no": {
+       "$4,400": "counts-everything",
+       "$4,500": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Three sums came in for Leo: $200 profit from repairs, $1,500 in wages, $1,750 as child support.",
+      "a": "$1,700",
+      "no": {
+       "$1,750": "gives-the-rest",
+       "$1,500": "wages-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Paid already by Yara: $2,250 from the wages and $1,700 in parts. The whole tax is $6,650.",
+      "a": "$2,700",
+      "no": {
+       "$10,600": "adds-the-paid",
+       "$1,350": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "No job in fall. Yara got $800 of unemployment pay. The bank paid $75 of interest, a fund $70 of dividends. A friend paid back $100.",
+      "a": "$945",
+      "no": {
+       "$100": "gives-the-rest",
+       "$1,045": "counts-everything"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Wages $25,400; child support $550; profit from lessons $2,200. That is Kiri’s list.",
+      "a": "$27,600",
+      "no": {
+       "$2,200": "leaves-one-out",
+       "$25,400": "wages-only"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The return says: tax $6,600, held back $1,450, paid in the year $350. Ben reads on.",
+      "a": "$4,800",
+      "no": {
+       "$2,400": "does-not-fit-the-scene",
+       "$1,800": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Zoe: interest $110, dividends $440, unemployment pay $1,500, and $100 back from a friend who owed it.",
+      "a": "$2,050",
+      "no": {
+       "$550": "leaves-one-out",
+       "$1,500": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Zoe’s year: wages $23,200, money left by an aunt $850, profit from odd jobs $700.",
+      "a": "$23,900",
+      "no": {
+       "$24,750": "counts-everything",
+       "$24,050": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Chloe has a job and a business on the side. Tax of the year: $2,850. Held back from wages: $600. Paid ahead: $600.",
+      "a": "$1,650",
+      "no": {
+       "$2,850": "tax-on-all-due",
+       "$2,250": "one-part-only"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "No job in fall. Ivo got $1,400 of unemployment pay. The bank paid $325 of interest, a fund $90 of dividends. A friend paid back $100.",
+      "a": "$1,815",
+      "no": {
+       "$2,015": "does-not-fit-the-scene",
+       "$1,915": "counts-everything"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Three sums came in for Ivo: $1,200 profit from repairs, $3,400 in wages, $1,050 as child support.",
+      "a": "$4,600",
+      "no": {
+       "$2,250": "gives-the-rest",
+       "$5,650": "counts-everything"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Paid already by Farah: $2,400 from the wages and $2,100 in parts. The whole tax is $5,850.",
+      "a": "$1,350",
+      "no": {
+       "$3,450": "one-part-only",
+       "$675": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Mina: interest $60, dividends $590, unemployment pay $2,200, and $100 back from a friend who owed it.",
+      "a": "$2,850",
+      "no": {
+       "$2,950": "counts-everything",
+       "$2,260": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Wages $13,300; child support $150; profit from lessons $1,000. That is Tia’s list.",
+      "a": "$14,300",
+      "no": {
+       "$13,450": "leaves-one-out",
+       "$150": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "The return says: tax $6,050, held back $1,250, paid in the year $300. Mina reads on.",
+      "a": "$4,500",
+      "no": {
+       "$1,550": "gives-the-rest",
+       "$2,250": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "No job in fall. Yara got $3,500 of unemployment pay. The bank paid $235 of interest, a fund $110 of dividends. A friend paid back $100.",
+      "a": "$3,845",
+      "no": {
+       "$345": "leaves-one-out",
+       "$3,735": "leaves-one-out"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-dollars-other-rules",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "samedollarsotherrules",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“No paper came, so it does not count.” A neighbor paid Jo 600 for mending a fence, and Jo had no costs.",
+      "a": "It counts all the same.",
+      "no": {
+       "It counts from next year on.": "no-paper-no-tax",
+       "It counts for the neighbor.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Grandfather gives Ana 500 for school. She wants to write it down as income.",
+      "a": "She need not.",
+      "no": {
+       "She must, for it is over 400.": "counts-everything",
+       "She must write down half.": "counts-everything"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Two people had 40,000 each. Only one has a bill from the tax office in April.",
+      "a": "Nobody held tax back from one of them.",
+      "no": {
+       "One of them is just unlucky with letters.": "does-not-fit-the-scene",
+       "One of them had cash, which is free.": "cash-is-free"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“I got 3,000 of unemployment pay. It is help, so it is free of tax.”",
+      "a": "It counts as income.",
+      "no": {
+       "It counts only for the rich.": "does-not-fit-the-scene",
+       "It has to be paid back.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Food help 2,400, wages 9,000.",
+      "a": "9,000",
+      "no": {
+       "11,400": "counts-everything",
+       "6,600": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Tim is paid in cash by the café and gets no stub. The café is his only boss and sets his hours.",
+      "a": "the papers that an employer owes him",
+      "no": {
+       "nothing, cash needs no papers": "cash-is-free",
+       "his own business": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A quiz show gives Pia a car worth 18,000.",
+      "a": "Prizes count as income.",
+      "no": {
+       "Cars are never income.": "cash-is-free",
+       "She gets a W-2 for driving.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“My sister lives on child support, so she cheats the state.”",
+      "a": "It is no income for her, and it is for the children.",
+      "no": {
+       "She has to earn it first.": "help-is-shame",
+       "It is a kind of wage.": "all-the-same"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Interest of 8 dollars. The bank sends no paper for so little.",
+      "a": "yes",
+      "no": {
+       "no, only from 10 on": "no-paper-no-tax",
+       "no, banks pay the tax": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Lou has a job and cuts hair on Sundays. She writes both on one line: “wages.”",
+      "a": "her costs and the second kind of tax",
+      "no": {
+       "her Sundays": "does-not-fit-the-scene",
+       "nothing, money is money": "all-the-same"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A friend returns 100 that Mo had lent him.",
+      "a": "It was Mo’s before.",
+      "no": {
+       "It is too little to count.": "no-paper-no-tax",
+       "Friends pay no tax.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Mo lent a friend 100. The friend gives back 105, with 5 dollars of interest.",
+      "a": "the 5 dollars",
+      "no": {
+       "the 105 dollars": "counts-everything",
+       "nothing, for he is a friend": "no-paper-no-tax"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A bank lends 10,000. “My income is 10,000 higher this year!”",
+      "a": "It has to be paid back.",
+      "no": {
+       "Banks do not lend in winter.": "does-not-fit-the-scene",
+       "A loan counts double.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Held 14 months, sold with a gain of 900. The rate on it is lower than on wages.",
+      "a": "long-term capital gain",
+      "no": {
+       "overtime pay": "does-not-fit-the-scene",
+       "a gift from the market": "all-the-same"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“She lives on a disability pension. She does nothing for her money.”",
+      "a": "It was made for just that case.",
+      "no": {
+       "She ought to keep quiet about it.": "help-is-shame",
+       "It is a kind gift from her neighbors.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Wages 20,000 and nothing else; or 20,000 of profit from a shop of one’s own.",
+      "a": "the one with the shop",
+      "no": {
+       "the one with the wages": "all-the-same",
+       "both, by the same rule": "all-the-same"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Sana sells her old skates for 30. They once cost 90.",
+      "a": "no, she sold them below their cost",
+      "no": {
+       "yes, 30 dollars": "counts-everything",
+       "yes, 90 dollars": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A baker is paid in bread for mending an oven.",
+      "a": "Yes, at the worth of the bread.",
+      "no": {
+       "No, bread is eaten.": "cash-is-free",
+       "No, only money counts.": "cash-is-free"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“A 1099 is a bill from the tax office.”",
+      "a": "a report of money that was paid out",
+      "no": {
+       "a fine for working alone": "does-not-fit-the-scene",
+       "a letter that ends a job": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Kai gets a W-2 from one firm and a 1099-NEC from the other for the same kind of work.",
+      "a": "why he is not treated as an employee",
+      "no": {
+       "why its paper has another color": "does-not-fit-the-scene",
+       "whether he may keep the pen": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Someone earns 300 by delivering papers, and nothing else in the year.",
+      "a": "most likely none",
+      "no": {
+       "yes, for all income is taxed": "counts-everything",
+       "yes, 300 dollars": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A friend says: “Take cash, then it is yours alone.”",
+      "a": "hiding income",
+      "no": {
+       "a gift among friends": "cash-is-free",
+       "a new kind of paper": "no-paper-no-tax"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The form has separate lines for wages, interest and business.",
+      "a": "Different kinds have different rules.",
+      "no": {
+       "Forms look better with lines.": "does-not-fit-the-scene",
+       "One may pick the line with the least tax.": "all-the-same"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Aunt Bo rents out a room for 300 a month. She calls it “help from my guest.”",
+      "a": "what it is, not what it is called",
+      "no": {
+       "how nice the guest is": "does-not-fit-the-scene",
+       "the word she uses": "no-paper-no-tax"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Ed sends his mother 200 a month. She asks whether she has to pay tax on it.",
+      "a": "No, it is a gift to her.",
+      "no": {
+       "Yes, it is his wage.": "counts-everything",
+       "Yes, from the third month on.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Life insurance paid 40,000 after a death.",
+      "a": "not as income",
+      "no": {
+       "as a wage of the dead person": "does-not-fit-the-scene",
+       "as a prize": "all-the-same"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "One person had 6 papers, another had none. “The one with 6 must be rich.”",
+      "a": "six sources that report",
+      "no": {
+       "six different jobs at once": "does-not-fit-the-scene",
+       "a high worth": "help-is-shame"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A stranger finds 200 on the street and may keep it.",
+      "a": "It counts as income.",
+      "no": {
+       "It is a gift from the street.": "all-the-same",
+       "It counts for the one who lost it.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“My income tax is 2,000, so I must send 2,000.” His stub shows 1,700 held back.",
+      "a": "300",
+      "no": {
+       "2,000": "tax-on-all-due",
+       "3,700": "adds-the-paid"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Rules for gifts, help and prizes: Sven looks them up for Sweden and tells them to his cousin in Texas.",
+      "a": "Each country has its own rules.",
+      "no": {
+       "Texas has no gifts.": "does-not-fit-the-scene",
+       "None, tax is tax.": "all-the-same"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sort-the-money-of-a-year",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper and pencil",
+   "setup": "the invented year of one person: {p}",
+   "ask": "write each sum on a slip of paper | make three rows: wages, other income that counts, no income (US rules) | write beside each slip whether tax was held back | compare: {k} | now one more slip comes: {e} | put it into a row and say why; the reason matters more than the row | write one sentence for a friend who says “money is money”",
+   "watch": [
+    {
+     "see": "gifts lie in the row with the wages",
+     "means": "they came in, but they were not earned",
+     "next": "ask who gave it, and for what"
+    },
+    {
+     "see": "cash lies in the row without income",
+     "means": "the way of paying does not count",
+     "next": "ask what it was paid for"
+    },
+    {
+     "see": "a remark about somebody who gets help",
+     "means": "the source says nothing about the person",
+     "next": "write only what the rule says"
+    },
+    {
+     "see": "you are unsure about one slip",
+     "means": "that is good to notice",
+     "next": "write a question that one could ask at the tax office"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Noa: wages 18,000; interest 40; a gift 300; pay for drawing 700, no costs",
+      "k": "wages 18,000; other 740; none 300; it counts: 18,740",
+      "e": "60 dollars found on a bench and kept, by the rules"
+     },
+     {
+      "p": "Emil: unemployment pay 5,000; food help 1,800; wages 9,000",
+      "k": "wages 9,000; other 5,000; none 1,800; it counts: 14,000",
+      "e": "his brother lends him 400"
+     },
+     {
+      "p": "Rita: profit from her stand 16,000; child support 3,600; dividends 90",
+      "k": "wages 0; other 16,090; none 3,600; it counts: 16,090",
+      "e": "a customer pays 200 in cash"
+     },
+     {
+      "p": "Joon: wages 24,000; an inheritance 5,000; interest on it 110",
+      "k": "wages 24,000; other 110; none 5,000; it counts: 24,110",
+      "e": "he wins a bicycle worth 350"
+     },
+     {
+      "p": "Ada: two jobs, 7,000 and 6,500; a loan 2,000; rent for a room 1,200, costs left aside",
+      "k": "wages 13,500; other 1,200; none 2,000; it counts: 14,700",
+      "e": "she sells an old lamp for less than she paid"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "employee or own business": "w2-vs-1099-income",
+  "tax on own work": "self-employment-tax-basics",
+  "gains and losses": "tax-loss-harvesting-and-tax-efficiency",
+  "the tables": "tax-brackets-marginal-rates"
+ },
+ "sources": [
+  "https://www.irs.gov/publications/p525",
+  "https://www.irs.gov/instructions/i1099mec",
+  "https://www.irs.gov/taxtopics/tc409"
+ ],
+ "lines": {
+  "whichpapercomes": "US, an ordinary case: which paper belongs to this money?",
+  "whichpapercomes.w": "an employer pays wages and holds back tax",
+  "whichpapercomes.n": "a firm pays somebody who is not its employee, above a yearly sum",
+  "whichpapercomes.o": "a bank, a fund or an office reports money that is no pay for work",
+  "whichpapercomes.z": "it is a gift, a loan or support",
+  "whatcountsandwhatisdue.i1": "US: how much counts as income?",
+  "whatcountsandwhatisdue.i1.why": "what the aunt left does not count; 1,500 plus 2,800 is 4,300",
+  "whatcountsandwhatisdue.i2": "How much is still due?",
+  "whatcountsandwhatisdue.i2.why": "1,950 plus 1,200 is 3,150; 3,450 less 3,150 is 300",
+  "whatcountsandwhatisdue.i3": "US: which sum counts as income?",
+  "whatcountsandwhatisdue.i3.why": "money that is paid back does not count; 170 plus 280 is 450; 450 plus 2,000 is 2,450",
+  "whatcountsandwhatisdue.i4": "US: how much counts as income?",
+  "whatcountsandwhatisdue.i4.why": "child support does not count; 16,000 plus 3,500 is 19,500",
+  "whatcountsandwhatisdue.i5": "How much is still due?",
+  "whatcountsandwhatisdue.i5.why": "2,300 plus 250 is 2,550; 3,100 less 2,550 is 550",
+  "whatcountsandwhatisdue.i6": "US: which sum counts as income?",
+  "whatcountsandwhatisdue.i6.why": "money that is paid back does not count; 335 plus 480 is 815; 815 plus 1,500 is 2,315",
+  "whatcountsandwhatisdue.i7": "US: how much counts as income?",
+  "whatcountsandwhatisdue.i7.why": "what the aunt left does not count; 5,100 plus 1,800 is 6,900",
+  "whatcountsandwhatisdue.i8": "How much is still due?",
+  "whatcountsandwhatisdue.i8.why": "800 plus 2,050 is 2,850; 7,800 less 2,850 is 4,950",
+  "whatcountsandwhatisdue.i9": "US: which sum counts as income?",
+  "whatcountsandwhatisdue.i9.why": "money that is paid back does not count; 390 plus 230 is 620; 620 plus 600 is 1,220",
+  "whatcountsandwhatisdue.i10": "US: how much counts as income?",
+  "whatcountsandwhatisdue.i10.why": "gifts do not count; 800 plus 1,900 is 2,700",
+  "whatcountsandwhatisdue.i11": "How much is still due?",
+  "whatcountsandwhatisdue.i11.why": "2,800 plus 100 is 2,900; 5,650 less 2,900 is 2,750",
+  "whatcountsandwhatisdue.i12": "US: which sum counts as income?",
+  "whatcountsandwhatisdue.i12.why": "money that is paid back does not count; 365 plus 140 is 505; 505 plus 3,100 is 3,605",
+  "whatcountsandwhatisdue.i13": "US: how much counts as income?",
+  "whatcountsandwhatisdue.i13.why": "what the aunt left does not count; 23,400 plus 4,900 is 28,300",
+  "whatcountsandwhatisdue.i14": "How much is still due?",
+  "whatcountsandwhatisdue.i14.why": "2,050 plus 1,900 is 3,950; 4,000 less 3,950 is 50",
+  "whatcountsandwhatisdue.i15": "US: which sum counts as income?",
+  "whatcountsandwhatisdue.i15.why": "money that is paid back does not count; 235 plus 130 is 365; 365 plus 3,800 is 4,165",
+  "whatcountsandwhatisdue.i16": "US: how much counts as income?",
+  "whatcountsandwhatisdue.i16.why": "child support does not count; 20,500 plus 3,400 is 23,900",
+  "whatcountsandwhatisdue.i17": "How much is still due?",
+  "whatcountsandwhatisdue.i17.why": "1,000 plus 700 is 1,700; 3,600 less 1,700 is 1,900",
+  "whatcountsandwhatisdue.i18": "US: which sum counts as income?",
+  "whatcountsandwhatisdue.i18.why": "money that is paid back does not count; 115 plus 80 is 195; 195 plus 3,500 is 3,695",
+  "whatcountsandwhatisdue.i19": "US: how much counts as income?",
+  "whatcountsandwhatisdue.i19.why": "what the aunt left does not count; 18,300 plus 800 is 19,100",
+  "whatcountsandwhatisdue.i20": "How much is still due?",
+  "whatcountsandwhatisdue.i20.why": "300 plus 100 is 400; 2,000 less 400 is 1,600",
+  "whatcountsandwhatisdue.i21": "US: which sum counts as income?",
+  "whatcountsandwhatisdue.i21.why": "money that is paid back does not count; 70 plus 530 is 600; 600 plus 3,700 is 4,300",
+  "whatcountsandwhatisdue.i22": "US: how much counts as income?",
+  "whatcountsandwhatisdue.i22.why": "child support does not count; 1,500 plus 200 is 1,700",
+  "whatcountsandwhatisdue.i23": "How much is still due?",
+  "whatcountsandwhatisdue.i23.why": "2,250 plus 1,700 is 3,950; 6,650 less 3,950 is 2,700",
+  "whatcountsandwhatisdue.i24": "US: which sum counts as income?",
+  "whatcountsandwhatisdue.i24.why": "money that is paid back does not count; 75 plus 70 is 145; 145 plus 800 is 945",
+  "whatcountsandwhatisdue.i25": "US: how much counts as income?",
+  "whatcountsandwhatisdue.i25.why": "child support does not count; 25,400 plus 2,200 is 27,600",
+  "whatcountsandwhatisdue.i26": "How much is still due?",
+  "whatcountsandwhatisdue.i26.why": "1,450 plus 350 is 1,800; 6,600 less 1,800 is 4,800",
+  "whatcountsandwhatisdue.i27": "US: which sum counts as income?",
+  "whatcountsandwhatisdue.i27.why": "money that is paid back does not count; 110 plus 440 is 550; 550 plus 1,500 is 2,050",
+  "whatcountsandwhatisdue.i28": "US: how much counts as income?",
+  "whatcountsandwhatisdue.i28.why": "what the aunt left does not count; 23,200 plus 700 is 23,900",
+  "whatcountsandwhatisdue.i29": "How much is still due?",
+  "whatcountsandwhatisdue.i29.why": "600 plus 600 is 1,200; 2,850 less 1,200 is 1,650",
+  "whatcountsandwhatisdue.i30": "US: which sum counts as income?",
+  "whatcountsandwhatisdue.i30.why": "money that is paid back does not count; 325 plus 90 is 415; 415 plus 1,400 is 1,815",
+  "whatcountsandwhatisdue.i31": "US: how much counts as income?",
+  "whatcountsandwhatisdue.i31.why": "child support does not count; 3,400 plus 1,200 is 4,600",
+  "whatcountsandwhatisdue.i32": "How much is still due?",
+  "whatcountsandwhatisdue.i32.why": "2,400 plus 2,100 is 4,500; 5,850 less 4,500 is 1,350",
+  "whatcountsandwhatisdue.i33": "US: which sum counts as income?",
+  "whatcountsandwhatisdue.i33.why": "money that is paid back does not count; 60 plus 590 is 650; 650 plus 2,200 is 2,850",
+  "whatcountsandwhatisdue.i34": "US: how much counts as income?",
+  "whatcountsandwhatisdue.i34.why": "child support does not count; 13,300 plus 1,000 is 14,300",
+  "whatcountsandwhatisdue.i35": "How much is still due?",
+  "whatcountsandwhatisdue.i35.why": "1,250 plus 300 is 1,550; 6,050 less 1,550 is 4,500",
+  "whatcountsandwhatisdue.i36": "US: which sum counts as income?",
+  "whatcountsandwhatisdue.i36.why": "money that is paid back does not count; 235 plus 110 is 345; 345 plus 3,500 is 3,845",
+  "samedollarsotherrules.i1": "What is right?",
+  "samedollarsotherrules.i1.why": "a paper reports the money; it does not make the duty",
+  "samedollarsotherrules.i2": "What does the US rule say?",
+  "samedollarsotherrules.i2.why": "a gift is no income for the one who gets it",
+  "samedollarsotherrules.i3": "What may explain it?",
+  "samedollarsotherrules.i3.why": "wages have it held back, money from a business does not",
+  "samedollarsotherrules.i4": "What is the US rule?",
+  "samedollarsotherrules.i4.why": "a paper called 1099-G comes with it",
+  "samedollarsotherrules.i5": "Which sum counts?",
+  "samedollarsotherrules.i5.why": "help for people in need is usually no income for tax",
+  "samedollarsotherrules.i6": "What is missing?",
+  "samedollarsotherrules.i6.why": "he may ask for them; cash is allowed, hiding it is not",
+  "samedollarsotherrules.i7": "What will surprise her?",
+  "samedollarsotherrules.i7.why": "the worth of the car is added",
+  "samedollarsotherrules.i8": "What is wrong?",
+  "samedollarsotherrules.i8.why": "the rule says so; she hides nothing",
+  "samedollarsotherrules.i9": "Does it count?",
+  "samedollarsotherrules.i9.why": "small sums count as well",
+  "samedollarsotherrules.i10": "What gets lost that way?",
+  "samedollarsotherrules.i10.why": "a business has rules of its own",
+  "samedollarsotherrules.i11": "Why is it no income?",
+  "samedollarsotherrules.i11.why": "nothing was earned",
+  "samedollarsotherrules.i12": "What counts as income?",
+  "samedollarsotherrules.i12.why": "that is what the loan has earned",
+  "samedollarsotherrules.i13": "What did she forget?",
+  "samedollarsotherrules.i13.why": "money that is owed is no gain",
+  "samedollarsotherrules.i14": "What is the kind of income called?",
+  "samedollarsotherrules.i14.why": "in the US from more than a year on",
+  "samedollarsotherrules.i15": "What can one answer?",
+  "samedollarsotherrules.i15.why": "illness is no choice, and most paid in before",
+  "samedollarsotherrules.i16": "Who sends money four times a year?",
+  "samedollarsotherrules.i16.why": "nobody holds tax back there",
+  "samedollarsotherrules.i17": "Is that income?",
+  "samedollarsotherrules.i17.why": "nothing was gained",
+  "samedollarsotherrules.i18": "Does it count although no money moved?",
+  "samedollarsotherrules.i18.why": "a trade is a way of being paid",
+  "samedollarsotherrules.i19": "What is it really?",
+  "samedollarsotherrules.i19.why": "one copy goes to the person, one to the IRS",
+  "samedollarsotherrules.i20": "What should he ask the second firm?",
+  "samedollarsotherrules.i20.why": "it depends on who sets hours, place and tools; the tax office can check it",
+  "samedollarsotherrules.i21": "Does he owe income tax?",
+  "samedollarsotherrules.i21.why": "it counts as income, but it lies far below the standard deduction",
+  "samedollarsotherrules.i22": "What is he proposing?",
+  "samedollarsotherrules.i22.why": "the source counts, not the way of paying",
+  "samedollarsotherrules.i23": "What are the lines good for?",
+  "samedollarsotherrules.i23.why": "what is held back, which costs come off, which rate",
+  "samedollarsotherrules.i24": "What does the tax office look at?",
+  "samedollarsotherrules.i24.why": "pay for a room is rent",
+  "samedollarsotherrules.i25": "What is the answer in the US?",
+  "samedollarsotherrules.i25.why": "and it is no deduction for him",
+  "samedollarsotherrules.i26": "How does it usually count in the US?",
+  "samedollarsotherrules.i26.why": "the interest on it would count",
+  "samedollarsotherrules.i27": "What do six papers show?",
+  "samedollarsotherrules.i27.why": "they can all be small",
+  "samedollarsotherrules.i28": "What does the US rule say about found money?",
+  "samedollarsotherrules.i28.why": "even though no paper comes",
+  "samedollarsotherrules.i29": "How much is still to be sent?",
+  "samedollarsotherrules.i29.why": "2,000 less 1,700 is 300",
+  "samedollarsotherrules.i30": "What is the trouble?",
+  "samedollarsotherrules.i30.why": "the kinds are alike, the rules are not"
+ }
+}

@@ -1,0 +1,556 @@
+{
+ "topic": "rational-numbers-operations",
+ "learner": "self",
+ "understand": {
+  "rational": "a rational number can be written as a fraction of two integers, the bottom not 0: 3/4, −0.6, 5, −2 1/3",
+  "signs": "the sign rules are the ones of integers; sums need sizes, products only need same or different",
+  "addSub": "to add or subtract fractions, use equal bottoms; to subtract, add the opposite",
+  "mulDiv": "multiply tops and bottoms; to divide, multiply by the reciprocal of the second number",
+  "estimate": "guess the size and the sign first",
+  "forms": "a mix of fractions and decimals can be worked in either form; fractions stay exact"
+ },
+ "can": {
+  "add": {
+   "claim": "produce",
+   "does": "adds and subtracts fractions with signs"
+  },
+  "mul": {
+   "claim": "produce",
+   "does": "multiplies and divides fractions with signs"
+  },
+  "dec": {
+   "claim": "produce",
+   "does": "calculates with decimals and signs"
+  },
+  "judge": {
+   "claim": "transfer",
+   "does": "estimates, compares, chooses a form, finds slips"
+  },
+  "path": {
+   "claim": "explain",
+   "does": "tells a calculation as moves on a number line and says why the order counts"
+  }
+ },
+ "errors": {
+  "uses-the-sum-rule-for-products": {
+   "looks": "takes the sign rule of one operation for another",
+   "suggests": "sums look at sizes, products at same or different signs",
+   "next": "name the operation first"
+  },
+  "takes-the-larger-size-for-the-larger-number": {
+   "looks": "says −3/4 is more than −1/2",
+   "suggests": "below zero the larger size lies farther left",
+   "next": "mark both on a number line"
+  },
+  "thinks-a-rational-must-be-less-than-one": {
+   "looks": "takes only small fractions for rational numbers",
+   "suggests": "5 = 5/1 and −7/2 are rational too",
+   "next": "can you write it as a fraction of integers?"
+  },
+  "estimates-with-the-wrong-sign": {
+   "looks": "guesses on the wrong side of zero",
+   "suggests": "look at sizes before you calculate",
+   "next": "which of the two numbers is farther from zero?"
+  },
+  "takes-nearly-for-exactly": {
+   "looks": "takes nearly right for exactly right",
+   "suggests": "close is not equal",
+   "next": "what is the exact value?"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "fractions-plus-and-minus",
+   "can": "add",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "signed",
+   "items": 8,
+   "params": {
+    "forms": [
+     "frac"
+    ],
+    "ops": [
+     "+",
+     "−"
+    ],
+    "max": 6
+   }
+  },
+  {
+   "id": "fractions-times-and-divided",
+   "can": "mul",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "signed",
+   "items": 8,
+   "params": {
+    "forms": [
+     "frac"
+    ],
+    "ops": [
+     "×",
+     "÷"
+    ],
+    "max": 6
+   }
+  },
+  {
+   "id": "decimals-with-signs",
+   "can": "dec",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "signed",
+   "items": 8,
+   "params": {
+    "forms": [
+     "dec"
+    ],
+    "ops": [
+     "+",
+     "−",
+     "×"
+    ],
+    "max": 9
+   }
+  },
+  {
+   "id": "sign-and-size-first",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "rat",
+    "items": [
+     {
+      "id": "i1",
+      "show": "−3/4 + 1/2",
+      "a": "It is a little below zero.",
+      "no": {
+       "It is a little above zero.": "estimates-with-the-wrong-sign",
+       "It is less than −1.": "adds-the-sizes"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "−2/3 − 1/6",
+      "a": "−5/6",
+      "no": {
+       "−1/2": "subtracts-the-sizes",
+       "−3/9": "adds-tops-and-bottoms"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "1/2 − (−3/8)",
+      "a": "7/8",
+      "no": {
+       "1/8": "subtracts-the-sizes",
+       "−7/8": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "−2/5 × (−15/4)",
+      "a": "3/2",
+      "no": {
+       "−3/2": "uses-the-sum-rule-for-products",
+       "−83/20": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "−3/8 ÷ 3/4",
+      "a": "−1/2",
+      "no": {
+       "−9/32": "multiplies-instead-of-dividing",
+       "−2": "divides-the-wrong-way-around"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "−6 ÷ (−2/3)",
+      "a": "9",
+      "no": {
+       "4": "multiplies-instead-of-dividing",
+       "−9": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "−3/4 and −1/2",
+      "a": "−1/2",
+      "no": {
+       "−3/4": "takes-the-larger-size-for-the-larger-number",
+       "Both are equal.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "−0.8, −3/4, −7/10",
+      "a": "−0.8, −3/4, −7/10",
+      "no": {
+       "−7/10, −3/4, −0.8": "takes-the-larger-size-for-the-larger-number",
+       "−3/4, −0.8, −7/10": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "a": "the square root of 2",
+      "no": {
+       "−5": "thinks-a-rational-must-be-less-than-one",
+       "0.333…": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i10",
+      "a": "yes, it is a fraction of two integers",
+      "no": {
+       "no, it is more than 1": "thinks-a-rational-must-be-less-than-one",
+       "no, it must be written 3 1/2": "thinks-a-rational-must-be-less-than-one"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "0.25 − 1/3",
+      "a": "fractions: 3/12 − 4/12",
+      "no": {
+       "decimals: 0.25 − 0.33": "takes-nearly-for-exactly",
+       "either, it is the same": "takes-nearly-for-exactly"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "−1.5 + 3/4",
+      "a": "−0.75",
+      "no": {
+       "0.75": "estimates-with-the-wrong-sign",
+       "−2.25": "adds-the-sizes"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "−2 1/2 + 1 3/4",
+      "a": "−3/4",
+      "no": {
+       "−1 1/4": "may-be-guessing",
+       "4 1/4": "adds-the-sizes"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "(−1/2)³",
+      "a": "−1/8",
+      "no": {
+       "1/8": "loses-the-minus",
+       "−3/2": "multiplies-base-and-exponent"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "−0.3 × 0.2",
+      "a": "−0.06",
+      "no": {
+       "−0.6": "decimal-point-off",
+       "−0.1": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "−4.2 ÷ 0.6",
+      "a": "−7",
+      "no": {
+       "−0.7": "decimal-point-off",
+       "−3.6": "subtracts-the-sizes"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A stock changes by −3/4, +1/4 and −1/2 dollar.",
+      "a": "−1 dollar",
+      "no": {
+       "−1 1/2 dollars": "adds-the-sizes",
+       "0 dollars": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The temperature falls 1.5 degrees each hour. It is 2 °C now.",
+      "a": "−4 °C",
+      "no": {
+       "−6 °C": "gives-the-change-only",
+       "8 °C": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You owe 12.50 dollars and pay back 8.75.",
+      "a": "−3.75 dollars",
+      "no": {
+       "3.75 dollars": "loses-the-minus",
+       "−21.25 dollars": "adds-the-sizes"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "x − 2/3 = −1/6",
+      "a": "1/2",
+      "no": {
+       "−5/6": "takes-the-wrong-sign",
+       "−1/2": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "−3/5 · x = 6",
+      "a": "−10",
+      "no": {
+       "10": "takes-the-wrong-sign",
+       "−18/5": "multiplies-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: −1/3 − 1/4\nLine 2: = −4/12 − 3/12\nLine 3: = −1/12",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "subtracts-the-sizes"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: −2/3 × (−3/5)\nLine 2: = −6/15\nLine 3: = −2/5",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "uses-the-sum-rule-for-products"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: 5/6 ÷ (−1/2)\nLine 2: = 6/5 × (−1/2)\nLine 3: = −3/5",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: 1/2 + (−2/3)\nLine 2: = 3/6 + (−4/6)\nLine 3: = −1/6",
+      "a": "All lines are right.",
+      "no": {
+       "Line 2 is wrong.": "does-not-test-the-claim",
+       "Line 3 is wrong.": "estimates-with-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“The sum of two negative fractions is negative.”",
+      "a": "It always holds.",
+      "no": {
+       "It never holds.": "uses-the-sum-rule-for-products",
+       "It holds only sometimes.": "uses-the-sum-rule-for-products"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“Dividing always makes smaller.”",
+      "a": "3 ÷ 1/2",
+      "no": {
+       "3 ÷ 2": "does-not-test-the-claim",
+       "3 ÷ 3/2": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "−5/8 is between two numbers.",
+      "a": "−1 and −1/2",
+      "no": {
+       "−1/2 and 0": "takes-the-larger-size-for-the-larger-number",
+       "1/2 and 1": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "−2 1/3",
+      "a": "−7/3",
+      "no": {
+       "−5/3": "takes-the-wrong-sign",
+       "−6/3": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "1 ÷ (−0.25)",
+      "a": "−4",
+      "no": {
+       "−0.25": "may-be-guessing",
+       "4": "loses-the-minus"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "walk-around-zero",
+   "can": "path",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "u": "6 cm for one unit, so 1.5 cm for a fourth",
+      "w": "start at −3/4, go 1 1/4 to the right, then half a unit to the left",
+      "r": "−3/4 + 5/4 − 1/2 = 0"
+     },
+     {
+      "u": "6 cm for one unit, so 1.5 cm for a fourth",
+      "w": "start at 1/2, go 1 3/4 to the left, then 3/4 to the right",
+      "r": "1/2 − 7/4 + 3/4 = −1/2"
+     },
+     {
+      "u": "6 cm for one unit, so 1.5 cm for a fourth",
+      "w": "start at −1 1/4, go half a unit to the left, then 2 units to the right",
+      "r": "−5/4 − 1/2 + 2 = 1/4"
+     },
+     {
+      "u": "6 cm for one unit, so 1.5 cm for a fourth",
+      "w": "start at 1 1/2, go 2 1/4 to the left, then 1/4 to the left",
+      "r": "3/2 − 9/4 − 1/4 = −1"
+     }
+    ]
+   },
+   "materials": "paper laid sideways, a ruler, a pencil",
+   "setup": "mark a number line from −2 to 2 with every fourth ({u}); your walk: {w}",
+   "ask": "guess: will you end left or right of zero? | walk it with your finger and mark each stop | write it as one sum with fractions, and once with decimals ({r}) | change the order of the two moves: do you end at the same place? why? | now double the end number, and take half of it; how do you show that on the line? | write a walk of your own that ends at −3/4 and uses three moves",
+   "watch": [
+    {
+     "see": "line and sum do not agree",
+     "means": "one sign may be lost",
+     "next": "say each move aloud: right is plus, left is minus"
+    },
+    {
+     "see": "the order seems to matter",
+     "means": "the start belongs to the walk too",
+     "next": "write everything as adding; then the parts may change places"
+    },
+    {
+     "see": "decimals and fractions differ",
+     "means": "1/4 is 0.25, 3/4 is 0.75",
+     "next": "change each number alone, then add again"
+    },
+    {
+     "see": "all fits",
+     "means": "then use thirds on a new line",
+     "next": "why are decimals less handy there?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fractions mixed with decimals in one question, fresh numbers": "signed keeps them apart; the list has them",
+  "order of operations with fractions": "order-of-operations"
+ },
+ "sources": [
+  "https://cpalms.org/PreviewStandard/Preview/15445 (summary only)"
+ ],
+ "lines": {
+  "rat.i1": "What can you say before you calculate?",
+  "rat.i1.why": "−3/4 is farther from zero than 1/2. The sum is −1/4.",
+  "rat.i2": "What is it?",
+  "rat.i2.why": "−4/6 − 1/6: two moves to the left.",
+  "rat.i3": "What is it?",
+  "rat.i3.why": "Subtracting −3/8 is adding 3/8: 4/8 + 3/8.",
+  "rat.i4": "What is it?",
+  "rat.i4.why": "Same signs: positive. 30/20 = 3/2.",
+  "rat.i5": "What is it?",
+  "rat.i5.why": "−3/8 × 4/3 = −12/24.",
+  "rat.i6": "What is it?",
+  "rat.i6.why": "How many times does 2/3 fit into 6? 6 × 3/2 = 9.",
+  "rat.i7": "Which is larger?",
+  "rat.i7.why": "−1/2 lies farther to the right.",
+  "rat.i8": "Which list goes from small to large?",
+  "rat.i8.why": "As decimals: −0.8, −0.75, −0.7.",
+  "rat.i9": "Which one is not a rational number?",
+  "rat.i9.why": "−5 = −5/1 and 0.333… = 1/3. The root of 2 is no fraction of integers.",
+  "rat.i10": "Is 7/2 a rational number?",
+  "rat.i10.why": "The size does not matter. 7/2 and 3 1/2 are the same number.",
+  "rat.i11": "Which form gives an exact answer?",
+  "rat.i11.why": "1/3 has no ending decimal. The answer is −1/12.",
+  "rat.i12": "What is it?",
+  "rat.i12.why": "3/4 = 0.75, and −1.5 + 0.75 = −0.75.",
+  "rat.i13": "What is it?",
+  "rat.i13.why": "−10/4 + 7/4 = −3/4.",
+  "rat.i14": "What is it?",
+  "rat.i14.why": "Three negative factors: negative.",
+  "rat.i15": "What is it?",
+  "rat.i15.why": "3 tenths of 2 tenths are 6 hundredths.",
+  "rat.i16": "What is it?",
+  "rat.i16.why": "0.6 × 7 = 4.2.",
+  "rat.i17": "What is the change in all?",
+  "rat.i17.why": "−3/4 + 1/4 = −1/2, and −1/2 − 1/2 = −1.",
+  "rat.i18": "What is it in 4 hours?",
+  "rat.i18.why": "2 + 4 × (−1.5) = 2 − 6.",
+  "rat.i19": "What is your balance?",
+  "rat.i19.why": "−12.50 + 8.75 = −3.75.",
+  "rat.i20": "What is x?",
+  "rat.i20.why": "x = −1/6 + 4/6 = 3/6.",
+  "rat.i21": "What is x?",
+  "rat.i21.why": "6 ÷ (−3/5) = 6 × (−5/3).",
+  "rat.i22": "Where is the first mistake?",
+  "rat.i22.why": "−4/12 − 3/12 = −7/12.",
+  "rat.i23": "Where is the first mistake?",
+  "rat.i23.why": "Same signs give a positive product: 2/5.",
+  "rat.i24": "Where is the first mistake?",
+  "rat.i24.why": "The second number is flipped: 5/6 × (−2) = −5/3.",
+  "rat.i25": "What is true?",
+  "rat.i25.why": "4/6 is larger than 3/6, so the sum is negative.",
+  "rat.i26": "What is true?",
+  "rat.i26.why": "Two moves to the left of zero end left of zero.",
+  "rat.i27": "Which one breaks this?",
+  "rat.i27.why": "3 ÷ 1/2 = 6: a half fits six times into 3.",
+  "rat.i28": "Which two?",
+  "rat.i28.why": "−8/8 is less than −5/8, and −5/8 is less than −4/8.",
+  "rat.i29": "Which fraction is the same number?",
+  "rat.i29.why": "−(2 + 1/3) = −(6/3 + 1/3).",
+  "rat.i30": "What is it?",
+  "rat.i30.why": "−0.25 = −1/4, and its reciprocal is −4."
+ }
+}

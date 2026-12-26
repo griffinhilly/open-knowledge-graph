@@ -1,0 +1,233 @@
+{
+ "title": "Siding and trim: the walk around",
+ "intro": "You are learning how a wall sheds rain, where trouble starts, and what to write down and tell.",
+ "errors": {
+  "only-looks-count": {
+   "means": "You may go by how bad it looks, since peeling color catches the eye first.",
+   "next": "Ask yourself: does water get in, or is it only not pretty?"
+  },
+  "seal-it-all": {
+   "means": "You may want to close every gap, since gaps sound bad.",
+   "next": "Ask yourself: how does the water behind it get out?"
+  },
+  "dry-inside-so-fine": {
+   "means": "You may wait for a stain in the room, since what you cannot see seems not to be there.",
+   "next": "Ask yourself: what lies between the outside and the room?"
+  },
+  "does-it-alone": {
+   "means": "You may want to start working on it, since helping is good.",
+   "next": "Ask yourself: is there old paint, a ladder, a wire or gray cement board?"
+  },
+  "one-look-tells-all": {
+   "means": "You may decide from a single look, since the crack is there to see.",
+   "next": "Ask yourself: is it the same as last time?"
+  },
+  "took-it-for-sid-w": {
+   "means": "You may have called it urgent because damage to a house sounds serious.",
+   "next": "Ask yourself: does water run in today, or could something fall?"
+  },
+  "took-it-for-sid-s": {
+   "means": "You may have put it on the season list because most repairs can wait a little.",
+   "next": "Ask yourself: is it more than looks, and can it wait a few weeks?"
+  },
+  "took-it-for-sid-o": {
+   "means": "You may have chosen to only write it down because it seems harmless.",
+   "next": "Ask yourself: is there a way for water to get in?"
+  },
+  "took-it-for-sid-l": {
+   "means": "You may think it belongs so because many houses have it.",
+   "next": "Ask yourself: what does this opening or edge do?"
+  }
+ },
+ "tasks": {
+  "how-soon": {
+   "title": "How soon?",
+   "about": "This checks that you can sort findings by urgency and know what has to stay as it is."
+  },
+  "the-walk-around": {
+   "title": "The walk around",
+   "about": "This checks that you can think through layers, joints, costs and who does what."
+  },
+  "twice-a-year-round": {
+   "title": "A walk twice a year",
+   "materials": "Paper, a pencil, and a phone or your own drawing",
+   "setup": "The building: {house}\nThe weather it gets: {rain}",
+   "say": "Draw the building from above and number the sides.\nMark the joints: windows, doors, corners, pipes and lamps.\nMark what has to stay open: slots, flaps and lower edges.\nMake a table: number, place, size, date, photo, and “now, season, watch or leave”.\nWhich side do you visit first, and why?\nWrite three rules for yourself at the top.\nCompare with this answer:\n{key}\nIf a grown-up agrees, walk around your own home with them, from the ground.",
+   "watch": [
+    {
+     "see": "If your list has only things that look bad:",
+     "means": "Joints are easy to miss.",
+     "next": "Follow the edge of one window all the way around."
+    },
+    {
+     "see": "If you would have to climb to see it:",
+     "means": "Then it is not your job.",
+     "next": "Zoom in, or write “not seen”."
+    },
+    {
+     "see": "If you found flakes of old paint:",
+     "means": "They may hold lead.",
+     "next": "Do not touch or sweep them. Wash your hands and tell a grown-up."
+    },
+    {
+     "see": "If there is nothing to find:",
+     "means": "That is a finding too.",
+     "next": "Write the date, so that next time you can compare."
+    }
+   ],
+   "safety": "Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.\nHard gray cement siding on an older house may hold asbestos. Nobody can tell by looking. Do not cut, break, drill, sand or wash it with pressure; a trained professional takes a sample.\nLook from the ground only. Ladders are for grown-ups, with no child on them or under them; the roof is for trained people.",
+   "values": {
+    "a wooden house from 1940, painted, with a porch": "a wooden house from 1940, painted, with a porch",
+    "storms from the west": "storms from the west",
+    "west side first; old paint: no sanding, no scraping, tell a grown-up about flakes; look below windows": "West side first.\nOld paint: no sanding and no scraping. Tell a grown-up about flakes.\nLook below the windows.",
+    "a brick house from 1985 with a wooden door frame": "a brick house from 1985 with a wooden door frame",
+    "frost in winter": "frost in winter",
+    "mortar and door frame after winter; slots at the bottom stay open": "Check mortar and door frame after winter.\nSlots at the bottom stay open.",
+    "a rented duplex with vinyl siding": "a rented duplex with vinyl siding",
+    "hot, dry summers": "hot, dry summers",
+    "unhooked and bulging strips on the south side; notes go to the landlord": "Look for unhooked and bulging strips on the south side.\nYour notes go to the landlord.",
+    "an apartment house with six floors": "an apartment house with six floors",
+    "much wind": "much wind",
+    "you see the ground floor and your own window from inside; loose parts above: stay away and tell the building manager": "You see the ground floor, and your own window from inside.\nStay away from loose parts above and tell the building manager.",
+    "a mobile home with metal siding": "a mobile home with metal siding",
+    "long rain in spring": "long rain in spring",
+    "screws, corners, seals around windows; the vents in the skirt stay open": "Check screws, corners and seals around windows.\nThe vents in the skirt stay open."
+   }
+  },
+  "wall-in-layers": {
+   "title": "A wall in layers",
+   "materials": "Paper and a pencil. For the model: cardboard, a plastic bag, tape, a spoon of water and a tray.",
+   "setup": "What happened to the wall: {event}",
+   "say": "Draw a wall from the side: siding, gap, second layer, wood and room.\nDraw the way of a drop with an arrow.\nWhere does it get out? Where would it stay?\nWhat would you see from outside, and what from the room? When?\nCompare with this answer:\n{key}\nBuild it if you like. Overlap cardboard strips, with plastic behind. Drip water on it, once open at the bottom and once taped shut.\nFinish the sentence: “A wall may get wet behind its skin, as long as …”",
+   "watch": [
+    {
+     "see": "If your drop stops in the middle:",
+     "means": "A drop has weight, so it goes on.",
+     "next": "Let it run down until something stops it."
+    },
+    {
+     "see": "If you made the wall tight on all sides:",
+     "means": "Then no drop gets out either.",
+     "next": "Leave a way out at the bottom."
+    },
+    {
+     "see": "If the stain in the room comes at once in your drawing:",
+     "means": "Often it takes months.",
+     "next": "Write what a person would see first."
+    }
+   ],
+   "safety": "Cardboard and a spoon of water only, never on a real wall.",
+   "values": {
+    "a joint beside the window is open; the bottom of the wall is open too": "A joint beside the window is open. The bottom of the wall is open too.",
+    "much of it runs down the second layer and out; what gets to the frame stays longer": "Much of it runs down the second layer and out.\nWhat gets to the frame stays longer.",
+    "the slots at the bottom were filled with sealant": "The slots at the bottom were filled with sealant.",
+    "it gets in as before and cannot get out; the lowest wood stays wet": "Water gets in as before and cannot get out.\nThe lowest wood stays wet.",
+    "the boards were hung the wrong way: the lower one laps over the upper one": "The boards were hung the wrong way: the lower one laps over the upper one.",
+    "each lap is a funnel that leads water in": "Each lap is a funnel that leads water in.",
+    "the second layer is torn behind a missing board": "The second layer is torn behind a missing board.",
+    "nothing stops it there; the wood gets wet in the first rain": "Nothing stops it there.\nThe wood gets wet in the first rain.",
+    "soil lies as high as the first board": "Soil lies as high as the first board.",
+    "the way out is blocked, and the wood drinks from the ground": "The way out is blocked, and the wood drinks from the ground."
+   }
+  }
+ },
+ "lines": {
+  "sid.w": "Water runs in, or something may fall or hurt.",
+  "sid.s": "It will let water in if it stays.",
+  "sid.o": "Only looks, for now.",
+  "sid.l": "It does its job this way.",
+  "sid.r1": "It may come down on somebody.",
+  "sid.r2": "It is getting wet inside at this moment.",
+  "sid.r3": "Wires: stay away, an electrician comes.",
+  "sid.r4": "The wood is soaked already.",
+  "sid.r5": "A wall that leans can fall.",
+  "sid.r6": "It will tear off and take others along.",
+  "sid.r7": "The way in is wide open.",
+  "sid.r8": "They may hold asbestos: nobody touches them.",
+  "sid.r9": "Each rain can push a little in.",
+  "sid.r10": "Bare wood drinks water.",
+  "sid.r11": "Frost will make it deeper.",
+  "sid.r12": "A joint that moves with each use.",
+  "sid.r13": "Wind can get under it later.",
+  "sid.r14": "Small, but it points into the wall.",
+  "sid.r15": "It needs mending before the wet months.",
+  "sid.r16": "It lifts them a bit more each month.",
+  "sid.r17": "Sun bleaches color.",
+  "sid.r18": "It has not grown.",
+  "sid.r19": "Dirt and algae; it is washed off some day.",
+  "sid.r20": "Salts that dried on the outside.",
+  "sid.r21": "New paint next to old.",
+  "sid.r22": "Rain bounces off the bare soil.",
+  "sid.r23": "The skin is whole.",
+  "sid.r24": "A stain that comes from the hook.",
+  "sid.r25": "They let water and air out, so nobody plugs them.",
+  "sid.r26": "What got behind it can drip out there.",
+  "sid.r27": "They need room to grow in the heat.",
+  "sid.r28": "They were made so that water can leave.",
+  "sid.r29": "It leads water over the frame.",
+  "sid.r30": "Wood has to stay off the ground.",
+  "sid.r31": "The flaps have to move freely.",
+  "sid.r32": "The strip catches the water, the gap lets boards move.",
+  "sid": "You see this from the ground. What goes onto the list? Tap one. Then tap the check mark.",
+  "wlk.i1": "What does that tell you? Tap one. Then tap the check mark.",
+  "wlk.i1.why": "Wood can be wet for months before a stain shows.",
+  "wlk.i2": "Which needs work sooner? Tap one. Then tap the check mark.",
+  "wlk.i2.why": "An open joint lets water in, a pale wall does not.",
+  "wlk.i3": "What will happen? Tap one. Then tap the check mark.",
+  "wlk.i3.why": "Those slots are the way out.",
+  "wlk.i4": "What takes care of it? Tap one. Then tap the check mark.",
+  "wlk.i4.why": "Housewrap or felt, and openings at the bottom.",
+  "wlk.i5": "What moves there? Tap one. Then tap the check mark.",
+  "wlk.i5.why": "Heat and cold make wood, metal and plastic change size differently.",
+  "wlk.i6": "What does the second photo add? Tap one. Then tap the check mark.",
+  "wlk.i6.why": "Change says more than a single look.",
+  "wlk.i7": "How many tubes would that buy? Tap one. Then tap the check mark.",
+  "wlk.i7.why": "900 ÷ 8 = 112.5.",
+  "wlk.i8": "What comes first? Tap one. Then tap the check mark.",
+  "wlk.i8.why": "It may be lead paint; do not sweep or scrape; a trained person tests it.",
+  "wlk.i9": "Is it lead paint? Tap one. Then tap the check mark.",
+  "wlk.i9.why": "Lead paint for homes was banned in 1978 in the US.",
+  "wlk.i10": "What do you say? Tap one. Then tap the check mark.",
+  "wlk.i10.why": "It may hold asbestos, and one cannot see it.",
+  "wlk.i11": "How do you look? Tap one. Then tap the check mark.",
+  "wlk.i11.why": "Ladders are for grown-ups.",
+  "wlk.i12": "What is a good guess? Tap one. Then tap the check mark.",
+  "wlk.i12.why": "One spot with blisters has its own source.",
+  "wlk.i13": "What is right about it? Tap one. Then tap the check mark.",
+  "wlk.i13.why": "Strips come unhooked, joints at windows age.",
+  "wlk.i14": "Where does the repair begin? Tap one. Then tap the check mark.",
+  "wlk.i14.why": "Stop the source, then clean the wall.",
+  "wlk.i15": "What costs nothing and helps? Tap one. Then tap the check mark.",
+  "wlk.i15.why": "Water that never hits the wall needs no defense.",
+  "wlk.i16": "What is wrong with it? Tap one. Then tap the check mark.",
+  "wlk.i16.why": "Some inches of foundation should stay free.",
+  "wlk.i17": "What is a good next step? Tap one. Then tap the check mark.",
+  "wlk.i17.why": "Large gaps in price need reasons.",
+  "wlk.i18": "Which one? Tap one. Then tap the check mark.",
+  "wlk.i18.why": "Water comes before looks, and it is the cheaper one.",
+  "wlk.i19": "Why fall? Tap one. Then tap the check mark.",
+  "wlk.i19.why": "Spring shows what winter did.",
+  "wlk.i20": "What does it lack? Tap one. Then tap the check mark.",
+  "wlk.i20.why": "Somebody else should be able to find it and compare.",
+  "wlk.i21": "What can you do? Tap one. Then tap the check mark.",
+  "wlk.i21.why": "Rain shows the ways of water; stay clear of what may fall.",
+  "wlk.i22": "What do you tell him? Tap one. Then tap the check mark.",
+  "wlk.i22.why": "Water that got behind has to drip out above the window.",
+  "wlk.i23": "What does the pattern suggest? Tap one. Then tap the check mark.",
+  "wlk.i23.why": "Look at joints on that side.",
+  "wlk.i24": "Who has to know? Tap one. Then tap the check mark.",
+  "wlk.i24.why": "Note the date, keep a copy.",
+  "wlk.i25": "What is the trouble? Tap one. Then tap the check mark.",
+  "wlk.i25.why": "The children go inside at once, and a grown-up stops the work. A lead-safe firm keeps dust in and people away.",
+  "wlk.i26": "What might live in there? Tap one. Then tap the check mark.",
+  "wlk.i26.why": "The bird is after something.",
+  "wlk.i27": "How many tubes? Tap one. Then tap the check mark.",
+  "wlk.i27.why": "40 ÷ 25 = 1.6, so you need two tubes.",
+  "wlk.i28": "How do you sort the list? Tap one. Then tap the check mark.",
+  "wlk.i28.why": "That is how a short budget goes furthest.",
+  "wlk.i29": "Why did it bulge? Tap one. Then tap the check mark.",
+  "wlk.i29.why": "Vinyl hangs loosely on its nails.",
+  "wlk.i30": "What is your part? Tap one. Then tap the check mark.",
+  "wlk.i30.why": "It is no place for you."
+ }
+}

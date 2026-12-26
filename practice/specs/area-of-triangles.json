@@ -1,0 +1,538 @@
+{
+ "topic": "area-of-triangles",
+ "learner": "self",
+ "understand": {
+  "half": "a triangle is half of a parallelogram with the same base and height, so its area is base × height ÷ 2",
+  "why": "two equal copies of any triangle fit together to a parallelogram",
+  "height": "the height is the shortest way from the base line to the opposite corner; it meets that line at a right angle",
+  "any": "any side can be the base; each base has its own height, and the area is always the same",
+  "outside": "in a triangle with an angle over 90 degrees two of the heights lie outside",
+  "same": "triangles with the same base and height have the same area, however far they lean"
+ },
+ "can": {
+  "area": {
+   "claim": "produce",
+   "does": "works out the area of a triangle"
+  },
+  "apart": {
+   "claim": "produce",
+   "does": "keeps triangle and parallelogram apart"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "chooses a base with its height, works backward, splits figures, finds slips"
+  },
+  "copy": {
+   "claim": "explain",
+   "does": "shows with paper that a triangle is half a parallelogram"
+  }
+ },
+ "errors": {
+  "thinks-leaning-changes-the-area": {
+   "looks": "thinks a triangle that leans has another area",
+   "suggests": "base and height count, not how far the top is moved sideways",
+   "next": "are base and height the same?"
+  },
+  "looks-for-the-height-inside-only": {
+   "looks": "says a triangle has no height when it falls outside",
+   "suggests": "the height goes to the line of the base, which can be made longer",
+   "next": "make the base line longer and drop the height"
+  },
+  "pairs-the-wrong-base-and-height": {
+   "looks": "takes a height that belongs to another side",
+   "suggests": "the height must meet the chosen base at a right angle",
+   "next": "which side does this height stand on?"
+  },
+  "scales-both-sides": {
+   "looks": "lets the factor work more often than it should",
+   "suggests": "only the lengths that really change bring in the factor",
+   "next": "which lengths changed, and how many times?"
+  },
+  "doubles-where-half-fits": {
+   "looks": "doubles where half is right",
+   "suggests": "the answer must be smaller than the given number",
+   "next": "should it be larger or smaller?"
+  },
+  "halves-where-double-fits": {
+   "looks": "halves where the double is right",
+   "suggests": "the answer must be larger than the given number",
+   "next": "should it be larger or smaller?"
+  },
+  "found-one-part-only": {
+   "looks": "finds one part of the whole and stops there",
+   "suggests": "more parts belong to it",
+   "next": "what else must be counted?"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "gives-another-number-from-the-story": {
+   "looks": "gives a number from the question that was not asked for",
+   "suggests": "may have stopped at the first number that fits",
+   "next": "read the question again and name its unit"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "half-of-a-parallelogram",
+   "can": "area",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "areaOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "triangle"
+    ]
+   }
+  },
+  {
+   "id": "triangle-or-parallelogram",
+   "can": "apart",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "areaOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "triangle",
+     "parallelogram"
+    ]
+   }
+  },
+  {
+   "id": "base-and-its-height",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "tria",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A triangle has a base of 10 cm and a height of 7 cm.",
+      "a": "10 × 7 ÷ 2",
+      "no": {
+       "10 × 7": "forgets-to-halve",
+       "10 + 7 + 7": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A right triangle has sides of 6, 8 and 10 cm.",
+      "a": "24",
+      "no": {
+       "30": "takes-the-slanted-side-for-the-height",
+       "48": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A right triangle has sides of 5, 12 and 13 cm.",
+      "a": "5 and 12",
+      "no": {
+       "12 and 13": "takes-the-slanted-side-for-the-height",
+       "all three of them": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A triangle has an area of 24 and a base of 8.",
+      "a": "6",
+      "no": {
+       "3": "forgets-to-halve",
+       "16": "subtracts-instead"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A triangle has an area of 35 and a height of 10.",
+      "a": "7",
+      "no": {
+       "3.5": "forgets-to-halve",
+       "25": "subtracts-instead"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A parallelogram has an area of 50. A diagonal cuts it into two triangles.",
+      "a": "25",
+      "no": {
+       "50": "forgets-to-halve",
+       "100": "doubles-where-half-fits"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A triangle and a parallelogram have the same base and the same area.",
+      "a": "The triangle is twice as high.",
+      "no": {
+       "The heights are equal.": "forgets-to-halve",
+       "The triangle is half as high.": "halves-where-double-fits"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The base of a triangle becomes twice as long. The height stays.",
+      "a": "It doubles.",
+      "no": {
+       "It stays the same.": "may-be-guessing",
+       "It becomes four times as large.": "scales-both-sides"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Base and height of a triangle both become 3 times as long.",
+      "a": "It becomes 9 times as large.",
+      "no": {
+       "It becomes 3 times as large.": "scales-the-area-like-a-length",
+       "It becomes 6 times as large.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The top of a triangle moves to the right, parallel to the base.",
+      "a": "It stays the same.",
+      "no": {
+       "It grows, the sides get longer.": "thinks-leaning-changes-the-area",
+       "It shrinks, the triangle leans.": "thinks-leaning-changes-the-area"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A triangle has the sides 13, 14 and 15. The height on 14 is 12.",
+      "a": "84",
+      "no": {
+       "90": "pairs-the-wrong-base-and-height",
+       "168": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The triangle with sides 13, 14 and 15 has the area 84.",
+      "a": "11.2",
+      "no": {
+       "12": "pairs-the-wrong-base-and-height",
+       "5.6": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A triangle has one angle of 120°.",
+      "a": "outside the triangle",
+      "no": {
+       "inside the triangle": "looks-for-the-height-inside-only",
+       "They do not exist.": "looks-for-the-height-inside-only"
+      }
+     },
+     {
+      "id": "i14",
+      "a": "three, one for each side",
+      "no": {
+       "one, from the top corner": "looks-for-the-height-inside-only",
+       "none, if it has no right angle": "looks-for-the-height-inside-only"
+      }
+     },
+     {
+      "id": "i15",
+      "a": "any side",
+      "no": {
+       "only the side at the bottom": "pairs-the-wrong-base-and-height",
+       "only the longest side": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "On a grid: corners at (0, 0), (6, 0) and (2, 5).",
+      "a": "15",
+      "no": {
+       "30": "forgets-to-halve",
+       "12": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "On a grid: corners at (1, 1), (5, 1) and (9, 4).",
+      "a": "6",
+      "no": {
+       "12": "forgets-to-halve",
+       "16": "pairs-the-wrong-base-and-height"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "On a grid: corners at (2, 0), (2, 8) and (7, 3).",
+      "a": "20",
+      "no": {
+       "40": "forgets-to-halve",
+       "28": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A sail is a triangle 4 m wide at the bottom and 9 m high.",
+      "a": "18 square meters",
+      "no": {
+       "36 square meters": "forgets-to-halve",
+       "13 square meters": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A triangle has a base of 7 and a height of 5.",
+      "a": "17.5",
+      "no": {
+       "35": "forgets-to-halve",
+       "6": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A house front is a square with side 6 m. A triangle roof on top is 4 m high.",
+      "a": "48 square meters",
+      "no": {
+       "60 square meters": "forgets-to-halve",
+       "36 square meters": "found-one-part-only"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A rectangle is 10 by 6. A triangle with legs 4 and 3 is cut off a corner.",
+      "a": "54",
+      "no": {
+       "48": "forgets-to-halve",
+       "6": "gives-another-number-from-the-story"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: base 9, height 4\nLine 2: 9 × 4 = 36\nLine 3: 36 ÷ 2 = 18\nLine 4: area 18 cm",
+      "a": "in line 4",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: right triangle with sides 9, 12, 15\nLine 2: base 12, height 15\nLine 3: 12 × 15 ÷ 2 = 90",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "takes-the-slanted-side-for-the-height"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Zoe takes half of the base and half of the height and multiplies.",
+      "a": "half of the right area",
+      "no": {
+       "the right area": "may-be-guessing",
+       "twice the right area": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "1/2 · b · h",
+      "a": "1/2 · b · 1/2 · h",
+      "no": {
+       "b · h ÷ 2": "does-not-test-the-claim",
+       "b · (h ÷ 2)": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Triangle P: base 6, height 8. Triangle Q: base 12, height 4.",
+      "a": "neither, both are 24",
+      "no": {
+       "P, because it is higher": "may-be-guessing",
+       "Q, because it is wider": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A triangle stands on the side AB, its area is 20. C moves farther from AB, to twice the height.",
+      "a": "40",
+      "no": {
+       "20": "thinks-leaning-changes-the-area",
+       "80": "scales-both-sides"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A triangle fits in a rectangle. One side is a whole side of it, the third corner is on the opposite side.",
+      "a": "always half",
+      "no": {
+       "half only when the corner is in the middle": "thinks-leaning-changes-the-area",
+       "it depends on the corner": "thinks-leaning-changes-the-area"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The line from a corner to the middle of the opposite side cuts a triangle in two.",
+      "a": "They are equal.",
+      "no": {
+       "The longer one is larger.": "thinks-leaning-changes-the-area",
+       "It depends on the angles.": "thinks-leaning-changes-the-area"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-copies-one-parallelogram",
+   "can": "copy",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "base 10 cm, height 6 cm, the top above the middle of the base",
+      "p": "60",
+      "a": "30"
+     },
+     {
+      "t": "base 9 cm, height 8 cm, the top above the left end of the base",
+      "p": "72",
+      "a": "36"
+     },
+     {
+      "t": "base 8 cm, height 7 cm, the top 3 cm beyond the right end of the base",
+      "p": "56",
+      "a": "28"
+     },
+     {
+      "t": "base 12 cm, height 5 cm, the top 2 cm from the left end of the base",
+      "p": "60",
+      "a": "30"
+     }
+    ]
+   },
+   "materials": "paper, a ruler, a pencil, round-tip scissors, something with a square corner",
+   "setup": "draw a triangle: {t}; put a second sheet behind it and cut out two equal copies",
+   "ask": "turn one copy half around and lay it beside the other to make a parallelogram | measure the base and height of the parallelogram; what is its area? ({p} square centimeters) | so what is the area of one triangle? ({a}) | now choose another side as base; draw its height with the square corner; measure and calculate again | the two results should be close; why not exactly equal? | write why every triangle is half of a parallelogram, not only a right one",
+   "watch": [
+    {
+     "see": "the copies make a kite, not a parallelogram",
+     "means": "one copy was flipped over, not turned",
+     "next": "turn it on the table, do not flip it"
+    },
+    {
+     "see": "the second base gives a very different area",
+     "means": "the height may not meet the base at a right angle",
+     "next": "set the square corner on the base line, make the line longer if needed"
+    },
+    {
+     "see": "the two areas differ by one or two",
+     "means": "that comes from measuring",
+     "next": "half a millimeter on each length is enough for it"
+    },
+    {
+     "see": "“only right triangles are half”",
+     "means": "that is the rectangle picture",
+     "next": "show the same with your copies, and with a leaning triangle"
+    }
+   ],
+   "safety": "scissors at a table, cut away from the body"
+  }
+ ],
+ "left_out": {
+  "base and height with fractions, and working back to a height": "areaOf uses whole numbers; the list has them",
+  "the area from three side lengths": "later topic"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/MS/teachers/1/1/9/preparation.html",
+  "https://doe.virginia.gov (summary only)"
+ ],
+ "lines": {
+  "tria.i1": "Which one gives its area?",
+  "tria.i1.why": "It is half of a parallelogram with base 10 and height 7: 35 square centimeters.",
+  "tria.i2": "What is its area in square centimeters?",
+  "tria.i2.why": "6 and 8 meet at the right angle, so they are base and height.",
+  "tria.i3": "Which two sides do you need for the area?",
+  "tria.i3.why": "They meet at the right angle. The area is 30 square centimeters.",
+  "tria.i4": "What is its height?",
+  "tria.i4.why": "8 × 6 ÷ 2 = 24.",
+  "tria.i5": "What is its base?",
+  "tria.i5.why": "7 × 10 ÷ 2 = 35.",
+  "tria.i6": "What is the area of each?",
+  "tria.i6.why": "The two triangles are equal.",
+  "tria.i7": "How do their heights compare?",
+  "tria.i7.why": "The triangle needs twice the height, because its area is halved.",
+  "tria.i8": "What happens to the area?",
+  "tria.i8.why": "One factor doubles, so the product doubles.",
+  "tria.i9": "What happens to the area?",
+  "tria.i9.why": "Both factors are tripled: 3 × 3 = 9.",
+  "tria.i10": "What happens to the area?",
+  "tria.i10.why": "Base and height do not change.",
+  "tria.i11": "What is the area?",
+  "tria.i11.why": "14 × 12 ÷ 2 = 84. The height 12 belongs to the side 14.",
+  "tria.i12": "How long is the height on the side 15?",
+  "tria.i12.why": "15 × 11.2 ÷ 2 = 84.",
+  "tria.i13": "Where do the heights on the two short sides lie?",
+  "tria.i13.why": "Make those sides longer. The heights meet the longer lines.",
+  "tria.i14": "How many heights does a triangle have?",
+  "tria.i14.why": "Each side can be the base.",
+  "tria.i15": "Which side of a triangle can be the base?",
+  "tria.i15.why": "You only need the height that belongs to the side you choose.",
+  "tria.i16": "What is the area?",
+  "tria.i16.why": "The base is 6, the height is 5.",
+  "tria.i17": "What is the area?",
+  "tria.i17.why": "The base is 4. The height is 3, outside the triangle.",
+  "tria.i18": "What is the area?",
+  "tria.i18.why": "Take the upright side as base: 8. The height is 7 − 2 = 5.",
+  "tria.i19": "How much cloth is that at least?",
+  "tria.i19.why": "4 × 9 ÷ 2 = 18.",
+  "tria.i20": "What is its area?",
+  "tria.i20.why": "7 × 5 ÷ 2 = 17.5. Areas need not be whole.",
+  "tria.i21": "What is the area of the front?",
+  "tria.i21.why": "36 for the square and 6 × 4 ÷ 2 = 12 for the roof.",
+  "tria.i22": "What area is left?",
+  "tria.i22.why": "60 − 4 × 3 ÷ 2 = 54. The 6 is the piece cut off.",
+  "tria.i23": "Where is the first mistake?",
+  "tria.i23.why": "Area is measured in square centimeters.",
+  "tria.i24": "Where is the first mistake?",
+  "tria.i24.why": "15 lies across from the right angle. The height on 12 is 9: 54.",
+  "tria.i25": "What does Zoe get?",
+  "tria.i25.why": "Only one factor may be halved. She halved twice.",
+  "tria.i26": "Which one is not the same?",
+  "tria.i26.why": "Halving one factor halves the product. Halving both gives a quarter.",
+  "tria.i27": "Which has the larger area?",
+  "tria.i27.why": "6 × 8 ÷ 2 = 24 and 12 × 4 ÷ 2 = 24.",
+  "tria.i28": "What is the area now?",
+  "tria.i28.why": "Twice the height, same base: twice the area.",
+  "tria.i29": "What part of the rectangle does it cover?",
+  "tria.i29.why": "Base and height are the sides of the rectangle, wherever the corner lies.",
+  "tria.i30": "How do the two areas compare?",
+  "tria.i30.why": "Both have half of the base and the same height."
+ }
+}

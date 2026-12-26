@@ -23,59 +23,84 @@ status: validated
 # Tonal Underpainting for Oil and Acrylic
 
 ## Core Idea
-An underpainting is a monochromatic (single-color) or limited-color foundation applied before color glazing in oil or acrylic painting. It allows you to establish value relationships, composition, and light direction without the distraction of color. This method, used by Renaissance masters and contemporary realists, builds luminosity and harmony when transparent color glazes are applied over the underpainting.
+In an underpainting you settle light and dark first, with one color. Then thin, see-through layers of color go over it. The underpainting shows through and works along to the end. See-through layers make a place darker or change its color, but they cannot make it lighter. So you plan backward and begin lighter than your goal.
 
 ## How It's Best Learned
-Start with acrylic, thinned with water, in burnt sienna, ultramarine, or raw umber to block in value. Use tubes with the AP seal and no warning. Raw and burnt umber hold manganese: no sanding, no powder. A learner uses no oil thinned with solvent: the vapor harms, and cloths with oil can catch fire by themselves. Work from light to dark, establishing the full tonal range. Once dry, apply transparent color layers (glazes) on top.
+1. Take water-based student paint with the AP seal, the words “conforms to ASTM D4236” and no warning on the label. Choose a student brown, a black or a dark blue. Use water only, with no oil paint and no thinner.
+2. On cardboard, paint nine boxes from light to dark.
+3. When they are dry, lay one thin see-through layer over the lower half of each box. How much darker do they get?
+4. Sketch three large shapes and write a goal tone into each.
+5. Goal minus layers is the tone for underneath.
+6. Paint the shapes in one color. Squint and correct.
+7. Let it dry. Then lay thin color over it, one layer at a time.
+8. Paint is not for eating. Cover cuts first. Never put the brush in your mouth. Put paint water in a wide, marked jar that nobody drinks from, and pour it away right after. Keep food and drinks off the table. Wash your hands.
+
+If you are stuck, use two shapes, light and dark, and one layer.
 
 ## Common Misconceptions
-The underpainting is not meant to be completely accurate in detail—it's a value roadmap. A dark underpainting is not automatically inferior; values are relative to the final color layers.
+- “The underpainting must have all details.” Large tones are enough.
+- “The underpainting must have the goal’s tones.” It must be lighter where layers follow.
+- “A pale glaze makes a dark place lighter.” It takes away more light.
+- “It has to be brown.” Gray, green-gray, blue and several colors have been used.
+- “All old masters worked like this.” Some did, in many different ways.
 
 ## Questions
 
 ```yaml
-- question: "A painter applies an underpainting in burnt sienna and then glazes cool blue-greens over it. The result looks richer and more luminous than paint applied directly to a white canvas. Why?"
+- question: "A dry brown underpainting gets a thin, see-through layer of blue. Why does the result not look like the blue in the jar?"
   type: multiple-choice
   options:
-    - "Burnt sienna chemically reacts with blue-green pigments to produce additional hues"
-    - "The warm underpainting color shows through the transparent glazes, creating optical color mixing as light passes through layers and returns to the eye"
-    - "The underpainting creates a rough texture that diffuses light and prevents flat, dull color"
-    - "Glazes dry faster over a warm underpainting, reducing oxidation and color shift"
-  answer: 1
-  explanation: "The luminosity comes from optical mixing: light passes through the translucent glaze layer, reflects off the underpainting beneath, and returns to the viewer's eye having passed through the color twice. The warm underpainting showing through the cool glaze creates depth and a sense of inner light that cannot be replicated by opaque color. This is why Old Master painters (Caravaggio, Rembrandt, Vermeer) used this technique — not for texture or chemistry, but for this optical effect."
-
-- question: "An artist wants to paint a portrait with glowing, luminous shadows. Which approach best uses the underpainting technique to achieve this?"
-  type: multiple-choice
-  options:
-    - "Paint the shadows as solid dark opaque passages in the final color layer to maximize darkness"
-    - "Leave the shadow areas unpainted in the underpainting and add dark opaque color last"
-    - "Establish dark values in the underpainting and allow them to show through transparent color glazes in the final layers"
-    - "Use white gesso in the shadow areas to reflect maximum light before adding color"
+    - "the blue sinks down into the paper and disappears"
+    - "brown paint makes every other paint dry faster"
+    - "light comes back from the brown and passes the blue"
+    - "thin paint has no color of its own"
   answer: 2
-  explanation: "The underpainting technique excels precisely in shadows. Dark values in the underpainting, visible through transparent color glazes, create shadows with depth and transparency — the optical mixing effect produces a sense of light within the darkness. Opaque dark paint (option A) sits on the surface and produces flat, dead shadows. Leaving shadows unpainted (option B) abandons the value roadmap the underpainting provides. Gesso in shadows (option D) would create the opposite of luminous shadows — bright, chalky areas."
+  explanation: "You see both at once. With other paints it looks different, so make a test strip."
 
-- question: "An underpainting should be rendered in careful detail before any color glazing begins, so that the final painting has a precise foundation."
+- question: "The goal is tone 7. Three see-through layers will follow, each one about one step darker. Which tone goes underneath?"
+  type: multiple-choice
+  options:
+    - "4"
+    - "3"
+    - "7"
+    - "10"
+  answer: 0
+  explanation: "7 minus 3 is 4. The layers do the rest."
+
+- question: "An underpainting needs each small detail before any color comes."
   type: true-false
   answer: false
-  explanation: "False. The underpainting is a value map, not a detailed rendering. Its purpose is to establish light-dark relationships, compositional blocking, and light direction — the architecture of the painting. Adding fine detail at the underpainting stage is wasted effort, because glazes will modify the appearance and some detail will be lost anyway. The discipline of underpainting is precisely to *separate* the problem of value from the problem of detail and color, solving each in turn rather than doing everything at once."
+  explanation: "It is a map of light and dark. Large shapes are enough, and later layers would cover many details."
 
-- question: "A dark underpainting will always make the finished painting look too dark, so light paintings require a light underpainting."
+- question: "A see-through layer can make a dark place lighter again."
   type: true-false
   answer: false
-  explanation: "False. Values in the underpainting are relative to the final color layers. A dark underpainting can support a light, airy painting if the glazes applied over it are opaque enough in the light areas or if the underpainting values are calibrated for the final result. The key principle is that transparent glazes allow the underpainting to show through, so the underpainting values modulate (not replace) the final color. A skilled painter can use a surprisingly dark underpainting for areas that will read as mid-value in the final work."
+  explanation: "It can only take away more light. To get lighter you need opaque paint, or you begin lighter."
 
-- question: "Why do painters separate the value problem from the color problem by using an underpainting, rather than working directly in full color from the start?"
+- question: "Your picture has a moon with goal 1, a cloud with goal 4 and a wood with goal 8. The cloud gets two see-through layers and the wood three. What do you paint underneath?"
   type: short-answer
-  answer: "Because value relationships (light and dark) and color decisions are cognitively distinct problems that are harder to solve simultaneously. An underpainting lets the painter first establish whether the composition reads clearly in terms of light and shadow, without the distraction of hue. Once the value architecture is correct, confident color glazing can proceed on a solid foundation — rather than making corrective, muddy adjustments to both value and color at once."
-  explanation: "Renaissance masters developed this approach not as a rule but as a practical solution to a real difficulty: color and value interact, and errors in value are hard to fix once color has been applied. Solving value first means later color decisions can focus entirely on chromatic harmony, temperature, and intensity. This is the same separation-of-concerns principle seen in many skilled practices — handling one variable at a time produces better results than managing all variables simultaneously."
+  answer: "Moon 1, cloud 2 and wood 5, for each layer makes it about one step darker. The moon gets no layer."
+  explanation: "Goal minus number of layers. A test strip shows whether your paint keeps to the rule."
 ```
 
 ## Explainer
 
-From your work with monochromatic underpainting, you already know how to map a full range of values using a single pigment. Tonal underpainting for oil and acrylic takes that same principle and puts it to work as the structural foundation of a multi-layer painting. The idea is straightforward: before you think about color at all, you solve the hardest problem first — getting the light and dark relationships right. A well-executed underpainting means your color decisions later can be confident rather than corrective.
+Two problems at once are hard: how light should it be, and which color? An underpainting takes them one after the other.
 
-The practical process begins by selecting an **underpainting color** — typically a warm earth tone like burnt sienna or raw umber, or a cool tone like ultramarine blue. The choice matters because this color will influence everything painted on top of it. Warm underpaintings create a sense of luminosity when cool glazes are layered over them, while cool underpaintings lend depth beneath warm surface colors. In acrylics, you can work quickly because the paint dries fast, giving you a dry foundation for oils or more acrylic on top. In oils, adult painters thin the paint a lot with solvent, only in a room with moving air, with no flame and no children, and oily cloths go at once under water in a metal can with a tight lid (following the "fat over lean" rule you learned in oil painting basics) so the underpainting dries before heavier layers go on.
+First you make a map of tones, from 1 for white to 9 for black. Use three large shapes. Squint to see them.
 
-Think of the underpainting as a **value map** of your composition. You are establishing where the lightest lights and darkest darks fall, how the mid-tones transition between them, and where edges are hard or soft. You are not rendering details — you are building the architecture. Renaissance painters like Caravaggio used this approach (called **grisaille** when done in grays, or **verdaccio** in green-gray) precisely because it separated the problem of value from the problem of color, making each step more manageable.
+Then you lay see-through color over the map. Light goes into the layer, comes back from below and passes the layer again. So each layer darkens and colors what is under it.
 
-Once the underpainting is dry, you apply transparent **color glazes** over it. Because the underpainting shows through the translucent layers above, the result has a richness and depth that opaque color applied directly to a white canvas cannot easily achieve. The dark areas of the underpainting deepen the shadows naturally, while the lighter areas glow through warm or cool glazes. This optical mixing — light passing through transparent color, bouncing off the underpainting, and returning to the viewer's eye — is what gives Old Master paintings their characteristic luminosity. The key discipline is trusting the underpainting stage: solve values first, then let color do its work on top of a solid foundation.
+Our own rule for planning is this: one layer makes it one tone darker. Paints differ, so your own test strip knows better.
+
+Here is an example. The goals are moon 1, cloud 4 and wood 8. The moon gets no layer, the cloud two and the wood three. So underneath you paint 1, 2 and 5.
+
+Let the paint dry. Then lay two thin blue layers over the cloud. It goes to 3 and then to 4. Lay three over the wood. It goes to 6, 7 and 8.
+
+What if you had put 8 under the wood? Three layers would have taken you past black.
+
+The color of the underlayer matters too. Brown under blue looks different from gray under blue. Which you like is a matter of taste.
+
+An underpainting in grays is called grisaille (gri-ZIGH). One in greenish gray is called verdaccio (ver-DAH-cho). Some painters used several colors.
+
+Grown-up painters do this in oil too. Oil has rules about the order of layers, and its thinners can harm by their vapor. You use water-based paint and water.

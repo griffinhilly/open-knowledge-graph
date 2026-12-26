@@ -100,7 +100,7 @@
   }
  },
  "lines": {
-  "kind": "What kind of reason is this?",
+  "kind": "What kind of reason is this? Tap one. Then tap the check mark.",
   "kind.r": "A rank, a job or a task is given as the reason.",
   "kind.t": "A tie of family, friendship or thanks is the reason.",
   "kind.e": "The reason is what will be won, saved or lost.",

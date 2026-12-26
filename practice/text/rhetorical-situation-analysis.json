@@ -1,0 +1,215 @@
+{
+ "title": "The situation of a text",
+ "intro": "You are learning what calls for a text, who can act on it, what limits it and what it is for. The examples are invented.",
+ "errors": {
+  "takes-it-as-x": {
+   "means": "You may have taken it for what called for the text because it is a trouble.",
+   "next": "Ask whether it made somebody write or only makes the writing harder."
+  },
+  "takes-it-as-a": {
+   "means": "You may have taken it for the audience because people are named.",
+   "next": "Ask whether these people can do what the text asks."
+  },
+  "takes-it-as-c": {
+   "means": "You may have taken it for a limit because it sounds difficult.",
+   "next": "Ask whether it shapes how one can write or is why one writes."
+  },
+  "takes-it-as-p": {
+   "means": "You may have taken it for the aim because somebody wants something.",
+   "next": "Ask whether it is the state afterward or what came before."
+  },
+  "is-touched-but-cannot-act": {
+   "means": "You may have named those whom it concerns most.",
+   "next": "Ask whether they can say yes to this and make it happen."
+  },
+  "only-hears-of-it": {
+   "means": "You may have named people who will only hear or read of it.",
+   "next": "Ask what would change if they agreed."
+  }
+ },
+ "tasks": {
+  "part-of-the-situation": {
+   "title": "Part of the situation",
+   "about": "This checks that you can name the parts of a text’s situation."
+  },
+  "who-can-do-it": {
+   "title": "Who can do it?",
+   "about": "This checks that you can find who can act on what a text asks."
+  },
+  "take-a-notice-apart": {
+   "title": "Take a notice apart",
+   "materials": "paper and a pencil, and the text or a copy by hand",
+   "setup": "Take {n}",
+   "say": "Write one sentence that begins “Because” to say what called for it.\nWho can act on it? Name two limits, such as space, time, rules or moods.\nWhat should be different afterward? {q}\nFind one word or detail that is there because of a limit.\nCheck three marks: your “because” came before the text, your audience can act, and each limit left a trace.\nWhat would you change?",
+   "watch": [
+    {
+     "see": "If your cause and your aim are the same:",
+     "means": "They mirror each other.",
+     "next": "One lies before the text, and one after it."
+    },
+    {
+     "see": "If you wrote “everybody” as the audience:",
+     "means": "Everybody can read it.",
+     "next": "Ask who can do it."
+    },
+    {
+     "see": "If you cannot know what happened before:",
+     "means": "You may guess, if you say so.",
+     "next": "Write “probably” and name the word that made you think so."
+    },
+    {
+     "see": "If the letter is private:",
+     "means": "It is not yours to use.",
+     "next": "Leave it and take the invented notice."
+    }
+   ],
+   "values": {
+    "a sign or notice in your street, school or house": "a sign or notice in your street, school or house.",
+    "a letter or email that came to your home and that you may read": "a letter or email that came to your home and that you may read.",
+    "the back of a package": "the back of a package.",
+    "what must have happened before it was put up?": "What must have happened before it was put up?",
+    "who has to do something after reading it?": "Who has to do something after reading it?",
+    "which parts are there because of a rule?": "Which parts are there because of a rule?",
+    "what does the writer expect people to be angry about?": "What does the writer expect people to be angry about?",
+    "this notice, invented: “Because of last week’s burst pipe, the cellar stays locked until Friday. For urgent things, ask for the second key at number 4.”": "this invented notice: “Because of last week’s burst pipe, the cellar stays locked until Friday. For urgent things, ask for the second key at number 4.”"
+   }
+  },
+  "change-one-part": {
+   "title": "Change one part",
+   "materials": "paper and a pencil",
+   "setup": "Invented: {t}",
+   "say": "Note what calls for it, who can act, what limits you and what should come of it. Write the text in five or six sentences.\n{c}\nName the part that changed and what moves with it. Write the text again.\nCheck three marks: the second text would not fit the first case, the aim shows, and nothing is left over.\nWhat changed most?",
+   "watch": [
+    {
+     "see": "If you only changed the greeting:",
+     "means": "The new situation has not reached the text.",
+     "next": "Ask what this reader needs that the first did not."
+    },
+    {
+     "see": "If the second text is longer though time is shorter:",
+     "means": "It tries to carry everything along.",
+     "next": "Ask what they must know in the first five words."
+    },
+    {
+     "see": "If you changed your aim too:",
+     "means": "That can be right.",
+     "next": "Say so, and why."
+    },
+    {
+     "see": "If you like the first text better:",
+     "means": "You may know that reader better.",
+     "next": "Ask what you would have to find out about the second."
+    }
+   ],
+   "values": {
+    "now you write to the club members, who would have to take turns with the key": "Now you write to the club members, who would have to take turns with the key.",
+    "now you have a poster that people pass in three seconds": "Now you have a poster that people pass in three seconds.",
+    "now they have all seen a poor film made from it": "Now they have all seen a poor film made from it.",
+    "now it is Saturday, one hour before the game": "Now it is Saturday, one hour before the game."
+   }
+  }
+ },
+ "lines": {
+  "part": "Which part of the situation is this? Tap one. Then tap the check mark.",
+  "part.x": "It is the trouble, gap or event that made somebody write now.",
+  "part.a": "These are the people whose yes, no or help the text needs.",
+  "part.c": "It is something that limits or helps how the text can be written.",
+  "part.p": "It is what should be different after the text is read.",
+  "part.x1": "Without the missing dog there would be no flyer.",
+  "part.a1": "The neighbors in the park could see the dog.",
+  "part.c1": "Rain limits the ink and paper, not why the flyer exists.",
+  "part.p1": "A call is what should come of the flyer.",
+  "part.x2": "The closing notice is what made the writers start.",
+  "part.a2": "The three members decide whether the bridge closes.",
+  "part.c2": "One page is a limit on length.",
+  "part.p2": "One more year open is the result that is wished for.",
+  "part.x3": "Her leaving is what calls for words.",
+  "part.a3": "The speech is meant to reach her and her workmates.",
+  "part.c3": "Food getting cold is a reason to keep the speech short.",
+  "part.p3": "Feeling seen is a state that comes afterward.",
+  "part.x4": "The collision is the event that made a sign needed.",
+  "part.a4": "The riders are the ones who can brake.",
+  "part.c4": "Two seconds to read allows only a few words.",
+  "part.p4": "Slowing down before the bend is what the sign is for.",
+  "part.x5": "The find in the archive makes the mill news.",
+  "part.a5": "These people could send what is missing.",
+  "part.c5": "The owner’s rule is something the writer must keep to.",
+  "part.p5": "Bringing things in is the wished-for result.",
+  "part.x6": "The shop’s mistake calls for the letter.",
+  "part.a6": "Mr. Bell can give the shop another chance.",
+  "part.c6": "His earlier letter makes the writing harder.",
+  "part.p6": "A third try is what the letter should bring about.",
+  "part.x7": "The trouble with the machine is something words can help.",
+  "part.a7": "These people are the ones who will press the button.",
+  "part.c7": "The size of the card limits the space.",
+  "part.p7": "Making a cup without help is the state wanted afterward.",
+  "part.x8": "The earlier closing is the change that sets it off.",
+  "part.a8": "The council can change the hours.",
+  "part.c8": "The order to save money is a hard fact the text must face.",
+  "part.p8": "Longer opening on two days is the wished-for result.",
+  "part.x9": "It is a danger that the next class cannot know of.",
+  "part.a9": "Whoever reaches for the handle can leave it shut.",
+  "part.c9": "Wiped notes decide where this note must hang.",
+  "part.p9": "A shut window is the state that is wanted.",
+  "who.i1": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i1.why": "Those who need the ramp can ask, and the office can build it.",
+  "who.i2": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i2.why": "The players make the mess, so they can leave the hall clean.",
+  "who.i3": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i3.why": "The jury votes, and the poet can only wait.",
+  "who.i4": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i4.why": "The flyer asks for a free seat, and drivers have one.",
+  "who.i5": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i5.why": "The board that sets the timetable can change the hour.",
+  "who.i6": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i6.why": "Only the author can say what was meant, if they wish to.",
+  "who.i7": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i7.why": "The brakes are on the riders’ bikes.",
+  "who.i8": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i8.why": "The families have the need, and the fund has the money.",
+  "who.i9": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i9.why": "Only somebody who was near can have seen the cat.",
+  "who.i10": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i10.why": "The spoon is in the cook’s hand.",
+  "who.i11": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i11.why": "Many read an open letter, but the factory buys the filter.",
+  "who.i12": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i12.why": "The members with a vote decide the matter.",
+  "who.i13": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i13.why": "Whoever holds the pencil can put it down.",
+  "who.i14": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i14.why": "The photos lie in those boxes.",
+  "who.i15": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i15.why": "The timetable can be changed by the people who plan it.",
+  "who.i16": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i16.why": "The helmet goes on the climber’s own head.",
+  "who.i17": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i17.why": "The switch for the lights is in the house.",
+  "who.i18": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i18.why": "Whoever set the date can move it.",
+  "who.i19": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i19.why": "Patients need the blood, and healthy adults can give it.",
+  "who.i20": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i20.why": "The hedge belongs to one neighbor.",
+  "who.i21": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i21.why": "The village may be glad, but the museum must say yes.",
+  "who.i22": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i22.why": "Only those who are coming can choose the day.",
+  "who.i23": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i23.why": "The leash is in the dog walkers’ hands.",
+  "who.i24": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i24.why": "The editors print the correction.",
+  "who.i25": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i25.why": "Only the winners can share what they won.",
+  "who.i26": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i26.why": "The plug is next to the person who cleans.",
+  "who.i27": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i27.why": "The swap needs a yes from both groups.",
+  "who.i28": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i28.why": "The tenants write, but the landlord orders the repair.",
+  "who.i29": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i29.why": "The hello has to come from somebody next door.",
+  "who.i30": "Who can do what this text asks for? Tap one. Then tap the check mark.",
+  "who.i30.why": "Only the guests in the garden can lower their voices."
+ }
+}

@@ -1,0 +1,1201 @@
+{
+ "topic": "ancient-china-origins",
+ "learner": "self",
+ "understand": {
+  "dates": "Shang about 1600 to about 1050 BC; Zhou about 1046 to 256 BC: Western Zhou until 771, Eastern Zhou after that, with the Spring and Autumn period (770 to about 475) and the Warring States (about 475 to 221); in 221 BC the king of Qin united the states",
+  "shang": "Shang: kings at Anyang, their last capital, had questions carved on shoulder blades of cattle and shells of turtles; from about 1250 BC these oracle bones are the earliest large body of Chinese writing that we know; about 5,000 different signs, a bit more than a quarter of them read",
+  "fuhao": "Fu Hao, a wife of a Shang king, led troops; her tomb was found unrobbed in 1976 with 468 bronzes; people had been killed to be buried with her, as was done for the mighty then",
+  "zhou": "Zhou: after their victory they said that Heaven gives the right to rule and takes it from bad rulers, the Mandate of Heaven; they gave land to relatives and allies, who later became rulers of their own; Confucius lived, by tradition, from 551 to 479 BC, before the Warring States",
+  "legend": "the first house, Xia, and its founder Yu with the nine bronze vessels stand in books written much later; whether there was a Xia is argued about",
+  "wide": "Shang was one of several peoples and centers in the land that is China now, not all of it"
+ },
+ "can": {
+  "when": {
+   "claim": "recognize",
+   "does": "puts a scene into Shang, Western Zhou or Eastern Zhou"
+  },
+  "trace": {
+   "claim": "transfer",
+   "does": "tells a trace, a later story and a modern reading apart"
+  },
+  "years": {
+   "claim": "transfer",
+   "does": "reckons with years BC"
+  },
+  "bone": {
+   "claim": "produce",
+   "does": "makes and reads a record like those on the bones"
+  },
+  "heaven": {
+   "claim": "explain",
+   "does": "weighs the claim of the Mandate of Heaven"
+  }
+ },
+ "errors": {
+  "shang-for-zhou": {
+   "looks": "mixes up Shang and Zhou",
+   "suggests": "questions on bones belong to Shang, the Mandate to Zhou",
+   "next": "ask: before or after about 1046 BC?"
+  },
+  "west-for-east": {
+   "looks": "mixes up the early and the late Zhou",
+   "suggests": "at first the kings were strong; after 771 BC the states were",
+   "next": "ask: who has the power here, the king or the states?"
+  },
+  "later-telling-for-trace": {
+   "looks": "takes a later story for a trace from the time",
+   "suggests": "a book from a thousand years later is no witness",
+   "next": "ask: when was this written or made?"
+  },
+  "trace-for-later-telling": {
+   "looks": "overlooks that the thing itself is from the time",
+   "suggests": "bones, vessels and graves were there then",
+   "next": "ask: could one dig it up?"
+  },
+  "finding-for-reading": {
+   "looks": "mixes up what was found with what it is taken to mean",
+   "suggests": "scholars conclude, and may differ",
+   "next": "look for: probably, scholars think, suggests"
+  },
+  "counts-wrong-way": {
+   "looks": "counts years before our era the wrong way",
+   "suggests": "the larger number is earlier",
+   "next": "draw a line and write the numbers from left to right, getting smaller"
+  },
+  "border-missed": {
+   "looks": "takes the period beside the right one",
+   "suggests": "the year lies on the other side of the border",
+   "next": "compare it with both ends of the period"
+  },
+  "slips-by-a-hundred": {
+   "looks": "gets the difference wrong by a hundred",
+   "suggests": "a sum over hundreds is easy to miss by one hundred",
+   "next": "write the earlier year on top, the later one below it, and take away again"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-age",
+   "can": "when",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "age",
+    "groups": {
+     "s": "Shang, about 1600 to 1050 BC",
+     "w": "Western Zhou, about 1046 to 771 BC",
+     "e": "Eastern Zhou, 770 to 256 BC"
+    },
+    "items": [
+     {
+      "t": "A question cut into a turtle shell asks: “Will the queen's birth go well?”",
+      "g": "s",
+      "w": "r1",
+      "e": {
+       "w": "shang-for-zhou",
+       "e": "shang-for-zhou"
+      }
+     },
+     {
+      "t": "A smith's shop at Anyang casts a vessel for the king's ancestors.",
+      "g": "s",
+      "w": "r2",
+      "e": {
+       "w": "shang-for-zhou",
+       "e": "shang-for-zhou"
+      }
+     },
+     {
+      "t": "Lady Fu Hao leads several thousand soldiers and is later buried with 468 bronzes.",
+      "g": "s",
+      "w": "r3",
+      "e": {
+       "w": "shang-for-zhou",
+       "e": "shang-for-zhou"
+      }
+     },
+     {
+      "t": "A hot rod is pressed into small pits on a bone. The king himself reads the cracks.",
+      "g": "s",
+      "w": "r4",
+      "e": {
+       "w": "shang-for-zhou",
+       "e": "shang-for-zhou"
+      }
+     },
+     {
+      "t": "“Rain in the next ten days?” Beside it is carved whether it came.",
+      "g": "s",
+      "w": "r5",
+      "e": {
+       "w": "shang-for-zhou",
+       "e": "shang-for-zhou"
+      }
+     },
+     {
+      "t": "The king brings wine and cattle to his dead forefathers, up to the high god Di.",
+      "g": "s",
+      "w": "r6",
+      "e": {
+       "w": "shang-for-zhou",
+       "e": "shang-for-zhou"
+      }
+     },
+     {
+      "t": "The earliest long rows of Chinese signs that we know are being cut into bone.",
+      "g": "s",
+      "w": "r7",
+      "e": {
+       "w": "shang-for-zhou",
+       "e": "shang-for-zhou"
+      }
+     },
+     {
+      "t": "Prisoners of war are killed at the burial of a king.",
+      "g": "s",
+      "w": "r8",
+      "e": {
+       "w": "shang-for-zhou",
+       "e": "shang-for-zhou"
+      }
+     },
+     {
+      "t": "A scribe carves a question for the last king of this house, whom later books call a drunkard.",
+      "g": "s",
+      "w": "r9",
+      "e": {
+       "w": "shang-for-zhou",
+       "e": "shang-for-zhou"
+      }
+     },
+     {
+      "t": "The house rules one part of the north. Another people, at Sanxingdui in the southwest, casts bronze masks with huge eyes.",
+      "g": "s",
+      "w": "r10",
+      "e": {
+       "w": "shang-for-zhou",
+       "e": "shang-for-zhou"
+      }
+     },
+     {
+      "t": "Victory at Muye! The new king has to explain why he may rule.",
+      "g": "w",
+      "w": "r11",
+      "e": {
+       "s": "shang-for-zhou",
+       "e": "west-for-east"
+      }
+     },
+     {
+      "t": "“Heaven has taken the task from them and given it to us,” the winners say.",
+      "g": "w",
+      "w": "r12",
+      "e": {
+       "s": "shang-for-zhou",
+       "e": "west-for-east"
+      }
+     },
+     {
+      "t": "The king gives his brother land in the east, with people and a chariot.",
+      "g": "w",
+      "w": "r13",
+      "e": {
+       "s": "shang-for-zhou",
+       "e": "west-for-east"
+      }
+     },
+     {
+      "t": "The duke of Zhou rules for the young king, his nephew, and puts down a revolt.",
+      "g": "w",
+      "w": "r14",
+      "e": {
+       "s": "shang-for-zhou",
+       "e": "west-for-east"
+      }
+     },
+     {
+      "t": "A lord has cast into a bronze bowl: “The king gave me land. May my sons use this for ever.”",
+      "g": "w",
+      "w": "r15",
+      "e": {
+       "s": "shang-for-zhou",
+       "e": "west-for-east"
+      }
+     },
+     {
+      "t": "The capital lies at Hao in the west, near today's Xi'an.",
+      "g": "w",
+      "w": "r16",
+      "e": {
+       "s": "shang-for-zhou",
+       "e": "west-for-east"
+      }
+     },
+     {
+      "t": "The lords still come to the king's court each year and bring him what they owe.",
+      "g": "w",
+      "w": "r17",
+      "e": {
+       "s": "shang-for-zhou",
+       "e": "west-for-east"
+      }
+     },
+     {
+      "t": "Two hundred years after the great victory a king is driven out by angry people. A nobleman rules in his place.",
+      "g": "w",
+      "w": "r18",
+      "e": {
+       "s": "shang-for-zhou",
+       "e": "west-for-east"
+      }
+     },
+     {
+      "t": "In 771 BC enemies storm the capital and kill the king.",
+      "g": "w",
+      "w": "r19",
+      "e": {
+       "s": "shang-for-zhou",
+       "e": "west-for-east"
+      }
+     },
+     {
+      "t": "The oldest songs of the later Book of Songs are sung at the court, to bells and drums.",
+      "g": "w",
+      "w": "r20",
+      "e": {
+       "s": "shang-for-zhou",
+       "e": "west-for-east"
+      }
+     },
+     {
+      "t": "The court has moved to Luoyang. The king is honored, and hardly anybody obeys him.",
+      "g": "e",
+      "w": "r21",
+      "e": {
+       "s": "shang-for-zhou",
+       "w": "west-for-east"
+      }
+     },
+     {
+      "t": "A teacher called Kong, known in the West as Confucius, travels from state to state.",
+      "g": "e",
+      "w": "r22",
+      "e": {
+       "s": "shang-for-zhou",
+       "w": "west-for-east"
+      }
+     },
+     {
+      "t": "Seven great states fight for everything. One of them is Qin.",
+      "g": "e",
+      "w": "r23",
+      "e": {
+       "s": "shang-for-zhou",
+       "w": "west-for-east"
+      }
+     },
+     {
+      "t": "Iron plows and iron swords become common.",
+      "g": "e",
+      "w": "r24",
+      "e": {
+       "s": "shang-for-zhou",
+       "w": "west-for-east"
+      }
+     },
+     {
+      "t": "A ruler of a state calls himself king, just like the one at Luoyang.",
+      "g": "e",
+      "w": "r25",
+      "e": {
+       "s": "shang-for-zhou",
+       "w": "west-for-east"
+      }
+     },
+     {
+      "t": "Thinkers of many schools offer advice to princes: be kind, be strict, do nothing by force.",
+      "g": "e",
+      "w": "r26",
+      "e": {
+       "s": "shang-for-zhou",
+       "w": "west-for-east"
+      }
+     },
+     {
+      "t": "Chu in the south is as large as several others together.",
+      "g": "e",
+      "w": "r27",
+      "e": {
+       "s": "shang-for-zhou",
+       "w": "west-for-east"
+      }
+     },
+     {
+      "t": "An army of tens of thousands on foot, with crossbows, besieges a city wall.",
+      "g": "e",
+      "w": "r28",
+      "e": {
+       "s": "shang-for-zhou",
+       "w": "west-for-east"
+      }
+     },
+     {
+      "t": "Mencius tells a king that a ruler who robs and ruins his people is “a mere fellow.”",
+      "g": "e",
+      "w": "r29",
+      "e": {
+       "s": "shang-for-zhou",
+       "w": "west-for-east"
+      }
+     },
+     {
+      "t": "In 256 BC the soldiers of Qin end the old royal house.",
+      "g": "e",
+      "w": "r30",
+      "e": {
+       "s": "shang-for-zhou",
+       "w": "west-for-east"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trace-story-reading",
+   "can": "trace",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tr",
+    "groups": {
+     "t": "a trace from the time itself",
+     "l": "a story told much later",
+     "m": "a conclusion of scholars today"
+    },
+    "items": [
+     {
+      "t": "A shoulder blade with the words: “Will there be a harvest?”",
+      "g": "t",
+      "w": "r1",
+      "e": {
+       "l": "trace-for-later-telling",
+       "m": "finding-for-reading"
+      }
+     },
+     {
+      "t": "The untouched tomb of Fu Hao with 6,880 cowrie shells.",
+      "g": "t",
+      "w": "r2",
+      "e": {
+       "l": "trace-for-later-telling",
+       "m": "finding-for-reading"
+      }
+     },
+     {
+      "t": "A bronze vessel with a clan sign inside.",
+      "g": "t",
+      "w": "r3",
+      "e": {
+       "l": "trace-for-later-telling",
+       "m": "finding-for-reading"
+      }
+     },
+     {
+      "t": "Pits with chariots and horses beside the royal graves.",
+      "g": "t",
+      "w": "r4",
+      "e": {
+       "l": "trace-for-later-telling",
+       "m": "finding-for-reading"
+      }
+     },
+     {
+      "t": "The beaten earth of a palace floor at Anyang.",
+      "g": "t",
+      "w": "r5",
+      "e": {
+       "l": "trace-for-later-telling",
+       "m": "finding-for-reading"
+      }
+     },
+     {
+      "t": "A bowl with cast words on a victory “on the day jiazi, in the morning.”",
+      "g": "t",
+      "w": "r6",
+      "e": {
+       "l": "trace-for-later-telling",
+       "m": "finding-for-reading"
+      }
+     },
+     {
+      "t": "Clay molds for casting, thrown away beside a workshop.",
+      "g": "t",
+      "w": "r7",
+      "e": {
+       "l": "trace-for-later-telling",
+       "m": "finding-for-reading"
+      }
+     },
+     {
+      "t": "A turtle shell with burn marks and cracks, not yet read by anybody.",
+      "g": "t",
+      "w": "r8",
+      "e": {
+       "l": "trace-for-later-telling",
+       "m": "finding-for-reading"
+      }
+     },
+     {
+      "t": "Jade figures that were laid beside a dead woman.",
+      "g": "t",
+      "w": "r9",
+      "e": {
+       "l": "trace-for-later-telling",
+       "m": "finding-for-reading"
+      }
+     },
+     {
+      "t": "On a bone: “Fu Hao is to gather men for war.”",
+      "g": "t",
+      "w": "r10",
+      "e": {
+       "l": "trace-for-later-telling",
+       "m": "finding-for-reading"
+      }
+     },
+     {
+      "t": "Yu tames the great flood and casts nine vessels for nine lands.",
+      "g": "l",
+      "w": "r11",
+      "e": {
+       "t": "later-telling-for-trace",
+       "m": "later-telling-for-trace"
+      }
+     },
+     {
+      "t": "The last king of Shang had a lake of wine and a forest of meat.",
+      "g": "l",
+      "w": "r12",
+      "e": {
+       "t": "later-telling-for-trace",
+       "m": "later-telling-for-trace"
+      }
+     },
+     {
+      "t": "Sima Qian's list of the kings of Shang, written about 100 BC.",
+      "g": "l",
+      "w": "r13",
+      "e": {
+       "t": "later-telling-for-trace",
+       "m": "later-telling-for-trace"
+      }
+     },
+     {
+      "t": "Sima Qian tells that a woman swallowed a black bird's egg and bore the first ancestor of the Shang.",
+      "g": "l",
+      "w": "r14",
+      "e": {
+       "t": "later-telling-for-trace",
+       "m": "later-telling-for-trace"
+      }
+     },
+     {
+      "t": "A fisherman waits by the river without a hook, and King Wen makes him his adviser.",
+      "g": "l",
+      "w": "r15",
+      "e": {
+       "t": "later-telling-for-trace",
+       "m": "later-telling-for-trace"
+      }
+     },
+     {
+      "t": "The yellow emperor, so they say, taught people to build carts.",
+      "g": "l",
+      "w": "r16",
+      "e": {
+       "t": "later-telling-for-trace",
+       "m": "later-telling-for-trace"
+      }
+     },
+     {
+      "t": "A book of the Han time tells what the duke of Zhou said to his nephew, word by word.",
+      "g": "l",
+      "w": "r17",
+      "e": {
+       "t": "later-telling-for-trace",
+       "m": "later-telling-for-trace"
+      }
+     },
+     {
+      "t": "Sima Qian tells that King Wu Yi shot arrows at a bag of blood and called it shooting at Heaven.",
+      "g": "l",
+      "w": "r18",
+      "e": {
+       "t": "later-telling-for-trace",
+       "m": "later-telling-for-trace"
+      }
+     },
+     {
+      "t": "A painted vase, made more than two thousand years later, shows King Wen as he visits a wise old man.",
+      "g": "l",
+      "w": "r19",
+      "e": {
+       "t": "later-telling-for-trace",
+       "m": "later-telling-for-trace"
+      }
+     },
+     {
+      "t": "A book of about 18 BC tells that Jie, the last king of the Xia, sailed on a lake of wine.",
+      "g": "l",
+      "w": "r20",
+      "e": {
+       "t": "later-telling-for-trace",
+       "m": "later-telling-for-trace"
+      }
+     },
+     {
+      "t": "The battle probably took place about 1046 BC.",
+      "g": "m",
+      "w": "r21",
+      "e": {
+       "t": "finding-for-reading",
+       "l": "finding-for-reading"
+      }
+     },
+     {
+      "t": "Shang was one of several powers in the north, not the ruler of all China.",
+      "g": "m",
+      "w": "r22",
+      "e": {
+       "t": "finding-for-reading",
+       "l": "finding-for-reading"
+      }
+     },
+     {
+      "t": "Erlitou may have been the capital of the Xia, or of some other early state.",
+      "g": "m",
+      "w": "r23",
+      "e": {
+       "t": "finding-for-reading",
+       "l": "finding-for-reading"
+      }
+     },
+     {
+      "t": "The signs on the bones are so well formed that writing must be older.",
+      "g": "m",
+      "w": "r24",
+      "e": {
+       "t": "finding-for-reading",
+       "l": "finding-for-reading"
+      }
+     },
+     {
+      "t": "Fu Hao was very likely the wife of king Wu Ding.",
+      "g": "m",
+      "w": "r25",
+      "e": {
+       "t": "finding-for-reading",
+       "l": "finding-for-reading"
+      }
+     },
+     {
+      "t": "The kings seem to have asked less about illness toward the end.",
+      "g": "m",
+      "w": "r26",
+      "e": {
+       "t": "finding-for-reading",
+       "l": "finding-for-reading"
+      }
+     },
+     {
+      "t": "The Mandate made the Zhou victory look like Heaven's own judgment.",
+      "g": "m",
+      "w": "r27",
+      "e": {
+       "t": "finding-for-reading",
+       "l": "finding-for-reading"
+      }
+     },
+     {
+      "t": "The many vessels for wine suggest that wine was important in the rites.",
+      "g": "m",
+      "w": "r28",
+      "e": {
+       "t": "finding-for-reading",
+       "l": "finding-for-reading"
+      }
+     },
+     {
+      "t": "Climate and quarrels among the lords may both have weakened the western kings.",
+      "g": "m",
+      "w": "r29",
+      "e": {
+       "t": "finding-for-reading",
+       "l": "finding-for-reading"
+      }
+     },
+     {
+      "t": "More than a quarter of the signs known from the bones can be read so far.",
+      "g": "m",
+      "w": "r30",
+      "e": {
+       "t": "finding-for-reading",
+       "l": "finding-for-reading"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "years-before",
+   "can": "years",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "year",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Key: Shang 1600 to 1046, Western Zhou 1046 to 771, Spring and Autumn 770 to 475, Warring States 475 to 221 BC; the early dates are rounded. A vessel is dated to the year 1200 BC.",
+      "a": "Shang",
+      "no": {
+       "Western Zhou": "border-missed",
+       "Spring and Autumn": "counts-wrong-way"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Shang 1600 to 1046, Western Zhou 1046 to 771, Spring and Autumn 770 to 475, Warring States 475 to 221 BC (early dates rounded). A piece of wood in a grave: the tree was cut in 900 BC.",
+      "a": "129 years",
+      "no": {
+       "146 years": "counts-wrong-way",
+       "425 years": "border-missed"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Shang 1600 to 1046, Western Zhou 1046 to 771, Spring and Autumn 770 to 475, Warring States 475 to 221 BC (early dates rounded). A tale is set in 551 BC. It was written down 100 years later.",
+      "a": "Warring States",
+      "no": {
+       "Spring and Autumn": "counts-wrong-way",
+       "Shang": "border-missed"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Confucius died in 479 BC, by tradition. A vessel is dated to the year 300 BC.",
+      "a": "179 years after",
+      "no": {
+       "179 years before": "counts-wrong-way",
+       "79 years after": "slips-by-a-hundred"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Shang 1600 to 1046, Western Zhou 1046 to 771, Spring and Autumn 770 to 475, Warring States 475 to 221 BC (early dates rounded). A piece of wood in a grave: the tree was cut in 1500 BC.",
+      "a": "454 years",
+      "no": {
+       "100 years": "counts-wrong-way",
+       "729 years": "border-missed"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Key: Shang 1600 to 1046, Western Zhou 1046 to 771, Spring and Autumn 770 to 475, Warring States 475 to 221 BC; the early dates are rounded. A tale is set in 1000 BC. It was written down 300 years later.",
+      "a": "71 years",
+      "no": {
+       "529 years": "counts-wrong-way",
+       "171 years": "slips-by-a-hundred"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Key: Shang 1600 to 1046, Western Zhou 1046 to 771, Spring and Autumn 770 to 475, Warring States 475 to 221 BC; the early dates are rounded. A vessel is dated to the year 700 BC.",
+      "a": "Spring and Autumn",
+      "no": {
+       "Western Zhou": "border-missed",
+       "Shang": "counts-wrong-way"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A vessel is dated to the year 260 BC. Qin unites the states in 221 BC.",
+      "a": "39 years",
+      "no": {
+       "481 years": "counts-wrong-way",
+       "139 years": "slips-by-a-hundred"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Shang 1600 to 1046, Western Zhou 1046 to 771, Spring and Autumn 770 to 475, Warring States 475 to 221 BC (early dates rounded). A piece of wood in a grave: the tree was cut in 800 BC.",
+      "a": "29 years",
+      "no": {
+       "246 years": "counts-wrong-way",
+       "325 years": "border-missed"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Shang 1600 to 1046, Western Zhou 1046 to 771, Spring and Autumn 770 to 475, Warring States 475 to 221 BC (early dates rounded). A piece of wood in a grave: the tree was cut in 480 BC.",
+      "a": "5 years",
+      "no": {
+       "290 years": "counts-wrong-way",
+       "259 years": "border-missed"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Shang 1600 to 1046, Western Zhou 1046 to 771, Spring and Autumn 770 to 475, Warring States 475 to 221 BC (early dates rounded). A tale is set in 1100 BC. It was written down 60 years later.",
+      "a": "Western Zhou",
+      "no": {
+       "Shang": "counts-wrong-way",
+       "Spring and Autumn": "border-missed"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A tale is set in 400 BC. It was written down 150 years later. Qin unites the states in 221 BC.",
+      "a": "29 years before",
+      "no": {
+       "329 years before": "counts-wrong-way",
+       "29 years after": "counts-wrong-way"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Fu Hao was buried about 1200 BC. Her tomb was found in 1976 AD.",
+      "a": "about 3,176 years",
+      "no": {
+       "about 776 years": "counts-wrong-way",
+       "about 2,176 years": "border-missed"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The battle of Muye: about 1046 BC. Qin unites the states: 221 BC.",
+      "a": "about 825",
+      "no": {
+       "about 1,267": "counts-wrong-way",
+       "about 925": "border-missed"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Confucius: born 551 BC, died 479 BC, by tradition.",
+      "a": "about 72",
+      "no": {
+       "about 172": "counts-wrong-way",
+       "about 62": "border-missed"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The oldest carved bones: about 1250 BC. Sima Qian writes on Shang about 100 BC.",
+      "a": "about 1,150 years",
+      "no": {
+       "about 1,350 years": "counts-wrong-way",
+       "about 150 years": "border-missed"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The western capital falls in 771 BC. The last Zhou king falls in 256 BC.",
+      "a": "about 515 years",
+      "no": {
+       "about 1,027 years": "counts-wrong-way",
+       "about 615 years": "border-missed"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The first bone was recognized in 1899 AD. It had been carved about 1200 BC.",
+      "a": "about 3,100 years",
+      "no": {
+       "about 700 years": "counts-wrong-way",
+       "about 1,900 years": "border-missed"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Shang: about 1600 to 1046 BC. Zhou: 1046 to 256 BC.",
+      "a": "Zhou, by about 236 years",
+      "no": {
+       "Shang, by about 554 years": "counts-wrong-way",
+       "Zhou, by about 790 years": "border-missed"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Three dates: 1200 BC, the bones of Anyang; 1046 BC, the battle of Muye; 479 BC, Confucius dies.",
+      "a": "1200 BC",
+      "no": {
+       "479 BC": "counts-wrong-way",
+       "1046 BC": "border-missed"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Three dates: 771 BC, the western capital falls; 221 BC, Qin unites the states; 841 BC, a king is driven out.",
+      "a": "841 BC",
+      "no": {
+       "221 BC": "counts-wrong-way",
+       "771 BC": "border-missed"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Three dates: 256 BC, the last Zhou king; 475 BC, about the start of the great wars; 551 BC, Confucius is born.",
+      "a": "475 BC",
+      "no": {
+       "551 BC": "counts-wrong-way",
+       "256 BC": "border-missed"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Three dates: 1046 BC, the battle of Muye; 1250 BC, the first carved bones; 1050 BC, the last Shang kings.",
+      "a": "1250 BC",
+      "no": {
+       "1046 BC": "counts-wrong-way",
+       "1050 BC": "border-missed"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Three dates: 300 BC, crossbows; 700 BC, the court at Luoyang; 900 BC, texts cast in bronze.",
+      "a": "300 BC",
+      "no": {
+       "900 BC": "counts-wrong-way",
+       "700 BC": "border-missed"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "King Wu of Zhou wins about 1046 BC. A century BC has the years 1100 to 1001 for the eleventh.",
+      "a": "the eleventh century BC",
+      "no": {
+       "the tenth century BC": "border-missed",
+       "the twelfth century BC": "counts-wrong-way"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Mencius lived in the fourth century BC.",
+      "a": "340 BC",
+      "no": {
+       "440 BC": "border-missed",
+       "240 BC": "counts-wrong-way"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The year is 500 BC. Fifty years pass.",
+      "a": "450 BC",
+      "no": {
+       "550 BC": "counts-wrong-way",
+       "50 BC": "border-missed"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The year is 10 BC. Thirty years pass. There is no year 0.",
+      "a": "21 AD",
+      "no": {
+       "20 AD": "border-missed",
+       "40 BC": "counts-wrong-way"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A page says: “Confucius lived in the Warring States, 475 to 221 BC.” He died in 479.",
+      "a": "He died before they began.",
+      "no": {
+       "He was born after they ended.": "counts-wrong-way",
+       "He lived through half of them.": "border-missed"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Some scholars let the wars begin in 481 BC, some in 475, some in 453 or 403.",
+      "a": "They choose different events as the start.",
+      "no": {
+       "They cannot count backward.": "counts-wrong-way",
+       "Each found another war.": "border-missed"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-question-on-a-bone",
+   "can": "bone",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "rain for the millet",
+      "out": "it did not rain"
+     },
+     {
+      "m": "a toothache of the king",
+      "out": "it got better, says the bone"
+     },
+     {
+      "m": "a campaign of Lady Fu Hao",
+      "out": "she came back"
+     },
+     {
+      "m": "the birth of a child",
+      "out": "the bone tells what the king had said, and what came"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "you make a record like the ones from Anyang, on paper; the matter: {m}",
+   "ask": "cut a piece of paper in the shape of a shoulder blade or a turtle shell; draw, do not burn anything | write in short lines: the day, who asks, the question; ask it twice, once as yes and once as no: “It will ...”, “It will not ...” | draw a crack and let the king say what he sees in it | leave a line free for what really happened, and fill it in: {out} | now be a scholar three thousand years later who has only this piece: what do you know for certain, what do you guess, what can you not know at all? | write one thing that a village of that time would have asked and that no bone tells",
+   "watch": [
+    {
+     "see": "the king is always right on your bone",
+     "means": "who had it carved?",
+     "next": "think why few mistakes stand there"
+    },
+    {
+     "see": "the scholar knows too much",
+     "means": "cross out what stands on the piece nowhere",
+     "next": "begin each line with: the bone says, or: I think"
+    },
+    {
+     "see": "the village is missing",
+     "means": "the bones come from the court",
+     "next": "write what remains of people who did not write: tools, graves, floors"
+    },
+    {
+     "see": "you want to do it with fire and a real bone",
+     "means": "not needed, and dangerous",
+     "next": "paper and pencil show the thought"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "heaven-has-spoken",
+   "can": "heaven",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "before the beaten people of the old capital",
+      "ans": "an old scribe of the Shang answers, politely, in a low voice"
+     },
+     {
+      "who": "before your own relatives, who all want land",
+      "ans": "a cousin asks: and if we rule badly?"
+     },
+     {
+      "who": "two hundred years later, before a king who does not listen",
+      "ans": "the king answers: Heaven is on my side, for I am on the throne"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "after the battle of about 1046 BC; you speak {who}",
+   "ask": "the winners say: Heaven has taken the right to rule from the last king, for he was bad, and has given it to us | write a speech of six sentences for the winners | write the answer: {ans} | now ask as a historian: who wrote down that the last king was so bad, and when? | the claim helped the winners; how could it one day be turned against them? | write what is better in it than “we are stronger,” and what is still not proved by it",
+   "watch": [
+    {
+     "see": "the beaten king is simply bad",
+     "means": "so the winners told it",
+     "next": "let the scribe name one good thing"
+    },
+    {
+     "see": "the claim proves itself: who wins has Heaven's favor",
+     "means": "then each winner is right",
+     "next": "ask: could one lose and still have it?"
+    },
+    {
+     "see": "you find it was all a trick",
+     "means": "many may have believed it",
+     "next": "write a sentence for one who truly does"
+    },
+    {
+     "see": "the speech speaks of all China",
+     "means": "they ruled a part of the north",
+     "next": "name the river or the city"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "whether there was a xia": "open; told as argued about",
+  "what makes a civilization": "ancient-civilization-characteristics",
+  "confucius and daoism": "philosophy pages",
+  "human sacrifice": "named once in plain words, no details"
+ },
+ "sources": [
+  "https://afe.easia.columbia.edu/timelines/china_timeline.htm",
+  "https://afe.easia.columbia.edu/special/china_4000bce_bronze.htm",
+  "https://en.wikipedia.org/wiki/Oracle_bone",
+  "https://en.wikipedia.org/wiki/Fu_Hao",
+  "https://en.wikipedia.org/wiki/Western_Zhou",
+  "https://en.wikipedia.org/wiki/Sanxingdui",
+  "https://en.wikipedia.org/wiki/Warring_States_period",
+  "https://en.wikipedia.org/wiki/Mandate_of_Heaven",
+  "https://plato.stanford.edu/entries/confucius/"
+ ],
+ "lines": {
+  "age.r1": "questions to the ancestors were carved on shells at the court of Anyang",
+  "age.r2": "Anyang was the last capital of these kings",
+  "age.r3": "she was a wife of king Wu Ding, about 1200 BC",
+  "age.r4": "so the court asked about rain, war and toothache",
+  "age.r5": "the bones ask and sometimes give the outcome",
+  "age.r6": "the king spoke to Di through his ancestors",
+  "age.r7": "from about 1250 BC on",
+  "age.r8": "such burials were found in the royal graves of Anyang",
+  "age.r9": "those books were written under those who beat him",
+  "age.r10": "several centers stood side by side about 1200 BC",
+  "age.r11": "the battle of about 1046 BC ended the house before",
+  "age.r12": "with this the new house explained its victory",
+  "age.r13": "relatives and allies held the wide new land for him",
+  "age.r14": "he stands at the beginning of the new house",
+  "age.r15": "long texts in bronze tell of gifts from strong kings",
+  "age.r16": "later the court had to leave it",
+  "age.r17": "the king is strong, his lords follow him",
+  "age.r18": "that was in 841 BC, still in the western capital",
+  "age.r19": "the last day of this time",
+  "age.r20": "the oldest of them are placed in this time",
+  "age.r21": "after 771 BC the kings lost their power",
+  "age.r22": "by tradition he lived from 551 to 479 BC",
+  "age.r23": "the Warring States, until 221 BC",
+  "age.r24": "iron spread widely in the last centuries of this time",
+  "age.r25": "the title no longer belongs to one alone",
+  "age.r26": "so many states, so many ears for new ideas",
+  "age.r27": "the lands have become powers of their own",
+  "age.r28": "mass armies and crossbows belong to the late wars",
+  "age.r29": "Mencius lived in the fourth century BC",
+  "age.r30": "the last king of the line had little left but his name",
+  "age": "into which time does this belong?",
+  "age.s": "Shang, about 1600 to 1050 BC",
+  "age.w": "Western Zhou, about 1046 to 771 BC",
+  "age.e": "Eastern Zhou, 770 to 256 BC",
+  "tr.r1": "bone and carving are more than 3,000 years old",
+  "tr.r2": "it lay closed from about 1200 BC until 1976",
+  "tr.r3": "it was cast then",
+  "tr.r4": "they still lie as they were laid",
+  "tr.r5": "the floor itself is left",
+  "tr.r6": "the Li gui vessel was cast shortly after the battle",
+  "tr.r7": "waste of the smiths of that time",
+  "tr.r8": "unread, it is still from the court",
+  "tr.r9": "nobody touched them for three thousand years",
+  "tr.r10": "the order or question was carved in her lifetime",
+  "tr.r11": "the tale stands in books from many centuries afterward",
+  "tr.r12": "a tale from the pens of later writers, to show how bad he was",
+  "tr.r13": "a thousand years later; the bones have shown that it is right in much",
+  "tr.r14": "The tale is a later story of origins, written down about 100 BC.",
+  "tr.r15": "The tale is a later story, told for its wise fisherman.",
+  "tr.r16": "a founder of legend, first named in books of the later wars",
+  "tr.r17": "nobody had written it down as he spoke",
+  "tr.r18": "The tale is a later story, written down about a thousand years after this king.",
+  "tr.r19": "The vase is a later picture, made more than two thousand years after his life.",
+  "tr.r20": "The tale comes from a much later book, and no text of the Xia is known.",
+  "tr.r21": "reckoned from bronze texts and the sky; others give other years",
+  "tr.r22": "concluded from finds in many places",
+  "tr.r23": "the place is real, the name is a guess",
+  "tr.r24": "a conclusion; older long texts have not been found",
+  "tr.r25": "put together from the bones and the names on her vessels",
+  "tr.r26": "a pattern that somebody counted out from thousands of bones",
+  "tr.r27": "an explanation of what the claim was good for",
+  "tr.r28": "from the things to their use",
+  "tr.r29": "several causes are weighed",
+  "tr.r30": "a count of what research has reached",
+  "tr": "what is this, for our knowledge of Shang and early Zhou?",
+  "tr.t": "a trace from the time itself",
+  "tr.l": "a story told much later",
+  "tr.m": "a conclusion of scholars today",
+  "year.i1": "which time is that?",
+  "year.i1.why": "1200 lies between 1600 and 1046.",
+  "year.i2": "how long was it until the end of that period?",
+  "year.i2.why": "The year falls into Western Zhou, which ends in 771: 900 - 771 = 129.",
+  "year.i3": "in which time was it written?",
+  "year.i3.why": "100 years after 551 BC is 451 BC.",
+  "year.i4": "How far is the vessel from his death?",
+  "year.i4.why": "Toward our era the numbers get smaller, and 479 minus 300 is 179.",
+  "year.i5": "how long was it until the end of that period?",
+  "year.i5.why": "The year falls into Shang, which ends in 1046: 1500 - 1046 = 454.",
+  "year.i6": "How long after the end of Western Zhou was it written down?",
+  "year.i6.why": "Three hundred years after 1000 BC is 700 BC, and 771 minus 700 is 71.",
+  "year.i7": "which time is that?",
+  "year.i7.why": "700 lies between 770 and 475.",
+  "year.i8": "How old is the vessel when Qin unites the states?",
+  "year.i8.why": "Both years are BC, so 260 minus 221 gives 39.",
+  "year.i9": "how long was it until the end of that period?",
+  "year.i9.why": "The year falls into Western Zhou, which ends in 771: 800 - 771 = 29.",
+  "year.i10": "how long was it until the end of that period?",
+  "year.i10.why": "The year falls into Spring and Autumn, which ends in 475: 480 - 475 = 5.",
+  "year.i11": "in which time was it written?",
+  "year.i11.why": "60 years after 1100 BC is 1040 BC.",
+  "year.i12": "When was it written down, counted from the year of Qin?",
+  "year.i12.why": "A hundred and fifty years after 400 BC is 250 BC, and 250 minus 221 is 29.",
+  "year.i13": "how long did it lie closed?",
+  "year.i13.why": "1200 years to our era and 1976 after it. (There was no year 0, so it is one less; for “about” that does not matter.)",
+  "year.i14": "how many years lie between?",
+  "year.i14.why": "Both are BC, so take the smaller from the larger: 1046 - 221 = 825.",
+  "year.i15": "how old did he become?",
+  "year.i15.why": "551 - 479 = 72, or 71 if his birthday had not yet come.",
+  "year.i16": "how much later did he write?",
+  "year.i16.why": "1250 - 100 = 1150. So he is no witness, but he had old lists.",
+  "year.i17": "how long did the eastern time last?",
+  "year.i17.why": "771 - 256 = 515. That is longer than the western time of about 275 years.",
+  "year.i18": "how old was it then?",
+  "year.i18.why": "1200 + 1899 is about 3100.",
+  "year.i19": "which lasted longer, and by how much?",
+  "year.i19.why": "Shang 554, Zhou 790 years: 790 - 554 = 236.",
+  "year.i20": "which is the earliest?",
+  "year.i20.why": "Before our era the larger number is the earlier one.",
+  "year.i21": "which is the earliest?",
+  "year.i21.why": "Before our era the larger number is the earlier one.",
+  "year.i22": "Which lies in the middle?",
+  "year.i22.why": "In order of time they are 551, 475 and 256 BC.",
+  "year.i23": "which is the earliest?",
+  "year.i23.why": "Before our era the larger number is the earlier one.",
+  "year.i24": "Which is the latest?",
+  "year.i24.why": "Before our era the smaller number is the later year.",
+  "year.i25": "in which century did he win?",
+  "year.i25.why": "1046 lies between 1100 and 1001",
+  "year.i26": "which year fits?",
+  "year.i26.why": "the fourth century BC runs from 400 to 301",
+  "year.i27": "which year is it now?",
+  "year.i27.why": "toward our era the numbers get smaller",
+  "year.i28": "which year is it now?",
+  "year.i28.why": "after 1 BC comes 1 AD at once, so one more is added",
+  "year.i29": "what is wrong?",
+  "year.i29.why": "479 is earlier than 475; he belongs to the Spring and Autumn period",
+  "year.i30": "why do they differ?",
+  "year.i30.why": "people in those years did not know that a period began; borders of periods are set later"
+ }
+}

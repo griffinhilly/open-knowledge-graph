@@ -1,0 +1,175 @@
+{
+ "title": "Greek and Roman gods",
+ "intro": "You are learning what happened to gods when peoples met, and how Greek and Roman partners differ.",
+ "errors": {
+  "picks-became-e": {
+   "means": "Two peoples are named, so it may have looked like two gods made equal.",
+   "next": "Ask whether there were two gods there before the meeting."
+  },
+  "picks-became-t": {
+   "means": "A journey or a distance is mentioned, so it may have looked like a god fetched from abroad.",
+   "next": "Ask whether this god had a home elsewhere before, and now has one here too."
+  },
+  "picks-became-o": {
+   "means": "The name is unfamiliar, so it may have seemed that nobody matches this god with another.",
+   "next": "Ask whether another people’s god is named at all."
+  },
+  "picks-side-g": {
+   "means": "The tales are mostly known from Greece, so it may have seemed Greek.",
+   "next": "Ask whether a Greek town, poem or custom is named."
+  },
+  "picks-side-r": {
+   "means": "The name sounds Latin, so it may have seemed Roman.",
+   "next": "Ask whether one would have seen this in Rome, and only there."
+  },
+  "picks-side-b": {
+   "means": "You may have met it on one side first.",
+   "next": "Ask whether you can say the sentence with both names."
+  }
+ },
+ "tasks": {
+  "what-became-of-the-god": {
+   "title": "What became of the god?",
+   "about": "This checks that you can tell whether a god was matched, fetched or left alone."
+  },
+  "greek-roman-or-both": {
+   "title": "Greek, Roman or both?",
+   "about": "This checks that you can say which side a custom or tale belongs to."
+  },
+  "same-god-new-name": {
+   "title": "Same god, new name?",
+   "materials": "paper and pencil",
+   "setup": "The pair:\n{p}\nWith the Greeks:\n{g}\nWith the Romans:\n{r}",
+   "say": "Write down what both share, and what only one of them has.\nSomebody says, “The Romans just took the Greek gods and changed the names.” Answer in three sentences.\nSay what use it was to call both the same. Think of trade, travel and war.\nSay who might have been against it, and why.\nFind a thing with the same name in two countries that is not quite the same.",
+   "watch": [
+    {
+     "see": "If you say “stolen” or “copied”:",
+     "means": "That is partly right for tales and statues.",
+     "next": "Name something that Rome had before."
+    },
+    {
+     "see": "If you say “exactly the same”:",
+     "means": "Then the differences need a reason.",
+     "next": "Ask what somebody in each city would ask this god for."
+    },
+    {
+     "see": "If you say “quite different”:",
+     "means": "Then nobody would have confused them.",
+     "next": "Name what they share."
+    }
+   ],
+   "values": {
+    "Ares and Mars": "Ares and Mars.",
+    "in the Iliad he stands for the rage of battle; even his father cannot bear him": "In the Iliad he stands for the rage of battle; even his father cannot bear him.",
+    "a month bears his name; he is called father; he guards the fields": "A month bears his name; he is called father; he guards the fields.",
+    "Hestia and Vesta": "Hestia and Vesta.",
+    "she has the hearth of each house; few tales tell of her": "She has the hearth of each house; few tales tell of her.",
+    "six women guard her fire for the whole state; if it goes out, the city is afraid": "Six women guard her fire for the whole state; if it goes out, the city is afraid.",
+    "Hermes and Mercury": "Hermes and Mercury.",
+    "a thief in his cradle, a messenger, a guide of the dead": "A thief in his cradle, a messenger, a guide of the dead.",
+    "his name has to do with goods; the merchants of Rome have a feast for him": "His name has to do with goods; the merchants of Rome have a feast for him."
+   }
+  },
+  "two-towns-one-feast": {
+   "title": "Two towns, one feast",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The first town:\n{a}\nThe second town:\n{b}",
+   "say": "The two towns become one. Write the feast after one year, ten and a hundred.\nUse all three ways once: said to be the same, taken over, left alone.\nSay who decides. One person gains by it, and one loses something.\nWrite what a child of today answers to “Why do you do this?”\nPut what has been forgotten in a museum, with a label.",
+   "watch": [
+    {
+     "see": "If all are happy with it:",
+     "means": "Perhaps, but seldom all.",
+     "next": "Let an old person miss something."
+    },
+    {
+     "see": "If one town swallows the other:",
+     "means": "That happened too.",
+     "next": "Write what lives on in secret."
+    },
+    {
+     "see": "If you use a real religion:",
+     "means": "People hold it dear.",
+     "next": "Stay with the invented towns."
+    }
+   ],
+   "values": {
+    "in Upper Town lanterns are carried to the river in November, in silence": "In Upper Town lanterns are carried to the river in November, in silence.",
+    "in Lower Town pots are beaten in November to drive the fog away": "In Lower Town pots are beaten in November to drive the fog away.",
+    "the island people thank the first fish of the year": "The island people thank the first fish of the year.",
+    "the mountain people thank the last apple of the year": "The mountain people thank the last apple of the year.",
+    "the old city honors a stone at the gate": "The old city honors a stone at the gate.",
+    "the new settlers honor a tree in the square": "The new settlers honor a tree in the square."
+   }
+  }
+ },
+ "lines": {
+  "became": "What happens to the god here? Tap one. Then tap the check mark.",
+  "became.e": "Two names, and people say: that is one and the same.",
+  "became.t": "He or she comes from outside and gets a place of worship.",
+  "became.o": "Nobody compares this god with a foreign one here, and nobody fetches the god from abroad.",
+  "became.w1": "He finds his own god in the foreign one.",
+  "became.w2": "The two goddesses are named together as one.",
+  "became.w3": "He gets the name of the Roman sky god.",
+  "became.w4": "He puts a Roman name in place of a foreign one.",
+  "became.w5": "Two names for one god.",
+  "became.w6": "He sets the two makers side by side as one.",
+  "became.w7": "He translates the gods like words.",
+  "became.w8": "He says that the two are the same.",
+  "became.w9": "Hera and Juno are treated as one.",
+  "became.w10": "He thinks that behind the names there is one god.",
+  "became.w11": "He came from Greece and got a temple in Rome.",
+  "became.w12": "She is fetched and given a home.",
+  "became.w13": "The god came with his Greek name.",
+  "became.w14": "She has been worshipped far from Egypt.",
+  "became.w15": "The goddess from the north has a festival in Athens.",
+  "became.w16": "He came from Egypt and was worshipped elsewhere.",
+  "became.w17": "A Gallic goddess has followers in Rome.",
+  "became.w18": "A Greek hero is worshipped in Rome.",
+  "became.w19": "Castor and Pollux have come from the Greeks.",
+  "became.w20": "The name came from far away, and he was worshipped there.",
+  "became.w21": "He is a Roman god, and nobody compares him with a foreign one here.",
+  "became.w22": "He is a Roman god of boundary stones. Nobody matches him with a foreign god here.",
+  "became.w23": "They are gods of the Roman house, and no foreign god is named beside them.",
+  "became.w24": "He is a Roman god for one danger. No foreign god comes into it.",
+  "became.w25": "House gods of the Romans.",
+  "became.w26": "It is a Roman idea, and no god from elsewhere comes into it.",
+  "became.w27": "She is a Roman goddess, and nobody matches her with another here.",
+  "became.w28": "He is an old god of Rome, and nobody compares him here.",
+  "became.w29": "No other people is named.",
+  "became.w30": "It is a custom of Rome, and no foreign god comes into it.",
+  "side": "To which side does this belong? Tap one. Then tap the check mark.",
+  "side.g": "A place, a poem or a festival of the Greeks.",
+  "side.r": "A place, an office or a feast of the Romans.",
+  "side.b": "It is told of the Greek god and of the Roman partner.",
+  "side.w1": "So Zeus speaks to Ares in the Iliad.",
+  "side.w2": "The games belong to Zeus.",
+  "side.w3": "It is told of Athena and Athens.",
+  "side.w4": "It is the oracle of Apollo in Greece.",
+  "side.w5": "In Athens the plays belonged to Dionysus.",
+  "side.w6": "The secret festival was held near Athens.",
+  "side.w7": "The Hymn to Hermes is Greek.",
+  "side.w8": "A custom in honor of Artemis.",
+  "side.w9": "Athena does so in Homer’s poem.",
+  "side.w10": "It showed Zeus.",
+  "side.w11": "March belongs to Mars.",
+  "side.w12": "A triumph ended at Jupiter’s temple.",
+  "side.w13": "They are the Vestals.",
+  "side.w14": "Jupiter, Juno and Minerva on the Capitol.",
+  "side.w15": "It is told of Juno’s geese on the Capitol.",
+  "side.w16": "The Saturnalia in Rome.",
+  "side.w17": "So Caesar said of Venus.",
+  "side.w18": "So the Romans saw Mars.",
+  "side.w19": "A feast of Vulcan in Rome.",
+  "side.w20": "A feast of Mercury in Rome.",
+  "side.w21": "One can say so of Zeus and of Jupiter.",
+  "side.w22": "Poseidon and Neptune both have the trident.",
+  "side.w23": "Hermes and Mercury are shown so.",
+  "side.w24": "It is told of Hephaestus and of Vulcan.",
+  "side.w25": "It is told of Demeter and of Ceres.",
+  "side.w26": "Artemis and Diana.",
+  "side.w27": "Aphrodite with Eros, Venus with Cupid.",
+  "side.w28": "One tells it of Athena, and later of Minerva too.",
+  "side.w29": "Hestia and Vesta.",
+  "side.w30": "Dionysus and Bacchus."
+ }
+}

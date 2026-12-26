@@ -20,61 +20,86 @@ status: validated
 # Midpoint Formula
 
 ## Core Idea
-The midpoint of a segment is the point that divides it into two equal parts. Given endpoints (x1, y1) and (x2, y2), the midpoint is ((x1+x2)/2, (y1+y2)/2). This is simply the average of the coordinates. The midpoint formula connects geometric bisection to algebraic averaging and is essential for coordinate geometry proofs.
+The **midpoint** is the point in the middle of a segment, equally far from both ends.
+Take the mean of the x-values and the mean of the y-values.
+As a rule: M = ((x₁ + x₂)/2, (y₁ + y₂)/2).
+For example, the midpoint of (2, 3) and (8, 11) is (5, 7).
 
 ## How It's Best Learned
-Derive it intuitively: the midpoint is the "average location" of the two endpoints. Start on a number line (midpoint of 3 and 7 is 5), then extend to two dimensions. Practice both finding midpoints and finding missing endpoints given one endpoint and the midpoint.
+1. On a number line, find the middle of 2 and 8. It is 5, their mean.
+2. Do the same for the up values 3 and 11. The mean is 7.
+3. Put both together: (5, 7). Draw the segment and check with a ruler.
+4. Try one with negative numbers. The midpoint of (−4, 1) and (6, 5) is (1, 3).
+5. Go backward from A(1, 2) and M(4, 6). The step is 3 right and 4 up. Take it once more: B is (7, 10).
+6. Compare with the length. It uses differences, squares and a root.
+
+If you are stuck, write the two x-values side by side, then the two y-values.
 
 ## Common Misconceptions
-- Subtracting coordinates instead of averaging them.
-- Confusing the midpoint formula with the distance formula.
-- When asked to find an endpoint given the midpoint and other endpoint, students often just apply the midpoint formula directly rather than solving for the unknown.
+- “(8 − 2)/2 = 3, so x = 3.” That is half the way. Begin at 2: 2 + 3 = 5.
+- “The midpoint uses (2 + 3)/2 and (8 + 11)/2.” x goes with x, and y goes with y.
+- “With A(1, 2) and M(4, 6), B is (2.5, 4).” M is the middle already, so B is (7, 10).
+- “The midpoint is 6.” A point needs two numbers.
 
 ## Questions
 
 ```yaml
-- question: "One endpoint of a segment is (-3, 7) and the midpoint is (2, 1). What are the coordinates of the other endpoint?"
+- question: "What is the midpoint of (−4, 1) and (6, 5)?"
   type: multiple-choice
   options:
-    - "(-0.5, 4) — the midpoint of the given endpoint and midpoint"
-    - "(7, -5) — solving the midpoint equation for the unknown endpoint"
-    - "(5, -6) — subtracting the known endpoint from the midpoint"
-    - "(-1, 4) — averaging the given endpoint and midpoint coordinates"
+    - "(5, 2)"
+    - "(1, 3)"
+    - "(2, 6)"
+    - "(10, 4)"
   answer: 1
-  explanation: "Set up the midpoint equation: 2 = (-3 + x₂)/2, so -3 + x₂ = 4, giving x₂ = 7. Then 1 = (7 + y₂)/2, so 7 + y₂ = 2, giving y₂ = -5. Answer: (7, -5). The most common error is applying the midpoint formula again to the known endpoint and the midpoint — that gives the midpoint of a different segment entirely. The reverse problem requires setting up and solving an equation, not directly applying the formula."
+  explanation: "(−4 + 6)/2 = 1 and (1 + 5)/2 = 3. The pair (5, 2) is half the step, (2, 6) is not halved, and (10, 4) is the whole step."
 
-- question: "What is the midpoint of the segment with endpoints (4, -6) and (-2, 8)?"
+- question: "A is (1, 2) and the midpoint of AB is (4, 6). Where is B?"
   type: multiple-choice
   options:
-    - "(6, 2) — subtracting the coordinates instead of averaging"
-    - "(2, 2) — averaging only the x-coordinates"
-    - "(1, 1) — averaging both coordinate pairs correctly"
-    - "(1, 7) — correct x, but adding instead of averaging the y-coordinates"
+    - "(2.5, 4)"
+    - "(3, 4)"
+    - "(7, 10)"
+    - "(5, 8)"
   answer: 2
-  explanation: "Midpoint = ((4 + (-2))/2, (-6 + 8)/2) = (2/2, 2/2) = (1, 1). Each coordinate is computed independently by averaging: the x-midpoint is the average of the x-coordinates, and the y-midpoint is the average of the y-coordinates. Option A (subtracting) is the classic error — midpoint uses addition followed by division by 2, not subtraction."
+  explanation: "From A to the middle is 3 right and 4 up. The same again gives (7, 10). The point (2.5, 4) is halfway between A and the middle."
 
-- question: "The midpoint formula works by averaging the x-coordinates and averaging the y-coordinates independently — there is no interaction between the two dimensions."
-  type: true-false
-  answer: true
-  explanation: "This is exactly right. The midpoint of (x₁, y₁) and (x₂, y₂) is ((x₁+x₂)/2, (y₁+y₂)/2). The x-calculation involves only x-coordinates, and the y-calculation involves only y-coordinates — just like finding the midpoint on a number line, applied twice. This independence is what makes the formula easy to remember and apply: it is just averaging, done separately for each coordinate."
-
-- question: "To find a missing endpoint when given one endpoint and the midpoint, you apply the midpoint formula to the known endpoint and the midpoint."
+- question: "A segment with whole-number ends always has a midpoint with whole numbers."
   type: true-false
   answer: false
-  explanation: "This is the most common error in 'reverse midpoint' problems. If you apply the midpoint formula to the known endpoint and the midpoint, you get the midpoint of a different (shorter) segment — not the missing endpoint. Instead, set up the midpoint equation with the unknown: M_x = (x₁ + x₂)/2, substitute the known values, and solve algebraically for the unknown coordinate. For example, if midpoint is (5, 3) and one endpoint is (2, 1): 5 = (2 + x₂)/2 → x₂ = 8, not 3.5."
+  explanation: "The ends (1, 2) and (4, 9) have the midpoint (2.5, 5.5)."
 
-- question: "A student finds the midpoint of (2, 8) and (6, 4) by computing (2+8)/2 = 5 and (6+4)/2 = 5, getting (5, 5). What error did they make, and what is the correct midpoint?"
+- question: "It does not matter which end you call A. The midpoint is the same."
+  type: true-false
+  answer: true
+  explanation: "2 + 8 = 8 + 2, since a sum does not depend on the order."
+
+- question: "For A(3, 8) and B(7, 2) a student writes (5.5, 4.5). What did the student do, and what is right?"
   type: short-answer
-  answer: "The student mixed up the coordinates — they averaged the x-coordinate of one point with the y-coordinate of the other, and vice versa. The correct calculation pairs coordinates by dimension: average the x-coordinates (2 and 6) to get (2+6)/2 = 4, and average the y-coordinates (8 and 4) to get (8+4)/2 = 6. The correct midpoint is (4, 6)."
-  explanation: "The midpoint formula requires keeping x-coordinates together and y-coordinates together. The student computed (x₁+y₁)/2 and (x₂+y₂)/2 instead of (x₁+x₂)/2 and (y₁+y₂)/2 — a coordinate-mixing error. Staying organized by writing the formula first and substituting carefully prevents this. The answer (5,5) happens to look plausible since both coordinates are equal, which is why catching this error requires checking the setup, not just the arithmetic."
+  answer: "The student added x and y of the same point: (3 + 8)/2 and (7 + 2)/2. Right is (3 + 7)/2 = 5 and (8 + 2)/2 = 5, so (5, 5)."
+  explanation: "x goes with x, and y goes with y."
 ```
 
 ## Explainer
 
-You already know how to locate points on a coordinate plane and measure the distance between them. The midpoint formula asks a simpler question: not how far apart are two points, but where is the exact center between them?
+A road has a mark at 40 miles and another at 112 miles. Where is the middle? Take the mean, which means add the two and halve: (40 + 112)/2 = 76.
 
-Start on a number line. If one end of a segment is at 3 and the other is at 7, the midpoint is at 5 — the average: (3 + 7)/2 = 5. This makes intuitive sense because averaging balances two values symmetrically. The midpoint sits equally far from both endpoints because the average splits the gap in half. If one endpoint shifts closer to zero, the average shifts in the same direction — the midpoint tracks faithfully between them.
+Why does this work? The way between the marks is 72 miles, and half of it is 36. Start at 40 and add 36, and you reach 76. The start plus half the difference gives the same as the mean. Note that 36 alone is not the middle. It is only the step.
 
-The two-dimensional formula is nothing more than this idea applied to each coordinate independently. The midpoint of (x₁, y₁) and (x₂, y₂) is ((x₁ + x₂)/2, (y₁ + y₂)/2). You average the x-coordinates to find the horizontal center, and average the y-coordinates to find the vertical center. There is no interaction between x and y — each dimension is handled separately, exactly like the number-line case. This is why the formula is easy to remember: it's just averaging, done twice.
+On a coordinate plane you do this twice, once across and once up. The point in the middle of a segment is its **midpoint**. The x-value is the mean of the two x-values. The y-value is the mean of the two y-values.
 
-A common extension is finding a missing endpoint. If you know one endpoint and the midpoint, set up the equation: M_x = (x₁ + x₂)/2 and solve for x₂. For example, if the midpoint is (5, 3) and one endpoint is (2, 1): 5 = (2 + x₂)/2 gives x₂ = 8, and 3 = (1 + y₂)/2 gives y₂ = 5. This "reverse midpoint" problem appears often in coordinate proofs — for instance, proving that the diagonals of a parallelogram bisect each other requires showing that both diagonals share the same midpoint, which you check by applying the formula to each diagonal and comparing.
+Here is a worked example. The ends are A(−5, 2) and B(3, 8).
+
+Find the x-value:
+(−5 + 3)/2 = −1
+Find the y-value:
+(2 + 8)/2 = 5
+So the midpoint M is (−1, 5).
+
+Check it. From A to M you go 4 right and 3 up. From M to B you go 4 right and 3 up. The two steps match.
+
+The answer may have halves. The midpoint of (1, 2) and (4, 9) is (2.5, 5.5). Do not round it.
+
+Keep two questions apart. The middle uses sums and then halves them, and its answer is a point with two numbers. The length uses differences, squares and a root, and its answer is one number.
+
+You can also work backward. One end is (2, 1) and the middle is (5, 4). Where is the other end? From the end to the middle you go 3 right and 3 up. Do that step once more from the middle, and you reach (8, 7). Check it: (2 + 8) ÷ 2 = 5 and (1 + 7) ÷ 2 = 4.

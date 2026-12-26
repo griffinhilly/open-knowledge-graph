@@ -1,0 +1,548 @@
+{
+ "topic": "rotations",
+ "learner": "self",
+ "understand": {
+  "turn": "a rotation turns every point around one center by the same angle in the same direction",
+  "keep": "lengths and angles stay the same; each point keeps its distance from the center",
+  "sign": "a positive angle means counterclockwise, a negative one clockwise; 90° clockwise is the same as 270° counterclockwise",
+  "rules": "around (0, 0): 90° sends (x, y) to (−y, x), 180° to (−x, −y), 270° to (y, −x)",
+  "why": "a quarter turn makes the steps across into steps up and the steps up into steps to the left",
+  "same": "only the center stays in place (unless it is a full turn)"
+ },
+ "can": {
+  "point": {
+   "claim": "produce",
+   "does": "turns a point a quarter or half turn around (0, 0)"
+  },
+  "apart": {
+   "claim": "produce",
+   "does": "keeps turns and reflections in a diagonal apart"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "turns clockwise and around other centers, finds angle and center, finds slips"
+  },
+  "trace": {
+   "claim": "explain",
+   "does": "turns a figure with tracing paper and explains the rule"
+  }
+ },
+ "errors": {
+  "swaps-without-a-sign": {
+   "looks": "swaps the two numbers and changes no sign",
+   "suggests": "that is a reflection in the diagonal, not a turn",
+   "next": "in which quarter must the point land?"
+  },
+  "forgets-the-center": {
+   "looks": "turns around (0, 0) although another center is given",
+   "suggests": "count the steps from the given center",
+   "next": "how many steps across and up from the center?"
+  },
+  "thinks-the-figure-changes": {
+   "looks": "thinks lengths or angles change in a turn",
+   "suggests": "turning moves a figure, it does not stretch it",
+   "next": "what does tracing paper keep?"
+  },
+  "mixes-up-turn-and-reflection": {
+   "looks": "takes a turn for a reflection",
+   "suggests": "a turn keeps the letters going around in the same direction",
+   "next": "read A, B, C around: same direction or not?"
+  },
+  "turns-in-the-other-direction": {
+   "looks": "turns in the other direction",
+   "suggests": "clockwise goes with the hands of a clock, counterclockwise against them",
+   "next": "which way does the hand of a clock go?"
+  },
+  "turns-by-another-angle": {
+   "looks": "turns by too much or too little",
+   "suggests": "a quarter turn is 90°, a half turn 180°, three quarters 270°",
+   "next": "in which quarter should it end?"
+  },
+  "multiplies-where-adding-fits": {
+   "looks": "multiplies parts that must be added",
+   "suggests": "the parts lie beside each other or follow one another",
+   "next": "are the parts put together or repeated?"
+  },
+  "takes-180-for-the-whole-turn": {
+   "looks": "counts with 180° where the whole turn is meant",
+   "suggests": "a full turn has 360°",
+   "next": "how many degrees has a whole circle?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "quarter-and-half-turns",
+   "can": "point",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "movePoint",
+   "items": 8,
+   "params": {
+    "forms": [
+     "quarterTurn",
+     "halfTurn"
+    ]
+   }
+  },
+  {
+   "id": "turn-or-flip",
+   "can": "apart",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "movePoint",
+   "items": 8,
+   "params": {
+    "forms": [
+     "quarterTurn",
+     "halfTurn",
+     "reflectDiagonal"
+    ]
+   }
+  },
+  {
+   "id": "turn-it",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "rot",
+    "items": [
+     {
+      "id": "i1",
+      "show": "(5, 2) is turned 90° clockwise around (0, 0).",
+      "a": "(2, −5)",
+      "no": {
+       "(−2, 5)": "turns-in-the-other-direction",
+       "(2, 5)": "swaps-without-a-sign"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "(−3, 4) is turned 90° clockwise around (0, 0).",
+      "a": "(4, 3)",
+      "no": {
+       "(−4, −3)": "turns-in-the-other-direction",
+       "(4, −3)": "swaps-without-a-sign"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "(6, 1) is turned 270° counterclockwise around (0, 0).",
+      "a": "(1, −6)",
+      "no": {
+       "(−1, 6)": "turns-by-another-angle",
+       "(−6, −1)": "turns-by-another-angle"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "(−2, −7) is turned 180° around (0, 0).",
+      "a": "(2, 7)",
+      "no": {
+       "(−7, −2)": "swaps-without-a-sign",
+       "(2, −7)": "changes-one-sign-only"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "(4, 0) is turned 90° counterclockwise around (0, 0).",
+      "a": "(0, 4)",
+      "no": {
+       "(0, −4)": "turns-in-the-other-direction",
+       "(−4, 0)": "turns-by-another-angle"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "(0, −3) is turned 90° counterclockwise around (0, 0).",
+      "a": "(3, 0)",
+      "no": {
+       "(−3, 0)": "turns-in-the-other-direction",
+       "(0, 3)": "turns-by-another-angle"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "(5, 4) is turned 90° counterclockwise around the center (2, 1).",
+      "a": "(−1, 4)",
+      "no": {
+       "(−4, 5)": "forgets-the-center",
+       "(5, −2)": "turns-in-the-other-direction"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "(6, 2) is turned 180° around the center (4, 5).",
+      "a": "(2, 8)",
+      "no": {
+       "(−6, −2)": "forgets-the-center",
+       "(8, −1)": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "(1, 1) is turned 90° clockwise around the center (1, 4).",
+      "a": "(−2, 4)",
+      "no": {
+       "(4, 4)": "turns-in-the-other-direction",
+       "(1, −1)": "forgets-the-center"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A(3, 1) goes to A′(−1, 3) by a turn around (0, 0).",
+      "a": "90° counterclockwise",
+      "no": {
+       "90° clockwise": "turns-in-the-other-direction",
+       "180°": "turns-by-another-angle"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A(−4, 2) goes to A′(2, 4) by a turn around (0, 0).",
+      "a": "90° clockwise",
+      "no": {
+       "90° counterclockwise": "turns-in-the-other-direction",
+       "180°": "turns-by-another-angle"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A(2, 5) goes to A′(5, 2).",
+      "a": "a reflection in the line y = x",
+      "no": {
+       "a turn of 90°": "swaps-without-a-sign",
+       "a turn of 180°": "mixes-up-turn-and-reflection"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A triangle has the sides 5, 6 and 8. It is turned 70°.",
+      "a": "5, 6 and 8",
+      "no": {
+       "all a little longer": "thinks-the-figure-changes",
+       "it depends on the center": "thinks-the-figure-changes"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "P is 7 cm from the center. It is turned 120°.",
+      "a": "7 cm",
+      "no": {
+       "14 cm": "thinks-the-figure-changes",
+       "0 cm": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You turn a figure 90° counterclockwise three times.",
+      "a": "90° clockwise",
+      "no": {
+       "90° counterclockwise": "turns-in-the-other-direction",
+       "180°": "turns-by-another-angle"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You turn a figure 50° and then 30° the same way, around the same center.",
+      "a": "80°",
+      "no": {
+       "20°": "may-be-guessing",
+       "1,500°": "multiplies-where-adding-fits"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You turn a figure 140° counterclockwise.",
+      "a": "220°",
+      "no": {
+       "140°": "turns-in-the-other-direction",
+       "40°": "takes-180-for-the-whole-turn"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Clockwise or counterclockwise: for one turn it makes no difference.",
+      "a": "180°",
+      "no": {
+       "90°": "turns-in-the-other-direction",
+       "270°": "turns-in-the-other-direction"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A square is turned around its middle.",
+      "a": "90°",
+      "no": {
+       "45°": "turns-by-another-angle",
+       "180°": "turns-by-another-angle"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A regular six-sided figure is turned around its middle.",
+      "a": "60°",
+      "no": {
+       "120°": "turns-by-another-angle",
+       "6°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A rectangle, not a square, is turned around its middle.",
+      "a": "180°",
+      "no": {
+       "90°": "turns-by-another-angle",
+       "360°": "turns-by-another-angle"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The minute hand moves from 12 to 4.",
+      "a": "120° clockwise",
+      "no": {
+       "120° counterclockwise": "turns-in-the-other-direction",
+       "20° clockwise": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A turn of 90° around (0, 0) moves A to A′. O is (0, 0).",
+      "a": "It has a right angle at O and OA = OA′.",
+      "no": {
+       "All its sides are equal.": "thinks-all-sides-are-equal",
+       "It has a right angle at A.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A figure is turned by 90° around a center.",
+      "a": "only the center",
+      "no": {
+       "all points on one line": "mixes-up-turn-and-reflection",
+       "no point at all": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The corners A, B, C of a triangle go around counterclockwise.",
+      "a": "counterclockwise",
+      "no": {
+       "clockwise": "mixes-up-turn-and-reflection",
+       "it depends on the center": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: (3, −5), 90° counterclockwise\nLine 2: (x, y) goes to (−y, x)\nLine 3: so (−5, 3)",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: (4, 1), 90° clockwise\nLine 2: (x, y) goes to (−y, x)\nLine 3: so (−1, 4)",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "turns-in-the-other-direction"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Line 1: (7, 3) around (5, 3), 180°\nLine 2: from the center: 2 right\nLine 3: turned: 2 left\nLine 4: so (−2, 0)",
+      "a": "in line 4",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A(1, 2) goes to A′(5, 2) by a half turn.",
+      "a": "(3, 2)",
+      "no": {
+       "(0, 0)": "forgets-the-center",
+       "(4, 0)": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A(2, 1), B(4, 1). After a turn around (0, 0): A′(−1, 2)",
+      "a": "(−1, 4)",
+      "no": {
+       "(1, 2)": "may-be-guessing",
+       "(−4, −1)": "turns-by-another-angle"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "turn-with-thin-paper",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "(1, 1)",
+      "b": "(5, 1)",
+      "c": "(1, 4)",
+      "d": "90° counterclockwise",
+      "e": "(−1, 1), (−1, 5), (−4, 1)",
+      "r": "(x, y) goes to (−y, x)"
+     },
+     {
+      "a": "(2, 1)",
+      "b": "(6, 2)",
+      "c": "(3, 5)",
+      "d": "90° clockwise",
+      "e": "(1, −2), (2, −6), (5, −3)",
+      "r": "(x, y) goes to (y, −x)"
+     },
+     {
+      "a": "(1, −2)",
+      "b": "(4, −1)",
+      "c": "(2, 3)",
+      "d": "180°",
+      "e": "(−1, 2), (−4, 1), (−2, −3)",
+      "r": "(x, y) goes to (−x, −y)"
+     },
+     {
+      "a": "(−3, 1)",
+      "b": "(−1, 2)",
+      "c": "(−2, 5)",
+      "d": "90° counterclockwise",
+      "e": "(−1, −3), (−2, −1), (−5, −2)",
+      "r": "(x, y) goes to (−y, x)"
+     }
+    ]
+   },
+   "materials": "squared paper, thin paper you can see through, two pencils",
+   "setup": "draw axes and the triangle A{a}, B{b}, C{c}; trace it and the axes on the thin paper",
+   "ask": "guess in which quarter corner A will land after {d} | hold the thin paper with a pencil at (0, 0) and turn it until the axes lie on each other again | read off the three new corners ({e}) | compare old and new numbers: which rule do you see? ({r}) | lay your finger along “across” and “up” of one corner: what became of each step? | now turn around the corner A in place of (0, 0): which point stays? | explain the rule to someone without using the word “rule”",
+   "watch": [
+    {
+     "see": "corner A landed in another quarter",
+     "means": "the turn went the other way",
+     "next": "counterclockwise is against the hands of a clock"
+    },
+    {
+     "see": "the numbers are swapped but a sign is off",
+     "means": "the paper may have slipped at the center",
+     "next": "check one corner: how far is it from (0, 0) before and after?"
+    },
+    {
+     "see": "the paper was flipped over",
+     "means": "that is a reflection",
+     "next": "keep the same side up"
+    },
+    {
+     "see": "the rule fits all three corners",
+     "means": "why must it fit every point?",
+     "next": "what happens to a step to the right in this turn?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "clockwise turns and other centers with fresh numbers": "movePoint turns around (0, 0) by 90° counterclockwise and 180° only",
+  "turns by other angles in coordinates": "later course"
+ },
+ "sources": [
+  "https://mathed.byu.edu (page on geometric rotations and angles)"
+ ],
+ "lines": {
+  "rot.i1": "Where does it land?",
+  "rot.i1.why": "5 across becomes 5 down, 2 up becomes 2 right.",
+  "rot.i2": "Where does it land?",
+  "rot.i2.why": "From the upper left to the upper right quarter.",
+  "rot.i3": "Where does it land?",
+  "rot.i3.why": "270° one way is 90° the other way.",
+  "rot.i4": "Where does it land?",
+  "rot.i4.why": "A half turn leads to the opposite side of the center.",
+  "rot.i5": "Where does it land?",
+  "rot.i5.why": "From the right arm of the axes to the upper one.",
+  "rot.i6": "Where does it land?",
+  "rot.i6.why": "From the lower arm to the right one.",
+  "rot.i7": "Where does it land?",
+  "rot.i7.why": "From the center: 3 right, 3 up. Turned: 3 left, 3 up.",
+  "rot.i8": "Where does it land?",
+  "rot.i8.why": "From the center: 2 right, 3 down. Turned: 2 left, 3 up.",
+  "rot.i9": "Where does it land?",
+  "rot.i9.why": "From the center 3 down. Turned clockwise: 3 left.",
+  "rot.i10": "Which turn is it?",
+  "rot.i10.why": "(x, y) became (−y, x).",
+  "rot.i11": "Which turn is it?",
+  "rot.i11.why": "(x, y) became (y, −x).",
+  "rot.i12": "Which move around or across (0, 0) can it be?",
+  "rot.i12.why": "The numbers were swapped without a new sign. A quarter turn gives (−5, 2) or (5, −2).",
+  "rot.i13": "What are the sides now?",
+  "rot.i13.why": "A turn changes the place only.",
+  "rot.i14": "How far from the center is it now?",
+  "rot.i14.why": "It moves along a circle around the center.",
+  "rot.i15": "Which single turn is the same?",
+  "rot.i15.why": "270° one way is 90° the other way.",
+  "rot.i16": "Which single turn is the same?",
+  "rot.i16.why": "The angles add up.",
+  "rot.i17": "Which clockwise turn ends at the same place?",
+  "rot.i17.why": "360 − 140 = 220.",
+  "rot.i18": "Choose one.",
+  "rot.i18.why": "Half a turn from both sides meets at the same place.",
+  "rot.i19": "What is the smallest turn after which it looks the same?",
+  "rot.i19.why": "360 ÷ 4 = 90.",
+  "rot.i20": "What is the smallest turn after which it looks the same?",
+  "rot.i20.why": "360 ÷ 6 = 60.",
+  "rot.i21": "What is the smallest turn after which it looks the same?",
+  "rot.i21.why": "After 90° it stands upright instead of lying.",
+  "rot.i22": "Through what angle does it turn?",
+  "rot.i22.why": "Each hour mark is 30°, and 4 × 30 = 120.",
+  "rot.i23": "What do you know about the triangle AOA′?",
+  "rot.i23.why": "The angle at the center is the angle of the turn.",
+  "rot.i24": "Choose one.",
+  "rot.i24.why": "In a reflection a whole line stays. In a turn it is one point.",
+  "rot.i25": "Which way do A′, B′, C′ go after a turn of 90° clockwise?",
+  "rot.i25.why": "A turn never reverses the order. Only a reflection does.",
+  "rot.i26": "Where is the first mistake?",
+  "rot.i26.why": "−y is −(−5) = 5. Right is (5, 3).",
+  "rot.i27": "Where is the first mistake?",
+  "rot.i27.why": "That is the rule for counterclockwise. Right is (1, −4).",
+  "rot.i28": "Where is the first mistake?",
+  "rot.i28.why": "Count 2 left from the center (5, 3): (3, 3).",
+  "rot.i29": "Where is the center?",
+  "rot.i29.why": "In a half turn the center is the middle between A and A′.",
+  "rot.i30": "Where is B′?",
+  "rot.i30.why": "A quarter turn counterclockwise. AB lay flat, so A′B′ stands upright."
+ }
+}

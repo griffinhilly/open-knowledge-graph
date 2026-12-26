@@ -1,0 +1,537 @@
+{
+ "topic": "volume-of-spheres",
+ "learner": "self",
+ "understand": {
+  "formula": "the volume of a ball with radius r is V = 4/3 · π · r³",
+  "part": "that is two thirds of the cylinder that just holds it (radius r, height 2r)",
+  "three": "r³ because space has three directions; twice the radius makes 8 times the volume",
+  "half": "half a ball (hemisphere) has 2/3 · π · r³",
+  "differ": "the surface is 4πr², in square units; the volume is in cubic units",
+  "dia": "halve the diameter first"
+ },
+ "can": {
+  "volume": {
+   "claim": "produce",
+   "does": "finds the volume of a sphere"
+  },
+  "apart": {
+   "claim": "produce",
+   "does": "keeps volume and surface of a sphere apart"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "compares sizes, uses halves and packing, works backward, finds slips"
+  },
+  "cylinder": {
+   "claim": "explain",
+   "does": "explains and tests the two thirds with a ball and a cylinder"
+  }
+ },
+ "errors": {
+  "doubles-for-double": {
+   "looks": "thinks twice the radius gives twice the volume",
+   "suggests": "every one of three directions doubles: 2 × 2 × 2",
+   "next": "how many small cubes fill a cube twice as wide?"
+  },
+  "forgets-the-half-ball": {
+   "looks": "takes the whole ball where only half is there",
+   "suggests": "a dome or a bowl is half a ball",
+   "next": "how much of the ball is there?"
+  },
+  "takes-a-third-for-two-thirds": {
+   "looks": "takes the ball as a third of the cylinder",
+   "suggests": "the cone is one third, the ball two thirds",
+   "next": "which one is fuller?"
+  },
+  "scales-the-volume-like-an-area": {
+   "looks": "multiplies the factor twice instead of three times",
+   "suggests": "that is right for the surface; a volume grows in three directions",
+   "next": "how many directions does space have?"
+  },
+  "halves-the-radius-instead": {
+   "looks": "halves the radius to get half of the ball",
+   "suggests": "half the radius gives only an eighth of the ball",
+   "next": "what is half of the number itself?"
+  },
+  "takes-half-without-reason": {
+   "looks": "takes half although nothing is cut in half",
+   "suggests": "the words do not speak of a half here",
+   "next": "which rule says that something is halved?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "misses-the-reason": {
+   "looks": "names something true or likely that is not the reason",
+   "suggests": "a reason must make the answer certain",
+   "next": "ask: would the answer change if this were different?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "ball",
+   "can": "volume",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "solid",
+   "items": 8,
+   "params": {
+    "forms": [
+     "sphere"
+    ]
+   }
+  },
+  {
+   "id": "ball-inside-and-outside",
+   "can": "apart",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "solid",
+   "items": 8,
+   "params": {
+    "forms": [
+     "sphere",
+     "sphereSurface"
+    ]
+   }
+  },
+  {
+   "id": "how-full-is-a-ball",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "sph",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A ball has a radius of 3 cm.",
+      "a": "36π cubic cm",
+      "no": {
+       "27π cubic cm": "forgets-the-four-thirds",
+       "12π cubic cm": "squares-instead-of-cubing"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A ball has a radius of 6 cm.",
+      "a": "288π cubic cm",
+      "no": {
+       "144π cubic cm": "mixes-up-volume-and-surface",
+       "216π cubic cm": "forgets-the-four-thirds"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A ball has a diameter of 6 cm.",
+      "a": "36π cubic cm",
+      "no": {
+       "288π cubic cm": "takes-the-diameter-for-the-radius",
+       "48π cubic cm": "squares-instead-of-cubing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A ball has a radius of 1 m.",
+      "a": "4.2 cubic m",
+      "no": {
+       "3.1 cubic m": "forgets-the-four-thirds",
+       "12.6 cubic m": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The radius of a ball is doubled.",
+      "a": "It becomes 8 times as large.",
+      "no": {
+       "It doubles.": "doubles-for-double",
+       "It becomes 4 times as large.": "scales-the-volume-like-an-area"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The radius of a ball is 3 times as long.",
+      "a": "It becomes 27 times as large.",
+      "no": {
+       "It becomes 9 times as large.": "scales-the-volume-like-an-area",
+       "It becomes 3 times as large.": "doubles-for-double"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "One scoop of ice cream is a ball 6 cm across, another 3 cm across.",
+      "a": "8",
+      "no": {
+       "2": "doubles-for-double",
+       "4": "scales-the-volume-like-an-area"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A cylinder with radius 5 and height 10 just holds a ball.",
+      "a": "2/3",
+      "no": {
+       "1/3": "takes-a-third-for-two-thirds",
+       "3/4": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A cylinder with radius 3 and height 6 just holds a ball.",
+      "a": "18π",
+      "no": {
+       "36π": "gives-the-other-part",
+       "54π": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A cylinder holds 90 cubic cm. A ball just fits in it, touching top, bottom and side.",
+      "a": "60 cubic cm",
+      "no": {
+       "30 cubic cm": "takes-a-third-for-two-thirds",
+       "45 cubic cm": "takes-half-without-reason"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A bowl is half a ball with a radius of 6 cm.",
+      "a": "144π cubic cm",
+      "no": {
+       "288π cubic cm": "forgets-the-half-ball",
+       "72π cubic cm": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A dome is half a ball, 6 m across.",
+      "a": "18π cubic m",
+      "no": {
+       "36π cubic m": "forgets-the-half-ball",
+       "144π cubic m": "takes-the-diameter-for-the-radius"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The volume of a ball is 36π cubic cm.",
+      "a": "3 cm",
+      "no": {
+       "6 cm": "takes-the-diameter-for-the-radius",
+       "27 cm": "forgets-to-take-the-root"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The volume of a ball is 288π cubic cm.",
+      "a": "12 cm",
+      "no": {
+       "6 cm": "takes-the-radius-for-the-diameter",
+       "216 cm": "forgets-to-take-the-root"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Volume: 4/3 · π · r³\nSurface: 4 · π · r²",
+      "a": "3",
+      "no": {
+       "1": "may-be-guessing",
+       "4": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "How much air is in a ball? How much leather covers it?",
+      "a": "4/3 · π · r³",
+      "no": {
+       "4 · π · r²": "mixes-up-volume-and-surface",
+       "2 · π · r": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A formula for a ball has r².",
+      "a": "no, a volume needs three lengths multiplied",
+      "no": {
+       "yes, if 4π stands in front": "mixes-up-volume-and-surface",
+       "yes, for small balls": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A cube has an edge of 6 cm. The largest ball in it touches all faces.",
+      "a": "about half",
+      "no": {
+       "about three quarters": "may-be-guessing",
+       "about a quarter": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Three balls of radius 3 lie in a tube with radius 3 and height 18.",
+      "a": "2/3",
+      "no": {
+       "1/3": "takes-a-third-for-two-thirds",
+       "1/2": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A steel ball of 36π cubic cm sinks into a full glass of water.",
+      "a": "36π cubic cm",
+      "no": {
+       "18π cubic cm": "takes-half-without-reason",
+       "48π cubic cm": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A ball of clay with radius 6 is made into small balls with radius 2.",
+      "a": "27",
+      "no": {
+       "3": "doubles-for-double",
+       "9": "scales-the-volume-like-an-area"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A water drop has twice the radius of another.",
+      "a": "8 times as much",
+      "no": {
+       "twice as much": "doubles-for-double",
+       "6 times as much": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "An orange is 8 cm across, another 10 cm.",
+      "a": "nearly twice as much",
+      "no": {
+       "a quarter more": "doubles-for-double",
+       "half as much more": "scales-the-volume-like-an-area"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: d = 10\nLine 2: r = 5\nLine 3: V = 4/3 · π · 25\nLine 4: V = 100/3 · π",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: r = 3\nLine 2: r³ = 9\nLine 3: V = 4/3 · 9π = 12π",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "squares-instead-of-cubing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: r = 6\nLine 2: r³ = 216\nLine 3: 216 · 4 = 864\nLine 4: V = 864π",
+      "a": "in line 4",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Half a ball: a flat side and a round side",
+      "a": "2/3 · π · r³",
+      "no": {
+       "4/3 · π · r³ ÷ 4": "may-be-guessing",
+       "4/3 · π · (r/2)³": "halves-the-radius-instead"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A cone, half a ball and a cylinder, all with radius r and height r",
+      "a": "1 to 2 to 3",
+      "no": {
+       "1 to 1 to 3": "takes-a-third-for-two-thirds",
+       "1 to 2 to 4": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A ball has a volume of 500/3 · π.",
+      "a": "The first is exact, the second is rounded.",
+      "no": {
+       "523.6 is a much larger number.": "may-be-guessing",
+       "π may never be multiplied.": "misses-the-reason"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Ball A has radius 2. Ball B has radius 1. Both are of the same clay.",
+      "a": "8",
+      "no": {
+       "2": "doubles-for-double",
+       "4": "scales-the-volume-like-an-area"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-thirds-of-a-can",
+   "can": "cylinder",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "an unbroken tennis ball",
+      "r": "3.3",
+      "c": "226",
+      "s": "151",
+      "k": "75"
+     },
+     {
+      "b": "a baseball or a ball of that size",
+      "r": "3.7",
+      "c": "318",
+      "s": "212",
+      "k": "106"
+     },
+     {
+      "b": "an orange that is nearly round",
+      "r": "4",
+      "c": "402",
+      "s": "268",
+      "k": "134"
+     },
+     {
+      "b": "a ball of clay you made",
+      "r": "3",
+      "c": "170",
+      "s": "113",
+      "k": "57"
+     }
+    ]
+   },
+   "materials": "{b}, a strip of stiff paper, tape, a ruler, scissors with round tips, dry rice, a clear plastic cup with straight sides, a pencil, a teaspoon, a tray",
+   "setup": "roll the paper around the ball so that it just fits; tape it; cut it to the height of the ball; stand it on the tray",
+   "ask": "guess: what part of the tube does the ball fill? | measure across, halve it; a common radius is {r} cm | fill the empty tube with rice to the rim; lift it off, pour the rice from the tray into the cup and mark the height | put the ball into the tube; spoon rice over it up to the rim and count level teaspoons | set aside as many again from the cup, for the gap below | what part of the whole is left? that is the space of the ball | calculate both for your radius (for {r} cm: tube {c}, ball {s}, space around it {k} cubic cm) | why must the result be the same part for every ball?",
+   "watch": [
+    {
+     "see": "about five sixths are left in the cup",
+     "means": "only the gap above was counted",
+     "next": "take the same amount out once more for the gap below"
+    },
+    {
+     "see": "about two thirds are left",
+     "means": "that is the rule; rice leaves small gaps",
+     "next": "what does the space around the ball fill?"
+    },
+    {
+     "see": "the radius was measured by eye",
+     "means": "a ball hides its middle",
+     "next": "put it between two books and measure the gap"
+    },
+    {
+     "see": "“it works because of the formula”",
+     "means": "the size does not matter: all balls have one shape",
+     "next": "what happens to both volumes when r doubles?"
+    }
+   ],
+   "safety": "rice on the floor is slippery: work over a tray and sweep up; use no glass"
+  }
+ ],
+ "left_out": {
+  "half balls and balls in tubes with fresh numbers": "no form of solid; the list has them",
+  "the proof of the two thirds": "calculus, or the method of slices, later"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/On_the_Sphere_and_Cylinder"
+ ],
+ "lines": {
+  "sph.i1": "What is its volume, in terms of π?",
+  "sph.i1.why": "4/3 · 27 = 36.",
+  "sph.i2": "What is its volume, in terms of π?",
+  "sph.i2.why": "4/3 · 216 = 288.",
+  "sph.i3": "What is its volume, in terms of π?",
+  "sph.i3.why": "r = 3, and 4/3 · 27 = 36.",
+  "sph.i4": "What is its volume, rounded?",
+  "sph.i4.why": "4/3 · π is about 4.19.",
+  "sph.i5": "What happens to its volume?",
+  "sph.i5.why": "2 · 2 · 2 = 8.",
+  "sph.i6": "What happens to its volume?",
+  "sph.i6.why": "3 · 3 · 3 = 27.",
+  "sph.i7": "How many small scoops make one large one?",
+  "sph.i7.why": "Half as wide, so 2 · 2 · 2 small ones.",
+  "sph.i8": "What part of the cylinder does the ball fill?",
+  "sph.i8.why": "4/3 · 125π against 250π.",
+  "sph.i9": "How much space is left, in terms of π?",
+  "sph.i9.why": "54π − 36π.",
+  "sph.i10": "What is the volume of the ball?",
+  "sph.i10.why": "Two thirds of 90.",
+  "sph.i11": "How much does it hold, in terms of π?",
+  "sph.i11.why": "Half of 288π.",
+  "sph.i12": "How much air is under it, in terms of π?",
+  "sph.i12.why": "r = 3: the whole ball has 36π.",
+  "sph.i13": "How long is its radius?",
+  "sph.i13.why": "r³ = 36 · 3/4 = 27, and 3 · 3 · 3 = 27.",
+  "sph.i14": "How long is its diameter?",
+  "sph.i14.why": "r³ = 216, so r = 6.",
+  "sph.i15": "Choose one.",
+  "sph.i15.why": "4/3 · r³ = 4r² gives r = 3: 36π cubic and 36π square units.",
+  "sph.i16": "Which formula belongs to the air?",
+  "sph.i16.why": "Air fills, so cubic units, so r³.",
+  "sph.i17": "Can it be its volume?",
+  "sph.i17.why": "r² gives square units.",
+  "sph.i18": "About what part of the cube does it fill?",
+  "sph.i18.why": "36π is about 113, the cube has 216.",
+  "sph.i19": "What part of the tube do they fill?",
+  "sph.i19.why": "3 · 36π = 108π, the tube has 162π.",
+  "sph.i20": "How much water runs over?",
+  "sph.i20.why": "The ball takes its own space.",
+  "sph.i21": "How many small balls are there?",
+  "sph.i21.why": "3 · 3 · 3 = 27.",
+  "sph.i22": "How much more water is in it?",
+  "sph.i22.why": "2 · 2 · 2.",
+  "sph.i23": "About how much more fruit is in the larger one?",
+  "sph.i23.why": "(10/8)³ is about 1.95.",
+  "sph.i24": "Where is the first mistake?",
+  "sph.i24.why": "5³ is 125, not 25: V = 500/3 · π.",
+  "sph.i25": "Where is the first mistake?",
+  "sph.i25.why": "3 · 3 · 3 = 27, so V = 36π.",
+  "sph.i26": "Where is the first mistake?",
+  "sph.i26.why": "The third is missing: 864 ÷ 3 = 288.",
+  "sph.i27": "What is the volume of half a ball with radius r?",
+  "sph.i27.why": "Half of 4/3 is 2/3. Halving the radius would leave only an eighth.",
+  "sph.i28": "How do the volumes compare?",
+  "sph.i28.why": "1/3, 2/3 and 1 times πr³.",
+  "sph.i29": "Why is it better not to write 523.6 at once?",
+  "sph.i29.why": "500/3 · π = 523.598…",
+  "sph.i30": "How many balls like B weigh as much as A, if both are of one material?",
+  "sph.i30.why": "The weight goes with the volume."
+ }
+}

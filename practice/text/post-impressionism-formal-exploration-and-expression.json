@@ -1,0 +1,214 @@
+{
+ "title": "After Impressionism",
+ "intro": "You are learning to look at space, color, outline and brush mark one at a time. You ask what evidence shows a painter’s aim.",
+ "errors": {
+  "follows-one-strong-word": {
+   "means": "Color words turn up in many notes, so one word can pull you.",
+   "next": "Ask if the sentence is about which tone, or how it was laid."
+  },
+  "space-for-shape": {
+   "means": "Both viewpoint and flat areas can make a picture look less deep.",
+   "next": "Ask if it is about where you stand, or about edges."
+  },
+  "overlooks-the-means": {
+   "means": "The picture may use your means too, but the note does not name it.",
+   "next": "Find the means that the note names."
+  },
+  "color-for-shape": {
+   "means": "Flat areas are often in bold color, so the two blur.",
+   "next": "Ask if the note would still work in black and white."
+  },
+  "line-for-stroke": {
+   "means": "Outlines and brush marks are both made with a brush.",
+   "next": "Ask if it closes a shape, or fills it."
+  },
+  "against-the-evidence": {
+   "means": "Your sentence sounds familiar, but the facts say otherwise.",
+   "next": "Hold it against the text."
+  },
+  "fact-beside-the-point": {
+   "means": "Your fact belongs to the story but does not touch the question.",
+   "next": "Ask if the answer would change without it."
+  },
+  "feeling-as-proof": {
+   "means": "A picture can move you, so your feeling can seem to be the painter’s aim.",
+   "next": "Remember that someone else could feel something else."
+  },
+  "says-too-much": {
+   "means": "A clear rule feels good, but one case may not carry it.",
+   "next": "Ask if the facts cover one case, or all."
+  },
+  "misreads-the-quote": {
+   "means": "The words seem familiar, so they are easy to stretch.",
+   "next": "Read each word again."
+  },
+  "overlooks-a-given-fact": {
+   "means": "There are several facts, and one may have slipped.",
+   "next": "Check the dates and names."
+  },
+  "makes-up-a-story": {
+   "means": "Your answer could have been so, but nobody has said it.",
+   "next": "Point to where the text says it."
+  },
+  "trusts-the-traveler": {
+   "means": "A visitor who was there can seem to know.",
+   "next": "Ask what the people themselves knew."
+  }
+ },
+ "tasks": {
+  "which-means": {
+   "title": "Which means?",
+   "about": "This checks that you can name the means that a note speaks of."
+  },
+  "what-may-be-said": {
+   "title": "What may be said?",
+   "about": "This checks that you can say what the evidence allows."
+  },
+  "one-means-at-a-time": {
+   "title": "One means at a time",
+   "materials": "Four small sheets, and colored pencils or paint",
+   "setup": "Draw this four times: {o}.",
+   "say": "A means is a tool of painting. On sheet 1, change only the space: top from above, side from the front. On sheet 2, change only the colors, using a pair of opposites. On sheet 3, use outlines and flat areas, with no shading. On sheet 4, let strokes follow the form. Under each, write what changed for the viewer. Add one more means to the sheet that surprised you.",
+   "watch": [
+    {
+     "see": "If two means changed at once:",
+     "means": "It is hard to hold one back.",
+     "next": "Go back to the first sheet for the other means."
+    },
+    {
+     "see": "If you write “it is sad”:",
+     "means": "A feeling came up, which is fine.",
+     "next": "Add “to me,” and name the mark that does it."
+    },
+    {
+     "see": "If sheet 1 looks like a mistake:",
+     "means": "You are used to one viewpoint.",
+     "next": "Tilt more, until it looks meant."
+    }
+   ]
+  },
+  "letter-and-picture": {
+   "title": "Letter and picture",
+   "materials": "Paper, and Van Gogh’s letters on their free website or in a book with pictures",
+   "setup": "Picture and letter: {p}.",
+   "say": "Look at the picture first. Write three things you see and one thing you feel. Then read what the painter wrote about it. Make two columns: “the letter says” and “I see.” Mark where they agree and where they do not. Finish this: “He wanted ... ; to me it does ...”",
+   "watch": [
+    {
+     "see": "If your list has only feelings:",
+     "means": "The picture is strong.",
+     "next": "Name the color or line that gives you each feeling."
+    },
+    {
+     "see": "If you let the letter settle everything:",
+     "means": "It is by the painter himself.",
+     "next": "Remember that a letter tells the aim, not the effect."
+    },
+    {
+     "see": "If you find talk about his illness first:",
+     "means": "Many books begin there.",
+     "next": "Leave it aside and find what he says about color."
+    }
+   ],
+   "safety": "Use a book, or a museum’s own website."
+  }
+ },
+ "lines": {
+  "means": "Which means does the note about this painting speak of? Tap one. Then tap the check mark.",
+  "means.s": "The note tells from where things are seen, or how near and far are treated.",
+  "means.c": "The note tells which color was chosen, not how it was put down.",
+  "means.f": "The note tells of edges and of areas without shading.",
+  "means.b": "The note tells how the paint was put down: its direction, thickness or size.",
+  "means.r1": "Two viewpoints meet on one table.",
+  "means.r2": "The two halves seem to be seen from different spots.",
+  "means.r3": "Near and far are pulled together.",
+  "means.r4": "The room is seen as if from high up.",
+  "means.r5": "The road goes up, not back.",
+  "means.r6": "One picture holds two eye levels.",
+  "means.r7": "Without a horizon you lose the way into the distance.",
+  "means.r8": "The distance between them is squeezed.",
+  "means.r9": "He picked a color that the field did not have.",
+  "means.r10": "He planned a pair of opposites.",
+  "means.r11": "Neither tone is meant as a report.",
+  "means.r12": "The beach got its pink for the sake of the picture.",
+  "means.r13": "Blue and orange make each other stronger.",
+  "means.r14": "The change was a decision.",
+  "means.r15": "Two opposites were placed together.",
+  "means.r16": "The tone is chosen, not copied.",
+  "means.r17": "The line closes the shape.",
+  "means.r18": "An unshaded patch is a flat shape.",
+  "means.r19": "A clear edge and one tone make it flat.",
+  "means.r20": "A contour is an outline.",
+  "means.r21": "The curve and the even filling count.",
+  "means.r22": "What you notice are the shapes and borders.",
+  "means.r23": "Areas do the work, not shading.",
+  "means.r24": "A firm rim and an even filling.",
+  "means.r25": "The ridges show the way of the brush.",
+  "means.r26": "It is about the slant of the strokes.",
+  "means.r27": "Dots are a way of putting paint down.",
+  "means.r28": "The stroke follows the thing.",
+  "means.r29": "Icing speaks of thick paint, not of the tone.",
+  "means.r30": "The touch builds the thing.",
+  "means.r31": "The dashes have a direction.",
+  "means.r32": "The note is about touches and gaps.",
+  "say.i1": "Which sentence rests on this letter? Tap one. Then tap the check mark.",
+  "say.i1.why": "He says it himself. This is better evidence than our mood in front of the picture.",
+  "say.i2": "“His illness made his style.” What speaks against this? Tap one. Then tap the check mark.",
+  "say.i2.why": "He worked mostly in the calm times between attacks. The style came from study and practice.",
+  "say.i3": "What follows? Tap one. Then tap the check mark.",
+  "say.i3.why": "He mixed what he had seen with what he made up.",
+  "say.i4": "What is the fairest reply? Tap one. Then tap the check mark.",
+  "say.i4.why": "In a letter he was not happy with this picture. He judged it as a picture.",
+  "say.i5": "What did he keep, and what did he add? Tap one. Then tap the check mark.",
+  "say.i5.why": "He did not turn his back on the older group. He had shown with them.",
+  "say.i6": "What helps most to test this? Tap one. Then tap the check mark.",
+  "say.i6.why": "If the tilt comes back again and again, and fits the design, it is hardly a slip.",
+  "say.i7": "Which claim needs repair? Tap one. Then tap the check mark.",
+  "say.i7.why": "The word “Cubism” makes people add the cube to his list.",
+  "say.i8": "How strong is the case that Braque learned from Cézanne? Tap one. Then tap the check mark.",
+  "say.i8.why": "Several kinds of evidence point one way. His own words support it too.",
+  "say.i9": "What follows? Tap one. Then tap the check mark.",
+  "say.i9.why": "A critic, Roger Fry, needed a title for the show. The painters had no such club.",
+  "say.i10": "Why do books put them into one chapter? Tap one. Then tap the check mark.",
+  "say.i10.why": "They share a starting point, not a style and not an aim.",
+  "say.i11": "How should a label treat his words? Tap one. Then tap the check mark.",
+  "say.i11.why": "He sold Paris a dream. The people there had a history and names.",
+  "say.i12": "What is wrong? Tap one. Then tap the check mark.",
+  "say.i12.why": "He complained himself that so much had changed.",
+  "say.i13": "What would link this trunk to a print? Tap one. Then tap the check mark.",
+  "say.i13.why": "Hiroshige made one, and Van Gogh copied it in 1887. Likeness plus access makes a good case.",
+  "say.i14": "What do the copies prove? Tap one. Then tap the check mark.",
+  "say.i14.why": "A copy is the strongest trace of contact there is.",
+  "say.i15": "What was the advice about? Tap one. Then tap the check mark.",
+  "say.i15.why": "A yellowish tree becomes pure yellow. Young painters kept the panel like a charm.",
+  "say.i16": "Which belief does this correct? Tap one. Then tap the check mark.",
+  "say.i16.why": "The picture was planned to the last figure.",
+  "say.i17": "What kind of evidence is this? Tap one. Then tap the check mark.",
+  "say.i17.why": "It is good evidence for him alone. Compare his pictures from before and after 1901.",
+  "say.i18": "What is misleading in this image? Tap one. Then tap the check mark.",
+  "say.i18.why": "Looking back, we see a road. They saw their own problems.",
+  "say.i19": "What can this trace show? Tap one. Then tap the check mark.",
+  "say.i19.why": "Each edge fits a slightly different look. He left the search visible.",
+  "say.i20": "What may have happened? Tap one. Then tap the check mark.",
+  "say.i20.why": "Some of his reds lose their color in light. So today’s color is not always his.",
+  "say.i21": "What does this tell about “the swirl means fear”? Tap one. Then tap the check mark.",
+  "say.i21.why": "Look for more: the title, the letters, the rest of the picture.",
+  "say.i22": "A book on the time leaves her out. What is the best question? Tap one. Then tap the check mark.",
+  "say.i22.why": "If the rule is “strong outline and bold color”, she fits.",
+  "say.i23": "Which tool can both use? Tap one. Then tap the check mark.",
+  "say.i23.why": "A tool does not fix the aim. That is why the later painters could take it over.",
+  "say.i24": "What does the number suggest? Tap one. Then tap the check mark.",
+  "say.i24.why": "Each picture tries another answer. A number alone does not tell you why, so look at the pictures.",
+  "say.i25": "What can you say for sure? Tap one. Then tap the check mark.",
+  "say.i25.why": "You can see that. The painter’s aim needs other evidence.",
+  "say.i26": "Which way of asking is better? Tap one. Then tap the check mark.",
+  "say.i26.why": "You can look at this and talk about it. Anger you would have to prove.",
+  "say.i27": "What do you do? Tap one. Then tap the check mark.",
+  "say.i27.why": "You take over a means and use it for something of yours.",
+  "say.i28": "What does this show about the “group”? Tap one. Then tap the check mark.",
+  "say.i28.why": "Contact does not mean one program.",
+  "say.i29": "What will visitors most easily believe? Tap one. Then tap the check mark.",
+  "say.i29.why": "A wall can make a claim without words. A short label helps.",
+  "say.i30": "How should the story of “Gauguin’s invention” change? Tap one. Then tap the check mark.",
+  "say.i30.why": "In 1888 a critic gave their style its own name, Cloisonnism."
+ }
+}

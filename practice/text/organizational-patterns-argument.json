@@ -1,0 +1,213 @@
+{
+ "title": "Plans for an argument",
+ "intro": "You are learning four plans for an argument and how your reader changes where to begin. The claims and facts in the examples are invented.",
+ "errors": {
+  "sees-it-as-p": {
+   "means": "You may have chosen problem and solution because something bad is mentioned.",
+   "next": "Ask whether a later line says what should be done about it."
+  },
+  "sees-it-as-c": {
+   "means": "You may have chosen cause and effect because the lines follow one another.",
+   "next": "Ask whether one line brings about the next."
+  },
+  "sees-it-as-k": {
+   "means": "You may have chosen a comparison because two or more things are named.",
+   "next": "Ask whether the same point is asked of both."
+  },
+  "sees-it-as-r": {
+   "means": "You may have chosen a row of reasons because each line could support something.",
+   "next": "Ask whether you could swap the lines and lose only their weight."
+  },
+  "tells-what-they-know": {
+   "means": "You may have begun with what these readers already know or accept, as the usual order does.",
+   "next": "Ask what these readers know before they start."
+  },
+  "skips-a-step": {
+   "means": "You may have begun with something they cannot judge yet, perhaps the part you care for most.",
+   "next": "Ask what they would have to know to follow it."
+  }
+ },
+ "tasks": {
+  "which-plan-is-this": {
+   "title": "Which plan is this?",
+   "about": "This checks that you can tell which pattern an outline follows."
+  },
+  "begin-where-the-reader-is": {
+   "title": "Begin where the reader is",
+   "about": "This checks that you can choose the first section for a reader."
+  },
+  "one-claim-two-plans": {
+   "title": "One claim, two plans",
+   "materials": "paper and a pencil",
+   "setup": "The claim, invented:\n“{c}”",
+   "say": "Plan A is {a}. Plan B is {b}. Write four lines of outline for each, and the first two sentences under each plan.\nImagine a reader who asks, “{q}” Which plan answers sooner?\nChoose one plan and write why in one sentence.\nCheck three marks: each plan follows its own question, no line fits the same place in both, and your reason names the reader.\nIf you like, write the whole text.",
+   "watch": [
+    {
+     "see": "If both outlines have the same lines in the same order:",
+     "means": "You have one plan with two names.",
+     "next": "Ask the question of plan B first, and follow it."
+    },
+    {
+     "see": "If your comparison praises only one side:",
+     "means": "It is really a row of reasons.",
+     "next": "Ask the same three points of both."
+    },
+    {
+     "see": "If your solution gets only one line:",
+     "means": "Many texts stop there.",
+     "next": "Add what it costs, who does it and whether it works."
+    },
+    {
+     "see": "If you want to mix the plans:",
+     "means": "Good writers do that.",
+     "next": "Say which one is the frame and which part sits inside it."
+    }
+   ],
+   "values": {
+    "comparison: paper and phone": "a comparison of paper and phone",
+    "problem and solution": "problem and solution",
+    "reasons in order of weight": "reasons in order of weight",
+    "cause and effect: what growing sets going": "cause and effect, with what growing sets going",
+    "comparison: looking and touching": "a comparison of looking and touching",
+    "cause and effect: what a missing sign leads to": "cause and effect, with what a missing sign leads to",
+    "who is standing there without a phone?": "Who is standing there without a phone?",
+    "what do they get out of it?": "What do they get out of it?",
+    "what about the things that break?": "What about the things that break?",
+    "who has ever been lost here?": "Who has ever been lost here?"
+   }
+  },
+  "block-or-point": {
+   "title": "Block or point?",
+   "materials": "paper and a pencil",
+   "setup": "Compare {x}.",
+   "say": "Make a table with two columns and one row for each point. Possible points: {h}. Fill every box, or drop the row.\nWrite it block by block: all about the first, then all about the second. Then write it point by point, with both things in each sentence.\nWhere did you have to look back?\nWrite one sentence on what the comparison shows.\nCheck two marks: each row has both sides, and your last sentence says more than “They are different.”\nWhich form would suit three pages?",
+   "watch": [
+    {
+     "see": "If one side has more rows:",
+     "means": "You may know it better or like it better.",
+     "next": "Look for the same point on the other side."
+    },
+    {
+     "see": "If your last sentence says that both have advantages:",
+     "means": "That is true of nearly everything.",
+     "next": "Ask for whom or for what one is better."
+    },
+    {
+     "see": "If block by block reads like two texts:",
+     "means": "That is its danger.",
+     "next": "Take up a word from the first block in the second."
+    },
+    {
+     "see": "If point by point reads like table tennis:",
+     "means": "That is its danger.",
+     "next": "Put two small points into one paragraph."
+    }
+   ],
+   "values": {
+    "who tells it; how it ends; what is left out": "who tells it, how it ends and what is left out",
+    "time; price; what you see on the way": "time, price and what you see on the way",
+    "how long; how much is luck; can one catch up?": "length, the part that luck plays and whether one can catch up",
+    "speed; corrections; what you keep": "speed, corrections and what you keep"
+   }
+  }
+ },
+ "lines": {
+  "pattern": "Which pattern does this outline follow? Tap one. Then tap the check mark.",
+  "pattern.p": "The outline says what is wrong and then what could be done about it.",
+  "pattern.c": "In the outline, one thing leads to another.",
+  "pattern.k": "The outline measures two things by the same points.",
+  "pattern.r": "The outline gives separate reasons for one claim, by their weight.",
+  "pattern.p1": "The bikes get wet, a roof would help and the fair could pay.",
+  "pattern.p2": "The door is hard to find, a line would lead there and it has worked before.",
+  "pattern.p3": "Members leave, a partner could help and a question tests the plan.",
+  "pattern.p4": "The pond smells, pumps cost too much and reeds fit better.",
+  "pattern.p5": "Lunch is slow, two lines would help and the counter is there.",
+  "pattern.p6": "Films are decaying, copying needs a machine and towns could share one.",
+  "pattern.p7": "The night shift lacks warm food for a reason, and a remedy follows.",
+  "pattern.p8": "The letters get no answer, and the open meeting offers a way.",
+  "pattern.c1": "The closed dam lowered the river, and that stopped the mills.",
+  "pattern.c2": "The frost led to few plums, and that made jam expensive.",
+  "pattern.c3": "One event, the railway, brought its results one after another.",
+  "pattern.c4": "Cameras changed how many pictures people took and printed.",
+  "pattern.c5": "The carpet stopped the echo, and that brought the choir.",
+  "pattern.c6": "Each step, from the sheep to the mud, makes the next possible.",
+  "pattern.c7": "One reading aloud set the others going.",
+  "pattern.c8": "The lower price changed the trade, and that changed the houses.",
+  "pattern.k1": "Price, time and hours are asked of both the ferry and the bridge.",
+  "pattern.k2": "The book and the film are set side by side on the same points.",
+  "pattern.k3": "The same two points are asked of wool and cotton.",
+  "pattern.k4": "The outline says what two towns share and then where they differ.",
+  "pattern.k5": "Time and keeping are asked of both kinds of letter.",
+  "pattern.k6": "Weight and length of life are asked of both sleds.",
+  "pattern.k7": "The old and new rule are set side by side.",
+  "pattern.k8": "Two kinds of letters are measured by how they can be used.",
+  "pattern.r1": "Three separate reasons come, and “above all” marks the heaviest.",
+  "pattern.r2": "The lighter reasons come first and the heaviest last.",
+  "pattern.r3": "The heaviest reason stands first, and lighter ones follow.",
+  "pattern.r4": "Three reasons stand for a proofreader, and the last weighs most.",
+  "pattern.r5": "The separate reasons for keeping the piano grow in weight.",
+  "pattern.r6": "The reasons for the night bus get lighter from line to line.",
+  "pattern.r7": "Separate gains from writing by hand come with the greatest last.",
+  "pattern.r8": "The last reason cannot be replaced, so it weighs most.",
+  "begin.i1": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i1.why": "These readers know the trouble and want to see the way out.",
+  "begin.i2": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i2.why": "These readers must first see that something is wrong.",
+  "begin.i3": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i3.why": "These readers see nothing in common, so no plan can reach them yet.",
+  "begin.i4": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i4.why": "These readers doubt the problem, so it has to be shown first.",
+  "begin.i5": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i5.why": "These readers know the loss and wonder whether the plan works.",
+  "begin.i6": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i6.why": "These readers need to know what to compare before any figure helps.",
+  "begin.i7": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i7.why": "These readers have one question, about storms, and this answers it.",
+  "begin.i8": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i8.why": "These readers know the song but not the proof of its age.",
+  "begin.i9": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i9.why": "These readers need to know first what the claim is about.",
+  "begin.i10": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i10.why": "These readers may stop early, so the best reason comes first.",
+  "begin.i11": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i11.why": "These readers think the storm is enough, so they need that doubt first.",
+  "begin.i12": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i12.why": "These readers asked for the cause, and this is the evidence.",
+  "begin.i13": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i13.why": "These readers have not had this problem, so they need to see it.",
+  "begin.i14": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i14.why": "These readers agree already, so they need to know how to do it.",
+  "begin.i15": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i15.why": "These readers can start from a change that they have lived through.",
+  "begin.i16": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i16.why": "These readers compare with buying new, so the comparison comes first.",
+  "begin.i17": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i17.why": "These readers have a worry that must be answered before anything else.",
+  "begin.i18": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i18.why": "These readers listen better when their side is told fairly first.",
+  "begin.i19": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i19.why": "These readers need to know which lot is meant.",
+  "begin.i20": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i20.why": "These readers know the danger, so they need the plan.",
+  "begin.i21": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i21.why": "These readers need to see how the result was found before they accept it.",
+  "begin.i22": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i22.why": "These readers know only evenings, so the comparison shows the other side.",
+  "begin.i23": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i23.why": "These readers blame phones, so the villages with a bus test another cause.",
+  "begin.i24": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i24.why": "These readers need to hear about their own need first.",
+  "begin.i25": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i25.why": "These readers never read so far, so they need to see the trouble.",
+  "begin.i26": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i26.why": "These readers asked why, so the cause comes first.",
+  "begin.i27": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i27.why": "These readers agree but lack time, so the hour comes first.",
+  "begin.i28": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i28.why": "These readers cannot see slow change, but numbers can show it.",
+  "begin.i29": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i29.why": "These readers know both poems and want the reason.",
+  "begin.i30": "Your readers are described here. Which section should come first for them? Tap one. Then tap the check mark.",
+  "begin.i30.why": "These readers must see what is wrong with their habit before a plan helps."
+ }
+}

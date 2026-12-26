@@ -19,53 +19,79 @@ status: validated
 # Designing for Medium and Context
 
 ## Core Idea
-Every medium—print, screen, environmental, motion—has distinct constraints and affordances. Typography and color behave differently in print vs. digital; interactive elements exist only on screens; scale and distance matter in environmental design. Effective design respects medium-specific considerations.
+A message always meets people somewhere, such as on paper, a screen or a wall, or through a voice or film. Before you draw, ask how far away they are and how much time they have. Ask about light and noise, and whether hands and eyes are free. Each medium gives you something and takes something away. Keep the message and let the form change from place to place.
+
+## How It's Best Learned
+
+1. Choose a short message, such as “The bridge is closed until Friday.”
+2. Choose three places: beside a path, on a phone and over a loudspeaker.
+3. For each place, write down distance, time, light and noise, hands and eyes.
+4. Cross out every word for which there is no time.
+5. Draw or write a version for each place.
+6. Test it: step back, look for three seconds, turn round and say what you know.
+
+If you work alone, test again tomorrow, when you no longer know it by heart. A partner can take the test for you, because the words are new to them.
+
+If you are stuck, begin with the hardest place, the one with the least time.
+
+## Common Misconceptions
+
+- “A good poster only has to be made smaller for a phone.” Small type turns to dust; begin again from the message.
+- “The newest medium is the best.” In a power cut the sheet on the door wins.
+- “More words tell more.” Not if people have three seconds.
+- “Everybody will see it.” Some cannot see, some cannot hear; use two senses for what matters.
 
 ## Questions
 
 ```yaml
-- question: "A designer creates a poster with fine typography, subtle color gradients, and precise spatial relationships — all optimized for print. They then try to adapt it directly for a mobile website. What fundamental problem will they encounter?"
+- question: "A wall poster is shrunk to the size of a phone. The title can be read, the rest cannot. What is the best next step?"
   type: multiple-choice
   options:
-    - "CMYK colors won't convert accurately to RGB, washing out the gradients"
-    - "Design decisions made for print's fixed, high-resolution, controlled context don't translate to digital's variable screen sizes, resolutions, and interaction requirements"
-    - "Typography used in print cannot be licensed for digital use"
-    - "Print designs always look better than digital, so the adaptation will inevitably be inferior"
-  answer: 1
-  explanation: "Print's great affordance is control — fixed dimensions, known color gamut, precise output. Digital inverts most of these: screen size varies wildly, resolution differs across devices, and the viewer can resize, scroll, zoom, and interact. Fine typography that reads beautifully at 300 DPI on coated paper may become illegible on a low-end phone. A layout that works at 1920px must adapt to 375px. Starting from a print-optimized design and adapting it forces the designer to fight the medium's constraints rather than designing for them from the start."
+    - "use a sharper photo of the poster"
+    - "ask people to hold the phone closer"
+    - "begin again from the message"
+    - "make the title smaller as well"
+  answer: 2
+  explanation: "A phone can show one part after another. Only shrinking wastes that."
 
-- question: "A designer creating a poster for a busy subway station fills it with intricate background illustrations, three paragraphs of explanatory text, and subtle color gradations. What fundamental constraint of the medium have they ignored?"
+- question: "People ride past a poster in four seconds. They read about three words in a second. How many words can they take in at most?"
   type: multiple-choice
   options:
-    - "Subway stations require CMYK printing with a specific color profile"
-    - "Environmental design requires immediate communication to people in motion — fine detail is irrelevant at distance and at speed"
-    - "Printed posters cannot include more than two typefaces"
-    - "Illustrations require separate licensing for public display environments"
-  answer: 1
-  explanation: "Environmental design — posters, wayfinding, signage — has a unique constraint: viewers are often moving and have seconds, not minutes, to receive the message. Hierarchy, contrast, and scale become paramount. Intricate details that reward close inspection are wasted because viewers never stop long enough to see them. This is a case where the medium's context (physical space, moving audience, distance) completely changes what design decisions are appropriate — a lesson that does not transfer from print or screen work."
+    - "3"
+    - "7"
+    - "30"
+    - "12"
+  answer: 3
+  explanation: "4 times 3 is 12. Fewer is safer, for they first have to notice the poster."
 
-- question: "A design concept that works beautifully as a print brochure can generally be adapted to any other medium with only minor adjustments to color and typography."
+- question: "A design that works in a booklet works everywhere if you change its size."
   type: true-false
   answer: false
-  explanation: "This is the central misconception the topic addresses. Different media have fundamentally different affordances and constraints — not just different color modes and font sizes. Digital requires interaction design, accessibility considerations, and responsiveness. Motion graphics add the dimension of time and pacing. Environmental design demands legibility at distance and under variable lighting. Treating these as minor adjustments leads to work that fights its medium. A genuinely medium-appropriate design must account for the medium's specific realities from the beginning."
+  explanation: "Distance, time, light and busy hands differ from place to place. They change more than the size."
 
-- question: "Digital design has constraints that print does not — including variable screen sizes, accessibility requirements for screen readers, and load time considerations — even though it also offers more interactive affordances than print."
+- question: "A sheet of paper on a door can do something that a screen cannot."
   type: true-false
   answer: true
-  explanation: "Every medium has both affordances (what it makes easy or possible) and constraints (what it limits or prohibits). Digital's affordances include animation, interactivity, real-time updates, and effectively unlimited content. But its constraints are real: you cannot control exact display conditions, screen readers require semantic structure, keyboard navigation is an accessibility requirement, and file sizes affect load time. Recognizing that digital has *more* constraints in some dimensions — not just more capabilities — is essential to designing well for it."
+  explanation: "It works without power and without a signal. A screen can do other things, such as change its text."
 
-- question: "Why should a designer analyze a medium's affordances and constraints before beginning design work, rather than developing a strong concept first and adapting it to the medium afterward?"
+- question: "Rule of thumb for road signs: one inch of letter height for every 30 feet. A sign must be read from 90 feet. How tall are the letters, and what else would you ask about the place?"
   type: short-answer
-  answer: "Because the medium determines what is possible, what is effective, and what will harm the design. Designing without accounting for the medium produces work that has to be compromised at every step — features removed because they don't translate, layouts reworked because they fight the constraints, details discarded because they don't read in context. Starting medium-aware means every decision — typography, color, hierarchy, interaction — is made with the medium's specific realities in mind, producing a design that leverages what the medium makes possible rather than fighting what it doesn't."
-  explanation: "The Explainer frames this as the 'foundational habit': ask, before any design work begins, what this medium makes possible, what it prevents, and how those realities shape every decision. Designers who skip this analysis inevitably produce work that fights its medium rather than leveraging it. The habit is discipline, not just knowledge — it requires resisting the urge to design the 'cool concept' and then worry about feasibility later."
+  answer: "90 divided by 30 is 3, so 3 inches. I would also ask how much time people have, or how dark it gets."
+  explanation: "The rule covers distance only. Time, light and weather count too."
 ```
 
 ## Explainer
 
-From your study of print versus digital design contexts, you understand the basic distinction: print is fixed, tactile, and high-resolution; digital is fluid, interactive, and variable. **Designing for medium and context** builds on this by developing a systematic way of thinking about how any medium's specific **affordances** (what it makes easy) and **constraints** (what it limits or prohibits) should drive design decisions from the very beginning of a project — not as an afterthought applied to a finished concept.
+“The bridge is closed until Friday.” This news must reach a cyclist, a person on a phone and people in a station hall. One finished picture will not serve them all.
 
-Start with **print**. A printed piece has fixed dimensions, a known color gamut (CMYK), and physical properties like paper weight, texture, and finish. You control exactly what the viewer sees — there is no resizing, no variable font rendering, no browser inconsistency. This control is print's great affordance. Its constraints are equally clear: no motion, no interaction, no updates after printing, and costs that scale with quantity and color complexity. A designer working in print can use subtle color gradients, fine typography, and precise spatial relationships with confidence that the output will match the intent. But they must also commit — every copy is identical, and errors are permanent once the press runs.
+A medium is what carries your message: paper, a screen, a sign, a film or a voice. Context is where, when and by whom the message is met.
 
-**Digital screens** invert most of these properties. Color is additive (RGB), resolution varies wildly across devices, and the viewer can resize, scroll, zoom, and interact. The affordances are powerful: animation, interactivity, real-time updates, personalization, and effectively unlimited "pages." The constraints are less obvious but equally important — you cannot control the exact display conditions (screen size, brightness, color calibration, font availability), load times depend on network speed, and accessibility requirements (screen readers, keyboard navigation) add design dimensions that print never requires. A typeface that looks elegant at 300 DPI on coated paper may become illegible at 72 DPI on a low-end phone screen. A layout that works beautifully at 1920 pixels wide must gracefully adapt to 375 pixels.
+Ask four questions first. How far away are people? How long do they have? What are the light, the weather and the noise like? What are their hands and eyes doing?
 
-**Environmental and motion design** introduce still more variables. A poster in a subway station must communicate in seconds to people moving past it — hierarchy, contrast, and scale become paramount while fine detail becomes irrelevant. Motion graphics add the dimension of time: elements can enter, transform, and exit, but the designer must manage pacing, transitions, and the viewer's inability to pause or re-read. The foundational habit this topic develops is asking, before any design work begins: what does this medium make possible, what does it prevent, and how do those realities shape every decision from typography to layout to color to interaction? Designers who skip this analysis inevitably produce work that fights its medium rather than leveraging it.
+Each medium gives something and takes something. Paper needs no power, but it cannot be changed. A screen can be changed, but you do not know its size. A sign stands at the very place, but people pass by. A film can show movement, but it does not wait for you. A voice needs no eyes, but it is gone at once.
+
+Here is an example: a sign beside a road. It must be read from 120 feet away. A rule of thumb for road signs gives one inch of letter height for every 30 feet. So the letters must be 4 inches tall. People have 4 seconds and read about 3 words in each. That makes 12 words at most. You cut the message to “Bridge closed until Friday,” which is 4 words. The way round goes on a second sign, where people stop.
+
+The same news on a phone may have a map and the times, because there people can stay. Over a loudspeaker, keep it short, say it twice and include the day.
+
+Some people cannot see your message, and others cannot hear it. So send what matters through two senses.

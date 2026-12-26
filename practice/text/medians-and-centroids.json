@@ -1,0 +1,190 @@
+{
+ "title": "Medians and centroids",
+ "intro": "You are learning about the lines from a corner to the middle of a side, and where they meet.",
+ "errors": {
+  "mixes-up-median-and-height": {
+   "means": "A median ends in the middle, but a height meets the side at a right angle.",
+   "next": "Ask what you know about the end: middle or right angle."
+  },
+  "mixes-up-median-and-bisector": {
+   "means": "A median halves a side, but an angle bisector halves an angle.",
+   "next": "Ask what is cut into two equal parts."
+  },
+  "mixes-up-middle-lines": {
+   "means": "Both pass the middle of a side, but only a median starts at a corner.",
+   "next": "Check whether the line begins at a corner."
+  },
+  "mixes-up-right-angle-lines": {
+   "means": "Both meet a side at a right angle, but a height starts at a corner.",
+   "next": "Check where the line starts and where it ends."
+  },
+  "takes-the-centroid-for-the-middle-of-the-median": {
+   "means": "The centroid lies two thirds of the way from the corner.",
+   "next": "Ask which of the two parts is longer."
+  },
+  "swaps-the-two-thirds": {
+   "means": "The longer part is at the corner, not at the side.",
+   "next": "Picture where the triangle is wider."
+  },
+  "takes-one-side-only": {
+   "means": "Two corners give the middle of a side, but all three corners count.",
+   "next": "Count how many corners pull on the point."
+  },
+  "mixes-up-a-corner-and-a-side-line": {
+   "means": "An angle bisector cuts an angle, but a perpendicular bisector cuts a side.",
+   "next": "Ask what is cut in half."
+  },
+  "thinks-the-parts-differ": {
+   "means": "A median gives both parts half the base and the same height.",
+   "next": "Compare the base and height of the two parts."
+  },
+  "doubles-where-half-fits": {
+   "means": "The answer must be smaller than the number you were given.",
+   "next": "Ask whether the answer should be larger or smaller."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "two-to-one": {
+   "title": "Two parts to one",
+   "about": "This checks that you can find lengths on a median."
+  },
+  "which-line-is-it": {
+   "title": "Which line is it?",
+   "about": "This checks that you can tell four kinds of triangle lines apart."
+  },
+  "three-corners-one-point": {
+   "title": "Three corners, one point",
+   "about": "This checks that you can find the centroid, use equal areas and find slips."
+  },
+  "balance-a-triangle": {
+   "title": "Balance a triangle",
+   "materials": "stiff cardboard, a ruler, a pencil, a compass or a strip of cardboard, scissors with round tips, a pencil with a flat end or an eraser on it",
+   "setup": "On cardboard, draw the longest side of a triangle with sides {t}. From its ends, draw arcs as long as the other sides, by compass or holed strip. Join the crossing to both ends. Cut it out.",
+   "say": "1. Guess the balance point and mark it lightly.\n2. Mark each side’s middle and draw the medians. Check one: {l}. Do they meet?\n3. Set your point on the flat pencil end. Level?\n4. Measure both parts of each median. Divide longer by shorter.\n5. Balance it along one median on the ruler’s edge. What about the halves?\n6. Draw the three heights. Same meeting point?\n7. Why is the centroid nearer the sides than the corners?",
+   "watch": [
+    {
+     "see": "If the medians make a small triangle:",
+     "means": "One middle mark is off by a little.",
+     "next": "Measure the sides again."
+    },
+    {
+     "see": "If it tips toward one corner:",
+     "means": "The cut may be uneven, or the cardboard bent.",
+     "next": "Move the pencil a little and see which way is better."
+    },
+    {
+     "see": "If the two parts are about 2 to 1:",
+     "means": "Measuring often gives 1.9 or 2.1.",
+     "next": "Say which part is at the corner, on all three medians."
+    },
+    {
+     "see": "If the heights meet somewhere else:",
+     "means": "They are different lines.",
+     "next": "Think of a triangle where both points would be the same."
+    }
+   ],
+   "safety": "A compass has a sharp point: work on a firm pad. Cut with scissors while you sit at a table, and cut away from your body.",
+   "values": {
+    "about 10.3 cm to the longest side": "the median to the longest side is about 10.3 cm",
+    "about 6.1 cm to the longest side": "the median to the longest side is about 6.1 cm",
+    "7.5 cm to the longest side": "the median to the longest side is 7.5 cm",
+    "about 14.1 cm to the shortest side": "the median to the shortest side is about 14.1 cm"
+   }
+  }
+ },
+ "lines": {
+  "line": "Triangle ABC. Which line is described? Tap one. Then tap the check mark.",
+  "line.med": "A median goes from a corner to the middle of the opposite side.",
+  "line.alt": "A height goes from a corner and meets the line of the opposite side at a right angle.",
+  "line.bis": "An angle bisector cuts the angle at a corner into two equal parts.",
+  "line.per": "A perpendicular bisector crosses the middle of a side at a right angle.",
+  "line.w4": "Equal areas need equal bases, so the line ends at the middle of a side.",
+  "line.w5": "The balance point is the centroid, so a line from a corner through it is a median.",
+  "line.w6": "6 is half of 12, so the line from C ends at the middle K.",
+  "line.w7": "(1 + 5)/2 = 3, so the line ends at the middle of BC.",
+  "line.w8": "(0 + 8)/2 = 4, so the line ends at the middle of BC.",
+  "line.w9": "It starts at a corner and meets the opposite side at a right angle.",
+  "line.w11": "It meets AC at a right angle, but not at the middle.",
+  "line.w13": "It meets line AB at a right angle, even though the meeting point is outside.",
+  "line.w14": "It meets the flat side BC at a right angle, and not at the middle (4, 1).",
+  "line.w15": "It meets the line BC at a right angle, outside the triangle.",
+  "line.w16": "Side AB meets BC at a right angle, so it is a height.",
+  "line.w20": "Points equally far from two sides lie on the bisector of the angle between them.",
+  "line.w21": "The center of that circle is equally far from AB and AC.",
+  "line.w22": "40° is half of 80°, so the angle at C is halved.",
+  "line.w23": "45° is half of 90°, so the angle at A is halved.",
+  "line.w26": "Points equally far from B and C form the perpendicular bisector of BC.",
+  "line.w28": "It crosses BC at its middle (4, 1) at a right angle, and misses A.",
+  "line.w29": "It passes the middle of AC at a right angle and starts at no corner.",
+  "line.w30": "Both crossings are equally far from A and C.",
+  "line.w32": "It crosses the side AB at its middle (5, 3) at a right angle, not C.",
+  "cent.i1": "Where is the centroid? Tap one. Then tap the check mark.",
+  "cent.i1.why": "Each coordinate is the mean: 9/3 = 3 both times.",
+  "cent.i2": "Where is the centroid? Tap one. Then tap the check mark.",
+  "cent.i2.why": "Each coordinate is the mean: 12/3 = 4 and 15/3 = 5.",
+  "cent.i3": "Where is the centroid? Tap one. Then tap the check mark.",
+  "cent.i3.why": "Both sums are 6, and 6/3 = 2.",
+  "cent.i4": "Where is the centroid? Tap one. Then tap the check mark.",
+  "cent.i4.why": "The sums are 8 and 5, and the point need not be on the grid.",
+  "cent.i5": "Where is C? Tap one. Then tap the check mark.",
+  "cent.i5.why": "The sums must be 12 and 12, so C is (2, 8).",
+  "cent.i6": "How far is the centroid from the corner? Tap one. Then tap the check mark.",
+  "cent.i6.why": "The corner part is two thirds of 12.",
+  "cent.i7": "How far is the centroid from the side, along the median? Tap one. Then tap the check mark.",
+  "cent.i7.why": "The side part is one third of 12.",
+  "cent.i8": "How long is the whole median? Tap one. Then tap the check mark.",
+  "cent.i8.why": "10 cm is two thirds, so one third is 5 cm.",
+  "cent.i9": "How long is BM? Tap one. Then tap the check mark.",
+  "cent.i9.why": "M is the middle of BC, so BM is half of 14.",
+  "cent.i10": "What is x? Tap one. Then tap the check mark.",
+  "cent.i10.why": "M is the middle, so 2x + 1 = 9.",
+  "cent.i11": "What is the area of ABM? Tap one. Then tap the check mark.",
+  "cent.i11.why": "BM is half of BC, and the height is the same.",
+  "cent.i12": "How large is each part? Tap one. Then tap the check mark.",
+  "cent.i12.why": "All six have equal areas, though their shapes differ.",
+  "cent.i13": "What is the area of GBC? Tap one. Then tap the check mark.",
+  "cent.i13.why": "G is a third as high above BC as A is.",
+  "cent.i14": "Where is its centroid? Tap one. Then tap the check mark.",
+  "cent.i14.why": "Every median runs inside, so the medians meet inside.",
+  "cent.i15": "What is special about the median from A? Tap one. Then tap the check mark.",
+  "cent.i15.why": "The triangle is symmetric about this line.",
+  "cent.i16": "What follows? Tap one. Then tap the check mark.",
+  "cent.i16.why": "The two halves are congruent by SAS, so AB = AC.",
+  "cent.i17": "Which point is over the finger? Tap one. Then tap the check mark.",
+  "cent.i17.why": "An even plate balances at its centroid.",
+  "cent.i18": "Do you need the third to find the centroid? Tap one. Then tap the check mark.",
+  "cent.i18.why": "All three medians always meet in one point.",
+  "cent.i19": "Which of them can meet outside the triangle? Tap one. Then tap the check mark.",
+  "cent.i19.why": "With an angle over 90°, heights meet outside, but the others cannot.",
+  "cent.i20": "How long is the median to the longest side? Tap one. Then tap the check mark.",
+  "cent.i20.why": "The middle of the side 10 is equally far from all three corners.",
+  "cent.i21": "Where does the median from C end? Tap one. Then tap the check mark.",
+  "cent.i21.why": "It ends at the middle of AB, which is (4, 0).",
+  "cent.i22": "Where does the median from A end? Tap one. Then tap the check mark.",
+  "cent.i22.why": "It ends at the middle of BC, which is (5, 3).",
+  "cent.i23": "What happens to the centroid? Tap one. Then tap the check mark.",
+  "cent.i23.why": "The sum of the y-values grows by 9, and 9/3 = 3.",
+  "cent.i24": "What happens to the centroid? Tap one. Then tap the check mark.",
+  "cent.i24.why": "The sum of the y-values grows by 3, and 3/3 = 1.",
+  "cent.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "cent.i25.why": "There are three corners, so divide by 3.",
+  "cent.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "cent.i26.why": "The longer part, 12 cm, is at the corner.",
+  "cent.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "cent.i27.why": "There is a right angle only when AB = AC.",
+  "cent.i28": "Where is the third? Tap one. Then tap the check mark.",
+  "cent.i28.why": "All x-values must add up to 0, and all y-values too.",
+  "cent.i29": "How many are there? Tap one. Then tap the check mark.",
+  "cent.i29.why": "A median starts at each of the three corners.",
+  "cent.i30": "How long is the part at the corner? Tap one. Then tap the check mark.",
+  "cent.i30.why": "The parts are 2 to 1, with the longer one at the corner."
+ }
+}

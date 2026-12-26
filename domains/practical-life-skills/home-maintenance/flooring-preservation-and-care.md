@@ -80,7 +80,7 @@ To start your own log:
 2. Look from the side, with a light.
 3. Write place, date, size and what you see.
 4. Mark each note: wear, water or season.
-5. If it is water, tell a grown-up today.
+5. If it is water, tell a grown-up right away.
 6. If it is wear, ask for a mat or pads.
 7. Look again in six months, at the same places.
 

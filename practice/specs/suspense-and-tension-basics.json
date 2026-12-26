@@ -1,0 +1,827 @@
+{
+ "topic": "suspense-and-tension-basics",
+ "learner": "self",
+ "understand": {
+  "what": "suspense is the wish to know how it will turn out, while at least two ends are still possible and one of them matters to us",
+  "means": "three common means: the clock is running; the reader knows more than the character; an answer is held back",
+  "surprise": "a surprise comes without warning and is over at once; suspense needs a warning and a wait",
+  "quiet": "it needs no danger to life; whether a letter arrives can be enough",
+  "hitch": "the film director Alfred Hitchcock explained it with a bomb under a table: if it goes off without warning we are surprised, if we know of it we wait; the lesson uses a cake in place of the bomb"
+ },
+ "can": {
+  "means": {
+   "claim": "recognize",
+   "does": "names the means that keeps the reader waiting"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells suspense from surprise and from neither"
+  },
+  "turn": {
+   "claim": "transfer",
+   "does": "turns a surprise into suspense and says what it costs"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "makes a small matter gripping"
+  }
+ },
+ "errors": {
+  "picks-means-c": {
+   "looks": "sees a time limit where the wait has another cause",
+   "suggests": "time words turn up in many scenes",
+   "next": "what happens when the time is up? if nothing, it is something else"
+  },
+  "picks-means-r": {
+   "looks": "thinks we know more although we know only as much as the character",
+   "suggests": "one suspects something oneself",
+   "next": "which sentence tells us, and does the character hear it?"
+  },
+  "picks-means-a": {
+   "looks": "thinks an answer is held back although we know it already, or time is what presses",
+   "suggests": "something is still open in all three",
+   "next": "is there one thing that could be said or opened now, and is not?"
+  },
+  "picks-kind-s": {
+   "looks": "sees suspense where nothing was announced",
+   "suggests": "it is exciting, so it seems like suspense",
+   "next": "did we know beforehand that something could happen?"
+  },
+  "picks-kind-u": {
+   "looks": "sees a surprise where we were warned",
+   "suggests": "something big happens",
+   "next": "is there a sign before it that made us wait?"
+  },
+  "picks-kind-n": {
+   "looks": "thinks nothing is open although a sign has been given or something breaks in",
+   "suggests": "it is told quietly",
+   "next": "which question would you like to have answered now?"
+  }
+ },
+ "jobs": [
+  "counterexample: a loud shock without suspense, in game suspense-surprise-or-neither",
+  "find the error: card turn-the-shock-into-a-wait",
+  "new use: card tension-over-a-small-thing"
+ ],
+ "left_out": {
+  "riddles and clues": "the mystery lesson",
+  "hints that prepare the end": "foreshadowing",
+  "illness, violence and real fear": "left out"
+ },
+ "sources": [
+  "own passages",
+  "https://davidbordwell.net/blog/2013/11/29/hitchcock-lessing-and-the-bomb-under-the-table/ (Hitchcock’s bomb example, as told to Truffaut; opened, not quoted in the lesson)",
+  "own spec: the mystery lesson (twin: there riddle against suspense; here by what means we are kept waiting)"
+ ],
+ "lines": {
+  "means": "by what chief means does the scene keep us waiting?",
+  "means.c": "there is a limit, and it comes closer",
+  "means.r": "we would like to warn him or her",
+  "means.a": "somebody knows it, or it lies there, and we do not get it yet",
+  "means.w1": "She has to be there before the sun is gone.",
+  "means.w2": "A minute is all he has.",
+  "means.w3": "The train will not wait for the cake.",
+  "means.w4": "The light runs out step by step.",
+  "means.w5": "One more ring, and it is over.",
+  "means.w6": "The water is the clock here.",
+  "means.w7": "At noon the chance is gone.",
+  "means.w8": "The battery decides how long she has.",
+  "means.w9": "It has to be done before the judges come and the swan is gone.",
+  "means.w10": "Midnight is the limit.",
+  "means.w11": "We know of it, and he does not.",
+  "means.w12": "He thinks that he is alone.",
+  "means.w13": "We have seen the key, and she has not.",
+  "means.w14": "We know who the man is.",
+  "means.w15": "She does not know about the signpost.",
+  "means.w16": "He is walking to an empty house.",
+  "means.w17": "We see both of them. They do not see each other.",
+  "means.w18": "She will notice it, and he suspects nothing.",
+  "means.w19": "She has not seen the note.",
+  "means.w20": "She takes him for a gardener.",
+  "means.w21": "She could say it, and she drinks.",
+  "means.w22": "She knows it now, and we do not.",
+  "means.w23": "What is in it? They do not open it.",
+  "means.w24": "The second name is put off.",
+  "means.w25": "What is behind it is kept from us.",
+  "means.w26": "He does not answer.",
+  "means.w27": "She keeps the answer to herself.",
+  "means.w28": "The verdict is on the paper, and she does not read it yet.",
+  "means.w29": "One word is missing, and she makes them wait for it.",
+  "means.w30": "The answer is there in part and is gone.",
+  "kind": "what does this do to a reader?",
+  "kind.s": "something is open, and it matters",
+  "kind.u": "before it we expected nothing of the kind",
+  "kind.n": "we are told something and do not wait for anything",
+  "kind.w1": "We know of the seventh rung.",
+  "kind.w2": "We can see it coming.",
+  "kind.w3": "We wait to see whether the dog gets there.",
+  "kind.w4": "It has gone on once. Will it again?",
+  "kind.w5": "We hope that he looks down in time.",
+  "kind.w6": "There are two ends, and she prepares for both.",
+  "kind.w7": "Will it speak now?",
+  "kind.w8": "We fear that it is too short.",
+  "kind.w9": "We know it and wait.",
+  "kind.w10": "Will she make the wrong move?",
+  "kind.w11": "Nothing had pointed to it.",
+  "kind.w12": "Nobody had an idea of it.",
+  "kind.w13": "One does not expect that of a snowman.",
+  "kind.w14": "The evening was like any other.",
+  "kind.w15": "There was no sign of it before.",
+  "kind.w16": "Nothing had prepared us for that.",
+  "kind.w17": "The reader had no hint.",
+  "kind.w18": "Until then all was calm.",
+  "kind.w19": "She only wanted to dust.",
+  "kind.w20": "The crown comes out of the blue.",
+  "kind.w21": "Nothing is open, and nothing is new.",
+  "kind.w22": "We learn something and wait for nothing.",
+  "kind.w23": "It is over, and all is well.",
+  "kind.w24": "It is known, and it went as expected.",
+  "kind.w25": "There is no question in it.",
+  "kind.w26": "The show is over.",
+  "kind.w27": "It goes round in a circle, without a question.",
+  "kind.w28": "There is no more danger for the cake.",
+  "kind.w29": "We are told about a habit.",
+  "kind.w30": "That is information, and no more."
+ },
+ "tasks": [
+  {
+   "id": "what-keeps-us-waiting",
+   "can": "means",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "means",
+    "groups": {
+     "c": "the clock is running: it must be done by a certain time",
+     "r": "we know something that the character does not",
+     "a": "an answer is held back"
+    },
+    "items": [
+     {
+      "t": "The gate closes at sunset. The sun already touches the hill, and Mara is still down by the river.",
+      "g": "c",
+      "e": {
+       "r": "picks-means-r",
+       "a": "picks-means-a"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“One more minute,” says the referee. Lukas needs two points.",
+      "g": "c",
+      "e": {
+       "r": "picks-means-r",
+       "a": "picks-means-a"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The dough rises, the train leaves at ten, and Grandma has to have the cake with her.",
+      "g": "c",
+      "e": {
+       "r": "picks-means-r",
+       "a": "picks-means-a"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Three matches are left. Each one burns for ten steps, and we still have the whole passage before us.",
+      "g": "c",
+      "e": {
+       "r": "picks-means-r",
+       "a": "picks-means-a"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "We count with her: eleven rings of the bell. At the twelfth the carriage becomes a pumpkin again.",
+      "g": "c",
+      "e": {
+       "r": "picks-means-r",
+       "a": "picks-means-a"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The tide reaches the third step. The box is on the fifth, and the lid is stuck.",
+      "g": "c",
+      "e": {
+       "r": "picks-means-r",
+       "a": "picks-means-a"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“At noon I shall sell to the first who asks,” the owner has said. It is ten to, and Pia’s bus stands at a red light.",
+      "g": "c",
+      "e": {
+       "r": "picks-means-r",
+       "a": "picks-means-a"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "On the screen: 4 percent battery. She has forty lines of the poem still to say to him.",
+      "g": "c",
+      "e": {
+       "r": "picks-means-r",
+       "a": "picks-means-a"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The swan of ice is melting. The judges come at four, and it still has no beak.",
+      "g": "c",
+      "e": {
+       "r": "picks-means-r",
+       "a": "picks-means-a"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Whoever has not signed by midnight loses the garden. The pen has run dry.",
+      "g": "c",
+      "e": {
+       "r": "picks-means-r",
+       "a": "picks-means-a"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Smiling, the king lifts the cup. A page earlier the cook had poured something into it.",
+      "g": "r",
+      "e": {
+       "c": "picks-means-c",
+       "a": "picks-means-a"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Behind the curtain the whole class is holding its breath. Mr. Bell takes off his shoes and begins to sing.",
+      "g": "r",
+      "e": {
+       "c": "picks-means-c",
+       "a": "picks-means-a"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "“I trust him completely,” says Mara. On the page before, he had copied her key.",
+      "g": "r",
+      "e": {
+       "c": "picks-means-c",
+       "a": "picks-means-a"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The friendly old man on the bench turns his ring inward, the ring of the enemy. The boy tells him all about his plan.",
+      "g": "r",
+      "e": {
+       "c": "picks-means-c",
+       "a": "picks-means-a"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "In the night somebody turned the signpost round. In the morning she takes the left path.",
+      "g": "r",
+      "e": {
+       "c": "picks-means-c",
+       "a": "picks-means-a"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The house has been empty since yesterday. Lukas practices his apology all the way there.",
+      "g": "r",
+      "e": {
+       "c": "picks-means-c",
+       "a": "picks-means-a"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The two of them are looking for each other. She goes in at the front, while he goes out at the back.",
+      "g": "r",
+      "e": {
+       "c": "picks-means-c",
+       "a": "picks-means-a"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Proudly he gives her the scarf that he has bought at the market. It is her own, stolen in spring.",
+      "g": "r",
+      "e": {
+       "c": "picks-means-c",
+       "a": "picks-means-a"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Pia eats the last cookie. Under the plate lies a note: “For the judge, do not touch!”",
+      "g": "r",
+      "e": {
+       "c": "picks-means-c",
+       "a": "picks-means-a"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The princess praises the new gardener. His beard is made of wool, and there is a crown in his bag.",
+      "g": "r",
+      "e": {
+       "c": "picks-means-c",
+       "a": "picks-means-a"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "“I know who it was,” says the old woman. She takes a sip of tea. Then another one.",
+      "g": "a",
+      "e": {
+       "c": "picks-means-c",
+       "r": "picks-means-r"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Mara opens the letter, reads it and sits down. “And?” asks her brother. “And?”",
+      "g": "a",
+      "e": {
+       "c": "picks-means-c",
+       "r": "picks-means-r"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The box is as big as a shoe. It is humming. Nobody has touched the lid yet.",
+      "g": "a",
+      "e": {
+       "c": "picks-means-c",
+       "r": "picks-means-r"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "“There are two names on the list,” says the coach. “The first one is Lukas. The second one ...” He looks for his glasses.",
+      "g": "a",
+      "e": {
+       "c": "picks-means-c",
+       "r": "picks-means-r"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "At the end of the corridor there is a door without a handle. Every evening we see light under it.",
+      "g": "a",
+      "e": {
+       "c": "picks-means-c",
+       "r": "picks-means-r"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "“You have your grandfather’s hands,” says the stranger. “How do you know?” He only smiles.",
+      "g": "a",
+      "e": {
+       "c": "picks-means-c",
+       "r": "picks-means-r"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "She has come back after nine years. “Where were you?” they ask. “Is there soup?” she asks.",
+      "g": "a",
+      "e": {
+       "c": "picks-means-c",
+       "r": "picks-means-r"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The jury comes back. The speaker unfolds the paper, smooths it out and clears her throat.",
+      "g": "a",
+      "e": {
+       "c": "picks-means-c",
+       "r": "picks-means-r"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "“Yes or no?” The queen gets up, goes to the window and waters the ferns.",
+      "g": "a",
+      "e": {
+       "c": "picks-means-c",
+       "r": "picks-means-r"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The page with the end has been torn out. On the edge there are still three letters: “she l...”",
+      "g": "a",
+      "e": {
+       "c": "picks-means-c",
+       "r": "picks-means-r"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "suspense-surprise-or-neither",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "s": "suspense: we have been warned and wait to see how it turns out",
+     "u": "surprise: it comes without warning",
+     "n": "neither: nothing is open, and nothing comes unexpectedly"
+    },
+    "items": [
+     {
+      "t": "The ladder has a cracked rung, the seventh. Ella puts her foot on the fourth, the fifth.",
+      "g": "s",
+      "e": {
+       "u": "picks-kind-u",
+       "n": "picks-kind-n"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "He has told both of them that he will come alone. Both have reserved a table, in the same restaurant.",
+      "g": "s",
+      "e": {
+       "u": "picks-kind-u",
+       "n": "picks-kind-n"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The cake for the queen stands on the edge of the table. The dog has just woken up.",
+      "g": "s",
+      "e": {
+       "u": "picks-kind-u",
+       "n": "picks-kind-n"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“If the light goes on twice, run.” The light goes on.",
+      "g": "s",
+      "e": {
+       "u": "picks-kind-u",
+       "n": "picks-kind-n"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Under the snow there is a crack. The first skier has gone round it. The second is looking at the view.",
+      "g": "s",
+      "e": {
+       "u": "picks-kind-u",
+       "n": "picks-kind-n"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Tomorrow the names will be read out. Nina lays out two dresses, a red one and a black one.",
+      "g": "s",
+      "e": {
+       "u": "picks-kind-u",
+       "n": "picks-kind-n"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The parrot can say one new sentence. It is the secret, and the guests are taking off their coats.",
+      "g": "s",
+      "e": {
+       "u": "picks-kind-u",
+       "n": "picks-kind-n"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The rope is thirty yards long. “And how deep is it?” calls Samir from below. Nobody up there wants to tell him.",
+      "g": "s",
+      "e": {
+       "u": "picks-kind-u",
+       "n": "picks-kind-n"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The magician has asked for a volunteer. He does not know that the trick box has not been repaired.",
+      "g": "s",
+      "e": {
+       "u": "picks-kind-u",
+       "n": "picks-kind-n"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The two chess clocks are ticking. Her hand is over the queen, and over in the hall her father shakes his head.",
+      "g": "s",
+      "e": {
+       "u": "picks-kind-u",
+       "n": "picks-kind-n"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "They were eating soup and talking about the weather. Then the wall fell in.",
+      "g": "u",
+      "e": {
+       "s": "picks-kind-s",
+       "n": "picks-kind-n"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "“Pass me the salt, please,” said Aunt Greta, “and by the way, I got married on Tuesday.”",
+      "g": "u",
+      "e": {
+       "s": "picks-kind-s",
+       "n": "picks-kind-n"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The snowman had been in the yard since Monday. On Thursday it asked for a hat.",
+      "g": "u",
+      "e": {
+       "s": "picks-kind-s",
+       "n": "picks-kind-n"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "He unlocks his front door as he does every evening. In the hall stands a horse.",
+      "g": "u",
+      "e": {
+       "s": "picks-kind-s",
+       "n": "picks-kind-n"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The teacher reads out the dates of the vacation, turns the page and begins to dance.",
+      "g": "u",
+      "e": {
+       "s": "picks-kind-s",
+       "n": "picks-kind-n"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Ella bites into the apple. “Good morning,” says the apple.",
+      "g": "u",
+      "e": {
+       "s": "picks-kind-s",
+       "n": "picks-kind-n"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "For two hundred pages he has been the gardener. On page two hundred and one he takes off his hat and is the king.",
+      "g": "u",
+      "e": {
+       "s": "picks-kind-s",
+       "n": "picks-kind-n"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The boat glides over the smooth lake. Beside it an island rises out of the water.",
+      "g": "u",
+      "e": {
+       "s": "picks-kind-s",
+       "n": "picks-kind-n"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Nina opens the piano to dust it. Inside stands a second, tiny piano.",
+      "g": "u",
+      "e": {
+       "s": "picks-kind-s",
+       "n": "picks-kind-n"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The mail was as usual: two bills, a newspaper and a crown.",
+      "g": "u",
+      "e": {
+       "s": "picks-kind-s",
+       "n": "picks-kind-n"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Ella gets up at seven, drinks her cocoa and takes the bus, as on every day.",
+      "g": "n",
+      "e": {
+       "s": "picks-kind-s",
+       "u": "picks-kind-u"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The town has nine bridges. The oldest is made of wood, the newest of steel.",
+      "g": "n",
+      "e": {
+       "s": "picks-kind-s",
+       "u": "picks-kind-u"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "They had been to the lake, they had eaten ice cream, and now they were tired and content.",
+      "g": "n",
+      "e": {
+       "s": "picks-kind-s",
+       "u": "picks-kind-u"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The race was won by the favorite, by a wide margin, as everybody had thought.",
+      "g": "n",
+      "e": {
+       "s": "picks-kind-s",
+       "u": "picks-kind-u"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Samir likes blue. His brother likes green. Their mother likes both.",
+      "g": "n",
+      "e": {
+       "s": "picks-kind-s",
+       "u": "picks-kind-u"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The magician packs up. It was a good evening. The rabbit gets its carrot.",
+      "g": "n",
+      "e": {
+       "s": "picks-kind-s",
+       "u": "picks-kind-u"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "In fall the leaves are swept up, in winter the snow, in spring the blossoms.",
+      "g": "n",
+      "e": {
+       "s": "picks-kind-s",
+       "u": "picks-kind-u"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The queen’s cake had been excellent. The dog had slept through it all.",
+      "g": "n",
+      "e": {
+       "s": "picks-kind-s",
+       "u": "picks-kind-u"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Nina has a piano. She plays it on Sundays, usually the same three pieces.",
+      "g": "n",
+      "e": {
+       "s": "picks-kind-s",
+       "u": "picks-kind-u"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The library opens at nine and closes at six. On Wednesdays it stays open until eight.",
+      "g": "n",
+      "e": {
+       "s": "picks-kind-s",
+       "u": "picks-kind-u"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "turn-the-shock-into-a-wait",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Uncle Fred lifts the lid off the cake. A frog jumps out.",
+      "k": "the little brother puts the frog in and grins",
+      "c": "“If the reader knows about it, the fun is gone.”"
+     },
+     {
+      "s": "The actress steps onto the stage, and the scenery falls down behind her.",
+      "k": "one screw rolls across the floor and nobody sees it",
+      "c": "“Suspense means that something falls down.”"
+     },
+     {
+      "s": "The letter that Jonas gives his teacher is the wrong one: it is the love letter.",
+      "k": "two white envelopes lie side by side on his desk",
+      "c": "“You only need to write ‘suddenly’.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the surprise: {s}",
+   "ask": "write it as it is, in two sentences | now warn the reader first; you can use this: {k} | let five sentences pass between the warning and the event | in these five sentences one must almost be saved | compare: what does the first version have that the second has not? | what is wrong with this claim? {c}",
+   "watch": [
+    {
+     "see": "the warning comes in the same sentence as the event",
+     "means": "there is no time to wait",
+     "next": "put something quite ordinary between them"
+    },
+    {
+     "see": "your five sentences describe only the room",
+     "means": "waiting is not the same as being held up",
+     "next": "let each of them bring the frog closer or farther away"
+    },
+    {
+     "see": "you like the surprise better",
+     "means": "a good reason counts: it can be funnier",
+     "next": "say what the reader feels in each version"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "tension-over-a-small-thing",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "whether the last piece of pie is still there"
+     },
+     {
+      "s": "whether the elevator stops at the third floor"
+     },
+     {
+      "s": "whether the grandmother notices the new plate"
+     },
+     {
+      "s": "whether the bus driver has seen her wave"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the question: {s}",
+   "ask": "why does it matter so much to this person? write it in one sentence | write a scene of 150 words with this one question | use one of the three means: the clock, knowing more, or an answer held back | nobody may be hurt or in danger | stop one sentence before the answer | give it to somebody: does he or she ask, “And?”",
+   "watch": [
+    {
+     "see": "you bring in a robber after all",
+     "means": "you do not trust the small thing yet",
+     "next": "make it matter more to the person instead"
+    },
+    {
+     "see": "the reader does not ask how it ends",
+     "means": "perhaps nothing hangs on it",
+     "next": "say earlier what it means to this person"
+    },
+    {
+     "see": "you stretch it by describing everything",
+     "means": "long is not the same as tense",
+     "next": "let each sentence change the chance a little"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

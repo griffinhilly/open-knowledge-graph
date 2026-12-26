@@ -1,0 +1,536 @@
+{
+ "topic": "solving-proportions",
+ "learner": "self",
+ "understand": {
+  "gap": "solving a proportion means finding the one missing number that makes the two ratios equal",
+  "scale": "if one top or bottom is a simple multiple of its partner, multiply the other one by the same number",
+  "cross": "cross products always work: from a/b = c/d follows a · d = b · c, because both sides are multiplied by b and by d",
+  "last": "after the cross products one division is still to do",
+  "setup": "the same kind of thing stands on top on both sides; most wrong answers begin with the setup"
+ },
+ "can": {
+  "gap": {
+   "claim": "produce",
+   "does": "finds the missing number in a proportion"
+  },
+  "shapes": {
+   "claim": "transfer",
+   "does": "uses a proportion for a side in two shapes of the same form"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "chooses the setup and the quicker method, estimates, finds slips"
+  },
+  "two": {
+   "claim": "explain",
+   "does": "solves one story in two ways and says why both agree"
+  }
+ },
+ "errors": {
+  "mixes-the-order": {
+   "looks": "puts the two things in another order on the other side",
+   "suggests": "the numbers may have been filled in as they came",
+   "next": "write the words beside the numbers on both sides"
+  },
+  "does-not-divide-at-the-end": {
+   "looks": "stops at the cross product",
+   "suggests": "the cross product is a number of times x",
+   "next": "what must be done to 5 · x to get x?"
+  },
+  "thinks-only-one-way-works": {
+   "looks": "says only one method or one setup is allowed",
+   "suggests": "several setups give the same x",
+   "next": "solve it both ways and compare"
+  },
+  "loses-the-size": {
+   "looks": "takes an answer that is far too large or too small",
+   "suggests": "the answer was perhaps not compared with the story",
+   "next": "should x be larger or smaller than its partner?"
+  },
+  "takes-nearly-for-exactly": {
+   "looks": "takes nearly right for exactly right",
+   "suggests": "close is not equal",
+   "next": "what is the exact value?"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "gives-another-number-from-the-story": {
+   "looks": "gives a number from the question that was not asked for",
+   "suggests": "may have stopped at the first number that fits",
+   "next": "read the question again and name its unit"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "misses-the-reason": {
+   "looks": "names something true or likely that is not the reason",
+   "suggests": "a reason must make the answer certain",
+   "next": "ask: would the answer change if this were different?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-missing-number",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "solve"
+    ]
+   }
+  },
+  {
+   "id": "same-shape-other-size",
+   "can": "shapes",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "similar",
+   "items": 8,
+   "params": {
+    "forms": [
+     "side"
+    ]
+   }
+  },
+  {
+   "id": "set-up-and-solve",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "solve",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A car goes 240 miles on 8 gallons. How many gallons x for 360 miles?",
+      "a": "240/8 = 360/x",
+      "no": {
+       "240/8 = x/360": "mixes-the-order",
+       "240/360 = x/8": "mixes-the-order"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "6 eggs are enough for 4 large pancakes. How many eggs x for 10 pancakes?",
+      "a": "6/4 = 10/x",
+      "no": {
+       "6/4 = x/10": "thinks-only-one-way-works",
+       "4/6 = 10/x": "thinks-only-one-way-works"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "5/8 = x/40",
+      "a": "40 is 5 times 8, so x = 5 × 5",
+      "no": {
+       "40 is 32 more than 8, so x = 5 + 32": "adds-instead-of-scaling",
+       "40 is 8 times 5, so x = 40 ÷ 8": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "7/9 = x/30",
+      "a": "cross products, since 30 is not a multiple of 9",
+      "no": {
+       "multiply 7 by 3, since 30 is close to 27": "takes-nearly-for-exactly",
+       "add 21, since 30 is 21 more than 9": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "4/7 = 10/x",
+      "a": "4 · x = 70",
+      "no": {
+       "7 · x = 40": "multiplies-along-instead-of-across",
+       "10 · x = 28": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "5 · x = 60 came out of the cross products.",
+      "a": "divide both sides by 5",
+      "no": {
+       "subtract 5 from both sides": "subtracts-instead-of-dividing",
+       "nothing, the answer is 60": "does-not-divide-at-the-end"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Line 1: 3/4 = 9/x\nLine 2: 3 · x = 4 · 9\nLine 3: 3 · x = 36\nLine 4: x = 33",
+      "a": "in line 4",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Line 1: 6/10 = x/25\nLine 2: 6 · x = 10 · 25\nLine 3: 6 · x = 250\nLine 4: x = 41 2/3",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Line 1: 2 cups for 5 people, x cups for 20\nLine 2: 2/5 = 20/x\nLine 3: 2 · x = 100\nLine 4: x = 50",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "3 pens cost 2 dollars. Someone gets 30 dollars for 20 pens.",
+      "a": "20 pens at under a dollar each cost less than 20",
+      "no": {
+       "30 is not a multiple of 20": "misses-the-reason",
+       "the price of pens must be a whole number": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "9 of 12 seeds sprout. The rate stays the same.",
+      "a": "60",
+      "no": {
+       "77": "adds-instead-of-scaling",
+       "106 2/3": "mixes-the-order"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "15 minutes of music take 24 megabytes.",
+      "a": "64",
+      "no": {
+       "49": "adds-instead-of-scaling",
+       "25": "mixes-the-order"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "2/3 = x/7",
+      "a": "14/3",
+      "no": {
+       "6": "adds-instead-of-scaling",
+       "14": "does-not-divide-at-the-end"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "x/6 = 5/4",
+      "a": "7.5",
+      "no": {
+       "7": "adds-instead-of-scaling",
+       "30": "does-not-divide-at-the-end"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "8/x = 2/11",
+      "a": "44",
+      "no": {
+       "17": "adds-instead-of-scaling",
+       "88": "does-not-divide-at-the-end"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "(x + 1)/6 = 5/3",
+      "a": "9",
+      "no": {
+       "10": "stops-one-step-early",
+       "11": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "3/5 = 12/20",
+      "a": "3/12 = 5/20",
+      "no": {
+       "3/20 = 12/5": "mixes-the-order",
+       "3/5 = 20/12": "mixes-the-order"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "a/b = c/d",
+      "a": "Both sides were multiplied by b and by d.",
+      "no": {
+       "Both sides were turned upside down.": "misses-the-reason",
+       "The same number was added to both sides.": "misses-the-reason"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "3/8 = x/20 is solved with cross products and also as x = 3 · 2.5.",
+      "a": "yes, 7.5 each time",
+      "no": {
+       "no, only cross products are exact": "thinks-only-one-way-works",
+       "no, 2.5 is not a whole number": "thinks-only-one-way-works"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "4 workers need 6 hours. Ben writes 4/6 = 8/x for 8 workers.",
+      "a": "More workers need less time.",
+      "no": {
+       "He should use 8/x = 6/4.": "thinks-only-one-way-works",
+       "The numbers are too small.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A photo is 5 inches wide and 7 inches high. It is made 12 inches wide.",
+      "a": "16.8 inches",
+      "no": {
+       "14 inches": "adds-instead-of-scaling",
+       "8.6 inches": "mixes-the-order"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "In a pond 40 fish are marked. Later 50 are caught, and 8 of them have a mark.",
+      "a": "250",
+      "no": {
+       "82": "adds-instead-of-scaling",
+       "320": "loses-the-size"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A recipe takes 3/4 cup of milk for 6 rolls.",
+      "a": "2 cups",
+      "no": {
+       "10 3/4 cups": "adds-instead-of-scaling",
+       "12 cups": "loses-the-size"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "100 grams of cheese hold 25 grams of protein.",
+      "a": "15 grams",
+      "no": {
+       "40 grams": "gives-another-number-from-the-story",
+       "240 grams": "mixes-the-order"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "7/x = 21/36",
+      "a": "x is 36 divided by 3.",
+      "no": {
+       "x is 36 minus 14.": "adds-instead-of-scaling",
+       "Lea is right.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "6/9 = x/12",
+      "a": "between 6 and 12",
+      "no": {
+       "between 12 and 18": "loses-the-size",
+       "between 0 and 6": "loses-the-size"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "How do you check x = 18 in 4/6 = 12/x?",
+      "a": "4 · 18 and 6 · 12 are both 72.",
+      "no": {
+       "4 + 18 and 6 + 12 are not equal.": "adds-instead-of-scaling",
+       "4 · 12 and 6 · 18 are not equal.": "multiplies-along-instead-of-across"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "1 inch is 2.54 centimeters.",
+      "a": "1/2.54 = x/30",
+      "no": {
+       "1/2.54 = 30/x": "mixes-the-order",
+       "1/30 = 2.54/x": "mixes-the-order"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A machine fills 90 bottles in 4 minutes.",
+      "a": "10 minutes",
+      "no": {
+       "139 minutes": "adds-instead-of-scaling",
+       "1.6 minutes": "mixes-the-order"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "0/5 = x/9",
+      "a": "0",
+      "no": {
+       "4": "adds-instead-of-scaling",
+       "It has no answer.": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-roads-one-answer",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "6 posters need 9 feet of tape; how many feet do 14 posters need?",
+      "p": "6/9 = 14/x",
+      "x": "21",
+      "u": "1.5 feet for one poster"
+     },
+     {
+      "s": "8 cups of tea need 6 spoons of leaves; how many spoons do 20 cups need?",
+      "p": "8/6 = 20/x",
+      "x": "15",
+      "u": "0.75 spoons for one cup"
+     },
+     {
+      "s": "5 laps take 12 minutes at a steady pace; how long do 8 laps take?",
+      "p": "5/12 = 8/x",
+      "x": "19.2",
+      "u": "2.4 minutes for one lap"
+     },
+     {
+      "s": "4 boxes weigh 14 pounds; how much do 10 such boxes weigh?",
+      "p": "4/14 = 10/x",
+      "x": "35",
+      "u": "3.5 pounds for one box"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the story: {s}",
+   "ask": "first a guess: about how large will x be? write it down | way one: write the proportion with words beside both numbers, then use cross products ({p}) | way two: find the amount for one, then multiply ({u}) | both should give {x}; compare with your guess | why must both agree? say it in two sentences | write a story of your own whose answer is not a whole number; solve it both ways",
+   "watch": [
+    {
+     "see": "the two answers differ",
+     "means": "one setup may be turned around",
+     "next": "write the words beside the numbers again and compare left with right"
+    },
+    {
+     "see": "x is far from the guess",
+     "means": "the guess may be off, or the setup",
+     "next": "should x be larger or smaller than its partner number?"
+    },
+    {
+     "see": "the work stops at a product such as 5 · x",
+     "means": "one division is missing",
+     "next": "divide both sides by the number in front of x"
+    },
+    {
+     "see": "both answers agree",
+     "means": "that is a strong check",
+     "next": "now write the proportion the other way up and see that x stays the same"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "proportions with a fraction or an expression as the answer, fresh each time": "the generator gives whole answers only",
+  "inverse relationships": "a later topic; one item shows that a proportion does not fit"
+ },
+ "sources": [
+  "https://openstax.org/books/prealgebra-2e/pages/6-5-solve-proportions-and-their-applications"
+ ],
+ "lines": {
+  "solve.i1": "Which proportion fits?",
+  "solve.i1.why": "Miles stand over gallons on both sides. x comes out as 12.",
+  "solve.i2": "Which proportion does not fit?",
+  "solve.i2.why": "On the left eggs stand on top, on the right pancakes. The other two both give 15.",
+  "solve.i3": "What is the quickest way?",
+  "solve.i3.why": "Both numbers of 5/8 are multiplied by the same number, here 5.",
+  "solve.i4": "Which way is best here?",
+  "solve.i4.why": "9 · x = 7 · 30 gives x = 210/9 = 70/3, a little over 23.",
+  "solve.i5": "What do the cross products give?",
+  "solve.i5.why": "Top of one times bottom of the other: 4 · x and 7 · 10.",
+  "solve.i6": "What is left to do?",
+  "solve.i6.why": "5 times x is 60, so x is 60 ÷ 5 = 12.",
+  "solve.i7": "Where is the first mistake?",
+  "solve.i7.why": "3 was subtracted. Divide: x = 36 ÷ 3 = 12.",
+  "solve.i8": "Where is the first mistake?",
+  "solve.i8.why": "Go across: 10 · x = 6 · 25, so x = 15.",
+  "solve.i9": "Where is the first mistake?",
+  "solve.i9.why": "Cups stand on top on the left, so x belongs on top: 2/5 = x/20 and x = 8.",
+  "solve.i10": "How can you tell without solving that this is wrong?",
+  "solve.i10.why": "Each pen costs 2/3 of a dollar. The ratio was turned around; right is 13.33 dollars.",
+  "solve.i11": "How many of 80 seeds sprout?",
+  "solve.i11.why": "9/12 = 3/4, and 3/4 of 80 is 60.",
+  "solve.i12": "How many megabytes do 40 minutes take?",
+  "solve.i12.why": "24/15 = x/40, so x = 24 · 40 ÷ 15.",
+  "solve.i13": "What is x?",
+  "solve.i13.why": "3 · x = 14, so x = 14/3, about 4.7. Answers need not be whole.",
+  "solve.i14": "What is x?",
+  "solve.i14.why": "4 · x = 30, so x = 7.5.",
+  "solve.i15": "What is x?",
+  "solve.i15.why": "8 is 4 times 2, so x is 4 times 11.",
+  "solve.i16": "What is x?",
+  "solve.i16.why": "x + 1 must be 10, because 10/6 = 5/3. So x is 9.",
+  "solve.i17": "Which other proportion must be true too?",
+  "solve.i17.why": "The two numbers of the first ratio have the same partner factor, 4.",
+  "solve.i18": "Why may you write a · d = b · c?",
+  "solve.i18.why": "On the left b cancels, on the right d cancels.",
+  "solve.i19": "Do both ways give the same x?",
+  "solve.i19.why": "8 · x = 60 gives 7.5, and 20 is 2.5 times 8.",
+  "solve.i20": "What is wrong?",
+  "solve.i20.why": "A proportion fits only when twice the one means twice the other.",
+  "solve.i21": "How high does it become?",
+  "solve.i21.why": "7/5 = x/12, so x = 84/5 = 16.8.",
+  "solve.i22": "About how many fish are in the pond?",
+  "solve.i22.why": "8/50 = 40/x: marked over all on both sides. x = 2,000/8.",
+  "solve.i23": "How much milk do 16 rolls take?",
+  "solve.i23.why": "One roll takes 1/8 cup, and 16/8 = 2.",
+  "solve.i24": "How much protein is in 60 grams?",
+  "solve.i24.why": "25/100 = x/60. A quarter of 60 is 15.",
+  "solve.i25": "Lea: 21 is 3 times 7, so x is 3 times 36. What is right?",
+  "solve.i25.why": "The right ratio is the larger one, so x is the smaller bottom: 12.",
+  "solve.i26": "Between which numbers must x lie?",
+  "solve.i26.why": "12 is more than 9, so x is more than 6. The top stays smaller than the bottom. x is 8.",
+  "solve.i27": "Which check is right?",
+  "solve.i27.why": "Equal ratios have equal cross products.",
+  "solve.i28": "Which proportion turns 30 centimeters into inches?",
+  "solve.i28.why": "Inches over centimeters on both sides. x is about 11.8.",
+  "solve.i29": "How long does it need for 225 bottles?",
+  "solve.i29.why": "90/4 = 225/x. 225 is 2.5 times 90.",
+  "solve.i30": "What is x?",
+  "solve.i30.why": "A ratio that is 0 needs a 0 on top."
+ }
+}

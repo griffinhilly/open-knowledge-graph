@@ -1,0 +1,1292 @@
+{
+ "topic": "electric-fields-intro",
+ "learner": "self",
+ "understand": {
+  "what": "around every charge the space has a property, the electric field: it tells at each point which way and how strongly a charge would be pushed there",
+  "unit": "strength: newtons for each coulomb; force = field × charge",
+  "way": "by agreement the direction is the one in which a plus charge is pushed: away from plus, toward minus; a minus charge is pushed the other way",
+  "far": "around a small charged ball twice the distance leaves a quarter of the field; it gets weak but has no edge",
+  "add": "fields of several charges add up, with their directions; they can cancel at a point",
+  "lines": "field lines are a drawing: arrows show the way, crowding shows the strength; there is field between the lines too; lines never cross",
+  "not": "a field needs no matter, no second charge and no plug to be there; it is not a magnetic field"
+ },
+ "can": {
+  "strength": {
+   "claim": "produce",
+   "does": "works out force, field and what distance does"
+  },
+  "way": {
+   "claim": "produce",
+   "does": "finds the direction of the push from the charges around"
+  },
+  "drawn": {
+   "claim": "recognize",
+   "does": "keeps field, drawing and error apart"
+  },
+  "map": {
+   "claim": "explain",
+   "does": "makes a map of a field with arrows"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "breaks a false claim with a point in the map"
+  }
+ },
+ "errors": {
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "more charge, more force",
+   "next": "how much for 1 coulomb, for 2?"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "the field is the force for one coulomb",
+   "next": "share it out"
+  },
+  "adds-instead": {
+   "looks": "adds",
+   "suggests": "unlike things",
+   "next": "write the rule first"
+  },
+  "subtracts-instead": {
+   "looks": "subtracts",
+   "suggests": "unlike things",
+   "next": "write the rule first"
+  },
+  "gives-the-field": {
+   "looks": "gives the field",
+   "suggests": "that is for one coulomb",
+   "next": "how many are there?"
+  },
+  "gives-the-force": {
+   "looks": "gives the force",
+   "suggests": "that is for all coulombs",
+   "next": "how much for one?"
+  },
+  "doubles-or-halves": {
+   "looks": "is off by two",
+   "suggests": "a factor of two went astray",
+   "next": "put each step on its own line, and look for a 2 that the question does not give."
+  },
+  "forgets-to-square": {
+   "looks": "goes in step with the distance",
+   "suggests": "the field spreads over a surface",
+   "next": "multiply the factor by itself"
+  },
+  "turns-the-rule-round": {
+   "looks": "makes it stronger where it should be weaker, or the other way round",
+   "suggests": "near is strong, far is weak",
+   "next": "which spot is nearer?"
+  },
+  "thinks-the-field-stays": {
+   "looks": "leaves the number",
+   "suggests": "it depends on place and charge",
+   "next": "what has changed?"
+  },
+  "thinks-the-field-ends": {
+   "looks": "says 0",
+   "suggests": "it gets weak and has no edge",
+   "next": "divide once more: is it ever 0?"
+  },
+  "counts-one-step-too-many": {
+   "looks": "uses one factor too many",
+   "suggests": "two factors are enough",
+   "next": "count them"
+  },
+  "mixes-up-the-directions": {
+   "looks": "adds where it should subtract, or the other way round",
+   "suggests": "the direction decides",
+   "next": "draw two arrows"
+  },
+  "counts-one-charge-only": {
+   "looks": "takes one charge only",
+   "suggests": "both act",
+   "next": "draw both arrows"
+  },
+  "takes-the-middle": {
+   "looks": "gives the average",
+   "suggests": "fields add up",
+   "next": "same way: longer; opposite: shorter"
+  },
+  "turns-the-direction": {
+   "looks": "names the other side",
+   "suggests": "may have used the sign of one charge only",
+   "next": "alike: away; unlike: toward; do it for A, then for B"
+  },
+  "thinks-they-cancel": {
+   "looks": "says no push",
+   "suggests": "they cancel only if equal and opposite",
+   "next": "draw an arrow for A and one for B"
+  },
+  "misses-the-balance": {
+   "looks": "names a side",
+   "suggests": "here nothing is left over",
+   "next": "are both arrows there, equal and opposite, or is there none?"
+  },
+  "takes-the-drawing-for-the-thing": {
+   "looks": "mixes up the field and its picture",
+   "suggests": "lines are a way to draw",
+   "next": "would it still hold if nobody drew it?"
+  },
+  "takes-the-thing-for-a-drawing": {
+   "looks": "calls it a habit of drawing",
+   "suggests": "a test charge would show it",
+   "next": "could you measure it?"
+  },
+  "believes-the-false-claim": {
+   "looks": "takes it for true",
+   "suggests": "it sounds right",
+   "next": "test it with a tiny plus charge at one point"
+  },
+  "doubts-a-true-claim": {
+   "looks": "calls it false",
+   "suggests": "it holds",
+   "next": "test it with a tiny plus charge at one point"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-strong-is-it-there",
+   "can": "strength",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "15 N",
+      "no": {
+       "1.67 N": "divides-instead",
+       "30 N": "doubles-or-halves"
+      },
+      "show": "At this point the field is 5 newtons for each coulomb. A charge of 3 coulombs is put there."
+     },
+     {
+      "id": "i2",
+      "a": "80 N",
+      "no": {
+       "20 N": "gives-the-field",
+       "160 N": "doubles-or-halves"
+      },
+      "show": "At this point the field is 20 newtons for each coulomb. A charge of 4 coulombs is put there."
+     },
+     {
+      "id": "i3",
+      "a": "20 N",
+      "no": {
+       "3.2 N": "divides-instead",
+       "10 N": "doubles-or-halves"
+      },
+      "show": "At this point the field is 8 newtons for each coulomb. A charge of 2.5 coulombs is put there."
+     },
+     {
+      "id": "i4",
+      "a": "300 N",
+      "no": {
+       "150 N": "gives-the-field",
+       "600 N": "doubles-or-halves"
+      },
+      "show": "At this point the field is 150 newtons for each coulomb. A charge of 2 coulombs is put there."
+     },
+     {
+      "id": "i5",
+      "a": "4",
+      "no": {
+       "2": "doubles-or-halves",
+       "12": "gives-the-force"
+      },
+      "show": "A charge of 3 coulombs feels a force of 12 newtons."
+     },
+     {
+      "id": "i6",
+      "a": "6",
+      "no": {
+       "150": "multiplies-instead",
+       "25": "subtracts-instead"
+      },
+      "show": "A charge of 5 coulombs feels a force of 30 newtons."
+     },
+     {
+      "id": "i7",
+      "a": "12",
+      "no": {
+       "5.5": "subtracts-instead",
+       "24": "doubles-or-halves"
+      },
+      "show": "A charge of 0.5 coulombs feels a force of 6 newtons."
+     },
+     {
+      "id": "i8",
+      "a": "5",
+      "no": {
+       "2.5": "doubles-or-halves",
+       "405": "multiplies-instead"
+      },
+      "show": "A charge of 9 coulombs feels a force of 45 newtons."
+     },
+     {
+      "id": "i9",
+      "a": "20",
+      "no": {
+       "0": "thinks-the-field-ends",
+       "10": "doubles-or-halves"
+      },
+      "show": "Beside a small charged ball the field is 80. Now you go 2 times as far away from it."
+     },
+     {
+      "id": "i10",
+      "a": "10",
+      "no": {
+       "90": "thinks-the-field-stays",
+       "30": "forgets-to-square"
+      },
+      "show": "Beside a small charged ball the field is 90. Now you go 3 times as far away from it."
+     },
+     {
+      "id": "i11",
+      "a": "20",
+      "no": {
+       "10": "doubles-or-halves",
+       "5,120": "turns-the-rule-round"
+      },
+      "show": "Beside a small charged ball the field is 320. Now you go 4 times as far away from it."
+     },
+     {
+      "id": "i12",
+      "a": "2",
+      "no": {
+       "0": "thinks-the-field-ends",
+       "1": "doubles-or-halves"
+      },
+      "show": "Beside a small charged ball the field is 50. Now you go 5 times as far away from it."
+     },
+     {
+      "id": "i13",
+      "a": "28",
+      "no": {
+       "3.5": "turns-the-rule-round",
+       "56": "doubles-or-halves"
+      },
+      "show": "At this spot the field of a small charged ball is 7. You go to half the distance from it."
+     },
+     {
+      "id": "i14",
+      "a": "36",
+      "no": {
+       "1.33": "turns-the-rule-round",
+       "72": "doubles-or-halves"
+      },
+      "show": "At this spot the field of a small charged ball is 4. You go to a third of the distance from it."
+     },
+     {
+      "id": "i15",
+      "a": "40",
+      "no": {
+       "20": "forgets-to-square",
+       "5": "turns-the-rule-round"
+      },
+      "show": "At this spot the field of a small charged ball is 10. You go to half the distance from it."
+     },
+     {
+      "id": "i16",
+      "a": "48",
+      "no": {
+       "96": "doubles-or-halves",
+       "192": "counts-one-step-too-many"
+      },
+      "show": "At this spot the field of a small charged ball is 3. You go to a quarter of the distance from it."
+     },
+     {
+      "id": "i17",
+      "a": "7",
+      "no": {
+       "5": "counts-one-charge-only",
+       "60": "multiplies-instead"
+      },
+      "show": "Two charges act at one point. Alone, one gives a field of 12 to the right, the other one of 5 to the left."
+     },
+     {
+      "id": "i18",
+      "a": "13",
+      "no": {
+       "6.5": "takes-the-middle",
+       "5": "mixes-up-the-directions"
+      },
+      "show": "Two charges act at one point. Alone, one gives a field of 9 to the right, the other one of 4 to the right."
+     },
+     {
+      "id": "i19",
+      "a": "0",
+      "no": {
+       "400": "multiplies-instead",
+       "40": "mixes-up-the-directions"
+      },
+      "show": "Two charges act at one point. Alone, one gives a field of 20 to the right, the other one of 20 to the left."
+     },
+     {
+      "id": "i20",
+      "a": "9",
+      "no": {
+       "6": "counts-one-charge-only",
+       "15": "counts-one-charge-only"
+      },
+      "show": "Two charges act at one point. Alone, one gives a field of 15 to the right, the other one of 6 to the left."
+     },
+     {
+      "id": "i21",
+      "a": "15",
+      "no": {
+       "7.5": "takes-the-middle",
+       "8": "counts-one-charge-only"
+      },
+      "show": "Two charges act at one point. Alone, one gives a field of 7 to the right, the other one of 8 to the right."
+     },
+     {
+      "id": "i22",
+      "a": "24",
+      "no": {
+       "96": "counts-one-step-too-many",
+       "48": "doubles-or-halves"
+      },
+      "show": "In a drawing 8 lines leave a ball of +2."
+     },
+     {
+      "id": "i23",
+      "a": "24",
+      "no": {
+       "3": "turns-the-rule-round",
+       "48": "doubles-or-halves"
+      },
+      "show": "In a drawing 6 lines leave a ball of +1."
+     },
+     {
+      "id": "i24",
+      "a": "24",
+      "no": {
+       "12": "thinks-the-field-stays",
+       "6": "turns-the-rule-round"
+      },
+      "show": "In a drawing 12 lines leave a ball of +3."
+     },
+     {
+      "id": "i25",
+      "a": "15",
+      "no": {
+       "20": "doubles-or-halves",
+       "40": "counts-one-step-too-many"
+      },
+      "show": "In a drawing 10 lines leave a ball of +2."
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-way-is-the-push",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "dir",
+    "items": [
+     {
+      "id": "i1",
+      "a": "to the right",
+      "no": {
+       "to the left": "turns-the-direction",
+       "no push either way": "thinks-they-cancel"
+      },
+      "show": "Ball A, charged +1, is on the left; ball B, charged −1, on the right. A tiny plus charge is put exactly between them."
+     },
+     {
+      "id": "i2",
+      "a": "to the left",
+      "no": {
+       "to the right": "turns-the-direction",
+       "no push either way": "thinks-they-cancel"
+      },
+      "show": "A tiny minus charge waits exactly between them. A (left) is charged +1, B (right) is charged −1."
+     },
+     {
+      "id": "i3",
+      "a": "to the left",
+      "no": {
+       "to the right": "turns-the-direction",
+       "no push either way": "thinks-they-cancel"
+      },
+      "show": "Left ball: charged −1. Right ball: charged +1. You test the field exactly between them with a tiny plus charge."
+     },
+     {
+      "id": "i4",
+      "a": "to the right",
+      "no": {
+       "to the left": "turns-the-direction",
+       "no push either way": "thinks-they-cancel"
+      },
+      "show": "Exactly between them there is a speck with a tiny minus charge. Left ball A is charged −1, right ball B is charged +1."
+     },
+     {
+      "id": "i5",
+      "a": "no push either way",
+      "no": {
+       "to the right": "misses-the-balance",
+       "to the left": "misses-the-balance"
+      },
+      "show": "Ball A, charged +1, is on the left; ball B, charged +1, on the right. A tiny plus charge is put exactly between them."
+     },
+     {
+      "id": "i6",
+      "a": "no push either way",
+      "no": {
+       "to the right": "misses-the-balance",
+       "to the left": "misses-the-balance"
+      },
+      "show": "A tiny plus charge waits exactly between them. A (left) is charged −1, B (right) is charged −1."
+     },
+     {
+      "id": "i7",
+      "a": "no push either way",
+      "no": {
+       "to the right": "misses-the-balance",
+       "to the left": "misses-the-balance"
+      },
+      "show": "Left ball: charged +1. Right ball: charged +1. You test the field exactly between them with a tiny minus charge."
+     },
+     {
+      "id": "i8",
+      "a": "to the right",
+      "no": {
+       "to the left": "turns-the-direction",
+       "no push either way": "thinks-they-cancel"
+      },
+      "show": "Exactly between them there is a speck with a tiny plus charge. Left ball A is charged +1, right ball B is neutral."
+     },
+     {
+      "id": "i9",
+      "a": "to the right",
+      "no": {
+       "to the left": "turns-the-direction",
+       "no push either way": "thinks-they-cancel"
+      },
+      "show": "Ball A, neutral, is on the left; ball B, charged −1, on the right. A tiny plus charge is put exactly between them."
+     },
+     {
+      "id": "i10",
+      "a": "to the left",
+      "no": {
+       "to the right": "turns-the-direction",
+       "no push either way": "thinks-they-cancel"
+      },
+      "show": "A tiny plus charge waits exactly between them. A (left) is charged −1, B (right) is neutral."
+     },
+     {
+      "id": "i11",
+      "a": "to the right",
+      "no": {
+       "to the left": "turns-the-direction",
+       "no push either way": "thinks-they-cancel"
+      },
+      "show": "Left ball: neutral. Right ball: charged +1. You test the field exactly between them with a tiny minus charge."
+     },
+     {
+      "id": "i12",
+      "a": "no push either way",
+      "no": {
+       "to the right": "misses-the-balance",
+       "to the left": "misses-the-balance"
+      },
+      "show": "Exactly between them there is a speck with a tiny plus charge. Left ball A is neutral, right ball B is neutral."
+     },
+     {
+      "id": "i13",
+      "a": "to the right",
+      "no": {
+       "to the left": "turns-the-direction",
+       "no push either way": "thinks-they-cancel"
+      },
+      "show": "Ball A, charged +1, is on the left; ball B, charged +1, on the right. A tiny plus charge is put to the right of both, as far from B as B is from A."
+     },
+     {
+      "id": "i14",
+      "a": "to the left",
+      "no": {
+       "to the right": "turns-the-direction",
+       "no push either way": "thinks-they-cancel"
+      },
+      "show": "A tiny plus charge waits to the left of both, as far from A as A is from B. A (left) is charged +1, B (right) is charged +1."
+     },
+     {
+      "id": "i15",
+      "a": "to the left",
+      "no": {
+       "to the right": "turns-the-direction",
+       "no push either way": "thinks-they-cancel"
+      },
+      "show": "Left ball: charged −1. Right ball: charged −1. You test the field to the right of both, as far from B as B is from A, with a tiny plus charge."
+     },
+     {
+      "id": "i16",
+      "a": "to the left",
+      "no": {
+       "to the right": "turns-the-direction",
+       "no push either way": "thinks-they-cancel"
+      },
+      "show": "To the left of both, as far from A as A is from B, there is a speck with a tiny minus charge. Left ball A is charged −1, right ball B is charged −1."
+     },
+     {
+      "id": "i17",
+      "a": "to the left",
+      "no": {
+       "to the right": "turns-the-direction",
+       "no push either way": "thinks-they-cancel"
+      },
+      "show": "Ball A, charged +1, is on the left; ball B, charged −1, on the right. A tiny plus charge is put to the right of both, as far from B as B is from A."
+     },
+     {
+      "id": "i18",
+      "a": "to the right",
+      "no": {
+       "to the left": "turns-the-direction",
+       "no push either way": "thinks-they-cancel"
+      },
+      "show": "A tiny plus charge waits to the right of both, as far from B as B is from A. A (left) is charged −1, B (right) is charged +1."
+     },
+     {
+      "id": "i19",
+      "a": "to the left",
+      "no": {
+       "to the right": "turns-the-direction",
+       "no push either way": "thinks-they-cancel"
+      },
+      "show": "Left ball: charged +1. Right ball: charged −1. You test the field to the left of both, as far from A as A is from B, with a tiny plus charge."
+     },
+     {
+      "id": "i20",
+      "a": "to the right",
+      "no": {
+       "to the left": "turns-the-direction",
+       "no push either way": "thinks-they-cancel"
+      },
+      "show": "To the left of both, as far from A as A is from B, there is a speck with a tiny minus charge. Left ball A is charged +1, right ball B is charged −1."
+     },
+     {
+      "id": "i21",
+      "a": "to the left",
+      "no": {
+       "to the right": "turns-the-direction",
+       "no push either way": "thinks-they-cancel"
+      },
+      "show": "Ball A, neutral, is on the left; ball B, charged +1, on the right. A tiny plus charge is put to the left of both, as far from A as A is from B."
+     },
+     {
+      "id": "i22",
+      "a": "to the left",
+      "no": {
+       "to the right": "turns-the-direction",
+       "no push either way": "thinks-they-cancel"
+      },
+      "show": "A tiny minus charge waits to the right of both, as far from B as B is from A. A (left) is charged +1, B (right) is neutral."
+     },
+     {
+      "id": "i23",
+      "a": "no push either way",
+      "no": {
+       "to the right": "misses-the-balance",
+       "to the left": "misses-the-balance"
+      },
+      "show": "Left ball: charged +4. Right ball: charged −1. You test the field to the right of both, as far from B as B is from A, with a tiny plus charge."
+     },
+     {
+      "id": "i24",
+      "a": "no push either way",
+      "no": {
+       "to the right": "misses-the-balance",
+       "to the left": "misses-the-balance"
+      },
+      "show": "To the right of both, as far from B as B is from A, there is a speck with a tiny plus charge. Left ball A is charged −4, right ball B is charged +1."
+     },
+     {
+      "id": "i25",
+      "a": "to the right",
+      "no": {
+       "to the left": "turns-the-direction",
+       "no push either way": "thinks-they-cancel"
+      },
+      "show": "Ball A, charged +4, is on the left; ball B, charged +1, on the right. A tiny plus charge is put exactly between them."
+     },
+     {
+      "id": "i26",
+      "a": "to the left",
+      "no": {
+       "to the right": "turns-the-direction",
+       "no push either way": "thinks-they-cancel"
+      },
+      "show": "A tiny minus charge waits exactly between them. A (left) is charged +4, B (right) is charged +1."
+     },
+     {
+      "id": "i27",
+      "a": "to the left",
+      "no": {
+       "to the right": "turns-the-direction",
+       "no push either way": "thinks-they-cancel"
+      },
+      "show": "Left ball: charged +1. Right ball: charged +4. You test the field exactly between them with a tiny plus charge."
+     },
+     {
+      "id": "i28",
+      "a": "to the right",
+      "no": {
+       "to the left": "turns-the-direction",
+       "no push either way": "thinks-they-cancel"
+      },
+      "show": "Exactly between them there is a speck with a tiny plus charge. Left ball A is charged −1, right ball B is charged −4."
+     },
+     {
+      "id": "i29",
+      "a": "no push either way",
+      "no": {
+       "to the right": "misses-the-balance",
+       "to the left": "misses-the-balance"
+      },
+      "show": "Ball A, charged −1, is on the left; ball B, charged +4, on the right. A tiny plus charge is put to the left of both, as far from A as A is from B."
+     },
+     {
+      "id": "i30",
+      "a": "no push either way",
+      "no": {
+       "to the right": "misses-the-balance",
+       "to the left": "misses-the-balance"
+      },
+      "show": "A tiny minus charge waits to the left of both, as far from A as A is from B. A (left) is charged +1, B (right) is charged −4."
+     },
+     {
+      "id": "i31",
+      "a": "no push either way",
+      "no": {
+       "to the right": "misses-the-balance",
+       "to the left": "misses-the-balance"
+      },
+      "show": "Left ball: neutral. Right ball: neutral. You test the field to the right of both, as far from B as B is from A, with a tiny minus charge."
+     },
+     {
+      "id": "i32",
+      "a": "no push either way",
+      "no": {
+       "to the right": "misses-the-balance",
+       "to the left": "misses-the-balance"
+      },
+      "show": "To the left of both, as far from A as A is from B, there is a speck with a tiny plus charge. Left ball A is neutral, right ball B is neutral."
+     }
+    ]
+   }
+  },
+  {
+   "id": "field-drawing-or-false",
+   "can": "drawn",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "drawn",
+    "groups": {
+     "f": "true of the field itself",
+     "d": "only of the way we draw it",
+     "n": "false"
+    },
+    "items": [
+     {
+      "t": "It is there around a charged ball even when no other charge is near.",
+      "g": "f",
+      "e": {
+       "d": "takes-the-thing-for-a-drawing",
+       "n": "doubts-a-true-claim"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "It reaches through empty space.",
+      "g": "f",
+      "e": {
+       "d": "takes-the-thing-for-a-drawing",
+       "n": "doubts-a-true-claim"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "It pushes a minus speck and a plus speck opposite ways.",
+      "g": "f",
+      "e": {
+       "d": "takes-the-thing-for-a-drawing",
+       "n": "doubts-a-true-claim"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Twice as far from a small ball it is a quarter as strong.",
+      "g": "f",
+      "e": {
+       "d": "takes-the-thing-for-a-drawing",
+       "n": "doubts-a-true-claim"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Two equal plus charges give none at the point halfway between.",
+      "g": "f",
+      "e": {
+       "d": "takes-the-thing-for-a-drawing",
+       "n": "doubts-a-true-claim"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Between two spots marked by lines it is just as real.",
+      "g": "f",
+      "e": {
+       "d": "takes-the-thing-for-a-drawing",
+       "n": "doubts-a-true-claim"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "It gets weaker outward and has no edge.",
+      "g": "f",
+      "e": {
+       "d": "takes-the-thing-for-a-drawing",
+       "n": "doubts-a-true-claim"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A charged comb has one, and so it moves paper bits before it touches them.",
+      "g": "f",
+      "e": {
+       "d": "takes-the-thing-for-a-drawing",
+       "n": "doubts-a-true-claim"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A larger charge has a stronger one at the same distance.",
+      "g": "f",
+      "e": {
+       "d": "takes-the-thing-for-a-drawing",
+       "n": "doubts-a-true-claim"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Its strength can be given in newtons for each coulomb.",
+      "g": "f",
+      "e": {
+       "d": "takes-the-thing-for-a-drawing",
+       "n": "doubts-a-true-claim"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "At one point it has one direction only.",
+      "g": "f",
+      "e": {
+       "d": "takes-the-thing-for-a-drawing",
+       "n": "doubts-a-true-claim"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Eight lines leave the ball, not nine.",
+      "g": "d",
+      "e": {
+       "f": "takes-the-drawing-for-the-thing",
+       "n": "takes-the-drawing-for-the-thing"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The arrows are red, and the balls are gray.",
+      "g": "d",
+      "e": {
+       "f": "takes-the-drawing-for-the-thing",
+       "n": "takes-the-drawing-for-the-thing"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "We picture it with curves on a flat sheet.",
+      "g": "d",
+      "e": {
+       "f": "takes-the-drawing-for-the-thing",
+       "n": "takes-the-drawing-for-the-thing"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Crowded curves stand for a strong place.",
+      "g": "d",
+      "e": {
+       "f": "takes-the-drawing-for-the-thing",
+       "n": "takes-the-drawing-for-the-thing"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The arrowheads are put in the middle of each line.",
+      "g": "d",
+      "e": {
+       "f": "takes-the-drawing-for-the-thing",
+       "n": "takes-the-drawing-for-the-thing"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The arrows show where a plus charge would go, not a minus one.",
+      "g": "d",
+      "e": {
+       "f": "takes-the-drawing-for-the-thing",
+       "n": "takes-the-drawing-for-the-thing"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A longer arrow stands for a stronger push.",
+      "g": "d",
+      "e": {
+       "f": "takes-the-drawing-for-the-thing",
+       "n": "takes-the-drawing-for-the-thing"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The curves stop at the edge of the paper.",
+      "g": "d",
+      "e": {
+       "f": "takes-the-drawing-for-the-thing",
+       "n": "takes-the-drawing-for-the-thing"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A dot in the middle of the page means the charge.",
+      "g": "d",
+      "e": {
+       "f": "takes-the-drawing-for-the-thing",
+       "n": "takes-the-drawing-for-the-thing"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Some books shade the strong places dark.",
+      "g": "d",
+      "e": {
+       "f": "takes-the-drawing-for-the-thing",
+       "n": "takes-the-drawing-for-the-thing"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Plus is colored red and minus blue on this page.",
+      "g": "d",
+      "e": {
+       "f": "takes-the-drawing-for-the-thing",
+       "n": "takes-the-drawing-for-the-thing"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A speck sits still unless a line passes right through it.",
+      "g": "n",
+      "e": {
+       "f": "believes-the-false-claim",
+       "d": "believes-the-false-claim"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "It exists only between two charges, never round one alone.",
+      "g": "n",
+      "e": {
+       "f": "believes-the-false-claim",
+       "d": "believes-the-false-claim"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "It is made of thin threads that a good microscope would show.",
+      "g": "n",
+      "e": {
+       "f": "believes-the-false-claim",
+       "d": "believes-the-false-claim"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Without air it could not pass from one ball to the next.",
+      "g": "n",
+      "e": {
+       "f": "believes-the-false-claim",
+       "d": "believes-the-false-claim"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "It is the same thing as the field around a resting magnet.",
+      "g": "n",
+      "e": {
+       "f": "believes-the-false-claim",
+       "d": "believes-the-false-claim"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "It points from minus to plus.",
+      "g": "n",
+      "e": {
+       "f": "believes-the-false-claim",
+       "d": "believes-the-false-claim"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A speck always travels exactly along a curved line, however fast it is.",
+      "g": "n",
+      "e": {
+       "f": "believes-the-false-claim",
+       "d": "believes-the-false-claim"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Only a plug or a battery can make one.",
+      "g": "n",
+      "e": {
+       "f": "believes-the-false-claim",
+       "d": "believes-the-false-claim"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Two lines cross where two pushes meet.",
+      "g": "n",
+      "e": {
+       "f": "believes-the-false-claim",
+       "d": "believes-the-false-claim"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A neutral speck is pushed just as hard as a charged one.",
+      "g": "n",
+      "e": {
+       "f": "believes-the-false-claim",
+       "d": "believes-the-false-claim"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "A minus charge has none, since it is minus.",
+      "g": "n",
+      "e": {
+       "f": "believes-the-false-claim",
+       "d": "believes-the-false-claim"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-map-of-pushes",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "one ball of +1",
+      "k": "all arrows point straight away from it, long near it, short far off",
+      "q": "the arrow should be a quarter as long as at 2 squares: at 4 squares"
+     },
+     {
+      "b": "one ball of −1",
+      "k": "all arrows point straight to it",
+      "q": "a minus speck would be pushed to the left: any point left of the ball"
+     },
+     {
+      "b": "+1 and −1, six squares apart",
+      "k": "between them all arrows point from plus to minus; farther out the lines bend round from one to the other",
+      "q": "both balls push the same way: anywhere on the line between them"
+     },
+     {
+      "b": "+1 and +1, six squares apart",
+      "k": "the lines bend away from each other; none runs from ball to ball",
+      "q": "there is no push at all: halfway between"
+     },
+     {
+      "b": "+4 and +1, six squares apart",
+      "k": "near each ball the arrows point away from it",
+      "q": "there is no push at all: 4 squares from the large one, 2 from the small one, since 4/16 = 1/4"
+     }
+    ]
+   },
+   "materials": "a sheet of squared paper, a pencil, a ruler",
+   "setup": "draw in the middle: {b} | choose 8 points round about, some near, some far",
+   "ask": "at each point ask: which way would a tiny plus charge be pushed? draw a short arrow | where the push is stronger, make the arrow longer | check with: {k} | now draw smooth lines that follow the arrows | where are the lines crowded, and does that fit your longest arrows? | find a point where {q}",
+   "watch": [
+    {
+     "see": "your arrows point toward plus",
+     "means": "that is the way for a minus charge",
+     "next": "the test charge is plus: alike push apart"
+    },
+    {
+     "see": "two of your lines cross",
+     "means": "then a charge there would be pushed two ways at once",
+     "next": "add the two pushes to one arrow first"
+    },
+    {
+     "see": "all arrows are equally long",
+     "means": "the field gets weaker with distance",
+     "next": "twice as far: a quarter as long"
+    }
+   ],
+   "safety": "paper only: no rubbed balloon, no machine and no plug is needed"
+  },
+  {
+   "id": "mend-the-field-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Between two field lines there is nothing.",
+      "t": "a tiny charge set down in the gap",
+      "e": "it is pushed too; the lines are samples, as lines of height on a map"
+     },
+     {
+      "x": "Twice as far, half the field.",
+      "t": "2 cm and 4 cm from a small ball",
+      "e": "a quarter: the same field spreads over four times the surface"
+     },
+     {
+      "x": "A field is a glow of air around the charge.",
+      "t": "a charged ball in an empty jar",
+      "e": "it works in empty space just as well"
+     },
+     {
+      "x": "Two plus charges make a strong field everywhere, for two are more than one.",
+      "t": "the point halfway between",
+      "e": "there the pushes cancel; direction counts"
+     },
+     {
+      "x": "Light needs the electric field as a substance to swim in, like waves in water.",
+      "t": "light in empty space",
+      "e": "light is made of changing electric and magnetic fields; there is no matter that it swims in"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "what picture may they have in mind? | find one point or one test that breaks the claim: {t} | compare: {e} | write it so that it holds",
+   "watch": [
+    {
+     "see": "you argue with the drawing only",
+     "means": "a drawing can mislead",
+     "next": "think of a tiny plus charge at one point"
+    },
+    {
+     "see": "you ask how anybody knows that the field is there",
+     "means": "the best question of all: it pushes a charge put there, and changes in it travel as light does",
+     "next": "what would you see if there were none?"
+    }
+   ],
+   "safety": "thinking and drawing only"
+  }
+ ],
+ "jobs": {
+  "number": "how-strong-is-it-there",
+  "new place": "which-way-is-the-push",
+  "find the error and counterexample": "mend-the-field-claim"
+ },
+ "left_out": {
+  "coulomb’s law with its constant": "later",
+  "rubbing and paper bits": "electric-charge-conceptual, static-electricity-and-charge-transfer"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/18-3-electric-field"
+ ],
+ "lines": {
+  "num.i1": "how strong is the force on it?",
+  "num.i1.why": "5 × 3 = 15",
+  "num.i2": "how strong is the force on it?",
+  "num.i2.why": "20 × 4 = 80",
+  "num.i3": "how strong is the force on it?",
+  "num.i3.why": "8 × 2.5 = 20",
+  "num.i4": "how strong is the force on it?",
+  "num.i4.why": "150 × 2 = 300",
+  "num.i5": "how strong is the field there, in newtons for each coulomb?",
+  "num.i5.why": "share the force among the coulombs: 12 / 3 = 4",
+  "num.i6": "how strong is the field there, in newtons for each coulomb?",
+  "num.i6.why": "share the force among the coulombs: 30 / 5 = 6",
+  "num.i7": "how strong is the field there, in newtons for each coulomb?",
+  "num.i7.why": "share the force among the coulombs: 6 / 0.5 = 12",
+  "num.i8": "how strong is the field there, in newtons for each coulomb?",
+  "num.i8.why": "share the force among the coulombs: 45 / 9 = 5",
+  "num.i9": "how strong is the field there?",
+  "num.i9.why": "2 times the distance, 1/4 of the field: 80 / 4 = 20",
+  "num.i10": "how strong is the field there?",
+  "num.i10.why": "3 times the distance, 1/9 of the field: 90 / 9 = 10",
+  "num.i11": "how strong is the field there?",
+  "num.i11.why": "4 times the distance, 1/16 of the field: 320 / 16 = 20",
+  "num.i12": "how strong is the field there?",
+  "num.i12.why": "5 times the distance, 1/25 of the field: 50 / 25 = 2",
+  "num.i13": "how strong is the field there?",
+  "num.i13.why": "Half the distance makes the field 2 × 2 = 4 times as strong: 4 × 7 = 28.",
+  "num.i14": "how strong is the field there?",
+  "num.i14.why": "A third of the distance makes the field 3 × 3 = 9 times as strong: 9 × 4 = 36.",
+  "num.i15": "how strong is the field there?",
+  "num.i15.why": "Half the distance makes the field 2 × 2 = 4 times as strong: 4 × 10 = 40.",
+  "num.i16": "how strong is the field there?",
+  "num.i16.why": "A quarter of the distance makes the field 4 × 4 = 16 times as strong: 16 × 3 = 48.",
+  "num.i17": "how strong is the field of both together?",
+  "num.i17.why": "opposite ways: 12 − 5 = 7",
+  "num.i18": "how strong is the field of both together?",
+  "num.i18.why": "same way: 9 + 4 = 13",
+  "num.i19": "how strong is the field of both together?",
+  "num.i19.why": "opposite ways: 20 − 20 = 0",
+  "num.i20": "how strong is the field of both together?",
+  "num.i20.why": "opposite ways: 15 − 6 = 9",
+  "num.i21": "how strong is the field of both together?",
+  "num.i21.why": "same way: 7 + 8 = 15",
+  "num.i22": "how many lines must leave a ball of +6 in the same drawing?",
+  "num.i22.why": "the number of lines goes in step with the charge",
+  "num.i23": "how many lines must leave a ball of +4 in the same drawing?",
+  "num.i23.why": "the number of lines goes in step with the charge",
+  "num.i24": "how many lines must leave a ball of +6 in the same drawing?",
+  "num.i24.why": "the number of lines goes in step with the charge",
+  "num.i25": "how many lines must leave a ball of +3 in the same drawing?",
+  "num.i25.why": "the number of lines goes in step with the charge",
+  "dir.i1": "which way is the tiny charge pushed?",
+  "dir.i1.why": "A pushes or pulls it to the right; B pushes or pulls it to the right",
+  "dir.i2": "which way is the tiny charge pushed?",
+  "dir.i2.why": "A pushes or pulls it to the left; B pushes or pulls it to the left",
+  "dir.i3": "which way is the tiny charge pushed?",
+  "dir.i3.why": "A pushes or pulls it to the left; B pushes or pulls it to the left",
+  "dir.i4": "which way is the tiny charge pushed?",
+  "dir.i4.why": "A pushes or pulls it to the right; B pushes or pulls it to the right",
+  "dir.i5": "which way is the tiny charge pushed?",
+  "dir.i5.why": "A pushes or pulls it to the right; B pushes or pulls it to the left; both cancel",
+  "dir.i6": "which way is the tiny charge pushed?",
+  "dir.i6.why": "A pushes or pulls it to the left; B pushes or pulls it to the right; both cancel",
+  "dir.i7": "which way is the tiny charge pushed?",
+  "dir.i7.why": "A pushes or pulls it to the left; B pushes or pulls it to the right; both cancel",
+  "dir.i8": "which way is the tiny charge pushed?",
+  "dir.i8.why": "A pushes or pulls it to the right; B gives no push",
+  "dir.i9": "which way is the tiny charge pushed?",
+  "dir.i9.why": "A gives no push; B pushes or pulls it to the right",
+  "dir.i10": "which way is the tiny charge pushed?",
+  "dir.i10.why": "A pushes or pulls it to the left; B gives no push",
+  "dir.i11": "which way is the tiny charge pushed?",
+  "dir.i11.why": "A gives no push; B pushes or pulls it to the right",
+  "dir.i12": "which way is the tiny charge pushed?",
+  "dir.i12.why": "A gives no push; B gives no push",
+  "dir.i13": "which way is the tiny charge pushed?",
+  "dir.i13.why": "A pushes or pulls it to the right; B pushes or pulls it to the right",
+  "dir.i14": "which way is the tiny charge pushed?",
+  "dir.i14.why": "A pushes or pulls it to the left; B pushes or pulls it to the left",
+  "dir.i15": "which way is the tiny charge pushed?",
+  "dir.i15.why": "A pushes or pulls it to the left; B pushes or pulls it to the left",
+  "dir.i16": "which way is the tiny charge pushed?",
+  "dir.i16.why": "A pushes or pulls it to the left; B pushes or pulls it to the left",
+  "dir.i17": "which way is the tiny charge pushed?",
+  "dir.i17.why": "A pushes or pulls it to the right; B pushes or pulls it to the left; the stronger one wins",
+  "dir.i18": "which way is the tiny charge pushed?",
+  "dir.i18.why": "A pushes or pulls it to the left; B pushes or pulls it to the right; the stronger one wins",
+  "dir.i19": "which way is the tiny charge pushed?",
+  "dir.i19.why": "A pushes or pulls it to the left; B pushes or pulls it to the right; the stronger one wins",
+  "dir.i20": "which way is the tiny charge pushed?",
+  "dir.i20.why": "A pushes or pulls it to the right; B pushes or pulls it to the left; the stronger one wins",
+  "dir.i21": "which way is the tiny charge pushed?",
+  "dir.i21.why": "A gives no push; B pushes or pulls it to the left",
+  "dir.i22": "which way is the tiny charge pushed?",
+  "dir.i22.why": "A pushes or pulls it to the left; B gives no push",
+  "dir.i23": "which way is the tiny charge pushed?",
+  "dir.i23.why": "A pushes or pulls it to the right; B pushes or pulls it to the left; both cancel",
+  "dir.i24": "which way is the tiny charge pushed?",
+  "dir.i24.why": "A pushes or pulls it to the left; B pushes or pulls it to the right; both cancel",
+  "dir.i25": "which way is the tiny charge pushed?",
+  "dir.i25.why": "A pushes or pulls it to the right; B pushes or pulls it to the left; the stronger one wins",
+  "dir.i26": "which way is the tiny charge pushed?",
+  "dir.i26.why": "A pushes or pulls it to the left; B pushes or pulls it to the right; the stronger one wins",
+  "dir.i27": "which way is the tiny charge pushed?",
+  "dir.i27.why": "A pushes or pulls it to the right; B pushes or pulls it to the left; the stronger one wins",
+  "dir.i28": "which way is the tiny charge pushed?",
+  "dir.i28.why": "A pushes or pulls it to the left; B pushes or pulls it to the right; the stronger one wins",
+  "dir.i29": "which way is the tiny charge pushed?",
+  "dir.i29.why": "A pushes or pulls it to the right; B pushes or pulls it to the left; both cancel",
+  "dir.i30": "which way is the tiny charge pushed?",
+  "dir.i30.why": "A pushes or pulls it to the right; B pushes or pulls it to the left; both cancel",
+  "dir.i31": "which way is the tiny charge pushed?",
+  "dir.i31.why": "A gives no push; B gives no push",
+  "dir.i32": "which way is the tiny charge pushed?",
+  "dir.i32.why": "A gives no push; B gives no push",
+  "drawn": "is this true of the field itself, only of the way we draw it, or false?",
+  "drawn.r1": "the second charge only makes it felt",
+  "drawn.r2": "no matter is needed",
+  "drawn.r3": "the direction is given for plus",
+  "drawn.r4": "it spreads over four times the surface",
+  "drawn.r5": "equal and opposite, so they cancel",
+  "drawn.r6": "the gaps are gaps of the drawing",
+  "drawn.r7": "divide as often as you like: never zero",
+  "drawn.r8": "the push comes at a distance",
+  "drawn.r9": "in step with the charge",
+  "drawn.r10": "force for one unit of charge",
+  "drawn.r11": "that is why lines never cross",
+  "drawn.r12": "the number is chosen; only the ratio counts",
+  "drawn.r13": "colors are free",
+  "drawn.r14": "the field fills space all round",
+  "drawn.r15": "an agreement; long arrows or dark shading would do too",
+  "drawn.r16": "a habit of the artist",
+  "drawn.r17": "an agreement; the other choice would work too",
+  "drawn.r18": "an agreement of maps with arrows",
+  "drawn.r19": "the paper ends, the field does not",
+  "drawn.r20": "any mark would do",
+  "drawn.r21": "one way among many",
+  "drawn.r22": "a habit, no property",
+  "drawn.r23": "there is field between the lines",
+  "drawn.r24": "one charge is enough",
+  "drawn.r25": "the threads are only drawn",
+  "drawn.r26": "it crosses empty space",
+  "drawn.r27": "a resting charge near a resting magnet feels no push from it",
+  "drawn.r28": "away from plus, toward minus",
+  "drawn.r29": "the line gives the push; a speck with speed swings wide",
+  "drawn.r30": "a rubbed comb has one too",
+  "drawn.r31": "at each point the pushes add up to one direction",
+  "drawn.r32": "no charge, no such force on the whole speck; at most a weak pull by shifted charges",
+  "drawn.r33": "it has one that points toward it",
+  "drawn.f": "a test charge would show it",
+  "drawn.d": "another way of drawing would do as well",
+  "drawn.n": "it does not hold for the field"
+ }
+}

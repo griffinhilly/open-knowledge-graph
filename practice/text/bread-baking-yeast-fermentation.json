@@ -1,0 +1,245 @@
+{
+ "title": "Bread and yeast",
+ "intro": "You are learning how yeast lifts bread, what holds the gas, and how to read a dough.",
+ "errors": {
+  "goes-by-the-clock": {
+   "means": "You may trust the minutes in the recipe, since a number looks safer than a look.",
+   "next": "Ask yourself: how warm is the room, and what does the dough do?"
+  },
+  "more-yeast-more-good": {
+   "means": "You may think more yeast makes better bread, since yeast does the lifting.",
+   "next": "Ask yourself: what needs time and not speed?"
+  },
+  "mixes-up-the-signs": {
+   "means": "You may have read a sign the wrong way round, since springing back sounds good.",
+   "next": "Tell it as a story: first tight and strong, then relaxed, then tired."
+  },
+  "only-kneading-makes-the-net": {
+   "means": "You may think only strong hands build gluten, since kneading is what you see.",
+   "next": "Ask yourself: what do water and hours do alone?"
+  },
+  "forgets-it-is-alive": {
+   "means": "You may treat yeast like a powder that always works, since it comes dry in a bag.",
+   "next": "Ask yourself: was it too hot, too cold or too old?"
+  },
+  "percent-of-the-whole": {
+   "means": "You may have taken the percent of all the dough, as percents often mean a part.",
+   "next": "In bread, the flour is the 100."
+  },
+  "took-it-for-brd-m": {
+   "means": "You may have chosen more time because waiting feels safe.",
+   "next": "Ask yourself: is it still growing, or is it already sagging?"
+  },
+  "took-it-for-brd-r": {
+   "means": "You may have called it ready because the time in the recipe seemed over.",
+   "next": "Ask yourself: what do the size and the poke say?"
+  },
+  "took-it-for-brd-x": {
+   "means": "You may have thought it went too far because a soft dough looks tired.",
+   "next": "Ask yourself: does it sag or smell sharp, or is it only soft?"
+  },
+  "took-it-for-brd-u": {
+   "means": "You may have chosen “nobody can tell” because dough never feels quite certain.",
+   "next": "Look again for a mark, a poke, or a before and after."
+  }
+ },
+ "tasks": {
+  "how-far-is-the-dough": {
+   "title": "How far is the dough?",
+   "about": "This checks that you can read the signs of a rising dough."
+  },
+  "why-did-the-loaf": {
+   "title": "Why did the loaf do that?",
+   "about": "This checks that you can find a cause in the yeast, the net or the numbers."
+  },
+  "bread-counts-backwards": {
+   "title": "Count the bread backwards",
+   "materials": "Paper and a pencil",
+   "setup": "Bread on the table: {when}\nThe steps:\n{steps}\nThe day: {day}",
+   "say": "Start at the table and go backwards. Write a time at each step.\nMark hands-on steps dark and waiting steps light.\nAt which waiting steps is somebody at home?\nThe room is colder than you thought. Which step grows, and what do you move?\nPut a grown-up’s name at the oven.\nCompare with this answer:\n{key}\nBeside each rise, write the sign to look for, not only the time.",
+   "watch": [
+    {
+     "see": "If your plan has no spare minutes:",
+     "means": "Dough does not read plans.",
+     "next": "Add half an hour, or a night in the cold."
+    },
+    {
+     "see": "If you gave cooling no time:",
+     "means": "The inside is still setting.",
+     "next": "Put cooling into the plan."
+    },
+    {
+     "see": "If the oven has your name:",
+     "means": "The oven and the hot pan are for a grown-up.",
+     "next": "Take the marks, the clock and the shaping."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "mix and knead 20 min, first rise 90, shape 10, second rise 45, bake 35, cool 60": "Mix and knead 20 min.\nFirst rise 90 min.\nShape 10 min.\nSecond rise 45 min.\nBake 35 min.\nCool 60 min.",
+    "you have practice from 9 to 10": "You have practice from 9 to 10.",
+    "260 minutes: start at 8:10; first rise 8:30 to 10:00 while you are at practice; bake at 10:55, out at 11:30": "260 minutes: start at 8:10.\nFirst rise 8:30 to 10:00 while you are at practice.\nBake at 10:55, out at 11:30.",
+    "Sunday 9:00 in the morning": "Sunday 9:00 in the morning.",
+    "mix 10 min, rise 12 hours in the cold, shape 10, second rise 60, bake 25, cool 15": "Mix 10 min.\nRise 12 hours in the cold.\nShape 10 min.\nSecond rise 60 min.\nBake 25 min.\nCool 15 min.",
+    "nobody wants to get up before 6:30": "Nobody wants to get up before 6:30.",
+    "out of the cold at 7:10, so start mixing on Saturday at 7:00 in the evening; bake at 8:20": "Out of the cold at 7:10, so start mixing on Saturday at 7:00 in the evening.\nBake at 8:20.",
+    "Wednesday 6:30 in the evening": "Wednesday 6:30 in the evening.",
+    "mix 15 min, first rise 60, shape 15, second rise 30, bake 20, cool 20": "Mix 15 min.\nFirst rise 60 min.\nShape 15 min.\nSecond rise 30 min.\nBake 20 min.\nCool 20 min.",
+    "school ends at 3:30, home at 4:00": "School ends at 3:30, home at 4:00.",
+    "160 minutes: start at 3:50, ten minutes too early; mix in the morning and let it rise in the cold, or eat at 6:40": "160 minutes: start at 3:50, ten minutes too early.\nMix in the morning and let it rise in the cold, or eat at 6:40.",
+    "Friday 5:00 in the afternoon": "Friday 5:00 in the afternoon.",
+    "mix 10 min, rise 14 hours in a cool room, shape 10, second rise 60, bake 45, cool 60": "Mix 10 min.\nRise 14 hours in a cool room.\nShape 10 min.\nSecond rise 60 min.\nBake 45 min.\nCool 60 min.",
+    "the oven is taken from 3:00 on": "The oven is taken from 3:00 on.",
+    "baked by 3:00, so in at 2:15, shaped at 1:05, mixed on Thursday at 10:55 in the evening; it cools for two hours": "Baked by 3:00, so in at 2:15, shaped at 1:05, mixed on Thursday at 10:55 in the evening.\nIt cools for two hours.",
+    "Monday 7:00 in the evening": "Monday 7:00 in the evening.",
+    "mix 20 min, first rise 120, shape 10, second rise 60, bake 30, cool 30": "Mix 20 min.\nFirst rise 120 min.\nShape 10 min.\nSecond rise 60 min.\nBake 30 min.\nCool 30 min.",
+    "the kitchen has 62°F": "The kitchen has 62°F.",
+    "270 minutes: start at 2:30, better earlier; cool room, slow dough": "270 minutes: start at 2:30, better earlier.\nCool room, slow dough."
+   }
+  },
+  "diary-of-a-dough": {
+   "title": "Diary of a dough",
+   "materials": "Paper and a pencil",
+   "setup": "Somebody’s notes:\n{notes}\nThe bread: {loaf}",
+   "say": "Underline what tells about warmth, time, yeast, salt or the net.\nWrite two causes that could explain the loaf.\nWhich line speaks for one cause and against the other?\nPlan the next try. Change one thing and keep the rest.\nWhat will you look for, and when?\nCompare with this answer:\n{key}\nWrite three lines that a good bread diary should always have.",
+   "watch": [
+    {
+     "see": "If you change three things in the next try:",
+     "means": "Then nobody knows what helped.",
+     "next": "Choose the most likely one."
+    },
+    {
+     "see": "If both causes fit all the notes:",
+     "means": "A sign is missing.",
+     "next": "Write what the baker should have looked at."
+    },
+    {
+     "see": "If you call the loaf a failure:",
+     "means": "Dense bread still makes good toast.",
+     "next": "Write what it can be used for."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "kitchen 82°F; two hours as in the recipe; at one hour it stood at the mark for double": "Kitchen 82°F.\nTwo hours as in the recipe.\nAt one hour it stood at the mark for double.",
+    "flat, coarse, pale": "Flat, coarse, pale.",
+    "too long in the warmth; next time go by the mark": "Too long in the warmth.\nNext time go by the mark.",
+    "cellar 60°F; one hour as in the recipe; no mark on the bowl": "Cellar 60°F.\nOne hour as in the recipe.\nNo mark on the bowl.",
+    "small, dense, burst at the side": "Small, dense, burst at the side.",
+    "too short for the cold; mark the bowl, give it more time": "Too short for the cold.\nMark the bowl, give it more time.",
+    "yeast from the back of the shelf, no foam in the water; 80°F; three hours": "Yeast from the back of the shelf, no foam in the water.\n80°F.\nThree hours.",
+    "a brick, no holes at all": "A brick, no holes at all.",
+    "the yeast was dead; test for foam first": "The yeast was dead.\nTest for foam first.",
+    "half wheat, half rice flour; doubled slowly; poke came back slowly": "Half wheat, half rice flour.\nDoubled slowly.\nPoke came back slowly.",
+    "low and crumbly": "Low and crumbly.",
+    "too little net; more wheat, or enjoy it as a flat bread": "Too little net.\nMore wheat, or enjoy it as a flat bread.",
+    "salt measured with the large spoon instead of the small one, so three times as much": "Salt measured with the large spoon instead of the small one, so three times as much.",
+    "low, tight and very salty": "Low, tight and very salty.",
+    "salt slowed the yeast; weigh it": "Salt slowed the yeast.\nWeigh it."
+   }
+  },
+  "percent-of-the-flour": {
+   "title": "Percent of the flour",
+   "about": "Bakers write each amount as a percent of the flour. Here you work percents out."
+  }
+ },
+ "lines": {
+  "brd.m": "It still has strength to grow.",
+  "brd.r": "Risen, relaxed, not tired.",
+  "brd.x": "The net is tired.",
+  "brd.u": "The sign is missing.",
+  "brd.r1": "It is still tight.",
+  "brd.r2": "Not even near double.",
+  "brd.r3": "The cold slows the yeast.",
+  "brd.r4": "Double would be 4.",
+  "brd.r5": "They have not relaxed yet.",
+  "brd.r6": "It has hardly worked in there.",
+  "brd.r7": "It began later.",
+  "brd.r8": "Ten minutes are few.",
+  "brd.r9": "Relaxed, with some strength left.",
+  "brd.r10": "Exactly double.",
+  "brd.r11": "Slow, but there.",
+  "brd.r12": "They have filled their room.",
+  "brd.r13": "Warm rooms are fast.",
+  "brd.r14": "The long way, same goal.",
+  "brd.r15": "That is the slow return.",
+  "brd.r16": "A third and a third again.",
+  "brd.r17": "The gas gets out.",
+  "brd.r18": "The net does not hold any more.",
+  "brd.r19": "The yeast has run short of food.",
+  "brd.r20": "Up and down again.",
+  "brd.r21": "Nothing keeps their shape.",
+  "brd.r22": "Far too long and too warm.",
+  "brd.r23": "No strength is left to return.",
+  "brd.r24": "Stretched beyond what it can hold.",
+  "brd.r25": "An hour in which room?",
+  "brd.r26": "Larger than what?",
+  "brd.r27": "That speaks of pace, not of now.",
+  "brd.r28": "Look first.",
+  "brd.r29": "The height cannot be compared.",
+  "brd.r30": "Nice is not a sign.",
+  "brd.r31": "That tells about the oven.",
+  "brd.r32": "The yeast may be good; the dough has not been seen.",
+  "brd": "What does this dough need? Tap one. Then tap the check mark.",
+  "why.i1": "What happened? Tap one. Then tap the check mark.",
+  "why.i1.why": "Above about 140°F yeast dies.",
+  "why.i2": "What now? Tap one. Then tap the check mark.",
+  "why.i2.why": "Cold makes it slow, not dead.",
+  "why.i3": "Why? Tap one. Then tap the check mark.",
+  "why.i3.why": "The dough goes by warmth, not by the calendar.",
+  "why.i4": "What did the night give? Tap one. Then tap the check mark.",
+  "why.i4.why": "Slow work brings more taste.",
+  "why.i5": "What will come out? Tap one. Then tap the check mark.",
+  "why.i5.why": "Time makes the taste, and there is less of it.",
+  "why.i6": "Will there be a net? Tap one. Then tap the check mark.",
+  "why.i6.why": "That is how bread without kneading works.",
+  "why.i7": "What is missing? Tap one. Then tap the check mark.",
+  "why.i7.why": "Gas was made, and nothing held it.",
+  "why.i8": "What does that show? Tap one. Then tap the check mark.",
+  "why.i8.why": "Bakers call it the windowpane.",
+  "why.i9": "What can help? Tap one. Then tap the check mark.",
+  "why.i9.why": "The net needs water, time and some work.",
+  "why.i10": "What is likely? Tap one. Then tap the check mark.",
+  "why.i10.why": "Much strength was left, and it tore its way out.",
+  "why.i11": "What is likely? Tap one. Then tap the check mark.",
+  "why.i11.why": "The yeast had used up its food, and the net gave way.",
+  "why.i12": "What percent water does a baker write? Tap one. Then tap the check mark.",
+  "why.i12.why": "325 ÷ 500 = 0.65, and the flour is 100%.",
+  "why.i13": "How much salt? Tap one. Then tap the check mark.",
+  "why.i13.why": "It is 2% of 600, not of all 1,000.",
+  "why.i14": "Why do they add up to 173%? Tap one. Then tap the check mark.",
+  "why.i14.why": "It is a way of comparing, not parts of a whole.",
+  "why.i15": "Which one sticks to your hands? Tap one. Then tap the check mark.",
+  "why.i15.why": "More water makes it slack and sticky.",
+  "why.i16": "What was mixed up? Tap one. Then tap the check mark.",
+  "why.i16.why": "A lot of salt slows the yeast down strongly.",
+  "why.i17": "What does that tell? Tap one. Then tap the check mark.",
+  "why.i17.why": "The gas makes the foam.",
+  "why.i18": "What do you do? Tap one. Then tap the check mark.",
+  "why.i18.why": "Dead yeast makes no gas, however much there is.",
+  "why.i19": "What is right about it? Tap one. Then tap the check mark.",
+  "why.i19.why": "For the shaped loaf the poke tells more.",
+  "why.i20": "What made them? Tap one. Then tap the check mark.",
+  "why.i20.why": "The bubbles grew in the net and set in the heat.",
+  "why.i21": "What do you say? Tap one. Then tap the check mark.",
+  "why.i21.why": "The middle gets far hotter than yeast can stand.",
+  "why.i22": "When does it go in, at the latest? Tap one. Then tap the check mark.",
+  "why.i22.why": "6:00 less 1:00 less 0:40.",
+  "why.i23": "What do you plan? Tap one. Then tap the check mark.",
+  "why.i23.why": "Cooler means slower; the mark on the bowl decides.",
+  "why.i24": "When will both be ready? Tap one. Then tap the check mark.",
+  "why.i24.why": "Cold slows it and does not stop it.",
+  "why.i25": "What can go wrong? Tap one. Then tap the check mark.",
+  "why.i25.why": "Cover it loosely, with a cloth or a loose lid.",
+  "why.i26": "What do you say? Tap one. Then tap the check mark.",
+  "why.i26.why": "Flour is not cooked; only the baked bread is tasted.",
+  "why.i27": "Why does the bowl go up high? Tap one. Then tap the check mark.",
+  "why.i27.why": "It goes on rising in a warm stomach; a grown-up calls the vet at once if some was eaten.",
+  "why.i28": "What do you know? Tap one. Then tap the check mark.",
+  "why.i28.why": "Change one, write it down, then the next.",
+  "why.i29": "How many bags? Tap one. Then tap the check mark.",
+  "why.i29.why": "6 × 400 = 2,400 grams.",
+  "why.i30": "How much yeast? Tap one. Then tap the check mark.",
+  "why.i30.why": "1% of 800 is 8."
+ }
+}

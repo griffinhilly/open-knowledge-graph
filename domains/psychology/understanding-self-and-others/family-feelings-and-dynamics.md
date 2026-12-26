@@ -33,7 +33,7 @@ Families come in many shapes: big, small, one parent, two parents, grandparents,
 
 Do not ask about your child's own feelings toward each person. If your child tells something, listen. If stuck, say one small mixed feeling of your own.
 
-If your child tells of harm, stay calm and say, "I believe you. It is not your fault." Do not promise to keep it secret. Keep your child away from that person. Call 911 if there is danger now. If not, report it to child-protection services. Childhelp, 1-800-422-4453 (call, or text GO), helps you find the number.
+If your child tells of harm, stay calm and say, "I believe you. It is not your fault." Do not promise to keep it secret. Keep your child away from that person. Call 911 if there is danger now. If not, report it to child-protection services. Childhelp, 1-800-422-4453 (call, or text GO to that number), helps you find the number.
 
 ## Common Misconceptions
 - Your child thinks a happy family never argues. Say that people who live together disagree at times.

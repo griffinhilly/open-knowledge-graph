@@ -1,0 +1,143 @@
+{
+ "title": "Surface area of cylinders",
+ "intro": "You are learning how much material covers a cylinder, part by part.",
+ "errors": {
+  "counts-parts-that-are-missing": {
+   "means": "Count only the lids and bottoms that are really there.",
+   "next": "Check how many circles the real thing has."
+  },
+  "takes-the-diameter-as-the-length-of-the-label": {
+   "means": "The label goes all the way around, not just across.",
+   "next": "Picture a string around the can."
+  },
+  "thinks-radius-and-height-count-the-same": {
+   "means": "The radius is in the circles and the side, but the height only in the side.",
+   "next": "Ask which parts change when only the height grows."
+  },
+  "takes-half-without-reason": {
+   "means": "Nothing here is cut in half.",
+   "next": "Find a rule in the words that says something is halved."
+  },
+  "multiplies-where-adding-fits": {
+   "means": "Parts that lie beside each other are added.",
+   "next": "Ask if the parts are put together or repeated."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "circle-first": {
+   "title": "Circle first",
+   "about": "This checks that you can find the way around and the area of a circle."
+  },
+  "whole-surface": {
+   "title": "Whole surface",
+   "about": "This checks that you can find the surface area of a cylinder."
+  },
+  "label-and-lids": {
+   "title": "Label and lids",
+   "about": "This checks that you can decide which parts count, compare sizes and find slips."
+  },
+  "unroll-it": {
+   "title": "Unroll it",
+   "materials": "{t}, paper, a ruler, a pencil, scissors with round tips, tape",
+   "setup": "Find a real cylinder and measure it. Do not cut metal or glass.",
+   "say": "1. Guess: is the label longer than the thing is high?\n2. Wrap paper around it exactly once. Tape two sheets together if one is too short. Mark, cut and lay it flat. Which shape is it?\n3. Measure its length. Compare it with 2 × π × radius.\n4. How many circles does your thing have? Check: {o}. Trace what you need.\n5. Add up all the parts. For a common size: {e}.\n6. Write the formula beside your pieces. Which part belongs to which piece?",
+   "watch": [
+    {
+     "see": "If your paper is as long as the thing is wide:",
+     "means": "It was laid across, not around.",
+     "next": "Go around with a string first."
+    },
+    {
+     "see": "If the length and 2πr differ by a few millimeters:",
+     "means": "The paper may overlap, or the radius is hard to measure.",
+     "next": "Measure across, then halve it."
+    },
+    {
+     "see": "If you counted two circles for an open thing:",
+     "means": "An open end has no circle.",
+     "next": "Look inside and count the closed ends."
+    },
+    {
+     "see": "If every part has its place in the formula:",
+     "means": "You can now say it without a formula.",
+     "next": "Say what changes when the height doubles."
+    }
+   ],
+   "safety": "Use closed cans or paper things only, and no opened cans with sharp edges. Cut with scissors while you sit at a table."
+  }
+ },
+ "lines": {
+  "cyl.i1": "How long and high is it? Tap one. Then tap the check mark.",
+  "cyl.i1.why": "The label goes all the way around, which is 2 × π × 3.",
+  "cyl.i2": "How large is its label, in terms of π? Tap one. Then tap the check mark.",
+  "cyl.i2.why": "The label is 6π cm long and 10 cm high.",
+  "cyl.i3": "How large is its whole surface, in terms of π? Tap one. Then tap the check mark.",
+  "cyl.i3.why": "The side is 60π, and the two circles are 9π each.",
+  "cyl.i4": "How large is its outside, in terms of π? Tap one. Then tap the check mark.",
+  "cyl.i4.why": "The side is 72π, and the one circle is 16π.",
+  "cyl.i5": "How large is its outside, in terms of π? Tap one. Then tap the check mark.",
+  "cyl.i5.why": "An open pipe has only the side, 10π × 20.",
+  "cyl.i6": "How large is its whole surface, in terms of π? Tap one. Then tap the check mark.",
+  "cyl.i6.why": "The radius is 4, so the side is 40π and the circles 32π.",
+  "cyl.i7": "Which quantity do you need? Tap one. Then tap the check mark.",
+  "cyl.i7.why": "Paint covers the outside, which is the surface.",
+  "cyl.i8": "Which quantity do you need? Tap one. Then tap the check mark.",
+  "cyl.i8.why": "Filling is measured by volume, covering by surface.",
+  "cyl.i9": "Which part is larger, the side or the two circles together? Tap one. Then tap the check mark.",
+  "cyl.i9.why": "The side is 8π, and the two circles are 2 × 4π = 8π.",
+  "cyl.i10": "Which part is larger, the side or the two circles together? Tap one. Then tap the check mark.",
+  "cyl.i10.why": "The side is 48π, but the circles are 72π.",
+  "cyl.i11": "What happens to its label? Tap one. Then tap the check mark.",
+  "cyl.i11.why": "The height appears once in 2πrh, so the label doubles.",
+  "cyl.i12": "What happens to its whole surface? Tap one. Then tap the check mark.",
+  "cyl.i12.why": "The side doubles, but the two circles stay the same.",
+  "cyl.i13": "What happens to its whole surface? Tap one. Then tap the check mark.",
+  "cyl.i13.why": "Every length doubles, so every area is 2 × 2 times as large.",
+  "cyl.i14": "Which has the larger surface? Tap one. Then tap the check mark.",
+  "cyl.i14.why": "A has 48π + 32π = 80π, and B has 48π + 72π = 120π.",
+  "cyl.i15": "Which has the larger label? Tap one. Then tap the check mark.",
+  "cyl.i15.why": "Both labels are 2 × π × 24.",
+  "cyl.i16": "How large is the side of the tube? Tap one. Then tap the check mark.",
+  "cyl.i16.why": "The sheet itself is the side, however you roll it.",
+  "cyl.i17": "About how long is the radius? Tap one. Then tap the check mark.",
+  "cyl.i17.why": "The way around is 30 cm, and 30 ÷ (2π) is about 4.8.",
+  "cyl.i18": "How long is the radius? Tap one. Then tap the check mark.",
+  "cyl.i18.why": "The way around is 24π ÷ 6 = 4π, so r = 2.",
+  "cyl.i19": "How high is it? Tap one. Then tap the check mark.",
+  "cyl.i19.why": "The circles are 50π, the side 70π, and 70π ÷ 10π = 7.",
+  "cyl.i20": "Which parts count? Tap one. Then tap the check mark.",
+  "cyl.i20.why": "The floor and ceiling hide both ends.",
+  "cyl.i21": "Which parts count? Tap one. Then tap the check mark.",
+  "cyl.i21.why": "The bottom lies on the plate, so it has no frosting.",
+  "cyl.i22": "How large a strip does it paint, in terms of π? Tap one. Then tap the check mark.",
+  "cyl.i22.why": "Only the side touches the wall: 6π × 20.",
+  "cyl.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "cyl.i23.why": "The side is as long as the way around, 4π, so it is 28π.",
+  "cyl.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "cyl.i24.why": "The way around is 10π, so the side is 30π.",
+  "cyl.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "cyl.i25.why": "An area needs square units, not cubic ones.",
+  "cyl.i26": "Which form is the same? Tap one. Then tap the check mark.",
+  "cyl.i26.why": "2πr is a factor of both parts.",
+  "cyl.i27": "What does the 2 in front of πr² stand for? Tap one. Then tap the check mark.",
+  "cyl.i27.why": "There is one circle at the top and one at the bottom.",
+  "cyl.i28": "How large is its surface, rounded? Tap one. Then tap the check mark.",
+  "cyl.i28.why": "The circles give 2π and the side 2π, so 4π.",
+  "cyl.i29": "What happens to the whole surface to paint? Tap one. Then tap the check mark.",
+  "cyl.i29.why": "Two circles disappear where the cans meet.",
+  "cyl.i30": "Which needs more paper for its side? Tap one. Then tap the check mark.",
+  "cyl.i30.why": "Around the box is 32 cm, but around the can is only 8π."
+ }
+}

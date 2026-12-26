@@ -1,0 +1,139 @@
+{
+ "title": "Scale drawings and maps",
+ "intro": "You are learning how lengths on a map or plan go with real lengths.",
+ "errors": {
+  "forgets-the-units": {
+   "means": "In 1 : 50,000 both sides use the same unit.",
+   "next": "Write both lengths in centimeters first."
+  },
+  "takes-the-larger-number-for-more-detail": {
+   "means": "The second number tells how many times smaller the drawing is.",
+   "next": "Work out how long a 100 m street is on each map."
+  },
+  "scales-the-angles-too": {
+   "means": "The shape stays the same, so the angles do too.",
+   "next": "Check if a square corner is still square on the map."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "gives-another-number-from-the-story": {
+   "means": "The number is in the story, but the question asks for something else.",
+   "next": "Read the question again and name its unit."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "map-and-real": {
+   "title": "Map and real",
+   "about": "This checks that you can go from a drawing to real lengths and back."
+  },
+  "how-areas-grow": {
+   "title": "How areas grow",
+   "about": "This checks that you can find how an area changes with the scale."
+  },
+  "read-the-scale": {
+   "title": "Read the scale",
+   "about": "This checks that you can read scales, compare maps and find slips."
+  },
+  "plan-of-a-room": {
+   "title": "Plan a room",
+   "materials": "a tape measure or a ruler, squared paper, a pencil",
+   "setup": "Choose {w}. The scale is {s}.",
+   "say": "1. Measure at least six real lengths in centimeters.\n2. Divide each by {k}. Check: {e}.\n3. Draw the plan. Write the scale on it, and also as 1 : {k}.\n4. Measure one new length on the plan. What should it be in reality? Go and check.\n5. How many times larger is the real area than the area on paper?\n6. Say what stays the same and what changes.",
+   "watch": [
+    {
+     "see": "If one piece does not fit into your plan:",
+     "means": "One length may be in another unit or misread.",
+     "next": "Write all lengths in centimeters again."
+    },
+    {
+     "see": "If your check is off by a few centimeters:",
+     "means": "A millimeter on paper is {k} millimeters in reality.",
+     "next": "Think how exactly you can read your ruler."
+    },
+    {
+     "see": "If you said the area is {k} times larger:",
+     "means": "That is the factor for lengths.",
+     "next": "Find how long and wide one paper square centimeter is in reality."
+    },
+    {
+     "see": "If the plan fits well:",
+     "means": "You can now add one new thing, such as a shelf.",
+     "next": "Check if it leaves room to walk."
+    }
+   ],
+   "safety": "Stay on the floor when you measure, and leave high things out."
+  }
+ },
+ "lines": {
+  "scal.i1": "How long is 1 cm on the map in reality? Tap one. Then tap the check mark.",
+  "scal.i1.why": "The scale gives 50,000 cm, which is 500 m.",
+  "scal.i2": "How far is that in reality? Tap one. Then tap the check mark.",
+  "scal.i2.why": "8 × 25,000 = 200,000 cm, which is 2 km.",
+  "scal.i3": "How long is it on the plan? Tap one. Then tap the check mark.",
+  "scal.i3.why": "The room is 500 cm, and 500 ÷ 100 = 5.",
+  "scal.i4": "How long is it really? Tap one. Then tap the check mark.",
+  "scal.i4.why": "Every length is 20 times larger: 6 × 20 = 120.",
+  "scal.i5": "Which shows single houses better? Tap one. Then tap the check mark.",
+  "scal.i5.why": "100 m are 1 cm on that map but 0.1 mm on the other.",
+  "scal.i6": "Which scale is that in equal units? Tap one. Then tap the check mark.",
+  "scal.i6.why": "8 feet are 96 inches, so 1 inch stands for 96.",
+  "scal.i7": "Which scale is that? Tap one. Then tap the check mark.",
+  "scal.i7.why": "5 km is the same as 500,000 cm.",
+  "scal.i8": "What is the scale? Tap one. Then tap the check mark.",
+  "scal.i8.why": "The drawn 60 mm is 15 times the real 4 mm.",
+  "scal.i9": "Which scale fits best? Tap one. Then tap the check mark.",
+  "scal.i9.why": "At 1 : 100 the garden is 12 cm by 8 cm.",
+  "scal.i10": "How large is its real floor? Tap one. Then tap the check mark.",
+  "scal.i10.why": "Each side is 6 m, and 6 × 6 = 36.",
+  "scal.i11": "How much paper does it cover now? Tap one. Then tap the check mark.",
+  "scal.i11.why": "Length and width both grow 4 times, and 4 × 4 = 16.",
+  "scal.i12": "What happens to the area of a room on it? Tap one. Then tap the check mark.",
+  "scal.i12.why": "Both sides are halved, and 1/2 × 1/2 = 1/4.",
+  "scal.i13": "At what angle do the real walls meet? Tap one. Then tap the check mark.",
+  "scal.i13.why": "A scale changes lengths but never angles.",
+  "scal.i14": "At what angle do they cross now? Tap one. Then tap the check mark.",
+  "scal.i14.why": "The shape stays the same, only larger.",
+  "scal.i15": "How many miles are 7 inches? Tap one. Then tap the check mark.",
+  "scal.i15.why": "One inch is 20 miles, and 7 × 20 = 140.",
+  "scal.i16": "How many inches are 50 miles? Tap one. Then tap the check mark.",
+  "scal.i16.why": "One inch is 20 miles, and 50 ÷ 20 = 2.5.",
+  "scal.i17": "How long is the model? Tap one. Then tap the check mark.",
+  "scal.i17.why": "The car is 450 cm, and 450 ÷ 18 = 25.",
+  "scal.i18": "How do you find its real length? Tap one. Then tap the check mark.",
+  "scal.i18.why": "The scale fits every small piece of the road.",
+  "scal.i19": "Which one is still right on the copy? Tap one. Then tap the check mark.",
+  "scal.i19.why": "The bar shrinks with the map, but the text does not.",
+  "scal.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "scal.i20.why": "The result is in centimeters, so it is 2,000 m.",
+  "scal.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "scal.i21.why": "From real to map you divide: 90 ÷ 15 = 6.",
+  "scal.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "scal.i22.why": "Areas grow 100 × 100 times, giving 120,000 square cm.",
+  "scal.i23": "How high is the real tree? Tap one. Then tap the check mark.",
+  "scal.i23.why": "1 cm stands for 4 m, and 3 × 4 = 12.",
+  "scal.i24": "Which has the scale 1 : 20,000, if the other has 1 : 100,000? Tap one. Then tap the check mark.",
+  "scal.i24.why": "The 2 km lake is 200,000 cm, and 200,000 ÷ 20,000 = 10.",
+  "scal.i25": "What does it mean? Tap one. Then tap the check mark.",
+  "scal.i25.why": "Both sides use the same unit, so the sizes match.",
+  "scal.i26": "How wide is it on the plan? Tap one. Then tap the check mark.",
+  "scal.i26.why": "1 cm stands for 2 m, and 1.6 ÷ 2 = 0.8.",
+  "scal.i27": "How high is it on the poster? Tap one. Then tap the check mark.",
+  "scal.i27.why": "Every length is 8 times as large: 0.5 × 8 = 4.",
+  "scal.i28": "How long are the others? Tap one. Then tap the check mark.",
+  "scal.i28.why": "1 cm stands for 2 m on every side.",
+  "scal.i29": "What happens to the lengths on paper? Tap one. Then tap the check mark.",
+  "scal.i29.why": "1 m is 1 cm at 1 : 100 but 2 cm at 1 : 50.",
+  "scal.i30": "What does 1 cm stand for? Tap one. Then tap the check mark.",
+  "scal.i30.why": "The walk is 6,000 m, and 6,000 ÷ 15 = 400."
+ }
+}

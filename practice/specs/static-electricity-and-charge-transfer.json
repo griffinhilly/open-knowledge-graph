@@ -1,0 +1,953 @@
+{
+ "topic": "static-electricity-and-charge-transfer",
+ "learner": "self",
+ "understand": {
+  "static": "charge that has gathered on a thing and stays there for a while",
+  "rub": "rubbing: two different materials meet in many spots; some electrons pass over; one becomes minus, the other plus",
+  "touch": "conduction: a charged thing touches a metal one; part of the charge passes over; both end with the same sign; two equal metal balls share equally",
+  "near": "induction: a charged thing comes near without touching; electrons in the other thing shift; if a part of them can leave, by a wire to the ground or because the thing is parted, a charge stays that has the opposite sign",
+  "ground": "grounding: joined to the Earth by a conductor, extra charge spreads over the Earth; it is not destroyed",
+  "stuff": "on metal charge spreads at once; on plastic it stays where it is, so it touches off only from that spot",
+  "damp": "damp air and damp surfaces let charge leak away",
+  "safe": "sparks can light fuel vapor; lightning is a giant spark: go indoors"
+ },
+ "can": {
+  "count": {
+   "claim": "produce",
+   "does": "follows electrons through touching, parting and grounding"
+  },
+  "how": {
+   "claim": "recognize",
+   "does": "names the way in which a thing was charged or discharged"
+  },
+  "ball": {
+   "claim": "explain",
+   "does": "explains why a foil ball is pulled, touches, and jumps away"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends an explanation of a daily event"
+  }
+ },
+ "errors": {
+  "gives-the-total": {
+   "looks": "gives both together",
+   "suggests": "the question asks for one",
+   "next": "share it"
+  },
+  "gives-what-crossed": {
+   "looks": "gives the number that crossed",
+   "suggests": "that is what moved",
+   "next": "add it to what B had"
+  },
+  "gives-what-each-has": {
+   "looks": "gives what each has at the end",
+   "suggests": "the question is how many moved",
+   "next": "end minus start of B"
+  },
+  "thinks-nothing-moves": {
+   "looks": "leaves things as they were",
+   "suggests": "on metal electrons can move",
+   "next": "what do extra electrons do to one another? they push"
+  },
+  "halves-too-often": {
+   "looks": "halves once more than needed",
+   "suggests": "miscounted",
+   "next": "how many times is it shared?"
+  },
+  "forgets-that-one-loses-too": {
+   "looks": "takes the whole difference",
+   "suggests": "A falls while B rises",
+   "next": "they meet halfway"
+  },
+  "thinks-all-go-over": {
+   "looks": "sends all over",
+   "suggests": "they stop when both are even",
+   "next": "why should more go than that?"
+  },
+  "forgets-the-other-ball": {
+   "looks": "counts one ball only",
+   "suggests": "the other one has charge too",
+   "next": "begin with the total"
+  },
+  "stops-too-early": {
+   "looks": "stops after the first touch",
+   "suggests": "there was a second one",
+   "next": "halve again"
+  },
+  "shares-in-three-at-once": {
+   "looks": "divides by three",
+   "suggests": "they did not all touch at once",
+   "next": "go step by step"
+  },
+  "forgets-that-they-cancel": {
+   "looks": "adds up too many and too few",
+   "suggests": "too few is a gap that gets filled",
+   "next": "subtract the gaps first"
+  },
+  "counts-it-twice": {
+   "looks": "counts loss and gain on one ball",
+   "suggests": "look at one ball only",
+   "next": "what has A gained, what has B lost?"
+  },
+  "shares-with-a-small-earth": {
+   "looks": "shares by halves",
+   "suggests": "the Earth is not an equal ball but a giant",
+   "next": "how large would its share be?"
+  },
+  "mixes-up-sock-and-rug": {
+   "looks": "follows the sock",
+   "suggests": "the question is about the rug",
+   "next": "who gave, who got?"
+  },
+  "adds-instead": {
+   "looks": "adds",
+   "suggests": "the leak does not touch the rug",
+   "next": "follow the rug only"
+  },
+  "mixes-up-two-ways": {
+   "looks": "names another way",
+   "suggests": "ask: rubbed? touched? only near? joined to the Earth?",
+   "next": "what touched what, and what changed?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "follow-the-electrons",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "75",
+      "no": {
+       "100": "thinks-nothing-moves",
+       "150": "gives-the-total"
+      },
+      "show": "Two equal metal balls: A has 100 extra electrons, B has 50. They touch and are parted again."
+     },
+     {
+      "id": "i2",
+      "a": "50",
+      "no": {
+       "20": "thinks-nothing-moves",
+       "100": "gives-the-total"
+      },
+      "show": "Two equal metal balls: A has 80 extra electrons, B has 20. They touch and are parted again."
+     },
+     {
+      "id": "i3",
+      "a": "50",
+      "no": {
+       "14": "gives-what-crossed",
+       "25": "halves-too-often"
+      },
+      "show": "Two equal metal balls: A has 64 extra electrons, B has 36. They touch and are parted again."
+     },
+     {
+      "id": "i4",
+      "a": "50",
+      "no": {
+       "90": "thinks-nothing-moves",
+       "100": "gives-the-total"
+      },
+      "show": "Two equal metal balls: A has 90 extra electrons, B has 10. They touch and are parted again."
+     },
+     {
+      "id": "i5",
+      "a": "30",
+      "no": {
+       "20": "forgets-the-other-ball",
+       "60": "forgets-that-one-loses-too"
+      },
+      "show": "Metal ball A has 100 extra electrons; ball B, just as large, has 40. They touch."
+     },
+     {
+      "id": "i6",
+      "a": "20",
+      "no": {
+       "40": "forgets-that-one-loses-too",
+       "50": "gives-what-each-has"
+      },
+      "show": "Metal ball A has 70 extra electrons; ball B, just as large, has 30. They touch."
+     },
+     {
+      "id": "i7",
+      "a": "20",
+      "no": {
+       "28": "forgets-the-other-ball",
+       "40": "forgets-that-one-loses-too"
+      },
+      "show": "Metal ball A has 56 extra electrons; ball B, just as large, has 16. They touch."
+     },
+     {
+      "id": "i8",
+      "a": "70",
+      "no": {
+       "30": "forgets-the-other-ball",
+       "140": "forgets-that-one-loses-too"
+      },
+      "show": "Metal ball A has 200 extra electrons; ball B, just as large, has 60. They touch."
+     },
+     {
+      "id": "i9",
+      "a": "20",
+      "no": {
+       "10": "halves-too-often",
+       "0": "thinks-all-go-over"
+      },
+      "show": "A metal ball has 80 extra electrons. It touches an equal neutral ball, then a second equal neutral ball."
+     },
+     {
+      "id": "i10",
+      "a": "30",
+      "no": {
+       "120": "thinks-nothing-moves",
+       "60": "stops-too-early"
+      },
+      "show": "A metal ball has 120 extra electrons. It touches an equal neutral ball, then a second equal neutral ball."
+     },
+     {
+      "id": "i11",
+      "a": "50",
+      "no": {
+       "0": "thinks-all-go-over",
+       "200": "thinks-nothing-moves"
+      },
+      "show": "A metal ball has 200 extra electrons. It touches an equal neutral ball, then a second equal neutral ball."
+     },
+     {
+      "id": "i12",
+      "a": "12",
+      "no": {
+       "0": "thinks-all-go-over",
+       "6": "halves-too-often"
+      },
+      "show": "A metal ball has 48 extra electrons. It touches an equal neutral ball, then a second equal neutral ball."
+     },
+     {
+      "id": "i13",
+      "a": "30",
+      "no": {
+       "70": "forgets-that-they-cancel",
+       "50": "forgets-the-other-ball"
+      },
+      "show": "Equal metal balls: A has 100 electrons too many, B has 40 too few. They touch and are parted."
+     },
+     {
+      "id": "i14",
+      "a": "30",
+      "no": {
+       "15": "halves-too-often",
+       "45": "forgets-the-other-ball"
+      },
+      "show": "Equal metal balls: A has 90 electrons too many, B has 30 too few. They touch and are parted."
+     },
+     {
+      "id": "i15",
+      "a": "20",
+      "no": {
+       "40": "forgets-that-they-cancel",
+       "80": "forgets-that-they-cancel"
+      },
+      "show": "Equal metal balls: A has 60 electrons too many, B has 20 too few. They touch and are parted."
+     },
+     {
+      "id": "i16",
+      "a": "15",
+      "no": {
+       "40": "forgets-the-other-ball",
+       "65": "forgets-that-they-cancel"
+      },
+      "show": "Equal metal balls: A has 80 electrons too many, B has 50 too few. They touch and are parted."
+     },
+     {
+      "id": "i17",
+      "a": "30",
+      "no": {
+       "0": "thinks-nothing-moves",
+       "45": "counts-it-twice"
+      },
+      "show": "Two neutral metal balls touch. A charged rod comes near, without touching. The balls are parted, then the rod is taken away. A has 30 electrons too many."
+     },
+     {
+      "id": "i18",
+      "a": "76",
+      "no": {
+       "0": "thinks-nothing-moves",
+       "38": "halves-too-often"
+      },
+      "show": "Two neutral metal balls touch. A charged rod comes near, without touching. The balls are parted, then the rod is taken away. A has 76 electrons too many."
+     },
+     {
+      "id": "i19",
+      "a": "12",
+      "no": {
+       "24": "counts-it-twice",
+       "18": "counts-it-twice"
+      },
+      "show": "Two neutral metal balls touch. A charged rod comes near, without touching. The balls are parted, then the rod is taken away. A has 12 electrons too many."
+     },
+     {
+      "id": "i20",
+      "a": "48",
+      "no": {
+       "0": "thinks-nothing-moves",
+       "96": "counts-it-twice"
+      },
+      "show": "Two neutral metal balls touch. A charged rod comes near, without touching. The balls are parted, then the rod is taken away. A has 48 electrons too many."
+     },
+     {
+      "id": "i21",
+      "a": "0",
+      "no": {
+       "125": "shares-with-a-small-earth",
+       "250": "shares-with-a-small-earth"
+      },
+      "show": "A metal ball has 500 electrons too many. A wire joins it to the ground; no other charge is near."
+     },
+     {
+      "id": "i22",
+      "a": "0",
+      "no": {
+       "65": "shares-with-a-small-earth",
+       "130": "shares-with-a-small-earth"
+      },
+      "show": "A metal ball has 260 electrons too many. A wire joins it to the ground; no other charge is near."
+     },
+     {
+      "id": "i23",
+      "a": "0",
+      "no": {
+       "900": "thinks-nothing-moves",
+       "225": "shares-with-a-small-earth"
+      },
+      "show": "A metal ball has 900 electrons too many. A wire joins it to the ground; no other charge is near."
+     },
+     {
+      "id": "i24",
+      "a": "0",
+      "no": {
+       "340": "thinks-nothing-moves",
+       "85": "shares-with-a-small-earth"
+      },
+      "show": "A metal ball has 340 electrons too many. A wire joins it to the ground; no other charge is near."
+     },
+     {
+      "id": "i25",
+      "a": "9 million",
+      "no": {
+       "0 million": "thinks-nothing-moves",
+       "13 million": "adds-instead"
+      },
+      "show": "A sock picks up 9 million electrons from a rug. Then 4 million leak off into the damp air."
+     },
+     {
+      "id": "i26",
+      "a": "20 million",
+      "no": {
+       "12 million": "mixes-up-sock-and-rug",
+       "32 million": "adds-instead"
+      },
+      "show": "A sock picks up 20 million electrons from a rug. Then 12 million leak off into the damp air."
+     },
+     {
+      "id": "i27",
+      "a": "15 million",
+      "no": {
+       "9 million": "mixes-up-sock-and-rug",
+       "0 million": "thinks-nothing-moves"
+      },
+      "show": "A sock picks up 15 million electrons from a rug. Then 6 million leak off into the damp air."
+     },
+     {
+      "id": "i28",
+      "a": "30 million",
+      "no": {
+       "0 million": "thinks-nothing-moves",
+       "55 million": "adds-instead"
+      },
+      "show": "A sock picks up 30 million electrons from a rug. Then 25 million leak off into the damp air."
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-did-the-charge-move",
+   "can": "how",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "how",
+    "groups": {
+     "f": "rubbing or parting two materials",
+     "c": "touching: charge is shared",
+     "i": "nearness without touching",
+     "g": "leaking away to the Earth or air"
+    },
+    "items": [
+     {
+      "t": "A wool hat comes off, and the hair stands up.",
+      "g": "f",
+      "e": {
+       "c": "mixes-up-two-ways",
+       "i": "mixes-up-two-ways",
+       "g": "mixes-up-two-ways"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "You slide off a car seat in dry winter air and are charged.",
+      "g": "f",
+      "e": {
+       "c": "mixes-up-two-ways",
+       "i": "mixes-up-two-ways",
+       "g": "mixes-up-two-ways"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Two neutral materials end up plus and minus, equally much.",
+      "g": "f",
+      "e": {
+       "c": "mixes-up-two-ways",
+       "i": "mixes-up-two-ways",
+       "g": "mixes-up-two-ways"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Clothes tumble in a dryer and cling to each other.",
+      "g": "f",
+      "e": {
+       "c": "mixes-up-two-ways",
+       "i": "mixes-up-two-ways",
+       "g": "mixes-up-two-ways"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Tape crackles as you pull it off the roll.",
+      "g": "f",
+      "e": {
+       "c": "mixes-up-two-ways",
+       "i": "mixes-up-two-ways",
+       "g": "mixes-up-two-ways"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Sand grains in a dust storm become charged.",
+      "g": "f",
+      "e": {
+       "c": "mixes-up-two-ways",
+       "i": "mixes-up-two-ways",
+       "g": "mixes-up-two-ways"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Soles pick up electrons step by step on a carpet.",
+      "g": "f",
+      "e": {
+       "c": "mixes-up-two-ways",
+       "i": "mixes-up-two-ways",
+       "g": "mixes-up-two-ways"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Ice and hail bump into each other in a storm cloud.",
+      "g": "f",
+      "e": {
+       "c": "mixes-up-two-ways",
+       "i": "mixes-up-two-ways",
+       "g": "mixes-up-two-ways"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A charged metal ball is held against a neutral one; both now push apart.",
+      "g": "c",
+      "e": {
+       "f": "mixes-up-two-ways",
+       "i": "mixes-up-two-ways",
+       "g": "mixes-up-two-ways"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A charged spoon is laid on a metal plate, and the plate stays charged when it is gone.",
+      "g": "c",
+      "e": {
+       "f": "mixes-up-two-ways",
+       "i": "mixes-up-two-ways",
+       "g": "mixes-up-two-ways"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A foil ball hits a minus comb and then leaps away from it.",
+      "g": "c",
+      "e": {
+       "f": "mixes-up-two-ways",
+       "i": "mixes-up-two-ways",
+       "g": "mixes-up-two-ways"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A ball of 100 and one of 50 extra electrons: after the bump each has 75.",
+      "g": "c",
+      "e": {
+       "f": "mixes-up-two-ways",
+       "i": "mixes-up-two-ways",
+       "g": "mixes-up-two-ways"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A dome full of minus charge gives some to the person whose hand lies on it.",
+      "g": "c",
+      "e": {
+       "f": "mixes-up-two-ways",
+       "i": "mixes-up-two-ways",
+       "g": "mixes-up-two-ways"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A wire joins a charged can to a neutral can on a plastic tray; both are charged now.",
+      "g": "c",
+      "e": {
+       "f": "mixes-up-two-ways",
+       "i": "mixes-up-two-ways",
+       "g": "mixes-up-two-ways"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "After it, giver and taker have the same sign.",
+      "g": "c",
+      "e": {
+       "f": "mixes-up-two-ways",
+       "i": "mixes-up-two-ways",
+       "g": "mixes-up-two-ways"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A pointer swings out when a charged rod is held against its metal knob, and stays out afterward.",
+      "g": "c",
+      "e": {
+       "f": "mixes-up-two-ways",
+       "i": "mixes-up-two-ways",
+       "g": "mixes-up-two-ways"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A comb held over paper bits lifts them, though nobody charged them.",
+      "g": "i",
+      "e": {
+       "f": "mixes-up-two-ways",
+       "c": "mixes-up-two-ways",
+       "g": "mixes-up-two-ways"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A minus rod is held near a can; the near side of the can becomes plus.",
+      "g": "i",
+      "e": {
+       "f": "mixes-up-two-ways",
+       "c": "mixes-up-two-ways",
+       "g": "mixes-up-two-ways"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A pointer swings out as a rod comes close, and falls back when the rod leaves.",
+      "g": "i",
+      "e": {
+       "f": "mixes-up-two-ways",
+       "c": "mixes-up-two-ways",
+       "g": "mixes-up-two-ways"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A stream of tap water bends toward a charged ruler.",
+      "g": "i",
+      "e": {
+       "f": "mixes-up-two-ways",
+       "c": "mixes-up-two-ways",
+       "g": "mixes-up-two-ways"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A balloon clings to a painted wall that is neutral as a whole.",
+      "g": "i",
+      "e": {
+       "f": "mixes-up-two-ways",
+       "c": "mixes-up-two-ways",
+       "g": "mixes-up-two-ways"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The low side of a storm cloud makes the ground below it plus.",
+      "g": "i",
+      "e": {
+       "f": "mixes-up-two-ways",
+       "c": "mixes-up-two-ways",
+       "g": "mixes-up-two-ways"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A neutral foil ball swings toward a comb before the two meet.",
+      "g": "i",
+      "e": {
+       "f": "mixes-up-two-ways",
+       "c": "mixes-up-two-ways",
+       "g": "mixes-up-two-ways"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Two cans side by side are parted while a rod is near: one plus, one minus.",
+      "g": "i",
+      "e": {
+       "f": "mixes-up-two-ways",
+       "c": "mixes-up-two-ways",
+       "g": "mixes-up-two-ways"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A chain hangs from a truck down to the road.",
+      "g": "g",
+      "e": {
+       "f": "mixes-up-two-ways",
+       "c": "mixes-up-two-ways",
+       "i": "mixes-up-two-ways"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "You touch a water pipe and the charge you had is gone.",
+      "g": "g",
+      "e": {
+       "f": "mixes-up-two-ways",
+       "c": "mixes-up-two-ways",
+       "i": "mixes-up-two-ways"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "On a damp day a rubbed comb is neutral again in a minute.",
+      "g": "g",
+      "e": {
+       "f": "mixes-up-two-ways",
+       "c": "mixes-up-two-ways",
+       "i": "mixes-up-two-ways"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A technician wears a strap with a wire before touching a chip.",
+      "g": "g",
+      "e": {
+       "f": "mixes-up-two-ways",
+       "c": "mixes-up-two-ways",
+       "i": "mixes-up-two-ways"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A metal rod on a roof leads a flash past the rooms.",
+      "g": "g",
+      "e": {
+       "f": "mixes-up-two-ways",
+       "c": "mixes-up-two-ways",
+       "i": "mixes-up-two-ways"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A person who stands barefoot on wet grass does not stay charged.",
+      "g": "g",
+      "e": {
+       "f": "mixes-up-two-ways",
+       "c": "mixes-up-two-ways",
+       "i": "mixes-up-two-ways"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "A pump and a tank are joined by a wire to the soil before fuel flows.",
+      "g": "g",
+      "e": {
+       "f": "mixes-up-two-ways",
+       "c": "mixes-up-two-ways",
+       "i": "mixes-up-two-ways"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "You spray a sweater with water, and it no longer clings.",
+      "g": "g",
+      "e": {
+       "f": "mixes-up-two-ways",
+       "c": "mixes-up-two-ways",
+       "i": "mixes-up-two-ways"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-ball-that-changes-its-mind",
+   "can": "ball",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "bring the rubbed comb slowly near the ball and let them touch",
+      "r": "the ball swings to the comb, touches, and often leaps away",
+      "w": "neutral ball: electrons shift, pull; after the touch both are minus, push"
+     },
+     {
+      "t": "after the ball has leaped away, follow it with the comb",
+      "r": "it keeps away from the comb",
+      "w": "both carry the same sign now"
+     },
+     {
+      "t": "after the ball has leaped away, touch it with a finger, then bring the comb near again",
+      "r": "it is pulled again",
+      "w": "the finger lets the extra electrons run off: neutral once more"
+     },
+     {
+      "t": "hold the comb near without letting them touch, then take it away",
+      "r": "the ball leans over and swings back",
+      "w": "shifted only; nothing passed over"
+     },
+     {
+      "t": "the same comb without rubbing it",
+      "r": "the ball does not care",
+      "w": "no extra charge, so nothing is shifted"
+     }
+    ]
+   },
+   "materials": "a plastic comb or ruler; dry wool or clean dry hair; a bit of kitchen foil as large as a pea, rolled loosely; a dry thread as long as an arm; tape",
+   "setup": "choose a dry day | tape the thread to the edge of a table so that the foil ball hangs free | try: {t}",
+   "ask": "say first what will happen | do it three times; watch closely: it can be over in a blink | usual result on a dry day: {r} | explain with electrons: what shifted? what passed over? {w} | which part is nearness, which is touching, which is grounding? | if nothing happens: rub longer, dry the comb, or wait for a drier day; what does damp air do?",
+   "watch": [
+    {
+     "see": "the ball hangs on the comb and does not leap off",
+     "means": "the thread or air is damp, or too little charge passed over",
+     "next": "dry the thread, rub again, let it touch the rubbed end"
+    },
+    {
+     "see": "you say that the ball likes the comb and then does not",
+     "means": "a nice picture, but what has changed?",
+     "next": "count its electrons before and after the touch"
+    },
+    {
+     "see": "you see that a pull does not prove a charge but a push does",
+     "means": "that is the test for an unknown thing",
+     "next": "find out whether another thing in the room is charged"
+    }
+   ],
+   "safety": "nothing with a plug, wire or socket; away from gas, fuel and spray cans, where a spark could light the vapor; foil ball away from children under 3 or who mouth things; thread never around a neck, put it away after"
+  },
+  {
+   "id": "explain-the-shock",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "The doorknob is full of electricity and shoots at me.",
+      "e": "you are the charged one, from the carpet; near the metal a spark jumps between hand and knob"
+     },
+     {
+      "x": "Grounding destroys the charge.",
+      "e": "it flows into the Earth and spreads out; the total stays the same"
+     },
+     {
+      "x": "A lightning rod keeps the flash away from the house.",
+      "e": "it may well be struck; it leads the current past the rooms into the soil"
+     },
+     {
+      "x": "Plastic is an insulator, so it can never be charged.",
+      "e": "it charges very well by rubbing, and since charge cannot run off, it stays"
+     },
+     {
+      "x": "You get shocks in winter because cold makes electricity.",
+      "e": "heated winter air indoors is dry, so charge does not leak off and piles up"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody explains: “{x}”",
+   "ask": "make four small drawings with plus and minus signs, as in a comic | which step in the explanation is wrong? | compare: {e} | write the explanation in three sentences | what would have to be different for nothing to happen?",
+   "watch": [
+    {
+     "see": "you have charge appear out of nothing",
+     "means": "each extra minus must be missing somewhere",
+     "next": "count the signs in each picture"
+    },
+    {
+     "see": "you say that the Earth eats up the charge",
+     "means": "it spreads out over a giant",
+     "next": "draw a huge ball beside a tiny one"
+    },
+    {
+     "see": "you have drawn the step in which charges only shift",
+     "means": "that one is most often left out",
+     "next": "mark it with a color"
+    }
+   ],
+   "safety": "paper only; at a gas station a grown-up fuels: engine off, no smoking, nobody gets back into the car while fuel flows; in a thunderstorm go indoors or into a closed car and wait 30 minutes after the last thunder"
+  }
+ ],
+ "jobs": {
+  "number": "follow-the-electrons",
+  "new place": "how-did-the-charge-move",
+  "find the error and counterexample": "explain-the-shock",
+  "general rule": "the-ball-that-changes-its-mind (a push proves a charge)"
+ },
+ "left_out": {
+  "net charge and pull or push": "electric-charge-conceptual",
+  "comb and paper, two tapes": "static-electricity-intro",
+  "electroscope and big charging machines": "not at home"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/18-1-electrical-charges-conservation-of-charge-and-transfer-of-charge",
+  "https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators",
+  "https://www.pei.org/stop-static/",
+  "https://www.weather.gov/safety/lightning-safety-overview"
+ ],
+ "lines": {
+  "num.i1": "how many extra electrons does each have now?",
+  "num.i1.why": "(100 + 50) / 2 = 75; the total stays",
+  "num.i2": "how many extra electrons does each have now?",
+  "num.i2.why": "(80 + 20) / 2 = 50; the total stays",
+  "num.i3": "how many extra electrons does each have now?",
+  "num.i3.why": "(64 + 36) / 2 = 50; the total stays",
+  "num.i4": "how many extra electrons does each have now?",
+  "num.i4.why": "(90 + 10) / 2 = 50; the total stays",
+  "num.i5": "how many electrons cross over?",
+  "num.i5.why": "A goes down as B goes up; they meet in the middle: (100 − 40) / 2 = 30",
+  "num.i6": "how many electrons cross over?",
+  "num.i6.why": "A goes down as B goes up; they meet in the middle: (70 − 30) / 2 = 20",
+  "num.i7": "how many electrons cross over?",
+  "num.i7.why": "A goes down as B goes up; they meet in the middle: (56 − 16) / 2 = 20",
+  "num.i8": "how many electrons cross over?",
+  "num.i8.why": "A goes down as B goes up; they meet in the middle: (200 − 60) / 2 = 70",
+  "num.i9": "how many extra electrons are left on the first ball?",
+  "num.i9.why": "halved, then halved again: 80 → 40 → 20",
+  "num.i10": "how many extra electrons are left on the first ball?",
+  "num.i10.why": "halved, then halved again: 120 → 60 → 30",
+  "num.i11": "how many extra electrons are left on the first ball?",
+  "num.i11.why": "halved, then halved again: 200 → 100 → 50",
+  "num.i12": "how many extra electrons are left on the first ball?",
+  "num.i12.why": "halved, then halved again: 48 → 24 → 12",
+  "num.i13": "how many electrons too many does each have now?",
+  "num.i13.why": "40 of them fill the gaps in B; 60 are left for two balls: 30 each",
+  "num.i14": "how many electrons too many does each have now?",
+  "num.i14.why": "30 of them fill the gaps in B; 60 are left for two balls: 30 each",
+  "num.i15": "how many electrons too many does each have now?",
+  "num.i15.why": "20 of them fill the gaps in B; 40 are left for two balls: 20 each",
+  "num.i16": "how many electrons too many does each have now?",
+  "num.i16.why": "50 of them fill the gaps in B; 30 are left for two balls: 15 each",
+  "num.i17": "how many are missing on B?",
+  "num.i17.why": "the rod gave nothing; what A has gained B has lost: 30",
+  "num.i18": "how many are missing on B?",
+  "num.i18.why": "the rod gave nothing; what A has gained B has lost: 76",
+  "num.i19": "how many are missing on B?",
+  "num.i19.why": "the rod gave nothing; what A has gained B has lost: 12",
+  "num.i20": "how many are missing on B?",
+  "num.i20.why": "the rod gave nothing; what A has gained B has lost: 48",
+  "num.i21": "how many of the extra ones stay on the ball?",
+  "num.i21.why": "the Earth is so large that nearly all spread out over it; next to none stay",
+  "num.i22": "how many of the extra ones stay on the ball?",
+  "num.i22.why": "the Earth is so large that nearly all spread out over it; next to none stay",
+  "num.i23": "how many of the extra ones stay on the ball?",
+  "num.i23.why": "the Earth is so large that nearly all spread out over it; next to none stay",
+  "num.i24": "how many of the extra ones stay on the ball?",
+  "num.i24.why": "the Earth is so large that nearly all spread out over it; next to none stay",
+  "num.i25": "how many million electrons does the rug lack, if none came back to it?",
+  "num.i25.why": "the rug gave 9 million; the leak is a matter of the sock",
+  "num.i26": "how many million electrons does the rug lack, if none came back to it?",
+  "num.i26.why": "the rug gave 20 million; the leak is a matter of the sock",
+  "num.i27": "how many million electrons does the rug lack, if none came back to it?",
+  "num.i27.why": "the rug gave 15 million; the leak is a matter of the sock",
+  "num.i28": "how many million electrons does the rug lack, if none came back to it?",
+  "num.i28.why": "the rug gave 30 million; the leak is a matter of the sock",
+  "how": "what is at work here?",
+  "how.r1": "wool and hair part: one lacks electrons, the other has them",
+  "how.r2": "cloth and seat slide on each other",
+  "how.r3": "the usual sign of rubbing",
+  "how.r4": "different cloths meet and part again and again",
+  "how.r5": "parting two surfaces is enough",
+  "how.r6": "countless grains bump and slide",
+  "how.r7": "sole and carpet meet and part",
+  "how.r8": "electrons pass between them as they collide",
+  "how.r9": "the same sign on both: charge was shared",
+  "how.r10": "part of the charge has stayed on the plate",
+  "how.r11": "it took some minus and is now pushed off",
+  "how.r12": "shared equally by equal balls",
+  "how.r13": "the person stands on plastic, so it cannot go on to the Earth",
+  "how.r14": "the wire lets the charge spread over both",
+  "how.r15": "shared charge keeps its sign",
+  "how.r16": "some charge has gone over for good",
+  "how.r17": "electrons in the paper shift a little",
+  "how.r18": "the electrons move to the far side",
+  "how.r19": "nothing passed over, it was only shifted",
+  "how.r20": "the water as a whole stays neutral",
+  "how.r21": "the charges in the wall shift a little",
+  "how.r22": "the cloud pushes electrons away in the ground",
+  "how.r23": "the near side has the unlike charge",
+  "how.r24": "shifted first, then cut off",
+  "how.r25": "the charge flows into the ground",
+  "how.r26": "the pipe leads into the ground",
+  "how.r27": "damp surfaces and air carry the charge off",
+  "how.r28": "the charge runs off slowly and safely",
+  "how.r29": "a good path from the roof into the soil",
+  "how.r30": "each electron runs off at once",
+  "how.r31": "no charge can gather, so no spark",
+  "how.r32": "the damp cloth lets the charge spread and leave",
+  "how.f": "electrons pass between two different surfaces",
+  "how.c": "a charged thing touches another one and part passes over",
+  "how.i": "electrons shift inside the thing, nothing passes over",
+  "how.g": "the extra charge spreads out over something huge"
+ }
+}

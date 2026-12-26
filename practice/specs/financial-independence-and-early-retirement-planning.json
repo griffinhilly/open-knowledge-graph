@@ -1,0 +1,1230 @@
+{
+ "topic": "financial-independence-and-early-retirement-planning",
+ "learner": "self",
+ "understand": {
+  "idea": "financial independence: money that has been put aside could pay the costs of life, so that paid work would be a choice",
+  "two": "two numbers matter: what life costs and what the savings bring or hold; pay is not one of them",
+  "rule": "a rule of thumb: 25 times the yearly costs; it comes from the past of US markets and about 30 years; it is no promise, and for more years more would be needed",
+  "costs": "lower costs make the target smaller and leave more to put aside",
+  "unsure": "nobody knows later prices, gains, health or rules; some lose money",
+  "fair": "for many people it is out of reach: low pay, high rent, illness, people to care for; that is no lack of will; and many like to work",
+  "safe": "food, health care and rest are never the place to save for such a plan"
+ },
+ "can": {
+  "target": {
+   "claim": "recognize",
+   "does": "tells what moves the target"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out target, share covered and years"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds the slip in what is said about stopping work early"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "tests an invented plan with bad luck"
+  }
+ },
+ "errors": {
+  "month-for-year": {
+   "looks": "takes the month for the year",
+   "suggests": "the costs are given for a month",
+   "next": "how many months has a year?"
+  },
+  "yearly-only": {
+   "looks": "stops at the costs of one year",
+   "suggests": "half of the way",
+   "next": "how many times does the rule count them?"
+  },
+  "wrong-factor": {
+   "looks": "takes another factor",
+   "suggests": "the rule has its own number",
+   "next": "which number does the text name?"
+  },
+  "swaps-the-two": {
+   "looks": "shares the wrong way round",
+   "suggests": "both numbers are in the text",
+   "next": "which part of the costs is covered?"
+  },
+  "gives-the-rest": {
+   "looks": "gives the part that is still open",
+   "suggests": "the two add up to 100%",
+   "next": "covered or not covered?"
+  },
+  "forgets-what-comes-in": {
+   "looks": "leaves out what still comes in",
+   "suggests": "the savings are the larger number",
+   "next": "what has to come from the savings each year?"
+  },
+  "sure-promise": {
+   "looks": "takes a rule of thumb for a promise",
+   "suggests": "it comes with a number",
+   "next": "what could go differently?"
+  },
+  "pay-decides": {
+   "looks": "thinks that pay alone decides",
+   "suggests": "high pay does help",
+   "next": "what are the costs?"
+  },
+  "blames-the-person": {
+   "looks": "takes it for a matter of will",
+   "suggests": "some success stories sound like that",
+   "next": "what can a person not choose?"
+  },
+  "saves-in-the-wrong-place": {
+   "looks": "saves on health or food",
+   "suggests": "each dollar looks the same",
+   "next": "what does it cost later, and whom?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by the sound of it",
+   "next": "read the scene again: what follows from it?"
+  },
+  "whatmovesthetarget-as-u": {
+   "looks": "puts something else under “it goes up”",
+   "suggests": "may think that everything expensive raises the target",
+   "next": "does it cost more in every year from now on?"
+  },
+  "whatmovesthetarget-as-d": {
+   "looks": "puts something else under “it goes down”",
+   "suggests": "may think that everything good lowers the target",
+   "next": "does it cost less, or bring in something, in every year from now on?"
+  },
+  "whatmovesthetarget-as-n": {
+   "looks": "puts something else under “it stays the same”",
+   "suggests": "may think that a small change each month does not move the target",
+   "next": "does it change the costs of each year, or only what is there today?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-moves-the-target",
+   "can": "target",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatmovesthetarget",
+    "groups": {
+     "u": "it goes up",
+     "d": "it goes down",
+     "n": "it stays the same"
+    },
+    "items": [
+     {
+      "t": "The rent rises by 40 dollars a month for good",
+      "g": "u",
+      "e": {
+       "d": "whatmovesthetarget-as-d",
+       "n": "whatmovesthetarget-as-n"
+      }
+     },
+     {
+      "t": "A new medicine is needed each day from now on",
+      "g": "u",
+      "e": {
+       "d": "whatmovesthetarget-as-d",
+       "n": "whatmovesthetarget-as-n"
+      }
+     },
+     {
+      "t": "He now sends his mother 100 dollars a month",
+      "g": "u",
+      "e": {
+       "d": "whatmovesthetarget-as-d",
+       "n": "whatmovesthetarget-as-n"
+      }
+     },
+     {
+      "t": "Food prices rise, and stay there",
+      "g": "u",
+      "e": {
+       "d": "whatmovesthetarget-as-d",
+       "n": "whatmovesthetarget-as-n"
+      }
+     },
+     {
+      "t": "They take in a niece and pay her school things",
+      "g": "u",
+      "e": {
+       "d": "whatmovesthetarget-as-d",
+       "n": "whatmovesthetarget-as-n"
+      }
+     },
+     {
+      "t": "Each summer a trip now costs 500 more",
+      "g": "u",
+      "e": {
+       "d": "whatmovesthetarget-as-d",
+       "n": "whatmovesthetarget-as-n"
+      }
+     },
+     {
+      "t": "She starts lessons for 60 a month and wants to keep them",
+      "g": "u",
+      "e": {
+       "d": "whatmovesthetarget-as-d",
+       "n": "whatmovesthetarget-as-n"
+      }
+     },
+     {
+      "t": "The bus line ends; from now on a car is needed",
+      "g": "u",
+      "e": {
+       "d": "whatmovesthetarget-as-d",
+       "n": "whatmovesthetarget-as-n"
+      }
+     },
+     {
+      "t": "Heating the larger home costs more every winter",
+      "g": "u",
+      "e": {
+       "d": "whatmovesthetarget-as-d",
+       "n": "whatmovesthetarget-as-n"
+      }
+     },
+     {
+      "t": "The health plan costs more each month, for all years to come",
+      "g": "u",
+      "e": {
+       "d": "whatmovesthetarget-as-d",
+       "n": "whatmovesthetarget-as-n"
+      }
+     },
+     {
+      "t": "A second dog, with food and vet for years",
+      "g": "u",
+      "e": {
+       "d": "whatmovesthetarget-as-d",
+       "n": "whatmovesthetarget-as-n"
+      }
+     },
+     {
+      "t": "The home loan is paid off; that payment ends",
+      "g": "d",
+      "e": {
+       "u": "whatmovesthetarget-as-u",
+       "n": "whatmovesthetarget-as-n"
+      }
+     },
+     {
+      "t": "A daughter now earns her own living and pays her own way",
+      "g": "d",
+      "e": {
+       "u": "whatmovesthetarget-as-u",
+       "n": "whatmovesthetarget-as-n"
+      }
+     },
+     {
+      "t": "She likes to teach on Fridays, and that brings 200 a month",
+      "g": "d",
+      "e": {
+       "u": "whatmovesthetarget-as-u",
+       "n": "whatmovesthetarget-as-n"
+      }
+     },
+     {
+      "t": "He gives up the second car for good",
+      "g": "d",
+      "e": {
+       "u": "whatmovesthetarget-as-u",
+       "n": "whatmovesthetarget-as-n"
+      }
+     },
+     {
+      "t": "They share an apartment with a friend and halve the rent",
+      "g": "d",
+      "e": {
+       "u": "whatmovesthetarget-as-u",
+       "n": "whatmovesthetarget-as-n"
+      }
+     },
+     {
+      "t": "A small pension starts and comes every month",
+      "g": "d",
+      "e": {
+       "u": "whatmovesthetarget-as-u",
+       "n": "whatmovesthetarget-as-n"
+      }
+     },
+     {
+      "t": "He sells his vegetables all year, 50 a month",
+      "g": "d",
+      "e": {
+       "u": "whatmovesthetarget-as-u",
+       "n": "whatmovesthetarget-as-n"
+      }
+     },
+     {
+      "t": "The phone plan falls from 60 to 25 for good",
+      "g": "d",
+      "e": {
+       "u": "whatmovesthetarget-as-u",
+       "n": "whatmovesthetarget-as-n"
+      }
+     },
+     {
+      "t": "Moving to a town where the rent is lower",
+      "g": "d",
+      "e": {
+       "u": "whatmovesthetarget-as-u",
+       "n": "whatmovesthetarget-as-n"
+      }
+     },
+     {
+      "t": "The club that he pays each month makes him a free member for life",
+      "g": "d",
+      "e": {
+       "u": "whatmovesthetarget-as-u",
+       "n": "whatmovesthetarget-as-n"
+      }
+     },
+     {
+      "t": "An old debt is gone, and with it 90 a month",
+      "g": "d",
+      "e": {
+       "u": "whatmovesthetarget-as-u",
+       "n": "whatmovesthetarget-as-n"
+      }
+     },
+     {
+      "t": "The savings grow by 1,000 this year",
+      "g": "n",
+      "e": {
+       "u": "whatmovesthetarget-as-u",
+       "d": "whatmovesthetarget-as-d"
+      }
+     },
+     {
+      "t": "A gift of 300 dollars, once",
+      "g": "n",
+      "e": {
+       "u": "whatmovesthetarget-as-u",
+       "d": "whatmovesthetarget-as-d"
+      }
+     },
+     {
+      "t": "Prices of shares fall this week",
+      "g": "n",
+      "e": {
+       "u": "whatmovesthetarget-as-u",
+       "d": "whatmovesthetarget-as-d"
+      }
+     },
+     {
+      "t": "A new washing machine, paid once",
+      "g": "n",
+      "e": {
+       "u": "whatmovesthetarget-as-u",
+       "d": "whatmovesthetarget-as-d"
+      }
+     },
+     {
+      "t": "She gets a raise and puts all of it aside",
+      "g": "n",
+      "e": {
+       "u": "whatmovesthetarget-as-u",
+       "d": "whatmovesthetarget-as-d"
+      }
+     },
+     {
+      "t": "The account moves to another bank",
+      "g": "n",
+      "e": {
+       "u": "whatmovesthetarget-as-u",
+       "d": "whatmovesthetarget-as-d"
+      }
+     },
+     {
+      "t": "He turns 40",
+      "g": "n",
+      "e": {
+       "u": "whatmovesthetarget-as-u",
+       "d": "whatmovesthetarget-as-d"
+      }
+     },
+     {
+      "t": "A lost ring is found and sold for 80",
+      "g": "n",
+      "e": {
+       "u": "whatmovesthetarget-as-u",
+       "d": "whatmovesthetarget-as-d"
+      }
+     },
+     {
+      "t": "A friend reaches her own target",
+      "g": "n",
+      "e": {
+       "u": "whatmovesthetarget-as-u",
+       "d": "whatmovesthetarget-as-d"
+      }
+     },
+     {
+      "t": "He works two extra shifts in May",
+      "g": "n",
+      "e": {
+       "u": "whatmovesthetarget-as-u",
+       "d": "whatmovesthetarget-as-d"
+      }
+     },
+     {
+      "t": "The coat costs 90 this winter; the last one held ten years",
+      "g": "n",
+      "e": {
+       "u": "whatmovesthetarget-as-u",
+       "d": "whatmovesthetarget-as-d"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "target-share-years",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "targetshareyears",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Zoe’s invented life costs $2,700 a month. The rule of thumb: 25 times the costs of a year.",
+      "a": "$810,000",
+      "no": {
+       "$1,620,000": "wrong-factor",
+       "$842,400": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Savings bring Diego $2,400 in one year. Life costs $12,000 a year.",
+      "a": "20%",
+      "no": {
+       "80%": "gives-the-rest",
+       "30%": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Tia has $264,000 put aside, spends $35,000 a year and still earns $11,000 a year. No gains and no losses are counted.",
+      "a": "11 years",
+      "no": {
+       "25 years": "wrong-factor",
+       "22 years": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Costs $3,200 a month. Wen uses the rule “25 times a year’s costs.”",
+      "a": "$960,000",
+      "no": {
+       "$80,000": "month-for-year",
+       "$1,152,000": "wrong-factor"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Priya’s year: costs $12,000, of which $7,200 come from savings and the rest from work.",
+      "a": "60%",
+      "no": {
+       "5%": "month-for-year",
+       "70%": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Savings $57,000. Out each year: $30,000. In each year, from a small job: $11,000. Hana counts without any gains.",
+      "a": "3 years",
+      "no": {
+       "1 year": "forgets-what-comes-in",
+       "6 years": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Rule: yearly costs times 25. In Goran’s story each month costs $2,300.",
+      "a": "$690,000",
+      "no": {
+       "$27,600": "yearly-only",
+       "$57,500": "month-for-year"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Costs of a year $30,000; from savings came $3,000. That was Uma’s last year.",
+      "a": "10%",
+      "no": {
+       "1%": "month-for-year",
+       "4%": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Without gains or losses: Mina takes $13,000 a year, $2,000 of it from Friday work, the rest from $176,000 of savings.",
+      "a": "16 years",
+      "no": {
+       "11 years": "does-not-fit-the-scene",
+       "13 years": "forgets-what-comes-in"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Farah’s invented life costs $3,100 a month. The rule of thumb: 25 times the costs of a year.",
+      "a": "$930,000",
+      "no": {
+       "$1,860,000": "wrong-factor",
+       "$967,200": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Savings bring Kiri $3,600 in one year. Life costs $12,000 a year.",
+      "a": "30%",
+      "no": {
+       "70%": "gives-the-rest",
+       "40%": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Hana has $234,000 put aside, spends $33,000 a year and still earns $7,000 a year. No gains and no losses are counted.",
+      "a": "9 years",
+      "no": {
+       "25 years": "wrong-factor",
+       "33 years": "swaps-the-two"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Costs $2,500 a month. Farah uses the rule “25 times a year’s costs.”",
+      "a": "$750,000",
+      "no": {
+       "$1,500,000": "wrong-factor",
+       "$300,000": "wrong-factor"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Jamal’s year: costs $36,000, of which $9,000 come from savings and the rest from work.",
+      "a": "25%",
+      "no": {
+       "75%": "gives-the-rest",
+       "2%": "month-for-year"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Savings $320,000. Out each year: $21,000. In each year, from a small job: $5,000. Amara counts without any gains.",
+      "a": "20 years",
+      "no": {
+       "15 years": "forgets-what-comes-in",
+       "24 years": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Rule: yearly costs times 25. In Hana’s story each month costs $2,400.",
+      "a": "$720,000",
+      "no": {
+       "$28,800": "yearly-only",
+       "$288,000": "wrong-factor"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Costs of a year $30,000; from savings came $18,000. That was Uma’s last year.",
+      "a": "60%",
+      "no": {
+       "5%": "month-for-year",
+       "40%": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Without gains or losses: Leo takes $14,000 a year, $3,000 of it from Friday work, the rest from $143,000 of savings.",
+      "a": "13 years",
+      "no": {
+       "10 years": "forgets-what-comes-in",
+       "8 years": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Chloe’s invented life costs $2,800 a month. The rule of thumb: 25 times the costs of a year.",
+      "a": "$840,000",
+      "no": {
+       "$873,600": "does-not-fit-the-scene",
+       "$1,008,000": "wrong-factor"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Savings bring Farah $3,600 in one year. Life costs $36,000 a year.",
+      "a": "10%",
+      "no": {
+       "20%": "does-not-fit-the-scene",
+       "90%": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Viktor has $391,000 put aside, spends $31,000 a year and still earns $8,000 a year. No gains and no losses are counted.",
+      "a": "17 years",
+      "no": {
+       "49 years": "swaps-the-two",
+       "34 years": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Costs $3,700 a month. Goran uses the rule “25 times a year’s costs.”",
+      "a": "$1,110,000",
+      "no": {
+       "$44,400": "yearly-only",
+       "$1,332,000": "wrong-factor"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Sami’s year: costs $20,000, of which $10,000 come from savings and the rest from work.",
+      "a": "50%",
+      "no": {
+       "60%": "does-not-fit-the-scene",
+       "2%": "swaps-the-two"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Savings $238,000. Out each year: $19,000. In each year, from a small job: $5,000. Wen counts without any gains.",
+      "a": "17 years",
+      "no": {
+       "48 years": "swaps-the-two",
+       "12 years": "forgets-what-comes-in"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Rule: yearly costs times 25. In Yara’s story each month costs $2,000.",
+      "a": "$600,000",
+      "no": {
+       "$50,000": "month-for-year",
+       "$24,000": "yearly-only"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Costs of a year $36,000; from savings came $14,400. That was Chloe’s last year.",
+      "a": "40%",
+      "no": {
+       "3%": "month-for-year",
+       "16%": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Without gains or losses: Leo takes $21,000 a year, $5,000 of it from Friday work, the rest from $160,000 of savings.",
+      "a": "10 years",
+      "no": {
+       "6 years": "does-not-fit-the-scene",
+       "7 years": "forgets-what-comes-in"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Leo’s invented life costs $3,000 a month. The rule of thumb: 25 times the costs of a year.",
+      "a": "$900,000",
+      "no": {
+       "$1,800,000": "wrong-factor",
+       "$936,000": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Savings bring Diego $4,800 in one year. Life costs $12,000 a year.",
+      "a": "40%",
+      "no": {
+       "60%": "gives-the-rest",
+       "50%": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Wen has $84,000 put aside, spends $17,000 a year and still earns $11,000 a year. No gains and no losses are counted.",
+      "a": "14 years",
+      "no": {
+       "28 years": "does-not-fit-the-scene",
+       "18 years": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Costs $1,800 a month. Priya uses the rule “25 times a year’s costs.”",
+      "a": "$540,000",
+      "no": {
+       "$45,000": "month-for-year",
+       "$648,000": "wrong-factor"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Oren’s year: costs $40,000, of which $8,000 come from savings and the rest from work.",
+      "a": "20%",
+      "no": {
+       "5%": "swaps-the-two",
+       "80%": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Savings $96,000. Out each year: $39,000. In each year, from a small job: $7,000. Oren counts without any gains.",
+      "a": "3 years",
+      "no": {
+       "14 years": "swaps-the-two",
+       "2 years": "forgets-what-comes-in"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Rule: yearly costs times 25. In Ivo’s story each month costs $2,600.",
+      "a": "$780,000",
+      "no": {
+       "$65,000": "month-for-year",
+       "$312,000": "wrong-factor"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Costs of a year $24,000; from savings came $1,200. That was Mina’s last year.",
+      "a": "5%",
+      "no": {
+       "1%": "month-for-year",
+       "2%": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Without gains or losses: Hana takes $38,000 a year, $12,000 of it from Friday work, the rest from $598,000 of savings.",
+      "a": "23 years",
+      "no": {
+       "11 years": "does-not-fit-the-scene",
+       "15 years": "forgets-what-comes-in"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "can-they-stop-working",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "cantheystopworking",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“25 times my costs, then I am safe for ever.” Rio is 35.",
+      "a": "that it holds for 60 years",
+      "no": {
+       "that 25 is a number": "does-not-fit-the-scene",
+       "nothing at all, a rule is a rule": "sure-promise"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Ada earns 150,000 and spends all of it. Ben earns 40,000 and puts 5,000 aside each year.",
+      "a": "Ben",
+      "no": {
+       "Ada, for her pay is higher": "pay-decides",
+       "both at the same speed": "pay-decides"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A page: “Anybody can stop working at 40, you only have to want it.”",
+      "a": "rent, illness, low pay, people to care for",
+      "no": {
+       "that 40 is a round number": "does-not-fit-the-scene",
+       "that some want it too little": "blames-the-person"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "To reach the target sooner, Vic stops going to the doctor.",
+      "a": "It saves where it can hurt most.",
+      "no": {
+       "It saves far too little each time.": "saves-in-the-wrong-place",
+       "Doctors are free for everybody anyway.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Costs fall by 100 a month, for good. Rule: 25 times a year’s costs.",
+      "a": "30,000 dollars",
+      "no": {
+       "1,200 dollars": "yearly-only",
+       "2,500 dollars": "month-for-year"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“A gain of 7% a year is normal, so I count on it.”",
+      "a": "Some years lose, and nobody knows the next.",
+      "no": {
+       "It is 7% in even years only.": "does-not-fit-the-scene",
+       "Banks pay what is missing.": "sure-promise"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Lea has reached her target and goes on working in the bakery.",
+      "a": "no, she likes it",
+      "no": {
+       "yes, one must stop then": "does-not-fit-the-scene",
+       "yes, now she loses money": "pay-decides"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Two savers with the same target. In the first year after stopping, prices of shares fall by 30% for one of them.",
+      "a": "the one with the early fall",
+      "no": {
+       "the one without a fall": "does-not-fit-the-scene",
+       "nobody, for it all evens out": "sure-promise"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A family has 20 dollars left at the end of the month. A video says: “Save half of your pay!”",
+      "a": "The advice does not fit them.",
+      "no": {
+       "They lack the discipline for such a plan.": "blames-the-person",
+       "They should do without heating for it.": "saves-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Independent” means that he needs nobody.",
+      "a": "that he does not depend on a wage",
+      "no": {
+       "that he never pays taxes on anything": "does-not-fit-the-scene",
+       "that he lives far away from others": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The costs of Ola’s plan: rent 900, food 400, bus 60.",
+      "a": "health",
+      "no": {
+       "a gold watch": "does-not-fit-the-scene",
+       "a second rent": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Prices double over many years. Costs in the plan stay at 20,000.",
+      "a": "The same life will cost more then.",
+      "no": {
+       "The target will fall by half.": "does-not-fit-the-scene",
+       "Nothing, for 20,000 stay 20,000.": "sure-promise"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "An uncle of 50 stops his paid work to care for his father.",
+      "a": "no, it is unpaid work",
+      "no": {
+       "yes, he is on vacation now": "blames-the-person",
+       "yes, for he has no boss": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A course for 499 dollars: “My secret way to stop work at 30.”",
+      "a": "the one who sells the course",
+      "no": {
+       "each one who takes the course": "sure-promise",
+       "nobody at all": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Mara’s savings cover 40% of her costs.",
+      "a": "She could work less, not stop.",
+      "no": {
+       "She can stop at once if she is careful.": "sure-promise",
+       "It changes nothing at all below 100%.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Whoever retires early is lazy.”",
+      "a": "what the person does with the time",
+      "no": {
+       "how much time a day has": "does-not-fit-the-scene",
+       "that all of them are ill": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Finn wants the target faster and puts all he has into one company.",
+      "a": "the risk of losing it all",
+      "no": {
+       "a sure shortcut": "sure-promise",
+       "a lower target": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Yearly costs 24,000. 6,000 a year come from a small pension.",
+      "a": "18,000",
+      "no": {
+       "24,000": "forgets-what-comes-in",
+       "30,000": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Someone of 13 reads about it. “I have to begin today or it is too late.”",
+      "a": "School, friends and health come first now.",
+      "no": {
+       "Yes, each day counts double.": "sure-promise",
+       "Better skip the doctor and save that.": "saves-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Rule 25: 500,000 for 20,000 a year. Someone thinks of 50 years, and uses 33 instead.",
+      "a": "It leaves more room for bad years.",
+      "no": {
+       "It makes the costs of each year higher.": "does-not-fit-the-scene",
+       "It makes the plan sure.": "sure-promise"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“We live on little because we want to stop early.” “We live on little because there is only little.”",
+      "a": "The first ones have a choice.",
+      "no": {
+       "The second ones do it much better.": "does-not-fit-the-scene",
+       "They are the same: little is little.": "blames-the-person"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Savings of 60,000, costs of 20,000 a year, no gains counted.",
+      "a": "3 years",
+      "no": {
+       "25 years": "wrong-factor",
+       "5 years": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A blog shows a man of 32 who stopped working. In small print: “My parents gave me a house.”",
+      "a": "His way is not open to most people.",
+      "no": {
+       "Nothing, he still worked for it all.": "pay-decides",
+       "It shows that houses are cheap.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Ivy’s plan works on paper. Then she needs care for a year.",
+      "a": "room for things nobody expects",
+      "no": {
+       "a rule against illness": "blames-the-person",
+       "one more sheet of paper with sums": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“The more I spend each year, the less I need to have.”",
+      "a": "It is the other way round.",
+      "no": {
+       "It is true only for couples.": "does-not-fit-the-scene",
+       "It is true only above 100,000.": "pay-decides"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Social Security starts in the sixties at the earliest. Tom wants to stop at 45.",
+      "a": "Many years have to be paid before it comes.",
+      "no": {
+       "It starts at 45 for him.": "does-not-fit-the-scene",
+       "It is paid twice later.": "sure-promise"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A cook loves her job and hopes to do it until 70.",
+      "a": "no, it is one goal among many",
+      "no": {
+       "yes, all must stop early": "does-not-fit-the-scene",
+       "yes, or she is a careless person": "blames-the-person"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Two targets: 300,000 and 900,000.",
+      "a": "One plans with higher yearly costs.",
+      "no": {
+       "One of them is a better person.": "blames-the-person",
+       "One of them earns three times as much.": "pay-decides"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“I read that 4% a year is always safe.”",
+      "a": "always",
+      "no": {
+       "read": "does-not-fit-the-scene",
+       "year": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A couple could save faster by seeing no friends for ten years.",
+      "a": "ten years without friends",
+      "no": {
+       "the price of the paper table": "does-not-fit-the-scene",
+       "the bus to the bank": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-plan-and-bad-luck",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper, pencil, a coin",
+   "setup": "an invented person, no advice and no real numbers: {p}",
+   "ask": "work out the target by the rule of thumb: 25 times the yearly costs | write how many years of costs are there already | now play five years with a coin; at the start of each year the costs come out of the savings | heads: what is left grows by 10%; tails: it shrinks by 10% | write the sum after each year; begin a second time and compare the two runs | compare: {k} | then this happens in year three: {e} | write two things that this person can steer and two that nobody can",
+   "watch": [
+    {
+     "see": "both runs ended at the same sum",
+     "means": "that can happen, but mostly it will not",
+     "next": "play a third one"
+    },
+    {
+     "see": "the savings were gone before year five",
+     "means": "that is a real result",
+     "next": "which would have helped more: lower costs, or some paid work?"
+    },
+    {
+     "see": "you wrote that the person must save more",
+     "means": "perhaps there is nothing left to save",
+     "next": "write what else could change"
+    },
+    {
+     "see": "the first two tosses were tails",
+     "means": "an early fall weighs most",
+     "next": "compare with a run in which the tails came late"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home | an example with invented numbers; it does not show how real investments go | food, medicine and rest are never crossed out to save",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Kaya: costs 20,000 a year; savings 200,000",
+      "k": "target 500,000; ten years of costs are there",
+      "e": "the rent rises by 2,000 a year"
+     },
+     {
+      "p": "Luis: costs 16,000 a year; savings 400,000",
+      "k": "target 400,000; 25 years of costs are there",
+      "e": "he likes to teach and earns 4,000 a year"
+     },
+     {
+      "p": "Bibi and Jan: costs 40,000 a year; savings 300,000",
+      "k": "target 1,000,000; seven and a half years of costs are there",
+      "e": "the home loan is paid, and 9,000 a year fall away"
+     },
+     {
+      "p": "Sofia: costs 12,000 a year; savings 120,000",
+      "k": "target 300,000; ten years of costs are there",
+      "e": "she takes in her brother: 5,000 more a year"
+     },
+     {
+      "p": "Old Tam: costs 18,000 a year, a pension of 15,000; savings 45,000",
+      "k": "only 3,000 a year must come from savings; target 75,000; 15 years are there",
+      "e": "a tooth has to be mended: 2,000, once"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "where to put savings": "no advice",
+  "gains over many years": "no promised return; left out",
+  "which life is worth it": "never scored",
+  "rules for Social Security and retirement accounts": "too particular for this age"
+ },
+ "sources": [
+  "the page itself for the 25-times rule and its 30 years",
+  "https://www.usa.gov/social-security-disability",
+  "plain reasoning for the arithmetic"
+ ],
+ "lines": {
+  "whatmovesthetarget": "the target is 25 times the yearly costs that savings must cover; what does this do to it?",
+  "whatmovesthetarget.u": "the yearly costs that savings must cover grow",
+  "whatmovesthetarget.d": "the yearly costs that savings must cover shrink",
+  "whatmovesthetarget.n": "the costs of each year do not change; at most the savings do",
+  "targetshareyears.i1": "Which target does the rule give?",
+  "targetshareyears.i1.why": "12 times 2,700 is 32,400; 25 times 32,400 is 810,000",
+  "targetshareyears.i2": "Which share of the costs did savings cover?",
+  "targetshareyears.i2.why": "2,400 shared by 12,000 is 0.20, and that is 20%",
+  "targetshareyears.i3": "How many years do the savings last?",
+  "targetshareyears.i3.why": "35,000 less 11,000 is 24,000; 264,000 shared by 24,000 is 11",
+  "targetshareyears.i4": "Which target does the rule give?",
+  "targetshareyears.i4.why": "12 times 3,200 is 38,400; 25 times 38,400 is 960,000",
+  "targetshareyears.i5": "Which share of the costs did savings cover?",
+  "targetshareyears.i5.why": "7,200 shared by 12,000 is 0.60, and that is 60%",
+  "targetshareyears.i6": "How many years do the savings last?",
+  "targetshareyears.i6.why": "30,000 less 11,000 is 19,000; 57,000 shared by 19,000 is 3",
+  "targetshareyears.i7": "Which target does the rule give?",
+  "targetshareyears.i7.why": "12 times 2,300 is 27,600; 25 times 27,600 is 690,000",
+  "targetshareyears.i8": "Which share of the costs did savings cover?",
+  "targetshareyears.i8.why": "3,000 shared by 30,000 is 0.10, and that is 10%",
+  "targetshareyears.i9": "How many years do the savings last?",
+  "targetshareyears.i9.why": "13,000 less 2,000 is 11,000; 176,000 shared by 11,000 is 16",
+  "targetshareyears.i10": "Which target does the rule give?",
+  "targetshareyears.i10.why": "12 times 3,100 is 37,200; 25 times 37,200 is 930,000",
+  "targetshareyears.i11": "Which share of the costs did savings cover?",
+  "targetshareyears.i11.why": "3,600 shared by 12,000 is 0.30, and that is 30%",
+  "targetshareyears.i12": "How many years do the savings last?",
+  "targetshareyears.i12.why": "33,000 less 7,000 is 26,000; 234,000 shared by 26,000 is 9",
+  "targetshareyears.i13": "Which target does the rule give?",
+  "targetshareyears.i13.why": "12 times 2,500 is 30,000; 25 times 30,000 is 750,000",
+  "targetshareyears.i14": "Which share of the costs did savings cover?",
+  "targetshareyears.i14.why": "9,000 shared by 36,000 is 0.25, and that is 25%",
+  "targetshareyears.i15": "How many years do the savings last?",
+  "targetshareyears.i15.why": "21,000 less 5,000 is 16,000; 320,000 shared by 16,000 is 20",
+  "targetshareyears.i16": "Which target does the rule give?",
+  "targetshareyears.i16.why": "12 times 2,400 is 28,800; 25 times 28,800 is 720,000",
+  "targetshareyears.i17": "Which share of the costs did savings cover?",
+  "targetshareyears.i17.why": "18,000 shared by 30,000 is 0.60, and that is 60%",
+  "targetshareyears.i18": "How many years do the savings last?",
+  "targetshareyears.i18.why": "14,000 less 3,000 is 11,000; 143,000 shared by 11,000 is 13",
+  "targetshareyears.i19": "Which target does the rule give?",
+  "targetshareyears.i19.why": "12 times 2,800 is 33,600; 25 times 33,600 is 840,000",
+  "targetshareyears.i20": "Which share of the costs did savings cover?",
+  "targetshareyears.i20.why": "3,600 shared by 36,000 is 0.10, and that is 10%",
+  "targetshareyears.i21": "How many years do the savings last?",
+  "targetshareyears.i21.why": "31,000 less 8,000 is 23,000; 391,000 shared by 23,000 is 17",
+  "targetshareyears.i22": "Which target does the rule give?",
+  "targetshareyears.i22.why": "12 times 3,700 is 44,400; 25 times 44,400 is 1,110,000",
+  "targetshareyears.i23": "Which share of the costs did savings cover?",
+  "targetshareyears.i23.why": "10,000 shared by 20,000 is 0.50, and that is 50%",
+  "targetshareyears.i24": "How many years do the savings last?",
+  "targetshareyears.i24.why": "19,000 less 5,000 is 14,000; 238,000 shared by 14,000 is 17",
+  "targetshareyears.i25": "Which target does the rule give?",
+  "targetshareyears.i25.why": "12 times 2,000 is 24,000; 25 times 24,000 is 600,000",
+  "targetshareyears.i26": "Which share of the costs did savings cover?",
+  "targetshareyears.i26.why": "14,400 shared by 36,000 is 0.40, and that is 40%",
+  "targetshareyears.i27": "How many years do the savings last?",
+  "targetshareyears.i27.why": "21,000 less 5,000 is 16,000; 160,000 shared by 16,000 is 10",
+  "targetshareyears.i28": "Which target does the rule give?",
+  "targetshareyears.i28.why": "12 times 3,000 is 36,000; 25 times 36,000 is 900,000",
+  "targetshareyears.i29": "Which share of the costs did savings cover?",
+  "targetshareyears.i29.why": "4,800 shared by 12,000 is 0.40, and that is 40%",
+  "targetshareyears.i30": "How many years do the savings last?",
+  "targetshareyears.i30.why": "17,000 less 11,000 is 6,000; 84,000 shared by 6,000 is 14",
+  "targetshareyears.i31": "Which target does the rule give?",
+  "targetshareyears.i31.why": "12 times 1,800 is 21,600; 25 times 21,600 is 540,000",
+  "targetshareyears.i32": "Which share of the costs did savings cover?",
+  "targetshareyears.i32.why": "8,000 shared by 40,000 is 0.20, and that is 20%",
+  "targetshareyears.i33": "How many years do the savings last?",
+  "targetshareyears.i33.why": "39,000 less 7,000 is 32,000; 96,000 shared by 32,000 is 3",
+  "targetshareyears.i34": "Which target does the rule give?",
+  "targetshareyears.i34.why": "12 times 2,600 is 31,200; 25 times 31,200 is 780,000",
+  "targetshareyears.i35": "Which share of the costs did savings cover?",
+  "targetshareyears.i35.why": "1,200 shared by 24,000 is 0.05, and that is 5%",
+  "targetshareyears.i36": "How many years do the savings last?",
+  "targetshareyears.i36.why": "38,000 less 12,000 is 26,000; 598,000 shared by 26,000 is 23",
+  "cantheystopworking.i1": "What does the rule not promise?",
+  "cantheystopworking.i1.why": "it was tested on about 30 years of the past",
+  "cantheystopworking.i2": "Who comes closer to such a target?",
+  "cantheystopworking.i2.why": "what is put aside counts; her costs also make her target far larger",
+  "cantheystopworking.i3": "What is left out?",
+  "cantheystopworking.i3.why": "much of it nobody chooses",
+  "cantheystopworking.i4": "What is wrong with the plan?",
+  "cantheystopworking.i4.why": "health is no place to save",
+  "cantheystopworking.i5": "By how much does the target fall?",
+  "cantheystopworking.i5.why": "12 times 100 is 1,200; 25 times 1,200 is 30,000",
+  "cantheystopworking.i6": "What is more careful?",
+  "cantheystopworking.i6.why": "an average of the past is no promise",
+  "cantheystopworking.i7": "Did she do something wrong?",
+  "cantheystopworking.i7.why": "the idea was to have a choice",
+  "cantheystopworking.i8": "Who is worse off?",
+  "cantheystopworking.i8.why": "taking money out of a smaller pot leaves less to recover",
+  "cantheystopworking.i9": "What is fair to say?",
+  "cantheystopworking.i9.why": "when rent and food take nearly all, no trick makes a half",
+  "cantheystopworking.i10": "What does the word mean here?",
+  "cantheystopworking.i10.why": "friends, doctors and neighbors are needed all the same",
+  "cantheystopworking.i11": "Which cost is most likely forgotten?",
+  "cantheystopworking.i11.why": "insurance and care often cost more when no job pays a part",
+  "cantheystopworking.i12": "What is wrong?",
+  "cantheystopworking.i12.why": "a target has to grow with prices",
+  "cantheystopworking.i13": "Is that the same as early retirement?",
+  "cantheystopworking.i13.why": "many leave a job because somebody needs them",
+  "cantheystopworking.i14": "Who surely earns by it?",
+  "cantheystopworking.i14.why": "nobody can sell a sure gain",
+  "cantheystopworking.i15": "What does that already change?",
+  "cantheystopworking.i15.why": "a part of the choice is there",
+  "cantheystopworking.i16": "What does the sentence not know?",
+  "cantheystopworking.i16.why": "some teach, care, build or make music",
+  "cantheystopworking.i17": "What does he add to the plan?",
+  "cantheystopworking.i17.why": "one firm can fail",
+  "cantheystopworking.i18": "For which sum does the rule count?",
+  "cantheystopworking.i18.why": "24,000 less 6,000 is 18,000; only that has to come from savings",
+  "cantheystopworking.i19": "What is a calm answer?",
+  "cantheystopworking.i19.why": "nobody has to plan the end of work at 13",
+  "cantheystopworking.i20": "What does the larger factor do?",
+  "cantheystopworking.i20.why": "33 times 20,000 is 660,000",
+  "cantheystopworking.i21": "Why are the two not the same?",
+  "cantheystopworking.i21.why": "the same meal can be a plan or a need",
+  "cantheystopworking.i22": "How long do they last?",
+  "cantheystopworking.i22.why": "60,000 shared by 20,000 is 3",
+  "cantheystopworking.i23": "What does the small print change?",
+  "cantheystopworking.i23.why": "he has no rent, which makes the target far smaller",
+  "cantheystopworking.i24": "What should a plan have?",
+  "cantheystopworking.i24.why": "bad luck is a part of life",
+  "cantheystopworking.i25": "What is wrong?",
+  "cantheystopworking.i25.why": "the target is a multiple of the costs",
+  "cantheystopworking.i26": "What does that mean for his plan?",
+  "cantheystopworking.i26.why": "and fewer years of work can make it smaller",
+  "cantheystopworking.i27": "Does she have to follow such a plan?",
+  "cantheystopworking.i27.why": "what is worth it is hers to say",
+  "cantheystopworking.i28": "What can one say about the two people?",
+  "cantheystopworking.i28.why": "25 times 12,000 and 25 times 36,000",
+  "cantheystopworking.i29": "Which word should be crossed out?",
+  "cantheystopworking.i29.why": "in the past it mostly lasted for about 30 years",
+  "cantheystopworking.i30": "Which cost does not stand in the table?",
+  "cantheystopworking.i30.why": "money is not the only thing one spends"
+ }
+}

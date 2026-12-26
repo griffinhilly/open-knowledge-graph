@@ -1,0 +1,863 @@
+{
+ "topic": "social-contract-theory-political-science",
+ "learner": "self",
+ "understand": {
+  "idea": "the idea: rule is rightful if people agreed to it, or would have good reason to agree",
+  "nature": "the thinkers first imagine life without a state (the state of nature) and ask what would be missing there; what is missing shows what a state is for",
+  "three": "Thomas Hobbes (1651): without a state all live in fear, so give nearly all power to one ruler; John Locke (1689): people have rights already, the state is hired to guard them and can be dismissed; Jean-Jacques Rousseau (1762): nobody should obey anyone but the laws which all make together",
+  "consent": "hard question: who has agreed? openly, silently by staying, or only in thought?",
+  "critics": "critics: David Hume: hardly any state began with a contract, and staying is no free choice for the poor; Ronald Dworkin: a contract that one would have signed is not one that one signed; Carole Pateman and Charles Mills: those who drew up the picture left women and people who were not white out of it",
+  "use": "John Rawls (1971) turned it into a test of fairness: which rules would you choose if you did not know who you will be?"
+ },
+ "can": {
+  "whose": {
+   "claim": "recognize",
+   "does": "tells whose argument is being made"
+  },
+  "hit": {
+   "claim": "transfer",
+   "does": "finds what an objection hits"
+  },
+  "start": {
+   "claim": "produce",
+   "does": "draws up a contract from nothing and tests it"
+  },
+  "veil": {
+   "claim": "explain",
+   "does": "chooses rules without knowing the own place"
+  }
+ },
+ "errors": {
+  "fear-for-rights": {
+   "looks": "mixes up Hobbes and Locke",
+   "suggests": "for Hobbes safety comes first, for Locke the rights that one has already",
+   "next": "ask: what is the worst thing for the speaker, disorder or a ruler who breaks the deal?"
+  },
+  "rights-for-common-will": {
+   "looks": "mixes up Locke and Rousseau",
+   "suggests": "Locke guards what is mine, Rousseau asks what all of us will",
+   "next": "ask: does it speak of I and mine or of we?"
+  },
+  "fear-for-common-will": {
+   "looks": "mixes up Hobbes and Rousseau",
+   "suggests": "one hands power over, the other never does",
+   "next": "ask: who makes the laws in the end?"
+  },
+  "takes-it-for-history": {
+   "looks": "takes the contract for an event",
+   "suggests": "most of the thinkers mean a test in thought",
+   "next": "ask: is a date given, or does it say “suppose”?"
+  },
+  "silent-is-yes": {
+   "looks": "takes staying for agreeing",
+   "suggests": "one may stay because one cannot leave",
+   "next": "ask: could this person have said no?"
+  },
+  "would-is-did": {
+   "looks": "takes what people would agree to for what they agreed to",
+   "suggests": "reasons can be good without a promise",
+   "next": "ask: was anything promised?"
+  },
+  "who-was-asked": {
+   "looks": "overlooks who was not asked",
+   "suggests": "the word all has often left many out",
+   "next": "list who could not take part"
+  },
+  "goes-beyond-the-text": {
+   "looks": "says more than the text gives",
+   "suggests": "it may be true, but the text does not show it",
+   "next": "point to the words that say it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "whose-argument",
+   "can": "whose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "who",
+    "groups": {
+     "h": "Hobbes",
+     "l": "Locke",
+     "r": "Rousseau"
+    },
+    "items": [
+     {
+      "t": "“Any ruler is better than none. With none, nobody sleeps.”",
+      "g": "h",
+      "w": "r1",
+      "e": {
+       "l": "fear-for-rights",
+       "r": "fear-for-common-will"
+      }
+     },
+     {
+      "t": "“Even the strongest must sleep, and the weakest can kill him then. So all have reason for peace.”",
+      "g": "h",
+      "w": "r2",
+      "e": {
+       "l": "fear-for-rights",
+       "r": "fear-for-common-will"
+      }
+     },
+     {
+      "t": "“Agreements without a sword behind them are only words.”",
+      "g": "h",
+      "w": "r3",
+      "e": {
+       "l": "fear-for-rights",
+       "r": "fear-for-common-will"
+      }
+     },
+     {
+      "t": "“Do not split the power, for two masters mean war.”",
+      "g": "h",
+      "w": "r4",
+      "e": {
+       "l": "fear-for-rights",
+       "r": "fear-for-common-will"
+      }
+     },
+     {
+      "t": "“Bad laws? Perhaps. But go back to the time without laws, and you will wish for the worst of them.”",
+      "g": "h",
+      "w": "r5",
+      "e": {
+       "l": "fear-for-rights",
+       "r": "fear-for-common-will"
+      }
+     },
+     {
+      "t": "“We all lay down our arms at once, before one who keeps his.”",
+      "g": "h",
+      "w": "r6",
+      "e": {
+       "l": "fear-for-rights",
+       "r": "fear-for-common-will"
+      }
+     },
+     {
+      "t": "“Whoever overthrows the ruler opens the door to the war of each against each.”",
+      "g": "h",
+      "w": "r7",
+      "e": {
+       "l": "fear-for-rights",
+       "r": "fear-for-common-will"
+      }
+     },
+     {
+      "t": "“There, nobody plows, for who knows who will harvest?”",
+      "g": "h",
+      "w": "r8",
+      "e": {
+       "l": "fear-for-rights",
+       "r": "fear-for-common-will"
+      }
+     },
+     {
+      "t": "“The ruler has signed nothing. You signed, among yourselves.”",
+      "g": "h",
+      "w": "r9",
+      "e": {
+       "l": "fear-for-rights",
+       "r": "fear-for-common-will"
+      }
+     },
+     {
+      "t": "“I promised with a knife at my throat? Then I still promised, for fear is a good reason too.”",
+      "g": "h",
+      "w": "r10",
+      "e": {
+       "l": "fear-for-rights",
+       "r": "fear-for-common-will"
+      }
+     },
+     {
+      "t": "“I had my field before there was a king. The king is there to protect it, not to give it to me.”",
+      "g": "l",
+      "w": "r11",
+      "e": {
+       "h": "fear-for-rights",
+       "r": "rights-for-common-will"
+      }
+     },
+     {
+      "t": "“If the guard robs the house, you send the guard away.”",
+      "g": "l",
+      "w": "r12",
+      "e": {
+       "h": "fear-for-rights",
+       "r": "rights-for-common-will"
+      }
+     },
+     {
+      "t": "“Nobody should be the judge in his own case. That is why we need courts.”",
+      "g": "l",
+      "w": "r13",
+      "e": {
+       "h": "fear-for-rights",
+       "r": "rights-for-common-will"
+      }
+     },
+     {
+      "t": "“No tax without the consent of those who pay, or of those whom they chose.”",
+      "g": "l",
+      "w": "r14",
+      "e": {
+       "h": "fear-for-rights",
+       "r": "rights-for-common-will"
+      }
+     },
+     {
+      "t": "“You use our roads and live in peace here. So you have agreed, without a word.”",
+      "g": "l",
+      "w": "r15",
+      "e": {
+       "h": "fear-for-rights",
+       "r": "rights-for-common-will"
+      }
+     },
+     {
+      "t": "“We lent the power. What is lent can be asked back.”",
+      "g": "l",
+      "w": "r16",
+      "e": {
+       "h": "fear-for-rights",
+       "r": "rights-for-common-will"
+      }
+     },
+     {
+      "t": "“What I mixed my labor with is mine, and no majority may simply take it.”",
+      "g": "l",
+      "w": "r17",
+      "e": {
+       "h": "fear-for-rights",
+       "r": "rights-for-common-will"
+      }
+     },
+     {
+      "t": "“My life, my freedom and my goods were mine before any state. Whoever wants to rule me has to ask me.”",
+      "g": "l",
+      "w": "r18",
+      "e": {
+       "h": "fear-for-rights",
+       "r": "rights-for-common-will"
+      }
+     },
+     {
+      "t": "“The lawgiver itself is bound: it may not rule by sudden whims, only by laws that are known to all.”",
+      "g": "l",
+      "w": "r19",
+      "e": {
+       "h": "fear-for-rights",
+       "r": "rights-for-common-will"
+      }
+     },
+     {
+      "t": "“For each small wrong no one will rise. But after a long train of them the people may.”",
+      "g": "l",
+      "w": "r20",
+      "e": {
+       "h": "fear-for-rights",
+       "r": "rights-for-common-will"
+      }
+     },
+     {
+      "t": "“Man is born free; and everywhere he is in chains.”",
+      "g": "r",
+      "w": "r21",
+      "e": {
+       "h": "fear-for-common-will",
+       "l": "rights-for-common-will"
+      }
+     },
+     {
+      "t": "“Each gives himself to all, and so to nobody.”",
+      "g": "r",
+      "w": "r22",
+      "e": {
+       "h": "fear-for-common-will",
+       "l": "rights-for-common-will"
+      }
+     },
+     {
+      "t": "“On the vote do not ask: what helps me? Ask: what is good for us all?”",
+      "g": "r",
+      "w": "r23",
+      "e": {
+       "h": "fear-for-common-will",
+       "l": "rights-for-common-will"
+      }
+     },
+     {
+      "t": "“A people that lets others make its laws is free on election day only.”",
+      "g": "r",
+      "w": "r24",
+      "e": {
+       "h": "fear-for-common-will",
+       "l": "rights-for-common-will"
+      }
+     },
+     {
+      "t": "“The first who put a fence around a field and found people simple enough to believe him began the trouble.”",
+      "g": "r",
+      "w": "r25",
+      "e": {
+       "h": "fear-for-common-will",
+       "l": "rights-for-common-will"
+      }
+     },
+     {
+      "t": "“If I obey a law that I helped to make, I obey myself.”",
+      "g": "r",
+      "w": "r26",
+      "e": {
+       "h": "fear-for-common-will",
+       "l": "rights-for-common-will"
+      }
+     },
+     {
+      "t": "“No one so rich that he can buy another, no one so poor that he must sell himself.”",
+      "g": "r",
+      "w": "r27",
+      "e": {
+       "h": "fear-for-common-will",
+       "l": "rights-for-common-will"
+      }
+     },
+     {
+      "t": "“The strongest is never strong enough, unless he turns might into right.”",
+      "g": "r",
+      "w": "r28",
+      "e": {
+       "h": "fear-for-common-will",
+       "l": "rights-for-common-will"
+      }
+     },
+     {
+      "t": "“Alone in the woods they were no wolves. Living side by side made them vain.”",
+      "g": "r",
+      "w": "r29",
+      "e": {
+       "h": "fear-for-common-will",
+       "l": "rights-for-common-will"
+      }
+     },
+     {
+      "t": "“The sum of all private wishes is not yet the common good.”",
+      "g": "r",
+      "w": "r30",
+      "e": {
+       "h": "fear-for-common-will",
+       "l": "rights-for-common-will"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-it-hit",
+   "can": "hit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "hit",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“When did they sign it? Show me the paper!”",
+      "a": "Most thinkers mean a test in thought.",
+      "no": {
+       "The paper was lost long ago in a great fire.": "takes-it-for-history",
+       "Only kings could sign it.": "takes-it-for-history"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Hume writes: most states that we know began by force or trick.",
+      "a": "that states began by contract",
+      "no": {
+       "that peace is better than a long war": "goes-beyond-the-text",
+       "that laws should be known": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A farmhand has no money, speaks one language and stays in the land. “So he agreed!”",
+      "a": "He could hardly leave.",
+      "no": {
+       "He should have signed.": "takes-it-for-history",
+       "He owns no field.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You were carried aboard a ship while you slept. Now you are free to jump into the sea. If you stay, you obey the captain.",
+      "a": "silent consent",
+      "no": {
+       "the fear of water": "goes-beyond-the-text",
+       "the duties of captains": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“My great-grandparents agreed to the state.”",
+      "a": "whether their yes binds me",
+      "no": {
+       "whether they could read what they signed": "goes-beyond-the-text",
+       "whether they are dead": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“You would have agreed if anyone had asked you. So pay.” Dworkin shakes his head.",
+      "a": "A promise not made binds nobody.",
+      "no": {
+       "One should never pay for what others want.": "goes-beyond-the-text",
+       "People always say no.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“A promise that was never made binds nobody,” says a critic. A friend of Rawls answers.",
+      "a": "The thought shows which rules are fair.",
+      "no": {
+       "Everybody has really signed it at some time.": "would-is-did",
+       "Fairness is not important.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“We the people,” says an old constitution. Women and enslaved people could not vote on it.",
+      "a": "Pateman and Mills",
+      "no": {
+       "Hobbes": "fear-for-rights",
+       "Locke": "silent-is-yes"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A made-up island: 60 agree to the founding, 40 do not.",
+      "a": "Why should it bind the 40?",
+      "no": {
+       "Sixty is an odd number.": "goes-beyond-the-text",
+       "The 40 have agreed by staying.": "silent-is-yes"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“The founding needs all, later laws need most.”",
+      "a": "All first agree to the rule of the majority.",
+      "no": {
+       "Most people are the same as all.": "who-was-asked",
+       "Later laws are less important.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Someone moves into a land as an adult, swears an oath and gets the passport.",
+      "a": "open consent",
+      "no": {
+       "silent consent": "silent-is-yes",
+       "consent in thought only": "would-is-did"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A visitor uses the road for a week. Locke says: for this week the visitor has silently agreed to obey.",
+      "a": "Can walking be a promise?",
+      "no": {
+       "Is the road well built and safe?": "goes-beyond-the-text",
+       "Is a week long?": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Hobbes: hand all power to one. The ruler turns cruel.",
+      "a": "We escaped a fox and fell to a lion.",
+      "no": {
+       "The ruler has a full right to be cruel to you.": "fear-for-rights",
+       "We should have had no state.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Locke gives the people the right to resist. A state breaks down, and three armed bands fight.",
+      "a": "Look what your right has brought.",
+      "no": {
+       "The three bands had a good right to fight.": "fear-for-rights",
+       "We need more rights now.": "fear-for-rights"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Rousseau wrote that whoever refuses to obey the general will “will be forced to be free.”",
+      "a": "Someone claims to know what all truly want.",
+      "no": {
+       "Nobody would like to vote.": "goes-beyond-the-text",
+       "Freedom would cost money.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You do not know whether you will be rich or poor, healthy or ill. You choose the rules now.",
+      "a": "so that nobody favors one side",
+      "no": {
+       "so that choosing the rules is more fun": "goes-beyond-the-text",
+       "so that all know more": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Behind the veil Tom chooses: “The strongest gets it all. I may be the strongest!”",
+      "a": "And if you are not?",
+      "no": {
+       "How strong are you?": "goes-beyond-the-text",
+       "Who told you that?": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Another one behind the veil says: “I would take the rule with the highest average and risk it.”",
+      "a": "People may choose differently there.",
+      "no": {
+       "The veil has a hole.": "goes-beyond-the-text",
+       "The highest average is always the fairest.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Whales, babies and people not yet born sign no contract.",
+      "a": "Who speaks for those who cannot agree?",
+      "no": {
+       "They do not live in any state at all.": "goes-beyond-the-text",
+       "They have agreed silently.": "silent-is-yes"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“I never agreed to the traffic lights, so I may cross at red.”",
+      "a": "the danger to others",
+      "no": {
+       "the color of the light": "goes-beyond-the-text",
+       "the great-grandparents' yes": "silent-is-yes"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two bandits agree to share the loot. Both keep their word.",
+      "a": "It does not make a thing right for others.",
+      "no": {
+       "All agreements are bad.": "goes-beyond-the-text",
+       "The robbed person agreed too.": "silent-is-yes"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A company writes in line 212 that it may sell your photos. You click “I agree.”",
+      "a": "saying yes without knowing to what",
+      "no": {
+       "saying no too late": "goes-beyond-the-text",
+       "saying yes for a grandchild not yet born": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A state of nature without any state: Hobbes sees war, Rousseau sees peaceful loners.",
+      "a": "The start decides much of the end.",
+      "no": {
+       "One of the two must have been there himself.": "takes-it-for-history",
+       "Both want the same state.": "fear-for-common-will"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Small groups without a state have lived in many places and settled quarrels by talk, kin and custom.",
+      "a": "Hobbes",
+      "no": {
+       "Rousseau": "fear-for-common-will",
+       "Rawls": "would-is-did"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A town asks each eighteen-year-old: “Do you want to belong?” Whoever says no may stay but not vote.",
+      "a": "that nobody is asked",
+      "no": {
+       "that there are too many laws": "goes-beyond-the-text",
+       "that people forget the founder": "takes-it-for-history"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“If I had agreed, I would have to obey. I did not agree. So I do not have to obey.”",
+      "a": "There may be other reasons to obey.",
+      "no": {
+       "One always agrees somehow by living there.": "silent-is-yes",
+       "Obeying is always right.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A cruel law passes with 90 percent of the votes.",
+      "a": "Some rights are not up for a vote.",
+      "no": {
+       "The vote was too low.": "would-is-did",
+       "The majority is always right in the end.": "rights-for-common-will"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A class makes its rules together. In May a new pupil comes.",
+      "a": "Do rules bind those who come later?",
+      "no": {
+       "Are rules needed in a class at all?": "goes-beyond-the-text",
+       "Who was the first pupil?": "takes-it-for-history"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The thinkers wrote “men” and mostly meant men.",
+      "a": "Ask it to include all, and see what changes.",
+      "no": {
+       "Read it as if nothing were wrong.": "who-was-asked",
+       "Say that no one may use it.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“Without a state no one would keep a promise.” Two neighbors without any state trade apples for eggs for years.",
+      "a": "Some promises hold without a state.",
+      "no": {
+       "All promises hold without a state.": "goes-beyond-the-text",
+       "A state is hidden somewhere.": "takes-it-for-history"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "after-the-shipwreck",
+   "can": "start",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "ten of them have the only tools",
+      "later": "five years later eight children have grown up"
+     },
+     {
+      "who": "a doctor is among them, and she is tired",
+      "later": "a second boat brings twelve strangers"
+     },
+     {
+      "who": "three have fallen out from the first day",
+      "later": "half of those who agreed have died"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "forty people on an island, no state, no ship in sight; {who}",
+   "ask": "write the first week without rules: what goes wrong, what goes well? | now they want a contract; write at most five sentences: who decides, what nobody may be forced to do, what each has to give | let four voices speak: one that is afraid, one that owns something, one that is weak, one that says no | does your contract bind the one who said no? why? | {later}: does it bind them too? | which of your sentences would Hobbes praise, which Locke, which Rousseau?",
+   "watch": [
+    {
+     "see": "the first week is only murder and robbery",
+     "means": "or only friendship",
+     "next": "write both: Hobbes and Rousseau each saw one half"
+    },
+    {
+     "see": "the one who said no is thrown out",
+     "means": "where to, on an island?",
+     "next": "think of Hume's sleeper on the ship"
+    },
+    {
+     "see": "all agree at once",
+     "means": "then the hard question has been left out",
+     "next": "let the one with the tools ask for more"
+    },
+    {
+     "see": "those who come later were not asked",
+     "means": "nobody is asked before being born",
+     "next": "write how they could say yes or no"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "you-do-not-know-who-you-are",
+   "can": "veil",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "a house with one kitchen",
+      "roles": "1 cooks for five, 2 works at night, 3 cannot stand long, 4 is messy, 5 owns the pots, 6 has just moved in"
+     },
+     {
+      "what": "a boat with too little water for three days",
+      "roles": "1 rows, 2 is ill, 3 found the water, 4 is a baby, 5 is strong and thirsty, 6 is old"
+     },
+     {
+      "what": "a school with ten computers and thirty children",
+      "roles": "1 has one at home, 2 has none, 3 cannot see well, 4 loves to play, 5 is slow at typing, 6 is new to the language"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "you choose a rule for {what}; you do not know who you will be there",
+   "ask": "draw lots or roll dice afterward: {roles} | before that write the rule that you want, in two sentences | now draw: who are you? do you still find the rule fair? | draw four more times | change the rule only with the eyes closed again: that is, with a reason that holds for each role | write what the veil helps with, and one thing that it hides",
+   "watch": [
+    {
+     "see": "your rule helps one role only",
+     "means": "you have peeped",
+     "next": "ask: would I sign it as number 3?"
+    },
+    {
+     "see": "you make all exactly equal",
+     "means": "equal is not always fair: the ill one needs more",
+     "next": "give a reason why somebody gets more"
+    },
+    {
+     "see": "you take the risk and hope for a good role",
+     "means": "some thinkers would allow it",
+     "next": "say what happens to the one with the worst role"
+    },
+    {
+     "see": "the veil hides something",
+     "means": "who we are to each other counts too",
+     "next": "write what only somebody in the role could have told you"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "did you say yes": "political-legitimacy-consent",
+  "whose view is right": "open; each gets its best argument",
+  "present quarrels": "left out on purpose",
+  "declaration and revolutions": "history pages"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/contractarianism/",
+  "https://plato.stanford.edu/entries/locke-political/",
+  "https://plato.stanford.edu/entries/rousseau/",
+  "https://plato.stanford.edu/entries/hume-moral/"
+ ],
+ "lines": {
+  "who.r1": "the fear of a life without order comes first",
+  "who.r2": "out of equal danger grows the wish for one power",
+  "who.r3": "someone strong has to make people keep them",
+  "who.r4": "peace needs one hand, he held",
+  "who.r5": "everything is measured by the terror before",
+  "who.r6": "all give up, one receives",
+  "who.r7": "revolt is the worst danger in his eyes",
+  "who.r8": "without safety there is no work and no trade",
+  "who.r9": "the contract binds the subjects, not the one above them",
+  "who.r10": "even consent out of fear counts for him",
+  "who.r11": "the right is older than the state",
+  "who.r12": "a state that breaks its task loses its right",
+  "who.r13": "the lack in his state of nature is a fair judge",
+  "who.r14": "what is mine needs my yes",
+  "who.r15": "the silent consent",
+  "who.r16": "rule is a trust that can be ended",
+  "who.r17": "property out of work stands before the state",
+  "who.r18": "the start is freedom with rights, not fear",
+  "who.r19": "even the highest power has limits",
+  "who.r20": "the right to resist, with patience",
+  "who.r21": "This is Rousseau’s own sentence, in English. It opens the first chapter of his book of 1762.",
+  "who.r22": "there is no master, only the whole",
+  "who.r23": "that is the general will",
+  "who.r24": "he did not trust representatives",
+  "who.r25": "inequality came with property, he wrote",
+  "who.r26": "freedom is to live under one's own laws",
+  "who.r27": "without some equality no common will",
+  "who.r28": "mere strength gives no duty to obey",
+  "who.r29": "he does not see humans as bad by nature",
+  "who.r30": "the general will is more than counting wishes",
+  "who": "Whose way of arguing is this? One sentence here is a thinker’s own. The others are ours, though some stay close to a thinker’s words.",
+  "who.h": "Hobbes",
+  "who.l": "Locke",
+  "who.r": "Rousseau",
+  "hit.i1": "what has the speaker misunderstood?",
+  "hit.i1.why": "the question is what one would have reason to agree to",
+  "hit.i2": "which claim does this hit?",
+  "hit.i2.why": "it hits the story of the origin, not each use of the idea",
+  "hit.i3": "which objection is Hume's?",
+  "hit.i3.why": "staying is a yes only for those who could go",
+  "hit.i4": "what is Hume's picture about?",
+  "hit.i4.why": "a choice without a way out is none",
+  "hit.i5": "what is the question for me?",
+  "hit.i5.why": "that is an old objection: nobody can promise for all who come later",
+  "hit.i6": "what is his point?",
+  "hit.i6.why": "what I would have done may be a reason, but it is no contract",
+  "hit.i7": "which answer fits best?",
+  "hit.i7.why": "it is used as a test, not as a signature",
+  "hit.i8": "whom does this objection follow?",
+  "hit.i8.why": "Carole Pateman and Charles Mills asked who was left out when it said all",
+  "hit.i9": "what is the trouble at the very start?",
+  "hit.i9.why": "many hold that the founding needs everybody; later votes can go by majority if all agreed to that rule",
+  "hit.i10": "why is this no contradiction?",
+  "hit.i10.why": "so Locke saw it: one joins by the own consent, then the majority decides",
+  "hit.i11": "what kind of consent is this?",
+  "hit.i11.why": "this is the clearest case, and few people ever do it",
+  "hit.i12": "what may one object?",
+  "hit.i12.why": "a promise needs that one knows that one gives it",
+  "hit.i13": "what would Locke say?",
+  "hit.i13.why": "Locke mocked people who guard against polecats and foxes but feel safe when lions eat them.",
+  "hit.i14": "what would Hobbes say?",
+  "hit.i14.why": "for him nothing is worse than that war",
+  "hit.i15": "what do critics fear in this sentence?",
+  "hit.i15.why": "those who disagree could be silenced in the name of all",
+  "hit.i16": "what is this blindness for?",
+  "hit.i16.why": "Rawls called it the veil of ignorance",
+  "hit.i17": "what would Rawls ask him?",
+  "hit.i17.why": "he thought that a careful person would look at the worst place",
+  "hit.i18": "what does this show?",
+  "hit.i18.why": "critics of Rawls said just this",
+  "hit.i19": "which hole does this show?",
+  "hit.i19.why": "if right comes only from agreement, they fall out of it",
+  "hit.i20": "what else, besides consent, could bind the speaker?",
+  "hit.i20.why": "not each duty has to come from a contract",
+  "hit.i21": "what does this show about agreement?",
+  "hit.i21.why": "those who are touched by it were not asked",
+  "hit.i22": "which weak spot of consent is this like?",
+  "hit.i22.why": "a real yes needs that one understands it",
+  "hit.i23": "what follows for the argument?",
+  "hit.i23.why": "who sees wolves wants a strong keeper",
+  "hit.i24": "against whom does this speak first?",
+  "hit.i24.why": "no state is not the same as war of all against all, though such groups know violence as well",
+  "hit.i25": "which weak spot does the town try to mend?",
+  "hit.i25.why": "it makes the silent yes an open one; whether the no is free is another matter",
+  "hit.i26": "what is wrong with the last step?",
+  "hit.i26.why": "not each road to a duty goes through consent",
+  "hit.i27": "what would Locke hold against it?",
+  "hit.i27.why": "for him the majority too is bound by the reason why the state was founded",
+  "hit.i28": "which old question is back?",
+  "hit.i28.why": "states have the same trouble with each birth",
+  "hit.i29": "what can one do with the theory today?",
+  "hit.i29.why": "Pateman and Mills show the gap; Mills still used a mended contract",
+  "hit.i30": "what does the example show?",
+  "hit.i30.why": "whether it works among a million strangers is another question"
+ }
+}

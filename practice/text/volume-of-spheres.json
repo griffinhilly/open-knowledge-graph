@@ -1,0 +1,151 @@
+{
+ "title": "Volume of spheres",
+ "intro": "You are learning how much space a ball takes, and why the radius counts three times.",
+ "errors": {
+  "doubles-for-double": {
+   "means": "All three directions double, not just one.",
+   "next": "Count the small cubes in a cube twice as wide."
+  },
+  "forgets-the-half-ball": {
+   "means": "A dome or a bowl is only half a ball.",
+   "next": "Check how much of the ball is there."
+  },
+  "takes-a-third-for-two-thirds": {
+   "means": "The cone is one third of its cylinder, but the ball is two thirds.",
+   "next": "Picture which one is fuller."
+  },
+  "scales-the-volume-like-an-area": {
+   "means": "That fits a surface, but a volume grows in three directions.",
+   "next": "Use the factor once for each direction."
+  },
+  "halves-the-radius-instead": {
+   "means": "Half the radius gives only an eighth of the ball.",
+   "next": "Take half of the volume itself."
+  },
+  "takes-half-without-reason": {
+   "means": "Nothing here is cut in half.",
+   "next": "Find a rule in the words that says something is halved."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  },
+  "misses-the-reason": {
+   "means": "A reason must make the answer certain, and this one does not.",
+   "next": "Ask if the answer would change without this fact."
+  }
+ },
+ "tasks": {
+  "ball": {
+   "title": "The ball",
+   "about": "This checks that you can find the volume of a ball."
+  },
+  "ball-inside-and-outside": {
+   "title": "Inside and outside",
+   "about": "This checks that you can keep the volume and the surface of a ball apart."
+  },
+  "how-full-is-a-ball": {
+   "title": "How full is a ball?",
+   "about": "This checks that you can compare balls, use halves, work backward and find slips."
+  },
+  "two-thirds-of-a-can": {
+   "title": "Two thirds of a can",
+   "materials": "{b}, a strip of stiff paper, tape, a ruler, scissors with round tips, dry rice, a clear plastic cup with straight sides, a pencil, a teaspoon, a tray",
+   "setup": "Tape paper snugly around the ball. Cut this tube as high as the ball and stand it on the tray.",
+   "say": "1. Guess what part of the tube the ball fills.\n2. Measure the ball across and halve it: about {r} cm.\n3. Fill the empty tube to the rim. Lift it off, pour the rice from the tray into the cup and mark the height.\n4. Stand the ball in the tube. Spoon rice over it up to the rim, counting level teaspoons.\n5. Set aside that many more from the cup, for the gap below.\n6. What part is left? That is the ball’s space.\n7. For {r} cm: tube {c}, ball {s}, space {k} cubic cm. Why always that part?",
+   "watch": [
+    {
+     "see": "If about five sixths stay in the cup:",
+     "means": "Only the gap above was counted.",
+     "next": "Take the same amount out once more for the gap below."
+    },
+    {
+     "see": "If about two thirds stay in the cup:",
+     "means": "That is the rule, though rice leaves small gaps.",
+     "next": "Ask what fills the space around the ball."
+    },
+    {
+     "see": "If you measured the radius by eye:",
+     "means": "A ball hides its middle.",
+     "next": "Put it between two books and measure the gap."
+    },
+    {
+     "see": "If your only reason is the formula:",
+     "means": "Size does not matter, since all balls have one shape.",
+     "next": "Ask what happens to both volumes when r doubles."
+    }
+   ],
+   "safety": "Rice on the floor is slippery: work over a tray and sweep up. Use no glass."
+  }
+ },
+ "lines": {
+  "sph.i1": "What is its volume, in terms of π? Tap one. Then tap the check mark.",
+  "sph.i1.why": "4/3 × 27 = 36, so it is 36π.",
+  "sph.i2": "What is its volume, in terms of π? Tap one. Then tap the check mark.",
+  "sph.i2.why": "4/3 × 216 = 288, so it is 288π.",
+  "sph.i3": "What is its volume, in terms of π? Tap one. Then tap the check mark.",
+  "sph.i3.why": "The radius is 3, and 4/3 × 27 = 36.",
+  "sph.i4": "What is its volume, rounded? Tap one. Then tap the check mark.",
+  "sph.i4.why": "4/3 × π is about 4.19.",
+  "sph.i5": "What happens to its volume? Tap one. Then tap the check mark.",
+  "sph.i5.why": "Every direction doubles, so it is 2 × 2 × 2 times as large.",
+  "sph.i6": "What happens to its volume? Tap one. Then tap the check mark.",
+  "sph.i6.why": "Every direction triples, and 3 × 3 × 3 = 27.",
+  "sph.i7": "How many small scoops make one large one? Tap one. Then tap the check mark.",
+  "sph.i7.why": "The small one is half as wide, so it takes 2 × 2 × 2.",
+  "sph.i8": "What part of the cylinder does the ball fill? Tap one. Then tap the check mark.",
+  "sph.i8.why": "The ball has 4/3 × 125π, out of 250π.",
+  "sph.i9": "How much space is left, in terms of π? Tap one. Then tap the check mark.",
+  "sph.i9.why": "The space left is 54π − 36π.",
+  "sph.i10": "What is the volume of the ball? Tap one. Then tap the check mark.",
+  "sph.i10.why": "A ball fills two thirds of that cylinder, two thirds of 90.",
+  "sph.i11": "How much does it hold, in terms of π? Tap one. Then tap the check mark.",
+  "sph.i11.why": "The bowl is half of 288π.",
+  "sph.i12": "How much air is under it, in terms of π? Tap one. Then tap the check mark.",
+  "sph.i12.why": "The radius is 3, and half of 36π is 18π.",
+  "sph.i13": "How long is its radius? Tap one. Then tap the check mark.",
+  "sph.i13.why": "r³ = 36 × 3/4 = 27, and 3 × 3 × 3 = 27.",
+  "sph.i14": "How long is its diameter? Tap one. Then tap the check mark.",
+  "sph.i14.why": "r³ = 216 gives r = 6, so it is 12 across.",
+  "sph.i15": "For which radius are the two numbers equal? Tap one. Then tap the check mark.",
+  "sph.i15.why": "At r = 3 both are 36π.",
+  "sph.i16": "Which formula belongs to the air? Tap one. Then tap the check mark.",
+  "sph.i16.why": "Air fills the ball, so it is measured with r³.",
+  "sph.i17": "Can it be its volume? Tap one. Then tap the check mark.",
+  "sph.i17.why": "A volume needs three lengths multiplied, and r² gives square units.",
+  "sph.i18": "About what part of the cube does it fill? Tap one. Then tap the check mark.",
+  "sph.i18.why": "The ball has about 113, and the cube has 216.",
+  "sph.i19": "What part of the tube do they fill? Tap one. Then tap the check mark.",
+  "sph.i19.why": "The balls fill 108π of 162π.",
+  "sph.i20": "How much water runs over? Tap one. Then tap the check mark.",
+  "sph.i20.why": "The ball pushes out as much water as it takes up.",
+  "sph.i21": "How many small balls are there? Tap one. Then tap the check mark.",
+  "sph.i21.why": "The radius is a third as long, and 3 × 3 × 3 = 27.",
+  "sph.i22": "How does its amount of water compare? Tap one. Then tap the check mark.",
+  "sph.i22.why": "All three directions double, so 2 × 2 × 2.",
+  "sph.i23": "About how much fruit does the larger one have, compared with the other? Tap one. Then tap the check mark.",
+  "sph.i23.why": "(10/8)³ is about 1.95.",
+  "sph.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sph.i24.why": "5³ is 125, not 25.",
+  "sph.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sph.i25.why": "r³ is 3 × 3 × 3 = 27, not 9.",
+  "sph.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sph.i26.why": "The division by 3 is missing: 864 ÷ 3 = 288.",
+  "sph.i27": "What is the volume of half a ball with radius r? Tap one. Then tap the check mark.",
+  "sph.i27.why": "Half of 4/3 is 2/3.",
+  "sph.i28": "How do the volumes compare? Tap one. Then tap the check mark.",
+  "sph.i28.why": "They are 1/3, 2/3 and 1 times πr³.",
+  "sph.i29": "Why is it better not to write 523.6 at once? Tap one. Then tap the check mark.",
+  "sph.i29.why": "500/3 × π is exact, but 523.6 is rounded.",
+  "sph.i30": "How many balls like B weigh as much as A? Tap one. Then tap the check mark.",
+  "sph.i30.why": "Weight goes with volume, and 2 × 2 × 2 = 8."
+ }
+}

@@ -107,7 +107,7 @@
   }
  },
  "lines": {
-  "mark": "How is the sacred place marked in this line?",
+  "mark": "How is the sacred place marked in this line? Tap one. Then tap the check mark.",
   "mark.c": "The line names a middle, or something that joins the worlds.",
   "mark.b": "The line names what keeps the place apart, or who may cross.",
   "mark.d": "The line says which way something faces.",
@@ -148,7 +148,7 @@
   "mark.w34": "The way is what matters here.",
   "mark.w35": "You pray by walking it.",
   "mark.w36": "The path carries the story.",
-  "test": "First comes a claim in quotation marks, then an example. What does the example do to the claim?",
+  "test": "First comes a claim in quotation marks, then an example. What does the example do to the claim? Tap one. Then tap the check mark.",
   "test.s": "The example is a case of what the claim says; one case does not prove an “all”.",
   "test.x": "The example cannot be true together with the claim.",
   "test.o": "Both can be true, and one tells you nothing about the other.",

@@ -1,0 +1,927 @@
+{
+ "topic": "marinating-and-brining",
+ "learner": "self",
+ "understand": {
+  "surface": "most of a marinade stays in the outer few millimeters; thin pieces and cuts gain most",
+  "salt": "salt goes deeper, given hours, and helps meat to hold on to its juice",
+  "sour": "sour liquid changes the surface: a little is fine, long makes it mushy or chalky; it does not make raw fish or meat safe",
+  "cold": "raw food waits in the refrigerator, covered, on the lowest shelf",
+  "once": "a marinade that touched raw meat, poultry or fish is thrown away; sauce for the table is set aside before",
+  "who": "a grown-up handles raw meat; the reader plans, mixes cold things that are ready to eat, and keeps the clock"
+ },
+ "can": {
+  "check-the-plan": {
+   "claim": "recognize",
+   "does": "tells a sound plan from one that is unsafe, too long or without effect"
+  },
+  "what-happens-in-the-bowl": {
+   "claim": "explain",
+   "does": "explains depth, time and safety of marinades and salt"
+  },
+  "count-back-from-dinner": {
+   "claim": "produce",
+   "does": "plans times, places and hands for a marinade"
+  },
+  "how-deep-does-it-go": {
+   "claim": "explain",
+   "does": "works out how much of a piece a thin edge is"
+  }
+ },
+ "errors": {
+  "thinks-it-soaks-through": {
+   "looks": "expects the flavor all the way to the middle",
+   "suggests": "the food lies in liquid, so it seems to soak like a sponge",
+   "next": "think of a cut through the piece: how deep is the colored edge?"
+  },
+  "longer-is-better": {
+   "looks": "adds hours to get more",
+   "suggests": "more time helps in many things",
+   "next": "ask: what does the sour part do to the surface meanwhile?"
+  },
+  "sour-means-safe": {
+   "looks": "takes the acid for cooking",
+   "suggests": "the fish turns white, as it does in a pan",
+   "next": "ask: what did the thermometer say?"
+  },
+  "forgets-the-raw-juice": {
+   "looks": "uses what touched raw meat once more",
+   "suggests": "it smells good, and it seems a waste",
+   "next": "ask: what did it touch?"
+  },
+  "forgets-the-cold": {
+   "looks": "lets it wait on the counter",
+   "suggests": "it is only for a while, and it warms up faster",
+   "next": "ask: how long is it out, all together?"
+  },
+  "mixes-up-the-parts": {
+   "looks": "gives one part the job of another",
+   "suggests": "all of it is in one bowl",
+   "next": "name what is sour, what is salty, what is oil"
+  },
+  "took-it-for-mar-k": {
+   "looks": "says it is fine",
+   "suggests": "the plan sounds like a real recipe",
+   "next": "check three things: cold? what touched raw food? how long in something sour?"
+  },
+  "took-it-for-mar-s": {
+   "looks": "calls it unsafe",
+   "suggests": "raw food makes one careful, and that is good",
+   "next": "ask: which rule is broken, cold, clean or cooked?"
+  },
+  "took-it-for-mar-t": {
+   "looks": "expects a bad bite",
+   "suggests": "sour or salty things are known to do that",
+   "next": "ask: how thick is it, and how long does it lie there?"
+  },
+  "took-it-for-mar-n": {
+   "looks": "expects no effect",
+   "suggests": "it looks too simple to work",
+   "next": "ask: is the piece thin, or did the salt have hours?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "check-the-plan",
+   "can": "check-the-plan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mar",
+    "groups": {
+     "k": "fine as it is",
+     "s": "not safe",
+     "t": "safe, but it spoils the bite",
+     "n": "safe, but it does hardly anything"
+    },
+    "items": [
+     {
+      "t": "Tofu cubes in soy sauce and ginger, 2 hours in the refrigerator",
+      "g": "k",
+      "e": {
+       "s": "took-it-for-mar-s",
+       "t": "took-it-for-mar-t",
+       "n": "took-it-for-mar-n"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Shrimp in lemon and oil, 20 minutes in the cold, then cooked firm",
+      "g": "k",
+      "e": {
+       "s": "took-it-for-mar-s",
+       "t": "took-it-for-mar-t",
+       "n": "took-it-for-mar-n"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Chicken legs in yogurt, overnight on the lowest shelf, then 165°F",
+      "g": "k",
+      "e": {
+       "s": "took-it-for-mar-s",
+       "t": "took-it-for-mar-t",
+       "n": "took-it-for-mar-n"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A whole chicken, salted by Mom the evening before, in a dish with a rim",
+      "g": "k",
+      "e": {
+       "s": "took-it-for-mar-s",
+       "t": "took-it-for-mar-t",
+       "n": "took-it-for-mar-n"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Half of the sauce goes into a clean jar before the meat gets the rest",
+      "g": "k",
+      "e": {
+       "s": "took-it-for-mar-s",
+       "t": "took-it-for-mar-t",
+       "n": "took-it-for-mar-n"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Mushrooms in oil, vinegar and thyme, 30 minutes, then into the pan",
+      "g": "k",
+      "e": {
+       "s": "took-it-for-mar-s",
+       "t": "took-it-for-mar-t",
+       "n": "took-it-for-mar-n"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Cucumber sticks in salty, sour water, a day in the refrigerator",
+      "g": "k",
+      "e": {
+       "s": "took-it-for-mar-s",
+       "t": "took-it-for-mar-t",
+       "n": "took-it-for-mar-n"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Pork chops in salty water, 2 hours in the cold, dried, then 145°F and 3 minutes of rest",
+      "g": "k",
+      "e": {
+       "s": "took-it-for-mar-s",
+       "t": "took-it-for-mar-t",
+       "n": "took-it-for-mar-n"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Beef strips in soy sauce on the counter since breakfast; now it is noon",
+      "g": "s",
+      "e": {
+       "k": "took-it-for-mar-k",
+       "t": "took-it-for-mar-t",
+       "n": "took-it-for-mar-n"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The liquid from the raw chicken is spooned over the finished rice",
+      "g": "s",
+      "e": {
+       "k": "took-it-for-mar-k",
+       "t": "took-it-for-mar-t",
+       "n": "took-it-for-mar-n"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Fish in lime until it is white, then onto a small boy’s plate",
+      "g": "s",
+      "e": {
+       "k": "took-it-for-mar-k",
+       "t": "took-it-for-mar-t",
+       "n": "took-it-for-mar-n"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "One bowl of marinade: chicken on Monday, pork on Tuesday",
+      "g": "s",
+      "e": {
+       "k": "took-it-for-mar-k",
+       "t": "took-it-for-mar-t",
+       "n": "took-it-for-mar-n"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Raw drumsticks marinate on the top shelf, uncovered, over the salad",
+      "g": "s",
+      "e": {
+       "k": "took-it-for-mar-k",
+       "t": "took-it-for-mar-t",
+       "n": "took-it-for-mar-n"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A guest dips bread into the bowl in which the raw shrimp lay",
+      "g": "s",
+      "e": {
+       "k": "took-it-for-mar-k",
+       "t": "took-it-for-mar-t",
+       "n": "took-it-for-mar-n"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Grilled kebabs go back on the plate where they lay in marinade",
+      "g": "s",
+      "e": {
+       "k": "took-it-for-mar-k",
+       "t": "took-it-for-mar-t",
+       "n": "took-it-for-mar-n"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Turkey in salty water in a bucket on the porch, 60°F, all night",
+      "g": "s",
+      "e": {
+       "k": "took-it-for-mar-k",
+       "t": "took-it-for-mar-t",
+       "n": "took-it-for-mar-n"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Thin fish fillets in pure lemon juice for a day in the refrigerator, then cooked through",
+      "g": "t",
+      "e": {
+       "k": "took-it-for-mar-k",
+       "s": "took-it-for-mar-s",
+       "n": "took-it-for-mar-n"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Shrimp in lime for five hours in the cold, then cooked",
+      "g": "t",
+      "e": {
+       "k": "took-it-for-mar-k",
+       "s": "took-it-for-mar-s",
+       "n": "took-it-for-mar-n"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Chicken strips in fresh pineapple pulp for two days, cold, then cooked through",
+      "g": "t",
+      "e": {
+       "k": "took-it-for-mar-k",
+       "s": "took-it-for-mar-s",
+       "n": "took-it-for-mar-n"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Scallops in vinegar from morning to evening in the refrigerator, then cooked through",
+      "g": "t",
+      "e": {
+       "k": "took-it-for-mar-k",
+       "s": "took-it-for-mar-s",
+       "n": "took-it-for-mar-n"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Beef slices in straight vinegar for two days, cold, then cooked through",
+      "g": "t",
+      "e": {
+       "k": "took-it-for-mar-k",
+       "s": "took-it-for-mar-s",
+       "n": "took-it-for-mar-n"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Thin pork in crushed raw papaya, overnight in the cold, then cooked through",
+      "g": "t",
+      "e": {
+       "k": "took-it-for-mar-k",
+       "s": "took-it-for-mar-s",
+       "n": "took-it-for-mar-n"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Tofu in a cup of pure lemon juice for three days, cold",
+      "g": "t",
+      "e": {
+       "k": "took-it-for-mar-k",
+       "s": "took-it-for-mar-s",
+       "n": "took-it-for-mar-n"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A thick roast in herb oil for ten minutes, cold",
+      "g": "n",
+      "e": {
+       "k": "took-it-for-mar-k",
+       "s": "took-it-for-mar-s",
+       "t": "took-it-for-mar-t"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Whole potatoes with their skin on, in vinegar and garlic, one hour",
+      "g": "n",
+      "e": {
+       "k": "took-it-for-mar-k",
+       "s": "took-it-for-mar-s",
+       "t": "took-it-for-mar-t"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A 5-pound roast in rosemary water without salt, two hours, cold",
+      "g": "n",
+      "e": {
+       "k": "took-it-for-mar-k",
+       "s": "took-it-for-mar-s",
+       "t": "took-it-for-mar-t"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A block of tofu, uncut, dipped in soy sauce and lifted out at once",
+      "g": "n",
+      "e": {
+       "k": "took-it-for-mar-k",
+       "s": "took-it-for-mar-s",
+       "t": "took-it-for-mar-t"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Thick chicken breast, sprinkled with parsley, half an hour, cold",
+      "g": "n",
+      "e": {
+       "k": "took-it-for-mar-k",
+       "s": "took-it-for-mar-s",
+       "t": "took-it-for-mar-t"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Dry beans in a spoon of lemon oil, before cooking",
+      "g": "n",
+      "e": {
+       "k": "took-it-for-mar-k",
+       "s": "took-it-for-mar-s",
+       "t": "took-it-for-mar-t"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A roast wrapped in foil, the marinade poured over the foil",
+      "g": "n",
+      "e": {
+       "k": "took-it-for-mar-k",
+       "s": "took-it-for-mar-s",
+       "t": "took-it-for-mar-t"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-happens-in-the-bowl",
+   "can": "what-happens-in-the-bowl",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "brn",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A roast as thick as a fist lay in red marinade for a day. Somebody cuts it.",
+      "a": "in a thin edge",
+      "no": {
+       "all the way through": "thinks-it-soaks-through",
+       "only in the middle": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The same meat, once as a thick block, once in thin strips.",
+      "a": "the strips",
+      "no": {
+       "the block": "thinks-it-soaks-through",
+       "both, after a day": "longer-is-better"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Salt, garlic, pepper and lemon lie on a chicken all night.",
+      "a": "the salt",
+      "no": {
+       "the garlic": "thinks-it-soaks-through",
+       "the pepper": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Two chicken breasts, one salted the evening before. Both are cooked to 165°F.",
+      "a": "the salted one",
+      "no": {
+       "the other, salt dries it out": "mixes-up-the-parts",
+       "neither, a day is too short": "longer-is-better"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "After 20 minutes a salted chicken is wet. After a night it is dry on the outside.",
+      "a": "most of it went back in, with salt",
+      "no": {
+       "it turned into fat": "mixes-up-the-parts",
+       "it dried up on the counter": "forgets-the-cold"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Raw fish lies in lime until it is white and firm.",
+      "a": "the surface changed, germs may live",
+      "no": {
+       "it is cooked, only without heat": "sour-means-safe",
+       "it needs one more hour to be safe": "longer-is-better"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“The marinade has vinegar in it, so it can stay on the counter.”",
+      "a": "into the refrigerator, sour or not",
+      "no": {
+       "yes, if there is enough vinegar": "sour-means-safe",
+       "yes, for half a day at most": "forgets-the-cold"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Meat was in the marinade. There is a cup of liquid left.",
+      "a": "it is thrown away",
+      "no": {
+       "it becomes the sauce": "forgets-the-raw-juice",
+       "it is kept for the next meat": "forgets-the-cold"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The family wants the same taste as a sauce.",
+      "a": "set some aside before meat goes in",
+      "no": {
+       "spoon it from the bowl afterwards": "forgets-the-raw-juice",
+       "add more lemon to the used one": "sour-means-safe"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Yogurt or pure lemon: chicken has to wait until tomorrow.",
+      "a": "yogurt",
+      "no": {
+       "lemon, for more bite": "longer-is-better",
+       "both do the same thing": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Fresh pineapple juice makes meat soft. Canned pineapple juice does not.",
+      "a": "heat in canning stopped its enzymes",
+      "no": {
+       "canned juice has no sugar in it": "mixes-up-the-parts",
+       "canned juice needs more hours": "longer-is-better"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Tofu, 15 minutes in a sauce without salt. It tastes of nothing inside.",
+      "a": "thinner slices and some soy sauce",
+      "no": {
+       "the same sauce for three days": "longer-is-better",
+       "nothing, it is through already": "thinks-it-soaks-through"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A recipe says: “30 minutes for fish, up to a day for chicken legs.”",
+      "a": "fish is more tender than legs",
+      "no": {
+       "fish is saltier than chicken": "mixes-up-the-parts",
+       "legs need less heat in the oven": "sour-means-safe"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A brine has 50 grams of salt in 1,000 grams of water.",
+      "a": "125 grams",
+      "no": {
+       "1,550 grams": "mixes-up-the-parts",
+       "100 grams": "longer-is-better"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The cook has 1 cup of coarse salt in the recipe and only fine salt.",
+      "a": "weigh it, or take less",
+      "no": {
+       "one cup is one cup": "mixes-up-the-parts",
+       "take more, and wait longer": "longer-is-better"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A chicken came out of the pack already “in a solution with salt”.",
+      "a": "none for now, it has salt already",
+      "no": {
+       "brine it again overnight": "longer-is-better",
+       "it needs more, deep inside": "thinks-it-soaks-through"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Raw chicken lies in marinade, in a bag, in the refrigerator.",
+      "a": "lowest shelf, in a dish",
+      "no": {
+       "top shelf, next to the salad": "forgets-the-raw-juice",
+       "door, where one can see it": "forgets-the-cold"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Monday, 6 p.m.: a grown-up puts chicken into yogurt.",
+      "a": "Wednesday, 6 p.m.",
+      "no": {
+       "Friday, 6 p.m.": "longer-is-better",
+       "Monday, 6:30 p.m.": "forgets-the-cold"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“We grill at 5. The meat has been in the bowl since 1, on the garden table, 80°F.”",
+      "a": "throw it out",
+      "no": {
+       "grill it a little longer": "sour-means-safe",
+       "wash off the marinade": "forgets-the-raw-juice"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A brush went over raw chicken with marinade, and now over the finished one.",
+      "a": "raw juice goes onto cooked food",
+      "no": {
+       "the chicken should wait longer": "longer-is-better",
+       "oil and brush do not mix": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two bowls: A oil and herbs, B oil, herbs and salt. Thin zucchini slices, one hour.",
+      "a": "B gives up more water, tastes fuller",
+      "no": {
+       "A goes deeper, oil helps it in": "thinks-it-soaks-through",
+       "nothing, oil does it all": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The cook wants a brown crust, and the meat drips with marinade.",
+      "a": "it is dried with paper",
+      "no": {
+       "it lies in the bowl longer": "longer-is-better",
+       "it gets more liquid": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Honey is in the marinade. The outside turns black, the inside is raw.",
+      "a": "sugar burns fast in high heat",
+      "no": {
+       "honey keeps heat out for good": "sour-means-safe",
+       "the honey had gone in too deep": "thinks-it-soaks-through"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“My marinade makes tough meat soft in the middle, because I wait three days.”",
+      "a": "mushy outside, tough inside",
+      "no": {
+       "soft all the way through": "thinks-it-soaks-through",
+       "cooked by the vinegar": "sour-means-safe"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Carrots, cooked beans or tofu instead of meat.",
+      "a": "no raw juice to worry about",
+      "no": {
+       "flavor goes to the middle at once": "thinks-it-soaks-through",
+       "it may stand out all day": "forgets-the-cold"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A guest is allergic to soy. The marinade has soy sauce in it.",
+      "a": "another marinade, clean tools",
+      "no": {
+       "rinse the meat before the grill": "forgets-the-raw-juice",
+       "less time in the bowl": "longer-is-better"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You plan, Dad does the raw meat.",
+      "a": "mix the clean marinade, set some aside",
+      "no": {
+       "turn the meat with your fingers": "forgets-the-raw-juice",
+       "taste the bowl after the meat is in": "sour-means-safe"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Three timers: shrimp in lemon, chicken legs in yogurt, salted turkey. All are cold.",
+      "a": "shrimp",
+      "no": {
+       "turkey": "longer-is-better",
+       "all at the same time": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A cook forgot the salt in the marinade and salts the meat at the table.",
+      "a": "salt sits on top, less inside",
+      "no": {
+       "nothing, it gets in at once": "thinks-it-soaks-through",
+       "it needs a day on the plate": "longer-is-better"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The marinade tasted fine before. Now the raw meat is in. Somebody wants to try it.",
+      "a": "no: it has touched raw meat",
+      "no": {
+       "yes: there is lemon in it": "sour-means-safe",
+       "yes: only the edge of the bowl": "forgets-the-raw-juice"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "count-back-from-dinner",
+   "can": "count-back-from-dinner",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "when": "Friday 6:30 p.m.",
+      "plan": "chicken legs in yogurt; 12 to 24 hours in the cold; 45 minutes in the oven",
+      "key": "into the bowl between Thursday 5:45 p.m. and Friday 5:45 a.m.; oven 5:45 p.m.; done at 165°F, not at a time; two hours late: it stays in the cold"
+     },
+     {
+      "when": "Saturday 1 p.m.",
+      "plan": "shrimp in lemon; 20 minutes in the cold; 5 minutes in the pan",
+      "key": "into the bowl at 12:35, pan at 12:55; two hours late: do not start the lemon yet"
+     },
+     {
+      "when": "Sunday 12 noon",
+      "plan": "turkey breast, dry salt; 24 hours in the cold; 90 minutes in the oven; 15 minutes of rest",
+      "key": "oven 10:15 a.m., salt Saturday 10:15 a.m.; lowest shelf, dish with a rim"
+     },
+     {
+      "when": "Wednesday 7 p.m.",
+      "plan": "tofu slices in soy sauce and ginger; 1 hour in the cold; 10 minutes in the pan",
+      "key": "into the bowl at 5:50, pan at 6:50; the reader can do all but the sharp knife and the pan; soy sauce often holds wheat"
+     },
+     {
+      "when": "Tuesday 6 p.m.",
+      "plan": "mushrooms and peppers in oil and vinegar; 30 minutes; 25 minutes on a tray in the oven",
+      "key": "into the bowl at 5:05, oven at 5:35; a grown-up at the oven door"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a ruler",
+   "setup": "dinner: {when} | the plan: {plan}",
+   "ask": "draw a line that ends at dinner | go backwards: rest, cooking, drying off, time in the bowl, mixing, shopping | write beside each stretch: cold or warm, and add up the warm ones | write a name beside each step; everything with raw meat, blades or heat is for a grown-up | draw two jars: one for the raw food, one for the table; when is the second one filled? | compare: {key} | what would change if dinner were two hours late?",
+   "watch": [
+    {
+     "see": "the table sauce is taken from the bowl at the end",
+     "means": "then it has met raw meat",
+     "next": "move that step before the meat"
+    },
+    {
+     "see": "there is a warm stretch of an hour",
+     "means": "it counts toward the two hours in all",
+     "next": "shorten it or put it into the cold"
+    },
+    {
+     "see": "your name stands beside raw meat",
+     "means": "that is for a grown-up",
+     "next": "take the mixing, the clock and the table"
+    },
+    {
+     "see": "the thick piece gets only half an hour",
+     "means": "then it is seasoned outside only",
+     "next": "say so in the plan, or salt it the day before"
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "how-deep-does-it-go",
+   "can": "how-deep-does-it-go",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "size": "20 by 20",
+      "deep": "2",
+      "key": "inside 16 × 16 = 256, edge 144 of 400: 36%; two halves of 10 by 20: inside 6 × 16 = 96 each, edge 208 of 400: 52%"
+     },
+     {
+      "size": "10 by 30",
+      "deep": "2",
+      "key": "inside 6 × 26 = 156, edge 144 of 300: 48%; two halves of 10 by 15: inside 6 × 11 = 66 each, edge 168 of 300: 56%"
+     },
+     {
+      "size": "12 by 12",
+      "deep": "3",
+      "key": "inside 6 × 6 = 36, edge 108 of 144: 75%; two halves of 6 by 12: inside 0, edge all"
+     },
+     {
+      "size": "40 by 20",
+      "deep": "2",
+      "key": "inside 36 × 16 = 576, edge 224 of 800: 28%; two halves of 20 by 20: edge 288 of 800: 36%"
+     },
+     {
+      "size": "30 by 30",
+      "deep": "3",
+      "key": "inside 24 × 24 = 576, edge 324 of 900: 36%; two halves of 15 by 30: inside 9 × 24 = 216 each, edge 468 of 900: 52%"
+     }
+    ]
+   },
+   "materials": "squared paper, two colors, a calculator if you like",
+   "setup": "a piece seen from the end: {size} | the marinade reaches {deep} squares deep from every side",
+   "ask": "draw the piece; one square is 1 millimeter of real food, or as large as your paper allows | color the edge that the marinade reaches | count the colored squares and all squares | which share is that? | now cut the piece in half and count again: the cut makes new edges | compare: {key} | write one sentence: why do cooks cut before they marinate, and what can salt do that garlic cannot?",
+   "watch": [
+    {
+     "see": "you took the depth away from one side only",
+     "means": "the liquid comes from all sides",
+     "next": "take it off twice: left and right, top and bottom"
+    },
+    {
+     "see": "the cut did not change your number",
+     "means": "the new edges are missing",
+     "next": "draw both halves apart"
+    },
+    {
+     "see": "you ask whether 2 millimeters is right for every food",
+     "means": "no: thin, wet or cut foods take more",
+     "next": "write what would change it"
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "handling raw meat": "for grown-ups",
+  "the other uses of salt": "salt-in-cooking",
+  "inside temperatures in full": "food-temperature-safety"
+ },
+ "sources": [
+  "https://extension.illinois.edu/meat-safety/marinating (opened: always in the refrigerator; 15 to 30 minutes for tender meat and seafood, longer for tough cuts up to 24 hours; food-safe containers; a marinade that touched raw meat is boiled before use)",
+  "USDA, Poultry: Basting, Brining, and Marinating (page refused; search summary only: up to 2 days in the refrigerator, covered, brine thrown out)",
+  "never using it again, also not boiled, is our stricter choice",
+  "practice/SAFETY-FACTS.md: safe inside temperatures, 2 hours, raw meat for grown-ups",
+  "that most flavors stay in the outer millimeters and that salt goes deeper: from memory and the page; please check",
+  "https://www.americastestkitchen.com/lessons/articles/2403-the-science-of-a-smart-marinade (opened: flavors stay within a few millimeters, salt goes in and changes the protein)"
+ ],
+ "lines": {
+  "mar.k": "cold, clean and long enough",
+  "mar.s": "germs get time or a way",
+  "mar.t": "too much sour time",
+  "mar.n": "no time, or no way in",
+  "mar.r1": "thin pieces, cold, and soy sauce is salty",
+  "mar.r2": "short enough for something so tender",
+  "mar.r3": "yogurt is mild, and all of it stays cold",
+  "mar.r4": "salt gets hours, and nothing drips",
+  "mar.r5": "the jar never meets raw juice",
+  "mar.r6": "they are thin and drink fast",
+  "mar.r7": "that is a quick pickle, eaten soon",
+  "mar.r8": "salt had time, and the heat is right",
+  "mar.r9": "four hours warm are more than two",
+  "mar.r10": "raw juice on food that is ready to eat",
+  "mar.r11": "sour does not cook: it counts as raw fish",
+  "mar.r12": "it touched raw chicken",
+  "mar.r13": "drops can fall on the salad",
+  "mar.r14": "the bowl is full of raw juice",
+  "mar.r15": "the plate still holds raw juice",
+  "mar.r16": "60°F is not cold enough",
+  "mar.r17": "the surface goes chalky and falls apart",
+  "mar.r18": "small and tender, far too long in something sour",
+  "mar.r19": "the fruit cuts up the protein until it is mush",
+  "mar.r20": "delicate pieces turn rubbery",
+  "mar.r21": "the outside gets soft and sour",
+  "mar.r22": "the fruit goes on working all night",
+  "mar.r23": "all you taste in the end is sour",
+  "mar.r24": "too short, and herbs hardly go in",
+  "mar.r25": "the skin keeps it out",
+  "mar.r26": "herb smell stays outside, and no salt goes in",
+  "mar.r27": "the inside never met it",
+  "mar.r28": "parsley lies on top and does not wander",
+  "mar.r29": "nothing goes through the dry skin",
+  "mar.r30": "it never touches the meat",
+  "mar": "Somebody plans this. What do you say?",
+  "brn.i1": "Where is the red?",
+  "brn.i1.why": "most colors and smells stay in the outer few millimeters",
+  "brn.i2": "Which one takes on more flavor?",
+  "brn.i2.why": "more surface for each bite",
+  "brn.i3": "Which of them goes in deepest?",
+  "brn.i3.why": "salt is tiny and dissolves; most of the others stay near the surface",
+  "brn.i4": "Which one is likely to be juicier?",
+  "brn.i4.why": "salt changes the protein so that it squeezes out less juice",
+  "brn.i5": "Where did the water go?",
+  "brn.i5.why": "salt first draws water out; the salty water is then taken up again",
+  "brn.i6": "What has happened?",
+  "brn.i6.why": "sour changes protein; it does not kill all germs and parasites",
+  "brn.i7": "What do you say?",
+  "brn.i7.why": "raw meat grows germs in the warm, also in something sour",
+  "brn.i8": "What happens to it?",
+  "brn.i8.why": "it is full of raw juice; our rule is to never use it again",
+  "brn.i9": "How does it work safely?",
+  "brn.i9.why": "what never met the raw meat is clean",
+  "brn.i10": "Which one fits?",
+  "brn.i10.why": "yogurt is only mildly sour and forgives a night",
+  "brn.i11": "Why?",
+  "brn.i11.why": "enzymes are helpers that cut protein; heat destroys them",
+  "brn.i12": "What helps more?",
+  "brn.i12.why": "salt and thin pieces bring taste to each bite",
+  "brn.i13": "Why the difference?",
+  "brn.i13.why": "delicate protein is changed quickly by something sour",
+  "brn.i14": "How much salt for 2,500 grams of water?",
+  "brn.i14.why": "2,500 ÷ 1,000 = 2.5, and 2.5 × 50 = 125",
+  "brn.i15": "What about the amount?",
+  "brn.i15.why": "fine salt packs closer, so a cup of it holds more salt",
+  "brn.i16": "What about more salt?",
+  "brn.i16.why": "Read the label: some meat is salted before it is sold. Nobody tastes raw chicken to find out.",
+  "brn.i17": "Where does it stand?",
+  "brn.i17.why": "if it leaks, nothing below gets the drops",
+  "brn.i18": "By when should it be cooked?",
+  "brn.i18.why": "raw chicken keeps 1 to 2 days in the cold, marinade or not",
+  "brn.i19": "What now?",
+  "brn.i19.why": "four hours warm are too long; heat does not take away every poison",
+  "brn.i20": "What is wrong?",
+  "brn.i20.why": "a clean brush and sauce that was set aside",
+  "brn.i21": "What is different?",
+  "brn.i21.why": "salt draws water out and seasons",
+  "brn.i22": "What should happen first?",
+  "brn.i22.why": "water has to boil away before anything browns; a grown-up dries it and throws the paper away",
+  "brn.i23": "What was it?",
+  "brn.i23.why": "lower heat, or honey near the end",
+  "brn.i24": "What is more likely?",
+  "brn.i24.why": "sour works at the surface; tough cuts get soft by slow cooking",
+  "brn.i25": "What becomes easier?",
+  "brn.i25.why": "cooked beans still go into the cold within two hours",
+  "brn.i26": "What is needed?",
+  "brn.i26.why": "rinsing does not take an allergen away, and it spreads raw juice",
+  "brn.i27": "What is your part?",
+  "brn.i27.why": "the mixing comes first, before anything raw is near",
+  "brn.i28": "Which rings first?",
+  "brn.i28.why": "shrimp 15 to 30 minutes; the others stand a night",
+  "brn.i29": "What is different?",
+  "brn.i29.why": "salt needs time to wander",
+  "brn.i30": "What do you say?",
+  "brn.i30.why": "the taste test comes before the meat"
+ }
+}

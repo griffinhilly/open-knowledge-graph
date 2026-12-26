@@ -1,0 +1,185 @@
+{
+ "title": "Climax and turning point",
+ "intro": "You are learning to find the moment at which the main question of a story is decided.",
+ "errors": {
+  "takes-the-loudest": {
+   "means": "The noise may have looked like the turn.",
+   "next": "Ask whether the main question is still open after this moment."
+  },
+  "takes-the-last": {
+   "means": "The end of a story can seem the natural place for the climax.",
+   "next": "Ask whether the answer was clear before this scene."
+  },
+  "picks-by-d": {
+   "means": "A person is acting in the moment, so it may have looked like a decision.",
+   "next": "Ask whether this person could have done otherwise, and knew it."
+  },
+  "picks-by-k": {
+   "means": "Somebody notices something here too, so it may have looked like a discovery.",
+   "next": "Ask whether new knowledge is what turns it, or something else."
+  },
+  "picks-by-o": {
+   "means": "It comes as a surprise, so it may have looked like chance.",
+   "next": "Ask who brought it about. If nobody did, it is an event."
+  }
+ },
+ "tasks": {
+  "which-moment-decides": {
+   "title": "Which moment decides?",
+   "about": "This checks that you can find the climax in a very short story."
+  },
+  "by-what-does-it-turn": {
+   "title": "What turns it?",
+   "about": "This checks that you can tell a decision, a discovery and an event apart."
+  },
+  "three-readers-one-story": {
+   "title": "Three readers, one story",
+   "materials": "paper and pencil",
+   "setup": "The story:\n{s}\nThree readers:\n{r}\nThe main question could be:\n{q}",
+   "say": "Answer each reader. Is the main question still open after their moment?\nChoose a moment yourself, and say why.\nNow ask another main question. See whether another moment becomes the climax.\nWrite two sentences on what changes for the reader without this moment.",
+   "watch": [
+    {
+     "see": "If you look for the most exciting place:",
+     "means": "Tension and turn often fall together, but not always.",
+     "next": "Write the main question first."
+    },
+    {
+     "see": "If you and a partner choose different moments:",
+     "means": "You may be asking different questions.",
+     "next": "Write both questions down and compare them."
+    },
+    {
+     "see": "If you say that a story must have a fight:",
+     "means": "A single sentence can decide more.",
+     "next": "Find a story that you know in which the turn is quiet."
+    }
+   ]
+  },
+  "move-the-turn": {
+   "title": "Move the turn",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The story:\n{s}\nAs it stands, it turns by:\n{f}\nYour new turn:\n{t}",
+   "say": "Write the same story with the new turn. Keep the beginning.\nPrepare the new turn earlier, so that it does not fall from the sky.\nWrite one sentence for each version on what the story says now.\nSay which version trusts its characters with more.",
+   "watch": [
+    {
+     "see": "If the new turn comes from nowhere:",
+     "means": "The reader feels cheated.",
+     "next": "Put a small sign of it on page one."
+    },
+    {
+     "see": "If only the last line is different:",
+     "means": "The turn sits earlier.",
+     "next": "Change the moment at which the question is decided."
+    },
+    {
+     "see": "If both versions say the same:",
+     "means": "Who is responsible may differ in each.",
+     "next": "Write down who could be thanked or blamed."
+    }
+   ],
+   "values": {
+    "an event": "An event.",
+    "a decision by the king": "A decision by the king.",
+    "a decision": "A decision.",
+    "a discovery": "A discovery.",
+    "a decision by the neighbor": "A decision by the neighbor."
+   }
+  }
+ },
+ "lines": {
+  "which.i1": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i1.why": "After the bed scene she no longer has the crown. The storm left the question open.",
+  "which.i2": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i2.why": "With this question the silence is broken. The fire had not done that.",
+  "which.i3": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i3.why": "Once it is said it cannot be taken back. The poster only follows from it.",
+  "which.i4": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i4.why": "The deed settles whose well it is. The brawl settled nothing.",
+  "which.i5": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i5.why": "With the knife his father lets him go. The waving shows what has been decided.",
+  "which.i6": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i6.why": "Until she throws it, both ends are possible. The chase was only exciting.",
+  "which.i7": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i7.why": "With the contract the sale is off. The tree only made it more likely.",
+  "which.i8": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i8.why": "By giving it away he admits what he did. The cannons were loud, and the truth was still hidden.",
+  "which.i9": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i9.why": "The hand shows that the trust is there. The room is what follows.",
+  "which.i10": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i10.why": "Sitting down is her answer. After it the question is settled.",
+  "which.i11": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i11.why": "The small sign gives him away. The chase had brought nothing to light.",
+  "which.i12": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i12.why": "With the helmet she says no. The drums only made us wait.",
+  "which.i13": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i13.why": "With the first note he has dared. The applause comes after that.",
+  "which.i14": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i14.why": "The birds show the way, and from here on the ship heads for land.",
+  "which.i15": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i15.why": "By ringing she leaves the gang. The watering is what comes of it.",
+  "which.i16": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i16.why": "The wheel was the mistake. From then on it can run.",
+  "which.i17": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i17.why": "By sharing bread they have begun to trust each other. The paper puts it in writing.",
+  "which.i18": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i18.why": "With this sentence it is out. The laughter had covered it.",
+  "which.i19": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i19.why": "He was lost because he asked nobody. Asking turns it round.",
+  "which.i20": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i20.why": "With the empty chair she has found what was missing. The flood only held her up.",
+  "which.i21": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i21.why": "The bowl means that it may stay. The howling could have ended either way.",
+  "which.i22": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i22.why": "When the first one stands, the silence is over. The shouting had not achieved that.",
+  "which.i23": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i23.why": "The order decides it. After the mast broke he still sailed on.",
+  "which.i24": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i24.why": "By pushing it back he gives his answer. The search had only frightened him.",
+  "which.i25": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i25.why": "With the candle the magic ends. The bread shows what is different.",
+  "which.i26": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i26.why": "Two spades mean: we do it together. The slammed door left everything open.",
+  "which.i27": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i27.why": "Once the loose stone is known, the wall cannot hold. The hammering had done nothing.",
+  "which.i28": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i28.why": "With her line the song is whole. The calls had brought nothing.",
+  "which.i29": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i29.why": "Once she has said it, it is out. The vote is what comes of it.",
+  "which.i30": "Which moment decides the question? Tap one. Then tap the check mark.",
+  "which.i30.why": "When he stops, the others cannot go on. The sign comes after.",
+  "by": "This is the turning point of a story: by what does it come about? Tap one. Then tap the check mark.",
+  "by.d": "A person chooses.",
+  "by.k": "From now on it looks different to somebody.",
+  "by.o": "Weather, chance or time turns it.",
+  "by.w1": "He could have used it.",
+  "by.w2": "She gives it up of her own accord.",
+  "by.w3": "She picks one.",
+  "by.w4": "He could have stayed where he was.",
+  "by.w5": "She chooses her brother.",
+  "by.w6": "She could have gone for the goal herself.",
+  "by.w7": "What he sees moves him, but it is his going that turns it.",
+  "by.w8": "He sets it free, though nobody made him.",
+  "by.w9": "She chooses other words.",
+  "by.w10": "He breaks his oath, knowingly.",
+  "by.w11": "He learns how the two are linked.",
+  "by.w12": "They grasp that he is still inside.",
+  "by.w13": "She sees what the maps mean.",
+  "by.w14": "He understands it.",
+  "by.w15": "She finds out something about herself.",
+  "by.w16": "Now she knows.",
+  "by.w17": "They see their mistake.",
+  "by.w18": "He recognizes who the stranger is.",
+  "by.w19": "They grasp what the wolf is doing there.",
+  "by.w20": "He finds the hidden message.",
+  "by.w21": "The thaw ends it.",
+  "by.w22": "The wind does it, and nobody else.",
+  "by.w23": "Nobody brought it about.",
+  "by.w24": "Chance opens the way.",
+  "by.w25": "The sky puts an end to it. Nobody planned that.",
+  "by.w26": "Nobody blew it out.",
+  "by.w27": "The mountain decides it.",
+  "by.w28": "The wind saves the village.",
+  "by.w29": "It simply gives way.",
+  "by.w30": "Luck, by the width of a hand."
+ }
+}

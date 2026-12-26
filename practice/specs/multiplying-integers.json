@@ -1,0 +1,541 @@
+{
+ "topic": "multiplying-integers",
+ "learner": "self",
+ "understand": {
+  "groups": "3 × (−2) is three groups of −2, so −6; a negative number of steps is not needed for that",
+  "order": "(−2) × 3 is the same as 3 × (−2)",
+  "flip": "multiplying by −1 turns a number into its opposite, the same distance on the other side of zero",
+  "twice": "(−3) × (−2) is the opposite of 3 × (−2): the opposite of −6 is 6",
+  "count": "in a product without a zero, an even number of negative factors gives a positive product, an odd number a negative one",
+  "case": "the sign rule for products is not the rule for sums: −3 + (−2) is −5, (−3) × (−2) is 6"
+ },
+ "can": {
+  "product": {
+   "claim": "produce",
+   "does": "multiplies two integers with any signs"
+  },
+  "apart": {
+   "claim": "produce",
+   "does": "keeps the rules for sums, differences and products apart"
+  },
+  "reason": {
+   "claim": "transfer",
+   "does": "tells signs of long products, uses products in stories, tests claims, finds slips"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "shows with a pattern and with a rectangle of numbers why negative times negative is positive"
+  }
+ },
+ "errors": {
+  "uses-the-rule-for-sums": {
+   "looks": "takes the sign rule of a sum for a product, or the other way around",
+   "suggests": "two negative numbers have a negative sum but a positive product",
+   "next": "name the operation first: plus or times?"
+  },
+  "counts-the-minuses-wrong": {
+   "looks": "misjudges even and odd",
+   "suggests": "each pair of negative factors gives a positive one",
+   "next": "circle the negative factors in pairs"
+  },
+  "overlooks-the-zero": {
+   "looks": "gives a sign to a product with a zero in it",
+   "suggests": "anything times zero is zero",
+   "next": "look for a zero first"
+  },
+  "thinks-times-makes-larger": {
+   "looks": "expects a product to be larger",
+   "suggests": "with negative numbers a product can lie far to the left",
+   "next": "mark both numbers on a number line"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "misses-the-reason": {
+   "looks": "names something true or likely that is not the reason",
+   "suggests": "a reason must make the answer certain",
+   "next": "ask: would the answer change if this were different?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "signs-and-sizes",
+   "can": "product",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "signed",
+   "items": 8,
+   "params": {
+    "forms": [
+     "int"
+    ],
+    "ops": [
+     "×"
+    ],
+    "max": 12
+   }
+  },
+  {
+   "id": "times-plus-or-minus",
+   "can": "apart",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "signed",
+   "items": 8,
+   "params": {
+    "forms": [
+     "int"
+    ],
+    "ops": [
+     "×",
+     "×",
+     "+",
+     "−"
+    ],
+    "max": 15
+   }
+  },
+  {
+   "id": "signs-with-a-reason",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "mult",
+    "items": [
+     {
+      "id": "i1",
+      "show": "(−2) × (−3) × (−1)",
+      "a": "−6",
+      "no": {
+       "6": "counts-the-minuses-wrong",
+       "−7": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "(−1) × (−1) × (−1) × (−1)",
+      "a": "1",
+      "no": {
+       "−1": "counts-the-minuses-wrong",
+       "−4": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "(−5) × 4 × (−1) × 2",
+      "a": "positive, two factors are negative",
+      "no": {
+       "negative, it begins with a minus": "counts-the-minuses-wrong",
+       "negative, some factors are positive": "uses-the-rule-for-sums"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "(−8) × 6 × 0 × (−3)",
+      "a": "0",
+      "no": {
+       "144": "overlooks-the-zero",
+       "−144": "overlooks-the-zero"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A product of 7 numbers. None is zero, and 5 are negative.",
+      "a": "negative",
+      "no": {
+       "positive": "counts-the-minuses-wrong",
+       "It cannot be known.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A product of three numbers is negative. None is zero.",
+      "a": "one or three",
+      "no": {
+       "only one": "finds-one-answer-only",
+       "two": "counts-the-minuses-wrong"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "a × b is positive.",
+      "a": "They have the same sign.",
+      "no": {
+       "Both are positive.": "claims-too-much",
+       "One of them is positive.": "uses-the-rule-for-sums"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "a × b is negative and a is −3.",
+      "a": "b is positive.",
+      "no": {
+       "b is negative.": "uses-the-rule-for-sums",
+       "b is less than −3.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "−6 + (−4) and (−6) × (−4)",
+      "a": "−10 and 24",
+      "no": {
+       "10 and 24": "uses-the-rule-for-sums",
+       "−10 and −24": "uses-the-rule-for-sums"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Two negatives make a positive.”",
+      "a": "(−7) × (−2)",
+      "no": {
+       "−7 + (−2)": "uses-the-rule-for-sums",
+       "−7 − 2": "uses-the-rule-for-sums"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The pattern: (−4) × 2 = −8, (−4) × 1 = −4, (−4) × 0 = 0, (−4) × (−1) = ?",
+      "a": "4, each step is 4 more",
+      "no": {
+       "−4, the sign stays": "uses-the-rule-for-sums",
+       "0, it cannot go on": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Why is 5 × (−3) negative?",
+      "a": "Five groups of −3 make −15.",
+      "no": {
+       "5 is larger than −3.": "misses-the-reason",
+       "A minus sign always wins.": "misses-the-reason"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Why is (−5) × (−3) the opposite of 5 × (−3)?",
+      "a": "−5 is 5 times −1, and −1 turns a number around.",
+      "no": {
+       "−5 is less than 5, so the product is less.": "misses-the-reason",
+       "Both products use the numbers 5 and 3.": "misses-the-reason"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "? × (−6) = 42",
+      "a": "−7",
+      "no": {
+       "7": "takes-the-wrong-sign",
+       "48": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "? × 9 = −72",
+      "a": "−8",
+      "no": {
+       "8": "takes-the-wrong-sign",
+       "−81": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A diver goes down 3 meters each minute, for 6 minutes.",
+      "a": "6 × (−3) = −18",
+      "no": {
+       "6 × 3 = 18": "loses-the-minus",
+       "(−6) × (−3) = 18": "counts-the-minuses-wrong"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A tank loses 4 liters each hour. Now is time 0.",
+      "a": "5 hours ago there were 20 liters more.",
+      "no": {
+       "In 5 hours there will be 20 liters more.": "may-be-guessing",
+       "5 hours ago there were 20 liters less.": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In a quiz a wrong answer costs 2 points. The jury cancels 3 wrong answers of a team.",
+      "a": "6 points up",
+      "no": {
+       "6 points down": "takes-the-wrong-sign",
+       "1 point up": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Line 1: (−2) × (−4) × (−5)\nLine 2: = 8 × (−5)\nLine 3: = 40",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Line 1: −3 × 7 + (−3)\nLine 2: = 21 + (−3)\nLine 3: = 18",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: 6 × (−2) − 5\nLine 2: = −12 − 5\nLine 3: = 17",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "x is a negative number.",
+      "a": "x × x",
+      "no": {
+       "x + x": "uses-the-rule-for-sums",
+       "3 × x": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "x = −4",
+      "a": "4",
+      "no": {
+       "−4": "loses-the-minus",
+       "0": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“A product is always at least as large as its factors.”",
+      "a": "3 × (−5)",
+      "no": {
+       "3 × 5": "does-not-test-the-claim",
+       "(−3) × (−5)": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“The product of two negative numbers is larger than both.”",
+      "a": "It is always so.",
+      "no": {
+       "It is never so.": "claims-too-much",
+       "Only sometimes.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i26",
+      "a": "9 × (−8)",
+      "no": {
+       "(−9) × (−8)": "ignores-the-minus",
+       "2 × (−1)": "thinks-times-makes-larger"
+      }
+     },
+     {
+      "id": "i27",
+      "a": "(−6) × (−4)",
+      "no": {
+       "8 × (−3)": "does-not-test-the-claim",
+       "(−12) × 2": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "12 × (−1) × (−1)",
+      "a": "You are back at 12.",
+      "no": {
+       "You get 10.": "adds-instead-of-multiplying",
+       "You get −12.": "counts-the-minuses-wrong"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "7 × (−13) = −91",
+      "a": "−91",
+      "no": {
+       "91": "counts-the-minuses-wrong",
+       "−20": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Six numbers are multiplied; the product is −90. One factor changes from negative to positive.",
+      "a": "90",
+      "no": {
+       "−90": "counts-the-minuses-wrong",
+       "0": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rectangle-across-zero",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "3",
+      "s": "down by 3",
+      "c": "−2",
+      "p": "(−2) × (−3) = 6"
+     },
+     {
+      "r": "2",
+      "s": "down by 2",
+      "c": "−3",
+      "p": "(−3) × (−1) = 3"
+     },
+     {
+      "r": "3",
+      "s": "down by 3",
+      "c": "−1",
+      "p": "(−1) × (−2) = 2"
+     },
+     {
+      "r": "2",
+      "s": "down by 2",
+      "c": "−3",
+      "p": "(−3) × (−3) = 9"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil",
+   "setup": "draw a table: across the top 3, 2, 1, 0, −1, −2, −3; down the side the same numbers; you will fill in the products",
+   "ask": "fill the corner you know: positive times positive | go on along row {r} to the right: by how much does it change each step? keep that step across zero ({s}) | fill the rows for 3, 2, 1 and 0 to the end | now go down each column: keep its step across zero as well, and fill the rest | look at row {c}: check {p} | color positive and negative cells; what do you see? | write down in three sentences why negative times negative has to be positive if the pattern goes on",
+   "watch": [
+    {
+     "see": "the row stops at zero",
+     "means": "the step does not stop there",
+     "next": "what is one step further, with the same change?"
+    },
+    {
+     "see": "the corner of negative times negative came out negative",
+     "means": "the step in that row was turned around",
+     "next": "go along the row from the left end: up or down each time?"
+    },
+    {
+     "see": "the colors make four corners, two and two",
+     "means": "same signs positive, different signs negative",
+     "next": "point to the cells that have no color, and say why"
+    },
+    {
+     "see": "“because the rule says so”",
+     "means": "the table shows a reason",
+     "next": "cover the rule and fill one row aloud, step by step"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "more than two factors with fresh numbers": "no form of signed; the list has them",
+  "powers of negative numbers": "exponents-intro"
+ },
+ "sources": [
+  "https://www.wits.ac.za/media/wits-university/faculties-and-schools/humanities/wits-school-of-education/documents/maths-connect/learner-errors-in-integers.pdf"
+ ],
+ "lines": {
+  "mult.i1": "What is it?",
+  "mult.i1.why": "Three negative factors: (−2) × (−3) = 6 and 6 × (−1) = −6.",
+  "mult.i2": "What is it?",
+  "mult.i2.why": "Two pairs, and each pair gives 1.",
+  "mult.i3": "What is the sign?",
+  "mult.i3.why": "An even number of negative factors gives a positive product: 40.",
+  "mult.i4": "What is it?",
+  "mult.i4.why": "One factor is zero, so the product is zero.",
+  "mult.i5": "What is its sign?",
+  "mult.i5.why": "Five is odd: two pairs, and one negative factor is left.",
+  "mult.i6": "How many of them can be negative?",
+  "mult.i6.why": "An odd number of negative factors gives a negative product.",
+  "mult.i7": "What do you know about a and b?",
+  "mult.i7.why": "Both can be negative too: (−4) × (−5) = 20.",
+  "mult.i8": "What do you know about b?",
+  "mult.i8.why": "Different signs give a negative product.",
+  "mult.i9": "What are they?",
+  "mult.i9.why": "Two steps left stay left. Two negative factors give a positive product.",
+  "mult.i10": "Where does this saying fit?",
+  "mult.i10.why": "It fits a product of two negative numbers. The other two are −9.",
+  "mult.i11": "What comes next?",
+  "mult.i11.why": "−8, −4, 0: every step adds 4.",
+  "mult.i12": "Which reason fits?",
+  "mult.i12.why": "Add −3 five times: −15.",
+  "mult.i13": "Which reason fits?",
+  "mult.i13.why": "5 × (−3) = −15. Turned around it is 15.",
+  "mult.i14": "Which number is missing?",
+  "mult.i14.why": "A positive product needs two equal signs.",
+  "mult.i15": "Which number is missing?",
+  "mult.i15.why": "A negative product needs different signs.",
+  "mult.i16": "Which product tells the change in height?",
+  "mult.i16.why": "Down is negative. Six changes of −3 make −18.",
+  "mult.i17": "What does (−5) × (−4) = 20 tell?",
+  "mult.i17.why": "−5 is five hours back. Before the loss there was more in it.",
+  "mult.i18": "How does the score change?",
+  "mult.i18.why": "Taking away three losses of 2: (−3) × (−2) = 6.",
+  "mult.i19": "Where is the first mistake?",
+  "mult.i19.why": "(−2) × (−4) = 8 is right. Then 8 × (−5) = −40.",
+  "mult.i20": "Where is the first mistake?",
+  "mult.i20.why": "−3 × 7 = −21, and −21 + (−3) = −24.",
+  "mult.i21": "Where is the first mistake?",
+  "mult.i21.why": "−12 − 5 is a sum of two steps left: −17.",
+  "mult.i22": "Which one is positive?",
+  "mult.i22.why": "x × x has two negative factors. The other two are negative.",
+  "mult.i23": "What is −x?",
+  "mult.i23.why": "−x is −1 times x, the opposite of x.",
+  "mult.i24": "Which one breaks this?",
+  "mult.i24.why": "−15 is less than 3 and less than −5.",
+  "mult.i25": "What is true?",
+  "mult.i25.why": "The product is positive, and both numbers are below zero.",
+  "mult.i26": "Which product is the smallest?",
+  "mult.i26.why": "They are −72, 72 and −2. −72 is farthest to the left.",
+  "mult.i27": "Which one is not equal to −24?",
+  "mult.i27.why": "Two negative factors give 24.",
+  "mult.i28": "What does multiplying by −1 twice do?",
+  "mult.i28.why": "Each −1 turns to the other side of zero. Twice is back.",
+  "mult.i29": "What is (−7) × 13?",
+  "mult.i29.why": "One negative factor each time, and the sizes are the same.",
+  "mult.i30": "What is the product now, if the sizes stay?",
+  "mult.i30.why": "One sign fewer turns odd into even."
+ }
+}

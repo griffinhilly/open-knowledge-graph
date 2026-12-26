@@ -1,0 +1,887 @@
+{
+ "topic": "compositional-blocking-and-thumbnails",
+ "learner": "self",
+ "understand": {
+  "block": "blocking: join small things into a few large areas of light, middle and dark before any detail",
+  "mass": "things of the same tone that lie side by side melt into one mass, even if they are different things: hair, scarf and coat can be one dark shape",
+  "count": "two to four large masses are easy to read; many small scattered ones look restless; that is a rule of thumb, and restless can be what you want",
+  "strong": "the eye goes first to a strong contrast; put it where you want people to look",
+  "small": "a sketch as small as a matchbox leaves no room for detail; make several and change one thing each time: crop, light, place, tones turned round",
+  "frame": "draw the frame first, with the same shape as the large sheet; else the plan does not fit",
+  "grid": "to enlarge: the same number of boxes on the small and the large sheet; copy box by box, large shapes first",
+  "keep": "later, squint or step back and compare with the plan: has a detail broken a mass?"
+ },
+ "can": {
+  "masses": {
+   "claim": "recognize",
+   "does": "sees how many dark masses a plan has"
+  },
+  "plan": {
+   "claim": "explain",
+   "does": "works out tone, frame, scale and mistakes of a plan"
+  },
+  "variants": {
+   "claim": "produce",
+   "does": "blocks one view in four ways and chooses with a reason"
+  },
+  "enlarge": {
+   "claim": "transfer",
+   "does": "carries a plan over to a large sheet"
+  }
+ },
+ "errors": {
+  "counts-things-not-masses": {
+   "looks": "counts squares or things instead of masses",
+   "suggests": "things have names",
+   "next": "what do you see when you squint?"
+  },
+  "joins-at-corners": {
+   "looks": "takes corners that touch for a join",
+   "suggests": "they are so near to each other",
+   "next": "do the squares share a whole side?"
+  },
+  "detail-too-soon": {
+   "looks": "puts in details before the large areas stand",
+   "suggests": "details are the fun part",
+   "next": "would it still show from across the room?"
+  },
+  "wrong-frame": {
+   "looks": "overlooks that the plan has another shape or scale",
+   "suggests": "small sheets all look alike",
+   "next": "how many times wider, and how many times higher?"
+  },
+  "rule-for-all": {
+   "looks": "takes a rule of thumb for a law",
+   "suggests": "it is in many books",
+   "next": "what is this picture meant to do?"
+  },
+  "masses-as-o": {
+   "looks": "sees only one, though there is a gap",
+   "suggests": "dark is dark",
+   "next": "can you get from each dark square to each other without a jump?"
+  },
+  "masses-as-t": {
+   "looks": "finds two, though the count is another",
+   "suggests": "one part looks odd",
+   "next": "start at one dark square and walk: what can you not reach? is that all one part?"
+  },
+  "masses-as-h": {
+   "looks": "finds three or more, though some hang together",
+   "suggests": "it looks scattered",
+   "next": "which squares share a side? begin at the top left."
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-many-dark-masses",
+   "can": "masses",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "masses",
+    "groups": {
+     "o": "one",
+     "t": "two",
+     "h": "three or more"
+    },
+    "items": [
+     {
+      "t": "■□□□□\n■■□□□\n■■□□□\n□□□□□",
+      "g": "o",
+      "w": "w1",
+      "e": {
+       "t": "masses-as-t",
+       "h": "masses-as-h"
+      }
+     },
+     {
+      "t": "□□□□■\n□□□□■\n□□■■■\n□□■□□",
+      "g": "o",
+      "w": "w2",
+      "e": {
+       "t": "masses-as-t",
+       "h": "masses-as-h"
+      }
+     },
+     {
+      "t": "□□□□□\n□□■■□\n□■■■□\n□□□■■",
+      "g": "o",
+      "w": "w3",
+      "e": {
+       "t": "masses-as-t",
+       "h": "masses-as-h"
+      }
+     },
+     {
+      "t": "■■■■□\n□■■□□\n□□■□□\n□□■□□",
+      "g": "o",
+      "w": "w4",
+      "e": {
+       "t": "masses-as-t",
+       "h": "masses-as-h"
+      }
+     },
+     {
+      "t": "□□□■■\n□□■■□\n■■■■□\n□□□■□",
+      "g": "o",
+      "w": "w5",
+      "e": {
+       "t": "masses-as-t",
+       "h": "masses-as-h"
+      }
+     },
+     {
+      "t": "□□□■□\n■□□■□\n■■■■□\n■■□■□",
+      "g": "o",
+      "w": "w6",
+      "e": {
+       "t": "masses-as-t",
+       "h": "masses-as-h"
+      }
+     },
+     {
+      "t": "□■■□■\n□□■■■\n■■■□□\n□□■■□",
+      "g": "o",
+      "w": "w7",
+      "e": {
+       "t": "masses-as-t",
+       "h": "masses-as-h"
+      }
+     },
+     {
+      "t": "□■■□■\n□■■■■\n□■□□□\n□■■■■",
+      "g": "o",
+      "w": "w8",
+      "e": {
+       "t": "masses-as-t",
+       "h": "masses-as-h"
+      }
+     },
+     {
+      "t": "□□■□□\n□□■□□\n□□■□□\n□■■■□",
+      "g": "o",
+      "w": "w9",
+      "e": {
+       "t": "masses-as-t",
+       "h": "masses-as-h"
+      }
+     },
+     {
+      "t": "□■□■□\n□■■■□\n□■□■■\n□□□□□",
+      "g": "o",
+      "w": "w10",
+      "e": {
+       "t": "masses-as-t",
+       "h": "masses-as-h"
+      }
+     },
+     {
+      "t": "□■■□□\n□□■■■\n□□□□■\n□■■■■",
+      "g": "o",
+      "w": "w11",
+      "e": {
+       "t": "masses-as-t",
+       "h": "masses-as-h"
+      }
+     },
+     {
+      "t": "□□□□□\n□■■□□\n□□■□□\n□□□■■",
+      "g": "t",
+      "w": "w12",
+      "e": {
+       "o": "masses-as-o",
+       "h": "masses-as-h"
+      }
+     },
+     {
+      "t": "□□□□□\n■□■□□\n■■□□□\n□■■□□",
+      "g": "t",
+      "w": "w13",
+      "e": {
+       "o": "masses-as-o",
+       "h": "masses-as-h"
+      }
+     },
+     {
+      "t": "■□□■■\n□□□■□\n□□■■□\n□□□■□",
+      "g": "t",
+      "w": "w14",
+      "e": {
+       "o": "masses-as-o",
+       "h": "masses-as-h"
+      }
+     },
+     {
+      "t": "■□□□□\n■□□□■\n■■■□□\n□■■□□",
+      "g": "t",
+      "w": "w15",
+      "e": {
+       "o": "masses-as-o",
+       "h": "masses-as-h"
+      }
+     },
+     {
+      "t": "□□■□□\n■□■□■\n□□■■■\n□□□■■",
+      "g": "t",
+      "w": "w16",
+      "e": {
+       "o": "masses-as-o",
+       "h": "masses-as-h"
+      }
+     },
+     {
+      "t": "■■■■■\n■□□■□\n□□□■□\n□■■□□",
+      "g": "t",
+      "w": "w17",
+      "e": {
+       "o": "masses-as-o",
+       "h": "masses-as-h"
+      }
+     },
+     {
+      "t": "■■■■□\n■□□□■\n■□■■■\n■□□□□",
+      "g": "t",
+      "w": "w18",
+      "e": {
+       "o": "masses-as-o",
+       "h": "masses-as-h"
+      }
+     },
+     {
+      "t": "□■□■□\n■□■■■\n■■□■□\n□■■■□",
+      "g": "t",
+      "w": "w19",
+      "e": {
+       "o": "masses-as-o",
+       "h": "masses-as-h"
+      }
+     },
+     {
+      "t": "■■□□□\n□■■□□\n□□■□■\n□□□□■",
+      "g": "t",
+      "w": "w20",
+      "e": {
+       "o": "masses-as-o",
+       "h": "masses-as-h"
+      }
+     },
+     {
+      "t": "■■■■□\n□□■□□\n□□□□■\n□□■■■",
+      "g": "t",
+      "w": "w21",
+      "e": {
+       "o": "masses-as-o",
+       "h": "masses-as-h"
+      }
+     },
+     {
+      "t": "□□■□□\n□□■■□\n■□□■□\n■□□□□",
+      "g": "t",
+      "w": "w22",
+      "e": {
+       "o": "masses-as-o",
+       "h": "masses-as-h"
+      }
+     },
+     {
+      "t": "■□■□□\n□□■□□\n□□■□□\n■□□□□",
+      "g": "h",
+      "w": "w23",
+      "e": {
+       "o": "masses-as-o",
+       "t": "masses-as-t"
+      }
+     },
+     {
+      "t": "■□□□□\n■□□□□\n□■■□□\n□□□■■",
+      "g": "h",
+      "w": "w24",
+      "e": {
+       "o": "masses-as-o",
+       "t": "masses-as-t"
+      }
+     },
+     {
+      "t": "□□□■□\n■□□■■\n□■■□□\n□□■□□",
+      "g": "h",
+      "w": "w25",
+      "e": {
+       "o": "masses-as-o",
+       "t": "masses-as-t"
+      }
+     },
+     {
+      "t": "□□■■□\n■■□□□\n■□■■□\n□□□□■",
+      "g": "h",
+      "w": "w26",
+      "e": {
+       "o": "masses-as-o",
+       "t": "masses-as-t"
+      }
+     },
+     {
+      "t": "□□□■■\n■■■□□\n□□■□■\n□■■□□",
+      "g": "h",
+      "w": "w27",
+      "e": {
+       "o": "masses-as-o",
+       "t": "masses-as-t"
+      }
+     },
+     {
+      "t": "■■■■■\n□□□■□\n■■□□■\n□□□□■",
+      "g": "h",
+      "w": "w28",
+      "e": {
+       "o": "masses-as-o",
+       "t": "masses-as-t"
+      }
+     },
+     {
+      "t": "■□■□■\n□□□■■\n■■■□□\n□■■■□",
+      "g": "h",
+      "w": "w29",
+      "e": {
+       "o": "masses-as-o",
+       "t": "masses-as-t"
+      }
+     },
+     {
+      "t": "■□□□■\n■■□■□\n■□■■■\n■□□■■",
+      "g": "h",
+      "w": "w30",
+      "e": {
+       "o": "masses-as-o",
+       "t": "masses-as-t"
+      }
+     },
+     {
+      "t": "□■□□■\n□■□■■\n■□■□□\n□□■□□",
+      "g": "h",
+      "w": "w31",
+      "e": {
+       "o": "masses-as-o",
+       "t": "masses-as-t"
+      }
+     },
+     {
+      "t": "■□□■□\n□□□□□\n□■□■□\n□□□■■",
+      "g": "h",
+      "w": "w32",
+      "e": {
+       "o": "masses-as-o",
+       "t": "masses-as-t"
+      }
+     },
+     {
+      "t": "□□■□□\n□■□□□\n■■□■■\n□□■□□",
+      "g": "h",
+      "w": "w33",
+      "e": {
+       "o": "masses-as-o",
+       "t": "masses-as-t"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-plan-to-sheet",
+   "can": "plan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sheet",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The plan is 5 cm wide and 7 cm high. The large sheet is 20 cm wide.",
+      "a": "28 cm",
+      "no": {
+       "22 cm": "wrong-frame",
+       "20 cm": "wrong-frame"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Plan: 6 by 6 cm. Sheet: 20 by 30 cm.",
+      "a": "The plan is square, the sheet is not.",
+      "no": {
+       "The plan is far too small to be of use.": "wrong-frame",
+       "The sheet has room for only one tone.": "rule-for-all"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The plan has a grid of 4 by 6 boxes, each 1 cm. The sheet is 24 cm wide and 36 cm high.",
+      "a": "6 cm",
+      "no": {
+       "4 cm": "wrong-frame",
+       "24 cm": "wrong-frame"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Plan and sheet both have a grid of 4 by 6 boxes. In the plan the hilltop lies in the third box from the left, in the second row. The boxes on the sheet are six times as wide.",
+      "a": "third box, second row",
+      "no": {
+       "box 18, second row": "wrong-frame",
+       "3 cm from the left edge": "wrong-frame"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Our rule: squares join only if they share a whole side.\n■■□□□\n■■□□□\n□□■■□\n□□■■□",
+      "a": "There are two, for only corners touch.",
+      "no": {
+       "There is one, for the corners touch.": "joins-at-corners",
+       "There are eight, one for each square.": "counts-things-not-masses"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "■■■□□\n■■■□□\n□□□□□\n□□□□□",
+      "a": "3 of 10 parts",
+      "no": {
+       "6 of 10 parts": "counts-things-not-masses",
+       "half of it": "counts-things-not-masses"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A: ■■□□■■\nB: ■□■□■□",
+      "a": "A: the dark makes two large parts",
+      "no": {
+       "B: the dark makes three small parts": "counts-things-not-masses",
+       "A: it has more dark squares than B": "counts-things-not-masses"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A dark coat, a dark bag, dark hair, all touching one another. Background light.",
+      "a": "1",
+      "no": {
+       "3": "counts-things-not-masses",
+       "4": "counts-things-not-masses"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A white cat sits in front of a white wall; its shadow side is gray.",
+      "a": "the gray shape",
+      "no": {
+       "the whiskers": "detail-too-soon",
+       "the color of its eyes": "detail-too-soon"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You have ten minutes and one subject.",
+      "a": "five plans, two minutes each",
+      "no": {
+       "one plan, drawn with great care": "detail-too-soon",
+       "ten minutes of thinking about the frame": "wrong-frame"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Four plans of the harbor. All four have the boat in the same place, the same light, the same crop.",
+      "a": "the chance to compare",
+      "no": {
+       "the names of the boats": "detail-too-soon",
+       "a fifth plan just like them": "rule-for-all"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Someone draws each window of the houses in a plan as small as a stamp.",
+      "a": "the view of the few large areas",
+      "no": {
+       "the number of the windows": "detail-too-soon",
+       "the shape of the frame": "wrong-frame"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You want people to see the red bird first. All around it lies a strong pattern of black and white.",
+      "a": "a calm area of one tone behind it",
+      "no": {
+       "more black and white around it": "rule-for-all",
+       "finer feathers on the bird": "detail-too-soon"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Strongest contrast in the plan: top left corner. The story takes place at the bottom right.",
+      "a": "move the strong contrast to the story",
+      "no": {
+       "add details to the bottom right": "detail-too-soon",
+       "make the corner still darker": "rule-for-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In the plan the hill is one dark mass. On the large sheet you put 40 white daisies on it. From afar the hill falls to pieces.",
+      "a": "put them close together in one place",
+      "no": {
+       "give each of the 40 a stem": "detail-too-soon",
+       "draw 40 more, for balance": "counts-things-not-masses"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“A good picture has three masses, neither more nor less.”",
+      "a": "Few masses are easy to read.",
+      "no": {
+       "Three has been proved to be best.": "rule-for-all",
+       "Each picture has exactly three things.": "counts-things-not-masses"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A picture shall show a noisy fair.",
+      "a": "many small light and dark parts, all over",
+      "no": {
+       "one large calm gray area only": "rule-for-all",
+       "no dark parts at all, as a rule": "rule-for-all"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Plan 1: figure dark, ground light.",
+      "a": "swap light and dark",
+      "no": {
+       "draw the same with a sharper pencil": "detail-too-soon",
+       "make the figure’s face more alike": "detail-too-soon"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The plan is ready, and the large sheet lies before you.",
+      "a": "the borders of the large areas",
+      "no": {
+       "the face, as it is hardest": "detail-too-soon",
+       "the lower edge, finished neatly": "detail-too-soon"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Squinting at the large picture you see two dark masses. The plan had one.",
+      "a": "a light spot that cuts it in two",
+      "no": {
+       "a second plan to go with it": "rule-for-all",
+       "a mistake in the size of the sheet": "wrong-frame"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "On Monday you like plan C, on Tuesday plan A.",
+      "a": "asking what the picture is to do",
+      "no": {
+       "counting which one has more lines": "counts-things-not-masses",
+       "taking the one that was drawn last": "rule-for-all"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Crop 1: the whole horse in a field. Crop 2: only head and mane, up to the edges.",
+      "a": "It makes them larger and fewer.",
+      "no": {
+       "It makes them smaller and more.": "counts-things-not-masses",
+       "It leaves them as they were.": "wrong-frame"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Three tones: light, middle, dark. The sky is a little lighter than the sea, both are light. The rock is dark.",
+      "a": "2",
+      "no": {
+       "3": "rule-for-all",
+       "20": "detail-too-soon"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The light moves from the left to straight behind the figure.",
+      "a": "It turns into one dark mass with a clear outline.",
+      "no": {
+       "It turns into two light masses.": "counts-things-not-masses",
+       "It stays as it was.": "rule-for-all"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The dark area touches all four edges of the frame, and in the middle is a small light window.",
+      "a": "to the window",
+      "no": {
+       "to the top left corner": "rule-for-all",
+       "to all places alike": "counts-things-not-masses"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A piece of cardboard has an opening of 4 by 6 cm. You look through it.",
+      "a": "trying out several crops before you draw anything",
+      "no": {
+       "measuring how tall a tree really is": "wrong-frame",
+       "seeing the finest details better": "detail-too-soon"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The plan was made in the morning. At noon all shadows lie on the other side.",
+      "a": "the plan, as you made it in the morning",
+      "no": {
+       "each shadow as it comes": "detail-too-soon",
+       "half the plan and half the noon": "rule-for-all"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "In the plan the field is middle gray, and the wood beside it is dark. On the large sheet you made the field as dark as the wood.",
+      "a": "Field and wood are now one.",
+      "no": {
+       "There is one more than before.": "counts-things-not-masses",
+       "Nothing, for both are still there.": "counts-things-not-masses"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Eight plans at 2 minutes each. The large picture takes 3 hours.",
+      "a": "about one twelfth",
+      "no": {
+       "about a half": "wrong-frame",
+       "about a quarter": "wrong-frame"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“I can’t draw, so I can’t plan.”",
+      "a": "three or four areas in the right place",
+      "no": {
+       "likeness, down to the shape of the hands": "detail-too-soon",
+       "a steady line, drawn without a stop": "detail-too-soon"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Two dark masses, one at the far left, one at the far right, equally large. You wish that one of them leads.",
+      "a": "make one of them clearly larger",
+      "no": {
+       "make both of them a little darker": "rule-for-all",
+       "put a third of the same size between them": "rule-for-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-plans-one-view",
+   "can": "variants",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "what you see from your chair"
+     },
+     {
+      "x": "a shelf or a table with things on it"
+     },
+     {
+      "x": "what you see through a closed window, without people"
+     }
+    ]
+   },
+   "materials": "paper, soft pencil or gray felt pen, ruler, one of your schoolbooks to trace a corner",
+   "setup": "view: {x}",
+   "ask": "draw four frames, each 4 by 6 cm | plan 1: squint and block the view in light, middle and dark; two minutes; no lines inside the areas | plan 2: go closer, so that one thing touches two edges | plan 3: let the light come from another side, made up | plan 4: swap light and dark | hold them at arm’s length: count the dark masses in each | write what each one tells, in three words | choose one: “This one, because the picture shall …”",
+   "watch": [
+    {
+     "see": "there are lines and faces in the plan",
+     "means": "the pencil is too sharp or the frame too large",
+     "next": "Use the side of the lead."
+    },
+    {
+     "see": "all four look alike",
+     "means": "you changed too little",
+     "next": "Move the frame halfway across the view."
+    },
+    {
+     "see": "everything is middle gray",
+     "means": "the plan has no say yet",
+     "next": "Decide for each area: rather light or rather dark?"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  },
+  {
+   "id": "carry-it-over",
+   "can": "enlarge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "24 by 36 cm; plan 4 by 6 cm"
+     },
+     {
+      "x": "20 by 30 cm; plan 4 by 6 cm"
+     },
+     {
+      "x": "28 by 42 cm; plan 4 by 6 cm"
+     }
+    ]
+   },
+   "materials": "your plan of 4 by 6 cm (none yet? draw a light sky, a dark hill and one dark tree), a large sheet, ruler, pencil, eraser",
+   "setup": "sheet: {x}",
+   "ask": "check: how many times wider and higher is the sheet? both numbers must be equal | draw a light grid of 4 by 6 boxes on both | mark where the edges of the large areas cross the lines; copy only these points | join them; fill the areas with one flat tone each | step back three steps: is it still your plan? | now add one detail inside a dark area, so that the mass holds together | and one that breaks it, on purpose, very lightly; step back; erase the one that you like less",
+   "watch": [
+    {
+     "see": "a shape is too wide",
+     "means": "a point lies in the wrong box",
+     "next": "Count the boxes from the left again."
+    },
+    {
+     "see": "the grid still shows",
+     "means": "it was too dark",
+     "next": "Press lightly; the boxes are only helpers."
+    },
+    {
+     "see": "the detail breaks the mass",
+     "means": "it is too light for its place",
+     "next": "Make it one tone darker."
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  }
+ ],
+ "left_out": {
+  "what a thumbnail is and how fast it goes": "the thumbnail page of batch teen39",
+  "the dark underpainting itself": "tonal-underpainting-for-oil-and-acrylic",
+  "weight and balance": "harmony-unity-and-visual-cohesion"
+ },
+ "sources": [
+  "masses counted by script (squares that share a side)",
+  "sizes and scales by arithmetic"
+ ],
+ "lines": {
+  "masses": "Squares that share a side join into one mass. Corners that only touch do not join. How many dark masses are there?",
+  "masses.o": "You can walk from each dark square to each other one, over sides.",
+  "masses.t": "There are two dark parts with light between them.",
+  "masses.h": "There are at least three dark parts.",
+  "masses.w1": "All dark squares hang together side by side.",
+  "masses.w2": "All dark squares hang together side by side.",
+  "masses.w3": "All dark squares hang together side by side.",
+  "masses.w4": "All dark squares hang together side by side.",
+  "masses.w5": "All dark squares hang together side by side.",
+  "masses.w6": "All dark squares hang together side by side.",
+  "masses.w7": "All dark squares hang together side by side.",
+  "masses.w8": "All dark squares hang together side by side.",
+  "masses.w9": "All dark squares hang together side by side.",
+  "masses.w10": "All dark squares hang together side by side.",
+  "masses.w11": "All dark squares hang together side by side.",
+  "masses.w12": "There are two dark parts. Corners that only touch do not join.",
+  "masses.w13": "There are two dark parts. Corners that only touch do not join.",
+  "masses.w14": "There are two dark parts.",
+  "masses.w15": "There are two dark parts.",
+  "masses.w16": "There are two dark parts.",
+  "masses.w17": "There are two dark parts. Corners that only touch do not join.",
+  "masses.w18": "There are two dark parts. Corners that only touch do not join.",
+  "masses.w19": "There are two dark parts. Corners that only touch do not join.",
+  "masses.w20": "There are two dark parts.",
+  "masses.w21": "There are two dark parts.",
+  "masses.w22": "There are two dark parts.",
+  "masses.w23": "There are three dark parts.",
+  "masses.w24": "There are three dark parts. Corners that only touch do not join.",
+  "masses.w25": "There are three dark parts. Corners that only touch do not join.",
+  "masses.w26": "There are four dark parts. Corners that only touch do not join.",
+  "masses.w27": "There are three dark parts. Corners that only touch do not join.",
+  "masses.w28": "There are three dark parts. Corners that only touch do not join.",
+  "masses.w29": "There are four dark parts. Corners that only touch do not join.",
+  "masses.w30": "There are three dark parts. Corners that only touch do not join.",
+  "masses.w31": "There are four dark parts. Corners that only touch do not join.",
+  "masses.w32": "There are four dark parts.",
+  "masses.w33": "There are four dark parts. Corners that only touch do not join.",
+  "sheet.i1": "How high must the picture be on it, to match the plan?",
+  "sheet.i1.why": "20 is four times 5, and four times 7 is 28.",
+  "sheet.i2": "What is the trouble?",
+  "sheet.i2.why": "You would have to stretch it or leave strips empty. Draw the frame first, in the shape of the sheet.",
+  "sheet.i3": "How large is one box on the sheet?",
+  "sheet.i3.why": "24 divided by 4 is 6, and 36 divided by 6 is 6. It fits both ways.",
+  "sheet.i4": "Where does the hilltop go on the sheet?",
+  "sheet.i4.why": "The number of boxes is the same on both. Only their size has changed.",
+  "sheet.i5": "“One dark mass”, says Finn. What is right, by our rule?",
+  "sheet.i5.why": "Between the two blocks no whole side is shared. A little more dark there would join them.",
+  "sheet.i6": "How much of the picture is dark?",
+  "sheet.i6.why": "6 of 20 squares are dark, which is 30 percent.",
+  "sheet.i7": "Which row is calmer to look at, and why?",
+  "sheet.i7.why": "A has four dark squares in two parts, B three in three. Calmer does not mean better.",
+  "sheet.i8": "How many dark masses do you block in?",
+  "sheet.i8.why": "Different things, one tone, no gap: one shape. You can part them later, softly.",
+  "sheet.i9": "What will show the cat in a plan with three tones?",
+  "sheet.i9.why": "White on white has no edge. The shadow draws the cat.",
+  "sheet.i10": "Which use of the time shows you more ways?",
+  "sheet.i10.why": "You can compare only what lies side by side.",
+  "sheet.i11": "What was missed?",
+  "sheet.i11.why": "Change one thing each time: crop, light, place or tones.",
+  "sheet.i12": "What gets lost?",
+  "sheet.i12.why": "Use a thick pencil, and windows hardly fit in.",
+  "sheet.i13": "What helps the bird?",
+  "sheet.i13.why": "Each strong contrast calls. If it is quiet around the bird, the bird is heard.",
+  "sheet.i14": "What do you change?",
+  "sheet.i14.why": "Or move the story to the corner. Eye and story should meet, unless you want people to search.",
+  "sheet.i15": "What could you do and still have daisies?",
+  "sheet.i15.why": "Then the hill stays dark, and the daisies make one light shape.",
+  "sheet.i16": "What is true about it?",
+  "sheet.i16.why": "It is a handy rule. A picture of a crowd may need forty small shapes.",
+  "sheet.i17": "What may the plan have, though it is called “restless”?",
+  "sheet.i17.why": "Restless fits the fair. A plan is good if it does what you want.",
+  "sheet.i18": "How do you get plan 2 in the quickest way, if you want to see something quite different?",
+  "sheet.i18.why": "Same shapes, other mood: day turns to night. Compare both.",
+  "sheet.i19": "What do you draw on it first?",
+  "sheet.i19.why": "If they are at the right place, all the rest finds its place, too.",
+  "sheet.i20": "What do you look for?",
+  "sheet.i20.why": "Often it is a detail that came late, such as a shiny belt. Darken it a little.",
+  "sheet.i21": "What helps you to choose for a reason?",
+  "sheet.i21.why": "“A shows that she is alone. C shows the big room.” What do you want to tell?",
+  "sheet.i22": "What does crop 2 do to the masses?",
+  "sheet.i22.why": "You come nearer. What was a small dark spot now fills half of the frame.",
+  "sheet.i23": "How many tones does the plan need at first?",
+  "sheet.i23.why": "Sky and sea can be one light area for now. The line between them comes later.",
+  "sheet.i24": "What happens to the figure in the plan?",
+  "sheet.i24.why": "Its lit side faces away from you now. Another light is the quickest way to another plan.",
+  "sheet.i25": "Where does the eye go?",
+  "sheet.i25.why": "It is the only light, and it is surrounded by dark: the strongest contrast.",
+  "sheet.i26": "What does it help you with?",
+  "sheet.i26.why": "Move it nearer to your eye or farther away, upright or lying.",
+  "sheet.i27": "What do you follow on the large sheet?",
+  "sheet.i27.why": "Otherwise the light comes from two sides. Or make a new plan for noon.",
+  "sheet.i28": "What has happened to the masses?",
+  "sheet.i28.why": "Same tone, side by side: they melt into one. Make the field lighter to part them again.",
+  "sheet.i29": "What part of the whole time do the plans take?",
+  "sheet.i29.why": "The whole time is 180 plus 16, so 196 minutes. 16 of 196 is about one twelfth.",
+  "sheet.i30": "What does a plan of tones really ask for?",
+  "sheet.i30.why": "You can even tear it from gray paper.",
+  "sheet.i31": "What is a simple way?",
+  "sheet.i31.why": "With a clear difference, one is the main thing and the other answers it."
+ }
+}

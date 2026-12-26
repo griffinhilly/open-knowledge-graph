@@ -1,0 +1,819 @@
+{
+ "topic": "spatial-composition-foreground-to-background",
+ "learner": "self",
+ "understand": {
+  "three": "three zones: foreground (near), middle ground (between), background (far); they are about distance, not about places on the sheet",
+  "signs": "signs of near and far: what covers is nearer; the same thing drawn smaller is farther; below eye level, farther feet stand higher on the sheet",
+  "above": "near things can also hang in from above, like a branch or an arch; a ceiling comes down toward the horizon as it gets farther",
+  "air": "in clear daytime air far things look paler and bluer with less contrast; at sunset they can be reddish, in fog only pale",
+  "focus": "the main thing can be in any of the three zones; what makes it stand out is contrast, size, an empty space or lines that lead there",
+  "jobs": "the near zone can lead in, frame or hide; the far zone can tell where and when; none of this is a duty, and some pictures have only one or two zones",
+  "detail": "much detail in all three zones makes them compete; decide where it is needed"
+ },
+ "can": {
+  "zone": {
+   "claim": "recognize",
+   "does": "tells the zone from the signs"
+  },
+  "order": {
+   "claim": "explain",
+   "does": "puts things in order of distance and explains choices"
+  },
+  "stage": {
+   "claim": "produce",
+   "does": "builds a paper stage with three layers"
+  },
+  "shift": {
+   "claim": "transfer",
+   "does": "moves the main thing to another zone and compares"
+  }
+ },
+ "errors": {
+  "low-means-near": {
+   "looks": "goes by the place on the sheet alone",
+   "suggests": "most near things do stand low",
+   "next": "does it stand on the ground, or does it hang?"
+  },
+  "large-means-near": {
+   "looks": "goes by size alone",
+   "suggests": "near things look large",
+   "next": "how large is it in truth?"
+  },
+  "focus-has-a-place": {
+   "looks": "believes that the main thing belongs in one zone",
+   "suggests": "books often show it in the middle",
+   "next": "where is the strongest contrast?"
+  },
+  "always-blue": {
+   "looks": "expects far things to be blue at any time",
+   "suggests": "mountains often look blue",
+   "next": "what is the air like: clear, foggy, evening?"
+  },
+  "order-mixed-up": {
+   "looks": "mixes up what covers and what is covered",
+   "suggests": "several signs come at once",
+   "next": "who takes a piece away from whom?"
+  },
+  "zone-as-f": {
+   "looks": "takes something for near that is farther away",
+   "suggests": "it is large, or low on the sheet",
+   "next": "does anything lie in front of it?"
+  },
+  "zone-as-m": {
+   "looks": "puts something in the middle that is nearest or farthest",
+   "suggests": "it is the main thing, or stands in the center",
+   "next": "is there something in front of it and something behind it?"
+  },
+  "zone-as-b": {
+   "looks": "takes something for far that is near or in between",
+   "suggests": "it is small, or high on the sheet",
+   "next": "does it cover anything?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-zone",
+   "can": "zone",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "zone",
+    "groups": {
+     "f": "foreground: near",
+     "m": "middle ground: between",
+     "b": "background: far"
+    },
+    "items": [
+     {
+      "t": "Leaves hang in from the top edge and cover a part of the castle. The leaves?",
+      "g": "f",
+      "e": {
+       "m": "zone-as-m",
+       "b": "zone-as-b"
+      }
+     },
+     {
+      "t": "You look through a fence at a cow and a barn. The fence?",
+      "g": "f",
+      "e": {
+       "m": "zone-as-m",
+       "b": "zone-as-b"
+      }
+     },
+     {
+      "t": "A hand holds a postcard in front of a lake. The hand?",
+      "g": "f",
+      "e": {
+       "m": "zone-as-m",
+       "b": "zone-as-b"
+      }
+     },
+     {
+      "t": "Through a dark arch you see a yard and a tower. The arch?",
+      "g": "f",
+      "e": {
+       "m": "zone-as-m",
+       "b": "zone-as-b"
+      }
+     },
+     {
+      "t": "A blurred shoulder at the edge; behind it two people talk by a door. The shoulder?",
+      "g": "f",
+      "e": {
+       "m": "zone-as-m",
+       "b": "zone-as-b"
+      }
+     },
+     {
+      "t": "A snail on a leaf, larger than the house behind it. The snail?",
+      "g": "f",
+      "e": {
+       "m": "zone-as-m",
+       "b": "zone-as-b"
+      }
+     },
+     {
+      "t": "High on the sheet, a kite string runs across trees and clouds. The string?",
+      "g": "f",
+      "e": {
+       "m": "zone-as-m",
+       "b": "zone-as-b"
+      }
+     },
+     {
+      "t": "Your own bicycle bell, then the road, then a bridge. The bell?",
+      "g": "f",
+      "e": {
+       "m": "zone-as-m",
+       "b": "zone-as-b"
+      }
+     },
+     {
+      "t": "A cat on the window sill hides the lower half of the street. The cat?",
+      "g": "f",
+      "e": {
+       "m": "zone-as-m",
+       "b": "zone-as-b"
+      }
+     },
+     {
+      "t": "The lamp on the ceiling just above you covers a bit of the stage. The lamp?",
+      "g": "f",
+      "e": {
+       "m": "zone-as-m",
+       "b": "zone-as-b"
+      }
+     },
+     {
+      "t": "A tiny ant on the glass, and through it you see a garden and a hill. The ant?",
+      "g": "f",
+      "e": {
+       "m": "zone-as-m",
+       "b": "zone-as-b"
+      }
+     },
+     {
+      "t": "Reeds, behind them a boat, behind it the other shore. The boat?",
+      "g": "m",
+      "e": {
+       "f": "zone-as-f",
+       "b": "zone-as-b"
+      }
+     },
+     {
+      "t": "A gate hides half of a horse. The horse hides a part of the wood. The horse?",
+      "g": "m",
+      "e": {
+       "f": "zone-as-f",
+       "b": "zone-as-b"
+      }
+     },
+     {
+      "t": "A tent stands behind the campfire and in front of the cliff. The tent?",
+      "g": "m",
+      "e": {
+       "f": "zone-as-f",
+       "b": "zone-as-b"
+      }
+     },
+     {
+      "t": "The bus covers the shop; a street sign covers the bus. The bus?",
+      "g": "m",
+      "e": {
+       "f": "zone-as-f",
+       "b": "zone-as-b"
+      }
+     },
+     {
+      "t": "Rows of seats, then the band, then a painted curtain. The band?",
+      "g": "m",
+      "e": {
+       "f": "zone-as-f",
+       "b": "zone-as-b"
+      }
+     },
+     {
+      "t": "The largest thing is a crane. A wall hides its foot, and it hides the clouds. The crane?",
+      "g": "m",
+      "e": {
+       "f": "zone-as-f",
+       "b": "zone-as-b"
+      }
+     },
+     {
+      "t": "Past the flowerpots you see a well, and past the well a church. The well?",
+      "g": "m",
+      "e": {
+       "f": "zone-as-f",
+       "b": "zone-as-b"
+      }
+     },
+     {
+      "t": "The goalkeeper stands behind the striker and in front of the net. The goalkeeper?",
+      "g": "m",
+      "e": {
+       "f": "zone-as-f",
+       "b": "zone-as-b"
+      }
+     },
+     {
+      "t": "At the lower edge lies a rope; next comes a sleeping dog; then a pier. The dog?",
+      "g": "m",
+      "e": {
+       "f": "zone-as-f",
+       "b": "zone-as-b"
+      }
+     },
+     {
+      "t": "A kite flies in front of the cloud, but the branch covers its tail. The kite?",
+      "g": "m",
+      "e": {
+       "f": "zone-as-f",
+       "b": "zone-as-b"
+      }
+     },
+     {
+      "t": "From a cave you see palms, and between the palms a ship. The palms?",
+      "g": "m",
+      "e": {
+       "f": "zone-as-f",
+       "b": "zone-as-b"
+      }
+     },
+     {
+      "t": "Reeds, a boat, and the other shore, pale and thin. The shore?",
+      "g": "b",
+      "e": {
+       "f": "zone-as-f",
+       "m": "zone-as-m"
+      }
+     },
+     {
+      "t": "A huge mountain. A hut covers its foot, a goat covers the hut. The mountain?",
+      "g": "b",
+      "e": {
+       "f": "zone-as-f",
+       "m": "zone-as-m"
+      }
+     },
+     {
+      "t": "Red evening sky behind roofs and a chimney. The sky?",
+      "g": "b",
+      "e": {
+       "f": "zone-as-f",
+       "m": "zone-as-m"
+      }
+     },
+     {
+      "t": "In fog: a post, a tree, and a gray shape that both of them cover. The shape?",
+      "g": "b",
+      "e": {
+       "f": "zone-as-f",
+       "m": "zone-as-m"
+      }
+     },
+     {
+      "t": "The moon looks larger than the lantern, but a twig and a tower cross it. The moon?",
+      "g": "b",
+      "e": {
+       "f": "zone-as-f",
+       "m": "zone-as-m"
+      }
+     },
+     {
+      "t": "A wall with a clock; a table stands before it, and a vase on the table hides the clock’s 6. The wall?",
+      "g": "b",
+      "e": {
+       "f": "zone-as-f",
+       "m": "zone-as-m"
+      }
+     },
+     {
+      "t": "You look down into a valley: a rail, a roof far below, and a river under all. The river?",
+      "g": "b",
+      "e": {
+       "f": "zone-as-f",
+       "m": "zone-as-m"
+      }
+     },
+     {
+      "t": "Low on the sheet, between two boots and a bucket, a strip of far sea. The sea?",
+      "g": "b",
+      "e": {
+       "f": "zone-as-f",
+       "m": "zone-as-m"
+      }
+     },
+     {
+      "t": "Behind the dancers hangs a painted forest; the drummer sits before the dancers. The forest?",
+      "g": "b",
+      "e": {
+       "f": "zone-as-f",
+       "m": "zone-as-m"
+      }
+     },
+     {
+      "t": "A cup covers a book, the book covers the window, and in it are stars. The stars?",
+      "g": "b",
+      "e": {
+       "f": "zone-as-f",
+       "m": "zone-as-m"
+      }
+     },
+     {
+      "t": "A lighthouse, no taller than a match, covered by a sail and by a gull. The lighthouse?",
+      "g": "b",
+      "e": {
+       "f": "zone-as-f",
+       "m": "zone-as-m"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "order-and-main-thing",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "order",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A covers a part of B. C covers a part of A.",
+      "a": "C, A, B",
+      "no": {
+       "A, B, C": "order-mixed-up",
+       "B, A, C": "order-mixed-up"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Two lampposts of the same kind. One is drawn 12 cm high, one 4 cm.",
+      "a": "3 times as far",
+      "no": {
+       "8 times as far": "order-mixed-up",
+       "It is nearer.": "large-means-near"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A child is 8 cm high on the sheet, a tower 6 cm. Real sizes: 1.5 meters and 45 meters.",
+      "a": "the tower",
+      "no": {
+       "the child": "order-mixed-up",
+       "Both are equally far.": "large-means-near"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Two trees on flat ground, both below eye level. The foot of tree A is higher on the sheet than the foot of tree B.",
+      "a": "A",
+      "no": {
+       "B": "order-mixed-up",
+       "It cannot be told from this.": "low-means-near"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Two lamps on the ceiling of a long hall, above your eyes. Lamp A is higher on the sheet than lamp B.",
+      "a": "A",
+      "no": {
+       "B": "low-means-near",
+       "It cannot be told from this.": "low-means-near"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“The foreground is the bottom of the picture.”",
+      "a": "a branch that hangs in from above",
+      "no": {
+       "a path that begins at the lower edge": "low-means-near",
+       "a stone that lies near your feet": "low-means-near"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A painting of a tiny sailboat far out on an empty sea.",
+      "a": "in the background",
+      "no": {
+       "in the middle ground, as always": "focus-has-a-place",
+       "in none, for it is too small": "large-means-near"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A giant beetle in front, a pale field and a pale hill behind it.",
+      "a": "to the front",
+      "no": {
+       "to the middle, as in each picture": "focus-has-a-place",
+       "to the hill, as it is farthest": "focus-has-a-place"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“The main thing always belongs in the middle ground.”",
+      "a": "It is often there, but any zone will do.",
+      "no": {
+       "It always belongs in the foreground.": "focus-has-a-place",
+       "It must have the same size as the rest.": "large-means-near"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Noon, clear air. Three ridges: dark green, gray-green, pale blue.",
+      "a": "dark green, gray-green, pale blue",
+      "no": {
+       "pale blue, gray-green, dark green": "order-mixed-up",
+       "gray-green, dark green, pale blue": "order-mixed-up"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Evening, the sun is low and red.",
+      "a": "a reddish one",
+      "no": {
+       "blue, for far is always blue": "always-blue",
+       "their near color, only darker": "always-blue"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Thick gray fog.",
+      "a": "paler, with a softer edge",
+      "no": {
+       "bluer and with sharper leaves": "always-blue",
+       "darker than the first two": "order-mixed-up"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "All three zones are full of fine detail: grass, crowd, windows. You want the crowd to be seen first.",
+      "a": "calm the grass and the windows",
+      "no": {
+       "draw the crowd’s faces even finer": "focus-has-a-place",
+       "make all three zones equally large": "focus-has-a-place"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A dark arch in front, a bright yard behind it with one figure.",
+      "a": "It frames the figure.",
+      "no": {
+       "It is the main thing, as it is near.": "large-means-near",
+       "It shows how far away the horizon is.": "order-mixed-up"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Tall grass in front covers half of the lion.",
+      "a": "You are hiding in it, or close to it.",
+      "no": {
+       "You are looking down from a plane.": "order-mixed-up",
+       "You stand behind the lion.": "order-mixed-up"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A picture with only a face on a plain ground.",
+      "a": "It works with one or two.",
+      "no": {
+       "It needs all three to be finished.": "focus-has-a-place",
+       "It has three, but two are invisible.": "order-mixed-up"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A path starts at the lower edge, bends past a well and ends at a hut far off.",
+      "a": "It leads from zone to zone.",
+      "no": {
+       "It hides the well from view.": "order-mixed-up",
+       "It shows how old the hut is.": "focus-has-a-place"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In a sketch the near fence runs behind the far cow.",
+      "a": "the lines where fence and cow cross",
+      "no": {
+       "the size of the hill at the back": "large-means-near",
+       "the blue of the far sky": "always-blue"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A far tree is drawn as large as the near one, and it stands on the same line. The scene looks flat.",
+      "a": "smaller, and its foot higher up",
+      "no": {
+       "smaller, and its foot lower down": "low-means-near",
+       "larger, and its foot higher up": "large-means-near"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Paper stage: the front layer is a solid sheet as large as the frame.",
+      "a": "Nobody can see the other layers.",
+      "no": {
+       "It has to be the palest layer.": "always-blue",
+       "It must hang from above only.": "low-means-near"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You move your head to the left in front of a paper stage.",
+      "a": "the front one",
+      "no": {
+       "the middle one": "order-mixed-up",
+       "all of them equally": "order-mixed-up"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "In a jump-and-run game, clouds move by 1 step, hills by 3, bushes by 9.",
+      "a": "the bushes",
+      "no": {
+       "the hills": "order-mixed-up",
+       "the clouds": "order-mixed-up"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Picture 1: the storm is huge, the farm tiny. Picture 2: the farm is large, the storm a dark strip far off.",
+      "a": "It changes which one is the main thing.",
+      "no": {
+       "It shows that picture 2 was painted later.": "order-mixed-up",
+       "It makes picture 1 wrong, for farms are large.": "large-means-near"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A comic panel: speech in front, two friends behind it, a town far off. The town has as many lines as the friends.",
+      "a": "fewer lines in the town",
+      "no": {
+       "more lines in the town": "focus-has-a-place",
+       "a town as large as the friends": "large-means-near"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You look up at a tall tree from its foot.",
+      "a": "the top",
+      "no": {
+       "the roots": "low-means-near",
+       "the middle": "order-mixed-up"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You have a photo of a meadow without anything near. It looks far away and calm.",
+      "a": "It would bring you into the meadow.",
+      "no": {
+       "It would make the meadow greener.": "always-blue",
+       "It would push the horizon higher.": "order-mixed-up"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Cup: covers the book. Book: covers the lamp. Lamp: covers nothing.",
+      "a": "the book",
+      "no": {
+       "the cup": "order-mixed-up",
+       "the lamp": "large-means-near"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A stage has 3 rows of 2 meters each. The hero is to be seen by all, but a tree stands in row 1.",
+      "a": "move the hero out from behind the tree",
+      "no": {
+       "put the hero behind the tree in row 3": "order-mixed-up",
+       "paint the tree a pale blue": "always-blue"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Real sizes: car 1.5 meters high, house 9 meters. On the sheet both are 3 cm high.",
+      "a": "6 times as far",
+      "no": {
+       "3 times as far": "order-mixed-up",
+       "equally far": "large-means-near"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Night. A lit window far away, everything near is black.",
+      "a": "the far one: it is the only light",
+      "no": {
+       "the near one: near things always win": "focus-has-a-place",
+       "the middle one: it is the center": "focus-has-a-place"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-stage-in-three-layers",
+   "can": "stage",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "under water"
+     },
+     {
+      "x": "a railway station"
+     },
+     {
+      "x": "a wood at night"
+     },
+     {
+      "x": "a street market"
+     }
+    ]
+   },
+   "materials": "a shoebox without its lid, paper, pencil, colored pencils, blunt scissors, tape or a glue stick",
+   "setup": "place: {x}",
+   "ask": "lay the box on its long side; the bottom of the box is now the back wall: draw the far zone on it | cut out the middle zone with a strip to fold at its foot, and tape it halfway | cut out the near zone and tape it at the front; let something hang from above, too | look in from the front with one eye | what is hidden? push the layers until you see enough of each | move your head from side to side: which layer slides most? | make one zone quieter: which one, and why?",
+   "watch": [
+    {
+     "see": "the front layer hides everything",
+     "means": "it has no gap",
+     "next": "Cut out a gate, or push it to one side."
+    },
+    {
+     "see": "it looks flat",
+     "means": "the layers are alike in size or tone",
+     "next": "Make the far things smaller and paler."
+    },
+    {
+     "see": "the middle zone falls over",
+     "means": "the fold is too narrow",
+     "next": "Fold two centimeters, and tape both corners."
+    }
+   ],
+   "safety": "scissors: cut at a table, away from your fingers"
+  },
+  {
+   "id": "move-the-main-thing",
+   "can": "shift",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a dog that waits",
+      "b": "a door, a street"
+     },
+     {
+      "a": "a red balloon",
+      "b": "a playground, a row of houses"
+     },
+     {
+      "a": "a letter",
+      "b": "a table, a window with a view"
+     },
+     {
+      "a": "a small robot",
+      "b": "a scrapyard, a tower"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "main thing: {a}; the rest: {b}",
+   "ask": "draw three frames as large as a playing card | frame 1: the main thing in the near zone; the rest behind it | frame 2: in the middle ground; something near leads to it or frames it | frame 3: far away, small; make sure that it is still found first | how did you do that in frame 3: contrast, empty space, lines? | write under each what the picture tells now: “It is close to me”, “I am watching”, “It is lonely”, or your own words | choose one, and say why",
+   "watch": [
+    {
+     "see": "in frame 3 nobody finds it",
+     "means": "too much else speaks",
+     "next": "Empty the space around it."
+    },
+    {
+     "see": "all three tell the same",
+     "means": "only the size has changed",
+     "next": "Change what lies in front of it."
+    },
+    {
+     "see": "frame 1 has no depth",
+     "means": "the rest is missing or just as large",
+     "next": "Draw one thing behind it, half covered."
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  }
+ ],
+ "left_out": {
+  "one single sign of depth after another": "depth-perception-on-flat-surfaces",
+  "lines that run to one point": "linear-perspective-renaissance",
+  "the four plans in tones": "compositional-blocking-and-thumbnails"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Aerial_perspective (opened: contrast falls with distance; color shifts toward that of the air, mostly blue by day, reddish near sunset)",
+  "sizes and distances by arithmetic"
+ ],
+ "lines": {
+  "zone": "In which zone does the thing that is asked for lie?",
+  "zone.f": "Nothing that is named lies nearer. It covers other things or could be touched.",
+  "zone.m": "Something named lies nearer, and something named lies farther away.",
+  "zone.b": "All else that is named lies in front of it.",
+  "order.i1": "What is the order from near to far?",
+  "order.i1.why": "What covers lies nearer. C lies before A, and A before B.",
+  "order.i2": "How much farther away is the small one?",
+  "order.i2.why": "A third as large on the sheet means three times as far.",
+  "order.i3": "Which one is farther away?",
+  "order.i3.why": "It is 30 times as tall in truth and yet smaller on the sheet. So it must be far away.",
+  "order.i4": "Which one is farther away?",
+  "order.i4.why": "On the ground, farther means higher, up toward the horizon.",
+  "order.i5": "Which one is nearer to you?",
+  "order.i5.why": "A ceiling comes down toward the horizon as it goes away. Here high means near.",
+  "order.i6": "Which example shows that this is not always so?",
+  "order.i6.why": "The branch is near and yet at the top. The zones are about distance.",
+  "order.i7": "In which zone is the main thing?",
+  "order.i7.why": "It is the only thing on a wide empty surface. That is why the eye goes there.",
+  "order.i8": "Where does the maker want you to look?",
+  "order.i8.why": "It has size and contrast. The two pale zones keep quiet.",
+  "order.i9": "What is a better sentence?",
+  "order.i9.why": "Portraits have it in front, and a far sail can carry a whole picture.",
+  "order.i10": "Which order from near to far fits best?",
+  "order.i10.why": "The more air lies between, the paler and bluer a dark hill looks by day.",
+  "order.i11": "What color can far hills take on?",
+  "order.i11.why": "Far things take on the color of the air in between. That can change with the hour.",
+  "order.i12": "How do you show that the third tree is farther than the first?",
+  "order.i12.why": "Fog swallows contrast. Blue is not needed here.",
+  "order.i13": "What do you change?",
+  "order.i13.why": "Where all speak, nobody is heard. Take detail away where it is not needed.",
+  "order.i14": "What does the arch do here?",
+  "order.i14.why": "Dark edges around a bright spot send the eye inside.",
+  "order.i15": "What does the grass tell you about your place?",
+  "order.i15.why": "What is near tells where the viewer is. Here it makes the scene tense.",
+  "order.i16": "How many of the three zones does it need?",
+  "order.i16.why": "Three zones are a tool for depth. Not each picture wants depth.",
+  "order.i17": "What does the path do for the eye?",
+  "order.i17.why": "Such lines join the three zones. The path gets narrower, as it goes away.",
+  "order.i18": "What do you mend?",
+  "order.i18.why": "The fence is nearer, so it must cover the cow.",
+  "order.i19": "Which two changes show depth?",
+  "order.i19.why": "On the ground, things shrink and climb toward the horizon as they get farther away.",
+  "order.i20": "What is wrong with this?",
+  "order.i20.why": "The front layer needs a gap: a gate, a bush at the side, or a branch above.",
+  "order.i21": "Which layer slides most, compared with the back wall?",
+  "order.i21.why": "Near things shift more. Look out of a train: the bushes rush, the hills hardly move.",
+  "order.i22": "Which one looks nearest?",
+  "order.i22.why": "The nearer, the faster it goes past. That is how a flat screen gets depth.",
+  "order.i23": "What does the change of zones do?",
+  "order.i23.why": "Same things, two stories: “How small we are”, and “Something is coming”.",
+  "order.i24": "What makes the friends easier to find?",
+  "order.i24.why": "A quiet background lets the figures stand out.",
+  "order.i25": "Which part of the tree lies farthest away from your eye?",
+  "order.i25.why": "Here the depth goes upward. The top looks small and narrow, though it is high on the sheet.",
+  "order.i26": "What would a large blade of grass at the edge do?",
+  "order.i26.why": "Something near tells you where you stand. If you want it calm, leave it out.",
+  "order.i27": "Which one lies in the middle ground?",
+  "order.i27.why": "One lies before it, one behind it. On a table, too, there are three zones.",
+  "order.i28": "What can the maker do?",
+  "order.i28.why": "Near things hide. Move the hero or the tree, until the way to the eye is free.",
+  "order.i29": "How much farther away is the house?",
+  "order.i29.why": "It is 6 times as high and looks the same, so it is 6 times as far away.",
+  "order.i30": "Which zone wins the eye, and why?",
+  "order.i30.why": "Contrast decides here, and not nearness."
+ }
+}

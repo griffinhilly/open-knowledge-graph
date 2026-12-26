@@ -1,0 +1,1266 @@
+{
+ "topic": "healthcare-savings-accounts",
+ "learner": "self",
+ "understand": {
+  "idea": "US: some people may put money for care aside before income tax is taken; that makes care cheaper by the tax saved",
+  "hsa": "HSA: belongs to the person, stays after a change of job, what is left goes on to the next year; one needs a health plan that is allowed for it, and nobody may claim one as a dependent (IRS)",
+  "fsa": "FSA: comes through an employer; most of what is not used in time is lost, though some plans give a short extra time or let a limited sum go on (healthcare.gov)",
+  "allowed": "both are for care: doctor, medicine, glasses, teeth; money taken from an HSA for something else is taxed, and before 65 there is 20% extra (IRS)",
+  "plan": "which plans go with an HSA changes: since January 2026 bronze and catastrophic plans count as well (IRS)",
+  "limits": "yearly limits: HSA 4,400 dollars for one person and 8,750 for a family in 2026 (IRS)",
+  "fair": "the saving is larger for people who pay more tax, and none for those who have nothing left to put in; without insurance a clinic with sliding fees can help"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells whether a rule belongs to the one, the other, both or neither"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out the tax saved, what is lost and what stays"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds the slip in what is said about these accounts"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "plans a year for an invented family"
+  }
+ },
+ "errors": {
+  "takes-all-as-saved": {
+   "looks": "takes the whole sum for the saving",
+   "suggests": "it goes in before tax",
+   "next": "which part of it would have been tax?"
+  },
+  "gives-the-rest": {
+   "looks": "gives the part that is not tax",
+   "suggests": "the two parts add up",
+   "next": "which part is saved?"
+  },
+  "gives-the-leftover": {
+   "looks": "gives all that is left",
+   "suggests": "half of the way",
+   "next": "which part of it may stay?"
+  },
+  "gives-what-stays": {
+   "looks": "gives what may stay",
+   "suggests": "the other side of the sum",
+   "next": "how much is lost?"
+  },
+  "gives-what-was-used": {
+   "looks": "gives what was spent",
+   "suggests": "it is the first step",
+   "next": "what is left?"
+  },
+  "forgets-the-start": {
+   "looks": "leaves out the old balance",
+   "suggests": "this year’s money is on one’s mind",
+   "next": "what was in it before?"
+  },
+  "forgets-the-spending": {
+   "looks": "leaves out what was spent",
+   "suggests": "what goes in is easy to see",
+   "next": "what went out?"
+  },
+  "starts-from-zero": {
+   "looks": "takes the account for empty at the new year",
+   "suggests": "that is how the other kind works",
+   "next": "does this one keep its money?"
+  },
+  "mixes-the-two": {
+   "looks": "takes the one account for the other",
+   "suggests": "the names differ by a letter",
+   "next": "whose account is it, and what happens at the end of the year?"
+  },
+  "any-spending": {
+   "looks": "thinks that the money may buy anything",
+   "suggests": "it is one’s own money",
+   "next": "what was the tax rule made for?"
+  },
+  "for-everybody": {
+   "looks": "thinks that everybody can have one",
+   "suggests": "ads sound like that",
+   "next": "which condition is missing here?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by the sound of it",
+   "next": "read the scene again: what follows from it?"
+  },
+  "whichaccounthasthisrule-as-h": {
+   "looks": "puts something else under “the HSA only”",
+   "suggests": "the two names differ by a letter only",
+   "next": "does it stay when the job or the year ends?"
+  },
+  "whichaccounthasthisrule-as-f": {
+   "looks": "puts something else under “the FSA only”",
+   "suggests": "the two names differ by a letter only",
+   "next": "is it tied to a job and to a year?"
+  },
+  "whichaccounthasthisrule-as-b": {
+   "looks": "puts something else under “both of them”",
+   "suggests": "may have seen that it fits one and stopped there",
+   "next": "would it be wrong for the other one?"
+  },
+  "whichaccounthasthisrule-as-n": {
+   "looks": "puts something else under “neither of them”",
+   "suggests": "may think that a rule that sounds odd cannot be real",
+   "next": "could it be true for one of the two?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-account-has-this-rule",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "whichaccounthasthisrule",
+    "groups": {
+     "h": "the HSA only",
+     "f": "the FSA only",
+     "b": "both of them",
+     "n": "neither of them"
+    },
+    "items": [
+     {
+      "t": "What is left on December 31 is still there in ten years",
+      "g": "h",
+      "e": {
+       "f": "whichaccounthasthisrule-as-f",
+       "b": "whichaccounthasthisrule-as-b",
+       "n": "whichaccounthasthisrule-as-n"
+      }
+     },
+     {
+      "t": "The account moves along when its owner changes jobs",
+      "g": "h",
+      "e": {
+       "f": "whichaccounthasthisrule-as-f",
+       "b": "whichaccounthasthisrule-as-b",
+       "n": "whichaccounthasthisrule-as-n"
+      }
+     },
+     {
+      "t": "Only with a health plan that is allowed for it",
+      "g": "h",
+      "e": {
+       "f": "whichaccounthasthisrule-as-f",
+       "b": "whichaccounthasthisrule-as-b",
+       "n": "whichaccounthasthisrule-as-n"
+      }
+     },
+     {
+      "t": "Somebody who is claimed as a dependent cannot have one",
+      "g": "h",
+      "e": {
+       "f": "whichaccounthasthisrule-as-f",
+       "b": "whichaccounthasthisrule-as-b",
+       "n": "whichaccounthasthisrule-as-n"
+      }
+     },
+     {
+      "t": "After 65 it may pay for other things with only income tax due",
+      "g": "h",
+      "e": {
+       "f": "whichaccounthasthisrule-as-f",
+       "b": "whichaccounthasthisrule-as-b",
+       "n": "whichaccounthasthisrule-as-n"
+      }
+     },
+     {
+      "t": "Its owner can open one at a bank, with no employer at all",
+      "g": "h",
+      "e": {
+       "f": "whichaccounthasthisrule-as-f",
+       "b": "whichaccounthasthisrule-as-b",
+       "n": "whichaccounthasthisrule-as-n"
+      }
+     },
+     {
+      "t": "Up to 4,400 dollars for one person in 2026",
+      "g": "h",
+      "e": {
+       "f": "whichaccounthasthisrule-as-f",
+       "b": "whichaccounthasthisrule-as-b",
+       "n": "whichaccounthasthisrule-as-n"
+      }
+     },
+     {
+      "t": "Taken out for a bicycle at 30: tax and 20% extra",
+      "g": "h",
+      "e": {
+       "f": "whichaccounthasthisrule-as-f",
+       "b": "whichaccounthasthisrule-as-b",
+       "n": "whichaccounthasthisrule-as-n"
+      }
+     },
+     {
+      "t": "Much of what is left at the end is lost",
+      "g": "f",
+      "e": {
+       "h": "whichaccounthasthisrule-as-h",
+       "b": "whichaccounthasthisrule-as-b",
+       "n": "whichaccounthasthisrule-as-n"
+      }
+     },
+     {
+      "t": "Only through an employer who offers it",
+      "g": "f",
+      "e": {
+       "h": "whichaccounthasthisrule-as-h",
+       "b": "whichaccounthasthisrule-as-b",
+       "n": "whichaccounthasthisrule-as-n"
+      }
+     },
+     {
+      "t": "The whole sum of the year can be used in January already",
+      "g": "f",
+      "e": {
+       "h": "whichaccounthasthisrule-as-h",
+       "b": "whichaccounthasthisrule-as-b",
+       "n": "whichaccounthasthisrule-as-n"
+      }
+     },
+     {
+      "t": "Leave the job, and it mostly ends",
+      "g": "f",
+      "e": {
+       "h": "whichaccounthasthisrule-as-h",
+       "b": "whichaccounthasthisrule-as-b",
+       "n": "whichaccounthasthisrule-as-n"
+      }
+     },
+     {
+      "t": "Some plans give two and a half months more to use it up",
+      "g": "f",
+      "e": {
+       "h": "whichaccounthasthisrule-as-h",
+       "b": "whichaccounthasthisrule-as-b",
+       "n": "whichaccounthasthisrule-as-n"
+      }
+     },
+     {
+      "t": "A small part may go on, if the plan of the firm allows it",
+      "g": "f",
+      "e": {
+       "h": "whichaccounthasthisrule-as-h",
+       "b": "whichaccounthasthisrule-as-b",
+       "n": "whichaccounthasthisrule-as-n"
+      }
+     },
+     {
+      "t": "Its sum is chosen before the plan year and can rarely be changed",
+      "g": "f",
+      "e": {
+       "h": "whichaccounthasthisrule-as-h",
+       "b": "whichaccounthasthisrule-as-b",
+       "n": "whichaccounthasthisrule-as-n"
+      }
+     },
+     {
+      "t": "The boss’s plan decides whether there is extra time",
+      "g": "f",
+      "e": {
+       "h": "whichaccounthasthisrule-as-h",
+       "b": "whichaccounthasthisrule-as-b",
+       "n": "whichaccounthasthisrule-as-n"
+      }
+     },
+     {
+      "t": "The money goes in before income tax is taken",
+      "g": "b",
+      "e": {
+       "h": "whichaccounthasthisrule-as-h",
+       "f": "whichaccounthasthisrule-as-f",
+       "n": "whichaccounthasthisrule-as-n"
+      }
+     },
+     {
+      "t": "It may pay for glasses",
+      "g": "b",
+      "e": {
+       "h": "whichaccounthasthisrule-as-h",
+       "f": "whichaccounthasthisrule-as-f",
+       "n": "whichaccounthasthisrule-as-n"
+      }
+     },
+     {
+      "t": "Receipts from the pharmacy should be kept",
+      "g": "b",
+      "e": {
+       "h": "whichaccounthasthisrule-as-h",
+       "f": "whichaccounthasthisrule-as-f",
+       "n": "whichaccounthasthisrule-as-n"
+      }
+     },
+     {
+      "t": "There is a limit for each year",
+      "g": "b",
+      "e": {
+       "h": "whichaccounthasthisrule-as-h",
+       "f": "whichaccounthasthisrule-as-f",
+       "n": "whichaccounthasthisrule-as-n"
+      }
+     },
+     {
+      "t": "A visit to the dentist may be paid from it",
+      "g": "b",
+      "e": {
+       "h": "whichaccounthasthisrule-as-h",
+       "f": "whichaccounthasthisrule-as-f",
+       "n": "whichaccounthasthisrule-as-n"
+      }
+     },
+     {
+      "t": "It is of no use to somebody who has no money to put in",
+      "g": "b",
+      "e": {
+       "h": "whichaccounthasthisrule-as-h",
+       "f": "whichaccounthasthisrule-as-f",
+       "n": "whichaccounthasthisrule-as-n"
+      }
+     },
+     {
+      "t": "The tax saved is larger for those with a higher rate",
+      "g": "b",
+      "e": {
+       "h": "whichaccounthasthisrule-as-h",
+       "f": "whichaccounthasthisrule-as-f",
+       "n": "whichaccounthasthisrule-as-n"
+      }
+     },
+     {
+      "t": "It is not a health insurance",
+      "g": "b",
+      "e": {
+       "h": "whichaccounthasthisrule-as-h",
+       "f": "whichaccounthasthisrule-as-f",
+       "n": "whichaccounthasthisrule-as-n"
+      }
+     },
+     {
+      "t": "The government fills it up for everybody",
+      "g": "n",
+      "e": {
+       "h": "whichaccounthasthisrule-as-h",
+       "f": "whichaccounthasthisrule-as-f",
+       "b": "whichaccounthasthisrule-as-b"
+      }
+     },
+     {
+      "t": "Hospital bills vanish once one has it",
+      "g": "n",
+      "e": {
+       "h": "whichaccounthasthisrule-as-h",
+       "f": "whichaccounthasthisrule-as-f",
+       "b": "whichaccounthasthisrule-as-b"
+      }
+     },
+     {
+      "t": "Each child in the country gets one at birth",
+      "g": "n",
+      "e": {
+       "h": "whichaccounthasthisrule-as-h",
+       "f": "whichaccounthasthisrule-as-f",
+       "b": "whichaccounthasthisrule-as-b"
+      }
+     },
+     {
+      "t": "It pays for vacations free of tax",
+      "g": "n",
+      "e": {
+       "h": "whichaccounthasthisrule-as-h",
+       "f": "whichaccounthasthisrule-as-f",
+       "b": "whichaccounthasthisrule-as-b"
+      }
+     },
+     {
+      "t": "Whoever has it needs no insurance",
+      "g": "n",
+      "e": {
+       "h": "whichaccounthasthisrule-as-h",
+       "f": "whichaccounthasthisrule-as-f",
+       "b": "whichaccounthasthisrule-as-b"
+      }
+     },
+     {
+      "t": "The money in it doubles each year",
+      "g": "n",
+      "e": {
+       "h": "whichaccounthasthisrule-as-h",
+       "f": "whichaccounthasthisrule-as-f",
+       "b": "whichaccounthasthisrule-as-b"
+      }
+     },
+     {
+      "t": "It makes all care free of charge",
+      "g": "n",
+      "e": {
+       "h": "whichaccounthasthisrule-as-h",
+       "f": "whichaccounthasthisrule-as-f",
+       "b": "whichaccounthasthisrule-as-b"
+      }
+     },
+     {
+      "t": "Without one, a doctor may not treat an emergency",
+      "g": "n",
+      "e": {
+       "h": "whichaccounthasthisrule-as-h",
+       "f": "whichaccounthasthisrule-as-f",
+       "b": "whichaccounthasthisrule-as-b"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "saved-lost-and-left",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "savedlostandleft",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Jamal puts $2,350 for care aside before tax. The tax rate would be 10%.",
+      "a": "$235",
+      "no": {
+       "$470": "does-not-fit-the-scene",
+       "$2,115": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Oren put $750 into an FSA and used $250. The plan lets up to $100 go on to the next year.",
+      "a": "$400",
+      "no": {
+       "$500": "gives-the-leftover",
+       "$650": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Leo’s HSA held $2,800 at New Year. $1,650 came in, $400 went to doctors.",
+      "a": "$4,050",
+      "no": {
+       "$4,450": "forgets-the-spending",
+       "$4,850": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Rate 12%. Sami pays $400 for the dentist with money that was never taxed.",
+      "a": "$48",
+      "no": {
+       "$400": "takes-all-as-saved",
+       "$24": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "FSA of Hana: $600 in, $375 spent on care. At most $100 may be carried over.",
+      "a": "$125",
+      "no": {
+       "$100": "gives-what-stays",
+       "$500": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "HSA: $500 from last year, $1,250 new, $175 spent on care. Rosa looks at it on December 31.",
+      "a": "$1,575",
+      "no": {
+       "$1,925": "does-not-fit-the-scene",
+       "$1,250": "starts-from-zero"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "$2,500 go into an account for care before tax is worked out. Rosa’s rate: 10%.",
+      "a": "$250",
+      "no": {
+       "$125": "does-not-fit-the-scene",
+       "$10": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The year ends. Tia spent $375 of the $2,000 in the FSA; $400 may stay.",
+      "a": "$1,225",
+      "no": {
+       "$375": "gives-what-was-used",
+       "$400": "gives-what-stays"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "In the year Viktor put in $1,050 and paid $700 for glasses and teeth. Before that, the HSA held $1,600.",
+      "a": "$1,950",
+      "no": {
+       "$900": "does-not-fit-the-scene",
+       "$1,600": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Diego puts $2,650 for care aside before tax. The tax rate would be 10%.",
+      "a": "$265",
+      "no": {
+       "$2,650": "takes-all-as-saved",
+       "$2,385": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Diego put $1,600 into an FSA and used $775. The plan lets up to $300 go on to the next year.",
+      "a": "$525",
+      "no": {
+       "$825": "gives-the-leftover",
+       "$775": "gives-what-was-used"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Wen’s HSA held $1,400 at New Year. $1,550 came in, $225 went to doctors.",
+      "a": "$2,725",
+      "no": {
+       "$3,175": "does-not-fit-the-scene",
+       "$2,950": "forgets-the-spending"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Rate 12%. Zoe pays $1,950 for the dentist with money that was never taxed.",
+      "a": "$234",
+      "no": {
+       "$468": "does-not-fit-the-scene",
+       "$12": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "FSA of Ben: $2,750 in, $1,050 spent on care. At most $500 may be carried over.",
+      "a": "$1,200",
+      "no": {
+       "$500": "gives-what-stays",
+       "$2,250": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "HSA: $2,150 from last year, $350 new, $900 spent on care. Zoe looks at it on December 31.",
+      "a": "$1,600",
+      "no": {
+       "$3,400": "does-not-fit-the-scene",
+       "$1,250": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "$750 go into an account for care before tax is worked out. Zoe’s rate: 12%.",
+      "a": "$90",
+      "no": {
+       "$12": "does-not-fit-the-scene",
+       "$45": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The year ends. Rosa spent $800 of the $2,150 in the FSA; $400 may stay.",
+      "a": "$950",
+      "no": {
+       "$475": "does-not-fit-the-scene",
+       "$400": "gives-what-stays"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In the year Kiri put in $2,800 and paid $975 for glasses and teeth. Before that, the HSA held $800.",
+      "a": "$2,625",
+      "no": {
+       "$175": "does-not-fit-the-scene",
+       "$1,825": "forgets-the-start"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Ivo puts $1,300 for care aside before tax. The tax rate would be 22%.",
+      "a": "$286",
+      "no": {
+       "$572": "does-not-fit-the-scene",
+       "$1,014": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Mina put $950 into an FSA and used $350. The plan lets up to $500 go on to the next year.",
+      "a": "$100",
+      "no": {
+       "$500": "gives-what-stays",
+       "$350": "gives-what-was-used"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Sami’s HSA held $3,000 at New Year. $1,200 came in, $2,025 went to doctors.",
+      "a": "$2,175",
+      "no": {
+       "$6,225": "does-not-fit-the-scene",
+       "$3,000": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Rate 10%. Diego pays $600 for the dentist with money that was never taxed.",
+      "a": "$60",
+      "no": {
+       "$10": "does-not-fit-the-scene",
+       "$540": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "FSA of Uma: $700 in, $275 spent on care. At most $200 may be carried over.",
+      "a": "$225",
+      "no": {
+       "$200": "gives-what-stays",
+       "$500": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "HSA: $800 from last year, $1,900 new, $925 spent on care. Wen looks at it on December 31.",
+      "a": "$1,775",
+      "no": {
+       "$125": "does-not-fit-the-scene",
+       "$2,700": "forgets-the-spending"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "$2,850 go into an account for care before tax is worked out. Sami’s rate: 30%.",
+      "a": "$855",
+      "no": {
+       "$30": "does-not-fit-the-scene",
+       "$427.50": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The year ends. Uma spent $700 of the $1,100 in the FSA; $100 may stay.",
+      "a": "$300",
+      "no": {
+       "$150": "does-not-fit-the-scene",
+       "$100": "gives-what-stays"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "In the year Sami put in $1,300 and paid $1,025 for glasses and teeth. Before that, the HSA held $2,800.",
+      "a": "$3,075",
+      "no": {
+       "$275": "forgets-the-start",
+       "$1,300": "starts-from-zero"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Uma puts $450 for care aside before tax. The tax rate would be 30%.",
+      "a": "$135",
+      "no": {
+       "$270": "does-not-fit-the-scene",
+       "$315": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Diego put $1,400 into an FSA and used $600. The plan lets up to $300 go on to the next year.",
+      "a": "$500",
+      "no": {
+       "$1,100": "does-not-fit-the-scene",
+       "$600": "gives-what-was-used"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Zoe’s HSA held $1,950 at New Year. $2,100 came in, $925 went to doctors.",
+      "a": "$3,125",
+      "no": {
+       "$4,050": "forgets-the-spending",
+       "$4,975": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Rate 20%. Chloe pays $550 for the dentist with money that was never taxed.",
+      "a": "$110",
+      "no": {
+       "$55": "does-not-fit-the-scene",
+       "$550": "takes-all-as-saved"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "FSA of Viktor: $2,950 in, $225 spent on care. At most $500 may be carried over.",
+      "a": "$2,225",
+      "no": {
+       "$500": "gives-what-stays",
+       "$2,725": "gives-the-leftover"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "HSA: $2,950 from last year, $2,150 new, $1,325 spent on care. Priya looks at it on December 31.",
+      "a": "$3,775",
+      "no": {
+       "$6,425": "does-not-fit-the-scene",
+       "$2,950": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "$250 go into an account for care before tax is worked out. Goran’s rate: 25%.",
+      "a": "$62.50",
+      "no": {
+       "$31.25": "does-not-fit-the-scene",
+       "$25": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "The year ends. Rosa spent $1,250 of the $1,800 in the FSA; $100 may stay.",
+      "a": "$450",
+      "no": {
+       "$225": "does-not-fit-the-scene",
+       "$100": "gives-what-stays"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "In the year Diego put in $2,950 and paid $2,075 for glasses and teeth. Before that, the HSA held $1,300.",
+      "a": "$2,175",
+      "no": {
+       "$875": "forgets-the-start",
+       "$1,300": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-can-the-account-do",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatcantheaccountdo",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“I have an HSA now, so I need no health insurance.” A broken leg costs 9,000. He has 700 in it.",
+      "a": "8,300",
+      "no": {
+       "9,700": "does-not-fit-the-scene",
+       "nothing": "for-everybody"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Lia finds 260 dollars in her FSA on December 20. The plan has no extra time and no carry-over.",
+      "a": "what care she needs anyway",
+      "no": {
+       "whether it will grow by spring": "mixes-the-two",
+       "whether it can buy skates": "any-spending"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Before tax means that I get the money for free.” Rate 20%, 500 dollars put in.",
+      "a": "100 dollars",
+      "no": {
+       "500 dollars": "takes-all-as-saved",
+       "400 dollars": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A mother puts nothing in, for nothing is left after rent.",
+      "a": "The account does not help her now.",
+      "no": {
+       "She does not care about health.": "does-not-fit-the-scene",
+       "She has to put in a little by law.": "for-everybody"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Bo changes jobs. He has 1,200 in an HSA.",
+      "a": "It stays his.",
+      "no": {
+       "It goes back to the old firm.": "mixes-the-two",
+       "It is lost at New Year.": "mixes-the-two"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Kim changes jobs in May. There are 300 left in the FSA.",
+      "a": "until when bills can still be sent in",
+      "no": {
+       "how the 300 can go into the new car": "any-spending",
+       "nothing, since it moves along": "mixes-the-two"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "At 30, Ravi takes 1,000 out of the HSA for a trip. His rate is 12%.",
+      "a": "320 dollars",
+      "no": {
+       "120 dollars": "any-spending",
+       "nothing at all": "any-spending"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“An HSA goes with any health plan.”",
+      "a": "The plan has to be one that is allowed.",
+      "no": {
+       "It goes only with no plan.": "does-not-fit-the-scene",
+       "It goes only with plans for the old.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A 15-year-old wants her own HSA. Her parents claim her as a dependent.",
+      "a": "She cannot have one.",
+      "no": {
+       "She may have a half one.": "does-not-fit-the-scene",
+       "She must have one.": "for-everybody"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Two people pay 1,000 for the dentist from such an account. Rate of Ana 10%, of Tim 30%.",
+      "a": "Tim",
+      "no": {
+       "Ana": "does-not-fit-the-scene",
+       "both the same": "takes-all-as-saved"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Somebody says: “That is unfair to Ana.” Somebody else: “It is the same rule for both.”",
+      "a": "how much each one saves",
+      "no": {
+       "who is right about fairness": "does-not-fit-the-scene",
+       "who has better teeth": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Noor put 2,000 into the FSA “to be safe” and needs only 300 of it.",
+      "a": "putting in much more than is needed",
+      "no": {
+       "going to the doctor": "does-not-fit-the-scene",
+       "keeping the receipts": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A pharmacy sells bandages, pain pills and candy.",
+      "a": "the candy",
+      "no": {
+       "the pain pills": "does-not-fit-the-scene",
+       "all three": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“My HSA is full of old money from three years ago. Is it still good?”",
+      "a": "Yes, it does not run out.",
+      "no": {
+       "No, it ended after a year.": "starts-from-zero",
+       "Only a small part of it.": "mixes-the-two"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The plan with the lower price has a first part of 3,000 to be paid by oneself. With it comes the right to an HSA.",
+      "a": "the price of the whole year",
+      "no": {
+       "only the monthly price": "does-not-fit-the-scene",
+       "only the tax saved": "takes-all-as-saved"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A shop on the web says: “Everything here is FSA-approved!”",
+      "a": "the rules and the plan",
+      "no": {
+       "the shop": "any-spending",
+       "the postman": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Sam lost all receipts. The tax office asks what the HSA money was for.",
+      "a": "proof that it was for care",
+      "no": {
+       "the number of the shop": "does-not-fit-the-scene",
+       "the right to be ill": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A child in the family breaks a tooth. The father has an HSA.",
+      "a": "yes",
+      "no": {
+       "no, only for himself": "mixes-the-two",
+       "only after the child is 18": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“FSA money can be used from the first day.” Uma chose 1,200 for the year; it is January, and 100 are paid in. A bill of 900 comes.",
+      "a": "all 900",
+      "no": {
+       "100 at most": "mixes-the-two",
+       "75, a twelfth of it": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "An HSA with only 100 in it so far. A bill of 900 comes in January.",
+      "a": "only the 100",
+      "no": {
+       "all 900": "mixes-the-two",
+       "nothing before December": "mixes-the-two"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "An aunt has no insurance at all and an infected finger. “I have no such account, so I cannot go.”",
+      "a": "She can go all the same.",
+      "no": {
+       "She has to open one first.": "for-everybody",
+       "She must wait for New Year.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“20% extra” for spending on other things. Mrs. Oh is 67.",
+      "a": "not any more",
+      "no": {
+       "yes, twice": "does-not-fit-the-scene",
+       "yes, for ever": "any-spending"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A page says: “Put in the full amount, that is always the best use of your money.” The Paz family has a card debt with 25% interest.",
+      "a": "what else this family has to pay",
+      "no": {
+       "how one spells HSA": "does-not-fit-the-scene",
+       "that the limit is a duty": "for-everybody"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The limit is 4,400 for one person in 2026.",
+      "a": "One may put in less, but not more.",
+      "no": {
+       "One must put in exactly this.": "for-everybody",
+       "One gets this from the state.": "for-everybody"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Leo reads the limit on a page from 2019.",
+      "a": "It changes each year.",
+      "no": {
+       "Limits did not exist then.": "does-not-fit-the-scene",
+       "Nothing, a rule is a rule.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“If I put 600 in before tax, 600 are missing from my pay.” Rate 20%.",
+      "a": "480",
+      "no": {
+       "600": "takes-all-as-saved",
+       "720": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two accounts, one name wrong: “My FSA has grown for eight years.”",
+      "a": "an HSA",
+      "no": {
+       "an FSA": "mixes-the-two",
+       "an insurance": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "An employer adds 500 to each worker’s HSA.",
+      "a": "the worker’s",
+      "no": {
+       "the firm’s, for one year": "mixes-the-two",
+       "the doctor’s": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“I pay for my glasses with the account and also claim them as a deduction.”",
+      "a": "One cost cannot save tax twice.",
+      "no": {
+       "Glasses are not care.": "does-not-fit-the-scene",
+       "A deduction must come first.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A cousin in another country asks what an HSA is.",
+      "a": "It is a US rule.",
+      "no": {
+       "Everybody has one.": "for-everybody",
+       "It is a kind of hospital.": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-year-of-care",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper, pencil, a calculator",
+   "setup": "an invented family thinks about the next year: {p}",
+   "ask": "write what care will surely cost, and what may come as a surprise | choose a sum to put aside before tax; say why not more and why not less | work out the tax saved at the rate of this family | let the year pass: {y} | compare: {k} | do it once more as if it were the other kind of account: what is lost, what stays? | write a sentence about what this family can do if nothing is left to put aside",
+   "watch": [
+    {
+     "see": "the sum put aside is taken for the saving",
+     "means": "only the tax is saved",
+     "next": "take the rate’s share"
+    },
+    {
+     "see": "everything is left in the FSA for next year",
+     "means": "most plans allow only a small part",
+     "next": "look at the rule on the card"
+    },
+    {
+     "see": "you put in as much as is allowed",
+     "means": "the family may need it for rent",
+     "next": "what is left after food and rent?"
+    },
+    {
+     "see": "care was left out to save money",
+     "means": "that is the wrong place to save",
+     "next": "who could help with the price?"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home | whoever is ill or hurt goes to a doctor first; money comes later | in an emergency call 911 (US)",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "the Ardens, FSA, rate 10%: glasses 200, teeth 150",
+      "y": "they put in 400 and spent 350; up to 100 may go on",
+      "k": "saved 40; 50 are left and may all go on"
+     },
+     {
+      "p": "Milo, HSA, rate 12%: pills 25 a month",
+      "y": "he put in 600, spent 300 on pills and 90 on a doctor",
+      "k": "saved 72; 210 go on"
+     },
+     {
+      "p": "the Okoros, FSA, rate 22%: braces 1,000",
+      "y": "they put in 1,500 and spent 1,000; nothing may go on",
+      "k": "saved 330 of tax; 500 are lost"
+     },
+     {
+      "p": "Jun, HSA, 800 in it from before, rate 12%: nothing planned",
+      "y": "she put in 500; a tooth cost 700",
+      "k": "saved 60; 800 plus 500 is 1,300; 600 go on"
+     },
+     {
+      "p": "the Peraltas, FSA, rate 10%: medicine 40 a month",
+      "y": "they put in 700; the medicine got cheaper in July: 20 a month; up to 200 may go on",
+      "k": "saved 70; spent 360; 340 are left, 200 go on, 140 are lost"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "which plan or account to choose": "no advice",
+  "deductible, copay, premium": "health-insurance-basics",
+  "investing inside an HSA": "left out: advice for investors"
+ },
+ "sources": [
+  "https://www.irs.gov/publications/p969",
+  "https://www.healthcare.gov/have-job-based-coverage/flexible-spending-accounts/",
+  "https://www.irs.gov/newsroom (page on the 2025 law and HSAs, bronze and catastrophic plans from January 1, 2026)",
+  "sister specs for clinics and emergencies"
+ ],
+ "lines": {
+  "whichaccounthasthisrule": "US rules: which account does this belong to?",
+  "whichaccounthasthisrule.h": "only the HSA has this rule; it is the person’s own account and goes with certain health plans",
+  "whichaccounthasthisrule.f": "it depends on the employer and on the plan year",
+  "whichaccounthasthisrule.b": "both have this in common",
+  "whichaccounthasthisrule.n": "no rule of these accounts says so",
+  "savedlostandleft.i1": "How much tax is saved?",
+  "savedlostandleft.i1.why": "10% of 2,350 is 235",
+  "savedlostandleft.i2": "How much is lost?",
+  "savedlostandleft.i2.why": "750 less 250 is 500; 500 less 100 is 400",
+  "savedlostandleft.i3": "How much is there for the next year?",
+  "savedlostandleft.i3.why": "2,800 plus 1,650 is 4,450; 4,450 less 400 is 4,050",
+  "savedlostandleft.i4": "How much tax is saved?",
+  "savedlostandleft.i4.why": "12% of 400 is 48",
+  "savedlostandleft.i5": "How much is lost?",
+  "savedlostandleft.i5.why": "600 less 375 is 225; 225 less 100 is 125",
+  "savedlostandleft.i6": "How much is there for the next year?",
+  "savedlostandleft.i6.why": "500 plus 1,250 is 1,750; 1,750 less 175 is 1,575",
+  "savedlostandleft.i7": "How much tax is saved?",
+  "savedlostandleft.i7.why": "10% of 2,500 is 250",
+  "savedlostandleft.i8": "How much is lost?",
+  "savedlostandleft.i8.why": "2,000 less 375 is 1,625; 1,625 less 400 is 1,225",
+  "savedlostandleft.i9": "How much is there for the next year?",
+  "savedlostandleft.i9.why": "1,600 plus 1,050 is 2,650; 2,650 less 700 is 1,950",
+  "savedlostandleft.i10": "How much tax is saved?",
+  "savedlostandleft.i10.why": "10% of 2,650 is 265",
+  "savedlostandleft.i11": "How much is lost?",
+  "savedlostandleft.i11.why": "1,600 less 775 is 825; 825 less 300 is 525",
+  "savedlostandleft.i12": "How much is there for the next year?",
+  "savedlostandleft.i12.why": "1,400 plus 1,550 is 2,950; 2,950 less 225 is 2,725",
+  "savedlostandleft.i13": "How much tax is saved?",
+  "savedlostandleft.i13.why": "12% of 1,950 is 234",
+  "savedlostandleft.i14": "How much is lost?",
+  "savedlostandleft.i14.why": "2,750 less 1,050 is 1,700; 1,700 less 500 is 1,200",
+  "savedlostandleft.i15": "How much is there for the next year?",
+  "savedlostandleft.i15.why": "2,150 plus 350 is 2,500; 2,500 less 900 is 1,600",
+  "savedlostandleft.i16": "How much tax is saved?",
+  "savedlostandleft.i16.why": "12% of 750 is 90",
+  "savedlostandleft.i17": "How much is lost?",
+  "savedlostandleft.i17.why": "2,150 less 800 is 1,350; 1,350 less 400 is 950",
+  "savedlostandleft.i18": "How much is there for the next year?",
+  "savedlostandleft.i18.why": "800 plus 2,800 is 3,600; 3,600 less 975 is 2,625",
+  "savedlostandleft.i19": "How much tax is saved?",
+  "savedlostandleft.i19.why": "22% of 1,300 is 286",
+  "savedlostandleft.i20": "How much is lost?",
+  "savedlostandleft.i20.why": "950 less 350 is 600; 600 less 500 is 100",
+  "savedlostandleft.i21": "How much is there for the next year?",
+  "savedlostandleft.i21.why": "3,000 plus 1,200 is 4,200; 4,200 less 2,025 is 2,175",
+  "savedlostandleft.i22": "How much tax is saved?",
+  "savedlostandleft.i22.why": "10% of 600 is 60",
+  "savedlostandleft.i23": "How much is lost?",
+  "savedlostandleft.i23.why": "700 less 275 is 425; 425 less 200 is 225",
+  "savedlostandleft.i24": "How much is there for the next year?",
+  "savedlostandleft.i24.why": "800 plus 1,900 is 2,700; 2,700 less 925 is 1,775",
+  "savedlostandleft.i25": "How much tax is saved?",
+  "savedlostandleft.i25.why": "30% of 2,850 is 855",
+  "savedlostandleft.i26": "How much is lost?",
+  "savedlostandleft.i26.why": "1,100 less 700 is 400; 400 less 100 is 300",
+  "savedlostandleft.i27": "How much is there for the next year?",
+  "savedlostandleft.i27.why": "2,800 plus 1,300 is 4,100; 4,100 less 1,025 is 3,075",
+  "savedlostandleft.i28": "How much tax is saved?",
+  "savedlostandleft.i28.why": "30% of 450 is 135",
+  "savedlostandleft.i29": "How much is lost?",
+  "savedlostandleft.i29.why": "1,400 less 600 is 800; 800 less 300 is 500",
+  "savedlostandleft.i30": "How much is there for the next year?",
+  "savedlostandleft.i30.why": "1,950 plus 2,100 is 4,050; 4,050 less 925 is 3,125",
+  "savedlostandleft.i31": "How much tax is saved?",
+  "savedlostandleft.i31.why": "20% of 550 is 110",
+  "savedlostandleft.i32": "How much is lost?",
+  "savedlostandleft.i32.why": "2,950 less 225 is 2,725; 2,725 less 500 is 2,225",
+  "savedlostandleft.i33": "How much is there for the next year?",
+  "savedlostandleft.i33.why": "2,950 plus 2,150 is 5,100; 5,100 less 1,325 is 3,775",
+  "savedlostandleft.i34": "How much tax is saved?",
+  "savedlostandleft.i34.why": "25% of 250 is 62.50",
+  "savedlostandleft.i35": "How much is lost?",
+  "savedlostandleft.i35.why": "1,800 less 1,250 is 550; 550 less 100 is 450",
+  "savedlostandleft.i36": "How much is there for the next year?",
+  "savedlostandleft.i36.why": "1,300 plus 2,950 is 4,250; 4,250 less 2,075 is 2,175",
+  "whatcantheaccountdo.i1": "What is missing?",
+  "whatcantheaccountdo.i1.why": "9,000 less 700 is 8,300; the account is a purse, not an insurance",
+  "whatcantheaccountdo.i2": "What should she check now?",
+  "whatcantheaccountdo.i2.why": "glasses or a dentist’s bill, for instance; what stays is lost",
+  "whatcantheaccountdo.i3": "What does he really save?",
+  "whatcantheaccountdo.i3.why": "20% of 500 is 100; the 400 are still his own money",
+  "whatcantheaccountdo.i4": "What is fair to say?",
+  "whatcantheaccountdo.i4.why": "it needs money that is left over; a clinic with sliding fees may help",
+  "whatcantheaccountdo.i5": "What happens to it?",
+  "whatcantheaccountdo.i5.why": "the account belongs to him, not to the firm",
+  "whatcantheaccountdo.i6": "What should Kim ask at once?",
+  "whatcantheaccountdo.i6.why": "mostly the account ends with the job",
+  "whatcantheaccountdo.i7": "What does it cost him in the US?",
+  "whatcantheaccountdo.i7.why": "12% is 120, 20% is 200; 120 plus 200 is 320",
+  "whatcantheaccountdo.i8": "What is right?",
+  "whatcantheaccountdo.i8.why": "the rules name which ones; since 2026 more plans count",
+  "whatcantheaccountdo.i9": "What does the rule say?",
+  "whatcantheaccountdo.i9.why": "but her parents’ account may pay for her care",
+  "whatcantheaccountdo.i10": "Who saves more tax?",
+  "whatcantheaccountdo.i10.why": "100 against 300 dollars",
+  "whatcantheaccountdo.i11": "What can the sum decide?",
+  "whatcantheaccountdo.i11.why": "what is fair remains a question of values",
+  "whatcantheaccountdo.i12": "What was not so safe?",
+  "whatcantheaccountdo.i12.why": "most of the rest can be lost",
+  "whatcantheaccountdo.i13": "Which of them is surely nothing for the account?",
+  "whatcantheaccountdo.i13.why": "it is no care",
+  "whatcantheaccountdo.i14": "What is the answer?",
+  "whatcantheaccountdo.i14.why": "what is left goes on from year to year",
+  "whatcantheaccountdo.i15": "What should a family with many doctor visits work out?",
+  "whatcantheaccountdo.i15.why": "premiums and own payments together",
+  "whatcantheaccountdo.i16": "Who decides that?",
+  "whatcantheaccountdo.i16.why": "one can ask the plan first",
+  "whatcantheaccountdo.i17": "What is missing?",
+  "whatcantheaccountdo.i17.why": "receipts belong in a folder",
+  "whatcantheaccountdo.i18": "May it pay for the child’s dentist?",
+  "whatcantheaccountdo.i18.why": "care for a dependent counts",
+  "whatcantheaccountdo.i19": "What can the account pay?",
+  "whatcantheaccountdo.i19.why": "in most health FSAs the full sum of the year can be used from the start",
+  "whatcantheaccountdo.i20": "What can this one pay now?",
+  "whatcantheaccountdo.i20.why": "an HSA can pay out only what is in it; the rest can be paid back to oneself later",
+  "whatcantheaccountdo.i21": "What is true?",
+  "whatcantheaccountdo.i21.why": "a health center may charge by income, and in an emergency a hospital must look at her",
+  "whatcantheaccountdo.i22": "Does it hold for her?",
+  "whatcantheaccountdo.i22.why": "from 65 on only income tax is due",
+  "whatcantheaccountdo.i23": "What does the page not know?",
+  "whatcantheaccountdo.i23.why": "no rule about money fits everybody",
+  "whatcantheaccountdo.i24": "What does a limit mean here?",
+  "whatcantheaccountdo.i24.why": "and nobody has to put in anything",
+  "whatcantheaccountdo.i25": "What is wrong with that?",
+  "whatcantheaccountdo.i25.why": "irs.gov has the one of this year",
+  "whatcantheaccountdo.i26": "How much less does she really take home?",
+  "whatcantheaccountdo.i26.why": "20% of 600 is 120; 600 less 120 is 480",
+  "whatcantheaccountdo.i27": "Which one is it more likely to be?",
+  "whatcantheaccountdo.i27.why": "an FSA empties with the plan year",
+  "whatcantheaccountdo.i28": "Whose money is it now?",
+  "whatcantheaccountdo.i28.why": "it stays when the worker leaves",
+  "whatcantheaccountdo.i29": "What is wrong with that?",
+  "whatcantheaccountdo.i29.why": "it was free of tax already",
+  "whatcantheaccountdo.i30": "What should one say first?",
+  "whatcantheaccountdo.i30.why": "many countries pay for care in quite different ways"
+ }
+}

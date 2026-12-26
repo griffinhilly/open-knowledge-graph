@@ -1,0 +1,863 @@
+{
+ "topic": "person-vs-self-conflict",
+ "learner": "self",
+ "understand": {
+  "what": "person against self: two things within one character pull in different directions, and doing one means going against the other",
+  "pulls": "often a wish meets a fear, a wish meets a duty or promise, or two wishes cannot both be had",
+  "not": "being sad, being unsure about a small thing, or being stopped by somebody else is not yet this kind of conflict",
+  "end": "it can be settled by a choice that is acted on, it can stay open, or events can take the choice away",
+  "show": "since nobody can see it, the writer shows it: a hand on the door handle, a letter written and torn up"
+ },
+ "can": {
+  "pull": {
+   "claim": "recognize",
+   "does": "names the two things that pull"
+  },
+  "end": {
+   "claim": "recognize",
+   "does": "tells whether the character has settled it, by a deed"
+  },
+  "show": {
+   "claim": "explain",
+   "does": "says which deed makes an inner conflict visible"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "lets two sides of one character speak"
+  }
+ },
+ "errors": {
+  "picks-pull-f": {
+   "looks": "sees a fear where a promise or a second wish pulls",
+   "suggests": "anybody who hesitates looks afraid",
+   "next": "what would happen if the character did it? is that feared, or is it only not allowed?"
+  },
+  "picks-pull-d": {
+   "looks": "sees a duty where nobody has promised or been told anything",
+   "suggests": "it feels as if one ought to choose well",
+   "next": "who would be let down? was something promised?"
+  },
+  "picks-pull-t": {
+   "looks": "sees two wishes although one side is a fear or a duty",
+   "suggests": "both sides are strong, so both look like wishes",
+   "next": "would the character be glad of both, if both were possible?"
+  },
+  "picks-end-c": {
+   "looks": "takes a plan, or a turn of events, for a choice",
+   "suggests": "a firm sentence sounds like a decision",
+   "next": "what has the character done, and could it have been done otherwise?"
+  },
+  "picks-end-o": {
+   "looks": "thinks it is open although a deed has decided it",
+   "suggests": "a feeling that stays can look like an open question",
+   "next": "can the character still do both? or has one way been taken?"
+  },
+  "picks-end-x": {
+   "looks": "thinks events decided although the character did",
+   "suggests": "something else happens in the scene as well",
+   "next": "who made the last move: the character, or somebody or something else?"
+  }
+ },
+ "jobs": [
+  "counterexample: a choice that is taken away from the character, in game settled-or-not",
+  "find the error: card the-hand-on-the-door",
+  "new use: card two-voices"
+ ],
+ "left_out": {
+  "feelings and crises of the reader": "not asked; no card asks for private matters",
+  "conflict between two people": "person-vs-person-conflict"
+ },
+ "sources": [
+  "own passages",
+  "own spec: conflict-types-overview (twin: there a feeling is told from a conflict; here which two things pull, and how it ends)"
+ ],
+ "lines": {
+  "pull": "which two things pull within this character?",
+  "pull.f": "one side wants it, the other is afraid of it",
+  "pull.d": "one side wants it, the other has given its word or has a task",
+  "pull.t": "both are wanted, and one shuts out the other",
+  "pull.w1": "He wants to sing, and he fears the laughter.",
+  "pull.w2": "She wants to know, and she dreads it.",
+  "pull.w3": "The sea draws him, and its depth scares him.",
+  "pull.w4": "She wants to ask, and she fears a no.",
+  "pull.w5": "He wants to get out, and he is scared of what is there.",
+  "pull.w6": "She wants it seen, and she fears being seen.",
+  "pull.w7": "He longs for it, and he is afraid of what he will find.",
+  "pull.w8": "She would like to ride, and the fall is still in her bones.",
+  "pull.w9": "He wants to say it, and he fears another mistake.",
+  "pull.w10": "She wants to know, and it frightens her.",
+  "pull.w11": "He wants to go in, and he is afraid that they will not want him.",
+  "pull.w12": "The concert calls, and so does his word.",
+  "pull.w13": "She wants to dance, and she has a post to keep.",
+  "pull.w14": "He wants to speak, and he has sworn not to.",
+  "pull.w15": "She is hungry, and the fish is meant for another.",
+  "pull.w16": "He wants to paint, and others rely on the bell.",
+  "pull.w17": "She wants to enter, and her promise forbids it.",
+  "pull.w18": "His liking pulls one way, his oath the other.",
+  "pull.w19": "The book pulls, and so do the goats.",
+  "pull.w20": "He wants it, and it is his duty to give it back.",
+  "pull.w21": "Sleep pulls, and the watch holds her.",
+  "pull.w22": "He wants to run, and he has been trusted with the baby.",
+  "pull.w23": "Each of them would make him happy, and he has time for one.",
+  "pull.w24": "She would like to live in both places.",
+  "pull.w25": "He would be glad of either.",
+  "pull.w26": "Both are her own wishes, and they do not go together.",
+  "pull.w27": "If he gets one wish, the other is gone.",
+  "pull.w28": "She enjoys both, but not in the same evening.",
+  "pull.w29": "He longs for both, and the ticket goes one way.",
+  "pull.w30": "She wants the lap and the respect.",
+  "pull.w31": "Worn every day, it will not stay as it is.",
+  "pull.w32": "Both parts tempt her, and she can play one.",
+  "pull.w33": "If he tells her, there is no surprise.",
+  "end": "how does the inner conflict stand at the end of these lines?",
+  "end.c": "a deed shows which side has won",
+  "end.o": "nothing has been done that decides it",
+  "end.x": "the choice is gone, and the character has not made it",
+  "end.w1": "She has brought it back and shows her face.",
+  "end.w2": "It hurts, and he has gone.",
+  "end.w3": "The money can be spent once, and she has spent it.",
+  "end.w4": "He is still afraid, and he has said it.",
+  "end.w5": "She has left the ring behind.",
+  "end.w6": "He has chosen his post.",
+  "end.w7": "She has turned it down.",
+  "end.w8": "He did the other thing, and it cannot be undone.",
+  "end.w9": "By moving he has taken her side.",
+  "end.w10": "She has written and sent it.",
+  "end.w11": "She has done neither: not kept it gladly, not returned it.",
+  "end.w12": "He only puts it off.",
+  "end.w13": "Nothing has been spent.",
+  "end.w14": "He was about to say it, and he has not.",
+  "end.w15": "She goes back and forth.",
+  "end.w16": "He has not sent either, and only one can be true.",
+  "end.w17": "She gets ready for both.",
+  "end.w18": "Oaths in both directions decide nothing.",
+  "end.w19": "He has not knocked, and he has not let it go.",
+  "end.w20": "She begins again and again.",
+  "end.w21": "She has been found out before she chose.",
+  "end.w22": "There is nothing left to stay for.",
+  "end.w23": "Now only the roof is left, and she did not choose it.",
+  "end.w24": "His brother has said it for him.",
+  "end.w25": "The drain has decided.",
+  "end.w26": "The question has gone away by itself.",
+  "end.w27": "There is no part to take or refuse.",
+  "end.w28": "The power cut has ended the matter.",
+  "end.w29": "She is gone before he has got there.",
+  "end.w30": "He has taken the first step in her place."
+ },
+ "tasks": [
+  {
+   "id": "which-two-things-pull",
+   "can": "pull",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pull",
+    "groups": {
+     "f": "a wish and a fear",
+     "d": "a wish and a duty or promise",
+     "t": "two wishes that cannot both come true"
+    },
+    "items": [
+     {
+      "t": "Ilan has written the song. When the microphone is free, his feet stay where they are. What if they laugh?",
+      "g": "f",
+      "e": {
+       "d": "picks-pull-d",
+       "t": "picks-pull-t"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The letter from her sister is on the table. Dora longs for news, and she turns the letter over again. It could be bad.",
+      "g": "f",
+      "e": {
+       "d": "picks-pull-d",
+       "t": "picks-pull-t"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Musa dreams of the sea. Each time the boat is ready, he thinks of how deep it is, and goes back to the net.",
+      "g": "f",
+      "e": {
+       "d": "picks-pull-d",
+       "t": "picks-pull-t"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“Ask her,” says Pilar to herself. “And if she says no?” She walks round the block a third time.",
+      "g": "f",
+      "e": {
+       "d": "picks-pull-d",
+       "t": "picks-pull-t"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "He has found the way out of the cave. It leads through the dark part, where he heard the sound.",
+      "g": "f",
+      "e": {
+       "d": "picks-pull-d",
+       "t": "picks-pull-t"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Rhea would love to show the drawing. But then everybody would know how much it means to her.",
+      "g": "f",
+      "e": {
+       "d": "picks-pull-d",
+       "t": "picks-pull-t"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The old man wants to go back to the house where he was born. “What if I do not know it any more?” he murmurs.",
+      "g": "f",
+      "e": {
+       "d": "picks-pull-d",
+       "t": "picks-pull-t"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Since the fall Cleo has not been on a horse. She strokes the mare, puts one foot in the stirrup and takes it out.",
+      "g": "f",
+      "e": {
+       "d": "picks-pull-d",
+       "t": "picks-pull-t"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "He knows the answer. His hand goes up halfway. Yesterday he knew the answer too, and it was wrong.",
+      "g": "f",
+      "e": {
+       "d": "picks-pull-d",
+       "t": "picks-pull-t"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Sanne wants to know who her grandfather was. The box is open. She sits in front of it and shivers.",
+      "g": "f",
+      "e": {
+       "d": "picks-pull-d",
+       "t": "picks-pull-t"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The door of the new school is glass. Behind it people are laughing. Bo wants to belong to them and cannot press the handle.",
+      "g": "f",
+      "e": {
+       "d": "picks-pull-d",
+       "t": "picks-pull-t"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Ilan could be at the concert by eight. But he has told his brother that he would sit with him tonight.",
+      "g": "d",
+      "e": {
+       "f": "picks-pull-f",
+       "t": "picks-pull-t"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Dora is the guard tonight. Down in the square they are dancing, and she knows every step.",
+      "g": "d",
+      "e": {
+       "f": "picks-pull-f",
+       "t": "picks-pull-t"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Musa would give anything to tell it. “Not a word to anybody,” he had said, with his hand raised.",
+      "g": "d",
+      "e": {
+       "f": "picks-pull-f",
+       "t": "picks-pull-t"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The fish is cooked and smells wonderful. Pilar has not eaten all day. It is for the sick neighbor.",
+      "g": "d",
+      "e": {
+       "f": "picks-pull-f",
+       "t": "picks-pull-t"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "He could finish the painting now. The bell rings. It is his turn to ring for the fishermen, and fog is coming.",
+      "g": "d",
+      "e": {
+       "f": "picks-pull-f",
+       "t": "picks-pull-t"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Rhea could win. As a judge’s daughter she had to promise not to enter.",
+      "g": "d",
+      "e": {
+       "f": "picks-pull-f",
+       "t": "picks-pull-t"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The king wants to spare the thief, whom he likes. He has sworn to treat all alike.",
+      "g": "d",
+      "e": {
+       "f": "picks-pull-f",
+       "t": "picks-pull-t"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "“One more chapter,” thinks Cleo. The goats have not been milked, and they are her task this week.",
+      "g": "d",
+      "e": {
+       "f": "picks-pull-f",
+       "t": "picks-pull-t"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "He would like to keep the money he found. The name of the owner is sewn into the purse.",
+      "g": "d",
+      "e": {
+       "f": "picks-pull-f",
+       "t": "picks-pull-t"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Sanne longs to sleep. She is on watch until four, and the others trust her.",
+      "g": "d",
+      "e": {
+       "f": "picks-pull-f",
+       "t": "picks-pull-t"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Bo wants to run after the kite. In his arms is the baby that his aunt gave him to hold.",
+      "g": "d",
+      "e": {
+       "f": "picks-pull-f",
+       "t": "picks-pull-t"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Ilan has one summer. He could build the boat, or he could travel with the band. He has wanted both for years.",
+      "g": "t",
+      "e": {
+       "f": "picks-pull-f",
+       "d": "picks-pull-d"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Dora loves the house by the lake. She loves the noise of the city just as much, for her friends live there.",
+      "g": "t",
+      "e": {
+       "f": "picks-pull-f",
+       "d": "picks-pull-d"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "There is money for one thing. Musa looks at the telescope. Musa looks at the drum.",
+      "g": "t",
+      "e": {
+       "f": "picks-pull-f",
+       "d": "picks-pull-d"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Pilar wants to be the best in the team. She also wants the team to win, and it wins when she passes the ball.",
+      "g": "t",
+      "e": {
+       "f": "picks-pull-f",
+       "d": "picks-pull-d"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "He would like to know how the story ends, and he would like it never to end. Eleven pages are left.",
+      "g": "t",
+      "e": {
+       "f": "picks-pull-f",
+       "d": "picks-pull-d"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Rhea wants long evenings alone with her clay. A house full of guests would please her too.",
+      "g": "t",
+      "e": {
+       "f": "picks-pull-f",
+       "d": "picks-pull-d"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The old man has one ticket. In the north lives his brother, in the south his oldest friend. He would love to see both.",
+      "g": "t",
+      "e": {
+       "f": "picks-pull-f",
+       "d": "picks-pull-d"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Cleo likes being the smallest, whom everybody carries. She would also like to be taken seriously.",
+      "g": "t",
+      "e": {
+       "f": "picks-pull-f",
+       "d": "picks-pull-d"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "He wants to keep his grandfather’s coat just as it is. He also wants to wear it every day.",
+      "g": "t",
+      "e": {
+       "f": "picks-pull-f",
+       "d": "picks-pull-d"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Sanne has been offered both parts: the queen, who says little, and the fool, who has all the jokes. She wants the crown and the jokes.",
+      "g": "t",
+      "e": {
+       "f": "picks-pull-f",
+       "d": "picks-pull-d"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Bo wants to surprise his sister, and he is dying to tell her about it.",
+      "g": "t",
+      "e": {
+       "f": "picks-pull-f",
+       "d": "picks-pull-d"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "settled-or-not",
+   "can": "end",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "end",
+    "groups": {
+     "c": "settled: the character has chosen and acts on it",
+     "o": "still open: both sides go on pulling",
+     "x": "taken away: something from outside decides"
+    },
+    "items": [
+     {
+      "t": "Edda has carried the stolen book for a week. Now it lies on the librarian’s desk, and Edda stands beside it.",
+      "g": "c",
+      "e": {
+       "o": "picks-end-o",
+       "x": "picks-end-x"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“I will miss them,” says Farid. He gives the keys of the shop to his sister and climbs into the bus.",
+      "g": "c",
+      "e": {
+       "o": "picks-end-o",
+       "x": "picks-end-x"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "She counts the coins for the red shoes. Then she pushes all of them over to the man who mends the roof.",
+      "g": "c",
+      "e": {
+       "o": "picks-end-o",
+       "x": "picks-end-x"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Kenji’s knees are shaking. “It was me,” he says into the silence.",
+      "g": "c",
+      "e": {
+       "o": "picks-end-o",
+       "x": "picks-end-x"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Three times Lotte has put the ring on and taken it off. In the morning it hangs on a nail, and she is on the ship.",
+      "g": "c",
+      "e": {
+       "o": "picks-end-o",
+       "x": "picks-end-x"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The general looks at the letter from home. He burns it and gives the order to stay.",
+      "g": "c",
+      "e": {
+       "o": "picks-end-o",
+       "x": "picks-end-x"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“No,” says Anouk, so softly that she has to say it again. “No.” She gives back the part of the queen.",
+      "g": "c",
+      "e": {
+       "o": "picks-end-o",
+       "x": "picks-end-x"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "He still likes the melody better without words. But he has sung them, all three verses, before everybody.",
+      "g": "c",
+      "e": {
+       "o": "picks-end-o",
+       "x": "picks-end-x"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "All evening Marek has kept his seat by the door. When the old woman is mocked, he gets up and sits down next to her.",
+      "g": "c",
+      "e": {
+       "o": "picks-end-o",
+       "x": "picks-end-x"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "She writes “Dear Father,” for the first time in six years. The letter is in the mailbox by noon.",
+      "g": "c",
+      "e": {
+       "o": "picks-end-o",
+       "x": "picks-end-x"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Edda takes the stolen book to the library, walks once round the shelves and carries it home again.",
+      "g": "o",
+      "e": {
+       "c": "picks-end-c",
+       "x": "picks-end-x"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "“Tomorrow I will decide,” says Farid, as he has said every evening since March.",
+      "g": "o",
+      "e": {
+       "c": "picks-end-c",
+       "x": "picks-end-x"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "She lays the coins for the shoes on the left, the coins for the roof on the right. She pushes them together again.",
+      "g": "o",
+      "e": {
+       "c": "picks-end-c",
+       "x": "picks-end-x"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "“It was ...” says Kenji. Everybody looks at him. “Give me a minute,” he says.",
+      "g": "o",
+      "e": {
+       "c": "picks-end-c",
+       "x": "picks-end-x"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Lotte puts on the ring. It is beautiful. She takes it off. She is free. She puts it on.",
+      "g": "o",
+      "e": {
+       "c": "picks-end-c",
+       "x": "picks-end-x"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The general has two letters in front of him, one to his men and one to his wife. Both say “I am coming.”",
+      "g": "o",
+      "e": {
+       "c": "picks-end-c",
+       "x": "picks-end-x"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Anouk knows the queen’s part by heart now. She has also packed her suitcase.",
+      "g": "o",
+      "e": {
+       "c": "picks-end-c",
+       "x": "picks-end-x"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "He swears that he will sing the words. Then he swears that he will not. The concert is on Sunday.",
+      "g": "o",
+      "e": {
+       "c": "picks-end-c",
+       "x": "picks-end-x"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Half the night Marek stands in front of the old woman’s door. He goes home and cannot sleep.",
+      "g": "o",
+      "e": {
+       "c": "picks-end-c",
+       "x": "picks-end-x"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "“Dear Father,” she writes, and tears it up. The wastebasket is full of “Dear Father.”",
+      "g": "o",
+      "e": {
+       "c": "picks-end-c",
+       "x": "picks-end-x"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Edda is still thinking about it when the librarian opens her bag and takes out the book.",
+      "g": "x",
+      "e": {
+       "c": "picks-end-c",
+       "o": "picks-end-o"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "While Farid wonders whether to stay or go, a letter comes: the shop has been sold.",
+      "g": "x",
+      "e": {
+       "c": "picks-end-c",
+       "o": "picks-end-o"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "She holds the coins in her hand. At this moment the shoe shop burns down.",
+      "g": "x",
+      "e": {
+       "c": "picks-end-c",
+       "o": "picks-end-o"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "“It was Kenji,” says his little brother, before Kenji can open his mouth.",
+      "g": "x",
+      "e": {
+       "c": "picks-end-c",
+       "o": "picks-end-o"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Lotte cannot make up her mind. In the bath the ring slips off her finger and down the drain.",
+      "g": "x",
+      "e": {
+       "c": "picks-end-c",
+       "o": "picks-end-o"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The general has not yet answered when the news arrives that the war is over.",
+      "g": "x",
+      "e": {
+       "c": "picks-end-c",
+       "o": "picks-end-o"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Queen or no queen? Anouk is spared the answer. The theater is closing.",
+      "g": "x",
+      "e": {
+       "c": "picks-end-c",
+       "o": "picks-end-o"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "He is still wondering whether to sing the words when the power fails and the concert is called off.",
+      "g": "x",
+      "e": {
+       "c": "picks-end-c",
+       "o": "picks-end-o"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Marek is halfway between the door and the old woman. Then the lights go on, and she has left.",
+      "g": "x",
+      "e": {
+       "c": "picks-end-c",
+       "o": "picks-end-o"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Again she sits before the empty page. The doorbell rings. It is her father.",
+      "g": "x",
+      "e": {
+       "c": "picks-end-c",
+       "o": "picks-end-o"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-hand-on-the-door",
+   "can": "show",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "“Noor was torn. She wanted to go in, and she did not want to go in. It was very hard for her.”",
+      "g": "“Noor laid her hand on the handle. It was warm from the last time.”",
+      "x": "she has stood here before and gone away again"
+     },
+     {
+      "s": "“Emre was of two minds about the prize. He was proud, but he also felt guilty.”",
+      "g": "“Emre hung the medal on the nail, looked at it, and turned it with its face to the wall.”",
+      "x": "he keeps it and cannot look at it"
+     },
+     {
+      "s": "“Gwen did not know whether to forgive him. Part of her wanted to.”",
+      "g": "“Gwen set two cups on the table. She put one back.”",
+      "x": "she has begun to ask him in and stopped"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "version one: {s} | version two: {g}",
+   "ask": "which two things pull? write them as “wants ...” and “but ...” | say how version two shows both; one view: {x} | somebody says: “Version two has no inner conflict, for nobody says so.” What is wrong with that? | write a third version with another deed: something is begun and stopped, or done in two directions | find such a deed in a book, a film or a game",
+   "watch": [
+    {
+     "see": "your version names the feeling, for example “torn”",
+     "means": "that tells it",
+     "next": "take the word out and see what is left"
+    },
+    {
+     "see": "your deed shows only one side",
+     "means": "then it looks like a decision",
+     "next": "let the hand do one thing and then another"
+    },
+    {
+     "see": "a partner reads something else in the deed",
+     "means": "a deed can be read in more than one way",
+     "next": "add one detail that points to the second wish"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-voices",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "a detective who has found out that her best friend took the painting",
+      "a": "the friend",
+      "b": "the job"
+     },
+     {
+      "c": "a dragon who has fallen in love with books and is meant to guard the library by fire",
+      "a": "the books",
+      "b": "the oath"
+     },
+     {
+      "c": "a boy who has been invited to play for the rival team",
+      "a": "the better team",
+      "b": "the old friends"
+     },
+     {
+      "c": "a robot that may not lie and has been asked whether the soup tastes good",
+      "a": "the cook’s joy",
+      "b": "the truth"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the character: {c}",
+   "ask": "write a talk between two voices within this character; one speaks for {a}, the other for {b} | give each voice six lines; neither may be stupid | let each voice say one thing that the other cannot answer | end with a deed, not with a sentence | write a second ending in which something from outside takes the choice away; which ending says more about the character?",
+   "watch": [
+    {
+     "see": "one voice wins every line",
+     "means": "then there was no real pull",
+     "next": "give the loser the best argument"
+    },
+    {
+     "see": "the end is “and so she decided”",
+     "means": "that is still a thought",
+     "next": "show what she picks up, puts down or leaves"
+    },
+    {
+     "see": "both voices sound the same",
+     "means": "they want different things and would talk differently",
+     "next": "let one ask only questions"
+    }
+   ],
+   "safety": "Take an invented character. You do not have to write about yourself."
+  }
+ ]
+}

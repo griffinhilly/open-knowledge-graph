@@ -1,0 +1,233 @@
+{
+ "title": "Flavor pairs and umami",
+ "intro": "You are learning what umami is, how some foods boost it, and how a partner changes a dish.",
+ "errors": {
+  "any-savory-is-the-booster": {
+   "means": "You may take two glutamate foods for the boosting pair, since both taste savory.",
+   "next": "Ask yourself: is there meat, fish or dried mushroom beside the glutamate food?"
+  },
+  "more-is-always-better": {
+   "means": "You may add more of the same, since if a little is good, a lot seems better.",
+   "next": "Ask yourself: what does the dish have plenty of already?"
+  },
+  "takes-a-guess-for-a-law": {
+   "means": "You may turn a finding into a rule for all cooking, since a rule is easier than “often”.",
+   "next": "Ask yourself: for which recipes was that tested?"
+  },
+  "fears-the-name": {
+   "means": "You may judge a substance by how its name sounds.",
+   "next": "Ask yourself: is the same thing in foods that you know?"
+  },
+  "only-own-taste": {
+   "means": "You may take the habit of your own table for the right one.",
+   "next": "Ask yourself: who eats it, and what did they grow up with?"
+  },
+  "unfair-test": {
+   "means": "You may draw a result from an unfair test because the result was what you expected.",
+   "next": "Ask yourself: what else was different?"
+  },
+  "took-it-for-last-d": {
+   "means": "You may have called it savory because the whole dish is savory.",
+   "next": "Look at the last thing alone: would it taste of broth or ripe cheese?"
+  },
+  "took-it-for-last-a": {
+   "means": "You may have said it goes along because the pair is familiar.",
+   "next": "Say one word for each side: are the words alike or opposite?"
+  },
+  "took-it-for-last-c": {
+   "means": "You may have said it stands against because any new thing seems different.",
+   "next": "Ask yourself: does it bring something sour, bitter or crisp?"
+  }
+ },
+ "tasks": {
+  "what-the-last-thing-does": {
+   "title": "What does it do?",
+   "about": "This checks that you can tell whether a partner deepens, goes along or stands against."
+  },
+  "does-it-follow": {
+   "title": "Does it follow?",
+   "about": "This checks that you can use the booster pair and judge what a finding shows."
+  },
+  "three-seats-at-the-table": {
+   "title": "Three seats at the table",
+   "materials": "Paper and a pencil",
+   "setup": "The base: {base}\nFor: {who}",
+   "say": "Write the base in the middle.\nFind a partner that makes it more savory, one that goes along and one that stands against it.\nWrite beside each one a word that tells what it does.\nCross one out. What would the dish lose?\nChoose a second contrast, from another part of the world or from your own table.\nCompare with this one way:\n{key}\nAsk a partner for their three, or think of another three yourself. Where do they differ?",
+   "watch": [
+    {
+     "see": "If all three partners are savory:",
+     "means": "The dish will be deep and a little flat.",
+     "next": "Swap one for something sour or crisp."
+    },
+    {
+     "see": "If you wrote “it just fits”:",
+     "means": "It may be right, but you cannot use it again.",
+     "next": "Add a word: like the base, or against it?"
+    },
+    {
+     "see": "If a partner finds your plate odd:",
+     "means": "Pairings are learned.",
+     "next": "Ask what stands on their table at that spot."
+    },
+    {
+     "see": "If your list holds a food a guest is allergic to:",
+     "means": "That ends the idea, however good it is.",
+     "next": "Find another food for the same job, and read the label."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "white beans, stewed soft": "white beans, stewed soft",
+    "a guest who eats nothing from animals": "a guest who eats nothing from animals",
+    "tomato paste; slow onions; lemon and raw celery": "Tomato paste.\nSlow onions.\nLemon and raw celery.",
+    "plain rice": "plain rice",
+    "four people, one allergic to fish and shrimp": "four people, one allergic to fish and shrimp",
+    "soy sauce with dried mushrooms (soy sauce often holds wheat: ask); toasted sesame, if all may eat it; pickled radish": "Soy sauce with dried mushrooms. Soy sauce often holds wheat, so ask.\nToasted sesame, if all may eat it.\nPickled radish.",
+    "roasted pumpkin": "roasted pumpkin",
+    "a grandfather who likes it mild": "a grandfather who likes it mild",
+    "a little miso; brown butter or nutmeg; yogurt with lemon": "A little miso.\nBrown butter or nutmeg.\nYogurt with lemon.",
+    "noodles in broth": "noodles in broth",
+    "a family that has $5 for all": "a family that has $5 for all",
+    "an egg and a spoon of soy sauce; soft onions; vinegar and raw cabbage": "An egg and a spoon of soy sauce.\nSoft onions.\nVinegar and raw cabbage.",
+    "grilled eggplant": "grilled eggplant",
+    "two friends who like it sharp": "two friends who like it sharp",
+    "crushed tomato; warm cumin; lemon, parsley and chili at the table": "Crushed tomato.\nWarm cumin.\nLemon, parsley and chili at the table."
+   }
+  },
+  "does-the-claim-hold": {
+   "title": "Does the claim hold?",
+   "materials": "Paper and a pencil",
+   "setup": "The claim: {claim}",
+   "say": "Say it in your own words.\nWrite what would have to be true everywhere for “always” to hold.\nFind one case that fits and one that does not.\nPlan a fair test. What is alike, what is different, who tastes and who does not know which is which?\nRewrite the claim so that it is true.\nCompare with this answer:\n{key}\nArgue the other side for one minute.",
+   "watch": [
+    {
+     "see": "If you found no case against it:",
+     "means": "The claim may be good, or the search was short.",
+     "next": "Ask somebody from another kitchen."
+    },
+    {
+     "see": "If your test changes two things:",
+     "means": "Then nobody knows which one worked.",
+     "next": "Keep all but one alike."
+    },
+    {
+     "see": "If your new claim has the word “often”:",
+     "means": "That is honest.",
+     "next": "Add where or for whom."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "both are glutamate foods: they add up; a multiplier comes from meat, fish or dried mushrooms": "Both are glutamate foods, so they add up.\nA multiplier comes from meat, fish or dried mushrooms.",
+    "the substance is the same; the FDA counts MSG as safe in normal use; some people report mild signs after a lot": "The substance is the same.\nThe FDA counts MSG as safe in normal use.\nSome people report mild signs after a lot.",
+    "a calm soup may be wanted for being calm, for example after an illness; contrast is one tool": "A calm soup may be wanted for being calm, for example after an illness.\nContrast is one tool.",
+    "cooks learn patterns: savory, along, against; a list of tries teaches it": "Cooks learn patterns: savory, along, against.\nA list of tries teaches it.",
+    "“Foods that share smells always go well together.”": "“Foods that share smells always go well together.”",
+    "“Parmesan is the booster that multiplies the umami of tomatoes.”": "“Parmesan is the booster that multiplies the umami of tomatoes.”",
+    "“MSG is bad for you, tomatoes are good for you, though both hold glutamate.”": "“MSG is bad for you, tomatoes are good for you, though both hold glutamate.”",
+    "“Contrast makes every dish better.”": "“Contrast makes every dish better.”",
+    "“You either have a gift for flavors or you do not.”": "“You either have a gift for flavors or you do not.”",
+    "often in some kitchens, seldom in others; a study of 56,000 recipes found that many East Asian dishes join foods with few shared smells, and they are loved": "Often in some kitchens, seldom in others.\nA study of 56,000 recipes found that many East Asian dishes join foods with few shared smells. They are loved too."
+   }
+  }
+ },
+ "lines": {
+  "last.d": "It brings umami.",
+  "last.a": "Both sides are alike in smell or taste.",
+  "last.c": "It is the opposite of what is there.",
+  "last.r1": "Miso is fermented soybean, full of glutamate.",
+  "last.r2": "They bring the booster group.",
+  "last.r3": "Ripe cheese holds much free glutamate.",
+  "last.r4": "Thick tomato is rich in glutamate.",
+  "last.r5": "Fermented fish brings both groups.",
+  "last.r6": "Kelp is one of the richest sources.",
+  "last.r7": "It is fermented and savory as well as salty.",
+  "last.r8": "Anchovy boosts the tomato.",
+  "last.r9": "Fish and kelp are the classic booster pair.",
+  "last.r10": "Yeast holds glutamate too.",
+  "last.r11": "Both seem warm and sweet.",
+  "last.r12": "A sweet smell joins a sweet fruit.",
+  "last.r13": "Both smell nutty.",
+  "last.r14": "Sweet on sweet roots.",
+  "last.r15": "A warm spice on a sweet root.",
+  "last.r16": "Two round, sweet things.",
+  "last.r17": "Both sweet and toasty.",
+  "last.r18": "Sweet on slightly sweet.",
+  "last.r19": "A warm smell in a sweet dish.",
+  "last.r20": "Sweet with sweet.",
+  "last.r21": "Sour against rich.",
+  "last.r22": "Sharp and crisp against fat.",
+  "last.r23": "Crisp and a little hot against soft.",
+  "last.r24": "Sharp juice against the fried crust.",
+  "last.r25": "Bitter against sweet.",
+  "last.r26": "Crisp and cool against rich.",
+  "last.r27": "It cuts through the oil of the fish.",
+  "last.r28": "Bitter and sour against sweet.",
+  "last.r29": "Crisp against soft.",
+  "last.r30": "Sour against fat.",
+  "last": "What does the last thing do beside the rest? Tap one. Then tap the check mark.",
+  "umm.i1": "What does the 9 show? Tap one. Then tap the check mark.",
+  "umm.i1.why": "3 + 2 is only 5; the two groups make each other stronger.",
+  "umm.i2": "What kind of pair is that? Tap one. Then tap the check mark.",
+  "umm.i2.why": "The booster needs the other group, from meat, fish or dried mushrooms.",
+  "umm.i3": "What goes with it? Tap one. Then tap the check mark.",
+  "umm.i3.why": "Dried mushrooms bring the second group.",
+  "umm.i4": "What is worth a try? Tap one. Then tap the check mark.",
+  "umm.i4.why": "More miso makes it mostly saltier; the other group lifts what is there.",
+  "umm.i5": "Which one gives a broth more depth? Tap one. Then tap the check mark.",
+  "umm.i5.why": "Drying builds up the booster substance.",
+  "umm.i6": "Which are more savory? Tap one. Then tap the check mark.",
+  "umm.i6.why": "Glutamate builds up while they ripen.",
+  "umm.i7": "What speaks against it? Tap one. Then tap the check mark.",
+  "umm.i7.why": "Plants and fermented beans are among the richest sources.",
+  "umm.i8": "What does the body notice? Tap one. Then tap the check mark.",
+  "umm.i8.why": "The FDA says that the two are chemically alike.",
+  "umm.i9": "What does it tell you? Tap one. Then tap the check mark.",
+  "umm.i9.why": "Added MSG has to be named on US labels.",
+  "umm.i10": "What did careful studies find? Tap one. Then tap the check mark.",
+  "umm.i10.why": "Reviews found short, mild signs in some people after a large dose without food.",
+  "umm.i11": "What is right about that? Tap one. Then tap the check mark.",
+  "umm.i11.why": "A large study found it in many Western recipes, but not in East Asian ones.",
+  "umm.i12": "What follows? Tap one. Then tap the check mark.",
+  "umm.i12.why": "Both kinds of cooking please the people who eat it.",
+  "umm.i13": "What would settle whether Jo likes it? Tap one. Then tap the check mark.",
+  "umm.i13.why": "No list knows Jo’s tongue.",
+  "umm.i14": "What is wrong with the test? Tap one. Then tap the check mark.",
+  "umm.i14.why": "Turn the order around for half of the tasters.",
+  "umm.i15": "What spoils the test? Tap one. Then tap the check mark.",
+  "umm.i15.why": "Hide the names; only one thing should differ.",
+  "umm.i16": "What would stand against that? Tap one. Then tap the check mark.",
+  "umm.i16.why": "The opposite of soft and round is sharp and crisp.",
+  "umm.i17": "Which part keeps the fat from getting heavy? Tap one. Then tap the check mark.",
+  "umm.i17.why": "Sour and crisp stand against oil.",
+  "umm.i18": "What is missing? Tap one. Then tap the check mark.",
+  "umm.i18.why": "Four sweet things tire the tongue; try lime, chili or herbs.",
+  "umm.i19": "What would you change? Tap one. Then tap the check mark.",
+  "umm.i19.why": "Contrast needs something to stand against.",
+  "umm.i20": "What is true? Tap one. Then tap the check mark.",
+  "umm.i20.why": "What we eat often feels right to us.",
+  "umm.i21": "Which way adds depth without much salt? Tap one. Then tap the check mark.",
+  "umm.i21.why": "Sauces and cheese that are fermented are salty too.",
+  "umm.i22": "What do you do? Tap one. Then tap the check mark.",
+  "umm.i22.why": "Many kinds are made with fish sauce or shrimp. Ask the guest too.",
+  "umm.i23": "What brings the same taste? Tap one. Then tap the check mark.",
+  "umm.i23.why": "Both are glutamate foods from plants.",
+  "umm.i24": "What went into the water? Tap one. Then tap the check mark.",
+  "umm.i24.why": "In 1908 the chemist Kikunae Ikeda found it in this very broth.",
+  "umm.i25": "What does the second pair show? Tap one. Then tap the check mark.",
+  "umm.i25.why": "One counterexample is enough against “always”.",
+  "umm.i26": "What can you say? Tap one. Then tap the check mark.",
+  "umm.i26.why": "The numbers speak about this soup and these tasters.",
+  "umm.i27": "How can both be right? Tap one. Then tap the check mark.",
+  "umm.i27.why": "A score belongs to the person who gave it.",
+  "umm.i28": "What does that show? Tap one. Then tap the check mark.",
+  "umm.i28.why": "The tongue has its own sensors for it.",
+  "umm.i29": "What is the trouble? Tap one. Then tap the check mark.",
+  "umm.i29.why": "Leave the salt as it was and taste again.",
+  "umm.i30": "What does one letter prove? Tap one. Then tap the check mark.",
+  "umm.i30.why": "Studies came later and found no steady link."
+ },
+ "words": {
+  "An old story says that MSG makes people ill. It began with one letter to a journal in 1968.": "A worry that MSG makes people ill is often traced to one letter in a journal."
+ }
+}

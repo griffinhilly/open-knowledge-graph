@@ -1,0 +1,986 @@
+{
+ "topic": "newtons-first-law-conceptual",
+ "learner": "self",
+ "understand": {
+  "law": "a thing at rest stays at rest, a moving thing goes on at the same speed in a straight line, unless a force is left over",
+  "keep": "nothing is needed to keep up a motion; a force is needed to change it: faster, slower or in another direction",
+  "why": "on Earth pushed things stop because friction and air push back, not because motion runs out; the push of an engine at steady speed only makes up for that",
+  "balanced": "no change does not mean no forces: they may cancel",
+  "curve": "going round a bend at steady speed is a change, so a force is left over, toward the inside",
+  "feel": "thrown forward in a braking bus: nobody pushes you, you go on while the bus slows"
+ },
+ "can": {
+  "left": {
+   "claim": "produce",
+   "does": "works out speed, distance or force from the first law"
+  },
+  "cause": {
+   "claim": "recognize",
+   "does": "tells going on, cancelled forces and a leftover force apart"
+  },
+  "less": {
+   "claim": "explain",
+   "does": "takes friction away step by step and says what remains"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds the invented force in an explanation"
+  }
+ },
+ "errors": {
+  "thinks-motion-runs-out": {
+   "looks": "lets it slow down or stop by itself",
+   "suggests": "may think that a push is used up",
+   "next": "what is there to slow it? nothing here"
+  },
+  "gives-the-distance": {
+   "looks": "gives meters where a speed is asked",
+   "suggests": "two questions mixed",
+   "next": "how fast, not how far"
+  },
+  "gives-the-speed": {
+   "looks": "gives the speed",
+   "suggests": "one step is missing",
+   "next": "read the unit asked for"
+  },
+  "thinks-speed-grows": {
+   "looks": "lets it get faster",
+   "suggests": "that would need a push",
+   "next": "is any force left over?"
+  },
+  "adds-the-numbers": {
+   "looks": "adds",
+   "suggests": "the two do not add up here",
+   "next": "which way does each one act?"
+  },
+  "subtracts-the-numbers": {
+   "looks": "subtracts",
+   "suggests": "both act the same way, or the units differ",
+   "next": "draw arrows"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "each second takes a part away",
+   "next": "how often does that part fit?"
+  },
+  "doubles-it": {
+   "looks": "gives twice as much",
+   "suggests": "a factor of two too many",
+   "next": "say what each number in the question stands for, and use it once."
+  },
+  "halves-it": {
+   "looks": "gives half",
+   "suggests": "a factor of two too many",
+   "next": "check it backward: does it lead to the numbers in the question?"
+  },
+  "thinks-the-winner-moves": {
+   "looks": "makes one side stronger",
+   "suggests": "may think that the thing moves because one side wins",
+   "next": "a winner would make it faster and faster"
+  },
+  "forgets-one-force": {
+   "looks": "counts one force only",
+   "suggests": "the other one acts too",
+   "next": "list all pushes and pulls"
+  },
+  "thinks-forces-always-cancel": {
+   "looks": "says 0",
+   "suggests": "they differ here",
+   "next": "compare the two numbers"
+  },
+  "forgets-the-moving-bus": {
+   "looks": "gives a speed over the road",
+   "suggests": "the rider moves too",
+   "next": "compare the box with the bus"
+  },
+  "thinks-it-stops-along": {
+   "looks": "lets the box brake with the bus",
+   "suggests": "almost nothing slows the box",
+   "next": "what would have to push it back?"
+  },
+  "takes-going-on-for-a-push": {
+   "looks": "looks for a force that drives it on",
+   "suggests": "going on needs none",
+   "next": "what acts on it now, not earlier?"
+  },
+  "misses-the-hidden-forces": {
+   "looks": "says nothing acts",
+   "suggests": "weight or drag is there, and something cancels it",
+   "next": "what holds it up? what holds it back?"
+  },
+  "misses-the-change": {
+   "looks": "calls it no change",
+   "suggests": "slower or a new direction is a change too",
+   "next": "compare speed and direction before and after"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-left-over",
+   "can": "left",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "6 m/s",
+      "no": {
+       "30 m/s": "gives-the-distance",
+       "11 m/s": "thinks-speed-grows"
+      },
+      "show": "A puck glides on perfect ice, with no friction and no air, at 6 m/s."
+     },
+     {
+      "id": "i2",
+      "a": "30 m/s",
+      "no": {
+       "15 m/s": "thinks-motion-runs-out",
+       "34 m/s": "thinks-speed-grows"
+      },
+      "show": "A probe drifts far from every star, engine off, at 30 m/s."
+     },
+     {
+      "id": "i3",
+      "a": "3 m/s",
+      "no": {
+       "0 m/s": "thinks-motion-runs-out",
+       "1.5 m/s": "thinks-motion-runs-out"
+      },
+      "show": "A glider floats on an air track with next to no friction, at 3 m/s."
+     },
+     {
+      "id": "i4",
+      "a": "8 m/s",
+      "no": {
+       "15 m/s": "thinks-speed-grows",
+       "56 m/s": "gives-the-distance"
+      },
+      "show": "A stone was thrown in empty space, far from everything, at 8 m/s."
+     },
+     {
+      "id": "i5",
+      "a": "240 km",
+      "no": {
+       "120 km": "thinks-motion-runs-out",
+       "480 km": "doubles-it"
+      },
+      "show": "A probe coasts at 12 km/s with its engine off, far from everything."
+     },
+     {
+      "id": "i6",
+      "a": "450 km",
+      "no": {
+       "15 km": "gives-the-speed",
+       "45 km": "adds-the-numbers"
+      },
+      "show": "A probe coasts at 15 km/s with its engine off, far from everything."
+     },
+     {
+      "id": "i7",
+      "a": "170 km",
+      "no": {
+       "17 km": "gives-the-speed",
+       "340 km": "doubles-it"
+      },
+      "show": "A probe coasts at 17 km/s with its engine off, far from everything."
+     },
+     {
+      "id": "i8",
+      "a": "540 km",
+      "no": {
+       "270 km": "thinks-motion-runs-out",
+       "1,080 km": "doubles-it"
+      },
+      "show": "A probe coasts at 9 km/s with its engine off, far from everything."
+     },
+     {
+      "id": "i9",
+      "a": "40 N",
+      "no": {
+       "20 N": "thinks-the-winner-moves",
+       "0 N": "thinks-the-winner-moves"
+      },
+      "show": "You push a crate over the floor at a steady speed, with a force of 40 newtons."
+     },
+     {
+      "id": "i10",
+      "a": "250 N",
+      "no": {
+       "255 N": "thinks-the-winner-moves",
+       "500 N": "doubles-it"
+      },
+      "show": "A tractor pulls a sled straight on at a steady speed, with a force of 250 newtons."
+     },
+     {
+      "id": "i11",
+      "a": "15 N",
+      "no": {
+       "7.5 N": "thinks-the-winner-moves",
+       "30 N": "doubles-it"
+      },
+      "show": "A child pulls a wagon along a level path, no faster, no slower, with a force of 15 newtons."
+     },
+     {
+      "id": "i12",
+      "a": "600 N",
+      "no": {
+       "0 N": "thinks-the-winner-moves",
+       "300 N": "thinks-the-winner-moves"
+      },
+      "show": "An engine drives a car straight on at exactly 50 km/h, with a force of 600 newtons."
+     },
+     {
+      "id": "i13",
+      "a": "20 N",
+      "no": {
+       "50 N": "forgets-one-force",
+       "80 N": "adds-the-numbers"
+      },
+      "show": "You push a box with 50 newtons. Friction pushes back with 30 newtons."
+     },
+     {
+      "id": "i14",
+      "a": "15 N",
+      "no": {
+       "0 N": "thinks-forces-always-cancel",
+       "80 N": "forgets-one-force"
+      },
+      "show": "You push a box with 80 newtons. Friction pushes back with 65 newtons."
+     },
+     {
+      "id": "i15",
+      "a": "15 N",
+      "no": {
+       "0 N": "thinks-forces-always-cancel",
+       "7.5 N": "halves-it"
+      },
+      "show": "You push a box with 24 newtons. Friction pushes back with 9 newtons."
+     },
+     {
+      "id": "i16",
+      "a": "45 N",
+      "no": {
+       "75 N": "forgets-one-force",
+       "120 N": "forgets-one-force"
+      },
+      "show": "You push a box with 120 newtons. Friction pushes back with 75 newtons."
+     },
+     {
+      "id": "i17",
+      "a": "50 N",
+      "no": {
+       "30 N": "forgets-one-force",
+       "60 N": "thinks-the-winner-moves"
+      },
+      "show": "A rope is pulled to the left by 30 N and 20 N. It does not move."
+     },
+     {
+      "id": "i18",
+      "a": "55 N",
+      "no": {
+       "35 N": "subtracts-the-numbers",
+       "45 N": "forgets-one-force"
+      },
+      "show": "A rope is pulled to the left by 45 N and 10 N. It does not move."
+     },
+     {
+      "id": "i19",
+      "a": "38 N",
+      "no": {
+       "76 N": "doubles-it",
+       "48 N": "thinks-the-winner-moves"
+      },
+      "show": "A rope is pulled to the left by 12 N and 26 N. It does not move."
+     },
+     {
+      "id": "i20",
+      "a": "85 N",
+      "no": {
+       "55 N": "subtracts-the-numbers",
+       "95 N": "thinks-the-winner-moves"
+      },
+      "show": "A rope is pulled to the left by 70 N and 15 N. It does not move."
+     },
+     {
+      "id": "i21",
+      "a": "8 m/s",
+      "no": {
+       "4 m/s": "forgets-the-moving-bus",
+       "0 m/s": "thinks-it-stops-along"
+      },
+      "show": "A bus goes 12 m/s and brakes hard to 4 m/s. A box on the smooth floor slides on almost without friction."
+     },
+     {
+      "id": "i22",
+      "a": "6 m/s",
+      "no": {
+       "24 m/s": "adds-the-numbers",
+       "9 m/s": "forgets-the-moving-bus"
+      },
+      "show": "A bus goes 15 m/s and brakes hard to 9 m/s. A box on the smooth floor slides on almost without friction."
+     },
+     {
+      "id": "i23",
+      "a": "15 m/s",
+      "no": {
+       "0 m/s": "thinks-it-stops-along",
+       "25 m/s": "adds-the-numbers"
+      },
+      "show": "A bus goes 20 m/s and brakes hard to 5 m/s. A box on the smooth floor slides on almost without friction."
+     },
+     {
+      "id": "i24",
+      "a": "3 m/s",
+      "no": {
+       "17 m/s": "adds-the-numbers",
+       "7 m/s": "forgets-the-moving-bus"
+      },
+      "show": "A bus goes 10 m/s and brakes hard to 7 m/s. A box on the smooth floor slides on almost without friction."
+     },
+     {
+      "id": "i25",
+      "a": "700 N",
+      "no": {
+       "1,400 N": "doubles-it",
+       "1,050 N": "thinks-the-winner-moves"
+      },
+      "show": "A skydiver falls straight down at a steady speed. The weight: 700 N."
+     },
+     {
+      "id": "i26",
+      "a": "9,000 N",
+      "no": {
+       "0 N": "thinks-the-winner-moves",
+       "18,000 N": "doubles-it"
+      },
+      "show": "An elevator goes up at a steady speed. The weight: 9,000 N."
+     },
+     {
+      "id": "i27",
+      "a": "300 N",
+      "no": {
+       "0 N": "thinks-the-winner-moves",
+       "150 N": "thinks-the-winner-moves"
+      },
+      "show": "A drone hangs still in the air. The weight: 300 N."
+     },
+     {
+      "id": "i28",
+      "a": "2 units",
+      "no": {
+       "3 units": "thinks-the-winner-moves",
+       "4 units": "doubles-it"
+      },
+      "show": "A flake of snow sinks at a steady speed; count in tiny units. The weight: 2 units."
+     },
+     {
+      "id": "i29",
+      "a": "3 s",
+      "no": {
+       "1.5 s": "halves-it",
+       "6 s": "gives-the-speed"
+      },
+      "show": "A ball rolls at 6 m/s. On this lawn friction takes away 2 m/s in each second."
+     },
+     {
+      "id": "i30",
+      "a": "4 s",
+      "no": {
+       "9 s": "subtracts-the-numbers",
+       "12 s": "gives-the-speed"
+      },
+      "show": "A ball rolls at 12 m/s. On this lawn friction takes away 3 m/s in each second."
+     },
+     {
+      "id": "i31",
+      "a": "2 s",
+      "no": {
+       "8 s": "gives-the-speed",
+       "4 s": "subtracts-the-numbers"
+      },
+      "show": "A ball rolls at 8 m/s. On this lawn friction takes away 4 m/s in each second."
+     },
+     {
+      "id": "i32",
+      "a": "5 s",
+      "no": {
+       "2.5 s": "halves-it",
+       "20 s": "multiplies-instead"
+      },
+      "show": "A ball rolls at 10 m/s. On this lawn friction takes away 2 m/s in each second."
+     }
+    ]
+   }
+  },
+  {
+   "id": "goes-on-cancels-or-changes",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "cause",
+    "groups": {
+     "k": "it just goes on; no force drives it that way",
+     "c": "forces act on it and cancel",
+     "f": "a force is left over and changes its motion"
+    },
+    "items": [
+     {
+      "t": "A probe drifts between the stars with its engine off.",
+      "g": "k",
+      "e": {
+       "c": "takes-going-on-for-a-push",
+       "f": "takes-going-on-for-a-push"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Your body in the first moment after the bus begins to brake.",
+      "g": "k",
+      "e": {
+       "c": "takes-going-on-for-a-push",
+       "f": "takes-going-on-for-a-push"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A lost screw flies far out between the stars, steady and straight.",
+      "g": "k",
+      "e": {
+       "c": "takes-going-on-for-a-push",
+       "f": "takes-going-on-for-a-push"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A card is flicked out from under a coin, and the coin does not go along with it.",
+      "g": "k",
+      "e": {
+       "c": "takes-going-on-for-a-push",
+       "f": "takes-going-on-for-a-push"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The groceries in a trunk when the car starts to stop.",
+      "g": "k",
+      "e": {
+       "c": "takes-going-on-for-a-push",
+       "f": "takes-going-on-for-a-push"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Far from every planet and star, a wrench slips from an astronaut's hand and floats off.",
+      "g": "k",
+      "e": {
+       "c": "takes-going-on-for-a-push",
+       "f": "takes-going-on-for-a-push"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Ketchup in a bottle that is moved down and stopped short.",
+      "g": "k",
+      "e": {
+       "c": "takes-going-on-for-a-push",
+       "f": "takes-going-on-for-a-push"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Dust in a carpet, at the moment the carpet is jerked away.",
+      "g": "k",
+      "e": {
+       "c": "takes-going-on-for-a-push",
+       "f": "takes-going-on-for-a-push"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A rider at the moment the horse stops dead.",
+      "g": "k",
+      "e": {
+       "c": "takes-going-on-for-a-push",
+       "f": "takes-going-on-for-a-push"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A sheet of paper is jerked from under a pile of books, and the pile does not go along.",
+      "g": "k",
+      "e": {
+       "c": "takes-going-on-for-a-push",
+       "f": "takes-going-on-for-a-push"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The forward part of the motion of a dropped bag on a steady train.",
+      "g": "k",
+      "e": {
+       "c": "takes-going-on-for-a-push",
+       "f": "takes-going-on-for-a-push"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A book lies on a shelf.",
+      "g": "c",
+      "e": {
+       "k": "misses-the-hidden-forces",
+       "f": "thinks-the-winner-moves"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A car drives straight on at a steady 60 on the highway.",
+      "g": "c",
+      "e": {
+       "k": "misses-the-hidden-forces",
+       "f": "thinks-the-winner-moves"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A parachute sinks at a steady speed.",
+      "g": "c",
+      "e": {
+       "k": "misses-the-hidden-forces",
+       "f": "thinks-the-winner-moves"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A lamp hangs from the ceiling.",
+      "g": "c",
+      "e": {
+       "k": "misses-the-hidden-forces",
+       "f": "thinks-the-winner-moves"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Two teams pull a rope, and it stays put.",
+      "g": "c",
+      "e": {
+       "k": "misses-the-hidden-forces",
+       "f": "thinks-the-winner-moves"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A swimmer glides at a steady speed while kicking.",
+      "g": "c",
+      "e": {
+       "k": "misses-the-hidden-forces",
+       "f": "thinks-the-winner-moves"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "An elevator rises at a steady speed.",
+      "g": "c",
+      "e": {
+       "k": "misses-the-hidden-forces",
+       "f": "thinks-the-winner-moves"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A crate is pushed over the floor, no faster and no slower.",
+      "g": "c",
+      "e": {
+       "k": "misses-the-hidden-forces",
+       "f": "thinks-the-winner-moves"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A boat with its motor on holds a steady speed on a calm lake.",
+      "g": "c",
+      "e": {
+       "k": "misses-the-hidden-forces",
+       "f": "thinks-the-winner-moves"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A kite stands still in a steady wind.",
+      "g": "c",
+      "e": {
+       "k": "misses-the-hidden-forces",
+       "f": "thinks-the-winner-moves"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A plane cruises level, straight on, at one speed.",
+      "g": "c",
+      "e": {
+       "k": "misses-the-hidden-forces",
+       "f": "thinks-the-winner-moves"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A car goes round a bend at a steady 30.",
+      "g": "f",
+      "e": {
+       "k": "misses-the-change",
+       "c": "misses-the-change"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A ball is at the top of its flight, still for an instant.",
+      "g": "f",
+      "e": {
+       "k": "misses-the-change",
+       "c": "misses-the-change"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A bicycle rolls to a stop on a level road.",
+      "g": "f",
+      "e": {
+       "k": "misses-the-change",
+       "c": "misses-the-change"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A bus pulls out and gets faster.",
+      "g": "f",
+      "e": {
+       "k": "misses-the-change",
+       "c": "misses-the-change"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A ball bounces off a wall.",
+      "g": "f",
+      "e": {
+       "k": "misses-the-change",
+       "c": "misses-the-change"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "An apple falls from a branch.",
+      "g": "f",
+      "e": {
+       "k": "misses-the-change",
+       "c": "misses-the-change"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The Moon goes round the Earth.",
+      "g": "f",
+      "e": {
+       "k": "misses-the-change",
+       "c": "misses-the-change"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A sled slows down on wet grass.",
+      "g": "f",
+      "e": {
+       "k": "misses-the-change",
+       "c": "misses-the-change"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "A bowling ball curves toward the gutter.",
+      "g": "f",
+      "e": {
+       "k": "misses-the-change",
+       "c": "misses-the-change"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A bucket is swung in a circle on its handle.",
+      "g": "f",
+      "e": {
+       "k": "misses-the-change",
+       "c": "misses-the-change"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "A rocket lifts off faster and faster.",
+      "g": "f",
+      "e": {
+       "k": "misses-the-change",
+       "c": "misses-the-change"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "less-and-less-friction",
+   "can": "less",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "a towel",
+      "s": "a towel laid flat",
+      "t": "the bare table",
+      "r": "much farther on the bare table"
+     },
+     {
+      "m": "a sheet of sandpaper or a rough doormat",
+      "s": "the rough sheet",
+      "t": "the bare floor",
+      "r": "the rough sheet stops it soon"
+     },
+     {
+      "m": "a thin sweater",
+      "s": "the sweater laid flat",
+      "t": "a sheet of smooth paper",
+      "r": "the sweater stops it within a few hand widths"
+     },
+     {
+      "m": "a sheet of kitchen foil, smoothed out, and a sheet of paper towel",
+      "s": "the paper towel",
+      "t": "the foil",
+      "r": "usually farther on the foil if it has no creases"
+     },
+     {
+      "m": "a rug and a bare floor",
+      "s": "the rug",
+      "t": "the bare floor",
+      "r": "the rug stops it much sooner"
+     }
+    ]
+   },
+   "materials": "a small toy car or a round pencil that can roll; a book as a ramp, one finger high; {m}",
+   "setup": "set the ramp on a clear table or floor | let the thing go from the same height each time | measure how far it gets on the flat with a ruler or in hand widths | three tries each: on {s}, then on {t}",
+   "ask": "say first which way will be longer | write the middle one of the three numbers for each | usual result: {r} | what is the same in both? what slows it? | go on in your head: smoother, smoother still, no friction and no air: how far would it go? | write the law in your own words, without “keeps moving because of the push”",
+   "watch": [
+    {
+     "see": "the numbers jump about",
+     "means": "start height or push differ",
+     "next": "let go, do not push; take the middle number"
+    },
+    {
+     "see": "you say the push ran out",
+     "means": "there was no push after the ramp",
+     "next": "which force works against it on the flat?"
+    },
+    {
+     "see": "you say it would go on for ever",
+     "means": "that is the step Galileo and Newton took, in the head",
+     "next": "why has nobody seen it on Earth?"
+    },
+    {
+     "see": "the smoother cover was no better",
+     "means": "soft or bumpy things can brake as well",
+     "next": "name what touched the wheels or the edge"
+    }
+   ],
+   "safety": "low ramp, clear floor, nothing left lying where people walk; small toys away from children under 3 or who mouth things"
+  },
+  {
+   "id": "find-the-invented-force",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "The force of the throw carries the ball to the goal.",
+      "e": "after it leaves the hand the hand does nothing; only gravity and air act; the ball has speed, not a force inside",
+      "w": "the ball"
+     },
+     {
+      "x": "In a left turn a force pushes me to the right.",
+      "e": "the car turns left, you go straight on, until the door or belt pushes you to the left",
+      "w": "somebody on a bridge above the road"
+     },
+     {
+      "x": "When the bus brakes, something throws me forward.",
+      "e": "you keep your speed, the bus loses its own; your feet or the pole slow you",
+      "w": "somebody at the bus stop"
+     },
+     {
+      "x": "A car at a steady speed needs more push than drag, or it would stand still.",
+      "e": "equal is enough; more push would make it faster and faster",
+      "w": "an engineer with two arrows"
+     },
+     {
+      "x": "The book lies still, so no force acts on it.",
+      "e": "gravity pulls it down, the table pushes it up just as strongly",
+      "w": "the table"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody explains: “{x}”",
+   "ask": "draw the thing and an arrow for each push or pull that is there now; for each arrow write who or what does it | which force in the explanation has nobody who does it? | compare: {e} | tell the same event anew, seen by {w}",
+   "watch": [
+    {
+     "see": "you draw an arrow for the motion",
+     "means": "motion is no force",
+     "next": "use another color for the speed"
+    },
+    {
+     "see": "each of your arrows has a sender",
+     "means": "that is the best test for a real force",
+     "next": "try it on a ball in flight: gravity and air, nothing else"
+    },
+    {
+     "see": "you leave the thing without any arrow though it lies still",
+     "means": "gravity acts, and something holds it",
+     "next": "what would happen if the table vanished?"
+    }
+   ],
+   "safety": "thinking and drawing; try nothing in a moving car or bus: belt on, and hold on when you stand"
+  }
+ ],
+ "jobs": {
+  "number": "what-is-left-over",
+  "new place": "goes-on-cancels-or-changes",
+  "find the error and counterexample": "find-the-invented-force"
+ },
+ "left_out": {
+  "how mass measures inertia": "inertia-and-mass",
+  "how much a force changes a speed": "the second law, later"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/4-2-newtons-first-law-of-motion-inertia"
+ ],
+ "lines": {
+  "num.i1": "how fast is it after 5 more seconds?",
+  "num.i1.why": "no force is left over, so the speed stays 6 m/s",
+  "num.i2": "how fast is it after 4 more seconds?",
+  "num.i2.why": "no force is left over, so the speed stays 30 m/s",
+  "num.i3": "how fast is it after 10 more seconds?",
+  "num.i3.why": "no force is left over, so the speed stays 3 m/s",
+  "num.i4": "how fast is it after 7 more seconds?",
+  "num.i4.why": "no force is left over, so the speed stays 8 m/s",
+  "num.i5": "how far does it get in 20 seconds?",
+  "num.i5.why": "the speed stays: 12 × 20 = 240",
+  "num.i6": "how far does it get in 30 seconds?",
+  "num.i6.why": "the speed stays: 15 × 30 = 450",
+  "num.i7": "how far does it get in 10 seconds?",
+  "num.i7.why": "the speed stays: 17 × 10 = 170",
+  "num.i8": "how far does it get in 60 seconds?",
+  "num.i8.why": "the speed stays: 9 × 60 = 540",
+  "num.i9": "how large are friction and air drag together?",
+  "num.i9.why": "steady speed on a straight path: nothing is left over, so the two sides are equal",
+  "num.i10": "how large are friction and air drag together?",
+  "num.i10.why": "steady speed on a straight path: nothing is left over, so the two sides are equal",
+  "num.i11": "how large are friction and air drag together?",
+  "num.i11.why": "steady speed on a straight path: nothing is left over, so the two sides are equal",
+  "num.i12": "how large are friction and air drag together?",
+  "num.i12.why": "steady speed on a straight path: nothing is left over, so the two sides are equal",
+  "num.i13": "which force is left over?",
+  "num.i13.why": "50 − 30 = 20: the box speeds up",
+  "num.i14": "which force is left over?",
+  "num.i14.why": "80 − 65 = 15: the box speeds up",
+  "num.i15": "which force is left over?",
+  "num.i15.why": "24 − 9 = 15: the box speeds up",
+  "num.i16": "which force is left over?",
+  "num.i16.why": "120 − 75 = 45: the box speeds up",
+  "num.i17": "how large is the pull to the right?",
+  "num.i17.why": "at rest nothing is left over: 30 + 20 = 50",
+  "num.i18": "how large is the pull to the right?",
+  "num.i18.why": "at rest nothing is left over: 45 + 10 = 55",
+  "num.i19": "how large is the pull to the right?",
+  "num.i19.why": "at rest nothing is left over: 12 + 26 = 38",
+  "num.i20": "how large is the pull to the right?",
+  "num.i20.why": "at rest nothing is left over: 70 + 15 = 85",
+  "num.i21": "how fast does the box slide forward, seen by a rider who holds on?",
+  "num.i21.why": "the box keeps 12 m/s, the bus now has 4: 12 − 4 = 8",
+  "num.i22": "how fast does the box slide forward, seen by a rider who holds on?",
+  "num.i22.why": "the box keeps 15 m/s, the bus now has 9: 15 − 9 = 6",
+  "num.i23": "how fast does the box slide forward, seen by a rider who holds on?",
+  "num.i23.why": "the box keeps 20 m/s, the bus now has 5: 20 − 5 = 15",
+  "num.i24": "how fast does the box slide forward, seen by a rider who holds on?",
+  "num.i24.why": "the box keeps 10 m/s, the bus now has 7: 10 − 7 = 3",
+  "num.i25": "how large is the push or pull upward?",
+  "num.i25.why": "steady motion or rest: up and down are equal",
+  "num.i26": "how large is the push or pull upward?",
+  "num.i26.why": "steady motion or rest: up and down are equal",
+  "num.i27": "how large is the push or pull upward?",
+  "num.i27.why": "steady motion or rest: up and down are equal",
+  "num.i28": "how large is the push or pull upward?",
+  "num.i28.why": "steady motion or rest: up and down are equal",
+  "num.i29": "after how many seconds does it lie still?",
+  "num.i29.why": "6 / 2 = 3; without friction it would never stop",
+  "num.i30": "after how many seconds does it lie still?",
+  "num.i30.why": "12 / 3 = 4; without friction it would never stop",
+  "num.i31": "after how many seconds does it lie still?",
+  "num.i31.why": "8 / 4 = 2; without friction it would never stop",
+  "num.i32": "after how many seconds does it lie still?",
+  "num.i32.why": "10 / 2 = 5; without friction it would never stop",
+  "cause": "which sentence fits best?",
+  "cause.r1": "far from everything no force is needed to go on",
+  "cause.r2": "the bus slows, you keep your speed",
+  "cause.r3": "along the path nothing pushes it, forward or back",
+  "cause.r4": "the card has left, the coin keeps its rest for a moment",
+  "cause.r5": "they keep the old speed for a moment",
+  "cause.r6": "nobody pushes it any more, and it goes on",
+  "cause.r7": "the bottle stops, the ketchup goes on",
+  "cause.r8": "the carpet moves, the dust stays behind",
+  "cause.r9": "the horse is stopped by its legs, the rider goes on",
+  "cause.r10": "The pull of the paper is too short to matter.",
+  "cause.r11": "sideways nothing acts, so it keeps up with the train",
+  "cause.r12": "weight down, shelf up, equal",
+  "cause.r13": "the drive of the wheels equals drag and friction",
+  "cause.r14": "weight and drag are equal; it still moves",
+  "cause.r15": "the cord pulls up as strongly as gravity pulls down",
+  "cause.r16": "equal pulls, opposite ways",
+  "cause.r17": "the kick makes up for the drag of the water",
+  "cause.r18": "the cable pulls just as hard as gravity",
+  "cause.r19": "the push equals the friction",
+  "cause.r20": "motor and water push equally",
+  "cause.r21": "wind, string and weight add up to nothing",
+  "cause.r22": "lift and weight, engine and drag: two equal pairs",
+  "cause.r23": "the direction changes: the road pushes it inward",
+  "cause.r24": "gravity goes on pulling, so in a moment it falls",
+  "cause.r25": "friction and air are left over against the motion",
+  "cause.r26": "the drive is larger than the drag",
+  "cause.r27": "the wall pushes and turns it back",
+  "cause.r28": "hardly anything balances gravity",
+  "cause.r29": "gravity bends its path all the time",
+  "cause.r30": "friction is left over",
+  "cause.r31": "the floor gives it a push to the side",
+  "cause.r32": "the hand pulls it inward all the way",
+  "cause.r33": "the engine beats the weight",
+  "cause.k": "along the path nothing worth counting acts",
+  "cause.c": "push and pull are equal, so speed and direction stay",
+  "cause.f": "speed or direction changes"
+ }
+}

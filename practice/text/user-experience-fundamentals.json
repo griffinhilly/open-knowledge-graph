@@ -1,0 +1,162 @@
+{
+ "title": "User experience",
+ "intro": "You are learning to look at a person’s whole way with a thing or service. You find where it is hard.",
+ "errors": {
+  "looks-only-at-the-screen": {
+   "means": "You may be mending the screen when the trouble lies elsewhere, because the screen is what you see.",
+   "next": "Ask yourself: what happened before and after it?"
+  },
+  "trusts-the-maker": {
+   "means": "You may be taking the maker or a friend for a new user, because they know the thing best.",
+   "next": "Ask yourself: would a stranger know this?"
+  },
+  "slips-with-the-count": {
+   "means": "You may have read the counts wrongly, because the largest number draws the eye.",
+   "next": "Ask yourself: how many were there before, how many after?"
+  },
+  "takes-words-for-deeds": {
+   "means": "You may be taking an opinion for what people do, because people sound sure.",
+   "next": "Ask yourself: did anybody see it happen?"
+  },
+  "blames-the-user": {
+   "means": "You may be putting the fault on the person, because the maker finds it easy.",
+   "next": "Ask yourself: how many others had the same trouble?"
+  },
+  "trouble-as-s": {
+   "means": "You may put it down to the screen or the lock, because that part is seen first.",
+   "next": "Ask yourself: would the trouble go away with a perfect screen and a perfect lock?"
+  },
+  "trouble-as-v": {
+   "means": "You may blame the lender, because the lender seems to be in charge of everything.",
+   "next": "Ask yourself: is it a rule, a stock or a repair, or is it a button or the weather?"
+  },
+  "trouble-as-u": {
+   "means": "You may put it down to the moment, because the person has a hard time in any case.",
+   "next": "Ask yourself: would the trouble be there on a calm, dry day, with both hands free?"
+  }
+ },
+ "tasks": {
+  "screen-service-or-moment": {
+   "title": "Screen, service or moment?",
+   "about": "This checks that you can tell where a trouble lies."
+  },
+  "what-the-notes-tell": {
+   "title": "What the notes tell",
+   "about": "This checks that you can say what counts and notes do and do not show."
+  },
+  "the-way-before-and-after": {
+   "title": "The way before and after",
+   "materials": "paper, pencil, ruler",
+   "setup": "The way of one person: {p} {j}",
+   "say": "Write the steps in a row, at least eight: two before, four during and two after. Draw a line above them that goes up where it is easy and down where it is hard. At the lowest point write what the person wants to do here and what stands in the way. Is it the thing itself, the service or the moment? Write one change, and how you could find out whether it helps. Alone, check with the real steps next time you do something like it.",
+   "watch": [
+    {
+     "see": "If all steps are on a screen.",
+     "means": "The way starts earlier and ends later.",
+     "next": "Add how the person hears of it, gets there and goes home."
+    },
+    {
+     "see": "If the change is “be more careful”.",
+     "means": "That asks the person to mend the design.",
+     "next": "Change the thing or the service instead."
+    },
+    {
+     "see": "If the line is flat.",
+     "means": "Then nothing stands out yet.",
+     "next": "Which step would you least like to do in the rain?"
+    }
+   ],
+   "safety": "Use a made-up person. Nobody has to tell about an illness or a hard day of their own."
+  },
+  "last-time-not-next-time": {
+   "title": "Last time, not next time",
+   "materials": "paper and pencil",
+   "setup": "Talk about: {x}",
+   "say": "Ask a partner, or ask yourself and write the answers: “Tell me about the last time you did this.” Then ask: “What came first? And then? Where did you stop or go back?” Write down only what was done, not what you make of it. Write the need in one sentence that names no thing: “You need to know …” or “You need to keep …” Find three quite different ways to meet it, one of them without any screen. Choose one, and write what you would watch for in a test.",
+   "watch": [
+    {
+     "see": "If the answers begin with “I usually” or “I would”.",
+     "means": "That is a guess, not a memory.",
+     "next": "Go back to one single day."
+    },
+    {
+     "see": "If the need already names an app.",
+     "means": "That is one answer to it.",
+     "next": "What would it have to do for the person?"
+    },
+    {
+     "see": "If all three ways are nearly alike.",
+     "means": "The first idea still holds you.",
+     "next": "Try one with people, one with paper, one with a place."
+    }
+   ],
+   "safety": "Test only with people you know and who agree. No photos, no film, no names in the notes, nothing posted online. Talk about small everyday things. Anyone may leave a question out."
+  }
+ },
+ "lines": {
+  "trouble": "A town lends out bikes. Where does this trouble lie? Tap one. Then tap the check mark.",
+  "trouble.s": "The screen or the lock itself makes it hard. A change there would help everybody.",
+  "trouble.v": "Screen and lock may be fine. What the lender does, or leaves out, spoils the ride.",
+  "trouble.u": "It comes with the day or the person. No one did it wrong, but a good plan expects such moments.",
+  "notes.i1": "Where do most people stop? Tap one. Then tap the check mark.",
+  "notes.i1.why": "180 minus 90 is 90. On page 1 it is 20, on page 3 only 5.",
+  "notes.i2": "Which step would you watch first? Tap one. Then tap the check mark.",
+  "notes.i2.why": "Step 3 loses 47 people. Step 4 loses only one.",
+  "notes.i3": "What part of them did not get it? Tap one. Then tap the check mark.",
+  "notes.i3.why": "60 minus 45 is 15, and 15 of 60 is one quarter.",
+  "notes.i4": "What can the count not tell you? Tap one. Then tap the check mark.",
+  "notes.i4.why": "Counts show the place and the number. For the reason you have to watch or ask.",
+  "notes.i5": "What is still unknown? Tap one. Then tap the check mark.",
+  "notes.i5.why": "Helpers have seen how it was made. A new visitor has not.",
+  "notes.i6": "What do you know now? Tap one. Then tap the check mark.",
+  "notes.i6.why": "People guess badly about their own future. Watch what they do with a first version.",
+  "notes.i7": "Which of the two should you act on? Tap one. Then tap the check mark.",
+  "notes.i7.why": "Liking and finding are two things. People came for the bus times.",
+  "notes.i8": "You look for a small film. What spoils your visit? Tap one. Then tap the check mark.",
+  "notes.i8.why": "The page works well and still lets you down. The experience is more than the interface.",
+  "notes.i9": "What do you say about it? Tap one. Then tap the check mark.",
+  "notes.i9.why": "People came for warm coffee. The screen is only the way to it.",
+  "notes.i10": "What does this show? Tap one. Then tap the check mark.",
+  "notes.i10.why": "Many aids work like this, but they would be right for the few as well.",
+  "notes.i11": "What is the better guess? Tap one. Then tap the check mark.",
+  "notes.i11.why": "If so many miss it, look at the thing first and not at the people.",
+  "notes.i12": "Which question finds the need behind it? Tap one. Then tap the check mark.",
+  "notes.i12.why": "Perhaps she has twins on her arms. Then a seat at the desk might help more than a cart.",
+  "notes.i13": "Which idea takes care of the need without a new motor? Tap one. Then tap the check mark.",
+  "notes.i13.why": "The wish was speed. The need may be that the wait feels shorter. Test it before you believe it.",
+  "notes.i14": "Which sentence is a need, and not yet an answer to it? Tap one. Then tap the check mark.",
+  "notes.i14.why": "It says what must be found out. A sign, a call or an app could all do it.",
+  "notes.i15": "Which belongs to “after”? Tap one. Then tap the check mark.",
+  "notes.i15.why": "The visit does not end in the water. The last minutes are part of what people remember.",
+  "notes.i16": "Which part of the way was forgotten? Tap one. Then tap the check mark.",
+  "notes.i16.why": "The page was tested, the parcel was not. For the buyer it is one experience.",
+  "notes.i17": "What is unfair here? Tap one. Then tap the check mark.",
+  "notes.i17.why": "You have to be able to leave as easily as you came. This trick is known as “hard to cancel”.",
+  "notes.i18": "What should the maker change? Tap one. Then tap the check mark.",
+  "notes.i18.why": "Those who know the full price can decide. Showing it late counts on their tiredness.",
+  "notes.i19": "What does the test leave out? Tap one. Then tap the check mark.",
+  "notes.i19.why": "The place of use is part of the experience. A pencil list of such places helps you plan.",
+  "notes.i20": "What comes next? Tap one. Then tap the check mark.",
+  "notes.i20.why": "A repair can fail or bring a new fault. Those four already know the form.",
+  "notes.i21": "What would make this wait easier to bear? Tap one. Then tap the check mark.",
+  "notes.i21.why": "People who know how long can decide what to do. A wheel only says that something turns.",
+  "notes.i22": "What does it take to say which visit is better? Tap one. Then tap the check mark.",
+  "notes.i22.why": "The ticket page is one step. Waiting is another, and for many visitors it weighs more.",
+  "notes.i23": "What is missing? Tap one. Then tap the check mark.",
+  "notes.i23.why": "Each button needs a name in the program, such as “Send”. Then the reader can say it.",
+  "notes.i24": "What is the weak point of this test? Tap one. Then tap the check mark.",
+  "notes.i24.why": "Testers should come from the people it is made for. Six is not the trouble here.",
+  "notes.i25": "Which note helps the maker? Tap one. Then tap the check mark.",
+  "notes.i25.why": "It says where and what. The other two are guesses about the person.",
+  "notes.i26": "Which change respects the visitor’s time most? Tap one. Then tap the check mark.",
+  "notes.i26.why": "Larger boxes are filled in more easily, but still four times.",
+  "notes.i27": "What should it do to learn more? Tap one. Then tap the check mark.",
+  "notes.i27.why": "A number alone names no cause. A story of one visit does.",
+  "notes.i28": "What speaks against it? Tap one. Then tap the check mark.",
+  "notes.i28.why": "Whoever knows the answer no longer sees the riddle. More time makes this stronger, not weaker.",
+  "notes.i29": "Whose move is it? Tap one. Then tap the check mark.",
+  "notes.i29.why": "With no answer, a second press makes sense. The design taught them to do it.",
+  "notes.i30": "What speaks for plan B? Tap one. Then tap the check mark.",
+  "notes.i30.why": "A paper draft is changed in minutes. No rule says that four tests find four times as much."
+ }
+}

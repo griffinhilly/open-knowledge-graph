@@ -22,60 +22,84 @@ status: validated
 # Ancient Roman Art: Portraiture, Power, and Synthesis
 
 ## Core Idea
-Roman art synthesized Greek idealism with its own traditions of veristic portraiture — unflinchingly realistic depictions of individual faces, including wrinkles, warts, and age. This contrast reveals a fundamentally different value system: Roman elders were honored for experience and authority, not physical perfection. Roman art also served the state at monumental scale through triumphal arches, columns with continuous narrative relief (Trajan's Column), and the propagandistic decoration of public spaces. Rome transmitted Greek artistic conventions throughout Europe and the Mediterranean, making it the crucial bridge to medieval and Renaissance art.
+Roman art speaks to an audience, so look for its message. Three common ones are “I have lived and served,” “I am more than human” and “Look what was done.” Signs help you: wrinkles and offices, bare feet and thunderbolts, or people in action. Romans took much from Greek art, often with enslaved Greek artists, and made new things of it. Much of what you see today was once painted, or has been moved or reused.
 
 ## How It's Best Learned
-Compare a Greek Classical head with a Roman veristic portrait and a Roman emperor portrait — they represent three distinct ideological positions made visible through stylistic choices.
+1. Find three works in a museum’s online collection. Choose an old man’s head, a statue of an emperor and a relief with many people. A relief is a carving that stands out from a flat background.
+2. Write what you see in each: age, clothes, feet, signs and action.
+3. Choose the message for each work: lived and served, more than human, or look what was done.
+4. Name the sign that decided it.
+5. Ask who paid for the work and where it stood.
+6. Write one thing that the work leaves out.
+
+If you are stuck between two messages, take away one sign in your mind. Ask which message would be lost first.
 
 ## Common Misconceptions
-- Roman art is often dismissed as derivative of Greek art, but Roman innovations in portraiture, continuous narrative, and architectural decoration are substantial and original.
-- 'Verism' was itself a stylistic choice conveying specific cultural values, not simply unmediated realism.
+- “The wrinkles show exactly how he looked.” Age stood for experience, and it could be laid on thickly.
+- “Augustus never grew old.” His portraits stayed young until he died at 75.
+- “Rome only copied Greece.” The band of scenes that winds up Trajan’s Column has no known Greek model.
+- “Trajan’s Column is one long battle.” Most scenes show marching, building, speeches and rites.
+- “Roman marble was white.” Traces of paint were found, such as yellow on the Arch of Titus.
 
 ## Questions
 
 ```yaml
-- question: "A Roman senator commissions a portrait showing his deep wrinkles, receding hairline, and weathered face in unflinching detail, declining to be idealized. This choice most likely reflects:"
+- question: "A statue shows an emperor in armor but with bare feet. A small Cupid sits beside his leg. What is the message?"
   type: multiple-choice
   options:
-    - "The sculptor's lack of training in Greek idealization techniques"
-    - "A cultural value that equated visible signs of age and experience with authority, wisdom, and public service"
-    - "The senator's personal preference for realistic documentation over flattery"
-    - "A Roman artistic convention requiring accurate documentation of physical appearance for legal records"
+    - "He had lost his shoes in the war"
+    - "He is close to the gods"
+    - "He was very fond of children"
+    - "He was a poor man"
   answer: 1
-  explanation: "Verism was not a failure of craft or a personal quirk — it was a deliberate stylistic choice encoding Roman cultural values. In Republican Rome, a lined face advertised decades of military command, political service, and hard-won authority. Smoothing those features away would have been dishonest, erasing the very qualities that made the subject worthy of commemoration. This is why verism persisted as a distinctive Roman tradition even as Greek idealism was available and admired."
+  explanation: "Gods and heroes were shown barefoot, and Cupid points to Venus, whom his family claimed as an ancestor."
 
-- question: "Roman imperial portraits of Augustus often show him with the idealized, athletic body of a Greek hero and an ageless, calm face. This combination was primarily:"
+- question: "What do most scenes on Trajan’s Column show?"
   type: multiple-choice
   options:
-    - "A compromise that balanced Greek aesthetic preferences with Roman demands for realism"
-    - "A political tool projecting divine authority, eternal legitimacy, and godlike power to Roman subjects"
-    - "Evidence that Romans preferred Greek idealism for all subjects, including private citizens"
-    - "An artistic accident arising from importing Greek sculptors who didn't know Roman conventions"
-  answer: 1
-  explanation: "Imperial portraiture was explicitly political. Augustus understood that his image — projected across the empire through coins, statues, and relief sculpture — needed to communicate divine authority and timeless power, not the mortal age of an individual man. The synthesis of Greek idealized body and controlled, ageless face was calculated, not accidental. Meanwhile, private citizens continued commissioning veristic portraits, showing that style functioned as an ideological vehicle chosen for the message it conveyed."
+    - "One battle from start to end"
+    - "Gods and heroes who quarrel up in heaven"
+    - "Soldiers who march, build and hold rites"
+    - "Life in the markets of Rome"
+  answer: 2
+  explanation: "Fighting takes up only a small part; the army is shown as order and work."
 
-- question: "Roman art is fundamentally derivative of Greek art and contains no substantial original innovations."
+- question: "The wrinkles on a Roman portrait prove exactly how the man looked."
   type: true-false
   answer: false
-  explanation: "This is the core misconception the topic addresses. Roman veristic portraiture, continuous narrative relief (as on Trajan's Column), and the propagandistic decoration of public architectural space are genuine Roman innovations that go far beyond copying or adapting Greek precedents. Greek sculpture depicted idealized mythological moments; Roman relief sculpture narrated real historical events sequentially across large-scale public monuments — a fundamentally different narrative and political project."
+  explanation: "Age was a sign of experience, and some scholars think that sculptors laid it on thickly."
 
-- question: "Veristic portraiture in Roman Republican art was a deliberate stylistic choice that encoded specific cultural values, not simply an attempt at unmediated realistic documentation."
+- question: "On the Arch of Constantine there are reliefs that were made for earlier emperors."
   type: true-false
   answer: true
-  explanation: "Verism was culturally coded. The decision to depict wrinkles, sagging jowls, and physical imperfections was a way of visually claiming authority through demonstrated experience. It communicated: this person has lived a full public life of service and command. The style was chosen from available alternatives (Greek idealism was known and practiced), which means it carried meaning precisely because it was a choice. 'Realism' without that cultural context misses the point."
+  explanation: "Heads were recut to show Constantine; he stood in line with Trajan, Hadrian and Marcus Aurelius."
 
-- question: "Why is Trajan's Column considered an innovative departure from earlier Greek sculptural traditions? Describe the key narrative technique it employs."
+- question: "Trajan’s Column was put up by the winners of a war. Name one thing it can tell us and one thing it cannot."
   type: short-answer
-  answer: "Trajan's Column uses continuous narrative relief — a single spiraling band of carved scenes depicting multiple episodes from the Dacian Wars in sequential order, like a stone comic strip. Greek temple sculpture typically depicted mythological moments frozen in time, with static scenes in separate friezes. Trajan's Column narrates real historical events across an unbroken composition, treating Roman military achievement as worthy of sequential, historical storytelling at monumental scale. This narrative technique — representing time, sequence, and historical events rather than mythological idealization — was a Roman invention with no direct Greek precedent."
-  explanation: "Continuous narrative relief reflects the Roman preoccupation with public life, historical achievement, and the legitimation of political power through visible commemoration. It also functioned practically: passersby in the Roman forum were surrounded by sculptural programs that communicated state power and the emperor's glory — a propagandistic use of art in public space that Greek architecture didn't deploy in the same systematic way."
+  answer: "It can tell how the Romans wanted their army to be seen, and what tools and bridges looked like. It cannot tell how the Dacians saw the war."
+  explanation: "A monument speaks for those who paid for it."
 ```
 
 ## Explainer
 
-Coming from ancient Greek art, you are accustomed to idealization — the kouros with its perfect proportions, the Classical contrapposto figure embodying an abstract human ideal. Roman art begins from a fundamentally different premise. Walk through a Roman portrait gallery and you encounter faces with deep wrinkles, sagging jowls, prominent noses, receding hairlines, and visible scars. This is **verism**, and it is not a failure to achieve Greek perfection but a deliberate artistic choice rooted in Roman cultural values. In the Roman Republic, age and experience were marks of authority. A senator's lined face advertised decades of public service, military command, and political wisdom. Smoothing those lines away would have been not flattering but dishonest — it would have erased the very qualities that made the subject worthy of portraiture.
+Picture two stone heads side by side. One is old, bald and wrinkled. The other is smooth and young. Which of them was the most powerful man in the Roman world?
 
-This veristic tradition existed in tension with the Greek idealism that Rome absorbed through conquest. When Rome subjugated the Greek world, it inherited Greek sculptors, Greek techniques, and Greek aesthetic conventions. The result was not simple copying but a creative synthesis. **Imperial portraiture** shows this fusion clearly: Augustus had himself depicted with the idealized body of a Greek athlete and the calm, ageless face of a god, while his actual contemporaries continued to commission veristic portraits. The emperor's image was a political tool — projecting divine authority and eternal youth — while private citizens used portraiture to project personal gravitas and family lineage. Style became a vehicle for ideology.
+The smooth one is Augustus, the first emperor. He died at 75, and he never got a wrinkle in marble. The old head sends another message. Its age stands for long service. That is also a style, not a photo.
 
-Roman art also innovated in narrative and public space in ways that went far beyond Greek precedent. **Continuous narrative relief** — the technique of depicting multiple scenes from a story in a single unbroken composition — reached its peak on monuments like Trajan's Column, where a spiraling band of carved scenes tells the story of the Dacian Wars in extraordinary detail. Unlike Greek temple sculpture, which depicted mythological moments frozen in time, Roman relief sculpture narrated real historical events sequentially, functioning almost like a stone comic strip. Triumphal arches, basilicas, and forums were decorated with sculptural programs that communicated state power to every person who passed through public space.
+Roman works often carry one of three messages. “I have lived and served” shows in wrinkles and offices, which are public jobs. “I am more than human” shows in bare feet or a thunderbolt. “Look what was done” shows in people in action.
 
-Rome's artistic legacy extends far beyond its own aesthetic achievements. By spreading Greek artistic conventions — along with Roman innovations — across an empire stretching from Britain to North Africa to the Near East, Rome created the visual vocabulary that medieval, Byzantine, and Renaissance artists would inherit. Early Christian art borrowed Roman portrait conventions for depicting saints. Byzantine mosaics adapted Roman techniques. Renaissance artists looked back to Roman sculpture as their primary window into the classical past. Understanding Roman art is therefore essential not just for its own merits but as the transmission mechanism through which the ancient world's visual traditions reached the modern West.
+Try this on Trajan’s Column. First, what is it? It is a stone column 30 meters high, finished in 113. A band of carving about 190 meters long winds round it.
+
+Second, what is shown? There are about 155 scenes of two wars against the Dacians, a people whom Rome fought.
+
+Third, look for signs. The emperor appears 58 times. He speaks, he makes offerings and he leads.
+
+So the message is “Look what was done.” Now ask what is left out: the view of the Dacians. A visitor could see the lower turns, but hardly the top.
+
+Emperors were not the only ones with works. The baker Eurysaces, probably once enslaved, had his bakery shown. About 900 painted faces survive from Roman Egypt.
+
+Statues, artists and styles came from Greece to Rome through war, trade and forced labor. Romans chose among them and changed them.
+
+What survives has its own story. A statue of Marcus Aurelius on a horse was taken for Constantine. Geta’s face was scraped off. The Arch of Constantine wears older reliefs.
+
+Ask of each work: who is speaking, to whom, and what is missing?

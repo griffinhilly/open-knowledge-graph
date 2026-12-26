@@ -22,47 +22,70 @@ status: validated
 # Ethos and Building Credibility
 
 ## Core Idea
-Ethos refers to the credibility, expertise, and moral character a writer or speaker projects, and it shapes whether an audience trusts the message before evaluating its content. Writers build ethos through demonstrated knowledge of the subject, fair treatment of opposing views, appropriate use of sources, and consistent tone. In written argument, ethos is partly inherited (who published this, what credentials does the author have) and partly constructed through the choices made on the page.
+Ethos is the trust that you earn as a writer. Aristotle names three things that earn it: good sense, good character and goodwill toward your listeners. On the page, show what you know, be honest about what speaks against you, and think of your reader. Say no more than you know, since one false sentence can spoil ten true ones. Trust is not proof, and an honest writer can be wrong.
 
 ## How It's Best Learned
-Write two versions of one opening paragraph for the same argument: one that brushes aside the opposing view, and one that states the strongest objection fairly before answering it. Ask readers which writer they would trust and which sentences decided it. Then read a published op-ed and mark each spot where your trust in the author rises or drops.
+1. Write your claim and three sentences for it.
+2. Write down how you know each one. If you cannot, look it up, make it smaller or cut it.
+3. Write the best objection in words that its holders would accept.
+4. Answer it, and grant what is right.
+5. Say what your reader should know about you: a gift, a tie or a limit of your count.
+6. Add one thing that helps your reader, such as an explained word or a short way.
+7. Put the text away. The next day, read it as somebody who disagrees. Mark where trust drops.
+
+If you are stuck, lay your notes beside the text and check it sentence by sentence. Then read an opinion piece and mark where your own trust rises or falls. You can do this alone or with any partner.
 
 ## Common Misconceptions
-- Ethos only matters for spoken persuasion; readers of written texts also form trust judgments within the first paragraph.
-- Citing many sources automatically establishes ethos; poor selection or misrepresentation of sources erodes it.
+- “Ethos means having a title.” A title may help, but anybody can show honesty and care on the page.
+- “Never mention what speaks against you.” Readers often know it already, and then they ask why you were silent.
+- You may have heard “Many sources make a text trustworthy.” They help only if they say what you claim they say.
+- “Hard words make you look clever.” They can also keep readers out.
+- “If I trust the writer, the claim is true.” Trust is a reason to listen, not a proof.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following author behaviors most directly constructs ethos in a written argument?"
+- question: "Notes: “asked 12 neighbors; 7 want the bench.” Which sentence costs the writer trust?"
   type: multiple-choice
   options:
-    - "Using the longest, most technical vocabulary available."
-    - "Acknowledging a strong counterargument and responding to it fairly."
-    - "Citing at least ten sources per page."
-    - "Writing in the first person throughout."
-  answer: 1
-  explanation: "Acknowledging and fairly addressing counterarguments demonstrates intellectual honesty, command of the subject, and respect for the reader — all core components of ethos. The other options are common misconceptions: technical vocabulary can alienate readers, citation quantity matters far less than quality and accuracy, and first-person voice is stylistically neutral regarding credibility."
+    - "“Seven neighbors want the bench.”"
+    - "“I asked twelve people.”"
+    - "“Five did not say that they want it.”"
+    - "“The whole street wants the bench.”"
+  answer: 3
+  explanation: "Twelve people are not a whole street. The other three sentences stay with the notes."
 
-- question: "Ethos is primarily a concern for oral speeches; readers of written arguments do not form credibility judgments about authors."
+- question: "Saying what speaks against your own plan always weakens your text."
   type: true-false
   answer: false
-  explanation: "Readers form credibility judgments almost immediately — often within the first paragraph — based on cues like vocabulary, tone, citation practices, and how opposing views are treated. Written ethos operates through textual signals rather than vocal or physical presence, but the judgment process is just as active and consequential."
+  explanation: "A fair answer to a good objection usually earns trust. Hiding it can cost trust when the reader finds it."
 
-- question: "How can a writer damage their ethos even while citing reputable sources?"
+- question: "A reviewer praises a tent and got it for free. What could they write, and why?"
   type: short-answer
-  answer: "A writer can damage their ethos by misrepresenting sources (cherry-picking quotes out of context), citing sources that do not actually support the claim made, ignoring highly relevant counterevidence, or using sources selectively to create a misleading impression. The credibility earned by citing good sources is undermined when the handling of those sources is dishonest or careless."
-  explanation: "Ethos is built not just by the presence of citations but by the quality and integrity of how evidence is used. Readers who notice misrepresented sources — or who are familiar with the literature — will lose trust in the author entirely, making ethos harder to recover than if no sources had been cited at all."
+  answer: "For example: “The maker gave me this tent for free.” Then the reader can judge the praise."
+  explanation: "Saying this costs a little and earns trust. The tent may still be good."
 ```
 
 ## Explainer
 
-Ethos is the Greek word for character, and in the rhetorical tradition it refers to the credibility, expertise, and trustworthiness that a writer or speaker projects. Aristotle identified it as one of the three fundamental modes of persuasion alongside logos (logical argument) and pathos (emotional appeal). The rhetorical triangle you've already studied positions these as interdependent — but ethos is in some ways foundational, because an audience that does not trust the speaker will dismiss even well-reasoned arguments with strong evidence.
+Why should a reader believe you? Part of the answer is ethos, the trust that you earn as a writer. Aristotle, long ago, named three things that earn it: good sense, good character and goodwill toward your listeners.
 
-In written argument, ethos is partly inherited and partly constructed. Inherited ethos comes from context: a peer-reviewed article published in a respected journal carries initial credibility before the reader has processed a word of it. But inherited ethos can be squandered, and writers without prestigious credentials can build substantial ethos through the choices they make on the page. The key levers are: demonstrating genuine knowledge of the subject (including its complexity and nuance), using sources accurately and honestly, maintaining a consistent and appropriate tone, and treating opposing views with fairness rather than strawmanning them.
+Here is an example, with invented names and numbers. Mira writes that the library should lend out tools. Her notes say: “asked 20 visitors, 11 would use it; a drill breaks now and then; the hardware store is against it.”
 
-The fairness point deserves emphasis because it is counterintuitive. Beginning writers often assume that acknowledging counterarguments weakens their position. The opposite is usually true. When you raise a strong objection and respond to it thoughtfully, you signal to the reader that you have considered the full landscape of the issue — not cherry-picked only the evidence that supports you. This intellectual honesty is one of the most powerful ethos-builders available to a writer.
+Step 1 is her first try: “Everybody wants this, and only the greedy store is against it.” This costs trust twice. Eleven of twenty is not everybody. The word “greedy” judges people whose reason is not told.
 
-A common misconception is that quantity of citations equals credibility. It does not. What matters is the quality, relevance, and accuracy of source use. Misrepresenting a source — quoting it out of context, attributing a claim it does not make, or ignoring the same source's contradictory findings — actively destroys ethos, sometimes more severely than if no source had been cited. Readers who notice a misrepresentation lose confidence in everything else the writer claims.
+Step 2 shows knowledge: “I asked twenty visitors; eleven would borrow a tool.”
 
-Finally, ethos is not static within a piece of writing. A strong opening can be undermined by a sloppy middle; a weak start can be partially recovered by rigorous evidence and careful argumentation later on. Think of ethos as a running balance that every sentence contributes to or draws from. Every word choice, every source decision, and every treatment of opposing ideas either deposits into or withdraws from the reader's trust.
+Step 3 shows honesty: “Tools break, and repairs cost money. That is the best reason against the plan.”
+
+Step 4 answers it: “A small fee for each loan could pay for them.”
+
+Step 5 shows goodwill: “Those who have never used a drill could get a lesson first.”
+
+Step 6 is to think of trust as an account. Each sentence puts some in or takes some out. One “everybody” can take out more than ten careful sentences put in.
+
+You can check your own text the same way. Ask how you know each sentence. If you cannot say, look it up, make it smaller or cut it.
+
+A famous name can bring trust along. Without one, you earn it on the page. Careful spelling and a fitting tone help there, but they prove nothing about your case.
+
+Still, trust does not prove your case. Mira may be fully honest, and her readers can still ask whether eleven borrowers are enough. That is another question, and it needs its own answer.

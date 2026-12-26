@@ -103,6 +103,6 @@ Watch for warnings. It asks for a password or a code. A link leads to another ad
 
 A wrong address shows a fake. A right one does not prove anything. Check by a way that the email did not give you. If a friend sends a link or file that you did not expect, ask your friend in another way first. The account may be stolen.
 
-If an email threatens you or wants a picture of you, send nothing and pay nothing. Keep it, and tell a grown-up you trust today. In the US you can also use report.cybertip.org or call 1-800-843-5678, day and night.
+If an email threatens you or wants a picture of you, send nothing and pay nothing. Keep it, and tell a grown-up you trust right away. In the US you can also use report.cybertip.org or call 1-800-843-5678, day and night.
 
 If you clicked, typed a password or paid, it is not your fault. Tell a grown-up you trust at once. The owner of the account changes the password on the real site and wherever else it was used. For a card number, a grown-up calls the number on the back of the card at once. If a file was opened, a grown-up updates the security program and lets it search the device.

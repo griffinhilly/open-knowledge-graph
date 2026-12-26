@@ -1,0 +1,920 @@
+{
+ "topic": "protons-neutrons-electrons",
+ "learner": "self",
+ "understand": {
+  "parts": "an atom has a tiny nucleus of protons (+) and neutrons (no charge), and electrons (−) around it; ordinary hydrogen has one proton and no neutron",
+  "who": "the number of protons decides which element it is",
+  "mass": "protons and neutrons weigh about the same, a proton about 1,836 times as much as an electron; so nearly all of the mass is in the nucleus",
+  "mass-number": "mass number = protons + neutrons",
+  "charge": "charge = protons − electrons; neutral when equal; otherwise an ion",
+  "isotope": "atoms of one element may differ in their neutrons: isotopes",
+  "size": "an atom is some 10,000 to 100,000 times as wide as its nucleus",
+  "cloud": "electrons have no path like a planet; one can only say where they are more or less likely to be: a cloud",
+  "glue": "neutrons help to hold the nucleus together against the push of the protons"
+ },
+ "can": {
+  "count": {
+   "claim": "produce",
+   "does": "works out neutrons, electrons, charge and mass number"
+  },
+  "change": {
+   "claim": "recognize",
+   "does": "says what changes when one kind of particle is added or taken"
+  },
+  "model": {
+   "claim": "explain",
+   "does": "judges a model of the atom"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a drawing or sentence"
+  }
+ },
+ "errors": {
+  "gives-all-in-the-nucleus": {
+   "looks": "gives the mass number",
+   "suggests": "it holds protons too",
+   "next": "subtract the protons"
+  },
+  "copies-the-protons": {
+   "looks": "gives the protons",
+   "suggests": "something else is asked",
+   "next": "say which particle is asked for, then ask how the protons help you find it."
+  },
+  "adds-instead": {
+   "looks": "adds",
+   "suggests": "the way is the other one",
+   "next": "which of them are part of the other?"
+  },
+  "takes-off-the-electrons-too": {
+   "looks": "subtracts twice",
+   "suggests": "electrons are not in the mass number",
+   "next": "subtract the protons once"
+  },
+  "takes-half": {
+   "looks": "takes half",
+   "suggests": "protons and neutrons need not be equal",
+   "next": "subtract"
+  },
+  "turns-the-sign": {
+   "looks": "goes the wrong way",
+   "suggests": "electrons are minus: gaining makes minus",
+   "next": "more plus or more minus?"
+  },
+  "forgets-the-change": {
+   "looks": "gives the neutral atom",
+   "suggests": "something was gained or lost",
+   "next": "count both kinds"
+  },
+  "gives-the-change-only": {
+   "looks": "gives the change",
+   "suggests": "how many are there now?",
+   "next": "start with the protons"
+  },
+  "doubles-or-halves": {
+   "looks": "is off by two",
+   "suggests": "a factor of two went astray",
+   "next": "put each step on its own line, and look for a 2 that the question does not give."
+  },
+  "gives-one-atom-only": {
+   "looks": "gives one atom",
+   "suggests": "the difference is asked",
+   "next": "compare both"
+  },
+  "thinks-all-atoms-of-a-kind-are-equal": {
+   "looks": "says 0",
+   "suggests": "the mass numbers differ",
+   "next": "what can differ if the protons do not?"
+  },
+  "counts-the-electrons-too": {
+   "looks": "adds the electrons",
+   "suggests": "they weigh next to nothing",
+   "next": "nucleus only"
+  },
+  "gives-one-part": {
+   "looks": "gives one part",
+   "suggests": "protons and neutrons count",
+   "next": "add both"
+  },
+  "thinks-neutral-means-none": {
+   "looks": "says 0",
+   "suggests": "neutral means equal",
+   "next": "how many minus balance the plus?"
+  },
+  "miscounts": {
+   "looks": "is off by one",
+   "suggests": "neutral means exactly equal",
+   "next": "compare plus and minus"
+  },
+  "slips-a-place": {
+   "looks": "is off by ten or more",
+   "suggests": "a zero has slipped",
+   "next": "100 cm make 1 m"
+  },
+  "mixes-up-the-particles": {
+   "looks": "takes another particle",
+   "suggests": "protons: which element; electrons: charge; neutrons: only the mass",
+   "next": "which number is different?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "count-the-parts",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "10",
+      "no": {
+       "26": "adds-instead",
+       "18": "gives-all-in-the-nucleus"
+      },
+      "show": "An atom of oxygen: 8 protons, mass number 18 (protons and neutrons together)."
+     },
+     {
+      "id": "i2",
+      "a": "12",
+      "no": {
+       "1": "takes-off-the-electrons-too",
+       "34": "adds-instead"
+      },
+      "show": "An atom of sodium: 11 protons, mass number 23 (protons and neutrons together)."
+     },
+     {
+      "id": "i3",
+      "a": "30",
+      "no": {
+       "4": "takes-off-the-electrons-too",
+       "26": "copies-the-protons"
+      },
+      "show": "An atom of iron: 26 protons, mass number 56 (protons and neutrons together)."
+     },
+     {
+      "id": "i4",
+      "a": "118",
+      "no": {
+       "276": "adds-instead",
+       "197": "gives-all-in-the-nucleus"
+      },
+      "show": "An atom of gold: 79 protons, mass number 197 (protons and neutrons together)."
+     },
+     {
+      "id": "i5",
+      "a": "18",
+      "no": {
+       "16": "doubles-or-halves",
+       "20": "forgets-the-change"
+      },
+      "show": "Calcium has 20 protons. This atom has lost 2 electrons."
+     },
+     {
+      "id": "i6",
+      "a": "18",
+      "no": {
+       "16": "turns-the-sign",
+       "1": "gives-the-change-only"
+      },
+      "show": "Chlorine has 17 protons. This atom has gained 1 electron."
+     },
+     {
+      "id": "i7",
+      "a": "10",
+      "no": {
+       "16": "turns-the-sign",
+       "13": "forgets-the-change"
+      },
+      "show": "Aluminum has 13 protons. This atom has lost 3 electrons."
+     },
+     {
+      "id": "i8",
+      "a": "10",
+      "no": {
+       "8": "forgets-the-change",
+       "12": "doubles-or-halves"
+      },
+      "show": "Oxygen has 8 protons. This atom has gained 2 electrons."
+     },
+     {
+      "id": "i9",
+      "a": "+2",
+      "no": {
+       "−2": "turns-the-sign",
+       "0": "forgets-the-change"
+      },
+      "show": "12 protons, 13 neutrons, 10 electrons."
+     },
+     {
+      "id": "i10",
+      "a": "−1",
+      "no": {
+       "+1": "turns-the-sign",
+       "+19": "adds-instead"
+      },
+      "show": "9 protons, 10 neutrons, 10 electrons."
+     },
+     {
+      "id": "i11",
+      "a": "+1",
+      "no": {
+       "−1": "turns-the-sign",
+       "0": "forgets-the-change"
+      },
+      "show": "3 protons, 4 neutrons, 2 electrons."
+     },
+     {
+      "id": "i12",
+      "a": "−2",
+      "no": {
+       "+2": "turns-the-sign",
+       "0": "forgets-the-change"
+      },
+      "show": "16 protons, 17 neutrons, 18 electrons."
+     },
+     {
+      "id": "i13",
+      "a": "2",
+      "no": {
+       "8": "gives-one-atom-only",
+       "6": "gives-one-atom-only"
+      },
+      "show": "Carbon-12 and carbon-14 both have 6 protons."
+     },
+     {
+      "id": "i14",
+      "a": "3",
+      "no": {
+       "146": "gives-one-atom-only",
+       "92": "copies-the-protons"
+      },
+      "show": "Uranium-235 and uranium-238 both have 92 protons."
+     },
+     {
+      "id": "i15",
+      "a": "2",
+      "no": {
+       "0": "thinks-all-atoms-of-a-kind-are-equal",
+       "20": "gives-one-atom-only"
+      },
+      "show": "Chlorine-35 and chlorine-37 both have 17 protons."
+     },
+     {
+      "id": "i16",
+      "a": "2",
+      "no": {
+       "14": "gives-one-atom-only",
+       "12": "gives-one-atom-only"
+      },
+      "show": "Magnesium-24 and magnesium-26 both have 12 protons."
+     },
+     {
+      "id": "i17",
+      "a": "14",
+      "no": {
+       "8": "gives-one-part",
+       "20": "counts-the-electrons-too"
+      },
+      "show": "Carbon: 6 protons, 8 neutrons, 6 electrons."
+     },
+     {
+      "id": "i18",
+      "a": "1",
+      "no": {
+       "0": "gives-one-part",
+       "2": "counts-the-electrons-too"
+      },
+      "show": "Ordinary hydrogen: 1 proton, 0 neutrons, 1 electron."
+     },
+     {
+      "id": "i19",
+      "a": "23",
+      "no": {
+       "12": "gives-one-part",
+       "21": "counts-the-electrons-too"
+      },
+      "show": "Sodium that has lost an electron: 11 protons, 12 neutrons, 10 electrons."
+     },
+     {
+      "id": "i20",
+      "a": "4",
+      "no": {
+       "2": "gives-one-part",
+       "6": "counts-the-electrons-too"
+      },
+      "show": "Helium: 2 protons, 2 neutrons, 2 electrons."
+     },
+     {
+      "id": "i21",
+      "a": "13",
+      "no": {
+       "0": "thinks-neutral-means-none",
+       "14": "miscounts"
+      },
+      "show": "Aluminum has 13 protons."
+     },
+     {
+      "id": "i22",
+      "a": "29",
+      "no": {
+       "28": "miscounts",
+       "0": "thinks-neutral-means-none"
+      },
+      "show": "Copper has 29 protons."
+     },
+     {
+      "id": "i23",
+      "a": "47",
+      "no": {
+       "94": "doubles-or-halves",
+       "48": "miscounts"
+      },
+      "show": "Silver has 47 protons."
+     },
+     {
+      "id": "i24",
+      "a": "6",
+      "no": {
+       "3": "takes-half",
+       "12": "doubles-or-halves"
+      },
+      "show": "Carbon has 6 protons."
+     },
+     {
+      "id": "i25",
+      "a": "200 m",
+      "no": {
+       "2 m": "slips-a-place",
+       "20 m": "slips-a-place"
+      },
+      "show": "An atom is about 20,000 times as wide as its nucleus. In a model the nucleus is 1 centimeter, a marble."
+     },
+     {
+      "id": "i26",
+      "a": "400 m",
+      "no": {
+       "4,000 m": "slips-a-place",
+       "800 m": "doubles-or-halves"
+      },
+      "show": "An atom is about 20,000 times as wide as its nucleus. In a model the nucleus is 2 centimeters, a grape."
+     },
+     {
+      "id": "i27",
+      "a": "1,000 m",
+      "no": {
+       "100 m": "slips-a-place",
+       "2,000 m": "doubles-or-halves"
+      },
+      "show": "An atom is about 20,000 times as wide as its nucleus. In a model the nucleus is 5 centimeters, a small ball."
+     },
+     {
+      "id": "i28",
+      "a": "100 m",
+      "no": {
+       "10 m": "slips-a-place",
+       "1 m": "slips-a-place"
+      },
+      "show": "An atom is about 20,000 times as wide as its nucleus. In a model the nucleus is half a centimeter, a pea."
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-particle-is-it",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "change",
+    "groups": {
+     "p": "the proton",
+     "n": "the neutron",
+     "e": "the electron"
+    },
+    "items": [
+     {
+      "t": "One more of it would turn carbon into nitrogen.",
+      "g": "p",
+      "e": {
+       "n": "mixes-up-the-particles",
+       "e": "mixes-up-the-particles"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "It is counted by the order of the periodic table.",
+      "g": "p",
+      "e": {
+       "n": "mixes-up-the-particles",
+       "e": "mixes-up-the-particles"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Gold has 79 of it, and nothing else can.",
+      "g": "p",
+      "e": {
+       "n": "mixes-up-the-particles",
+       "e": "mixes-up-the-particles"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "It is what is left of ordinary hydrogen when its cloud is gone.",
+      "g": "p",
+      "e": {
+       "n": "mixes-up-the-particles",
+       "e": "mixes-up-the-particles"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "It is plus and about 1,836 times as heavy as its minus partner.",
+      "g": "p",
+      "e": {
+       "n": "mixes-up-the-particles",
+       "e": "mixes-up-the-particles"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "In a nucleus two of them push each other apart by their charge.",
+      "g": "p",
+      "e": {
+       "n": "mixes-up-the-particles",
+       "e": "mixes-up-the-particles"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "An atom can lose or gain others with ease, but if this number changes it is no longer the same element.",
+      "g": "p",
+      "e": {
+       "n": "mixes-up-the-particles",
+       "e": "mixes-up-the-particles"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "It draws the cloud toward the middle.",
+      "g": "p",
+      "e": {
+       "n": "mixes-up-the-particles",
+       "e": "mixes-up-the-particles"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Its number is the same in iron metal, in rust and in your blood's iron.",
+      "g": "p",
+      "e": {
+       "n": "mixes-up-the-particles",
+       "e": "mixes-up-the-particles"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A sodium ion has 11 of it, exactly as the neutral atom.",
+      "g": "p",
+      "e": {
+       "n": "mixes-up-the-particles",
+       "e": "mixes-up-the-particles"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "It was found as the plus thing in every nucleus.",
+      "g": "p",
+      "e": {
+       "n": "mixes-up-the-particles",
+       "e": "mixes-up-the-particles"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Carbon-14 has two more of it than carbon-12.",
+      "g": "n",
+      "e": {
+       "p": "mixes-up-the-particles",
+       "e": "mixes-up-the-particles"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "It adds mass but no charge.",
+      "g": "n",
+      "e": {
+       "p": "mixes-up-the-particles",
+       "e": "mixes-up-the-particles"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Ordinary hydrogen has none of it, heavy hydrogen has one.",
+      "g": "n",
+      "e": {
+       "p": "mixes-up-the-particles",
+       "e": "mixes-up-the-particles"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "It helps to hold a crowded nucleus together.",
+      "g": "n",
+      "e": {
+       "p": "mixes-up-the-particles",
+       "e": "mixes-up-the-particles"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Uranium-235 and uranium-238 differ in it only.",
+      "g": "n",
+      "e": {
+       "p": "mixes-up-the-particles",
+       "e": "mixes-up-the-particles"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Neither a plus nor a minus rod would draw it.",
+      "g": "n",
+      "e": {
+       "p": "mixes-up-the-particles",
+       "e": "mixes-up-the-particles"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "You find its number by taking the atomic number from the mass number.",
+      "g": "n",
+      "e": {
+       "p": "mixes-up-the-particles",
+       "e": "mixes-up-the-particles"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "One more of it, and chlorine is still chlorine and still neutral.",
+      "g": "n",
+      "e": {
+       "p": "mixes-up-the-particles",
+       "e": "mixes-up-the-particles"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Lead has 82 plus and about 125 of these in its nucleus.",
+      "g": "n",
+      "e": {
+       "p": "mixes-up-the-particles",
+       "e": "mixes-up-the-particles"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Heavy water weighs more because its hydrogen has one of these.",
+      "g": "n",
+      "e": {
+       "p": "mixes-up-the-particles",
+       "e": "mixes-up-the-particles"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "It is a tiny bit heavier than its partner in the nucleus.",
+      "g": "n",
+      "e": {
+       "p": "mixes-up-the-particles",
+       "e": "mixes-up-the-particles"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "It rubs off a rug onto a sock.",
+      "g": "e",
+      "e": {
+       "p": "mixes-up-the-particles",
+       "n": "mixes-up-the-particles"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "It drifts through a copper wire when a lamp is on.",
+      "g": "e",
+      "e": {
+       "p": "mixes-up-the-particles",
+       "n": "mixes-up-the-particles"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A chloride ion has one more of it than a neutral atom.",
+      "g": "e",
+      "e": {
+       "p": "mixes-up-the-particles",
+       "n": "mixes-up-the-particles"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "It takes up nearly all the room but gives next to none of the mass.",
+      "g": "e",
+      "e": {
+       "p": "mixes-up-the-particles",
+       "n": "mixes-up-the-particles"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "When sodium loses one, it is left with a plus charge.",
+      "g": "e",
+      "e": {
+       "p": "mixes-up-the-particles",
+       "n": "mixes-up-the-particles"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Two atoms share a pair of them and hold together.",
+      "g": "e",
+      "e": {
+       "p": "mixes-up-the-particles",
+       "n": "mixes-up-the-particles"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Only a cloud can be drawn for it, no path.",
+      "g": "e",
+      "e": {
+       "p": "mixes-up-the-particles",
+       "n": "mixes-up-the-particles"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "You leave it out when you add up the mass number.",
+      "g": "e",
+      "e": {
+       "p": "mixes-up-the-particles",
+       "n": "mixes-up-the-particles"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "It decides how one atom meets another.",
+      "g": "e",
+      "e": {
+       "p": "mixes-up-the-particles",
+       "n": "mixes-up-the-particles"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A neutral atom has as many of these outside as plus things inside.",
+      "g": "e",
+      "e": {
+       "p": "mixes-up-the-particles",
+       "n": "mixes-up-the-particles"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "It would take about 1,836 of them to weigh as much as one hydrogen nucleus.",
+      "g": "e",
+      "e": {
+       "p": "mixes-up-the-particles",
+       "n": "mixes-up-the-particles"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "judge-the-model",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "beans in the middle of a plate, grains of rice around them",
+      "e": "good for counting; the size is wrong by thousands, and rice does not weigh 1,836 times less"
+     },
+     {
+      "m": "electrons on neat rings, like planets",
+      "e": "good for counting how many are farther out; but there are no paths"
+     },
+     {
+      "m": "a fuzzy cloud with a dot in the middle",
+      "e": "good for where electrons are likely to be; one cannot count them"
+     },
+     {
+      "m": "a pudding with raisins: plus stuff with minus bits in it",
+      "e": "an old idea; experiments showed that all plus sits in a tiny middle"
+     },
+     {
+      "m": "a pea in the middle of a stadium, a few grains of dust near the seats",
+      "e": "good for the emptiness; but the electrons are not little grains at fixed places"
+     }
+    ]
+   },
+   "materials": "paper and pencil; dried beans of two kinds and some grains of rice if you like",
+   "setup": "a model of the atom: {m}",
+   "ask": "what does it show well? | what does it show wrongly? | compare: {e} | change one thing so that it gets better | reckon: if the nucleus is a grape of 2 cm, how wide would the atom be? about 400 meters | why do people go on using wrong models? each one is good for something: for what is this one good?",
+   "watch": [
+    {
+     "see": "you say that a model is either right or wrong",
+     "means": "each shows one side",
+     "next": "write two lists: shows, hides"
+    },
+    {
+     "see": "you want to draw the right size",
+     "means": "it cannot be done on paper: the nucleus would be too small to see",
+     "next": "where would the edge be, if the nucleus is a pencil dot?"
+    },
+    {
+     "see": "you ask what is between nucleus and electrons",
+     "means": "nothing that is made of atoms; the cloud itself fills the room",
+     "next": "what would be left out if you draw only dots?"
+    }
+   ],
+   "safety": "beans and rice away from children under 3 or who mouth things; not in nose or ears"
+  },
+  {
+   "id": "mend-the-atom-sentence",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Every atom has protons, neutrons and electrons.",
+      "e": "ordinary hydrogen: 1 proton, 1 electron, no neutron"
+     },
+     {
+      "x": "All atoms of an element are exactly alike.",
+      "e": "chlorine-35 and chlorine-37: 18 and 20 neutrons, both with 17 protons"
+     },
+     {
+      "x": "If an atom loses an electron it becomes another element.",
+      "e": "sodium with 10 electrons is still sodium, with charge +1; only the protons count"
+     },
+     {
+      "x": "An ion with a plus charge has gained protons.",
+      "e": "it has lost electrons; calcium 2+ has 20 protons and 18 electrons"
+     },
+     {
+      "x": "There are always as many neutrons as protons.",
+      "e": "carbon-12 yes; gold has 79 protons and 118 neutrons"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "find one atom that breaks it | compare: {e} | mend the sentence | make a small table for your atom: protons, neutrons, electrons, charge, mass number",
+   "watch": [
+    {
+     "see": "you know the exception at once",
+     "means": "note it as part of the rule",
+     "next": "is there a second one?"
+    },
+    {
+     "see": "you mix up atomic number and mass number",
+     "means": "atomic number: protons only",
+     "next": "which of the two is the smaller one?"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "jobs": {
+  "number": "count-the-parts",
+  "new place": "judge-the-model",
+  "find the error and counterexample": "mend-the-atom-sentence"
+ },
+ "left_out": {
+  "atoms as such": "what-is-an-atom",
+  "radioactivity and shells": "later"
+ },
+ "sources": [
+  "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism"
+ ],
+ "lines": {
+  "num.i1": "how many neutrons does it have?",
+  "num.i1.why": "18 − 8 = 10",
+  "num.i2": "how many neutrons does it have?",
+  "num.i2.why": "23 − 11 = 12",
+  "num.i3": "how many neutrons does it have?",
+  "num.i3.why": "56 − 26 = 30",
+  "num.i4": "how many neutrons does it have?",
+  "num.i4.why": "197 − 79 = 118",
+  "num.i5": "how many electrons does it have now?",
+  "num.i5.why": "20 − 2 = 18; the protons stay the same",
+  "num.i6": "how many electrons does it have now?",
+  "num.i6.why": "17 + 1 = 18; the protons stay the same",
+  "num.i7": "how many electrons does it have now?",
+  "num.i7.why": "13 − 3 = 10; the protons stay the same",
+  "num.i8": "how many electrons does it have now?",
+  "num.i8.why": "8 + 2 = 10; the protons stay the same",
+  "num.i9": "what is its charge?",
+  "num.i9.why": "12 plus and 10 minus: 2 plus left over; neutrons do not count",
+  "num.i10": "what is its charge?",
+  "num.i10.why": "9 plus and 10 minus: 1 minus left over; neutrons do not count",
+  "num.i11": "what is its charge?",
+  "num.i11.why": "3 plus and 2 minus: 1 plus left over; neutrons do not count",
+  "num.i12": "what is its charge?",
+  "num.i12.why": "16 plus and 18 minus: 2 minus left over; neutrons do not count",
+  "num.i13": "how many more neutrons does the heavier one have?",
+  "num.i13.why": "14 − 12 = 2: same element, another isotope",
+  "num.i14": "how many more neutrons does the heavier one have?",
+  "num.i14.why": "238 − 235 = 3: same element, another isotope",
+  "num.i15": "how many more neutrons does the heavier one have?",
+  "num.i15.why": "37 − 35 = 2: same element, another isotope",
+  "num.i16": "how many more neutrons does the heavier one have?",
+  "num.i16.why": "26 − 24 = 2: same element, another isotope",
+  "num.i17": "what is its mass number?",
+  "num.i17.why": "6 + 8 = 14; electrons weigh next to nothing",
+  "num.i18": "what is its mass number?",
+  "num.i18.why": "1 + 0 = 1; electrons weigh next to nothing",
+  "num.i19": "what is its mass number?",
+  "num.i19.why": "11 + 12 = 23; electrons weigh next to nothing",
+  "num.i20": "what is its mass number?",
+  "num.i20.why": "2 + 2 = 4; electrons weigh next to nothing",
+  "num.i21": "how many electrons does a neutral atom of it have?",
+  "num.i21.why": "neutral: as many minus as plus, 13",
+  "num.i22": "how many electrons does a neutral atom of it have?",
+  "num.i22.why": "neutral: as many minus as plus, 29",
+  "num.i23": "how many electrons does a neutral atom of it have?",
+  "num.i23.why": "neutral: as many minus as plus, 47",
+  "num.i24": "how many electrons does a neutral atom of it have?",
+  "num.i24.why": "neutral: as many minus as plus, 6",
+  "num.i25": "how wide must the whole atom be?",
+  "num.i25.why": "1 cm × 20,000 = 20,000 cm = 200 m",
+  "num.i26": "how wide must the whole atom be?",
+  "num.i26.why": "2 cm × 20,000 = 40,000 cm = 400 m",
+  "num.i27": "how wide must the whole atom be?",
+  "num.i27.why": "5 cm × 20,000 = 100,000 cm = 1,000 m",
+  "num.i28": "how wide must the whole atom be?",
+  "num.i28.why": "0.5 cm × 20,000 = 10,000 cm = 100 m",
+  "change": "which particle is behind it?",
+  "change.r1": "its number decides the element",
+  "change.r2": "hydrogen 1, helium 2, and so on",
+  "change.r3": "79 means gold",
+  "change.r4": "hydrogen has only one thing in its nucleus",
+  "change.r5": "the two charges are equally large",
+  "change.r6": "equal signs",
+  "change.r7": "the name hangs on it",
+  "change.r8": "unlike signs pull",
+  "change.r9": "iron stays iron: 26",
+  "change.r10": "becoming an ion leaves the nucleus alone",
+  "change.r11": "no nucleus is without it",
+  "change.r12": "same element, more mass",
+  "change.r13": "that is why it was found so late",
+  "change.r14": "both are hydrogen",
+  "change.r15": "it pulls at close range and pushes nobody away",
+  "change.r16": "143 and 146",
+  "change.r17": "it is neutral",
+  "change.r18": "mass number minus protons",
+  "change.r19": "only heavier",
+  "change.r20": "heavy nuclei need more of them",
+  "change.r21": "the charge stays the same",
+  "change.r22": "It is heavier than the proton by about one part in a thousand.",
+  "change.r23": "it sits outside and is easily moved",
+  "change.r24": "in metals some are free",
+  "change.r25": "one minus too many",
+  "change.r26": "the cloud is wide and light",
+  "change.r27": "one minus is missing",
+  "change.r28": "that is a bond",
+  "change.r29": "one can say where it is likely to be",
+  "change.r30": "it weighs too little",
+  "change.r31": "the outside is what others meet",
+  "change.r32": "then the charges cancel",
+  "change.r33": "so light it is",
+  "change.p": "plus; its number decides the element",
+  "change.n": "no charge; changes only the mass",
+  "change.e": "minus; light; outside the nucleus"
+ }
+}

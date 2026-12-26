@@ -21,30 +21,43 @@ status: validated
 # Introduction to Electric Fields
 
 ## Core Idea
-An electric field is an invisible region of influence around any charged object. It describes the force that would be felt by a positive test charge placed at any point in the surrounding space. Electric field lines point away from positive charges and toward negative charges. The field is stronger where the lines are closer together. Electric fields allow charges to exert forces on each other without touching — they are how charges "communicate" across space.
+A charge changes the space around it, so that another charge there would be pushed. This property of the space is called the electric field. At each point it has a strength and a direction. The direction is away from plus and toward minus, the way a plus charge would be pushed. The field is strong near the charge and weak farther off.
 
 ## How It's Best Learned
-Watch a video or use a simulation of seeds in oil between charged plates to see field line patterns. At the table, rub a balloon on hair and hold it near tiny bits of paper; note how the distance changes the pull. No high-voltage supply and no home-made one. Draw field lines around single charges and pairs of charges. Discuss how the concept of a field replaces the mysterious "action at a distance" — the field exists in the space between charges and mediates the force.
+Work alone or with any partner.
+
+1. Draw one plus ball. Choose eight points around it. At each, draw an arrow: which way would a tiny plus charge be pushed, and how strongly?
+2. Do the same for a minus ball, and then for two balls.
+3. Only now join the arrows to make lines.
+4. Look at an online simulation of field lines and compare it with your drawing.
+5. If you get stuck, take one point. Draw the arrow from one ball, then from the other, and add the two.
+
+Paper is enough for this: you need no rubbing machine and no plug.
 
 ## Common Misconceptions
-- Electric fields only exist between charged objects. (Every charged object has a field that extends in all directions through all of space, though it weakens with distance.)
-- Field lines are real physical things that you can see. (Field lines are a visualization tool that represents the direction and strength of the field. They are not physical objects.)
-- The field points from negative to positive. (By convention, electric field lines point in the direction a positive test charge would move: away from positive charges and toward negative charges.)
-- Electric fields and magnetic fields are the same thing. (They are different fields with different sources. Electric fields come from charges; magnetic fields come from moving charges or magnets. They are related but not identical.)
+- “There is a field only between two charges.” One charge is enough.
+- “Field lines are real threads.” They are a drawing, and there is field between them too.
+- “The field points from minus to plus.” It points away from plus, toward minus.
+- “Twice as far, half as strong.” Around a small ball it is a quarter.
+- “Electric and magnetic fields are the same.” Resting charges make electric fields, while magnets and moving charges make magnetic ones. The two belong together, but they are not one and the same.
 
 ## Questions
 
 ```yaml
-- question: "In which direction do electric field lines point around a single positive charge?"
+- question: "Halfway between two equal plus charges sits a tiny plus speck. Which way is it pushed?"
   type: multiple-choice
-  options: ["Toward the charge", "Away from the charge", "In circles around the charge", "They do not have a direction"]
-  answer: 1
-  explanation: "By convention, electric field lines point in the direction a positive test charge would be pushed. Since like charges repel, a positive test charge would be pushed away from a positive source charge."
+  options:
+    - "to the left"
+    - "to the right"
+    - "round in a circle"
+    - "neither way"
+  answer: 3
+  explanation: "Both charges push equally, in opposite directions. The fields add up to nothing at that point."
 
-- question: "Electric field lines are closer together where the field is stronger."
+- question: "A tiny charge put between two drawn field lines feels no push."
   type: true-false
-  answer: true
-  explanation: "The density of field lines represents field strength. Closely spaced lines mean strong field; widely spaced lines mean weak field."
+  answer: false
+  explanation: "The lines are only samples of a field that is everywhere around the charge."
 
 - question: "What does an electric field tell you about a point in space?"
   type: short-answer
@@ -53,12 +66,20 @@ Watch a video or use a simulation of seeds in oil between charged plates to see 
 ```
 
 ## Explainer
-When you hold two magnets near each other, you feel a push or pull even though they are not touching. Electric charges do the same thing — a positive and negative charge attract without making contact. But how? How can one object exert a force on another through empty space? The answer is the **electric field**.
+Rub a comb on your hair and hold it near scraps of paper. The scraps move before the comb touches them. What is in between? It is not the air doing the work, since the same happens in empty space.
 
-An **electric field** exists in the space surrounding every charged object. You can think of it as an invisible influence that permeates the space around a charge, ready to push or pull any other charge that enters the region. The field exists whether or not another charge is present — it is a property of the space itself, created by the source charge.
+Here is the idea. A charge gives the space around it a property at each point. This property is the electric field. A second charge feels the field at its own place.
 
-Physicists visualize electric fields using **field lines**. These are imaginary arrows drawn in space that show two things: the **direction** of the force (where the arrow points) and the **strength** of the field (how close together the lines are). By convention, field lines point in the direction a positive test charge would move. Around a positive charge, lines radiate outward like sunbeams (a positive test charge would be repelled away). Around a negative charge, lines point inward (a positive test charge would be attracted toward it).
+At each point you need two things: which way, and how strongly. The direction is agreed to be the push on a plus charge. So it points away from plus and toward minus.
 
-Between two opposite charges, field lines flow from the positive charge to the negative charge, creating a pattern that shows the attraction. Between two like charges, the lines push away from both, revealing the repulsion. Where lines are packed tightly together — near the charges — the field is strong and the forces are large. Where lines are spread far apart — far from the charges — the field is weak.
+The strength is counted in newtons for each coulomb. A newton is a unit of force, and a coulomb is a unit of charge. So force = field × charge.
 
-The electric field concept is more than a visualization tool — it is a fundamental idea in physics. Instead of saying "charge A exerts a force on charge B at a distance," we say "charge A creates a field everywhere in space, and charge B interacts with the local field where it sits." This field-based description turns out to be essential in advanced physics, especially when dealing with electromagnetic waves. Light itself is a wave of oscillating electric and magnetic fields, so the fields you are learning about now are the very medium through which all electromagnetic radiation travels.
+Try an example. At 2 cm from a small charged ball, say the field is 80. Go to 4 cm, twice as far. The field is 80 / 4 = 20. At 6 cm, three times as far, it is 80 / 9, or about 9. At a place where the field is 20, a charge of 3 coulombs would feel 60 newtons. Real charges on a comb are far smaller.
+
+Why a quarter, and not a half? At twice the distance, the field spreads over a ball surface four times as large.
+
+With several charges, add the arrows. Each charge gives its own push at a point. Halfway between two equal plus balls, the two arrows are equal and opposite, so they cancel.
+
+Field lines are a way to draw this. Follow the arrows to get a line. Where lines crowd together, the field is strong. They never cross, because one point has only one direction. The field is there between the lines too.
+
+Light itself is made of changing electric and magnetic fields. It needs no matter to travel through.

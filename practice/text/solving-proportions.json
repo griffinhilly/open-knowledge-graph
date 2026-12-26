@@ -1,0 +1,154 @@
+{
+ "title": "Solving proportions",
+ "intro": "You are learning to find the one missing number that makes two ratios equal.",
+ "errors": {
+  "mixes-the-order": {
+   "means": "Both sides must put the two things in the same order.",
+   "next": "Write the words beside the numbers on both sides."
+  },
+  "does-not-divide-at-the-end": {
+   "means": "The cross product is a number of times x, not x itself.",
+   "next": "Undo the times with one division."
+  },
+  "thinks-only-one-way-works": {
+   "means": "Several setups and methods give the same x.",
+   "next": "Solve it both ways and compare."
+  },
+  "loses-the-size": {
+   "means": "The answer is far too large or too small for the story.",
+   "next": "Decide if x should be larger or smaller than its partner."
+  },
+  "takes-nearly-for-exactly": {
+   "means": "Close is not the same as equal.",
+   "next": "Work out the exact value."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim sounded right but was not tried out.",
+   "next": "Put in numbers, or try one case."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "gives-another-number-from-the-story": {
+   "means": "The number is in the story, but the question asks for something else.",
+   "next": "Read the question again and name its unit."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  },
+  "misses-the-reason": {
+   "means": "A reason must make the answer certain, and this one does not.",
+   "next": "Ask if the answer would change without this fact."
+  }
+ },
+ "tasks": {
+  "the-missing-number": {
+   "title": "The missing number",
+   "about": "This checks that you can find the missing number in a proportion."
+  },
+  "same-shape-other-size": {
+   "title": "Same shape, new size",
+   "about": "This checks that you can use a proportion for sides of similar shapes."
+  },
+  "set-up-and-solve": {
+   "title": "Set up and solve",
+   "about": "This checks that you can choose a setup and a method, estimate and find slips."
+  },
+  "two-roads-one-answer": {
+   "title": "Two ways, one answer",
+   "materials": "paper and a pencil",
+   "setup": "Your story: {s}",
+   "say": "1. Guess first: about how large will x be? Write it down.\n2. Way one: write the proportion with words beside both numbers, then use cross products. Start from {p}.\n3. Way two: find the amount for one, then multiply. One is {u}.\n4. Both should give {x}. Compare with your guess.\n5. Say in two sentences why they must agree.\n6. Write your own story whose answer is not a whole number. Solve it both ways.",
+   "watch": [
+    {
+     "see": "If your two answers differ:",
+     "means": "One setup may be turned around.",
+     "next": "Write the words beside the numbers and compare left with right."
+    },
+    {
+     "see": "If x is far from your guess:",
+     "means": "The guess or the setup may be off.",
+     "next": "Decide if x should be larger or smaller than its partner."
+    },
+    {
+     "see": "If your work stops at a product such as 5 · x:",
+     "means": "One division is still missing.",
+     "next": "Divide both sides by the number in front of x."
+    },
+    {
+     "see": "If both answers agree:",
+     "means": "That is a strong check.",
+     "next": "Turn both ratios upside down and see that x stays the same."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "solve.i1": "Which proportion fits? Tap one. Then tap the check mark.",
+  "solve.i1.why": "Miles stand over gallons on both sides, and x comes out as 12.",
+  "solve.i2": "Which proportion does not fit? Tap one. Then tap the check mark.",
+  "solve.i2.why": "It has eggs on top on the left and pancakes on top on the right.",
+  "solve.i3": "What is the quickest way? Tap one. Then tap the check mark.",
+  "solve.i3.why": "Both numbers of 5/8 are multiplied by 5.",
+  "solve.i4": "Which way is best here? Tap one. Then tap the check mark.",
+  "solve.i4.why": "30 is not a multiple of 9, and 9 · x = 210 gives 70/3.",
+  "solve.i5": "What do the cross products give? Tap one. Then tap the check mark.",
+  "solve.i5.why": "Each top goes with the other bottom: 4 · x and 7 · 10.",
+  "solve.i6": "What is left to do? Tap one. Then tap the check mark.",
+  "solve.i6.why": "5 times x is 60, so x is 60 ÷ 5 = 12.",
+  "solve.i7": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "solve.i7.why": "3 · x means 3 times x, so divide: x = 12.",
+  "solve.i8": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "solve.i8.why": "Cross products go across, so 10 · x = 6 · 25.",
+  "solve.i9": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "solve.i9.why": "Cups are on top on the left, so x belongs on top too.",
+  "solve.i10": "How can you tell without solving that this is wrong? Tap one. Then tap the check mark.",
+  "solve.i10.why": "Each pen costs under a dollar, so 20 pens cost under 20 dollars.",
+  "solve.i11": "How many of 80 seeds sprout? Tap one. Then tap the check mark.",
+  "solve.i11.why": "9/12 is 3/4, and 3/4 of 80 is 60.",
+  "solve.i12": "How many megabytes do 40 minutes take? Tap one. Then tap the check mark.",
+  "solve.i12.why": "The proportion 24/15 = x/40 gives x = 64.",
+  "solve.i13": "What is x? Tap one. Then tap the check mark.",
+  "solve.i13.why": "3 · x = 14, and an answer need not be whole.",
+  "solve.i14": "What is x? Tap one. Then tap the check mark.",
+  "solve.i14.why": "The cross products give 4 · x = 30.",
+  "solve.i15": "What is x? Tap one. Then tap the check mark.",
+  "solve.i15.why": "8 is 4 times 2, so x is 4 times 11.",
+  "solve.i16": "What is x? Tap one. Then tap the check mark.",
+  "solve.i16.why": "10/6 = 5/3, so x + 1 is 10.",
+  "solve.i17": "Which other proportion must be true too? Tap one. Then tap the check mark.",
+  "solve.i17.why": "Each number of 3/5 is multiplied by 4, so 3/12 = 5/20.",
+  "solve.i18": "Why may you write a · d = b · c? Tap one. Then tap the check mark.",
+  "solve.i18.why": "Multiplying both sides by b and d cancels one bottom on each side.",
+  "solve.i19": "Do both ways give the same x? Tap one. Then tap the check mark.",
+  "solve.i19.why": "8 · x = 60 gives 7.5, and 20 is 2.5 times 8.",
+  "solve.i20": "What is wrong? Tap one. Then tap the check mark.",
+  "solve.i20.why": "Twice the workers need half the time, 3 hours.",
+  "solve.i21": "How high does it become? Tap one. Then tap the check mark.",
+  "solve.i21.why": "The proportion 7/5 = x/12 gives x = 84/5.",
+  "solve.i22": "About how many fish are in the pond? Tap one. Then tap the check mark.",
+  "solve.i22.why": "Marked over all on both sides gives 8/50 = 40/x.",
+  "solve.i23": "How much milk do 16 rolls take? Tap one. Then tap the check mark.",
+  "solve.i23.why": "One roll takes 1/8 cup, and 16/8 = 2.",
+  "solve.i24": "How much protein is in 60 grams? Tap one. Then tap the check mark.",
+  "solve.i24.why": "25 out of 100 is a quarter, and a quarter of 60 is 15.",
+  "solve.i25": "Lea: 21 is 3 times 7, so x is 3 times 36. What is right? Tap one. Then tap the check mark.",
+  "solve.i25.why": "From right to left, 21 is divided by 3. So 36 is too, and x = 12.",
+  "solve.i26": "Between which numbers must x lie? Tap one. Then tap the check mark.",
+  "solve.i26.why": "12 is more than 9, so x is more than 6, but less than 12.",
+  "solve.i27": "Which check is right? Tap one. Then tap the check mark.",
+  "solve.i27.why": "Equal ratios have equal cross products, here 72 and 72.",
+  "solve.i28": "Which proportion turns 30 centimeters into inches? Tap one. Then tap the check mark.",
+  "solve.i28.why": "Inches stand over centimeters on both sides.",
+  "solve.i29": "How long does it need for 225 bottles? Tap one. Then tap the check mark.",
+  "solve.i29.why": "225 is 2.5 times 90, so the time is 2.5 times 4.",
+  "solve.i30": "What is x? Tap one. Then tap the check mark.",
+  "solve.i30.why": "A ratio that is 0 needs a 0 on top."
+ }
+}

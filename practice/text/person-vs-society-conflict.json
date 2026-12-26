@@ -1,0 +1,184 @@
+{
+ "title": "Person against society",
+ "intro": "You are learning to see when a rule, a custom or a shared opinion stands in a character’s way.",
+ "errors": {
+  "picks-form-l": {
+   "means": "What everybody does can feel like a law.",
+   "next": "Ask whether one could look it up, and who would punish it."
+  },
+  "picks-form-c": {
+   "means": "Laws, customs and opinions all come from many people, so it may have looked like a custom.",
+   "next": "Ask whether it is about how things are done, or about who somebody is."
+  },
+  "picks-form-p": {
+   "means": "Whoever is shut out can seem to be disliked, so it may have looked like an opinion.",
+   "next": "Ask whether it would apply to everybody, or only to some."
+  },
+  "picks-end-c": {
+   "means": "Something has changed, so it may have looked as if everybody had.",
+   "next": "Ask whether the next person would have it easier."
+  },
+  "picks-end-g": {
+   "means": "There is no loud protest, so it may have looked like giving way.",
+   "next": "Ask whether the character still does what they wanted to do."
+  },
+  "picks-end-l": {
+   "means": "Stepping aside can look like leaving.",
+   "next": "Ask where the character lives at the end."
+  },
+  "picks-end-s": {
+   "means": "No one has spoken a final word, so it may have looked unsettled.",
+   "next": "Ask what is different from the first day."
+  }
+ },
+ "tasks": {
+  "which-form-has-it": {
+   "title": "Which form is it?",
+   "about": "This checks that you can tell a written rule, a custom and an opinion apart."
+  },
+  "how-does-it-end": {
+   "title": "How does it end?",
+   "about": "This checks that you can say who has moved at the end."
+  },
+  "two-sides-of-a-rule": {
+   "title": "Two sides of a rule",
+   "materials": "paper and pencil",
+   "setup": "The rule:\n{r}\nIt stands in the way of:\n{w}\nA claim:\n{x}\nA hint for the rule:\n{h}",
+   "say": "Write the best reason for the rule in one sentence.\nWrite the best reason against it in one sentence.\nName who speaks for the rule in a scene. Would the next person there say the same?\nSay what is wrong with the claim.\nChange the rule so that both reasons count.\nThink of a rule in a book or film. Which reason for it does the story leave out?",
+   "watch": [
+    {
+     "see": "If you find no reason for the rule:",
+     "means": "Perhaps there is none any more.",
+     "next": "Ask what people were afraid of when they made it."
+    },
+    {
+     "see": "If you think that a good reason ends the matter:",
+     "means": "A rule can have a reason and still hit the wrong person.",
+     "next": "Say whom it hits and whom it protects."
+    },
+    {
+     "see": "If only the person at the gate seems to blame:",
+     "means": "That person stands for the rule.",
+     "next": "Put somebody friendly at the gate and see whether anything changes."
+    }
+   ],
+   "values": {
+    "Sefa, who wants to light the fire as her grandmother did": "Sefa, who wants to light the fire as her grandmother did.",
+    "dry grass; a village below": "Dry grass; a village below.",
+    "Dimitri, who has been here for two and has seen the crack in the dam": "Dimitri, who has been here for two and has seen the crack in the dam.",
+    "people who come and go; somebody who is right": "People who come and go; somebody who is right.",
+    "Lotte, who writes with the left": "Lotte, who writes with the left.",
+    "ink that smears; old desks": "Ink that smears; old desks."
+   }
+  },
+  "the-day-the-rule-fell": {
+   "title": "The day the rule fell",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The community:\n{c}\nSigns that you can use:\n{s}",
+   "say": "Write an ordinary day there, without explaining the rule.\nLet one person do it differently.\nShow in three small signs how the others begin to change. Nobody makes a speech.\nWrite a second end in which nothing changes. What does the person do the next day?\nSay which end you find more likely, and why.",
+   "watch": [
+    {
+     "see": "If everybody changes at once:",
+     "means": "Communities mostly move one by one.",
+     "next": "Ask who would be the second, and what it would cost that person."
+    },
+    {
+     "see": "If the rule is only silly:",
+     "means": "Then the end is easy.",
+     "next": "Give the rule one good reason."
+    },
+    {
+     "see": "If the hero explains everything in a speech:",
+     "means": "Then there is nothing left for the reader to do.",
+     "next": "Swap the speech for one deed."
+    }
+   ],
+   "values": {
+    "a town in which nobody whistles": "A town in which nobody whistles.",
+    "the first whistle, a window, the baker": "The first whistle, a window, the baker.",
+    "a ship on which the cook may not sit at the captain’s table": "A ship on which the cook may not sit at the captain’s table.",
+    "a chair, a storm, a spoon": "A chair, a storm, a spoon.",
+    "a ball, a calendar, a teacher": "A ball, a calendar, a teacher.",
+    "a kingdom in which only the king may have a clock": "A kingdom in which only the king may have a clock.",
+    "a rooster, a pocket, a late train": "A rooster, a pocket, a late train.",
+    "a school in which nobody may run, not even at recess": "A school in which nobody may run, not even at recess."
+   }
+  }
+ },
+ "lines": {
+  "form": "In what form does the community stand in the way here? Tap one. Then tap the check mark.",
+  "form.l": "It is written down, and somebody checks it.",
+  "form.c": "Nobody has written it down, and everybody keeps to it.",
+  "form.p": "People think they know somebody because of the group he or she belongs to.",
+  "form.w1": "It stands on the board, for all to read.",
+  "form.w2": "It is written in the statutes.",
+  "form.w3": "A decree with a seal is a written law.",
+  "form.w4": "He can read it in the book.",
+  "form.w5": "The order hangs there in writing.",
+  "form.w6": "This time it is in ink and can be torn off.",
+  "form.w7": "A charter is a written law of the town.",
+  "form.w8": "A constitution is the written ground law.",
+  "form.w9": "The contract says so.",
+  "form.w10": "The sign sets a rule for all dogs.",
+  "form.w11": "The rules were set down beforehand.",
+  "form.w12": "Nobody has written it down. One just knows it.",
+  "form.w13": "One does not laugh there, people feel.",
+  "form.w14": "Everybody keeps to it without a law.",
+  "form.w15": "People have always done it so and expect it.",
+  "form.w16": "It is what is done, and she does otherwise.",
+  "form.w17": "The silence reminds her of a habit.",
+  "form.w18": "All keep silent about it, and nobody has ordered it.",
+  "form.w19": "He has missed a custom that no one told him about.",
+  "form.w20": "No sign says so, and all go to the right.",
+  "form.w21": "It is what people expect of every captain.",
+  "form.w22": "A ring is what one gives, they feel.",
+  "form.w23": "They judge him by his village.",
+  "form.w24": "They think they know what she can do.",
+  "form.w25": "A cap says nothing about theft.",
+  "form.w26": "They have an opinion about all tall people.",
+  "form.w27": "They think that musicians run away without paying.",
+  "form.w28": "They judge the name, not the picture.",
+  "form.w29": "They hold her family against her.",
+  "form.w30": "They judge his face, not what he can do.",
+  "form.w31": "They have a fixed idea of quiet people.",
+  "form.w32": "They still see the thief in her.",
+  "form.w33": "He thinks he knows what a boy with such shoes will do.",
+  "end": "How does it end between the character and the community? Tap one. Then tap the check mark.",
+  "end.c": "The rule, the habit or the opinion is different now.",
+  "end.g": "The character does what the others expect.",
+  "end.l": "The rule stays, and the character is gone.",
+  "end.s": "The rule stands, and so does the character.",
+  "end.w1": "What was unheard of has become normal.",
+  "end.w2": "The rule has been dropped.",
+  "end.w3": "He speaks for the village, and it moves.",
+  "end.w4": "The written rule is another one now.",
+  "end.w5": "The habit has changed.",
+  "end.w6": "They have changed how they judge.",
+  "end.w7": "The crew has given up its opinion.",
+  "end.w8": "The law is gone.",
+  "end.w9": "She has stopped.",
+  "end.w10": "He does what the rule asks.",
+  "end.w11": "He has taken over the custom.",
+  "end.w12": "She follows the aunts.",
+  "end.w13": "He does what sons do there.",
+  "end.w14": "She takes it back to be allowed to stay.",
+  "end.w15": "He keeps to the date.",
+  "end.w16": "He has become one of those who keep silent.",
+  "end.w17": "She rings in another place.",
+  "end.w18": "He leaves, and it goes on without him.",
+  "end.w19": "He has moved away.",
+  "end.w20": "She lives by the coast now.",
+  "end.w21": "In the new country the law does not hold.",
+  "end.w22": "She has gone.",
+  "end.w23": "He found his place elsewhere, and home has not changed its mind.",
+  "end.w24": "She has another square now.",
+  "end.w25": "Neither side gives in.",
+  "end.w26": "It starts again every day.",
+  "end.w27": "She stays who she is, and so do they.",
+  "end.w28": "Both keep on.",
+  "end.w29": "He does not pay, and the rule stands.",
+  "end.w30": "He goes on asking, and they go on being silent.",
+  "end.w31": "They do not take it, and she does not stop.",
+  "end.w32": "Nobody turns round."
+ }
+}

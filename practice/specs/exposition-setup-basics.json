@@ -1,0 +1,943 @@
+{
+ "topic": "exposition-setup-basics",
+ "learner": "self",
+ "understand": {
+  "what": "exposition is what a reader has to be told in order to follow: who the people are and how they stand to each other, where and when it is, what happened before",
+  "event": "an event is something that happens now and changes something; one sentence can do both, so the items ask for the chief job",
+  "ways": "it can be told straight by the narrator, come up in talk, or be shown by a thing or a deed",
+  "forced": "talk sounds forced when people tell each other what both have long known, only so that the reader hears it",
+  "where": "much of it stands at the start, but it can come at any point; to tell straight is no fault"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells what a sentence gives the reader"
+  },
+  "way": {
+   "claim": "recognize",
+   "does": "tells how the information gets in"
+  },
+  "repair": {
+   "claim": "explain",
+   "does": "repairs talk that is only there for the reader"
+  },
+  "open": {
+   "claim": "produce",
+   "does": "writes an opening in which three facts come in unnoticed"
+  }
+ },
+ "errors": {
+  "picks-tell-w": {
+   "looks": "thinks it describes a person although it gives a place, the past or an event",
+   "suggests": "a person is named in it",
+   "next": "cover the name: what else do we learn?"
+  },
+  "picks-tell-p": {
+   "looks": "thinks it gives place or time although it speaks of a person, the past or an event",
+   "suggests": "a place or an hour is mentioned in passing",
+   "next": "is the place the news in this sentence?"
+  },
+  "picks-tell-b": {
+   "looks": "thinks it looks back although it speaks of now",
+   "suggests": "most stories are told in the past tense",
+   "next": "does it lie before the first scene?"
+  },
+  "picks-tell-e": {
+   "looks": "thinks something happens although things are only described",
+   "suggests": "there is a verb with movement in it",
+   "next": "is anything different after this sentence?"
+  },
+  "picks-way-n": {
+   "looks": "thinks the narrator tells it although a thing, a deed or a talk does",
+   "suggests": "the narrator writes all the sentences",
+   "next": "is it stated, or do you have to work it out?"
+  },
+  "picks-way-t": {
+   "looks": "thinks the talk sounds natural although both know it already, or nobody says it",
+   "suggests": "there are quotation marks",
+   "next": "did the person spoken to know this before?"
+  },
+  "picks-way-f": {
+   "looks": "calls it forced although the listener learns something",
+   "suggests": "the sentence has a lot of information in it",
+   "next": "would one say this to somebody who knows it?"
+  },
+  "picks-way-s": {
+   "looks": "thinks it is shown although it is said",
+   "suggests": "it is told in pictures",
+   "next": "who says it? if nobody does, what do you work it out from?"
+  }
+ },
+ "jobs": [
+  "counterexample: a first sentence that is an event, in game what-does-the-sentence-tell",
+  "find the error: card as-you-know-sister",
+  "new use: card one-page-no-explaining"
+ ],
+ "left_out": {
+  "the parts of a plot": "narrative-arc-simple",
+  "jumps back in time": "the flashback lesson"
+ },
+ "sources": [
+  "own passages",
+  "own spec: narrative-arc-simple (twin: there the set-up as one part; here what the reader learns, and how)"
+ ],
+ "lines": {
+  "tell": "what does this sentence chiefly tell the reader?",
+  "tell.w": "it gives a role, a job, a tie or a lasting trait",
+  "tell.p": "it gives the place or the time",
+  "tell.b": "it looks back and explains how things came to be so",
+  "tell.e": "something changes in this moment",
+  "tell.w1": "We learn what kind of person she is.",
+  "tell.w2": "We learn how they stand to each other.",
+  "tell.w3": "Her job and a trait of hers.",
+  "tell.w4": "It says how the two belong together.",
+  "tell.w5": "It describes how she is, day after day.",
+  "tell.w6": "It names the tie between them, and how he sees it.",
+  "tell.w7": "A job and a habit.",
+  "tell.w8": "It says how she stands with the others.",
+  "tell.w9": "It says where we are: at the edge of a town.",
+  "tell.w10": "It gives a time by a detail.",
+  "tell.w11": "A time of year.",
+  "tell.w12": "It describes the place.",
+  "tell.w13": "Place and hour.",
+  "tell.w14": "It tells us about the place.",
+  "tell.w15": "It is a small place, seen at a glance.",
+  "tell.w16": "It shows what kind of town it is.",
+  "tell.w17": "It looks back to an earlier time.",
+  "tell.w18": "It explains how the bridge came to be so.",
+  "tell.w19": "It comes from her past.",
+  "tell.w20": "The promise lies before the story.",
+  "tell.w21": "It names what happened earlier and still matters.",
+  "tell.w22": "That was once, and now it is different.",
+  "tell.w23": "It goes back to an earlier day.",
+  "tell.w24": "It explains where his wealth comes from.",
+  "tell.w25": "Something happens now.",
+  "tell.w26": "She decides and acts.",
+  "tell.w27": "Something changes in this moment.",
+  "tell.w28": "A deed that starts something.",
+  "tell.w29": "After this the map is no more.",
+  "tell.w30": "She does something now.",
+  "tell.w31": "He has just missed it.",
+  "tell.w32": "It happens now, and it is a riddle.",
+  "way": "how does the reader learn it here?",
+  "way.n": "nobody in the scene says or shows it",
+  "way.t": "one asks, quarrels or informs, and we listen in",
+  "way.f": "it is said only so that the reader hears it",
+  "way.s": "we see something and work it out",
+  "way.w1": "It is stated plainly.",
+  "way.w2": "The narrator explains the custom.",
+  "way.w3": "It is told straight out.",
+  "way.w4": "Nobody shows it. We are told.",
+  "way.w5": "The narrator knows more than the people do.",
+  "way.w6": "The narrator lists them.",
+  "way.w7": "It is simply said.",
+  "way.w8": "We are told what the others do not notice.",
+  "way.w9": "He did not know it and asks.",
+  "way.w10": "The stranger needs the explanation.",
+  "way.w11": "She hears it for the first time.",
+  "way.w12": "He tells the doctor something new.",
+  "way.w13": "They really did not know.",
+  "way.w14": "The new waiter has to know it.",
+  "way.w15": "The guest is a stranger here.",
+  "way.w16": "Both learn something from it.",
+  "way.w17": "The sister knows that.",
+  "way.w18": "He was there all the time.",
+  "way.w19": "Ruth knows all of it.",
+  "way.w20": "No twin has to be told that.",
+  "way.w21": "She goes up those stairs herself.",
+  "way.w22": "The general declared it.",
+  "way.w23": "She knows what she can do.",
+  "way.w24": "Her partner opened it with her.",
+  "way.w25": "We see that she does it every day.",
+  "way.w26": "The coin shows it. Nobody explains.",
+  "way.w27": "We work out that a friendship has ended.",
+  "way.w28": "The chairs show that nobody comes.",
+  "way.w29": "We guess that he cannot read.",
+  "way.w30": "The circles tell of something that has stopped.",
+  "way.w31": "The second cup tells us that somebody is missing.",
+  "way.w32": "We see how dark it is in this valley."
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-sentence-tell",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "w": "who somebody is, or how two people stand to each other",
+     "p": "where or when the story is set",
+     "b": "what happened before the story starts",
+     "e": "something that happens now: an event"
+    },
+    "items": [
+     {
+      "t": "Of the five sisters, Hedda was the one whom people sent for when something had to be said straight out.",
+      "g": "w",
+      "e": {
+       "p": "picks-tell-p",
+       "b": "picks-tell-b",
+       "e": "picks-tell-e"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Mr. Osei owned the house, and the Lunds had been paying him rent for nine years.",
+      "g": "w",
+      "e": {
+       "p": "picks-tell-p",
+       "b": "picks-tell-b",
+       "e": "picks-tell-e"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "She was the only doctor on board, and the only one who could not swim.",
+      "g": "w",
+      "e": {
+       "p": "picks-tell-p",
+       "b": "picks-tell-b",
+       "e": "picks-tell-e"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Whatever Florin began, his twin finished.",
+      "g": "w",
+      "e": {
+       "p": "picks-tell-p",
+       "b": "picks-tell-b",
+       "e": "picks-tell-e"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The new teacher wrote with chalk, talked with her hands and never sat down.",
+      "g": "w",
+      "e": {
+       "p": "picks-tell-p",
+       "b": "picks-tell-b",
+       "e": "picks-tell-e"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“My captain,” he called her, though she was his little sister.",
+      "g": "w",
+      "e": {
+       "p": "picks-tell-p",
+       "b": "picks-tell-b",
+       "e": "picks-tell-e"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "He is the town’s clockmaker, and he is always late.",
+      "g": "w",
+      "e": {
+       "p": "picks-tell-p",
+       "b": "picks-tell-b",
+       "e": "picks-tell-e"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Nobody in the orchestra liked the drummer, and she knew it.",
+      "g": "w",
+      "e": {
+       "p": "picks-tell-p",
+       "b": "picks-tell-b",
+       "e": "picks-tell-e"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Behind the last tram stop the fields began.",
+      "g": "p",
+      "e": {
+       "w": "picks-tell-w",
+       "b": "picks-tell-b",
+       "e": "picks-tell-e"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The lamps were still lit with gas in those days.",
+      "g": "p",
+      "e": {
+       "w": "picks-tell-w",
+       "b": "picks-tell-b",
+       "e": "picks-tell-e"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "It is the week in which the storks leave.",
+      "g": "p",
+      "e": {
+       "w": "picks-tell-w",
+       "b": "picks-tell-b",
+       "e": "picks-tell-e"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "From every window one could see the wall, and beyond the wall, water.",
+      "g": "p",
+      "e": {
+       "w": "picks-tell-w",
+       "b": "picks-tell-b",
+       "e": "picks-tell-e"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The space station had been turning round the red planet since midnight, ship’s time.",
+      "g": "p",
+      "e": {
+       "w": "picks-tell-w",
+       "b": "picks-tell-b",
+       "e": "picks-tell-e"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Up here the snow lay until June.",
+      "g": "p",
+      "e": {
+       "w": "picks-tell-w",
+       "b": "picks-tell-b",
+       "e": "picks-tell-e"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Four streets, one well and a church without a tower: more there was not.",
+      "g": "p",
+      "e": {
+       "w": "picks-tell-w",
+       "b": "picks-tell-b",
+       "e": "picks-tell-e"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "On market days one heard five languages between the bridge and the gate.",
+      "g": "p",
+      "e": {
+       "w": "picks-tell-w",
+       "b": "picks-tell-b",
+       "e": "picks-tell-e"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Two years ago the brothers had shared one coat.",
+      "g": "b",
+      "e": {
+       "w": "picks-tell-w",
+       "p": "picks-tell-p",
+       "e": "picks-tell-e"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The bridge had been blown up in the last war, and nobody had ever mended it.",
+      "g": "b",
+      "e": {
+       "w": "picks-tell-w",
+       "p": "picks-tell-p",
+       "e": "picks-tell-e"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Before she became a judge, Malika had once stolen a horse.",
+      "g": "b",
+      "e": {
+       "w": "picks-tell-w",
+       "p": "picks-tell-p",
+       "e": "picks-tell-e"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "He had promised it to his dying aunt, long before he knew what it would cost.",
+      "g": "b",
+      "e": {
+       "w": "picks-tell-w",
+       "p": "picks-tell-p",
+       "e": "picks-tell-e"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Since the great fire the bells had not been rung.",
+      "g": "b",
+      "e": {
+       "w": "picks-tell-w",
+       "p": "picks-tell-p",
+       "e": "picks-tell-e"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Once the two families had eaten at one table every Sunday.",
+      "g": "b",
+      "e": {
+       "w": "picks-tell-w",
+       "p": "picks-tell-p",
+       "e": "picks-tell-e"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The painting had been hanging the wrong way round since the day of the wedding.",
+      "g": "b",
+      "e": {
+       "w": "picks-tell-w",
+       "p": "picks-tell-p",
+       "e": "picks-tell-e"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "All that he owned he had won in one night, years ago, at cards.",
+      "g": "b",
+      "e": {
+       "w": "picks-tell-w",
+       "p": "picks-tell-p",
+       "e": "picks-tell-e"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The window flew open, and all the letters rose from the table.",
+      "g": "e",
+      "e": {
+       "w": "picks-tell-w",
+       "p": "picks-tell-p",
+       "b": "picks-tell-b"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "“Then I am going alone,” said Hedda and took the oars.",
+      "g": "e",
+      "e": {
+       "w": "picks-tell-w",
+       "p": "picks-tell-p",
+       "b": "picks-tell-b"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "At nine the lights went out in the whole valley.",
+      "g": "e",
+      "e": {
+       "w": "picks-tell-w",
+       "p": "picks-tell-p",
+       "b": "picks-tell-b"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The dog stopped, raised its head and began to dig.",
+      "g": "e",
+      "e": {
+       "w": "picks-tell-w",
+       "p": "picks-tell-p",
+       "b": "picks-tell-b"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Without a word the captain tore the map in two.",
+      "g": "e",
+      "e": {
+       "w": "picks-tell-w",
+       "p": "picks-tell-p",
+       "b": "picks-tell-b"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "On the third knock Malika opened the door.",
+      "g": "e",
+      "e": {
+       "w": "picks-tell-w",
+       "p": "picks-tell-p",
+       "b": "picks-tell-b"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "The ferry left, and Florin was still standing on the shore.",
+      "g": "e",
+      "e": {
+       "w": "picks-tell-w",
+       "p": "picks-tell-p",
+       "b": "picks-tell-b"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "A stone hit the water, very close to the boat.",
+      "g": "e",
+      "e": {
+       "w": "picks-tell-w",
+       "p": "picks-tell-p",
+       "b": "picks-tell-b"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-does-it-get-in",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "way",
+    "groups": {
+     "n": "the narrator says it straight out",
+     "t": "in talk, and the listener needs to hear it",
+     "f": "in talk, but it is forced: the listener knows it already",
+     "s": "a thing or a deed shows it"
+    },
+    "items": [
+     {
+      "t": "Aylin was eleven, and the shop had belonged to her family for three generations.",
+      "g": "n",
+      "e": {
+       "t": "picks-way-t",
+       "f": "picks-way-f",
+       "s": "picks-way-s"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "In this country the king was chosen by lot, for seven years.",
+      "g": "n",
+      "e": {
+       "t": "picks-way-t",
+       "f": "picks-way-f",
+       "s": "picks-way-s"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The two had been the best of friends until the summer of the regatta.",
+      "g": "n",
+      "e": {
+       "t": "picks-way-t",
+       "f": "picks-way-f",
+       "s": "picks-way-s"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Mr. Brandt was the richest man in town and also the loneliest one far and wide.",
+      "g": "n",
+      "e": {
+       "t": "picks-way-t",
+       "f": "picks-way-f",
+       "s": "picks-way-s"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The war had been over for a month, but in the mountains nobody knew it yet.",
+      "g": "n",
+      "e": {
+       "t": "picks-way-t",
+       "f": "picks-way-f",
+       "s": "picks-way-s"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "There were three things that Rosalie could not stand: rice pudding, hats and her brother-in-law.",
+      "g": "n",
+      "e": {
+       "t": "picks-way-t",
+       "f": "picks-way-f",
+       "s": "picks-way-s"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The valley lay so deep that the sun reached it only from May to August.",
+      "g": "n",
+      "e": {
+       "t": "picks-way-t",
+       "f": "picks-way-f",
+       "s": "picks-way-s"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "He had never learned to read, and he hid it so well that nobody in the office knew.",
+      "g": "n",
+      "e": {
+       "t": "picks-way-t",
+       "f": "picks-way-f",
+       "s": "picks-way-s"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "“Who is that?” asked the new boy. “The one with the keys? That is Aylin. The shop belongs to her grandmother.”",
+      "g": "t",
+      "e": {
+       "n": "picks-way-n",
+       "f": "picks-way-f",
+       "s": "picks-way-s"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "“How do you get a king here?” asked the traveler. “By lot,” said the ferryman, “for seven years.”",
+      "g": "t",
+      "e": {
+       "n": "picks-way-n",
+       "f": "picks-way-f",
+       "s": "picks-way-s"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“You never told me that you two were friends!” “Until the regatta,” said Ruth.",
+      "g": "t",
+      "e": {
+       "n": "picks-way-n",
+       "f": "picks-way-f",
+       "s": "picks-way-s"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "“I cannot read,” he said at last. The doctor put the letter down. “Why did you not say so?”",
+      "g": "t",
+      "e": {
+       "n": "picks-way-n",
+       "f": "picks-way-f",
+       "s": "picks-way-s"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "“The war is over,” panted the messenger. “It has been for a month.” The men on the wall looked at each other.",
+      "g": "t",
+      "e": {
+       "n": "picks-way-n",
+       "f": "picks-way-f",
+       "s": "picks-way-s"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "“Do not offer her rice pudding,” the cook warned the new waiter. “And take off that hat.”",
+      "g": "t",
+      "e": {
+       "n": "picks-way-n",
+       "f": "picks-way-f",
+       "s": "picks-way-s"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“Why is it so dark here at noon?” “Wait until May,” said the innkeeper to his guest.",
+      "g": "t",
+      "e": {
+       "n": "picks-way-n",
+       "f": "picks-way-f",
+       "s": "picks-way-s"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "“You are his sister?” The policeman turned a page. “He told us that he had no family.”",
+      "g": "t",
+      "e": {
+       "n": "picks-way-n",
+       "f": "picks-way-f",
+       "s": "picks-way-s"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "“As you know, sister, our father died two years ago and left us this mill.”",
+      "g": "f",
+      "e": {
+       "n": "picks-way-n",
+       "t": "picks-way-t",
+       "s": "picks-way-s"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "“Good morning, my dear husband, with whom I have lived in this harbor town for twelve years.”",
+      "g": "f",
+      "e": {
+       "n": "picks-way-n",
+       "t": "picks-way-t",
+       "s": "picks-way-s"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "“You are my best friend, Ruth, and you are twelve, and your mother is the mayor.”",
+      "g": "f",
+      "e": {
+       "n": "picks-way-n",
+       "t": "picks-way-t",
+       "s": "picks-way-s"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "“Remember, brother: we are twins, and you were born a quarter of an hour earlier.”",
+      "g": "f",
+      "e": {
+       "n": "picks-way-n",
+       "t": "picks-way-t",
+       "s": "picks-way-s"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "“Here in our school, which we have both gone to for six years, there are four floors,” said Leo to his classmate.",
+      "g": "f",
+      "e": {
+       "n": "picks-way-n",
+       "t": "picks-way-t",
+       "s": "picks-way-s"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "“We are at war with the north, General, as you yourself declared in spring.”",
+      "g": "f",
+      "e": {
+       "n": "picks-way-n",
+       "t": "picks-way-t",
+       "s": "picks-way-s"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "“Since you, my only daughter, can talk with birds, as you have done from birth, ask the crow.”",
+      "g": "f",
+      "e": {
+       "n": "picks-way-n",
+       "t": "picks-way-t",
+       "s": "picks-way-s"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "“Well, partner, here we are again in our little bakery on Bridge Street, which we opened in March.”",
+      "g": "f",
+      "e": {
+       "n": "picks-way-n",
+       "t": "picks-way-t",
+       "s": "picks-way-s"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Aylin took the key from its nail without looking and turned the sign to “Open.”",
+      "g": "s",
+      "e": {
+       "n": "picks-way-n",
+       "t": "picks-way-t",
+       "f": "picks-way-f"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "On the coins of this country there was an empty circle where elsewhere one sees a king.",
+      "g": "s",
+      "e": {
+       "n": "picks-way-n",
+       "t": "picks-way-t",
+       "f": "picks-way-f"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "In the team photo a head had been cut out, very neatly, with nail scissors.",
+      "g": "s",
+      "e": {
+       "n": "picks-way-n",
+       "t": "picks-way-t",
+       "f": "picks-way-f"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Mr. Brandt’s table had twelve chairs. Eleven of them still had the tags of the shop on them.",
+      "g": "s",
+      "e": {
+       "n": "picks-way-n",
+       "t": "picks-way-t",
+       "f": "picks-way-f"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "He held the menu upside down and ordered “the same as the lady.”",
+      "g": "s",
+      "e": {
+       "n": "picks-way-n",
+       "t": "picks-way-t",
+       "f": "picks-way-f"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "On the kitchen calendar all the Sundays of one month were circled in red, and then none.",
+      "g": "s",
+      "e": {
+       "n": "picks-way-n",
+       "t": "picks-way-t",
+       "f": "picks-way-f"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "She washed two cups, stopped, and put one of them at the very back of the shelf.",
+      "g": "s",
+      "e": {
+       "n": "picks-way-n",
+       "t": "picks-way-t",
+       "f": "picks-way-f"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "At noon the innkeeper lit the lamps.",
+      "g": "s",
+      "e": {
+       "n": "picks-way-n",
+       "t": "picks-way-t",
+       "f": "picks-way-f"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "as-you-know-sister",
+   "can": "repair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "“As you know, Karim, I am your older brother, and since our parents are at sea, I have to look after you.” “Yes, and we live over the fish shop.”",
+      "f": "they are brothers; the parents are at sea; they live over the fish shop",
+      "c": "“Then the narrator has to say it. That is always better than talk.”"
+     },
+     {
+      "d": "“Hello, Doctor Weiss, who has been our only vet for thirty years.” “Hello, Farmer Lind, whose cows fell ill last week.”",
+      "f": "she is the only vet; the cows have been ill for a week; they have known each other for a long time",
+      "c": "“It must all come on page one, or nobody will understand it.”"
+     },
+     {
+      "d": "“We are prisoners on this island, my friend.” “Yes, for four years now, and the guard, who hates you, comes at six.”",
+      "f": "they are prisoners; it has been four years; the guard is against one of them",
+      "c": "“The reader is told nothing here; it is only talk.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the talk: {d} | what the reader should learn: {f}",
+   "ask": "underline each thing that the listener has long known | way 1: bring in somebody who does not know it, and let this person ask | way 2: let the two quarrel; what would they throw at each other? | way 3: leave out the talk, and show each fact by a thing | which facts does the reader need at once? move the others to a later place | what is wrong with this claim? {c}",
+   "watch": [
+    {
+     "see": "your stranger only asks questions",
+     "means": "then he is a machine for asking",
+     "next": "let him want something as well"
+    },
+    {
+     "see": "it is still said, only more elegantly",
+     "means": "try it on somebody you know well",
+     "next": "ask: would I say this to him or her?"
+    },
+    {
+     "see": "you want to get everything in",
+     "means": "readers like to guess",
+     "next": "leave one fact out and see whether anybody misses it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-page-no-explaining",
+   "can": "open",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "it is long after midnight; she is the boss here; she did not always live in this country"
+     },
+     {
+      "a": "the two were once married; it is the last day of school; the car is not theirs"
+     },
+     {
+      "a": "the story is set in the far future; water costs money; he is new here"
+     },
+     {
+      "a": "they are brother and sister; there has been a flood; one of them is lying about something"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "three facts: {a}",
+   "ask": "write an opening of 120 words in which something happens | the three facts must be clear at the end, but no sentence may only explain | use at least one thing and one line of talk | then write the same facts in one plain sentence | compare: when would the plain sentence be better? | a partner writes down what he or she has learned; alone, wait a day and check it yourself",
+   "watch": [
+    {
+     "see": "nothing happens, though everything is clear",
+     "means": "then it is a list in disguise",
+     "next": "let somebody want something in the first line"
+    },
+    {
+     "see": "nobody could guess the facts",
+     "means": "you know them, the reader does not",
+     "next": "make one clue plainer"
+    },
+    {
+     "see": "you think a plain sentence is a mistake",
+     "means": "many good stories open with one",
+     "next": "use it where the reader has to know something quickly"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

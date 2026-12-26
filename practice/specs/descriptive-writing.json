@@ -1,0 +1,917 @@
+{
+ "topic": "descriptive-writing",
+ "learner": "self",
+ "understand": {
+  "two": "a detail is something a reader could perceive in the place: see, hear, smell, taste, touch; a judgment is what the writer concluded from it: sad, messy, impressive",
+  "show": "“show, don’t tell” means: give the details and let the reader conclude",
+  "both": "telling is allowed; it is short, and a report or a summary often needs it; the question is where the reader should be there",
+  "impression": "a good description has one main impression, and each detail serves it; what works against it goes out, unless you want the contrast",
+  "nouns": "an exact noun or verb often does more than a row of adjectives",
+  "use": "the aim chooses the details: a lost-bag report needs size and color, a story needs mood",
+  "senses": "nobody needs all five senses to describe well"
+ },
+ "can": {
+  "seen": {
+   "claim": "explain",
+   "does": "tells what could be perceived from what the writer concluded"
+  },
+  "select": {
+   "claim": "transfer",
+   "does": "finds the detail that works against the main impression"
+  },
+  "zoom": {
+   "claim": "produce",
+   "does": "writes four sentences that move from far away to one detail"
+  },
+  "purpose": {
+   "claim": "transfer",
+   "does": "describes one thing twice, for finding it and for a story"
+  }
+ },
+ "errors": {
+  "reads-it-as-d": {
+   "looks": "finds only details",
+   "suggests": "the words are concrete, or no feeling is named",
+   "next": "is there a word that a visitor could disagree with?"
+  },
+  "reads-it-as-j": {
+   "looks": "finds only a verdict",
+   "suggests": "a judging word stands out",
+   "next": "is there something in it that one could photograph, record or touch?"
+  },
+  "reads-it-as-b": {
+   "looks": "finds both",
+   "suggests": "the sentence has two parts or strong words",
+   "next": "name the detail; name the verdict; is one of them missing?"
+  },
+  "cuts-a-helper": {
+   "looks": "takes out a detail that serves the impression",
+   "suggests": "it is small or sounds ordinary",
+   "next": "say the impression, then the detail: do they pull the same way?"
+  },
+  "cuts-the-loudest": {
+   "looks": "takes out the detail that stands out most",
+   "suggests": "it is unusual",
+   "next": "unusual is fine as long as it fits"
+  }
+ },
+ "tasks": [
+  {
+   "id": "detail-or-verdict",
+   "can": "seen",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "seen",
+    "groups": {
+     "d": "Only details: things one could perceive there",
+     "j": "Only a verdict: what the writer thinks of it",
+     "b": "Both: a detail and a verdict"
+    },
+    "items": [
+     {
+      "t": "One bulb hung from a wire above the sink.",
+      "g": "d",
+      "w": "d1",
+      "e": {
+       "j": "reads-it-as-j",
+       "b": "reads-it-as-b"
+      }
+     },
+     {
+      "t": "The stairs smelled of floor wax and oranges.",
+      "g": "d",
+      "w": "d2",
+      "e": {
+       "j": "reads-it-as-j",
+       "b": "reads-it-as-b"
+      }
+     },
+     {
+      "t": "Somebody had tied the gate shut with a red scarf.",
+      "g": "d",
+      "w": "d3",
+      "e": {
+       "j": "reads-it-as-j",
+       "b": "reads-it-as-b"
+      }
+     },
+     {
+      "t": "Every few seconds a drop hit the metal bucket.",
+      "g": "d",
+      "w": "d4",
+      "e": {
+       "j": "reads-it-as-j",
+       "b": "reads-it-as-b"
+      }
+     },
+     {
+      "t": "The bread was still warm through the paper bag.",
+      "g": "d",
+      "w": "d5",
+      "e": {
+       "j": "reads-it-as-j",
+       "b": "reads-it-as-b"
+      }
+     },
+     {
+      "t": "Eleven coats hung on six hooks.",
+      "g": "d",
+      "w": "d6",
+      "e": {
+       "j": "reads-it-as-j",
+       "b": "reads-it-as-b"
+      }
+     },
+     {
+      "t": "The map on the wall ended at the river.",
+      "g": "d",
+      "w": "d7",
+      "e": {
+       "j": "reads-it-as-j",
+       "b": "reads-it-as-b"
+      }
+     },
+     {
+      "t": "Moss had grown over the first three names on the stone.",
+      "g": "d",
+      "w": "d8",
+      "e": {
+       "j": "reads-it-as-j",
+       "b": "reads-it-as-b"
+      }
+     },
+     {
+      "t": "The clock on the wall said ten past four; my watch said noon.",
+      "g": "d",
+      "w": "d9",
+      "e": {
+       "j": "reads-it-as-j",
+       "b": "reads-it-as-b"
+      }
+     },
+     {
+      "t": "Her pencil was two inches long and bitten at the end.",
+      "g": "d",
+      "w": "d10",
+      "e": {
+       "j": "reads-it-as-j",
+       "b": "reads-it-as-b"
+      }
+     },
+     {
+      "t": "The tea left a brown ring on the sheet music.",
+      "g": "d",
+      "w": "d11",
+      "e": {
+       "j": "reads-it-as-j",
+       "b": "reads-it-as-b"
+      }
+     },
+     {
+      "t": "A radio two floors down was playing a waltz.",
+      "g": "d",
+      "w": "d12",
+      "e": {
+       "j": "reads-it-as-j",
+       "b": "reads-it-as-b"
+      }
+     },
+     {
+      "t": "The kitchen was a complete disaster.",
+      "g": "j",
+      "w": "j1",
+      "e": {
+       "d": "reads-it-as-d",
+       "b": "reads-it-as-b"
+      }
+     },
+     {
+      "t": "It was the most impressive building I have ever entered.",
+      "g": "j",
+      "w": "j2",
+      "e": {
+       "d": "reads-it-as-d",
+       "b": "reads-it-as-b"
+      }
+     },
+     {
+      "t": "The old garden felt sad and forgotten.",
+      "g": "j",
+      "w": "j3",
+      "e": {
+       "d": "reads-it-as-d",
+       "b": "reads-it-as-b"
+      }
+     },
+     {
+      "t": "Everything about the hotel was wonderful.",
+      "g": "j",
+      "w": "j4",
+      "e": {
+       "d": "reads-it-as-d",
+       "b": "reads-it-as-b"
+      }
+     },
+     {
+      "t": "There was something strange about that shop.",
+      "g": "j",
+      "w": "j5",
+      "e": {
+       "d": "reads-it-as-d",
+       "b": "reads-it-as-b"
+      }
+     },
+     {
+      "t": "My uncle’s workshop is a really interesting place.",
+      "g": "j",
+      "w": "j6",
+      "e": {
+       "d": "reads-it-as-d",
+       "b": "reads-it-as-b"
+      }
+     },
+     {
+      "t": "The view from the top was simply beautiful.",
+      "g": "j",
+      "w": "j7",
+      "e": {
+       "d": "reads-it-as-d",
+       "b": "reads-it-as-b"
+      }
+     },
+     {
+      "t": "The waiting room was depressing.",
+      "g": "j",
+      "w": "j8",
+      "e": {
+       "d": "reads-it-as-d",
+       "b": "reads-it-as-b"
+      }
+     },
+     {
+      "t": "It was not a cozy place, to put it mildly.",
+      "g": "j",
+      "w": "j9",
+      "e": {
+       "d": "reads-it-as-d",
+       "b": "reads-it-as-b"
+      }
+     },
+     {
+      "t": "The market has a charm that no other place has.",
+      "g": "j",
+      "w": "j10",
+      "e": {
+       "d": "reads-it-as-d",
+       "b": "reads-it-as-b"
+      }
+     },
+     {
+      "t": "He has a very unpleasant way of greeting people.",
+      "g": "j",
+      "w": "j11",
+      "e": {
+       "d": "reads-it-as-d",
+       "b": "reads-it-as-b"
+      }
+     },
+     {
+      "t": "The soup was far better than one would expect.",
+      "g": "j",
+      "w": "j12",
+      "e": {
+       "d": "reads-it-as-d",
+       "b": "reads-it-as-b"
+      }
+     },
+     {
+      "t": "The curtains were nailed shut, which I found creepy.",
+      "g": "b",
+      "w": "b1",
+      "e": {
+       "d": "reads-it-as-d",
+       "j": "reads-it-as-j"
+      }
+     },
+     {
+      "t": "In that lovely hall, a wooden ship hung from the ceiling.",
+      "g": "b",
+      "w": "b2",
+      "e": {
+       "d": "reads-it-as-d",
+       "j": "reads-it-as-j"
+      }
+     },
+     {
+      "t": "The clerk stamped each page twice, slowly, just to annoy us.",
+      "g": "b",
+      "w": "b3",
+      "e": {
+       "d": "reads-it-as-d",
+       "j": "reads-it-as-j"
+      }
+     },
+     {
+      "t": "It was an ugly lamp with a base shaped like a fish.",
+      "g": "b",
+      "w": "b4",
+      "e": {
+       "d": "reads-it-as-d",
+       "j": "reads-it-as-j"
+      }
+     },
+     {
+      "t": "The dog slept across the doorway, as rude as its owner.",
+      "g": "b",
+      "w": "b5",
+      "e": {
+       "d": "reads-it-as-d",
+       "j": "reads-it-as-j"
+      }
+     },
+     {
+      "t": "Twelve jars of buttons stood on the shelf, a ridiculous number.",
+      "g": "b",
+      "w": "b6",
+      "e": {
+       "d": "reads-it-as-d",
+       "j": "reads-it-as-j"
+      }
+     },
+     {
+      "t": "The water was brown and warm, a disgusting bath.",
+      "g": "b",
+      "w": "b7",
+      "e": {
+       "d": "reads-it-as-d",
+       "j": "reads-it-as-j"
+      }
+     },
+     {
+      "t": "She has a fine old violin with one string missing.",
+      "g": "b",
+      "w": "b8",
+      "e": {
+       "d": "reads-it-as-d",
+       "j": "reads-it-as-j"
+      }
+     },
+     {
+      "t": "The path is gravel and far too narrow for my taste.",
+      "g": "b",
+      "w": "b9",
+      "e": {
+       "d": "reads-it-as-d",
+       "j": "reads-it-as-j"
+      }
+     },
+     {
+      "t": "Rain ran down the inside of the window in that miserable cabin.",
+      "g": "b",
+      "w": "b10",
+      "e": {
+       "d": "reads-it-as-d",
+       "j": "reads-it-as-j"
+      }
+     },
+     {
+      "t": "A perfect morning: fog on the field, no car anywhere.",
+      "g": "b",
+      "w": "b11",
+      "e": {
+       "d": "reads-it-as-d",
+       "j": "reads-it-as-j"
+      }
+     },
+     {
+      "t": "The bell rings at five, and it sounds awful.",
+      "g": "b",
+      "w": "b12",
+      "e": {
+       "d": "reads-it-as-d",
+       "j": "reads-it-as-j"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-detail-that-breaks-it",
+   "can": "select",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "select",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Impression: nobody has been here for years.",
+      "a": "The kettle was still warm.",
+      "no": {
+       "Dust lay on the piano keys.": "cuts-a-helper",
+       "A small tree grew out of the sofa.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Impression: they are in a great hurry.",
+      "a": "She folded the napkins into swans.",
+      "no": {
+       "One suitcase would not close.": "cuts-a-helper",
+       "He put on two different shoes and ran.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Impression: it is bitterly cold.",
+      "a": "A fan turned slowly over the desk.",
+      "no": {
+       "Breath hung in front of their mouths.": "cuts-a-helper",
+       "The ink had frozen in the bottle.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Impression: the house is full of children.",
+      "a": "The white carpet had not a single mark.",
+      "no": {
+       "Boots in five sizes stood by the door.": "cuts-a-helper",
+       "A fort of chairs blocked the hall.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Impression: the shop is about to close for good.",
+      "a": "New goods had just come in.",
+      "no": {
+       "The shelves had long gaps.": "cuts-a-helper",
+       "Even the lamp had a price tag.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Impression: she lives by the sea.",
+      "a": "Wheat fields lay on all sides.",
+      "no": {
+       "Sand lay in the cracks of the floor.": "cuts-a-helper",
+       "A whale’s rib served as the gate.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Impression: it is the middle of the night.",
+      "a": "The mail carrier waved from the gate.",
+      "no": {
+       "Only one window in the street was lit.": "cuts-a-helper",
+       "An owl sat on the parked car.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Impression: the old man is careful with money.",
+      "a": "He never asked the price.",
+      "no": {
+       "He wrote on the backs of envelopes.": "cuts-a-helper",
+       "He straightened used nails with a hammer.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Impression: the crowd is bored.",
+      "a": "Someone called for one more song.",
+      "no": {
+       "A man read the back of his ticket again.": "cuts-a-helper",
+       "A whole row was asleep.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Impression: the kitchen is spotless.",
+      "a": "A ring of jam shone on the table.",
+      "no": {
+       "The spoons lay in rows by size.": "cuts-a-helper",
+       "One could see the ceiling in the pans.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Impression: the forest is silent.",
+      "a": "A chain saw whined behind the hill.",
+      "no": {
+       "Snow took the sound from every step.": "cuts-a-helper",
+       "We could hear our own watches tick.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Impression: this is a very old school.",
+      "a": "The plastic was still on the chairs.",
+      "no": {
+       "The steps were worn in the middle.": "cuts-a-helper",
+       "Someone had carved “1911” into a desk.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Impression: the ferry is dangerously full.",
+      "a": "I stretched out on an empty bench.",
+      "no": {
+       "People stood on the stairs.": "cuts-a-helper",
+       "A man held his goat above his head.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Impression: the desert is hot at noon.",
+      "a": "Frost glittered on the tent ropes.",
+      "no": {
+       "The lizards hid under stones.": "cuts-a-helper",
+       "An egg would have cooked on the hood.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Impression: he has packed for one night.",
+      "a": "Four trunks stood in the hall.",
+      "no": {
+       "A toothbrush stuck out of his pocket.": "cuts-a-helper",
+       "His whole luggage was a paper bag.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Impression: the two are close friends.",
+      "a": "They introduced themselves again.",
+      "no": {
+       "One finished the other’s sentence.": "cuts-a-helper",
+       "They shared a single pair of gloves.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Impression: a storm with heavy rain has just passed.",
+      "a": "The ground was dry and cracked.",
+      "no": {
+       "Branches lay across the road.": "cuts-a-helper",
+       "A boat hung in the apple tree.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Impression: the baker is tired.",
+      "a": "He whistled and took the stairs in twos.",
+      "no": {
+       "He put salt into the sugar jar.": "cuts-a-helper",
+       "He fell asleep on his feet, with dough on his hands.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Impression: the library is loved.",
+      "a": "Most cards had not been used in ten years.",
+      "no": {
+       "The arms of the chairs were worn smooth.": "cuts-a-helper",
+       "Someone had knitted a coat for the statue.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Impression: it is early spring.",
+      "a": "Children sold lemonade in the heat.",
+      "no": {
+       "The first green tips showed in the mud.": "cuts-a-helper",
+       "Half a snowman leaned on the fence.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Impression: the room belongs to a musician.",
+      "a": "A note asked for no music.",
+      "no": {
+       "Pencil marks covered the sheets on the stand.": "cuts-a-helper",
+       "A cello lay in the bed under a blanket.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Impression: the train is very late.",
+      "a": "We had waited one minute.",
+      "no": {
+       "People sat on their suitcases.": "cuts-a-helper",
+       "A card game had grown to nine players.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Impression: the town is proud of its fair.",
+      "a": "The poster still showed last year’s date.",
+      "no": {
+       "Flags hung from every window.": "cuts-a-helper",
+       "Even the police horse wore a ribbon.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Impression: the path is hardly used.",
+      "a": "Joggers squeezed past.",
+      "no": {
+       "Grass grew between the stones.": "cuts-a-helper",
+       "A deer looked up and did not run.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Impression: the guest does not feel at home.",
+      "a": "She took off her shoes and put her feet up.",
+      "no": {
+       "She kept her coat on her lap.": "cuts-a-helper",
+       "She asked twice whether she might sit.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Impression: the cellar is damp.",
+      "a": "The papers were dry as leaves.",
+      "no": {
+       "The matches would not light.": "cuts-a-helper",
+       "A frog sat on the bottom step.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Impression: this team has just lost.",
+      "a": "They carried the goalkeeper on their shoulders.",
+      "no": {
+       "Nobody touched the oranges.": "cuts-a-helper",
+       "One player sat in the shower in full uniform.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Impression: the letter was written in secret.",
+      "a": "She read each line aloud to the table.",
+      "no": {
+       "The words ran small along the edge.": "cuts-a-helper",
+       "It was folded into the heel of a shoe.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Impression: the bridge feels unsafe.",
+      "a": "Trucks crossed it all day.",
+      "no": {
+       "Two boards were missing.": "cuts-a-helper",
+       "The handrail came off in my hand.": "cuts-the-loudest"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Impression: the lighthouse keeper is lonely.",
+      "a": "Every evening the whole village came for cards.",
+      "no": {
+       "He talked to the lamp while he cleaned it.": "cuts-a-helper",
+       "He had given each gull a name.": "cuts-the-loudest"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-steps-closer",
+   "can": "zoom",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a kitchen after a big meal",
+      "n": "no word such as messy, dirty or chaotic"
+     },
+     {
+      "p": "a bus stop in heavy rain",
+      "n": "no word such as wet, miserable or gray"
+     },
+     {
+      "p": "a workshop in which somebody has just stopped working",
+      "n": "no word such as busy, tidy or interesting"
+     },
+     {
+      "p": "a street early on a holiday morning",
+      "n": "no word such as quiet, empty or peaceful"
+     }
+    ]
+   },
+   "materials": "paper, pencil; a real place that you can see now, or an invented one",
+   "setup": "the place: {p}",
+   "ask": "sentence 1: the whole place, from far away | sentence 2: closer, one part of it | sentence 3: closer still, one thing | sentence 4: one mark, sound or smell on that thing | rule: {n} | cover the text; write in one word what impression it should give | check three marks: each sentence is nearer than the one before; one could perceive everything in it; every detail serves your one word | cut one adjective and find a more exact noun or verb instead",
+   "watch": [
+    {
+     "see": "you jump back out in sentence 3",
+     "means": "the reader loses the direction",
+     "next": "swap two sentences"
+    },
+    {
+     "see": "a verdict slipped in: nice, strange, sad",
+     "means": "you concluded for the reader",
+     "next": "ask: what made me think so? write that"
+    },
+    {
+     "see": "the last detail could be in any place",
+     "means": "it is true, and it says little",
+     "next": "look for the scratch, the label, the thing that should not be there"
+    },
+    {
+     "see": "you used only your eyes",
+     "means": "that is fine if the picture is clear",
+     "next": "try one sound, smell or touch if you know one"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-bag-two-readers",
+   "can": "purpose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a backpack that was left on a train",
+      "a": "color, size, brand mark or patch, what is inside",
+      "b": "whoever owns it left in a hurry"
+     },
+     {
+      "t": "a bicycle that has stood in a cellar",
+      "a": "color, frame, wheel size, number of gears",
+      "b": "somebody loved it once"
+     },
+     {
+      "t": "a cat that sleeps on the wall",
+      "a": "fur, size, collar, marks",
+      "b": "it believes that the street belongs to it"
+     },
+     {
+      "t": "an umbrella found at the library",
+      "a": "color, handle, length, broken parts",
+      "b": "it has been through a storm"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the thing: {t}. picture it and write a short list of its color, size and marks; for this task the list is the truth",
+   "ask": "text 1 is for the lost-and-found office, 40 words at most; it needs: {a} | text 2 is for a story, 60 words at most; the reader should sense, without being told: {b} | underline what stands in both texts | which detail in text 2 would the office laugh about? which detail in text 1 would bore a story reader? | check three marks: with text 1 one could pick the thing out of ten; text 2 never says its message; no detail is there only because it is true | give text 2 to a partner, or read it again tomorrow: which impression comes across?",
+   "watch": [
+    {
+     "see": "text 1 says beautiful or old-looking",
+     "means": "the office cannot look for that",
+     "next": "give what one can check"
+    },
+    {
+     "see": "text 2 explains itself in the last sentence",
+     "means": "you do not trust your details yet",
+     "next": "cut the last sentence and read again"
+    },
+    {
+     "see": "both texts are alike",
+     "means": "one purpose has taken over",
+     "next": "ask what each reader will do with the text"
+    },
+    {
+     "see": "If your report has a detail that is not on your list:",
+     "means": "A report may hold only what is really there.",
+     "next": "Keep what you add for the story."
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "finding the sense and the exact word": "descriptive-writing-early",
+  "showing feelings of a character": "character lessons in stories-and-narrative",
+  "which description is the most beautiful": "taste; not scored"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/descriptive_essays.html"
+ ],
+ "lines": {
+  "seen": "What does the writer give you here?",
+  "seen.d": "an eye, ear, nose, tongue or hand could find it there",
+  "seen.j": "it says what the writer concluded; the reason stays hidden",
+  "seen.b": "one part can be perceived, the other part judges it",
+  "seen.d1": "bulb, wire and sink can be seen",
+  "seen.d2": "both smells could be met there",
+  "seen.d3": "gate, knot and scarf can be seen",
+  "seen.d4": "the ear finds it",
+  "seen.d5": "the hand feels it",
+  "seen.d6": "one can count them",
+  "seen.d7": "one can look and see where it ends",
+  "seen.d8": "it can be seen and touched",
+  "seen.d9": "both clocks can be read; the reader may conclude that it had stopped",
+  "seen.d10": "length and tooth marks can be checked",
+  "seen.d11": "the ring is there to see",
+  "seen.d12": "one can hear it",
+  "seen.j1": "what was wrong there? the sentence does not say",
+  "seen.j2": "no wall, door or height is given",
+  "seen.j3": "one learns the mood, not what caused it",
+  "seen.j4": "“everything” names nothing",
+  "seen.j5": "the strange thing is not named",
+  "seen.j6": "no reason is given",
+  "seen.j7": "a view of what? only the praise is there",
+  "seen.j8": "the writer concluded it; from what?",
+  "seen.j9": "a verdict, though a careful one",
+  "seen.j10": "praise without a stall, a sound or a smell",
+  "seen.j11": "what he does stays open",
+  "seen.j12": "better in what? taste and heat are not given",
+  "seen.b1": "nails: a detail; “creepy”: a verdict",
+  "seen.b2": "the ship is a detail; “lovely” judges",
+  "seen.b3": "the stamping can be seen; “just to annoy us” is a guess about him",
+  "seen.b4": "the fish can be seen; “ugly” judges",
+  "seen.b5": "where it slept is a detail; “rude” is a verdict",
+  "seen.b6": "twelve jars can be counted; “ridiculous” judges",
+  "seen.b7": "color and heat are details; “disgusting” judges",
+  "seen.b8": "the missing string is a detail; “fine” is a verdict",
+  "seen.b9": "gravel is a detail; “too narrow for my taste” is the writer’s view",
+  "seen.b10": "the rain inside is a detail; “miserable” judges",
+  "seen.b11": "“perfect” judges; fog and silence are details",
+  "seen.b12": "the bell can be heard at five; “awful” judges",
+  "select.i1": "One detail works against this impression. Which?",
+  "select.i1.why": "a warm kettle needs somebody who heated it",
+  "select.i2": "One detail works against this impression. Which?",
+  "select.i2.why": "folding swans takes time",
+  "select.i3": "One detail works against this impression. Which?",
+  "select.i3.why": "one runs a fan against heat",
+  "select.i4": "One detail works against this impression. Which?",
+  "select.i4.why": "with so many children one would expect marks",
+  "select.i5": "One detail works against this impression. Which?",
+  "select.i5.why": "who closes does not order new goods",
+  "select.i6": "One detail works against this impression. Which?",
+  "select.i6.why": "Wheat on all sides leaves no room for the sea.",
+  "select.i7": "One detail works against this impression. Which?",
+  "select.i7.why": "mail comes by day",
+  "select.i8": "One detail works against this impression. Which?",
+  "select.i8.why": "Somebody who is careful with money asks the price first.",
+  "select.i9": "One detail works against this impression. Which?",
+  "select.i9.why": "who is bored does not ask for more",
+  "select.i10": "One detail works against this impression. Which?",
+  "select.i10.why": "jam on the table is a spot",
+  "select.i11": "One detail works against this impression. Which?",
+  "select.i11.why": "a saw is loud",
+  "select.i12": "One detail works against this impression. Which?",
+  "select.i12.why": "plastic wrap says new",
+  "select.i13": "One detail works against this impression. Which?",
+  "select.i13.why": "on a full boat no bench is empty",
+  "select.i14": "One detail works against this impression. Which?",
+  "select.i14.why": "frost needs cold",
+  "select.i15": "One detail works against this impression. Which?",
+  "select.i15.why": "four trunks are for a long journey",
+  "select.i16": "One detail works against this impression. Which?",
+  "select.i16.why": "friends know each other’s names",
+  "select.i17": "One detail works against this impression. Which?",
+  "select.i17.why": "after a storm with rain the ground is wet",
+  "select.i18": "One detail works against this impression. Which?",
+  "select.i18.why": "taking stairs in twos shows energy",
+  "select.i19": "One detail works against this impression. Which?",
+  "select.i19.why": "unused cards show the opposite",
+  "select.i20": "One detail works against this impression. Which?",
+  "select.i20.why": "heat and lemonade belong to summer",
+  "select.i21": "One detail works against this impression. Which?",
+  "select.i21.why": "A musician would hardly ask for no music in the room.",
+  "select.i22": "One detail works against this impression. Which?",
+  "select.i22.why": "After one minute, no train is very late.",
+  "select.i23": "One detail works against this impression. Which?",
+  "select.i23.why": "an old poster shows that nobody cared to change it",
+  "select.i24": "One detail works against this impression. Which?",
+  "select.i24.why": "Joggers who have to squeeze past show that the path is busy.",
+  "select.i25": "One detail works against this impression. Which?",
+  "select.i25.why": "feet up shows ease",
+  "select.i26": "One detail works against this impression. Which?",
+  "select.i26.why": "Paper turns soft in damp air, so dry papers do not fit.",
+  "select.i27": "One detail works against this impression. Which?",
+  "select.i27.why": "one carries people after a win",
+  "select.i28": "One detail works against this impression. Which?",
+  "select.i28.why": "reading aloud is the opposite of secret",
+  "select.i29": "One detail works against this impression. Which?",
+  "select.i29.why": "A bridge that carries trucks all day seems firm.",
+  "select.i30": "One detail works against this impression. Which?",
+  "select.i30.why": "a house full of guests works against it"
+ }
+}

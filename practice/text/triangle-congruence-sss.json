@@ -1,0 +1,217 @@
+{
+ "title": "Congruent triangles: SSS",
+ "intro": "You are learning why three matching sides make two triangles the same shape and size.",
+ "errors": {
+  "goes-by-the-order-of-writing": {
+   "means": "The order in which sides are written does not matter.",
+   "next": "Sort both lists from short to long first."
+  },
+  "thinks-two-sides-are-enough": {
+   "means": "The angle between two sides can still open and close.",
+   "next": "Ask what holds the third side fixed."
+  },
+  "thinks-angles-fix-the-size": {
+   "means": "A small and a large triangle can have the same angles.",
+   "next": "Ask if any length is known."
+  },
+  "says-open-although-it-is-settled": {
+   "means": "The facts given already decide.",
+   "next": "Ask if one part that must match is different."
+  },
+  "says-no-although-it-is-open": {
+   "means": "Not proved is not the same as proved different.",
+   "next": "Ask if two equal triangles could have these parts."
+  },
+  "goes-by-position": {
+   "means": "Moving, turning and flipping keep all lengths.",
+   "next": "Imagine turning or flipping the paper."
+  },
+  "matches-the-wrong-corners": {
+   "means": "Equal sides show which corners go together.",
+   "next": "Find the corner across from the equal side."
+  },
+  "found-one-part-only": {
+   "means": "The whole has more parts than this one.",
+   "next": "List what else must be counted."
+  },
+  "finds-one-case-only": {
+   "means": "A second case also fits all the facts.",
+   "next": "Look for another place or number that fits."
+  },
+  "uses-one-fact-only": {
+   "means": "Your answer has to fit both facts.",
+   "next": "Test your answer against each sentence."
+  },
+  "claims-too-much": {
+   "means": "It is true in some cases and not in others.",
+   "next": "Look for one case that breaks the claim."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  },
+  "misses-the-reason": {
+   "means": "A reason must make the answer certain, and this one does not.",
+   "next": "Ask if the answer would change without this fact."
+  }
+ },
+ "tasks": {
+  "do-three-sides-decide": {
+   "title": "Do three sides decide?",
+   "about": "This checks that you can tell if side lengths settle whether two triangles match."
+  },
+  "three-sides-at-work": {
+   "title": "Three sides at work",
+   "about": "This checks that you can find matching parts and missing facts, and find slips."
+  },
+  "stiff-or-not": {
+   "title": "Stiff or not?",
+   "materials": "strips of stiff paper or cardboard, a ruler, a pencil, tape or paper fasteners, scissors with round tips",
+   "setup": "Cut strips and mark lengths of {t}. For a frame, cut four strips: {f}.",
+   "say": "1. Join the three strips at the marks so the corners can turn. Push at the corners. What happens?\n2. Trace the triangle, flip it and trace again. Is it the same triangle?\n3. Join the four strips and push. How many shapes can you make? Trace two.\n4. Add a strip from corner to corner, {d} between the marks. What happens now?\n5. Find something that a triangle holds stiff.\n6. Use the word “angle” to say why three sides are enough, but four are not.",
+   "watch": [
+    {
+     "see": "If your triangle bends a little:",
+     "means": "The paper bends, not the angle.",
+     "next": "Lay it flat and push again."
+    },
+    {
+     "see": "If you call the flipped triangle a new one:",
+     "means": "Mirror images are congruent.",
+     "next": "Flip one over and lay it on the other."
+    },
+    {
+     "see": "If your reason is that triangles are strong:",
+     "means": "That says what, not why.",
+     "next": "Ask if an angle can open when the sides cannot change."
+    },
+    {
+     "see": "If the frame is stiff with the extra strip:",
+     "means": "It has become two triangles.",
+     "next": "Find and point to both of them."
+    }
+   ],
+   "safety": "Cut with scissors while you sit at a table. Fasteners have sharp points, and small parts are a choking risk for a child under 3 or one who mouths things."
+  },
+  "draw-it-from-three-sides": {
+   "title": "Draw from three sides",
+   "materials": "paper, a ruler, a compass or a strip of cardboard with holes, a pencil, scissors with round tips",
+   "setup": "The sides are {s}. Work on a firm pad, with the long side of the paper across.",
+   "say": "1. Draw the side of {b} in the middle of the page.\n2. From its ends draw arcs with radius {r}, one from each end. Draw them above and below the side.\n3. Join one crossing point with both ends, then check the sides.\n4. Join the other crossing point too. How does this triangle lie beside the first?\n5. Cut one out and lay it on the other. Do they fit?\n6. Now try {n}, with the longest as the side and wide arcs. What goes wrong, and why?",
+   "watch": [
+    {
+     "see": "If the arcs do not cross in the first case:",
+     "means": "An arc is too short or one radius is off.",
+     "next": "Draw the arcs longer and measure the opening again."
+    },
+    {
+     "see": "If you call the second triangle a different one:",
+     "means": "It is the mirror image.",
+     "next": "Fold the paper along the side of {b}."
+    },
+    {
+     "see": "If the last three lengths make no triangle:",
+     "means": "The two shorter ones together are too short.",
+     "next": "Say which length their sum must pass."
+    }
+   ],
+   "safety": "A compass has a sharp point: work on a firm pad and close it when you finish. Cut with scissors while you sit at a table."
+  }
+ },
+ "lines": {
+  "dec": "What do you know about the two triangles? Tap one. Then tap the check mark.",
+  "dec.yes": "The triangles are congruent because all three sides match, one by one.",
+  "dec.no": "They are not congruent because something that must match does not.",
+  "dec.open": "It is not settled because equal and different triangles both fit the facts.",
+  "dec.w5": "The side AC belongs to both triangles, so it is the third pair.",
+  "dec.w6": "Opposite sides are equal, and the diagonal belongs to both.",
+  "dec.w7": "Flipping a triangle keeps all of its lengths.",
+  "dec.w9": "The third side is 20 − 12 = 8 in both.",
+  "dec.w11": "BM equals CM, and AM belongs to both.",
+  "dec.w12": "3/2 is 1.5 and 5/2 is 2.5, so the lists match.",
+  "dec.w14": "The shape is the same, but every side is twice as long.",
+  "dec.w15": "Equal sides would give equal distances around.",
+  "dec.w16": "Sorted, the lists are 5, 5, 8 and 5, 8, 8, which differ.",
+  "dec.w17": "Equal triangles would have equal longest sides.",
+  "dec.w19": "Three equal sides cannot match two equal ones and another.",
+  "dec.w20": "Sorted, the lists are 8, 10, 12 and 9, 10, 12.",
+  "dec.w21": "Congruent triangles always cover the same area.",
+  "dec.w22": "2 and 2.1 are close, but close is not equal.",
+  "dec.w23": "Equal triangles would have equal shortest sides.",
+  "dec.w24": "The angles are equal, but every side is longer.",
+  "dec.w27": "Both 5, 6, 7 and 4, 6, 8 are 18 around.",
+  "dec.w29": "The third side may be 3 in one and 12 in the other.",
+  "dec.w30": "Base 6 with height 8 has that area, and so does base 12 with height 4.",
+  "dec.w33": "AC belongs to both, but you still need CB = CD.",
+  "dec.w35": "It depends on whether x and y are equal.",
+  "dec.w36": "Both have the same shape, but one may be larger.",
+  "sss.i1": "Which angle equals the angle at B? Tap one. Then tap the check mark.",
+  "sss.i1.why": "B lies between AB and BC, and E between DE and EF.",
+  "sss.i2": "Which corner matches A? Tap one. Then tap the check mark.",
+  "sss.i2.why": "A lies between the sides 5 and 9, and so does Z.",
+  "sss.i3": "Which side is also 8? Tap one. Then tap the check mark.",
+  "sss.i3.why": "The second and third letters go with the second and third.",
+  "sss.i4": "How far is it around DEF? Tap one. Then tap the check mark.",
+  "sss.i4.why": "The sides are DE = 6, EF = 4 and FD = 7.",
+  "sss.i5": "Which fact is missing for SSS? Tap one. Then tap the check mark.",
+  "sss.i5.why": "The two other pairs match, so BC and BD must too.",
+  "sss.i6": "Which two triangles are congruent by SSS? Tap one. Then tap the check mark.",
+  "sss.i6.why": "PQ = RS, QR = SP and PR is shared, in matching order.",
+  "sss.i7": "What does that tell about the shape? Tap one. Then tap the check mark.",
+  "sss.i7.why": "Equal angles at the diagonal make the opposite sides parallel.",
+  "sss.i8": "What do you learn from ABM and ACM? Tap one. Then tap the check mark.",
+  "sss.i8.why": "The halves are congruent by SSS, so B matches C.",
+  "sss.i9": "How large is the angle AMB? Tap one. Then tap the check mark.",
+  "sss.i9.why": "AMB and AMC are equal and add to 180°.",
+  "sss.i10": "Can the triangle be pushed into another shape? Tap one. Then tap the check mark.",
+  "sss.i10.why": "A triangle with these sides has only one shape.",
+  "sss.i11": "How do you make it stiff with one stick? Tap one. Then tap the check mark.",
+  "sss.i11.why": "A stick along the diagonal makes two triangles.",
+  "sss.i12": "Which shapes can they make? Tap one. Then tap the check mark.",
+  "sss.i12.why": "The angles can change while the sides stay.",
+  "sss.i13": "Why does that fail? Tap one. Then tap the check mark.",
+  "sss.i13.why": "A square frame can be pushed into a leaning shape.",
+  "sss.i14": "How do the drawings compare? Tap one. Then tap the check mark.",
+  "sss.i14.why": "Turning a triangle does not change it.",
+  "sss.i15": "In how many points do they cross? Tap one. Then tap the check mark.",
+  "sss.i15.why": "One point lies above and one below, as mirror images.",
+  "sss.i16": "What happens? Tap one. Then tap the check mark.",
+  "sss.i16.why": "3 + 4 is less than 9, so no triangle exists.",
+  "sss.i17": "What can you add to make them congruent for sure? Tap one. Then tap the check mark.",
+  "sss.i17.why": "With equal angles, one equal pair of matching sides fixes the size.",
+  "sss.i18": "Which x makes them congruent? Tap one. Then tap the check mark.",
+  "sss.i18.why": "Sorted, both lists must be 6, 8, 10.",
+  "sss.i19": "For which x are they congruent? Tap one. Then tap the check mark.",
+  "sss.i19.why": "From x = 2x − 9 you get x = 9.",
+  "sss.i20": "What do you know about the other? Tap one. Then tap the check mark.",
+  "sss.i20.why": "Congruent triangles agree in every part.",
+  "sss.i21": "Why triangles? Tap one. Then tap the check mark.",
+  "sss.i21.why": "A four-sided frame could fold, but fixed sides keep a triangle’s shape.",
+  "sss.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "sss.i22.why": "The third pair, CA and FD, is missing.",
+  "sss.i23": "Where does the thinking go wrong? Tap one. Then tap the check mark.",
+  "sss.i23.why": "Sorted, both lists are 4, 5, 6.",
+  "sss.i24": "What is true? Tap one. Then tap the check mark.",
+  "sss.i24.why": "The shared side AC is the third pair.",
+  "sss.i25": "Is the flipped one congruent to the first? Tap one. Then tap the check mark.",
+  "sss.i25.why": "Congruent means same shape and size, and a flip is allowed.",
+  "sss.i26": "Which measurement is enough to order it? Tap one. Then tap the check mark.",
+  "sss.i26.why": "Three sides fix the pane, but angles do not tell the size.",
+  "sss.i27": "Are they congruent? Tap one. Then tap the check mark.",
+  "sss.i27.why": "Base 10 with height 6 and base 12 with height 5 both give 30.",
+  "sss.i28": "Which angle equals the angle ABD? Tap one. Then tap the check mark.",
+  "sss.i28.why": "In triangles ABD and CDB, A goes with C and B with D.",
+  "sss.i29": "Do you also have to check the angles? Tap one. Then tap the check mark.",
+  "sss.i29.why": "Three sides give just one triangle, apart from its mirror image.",
+  "sss.i30": "Where can C lie? Tap one. Then tap the check mark.",
+  "sss.i30.why": "Two circles cross in two points, mirror images across AB."
+ }
+}

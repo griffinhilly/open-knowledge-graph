@@ -1,0 +1,175 @@
+{
+ "title": "Static and dynamic characters",
+ "intro": "You are learning to tell whether a character has changed within, and what an unchanged one is there for.",
+ "errors": {
+  "picks-kind-d": {
+   "means": "Much has happened, so the person may have seemed different.",
+   "next": "Ask what the character believes now that they did not believe before."
+  },
+  "picks-kind-t": {
+   "means": "Trouble can look like a test.",
+   "next": "Ask whether the trouble is aimed at this belief at all."
+  },
+  "picks-kind-n": {
+   "means": "The end is like the beginning, so nothing may have seemed to happen.",
+   "next": "Look for a moment at which it would have been easy to give in."
+  },
+  "picks-job-f": {
+   "means": "Whoever stays the same can look like a fixed point.",
+   "next": "Ask whether this person does anything to bring the change about."
+  },
+  "picks-job-m": {
+   "means": "Somebody changes nearby, so it may have looked like an effect.",
+   "next": "Ask what made the other change, and look for the link in the text."
+  },
+  "picks-job-c": {
+   "means": "To stay behind sounds sad.",
+   "next": "Ask what the character loses, and because of what."
+  }
+ },
+ "tasks": {
+  "changed-held-or-never-pressed": {
+   "title": "Changed, held or untested?",
+   "about": "This checks that you can tell a changed character from a tested or an untested one."
+  },
+  "what-is-the-unchanged-one-for": {
+   "title": "What is this one for?",
+   "about": "This checks that you can say what an unchanged character does for a story."
+  },
+  "four-claims-about-one-man": {
+   "title": "Four claims",
+   "materials": "paper and pencil",
+   "setup": "The story:\n{s}\nFour claims:\n{c}\nOne view of the character:\n{x}",
+   "say": "Take one claim after the other. Say what it mixes up.\nWrite a better sentence in place of each.\nSay in your own words what kind of character this is. Compare with the view.\nChange one sentence of the story so that claim 1 would be right.\nFind a character in a book, film or game who stays the same and is not dull.",
+   "watch": [
+    {
+     "see": "If you say “static” as if it were a bad mark:",
+     "means": "It only means “the same within”.",
+     "next": "Ask what was tried in order to change this person."
+    },
+    {
+     "see": "If you count events:",
+     "means": "Events are outside.",
+     "next": "Ask what the character would say today to the question of page one."
+    },
+    {
+     "see": "If you call a change for the worse no change:",
+     "means": "The direction does not matter.",
+     "next": "Write the belief before and after."
+    }
+   ],
+   "values": {
+    "he has several sides, he is tested, and he holds": "He has several sides, he is tested, and he holds.",
+    "all that is outside has changed; within she is the same; one person proves nothing about all": "All that is outside has changed; within she is the same; one person proves nothing about all.",
+    "what he believes has changed, for the worse; the job alone would not count": "What he believes has changed, for the worse; the job alone would not count."
+   }
+  },
+  "the-one-who-stays": {
+   "title": "The one who stays",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The first:\n{a}\nThe second:\n{b}\nIt is about:\n{k}",
+   "say": "Write version one in 120 words: the first stays the same, and the second changes because of it.\nIn version two, the first changes and the second stays.\nKeep the same place and the same end of the day.\nUnderline the sentence that shows the change.\nSay which version was harder, and what the unchanged one does in each.",
+   "watch": [
+    {
+     "see": "If the unchanged one only stands about:",
+     "means": "Then the story does not need this person.",
+     "next": "Give that person one deed that the other has to answer."
+    },
+    {
+     "see": "If the change comes in one sentence from nowhere:",
+     "means": "Something must have brought it about.",
+     "next": "Put in one small step before it."
+    },
+    {
+     "see": "If both of them change:",
+     "means": "Then nobody is left to measure the change by.",
+     "next": "Decide who stays."
+    }
+   ],
+   "values": {
+    "an old lighthouse keeper": "An old lighthouse keeper.",
+    "a girl who is only waiting for the next ship": "A girl who is only waiting for the next ship.",
+    "whether the lamp is still needed": "Whether the lamp is still needed.",
+    "a cook who has made the same soup for years": "A cook who has made the same soup for years.",
+    "a new cook who is ashamed of it": "A new cook who is ashamed of it.",
+    "whether the soup should stay on the menu": "Whether the soup should stay on the menu.",
+    "his sister, who finds that embarrassing": "His sister, who finds that embarrassing.",
+    "a boy who greets everybody on the stairs by name": "A boy who greets everybody on the stairs by name.",
+    "whether one has to know the neighbors": "Whether one has to know the neighbors."
+   }
+  }
+ },
+ "lines": {
+  "kind": "Compare the start with the end: which kind of character is this? Tap one. Then tap the check mark.",
+  "kind.d": "The character would decide otherwise today.",
+  "kind.t": "Something pushes against the belief, and it stays.",
+  "kind.n": "Nothing in the story pushes against what the character believes.",
+  "kind.w1": "What he holds dear is something else now.",
+  "kind.w2": "She sees the donkey with other eyes.",
+  "kind.w3": "He can trust now.",
+  "kind.w4": "She has given up a belief.",
+  "kind.w5": "A change for the worse is a change as well.",
+  "kind.w6": "He builds for company now.",
+  "kind.w7": "What she laughed at she now does herself.",
+  "kind.w8": "She now believes that there are more ways.",
+  "kind.w9": "Winning is no longer what counts for him.",
+  "kind.w10": "She sees it the other way round.",
+  "kind.w11": "Her idea of home has moved.",
+  "kind.w12": "The offer pulls at him, and he stays honest.",
+  "kind.w13": "They press her, and she keeps hoping.",
+  "kind.w14": "Just now it would be easy to break his rule.",
+  "kind.w15": "They wanted to change her and have not done so.",
+  "kind.w16": "Hunger tests it, and he goes on sharing.",
+  "kind.w17": "He pays a high price and keeps to it.",
+  "kind.w18": "She is asked again and again and does not give way.",
+  "kind.w19": "The ban does not reach her.",
+  "kind.w20": "He could change and does not.",
+  "kind.w21": "Laughter and money push against it.",
+  "kind.w22": "Each of them was a test.",
+  "kind.w23": "Nobody asks him to stop.",
+  "kind.w24": "What she thinks of cats is never in question.",
+  "kind.w25": "Much happens, but nothing speaks against luck.",
+  "kind.w26": "He is simply there and does his work.",
+  "kind.w27": "All that happens agrees with him.",
+  "kind.w28": "The quarrel does not touch what he cares about.",
+  "kind.w29": "The name changes, not her, and nobody minds.",
+  "kind.w30": "We see her twice, and nothing happens to her.",
+  "kind.w31": "A new place, and no reason to think otherwise.",
+  "kind.w32": "His fear is never put to the test.",
+  "kind.w33": "Nothing comes between them.",
+  "job": "One character in this summary does not change: what does the story use that for? Tap one. Then tap the check mark.",
+  "job.f": "The same scene comes twice, and only one of the two is different.",
+  "job.m": "The others would not have moved without this person.",
+  "job.c": "We see what is lost.",
+  "job.w1": "He sweeps as ever, and so we notice what is new in her.",
+  "job.w2": "Her question is the same, his ear is not.",
+  "job.w3": "The painted man bows on and shows how they have changed.",
+  "job.w4": "The joke is the same. The soldier hears it differently.",
+  "job.w5": "The price stays, and the prince has learned what work is.",
+  "job.w6": "The hats have not changed, Vera has.",
+  "job.w7": "The dog does as always, and we see that her fear is gone.",
+  "job.w8": "The invitation is the same, the answer is new.",
+  "job.w9": "The roll measures how far he has come.",
+  "job.w10": "She asks the same, and the class is another one.",
+  "job.w11": "The trust moved the thief.",
+  "job.w12": "Her good morning wore him down.",
+  "job.w13": "They join in because he does not stop.",
+  "job.w14": "Her firm no has forced him to find another way.",
+  "job.w15": "Jo’s question has brought him to it.",
+  "job.w16": "His stubbornness makes them speak.",
+  "job.w17": "It was the sister’s trust that did it.",
+  "job.w18": "Her steady no has changed the class.",
+  "job.w19": "The gardener’s example has won the mayor over.",
+  "job.w20": "Her open gate has changed the knight.",
+  "job.w21": "He holds on to the coins, and it costs him his customers.",
+  "job.w22": "His rule has made him lonely.",
+  "job.w23": "He lives in a time that is over.",
+  "job.w24": "He would not learn, and he has lost the house.",
+  "job.w25": "His habit hurts nobody but him.",
+  "job.w26": "She waits, and so she misses the visit she could have.",
+  "job.w27": "What helped him once now makes him lose.",
+  "job.w28": "Neither moves, and the years are gone.",
+  "job.w29": "Her habit has cost her the feast.",
+  "job.w30": "Alone he was too slow."
+ }
+}

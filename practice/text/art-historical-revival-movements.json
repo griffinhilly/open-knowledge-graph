@@ -1,0 +1,200 @@
+{
+ "title": "Revivals of past styles",
+ "intro": "You are learning about revivals, when people bring back an older style on purpose. You ask what was kept, what was changed and what for.",
+ "errors": {
+  "every-revival-is-new": {
+   "means": "The new work is what you see first, so the old model is easy to forget.",
+   "next": "Ask which feature the old one had too."
+  },
+  "revival-is-a-copy": {
+   "means": "A likeness catches the eye first, so a change can look borrowed.",
+   "next": "Check if the old model had this."
+  },
+  "takes-a-feature-for-a-reason": {
+   "means": "Features can be seen and reasons cannot, so a feature can slip in as a reason.",
+   "next": "Look for words that say what somebody wanted."
+  },
+  "takes-a-reason-for-a-feature": {
+   "means": "The note names an old style, but it tells a wish or an aim.",
+   "next": "Ask if a photo of the building could show this."
+  },
+  "same-time-means-cause": {
+   "means": "Two facts that stand side by side can seem to be cause and result.",
+   "next": "Ask what would show the link."
+  },
+  "goes-past-the-evidence": {
+   "means": "A bold claim sounds finished, but the facts carry less.",
+   "next": "Ask how many people or buildings the fact speaks for."
+  },
+  "reads-the-revival-as-the-past": {
+   "means": "A revival looks old, so it can seem to show the old time.",
+   "next": "Ask who made it, and when."
+  },
+  "picks-the-wrong-case": {
+   "means": "Your choice belongs to the story but does not touch the question.",
+   "next": "Say the question again in your own words."
+  },
+  "overlooks-a-given-fact": {
+   "means": "There are two facts to hold, and one may slip or turn round.",
+   "next": "Read it again, date by date."
+  }
+ },
+ "tasks": {
+  "kept-changed-or-why": {
+   "title": "Kept, changed or why?",
+   "about": "This checks that you can sort a note about a revival."
+  },
+  "why-then": {
+   "title": "Why then?",
+   "about": "This checks that you can argue about why a style came back."
+  },
+  "revival-file": {
+   "title": "A revival file",
+   "materials": "Paper and pencil; a book or a page of a museum or town",
+   "setup": "Your case is {b}.",
+   "say": "Write down the old style and one real example of it. Make three columns: kept, changed and why. Fill at least two things into each of the first two. For “why”, look for words from the makers. If there are none, write “my guess”. Finish this sentence: “This tells me about its own time that ...”",
+   "watch": [
+    {
+     "see": "If your third column says “because it looks nice”:",
+     "means": "That is true of nearly everything.",
+     "next": "Name why this old style was chosen and not another."
+    },
+    {
+     "see": "If a guess stands there as a fact:",
+     "means": "It sounds sure in your head.",
+     "next": "Add “perhaps” and what would prove it."
+    },
+    {
+     "see": "If your column “changed” is empty:",
+     "means": "The likeness catches the eye first.",
+     "next": "Check use, material, size and who paid."
+    },
+    {
+     "see": "If you find no words by the makers:",
+     "means": "That is common for small buildings.",
+     "next": "Say so, because a file with an honest gap is a good file."
+    }
+   ],
+   "safety": "Look at buildings from the sidewalk, or in a book."
+  },
+  "revive-it-yourself": {
+   "title": "Revive it yourself",
+   "materials": "Paper, pencil and colors; one picture of the old model",
+   "setup": "Old model: {o}.\nNew thing: {n}.",
+   "say": "Draw the old model quickly and mark three features. Choose two to keep and one to change on purpose. Then draw the new thing. Under it, write what the old style should say here. Name the people the old style comes from, and what it was for.",
+   "watch": [
+    {
+     "see": "If you copied all three features:",
+     "means": "Copying feels safer.",
+     "next": "Find what the new thing needs that the old one did not."
+    },
+    {
+     "see": "If you cannot say what the old style should mean:",
+     "means": "You began with the look.",
+     "next": "Swap in another old style and see what changes."
+    },
+    {
+     "see": "If a sacred thing has become mere decoration:",
+     "means": "You may not have known what it was for.",
+     "next": "Find out its use, and choose another feature if people still hold it sacred."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "part": "Revivals borrow from the past. What does this note tell you? Tap one. Then tap the check mark.",
+  "part.k": "The note names a feature that goes back to the old model.",
+  "part.c": "The note names something that the old model did not have.",
+  "part.w": "The note says what people wanted to say or gain with the old style.",
+  "part.r1": "Porch and gable go back to the temple.",
+  "part.r2": "The porch form comes from Athens.",
+  "part.r3": "Pointed windows are the medieval feature.",
+  "part.r4": "Early Greek Doric columns had no base either.",
+  "part.r5": "The letter shapes go back to the older books.",
+  "part.r6": "The shapes come from ancient bronzes.",
+  "part.r7": "The dome shape goes back to Mughal buildings.",
+  "part.r8": "The outline is Maya.",
+  "part.r9": "Pillars and signs point to Egypt.",
+  "part.r10": "Arches and helmets are taken from Rome.",
+  "part.r11": "Scrolls stand where leaves stood.",
+  "part.r12": "The use inside is another one.",
+  "part.r13": "No medieval mason had a steel frame.",
+  "part.r14": "Iron beams and trains were not Mughal.",
+  "part.r15": "Dwarfs have taken the place of the women.",
+  "part.r16": "The even plan is not from the Middle Ages.",
+  "part.r17": "A temple form now serves for films.",
+  "part.r18": "The vessel got another job.",
+  "part.r19": "Metal type did not exist in the year 800.",
+  "part.r20": "Egypt never built a gate for such a park.",
+  "part.r21": "This is his reason, not a part of a building.",
+  "part.r22": "This tells what the temple should say.",
+  "part.r23": "They wanted a sign of their country’s past.",
+  "part.r24": "This is what the rulers gained.",
+  "part.r25": "The old style stood for independence.",
+  "part.r26": "The company used what people felt about Egypt.",
+  "part.r27": "He hoped for a better kind of work.",
+  "part.r28": "A mistaken belief can be a reason too.",
+  "part.r29": "The front should sell tickets.",
+  "part.r30": "The study served their own time.",
+  "then.i1": "What is the best use of this fact? Tap one. Then tap the check mark.",
+  "then.i1.why": "Two things at one time may be linked. You need words from that time to show it.",
+  "then.i2": "What does the book show most surely? Tap one. Then tap the check mark.",
+  "then.i2.why": "His pictures argue. They are strong evidence for his view, weak evidence for medieval towns.",
+  "then.i3": "What follows? Tap one. Then tap the check mark.",
+  "then.i3.why": "The letters worked well all the same. We still print with their children.",
+  "then.i4": "Which claim goes too far? Tap one. Then tap the check mark.",
+  "then.i4.why": "The king’s own office ordered it. Later viewers read it in a new way.",
+  "then.i5": "Which case speaks best against this? Tap one. Then tap the check mark.",
+  "then.i5.why": "Its builders solved a new problem and chose an old language for it.",
+  "then.i6": "Which case speaks against this? Tap one. Then tap the check mark.",
+  "then.i6.why": "The builders borrowed from a people who were not their own.",
+  "then.i7": "Which case speaks against this? Tap one. Then tap the check mark.",
+  "then.i7.why": "China revived its own past about nine hundred years ago.",
+  "then.i8": "What would be wrong with an ad that says “the vanished Maya”? Tap one. Then tap the check mark.",
+  "then.i8.why": "Millions of people speak Maya languages now. The ads turned a living people into decoration.",
+  "then.i9": "Which question asks about meaning, not form? Tap one. Then tap the check mark.",
+  "then.i9.why": "The other two can be answered with a ruler and a list.",
+  "then.i10": "A tourist says: “All of this is medieval.” What helps most? Tap one. Then tap the check mark.",
+  "then.i10.why": "An old hall can stand inside a revival. Only dates part them.",
+  "then.i11": "What is the most useful first question? Tap one. Then tap the check mark.",
+  "then.i11.why": "Often the answer is visitors. A letter or a town record can show it.",
+  "then.i12": "What does a viewer need to get the joke? Tap one. Then tap the check mark.",
+  "then.i12.why": "A quotation works only if you know the source, or are told.",
+  "then.i13": "What may you say about the other bank? Tap one. Then tap the check mark.",
+  "then.i13.why": "One letter speaks for one owner.",
+  "then.i14": "How could this feed a new love of the antique? Tap one. Then tap the check mark.",
+  "then.i14.why": "Prints carried the finds across Europe. That made borrowing easier, though it does not explain all of it.",
+  "then.i15": "Which word fits this link best? Tap one. Then tap the check mark.",
+  "then.i15.why": "The drawings gave models. Fashion had other causes too, and Egypt had been borrowed from before.",
+  "then.i16": "What do the dates rule out? Tap one. Then tap the check mark.",
+  "then.i16.why": "A cause cannot come after its effect.",
+  "then.i17": "What does the second sentence add? Tap one. Then tap the check mark.",
+  "then.i17.why": "A return in one thing can go with something new in another.",
+  "then.i18": "What is missing? Tap one. Then tap the check mark.",
+  "then.i18.why": "A look can hint at a reason. It cannot state one.",
+  "then.i19": "What does this comparison teach? Tap one. Then tap the check mark.",
+  "then.i19.why": "You have to ask in each case. The style alone does not tell you.",
+  "then.i20": "Which piece of evidence shows best what the style meant to them? Tap one. Then tap the check mark.",
+  "then.i20.why": "Their own words, from the time of the choice, are closest to the reason.",
+  "then.i21": "What does this judgment overlook? Tap one. Then tap the check mark.",
+  "then.i21.why": "Jefferson asked for the plainer Ionic order. A choice is not a slip.",
+  "then.i22": "What did the builders revive here? Tap one. Then tap the check mark.",
+  "then.i22.why": "They followed ruins that had lost their paint.",
+  "then.i23": "Which list is still missing? Tap one. Then tap the check mark.",
+  "then.i23.why": "Sameness shows the source. Difference shows the new time.",
+  "then.i24": "Which part is “changed”? Tap one. Then tap the check mark.",
+  "then.i24.why": "Sound and microphone look back. The topic belongs to now.",
+  "then.i25": "Whose view do letters by the architects leave out? Tap one. Then tap the check mark.",
+  "then.i25.why": "They built it, but their reasons are seldom in the files. Say so.",
+  "then.i26": "What would a historian ask? Tap one. Then tap the check mark.",
+  "then.i26.why": "The word “timeless” hides that someone chose it at a certain time.",
+  "then.i27": "What follows for the courthouse? Tap one. Then tap the check mark.",
+  "then.i27.why": "The same form served kings, republics and dictators.",
+  "then.i28": "What will a visitor in 2000 easily get wrong? Tap one. Then tap the check mark.",
+  "then.i28.why": "A restoration can be a revival in disguise.",
+  "then.i29": "What does this show about revivals? Tap one. Then tap the check mark.",
+  "then.i29.why": "The same picture could seem free to one person and old-fashioned to another.",
+  "then.i30": "What do you have to show? Tap one. Then tap the check mark.",
+  "then.i30.why": "An old style that never stopped is a tradition, not a revival."
+ }
+}

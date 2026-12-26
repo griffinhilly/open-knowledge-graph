@@ -1,0 +1,1014 @@
+{
+ "topic": "rhetorical-devices-in-prose",
+ "learner": "self",
+ "understand": {
+  "what": "a rhetorical device is a pattern of words that a writer chooses to make a sentence stick, stress or turn; the plain sentence would say the same thing with less force",
+  "three": "anaphora: sentences or parts open with the same words; epistrophe: they end with the same words; rhetorical question: a question asked for effect, not to get information",
+  "plain": "you can always write the plain version; laid beside it, the device shows what it adds",
+  "hidden": "a rhetorical question hides a claim; write the claim out and you can test it",
+  "backfire": "if a reader can honestly give another answer, the question works against the writer",
+  "sparing": "one device where the weight lies does more than five in a row; a paragraph full of them draws the eye to the tricks",
+  "where": "speeches use them, and so do news reports, essays, ads and letters"
+ },
+ "can": {
+  "device": {
+   "claim": "explain",
+   "does": "tells anaphora, epistrophe and rhetorical question from plain sentences"
+  },
+  "hidden": {
+   "claim": "transfer",
+   "does": "writes out the claim that a rhetorical question hides, and finds the reply that breaks it"
+  },
+  "craft": {
+   "claim": "produce",
+   "does": "writes the same point plainly, with anaphora and with a rhetorical question, and chooses with a reason"
+  },
+  "prune": {
+   "claim": "transfer",
+   "does": "cuts a paragraph that is full of devices down to the one that carries the main point"
+  }
+ },
+ "errors": {
+  "takes-it-as-a": {
+   "looks": "calls it anaphora",
+   "suggests": "a word is repeated, or the parts look alike",
+   "next": "are the returning words the first ones of each part?"
+  },
+  "takes-it-as-e": {
+   "looks": "calls it epistrophe",
+   "suggests": "a word is repeated, or the lines close strongly",
+   "next": "are the returning words the last ones of each part?"
+  },
+  "takes-it-as-q": {
+   "looks": "calls it a rhetorical question",
+   "suggests": "it has a question mark or sounds like a challenge",
+   "next": "is it a question, and does the writer already have the answer in mind?"
+  },
+  "takes-it-as-n": {
+   "looks": "finds none of the three",
+   "suggests": "each sentence looks ordinary alone",
+   "next": "lay the parts under one another; then compare first words and last words"
+  },
+  "turns-the-claim-round": {
+   "looks": "picks the opposite of what is meant",
+   "suggests": "takes the words at face value",
+   "next": "which answer does the writer expect: yes or no?"
+  },
+  "hears-more-than-is-said": {
+   "looks": "picks a claim that goes beyond the question",
+   "suggests": "it points the same way, only further",
+   "next": "would the writer have to defend this too?"
+  },
+  "takes-another-subject": {
+   "looks": "picks a remark about something else",
+   "suggests": "it mentions the same things",
+   "next": "what is the question about?"
+  },
+  "agrees-with-the-writer": {
+   "looks": "picks a reply that supports the question",
+   "suggests": "it sounds firm",
+   "next": "the reply should make the expected answer doubtful"
+  }
+ },
+ "tasks": [
+  {
+   "id": "same-start-same-end-or-no-answer-wanted",
+   "can": "device",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "device",
+    "groups": {
+     "a": "Anaphora: the parts open with the same words",
+     "e": "Epistrophe: the parts end with the same words",
+     "q": "Rhetorical question: it is asked for effect",
+     "n": "None of these three"
+    },
+    "items": [
+     {
+      "t": "The mill fed us. The mill housed us. The mill woke us at five.",
+      "g": "a",
+      "w": "a1",
+      "e": {
+       "e": "takes-it-as-e",
+       "q": "takes-it-as-q",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "Some came by boat, some came on foot, some came by the night train.",
+      "g": "a",
+      "w": "a2",
+      "e": {
+       "e": "takes-it-as-e",
+       "q": "takes-it-as-q",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "We tested it in rain. We tested it in frost. We tested it with gloves on.",
+      "g": "a",
+      "w": "a3",
+      "e": {
+       "e": "takes-it-as-e",
+       "q": "takes-it-as-q",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "Not a lamp was lit, not a dog barked, not a door stood open.",
+      "g": "a",
+      "w": "a4",
+      "e": {
+       "e": "takes-it-as-e",
+       "q": "takes-it-as-q",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "If the well is dry, tell us. If the well is locked, tell us why.",
+      "g": "a",
+      "w": "a5",
+      "e": {
+       "e": "takes-it-as-e",
+       "q": "takes-it-as-q",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "Here my aunt sold thread; here she kept her savings; here she learned to read.",
+      "g": "a",
+      "w": "a6",
+      "e": {
+       "e": "takes-it-as-e",
+       "q": "takes-it-as-q",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "Every page was numbered. Every page was signed. Every page was a lie.",
+      "g": "a",
+      "w": "a7",
+      "e": {
+       "e": "takes-it-as-e",
+       "q": "takes-it-as-q",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "With one rope they hauled the piano; with one rope they lowered it again.",
+      "g": "a",
+      "w": "a8",
+      "e": {
+       "e": "takes-it-as-e",
+       "q": "takes-it-as-q",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "Time to count the bees, time to mend the hives, time to order seed.",
+      "g": "a",
+      "w": "a9",
+      "e": {
+       "e": "takes-it-as-e",
+       "q": "takes-it-as-q",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "Somewhere a tap drips. Somewhere a child is counting the drops.",
+      "g": "a",
+      "w": "a10",
+      "e": {
+       "e": "takes-it-as-e",
+       "q": "takes-it-as-q",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "The roof was borrowed, the tools were borrowed, even the cat was borrowed.",
+      "g": "e",
+      "w": "e1",
+      "e": {
+       "a": "takes-it-as-a",
+       "q": "takes-it-as-q",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "The council talks about parking, the shops talk about parking, my mother dreams about parking.",
+      "g": "e",
+      "w": "e2",
+      "e": {
+       "a": "takes-it-as-a",
+       "q": "takes-it-as-q",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "He came for the music, stayed for the music, and left without paying for the music.",
+      "g": "e",
+      "w": "e3",
+      "e": {
+       "a": "takes-it-as-a",
+       "q": "takes-it-as-q",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "The bridge closed, so we waited. Then a ferry broke, so we waited.",
+      "g": "e",
+      "w": "e4",
+      "e": {
+       "a": "takes-it-as-a",
+       "q": "takes-it-as-q",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "Bread needs time. Friendship needs time. A good apology needs time.",
+      "g": "e",
+      "w": "e5",
+      "e": {
+       "a": "takes-it-as-a",
+       "q": "takes-it-as-q",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "The clerk looked up and said no. Even the mayor, an old friend of ours, said no.",
+      "g": "e",
+      "w": "e6",
+      "e": {
+       "a": "takes-it-as-a",
+       "q": "takes-it-as-q",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "My brother can’t swim, my cousins can’t swim, and our captain can’t swim.",
+      "g": "e",
+      "w": "e7",
+      "e": {
+       "a": "takes-it-as-a",
+       "q": "takes-it-as-q",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "On Monday it was the wind. By Friday everything was the wind.",
+      "g": "e",
+      "w": "e8",
+      "e": {
+       "a": "takes-it-as-a",
+       "q": "takes-it-as-q",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "Green paint, and they complain. A gray coat, and they complain. Bare wood, and they complain.",
+      "g": "e",
+      "w": "e9",
+      "e": {
+       "a": "takes-it-as-a",
+       "q": "takes-it-as-q",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "All that the river gives us is mud; the one thing it takes back is mud.",
+      "g": "e",
+      "w": "e10",
+      "e": {
+       "a": "takes-it-as-a",
+       "q": "takes-it-as-q",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "The bus comes twice a day, both times at noon. Who planned this?",
+      "g": "q",
+      "w": "q1",
+      "e": {
+       "a": "takes-it-as-a",
+       "e": "takes-it-as-e",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "We have asked for a ramp for nine years. How much longer should we be patient?",
+      "g": "q",
+      "w": "q2",
+      "e": {
+       "a": "takes-it-as-a",
+       "e": "takes-it-as-e",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "Forty people share one tap. Is that what we call a modern town?",
+      "g": "q",
+      "w": "q3",
+      "e": {
+       "a": "takes-it-as-a",
+       "e": "takes-it-as-e",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "They locked the park to keep it tidy. What good is a park nobody can enter?",
+      "g": "q",
+      "w": "q4",
+      "e": {
+       "a": "takes-it-as-a",
+       "e": "takes-it-as-e",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "The lifeguard is on duty until six. Does the sea stop at six?",
+      "g": "q",
+      "w": "q5",
+      "e": {
+       "a": "takes-it-as-a",
+       "e": "takes-it-as-e",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "You could throw the coat away. But since when does one missing button ruin a coat?",
+      "g": "q",
+      "w": "q6",
+      "e": {
+       "a": "takes-it-as-a",
+       "e": "takes-it-as-e",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "He has read one book on whales. Does that make him a whale expert?",
+      "g": "q",
+      "w": "q7",
+      "e": {
+       "a": "takes-it-as-a",
+       "e": "takes-it-as-e",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "She crossed the desert at seventy. And you say you are too old for a bicycle?",
+      "g": "q",
+      "w": "q8",
+      "e": {
+       "a": "takes-it-as-a",
+       "e": "takes-it-as-e",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "Our school has a pool and no water. Need I say more?",
+      "g": "q",
+      "w": "q9",
+      "e": {
+       "a": "takes-it-as-a",
+       "e": "takes-it-as-e",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "The recipe calls for three hours of stirring. Who has three hours?",
+      "g": "q",
+      "w": "q10",
+      "e": {
+       "a": "takes-it-as-a",
+       "e": "takes-it-as-e",
+       "n": "takes-it-as-n"
+      }
+     },
+     {
+      "t": "Who has the key to the hall? I left mine at home, and rehearsal starts at five.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "a": "takes-it-as-a",
+       "e": "takes-it-as-e",
+       "q": "takes-it-as-q"
+      }
+     },
+     {
+      "t": "What time does the last ferry leave on Sundays? Please write back by Thursday.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "a": "takes-it-as-a",
+       "e": "takes-it-as-e",
+       "q": "takes-it-as-q"
+      }
+     },
+     {
+      "t": "The old harbor froze in January, so the boats were pulled up on the grass.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "a": "takes-it-as-a",
+       "e": "takes-it-as-e",
+       "q": "takes-it-as-q"
+      }
+     },
+     {
+      "t": "We painted the fence on Saturday. On Sunday it rained, and the paint ran.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "a": "takes-it-as-a",
+       "e": "takes-it-as-e",
+       "q": "takes-it-as-q"
+      }
+     },
+     {
+      "t": "A heron stood in the ditch, perfectly still, while the trucks went by.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "a": "takes-it-as-a",
+       "e": "takes-it-as-e",
+       "q": "takes-it-as-q"
+      }
+     },
+     {
+      "t": "How do you spell your street? The parcel came back twice.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "a": "takes-it-as-a",
+       "e": "takes-it-as-e",
+       "q": "takes-it-as-q"
+      }
+     },
+     {
+      "t": "The baker opens at six. My sister and the postman are always the first in line.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "a": "takes-it-as-a",
+       "e": "takes-it-as-e",
+       "q": "takes-it-as-q"
+      }
+     },
+     {
+      "t": "Take the second path after the barn and keep the wall on your left.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "a": "takes-it-as-a",
+       "e": "takes-it-as-e",
+       "q": "takes-it-as-q"
+      }
+     },
+     {
+      "t": "Did anyone see a gray glove on the stairs? It belongs to Mr. Osei.",
+      "g": "n",
+      "w": "n9",
+      "e": {
+       "a": "takes-it-as-a",
+       "e": "takes-it-as-e",
+       "q": "takes-it-as-q"
+      }
+     },
+     {
+      "t": "Snow fell all night, but the early train was on time.",
+      "g": "n",
+      "w": "n10",
+      "e": {
+       "a": "takes-it-as-a",
+       "e": "takes-it-as-e",
+       "q": "takes-it-as-q"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-claim-inside-the-question",
+   "can": "hidden",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "hidden",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“Who would pay for a map that leaves out the roads?”",
+      "a": "Nobody would pay for such a map.",
+      "no": {
+       "Many people would pay for such a map.": "turns-the-claim-round",
+       "Nobody should ever pay for any map.": "hears-more-than-is-said"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Is a rule fair if only the small shops must follow it?”",
+      "a": "A rule that binds only small shops is unfair.",
+      "no": {
+       "Small shops follow rules gladly.": "takes-another-subject",
+       "All rules for shops are unfair.": "hears-more-than-is-said"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Do we really want to walk home in the dark for the sake of two lamps?”",
+      "a": "We should pay for the two lamps.",
+      "no": {
+       "We like to walk home in the dark.": "turns-the-claim-round",
+       "The town should light every street.": "hears-more-than-is-said"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“What is a library without quiet?”",
+      "a": "A library needs quiet.",
+      "no": {
+       "Every public place needs quiet, and at all hours.": "hears-more-than-is-said",
+       "Quiet is of little use in a library.": "turns-the-claim-round"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Haven’t we all forgotten a birthday once?”",
+      "a": "Forgetting a birthday is a common slip.",
+      "no": {
+       "Birthdays should not be celebrated at all.": "hears-more-than-is-said",
+       "Hardly anybody forgets a birthday.": "turns-the-claim-round"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“If the guide himself got lost, how should the visitors find the way?”",
+      "a": "The visitors cannot be expected to find the way.",
+      "no": {
+       "The visitors know the way better than the guide.": "turns-the-claim-round",
+       "The guide should never lead a tour again.": "hears-more-than-is-said"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Since when is a loud voice a reason?”",
+      "a": "Speaking loudly proves nothing.",
+      "no": {
+       "People with loud voices are always wrong.": "hears-more-than-is-said",
+       "A loud voice is a good reason.": "turns-the-claim-round"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Why mend a pump three times when a new one costs less than the last repair?”",
+      "a": "A new pump makes more sense.",
+      "no": {
+       "The pump should be mended a fourth time.": "turns-the-claim-round",
+       "Whoever repaired the pump did poor work.": "takes-another-subject"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Who among us has never been the new one in a room?”",
+      "a": "Everybody has been new somewhere.",
+      "no": {
+       "Some of us have never been new anywhere.": "turns-the-claim-round",
+       "New people should speak first.": "takes-another-subject"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Can a coach who never watches our games choose the team?”",
+      "a": "That coach is in no position to choose the team.",
+      "no": {
+       "That coach should be sent away from the club for good.": "hears-more-than-is-said",
+       "The team plays best without being watched.": "takes-another-subject"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Is one afternoon a year too much to ask for a clean beach?”",
+      "a": "One afternoon a year is a fair thing to ask.",
+      "no": {
+       "One afternoon a year is too much to ask.": "turns-the-claim-round",
+       "Clean beaches bring visitors and money.": "takes-another-subject"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“What did the sign ever do except rust?”",
+      "a": "The sign has been useless.",
+      "no": {
+       "The sign has been a great help.": "turns-the-claim-round",
+       "All signs on this road are useless.": "hears-more-than-is-said"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“Would you lend your bicycle to somebody who lost the last two?”",
+      "a": "Lending to this person is unwise.",
+      "no": {
+       "Bicycles are too expensive nowadays.": "takes-another-subject",
+       "Nobody should lend anything to anyone.": "hears-more-than-is-said"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“Don’t the people who clean the hall deserve a key to it?”",
+      "a": "The cleaners should have a key.",
+      "no": {
+       "Everybody in town should have a key.": "hears-more-than-is-said",
+       "The hall is cleaned far too seldom.": "takes-another-subject"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“How can a report be fair if it quotes only one side?”",
+      "a": "A report with one side only is not fair.",
+      "no": {
+       "A fair report never quotes anybody.": "hears-more-than-is-said",
+       "The report quotes both sides equally.": "turns-the-claim-round"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Who needs a paper map today?”",
+      "a": "“Hikers in valleys with no signal.”",
+      "no": {
+       "“Exactly, not a single person needs one now.”": "agrees-with-the-writer",
+       "“Maps were once drawn by hand.”": "takes-another-subject"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Why would anybody visit our town in winter?”",
+      "a": "“The ice festival drew 900 people.”",
+      "no": {
+       "“It really is a dull place in January.”": "agrees-with-the-writer",
+       "“The town was founded by salt traders.”": "takes-another-subject"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“Who ever learned anything from a mistake?”",
+      "a": "“I check the oven now, since the burned cake.”",
+      "no": {
+       "“Mistakes are only a waste of time.”": "agrees-with-the-writer",
+       "“The oven was a gift from my uncle.”": "takes-another-subject"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“What could a ten-year-old know about birds?”",
+      "a": "“Rosa has kept a bird list since she was six.”",
+      "no": {
+       "“Children should listen, not talk.”": "agrees-with-the-writer",
+       "“Some birds live longer than ten years, I have read.”": "takes-another-subject"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“When has the committee ever listened to us?”",
+      "a": "“In May, when we got the ramp.”",
+      "no": {
+       "“Never, and it never will.”": "agrees-with-the-writer",
+       "“The committee has seven members.”": "takes-another-subject"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Isn’t it obvious that the old song is the best?”",
+      "a": "“Half the choir voted for the new one.”",
+      "no": {
+       "“Of course, anybody with ears can hear that.”": "agrees-with-the-writer",
+       "“The choir meets on Tuesdays.”": "takes-another-subject"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Who would swim in that lake?”",
+      "a": "“Our club does, every morning in June.”",
+      "no": {
+       "“Nobody in their right mind.”": "agrees-with-the-writer",
+       "“It is eleven meters deep at the pier.”": "takes-another-subject"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“What harm can one more poster do?”",
+      "a": "“It would cover the fire exit sign.”",
+      "no": {
+       "“None at all, so hang it up.”": "agrees-with-the-writer",
+       "“The poster was printed on Friday.”": "takes-another-subject"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“Has anyone ever regretted being early?”",
+      "a": "“Yes, I stood in the rain for an hour.”",
+      "no": {
+       "“Early is always right, as my father says.”": "agrees-with-the-writer",
+       "“The doors are painted red.”": "takes-another-subject"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“Why teach knots when we have tape?”",
+      "a": "“Tape lets go when it gets wet.”",
+      "no": {
+       "“Right, tape does it all.”": "agrees-with-the-writer",
+       "“The oldest known rope is very old.”": "takes-another-subject"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“Four hundred signatures, and still no crossing. What are they waiting for?”",
+      "a": "They should build the crossing now.",
+      "no": {
+       "They are right to take their time.": "turns-the-claim-round",
+       "Signatures should decide everything in town.": "hears-more-than-is-said"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“Do fish complain about the rain?” said the ferryman when we asked for a roof.",
+      "a": "A little rain does not matter to him.",
+      "no": {
+       "The fish are bothered by rain.": "turns-the-claim-round",
+       "Nobody should ever own a roof.": "hears-more-than-is-said"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“Is it a secret if the whole bus knows it?”",
+      "a": "It is no secret any more.",
+      "no": {
+       "The whole bus can keep a secret.": "turns-the-claim-round",
+       "People on buses talk too much.": "takes-another-subject"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“Whose idea of a playground is a lawn with a fence round it?”",
+      "a": "A fenced lawn is a poor playground.",
+      "no": {
+       "Children should not play on grass.": "hears-more-than-is-said",
+       "The fence was put up last year.": "takes-another-subject"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“What is the use of a clock that nobody can see?”",
+      "a": "A hidden clock is of no use.",
+      "no": {
+       "Nobody needs to know the time.": "hears-more-than-is-said",
+       "The clock is easy to see from here.": "turns-the-claim-round"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-point-three-ways",
+   "can": "craft",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "The path behind the school floods, and people get wet feet.",
+      "d": "somebody could say: take the other road"
+     },
+     {
+      "p": "Our street has no place where people can sit down.",
+      "d": "somebody could say: who wants to sit beside a road?"
+     },
+     {
+      "p": "The town museum is free, and hardly anybody goes.",
+      "d": "somebody could say: perhaps it is dull"
+     },
+     {
+      "p": "Old bicycles rust in cellars while others need one.",
+      "d": "somebody could say: the old ones are broken"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the point, invented: {p}",
+   "ask": "write it as two plain sentences | write three short sentences that open with the same words | write it once more so that it ends in a rhetorical question | under the question write its hidden claim | test the question; {d}. does it survive? | choose one version for a short notice on a wall and one for a letter; give a reason for each | check three marks: the same words really open all three; each sentence adds something new; the hidden claim is one you would sign",
+   "watch": [
+    {
+     "see": "your three sentences say one thing three times",
+     "means": "the opening returns, but nothing is added",
+     "next": "let each sentence bring a new fact"
+    },
+    {
+     "see": "a fair reader could answer your question differently",
+     "means": "the question can turn against you",
+     "next": "write the claim as a plain sentence, or add the fact that answers the doubt"
+    },
+    {
+     "see": "the plain version is the strongest",
+     "means": "that happens often; plain is a choice, too",
+     "next": "say what the device took away"
+    },
+    {
+     "see": "only the first word returns",
+     "means": "that is still anaphora",
+     "next": "try a longer opening and hear what changes"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "keep-one",
+   "can": "prune",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "Who built this bench? We built this bench. We sanded it, we painted it, we carried it. Is it perfect? It is not perfect, but it is ours, and what is ours we care for. Who will sit on it? You will sit on it.",
+      "m": "the bench is for everybody"
+     },
+     {
+      "t": "Bread is work. Bread is patience. Bread is hope. Can you buy hope? You can buy flour. We do not sell bread; we sell mornings. Come at six. Come at seven. Come hungry.",
+      "m": "the bakery is open from six"
+     },
+     {
+      "t": "Our choir is small. Our choir is loud. Our choir is looking for you. Can you sing? Who cares? We sing because we meet, and we meet because we sing. Why wait? Why not Tuesday?",
+      "m": "new singers may come on Tuesday, with or without experience"
+     },
+     {
+      "t": "The dough rose. The dough waited. The dough lifted its lid. Did we sleep? Who could sleep? We rolled, we cut, we baked, and what we could not bake, the neighbors baked.",
+      "m": "they baked all night, and the neighbors helped"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a paragraph, invented: {t}",
+   "ask": "number every device you find: same openings, same endings, questions for effect, turned lines | write in one plain sentence what the paragraph wants to say, then compare: {m} | keep only the device that carries this point; write the rest plainly | count the words before and after | check two marks: a stranger can say the main point after one reading; exactly one device is left | write four sentences of your own about something you made, with one device",
+   "watch": [
+    {
+     "see": "you want to keep three",
+     "means": "each is good alone",
+     "next": "which one stands beside the main point?"
+    },
+    {
+     "see": "after cutting, it sounds flat",
+     "means": "the plain sentences are now the ground",
+     "next": "read it once more tomorrow; put one device back if you miss it"
+    },
+    {
+     "see": "you count a list as a device",
+     "means": "a list can simply inform",
+     "next": "ask whether the words return on purpose"
+    },
+    {
+     "see": "you find a device without a name",
+     "means": "names are only handles",
+     "next": "describe what returns or turns"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "opposites and turned lines (antithesis, chiasmus)": "antithesis-chiasmus-balance",
+  "equal grammar in a row": "parallel-structure-in-sentences",
+  "what a choice does to its readers in a finished text": "rhetorical-analysis",
+  "which device is the most beautiful": "taste; not scored"
+ },
+ "sources": [
+  "http://rhetoric.byu.edu/Figures/A/anaphora.htm",
+  "http://rhetoric.byu.edu/Figures/E/epistrophe.htm",
+  "http://rhetoric.byu.edu/Figures/R/rhetorical%20questions.htm",
+  "http://rhetoric.byu.edu/Figures/A/antithesis.htm"
+ ],
+ "lines": {
+  "device": "Which device is at work in these lines?",
+  "device.a": "the parts open with the same words",
+  "device.e": "the parts end with the same words",
+  "device.q": "the writer does not want to be told anything",
+  "device.n": "no opening or ending returns, and no question is asked for effect",
+  "device.a1": "each sentence opens with “The mill”",
+  "device.a2": "each part opens with “some came”",
+  "device.a3": "“We tested it” opens all three",
+  "device.a4": "“not a” opens all three parts",
+  "device.a5": "both sentences open with “If the well is”; the ends differ",
+  "device.a6": "“here” opens each part",
+  "device.a7": "“Every page was” returns at the start",
+  "device.a8": "“with one rope they” opens both parts",
+  "device.a9": "“time to” opens each wish",
+  "device.a10": "“Somewhere a” opens both sentences",
+  "device.e1": "each part ends with “was borrowed” or “were borrowed”",
+  "device.e2": "all three end with “about parking”",
+  "device.e3": "each part ends with “the music”",
+  "device.e4": "both sentences end with “so we waited”",
+  "device.e5": "“needs time” closes each sentence",
+  "device.e6": "“said no” closes both sentences",
+  "device.e7": "“can’t swim” closes each part",
+  "device.e8": "both sentences close with “was the wind”",
+  "device.e9": "“and they complain” is the ending that returns each time",
+  "device.e10": "“is mud” closes both halves",
+  "device.q1": "the writer is not after a name; it means: nobody thought about it",
+  "device.q2": "it means: we have been patient long enough",
+  "device.q3": "the writer wants the reader to say no",
+  "device.q4": "it claims that such a park is no use",
+  "device.q5": "everybody knows that the sea does not; it says the hours are too short",
+  "device.q6": "it says that one button ruins nothing",
+  "device.q7": "the answer “no” is built in",
+  "device.q8": "it makes fun of an excuse; it is not a request for facts",
+  "device.q9": "the writer has said enough and asks nothing",
+  "device.q10": "it claims that hardly anybody has the time",
+  "device.n1": "a real question: the writer needs a name",
+  "device.n2": "the writer wants the time",
+  "device.n3": "one plain statement; nothing returns",
+  "device.n4": "two plain sentences with different openings and endings",
+  "device.n5": "a picture, but no words return",
+  "device.n6": "a real question about an address",
+  "device.n7": "no pattern of openings or endings",
+  "device.n8": "a plain direction",
+  "device.n9": "the writer hopes for an answer",
+  "device.n10": "a plain contrast; no word is repeated",
+  "hidden.i1": "Which claim is hidden in the question?",
+  "hidden.i1.why": "the expected answer is “nobody”, and it is about this map only",
+  "hidden.i2": "Which claim is hidden in the question?",
+  "hidden.i2.why": "the writer expects “no”; the “if” part limits the claim",
+  "hidden.i3": "Which claim is hidden in the question?",
+  "hidden.i3.why": "the question sets a small cost against a danger",
+  "hidden.i4": "Which claim is hidden in the question?",
+  "hidden.i4.why": "expected answer: not much of a library",
+  "hidden.i5": "Which claim is hidden in the question?",
+  "hidden.i5.why": "it asks the reader to be lenient about one common slip",
+  "hidden.i6": "Which claim is hidden in the question?",
+  "hidden.i6.why": "who knows most has failed; so the others cannot be blamed",
+  "hidden.i7": "Which claim is hidden in the question?",
+  "hidden.i7.why": "it denies that loudness counts as a reason; it does not say that loud people are wrong",
+  "hidden.i8": "Which claim is hidden in the question?",
+  "hidden.i8.why": "the price in the question gives the reason",
+  "hidden.i9": "Which claim is hidden in the question?",
+  "hidden.i9.why": "“who has never” expects “nobody”",
+  "hidden.i10": "Which claim is hidden in the question?",
+  "hidden.i10.why": "the question doubts this choice, no more",
+  "hidden.i11": "Which claim is hidden in the question?",
+  "hidden.i11.why": "the expected answer is “no, it is not too much”",
+  "hidden.i12": "Which claim is hidden in the question?",
+  "hidden.i12.why": "“except” leaves only the rust",
+  "hidden.i13": "Which claim is hidden in the question?",
+  "hidden.i13.why": "the two lost bicycles are the reason",
+  "hidden.i14": "Which claim is hidden in the question?",
+  "hidden.i14.why": "“don’t they deserve” expects “yes”",
+  "hidden.i15": "Which claim is hidden in the question?",
+  "hidden.i15.why": "the writer sees no way in which it can be fair",
+  "hidden.i16": "Which reply breaks the question?",
+  "hidden.i16.why": "it names people who do need one; so “nobody” no longer holds",
+  "hidden.i17": "Which reply breaks the question?",
+  "hidden.i17.why": "it gives a reason that the question said did not exist",
+  "hidden.i18": "Which reply breaks the question?",
+  "hidden.i18.why": "one person who did learn is enough against “nobody”",
+  "hidden.i19": "Which reply breaks the question?",
+  "hidden.i19.why": "it shows a ten-year-old who may know a lot",
+  "hidden.i20": "Which reply breaks the question?",
+  "hidden.i20.why": "the question expects “never”; one date answers it",
+  "hidden.i21": "Which reply breaks the question?",
+  "hidden.i21.why": "what half the choir doubts is not obvious",
+  "hidden.i22": "Which reply breaks the question?",
+  "hidden.i22.why": "people do swim there",
+  "hidden.i23": "Which reply breaks the question?",
+  "hidden.i23.why": "it names the harm",
+  "hidden.i24": "Which reply breaks the question?",
+  "hidden.i24.why": "one case of regret answers it",
+  "hidden.i25": "Which reply breaks the question?",
+  "hidden.i25.why": "it shows what a knot can do and tape cannot",
+  "hidden.i26": "Which claim is hidden in the question?",
+  "hidden.i26.why": "it does not ask for a date; it says that the wait has no good reason",
+  "hidden.i27": "Which claim is hidden in the question?",
+  "hidden.i27.why": "he compares himself with a fish: rain is nothing to him",
+  "hidden.i28": "Which claim is hidden in the question?",
+  "hidden.i28.why": "what everybody knows is not secret",
+  "hidden.i29": "Which claim is hidden in the question?",
+  "hidden.i29.why": "nobody is really asked for; the writer finds the place poor",
+  "hidden.i30": "Which claim is hidden in the question?",
+  "hidden.i30.why": "it is about this clock in this place"
+ }
+}

@@ -586,7 +586,7 @@
      {
       "id": "meet",
       "show": "Somebody you know only from a chat wants to meet you after school. They are very friendly.",
-      "a": "do not go, tell a grown-up today",
+      "a": "do not go, tell a grown-up right away",
       "no": {
        "go, but take a good friend along": "feels-the-hurry",
        "say that you are busy, and tell nobody": "keeps-it-secret"

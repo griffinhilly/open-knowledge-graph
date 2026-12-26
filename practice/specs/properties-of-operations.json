@@ -1,0 +1,884 @@
+{
+ "topic": "properties-of-operations",
+ "learner": "self",
+ "understand": {
+  "order": "commutative: the order may change in a sum and in a product: a + b = b + a, a · b = b · a",
+  "group": "associative: the grouping may change in a sum and in a product: (a + b) + c = a + (b + c)",
+  "neutral": "identity: adding 0 or multiplying by 1 changes nothing",
+  "undo": "inverse: a + (−a) = 0, and a · 1/a = 1 when a is not 0",
+  "not": "subtraction and division have neither the order rule nor the grouping rule; written as adding the opposite, a difference can be moved around: 7 − 3 = −3 + 7",
+  "one": "one example that fails is enough to show that a rule does not hold; many that work do not prove it"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "names the property that a step uses"
+  },
+  "fails": {
+   "claim": "produce",
+   "does": "works out sums where grouping changes the result"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses the properties to calculate cleverly and to justify steps, finds counterexamples"
+  },
+  "make": {
+   "claim": "explain",
+   "does": "explains with a rectangle or a box of dots why order and grouping do not matter in a product"
+  }
+ },
+ "errors": {
+  "mixes-up-order-and-grouping": {
+   "looks": "mixes up commutative and associative",
+   "suggests": "commutative: the numbers change places; associative: only the parentheses move",
+   "next": "read both sides from left to right: is the order of the numbers the same?"
+  },
+  "mixes-up-neutral-and-undo": {
+   "looks": "mixes up identity and inverse",
+   "suggests": "identity leaves a number as it is, inverse brings back 0 or 1",
+   "next": "is the result the number itself, or 0 or 1?"
+  },
+  "uses-a-property-where-it-fails": {
+   "looks": "uses order or grouping rules for subtraction or division",
+   "suggests": "10 − 3 is not 3 − 10",
+   "next": "try small numbers on both sides"
+  },
+  "takes-examples-for-a-proof": {
+   "looks": "takes one or two examples that work for a rule",
+   "suggests": "a rule must hold for all numbers",
+   "next": "look for a case that breaks it"
+  },
+  "wrong-group": {
+   "looks": "names a property that does not fit the step",
+   "suggests": "look at what is different on the two sides",
+   "next": "did numbers change places, did parentheses move, or did something disappear?"
+  },
+  "skips-the-parentheses": {
+   "looks": "works from left to right although there are parentheses",
+   "suggests": "the parentheses say what comes first",
+   "next": "which part stands in parentheses?"
+  },
+  "adds-before-it-takes-away": {
+   "looks": "adds before it subtracts, although minus comes first",
+   "suggests": "plus and minus have the same rank and go from left to right",
+   "next": "what is the first step from the left?"
+  },
+  "multiplies-before-it-divides": {
+   "looks": "multiplies before it divides, although divided by comes first",
+   "suggests": "times and divided by have the same rank and go from left to right",
+   "next": "what is the first step from the left?"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "misses-the-reason": {
+   "looks": "names something true or likely that is not the reason",
+   "suggests": "a reason must make the answer certain",
+   "next": "ask: would the answer change if this were different?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "grouping-that-matters",
+   "can": "fails",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "expr",
+   "items": 8,
+   "params": {
+    "kinds": [
+     "a−(b+c)",
+     "a−(b−c)",
+     "a−b+c",
+     "a÷b×c"
+    ],
+    "nums": [
+     3,
+     20
+    ],
+    "max": 160
+   }
+  },
+  {
+   "id": "which-property",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "groups": {
+     "com": "commutative (order)",
+     "ass": "associative (grouping)",
+     "ide": "identity (nothing changes)",
+     "inv": "inverse (undoing)"
+    },
+    "ask": "which",
+    "items": [
+     {
+      "g": "com",
+      "t": "8 + 5 = 5 + 8",
+      "e": {
+       "ass": "mixes-up-order-and-grouping"
+      }
+     },
+     {
+      "g": "com",
+      "t": "4 · 9 = 9 · 4",
+      "e": {
+       "ass": "mixes-up-order-and-grouping"
+      }
+     },
+     {
+      "g": "com",
+      "t": "(2 + 7) + 3 = (7 + 2) + 3",
+      "e": {
+       "ass": "mixes-up-order-and-grouping"
+      },
+      "w": "w3"
+     },
+     {
+      "g": "com",
+      "t": "6 · (5 · 2) = 6 · (2 · 5)",
+      "e": {
+       "ass": "mixes-up-order-and-grouping"
+      },
+      "w": "w4"
+     },
+     {
+      "g": "com",
+      "t": "(a + b) + c = c + (a + b)",
+      "e": {
+       "ass": "mixes-up-order-and-grouping"
+      },
+      "w": "w5"
+     },
+     {
+      "g": "com",
+      "t": "x · 7 = 7 · x",
+      "e": {
+       "ass": "mixes-up-order-and-grouping"
+      }
+     },
+     {
+      "g": "com",
+      "t": "−3 + 11 = 11 + (−3)",
+      "e": {
+       "ass": "mixes-up-order-and-grouping",
+       "inv": "mixes-up-neutral-and-undo"
+      }
+     },
+     {
+      "g": "com",
+      "t": "0 + 6 = 6 + 0",
+      "e": {
+       "ide": "mixes-up-neutral-and-undo"
+      },
+      "w": "w8"
+     },
+     {
+      "g": "com",
+      "t": "1/3 · 3 = 3 · 1/3",
+      "e": {
+       "inv": "mixes-up-neutral-and-undo"
+      },
+      "w": "w9"
+     },
+     {
+      "g": "com",
+      "t": "(4 + x) · 2 = 2 · (4 + x)",
+      "e": {
+       "ass": "mixes-up-order-and-grouping"
+      },
+      "w": "w10"
+     },
+     {
+      "g": "ass",
+      "t": "(8 + 5) + 5 = 8 + (5 + 5)",
+      "e": {
+       "com": "mixes-up-order-and-grouping"
+      }
+     },
+     {
+      "g": "ass",
+      "t": "(7 · 4) · 25 = 7 · (4 · 25)",
+      "e": {
+       "com": "mixes-up-order-and-grouping"
+      }
+     },
+     {
+      "g": "ass",
+      "t": "3 + (17 + 9) = (3 + 17) + 9",
+      "e": {
+       "com": "mixes-up-order-and-grouping"
+      }
+     },
+     {
+      "g": "ass",
+      "t": "2 · (5 · x) = (2 · 5) · x",
+      "e": {
+       "com": "mixes-up-order-and-grouping"
+      }
+     },
+     {
+      "g": "ass",
+      "t": "(x + 6) + 4 = x + (6 + 4)",
+      "e": {
+       "com": "mixes-up-order-and-grouping"
+      }
+     },
+     {
+      "g": "ass",
+      "t": "(a · b) · c = a · (b · c)",
+      "e": {
+       "com": "mixes-up-order-and-grouping"
+      }
+     },
+     {
+      "g": "ass",
+      "t": "(9 + 2) + (−2) = 9 + (2 + (−2))",
+      "e": {
+       "inv": "mixes-up-neutral-and-undo",
+       "com": "mixes-up-order-and-grouping"
+      },
+      "w": "w17"
+     },
+     {
+      "g": "ass",
+      "t": "1/2 · (2 · y) = (1/2 · 2) · y",
+      "e": {
+       "inv": "mixes-up-neutral-and-undo",
+       "com": "mixes-up-order-and-grouping"
+      },
+      "w": "w18"
+     },
+     {
+      "g": "ass",
+      "t": "(0 + 4) + 9 = 0 + (4 + 9)",
+      "e": {
+       "ide": "mixes-up-neutral-and-undo",
+       "com": "mixes-up-order-and-grouping"
+      },
+      "w": "w19"
+     },
+     {
+      "g": "ass",
+      "t": "−5 + (5 + 12) = (−5 + 5) + 12",
+      "e": {
+       "inv": "mixes-up-neutral-and-undo",
+       "com": "mixes-up-order-and-grouping"
+      },
+      "w": "w20"
+     },
+     {
+      "g": "ide",
+      "t": "14 + 0 = 14",
+      "e": {
+       "inv": "mixes-up-neutral-and-undo"
+      }
+     },
+     {
+      "g": "ide",
+      "t": "1 · 23 = 23",
+      "e": {
+       "inv": "mixes-up-neutral-and-undo"
+      }
+     },
+     {
+      "g": "ide",
+      "t": "x + 0 = x",
+      "e": {
+       "inv": "mixes-up-neutral-and-undo"
+      }
+     },
+     {
+      "g": "ide",
+      "t": "−8 · 1 = −8",
+      "e": {
+       "inv": "mixes-up-neutral-and-undo"
+      }
+     },
+     {
+      "g": "ide",
+      "t": "0 + (a + b) = a + b",
+      "e": {
+       "inv": "mixes-up-neutral-and-undo",
+       "ass": "mixes-up-order-and-grouping"
+      }
+     },
+     {
+      "g": "ide",
+      "t": "5/6 = 5/6 · 1",
+      "e": {
+       "inv": "mixes-up-neutral-and-undo"
+      }
+     },
+     {
+      "g": "ide",
+      "t": "3/4 · 2/2 = 3/4",
+      "e": {
+       "inv": "mixes-up-neutral-and-undo"
+      },
+      "w": "w27"
+     },
+     {
+      "g": "ide",
+      "t": "1 · (x − 5) = x − 5",
+      "e": {
+       "inv": "mixes-up-neutral-and-undo"
+      }
+     },
+     {
+      "g": "ide",
+      "t": "0 + (−12) = −12",
+      "e": {
+       "inv": "mixes-up-neutral-and-undo"
+      },
+      "w": "w29"
+     },
+     {
+      "g": "ide",
+      "t": "12 · 1 + 0 = 12",
+      "e": {
+       "inv": "mixes-up-neutral-and-undo"
+      },
+      "w": "w30"
+     },
+     {
+      "g": "inv",
+      "t": "9 + (−9) = 0",
+      "e": {
+       "ide": "mixes-up-neutral-and-undo"
+      }
+     },
+     {
+      "g": "inv",
+      "t": "6 · 1/6 = 1",
+      "e": {
+       "ide": "mixes-up-neutral-and-undo"
+      }
+     },
+     {
+      "g": "inv",
+      "t": "−4 + 4 = 0",
+      "e": {
+       "ide": "mixes-up-neutral-and-undo"
+      }
+     },
+     {
+      "g": "inv",
+      "t": "2/5 · 5/2 = 1",
+      "e": {
+       "ide": "mixes-up-neutral-and-undo"
+      }
+     },
+     {
+      "g": "inv",
+      "t": "x + (−x) = 0",
+      "e": {
+       "ide": "mixes-up-neutral-and-undo"
+      }
+     },
+     {
+      "g": "inv",
+      "t": "0 = 3.5 + (−3.5)",
+      "e": {
+       "ide": "mixes-up-neutral-and-undo"
+      }
+     },
+     {
+      "g": "inv",
+      "t": "−1/8 · (−8) = 1",
+      "e": {
+       "ide": "mixes-up-neutral-and-undo"
+      }
+     },
+     {
+      "g": "inv",
+      "t": "(a + b) + (−(a + b)) = 0",
+      "e": {
+       "ide": "mixes-up-neutral-and-undo",
+       "ass": "mixes-up-order-and-grouping"
+      },
+      "w": "w38"
+     },
+     {
+      "g": "inv",
+      "t": "1 = 0.25 · 4",
+      "e": {
+       "ide": "mixes-up-neutral-and-undo"
+      },
+      "w": "w39"
+     },
+     {
+      "g": "inv",
+      "t": "(−7 + 7) + x = 0 + x",
+      "e": {
+       "ide": "mixes-up-neutral-and-undo"
+      },
+      "w": "w40"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-rules-allow",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "props",
+    "items": [
+     {
+      "id": "i1",
+      "show": "25 · 37 · 4",
+      "a": "25 · 4 = 100",
+      "no": {
+       "25 · 37 = 925": "may-be-guessing",
+       "37 · 4 = 148": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "48 + 67 + 52",
+      "a": "48 + 52 = 100",
+      "no": {
+       "48 + 67 = 115": "may-be-guessing",
+       "67 + 52 = 119": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "83 − 19 + 17",
+      "a": "83 + 17 − 19",
+      "no": {
+       "83 − (19 + 17)": "uses-a-property-where-it-fails",
+       "19 − 83 + 17": "uses-a-property-where-it-fails"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "60 ÷ 5 ÷ 2",
+      "a": "60 ÷ 2 ÷ 5",
+      "no": {
+       "60 ÷ (5 ÷ 2)": "uses-a-property-where-it-fails",
+       "5 ÷ 60 ÷ 2": "uses-a-property-where-it-fails"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Subtraction is commutative.”",
+      "a": "9 − 4 and 4 − 9",
+      "no": {
+       "5 − 5 and 5 − 5": "does-not-test-the-claim",
+       "9 + 4 and 4 + 9": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“Division is associative.”",
+      "a": "(24 ÷ 4) ÷ 2 and 24 ÷ (4 ÷ 2)",
+      "no": {
+       "(24 ÷ 4) ÷ 1 and 24 ÷ (4 ÷ 1)": "does-not-test-the-claim",
+       "(24 · 4) · 2 and 24 · (4 · 2)": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Eva: 5 − 5 = 5 − 5, so order does not matter when you subtract.",
+      "a": "One case that works does not prove a rule.",
+      "no": {
+       "5 − 5 is not 0.": "may-be-guessing",
+       "She should have used larger numbers only.": "takes-examples-for-a-proof"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "x + 5 = 12\nx + 5 + (−5) = 12 + (−5)\nx + 0 = 7",
+      "a": "inverse",
+      "no": {
+       "identity": "mixes-up-neutral-and-undo",
+       "associative": "mixes-up-order-and-grouping"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "x + 0 = 7\nx = 7",
+      "a": "identity",
+      "no": {
+       "inverse": "mixes-up-neutral-and-undo",
+       "commutative": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "1/4 · (4 · x)\n= (1/4 · 4) · x",
+      "a": "associative",
+      "no": {
+       "inverse": "mixes-up-neutral-and-undo",
+       "commutative": "mixes-up-order-and-grouping"
+      }
+     },
+     {
+      "id": "i11",
+      "a": "13",
+      "no": {
+       "0": "mixes-up-neutral-and-undo",
+       "−13": "gives-the-same-number"
+      }
+     },
+     {
+      "id": "i12",
+      "a": "7/2",
+      "no": {
+       "−2/7": "mixes-up-neutral-and-undo",
+       "1": "mixes-up-neutral-and-undo"
+      }
+     },
+     {
+      "id": "i13",
+      "a": "0",
+      "no": {
+       "1": "may-be-guessing",
+       "−1": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "a": "0",
+      "no": {
+       "1": "mixes-up-neutral-and-undo",
+       "−1": "mixes-up-neutral-and-undo"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "3x + 5 + 2x",
+      "a": "changing the order",
+      "no": {
+       "adding 0": "may-be-guessing",
+       "multiplying by 1": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "(6 + 9) + 1 = 6 + (9 + 1)",
+      "a": "the order of the numbers",
+      "no": {
+       "the place of the parentheses": "mixes-up-order-and-grouping",
+       "the first sum to work out": "mixes-up-order-and-grouping"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "(6 + 9) + 1 = (9 + 6) + 1",
+      "a": "the order of two numbers",
+      "no": {
+       "the grouping": "mixes-up-order-and-grouping",
+       "the value of the sum": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "8 − 3 is written as 8 + (−3).",
+      "a": "The terms may change places.",
+      "no": {
+       "The result becomes larger.": "may-be-guessing",
+       "The parentheses may be left out.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Putting on socks, then shoes",
+      "a": "no, order matters here",
+      "no": {
+       "yes, both end up on your feet": "uses-a-property-where-it-fails",
+       "no, because these are not numbers": "misses-the-reason"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "a ⋆ b means: add a and b, then double. So 3 ⋆ 4 = 14.",
+      "a": "yes, a + b = b + a",
+      "no": {
+       "no, it is a new sign": "may-be-guessing",
+       "no, 3 is not 4": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "a ⋆ b means: the mean of a and b. So 2 ⋆ 8 = 5.",
+      "a": "no, 4.5 and 4 differ",
+      "no": {
+       "yes, the mean is commutative": "mixes-up-order-and-grouping",
+       "yes, all numbers are used": "takes-examples-for-a-proof"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: 20 − (8 − 3)\nLine 2: = (20 − 8) − 3\nLine 3: = 12 − 3\nLine 4: = 9",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: 14 + 9 + 6\nLine 2: = 14 + 6 + 9\nLine 3: = 20 + 9\nLine 4: = 29",
+      "a": "All lines are right.",
+      "no": {
+       "Line 2 breaks a rule.": "may-be-guessing",
+       "Line 3 breaks a rule.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: 36 ÷ 6 · 2\nLine 2: = 36 ÷ 12\nLine 3: = 3",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "uses-a-property-where-it-fails"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "7 · 0 = 0",
+      "a": "no, the 7 did not stay 7",
+      "no": {
+       "yes, because of the 0": "mixes-up-neutral-and-undo",
+       "yes, 0 changes nothing": "mixes-up-neutral-and-undo"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "3/4 = 6/8",
+      "a": "identity: 3/4 times 1",
+      "no": {
+       "commutative: 3 and 4 swapped": "mixes-up-order-and-grouping",
+       "inverse: 2 undoes 4": "mixes-up-neutral-and-undo"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "15 · 16",
+      "a": "15 · 2 · 8 = 30 · 8",
+      "no": {
+       "10 · 16 + 5 · 16": "may-be-guessing",
+       "15 · 10 + 6": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "−6 + 17 + 6",
+      "a": "−6 + 6 = 0",
+      "no": {
+       "−6 + 17 = 11": "may-be-guessing",
+       "17 + 6 = 23": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“If one example works, the rule holds.”",
+      "a": "no number is enough",
+      "no": {
+       "ten different examples": "takes-examples-for-a-proof",
+       "one with very large numbers": "takes-examples-for-a-proof"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The rule a · b = b · a",
+      "a": "a rectangle of dots, turned a quarter",
+      "no": {
+       "one hundred examples": "takes-examples-for-a-proof",
+       "a number line with one point": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "boxes-of-dots",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "3",
+      "b": "5",
+      "c": "2",
+      "p": "15",
+      "q": "30",
+      "r": "10"
+     },
+     {
+      "a": "4",
+      "b": "3",
+      "c": "5",
+      "p": "12",
+      "q": "60",
+      "r": "15"
+     },
+     {
+      "a": "2",
+      "b": "6",
+      "c": "4",
+      "p": "12",
+      "q": "48",
+      "r": "24"
+     },
+     {
+      "a": "5",
+      "b": "4",
+      "c": "3",
+      "p": "20",
+      "q": "60",
+      "r": "12"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil",
+   "setup": "the numbers: {a}, {b} and {c}",
+   "ask": "draw {a} rows of {b} dots; turn the paper a quarter: how many rows and columns now? why is the number still {p}? | say which property that shows, and why it would work for any two whole numbers | draw the rectangle {c} times: {q} dots; find them in two ways: ({a} · {b}) · {c} and {a} · ({b} · {c}), where {b} · {c} = {r} | point to the group of {r} in your picture | now try the same with minus: ({a} − {b}) − {c} and {a} − ({b} − {c}); are they equal? | invent an operation of your own with a sign ⋆, and test whether order matters",
+   "watch": [
+    {
+     "see": "“I tried three examples, so it is always true”",
+     "means": "examples can only make you hopeful",
+     "next": "what in the picture stays the same for any numbers?"
+    },
+    {
+     "see": "order and grouping get mixed up",
+     "means": "in one the numbers change places, in the other only the parentheses move",
+     "next": "read both sides aloud from left to right"
+    },
+    {
+     "see": "the group of {r} is hard to find",
+     "means": "it runs through all copies",
+     "next": "take one row from every copy"
+    },
+    {
+     "see": "the two differences are not equal",
+     "means": "right: they differ by twice {c}",
+     "next": "one case that fails is enough to stop the rule"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the distributive property": "a topic of its own",
+  "naming the property in fresh numbers each time": "no generator form; the sorting game has 40"
+ },
+ "sources": [
+  "https://openstax.org/books/prealgebra-2e/pages/7-2-commutative-and-associative-properties"
+ ],
+ "lines": {
+  "which": "Which property does this step use?",
+  "which.com": "The numbers changed places. The order may change in a sum or a product.",
+  "which.ass": "The order is the same. Only the parentheses moved.",
+  "which.ide": "Adding 0 or multiplying by 1 leaves the number as it is.",
+  "which.inv": "A number and its opposite add to 0. A number times its reciprocal is 1.",
+  "which.w3": "Inside the parentheses 2 and 7 changed places. The parentheses did not move.",
+  "which.w4": "Inside the parentheses 5 and 2 changed places. The parentheses did not move.",
+  "which.w5": "The sum a + b stays together and changes places with c.",
+  "which.w8": "The 0 is still there on both sides. It only changed places.",
+  "which.w9": "Nothing was worked out to 1. The two factors changed places.",
+  "which.w10": "The whole sum 4 + x changes places with the 2.",
+  "which.w17": "Nothing was worked out yet. Only the parentheses moved.",
+  "which.w18": "Nothing was worked out yet. Only the parentheses moved.",
+  "which.w19": "The 0 is still there. Only the parentheses moved.",
+  "which.w20": "Nothing was worked out yet. Only the parentheses moved.",
+  "which.w27": "2/2 is 1, and multiplying by 1 changes nothing. So 6/8 = 3/4.",
+  "which.w29": "Adding 0 leaves a number as it is, also the number 0.",
+  "which.w30": "Neither “times 1” nor “plus 0” changes the 12.",
+  "which.w38": "A number, here a + b, and its opposite add up to 0.",
+  "which.w39": "0.25 is 1/4, so each undoes the other.",
+  "which.w40": "−7 + 7 became 0. The step “0 + x = x” comes next.",
+  "props.i1": "What is the cleverest first step?",
+  "props.i1.why": "Order and grouping may change in a product. Then 100 · 37 = 3,700.",
+  "props.i2": "What is the cleverest first step?",
+  "props.i2.why": "Order and grouping may change in a sum. Then 100 + 67.",
+  "props.i3": "Which one gives the same?",
+  "props.i3.why": "Read it as 83 + (−19) + 17. Then the terms may change places with their signs.",
+  "props.i4": "Which one gives the same?",
+  "props.i4.why": "Dividing by 5 and by 2, in either order, is dividing by 10.",
+  "props.i5": "Which example shows that this is false?",
+  "props.i5.why": "5 is not −5. One case that fails is enough.",
+  "props.i6": "Which example shows that this is false?",
+  "props.i6.why": "The first pair gives 3 and 12. With 1 both give 6.",
+  "props.i7": "What is wrong with her reason?",
+  "props.i7.why": "7 − 2 and 2 − 7 differ, so the rule is false.",
+  "props.i8": "Which property turned 5 + (−5) into 0?",
+  "props.i8.why": "A number and its opposite add up to 0.",
+  "props.i9": "Which property was used here?",
+  "props.i9.why": "Adding 0 leaves x as it is.",
+  "props.i10": "Which property was used here?",
+  "props.i10.why": "Only the parentheses moved. The inverse comes in the next step.",
+  "props.i11": "What must you add to −13 to get 0?",
+  "props.i11.why": "The opposite of −13 is 13.",
+  "props.i12": "What must you multiply 2/7 by to get 1?",
+  "props.i12.why": "2/7 · 7/2 = 14/14. Such a partner is called the reciprocal.",
+  "props.i13": "Which number has no reciprocal?",
+  "props.i13.why": "0 times any number is 0, never 1. The reciprocal of 1 is 1, of −1 it is −1.",
+  "props.i14": "Which number is its own opposite?",
+  "props.i14.why": "0 + 0 = 0. The opposite of 1 is −1.",
+  "props.i15": "Which step lets you put 3x and 2x side by side?",
+  "props.i15.why": "5 + 2x = 2x + 5 is the commutative property.",
+  "props.i16": "What stayed the same on both sides?",
+  "props.i16.why": "6, 9, 1 on both sides. Only the grouping changed.",
+  "props.i17": "What changed?",
+  "props.i17.why": "6 and 9 changed places. Both sides are 16.",
+  "props.i18": "What do you gain?",
+  "props.i18.why": "Sums may be turned around: −3 + 8 = 5.",
+  "props.i19": "Is this like a commutative operation?",
+  "props.i19.why": "Commutative means: swapped order, same result.",
+  "props.i20": "Is ⋆ commutative?",
+  "props.i20.why": "The sum is the same in both orders, so its double is too.",
+  "props.i21": "Is it associative? Try 2, 8 and 4.",
+  "props.i21.why": "(2 ⋆ 8) ⋆ 4 = 4.5, but 2 ⋆ (8 ⋆ 4) = 2 ⋆ 6 = 4.",
+  "props.i22": "Where is the first mistake?",
+  "props.i22.why": "Grouping may not change in a subtraction: 20 − 5 = 15.",
+  "props.i23": "What is true?",
+  "props.i23.why": "In a sum, order and grouping may both change.",
+  "props.i24": "Where is the first mistake?",
+  "props.i24.why": "Division and multiplication go from left to right: 6 · 2 = 12.",
+  "props.i25": "Is this the identity property?",
+  "props.i25.why": "For products 1 is the number that changes nothing: 7 · 1 = 7.",
+  "props.i26": "Which property lies behind this?",
+  "props.i26.why": "1 is written as 2/2 here, and multiplying by 1 changes nothing.",
+  "props.i27": "Which split uses only order and grouping?",
+  "props.i27.why": "16 = 2 · 8, then 15 and 2 are grouped. The second is right too, but it shares out a sum.",
+  "props.i28": "What is the cleverest first step?",
+  "props.i28.why": "A number and its opposite add up to 0, and 17 is left.",
+  "props.i29": "How many examples prove a rule for all numbers?",
+  "props.i29.why": "There is always another case. You need a reason that fits every number.",
+  "props.i30": "Which picture gives a reason for all whole numbers?",
+  "props.i30.why": "Rows become columns, and no dot is lost."
+ }
+}

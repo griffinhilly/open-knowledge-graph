@@ -1,0 +1,225 @@
+{
+  "title": "Who should make what?",
+  "intro": "You are learning why two people or two lands can both gain by sharing the work and swapping.",
+  "errors": {
+    "takes-the-stronger-one": {
+      "means": "The one who makes more stands out, so that can seem to settle who should make what.",
+      "next": "Ask what each gives up to make one more."
+    },
+    "wrong-way-round": {
+      "means": "The same two numbers give both costs, so they are easy to turn upside down.",
+      "next": "Say it in words: one of this costs how many of that?"
+    },
+    "outside-the-two-costs": {
+      "means": "A price can look generous or cheap without your comparing it with both costs.",
+      "next": "Compare the price with what each one pays at home."
+    },
+    "forgets-to-give-something-up": {
+      "means": "The numbers for a day can all look ready to add.",
+      "next": "Write how the hours are split, since each hour goes to one thing only."
+    },
+    "gain-means-all-gain": {
+      "means": "Cheaper goods and more sales are real gains, so it is easy to think everyone shares them.",
+      "next": "Ask what this person sells, and who buys it now."
+    },
+    "loss-means-all-lose": {
+      "means": "Stories of lost work are vivid, so a new trade can sound bad for everyone near it.",
+      "next": "Ask who buys more cheaply or finds new customers."
+    },
+    "buyer-or-seller": {
+      "means": "Buyers and sellers can both gain, so the two kinds of gain are easy to swap.",
+      "next": "Ask whether this person pays for the thing or gets paid for it."
+    },
+    "goes-beyond-the-text": {
+      "means": "The answer may sound sensible or true, though these words do not show it.",
+      "next": "Point to the words that say it."
+    },
+    "total-for-gain": {
+      "means": "A new total or a price can look like the gain itself.",
+      "next": "Write what both had before, then take it away from what both have now."
+    }
+  },
+  "tasks": {
+    "what-does-it-cost-you": {
+      "title": "What does it cost?",
+      "about": "This checks whether you can find opportunity costs and a price that helps both."
+    },
+    "who-wins-who-loses": {
+      "title": "Who gains, who loses?",
+      "about": "This checks whether you can tell how new trade first touches a person or firm."
+    },
+    "two-on-an-island": {
+      "title": "Two on an island",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "Two people live on an island. In one day:\n{t}",
+      "say": "For each, work out what one of the first thing costs in the second.\nWho should make more of what?\nGive each two days. First they split them; then each makes only the cheaper thing.\nWhat is there more of, or less? Pick a swap price that leaves both with more.\nCheck:\n{check}\nNow this happens:\n{twist}\nDoes the swap still pay?\nSay in three sentences where the extra comes from.",
+      "watch": [
+        {
+          "see": "If you say the faster one should do both:",
+          "means": "A day can be spent only once.",
+          "next": "Write what that person gives up."
+        },
+        {
+          "see": "If your costs are upside down:",
+          "means": "That happens to nearly everybody.",
+          "next": "Write it out: “One fish costs me so many coconuts.”"
+        },
+        {
+          "see": "If one ends with less than alone:",
+          "means": "The price may lie outside the two costs.",
+          "next": "Move the price toward the middle."
+        },
+        {
+          "see": "If the swap no longer pays:",
+          "means": "Travel, illness and tastes count too.",
+          "next": "Say how large the gap between the costs would have to be."
+        }
+      ],
+      "values": {
+        "Mara catches 6 fish or picks 3 coconuts, Nils catches 2 fish or picks 4 coconuts": "Mara catches 6 fish or picks 3 coconuts.\nNils catches 2 fish or picks 4 coconuts.",
+        "Ora makes 8 pots or 4 baskets, Pau makes 3 pots or 6 baskets": "Ora makes 8 pots or 4 baskets.\nPau makes 3 pots or 6 baskets.",
+        "Rui bakes 9 loaves or cooks 3 jars of jam, Sia bakes 4 loaves or cooks 4 jars": "Rui bakes 9 loaves or cooks 3 jars of jam.\nSia bakes 4 loaves or cooks 4 jars.",
+        "alone 8 fish and 7 coconuts, with sharing 12 fish and 8 coconuts": "Alone they have 8 fish and 7 coconuts. Sharing, they have 12 fish and 8 coconuts.",
+        "alone 11 pots and 10 baskets, with sharing 16 pots and 12 baskets": "Alone they have 11 pots and 10 baskets. Sharing, they have 16 pots and 12 baskets.",
+        "alone 13 loaves and 7 jars, with sharing 18 loaves and 8 jars": "Alone they have 13 loaves and 7 jars. Sharing, they have 18 loaves and 8 jars.",
+        "Nils breaks his arm and can do only half": "Nils breaks his arm and can do only half.",
+        "the path between them costs half a day": "The path between them costs half a day.",
+        "Rui wants jam only": "Rui wants jam only."
+      }
+    },
+    "open-the-gate": {
+      "title": "Open the gate?",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "A made-up land may let in {good} without a tax.",
+      "say": "List who buys it, who makes it and who sells other things to the neighbor.\nWrite letter A, for opening: two good reasons and one number you invent.\nWrite letter B, against: two good reasons and one number.\nA hint:\n{hint}\nEach letter admits one weak point.\nWhat could the winners do for the losers? Who would have to decide it?\nWhat would you want to know before voting?",
+      "watch": [
+        {
+          "see": "If letter B only says that foreigners are bad:",
+          "means": "That is no reason.",
+          "next": "Write what would happen to one person who makes the goods."
+        },
+        {
+          "see": "If letter A says that everybody gains:",
+          "means": "The total may grow while some still lose.",
+          "next": "Name one who loses."
+        },
+        {
+          "see": "If the buyers are missing:",
+          "means": "Many people gain a little each and hardly notice.",
+          "next": "Work out $10 a year times all the households."
+        },
+        {
+          "see": "If you know somebody who lost work in this way:",
+          "means": "Then you know more than the model does.",
+          "next": "Keep to the made-up land; you need not write about them."
+        }
+      ],
+      "values": {
+        "cheap shoes": "cheap shoes",
+        "foreign milk": "foreign milk",
+        "machines for harvest": "machines for harvest",
+        "films and series": "films and series",
+        "one town lives from its shoe plant": "One town lives from its shoe plant.",
+        "if the border closes one day, who has cows?": "If the border closes one day, who has cows?",
+        "who made them here until now, and who needs them?": "Who made them here until now, and who needs them?",
+        "whose language will be heard?": "Whose language will be heard?"
+      }
+    }
+  },
+  "lines": {
+    "cost.i1.why": "Ada gives up 12 fish for 6 coconuts, so 2 fish for one.",
+    "cost.i2.why": "A chair costs Cleo 3 tables and Dan 1, so Dan’s cost is lower.",
+    "cost.i3.why": "A loaf costs 1 jar for one and 2 for the other, so a price between helps both.",
+    "cost.i4.why": "They make 9 plus 8 kites and 3 plus 8 drums.",
+    "cost.i5.why": "Ivo gives up 20 shirts for 10 hats, so 2 shirts for one.",
+    "cost.i6.why": "A basket costs Kai 1/4 pot and Lea 1/2, so Kai’s cost is lower.",
+    "cost.i7.why": "A coconut costs one 4 fish and the other 2, so a price between helps both.",
+    "cost.i8.why": "They make 15 plus 6 chairs and 5 plus 6 tables.",
+    "cost.i9.why": "Eli gives up 12 jars of jam for 4 loaves, so 3 for one.",
+    "cost.i10.why": "A kite costs Gus 1/2 drum and Hana 2, so Gus’s cost is lower.",
+    "cost.i11.why": "A shirt costs one 3 hats and the other 2, so a price between helps both.",
+    "cost.i12.why": "They make 16 plus 6 pots and 4 plus 3 baskets.",
+    "cost.i13.why": "Ada gives up 21 coconuts for 7 fish, so 3 for one.",
+    "cost.i14.why": "A table costs Cleo 3 chairs and Dan 1, so Dan’s cost is lower.",
+    "cost.i15.why": "A loaf costs one 5 jars and the other 3, so a price between helps both.",
+    "cost.i16.why": "They make 10 plus 3 kites and 10 plus 6 drums.",
+    "cost.i17.why": "There were 6 plus 2 fish before and 12 now, which is 4 more.",
+    "cost.i18.why": "There were 8 plus 3 shirts before and 16 now, which is 5 more.",
+    "cost.i19.why": "There were 5 plus 2 pots before and 10 now, which is 3 more.",
+    "cost.i20.why": "There were 9 plus 4 loaves before and 18 now, which is 5 more.",
+    "cost.i21.why": "If 4 kites cost 1 drum, then 1 kite costs 1/4 drum.",
+    "cost.i22.why": "Lu saves one kite on each drum, and Mo gets one more than it costs.",
+    "cost.i23.why": "The garden costs Bill far less typing than it costs Ann.",
+    "cost.i24.why": "A basket costs both of them 2 pots, and equal costs bring no gain.",
+    "cost.i25.why": "Even the slower one gives up less for one of the two things.",
+    "cost.i26.why": "With different opportunity costs, each has something to offer.",
+    "cost.i27.why": "Two hours of her cooking are worth $100, more than the cleaner’s $60.",
+    "cost.i28.why": "A bad year or a quarrel would hit a land that depends on one thing.",
+    "cost.i29.why": "In real life a change of work can take years, and some never manage it.",
+    "cost.i30.why": "The gap between the costs is 2 hats, and shipping costs 4.",
+    "cost.i1": "What does one coconut cost Ada? Tap one. Then tap the check mark.",
+    "cost.i2": "Who has the comparative advantage in chairs? Tap one. Then tap the check mark.",
+    "cost.i3": "At which price for one loaf can both gain? Tap one. Then tap the check mark.",
+    "cost.i4": "Day 1 on kites, day 2 on drums: how much do both make together? Tap one. Then tap the check mark.",
+    "cost.i5": "What does one hat cost Ivo? Tap one. Then tap the check mark.",
+    "cost.i6": "Who has the comparative advantage in baskets? Tap one. Then tap the check mark.",
+    "cost.i7": "At which price for one coconut can both gain? Tap one. Then tap the check mark.",
+    "cost.i8": "Day 1 on chairs, day 2 on tables: how much do both make together? Tap one. Then tap the check mark.",
+    "cost.i9": "What does one loaf cost Eli? Tap one. Then tap the check mark.",
+    "cost.i10": "Who has the comparative advantage in kites? Tap one. Then tap the check mark.",
+    "cost.i11": "At which price for one shirt can both gain? Tap one. Then tap the check mark.",
+    "cost.i12": "Day 1 on pots, day 2 on baskets: how much do both make together? Tap one. Then tap the check mark.",
+    "cost.i13": "What does one fish cost Ada? Tap one. Then tap the check mark.",
+    "cost.i14": "Who has the comparative advantage in tables? Tap one. Then tap the check mark.",
+    "cost.i15": "At which price for one loaf can both gain? Tap one. Then tap the check mark.",
+    "cost.i16": "Day 1 on kites, day 2 on drums: how much do both make together? Tap one. Then tap the check mark.",
+    "cost.i17": "How many more fish are there now? Tap one. Then tap the check mark.",
+    "cost.i18": "How many more shirts are there now? Tap one. Then tap the check mark.",
+    "cost.i19": "How many more pots are there now? Tap one. Then tap the check mark.",
+    "cost.i20": "How many more loaves are there now? Tap one. Then tap the check mark.",
+    "cost.i21": "What does one kite cost Lu? Tap one. Then tap the check mark.",
+    "cost.i22": "What does each of them gain? Tap one. Then tap the check mark.",
+    "cost.i23": "Who should do the garden if both share the work? Tap one. Then tap the check mark.",
+    "cost.i24": "What do they gain from each doing one thing? Tap one. Then tap the check mark.",
+    "cost.i25": "What does the speaker overlook? Tap one. Then tap the check mark.",
+    "cost.i26": "What must be true if both are to gain by trading? Tap one. Then tap the check mark.",
+    "cost.i27": "What does it cost her to do the cleaning herself? Tap one. Then tap the check mark.",
+    "cost.i28": "What does the simple picture leave out? Tap one. Then tap the check mark.",
+    "cost.i29": "What does the model assume too easily? Tap one. Then tap the check mark.",
+    "cost.i30": "What happens to the trade? Tap one. Then tap the check mark.",
+    "win": "How does the new trade first touch this person or firm? Tap one. Then tap the check mark.",
+    "win.b": "gains: buys more cheaply or has more to choose from",
+    "win.x": "gains: finds more customers abroad",
+    "win.l": "loses: has a new rival from abroad",
+    "win.r1": "Nora buys shoes, so cheaper ones help her as a buyer.",
+    "win.r2": "Mr. Lind buys steel, so his costs go down.",
+    "win.r3": "There are more kinds of fruit to buy than before.",
+    "win.r4": "The clinic buys the scanner and does not make any.",
+    "win.r5": "The farmers buy the seed, so a lower price helps them.",
+    "win.r6": "Scouts pay less for the same tent, so they keep more money.",
+    "win.r7": "Yarn is what she buys, so a lower price helps her.",
+    "win.r8": "Teo can choose among more games as a buyer.",
+    "win.r9": "Sugar is a cost for bakers, and they now pay less.",
+    "win.r10": "The home buys lamps, so it pays less for them.",
+    "win.r11": "The dairies now sell their cheese across the border.",
+    "win.r12": "Guests from other lands are new customers for the inn.",
+    "win.r13": "The market for the firm has grown to forty lands.",
+    "win.r14": "The rice growers have more buyers than at home.",
+    "win.r15": "Listeners in other lands now pay for the band’s songs.",
+    "win.r16": "The cars go to buyers abroad, which gives the paint shop more work.",
+    "win.r17": "The north has become a customer for the sawmills.",
+    "win.r18": "She reaches buyers who could never come to her stall.",
+    "win.r19": "Other lands’ new trade brings Ms. Roth more orders.",
+    "win.r20": "The teacher now sells lessons to learners abroad.",
+    "win.r21": "The new shoes from abroad take the plant’s customers.",
+    "win.r22": "Cane sugar from abroad has taken the beets’ place in the shops.",
+    "win.r23": "People now buy the foreign tents instead of Mr. Abel’s.",
+    "win.r24": "Drivers from across the border take the local driver’s loads.",
+    "win.r25": "The plant loses to imports, and the café loses its workers as customers.",
+    "win.r26": "The frozen fish from far away wins the buyers.",
+    "win.r27": "The foreign films take the studio’s place on the screen.",
+    "win.r28": "Rita competes with weavers overseas and loses her loom.",
+    "win.r29": "Shoppers take the cheaper tomatoes from abroad.",
+    "win.r30": "The brewery’s protection is gone and a rival has come."
+  }
+}

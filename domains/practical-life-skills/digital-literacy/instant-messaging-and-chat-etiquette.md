@@ -102,6 +102,6 @@ What others write to you is theirs. Share no screenshots, photos or numbers with
 
 Customs differ between grandparents, friends and teachers. Look at how the other person writes.
 
-Some messages frighten you. Do not stay alone with them. Somebody may want pictures or secrecy. Then send nothing more, pay nothing and keep the messages. Report the account to the site, then block it. It is never your fault, also when you have sent something. Tell a grown-up you trust today. If the first one does not help, tell another. In the US report.cybertip.org or 1-800-843-5678, day and night; no adult to turn to: gethelp@ncmec.org. Free help to take pictures down without uploading them: takeitdown.ncmec.org.
+Some messages frighten you. Do not stay alone with them. Somebody may want pictures or secrecy. Then send nothing more, pay nothing and keep the messages. Report the account to the site, then block it. It is never your fault, also when you have sent something. Tell a grown-up you trust right away. If the first one does not help, tell another. In the US report.cybertip.org or 1-800-843-5678, day and night; no adult to turn to: gethelp@ncmec.org. Free help to take pictures down without uploading them: takeitdown.ncmec.org.
 
 A friend may write that they cannot go on. Call your friend and tell a grown-up at once. In the US call or text 988, day or night. Call 911 if there is danger now.

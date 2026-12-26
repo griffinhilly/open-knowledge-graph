@@ -31,7 +31,7 @@ Concrete shrinks as it hardens, so thin cracks are common and mostly harmless. L
 5. Take a photo with a coin beside the crack.
 6. Look again in three months and after a hard winter.
 
-Only look and measure. A grown-up does any brushing, mixing and filling. Keep away from a wall that bows or leans, and tell a grown-up today. If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.
+Only look and measure. A grown-up does any brushing, mixing and filling. Keep away from a wall that bows or leans, and tell a grown-up right away. If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.
 
 Stuck? Ask first: are both sides level?
 

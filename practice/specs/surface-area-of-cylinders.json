@@ -1,0 +1,518 @@
+{
+ "topic": "surface-area-of-cylinders",
+ "learner": "self",
+ "understand": {
+  "parts": "the surface of a closed cylinder: two circles and one rectangle that wraps around",
+  "wrap": "unrolled, the side is a rectangle: as long as the distance around the circle, 2πr, and as high as the cylinder, h",
+  "sum": "SA = 2πr² + 2πrh",
+  "open": "leave out what is not there: a can without a lid has one circle, a pipe none",
+  "differ": "surface is counted in square units, volume in cubic units; they answer different questions"
+ },
+ "can": {
+  "circle": {
+   "claim": "produce",
+   "does": "finds circumference and area of a circle"
+  },
+  "surface": {
+   "claim": "produce",
+   "does": "finds the surface area of a cylinder"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "decides which parts count, compares radius and height, finds slips"
+  },
+  "unroll": {
+   "claim": "explain",
+   "does": "unrolls a real tube or can and explains the formula"
+  }
+ },
+ "errors": {
+  "counts-parts-that-are-missing": {
+   "looks": "counts a lid or a bottom that is not there",
+   "suggests": "look at the real thing: closed, open on one end, or a tube",
+   "next": "how many circles does it have?"
+  },
+  "takes-the-diameter-as-the-length-of-the-label": {
+   "looks": "takes the distance across for the length of the unrolled side",
+   "suggests": "the label goes all the way around",
+   "next": "how long is a string around the can?"
+  },
+  "thinks-radius-and-height-count-the-same": {
+   "looks": "thinks radius and height change the surface in the same way",
+   "suggests": "the radius is in the circles and in the side, the height only in the side",
+   "next": "which parts change when only the height grows?"
+  },
+  "takes-half-without-reason": {
+   "looks": "takes half although nothing is cut in half",
+   "suggests": "the words do not speak of a half here",
+   "next": "which rule says that something is halved?"
+  },
+  "multiplies-where-adding-fits": {
+   "looks": "multiplies parts that must be added",
+   "suggests": "the parts lie beside each other or follow one another",
+   "next": "are the parts put together or repeated?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "circle-first",
+   "can": "circle",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "areaOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "circumference",
+     "circle"
+    ]
+   }
+  },
+  {
+   "id": "whole-surface",
+   "can": "surface",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "solid",
+   "items": 8,
+   "params": {
+    "forms": [
+     "cylinderSurface"
+    ]
+   }
+  },
+  {
+   "id": "label-and-lids",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "cyl",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A can: radius 3 cm, height 10 cm. The label is taken off and laid flat.",
+      "a": "6π cm and 10 cm",
+      "no": {
+       "6 cm and 10 cm": "takes-the-diameter-as-the-length-of-the-label",
+       "3π cm and 10 cm": "forgets-to-double"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A can: radius 3 cm, height 10 cm",
+      "a": "60π square cm",
+      "no": {
+       "90π square cm": "mixes-up-volume-and-surface",
+       "30π square cm": "forgets-to-double"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A closed can: radius 3 cm, height 10 cm",
+      "a": "78π square cm",
+      "no": {
+       "60π square cm": "leaves-a-face-out",
+       "69π square cm": "leaves-a-face-out"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A mug without a lid: radius 4 cm, height 9 cm",
+      "a": "88π square cm",
+      "no": {
+       "104π square cm": "counts-parts-that-are-missing",
+       "72π square cm": "leaves-a-face-out"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A pipe, open at both ends: radius 5 cm, length 20 cm",
+      "a": "200π square cm",
+      "no": {
+       "250π square cm": "counts-parts-that-are-missing",
+       "500π square cm": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A closed can: diameter 8 cm, height 5 cm",
+      "a": "72π square cm",
+      "no": {
+       "208π square cm": "takes-the-diameter-for-the-radius",
+       "40π square cm": "leaves-a-face-out"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You want to paint a closed can.",
+      "a": "the surface area",
+      "no": {
+       "the volume": "mixes-up-volume-and-surface",
+       "the distance around": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You want to know how much soup a can holds.",
+      "a": "the volume",
+      "no": {
+       "the surface area": "mixes-up-volume-and-surface",
+       "the area of the label": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A closed can: radius 2, height 2",
+      "a": "Both are equal.",
+      "no": {
+       "the side": "may-be-guessing",
+       "the two circles": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A closed can: radius 6, height 4",
+      "a": "the two circles",
+      "no": {
+       "the side": "thinks-radius-and-height-count-the-same",
+       "Both are equal.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The height of a can is doubled, the radius stays.",
+      "a": "It doubles.",
+      "no": {
+       "It becomes 4 times as large.": "may-be-guessing",
+       "It stays the same.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The height of a closed can is doubled, the radius stays.",
+      "a": "It grows, but less than twice.",
+      "no": {
+       "It doubles.": "thinks-radius-and-height-count-the-same",
+       "It becomes 4 times as large.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Radius and height of a closed can are both doubled.",
+      "a": "It becomes 4 times as large.",
+      "no": {
+       "It doubles.": "scales-the-area-like-a-length",
+       "It becomes 8 times as large.": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Can A: radius 4, height 6. Can B: radius 6, height 4. Both are closed.",
+      "a": "B",
+      "no": {
+       "A": "may-be-guessing",
+       "Both are equal.": "thinks-radius-and-height-count-the-same"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Can A: radius 4, height 6. Can B: radius 6, height 4.",
+      "a": "neither, both are 48π",
+      "no": {
+       "A, because it is higher": "may-be-guessing",
+       "B, because it is wider": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A sheet of 20 cm by 30 cm is rolled into a tube, without overlap.",
+      "a": "600 square cm",
+      "no": {
+       "100 square cm": "adds-instead-of-multiplying",
+       "It depends on the way of rolling.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A sheet of 20 cm by 30 cm is rolled so that the 30 cm go around.",
+      "a": "4.8 cm",
+      "no": {
+       "15 cm": "takes-half-without-reason",
+       "9.5 cm": "takes-the-diameter-for-the-radius"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The label of a can is 24π cm² large. The can is 6 cm high.",
+      "a": "2 cm",
+      "no": {
+       "4 cm": "takes-the-diameter-for-the-radius",
+       "18 cm": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A closed can has the radius 5 cm and a surface of 120π square cm.",
+      "a": "7 cm",
+      "no": {
+       "12 cm": "leaves-a-face-out",
+       "14 cm": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A round column in a hall, floor to ceiling, is painted.",
+      "a": "only the side",
+      "no": {
+       "the side and one circle": "counts-parts-that-are-missing",
+       "the side and two circles": "counts-parts-that-are-missing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A round cake lies on a plate. The frosting covers what you see.",
+      "a": "the side and one circle",
+      "no": {
+       "the side and two circles": "counts-parts-that-are-missing",
+       "only the side": "leaves-a-face-out"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A paint roller: radius 3 cm, 20 cm wide. It rolls around once.",
+      "a": "120π square cm",
+      "no": {
+       "180π square cm": "mixes-up-volume-and-surface",
+       "138π square cm": "counts-parts-that-are-missing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: r = 2, h = 7, closed\nLine 2: circles: 2 · π · 4 = 8π\nLine 3: side: 4 · 7 = 28\nLine 4: 8π + 28",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 4": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: d = 10, h = 3, closed\nLine 2: r = 5\nLine 3: circles: 2 · 25π = 50π\nLine 4: side: 5π · 3 = 15π",
+      "a": "in line 4",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: r = 3, h = 4, closed\nLine 2: circles: 2 · 9π = 18π\nLine 3: side: 6π · 4 = 24π\nLine 4: 42π cubic cm",
+      "a": "in line 4",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "2πr² + 2πrh",
+      "a": "2πr · (r + h)",
+      "no": {
+       "2πr² · (1 + h)": "may-be-guessing",
+       "4πr³h": "multiplies-where-adding-fits"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "2πr² + 2πrh",
+      "a": "two circles, top and bottom",
+      "no": {
+       "twice the radius": "may-be-guessing",
+       "two sides of the label": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A closed can has a radius of 1 m and a height of 1 m.",
+      "a": "12.6 square m",
+      "no": {
+       "6.3 square m": "leaves-a-face-out",
+       "3.1 square m": "mixes-up-volume-and-surface"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two equal closed cans are glued together, one on top of the other.",
+      "a": "It is less than twice one can.",
+      "no": {
+       "It is exactly twice one can.": "counts-parts-that-are-missing",
+       "It is more than twice one can.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A box and a can have the same height, 10 cm. The base of the box is a square with side 8 cm, the can is 8 cm across.",
+      "a": "the box, 320 to about 251",
+      "no": {
+       "the can, 320 to about 251": "may-be-guessing",
+       "Both need the same.": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "unroll-it",
+   "can": "unroll",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a cardboard tube from paper towels",
+      "o": "no circle",
+      "e": "radius about 2 cm, length about 28 cm: about 350 square cm"
+     },
+     {
+      "t": "a can of food, closed",
+      "o": "two circles",
+      "e": "radius about 3.7 cm, height about 11 cm: about 340 square cm"
+     },
+     {
+      "t": "a paper cup or mug with nearly straight sides",
+      "o": "one circle",
+      "e": "radius about 4 cm, height about 9 cm: about 275 square cm"
+     },
+     {
+      "t": "a round box of oats or salt",
+      "o": "two circles",
+      "e": "radius about 5 cm, height about 18 cm: about 720 square cm"
+     }
+    ]
+   },
+   "materials": "{t}, paper, a ruler, a pencil, round-tip scissors, tape",
+   "setup": "find a real cylinder and measure it; do not cut metal or glass",
+   "ask": "guess first: is the label longer than the thing is high? | wrap paper around it exactly once (tape two sheets together if one is too short), mark, cut, lay it flat: which shape is it? | measure its length; compare with 2 · π · radius | how many circles does your thing have? ({o}) trace what it needs | add up all parts (for a common size: {e}) | write the formula beside your pieces: which part of it belongs to which piece?",
+   "watch": [
+    {
+     "see": "the paper is as long as the thing is wide",
+     "means": "it was laid across, not around",
+     "next": "go around with a string first"
+    },
+    {
+     "see": "length and 2πr differ by a few millimeters",
+     "means": "the paper overlaps or the radius is hard to measure",
+     "next": "measure across, then halve"
+    },
+    {
+     "see": "two circles were counted for an open thing",
+     "means": "look inside",
+     "next": "how many ends are closed?"
+    },
+    {
+     "see": "every part has its place in the formula",
+     "means": "then say it without a formula",
+     "next": "what would change for twice the height?"
+    }
+   ],
+   "safety": "use closed cans or paper things only, no opened cans with sharp edges; scissors at a table"
+  }
+ ],
+ "left_out": {
+  "open cylinders with fresh numbers": "solid takes closed ones only; the list has them",
+  "volume": "volume-of-cylinders"
+ },
+ "sources": [
+  "https://ejmste.com/article/10994 (partly read)"
+ ],
+ "lines": {
+  "cyl.i1": "How long and high is it?",
+  "cyl.i1.why": "It goes all the way around: 2 · π · 3.",
+  "cyl.i2": "How large is its label, in terms of π?",
+  "cyl.i2.why": "6π · 10.",
+  "cyl.i3": "How large is its whole surface, in terms of π?",
+  "cyl.i3.why": "Side 60π, two circles 9π each.",
+  "cyl.i4": "How large is its outside, in terms of π?",
+  "cyl.i4.why": "Side 72π and one circle of 16π.",
+  "cyl.i5": "How large is its outside, in terms of π?",
+  "cyl.i5.why": "Only the side: 10π · 20.",
+  "cyl.i6": "How large is its whole surface, in terms of π?",
+  "cyl.i6.why": "r = 4: side 40π, circles 2 · 16π.",
+  "cyl.i7": "Which quantity do you need?",
+  "cyl.i7.why": "Paint covers the outside.",
+  "cyl.i8": "Which quantity do you need?",
+  "cyl.i8.why": "Filling is volume, covering is surface.",
+  "cyl.i9": "Which part is larger, the side or the two circles together?",
+  "cyl.i9.why": "Side 2π · 2 · 2 = 8π, circles 2 · 4π = 8π.",
+  "cyl.i10": "Which part is larger, the side or the two circles together?",
+  "cyl.i10.why": "Side 48π, circles 72π.",
+  "cyl.i11": "What happens to its label?",
+  "cyl.i11.why": "2πr · h has h as a single factor.",
+  "cyl.i12": "What happens to its whole surface?",
+  "cyl.i12.why": "The side doubles, the two circles stay.",
+  "cyl.i13": "What happens to its whole surface?",
+  "cyl.i13.why": "Every length doubles, so every area is 2 · 2 times as large.",
+  "cyl.i14": "Which has the larger surface?",
+  "cyl.i14.why": "A: 48π + 32π = 80π. B: 48π + 72π = 120π.",
+  "cyl.i15": "Which has the larger label?",
+  "cyl.i15.why": "2 · π · 4 · 6 = 2 · π · 6 · 4.",
+  "cyl.i16": "How large is the side of the tube?",
+  "cyl.i16.why": "The paper is the side, whichever way you roll it.",
+  "cyl.i17": "About how long is the radius?",
+  "cyl.i17.why": "30 ÷ (2π) is about 4.8.",
+  "cyl.i18": "How long is the radius?",
+  "cyl.i18.why": "Around: 24π ÷ 6 = 4π, so r = 2.",
+  "cyl.i19": "How high is it?",
+  "cyl.i19.why": "Circles 50π, side 70π, and 70π ÷ 10π = 7.",
+  "cyl.i20": "Which parts count?",
+  "cyl.i20.why": "Both ends are hidden by floor and ceiling.",
+  "cyl.i21": "Which parts count?",
+  "cyl.i21.why": "The bottom lies on the plate.",
+  "cyl.i22": "How large a strip does it paint, in terms of π?",
+  "cyl.i22.why": "Only the side touches the wall: 6π · 20.",
+  "cyl.i23": "Where is the first mistake?",
+  "cyl.i23.why": "The side is as long as the way around, 4π, so 28π. The sum is 36π.",
+  "cyl.i24": "Where is the first mistake?",
+  "cyl.i24.why": "Around is 2 · π · 5 = 10π, so the side is 30π.",
+  "cyl.i25": "Where is the first mistake?",
+  "cyl.i25.why": "An area has square units. The number is right.",
+  "cyl.i26": "Which form is the same?",
+  "cyl.i26.why": "2πr is a factor of both parts.",
+  "cyl.i27": "What does the 2 in front of πr² stand for?",
+  "cyl.i27.why": "Each circle is πr². The other 2 belongs to the way around.",
+  "cyl.i28": "How large is its surface, rounded?",
+  "cyl.i28.why": "2π + 2π = 4π.",
+  "cyl.i29": "What happens to the whole surface to paint?",
+  "cyl.i29.why": "Two circles vanish where the cans meet.",
+  "cyl.i30": "Which needs more paper for its side?",
+  "cyl.i30.why": "Around the box 32 cm, around the can 8π, about 25.1 cm."
+ }
+}

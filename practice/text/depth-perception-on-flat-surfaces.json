@@ -1,0 +1,224 @@
+{
+ "title": "Depth on a flat page",
+ "intro": "You are learning the clues that let a flat picture show near and far. You take one away and see what is still told.",
+ "errors": {
+  "looks-at-the-thing-not-the-change": {
+   "means": "The scene is easier to picture than the change, so you may name a clue that is still there.",
+   "next": "Ask what was so before and is not so now."
+  },
+  "size-for-place": {
+   "means": "Size and place both change with distance, so they are easy to swap.",
+   "next": "Check if the height changed, or the spot of the foot."
+  },
+  "air-for-size": {
+   "means": "Far things are small and pale at once, so tone and size can blur.",
+   "next": "Ask if it got paler, or smaller."
+  },
+  "misses-the-chain": {
+   "means": "Only two cards touch at a time, so you may not pass the order on.",
+   "next": "If A is above B and B above C, compare A and C."
+  },
+  "overlooks-what-is-said": {
+   "means": "The text holds several facts, and you may have missed one.",
+   "next": "Read it once more, fact by fact."
+  },
+  "one-clue-decides": {
+   "means": "This clue is often right, so it can seem to settle everything.",
+   "next": "Ask what the other clues say."
+  },
+  "size-beats-overlap": {
+   "means": "Large often means near, so size can seem stronger than covering.",
+   "next": "Ask if real sizes can differ, and if covering can lie."
+  },
+  "higher-is-always-farther": {
+   "means": "The rule for fields and tables works well, so you may use it everywhere.",
+   "next": "Check if the thing is below or above your eyes."
+  },
+  "sees-a-clue-where-none-is": {
+   "means": "Your eye likes to see space, even where nothing gives it.",
+   "next": "Name the clue."
+  },
+  "sees-no-clue": {
+   "means": "The picture is flat or simple, so a clue can slip past.",
+   "next": "Check covering, size, place and tone."
+  },
+  "says-too-much": {
+   "means": "A general rule sounds stronger than what one picture shows.",
+   "next": "Stay with this picture."
+  },
+  "two-changes-at-once": {
+   "means": "Both scenes seem to fit the question, though more than one thing differs.",
+   "next": "Change only the clue that you test."
+  },
+  "size-turned-round": {
+   "means": "Smaller and nearer can get mixed up.",
+   "next": "Ask which one looks smaller, the far one or the near one."
+  }
+ },
+ "tasks": {
+  "which-clue-was-lost": {
+   "title": "Which clue was lost?",
+   "about": "This checks that you can name the clue to depth that a change removed."
+  },
+  "what-can-still-be-told": {
+   "title": "What can still be told?",
+   "about": "This checks that you can say what the remaining clues show."
+  },
+  "take-one-away": {
+   "title": "Take one clue away",
+   "materials": "Thin paper or a window to trace on, pencil, eraser and colored pencils",
+   "setup": "Your scene: {v}.",
+   "say": "Draw it with four clues: near things cover far ones, are larger, stand lower and are darker. Trace it four times, taking one clue away each time. Number the sheets on the back and mix them. Order the things from near to far, or ask another person to. Note how long it takes and what is unsure. Which loss hurt most? Try a second scene before you speak about scenes in general.",
+   "watch": [
+    {
+     "see": "If two clues are gone at once:",
+     "means": "Moving a thing changes its place and often what it covers.",
+     "next": "Change one thing and check the other three."
+    },
+    {
+     "see": "If nobody notices a loss:",
+     "means": "The other clues are enough here.",
+     "next": "Take a second clue away."
+    },
+    {
+     "see": "If the haze seems to do nothing:",
+     "means": "The tones differ too little, or the scene is not deep.",
+     "next": "Make the last hill nearly as light as the paper."
+    },
+    {
+     "see": "If you want to say that overlap is always strongest:",
+     "means": "One scene is only one scene.",
+     "next": "Start your sentence with “In my scene ...”"
+    }
+   ],
+   "safety": "Trace only at a window that is shut."
+  },
+  "three-planes-in-a-box": {
+   "title": "A stage in a box",
+   "materials": "A shoe box without its lid, stiff paper, scissors, tape and colored pencils",
+   "setup": "A small stage in a box: {s}.\nFront: {a}.\nMiddle: {b}.\nBack: {c}.",
+   "say": "Cut three flat layers and stand them one behind the other. Look in from the front with one eye. Which clues to depth do you see? Copy this view on flat paper. Which clues can you take along, and how? Which clue gets lost on paper when you move your head? Make the back layer paler, look again and say what changed.",
+   "watch": [
+    {
+     "see": "If the back layer cannot be seen:",
+     "means": "The front layers are too tall.",
+     "next": "Cut them lower, or cut windows into them."
+    },
+    {
+     "see": "If you say that nothing gets lost on paper:",
+     "means": "With one eye and a still head, box and drawing look close.",
+     "next": "Move your head from side to side and watch the layers shift."
+    },
+    {
+     "see": "If the flat drawing looks deeper than the box:",
+     "means": "The box is only a hand deep, and a drawing can pretend more.",
+     "next": "Name the clue that did it."
+    }
+   ],
+   "safety": "Cut away from your hand, and close the scissors when you put them down."
+  }
+ },
+ "lines": {
+  "lost": "The picture was changed. Which clue to depth got lost? Tap one. Then tap the check mark.",
+  "lost.o": "Before, one thing hid a part of another. Now nothing hides anything.",
+  "lost.s": "Before, equal things had different sizes. Now they have one size.",
+  "lost.p": "Before, far things stood closer to the horizon. Now they stand on one line.",
+  "lost.a": "Before, far things were paler. Now all are equally clear.",
+  "lost.r1": "The barn is no longer hidden in part.",
+  "lost.r2": "No hill covers another any more.",
+  "lost.r3": "Nothing covers anything now.",
+  "lost.r4": "The fence was what lay in front.",
+  "lost.r5": "The heads no longer hide the shoulders behind them.",
+  "lost.r6": "Only the covering is gone.",
+  "lost.r7": "You see the whole handle now.",
+  "lost.r8": "Whole circles give no hint which lies in front.",
+  "lost.r9": "The bite out of the moon told what is in front.",
+  "lost.r10": "The feet still rise on the page. Only the heights are equal now.",
+  "lost.r11": "Equal sheep in unequal sizes gave the depth.",
+  "lost.r12": "Nothing gets smaller any more.",
+  "lost.r13": "Her spot is the same, but she no longer shrinks.",
+  "lost.r14": "The haze is still there. The shrinking is not.",
+  "lost.r15": "The rows no longer get tighter.",
+  "lost.r16": "Two equal doors in one size give no distance.",
+  "lost.r17": "One size for all, and the flock is flat.",
+  "lost.r18": "Their places on the hill are unchanged.",
+  "lost.r19": "On a meadow, higher on the page meant farther.",
+  "lost.r20": "The ground between bottom and wall is not used any more.",
+  "lost.r21": "One line for all feet means one distance.",
+  "lost.r22": "The height on the water told near from far.",
+  "lost.r23": "It is still small, but its foot is now as low as the near one.",
+  "lost.r24": "On a table top, higher on the sheet meant farther back.",
+  "lost.r25": "The steps up the field are gone.",
+  "lost.r26": "The sand has no near and far for them now.",
+  "lost.r27": "They cross the page and no longer lead into it.",
+  "lost.r28": "Dark against dark: the air between has vanished.",
+  "lost.r29": "The faint lines told of the air between.",
+  "lost.r30": "No row fades any more.",
+  "lost.r31": "Far bricks in full contrast seem to come near.",
+  "lost.r32": "It no longer melts into the sky.",
+  "lost.r33": "The mist is wiped away.",
+  "lost.r34": "Full black brings it out of the haze.",
+  "lost.r35": "The filter evened out what the air had done.",
+  "lost.r36": "Dull red had put them behind the smoke.",
+  "order.i1": "Which pair can you not put in order? Tap one. Then tap the check mark.",
+  "order.i1.why": "Both lie above the star, but nothing links the cup with the hat.",
+  "order.i2": "Which pair can you not put in order? Tap one. Then tap the check mark.",
+  "order.i2.why": "Both lie above the star, but nothing links the boat with the key.",
+  "order.i3": "Which pair can you not put in order? Tap one. Then tap the check mark.",
+  "order.i3.why": "Both lie above the hat, but nothing links the drum with the boat.",
+  "order.i4": "Which pair can you not put in order? Tap one. Then tap the check mark.",
+  "order.i4.why": "Both lie above the key, but nothing links the moon with the bird.",
+  "order.i5": "How many cards lie above the hat? Tap one. Then tap the check mark.",
+  "order.i5.why": "From the top: cup, moon, hat, key. Two come before the hat.",
+  "order.i6": "How many cards lie above the hat? Tap one. Then tap the check mark.",
+  "order.i6.why": "From the top: boat, star, drum, hat.",
+  "order.i7": "How many cards lie above the key? Tap one. Then tap the check mark.",
+  "order.i7.why": "From the top: star, bird, key, cup. Two come before the key.",
+  "order.i8": "How many cards lie above the key? Tap one. Then tap the check mark.",
+  "order.i8.why": "From the top: moon, boat, hat, key.",
+  "order.i9": "What does this do to the rule “A over B, B over C, so A over C”? Tap one. Then tap the check mark.",
+  "order.i9.why": "Bent or tucked parts can go round in a ring. Flat cards in a stack cannot.",
+  "order.i10": "What do most viewers see now? Tap one. Then tap the check mark.",
+  "order.i10.why": "Low on the page means near, and a small thing that is near must be small.",
+  "order.i11": "What is the likeliest reading? Tap one. Then tap the check mark.",
+  "order.i11.why": "Covering is hard to explain away. Real sizes can differ.",
+  "order.i12": "Which cloud seems farthest? Tap one. Then tap the check mark.",
+  "order.i12.why": "Above the eye the rule is turned round: far clouds sink toward the horizon.",
+  "order.i13": "Where on the page does the farthest lamp hang? Tap one. Then tap the check mark.",
+  "order.i13.why": "A ceiling comes down toward eye level as it goes back.",
+  "order.i14": "How many clues to depth does it give? Tap one. Then tap the check mark.",
+  "order.i14.why": "No covering, no shrinking, no steps on the page, no haze.",
+  "order.i15": "Which change works most surely? Tap one. Then tap the check mark.",
+  "order.i15.why": "What covers is read as being in front, in any style.",
+  "order.i16": "Which picture proves this wrong? Tap one. Then tap the check mark.",
+  "order.i16.why": "No line runs to a point, and the hills still lie one behind the other.",
+  "order.i17": "What is the weak step? Tap one. Then tap the check mark.",
+  "order.i17.why": "A flat pattern can be just right for a wall. Clues are tools, not points.",
+  "order.i18": "What may you conclude? Tap one. Then tap the check mark.",
+  "order.i18.why": "The result holds for this picture. In another one the same clue may carry more.",
+  "order.i19": "Which two versions do you compare? Tap one. Then tap the check mark.",
+  "order.i19.why": "Change only one thing, and the difference must come from it.",
+  "order.i20": "What goes wrong? Tap one. Then tap the check mark.",
+  "order.i20.why": "The houses pretend to be far away, but the actor keeps the real size.",
+  "order.i21": "What does the player see? Tap one. Then tap the check mark.",
+  "order.i21.why": "The shadow tells the height, though the plane has not changed.",
+  "order.i22": "Which clue speaks here, and what does it say? Tap one. Then tap the check mark.",
+  "order.i22.why": "They are equal in the real world, so the small picture means more distance.",
+  "order.i23": "What gives depth here? Tap one. Then tap the check mark.",
+  "order.i23.why": "The lines give none, but size and place do.",
+  "order.i24": "Which clue still works with one eye? Tap one. Then tap the check mark.",
+  "order.i24.why": "Covering needs no second eye. That is why it works on paper too.",
+  "order.i25": "Why does it look flatter than the real view? Tap one. Then tap the check mark.",
+  "order.i25.why": "In the real world each eye has its own view. On paper only the painted clues are left.",
+  "order.i26": "Which question can an experiment answer? Tap one. Then tap the check mark.",
+  "order.i26.why": "That can be measured. Which picture is better depends on what it is for.",
+  "order.i27": "Post 1 stands 5 meters from you. How far is post 2? Tap one. Then tap the check mark.",
+  "order.i27.why": "Half as tall in the picture means twice as far.",
+  "order.i28": "How far away is post 3? Tap one. Then tap the check mark.",
+  "order.i28.why": "A third of the height means three times the distance.",
+  "order.i29": "What can the clouds do for the space? Tap one. Then tap the check mark.",
+  "order.i29.why": "Covering gives an order. The hidden part lets places far apart stand close on one screen.",
+  "order.i30": "What is the best next step? Tap one. Then tap the check mark.",
+  "order.i30.why": "Covering, size, place, tone: often one of them is there after all, and sometimes none is."
+ }
+}

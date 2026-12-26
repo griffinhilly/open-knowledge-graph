@@ -115,7 +115,7 @@
   }
  },
  "lines": {
-  "red": "Think of the girl with the basket and the wolf. In which of the three versions does this belong?",
+  "red": "Think of the girl with the basket and the wolf. In which of the three versions does this belong? Tap one. Then tap the check mark.",
   "red.p": "Printed in France for elegant readers; the wolf wins, and a rhyme gives the warning.",
   "red.g": "Printed in Germany; a huntsman comes, and the girl learns a lesson about the path.",
   "red.o": "No rescuer comes; the girl saves herself by a trick.",
@@ -143,7 +143,7 @@
   "red.w22": "She wins the race home.",
   "red.w23": "The telling praises her wits.",
   "red.w24": "The hood is not important in this telling.",
-  "far": "First comes the evidence, then under it a claim. How do they fit?",
+  "far": "First comes the evidence, then under it a claim. How do they fit? Tap one. Then tap the check mark.",
   "far.y": "The claim says no more than the evidence shows.",
   "far.m": "It may be true, but this evidence does not show it.",
   "far.x": "Both cannot be true together.",

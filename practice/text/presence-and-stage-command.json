@@ -1,0 +1,124 @@
+{
+ "title": "Holding the room",
+ "intro": "You are learning to begin a talk, to find the way back after a mishap, and to hold a room in your own way.",
+ "errors": {
+  "disturb-as-g": {
+   "means": "It is short, so it can seem to settle things.",
+   "next": "Ask whether the talk goes on and all can follow."
+  },
+  "disturb-as-i": {
+   "means": "Going on looks calm and strong.",
+   "next": "Ask whether everybody could see and hear what was just said."
+  },
+  "disturb-as-k": {
+   "means": "The speaker does react to it, which can seem right.",
+   "next": "Ask what the listeners will talk about afterward."
+  },
+  "side-as-f": {
+   "means": "It is about nervousness, which others might have noticed as well.",
+   "next": "Ask who could say this sentence about themselves."
+  },
+  "side-as-g": {
+   "means": "The listeners stand in the sentence, so it can sound like a report from them.",
+   "next": "Ask whether a listener said it, or the speaker supposes it."
+  },
+  "side-as-l": {
+   "means": "Listeners can report something that the speaker felt too.",
+   "next": "Ask who said it."
+  }
+ },
+ "tasks": {
+  "settle-skip-or-fight": {
+   "title": "Settle it or not?",
+   "about": "This checks that you can spot a way back that lets the listeners follow again."
+  },
+  "felt-guessed-or-seen": {
+   "title": "Felt, guessed, or seen?",
+   "about": "This checks that you can tell a feeling from a guess and from a listener’s report."
+  },
+  "three-numbers": {
+   "title": "Three numbers",
+   "materials": "squared paper and a pencil",
+   "setup": "A real study: 93 students gave a talk. On average they rated their own nervousness 24. They guessed that the listeners would say 23, and the listeners said 17.\nAn invented case, with nervousness from 0 to 10:\n{n}",
+   "say": "Draw three bars: felt, guessed and reported.\nWhat do they show?\nCheck:\n{r}\nDoes it fit the study? May one person differ from the average?\nWrite a sentence to this speaker that is true and helps.\nWhat would be wrong with “Nobody can see that you are nervous”?\nLast, is it bad if somebody sees it?",
+   "watch": [
+    {
+     "see": "If you wrote “They see less than you think, on average.”",
+     "means": "That is just what was found.",
+     "next": "Add “Perhaps you are different, so ask one listener.”"
+    },
+    {
+     "see": "If you wrote that a good speaker is not nervous.",
+     "means": "Many good speakers are nervous every time.",
+     "next": "Cross it out and write what the listeners got from the talk."
+    },
+    {
+     "see": "If you wrote that a speaker should hide it better.",
+     "means": "Hiding takes strength that the talk needs.",
+     "next": "Write what the speaker could do with the first sentence instead."
+    },
+    {
+     "see": "If fear stops you every day or for weeks.",
+     "means": "That is more than stage fright, and it can be treated.",
+     "next": "If fear keeps you from school, friends or sleep, or does not go away, tell a grown-up you trust.\nAsk a doctor or a school counselor for help.\nIf you ever think of hurting yourself, call or text 988 in the US, day or night.\nIn danger now, call 911."
+    }
+   ],
+   "safety": "The speakers are invented. Nobody rates the nervousness of anybody present.",
+   "values": {
+    "Asha: felt 8, guessed 8, listeners 5": "Asha felt 8, guessed 8, and the listeners said 5.",
+    "the listeners noticed less than she felt, and less than she guessed": "The listeners noticed less than she felt, and less than she guessed.",
+    "Bruno: felt 6, guessed 7, listeners 6": "Bruno felt 6, guessed 7, and the listeners said 6.",
+    "here the listeners saw just what he felt; that happens too": "Here the listeners saw just what he felt. That happens too.",
+    "Chloe: felt 3, guessed 5, listeners 3": "Chloe felt 3, guessed 5, and the listeners said 3.",
+    "she was calm and thought that she looked nervous": "She was calm and thought that she looked nervous.",
+    "Ivo: felt 9, guessed 9, listeners 7": "Ivo felt 9, guessed 9, and the listeners said 7.",
+    "one could see some of it, still less than he thought; nobody has to hide it": "One could see some of it, still less than he thought. Nobody has to hide it."
+   }
+  },
+  "first-half-minute": {
+   "title": "The first half minute",
+   "materials": "paper and pencil; a watch",
+   "setup": "The speaker: {w}.\nThe subject is one that you know well.",
+   "say": "Plan the first half minute: where, what is in the hands, what comes first and which sentence.\nOne way:\n{p}\nWrite the way back for one mishap: stop, settle it, say where we were, go on.\nTry the half minute out, alone if you like. Stand, sit, sign or use a device.\nWhat tells the listeners that it has begun?\nChange one thing and compare.",
+   "watch": [
+    {
+     "see": "If your first sentence is about the subject.",
+     "means": "The listeners are in it at once.",
+     "next": "Keep it, and learn only this one by heart."
+    },
+    {
+     "see": "If you begin with “I am sorry, I am no good at this.”",
+     "means": "Then everybody looks for mistakes.",
+     "next": "Cross it out and begin with the second sentence."
+    },
+    {
+     "see": "If the way back is missing.",
+     "means": "With a plan for one mishap, most people feel safer.",
+     "next": "Write four words on your card: stop, settle, where, on."
+    },
+    {
+     "see": "If somebody in the group mocks or threatens you.",
+     "means": "You need not get the better of them in front of the class.",
+     "next": "Stop if you like and tell the teacher now. If that does not help, or it is the teacher, tell the next grown-up. In danger now, call 911."
+    }
+   ],
+   "safety": "Nobody has to stand, look into eyes or move in a certain way. Walk only where nothing lies in the way.",
+   "values": {
+    "she puts down her cards, waits for two breaths and says: “What does a lighthouse keeper do in fog?”": "She puts down her cards, waits for two breaths and says: “What does a lighthouse keeper do in fog?”",
+    "he shows the interpreter his first picture beforehand, waits until all look and signs the question": "He shows the interpreter his first picture beforehand. He waits until all look and signs the question.",
+    "she looks at the clock at the back; she has written her question large on the first sheet": "She looks at the clock at the back. She has written her question large on the first sheet.",
+    "he says: “I begin in ten seconds,” holds a shell up to the camera and asks what it is": "He says, “I begin in ten seconds.” He holds a shell up to the camera and asks what it is."
+   }
+  }
+ },
+ "lines": {
+  "disturb": "Something disturbs a talk. What does the speaker do? Tap one. Then tap the check mark.",
+  "disturb.g": "The listeners can follow again, and nobody is put on the spot.",
+  "disturb.i": "The talk runs, but part of it does not arrive.",
+  "disturb.k": "Now all think about the disturbance, or somebody is shamed.",
+  "side": "Think about the time after a talk. What kind of statement is this? Tap one. Then tap the check mark.",
+  "side.f": "Only the speaker can know it, from inside.",
+  "side.g": "It is a guess about other heads. In one study such guesses were too dark on average.",
+  "side.l": "It comes from somebody who sat there and said or wrote it."
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "title": "Stiff shell, soft layer",
+ "intro": "You are learning how the outer Earth is sorted by how it behaves: a stiff shell on top of a softer layer.",
+ "errors": {
+  "adds-instead": {
+   "means": "You may have added, although the crust is part of the plate.",
+   "next": "Take the crust away from the whole plate."
+  },
+  "thinks-the-plate-is-crust-only": {
+   "means": "You may think the plate and the crust are the same.",
+   "next": "Ask what else is cool enough to be stiff."
+  },
+  "forgets-the-crust": {
+   "means": "You may have given the whole plate.",
+   "next": "Subtract the crust, which is part of it."
+  },
+  "gives-the-crust": {
+   "means": "You may have given the crust when something else was asked.",
+   "next": "Ask what is wanted: the crust, the mantle rock or a share in percent."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied where you need to see how often a step fits.",
+   "next": "Divide one number by the other."
+  },
+  "subtracts-instead": {
+   "means": "You may have subtracted two unlike things.",
+   "next": "Ask how often one step fits into the whole."
+  },
+  "doubles-or-halves": {
+   "means": "Your answer is twice or half what it should be, so a step may have been done twice or left out.",
+   "next": "Put each step on its own line, and look for a 2 that the question does not give."
+  },
+  "slips-a-place": {
+   "means": "A zero may have slipped.",
+   "next": "Count the zeros and estimate first."
+  },
+  "forgets-the-root": {
+   "means": "You may have used the age itself.",
+   "next": "Find the number that times itself gives the age."
+  },
+  "leaves-out-the-ten": {
+   "means": "You may have stopped at the square root.",
+   "next": "Multiply it by 10, as the rule says."
+  },
+  "gives-the-age": {
+   "means": "You may have given the age, which is a time.",
+   "next": "Use the rule to get a thickness."
+  },
+  "gives-the-other-part": {
+   "means": "You may have given the mantle share.",
+   "next": "The crust is the smaller part of the plate."
+  },
+  "thinks-solid-rock-cannot-move": {
+   "means": "You may think solid rock cannot move at all.",
+   "next": "Think of ice in a glacier."
+  },
+  "mixes-up-the-two-layers": {
+   "means": "You may have taken the other layer.",
+   "next": "Remember that it is cool and stiff above, hot and soft below."
+  },
+  "makes-it-a-difference": {
+   "means": "You may have given to one layer what both have.",
+   "next": "Ask whether this is about material or about stiffness."
+  },
+  "overlooks-the-difference": {
+   "means": "You may have given to both what only one has.",
+   "next": "Ask how warm the rock is there."
+  }
+ },
+ "tasks": {
+  "how-thick-is-a-plate": {
+   "title": "How thick a plate?",
+   "about": "This checks that you can work out thickness, shares and creep with numbers."
+  },
+  "stiff-shell-or-soft-layer": {
+   "title": "Stiff or soft?",
+   "about": "This checks that you can tell the stiff shell from the soft layer below."
+  },
+  "solid-but-it-flows": {
+   "title": "Solid, but it flows",
+   "materials": "a bowl, 6 spoons of cornstarch, about 3 spoons of cold water, a spoon, a tray and a clean flat stone as large as a coin",
+   "setup": "Mix the starch and water until it is like thick honey. Then do this:\n{d}",
+   "say": "1. Say first what will happen.\n2. Try it three times, fast and slow.\n3. The usual result:\n{r}\n4. Which one is like this?\n{q}\n5. What is the same in the mantle? The same material acts stiff in a jolt and flows when it has time.\n6. What is different? The mix is wet and acts in seconds. Mantle rock is solid, about 1,300 degrees hot, and needs thousands of years.\n7. Explain why quake waves run through rock that flows.",
+   "watch": [
+    {
+     "see": "If you say that the mantle is wet or runny too:",
+     "means": "The model shares only one trait.",
+     "next": "Name three things that are not alike."
+    },
+    {
+     "see": "If fast and slow feel the same:",
+     "means": "There may be too much or too little water.",
+     "next": "Add half a spoon of starch or water and try again."
+    },
+    {
+     "see": "If you find ice in a glacier a better example:",
+     "means": "That is a very good one: it is solid, and it flows.",
+     "next": "Say what makes ice warm for its kind: it is close to melting."
+    }
+   ],
+   "safety": "Use cold water only and do not eat the mix. Wipe wet floors. When done, let it dry and put it in the trash, not down the drain. Keep it from small children’s mouths. No candle and no stove.",
+   "values": {
+    "press a spoon into the mix quickly, then very slowly": "Press a spoon into the mix quickly, then very slowly.",
+    "quickly it holds, slowly the spoon sinks in": "Quickly it holds, and slowly the spoon sinks in.",
+    "a quake wave, and which like a plate that creeps for ages": "Which is like a quake wave, and which like a layer that creeps for ages?",
+    "roll a lump between your palms, then hold still with an open hand": "Roll a lump between your palms, then hold still with an open hand.",
+    "it stays a ball while you roll, then it spreads": "It stays a ball while you roll, then it spreads.",
+    "stiff rock, and which like soft mantle": "Which is like stiff rock, and which like soft mantle?",
+    "lay a coin-sized flat stone on it and wait a minute": "Lay a flat stone the size of a coin on it and wait a minute.",
+    "it sinks in slowly": "The stone sinks in slowly.",
+    "land under a sheet of ice, and what would happen when you lift the stone": "This is like land under a sheet of ice. What would happen when you lift the stone?",
+    "pull a lump apart with a jerk, then another one slowly": "Pull a lump apart with a jerk, then another one slowly.",
+    "with a jerk it breaks, slowly it draws threads": "With a jerk it breaks, and slowly it draws threads.",
+    "an earthquake in the stiff shell, and which like creep below": "Which is like an earthquake in the stiff shell, and which like creep below?",
+    "drag a spoon through it fast, then slowly": "Drag a spoon through it fast, then slowly.",
+    "fast it tears and resists, slowly it closes behind the spoon": "Fast, it tears and holds back. Slowly, it closes behind the spoon.",
+    "a jolt, and which like flow round a sinking slab": "Which is like a jolt, and which like flow around a sinking slab?"
+   }
+  },
+  "mend-the-cross-section": {
+   "title": "Mend the slice",
+   "materials": "paper and a pencil",
+   "setup": "In a drawing or a text it says:\n“{x}”",
+   "say": "1. Draw it as it is told.\n2. Say what is wrong.\n3. Compare:\n{e}\n4. Draw it anew with two sets of labels. On the left, label by material (crust, mantle). On the right, label by behavior (stiff, soft).\n5. Explain to somebody why one Earth needs two sets of labels.",
+   "watch": [
+    {
+     "see": "If you write lithosphere where the crust ends:",
+     "means": "The shell goes on into the mantle.",
+     "next": "Ask where it is about 1,300 °C."
+    },
+    {
+     "see": "If your two sets of borders are at different depths:",
+     "means": "That is just how it is.",
+     "next": "Say which border the plates slide on."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "Lithosphere is another word for crust.": "Lithosphere is another word for crust.",
+    "The asthenosphere is a sea of magma.": "The asthenosphere is a sea of magma.",
+    "Plates slide along the border between crust and mantle.": "Plates slide along the border between crust and mantle.",
+    "The shell is equally thick all round, like an eggshell.": "The shell is equally thick all around, like an eggshell.",
+    "Above and below the border there are two different kinds of rock.": "Above and below the border there are two different kinds of rock.",
+    "the crust is only its top part; most of the shell is stiff mantle rock": "The crust is only its top part. Most of the shell is stiff mantle rock.",
+    "it is solid rock that creeps; S waves pass, and they cannot pass a liquid": "It is solid rock that creeps. S waves pass through it, and they cannot pass a liquid.",
+    "that border lies inside the plate; the soft layer begins far below it": "That border lies inside the plate. The soft layer begins far below it.",
+    "a few km at a ridge, about 100 under old sea floor, 200 or more under old land": "It is a few km at a ridge, about 100 under old sea floor and up to 200 or more under old land.",
+    "the same kind of mantle rock, cooler and stiff above, hotter and soft below": "It is the same kind of mantle rock, cooler and stiff above, hotter and soft below."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How much of the plate is mantle rock? Tap one. Then tap the check mark.",
+  "num.i1.why": "The sum is 100 − 7 = 93 km, since the plate reaches into the mantle.",
+  "num.i2": "How much of the plate is mantle rock? Tap one. Then tap the check mark.",
+  "num.i2.why": "The sum is 150 − 40 = 110 km, since the plate reaches into the mantle.",
+  "num.i3": "How much of the plate is mantle rock? Tap one. Then tap the check mark.",
+  "num.i3.why": "The sum is 200 − 45 = 155 km, since the plate reaches into the mantle.",
+  "num.i4": "How much of the plate is mantle rock? Tap one. Then tap the check mark.",
+  "num.i4.why": "The sum is 120 − 70 = 50 km, since the plate reaches into the mantle.",
+  "num.i5": "At which depth does the stiff plate end? Tap one. Then tap the check mark.",
+  "num.i5.why": "In this model it is 1,300 / 13 = 100 km. Hotter ground means a thinner plate.",
+  "num.i6": "At which depth does the stiff plate end? Tap one. Then tap the check mark.",
+  "num.i6.why": "In this model it is 1,300 / 20 = 65 km. Hotter ground means a thinner plate.",
+  "num.i7": "At which depth does the stiff plate end? Tap one. Then tap the check mark.",
+  "num.i7.why": "In this model it is 1,300 / 26 = 50 km. Hotter ground means a thinner plate.",
+  "num.i8": "At which depth does the stiff plate end? Tap one. Then tap the check mark.",
+  "num.i8.why": "In this model it is 1,300 / 10 = 130 km. Hotter ground means a thinner plate.",
+  "num.i9": "How thick is the plate? Tap one. Then tap the check mark.",
+  "num.i9.why": "The root of 4 is 2, and 2 × 10 = 20 km. It thickens as it cools with age.",
+  "num.i10": "How thick is the plate? Tap one. Then tap the check mark.",
+  "num.i10.why": "The root of 25 is 5, and 5 × 10 = 50 km. It thickens as it cools with age.",
+  "num.i11": "How thick is the plate? Tap one. Then tap the check mark.",
+  "num.i11.why": "The root of 49 is 7, and 7 × 10 = 70 km. It thickens as it cools with age.",
+  "num.i12": "How thick is the plate? Tap one. Then tap the check mark.",
+  "num.i12.why": "The root of 81 is 9, and 9 × 10 = 90 km. It thickens as it cools with age.",
+  "num.i13": "How thick is the plate? Tap one. Then tap the check mark.",
+  "num.i13.why": "The root of 100 is 10, and 10 × 10 = 100 km. It thickens as it cools with age.",
+  "num.i14": "How long do they need? Tap one. Then tap the check mark.",
+  "num.i14.why": "The sum is 90 / 4.5 = 20 seconds. They do get through, so the layer is no liquid.",
+  "num.i15": "How long do they need? Tap one. Then tap the check mark.",
+  "num.i15.why": "The sum is 84 / 4.2 = 20 seconds. They do get through, so the layer is no liquid.",
+  "num.i16": "How long do they need? Tap one. Then tap the check mark.",
+  "num.i16.why": "The sum is 135 / 4.5 = 30 seconds. They do get through, so the layer is no liquid.",
+  "num.i17": "How long do they need? Tap one. Then tap the check mark.",
+  "num.i17.why": "The sum is 126 / 4.2 = 30 seconds. They do get through, so the layer is no liquid.",
+  "num.i18": "How thick must you draw the plate under old sea floor, 100 km? Tap one. Then tap the check mark.",
+  "num.i18.why": "The sum is 100 / 10 = 10 mm, which is a thin rind.",
+  "num.i19": "How thick must you draw the crust under a plain, 35 km? Tap one. Then tap the check mark.",
+  "num.i19.why": "The sum is 35 / 10 = 3.5 mm, which is a thin rind.",
+  "num.i20": "How thick must you draw the plate under old land, 200 km? Tap one. Then tap the check mark.",
+  "num.i20.why": "The sum is 200 / 10 = 20 mm, which is a thin rind.",
+  "num.i21": "How thick must you draw the crust under the sea, 7 km? Tap one. Then tap the check mark.",
+  "num.i21.why": "The sum is 7 / 10 = 0.7 mm, which is a thin rind.",
+  "num.i22": "What share of the plate is crust? Tap one. Then tap the check mark.",
+  "num.i22.why": "The share is 35 / 140 = 0.25.",
+  "num.i23": "What share of the plate is crust? Tap one. Then tap the check mark.",
+  "num.i23.why": "The share is 10 / 100 = 0.1.",
+  "num.i24": "What share of the plate is crust? Tap one. Then tap the check mark.",
+  "num.i24.why": "The share is 40 / 200 = 0.2.",
+  "num.i25": "What share of the plate is crust? Tap one. Then tap the check mark.",
+  "num.i25.why": "The share is 30 / 120 = 0.25.",
+  "num.i26": "How far does it creep in 1,000 years? Tap one. Then tap the check mark.",
+  "num.i26.why": "The sum is 5 × 1,000 = 5,000 cm, or 50 m. It is solid, and yet it moves.",
+  "num.i27": "How far does it creep in 2,000 years? Tap one. Then tap the check mark.",
+  "num.i27.why": "The sum is 3 × 2,000 = 6,000 cm, or 60 m. It is solid, and yet it moves.",
+  "num.i28": "How far does it creep in 500 years? Tap one. Then tap the check mark.",
+  "num.i28.why": "The sum is 8 × 500 = 4,000 cm, or 40 m. It is solid, and yet it moves.",
+  "num.i29": "How far does it creep in 10,000 years? Tap one. Then tap the check mark.",
+  "num.i29.why": "The sum is 2 × 10,000 = 20,000 cm, or 200 m. It is solid, and yet it moves.",
+  "which": "What does this sentence fit? Tap one. Then tap the check mark.",
+  "which.r1": "The plates are the pieces of the stiff shell.",
+  "which.r2": "The stiff shell is crust and top mantle together.",
+  "which.r3": "Only stiff rock snaps.",
+  "which.r4": "The Moho is not the lower edge of the shell.",
+  "which.r5": "The shell cools from the top down as it ages.",
+  "which.r6": "It bends like a stiff board, not like dough.",
+  "which.r7": "Old land is cold far down.",
+  "which.r8": "Hot rock lies close below a ridge.",
+  "which.r9": "You stand on the outer shell.",
+  "which.r10": "A slab is cold, dense and still stiff for a long way.",
+  "which.r11": "Only a stiff thing passes a push on so far.",
+  "which.r12": "Hot rock flows slowly under a load.",
+  "which.r13": "It begins where rock comes close to its melting point.",
+  "which.r14": "Softer rock springs back more weakly.",
+  "which.r15": "It is the weak layer, though it is solid.",
+  "which.r16": "The rock is hot enough to creep, not to melt.",
+  "which.r17": "Rock flows back below, so the land can rise again.",
+  "which.r18": "The deepest drill hole is only 12 km down.",
+  "which.r19": "It is the same rock, which would be stiff if colder.",
+  "which.r20": "The shell is thinnest at a ridge.",
+  "which.r21": "Only tiny films between the grains may be melted.",
+  "which.r22": "The soft layer begins below the plate.",
+  "which.r23": "S waves get through, so it is solid as a whole.",
+  "which.r24": "The top mantle is in the shell and the rest lies below.",
+  "which.r25": "The core begins far down, at 2,890 km.",
+  "which.r26": "Quake waves can run because the rock springs back in a jolt.",
+  "which.r27": "Neither layer is a sea of melt.",
+  "which.r28": "It gets hotter downward nearly everywhere in the Earth.",
+  "which.r29": "Nobody can go to its lower edge and look.",
+  "which.r30": "The way to the center is 6,371 km, and each layer is far less.",
+  "which.r31": "Heat still flows outward from the whole ball.",
+  "which.r32": "The plates move, and the soft rock below them creeps.",
+  "which.r33": "Mantle rock has about 3.3 grams in a cubic centimeter.",
+  "which.l": "It is cool and stiff.",
+  "which.a": "It is hot and able to creep.",
+  "which.b": "Stiffness makes no difference here."
+ }
+}

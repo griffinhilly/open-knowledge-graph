@@ -1,0 +1,888 @@
+{
+ "topic": "in-the-round-theatre-staging",
+ "learner": "self",
+ "understand": {
+  "idea": "the audience sits on all sides; there is no front and no back of the stage",
+  "back": "an actor always has the back to somebody; so one keeps turning and moving, and shares out who sees the face",
+  "rule": "a rule of thumb from a drama teacher: no longer than about twenty seconds in one spot",
+  "set": "tall things take the view from somebody; low furniture, floor, light and sound can show the place",
+  "clock": "since there is no front, directions are given like a clock or a compass",
+  "see-each-other": "the audience sees the audience on the other side",
+  "example": "Royal Exchange, Manchester: a seven-sided theater of 1976 inside an old trading hall"
+ },
+ "can": {
+  "clock": {
+   "claim": "transfer",
+   "does": "works out who sees what in a theater with seats all around"
+  },
+  "see": {
+   "claim": "transfer",
+   "does": "judges an idea for a stage with seats all around"
+  },
+  "coins": {
+   "claim": "produce",
+   "does": "plans moves so that no side sees backs for long"
+  },
+  "stage": {
+   "claim": "explain",
+   "does": "weighs up two stages for one story"
+  }
+ },
+ "errors": {
+  "front-for-back": {
+   "looks": "named the seat that the actor faces",
+   "suggests": "takes the side that is looked at for the back",
+   "next": "put a coin with a nose on a drawn clock and look where the back points"
+  },
+  "quarter-for-half": {
+   "looks": "went a quarter further in place of a half",
+   "suggests": "mixes the side with the back",
+   "next": "count six seats, not three"
+  },
+  "half-for-quarter": {
+   "looks": "went half a clock further in place of a quarter",
+   "suggests": "mixes the back with the side",
+   "next": "count three seats, not six"
+  },
+  "right-for-left": {
+   "looks": "went the wrong way around",
+   "suggests": "turns the actor’s right and left about",
+   "next": "lay a pencil on the clock, put yourself behind it and look the same way"
+  },
+  "see-as-a": {
+   "looks": "chose “all sides can follow it” where it does not fit",
+   "suggests": "the idea looks simple, as if something must be missing",
+   "next": "go around the stage in your mind: who does not get it?"
+  },
+  "see-as-l": {
+   "looks": "chose “one side loses the view for good” where it does not fit",
+   "suggests": "the idea is lovely, as long as one sits in the right place",
+   "next": "go around the stage in your mind and stop at each side"
+  },
+  "see-as-t": {
+   "looks": "chose “works if the actors keep turning” where it does not fit",
+   "suggests": "at one moment somebody does miss something",
+   "next": "ask: does it stay so, or can the next step change it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-clock-stage",
+   "can": "clock",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "seats",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Mia stands in the middle and faces seat 1.",
+      "a": "seat 7",
+      "no": {
+       "seat 1": "front-for-back",
+       "seat 4": "quarter-for-half"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Otto stands in the middle and faces seat 2.",
+      "a": "seat 8",
+      "no": {
+       "seat 2": "front-for-back",
+       "seat 5": "quarter-for-half"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Pia stands in the middle and faces seat 3.",
+      "a": "seat 9",
+      "no": {
+       "seat 3": "front-for-back",
+       "seat 6": "quarter-for-half"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Raj stands in the middle and faces seat 4.",
+      "a": "seat 10",
+      "no": {
+       "seat 4": "front-for-back",
+       "seat 7": "quarter-for-half"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Uma stands in the middle and faces seat 5.",
+      "a": "seat 11",
+      "no": {
+       "seat 5": "front-for-back",
+       "seat 8": "quarter-for-half"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Vito stands in the middle and faces seat 6.",
+      "a": "seat 12",
+      "no": {
+       "seat 6": "front-for-back",
+       "seat 9": "quarter-for-half"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Wes stands in the middle and faces seat 7.",
+      "a": "seat 1",
+      "no": {
+       "seat 7": "front-for-back",
+       "seat 10": "quarter-for-half"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Yara stands in the middle and faces seat 8.",
+      "a": "seat 2",
+      "no": {
+       "seat 8": "front-for-back",
+       "seat 11": "quarter-for-half"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Zoe stands in the middle and faces seat 9.",
+      "a": "seat 3",
+      "no": {
+       "seat 9": "front-for-back",
+       "seat 12": "quarter-for-half"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Abel stands in the middle and faces seat 10.",
+      "a": "seat 4",
+      "no": {
+       "seat 10": "front-for-back",
+       "seat 1": "quarter-for-half"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Cleo stands in the middle and faces seat 11.",
+      "a": "seat 5",
+      "no": {
+       "seat 11": "front-for-back",
+       "seat 2": "quarter-for-half"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Dov stands in the middle and faces seat 12.",
+      "a": "seat 6",
+      "no": {
+       "seat 12": "front-for-back",
+       "seat 3": "quarter-for-half"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In the middle, Vito looks at seat 1 and holds the right arm out to the side.",
+      "a": "seat 4",
+      "no": {
+       "seat 10": "right-for-left",
+       "seat 7": "half-for-quarter"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "In the middle, Wes looks at seat 2 and holds the right arm out to the side.",
+      "a": "seat 5",
+      "no": {
+       "seat 11": "right-for-left",
+       "seat 8": "half-for-quarter"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In the middle, Yara looks at seat 3 and holds the right arm out to the side.",
+      "a": "seat 6",
+      "no": {
+       "seat 12": "right-for-left",
+       "seat 9": "half-for-quarter"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "In the middle, Zoe looks at seat 4 and holds the right arm out to the side.",
+      "a": "seat 7",
+      "no": {
+       "seat 1": "right-for-left",
+       "seat 10": "half-for-quarter"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "In the middle, Abel looks at seat 5 and holds the right arm out to the side.",
+      "a": "seat 8",
+      "no": {
+       "seat 2": "right-for-left",
+       "seat 11": "half-for-quarter"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In the middle, Cleo looks at seat 6 and holds the right arm out to the side.",
+      "a": "seat 9",
+      "no": {
+       "seat 3": "right-for-left",
+       "seat 12": "half-for-quarter"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "In the middle, Dov looks at seat 7 and holds the right arm out to the side.",
+      "a": "seat 10",
+      "no": {
+       "seat 4": "right-for-left",
+       "seat 1": "half-for-quarter"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In the middle, Mia looks at seat 8 and holds the right arm out to the side.",
+      "a": "seat 11",
+      "no": {
+       "seat 5": "right-for-left",
+       "seat 2": "half-for-quarter"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "In the middle, Otto looks at seat 9 and holds the right arm out to the side.",
+      "a": "seat 12",
+      "no": {
+       "seat 6": "right-for-left",
+       "seat 3": "half-for-quarter"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "In the middle, Pia looks at seat 10 and holds the right arm out to the side.",
+      "a": "seat 1",
+      "no": {
+       "seat 7": "right-for-left",
+       "seat 4": "half-for-quarter"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "In the middle, Raj looks at seat 11 and holds the right arm out to the side.",
+      "a": "seat 2",
+      "no": {
+       "seat 8": "right-for-left",
+       "seat 5": "half-for-quarter"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "In the middle, Uma looks at seat 12 and holds the right arm out to the side.",
+      "a": "seat 3",
+      "no": {
+       "seat 9": "right-for-left",
+       "seat 6": "half-for-quarter"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Zoe faces seat 1 and makes a quarter turn to the left.",
+      "a": "seat 10",
+      "no": {
+       "seat 4": "right-for-left",
+       "seat 7": "half-for-quarter"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Abel faces seat 2 and makes a quarter turn to the left.",
+      "a": "seat 11",
+      "no": {
+       "seat 5": "right-for-left",
+       "seat 8": "half-for-quarter"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Cleo faces seat 3 and makes a quarter turn to the left.",
+      "a": "seat 12",
+      "no": {
+       "seat 6": "right-for-left",
+       "seat 9": "half-for-quarter"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Dov faces seat 4 and makes a quarter turn to the left.",
+      "a": "seat 1",
+      "no": {
+       "seat 7": "right-for-left",
+       "seat 10": "half-for-quarter"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Mia faces seat 5 and makes a quarter turn to the left.",
+      "a": "seat 2",
+      "no": {
+       "seat 8": "right-for-left",
+       "seat 11": "half-for-quarter"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Otto faces seat 6 and makes a quarter turn to the left.",
+      "a": "seat 3",
+      "no": {
+       "seat 9": "right-for-left",
+       "seat 12": "half-for-quarter"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Pia faces seat 7 and makes a quarter turn to the left.",
+      "a": "seat 4",
+      "no": {
+       "seat 10": "right-for-left",
+       "seat 1": "half-for-quarter"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Raj faces seat 8 and makes a quarter turn to the left.",
+      "a": "seat 5",
+      "no": {
+       "seat 11": "right-for-left",
+       "seat 2": "half-for-quarter"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Uma faces seat 9 and makes a quarter turn to the left.",
+      "a": "seat 6",
+      "no": {
+       "seat 12": "right-for-left",
+       "seat 3": "half-for-quarter"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Vito faces seat 10 and makes a quarter turn to the left.",
+      "a": "seat 7",
+      "no": {
+       "seat 1": "right-for-left",
+       "seat 4": "half-for-quarter"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Wes faces seat 11 and makes a quarter turn to the left.",
+      "a": "seat 8",
+      "no": {
+       "seat 2": "right-for-left",
+       "seat 5": "half-for-quarter"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Yara faces seat 12 and makes a quarter turn to the left.",
+      "a": "seat 9",
+      "no": {
+       "seat 3": "right-for-left",
+       "seat 6": "half-for-quarter"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-can-see",
+   "can": "see",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "see",
+    "groups": {
+     "a": "all sides can follow it",
+     "l": "one side loses the view for good",
+     "t": "works if the actors keep turning"
+    },
+    "items": [
+     {
+      "t": "A bell in the ceiling rings for midnight.",
+      "g": "a",
+      "e": {
+       "l": "see-as-l",
+       "t": "see-as-t"
+      }
+     },
+     {
+      "t": "A blue carpet stands for the lake.",
+      "g": "a",
+      "e": {
+       "l": "see-as-l",
+       "t": "see-as-t"
+      }
+     },
+     {
+      "t": "The light slowly changes from yellow to red over the whole floor.",
+      "g": "a",
+      "e": {
+       "l": "see-as-l",
+       "t": "see-as-t"
+      }
+     },
+     {
+      "t": "A lamp hangs above the table, higher than all heads.",
+      "g": "a",
+      "e": {
+       "l": "see-as-l",
+       "t": "see-as-t"
+      }
+     },
+     {
+      "t": "Four chairs of glass, no higher than a knee, make the waiting room.",
+      "g": "a",
+      "e": {
+       "l": "see-as-l",
+       "t": "see-as-t"
+      }
+     },
+     {
+      "t": "White sand on the floor shows the footprints.",
+      "g": "a",
+      "e": {
+       "l": "see-as-l",
+       "t": "see-as-t"
+      }
+     },
+     {
+      "t": "The sound of the sea comes from all four corners.",
+      "g": "a",
+      "e": {
+       "l": "see-as-l",
+       "t": "see-as-t"
+      }
+     },
+     {
+      "t": "Two low stools are the boat.",
+      "g": "a",
+      "e": {
+       "l": "see-as-l",
+       "t": "see-as-t"
+      }
+     },
+     {
+      "t": "A rug is rolled out, and the room is there.",
+      "g": "a",
+      "e": {
+       "l": "see-as-l",
+       "t": "see-as-t"
+      }
+     },
+     {
+      "t": "Paper snow falls on the whole stage.",
+      "g": "a",
+      "e": {
+       "l": "see-as-l",
+       "t": "see-as-t"
+      }
+     },
+     {
+      "t": "A flat map is painted on the floor.",
+      "g": "a",
+      "e": {
+       "l": "see-as-l",
+       "t": "see-as-t"
+      }
+     },
+     {
+      "t": "A wardrobe two meters high stands at the edge.",
+      "g": "l",
+      "e": {
+       "a": "see-as-a",
+       "t": "see-as-t"
+      }
+     },
+     {
+      "t": "The letter is shown on a big screen at the north side.",
+      "g": "l",
+      "e": {
+       "a": "see-as-a",
+       "t": "see-as-t"
+      }
+     },
+     {
+      "t": "A painted forest on a wall closes off one side.",
+      "g": "l",
+      "e": {
+       "a": "see-as-a",
+       "t": "see-as-t"
+      }
+     },
+     {
+      "t": "The throne has a back like a house wall.",
+      "g": "l",
+      "e": {
+       "a": "see-as-a",
+       "t": "see-as-t"
+      }
+     },
+     {
+      "t": "A brick chimney rises beside the bench.",
+      "g": "l",
+      "e": {
+       "a": "see-as-a",
+       "t": "see-as-t"
+      }
+     },
+     {
+      "t": "The hero reads the secret from a board that faces south.",
+      "g": "l",
+      "e": {
+       "a": "see-as-a",
+       "t": "see-as-t"
+      }
+     },
+     {
+      "t": "A real front door in its frame, with thick walls, stands in the east.",
+      "g": "l",
+      "e": {
+       "a": "see-as-a",
+       "t": "see-as-t"
+      }
+     },
+     {
+      "t": "Two pianos with raised lids stand before row one.",
+      "g": "l",
+      "e": {
+       "a": "see-as-a",
+       "t": "see-as-t"
+      }
+     },
+     {
+      "t": "A tower of crates fills the corner by the west seats.",
+      "g": "l",
+      "e": {
+       "a": "see-as-a",
+       "t": "see-as-t"
+      }
+     },
+     {
+      "t": "A curtain is drawn along one side for the whole act.",
+      "g": "l",
+      "e": {
+       "a": "see-as-a",
+       "t": "see-as-t"
+      }
+     },
+     {
+      "t": "The shadow play needs a white cloth at the edge.",
+      "g": "l",
+      "e": {
+       "a": "see-as-a",
+       "t": "see-as-t"
+      }
+     },
+     {
+      "t": "Two people quarrel face to face over a low table.",
+      "g": "t",
+      "e": {
+       "a": "see-as-a",
+       "l": "see-as-l"
+      }
+     },
+     {
+      "t": "A queen gives a speech in the middle.",
+      "g": "t",
+      "e": {
+       "a": "see-as-a",
+       "l": "see-as-l"
+      }
+     },
+     {
+      "t": "A boy reads a letter, and one should see his face.",
+      "g": "t",
+      "e": {
+       "a": "see-as-a",
+       "l": "see-as-l"
+      }
+     },
+     {
+      "t": "A detective questions a man on a stool.",
+      "g": "t",
+      "e": {
+       "a": "see-as-a",
+       "l": "see-as-l"
+      }
+     },
+     {
+      "t": "A girl sings one long song alone.",
+      "g": "t",
+      "e": {
+       "a": "see-as-a",
+       "l": "see-as-l"
+      }
+     },
+     {
+      "t": "Two old friends meet and hug.",
+      "g": "t",
+      "e": {
+       "a": "see-as-a",
+       "l": "see-as-l"
+      }
+     },
+     {
+      "t": "A teacher shows a ring to the class.",
+      "g": "t",
+      "e": {
+       "a": "see-as-a",
+       "l": "see-as-l"
+      }
+     },
+     {
+      "t": "A cook tastes the soup and pulls a face.",
+      "g": "t",
+      "e": {
+       "a": "see-as-a",
+       "l": "see-as-l"
+      }
+     },
+     {
+      "t": "A messenger brings bad news to the king.",
+      "g": "t",
+      "e": {
+       "a": "see-as-a",
+       "l": "see-as-l"
+      }
+     },
+     {
+      "t": "Three sisters whisper with their heads together.",
+      "g": "t",
+      "e": {
+       "a": "see-as-a",
+       "l": "see-as-l"
+      }
+     },
+     {
+      "t": "A clown tells a joke whose end is in his smile.",
+      "g": "t",
+      "e": {
+       "a": "see-as-a",
+       "l": "see-as-l"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "coins-on-the-clock",
+   "can": "coins",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "“Did you take the key?” “No.” “Then who did?” “Look in your pocket.”",
+      "p": "A begins at 12 and B at 6, face to face; at line 2 B walks to 3; at line 3 A turns to 9; at line 4 both stand at 6 and 12"
+     },
+     {
+      "s": "“The bus has gone.” “All of it?” “Buses go as a whole.” “Then we walk.”",
+      "p": "both begin at 6; at line 2 A runs to 12; at line 3 B sits down in the middle; at line 4 they go out at 3"
+     },
+     {
+      "s": "“What is in the box?” “Air.” “It is heavy.” “It is a lot of air.”",
+      "p": "the box is in the middle; B walks around it, one quarter for each line; A turns along"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, two coins with a nose drawn on tape",
+   "setup": "draw a clock with seats at 1 to 12 | the coins are two actors, A and B; the nose shows where they look | lines: {s}",
+   "ask": "set the coins for line one: which seats see A’s face, which see the back? | move for each line and draw arrows with numbers | for the seats 12, 3, 6 and 9 count the lines during which they see no face at all | one way: {p} | change the moves until no seat goes without a face for more than two lines | does each move have a reason in the scene?",
+   "watch": [
+    {
+     "see": "one seat saw no face for three lines or more",
+     "means": "that is easily overlooked when one draws from one side",
+     "next": "turn the paper and look from that seat"
+    },
+    {
+     "see": "the coins circle all the time",
+     "means": "then moving becomes a merry-go-round",
+     "next": "give each move a reason: fetching, dodging, looking"
+    },
+    {
+     "see": "both stand in the middle, nose to nose",
+     "means": "half of the seats see only backs",
+     "next": "set them apart, or at a slant"
+    },
+    {
+     "see": "you placed them at the entrances, backs to an aisle",
+     "means": "a good trick: behind them sits nobody",
+     "next": "note that aisles are places from which few are shut out"
+    }
+   ],
+   "safety": "on paper; whoever tries it out in a room clears the floor, walks, and climbs on nothing"
+  },
+  {
+   "id": "which-stage-for-which-story",
+   "can": "stage",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a village holds a court over a stolen goat",
+      "r": "round: the audience sits like the village and sees each other judging",
+      "f": "framed: the judge can sit raised at the back, and one sees all the faces at once"
+     },
+     {
+      "t": "a ship sinks, with waves, masts and storm",
+      "r": "round: the sound comes from all sides, and the floor becomes the sea",
+      "f": "framed: large pictures, sails and waves are possible, since only one side has to be served"
+     },
+     {
+      "t": "two sisters talk in a kitchen at night",
+      "r": "round: one sits as near as at the table",
+      "f": "framed: one looks in through a wall that is not there, as if nobody knew"
+     },
+     {
+      "t": "a magician deceives a whole town",
+      "r": "round: hard, someone always looks behind the trick; that can be the joke",
+      "f": "framed: easy to hide things behind the frame"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "story: {t}",
+   "ask": "write two reasons for a stage with seats all around | write two reasons for a framed stage with seats on one side | compare: round: {r}; framed: {f} | what would be lost each time? | decide, and write what you would have to change in the story or the set | which sentence from the other side do you find strongest?",
+   "watch": [
+    {
+     "see": "both sides have a reason that has to do with the story",
+     "means": "then you do not choose by taste alone",
+     "next": "write the strongest one into your decision"
+    },
+    {
+     "see": "you wrote: “Round is more modern”",
+     "means": "stages all around are very old as well",
+     "next": "ask what the story gains from it"
+    },
+    {
+     "see": "you wrote that no set at all is possible in the round",
+     "means": "low things, floor, light and hanging things are",
+     "next": "name three things for your story that hide nobody"
+    }
+   ],
+   "safety": "on paper; no building, no climbing, no real lamps"
+  }
+ ],
+ "left_out": {
+  "the wall that is not there": "fourth-wall has it",
+  "small stage, few means": "stagecraft-mise-en-scene has it"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Theatre_in_the_round",
+  "https://www.theatrefolk.com/blog/theatre-in-the-round-staging",
+  "https://en.wikipedia.org/wiki/Royal_Exchange,_Manchester",
+  "https://theatrecrafts.com/pages/home/topics/stage-management/blocking-notation/"
+ ],
+ "lines": {
+  "seats.i1": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | who looks straight at the back?",
+  "seats.i1.why": "the back points away from seat 1, half a clock on: six seats further",
+  "seats.i2": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | who looks straight at the back?",
+  "seats.i2.why": "the back points away from seat 2, half a clock on: six seats further",
+  "seats.i3": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | who looks straight at the back?",
+  "seats.i3.why": "the back points away from seat 3, half a clock on: six seats further",
+  "seats.i4": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | who looks straight at the back?",
+  "seats.i4.why": "the back points away from seat 4, half a clock on: six seats further",
+  "seats.i5": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | who looks straight at the back?",
+  "seats.i5.why": "the back points away from seat 5, half a clock on: six seats further",
+  "seats.i6": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | who looks straight at the back?",
+  "seats.i6.why": "the back points away from seat 6, half a clock on: six seats further",
+  "seats.i7": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | who looks straight at the back?",
+  "seats.i7.why": "the back points away from seat 7, half a clock on: six seats further",
+  "seats.i8": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | who looks straight at the back?",
+  "seats.i8.why": "the back points away from seat 8, half a clock on: six seats further",
+  "seats.i9": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | who looks straight at the back?",
+  "seats.i9.why": "the back points away from seat 9, half a clock on: six seats further",
+  "seats.i10": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | who looks straight at the back?",
+  "seats.i10.why": "the back points away from seat 10, half a clock on: six seats further",
+  "seats.i11": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | who looks straight at the back?",
+  "seats.i11.why": "the back points away from seat 11, half a clock on: six seats further",
+  "seats.i12": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | who looks straight at the back?",
+  "seats.i12.why": "the back points away from seat 12, half a clock on: six seats further",
+  "seats.i13": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | which seat does the arm point to?",
+  "seats.i13.why": "seen from above, the right hand points a quarter of the clock further on: three seats",
+  "seats.i14": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | which seat does the arm point to?",
+  "seats.i14.why": "seen from above, the right hand points a quarter of the clock further on: three seats",
+  "seats.i15": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | which seat does the arm point to?",
+  "seats.i15.why": "seen from above, the right hand points a quarter of the clock further on: three seats",
+  "seats.i16": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | which seat does the arm point to?",
+  "seats.i16.why": "seen from above, the right hand points a quarter of the clock further on: three seats",
+  "seats.i17": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | which seat does the arm point to?",
+  "seats.i17.why": "seen from above, the right hand points a quarter of the clock further on: three seats",
+  "seats.i18": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | which seat does the arm point to?",
+  "seats.i18.why": "seen from above, the right hand points a quarter of the clock further on: three seats",
+  "seats.i19": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | which seat does the arm point to?",
+  "seats.i19.why": "seen from above, the right hand points a quarter of the clock further on: three seats",
+  "seats.i20": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | which seat does the arm point to?",
+  "seats.i20.why": "seen from above, the right hand points a quarter of the clock further on: three seats",
+  "seats.i21": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | which seat does the arm point to?",
+  "seats.i21.why": "seen from above, the right hand points a quarter of the clock further on: three seats",
+  "seats.i22": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | which seat does the arm point to?",
+  "seats.i22.why": "seen from above, the right hand points a quarter of the clock further on: three seats",
+  "seats.i23": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | which seat does the arm point to?",
+  "seats.i23.why": "seen from above, the right hand points a quarter of the clock further on: three seats",
+  "seats.i24": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | which seat does the arm point to?",
+  "seats.i24.why": "seen from above, the right hand points a quarter of the clock further on: three seats",
+  "seats.i25": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | which seat is in front now?",
+  "seats.i25.why": "a quarter turn to the left goes back three seats on the clock",
+  "seats.i26": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | which seat is in front now?",
+  "seats.i26.why": "a quarter turn to the left goes back three seats on the clock",
+  "seats.i27": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | which seat is in front now?",
+  "seats.i27.why": "a quarter turn to the left goes back three seats on the clock",
+  "seats.i28": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | which seat is in front now?",
+  "seats.i28.why": "a quarter turn to the left goes back three seats on the clock",
+  "seats.i29": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | which seat is in front now?",
+  "seats.i29.why": "a quarter turn to the left goes back three seats on the clock",
+  "seats.i30": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | which seat is in front now?",
+  "seats.i30.why": "a quarter turn to the left goes back three seats on the clock",
+  "seats.i31": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | which seat is in front now?",
+  "seats.i31.why": "a quarter turn to the left goes back three seats on the clock",
+  "seats.i32": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | which seat is in front now?",
+  "seats.i32.why": "a quarter turn to the left goes back three seats on the clock",
+  "seats.i33": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | which seat is in front now?",
+  "seats.i33.why": "a quarter turn to the left goes back three seats on the clock",
+  "seats.i34": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | which seat is in front now?",
+  "seats.i34.why": "a quarter turn to the left goes back three seats on the clock",
+  "seats.i35": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | which seat is in front now?",
+  "seats.i35.why": "a quarter turn to the left goes back three seats on the clock",
+  "seats.i36": "twelve seats around the stage like the numbers of a clock, seen from above; seat 12 is at the top | which seat is in front now?",
+  "seats.i36.why": "a quarter turn to the left goes back three seats on the clock",
+  "see": "seats on all four sides, close to the stage. what comes of this idea?",
+  "see.a": "nothing stands in the way, or it reaches every side at once",
+  "see.l": "something solid stays between some seats and the action, or only one side is served",
+  "see.t": "at any moment somebody sees a back; by moving, everybody gets a turn"
+ }
+}

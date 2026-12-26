@@ -1,0 +1,198 @@
+{
+ "title": "Building a head with planes",
+ "intro": "You are learning to build a head from simple forms and flat planes before any features. Then you can turn it and light it.",
+ "errors": {
+  "forgets-the-turn": {
+   "means": "You may be keeping the planes of the front view, because you know that view best.",
+   "next": "Ask yourself: where does this plane look now?"
+  },
+  "slips-with-the-thirds": {
+   "means": "You may have slipped with the building lines. Parts of parts are tricky.",
+   "next": "Ask yourself: how long is one third of the oval?"
+  },
+  "features-first": {
+   "means": "You may be starting with eyes and mouth, because they are the most interesting.",
+   "next": "Ask yourself: what do they sit on?"
+  },
+  "recipe-is-law": {
+   "means": "You may be taking the recipe for the right head, because numbers sound sure.",
+   "next": "Ask yourself: what do you measure on this one?"
+  },
+  "hard-as-a-stone": {
+   "means": "You may be drawing all edges equally hard, because the planes are flat in the plan.",
+   "next": "Ask yourself: where does the form turn quickly, and where slowly?"
+  },
+  "meet-as-q": {
+   "means": "You may forget how far the plane is turned, because it does get some light.",
+   "next": "Ask yourself: draw an arrow out of the plane: does it end at the lamp?"
+  },
+  "meet-as-s": {
+   "means": "You may choose a slant because something in between seems safe.",
+   "next": "Ask yourself: how far is the arrow from the lamp: nothing, half a right angle, a whole one?"
+  },
+  "meet-as-n": {
+   "means": "You may give up on a plane that still gets a part, because it is turned a little away.",
+   "next": "Ask yourself: is the angle really a right angle or more?"
+  }
+ },
+ "tasks": {
+  "how-does-the-light-meet-it": {
+   "title": "How does the light meet it?",
+   "about": "This checks that you can tell how lamp light meets a plane."
+  },
+  "build-and-mend": {
+   "title": "Build and mend",
+   "about": "This checks that you can build a head in order and mend a drawing."
+  },
+  "a-head-of-paper-planes": {
+   "title": "A head of paper planes",
+   "materials": "a small empty box (tea or toothpaste), paper, tape, pencil, blunt scissors, a flashlight or cool LED lamp",
+   "setup": "Light: {l}",
+   "say": "Tape white paper round the box: front, sides, top and underside. Fold a small wedge for the nose and a strip for the brow, and tape them on. Bet first: for this light, number the planes from the lightest to the darkest and write it down. Darken the room a little and light the box. Compare. Which plane did you have in the wrong place? Draw the box head with three grays: full on, at a slant and turned away. Turn the box until one edge points at you, and do it again.",
+   "watch": [
+    {
+     "see": "If a plane turned away is not black.",
+     "means": "Light comes back from the wall and the table.",
+     "next": "Hold a sheet of dark paper beside it, away from the lamp, and look again."
+    },
+    {
+     "see": "If front and side look alike.",
+     "means": "The lamp stands between them.",
+     "next": "Move the lamp to one side."
+    },
+    {
+     "see": "If your bet was wrong for the brow.",
+     "means": "It hides the hollow under it from the lamp.",
+     "next": "Draw the arrow out of the hollow: where does it look?"
+    }
+   ],
+   "safety": "Use a flashlight or a cool LED lamp, never into eyes. Use no candle and no bulb that gets hot. Lay no cloth or paper over a lamp. Clear the floor before you darken the room, and put the cord where nobody trips. Scissors: cut at a table, away from your fingers. Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after. Sharpen with a pencil sharpener, never with a knife or a loose blade."
+  },
+  "one-ball-three-turns": {
+   "title": "One ball, three turns",
+   "materials": "paper, pencil, ruler, something round to trace",
+   "setup": "Ball: {b}",
+   "say": "Front view first: ball, brow line through the middle, middle line and jaw, with no features. Second, turned halfway to the left: draw the oval on the side that you see, and move the middle line. Third, looking up: bend the brow line upward. What do you see of the underside of the chin? The numbers hold for the front view. In the other two, which lengths look shorter? Give one of the three a brow, a wedge for the nose and two hollows for the eyes. Change one measure of the recipe on purpose. Whose head could this be? Make somebody up.",
+   "watch": [
+    {
+     "see": "If the turned head looks flat.",
+     "means": "The middle line is still straight.",
+     "next": "Bend it round the ball, like a line on a globe."
+    },
+    {
+     "see": "If the ear floats.",
+     "means": "It has no flat side to sit on.",
+     "next": "Draw the oval first, then the ear behind its middle."
+    },
+    {
+     "see": "If all your heads look alike.",
+     "means": "That is the recipe.",
+     "next": "Change one third, and keep the change."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after. Sharpen with a pencil sharpener, never with a knife or a loose blade. Made-up heads only. Nobody’s real face or head is measured, copied or judged, and there is no ideal."
+  }
+ },
+ "lines": {
+  "meet": "Think of a head built of flat planes. Left and right are those of the picture. How does the lamp’s light meet this plane? Tap one. Then tap the check mark.",
+  "meet.q": "Plane and lamp face each other. This is the brightest place.",
+  "meet.s": "The arrow out of the plane points partly toward the lamp.",
+  "meet.n": "No direct light. It is not black, though, for walls and sky send some light back.",
+  "meet.w1": "Top and lamp look straight at each other.",
+  "meet.w2": "It looks at the floor, away from the lamp.",
+  "meet.w3": "It looks down, right at the light. Light from below looks strange to us because we seldom see it.",
+  "meet.w4": "The face looks at you, and so at the lamp.",
+  "meet.w5": "The back looks away from you and the lamp.",
+  "meet.w6": "This side looks left, right at the lamp.",
+  "meet.w7": "It looks right, away from the lamp.",
+  "meet.w8": "The light runs along the face like a hand along a wall. A flat front gets none of it; only what sticks out catches some.",
+  "meet.w9": "Half of its direction points to the lamp. It gets some light, less than the top.",
+  "meet.w10": "Lamp and plane lie on one line, halfway between front and top.",
+  "meet.w11": "It is turned halfway to the lamp.",
+  "meet.w12": "The plane looks exactly where the lamp stands.",
+  "meet.w13": "The lamp is on the other side of the head.",
+  "meet.w14": "The light comes down on it slantwise.",
+  "meet.w15": "The light comes down on it slantwise. Top and left side get equal shares.",
+  "meet.w16": "It looks the other way.",
+  "meet.w17": "The lamp stands beside and above, not in front. The light only runs along the front.",
+  "meet.w18": "It looks downward, and the brow stands over it like a roof.",
+  "meet.w19": "The light comes from just the place where the hollow looks.",
+  "meet.w20": "It is turned halfway to the lamp.",
+  "meet.w21": "The face looks left, and there the lamp is.",
+  "meet.w22": "If the face looks left, the back of the head looks right.",
+  "meet.w23": "The side you see looks at you, and at the lamp behind you.",
+  "meet.w24": "The light goes past the face like wind along a wall. Only the side gets it.",
+  "meet.w25": "The face is turned half away from the lamp, so it gets a part.",
+  "meet.w26": "The face still has a quarter of the way to go before it looks at the lamp.",
+  "meet.w27": "Face and lamp are turned by the same amount.",
+  "meet.w28": "This side is turned away from the lamp.",
+  "meet.w29": "Side and front get equal shares, for the lamp stands in the middle between them.",
+  "meet.w30": "Now the face is the top.",
+  "meet.w31": "Now the face is the underside.",
+  "meet.w32": "It is turned halfway away from the lamp.",
+  "meet.w33": "The nose itself stands between it and the lamp.",
+  "meet.w34": "The light comes from above, and the chin leans away a little. It still gets a part.",
+  "meet.w35": "The sun comes from behind and above. The top gets it slantwise and shines like a rim.",
+  "meet.w36": "It looks away from the sun. What you still see comes from the sky and the ground.",
+  "build.i1": "How high is the oval? Tap one. Then tap the check mark.",
+  "build.i1.why": "One third of 12 is 4, two thirds are 8.",
+  "build.i2": "How high is the ball? Tap one. Then tap the check mark.",
+  "build.i2.why": "Two thirds are 6, so one third is 3 and the whole is 9.",
+  "build.i3": "How far is it from brow line to nose? Tap one. Then tap the check mark.",
+  "build.i3.why": "Half of the oval lies below its middle.",
+  "build.i4": "How far below the brow line is the chin? Tap one. Then tap the check mark.",
+  "build.i4.why": "4 down to the nose, and 4 more to the chin.",
+  "build.i5": "How far does the chin stick out below the ball? Tap one. Then tap the check mark.",
+  "build.i5.why": "From the middle to the bottom of the ball it is 6 cm. 8 minus 6 is 2.",
+  "build.i6": "How high is the head from top to chin? Tap one. Then tap the check mark.",
+  "build.i6.why": "4.5 above the brow line and 6 below it.",
+  "build.i7": "What was done too late? Tap one. Then tap the check mark.",
+  "build.i7.why": "The features sit on the big form. If it comes last, there may be no room for it.",
+  "build.i8": "What has to change? Tap one. Then tap the check mark.",
+  "build.i8.why": "The far half turns away from you. So less of it is seen.",
+  "build.i9": "Which line do you draw on the ball first to show the turn? Tap one. Then tap the check mark.",
+  "build.i9.why": "It bends over the ball like a line on a globe. Nose, mouth and chin hang on it.",
+  "build.i10": "Which way does this line bend? Tap one. Then tap the check mark.",
+  "build.i10.why": "Tip a ball with a ring around it back: the front of the ring climbs. On a bowed head it sinks.",
+  "build.i11": "What happens in the drawing to the ear, compared with the eye? Tap one. Then tap the check mark.",
+  "build.i11.why": "The face in front swings up, while the ear sits near the middle of the turn.",
+  "build.i12": "Where do the features go in the drawing? Tap one. Then tap the check mark.",
+  "build.i12.why": "The front of the face turns toward the floor and is seen at a slant.",
+  "build.i13": "Which plane do you no longer see? Tap one. Then tap the check mark.",
+  "build.i13.why": "If you look up at a box, its lid is hidden.",
+  "build.i14": "How many large planes of the block can be seen, if you also look down on it a little? Tap one. Then tap the check mark.",
+  "build.i14.why": "Front, one side and the top. Of a box you never see more than three faces at once.",
+  "build.i15": "What is wrong? Tap one. Then tap the check mark.",
+  "build.i15.why": "The left side looks at the lamp and gets the light.",
+  "build.i16": "Which plane gets the most light? Tap one. Then tap the check mark.",
+  "build.i16.why": "It looks up. The hollow lies under the brow as under a roof.",
+  "build.i17": "What do you draw? Tap one. Then tap the check mark.",
+  "build.i17.why": "The recipe gets you started. The likeness lies where the head differs from it.",
+  "build.i18": "What do you answer? Tap one. Then tap the check mark.",
+  "build.i18.why": "It is a handy number that a teacher chose. No head has to obey it.",
+  "build.i19": "What makes it softer? Tap one. Then tap the check mark.",
+  "build.i19.why": "The planes are a plan. On skin most of them pass into one another.",
+  "build.i20": "Where do you make the harder edge? Tap one. Then tap the check mark.",
+  "build.i20.why": "A fast turn gives a sharp change from light to dark.",
+  "build.i21": "What does it lack? Tap one. Then tap the check mark.",
+  "build.i21.why": "Its brim is a ring around the skull. On a tilted head the ring tilts as well.",
+  "build.i22": "What do you do with the two lenses? Tap one. Then tap the check mark.",
+  "build.i22.why": "The lens turns away along with its half of the face. Its height hardly changes.",
+  "build.i23": "What comes next, by this way of building? Tap one. Then tap the check mark.",
+  "build.i23.why": "From large to small: first all of the big form, and only then the features.",
+  "build.i24": "What does a built head do with them? Tap one. Then tap the check mark.",
+  "build.i24.why": "Eyes are balls in hollows. The brow and the nose stand out in front of them.",
+  "build.i25": "What does it forget? Tap one. Then tap the check mark.",
+  "build.i25.why": "Under the lips the teeth form a curve. So the far half looks shorter.",
+  "build.i26": "How do you decide? Tap one. Then tap the check mark.",
+  "build.i26.why": "Both are plans. See with which one you find the turn of the head sooner.",
+  "build.i27": "Which step was left out? Tap one. Then tap the check mark.",
+  "build.i27.why": "At the temples the skull is flatter than a ball. The ear sits at the back half of that flat side.",
+  "build.i28": "What can you take over from the built human head? Tap one. Then tap the check mark.",
+  "build.i28.why": "The way of building fits any head. The numbers belong to the one recipe.",
+  "build.i29": "Which half is now light, seen from you? Tap one. Then tap the check mark.",
+  "build.i29.why": "Half a turn swaps left and right as well as top and bottom. The planes have not changed.",
+  "build.i30": "What do you know about the lamps? Tap one. Then tap the check mark.",
+  "build.i30.why": "The steeper the light, the longer the shadow that the nose throws downward."
+ }
+}

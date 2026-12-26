@@ -1,0 +1,539 @@
+{
+ "topic": "angle-bisectors",
+ "learner": "self",
+ "understand": {
+  "cut": "an angle bisector is the ray from the corner that cuts an angle into two equal parts",
+  "dist": "every point on the bisector is equally far from both sides; the distance is measured at a right angle to the side",
+  "back": "a point inside the angle that is equally far from both sides lies on the bisector",
+  "in": "the three angle bisectors of a triangle meet in one point, the incenter, always inside",
+  "circle": "the incenter is equally far from all three sides, so it is the center of the largest circle that fits in",
+  "not": "the bisector usually does not meet the opposite side in its middle"
+ },
+ "can": {
+  "half": {
+   "claim": "produce",
+   "does": "finds angles with a bisector"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses equal distances and the incenter, solves for angles, finds slips"
+  },
+  "fold": {
+   "claim": "explain",
+   "does": "finds the incenter by folding and tests it"
+  }
+ },
+ "errors": {
+  "takes-the-bisector-for-the-median": {
+   "looks": "thinks the angle bisector meets the opposite side in its middle",
+   "suggests": "that is the median; both agree only when the two sides at the corner are equal",
+   "next": "what is cut in half: the angle or the side?"
+  },
+  "measures-along-the-wrong-line": {
+   "looks": "measures the distance to a side at a slant",
+   "suggests": "the distance is the shortest way, at a right angle",
+   "next": "where does the shortest way meet the side?"
+  },
+  "mixes-up-sides-and-corners": {
+   "looks": "says the bisector point is equally far from the corners",
+   "suggests": "equal distance from the sides belongs to angle bisectors, from the corners to perpendicular bisectors",
+   "next": "distance to what?"
+  },
+  "thinks-the-point-can-lie-outside": {
+   "looks": "thinks the incenter can lie outside",
+   "suggests": "each bisector runs inside its angle, so they meet inside",
+   "next": "sketch a triangle with a very wide angle"
+  },
+  "doubles-where-half-fits": {
+   "looks": "doubles where half is right",
+   "suggests": "the answer must be smaller than the given number",
+   "next": "should it be larger or smaller?"
+  },
+  "halves-where-double-fits": {
+   "looks": "halves where the double is right",
+   "suggests": "the answer must be larger than the given number",
+   "next": "should it be larger or smaller?"
+  },
+  "takes-half-without-reason": {
+   "looks": "takes half although nothing is cut in half",
+   "suggests": "the words do not speak of a half here",
+   "next": "which rule says that something is halved?"
+  },
+  "doubles-without-reason": {
+   "looks": "doubles a number that should stay",
+   "suggests": "nothing here is there twice",
+   "next": "what does the drawing or the sentence say about the two lengths?"
+  },
+  "takes-nearly-for-exactly": {
+   "looks": "takes nearly right for exactly right",
+   "suggests": "close is not equal",
+   "next": "what is the exact value?"
+  },
+  "finds-one-case-only": {
+   "looks": "finds one case and stops",
+   "suggests": "a second case fits all the facts as well",
+   "next": "is there another place or another number that fits?"
+  },
+  "uses-one-fact-only": {
+   "looks": "uses one of the facts and forgets the other",
+   "suggests": "both facts must fit",
+   "next": "does your answer fit both sentences?"
+  },
+  "takes-half-twice": {
+   "looks": "takes half two times",
+   "suggests": "one half is enough here",
+   "next": "what is cut in half, and how often?"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "two-equal-parts",
+   "can": "half",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "angleRule",
+   "items": 8,
+   "params": {
+    "forms": [
+     "bisector"
+    ]
+   }
+  },
+  {
+   "id": "as-far-from-both-sides",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "bis",
+    "items": [
+     {
+      "id": "i1",
+      "show": "An angle of 76° is bisected.",
+      "a": "38°",
+      "no": {
+       "152°": "doubles-where-half-fits",
+       "104°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "One of the two parts of a bisected angle is 27°.",
+      "a": "54°",
+      "no": {
+       "13.5°": "halves-where-double-fits",
+       "153°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A bisector makes two angles, 3x and x + 40 degrees.",
+      "a": "20",
+      "no": {
+       "10": "may-be-guessing",
+       "35": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A bisector makes two angles, 2x + 10 and 3x − 5 degrees.",
+      "a": "80°",
+      "no": {
+       "40°": "stops-one-step-early",
+       "15°": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "P lies on the bisector of angle A. P is 6 cm from one side.",
+      "a": "6 cm",
+      "no": {
+       "3 cm": "takes-half-without-reason",
+       "12 cm": "doubles-without-reason"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "P lies on the bisector of angle A.",
+      "a": "at a right angle to the side",
+      "no": {
+       "along the bisector to A": "measures-along-the-wrong-line",
+       "parallel to the other side": "measures-along-the-wrong-line"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "P lies inside angle A, 4 cm from one side and 5 cm from the other.",
+      "a": "not on the bisector, nearer to the first side",
+      "no": {
+       "on the bisector, nearly": "takes-nearly-for-exactly",
+       "not on the bisector, nearer to the second side": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "In triangle ABC the angle at A is 60°, at B 80°.",
+      "a": "20°",
+      "no": {
+       "40°": "stops-one-step-early",
+       "70°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "I is the incenter. The angles at A, B, C are 60°, 80°, 40°.",
+      "a": "120°",
+      "no": {
+       "60°": "may-be-guessing",
+       "140°": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The bisectors of a triangle meet at I. I is 3 cm from AB.",
+      "a": "3 cm",
+      "no": {
+       "1.5 cm": "takes-half-without-reason",
+       "It depends on the corners.": "mixes-up-sides-and-corners"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The incenter of a triangle",
+      "a": "from the three sides",
+      "no": {
+       "from the three corners": "mixes-up-sides-and-corners",
+       "from the middles of the sides": "mixes-up-sides-and-corners"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A triangle has one angle of 150°.",
+      "a": "inside",
+      "no": {
+       "outside": "thinks-the-point-can-lie-outside",
+       "on the longest side": "thinks-the-point-can-lie-outside"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You want to cut the largest possible circle from a triangular piece of cloth.",
+      "a": "where the angle bisectors meet",
+      "no": {
+       "where the lines to the side middles meet": "takes-the-bisector-for-the-median",
+       "at the middle of the longest side": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A triangle has the sides 13, 14 and 15 and the area 84. The incenter is r from each side.",
+      "a": "4",
+      "no": {
+       "2": "forgets-to-double",
+       "6": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In triangle ABC, AB = 6 and AC = 10. The bisector of A meets BC at D.",
+      "a": "no, it is nearer to B",
+      "no": {
+       "yes, a bisector halves the side": "takes-the-bisector-for-the-median",
+       "no, it is nearer to C": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "In triangle ABC, AB = AC = 9. The bisector of A meets BC at D.",
+      "a": "yes, the triangle is symmetric",
+      "no": {
+       "no, bisectors never do that": "claims-too-much",
+       "no, it is nearer to B": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two streets make an angle. A bench must be equally far from both.",
+      "a": "anywhere on the angle bisector",
+      "no": {
+       "only at the corner": "finds-one-case-only",
+       "anywhere on one street": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A bench must be equally far from two streets and 20 m from the corner.",
+      "a": "1",
+      "no": {
+       "2": "may-be-guessing",
+       "many": "uses-one-fact-only"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You fold a paper angle so that its two sides lie on each other.",
+      "a": "the angle bisector",
+      "no": {
+       "the perpendicular bisector": "mixes-up-sides-and-corners",
+       "the median": "takes-the-bisector-for-the-median"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The angle bisector of a straight angle (180°)",
+      "a": "two right angles",
+      "no": {
+       "two angles of 45°": "takes-half-twice",
+       "two angles of 180°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two lines cross. One angle is 50°. The bisectors of this angle and of its neighbor are drawn.",
+      "a": "90°",
+      "no": {
+       "65°": "stops-one-step-early",
+       "25°": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "An angle of 120° is bisected, and one part is bisected again.",
+      "a": "30°",
+      "no": {
+       "60°": "stops-one-step-early",
+       "40°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Ray BD is inside angle ABC. Angle ABD = 35° and angle ABC = 70°.",
+      "a": "yes, 70 − 35 is 35",
+      "no": {
+       "no, 35 is not 70": "may-be-guessing",
+       "It cannot be known.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Ray BD is inside angle ABC. Angle ABD = 35° and angle ABC = 80°.",
+      "a": "no, the other part is 45°",
+      "no": {
+       "yes, it lies inside": "may-be-guessing",
+       "yes, 35 is nearly half": "takes-nearly-for-exactly"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: bisector parts 5x and 2x + 18\nLine 2: 5x + 2x + 18 = 180\nLine 3: 7x = 162",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: angle A is 100°\nLine 2: the bisector makes 50° and 50°\nLine 3: so it meets BC in the middle",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "takes-the-bisector-for-the-median"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: P is on the bisector of A\nLine 2: P is 5 cm from the corner A\nLine 3: so P is 5 cm from both sides",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "measures-along-the-wrong-line"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You only draw two of the three angle bisectors of a triangle.",
+      "a": "yes, the third goes through the same point",
+      "no": {
+       "no, the third may miss it": "may-be-guessing",
+       "no, you need the sides too": "mixes-up-sides-and-corners"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "How does the compass way to bisect an angle prove itself?",
+      "a": "SSS: two equal arcs and a shared side",
+      "no": {
+       "AAA: three equal angles": "may-be-guessing",
+       "SSA: two sides and an angle": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The incenter is joined to the three corners.",
+      "a": "It halves the angle at its corner.",
+      "no": {
+       "It halves the opposite side.": "takes-the-bisector-for-the-median",
+       "It meets the side at a right angle.": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fold-the-incenter",
+   "can": "fold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "all sides different, all angles under 90°",
+      "q": "in the middle somewhere",
+      "e": "the sides"
+     },
+     {
+      "t": "with one angle clearly over 90°",
+      "q": "still inside, near the wide angle",
+      "e": "the sides"
+     },
+     {
+      "t": "with a right angle",
+      "q": "inside, near the right angle",
+      "e": "the sides"
+     },
+     {
+      "t": "long and narrow, with one short side",
+      "q": "inside, near the two corners of the short side",
+      "e": "the sides"
+     }
+    ]
+   },
+   "materials": "paper, a ruler, a pencil, round-tip scissors, a compass or a round thing",
+   "setup": "cut out a large triangle: {t}",
+   "ask": "guess first: where will the three folds meet? | fold each corner so that its two sides lie on each other; open it again: three folds | do they meet in one point? where is it? ({q}) | measure from this point to each side, at a right angle; then to each corner; which distances are equal? ({e}) | draw a circle around the point that just touches the sides | do the folds hit the middle of the opposite sides? measure one | explain why a point on two of the folds must lie on the third",
+   "watch": [
+    {
+     "see": "the folds make a small triangle, not one point",
+     "means": "one fold is a little off",
+     "next": "the sides must lie exactly on each other"
+    },
+    {
+     "see": "the distances to the sides differ",
+     "means": "they may be measured at a slant",
+     "next": "use a square corner on the side"
+    },
+    {
+     "see": "the corners are named as equally far",
+     "means": "that belongs to another point",
+     "next": "measure to two corners"
+    },
+    {
+     "see": "all fits",
+     "means": "the circle touches each side once",
+     "next": "is there room for a larger one? why not?"
+    }
+   ],
+   "safety": "scissors at a table; a compass has a point: close it when you finish"
+  }
+ ],
+ "left_out": {
+  "the ratio in which the bisector cuts the opposite side": "later topic",
+  "incenter distances with fresh numbers": "no generator form"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bisection"
+ ],
+ "lines": {
+  "bis.i1": "How large is each part?",
+  "bis.i1.why": "76 ÷ 2 = 38.",
+  "bis.i2": "How large is the whole angle?",
+  "bis.i2.why": "2 × 27 = 54.",
+  "bis.i3": "What is x?",
+  "bis.i3.why": "The parts are equal: 3x = x + 40.",
+  "bis.i4": "How large is the whole angle?",
+  "bis.i4.why": "x = 15, so each part is 40°.",
+  "bis.i5": "How far is it from the other side?",
+  "bis.i5.why": "Points on the bisector are equally far from both sides.",
+  "bis.i6": "How do you measure the distance from P to a side?",
+  "bis.i6.why": "The distance is the shortest way.",
+  "bis.i7": "Where is P?",
+  "bis.i7.why": "On the bisector both distances would be equal.",
+  "bis.i8": "How large is the angle between BC and the bisector of C?",
+  "bis.i8.why": "The angle at C is 40°, and half of it is 20°.",
+  "bis.i9": "How large is the angle BIC?",
+  "bis.i9.why": "In triangle BIC: 180 − 40 − 20.",
+  "bis.i10": "How far is I from BC?",
+  "bis.i10.why": "The incenter is equally far from all three sides.",
+  "bis.i11": "From what is it equally far?",
+  "bis.i11.why": "Each bisector gives equal distance to two sides.",
+  "bis.i12": "Where is its incenter?",
+  "bis.i12.why": "Each bisector runs inside its angle.",
+  "bis.i13": "Where is its center?",
+  "bis.i13.why": "There it is equally far from all sides.",
+  "bis.i14": "What is r?",
+  "bis.i14.why": "Three triangles with height r: 42 · r ÷ 2 = 84.",
+  "bis.i15": "Is D the middle of BC?",
+  "bis.i15.why": "The angle is halved, not the side. D lies nearer to the shorter side.",
+  "bis.i16": "Is D the middle of BC?",
+  "bis.i16.why": "AB = AC, the angles at A are equal and AD is shared, so the halves match by SAS.",
+  "bis.i17": "Where can it stand?",
+  "bis.i17.why": "Every point of the bisector fits.",
+  "bis.i18": "How many places between the streets fit?",
+  "bis.i18.why": "On the bisector there is one point 20 m from the corner.",
+  "bis.i19": "What is the fold line?",
+  "bis.i19.why": "Both parts cover each other, so they are equal.",
+  "bis.i20": "What does it make?",
+  "bis.i20.why": "180 ÷ 2 = 90.",
+  "bis.i21": "At what angle do they meet?",
+  "bis.i21.why": "25° + 65°: half of 50 and half of 130.",
+  "bis.i22": "How large is the smallest angle?",
+  "bis.i22.why": "120 → 60 → 30.",
+  "bis.i23": "Is BD the bisector?",
+  "bis.i23.why": "Angle DBC is 35° too.",
+  "bis.i24": "Is BD the bisector?",
+  "bis.i24.why": "80 − 35 = 45.",
+  "bis.i25": "Where is the first mistake?",
+  "bis.i25.why": "The parts are equal: 5x = 2x + 18, so x = 6.",
+  "bis.i26": "Where is the first mistake?",
+  "bis.i26.why": "Only the angle is halved. The side is halved only when AB = AC.",
+  "bis.i27": "Where is the first mistake?",
+  "bis.i27.why": "The way to a side is shorter than the way to the corner.",
+  "bis.i28": "Is the incenter fixed?",
+  "bis.i28.why": "The point is equally far from all three sides, so it is on the third as well.",
+  "bis.i29": "Which test shows that both halves are equal?",
+  "bis.i29.why": "The arcs give two pairs of equal sides. The ray belongs to both triangles.",
+  "bis.i30": "What does each line do?",
+  "bis.i30.why": "The incenter lies on all three angle bisectors."
+ }
+}

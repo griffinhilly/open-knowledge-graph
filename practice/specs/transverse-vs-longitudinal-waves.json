@@ -1,0 +1,989 @@
+{
+ "topic": "transverse-vs-longitudinal-waves",
+ "learner": "self",
+ "understand": {
+  "two": "transverse: the medium swings at right angles to the path of the wave; longitudinal: it swings to and fro on the line of the path",
+  "names": "crests and troughs in the first; crowded and thin places (compressions and rarefactions) in the second",
+  "wavelength": "both have wavelength, frequency, amplitude and speed; a longitudinal wavelength runs from one compression to the next",
+  "why": "a transverse wave in a medium needs a medium that springs back when it is sheared: solids do, gases and the inside of liquids do not; so sound in air and water is longitudinal",
+  "light": "light is transverse and needs no medium: fields swing, not particles",
+  "quake": "in the same rock P waves (longitudinal) are always faster than S waves (transverse); S waves stop at the liquid outer core",
+  "mix": "waves on the surface of water mix both; the medium stays, energy moves on"
+ },
+ "can": {
+  "count": {
+   "claim": "produce",
+   "does": "works out distance, wavelength and the gap between P and S waves"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "sorts waves by the direction of the swing, and sees when that is not enough"
+  },
+  "make": {
+   "claim": "explain",
+   "does": "makes a wave and shows both directions"
+  },
+  "explain": {
+   "claim": "explain",
+   "does": "breaks a false claim with one case and mends it"
+  }
+ },
+ "errors": {
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "may have mixed up the rule",
+   "next": "distance = speed × time"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "may have mixed up the rule",
+   "next": "how much room does each one get? share out the length"
+  },
+  "adds-instead": {
+   "looks": "adds the two numbers",
+   "suggests": "meters per second and seconds cannot be added",
+   "next": "say it in words first"
+  },
+  "doubles-or-halves": {
+   "looks": "gives twice or half as much",
+   "suggests": "a factor of two went astray",
+   "next": "is there a way back, or a pair of speeds?"
+  },
+  "copies-a-number": {
+   "looks": "gives a number from the text",
+   "suggests": "the last step is missing",
+   "next": "what is asked for?"
+  },
+  "counts-one-too-many": {
+   "looks": "counts one second more",
+   "suggests": "may count the start as a step",
+   "next": "count the seconds that pass"
+  },
+  "gives-one-time-only": {
+   "looks": "gives the time of one wave",
+   "suggests": "the question asks for the gap",
+   "next": "work out both times, then subtract"
+  },
+  "adds-the-times": {
+   "looks": "adds where a difference is needed",
+   "suggests": "both waves start together",
+   "next": "which comes later, and by how much?"
+  },
+  "loses-a-step": {
+   "looks": "is a little off",
+   "suggests": "a slip in dividing",
+   "next": "write distance / speed for each wave, then subtract."
+  },
+  "counts-the-places-not-the-gaps": {
+   "looks": "divides by the number of places",
+   "suggests": "five places have four gaps",
+   "next": "draw them and count the gaps"
+  },
+  "thinks-the-stuff-travels": {
+   "looks": "lets the medium ride along",
+   "suggests": "the wave moves on, the medium stays",
+   "next": "watch one spot"
+  },
+  "mixes-up-swing-and-path": {
+   "looks": "gives the swing",
+   "suggests": "the swing is to the side",
+   "next": "ask only about the way east"
+  },
+  "forgets-the-way-back": {
+   "looks": "gives the whole way",
+   "suggests": "an echo goes there and back",
+   "next": "halve it"
+  },
+  "mixes-up-the-two-kinds": {
+   "looks": "swaps the two",
+   "suggests": "may go by the name",
+   "next": "which way does the medium swing, and which way does the wave run?"
+  },
+  "does-not-use-the-direction": {
+   "looks": "says it could be either",
+   "suggests": "the direction is given or known here",
+   "next": "find the word that tells it"
+  },
+  "thinks-a-shared-trait-decides": {
+   "looks": "decides for one kind",
+   "suggests": "this trait belongs to both, or both happen",
+   "next": "think of a rope and of sound: does it fit both?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "time-the-waves",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "1,020 m",
+      "no": {
+       "2,040 m": "doubles-or-halves",
+       "1,360 m": "counts-one-too-many"
+      },
+      "show": "Sound runs through air at 340 m/s for 3 seconds."
+     },
+     {
+      "id": "i2",
+      "a": "1,700 m",
+      "no": {
+       "345 m": "adds-instead",
+       "3,400 m": "doubles-or-halves"
+      },
+      "show": "Sound runs through air at 340 m/s for 5 seconds."
+     },
+     {
+      "id": "i3",
+      "a": "6,000 m",
+      "no": {
+       "1,504 m": "adds-instead",
+       "3,000 m": "doubles-or-halves"
+      },
+      "show": "Sound runs through sea water at 1,500 m/s for 4 seconds."
+     },
+     {
+      "id": "i4",
+      "a": "15,000 m",
+      "no": {
+       "20,000 m": "counts-one-too-many",
+       "30,000 m": "doubles-or-halves"
+      },
+      "show": "Sound runs through steel at 5,000 m/s for 3 seconds."
+     },
+     {
+      "id": "i5",
+      "a": "3 m",
+      "no": {
+       "1.5 m": "doubles-or-halves",
+       "48 m": "multiplies-instead"
+      },
+      "show": "Squeezed places run along a spring at 12 m/s; 4 of them pass each second."
+     },
+     {
+      "id": "i6",
+      "a": "2 m",
+      "no": {
+       "4 m": "doubles-or-halves",
+       "18 m": "multiplies-instead"
+      },
+      "show": "Squeezed places run along a spring at 6 m/s; 3 of them pass each second."
+     },
+     {
+      "id": "i7",
+      "a": "4 m",
+      "no": {
+       "8 m": "doubles-or-halves",
+       "5 m": "copies-a-number"
+      },
+      "show": "Squeezed places run along a spring at 20 m/s; 5 of them pass each second."
+     },
+     {
+      "id": "i8",
+      "a": "3 m",
+      "no": {
+       "1.5 m": "doubles-or-halves",
+       "6 m": "doubles-or-halves"
+      },
+      "show": "Squeezed places run along a spring at 24 m/s; 8 of them pass each second."
+     },
+     {
+      "id": "i9",
+      "a": "5 s",
+      "no": {
+       "3 s": "copies-a-number",
+       "2.5 s": "doubles-or-halves"
+      },
+      "show": "A quake is 30 km away. In this rock P waves run 6 km/s and S waves 3 km/s."
+     },
+     {
+      "id": "i10",
+      "a": "10 s",
+      "no": {
+       "15 s": "loses-a-step",
+       "20 s": "gives-one-time-only"
+      },
+      "show": "A quake is 60 km away. In this rock P waves run 6 km/s and S waves 3 km/s."
+     },
+     {
+      "id": "i11",
+      "a": "15 s",
+      "no": {
+       "3 s": "copies-a-number",
+       "30 s": "gives-one-time-only"
+      },
+      "show": "A quake is 90 km away. In this rock P waves run 6 km/s and S waves 3 km/s."
+     },
+     {
+      "id": "i12",
+      "a": "25 s",
+      "no": {
+       "12.5 s": "doubles-or-halves",
+       "3 s": "copies-a-number"
+      },
+      "show": "A quake is 150 km away. In this rock P waves run 6 km/s and S waves 3 km/s."
+     },
+     {
+      "id": "i13",
+      "a": "24 km",
+      "no": {
+       "36 km": "adds-the-times",
+       "48 km": "doubles-or-halves"
+      },
+      "show": "P waves run 6 km/s here, S waves 3 km/s. The S wave comes 4 seconds after the P wave."
+     },
+     {
+      "id": "i14",
+      "a": "42 km",
+      "no": {
+       "7 km": "copies-a-number",
+       "63 km": "adds-the-times"
+      },
+      "show": "P waves run 6 km/s here, S waves 3 km/s. The S wave comes 7 seconds after the P wave."
+     },
+     {
+      "id": "i15",
+      "a": "120 km",
+      "no": {
+       "26 km": "adds-instead",
+       "60 km": "doubles-or-halves"
+      },
+      "show": "P waves run 6 km/s here, S waves 3 km/s. The S wave comes 20 seconds after the P wave."
+     },
+     {
+      "id": "i16",
+      "a": "180 km",
+      "no": {
+       "270 km": "adds-the-times",
+       "360 km": "doubles-or-halves"
+      },
+      "show": "P waves run 6 km/s here, S waves 3 km/s. The S wave comes 30 seconds after the P wave."
+     },
+     {
+      "id": "i17",
+      "a": "5 cm",
+      "no": {
+       "2.5 cm": "doubles-or-halves",
+       "10 cm": "doubles-or-halves"
+      },
+      "show": "On a long spring you count 5 squeezed places. From the first to the last it is 20 cm."
+     },
+     {
+      "id": "i18",
+      "a": "5 cm",
+      "no": {
+       "3.8 cm": "counts-the-places-not-the-gaps",
+       "2.5 cm": "doubles-or-halves"
+      },
+      "show": "On a long spring you count 4 squeezed places. From the first to the last it is 15 cm."
+     },
+     {
+      "id": "i19",
+      "a": "6 cm",
+      "no": {
+       "180 cm": "multiplies-instead",
+       "12 cm": "doubles-or-halves"
+      },
+      "show": "On a long spring you count 6 squeezed places. From the first to the last it is 30 cm."
+     },
+     {
+      "id": "i20",
+      "a": "8 cm",
+      "no": {
+       "4 cm": "doubles-or-halves",
+       "16 cm": "copies-a-number"
+      },
+      "show": "On a long spring you count 3 squeezed places. From the first to the last it is 16 cm."
+     },
+     {
+      "id": "i21",
+      "a": "0 m",
+      "no": {
+       "8 m": "thinks-the-stuff-travels",
+       "0.03 m": "mixes-up-swing-and-path"
+      },
+      "show": "A wave on a rope runs 8 m to the east. A knot in the rope swings 3 cm to each side."
+     },
+     {
+      "id": "i22",
+      "a": "0 m",
+      "no": {
+       "6.05 m": "thinks-the-stuff-travels",
+       "6 m": "thinks-the-stuff-travels"
+      },
+      "show": "A wave on a rope runs 6 m to the east. A knot in the rope swings 5 cm to each side."
+     },
+     {
+      "id": "i23",
+      "a": "0 m",
+      "no": {
+       "10 m": "thinks-the-stuff-travels",
+       "0.02 m": "mixes-up-swing-and-path"
+      },
+      "show": "A wave on a rope runs 10 m to the east. A knot in the rope swings 2 cm to each side."
+     },
+     {
+      "id": "i24",
+      "a": "0 m",
+      "no": {
+       "9 m": "thinks-the-stuff-travels",
+       "0.04 m": "mixes-up-swing-and-path"
+      },
+      "show": "A wave on a rope runs 9 m to the east. A knot in the rope swings 4 cm to each side."
+     },
+     {
+      "id": "i25",
+      "a": "340 m",
+      "no": {
+       "1,360 m": "doubles-or-halves",
+       "680 m": "forgets-the-way-back"
+      },
+      "show": "You send a call to a cliff. The echo is back after 2 seconds; sound runs 340 m/s here."
+     },
+     {
+      "id": "i26",
+      "a": "680 m",
+      "no": {
+       "85 m": "divides-instead",
+       "2,720 m": "doubles-or-halves"
+      },
+      "show": "You send a call to a cliff. The echo is back after 4 seconds; sound runs 340 m/s here."
+     },
+     {
+      "id": "i27",
+      "a": "1,500 m",
+      "no": {
+       "6,000 m": "doubles-or-halves",
+       "3,000 m": "forgets-the-way-back"
+      },
+      "show": "You send a call to a sea floor. The echo is back after 2 seconds; sound runs 1,500 m/s here."
+     },
+     {
+      "id": "i28",
+      "a": "4,500 m",
+      "no": {
+       "9,000 m": "forgets-the-way-back",
+       "18,000 m": "doubles-or-halves"
+      },
+      "show": "You send a call to a sea floor. The echo is back after 6 seconds; sound runs 1,500 m/s here."
+     },
+     {
+      "id": "i29",
+      "a": "20",
+      "no": {
+       "9": "adds-instead",
+       "40": "doubles-or-halves"
+      },
+      "show": "One air particle swings to and fro 5 times a second as a deep hum passes."
+     },
+     {
+      "id": "i30",
+      "a": "14",
+      "no": {
+       "7": "doubles-or-halves",
+       "9": "adds-instead"
+      },
+      "show": "One air particle swings to and fro 2 times a second as a deep hum passes."
+     },
+     {
+      "id": "i31",
+      "a": "30",
+      "no": {
+       "15": "doubles-or-halves",
+       "60": "doubles-or-halves"
+      },
+      "show": "One air particle swings to and fro 10 times a second as a deep hum passes."
+     },
+     {
+      "id": "i32",
+      "a": "24",
+      "no": {
+       "10": "adds-instead",
+       "48": "doubles-or-halves"
+      },
+      "show": "One air particle swings to and fro 4 times a second as a deep hum passes."
+     }
+    ]
+   }
+  },
+  {
+   "id": "across-along-or-either",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "t": "transverse: across the path",
+     "l": "longitudinal: along the path",
+     "b": "could be either, or a mix"
+    },
+    "items": [
+     {
+      "t": "A rope is flicked upward; the bump runs to the far wall.",
+      "g": "t",
+      "e": {
+       "l": "mixes-up-the-two-kinds",
+       "b": "does-not-use-the-direction"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Light from a lamp crosses a room.",
+      "g": "t",
+      "e": {
+       "l": "mixes-up-the-two-kinds",
+       "b": "does-not-use-the-direction"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A guitar string swings while a wave runs from end to end.",
+      "g": "t",
+      "e": {
+       "l": "mixes-up-the-two-kinds",
+       "b": "does-not-use-the-direction"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "An S wave shears rock at right angles to its path.",
+      "g": "t",
+      "e": {
+       "l": "mixes-up-the-two-kinds",
+       "b": "does-not-use-the-direction"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "People stand up and sit down; the wave goes round the stadium.",
+      "g": "t",
+      "e": {
+       "l": "mixes-up-the-two-kinds",
+       "b": "does-not-use-the-direction"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A radio signal flies from a tower to a car.",
+      "g": "t",
+      "e": {
+       "l": "mixes-up-the-two-kinds",
+       "b": "does-not-use-the-direction"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A spring lies on the floor; its end is jerked left and right.",
+      "g": "t",
+      "e": {
+       "l": "mixes-up-the-two-kinds",
+       "b": "does-not-use-the-direction"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "X-rays leave the tube and reach the film.",
+      "g": "t",
+      "e": {
+       "l": "mixes-up-the-two-kinds",
+       "b": "does-not-use-the-direction"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A gymnast shakes a stick; ripples run down the ribbon.",
+      "g": "t",
+      "e": {
+       "l": "mixes-up-the-two-kinds",
+       "b": "does-not-use-the-direction"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Polarized sunglasses can block a part of this wave.",
+      "g": "t",
+      "e": {
+       "l": "mixes-up-the-two-kinds",
+       "b": "does-not-use-the-direction"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "An earthquake sends it out, and the liquid outer core stops it.",
+      "g": "t",
+      "e": {
+       "l": "mixes-up-the-two-kinds",
+       "b": "does-not-use-the-direction"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The sound of a bell crosses the air.",
+      "g": "l",
+      "e": {
+       "t": "mixes-up-the-two-kinds",
+       "b": "does-not-use-the-direction"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A whale's call runs through the deep sea.",
+      "g": "l",
+      "e": {
+       "t": "mixes-up-the-two-kinds",
+       "b": "does-not-use-the-direction"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A P wave squeezes and stretches rock in turn.",
+      "g": "l",
+      "e": {
+       "t": "mixes-up-the-two-kinds",
+       "b": "does-not-use-the-direction"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A long spring is pushed and pulled in line with itself.",
+      "g": "l",
+      "e": {
+       "t": "mixes-up-the-two-kinds",
+       "b": "does-not-use-the-direction"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "In a crowded line, a nudge from behind reaches the front.",
+      "g": "l",
+      "e": {
+       "t": "mixes-up-the-two-kinds",
+       "b": "does-not-use-the-direction"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A loudspeaker cone moves out and in; the air in front follows.",
+      "g": "l",
+      "e": {
+       "t": "mixes-up-the-two-kinds",
+       "b": "does-not-use-the-direction"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Ultrasound runs through soft body parts to an unborn baby.",
+      "g": "l",
+      "e": {
+       "t": "mixes-up-the-two-kinds",
+       "b": "does-not-use-the-direction"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "An engine bumps the first car; the bump runs down the train.",
+      "g": "l",
+      "e": {
+       "t": "mixes-up-the-two-kinds",
+       "b": "does-not-use-the-direction"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Air swings to and fro along the tube of a flute.",
+      "g": "l",
+      "e": {
+       "t": "mixes-up-the-two-kinds",
+       "b": "does-not-use-the-direction"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A tap is shut fast; a jolt of pressure runs back up the pipe.",
+      "g": "l",
+      "e": {
+       "t": "mixes-up-the-two-kinds",
+       "b": "does-not-use-the-direction"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Its wavelength is the distance between two crowded places.",
+      "g": "l",
+      "e": {
+       "t": "mixes-up-the-two-kinds",
+       "b": "does-not-use-the-direction"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Swell on the sea; each bit of water goes round in a circle.",
+      "g": "b",
+      "e": {
+       "t": "thinks-a-shared-trait-decides",
+       "l": "thinks-a-shared-trait-decides"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The whole shaking of an earthquake, from start to end.",
+      "g": "b",
+      "e": {
+       "t": "thinks-a-shared-trait-decides",
+       "l": "thinks-a-shared-trait-decides"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Something is known to swing 3 cm away from its place, then back.",
+      "g": "b",
+      "e": {
+       "t": "thinks-a-shared-trait-decides",
+       "l": "thinks-a-shared-trait-decides"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "It carries energy to the far end, and the medium stays behind.",
+      "g": "b",
+      "e": {
+       "t": "thinks-a-shared-trait-decides",
+       "l": "thinks-a-shared-trait-decides"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Two waves pass each second: its frequency is 2 hertz.",
+      "g": "b",
+      "e": {
+       "t": "thinks-a-shared-trait-decides",
+       "l": "thinks-a-shared-trait-decides"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A wave runs through a block of granite.",
+      "g": "b",
+      "e": {
+       "t": "thinks-a-shared-trait-decides",
+       "l": "thinks-a-shared-trait-decides"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "You know only that it moves at 5 m/s.",
+      "g": "b",
+      "e": {
+       "t": "thinks-a-shared-trait-decides",
+       "l": "thinks-a-shared-trait-decides"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "It is sent back when it meets a wall.",
+      "g": "b",
+      "e": {
+       "t": "thinks-a-shared-trait-decides",
+       "l": "thinks-a-shared-trait-decides"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "A duck bobs up and down, and a little forward and back too.",
+      "g": "b",
+      "e": {
+       "t": "thinks-a-shared-trait-decides",
+       "l": "thinks-a-shared-trait-decides"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A long spring is on the floor, and somebody makes a wave on it.",
+      "g": "b",
+      "e": {
+       "t": "thinks-a-shared-trait-decides",
+       "l": "thinks-a-shared-trait-decides"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "It becomes weaker the farther it spreads.",
+      "g": "b",
+      "e": {
+       "t": "thinks-a-shared-trait-decides",
+       "l": "thinks-a-shared-trait-decides"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-wave-two-hands",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a bump along a string",
+      "b": "the string laid straight on the table, one end held down with a finger; flick the other end quickly to the side",
+      "c": "a spot in the middle, marked with a pen dot or a clip",
+      "d": "the bump runs along, the spot moves to the side: right angles",
+      "e": "push the end toward the middle: the string only crumples"
+     },
+     {
+      "a": "a nudge through a row of books",
+      "b": "the books upright in a row, one finger-width apart; tip the first one lightly toward the next and hold the last one",
+      "c": "the top edge of the third book",
+      "d": "the nudge goes along the row, the edge moves on the same line",
+      "e": "slide one book to the side: the next one hardly follows, since nothing joins them"
+     },
+     {
+      "a": "a string of three quick bumps",
+      "b": "the string laid straight; flick the end left and right three times without a pause",
+      "c": "a dot one hand from your fingers",
+      "d": "right angles, and the dot moves three times",
+      "e": "flick faster: the bumps lie closer together, still at right angles"
+     },
+     {
+      "a": "a wave with the string standing up",
+      "b": "one end tied to a chair leg, the string lifted a little off the floor; move your hand up and down once",
+      "c": "a dot in the middle",
+      "d": "the bump runs to the chair, the dot goes up and down: right angles",
+      "e": "pull the string tight and tug it: the tug arrives at once, too fast to see"
+     },
+     {
+      "a": "a nudge through flat books",
+      "b": "the books flat on the table in a row, edges touching; tap the first one toward the others",
+      "c": "the last book",
+      "d": "the tap goes along the row, the last book slips forward on the same line",
+      "e": "tap the first one to the side: it slides past its neighbor"
+     }
+    ]
+   },
+   "materials": "a shoelace or piece of string about 1 meter long; 6 books of the same size; a smooth table",
+   "setup": "you will send {a} | do it with: {b}",
+   "ask": "before you start, draw an arrow for the way the wave will go | do it five times and watch one spot only: {c} | draw a second arrow for the way that spot moved | compare the two arrows: {d} | which kind of wave is it? write the reason in one sentence | now try to make the other kind with the same things: {e} | where is the spot after the wave has passed?",
+   "watch": [
+    {
+     "see": "your two arrows lie on one line, though the string was flicked to the side",
+     "means": "you may have drawn the path twice",
+     "next": "watch one spot, not the bump"
+    },
+    {
+     "see": "the spot is a bit away from where it started",
+     "means": "a hand can drag the whole thing along; in a true wave the medium comes back to its place",
+     "next": "hold one end still and use a smaller flick"
+    },
+    {
+     "see": "you say that a string cannot carry a push",
+     "means": "right: a slack string bends and does not squeeze",
+     "next": "say which things can be squeezed and spring back"
+    },
+    {
+     "see": "both arrows are right and you gave the reason with them",
+     "means": "you can tell the kinds apart by direction",
+     "next": "find one example of each kind that nobody can see"
+    }
+   ],
+   "safety": "string stays on the table, never around a neck; put it away after; push gently, with fingers out of the gaps between the books"
+  },
+  {
+   "id": "mend-the-wave-claim",
+   "can": "explain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Sound is drawn as a wavy line, so air moves up and down.",
+      "c": "air in front of a drum",
+      "e": "the wavy line is a graph: it shows how crowded the air is; the air itself moves to and fro along the path"
+     },
+     {
+      "x": "A longitudinal wave has no wavelength, for it has no crests.",
+      "c": "a spring with three crowded places",
+      "e": "measure from one crowded place, a compression, to the next"
+     },
+     {
+      "x": "Transverse waves can never pass through air or water.",
+      "c": "light in a glass of water",
+      "e": "a wave of the medium itself cannot be sheared through air or deep water; light is transverse and passes, since it needs no medium"
+     },
+     {
+      "x": "The kind of wave never matters for its speed.",
+      "c": "P and S waves in one and the same rock",
+      "e": "in the same rock the P wave always runs faster: squeezing rock is harder than shearing it, so it springs back faster"
+     },
+     {
+      "x": "The wave carries the water to the beach, so the sea would empty.",
+      "c": "a floating duck far from the beach",
+      "e": "the water goes round in circles and stays nearly in place; energy goes to the beach"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "what may have made them think so? | draw the case that breaks the claim: {c} | compare: {e} | write the claim anew so that it always holds | invent one more false claim about waves and mend it",
+   "watch": [
+    {
+     "see": "you say only “that is wrong”",
+     "means": "a mended sentence shows more than a no",
+     "next": "which word must go? which word is missing?"
+    },
+    {
+     "see": "you mend it by adding “sometimes”",
+     "means": "true, but it does not say when",
+     "next": "name the medium or the direction it depends on"
+    },
+    {
+     "see": "you use the direction of the swing in your answer",
+     "means": "that is the one thing that sorts the two kinds",
+     "next": "use it on sound in steel, which can be both"
+    }
+   ],
+   "safety": "paper and pencil only; no loud sound near an ear"
+  }
+ ],
+ "jobs": {
+  "number": "time-the-waves",
+  "new place": "time-the-waves (distance of a quake)",
+  "counterexample and find the error": "mend-the-wave-claim",
+  "general rule": "across-along-or-either"
+ },
+ "left_out": {
+  "amplitude, frequency and speed": "wave-properties-conceptual",
+  "rounded speeds": "P 6 and S 3 km/s are easy numbers inside the usual range for rock (S is mostly near 3.5 when P is 6)"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/13-1-types-of-waves",
+  "https://geo.libretexts.org/Bookshelves/Geology/Physical_Geology_(Earle)/09%3A_Earths_Interior/9.01%3A_Understanding_Earth_Through_Seismology"
+ ],
+ "lines": {
+  "num.i1": "how far does it get?",
+  "num.i1.why": "340 × 3 = 1,020",
+  "num.i2": "how far does it get?",
+  "num.i2.why": "340 × 5 = 1,700",
+  "num.i3": "how far does it get?",
+  "num.i3.why": "1,500 × 4 = 6,000",
+  "num.i4": "how far does it get?",
+  "num.i4.why": "5,000 × 3 = 15,000",
+  "num.i5": "how far is it from one squeezed place to the next?",
+  "num.i5.why": "12 / 4 = 3; a longitudinal wave has a wavelength too",
+  "num.i6": "how far is it from one squeezed place to the next?",
+  "num.i6.why": "6 / 3 = 2; a longitudinal wave has a wavelength too",
+  "num.i7": "how far is it from one squeezed place to the next?",
+  "num.i7.why": "20 / 5 = 4; a longitudinal wave has a wavelength too",
+  "num.i8": "how far is it from one squeezed place to the next?",
+  "num.i8.why": "24 / 8 = 3; a longitudinal wave has a wavelength too",
+  "num.i9": "how many seconds after the P wave does the S wave come?",
+  "num.i9.why": "S needs 30/3 = 10 s, P needs 30/6 = 5 s; the gap is 5 s",
+  "num.i10": "how many seconds after the P wave does the S wave come?",
+  "num.i10.why": "S needs 60/3 = 20 s, P needs 60/6 = 10 s; the gap is 10 s",
+  "num.i11": "how many seconds after the P wave does the S wave come?",
+  "num.i11.why": "S needs 90/3 = 30 s, P needs 90/6 = 15 s; the gap is 15 s",
+  "num.i12": "how many seconds after the P wave does the S wave come?",
+  "num.i12.why": "S needs 150/3 = 50 s, P needs 150/6 = 25 s; the gap is 25 s",
+  "num.i13": "how far away was the quake? (the gap grows by 1 second for each 6 km)",
+  "num.i13.why": "each 6 km costs P 1 s and S 2 s, so 1 s of gap: 4 × 6 = 24",
+  "num.i14": "how far away was the quake? (the gap grows by 1 second for each 6 km)",
+  "num.i14.why": "each 6 km costs P 1 s and S 2 s, so 1 s of gap: 7 × 6 = 42",
+  "num.i15": "how far away was the quake? (the gap grows by 1 second for each 6 km)",
+  "num.i15.why": "each 6 km costs P 1 s and S 2 s, so 1 s of gap: 20 × 6 = 120",
+  "num.i16": "how far away was the quake? (the gap grows by 1 second for each 6 km)",
+  "num.i16.why": "each 6 km costs P 1 s and S 2 s, so 1 s of gap: 30 × 6 = 180",
+  "num.i17": "what is the wavelength?",
+  "num.i17.why": "5 places have 4 gaps: 20 / 4 = 5",
+  "num.i18": "what is the wavelength?",
+  "num.i18.why": "4 places have 3 gaps: 15 / 3 = 5",
+  "num.i19": "what is the wavelength?",
+  "num.i19.why": "6 places have 5 gaps: 30 / 5 = 6",
+  "num.i20": "what is the wavelength?",
+  "num.i20.why": "3 places have 2 gaps: 16 / 2 = 8",
+  "num.i21": "how far to the east has the knot moved when the wave has passed?",
+  "num.i21.why": "the knot swings and comes back to its place; only the wave moves on",
+  "num.i22": "how far to the east has the knot moved when the wave has passed?",
+  "num.i22.why": "the knot swings and comes back to its place; only the wave moves on",
+  "num.i23": "how far to the east has the knot moved when the wave has passed?",
+  "num.i23.why": "the knot swings and comes back to its place; only the wave moves on",
+  "num.i24": "how far to the east has the knot moved when the wave has passed?",
+  "num.i24.why": "the knot swings and comes back to its place; only the wave moves on",
+  "num.i25": "how far away is the cliff?",
+  "num.i25.why": "there and back is 340 × 2 = 680; one way is half of it",
+  "num.i26": "how far away is the cliff?",
+  "num.i26.why": "there and back is 340 × 4 = 1,360; one way is half of it",
+  "num.i27": "how far away is the sea floor?",
+  "num.i27.why": "there and back is 1,500 × 2 = 3,000; one way is half of it",
+  "num.i28": "how far away is the sea floor?",
+  "num.i28.why": "there and back is 1,500 × 6 = 9,000; one way is half of it",
+  "num.i29": "how many crowded places pass this spot in 4 seconds?",
+  "num.i29.why": "one full swing for each crowded place: 5 × 4 = 20",
+  "num.i30": "how many crowded places pass this spot in 7 seconds?",
+  "num.i30.why": "one full swing for each crowded place: 2 × 7 = 14",
+  "num.i31": "how many crowded places pass this spot in 3 seconds?",
+  "num.i31.why": "one full swing for each crowded place: 10 × 3 = 30",
+  "num.i32": "how many crowded places pass this spot in 6 seconds?",
+  "num.i32.why": "one full swing for each crowded place: 4 × 6 = 24",
+  "kind": "how does the medium, or the field, swing in this wave?",
+  "kind.r1": "the rope goes up and down, the bump goes along",
+  "kind.r2": "no medium swings here, but the electric and magnetic fields do, at right angles to the path",
+  "kind.r3": "the string moves sideways, the wave runs along it",
+  "kind.r4": "shear waves are the transverse waves of a quake",
+  "kind.r5": "up and down is at right angles to round",
+  "kind.r6": "radio is an electromagnetic wave like light",
+  "kind.r7": "left and right is at right angles to its length",
+  "kind.r8": "they are the same kind of wave as light",
+  "kind.r9": "each spot of ribbon swings to the side",
+  "kind.r10": "only a swing across the path can point different ways, so only that can be filtered",
+  "kind.r11": "a liquid does not spring back when it is sheared, so S waves end there",
+  "kind.r12": "air is squeezed and thinned along the way",
+  "kind.r13": "water inside the sea carries sound only by squeezing",
+  "kind.r14": "pressure waves swing in line with the path",
+  "kind.r15": "the coils bunch up and spread along the spring",
+  "kind.r16": "each person moves forward and back on the line",
+  "kind.r17": "the air swings the same way the sound goes",
+  "kind.r18": "in soft, wet tissue it is a wave of squeezing",
+  "kind.r19": "each car moves a little on the line of the track",
+  "kind.r20": "it swings in line with the tube",
+  "kind.r21": "water is squeezed along the pipe",
+  "kind.r22": "crowded places, or compressions, belong to this kind",
+  "kind.r23": "up and down and to and fro at once",
+  "kind.r24": "P waves, S waves and surface waves all arrive",
+  "kind.r25": "both kinds have an amplitude",
+  "kind.r26": "that is true of every wave in a medium",
+  "kind.r27": "both kinds have a frequency",
+  "kind.r28": "a solid can be squeezed and sheared, so it carries both",
+  "kind.r29": "the speed alone does not tell the kind",
+  "kind.r30": "both kinds can be reflected",
+  "kind.r31": "water waves at the surface mix both",
+  "kind.r32": "it depends on which way the hand moves",
+  "kind.r33": "sound, light and quakes all do that",
+  "kind.t": "the medium, or the field, swings at right angles to the path",
+  "kind.l": "the medium swings to and fro on the line of the path",
+  "kind.b": "the statement fits both kinds, or both happen at once"
+ }
+}

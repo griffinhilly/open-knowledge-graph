@@ -1,0 +1,1024 @@
+{
+ "topic": "proscenium-staging-conventions",
+ "learner": "self",
+ "understand": {
+  "idea": "a framed stage: the audience sits on one side and looks through an opening, the proscenium",
+  "side": "stage right and left are the actor’s own, facing the audience; from the seats it is the other way round",
+  "depth": "upstage is at the back, downstage at the front; on old sloping stages the back was really higher",
+  "parts": "house: where the audience sits; wings: hidden at the sides; fly space: hidden above",
+  "gain": "large pictures, hidden changes, one view for all; faces turned a little toward the audience",
+  "loss": "the audience is farther away and on one side only",
+  "old": "the oldest one still standing with a lasting arch: Teatro Farnese, Parma, 1618",
+  "other": "in German and Italian theaters right and left are named from the seats"
+ },
+ "can": {
+  "area": {
+   "claim": "transfer",
+   "does": "turns directions on the stage into the view from the seats and back"
+  },
+  "part": {
+   "claim": "recognize",
+   "does": "knows the parts of a framed theater by what happens there"
+  },
+  "box": {
+   "claim": "produce",
+   "does": "builds a framed stage and tests what each seat sees"
+  },
+  "move": {
+   "claim": "transfer",
+   "does": "moves a scene to another kind of stage"
+  }
+ },
+ "errors": {
+  "house-side": {
+   "looks": "named the side as the other party sees it",
+   "suggests": "takes the audience’s right for stage right, or the other way round",
+   "next": "stand up in your mind on the stage and look at the seats: where is your right hand?"
+  },
+  "up-for-down": {
+   "looks": "took the back for the front",
+   "suggests": "reads up and down like above and below",
+   "next": "think of a slope: up is at the back, down is near the audience"
+  },
+  "half-for-edge": {
+   "looks": "was one area off",
+   "suggests": "does not use each part of the direction",
+   "next": "read the two parts singly: first up or down, then the side"
+  },
+  "did-not-move": {
+   "looks": "named the place where the actor stood before",
+   "suggests": "read the beginning and not the move",
+   "next": "put a coin on the first place and push it"
+  },
+  "part-as-s": {
+   "looks": "chose “on the stage, in view” where it does not fit",
+   "suggests": "it is done by people who work backstage at other times",
+   "next": "ask: does the audience see it?"
+  },
+  "part-as-w": {
+   "looks": "chose “in the wings, at the side” where it does not fit",
+   "suggests": "it is near the stage and has to do with the play",
+   "next": "ask: would somebody in the middle of the audience see it?"
+  },
+  "part-as-f": {
+   "looks": "chose “above the stage, in the fly space” where it does not fit",
+   "suggests": "it is out of sight as in the wings",
+   "next": "ask: does it come from the side or from the top?"
+  },
+  "part-as-h": {
+   "looks": "chose “in the house, among the audience” where it does not fit",
+   "suggests": "it happens in front of the stage, which seems a part of it",
+   "next": "ask: on which side of the frame is it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "stage-or-seat",
+   "can": "area",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "askAbout",
+   "params": {
+    "ask": "place",
+    "items": [
+     {
+      "id": "i1",
+      "show": "On the stage plan it says: a lamp, up right.",
+      "a": "at the back, on the left",
+      "no": {
+       "at the back, on the right": "house-side",
+       "at the front, on the left": "up-for-down"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "On the stage plan it says: a trunk, up center.",
+      "a": "at the back, in the middle",
+      "no": {
+       "at the front, in the middle": "up-for-down",
+       "halfway, in the middle": "half-for-edge"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "On the stage plan it says: a birdcage, up left.",
+      "a": "at the back, on the right",
+      "no": {
+       "at the back, on the left": "house-side",
+       "at the front, on the right": "up-for-down"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "On the stage plan it says: a piano, right center.",
+      "a": "halfway, on the left",
+      "no": {
+       "halfway, on the right": "house-side",
+       "at the front, on the left": "half-for-edge"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "On the stage plan it says: a bench, center.",
+      "a": "halfway, in the middle",
+      "no": {
+       "at the front, in the middle": "half-for-edge",
+       "at the back, in the middle": "half-for-edge"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "On the stage plan it says: a globe, left center.",
+      "a": "halfway, on the right",
+      "no": {
+       "halfway, on the left": "house-side",
+       "at the front, on the right": "half-for-edge"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "On the stage plan it says: a suitcase, down right.",
+      "a": "at the front, on the left",
+      "no": {
+       "at the front, on the right": "house-side",
+       "at the back, on the left": "up-for-down"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "On the stage plan it says: a clock, down center.",
+      "a": "at the front, in the middle",
+      "no": {
+       "at the back, in the middle": "up-for-down",
+       "halfway, in the middle": "half-for-edge"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "On the stage plan it says: a plant, down left.",
+      "a": "at the front, on the right",
+      "no": {
+       "at the front, on the left": "house-side",
+       "at the back, on the right": "up-for-down"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "From the seats one sees Ned at the back, on the left.",
+      "a": "up right",
+      "no": {
+       "up left": "house-side",
+       "down right": "up-for-down"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "From the seats one sees Ida at the back, in the middle.",
+      "a": "up center",
+      "no": {
+       "down center": "up-for-down",
+       "center": "half-for-edge"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "From the seats one sees Lou at the back, on the right.",
+      "a": "up left",
+      "no": {
+       "up right": "house-side",
+       "down left": "up-for-down"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "From the seats one sees Kit halfway, on the left.",
+      "a": "right center",
+      "no": {
+       "left center": "house-side",
+       "down right": "half-for-edge"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "From the seats one sees Ola halfway, in the middle.",
+      "a": "center",
+      "no": {
+       "down center": "half-for-edge",
+       "up center": "half-for-edge"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "From the seats one sees Jun halfway, on the right.",
+      "a": "left center",
+      "no": {
+       "right center": "house-side",
+       "down left": "half-for-edge"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "From the seats one sees Bea at the front, on the left.",
+      "a": "down right",
+      "no": {
+       "down left": "house-side",
+       "up right": "up-for-down"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "From the seats one sees Ali at the front, in the middle.",
+      "a": "down center",
+      "no": {
+       "up center": "up-for-down",
+       "center": "half-for-edge"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "From the seats one sees Fay at the front, on the right.",
+      "a": "down left",
+      "no": {
+       "down right": "house-side",
+       "up left": "up-for-down"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Ida stands right center and goes one area upstage.",
+      "a": "at the back, on the left",
+      "no": {
+       "at the front, on the left": "up-for-down",
+       "halfway, on the left": "did-not-move"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Lou stands center and goes one area upstage.",
+      "a": "at the back, in the middle",
+      "no": {
+       "at the front, in the middle": "up-for-down",
+       "halfway, in the middle": "did-not-move"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Kit stands left center and goes one area upstage.",
+      "a": "at the back, on the right",
+      "no": {
+       "at the front, on the right": "up-for-down",
+       "halfway, on the right": "did-not-move"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Ola stands down right and goes one area upstage.",
+      "a": "halfway, on the left",
+      "no": {
+       "at the front, on the left": "did-not-move",
+       "halfway, on the right": "house-side"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Jun stands down center and goes one area upstage.",
+      "a": "halfway, in the middle",
+      "no": {
+       "at the front, in the middle": "did-not-move",
+       "at the back, in the middle": "half-for-edge"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Bea stands down left and goes one area upstage.",
+      "a": "halfway, on the right",
+      "no": {
+       "at the front, on the right": "did-not-move",
+       "halfway, on the left": "house-side"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Ali stands up right and comes one area downstage.",
+      "a": "halfway, on the left",
+      "no": {
+       "at the back, on the left": "did-not-move",
+       "halfway, on the right": "house-side"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Fay stands up center and comes one area downstage.",
+      "a": "halfway, in the middle",
+      "no": {
+       "at the back, in the middle": "did-not-move",
+       "at the front, in the middle": "half-for-edge"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Ned stands up left and comes one area downstage.",
+      "a": "halfway, on the right",
+      "no": {
+       "at the back, on the right": "did-not-move",
+       "halfway, on the left": "house-side"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Ida stands right center and comes one area downstage.",
+      "a": "at the front, on the left",
+      "no": {
+       "at the back, on the left": "up-for-down",
+       "halfway, on the left": "did-not-move"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Lou stands center and comes one area downstage.",
+      "a": "at the front, in the middle",
+      "no": {
+       "at the back, in the middle": "up-for-down",
+       "halfway, in the middle": "did-not-move"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Kit stands left center and comes one area downstage.",
+      "a": "at the front, on the right",
+      "no": {
+       "at the back, on the right": "up-for-down",
+       "halfway, on the right": "did-not-move"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Ola stands up right and walks to the next area, stage left.",
+      "a": "at the back, in the middle",
+      "no": {
+       "at the back, on the left": "did-not-move",
+       "at the front, in the middle": "up-for-down"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Jun stands up center and walks to the next area, stage left.",
+      "a": "at the back, on the right",
+      "no": {
+       "at the back, on the left": "house-side",
+       "at the back, in the middle": "did-not-move"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Bea stands right center and walks to the next area, stage left.",
+      "a": "halfway, in the middle",
+      "no": {
+       "halfway, on the left": "did-not-move",
+       "at the front, in the middle": "half-for-edge"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Ali stands center and walks to the next area, stage left.",
+      "a": "halfway, on the right",
+      "no": {
+       "halfway, on the left": "house-side",
+       "halfway, in the middle": "did-not-move"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Fay stands down right and walks to the next area, stage left.",
+      "a": "at the front, in the middle",
+      "no": {
+       "at the front, on the left": "did-not-move",
+       "at the back, in the middle": "up-for-down"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Ned stands down center and walks to the next area, stage left.",
+      "a": "at the front, on the right",
+      "no": {
+       "at the front, on the left": "house-side",
+       "at the front, in the middle": "did-not-move"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "Ida stands up center and walks to the next area, stage right.",
+      "a": "at the back, on the left",
+      "no": {
+       "at the back, on the right": "house-side",
+       "at the back, in the middle": "did-not-move"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "Lou stands up left and walks to the next area, stage right.",
+      "a": "at the back, in the middle",
+      "no": {
+       "at the back, on the right": "did-not-move",
+       "at the front, in the middle": "up-for-down"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "Kit stands center and walks to the next area, stage right.",
+      "a": "halfway, on the left",
+      "no": {
+       "halfway, on the right": "house-side",
+       "halfway, in the middle": "did-not-move"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "Ola stands left center and walks to the next area, stage right.",
+      "a": "halfway, in the middle",
+      "no": {
+       "halfway, on the right": "did-not-move",
+       "at the front, in the middle": "half-for-edge"
+      }
+     },
+     {
+      "id": "i41",
+      "show": "Jun stands down center and walks to the next area, stage right.",
+      "a": "at the front, on the left",
+      "no": {
+       "at the front, on the right": "house-side",
+       "at the front, in the middle": "did-not-move"
+      }
+     },
+     {
+      "id": "i42",
+      "show": "Bea stands down left and walks to the next area, stage right.",
+      "a": "at the front, in the middle",
+      "no": {
+       "at the front, on the right": "did-not-move",
+       "at the back, in the middle": "up-for-down"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "stage-wings-fly-house",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 8,
+   "gen": "sortInto",
+   "params": {
+    "ask": "part",
+    "groups": {
+     "s": "on the stage, in view",
+     "w": "in the wings, at the side",
+     "f": "above the stage, in the fly space",
+     "h": "in the house, among the audience"
+    },
+    "items": [
+     {
+      "t": "The two brothers quarrel at the kitchen table.",
+      "g": "s",
+      "e": {
+       "w": "part-as-w",
+       "f": "part-as-f",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "A painted window shows the evening sun.",
+      "g": "s",
+      "e": {
+       "w": "part-as-w",
+       "f": "part-as-f",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "The ghost walks past the fireplace.",
+      "g": "s",
+      "e": {
+       "w": "part-as-w",
+       "f": "part-as-f",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "An actor turns a little to the front, so that one sees his face.",
+      "g": "s",
+      "e": {
+       "w": "part-as-w",
+       "f": "part-as-f",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "The table is laid for eight, with real plates.",
+      "g": "s",
+      "e": {
+       "w": "part-as-w",
+       "f": "part-as-f",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "The widow reads the letter by the lamp.",
+      "g": "s",
+      "e": {
+       "w": "part-as-w",
+       "f": "part-as-f",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "Two servants roll up the carpet in the middle of the scene.",
+      "g": "s",
+      "e": {
+       "w": "part-as-w",
+       "f": "part-as-f",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "The curtain opens on an empty room.",
+      "g": "s",
+      "e": {
+       "w": "part-as-w",
+       "f": "part-as-f",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "The cook drops the pot, and everybody laughs.",
+      "g": "s",
+      "e": {
+       "w": "part-as-w",
+       "f": "part-as-f",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "The messenger waits there for his cue.",
+      "g": "w",
+      "e": {
+       "s": "part-as-s",
+       "f": "part-as-f",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "On a small table lie the sword of wood, the letter and the crown.",
+      "g": "w",
+      "e": {
+       "s": "part-as-s",
+       "f": "part-as-f",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "The wagon with the throne stands ready to be rolled on.",
+      "g": "w",
+      "e": {
+       "s": "part-as-s",
+       "f": "part-as-f",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "Ida changes her hat there in ten seconds.",
+      "g": "w",
+      "e": {
+       "s": "part-as-s",
+       "f": "part-as-f",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "Somebody makes the noise of hooves with coconut shells, unseen.",
+      "g": "w",
+      "e": {
+       "s": "part-as-s",
+       "f": "part-as-f",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "The choir lines up for the entrance from stage left.",
+      "g": "w",
+      "e": {
+       "s": "part-as-s",
+       "f": "part-as-f",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "Lou drinks a sip of water between two scenes, hidden.",
+      "g": "w",
+      "e": {
+       "s": "part-as-s",
+       "f": "part-as-f",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "The stage manager stands at a desk and says: “Go.”",
+      "g": "w",
+      "e": {
+       "s": "part-as-s",
+       "f": "part-as-f",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "A sidewall of cloth hides those who are waiting.",
+      "g": "w",
+      "e": {
+       "s": "part-as-s",
+       "f": "part-as-f",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "The painted forest hangs there until act two.",
+      "g": "f",
+      "e": {
+       "s": "part-as-s",
+       "w": "part-as-w",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "From up there the moon is let down.",
+      "g": "f",
+      "e": {
+       "s": "part-as-s",
+       "w": "part-as-w",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "A cloth with a castle has gone up there, out of view.",
+      "g": "f",
+      "e": {
+       "s": "part-as-s",
+       "w": "part-as-w",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "Lamps on long pipes hang up there behind the edge of the frame.",
+      "g": "f",
+      "e": {
+       "s": "part-as-s",
+       "w": "part-as-w",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "The snow bag waits above the heads.",
+      "g": "f",
+      "e": {
+       "s": "part-as-s",
+       "w": "part-as-w",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "The chandelier for the ball hangs there until it is lowered.",
+      "g": "f",
+      "e": {
+       "s": "part-as-s",
+       "w": "part-as-w",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "The painted street hangs up there again, now that act one is over.",
+      "g": "f",
+      "e": {
+       "s": "part-as-s",
+       "w": "part-as-w",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "The ropes for the painted cloths end up there.",
+      "g": "f",
+      "e": {
+       "s": "part-as-s",
+       "w": "part-as-w",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "A cloud on wires hangs ready, higher than the opening.",
+      "g": "f",
+      "e": {
+       "s": "part-as-s",
+       "w": "part-as-w",
+       "h": "part-as-h"
+      }
+     },
+     {
+      "t": "A boy in row six unwraps a candy.",
+      "g": "h",
+      "e": {
+       "s": "part-as-s",
+       "w": "part-as-w",
+       "f": "part-as-f"
+      }
+     },
+     {
+      "t": "Latecomers look for their seats.",
+      "g": "h",
+      "e": {
+       "s": "part-as-s",
+       "w": "part-as-w",
+       "f": "part-as-f"
+      }
+     },
+     {
+      "t": "The hum of voices stops when the light goes down.",
+      "g": "h",
+      "e": {
+       "s": "part-as-s",
+       "w": "part-as-w",
+       "f": "part-as-f"
+      }
+     },
+     {
+      "t": "Somebody whispers: “Who is that?”",
+      "g": "h",
+      "e": {
+       "s": "part-as-s",
+       "w": "part-as-w",
+       "f": "part-as-f"
+      }
+     },
+     {
+      "t": "The usher shows a couple to the balcony.",
+      "g": "h",
+      "e": {
+       "s": "part-as-s",
+       "w": "part-as-w",
+       "f": "part-as-f"
+      }
+     },
+     {
+      "t": "People clap, and a few stand up.",
+      "g": "h",
+      "e": {
+       "s": "part-as-s",
+       "w": "part-as-w",
+       "f": "part-as-f"
+      }
+     },
+     {
+      "t": "Fay counts how many rows are filled.",
+      "g": "h",
+      "e": {
+       "s": "part-as-s",
+       "w": "part-as-w",
+       "f": "part-as-f"
+      }
+     },
+     {
+      "t": "In row one a man reads the program.",
+      "g": "h",
+      "e": {
+       "s": "part-as-s",
+       "w": "part-as-w",
+       "f": "part-as-f"
+      }
+     },
+     {
+      "t": "Two seats have a poor view because of a pillar.",
+      "g": "h",
+      "e": {
+       "s": "part-as-s",
+       "w": "part-as-w",
+       "f": "part-as-f"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "theater-in-a-box",
+   "can": "box",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a secret drawer that even the last row must see",
+      "p": "place it upstage center, a little raised, with nothing in front"
+     },
+     {
+      "t": "a listener behind a curtain, whom the audience sees and the others do not",
+      "p": "curtain at the side, set at a slant, so that it is open to the front"
+     },
+     {
+      "t": "a table for six at which nobody sits with their back to us",
+      "p": "seats on three sides only, the front stays free"
+     },
+     {
+      "t": "a wagon that must vanish from view",
+      "p": "deep in the wings; from the outermost seat one looks farthest in"
+     }
+    ]
+   },
+   "materials": "a shoebox, paper, a pencil, blunt scissors, tape, a few small figures",
+   "setup": "lay the box on its long side: the open side is the frame | mark DL, DC, DR, CS, UL, UC, UR on the floor, from the actor’s view | task: {t}",
+   "ask": "set it up as you think best | look in from the middle, then from far left and from far right, at the height of the box | who does not see it? | change one thing | one way: {p} | write the places down in stage words | is there a place that everybody sees well? is it always the strongest?",
+   "watch": [
+    {
+     "see": "from the side somebody could see into the wings",
+     "means": "this happens in real theaters too",
+     "next": "add a strip of paper at the side as a cloth, and look again"
+    },
+    {
+     "see": "your marks are the wrong way round",
+     "means": "you wrote them as you see them from the seats",
+     "next": "turn the box, look out from the back wall and name the sides again"
+    },
+    {
+     "see": "everything stands in one line at the front",
+     "means": "then nobody hides anybody, but it looks like a photo of a class",
+     "next": "move two things upstage and look from all three seats"
+    },
+    {
+     "see": "you put the most important thing in the middle at the front",
+     "means": "that is a strong place, but not the only one",
+     "next": "try it alone at the back, with empty space around it"
+    }
+   ],
+   "safety": "cut and tape on a table; no lamps or candles in the box"
+  },
+  {
+   "id": "the-same-scene-elsewhere",
+   "can": "move",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "a stage with the audience on three sides",
+      "n": "side seats see profiles; tall things go to the back wall; actors turn more",
+      "s": "A mother packs a suitcase; behind her the son stands in the door."
+     },
+     {
+      "f": "a stage like a street, with the audience on two sides",
+      "n": "each half sees the other half; two ends for the ways in; no back wall",
+      "s": "Two neighbors argue over a hedge."
+     },
+     {
+      "f": "a stage with the audience on all sides",
+      "n": "no wall, no frame; low things only; someone always sees a back",
+      "s": "A family sits at dinner, and a chair stays empty."
+     },
+     {
+      "f": "an empty room where the audience stands about",
+      "n": "no fixed front; people have to find out where to look; paths must be kept free",
+      "s": "A night guard makes a round through a museum."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a scene, planned for a framed stage: {s} | new place: {f}",
+   "ask": "draw both stages from above with the audience | put in the people and the furniture, first in the frame, then in the new place | what has to change? think of: {n} | what is lost, what is gained? | write one sentence of advice to the actors in the new place | which scene would you leave in the frame, and why?",
+   "watch": [
+    {
+     "see": "you changed the furniture as well as the people",
+     "means": "both take the view away from somebody",
+     "next": "check it from the worst seat"
+    },
+    {
+     "see": "you kept the back wall in a place with no back",
+     "means": "it is a habit from the framed stage",
+     "next": "show the room by the floor, by sound or by a thing that hangs"
+    },
+    {
+     "see": "you wrote that the new place is always better",
+     "means": "each kind gains something and loses something",
+     "next": "name one thing that only the frame can do"
+    }
+   ],
+   "safety": "on paper"
+  }
+ ],
+ "left_out": {
+  "the wall one does not see": "fourth-wall has it",
+  "seats all around in detail": "in-the-round-theatre-staging has it"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Proscenium",
+  "https://en.wikipedia.org/wiki/Blocking_(stage)"
+ ],
+ "lines": {
+  "place.i1": "a framed stage; the audience sits on one side | where does the audience see it?",
+  "place.i1.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i2": "a framed stage; the audience sits on one side | where does the audience see it?",
+  "place.i2.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i3": "a framed stage; the audience sits on one side | where does the audience see it?",
+  "place.i3.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i4": "a framed stage; the audience sits on one side | where does the audience see it?",
+  "place.i4.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i5": "a framed stage; the audience sits on one side | where does the audience see it?",
+  "place.i5.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i6": "a framed stage; the audience sits on one side | where does the audience see it?",
+  "place.i6.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i7": "a framed stage; the audience sits on one side | where does the audience see it?",
+  "place.i7.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i8": "a framed stage; the audience sits on one side | where does the audience see it?",
+  "place.i8.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i9": "a framed stage; the audience sits on one side | where does the audience see it?",
+  "place.i9.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i10": "a framed stage; the audience sits on one side | what does the stage manager write?",
+  "place.i10.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i11": "a framed stage; the audience sits on one side | what does the stage manager write?",
+  "place.i11.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i12": "a framed stage; the audience sits on one side | what does the stage manager write?",
+  "place.i12.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i13": "a framed stage; the audience sits on one side | what does the stage manager write?",
+  "place.i13.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i14": "a framed stage; the audience sits on one side | what does the stage manager write?",
+  "place.i14.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i15": "a framed stage; the audience sits on one side | what does the stage manager write?",
+  "place.i15.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i16": "a framed stage; the audience sits on one side | what does the stage manager write?",
+  "place.i16.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i17": "a framed stage; the audience sits on one side | what does the stage manager write?",
+  "place.i17.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i18": "a framed stage; the audience sits on one side | what does the stage manager write?",
+  "place.i18.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i19": "a framed stage; the audience sits on one side | where does the audience see the actor now?",
+  "place.i19.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i20": "a framed stage; the audience sits on one side | where does the audience see the actor now?",
+  "place.i20.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i21": "a framed stage; the audience sits on one side | where does the audience see the actor now?",
+  "place.i21.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i22": "a framed stage; the audience sits on one side | where does the audience see the actor now?",
+  "place.i22.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i23": "a framed stage; the audience sits on one side | where does the audience see the actor now?",
+  "place.i23.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i24": "a framed stage; the audience sits on one side | where does the audience see the actor now?",
+  "place.i24.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i25": "a framed stage; the audience sits on one side | where does the audience see the actor now?",
+  "place.i25.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i26": "a framed stage; the audience sits on one side | where does the audience see the actor now?",
+  "place.i26.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i27": "a framed stage; the audience sits on one side | where does the audience see the actor now?",
+  "place.i27.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i28": "a framed stage; the audience sits on one side | where does the audience see the actor now?",
+  "place.i28.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i29": "a framed stage; the audience sits on one side | where does the audience see the actor now?",
+  "place.i29.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i30": "a framed stage; the audience sits on one side | where does the audience see the actor now?",
+  "place.i30.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i31": "a framed stage; the audience sits on one side | where does the audience see the actor now?",
+  "place.i31.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i32": "a framed stage; the audience sits on one side | where does the audience see the actor now?",
+  "place.i32.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i33": "a framed stage; the audience sits on one side | where does the audience see the actor now?",
+  "place.i33.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i34": "a framed stage; the audience sits on one side | where does the audience see the actor now?",
+  "place.i34.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i35": "a framed stage; the audience sits on one side | where does the audience see the actor now?",
+  "place.i35.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i36": "a framed stage; the audience sits on one side | where does the audience see the actor now?",
+  "place.i36.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i37": "a framed stage; the audience sits on one side | where does the audience see the actor now?",
+  "place.i37.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i38": "a framed stage; the audience sits on one side | where does the audience see the actor now?",
+  "place.i38.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i39": "a framed stage; the audience sits on one side | where does the audience see the actor now?",
+  "place.i39.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i40": "a framed stage; the audience sits on one side | where does the audience see the actor now?",
+  "place.i40.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i41": "a framed stage; the audience sits on one side | where does the audience see the actor now?",
+  "place.i41.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "place.i42": "a framed stage; the audience sits on one side | where does the audience see the actor now?",
+  "place.i42.why": "stage left and right are the actor’s own, facing the audience; up is away from the audience, down is toward it",
+  "part": "where in the theater does this happen?",
+  "part.s": "the audience is meant to see it, inside the frame",
+  "part.w": "it is beside the stage, hidden from the audience",
+  "part.f": "it hangs over the stage, out of sight, until it is let down",
+  "part.h": "it is on the other side of the frame, where the seats are"
+ }
+}

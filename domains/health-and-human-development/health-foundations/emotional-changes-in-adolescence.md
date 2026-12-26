@@ -102,4 +102,4 @@ One study followed 474 Dutch young people from 13 to 18. Joy, anger and sadness 
 
 If somebody frightens or hurts you, your feeling is right, and something has to change around you.
 
-If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.
+If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO to that number. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.

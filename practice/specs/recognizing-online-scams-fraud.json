@@ -1,0 +1,932 @@
+{
+ "topic": "recognizing-online-scams-fraud",
+ "learner": "self",
+ "understand": {
+  "four-signs": "somebody pretends to be known or official; there is a problem or a prize; you must hurry; you must pay or answer in one certain way",
+  "own-way": "the best check does not use the message at all: go to the person or company on your own way",
+  "no-single-sign": "good spelling, a logo or your name prove nothing; real messages can be urgent too",
+  "anybody": "people of every age and kind fall for scams; that is no shame, the scammer did it",
+  "after": "after a slip speed helps: tell a grown-up, stop the payment, change the password, report it"
+ },
+ "can": {
+  "what-now": {
+   "claim": "transfer",
+   "does": "chooses between nothing, an own check, stopping, and quick help"
+  },
+  "who-is-really-there": {
+   "claim": "transfer",
+   "does": "finds what the message plays on and the next step that takes it away"
+  },
+  "your-own-way": {
+   "claim": "transfer",
+   "does": "finds a way to check that does not use the message"
+  },
+  "a-friend-calls-you": {
+   "claim": "transfer",
+   "does": "helps a person after a slip, calmly and in the right order"
+  }
+ },
+ "errors": {
+  "trusts-the-look": {
+   "looks": "trusts logo, name or voice",
+   "suggests": "it looks and sounds right",
+   "next": "ask: could somebody copy that?"
+  },
+  "hurries-along": {
+   "looks": "does what the clock in the message says",
+   "suggests": "fear of losing something",
+   "next": "put the phone down for ten minutes"
+  },
+  "checks-inside-the-message": {
+   "looks": "uses the number or link that came with it",
+   "suggests": "it is right there",
+   "next": "ask: who gave me this number?"
+  },
+  "sees-a-scam-in-all": {
+   "looks": "takes every message for a trap",
+   "suggests": "better safe than sorry",
+   "next": "ask: what does it want from me? anything at all?"
+  },
+  "keeps-it-secret": {
+   "looks": "says nothing about it, or blames the person",
+   "suggests": "shame, or fear of trouble",
+   "next": "say one sentence to a grown-up: something odd happened online"
+  },
+  "one-more-try": {
+   "looks": "goes on talking or paying to get out of it",
+   "suggests": "it feels nearly solved",
+   "next": "stop there; each payment calls for the next"
+  },
+  "took-it-for-scm-n": {
+   "looks": "sees nothing to do",
+   "suggests": "it sounds friendly or usual",
+   "next": "ask: does it want money, a code, a secret or a click?"
+  },
+  "took-it-for-scm-c": {
+   "looks": "would check it first",
+   "suggests": "checking is a good habit",
+   "next": "ask: is there still something to find out? or is it clear, or done already?"
+  },
+  "took-it-for-scm-s": {
+   "looks": "would stop and report",
+   "suggests": "it smells odd",
+   "next": "ask: did it ask for something that no honest sender wants?"
+  },
+  "took-it-for-scm-a": {
+   "looks": "would get help at once",
+   "suggests": "it sounds alarming",
+   "next": "ask: has anything been given away or paid yet?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-now",
+   "can": "what-now",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "scm",
+    "groups": {
+     "n": "nothing to do",
+     "c": "may be real: check on your own way",
+     "s": "stop, do not answer, report",
+     "a": "it has happened: get help now"
+    },
+    "items": [
+     {
+      "t": "The library app says: your book is due on Friday. No link, no fee",
+      "g": "n",
+      "e": {
+       "c": "took-it-for-scm-c",
+       "s": "took-it-for-scm-s",
+       "a": "took-it-for-scm-a"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "You asked for a code to sign in, and it came ten seconds later; you type it into the app you opened yourself",
+      "g": "n",
+      "e": {
+       "c": "took-it-for-scm-c",
+       "s": "took-it-for-scm-s",
+       "a": "took-it-for-scm-a"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Your coach writes in the team chat you all use: practice moved to 5",
+      "g": "n",
+      "e": {
+       "c": "took-it-for-scm-c",
+       "s": "took-it-for-scm-s",
+       "a": "took-it-for-scm-a"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A receipt by email for the game that Mom bought with you an hour ago, same price",
+      "g": "n",
+      "e": {
+       "c": "took-it-for-scm-c",
+       "s": "took-it-for-scm-s",
+       "a": "took-it-for-scm-a"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The school site shows a banner: closed on Monday, holiday",
+      "g": "n",
+      "e": {
+       "c": "took-it-for-scm-c",
+       "s": "took-it-for-scm-s",
+       "a": "took-it-for-scm-a"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Your friend sends a photo of her dog in your usual chat",
+      "g": "n",
+      "e": {
+       "c": "took-it-for-scm-c",
+       "s": "took-it-for-scm-s",
+       "a": "took-it-for-scm-a"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "An app you use shows its new colors and a button “got it”",
+      "g": "n",
+      "e": {
+       "c": "took-it-for-scm-c",
+       "s": "took-it-for-scm-s",
+       "a": "took-it-for-scm-a"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The bus company posts: line 4 is late today",
+      "g": "n",
+      "e": {
+       "c": "took-it-for-scm-c",
+       "s": "took-it-for-scm-s",
+       "a": "took-it-for-scm-a"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "“Your parcel could not be delivered, choose a new day.” Your family is waiting for one",
+      "g": "c",
+      "e": {
+       "n": "took-it-for-scm-n",
+       "s": "took-it-for-scm-s",
+       "a": "took-it-for-scm-a"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Your cousin writes from a new number: “This is my new phone”",
+      "g": "c",
+      "e": {
+       "n": "took-it-for-scm-n",
+       "s": "took-it-for-scm-s",
+       "a": "took-it-for-scm-a"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The game company mails: somebody signed in from another city. Was it you?",
+      "g": "c",
+      "e": {
+       "n": "took-it-for-scm-n",
+       "s": "took-it-for-scm-s",
+       "a": "took-it-for-scm-a"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A teacher’s name, a new address: “Please send me your essay here”",
+      "g": "c",
+      "e": {
+       "n": "took-it-for-scm-n",
+       "s": "took-it-for-scm-s",
+       "a": "took-it-for-scm-a"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A flyer with a square code on the bike rack: “City survey, win a helmet”",
+      "g": "c",
+      "e": {
+       "n": "took-it-for-scm-n",
+       "s": "took-it-for-scm-s",
+       "a": "took-it-for-scm-a"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Your bank app is silent, but a text says: “Card blocked, please call us”",
+      "g": "c",
+      "e": {
+       "n": "took-it-for-scm-n",
+       "s": "took-it-for-scm-s",
+       "a": "took-it-for-scm-a"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A message from the music school: “Fees have changed, new form”",
+      "g": "c",
+      "e": {
+       "n": "took-it-for-scm-n",
+       "s": "took-it-for-scm-s",
+       "a": "took-it-for-scm-a"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A buyer for your old skates: “Can my brother pick them up tonight?”",
+      "g": "c",
+      "e": {
+       "n": "took-it-for-scm-n",
+       "s": "took-it-for-scm-s",
+       "a": "took-it-for-scm-a"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "“You owe a fine. Pay with gift cards and read us the numbers”",
+      "g": "s",
+      "e": {
+       "n": "took-it-for-scm-n",
+       "c": "took-it-for-scm-c",
+       "a": "took-it-for-scm-a"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "“I sent you a code by mistake, please tell it to me”",
+      "g": "s",
+      "e": {
+       "n": "took-it-for-scm-n",
+       "c": "took-it-for-scm-c",
+       "a": "took-it-for-scm-a"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "“Double your game coins: sign in here with your game password”",
+      "g": "s",
+      "e": {
+       "n": "took-it-for-scm-n",
+       "c": "took-it-for-scm-c",
+       "a": "took-it-for-scm-a"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "“Earn $300 a week, only receive money and pass it on”",
+      "g": "s",
+      "e": {
+       "n": "took-it-for-scm-n",
+       "c": "took-it-for-scm-c",
+       "a": "took-it-for-scm-a"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "“Do not tell your parents, it is a surprise. First send $20”",
+      "g": "s",
+      "e": {
+       "n": "took-it-for-scm-n",
+       "c": "took-it-for-scm-c",
+       "a": "took-it-for-scm-a"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "“Your computer is sick! Let me control it from here, I will fix it”",
+      "g": "s",
+      "e": {
+       "n": "took-it-for-scm-n",
+       "c": "took-it-for-scm-c",
+       "a": "took-it-for-scm-a"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "“You have won a phone! Only pay $4 for shipping, card number here”",
+      "g": "s",
+      "e": {
+       "n": "took-it-for-scm-n",
+       "c": "took-it-for-scm-c",
+       "a": "took-it-for-scm-a"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "“I am a talent scout. Send me photos of you, nobody has to know”",
+      "g": "s",
+      "e": {
+       "n": "took-it-for-scm-n",
+       "c": "took-it-for-scm-c",
+       "a": "took-it-for-scm-a"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "You typed your password on a page that then turned out to be a copy",
+      "g": "a",
+      "e": {
+       "n": "took-it-for-scm-n",
+       "c": "took-it-for-scm-c",
+       "s": "took-it-for-scm-s"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Dad read the numbers of two gift cards to a caller an hour ago",
+      "g": "a",
+      "e": {
+       "n": "took-it-for-scm-n",
+       "c": "took-it-for-scm-c",
+       "s": "took-it-for-scm-s"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Your sister gave a stranger control of the laptop, and he still moves the mouse",
+      "g": "a",
+      "e": {
+       "n": "took-it-for-scm-n",
+       "c": "took-it-for-scm-c",
+       "s": "took-it-for-scm-s"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Grandma sent $200 through an app to “the bank’s safe account”",
+      "g": "a",
+      "e": {
+       "n": "took-it-for-scm-n",
+       "c": "took-it-for-scm-c",
+       "s": "took-it-for-scm-s"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Somebody has a private picture of a friend and wants money for silence",
+      "g": "a",
+      "e": {
+       "n": "took-it-for-scm-n",
+       "c": "took-it-for-scm-c",
+       "s": "took-it-for-scm-s"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "You told somebody the six numbers, and now you cannot get into your account",
+      "g": "a",
+      "e": {
+       "n": "took-it-for-scm-n",
+       "c": "took-it-for-scm-c",
+       "s": "took-it-for-scm-s"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "The shipping fee was paid by card yesterday, and today there are three more charges",
+      "g": "a",
+      "e": {
+       "n": "took-it-for-scm-n",
+       "c": "took-it-for-scm-c",
+       "s": "took-it-for-scm-s"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "You opened the file from the “delivery service”, and windows pop up all the time",
+      "g": "a",
+      "e": {
+       "n": "took-it-for-scm-n",
+       "c": "took-it-for-scm-c",
+       "s": "took-it-for-scm-s"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-is-really-there",
+   "can": "who-is-really-there",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "who",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A call. It is your brother’s voice, crying: “I had an accident, send money, tell nobody.”",
+      "a": "hang up, call his own number",
+      "no": {
+       "send it, since you know his voice well": "trusts-the-look",
+       "ask how fast he needs it": "hurries-along"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Your family agrees on a word that only you know.",
+      "a": "testing a caller in an emergency",
+      "no": {
+       "proving that a caller is official": "trusts-the-look",
+       "keeping secrets from each other": "keeps-it-secret"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Bank security here. Call back at 555-0142, to be sure.”",
+      "a": "the number is from the caller",
+      "no": {
+       "banks have no telephones": "sees-a-scam-in-all",
+       "it would take too long": "hurries-along"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The message has your full name, your school and your old address.",
+      "a": "that somebody got hold of them",
+      "no": {
+       "that the sender must be official": "trusts-the-look",
+       "that it comes from your school": "trusts-the-look"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The text has no mistakes, and the logo is sharp.",
+      "a": "nothing about who sent it",
+      "no": {
+       "it is from the company": "trusts-the-look",
+       "it is a scam for sure": "sees-a-scam-in-all"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“Only 15 minutes, then your account is deleted!”",
+      "a": "to keep you from checking",
+      "no": {
+       "to help you to be on time": "hurries-along",
+       "to show that all clocks lie": "sees-a-scam-in-all"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The dentist writes: “Tomorrow at 9. Please call if you cannot come.” The date is right.",
+      "a": "an ordinary reminder",
+      "no": {
+       "a scam, since it came by text": "sees-a-scam-in-all",
+       "a trap, if it has a number in it": "checks-inside-the-message"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A real alert: “New sign-in to your account.” You did nothing.",
+      "a": "open the app and look",
+      "no": {
+       "tap the button in the alert": "checks-inside-the-message",
+       "ignore all such alerts": "sees-a-scam-in-all"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Leo paid $20 to “free” his account. Now they want $50 more, “then it is over.”",
+      "a": "the next demand",
+      "no": {
+       "the account": "one-more-try",
+       "a thank-you note": "hurries-along"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Refund! We sent you $500 too much. Send back $450 at once.”",
+      "a": "they were never there",
+      "no": {
+       "it was a kind mistake": "trusts-the-look",
+       "it must go back within the hour": "hurries-along"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Somebody pays $80 for your old game, then writes: “I paid $180 by mistake, send me $100.”",
+      "a": "the bank sorts that out, not I",
+      "no": {
+       "here are $50 for now": "one-more-try",
+       "sure, I saw the receipt": "trusts-the-look"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“Free skins! Only your user name and password.” Your friend got them, he says.",
+      "a": "somebody else writes in his name",
+      "no": {
+       "he was lucky and shares it": "trusts-the-look",
+       "he was simply faster than you": "hurries-along"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A job: “Test games from home, $40 an hour. Buy a start kit for $60.”",
+      "a": "you pay before you earn",
+      "no": {
+       "nobody is ever paid for testing games": "sees-a-scam-in-all",
+       "the ad has a nice picture": "trusts-the-look"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A job online asks for your birthday, address and Social Security number before any talk.",
+      "a": "show it to a grown-up",
+      "no": {
+       "send it before others do": "hurries-along",
+       "send only half of it": "one-more-try"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "An invented celebrity in a video: “Send me one coin, I send two back.”",
+      "a": "the face is copied, the coin is gone",
+      "no": {
+       "famous people have enough": "trusts-the-look",
+       "it works with small sums only": "one-more-try"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A pop-up: “37 viruses found! Call now!” It covers the whole screen.",
+      "a": "an ad that frightens",
+      "no": {
+       "a true report from your computer": "trusts-the-look",
+       "the last chance to save files": "hurries-along"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A caller wants you to install a program, “so that I can see your screen.”",
+      "a": "the same powers as you",
+      "no": {
+       "a picture, and nothing more": "trusts-the-look",
+       "nothing at all, if he is polite": "checks-inside-the-message"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Your friend writes: “Vote for me, tap here and type your number and the code.”",
+      "a": "hand over your account",
+      "no": {
+       "count your vote": "trusts-the-look",
+       "harm his phone": "sees-a-scam-in-all"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Mia clicked on the link, but typed nothing and closed it.",
+      "a": "tell someone, update the phone",
+      "no": {
+       "hide it, since nothing was typed": "keeps-it-secret",
+       "delete everything, buy a new phone": "hurries-along"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Tom gave away his password. His father shouts: “How stupid can you be?”",
+      "a": "“Good that you told me.”",
+      "no": {
+       "“Tell nobody else about it.”": "keeps-it-secret",
+       "“No more internet for you.”": "sees-a-scam-in-all"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“I am too clever for this,” says Uncle Ray.",
+      "a": "he will check less",
+      "no": {
+       "clever people are always caught": "sees-a-scam-in-all",
+       "none, clever people see it": "trusts-the-look"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "An email for older people, one for gamers, one for job seekers: three looks.",
+      "a": "hurry and one way to pay",
+      "no": {
+       "they come at night": "sees-a-scam-in-all",
+       "the same logo": "trusts-the-look"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A petition site wants your email address and name, no money.",
+      "a": "look who runs it, then decide",
+      "no": {
+       "it is a scam, like all petitions": "sees-a-scam-in-all",
+       "sign, it closes tonight": "hurries-along"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A message to your aunt: “This is the tax office. You will be arrested today.”",
+      "a": "writes letters and leaves time",
+      "no": {
+       "arrests people by phone": "hurries-along",
+       "gives a number for gift cards": "checks-inside-the-message"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“Scan this to pay for parking” is stuck over another square code on the machine.",
+      "a": "a sticker covers the real one",
+      "no": {
+       "all square codes are traps, always": "sees-a-scam-in-all",
+       "it takes too long": "hurries-along"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Ella met “Sam, 14” in a game. After two weeks he wants money for a bus ticket and a photo.",
+      "a": "stop, and tell a grown-up",
+      "no": {
+       "send only the money, no photo": "one-more-try",
+       "do not tell, it is embarrassing": "keeps-it-secret"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Grandpa is on the phone, reading numbers from a card aloud.",
+      "a": "say: please hang up, let us check",
+      "no": {
+       "wait outside, it is private": "keeps-it-secret",
+       "help him read faster": "hurries-along"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You report a scam text.",
+      "a": "others may be spared",
+      "no": {
+       "nothing, it never helps": "sees-a-scam-in-all",
+       "you surely get money back": "one-more-try"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A page says: “We get your lost money back! Only $99.”",
+      "a": "the next scam",
+      "no": {
+       "the police": "trusts-the-look",
+       "the last hope, so try it": "one-more-try"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You write a rule for your phone’s lock screen.",
+      "a": "who came to whom?",
+      "no": {
+       "never answer anybody": "sees-a-scam-in-all",
+       "trust those who know my name": "trusts-the-look"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "your-own-way",
+   "can": "your-own-way",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "msg": "“Harbor Bank: card stopped! Confirm within 30 minutes: harborbank.card-help.example”",
+      "key": "fear and hurry; the number on the card, or the bank’s app; a real block can be lifted an hour later as well"
+     },
+     {
+      "msg": "“Hi Mom, new phone, please send $90 for the school trip, I will explain later”",
+      "key": "love and worry; call the old number, call the school; a trip can wait an hour"
+     },
+     {
+      "msg": "“You are among 5 winners of a Nimbo tablet! Pay $3 for shipping by 6 p.m.”",
+      "key": "joy and hurry; the maker’s own page, a friend; a prize that costs money is none"
+     },
+     {
+      "msg": "“Star Quest team: your account will be deleted for cheating. Appeal here and sign in.”",
+      "key": "fear and injustice; open the game yourself; support page found on your own"
+     },
+     {
+      "msg": "“Neighborhood group: found a gray cat, is it yours? I send a code, tell it to me so I know you are real”",
+      "key": "hope; ask for a detail about the cat; the code opens an account and is never told"
+     }
+    ]
+   },
+   "materials": "paper only, a pencil",
+   "setup": "an invented message: {msg}",
+   "ask": "write what it wants, by when, and how | which feeling does it play on? | write two ways to check that do not use anything from the message | who could you ask in the next five minutes? | suppose it is real: what do you lose by waiting an hour? | compare: {key} | rewrite the message as an honest sender would write it",
+   "watch": [
+    {
+     "see": "your check uses the number from the text",
+     "means": "then you ask the sender about himself",
+     "next": "where else could you find the number?"
+    },
+    {
+     "see": "you wrote: scam, clear",
+     "means": "maybe; some are real",
+     "next": "write what would show it"
+    },
+    {
+     "see": "you got a message like this yourself",
+     "means": "many do",
+     "next": "do not answer; show it to a grown-up"
+    }
+   ],
+   "safety": "made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts"
+  },
+  {
+   "id": "a-friend-calls-you",
+   "can": "a-friend-calls-you",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "“I typed my password on a page that looked like the game. I use it for my mail too.”",
+      "key": "tell a grown-up; new password for the mail first, then the game, on the real pages; turn on a second step; sign out all devices"
+     },
+     {
+      "what": "“I bought two gift cards for a man and sent him the numbers. $100.”",
+      "key": "grown-up at once; call the card company, number on the back, ask for the money back; keep cards and receipt; report"
+     },
+     {
+      "what": "“Somebody has a picture of me and says he will show it to all if I do not pay.”",
+      "key": "no payment, no more answers; keep the account and the messages; nobody copies the picture or sends it on; tell a grown-up now, who reports to the site, to the police and at report.cybertip.org; it is not the friend’s fault"
+     },
+     {
+      "what": "“A man was in our computer for half an hour, to repair it.”",
+      "key": "off the net; grown-up at once; update the security program and let it search; new passwords from another device, second step on; a grown-up looks at the bank account and calls the bank if anything is odd"
+     },
+     {
+      "what": "“I paid $30 by app for a used controller, and the seller is gone.”",
+      "key": "grown-up; report the payment in the app and ask to have it reversed; keep the chat; report the seller to the market site"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, slips of paper",
+   "setup": "a friend tells you: {what}",
+   "ask": "write your first sentence to the friend; it must hold no blame | write each step on a slip and lay them in order: what is urgent? | who does it: the friend, a grown-up, the owner of the account? | what should be kept as proof? | what do you say if the friend wants to tell nobody? | compare: {key} | read your first sentence aloud: would you go on talking to this person?",
+   "watch": [
+    {
+     "see": "your first sentence begins with “Why did you”",
+     "means": "it sounds like blame",
+     "next": "begin with “Good that you told me”"
+    },
+    {
+     "see": "the friend wants you to promise silence",
+     "means": "this is too large for two",
+     "next": "say: I will go with you to tell someone"
+    },
+    {
+     "see": "something like this has happened to you",
+     "means": "it happens to careful people too",
+     "next": "tell a grown-up you trust now; it is not your fault"
+    }
+   ],
+   "safety": "made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts | if you clicked, typed a password or paid: that happens to careful people too, and it is not your fault | tell a grown-up you trust at once; if the first one does not help, tell another | the owner of the account changes the password on the real site and everywhere the same or a similar one was used, and turns on a second step | a card or bank number: a grown-up calls the number on the back of the card at once | a file was opened: a grown-up updates the security program and lets it search the device | a picture, a threat, sexual talk or somebody who wants to meet: it is never your fault, also when you answered, sent something or paid; you may still tell and get help | what you can do alone: send nothing more, pay nothing, do not go to meet them; report the account to the site, then block it; keep your profile and the messages; do not copy the picture or send it on | with an adult you trust: tell one right away; if the first one does not help, tell another | in the US report.cybertip.org or 1-800-843-5678, day and night; no adult to turn to: gethelp@ncmec.org | free help to take pictures down without uploading them: takeitdown.ncmec.org | a person is hurting you, at home or elsewhere: call Childhelp, 1-800-422-4453, or text GO to that number; a shared device can show what was looked at | thoughts of dying or of hurting yourself: call or text 988, day or night | 911 if there is danger now"
+  }
+ ],
+ "left_out": {
+  "reading links and senders": "phishing-and-scams",
+  "fake shops": "detecting-fake-websites-and-scams",
+  "money fraud in full": "financial-fraud-types-and-prevention"
+ },
+ "sources": [
+  "https://consumer.ftc.gov/articles/how-avoid-scam (opened: pretend, problem or prize, pressure, a certain way to pay; own number; talk to someone)",
+  "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed (opened: gift card, card, transfer app, password, remote access; ReportFraud.ftc.gov; IdentityTheft.gov)",
+  "https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams (opened: report to reportphishing@apwg.org, texts to 7726)",
+  "threats with pictures: wording follows the sister topics phishing-and-scams and financial-fraud-types-and-prevention",
+  "senders, links and shops are invented and use example addresses"
+ ],
+ "lines": {
+  "scm.n": "it wants nothing risky from you",
+  "scm.c": "real ones look the same",
+  "scm.s": "no honest sender asks for this",
+  "scm.a": "quick steps can still save much",
+  "scm.r1": "it only reminds you",
+  "scm.r2": "you started it yourself",
+  "scm.r3": "it can be seen by the whole team, and nothing is asked",
+  "scm.r4": "you both know of it",
+  "scm.r5": "public news on a page you opened",
+  "scm.r6": "just a dog",
+  "scm.r7": "it wants nothing but a tap",
+  "scm.r8": "information for all",
+  "scm.r9": "look into the shop’s own page",
+  "scm.r10": "call the old number",
+  "scm.r11": "open the game yourself and look there",
+  "scm.r12": "ask at school tomorrow",
+  "scm.r13": "find the survey on the city’s own page",
+  "scm.r14": "a grown-up calls the number on the card",
+  "scm.r15": "call the school with the number you have",
+  "scm.r16": "a grown-up agrees on a public place, or not at all",
+  "scm.r17": "no office takes gift cards",
+  "scm.r18": "the code opens your own account",
+  "scm.r19": "nobody needs your password for that",
+  "scm.r20": "it may be stolen money, and you would be part of it",
+  "scm.r21": "Secrets plus money. Send nothing and tell a grown-up now.",
+  "scm.r22": "a stranger at your keyboard",
+  "scm.r23": "a real prize costs nothing",
+  "scm.r24": "No honest scout asks for that. Send nothing and tell a grown-up now.",
+  "scm.r25": "Tell a grown-up now. Change it on the real one, and wherever it was the same.",
+  "scm.r26": "call the card company at once, keep card and receipt",
+  "scm.r27": "Off the net and off the machine now. A grown-up helps.",
+  "scm.r28": "report it in the app and to the bank now",
+  "scm.r29": "No payment. Keep the messages and tell a grown-up now, who reports it at report.cybertip.org or 1-800-843-5678. It is not the friend’s fault.",
+  "scm.r30": "They changed it. Tell a grown-up now, and use the real site’s help.",
+  "scm.r31": "call the number on the back of the card",
+  "scm.r32": "disconnect, update the security program, let it search",
+  "scm": "What fits here?",
+  "who.i1": "What do you do first?",
+  "who.i1.why": "voices can be copied from a short video",
+  "who.i2": "What is it good for?",
+  "who.i2.why": "whoever does not know it is not one of you",
+  "who.i3": "Why does calling back not help?",
+  "who.i3.why": "take the number from the card",
+  "who.i4": "What does that prove?",
+  "who.i4.why": "such data leaks or can be read online",
+  "who.i5": "What does that tell you?",
+  "who.i5.why": "programs write clean text for anybody",
+  "who.i6": "What is the clock for?",
+  "who.i6.why": "ten minutes of quiet cost you nothing",
+  "who.i7": "What is this?",
+  "who.i7.why": "it asks for nothing risky, and you know the date",
+  "who.i8": "How do you check it?",
+  "who.i8.why": "if it is real, you will find it there as well",
+  "who.i9": "What comes after the $50?",
+  "who.i9.why": "who pays is asked again",
+  "who.i10": "What is likely with the $500?",
+  "who.i10.why": "a grown-up looks into the real account, not at a picture",
+  "who.i11": "What is a wise answer?",
+  "who.i11.why": "the first payment can vanish later",
+  "who.i12": "What may have happened to him?",
+  "who.i12.why": "ask him in person",
+  "who.i13": "What gives it away?",
+  "who.i13.why": "jobs pay you, not the other way",
+  "who.i14": "What do you do?",
+  "who.i14.why": "with these, somebody can pretend to be you",
+  "who.i15": "What is the trick?",
+  "who.i15.why": "nobody doubles money for strangers",
+  "who.i16": "What is it?",
+  "who.i16.why": "close the browser; if it will not close, restart; do not call",
+  "who.i17": "What does he get with it?",
+  "who.i17.why": "strangers never get control of a device",
+  "who.i18": "What will the code do?",
+  "who.i18.why": "the friend’s account was probably taken the same way",
+  "who.i19": "What is a calm next step?",
+  "who.i19.why": "a click alone is often harmless; telling is still good",
+  "who.i20": "What would help more?",
+  "who.i20.why": "who is scolded tells nothing next time",
+  "who.i21": "What is the danger in that?",
+  "who.i21.why": "scams catch people who are tired, busy or worried, clever ones as well",
+  "who.i22": "What do they share?",
+  "who.i22.why": "look for the pattern, not for the costume",
+  "who.i23": "What is a fair judgment?",
+  "who.i23.why": "not every request is a trap, and not every one is worth your data",
+  "who.i24": "What does the real office do?",
+  "who.i24.why": "she finds the office’s number herself",
+  "who.i25": "What is odd?",
+  "who.i25.why": "pay at the machine or in the city’s own app",
+  "who.i26": "What do you tell her?",
+  "who.i26.why": "Two weeks of kindness can be part of the plan. It is not Ella’s fault. She tells a grown-up now, who reports it at report.cybertip.org or 1-800-843-5678.",
+  "who.i27": "What can you do right now?",
+  "who.i27.why": "then call the number on the back of the card together",
+  "who.i28": "What is that good for?",
+  "who.i28.why": "texts can be forwarded to 7726, reports go to ReportFraud.ftc.gov",
+  "who.i29": "Who might that be?",
+  "who.i29.why": "lists of people who once paid are sold",
+  "who.i30": "Which one covers the most cases?",
+  "who.i30.why": "it works for calls, texts, mails and chats alike"
+ }
+}

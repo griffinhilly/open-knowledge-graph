@@ -1,0 +1,178 @@
+{
+ "title": "Person against person",
+ "intro": "You are learning to follow a quarrel move by move and to find how it ends and what each side needs.",
+ "errors": {
+  "picks-move-u": {
+   "means": "Loud words may have sounded like more trouble.",
+   "next": "Ask whether anything is different after this move, or only louder."
+  },
+  "picks-move-d": {
+   "means": "Quiet or friendly words may have sounded like peace.",
+   "next": "Ask who has given up or offered something."
+  },
+  "picks-move-r": {
+   "means": "The words are small, or the same as before, so nothing may have seemed to move.",
+   "next": "Compare what each of them has before and after."
+  },
+  "picks-end-o": {
+   "means": "One of them has what was wished for, so it may have looked like a win for one.",
+   "next": "Ask what the other one goes home with."
+  },
+  "picks-end-h": {
+   "means": "Both seem content or quiet, so it may have looked like meeting halfway.",
+   "next": "Ask what each asked for at the start, and what is missing now."
+  },
+  "picks-end-n": {
+   "means": "Dividing a thing is also an idea, so it may have looked like a new one.",
+   "next": "Ask whether either of them still misses something."
+  },
+  "picks-end-u": {
+   "means": "The two do not make up, so it may have seemed open.",
+   "next": "Ask whether there is still something to decide."
+  }
+ },
+ "tasks": {
+  "what-does-this-move-do": {
+   "title": "What does this move do?",
+   "about": "This checks that you can tell whether one move sharpens, eases or leaves a quarrel."
+  },
+  "how-is-it-settled": {
+   "title": "How is it settled?",
+   "about": "This checks that you can name the way a quarrel ends."
+  },
+  "where-it-turned": {
+   "title": "Where it turned",
+   "materials": "paper and pencil",
+   "setup": "A quarrel in six steps:\n{q}\nOne view of the turning point:\n{x}\nA claim:\n{c}",
+   "say": "Write behind each step: sharpens, eases, or leaves it as it was.\nWrite what each of the two wants. It need not be said anywhere.\nChoose the step where it could most easily have gone another way. Compare with the view above.\nWrite that step again in two sentences.\nSay what is wrong with the claim.",
+   "watch": [
+    {
+     "see": "If you look for the guilty one:",
+     "means": "A chain has more than one link.",
+     "next": "Write for each step what the other person saw of it."
+    },
+    {
+     "see": "If your new step solves everything at once:",
+     "means": "Then the story is over.",
+     "next": "Let it get a little easier, no more."
+    },
+    {
+     "see": "If you find another step than the one named:",
+     "means": "There can be more than one.",
+     "next": "Give your reason: what was not yet broken there?"
+    }
+   ],
+   "values": {
+    "at step 3 she could still have said it easily": "At step 3 she could still have said it easily.",
+    "step 4 is an answer to step 2, but he could have asked": "Step 4 is an answer to step 2, but he could have asked.",
+    "step 6 is a door that stays shut": "Step 6 is a door that stays shut."
+   }
+  },
+  "what-they-really-need": {
+   "title": "What they really need",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "One side:\n{a}\nThe other side:\n{b}",
+   "say": "Under each demand, write why this person makes it. That is the need.\nWrite three ends: one side gets it, both give up a part, a new idea serves both needs.\nWrite the last one as a scene of ten lines.\nDecide who has the idea: one of the two, or a third person.\nIf something still hurts, put it in. A good end need not be sweet.",
+   "watch": [
+    {
+     "see": "If your new idea is a split down the middle:",
+     "means": "That is a compromise.",
+     "next": "Ask what each one would still miss."
+    },
+    {
+     "see": "If your idea works because of a miracle:",
+     "means": "Then the people have done nothing.",
+     "next": "Let it grow out of something that was in the scene from the start."
+    },
+    {
+     "see": "If you find no idea for both:",
+     "means": "Sometimes there is none.",
+     "next": "Write the best compromise, and say what it costs each of them."
+    }
+   ],
+   "values": {
+    "the lighthouse keeper wants the lamp lit all night": "The lighthouse keeper wants the lamp lit all night.",
+    "the star watcher on the same island wants it dark": "The star watcher on the same island wants it dark.",
+    "the baker wants the street shut to cars": "The baker wants the street shut to cars.",
+    "the furniture maker wants to drive up to her door": "The furniture maker wants to drive up to her door.",
+    "one brother wants to keep the piano that nobody plays": "One brother wants to keep the piano that nobody plays.",
+    "the other needs the room for his workbench": "The other needs the room for his workbench.",
+    "the older girl wants the story to end sadly": "The older girl wants the story to end sadly.",
+    "the younger one wants it to end well": "The younger one wants it to end well."
+   }
+  }
+ },
+ "lines": {
+  "move": "Two people are at odds. What does the last move do to the quarrel? Tap one. Then tap the check mark.",
+  "move.u": "More is at stake now, or a way back is shut.",
+  "move.d": "One of them takes a step toward the other.",
+  "move.r": "Both stand where they stood before.",
+  "move.w1": "He has made a fact of it.",
+  "move.w2": "The other one has no water now.",
+  "move.w3": "Now a secret is at stake as well.",
+  "move.w4": "It is no longer about the fence alone.",
+  "move.w5": "If it burns, nobody can go.",
+  "move.w6": "Others are drawn in.",
+  "move.w7": "Under the word sorry there is a new insult.",
+  "move.w8": "He pays it back, and more is broken.",
+  "move.w9": "She has split the group.",
+  "move.w10": "A lie has been added to the ladder.",
+  "move.w11": "He gives up a part of it.",
+  "move.w12": "A small deed, and a step toward the other.",
+  "move.w13": "She takes back what hurt.",
+  "move.w14": "Somebody has made a start.",
+  "move.w15": "He shares what he had for himself.",
+  "move.w16": "She is ready to listen.",
+  "move.w17": "He asks the other for advice.",
+  "move.w18": "He tries to make up for it.",
+  "move.w19": "She offers to share it.",
+  "move.w20": "He gives it back and adds something.",
+  "move.w21": "Neither has given way.",
+  "move.w22": "It is loud, and it is the same as always.",
+  "move.w23": "They go round in a circle.",
+  "move.w24": "A new subject, and the fence stands where it stood.",
+  "move.w25": "The same demand, only louder.",
+  "move.w26": "They have only said it again.",
+  "move.w27": "He puts it off, and all remains as it was.",
+  "move.w28": "Nobody has decided anything.",
+  "move.w29": "Chance does not decide it either.",
+  "move.w30": "He has answered and said nothing.",
+  "end": "How does the quarrel end here? Tap one. Then tap the check mark.",
+  "end.o": "One wish comes true, the other is lost.",
+  "end.h": "Both get less than they asked for: a compromise.",
+  "end.n": "Nobody has to give up what matters.",
+  "end.u": "The wishes still stand against each other.",
+  "end.w1": "There was one seat.",
+  "end.w2": "The field has one owner now.",
+  "end.w3": "The other one stays outside.",
+  "end.w4": "She has it, he does not.",
+  "end.w5": "He keeps his word, and the piano is hers.",
+  "end.w6": "Whatever the cousin says, she does not get it.",
+  "end.w7": "Only one can hold the title.",
+  "end.w8": "One side has got its way.",
+  "end.w9": "Neither gets all.",
+  "end.w10": "Both have moved by ten.",
+  "end.w11": "Each has half of his week.",
+  "end.w12": "For her too few, for him too many.",
+  "end.w13": "Each has half a wall.",
+  "end.w14": "Both have given up two hours.",
+  "end.w15": "Each gets half.",
+  "end.w16": "Each sings half of the evening the other way.",
+  "end.w17": "They never needed it at the same time.",
+  "end.w18": "Each gets the part she needs, and all of it.",
+  "end.w19": "He earns, and she sails.",
+  "end.w20": "She has quiet, and he has more than before.",
+  "end.w21": "He keeps his cherries, and she has her birds.",
+  "end.w22": "The alley is no longer dark.",
+  "end.w23": "She gives up nothing and gets better bread.",
+  "end.w24": "The town crosses, and he has work.",
+  "end.w25": "The next morning will go on with it.",
+  "end.w26": "Nobody has decided.",
+  "end.w27": "Neither goes in, neither goes away.",
+  "end.w28": "Both still want it.",
+  "end.w29": "He agrees with her and keeps it.",
+  "end.w30": "Nobody knows whose it is.",
+  "end.w31": "It will go on another day.",
+  "end.w32": "A tie decides nothing."
+ }
+}

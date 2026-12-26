@@ -1,0 +1,914 @@
+{
+ "topic": "color-and-composition",
+ "learner": "self",
+ "understand": {
+  "jobs": "in a picture color can part areas, tie places together or single one thing out",
+  "amount": "how much space a color takes matters: a ground tone covers the most, an accent little",
+  "single": "one strong small spot among quiet colors is found first; among many strong colors it is lost",
+  "gray": "a gray copy shows which part of the plan rests on light and dark alone",
+  "warm": "warm colors look nearer to many people in some tests, but not always and not to all; overlap and size count for more",
+  "feeling": "what a color makes people feel depends on place, custom and the rest of the picture",
+  "plan": "try a color plan small before you paint large",
+  "twin": "this page: the jobs of color inside one picture; links and breaks of a palette are on contrast-harmony-and-color-relationship; the test of warm and near is on color-temperature-spatial-effects"
+ },
+ "can": {
+  "map": {
+   "claim": "recognize",
+   "does": "reads ground tone, accent, tie and one-sided weight off a color map"
+  },
+  "job": {
+   "claim": "explain",
+   "does": "tells what a color does in a scene; contrast alone is no accent"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "makes three color plans for one scene"
+  },
+  "check": {
+   "claim": "transfer",
+   "does": "finds with a gray copy what color alone does"
+  }
+ },
+ "errors": {
+  "largest-is-accent": {
+   "looks": "takes the color with the largest area for the accent",
+   "suggests": "it is the first one you see on a map of letters",
+   "next": "count: an accent is small and rare"
+  },
+  "counts-too-few": {
+   "looks": "takes the second color for the one asked",
+   "suggests": "the numbers lie close together",
+   "next": "count the fields row by row"
+  },
+  "accent-is-ground": {
+   "looks": "takes the rarest color for the ground tone",
+   "suggests": "rare things catch the eye",
+   "next": "which color covers the most?"
+  },
+  "most-is-link": {
+   "looks": "takes a frequent color for the tie or for the one-sided one",
+   "suggests": "it is there so often",
+   "next": "check each row, or each half, and look for a gap"
+  },
+  "sees-link-in-a-border": {
+   "looks": "sees a tie where two areas are kept apart",
+   "suggests": "the areas lie next to each other",
+   "next": "does the same color come back, or do two colors meet?"
+  },
+  "every-contrast-is-accent": {
+   "looks": "calls every strong difference an accent",
+   "suggests": "a difference catches the eye",
+   "next": "is it one small thing against many, or something larger?"
+  },
+  "accent-as-border": {
+   "looks": "takes one small thing for an area",
+   "suggests": "it does differ from its ground",
+   "next": "how large is it? how many are there?"
+  },
+  "counts-colors-not-places": {
+   "looks": "misses where the color stands",
+   "suggests": "the number of colors is easier to see",
+   "next": "ask: in how many places does this color stand?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-color-map",
+   "can": "map",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "map",
+    "items": [
+     {
+      "id": "i1",
+      "show": "O O Y O O O\nO Y O G G O\nY Y Y O W Y\nO Y Y G G O\nG gray, O orange, W white, Y yellow",
+      "a": "white",
+      "no": {
+       "orange": "largest-is-accent",
+       "gray": "counts-too-few"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "R R V B B V\nR B V V B R\nR B B R V R\nR V R B B R\nB blue, R red, V violet",
+      "a": "red",
+      "no": {
+       "blue": "counts-too-few",
+       "violet": "accent-is-ground"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "G O Y R Y Y\nY Y Y G Y Y\nG O O R R G\nR O G O O Y\nG gray, O orange, R red, Y yellow",
+      "a": "gray",
+      "no": {
+       "yellow": "most-is-link",
+       "orange": "most-is-link"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "R B B R R B\nW W W R R R\nR B B B B R\nR W R B R B\nB blue, R red, W white",
+      "a": "white",
+      "no": {
+       "red": "most-is-link",
+       "blue": "most-is-link"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "V O V Y O O\nV V V Y Y G\nY V V V V Y\nY V O Y V Y\nG gray, O orange, V violet, Y yellow",
+      "a": "gray",
+      "no": {
+       "violet": "largest-is-accent",
+       "orange": "counts-too-few"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "W W O R O W\nR W W W W O\nR O O R W W\nO R O R W O\nO orange, R red, W white",
+      "a": "white",
+      "no": {
+       "orange": "counts-too-few",
+       "red": "accent-is-ground"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "W G W G O W\nW W W W W O\nG W G G B O\nO O B G B B\nB blue, G gray, O orange, W white",
+      "a": "orange",
+      "no": {
+       "white": "most-is-link",
+       "gray": "most-is-link"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "O Y G Y Y Y\nO O G Y Y O\nO O G O Y O\nO O G Y O Y\nG gray, O orange, Y yellow",
+      "a": "gray",
+      "no": {
+       "orange": "most-is-link",
+       "yellow": "most-is-link"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "O Y B R Y Y\nY Y Y O O O\nY O Y Y O O\nB Y B B Y O\nB blue, O orange, R red, Y yellow",
+      "a": "red",
+      "no": {
+       "yellow": "largest-is-accent",
+       "blue": "counts-too-few"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "G Y Y W G G\nW W Y W Y G\nY W Y Y W G\nW W W G Y W\nG gray, W white, Y yellow",
+      "a": "white",
+      "no": {
+       "yellow": "counts-too-few",
+       "gray": "accent-is-ground"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "G O R G O V\nG G G O G V\nG V V R G G\nR R O O V O\nG gray, O orange, R red, V violet",
+      "a": "violet",
+      "no": {
+       "gray": "most-is-link",
+       "orange": "most-is-link"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "R Y W W W Y\nR R R Y Y Y\nW Y Y W Y W\nY Y W Y W W\nR red, W white, Y yellow",
+      "a": "red",
+      "no": {
+       "yellow": "most-is-link",
+       "white": "most-is-link"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "G G R G B G\nR B B G G G\nO B B R G G\nB G R B B G\nB blue, G gray, O orange, R red",
+      "a": "orange",
+      "no": {
+       "gray": "largest-is-accent",
+       "red": "counts-too-few"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "V O W W V W\nV V V O W O\nV O W V O V\nV W O V O O\nO orange, V violet, W white",
+      "a": "violet",
+      "no": {
+       "orange": "counts-too-few",
+       "white": "accent-is-ground"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "B B Y V V R\nB B V B B R\nR B Y Y B B\nV V R V R Y\nB blue, R red, V violet, Y yellow",
+      "a": "red",
+      "no": {
+       "blue": "most-is-link",
+       "violet": "most-is-link"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "G G B B G B\nR G B G B B\nB G R B G G\nR R G B B B\nB blue, G gray, R red",
+      "a": "red",
+      "no": {
+       "blue": "most-is-link",
+       "gray": "most-is-link"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "V Y Y W W W\nW W W W O W\nO O W W W O\nY Y Y Y Y Y\nO orange, V violet, W white, Y yellow",
+      "a": "violet",
+      "no": {
+       "white": "largest-is-accent",
+       "yellow": "counts-too-few"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "W R R R R Y\nW R Y R W Y\nW Y R Y Y Y\nR Y R R W W\nR red, W white, Y yellow",
+      "a": "red",
+      "no": {
+       "yellow": "counts-too-few",
+       "white": "accent-is-ground"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "B R B B B B\nB W R W Y B\nY R Y Y W R\nB Y B W Y R\nB blue, R red, W white, Y yellow",
+      "a": "red",
+      "no": {
+       "blue": "most-is-link",
+       "yellow": "most-is-link"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Y Y B Y O B\nB B B O Y B\nY B B Y O B\nB Y B Y Y O\nB blue, O orange, Y yellow",
+      "a": "orange",
+      "no": {
+       "blue": "most-is-link",
+       "yellow": "most-is-link"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "R O O O O R\nO R W V R R\nR V O V O O\nO V R R O O\nO orange, R red, V violet, W white",
+      "a": "white",
+      "no": {
+       "orange": "largest-is-accent",
+       "red": "counts-too-few"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "O W O Y W O\nY O Y Y O W\nW O W O Y Y\nY O Y Y W Y\nO orange, W white, Y yellow",
+      "a": "yellow",
+      "no": {
+       "orange": "counts-too-few",
+       "white": "accent-is-ground"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "R O O W O O\nO Y W Y Y O\nO O R O W Y\nR W R R W R\nO orange, R red, W white, Y yellow",
+      "a": "white",
+      "no": {
+       "orange": "most-is-link",
+       "red": "most-is-link"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "R R G Y Y R\nG Y G R Y Y\nR R Y R Y Y\nY R G R R R\nG gray, R red, Y yellow",
+      "a": "gray",
+      "no": {
+       "red": "most-is-link",
+       "yellow": "most-is-link"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "V W V R W W\nV V W W V W\nV W W V W B\nW R W R V R\nB blue, R red, V violet, W white",
+      "a": "blue",
+      "no": {
+       "white": "largest-is-accent",
+       "violet": "counts-too-few"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "O G G G O O\nW W W O O W\nW G W G G G\nW G W W O W\nG gray, O orange, W white",
+      "a": "white",
+      "no": {
+       "gray": "counts-too-few",
+       "orange": "accent-is-ground"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "O W W O V W\nV W B W W W\nB V V O B B\nW B O V B W\nB blue, O orange, V violet, W white",
+      "a": "violet",
+      "no": {
+       "white": "most-is-link",
+       "blue": "most-is-link"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Y W O W Y Y\nW W W W Y Y\nW O Y Y W Y\nO Y O W W W\nO orange, W white, Y yellow",
+      "a": "orange",
+      "no": {
+       "white": "most-is-link",
+       "yellow": "most-is-link"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "V V Y Y V Y\nV Y V Y V G\nG Y V V Y V\nY G G W V V\nG gray, V violet, W white, Y yellow",
+      "a": "white",
+      "no": {
+       "violet": "largest-is-accent",
+       "yellow": "counts-too-few"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "B B B B B R\nB O B O R O\nO B R B R O\nR B R R O R\nB blue, O orange, R red",
+      "a": "blue",
+      "no": {
+       "red": "counts-too-few",
+       "orange": "accent-is-ground"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "R V B V R R\nR B R R B Y\nV V V B Y Y\nB Y R V R R\nB blue, R red, V violet, Y yellow",
+      "a": "blue",
+      "no": {
+       "red": "most-is-link",
+       "violet": "most-is-link"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Y B Y W W B\nB Y B W Y B\nY B Y B B W\nY Y Y Y Y B\nB blue, W white, Y yellow",
+      "a": "white",
+      "no": {
+       "yellow": "most-is-link",
+       "blue": "most-is-link"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "part-tie-or-point",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "job",
+    "groups": {
+     "p": "it parts two areas",
+     "t": "it ties places together",
+     "o": "it singles one thing out"
+    },
+    "items": [
+     {
+      "t": "Dark green sea below, pale yellow sky above. No line is drawn between them.",
+      "g": "p",
+      "e": {
+       "t": "sees-link-in-a-border",
+       "o": "every-contrast-is-accent"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "On a map one country is rose and its neighbor is light green.",
+      "g": "p",
+      "e": {
+       "t": "sees-link-in-a-border",
+       "o": "every-contrast-is-accent"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The left half of a stage is lit blue for night, the right half yellow for day.",
+      "g": "p",
+      "e": {
+       "t": "sees-link-in-a-border",
+       "o": "every-contrast-is-accent"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A hall has a brown floor and white walls.",
+      "g": "p",
+      "e": {
+       "t": "sees-link-in-a-border",
+       "o": "every-contrast-is-accent"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "In a comic, the upper half of the page, a dream, is violet. The lower half is cream.",
+      "g": "p",
+      "e": {
+       "t": "sees-link-in-a-border",
+       "o": "every-contrast-is-accent"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A page has a gray column at the side and white space for the main text.",
+      "g": "p",
+      "e": {
+       "t": "sees-link-in-a-border",
+       "o": "every-contrast-is-accent"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A flag: black above, orange below.",
+      "g": "p",
+      "e": {
+       "t": "sees-link-in-a-border",
+       "o": "every-contrast-is-accent"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The shady side of the street is blue-gray, the sunny side sand-colored.",
+      "g": "p",
+      "e": {
+       "t": "sees-link-in-a-border",
+       "o": "every-contrast-is-accent"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A game board has a blue half for one team and a white half for the other.",
+      "g": "p",
+      "e": {
+       "t": "sees-link-in-a-border",
+       "o": "every-contrast-is-accent"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The hill is rust-red, the lake in front of it steel blue.",
+      "g": "p",
+      "e": {
+       "t": "sees-link-in-a-border",
+       "o": "every-contrast-is-accent"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "In a chart, the years before the flood lie on beige and those after it on pale blue.",
+      "g": "p",
+      "e": {
+       "t": "sees-link-in-a-border",
+       "o": "every-contrast-is-accent"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A red roof at the left, a red boat in the middle, a red scarf at the right.",
+      "g": "t",
+      "e": {
+       "p": "counts-colors-not-places",
+       "o": "every-contrast-is-accent"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The blue of the sky comes back in the puddles, the window panes and a jug.",
+      "g": "t",
+      "e": {
+       "p": "counts-colors-not-places",
+       "o": "every-contrast-is-accent"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Every person in the crowd wears a little of the same green.",
+      "g": "t",
+      "e": {
+       "p": "counts-colors-not-places",
+       "o": "every-contrast-is-accent"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A painter mixes a bit of the same ocher into all her colors.",
+      "g": "t",
+      "e": {
+       "p": "counts-colors-not-places",
+       "o": "every-contrast-is-accent"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The headings on all twenty pages are dark red.",
+      "g": "t",
+      "e": {
+       "p": "counts-colors-not-places",
+       "o": "every-contrast-is-accent"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A thread of gold runs through curtain, chair and frame.",
+      "g": "t",
+      "e": {
+       "p": "counts-colors-not-places",
+       "o": "every-contrast-is-accent"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The orange of the lamp shows up again in the cat and in the book on the floor.",
+      "g": "t",
+      "e": {
+       "p": "counts-colors-not-places",
+       "o": "every-contrast-is-accent"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "In a film, every room of the old house has something teal in it.",
+      "g": "t",
+      "e": {
+       "p": "counts-colors-not-places",
+       "o": "every-contrast-is-accent"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Pink clouds above, pink stones in the field, pink cheeks on the child.",
+      "g": "t",
+      "e": {
+       "p": "counts-colors-not-places",
+       "o": "every-contrast-is-accent"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "On a bus map, all stops of line 4 are marked in violet.",
+      "g": "t",
+      "e": {
+       "p": "counts-colors-not-places",
+       "o": "every-contrast-is-accent"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The gray of the wall is also in the coat, the pigeon and the pot.",
+      "g": "t",
+      "e": {
+       "p": "counts-colors-not-places",
+       "o": "every-contrast-is-accent"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Forty gray umbrellas and a yellow one.",
+      "g": "o",
+      "e": {
+       "p": "accent-as-border",
+       "t": "counts-colors-not-places"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A dark kitchen, and a single orange on the table.",
+      "g": "o",
+      "e": {
+       "p": "accent-as-border",
+       "t": "counts-colors-not-places"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "All the chairs are brown. The chair of the missing guest is white.",
+      "g": "o",
+      "e": {
+       "p": "accent-as-border",
+       "t": "counts-colors-not-places"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A green meadow with a tiny red coat in it.",
+      "g": "o",
+      "e": {
+       "p": "accent-as-border",
+       "t": "counts-colors-not-places"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "In a list of black dates, today is blue.",
+      "g": "o",
+      "e": {
+       "p": "accent-as-border",
+       "t": "counts-colors-not-places"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A bright market in ten colors, and a man in plain black in the middle.",
+      "g": "o",
+      "e": {
+       "p": "accent-as-border",
+       "t": "counts-colors-not-places"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A dull brown street with a shop window in fresh pink.",
+      "g": "o",
+      "e": {
+       "p": "accent-as-border",
+       "t": "counts-colors-not-places"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "On a pale chart with twelve bars, the bar for May is dark red.",
+      "g": "o",
+      "e": {
+       "p": "accent-as-border",
+       "t": "counts-colors-not-places"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "A snow field, white on white, and a black dog far off.",
+      "g": "o",
+      "e": {
+       "p": "accent-as-border",
+       "t": "counts-colors-not-places"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A page of blue drawings. The key that opens the chest is drawn in orange.",
+      "g": "o",
+      "e": {
+       "p": "accent-as-border",
+       "t": "counts-colors-not-places"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Rows of violet tulips. A white one stands in row six.",
+      "g": "o",
+      "e": {
+       "p": "accent-as-border",
+       "t": "counts-colors-not-places"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-scene-three-plans",
+   "can": "plan",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a street in the rain with four people and a dog"
+     },
+     {
+      "s": "a kitchen table with six things on it"
+     },
+     {
+      "s": "a harbor with boats, sheds and gulls"
+     },
+     {
+      "s": "a stage with three players"
+     }
+    ]
+   },
+   "materials": "one sheet of paper folded into four fields, pencil, colored pencils or scraps of colored paper",
+   "setup": "your scene: {s}. Draw it small and simple, the same way in all four fields; or trace it",
+   "ask": "field 1: leave it without color; mark with a cross what a viewer should see first | field 2: use color to part: two large areas that differ clearly | field 3: use color to tie: one color comes back in three places far apart | field 4: use color to point: quiet colors everywhere, one strong small spot on your cross | hold the sheet at arm’s length; where does your eye go in each field? | choose the plan that fits your cross best, and write one sentence that says why",
+   "watch": [
+    {
+     "see": "the spot in field 4 does not stand out",
+     "means": "the colors round it are strong too",
+     "next": "make the neighbors duller, not the spot larger"
+    },
+    {
+     "see": "the eye goes to a face in all four",
+     "means": "faces pull the eye even without color",
+     "next": "put the strong color on the face, or turn the face away"
+    },
+    {
+     "see": "the three places in field 3 look like three accents",
+     "means": "they are the strongest colors in the field",
+     "next": "let the tying color be calm and give it larger areas"
+    },
+    {
+     "see": "a red spot is behind and still seems far away",
+     "means": "size and overlap decide about near and far",
+     "next": "that is right: warm is not always near"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "gray-copy-color-copy",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a painting on a museum page"
+     },
+     {
+      "p": "a photo that you took of a street"
+     },
+     {
+      "p": "a page from a picture book"
+     },
+     {
+      "p": "the cover of a game or a film"
+     }
+    ]
+   },
+   "materials": "{p}. Also a phone or computer that can turn a picture gray, or a printer; pencil and paper",
+   "setup": "your picture: {p}. You need it once in color and once in gray",
+   "ask": "look at the color version for three seconds; what did you see first? | look at the gray version for three seconds; what is first now? | is it the same thing? then light and dark do the work | is it another thing? then color did the work | name one place where color parts, one where it ties, one where it points | suggest one change of color that would send the eye somewhere else",
+   "watch": [
+    {
+     "see": "the same thing comes first in both",
+     "means": "lightness, size or a face carries it",
+     "next": "look for a second thing that is lost in gray"
+    },
+    {
+     "see": "nothing ties the picture together",
+     "means": "not each picture uses color for this",
+     "next": "write “no tie”; that is a finding"
+    },
+    {
+     "see": "you name colors that you like",
+     "means": "taste is not the question here",
+     "next": "ask what the color does, not how it looks to you"
+    },
+    {
+     "see": "two people see different things first",
+     "means": "people look for different things",
+     "next": "write both down; three seconds is short"
+    }
+   ],
+   "safety": "use a picture that shows nobody who would mind; do not post it"
+  }
+ ],
+ "left_out": {
+  "the names of color schemes": "color-relationships",
+  "does warm look near?": "color-temperature-spatial-effects",
+  "what colors mean": "color-psychology-and-association",
+  "contrast for reading": "color-theory-in-design"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Visual_search",
+  "https://en.wikipedia.org/wiki/Chromostereopsis",
+  "https://en.wikipedia.org/wiki/Composition_(visual_arts)"
+ ],
+ "lines": {
+  "map.i1": "Each letter is one field. Which color works as a single accent?",
+  "map.i1.why": "White stands in one field only. Gray stands in four, yellow in eight.",
+  "map.i2": "Which color sets the ground tone, since it covers the most fields?",
+  "map.i2.why": "Red covers 10 of 24 fields, blue 8 and violet 6.",
+  "map.i3": "Which color ties all four rows together, since it comes back in each?",
+  "map.i3.why": "Gray stands in every row. Yellow is missing in row 3, orange in row 2.",
+  "map.i4": "Which color pulls to one side, since it stands only in the left half?",
+  "map.i4.why": "All four white fields lie left of the middle. The other colors stand on both sides.",
+  "map.i5": "Each letter is one field. Which color works as a single accent?",
+  "map.i5.why": "Gray stands in one field only. Orange stands in four, yellow in eight.",
+  "map.i6": "Which color sets the ground tone, since it covers the most fields?",
+  "map.i6.why": "White covers 10 of 24 fields, orange 8 and red 6.",
+  "map.i7": "Which color ties all four rows together, since it comes back in each?",
+  "map.i7.why": "Orange stands in every row. White is missing in row 4, gray in row 2.",
+  "map.i8": "Which color pulls to one side, since it stands only in the left half?",
+  "map.i8.why": "All four gray fields lie left of the middle. The other colors stand on both sides.",
+  "map.i9": "Each letter is one field. Which color works as a single accent?",
+  "map.i9.why": "Red stands in one field only. Blue stands in four, orange in eight.",
+  "map.i10": "Which color sets the ground tone, since it covers the most fields?",
+  "map.i10.why": "White covers 10 of 24 fields, yellow 8 and gray 6.",
+  "map.i11": "Which color ties all four rows together, since it comes back in each?",
+  "map.i11.why": "Violet stands in every row. Gray is missing in row 4, orange in row 3.",
+  "map.i12": "Which color pulls to one side, since it stands only in the left half?",
+  "map.i12.why": "All four red fields lie left of the middle. The other colors stand on both sides.",
+  "map.i13": "Each letter is one field. Which color works as a single accent?",
+  "map.i13.why": "Orange stands in one field only. Red stands in four, blue in eight.",
+  "map.i14": "Which color sets the ground tone, since it covers the most fields?",
+  "map.i14.why": "Violet covers 10 of 24 fields, orange 8 and white 6.",
+  "map.i15": "Which color ties all four rows together, since it comes back in each?",
+  "map.i15.why": "Red stands in every row. Blue is missing in row 4, violet in row 3.",
+  "map.i16": "Which color pulls to one side, since it stands only in the left half?",
+  "map.i16.why": "All four red fields lie left of the middle. The other colors stand on both sides.",
+  "map.i17": "Each letter is one field. Which color works as a single accent?",
+  "map.i17.why": "Violet stands in one field only. Orange stands in four, yellow in eight.",
+  "map.i18": "Which color sets the ground tone, since it covers the most fields?",
+  "map.i18.why": "Red covers 10 of 24 fields, yellow 8 and white 6.",
+  "map.i19": "Which color ties all four rows together, since it comes back in each?",
+  "map.i19.why": "Red stands in every row. Blue is missing in row 3, yellow in row 1.",
+  "map.i20": "Which color pulls to one side, since it stands only in the right half?",
+  "map.i20.why": "All four orange fields lie right of the middle. The other colors stand on both sides.",
+  "map.i21": "Each letter is one field. Which color works as a single accent?",
+  "map.i21.why": "White stands in one field only. Violet stands in four, red in eight.",
+  "map.i22": "Which color sets the ground tone, since it covers the most fields?",
+  "map.i22.why": "Yellow covers 10 of 24 fields, orange 8 and white 6.",
+  "map.i23": "Which color ties all four rows together, since it comes back in each?",
+  "map.i23.why": "White stands in every row. Orange is missing in row 4, red in row 2.",
+  "map.i24": "Which color pulls to one side, since it stands only in the left half?",
+  "map.i24.why": "All four gray fields lie left of the middle. The other colors stand on both sides.",
+  "map.i25": "Each letter is one field. Which color works as a single accent?",
+  "map.i25.why": "Blue stands in one field only. Red stands in four, violet in eight.",
+  "map.i26": "Which color sets the ground tone, since it covers the most fields?",
+  "map.i26.why": "White covers 10 of 24 fields, gray 8 and orange 6.",
+  "map.i27": "Which color ties all four rows together, since it comes back in each?",
+  "map.i27.why": "Violet stands in every row. White is missing in row 3, blue in row 1.",
+  "map.i28": "Which color pulls to one side, since it stands only in the left half?",
+  "map.i28.why": "All four orange fields lie left of the middle. The other colors stand on both sides.",
+  "map.i29": "Each letter is one field. Which color works as a single accent?",
+  "map.i29.why": "White stands in one field only. Gray stands in four, yellow in eight.",
+  "map.i30": "Which color sets the ground tone, since it covers the most fields?",
+  "map.i30.why": "Blue covers 10 of 24 fields, red 8 and orange 6.",
+  "map.i31": "Which color ties all four rows together, since it comes back in each?",
+  "map.i31.why": "Blue stands in every row. Red is missing in row 3, violet in row 2.",
+  "map.i32": "Which color pulls to one side, since it stands only in the right half?",
+  "map.i32.why": "All four white fields lie right of the middle. The other colors stand on both sides.",
+  "job": "Which job does the color do here?",
+  "job.p": "Two large areas meet, and their colors keep them apart.",
+  "job.t": "One color comes back in several places.",
+  "job.o": "One small thing differs from all that surrounds it.",
+  "job.r1": "The change of color is the shoreline.",
+  "job.r2": "Two fields, two colors, and you see where one ends.",
+  "job.r3": "The two times lie side by side and do not mix.",
+  "job.r4": "The color tells where the floor stops.",
+  "job.r5": "You know at once which world you are in.",
+  "job.r6": "The gray keeps the notes away from the text.",
+  "job.r7": "Two bands meet, and nothing else is needed.",
+  "job.r8": "Light and shade become two areas.",
+  "job.r9": "The colors draw the border of the two halves.",
+  "job.r10": "The shore shows, since the colors change there.",
+  "job.r11": "The ground color cuts the chart in two.",
+  "job.r12": "Your eye can hop from red to red.",
+  "job.r13": "The top and the bottom share a color.",
+  "job.r14": "The crowd becomes one group.",
+  "job.r15": "Each color carries a trace of the same paint.",
+  "job.r16": "From page to page you meet the same red.",
+  "job.r17": "Three far places are joined by one color.",
+  "job.r18": "Lamp, cat and book become one path.",
+  "job.r19": "The color tells you: still the same house.",
+  "job.r20": "Sky, ground and face are linked.",
+  "job.r21": "The color connects stops that lie far apart.",
+  "job.r22": "One quiet tone returns in all parts.",
+  "job.r23": "Among so much gray, the yellow is found at once.",
+  "job.r24": "The orange is the only strong color.",
+  "job.r25": "The white chair is the one that the picture is about.",
+  "job.r26": "The coat is small, but no other thing is red.",
+  "job.r27": "Your eye lands on today.",
+  "job.r28": "Amid many colors, no color stands out.",
+  "job.r29": "The one fresh color pulls you to the window.",
+  "job.r30": "The other bars step back.",
+  "job.r31": "The dog is a dot, yet it is seen first.",
+  "job.r32": "The odd color says: this one matters.",
+  "job.r33": "One against many is easy to find."
+ }
+}

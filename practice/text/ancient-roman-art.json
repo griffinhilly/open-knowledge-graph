@@ -1,0 +1,223 @@
+{
+ "title": "Ancient Roman art",
+ "intro": "You are learning to read the messages of Roman art. You ask who is speaking, and what is left out.",
+ "errors": {
+  "sees-a-hero-in-every-portrait": {
+   "means": "A statue can seem to lift a person up, even with no sign of a god.",
+   "next": "Look for a sign of a god before you choose."
+  },
+  "looks-for-a-story": {
+   "means": "You may see several things and take them for an event.",
+   "next": "Ask what is happening. If nothing happens, look at the person."
+  },
+  "overlooks-the-divine-signs": {
+   "means": "A human face can hide a sign of a god.",
+   "next": "Check the feet and look for a crown, an eagle or a thunderbolt."
+  },
+  "overlooks-the-action": {
+   "means": "People stand in the scene, so you may miss what they do.",
+   "next": "Name who does what."
+  },
+  "style-for-photo": {
+   "means": "Fine detail can make a chosen style look like a true report.",
+   "next": "Ask who chose this look, and why."
+  },
+  "against-the-facts": {
+   "means": "You chose a short answer that the case rules out.",
+   "next": "Hold your answer against each sentence of the case."
+  },
+  "makes-up-a-story": {
+   "means": "Your answer could be so, but nothing here supports it.",
+   "next": "Point to the words that say it."
+  },
+  "beside-the-question": {
+   "means": "You chose something near the topic that does not answer.",
+   "next": "Read the question once more."
+  },
+  "overlooks-a-given-fact": {
+   "means": "You may have passed over one of several facts.",
+   "next": "Read the case again, one fact at a time."
+  },
+  "says-too-much": {
+   "means": "A bold sentence claims more than the work shows.",
+   "next": "Sort what you see from what you add."
+  },
+  "fits-already": {
+   "means": "You chose a belief that this fact does not trouble.",
+   "next": "Ask which belief would be surprised by the fact."
+  },
+  "one-side-only": {
+   "means": "You took the view of the winners or left one scene out. The relief itself invites this.",
+   "next": "Ask whose loss is shown."
+  },
+  "survival-for-reality": {
+   "means": "We see only what is left, so it can seem to be everything.",
+   "next": "Think about what the ground does to wood."
+  },
+  "trusts-the-name": {
+   "means": "A famous name sticks, even when it is wrong.",
+   "next": "Ask what the proof for the name is."
+  },
+  "picks-a-case-that-agrees": {
+   "means": "You chose a case that fits the claim, so it cannot test it.",
+   "next": "Pick the case that would trouble the claim."
+  },
+  "trust-all-or-nothing": {
+   "means": "Yes or no is easier than saying what a source can know.",
+   "next": "Ask what this source could know."
+  }
+ },
+ "tasks": {
+  "what-is-the-message": {
+   "title": "What is the message?",
+   "about": "This checks that you can tell what a Roman work says about a person."
+  },
+  "how-do-we-know": {
+   "title": "How do we know?",
+   "about": "This checks that you can say what follows from the evidence."
+  },
+  "pocket-portraits": {
+   "title": "Portraits in your pocket",
+   "materials": "Paper and pencil; coins or a museum website",
+   "setup": "Look closely at {t}.",
+   "say": "For each face, write the age, gaze, hair, clothes and signs around it. Choose the message that fits best: served long, more than human, or a deed. Name the sign that made you decide. What would the face lose without this sign? Write one thing that the picture does not tell you about the person.",
+   "watch": [
+    {
+     "see": "If every face is “important” to you:",
+     "means": "That is true of all coins.",
+     "next": "Find the sign that shows in which way."
+    },
+    {
+     "see": "If you describe the person’s character:",
+     "means": "Faces invite this.",
+     "next": "Start your sentence with “This person is shown as ...”"
+    },
+    {
+     "see": "If none of the three messages fits:",
+     "means": "Modern pictures have other messages.",
+     "next": "Put the message in your own words."
+    }
+   ],
+   "safety": "Use official or museum pages only."
+  },
+  "winding-story": {
+   "title": "A winding story",
+   "materials": "A paper strip as long as your arm, a cardboard tube, a pencil and tape",
+   "setup": "Tell this story in one band: {s}.",
+   "say": "Plan six scenes, and let most of them show work, not the big moment. Draw them in order with no frames. Show your main person at least three times, with the same sign each time. Part the scenes with a tree, a wall or a turned back. Wind the band round the tube and look from two steps away. Write what a viewer can follow, and what gets lost.",
+   "watch": [
+    {
+     "see": "If nobody can tell where a scene ends:",
+     "means": "Bands have this trouble.",
+     "next": "Add a tree, or turn two people back to back."
+    },
+    {
+     "see": "If your main person gets lost:",
+     "means": "The clothes change from scene to scene.",
+     "next": "Give the person a hat or a color that stays."
+    },
+    {
+     "see": "If all your scenes show the big moment:",
+     "means": "It is the most exciting part.",
+     "next": "Draw what had to happen before it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "message": "What does this Roman work mainly say about a person? Tap one. Then tap the check mark.",
+  "message.a": "Age, work, family or office are shown. There is no sign of a god.",
+  "message.g": "Bare feet, a god’s sign, eternal youth or a flight to heaven lift the person up.",
+  "message.d": "An event is told: someone acts, and something happens.",
+  "message.r1": "The lines tell of years.",
+  "message.r2": "He points to his family and its past.",
+  "message.r3": "Their life and their bond are shown.",
+  "message.r4": "Age is shown with respect.",
+  "message.r5": "The offices are his pride.",
+  "message.r6": "The wart was left in on purpose.",
+  "message.r7": "He is shown as a person of his day.",
+  "message.r8": "Her work is shown.",
+  "message.r9": "Marks of age and service are shown.",
+  "message.r10": "Family and schooling are the pride here.",
+  "message.r11": "He does not age as others do.",
+  "message.r12": "Cupid is the son of Venus, and gods go barefoot.",
+  "message.r13": "He is taken up among the gods.",
+  "message.r14": "She takes on the sign of a goddess.",
+  "message.r15": "The size and the gaze go beyond a human being.",
+  "message.r16": "The rays belong to the sun god.",
+  "message.r17": "The thunderbolt is Jupiter’s sign.",
+  "message.r18": "He slips into the role of a hero and god.",
+  "message.r19": "He sits among gods.",
+  "message.r20": "A goddess honors him.",
+  "message.r21": "One action follows the next.",
+  "message.r22": "He appears many times, since time goes on.",
+  "message.r23": "The train of men with the spoils is the event.",
+  "message.r24": "The work is told step by step.",
+  "message.r25": "A race is under way.",
+  "message.r26": "Three moments of one story.",
+  "message.r27": "The rain changes the battle.",
+  "message.r28": "They are on their way to a rite.",
+  "message.r29": "The standard changes hands: something takes place.",
+  "message.r30": "The building goes up before our eyes.",
+  "know.i1": "What should you add? Tap one. Then tap the check mark.",
+  "know.i1.why": "Age stood for experience. Some scholars think that sculptors laid it on thickly.",
+  "know.i2": "What was the face for? Tap one. Then tap the check mark.",
+  "know.i2.why": "Few people ever saw him. The coin was the ruler for them.",
+  "know.i3": "What does the scene help to date? Tap one. Then tap the check mark.",
+  "know.i3.why": "The standards came back in 20 BC. So the design cannot be older.",
+  "know.i4": "What do most scenes show? Tap one. Then tap the check mark.",
+  "know.i4.why": "The army appears as order and work. That is a message, too.",
+  "know.i5": "What follows for “people read it like a comic strip”? Tap one. Then tap the check mark.",
+  "know.i5.why": "Buildings nearby may have given a closer view. Parts could be read, the whole hardly.",
+  "know.i6": "What can it not tell us? Tap one. Then tap the check mark.",
+  "know.i6.why": "No text of theirs has come down to us. The winners speak for them.",
+  "know.i7": "What did this do for Constantine? Tap one. Then tap the check mark.",
+  "know.i7.why": "That is one good reading. Others think of haste or lack of sculptors. It could be more than one.",
+  "know.i8": "What is the best explanation? Tap one. Then tap the check mark.",
+  "know.i8.why": "Geta was killed on his brother’s order, and his name and face were removed in many places.",
+  "know.i9": "What saved the statue? Tap one. Then tap the check mark.",
+  "know.i9.why": "Over twenty others like it were melted. What has survived is not always what mattered most.",
+  "know.i10": "What does “copy” hide? Tap one. Then tap the check mark.",
+  "know.i10.why": "Marble needs props that bronze does not. A copy in a bath tells a new story.",
+  "know.i11": "What should the sentence “Rome adopted Greek art” not hide? Tap one. Then tap the check mark.",
+  "know.i11.why": "“Adopted” sounds friendly. People were taken along with the statues.",
+  "know.i12": "Which belief does this correct? Tap one. Then tap the check mark.",
+  "know.i12.why": "A rich freedman told the city how he had made his fortune.",
+  "know.i13": "A visitor says: “So the baker’s sculptor was worse.” What is a better thought? Tap one. Then tap the check mark.",
+  "know.i13.why": "The baker wanted each step of the work to be clear. The altar wanted dignity.",
+  "know.i14": "What may the likeness mean? Tap one. Then tap the check mark.",
+  "know.i14.why": "Four equal faces say: we are one. A portrait of each would say the opposite.",
+  "know.i15": "What does the foot tell us? Tap one. Then tap the check mark.",
+  "know.i15.why": "Venetians took it during the crusade of 1204. The find fits the break.",
+  "know.i16": "How should a guide speak here? Tap one. Then tap the check mark.",
+  "know.i16.why": "For Jews the scene stands for a disaster. For Romans it was a parade.",
+  "know.i17": "What picture must we change? Tap one. Then tap the check mark.",
+  "know.i17.why": "The lamp was painted to look like gold.",
+  "know.i18": "For what is the floor a good source? Tap one. Then tap the check mark.",
+  "know.i18.why": "It is evidence for two times. Which part is Greek and which is Roman must be weighed.",
+  "know.i19": "Why so many from there and so few from Rome? Tap one. Then tap the check mark.",
+  "know.i19.why": "What we have depends on the ground as well. Rome had painted panels too, but damp ate them.",
+  "know.i20": "What does this show? Tap one. Then tap the check mark.",
+  "know.i20.why": "Names on the panels are often Greek. People do not fit into one drawer.",
+  "know.i21": "How does this help with a nameless portrait of a woman? Tap one. Then tap the check mark.",
+  "know.i21.why": "You compare her hair with dated coins. Someone may have kept an old fashion, so say “likely”.",
+  "know.i22": "What should the label say now? Tap one. Then tap the check mark.",
+  "know.i22.why": "A name sells well. Without the place of the find much is lost.",
+  "know.i23": "What was left out of this picture? Tap one. Then tap the check mark.",
+  "know.i23.why": "A picture of peace can be true and still leave out its price.",
+  "know.i24": "What might Augustus have wanted? Tap one. Then tap the check mark.",
+  "know.i24.why": "He also made laws to favor marriage and children. The two fit together.",
+  "know.i25": "Which work speaks against this best? Tap one. Then tap the check mark.",
+  "know.i25.why": "No Greek model is known for this form.",
+  "know.i26": "Which case calls for more care? Tap one. Then tap the check mark.",
+  "know.i26.why": "They are centuries older. New in Rome was the band that winds up a column.",
+  "know.i27": "How sure can we be about them? Tap one. Then tap the check mark.",
+  "know.i27.why": "Texts describe the use. What they looked like we have to guess.",
+  "know.i28": "Why does the copy look a little different? Tap one. Then tap the check mark.",
+  "know.i28.why": "The type was fixed, the hand was not. Both can be seen.",
+  "know.i29": "What does its road show? Tap one. Then tap the check mark.",
+  "know.i29.why": "The empire was a net of roads. An object can belong to several places.",
+  "know.i30": "What is the most honest sentence? Tap one. Then tap the check mark.",
+  "know.i30.why": "You can see the message. The character behind it stays unknown."
+ }
+}

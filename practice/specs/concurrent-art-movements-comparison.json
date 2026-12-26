@@ -1,0 +1,890 @@
+{
+ "topic": "concurrent-art-movements-comparison",
+ "learner": "self",
+ "understand": {
+  "dates": "first the dates: did the lives or works overlap at all?",
+  "trace": "influence needs a road and a trace: a copy, a purchase, a letter, a material",
+  "like": "likeness alone can come from chance, from the tool or from the same topic",
+  "open": "“no trace found” is not “no contact”",
+  "names": "period names belong to a region; plain years are fair to all",
+  "fix": "Hokusai and Hiroshige were dead before the first Impressionist show in 1874; their prints lived on",
+  "both": "ideas ran in many directions, also between Asian cities"
+ },
+ "can": {
+  "contact": {
+   "claim": "recognize",
+   "does": "sorts cases by the evidence for contact"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "compares works of one time without a yardstick from one region"
+  },
+  "line": {
+   "claim": "produce",
+   "does": "draws a timeline without a center"
+  }
+ },
+ "errors": {
+  "overlooks-the-trace": {
+   "looks": "misses the trace that is given",
+   "suggests": "it stands in a side remark",
+   "next": "is there a copy, a purchase, a letter?"
+  },
+  "overlooks-the-dates": {
+   "looks": "does not hold the dates against each other",
+   "suggests": "the likeness is stronger",
+   "next": "which one is older? who was alive?"
+  },
+  "likeness-is-proof": {
+   "looks": "takes likeness for contact",
+   "suggests": "it looks so alike",
+   "next": "could it have come about twice?"
+  },
+  "missing-is-impossible": {
+   "looks": "takes a missing trace for “impossible”",
+   "suggests": "nothing was found",
+   "next": "do the dates forbid it?"
+  },
+  "counts-the-wrong-span": {
+   "looks": "takes one life or the wrong years",
+   "suggests": "there are four dates",
+   "next": "later birth, earlier death"
+  },
+  "makes-up-a-story": {
+   "looks": "adds something without support",
+   "suggests": "it could be so",
+   "next": "where does it say so?"
+  },
+  "beside-the-question": {
+   "looks": "picks something true that does not help",
+   "suggests": "it is near the topic",
+   "next": "would it change the answer?"
+  },
+  "overlooks-a-given-fact": {
+   "looks": "misses a word that matters",
+   "suggests": "the sentence has a “but”",
+   "next": "read it again"
+  },
+  "against-the-facts": {
+   "looks": "picks what the text rules out",
+   "suggests": "it sounds familiar",
+   "next": "hold it against the text"
+  },
+  "europe-as-clock": {
+   "looks": "uses Europe as the measure of time or rank",
+   "suggests": "most books are built like this",
+   "next": "would it work with another region in the middle?"
+  },
+  "says-too-much": {
+   "looks": "makes a rule out of one case",
+   "suggests": "short rules please",
+   "next": "all, or some?"
+  },
+  "one-cause-only": {
+   "looks": "allows only one cause",
+   "suggests": "one arrow is easier to draw",
+   "next": "can both be true?"
+  },
+  "trusts-one-source": {
+   "looks": "believes or rejects one voice alone",
+   "suggests": "it is by the person herself",
+   "next": "what else is there?"
+  },
+  "fits-already": {
+   "looks": "picks a belief that the fact does not trouble",
+   "suggests": "it is about the same thing",
+   "next": "which belief would be surprised?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "could-they-have-met",
+   "can": "contact",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "met",
+    "groups": {
+     "s": "shown by a trace",
+     "p": "possible, but not shown",
+     "n": "ruled out here"
+    },
+    "items": [
+     {
+      "t": "A: a print of a bridge in rain, 1857. B: a painter in Paris copied it in oil in 1887, rain and all.",
+      "g": "s",
+      "e": {
+       "p": "overlooks-the-trace",
+       "n": "overlooks-the-dates"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A: engravings from Germany, 1511. B: a Mughal painter drew a figure from one of them about 1600.",
+      "g": "s",
+      "e": {
+       "p": "overlooks-the-trace",
+       "n": "overlooks-the-dates"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A: dance masks. B: a sculptor bought two of them in 1906, and his 1907 figures have such faces.",
+      "g": "s",
+      "e": {
+       "p": "overlooks-the-trace",
+       "n": "overlooks-the-dates"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A: a potter in one town. B: a potter in another. In a letter of 1920, B thanks A for a glaze recipe.",
+      "g": "s",
+      "e": {
+       "p": "overlooks-the-trace",
+       "n": "overlooks-the-dates"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A: a pattern book, 1530. B: a carpet of 1560. The workshop’s list of tools names this very book.",
+      "g": "s",
+      "e": {
+       "p": "overlooks-the-trace",
+       "n": "overlooks-the-dates"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A: prints from Edo. B: a designer in Vienna. A photo of 1899 shows her desk with six of them.",
+      "g": "s",
+      "e": {
+       "p": "overlooks-the-trace",
+       "n": "overlooks-the-dates"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A: a mural painter. B: a young painter who mixed plaster for A for two years, as the pay book shows.",
+      "g": "s",
+      "e": {
+       "p": "overlooks-the-trace",
+       "n": "overlooks-the-dates"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A: a blue pigment from Berlin. B: prints from Edo. Under the microscope the blue in them is this very pigment.",
+      "g": "s",
+      "e": {
+       "p": "overlooks-the-trace",
+       "n": "overlooks-the-dates"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A: a show of carvings, 1923. B: a painter who noted in her diary that evening that she would try such eyes.",
+      "g": "s",
+      "e": {
+       "p": "overlooks-the-trace",
+       "n": "overlooks-the-dates"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A: a scroll with a pine. B: a scroll with the same pine, with a note by the painter that it follows the old pine in an uncle’s house.",
+      "g": "s",
+      "e": {
+       "p": "overlooks-the-trace",
+       "n": "overlooks-the-dates"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A: a jar from one island, about 900. B: a like jar from the next island, about 950. No other finds.",
+      "g": "p",
+      "e": {
+       "s": "likeness-is-proof",
+       "n": "missing-is-impossible"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A: a tower with a pointed roof, 1410. B: another one, 1450, two weeks’ travel away. No builder is known.",
+      "g": "p",
+      "e": {
+       "s": "likeness-is-proof",
+       "n": "missing-is-impossible"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A: flat red shapes in a print, 1850. B: flat red shapes in a Paris poster, 1892. The designer left no notes.",
+      "g": "p",
+      "e": {
+       "s": "likeness-is-proof",
+       "n": "missing-is-impossible"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A: masks with slit eyes. B: a painter drew slit eyes in 1910. No one knows if she ever saw a mask.",
+      "g": "p",
+      "e": {
+       "s": "likeness-is-proof",
+       "n": "missing-is-impossible"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A: a spiral on pots, 300 BC. B: a spiral on stones, 200 BC, across a narrow sea. Ships did sail there.",
+      "g": "p",
+      "e": {
+       "s": "likeness-is-proof",
+       "n": "missing-is-impossible"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A: a dance scene, 1700. B: a dance scene, 1710, in the next valley. Both have five dancers in a row.",
+      "g": "p",
+      "e": {
+       "s": "likeness-is-proof",
+       "n": "missing-is-impossible"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A: a poet painter in one city, 1080. B: one in another city, 1090. Both love bamboo.",
+      "g": "p",
+      "e": {
+       "s": "likeness-is-proof",
+       "n": "missing-is-impossible"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A: weavers with zigzag bands. B: basket makers in the same region with zigzag bands. Neither is dated.",
+      "g": "p",
+      "e": {
+       "s": "likeness-is-proof",
+       "n": "missing-is-impossible"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A: a film with a tilted street, 1920. B: a stage set with a tilted street, 1922. The designer never spoke of films.",
+      "g": "p",
+      "e": {
+       "s": "likeness-is-proof",
+       "n": "missing-is-impossible"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A: a book with a comet, 1066. B: a carving of a comet, 1070, in the same land. Many had seen the comet.",
+      "g": "p",
+      "e": {
+       "s": "likeness-is-proof",
+       "n": "missing-is-impossible"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A: a print of 1890. B: a painting finished and sold in 1874.",
+      "g": "n",
+      "e": {
+       "s": "overlooks-the-dates",
+       "p": "overlooks-the-dates"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A: a carver who began work in 1905. B: a carver who died in 1899.",
+      "g": "n",
+      "e": {
+       "s": "overlooks-the-dates",
+       "p": "overlooks-the-dates"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A: a cave painting found in 1940. It had been closed up for thousands of years. B: a painting of 1912.",
+      "g": "n",
+      "e": {
+       "s": "overlooks-the-dates",
+       "p": "overlooks-the-dates"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A: pictures locked away and shown to no one until 1964. B: a painter who died in 1944.",
+      "g": "n",
+      "e": {
+       "s": "overlooks-the-dates",
+       "p": "overlooks-the-dates"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A: a temple begun in 1200. B: a temple across the ocean, already a ruin in 1100.",
+      "g": "n",
+      "e": {
+       "s": "overlooks-the-dates",
+       "p": "overlooks-the-dates"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A: a mosaic buried by ash in the year 79 and dug up in 1831. B: a battle picture of 1529.",
+      "g": "n",
+      "e": {
+       "s": "overlooks-the-dates",
+       "p": "overlooks-the-dates"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A: photographs, first made in the 1820s. B: a portrait of 1660 that looks “like a photo”.",
+      "g": "n",
+      "e": {
+       "s": "overlooks-the-dates",
+       "p": "overlooks-the-dates"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A: a style that began in Paris in 1907. B: a mask carved in Gabon before 1880.",
+      "g": "n",
+      "e": {
+       "s": "overlooks-the-dates",
+       "p": "overlooks-the-dates"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A: a scroll painted in 1650. B: a scroll that a list of 1580 already names.",
+      "g": "n",
+      "e": {
+       "s": "overlooks-the-dates",
+       "p": "overlooks-the-dates"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A: a show that opened in March 1913. B: a sketch dated and mailed in January 1913. The painter had not seen the works before.",
+      "g": "n",
+      "e": {
+       "s": "overlooks-the-dates",
+       "p": "overlooks-the-dates"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "side-by-side",
+   "can": "compare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "ask": "side",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Hokusai died in 1849, Hiroshige in 1858. The first show of the Impressionists opened in 1874.",
+      "a": "They came just before the Impressionists.",
+      "no": {
+       "They were all members of one group.": "overlooks-the-dates",
+       "They came a hundred years after them.": "overlooks-the-dates"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Hokusai: 1760 to 1849. Caspar David Friedrich, painter in Dresden: 1774 to 1840.",
+      "a": "66 years",
+      "no": {
+       "75 years": "counts-the-wrong-span",
+       "89 years": "counts-the-wrong-span"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Hiroshige: 1797 to 1858. Monet: born 1840.",
+      "a": "18",
+      "no": {
+       "43": "counts-the-wrong-span",
+       "61": "counts-the-wrong-span"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Friedrich painted lonely figures before wide skies. Hokusai printed small people below a huge wave. No link is known.",
+      "a": "what each picture does with size",
+      "no": {
+       "who of them had the idea first": "likeness-is-proof",
+       "which letters they wrote to each other": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Ife heads look lifelike. So do heads carved in Italy in the 1400s. No contact is known.",
+      "a": "Lifelike art began in more than one place.",
+      "no": {
+       "Ife must have learned it from Italian carvers.": "likeness-is-proof",
+       "Italy must have learned it from Ife carvers.": "likeness-is-proof"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Japan let in few foreign ships until the 1850s, but Dutch traders were allowed at Nagasaki.",
+      "a": "how Dutch pictures reached Hokusai’s Japan",
+      "no": {
+       "why no picture from Europe was ever seen there": "overlooks-a-given-fact",
+       "how Monet traveled to Japan as a young man": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A book’s table has the rows: Renaissance, Baroque, Rococo. It puts a Chinese vase of 1720 under “Rococo”.",
+      "a": "The name belongs to Europe, not to the vase.",
+      "no": {
+       "The vase is too small to get a row of its own.": "beside-the-question",
+       "In 1720 there were no vases in China at all.": "against-the-facts"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You make a table with regions as columns. What should the rows be?",
+      "a": "plain years, such as 1700 to 1750",
+      "no": {
+       "periods of Europe, such as Baroque": "europe-as-clock",
+       "the lives of French kings": "europe-as-clock"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Around 1800: Utamaro prints portraits in Edo. Goya paints in Madrid. Māori carvers work on houses and canoes.",
+      "a": "most of the world",
+      "no": {
+       "the exact day": "beside-the-question",
+       "the price of paint": "beside-the-question"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "In 1913 a show in New York brought new art from Paris to many Americans for the first time.",
+      "a": "A list tells who could see what, and when.",
+      "no": {
+       "It proves that all visitors changed their style.": "says-too-much",
+       "It shows that no art was made in America before.": "says-too-much"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Picasso would have found Cubism without African masks.”",
+      "a": "a guess that nobody can test",
+      "no": {
+       "a fact, since he was so gifted": "says-too-much",
+       "a lie, since masks are old": "says-too-much"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Two peoples, far apart, both weave rows of steps and diamonds.",
+      "a": "Threads cross at right angles.",
+      "no": {
+       "All people like diamonds best.": "says-too-much",
+       "The weavers had one teacher.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Benin City, 1550: brass plaques for the Oba’s palace. Florence, 1550: bronze statues for the duke.",
+      "a": "What did each ruler want people to see?",
+      "no": {
+       "Which of the two cities was ahead?": "europe-as-clock",
+       "Why did Benin not use marble?": "europe-as-clock"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Portuguese traders were in Benin from the late 1400s. Some plaques show them, with long hair and hats.",
+      "a": "that casters in Benin had seen or heard of them",
+      "no": {
+       "that the Portuguese had cast the plaques": "says-too-much",
+       "that Benin lay in Portugal at that time": "against-the-facts"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "1920s: painters in Mexico cover public walls with history. In Harlem, Aaron Douglas paints murals about Black history.",
+      "a": "who saw whose work, and when",
+      "no": {
+       "which of the murals is larger, and how high": "beside-the-question",
+       "whether both of them liked painting walls": "likeness-is-proof"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A museum hangs a print from Edo beside a poster from Paris. There is no label.",
+      "a": "that one led to the other",
+      "no": {
+       "that both were made in one city": "makes-up-a-story",
+       "that paper is cheaper than oil": "beside-the-question"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Degas owned prints from Japan. He also looked at photographs. His pictures cut figures off at the edge.",
+      "a": "Several things may have led to them.",
+      "no": {
+       "They come from the prints, and from nothing else.": "one-cause-only",
+       "They come from photos, and from nothing else.": "one-cause-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A scholar finds one spiral in Ireland and one in Peru and writes: “Contact!”",
+      "a": "A spiral is easy to find on your own.",
+      "no": {
+       "Peru has a much warmer climate.": "beside-the-question",
+       "Spirals are not a kind of art.": "says-too-much"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two pictures share a very odd mistake: a hand with six fingers and a ring on the sixth.",
+      "a": "Hardly anyone would invent it twice.",
+      "no": {
+       "Hands are more important than circles.": "beside-the-question",
+       "Mistakes are always on purpose.": "says-too-much"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Painter B says: “I have never seen A’s work.” A’s work was on the front page of her newspaper for a week.",
+      "a": "keep it, and set the newspaper beside it",
+      "no": {
+       "believe her, since painters always know best": "trusts-one-source",
+       "call her a liar and stop reading": "trusts-one-source"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "1868: a new government in Japan. Painters there study oil painting. In Paris people collect Japanese prints.",
+      "a": "Each side looked for what was new to it.",
+      "no": {
+       "Paris was ahead of Japan by a hundred years.": "europe-as-clock",
+       "Both sides gave up all their own art.": "says-too-much"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Around 1905 Abanindranath Tagore in Calcutta learned brush washes from visiting Japanese painters.",
+      "a": "that influence always runs through Europe",
+      "no": {
+       "that painters can learn from one another": "fits-already",
+       "that brushes were used in both countries": "fits-already"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A timeline shows Egypt first, then Greece, Rome, Italy, France, New York.",
+      "a": "that nobody made art there any more",
+      "no": {
+       "that Egypt lay to the south of Greece": "fits-already",
+       "that pyramids are older than Rome": "fits-already"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“While Europe had its Middle Ages, the Maya built cities like Tikal and Palenque.”",
+      "a": "It gives a shared time and two places.",
+      "no": {
+       "It proves that Maya builders knew Europe.": "likeness-is-proof",
+       "It shows which of the two was better.": "europe-as-clock"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You have ten minutes for a talk: “1830 in two cities”. You chose Edo and Paris.",
+      "a": "the same three questions for both",
+      "no": {
+       "eight minutes for Paris, two for Edo": "europe-as-clock",
+       "all the painters of both, by name": "beside-the-question"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A label says: “Influenced by Africa.”",
+      "a": "which people, which work, and how it was seen",
+      "no": {
+       "that Africa lies south of the Mediterranean Sea": "beside-the-question",
+       "that the painter had a studio in the city": "beside-the-question"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Mughal painters around 1600 used light and shade from European prints. Jesuits had brought books to the court.",
+      "a": "a way it came, and a trace in the work",
+      "no": {
+       "a famous emperor and a large court": "beside-the-question",
+       "two religions and one long journey": "beside-the-question"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Two styles came up in two cities in 1910. A historian says: “It was in the air.”",
+      "a": "Through which books, people or shows?",
+      "no": {
+       "Was the air better in 1910 than today?": "beside-the-question",
+       "Which of the two cities was larger?": "beside-the-question"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You find no trace of contact between two works. You searched one book for ten minutes.",
+      "a": "“I have found no trace so far.”",
+      "no": {
+       "“There was no contact.”": "missing-is-impossible",
+       "“The contact was secret.”": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Ukiyo-e designers in the 1740s used European perspective in some prints. They kept other ways of space in most of them.",
+      "a": "One can take a part and leave the rest.",
+      "no": {
+       "Whoever starts must take over all of it.": "says-too-much",
+       "They did not notice where it came from.": "makes-up-a-story"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-cities-one-year",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "y": "1830",
+      "a": "Edo (Tokyo)",
+      "b": "Paris"
+     },
+     {
+      "y": "1550",
+      "a": "Benin City",
+      "b": "Florence"
+     },
+     {
+      "y": "1600",
+      "a": "the Mughal court at Agra",
+      "b": "Rome"
+     },
+     {
+      "y": "1925",
+      "a": "Mexico City",
+      "b": "New York (Harlem)"
+     }
+    ]
+   },
+   "materials": "paper, pencil; a museum website with a timeline of art, or a library book",
+   "setup": "the year is about {y}. Place A: {a}. Place B: {b}",
+   "ask": "find one work from each place, made within twenty years of the year | ask both the same three questions: who made it, who paid, what was it for? | list two things that are alike and two that differ | look for a trace of contact: a copy, a purchase, a letter, a traveler | choose: shown, possible, or ruled out; give the reason in one sentence",
+   "watch": [
+    {
+     "see": "one place gets all the questions",
+     "means": "you know more about it",
+     "next": "ask each question twice, once for each side"
+    },
+    {
+     "see": "“they are alike, so ...”",
+     "means": "the likeness is strong",
+     "next": "could the tool or the topic cause it?"
+    },
+    {
+     "see": "you find no trace",
+     "means": "that is normal",
+     "next": "write how and where you looked"
+    }
+   ],
+   "safety": "use museum websites or library books"
+  },
+  {
+   "id": "timeline-without-a-center",
+   "can": "line",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "1750 to 1900",
+      "p": "Edo, Paris, Benin City, Delhi"
+     },
+     {
+      "r": "1400 to 1550",
+      "p": "Florence, Ife and Benin City, Beijing, Cuzco"
+     }
+    ]
+   },
+   "materials": "a long strip of paper, ruler, colored pencils",
+   "setup": "years: {r}. Places: {p}",
+   "ask": "draw one line for the years, with plain numbers and no names of periods | give each place its own row; decide by drawing lots which row comes first | enter two works per place, with date and maker or people | draw an arrow only where you have a trace; dotted where it is just possible | write what the strip shows that a book with one row would hide",
+   "watch": [
+    {
+     "see": "the European row is full, the others are empty",
+     "means": "the first book you opened was about Europe",
+     "next": "look for the empty rows on purpose"
+    },
+    {
+     "see": "an arrow has no reason",
+     "means": "it looked right",
+     "next": "write the trace on the arrow, or make it dotted"
+    },
+    {
+     "see": "a period name slipped in",
+     "means": "it is the habit",
+     "next": "which row does this name belong to?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how labels speak": "non-western-art-traditions",
+  "how Europe names its periods": "art-history-periodization"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hokusai",
+  "https://en.wikipedia.org/wiki/Hiroshige",
+  "https://en.wikipedia.org/wiki/Japonisme",
+  "https://en.wikipedia.org/wiki/Ukiyo-e",
+  "https://en.wikipedia.org/wiki/Caspar_David_Friedrich",
+  "https://en.wikipedia.org/wiki/Impressionism",
+  "https://en.wikipedia.org/wiki/Bronze_Head_from_Ife",
+  "https://en.wikipedia.org/wiki/Benin_Bronzes",
+  "https://en.wikipedia.org/wiki/Mughal_painting",
+  "https://en.wikipedia.org/wiki/Bengal_School_of_Art",
+  "https://en.wikipedia.org/wiki/Armory_Show",
+  "https://en.wikipedia.org/wiki/Harlem_Renaissance",
+  "https://en.wikipedia.org/wiki/Mexican_muralism",
+  "https://en.wikipedia.org/wiki/Alexander_Mosaic"
+ ],
+ "lines": {
+  "met": "Did B learn from A? Go only by what is said here.",
+  "met.s": "There is a trace of contact: a copy, a purchase, a letter or a record.",
+  "met.p": "The times allow it, but nothing here shows a link.",
+  "met.n": "The times or places given here do not allow it.",
+  "met.r1": "A copy is a clear trace.",
+  "met.r2": "The drawing itself shows its model.",
+  "met.r3": "The purchase comes before the likeness.",
+  "met.r4": "The letter names what was passed on.",
+  "met.r5": "The list puts the book into the workshop.",
+  "met.r6": "She had them before her eyes.",
+  "met.r7": "The pay book proves that they worked together.",
+  "met.r8": "The material itself traveled.",
+  "met.r9": "The diary tells of the visit and the plan.",
+  "met.r10": "The painter says where it is from.",
+  "met.r11": "The jars alone could be chance.",
+  "met.r12": "Someone could have traveled. We do not know.",
+  "met.r13": "In Paris he could have seen prints. It is not shown here.",
+  "met.r14": "She could have seen one, but no more than that.",
+  "met.r15": "Ships make it possible. Spirals are also easy to invent.",
+  "met.r16": "Near in time and place, but no trace.",
+  "met.r17": "They could have known each other’s work.",
+  "met.r18": "Without dates it is open who came first.",
+  "met.r19": "Silence is no proof for or against.",
+  "met.r20": "Both may go back to the sky and not to each other.",
+  "met.r21": "B was done before A existed.",
+  "met.r22": "B was dead before A began.",
+  "met.r23": "Nobody in 1912 could have seen the cave.",
+  "met.r24": "While B lived, no one was shown them.",
+  "met.r25": "A ruin of 1100 cannot follow a plan of 1200.",
+  "met.r26": "In 1529 the mosaic still lay under the ground.",
+  "met.r27": "There were no photos to learn from.",
+  "met.r28": "The mask is older than the style.",
+  "met.r29": "The list proves that B is older.",
+  "met.r30": "The sketch was in the mail before the doors opened.",
+  "side.i1": "“Hokusai, Hiroshige and the Impressionists worked at the same time.” What is right?",
+  "side.i1.why": "The prints lived on and were collected. The makers were dead.",
+  "side.i2": "For about how many years were both alive?",
+  "side.i2.why": "From 1774 to 1840. The later birth and the earlier death count.",
+  "side.i3": "About how old was Monet when Hiroshige died?",
+  "side.i3.why": "1858 minus 1840 is 18. His birthday came a month later, so he was still 17.",
+  "side.i4": "What can you compare all the same?",
+  "side.i4.why": "You need no contact to compare. You only must not claim one.",
+  "side.i5": "What is a sound conclusion?",
+  "side.i5.why": "How it came about in each place is the next question.",
+  "side.i6": "What does the “but” explain?",
+  "side.i6.why": "A small door is still a door. Prints with European perspective are older than 1850.",
+  "side.i7": "What is wrong with that?",
+  "side.i7.why": "In China it was made under the Kangxi emperor. Use names from its own place, or plain dates.",
+  "side.i8": "Which choice is fairest to all regions?",
+  "side.i8.why": "Years belong to nobody. Names of periods can be written into the boxes.",
+  "side.i9": "What does the phrase “around 1800 art was becoming Romantic” leave out?",
+  "side.i9.why": "It may fit parts of Europe. “Art” is too large a word here.",
+  "side.i10": "What makes such a show useful to a historian?",
+  "side.i10.why": "A catalog turns “maybe” into “was there”. It does not tell what a visitor took home.",
+  "side.i11": "What kind of sentence is this?",
+  "side.i11.why": "You can say what he saw and what he painted. You cannot run the story again.",
+  "side.i12": "What could cause the likeness besides contact?",
+  "side.i12.why": "A loom makes steps easy and curves hard. The tool alone can lead to like patterns.",
+  "side.i13": "What is the most useful shared question?",
+  "side.i13.why": "One question for both keeps the comparison fair.",
+  "side.i14": "What do the plaques prove?",
+  "side.i14.why": "It is contact that you can see. It does not show who taught whom.",
+  "side.i15": "Before you speak of influence, what do you check?",
+  "side.i15.why": "Two groups can have like aims at one time. Travel, photos and letters would show a link.",
+  "side.i16": "What will visitors take from it?",
+  "side.i16.why": "Hanging side by side is already a claim. A label should say what is known.",
+  "side.i17": "What may you say about the cut-off figures?",
+  "side.i17.why": "Two possible sources do not cancel each other. He may also have tried it out himself.",
+  "side.i18": "What is the strongest objection?",
+  "side.i18.why": "The simpler the form, the less it proves. A strange detail in both would weigh more.",
+  "side.i19": "Why does this weigh more than a shared circle?",
+  "side.i19.why": "Rare details are good traces. Copyists often pass on mistakes.",
+  "side.i20": "What do you do with her sentence?",
+  "side.i20.why": "She may have forgotten, or not want to say it. Both facts belong in your notes.",
+  "side.i21": "What does this moment show?",
+  "side.i21.why": "What was old at home was fresh abroad.",
+  "side.i22": "Which common story does this widen?",
+  "side.i22.why": "Asia had its own roads. Tokyo and Calcutta talked with each other.",
+  "side.i23": "What would a reader wrongly believe about Egypt after 300 BC?",
+  "side.i23.why": "The line moves on, but the people stayed and went on making things.",
+  "side.i24": "What is good about this sentence?",
+  "side.i24.why": "What it still needs is a date, for “Middle Ages” is a European name.",
+  "side.i25": "Which plan holds together best?",
+  "side.i25.why": "Who made it, who bought it, what was new? So nobody becomes the yardstick.",
+  "side.i26": "What does this sentence hide?",
+  "side.i26.why": "A continent influences nobody. A mask from one place, in one shop in Paris, can.",
+  "side.i27": "Which two things make this a strong case?",
+  "side.i27.why": "Road plus trace: that is what you look for each time.",
+  "side.i28": "What does a careful reader ask?",
+  "side.i28.why": "“In the air” is a picture. Something had to carry the idea.",
+  "side.i29": "What do you write?",
+  "side.i29.why": "It tells what you did. “There was none” would need far more.",
+  "side.i30": "What does this tell about taking over ideas?",
+  "side.i30.why": "A new tool does not wipe out the old ones."
+ }
+}

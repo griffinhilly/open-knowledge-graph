@@ -133,7 +133,7 @@
   "lean.o6": "Two labels in the same build rank nothing.",
   "lean.o7": "The same opening twice ranks nothing.",
   "lean.o8": "“And” joins two things of the same rank.",
-  "lean": "Go only by the build of the sentence. Which fact does it bring forward?",
+  "lean": "Go only by the build of the sentence. Which fact does it bring forward? Tap one. Then tap the check mark.",
   "lean.g": "The good fact stands in the main clause, or after a word such as “but.”",
   "lean.b": "The bad fact stands in the main clause, or after a word such as “but.”",
   "lean.o": "No joining word ranks the two facts.",
@@ -161,7 +161,7 @@
   "doer.n6": "Nobody is named who closes it.",
   "doer.n7": "Nobody is named who decided; “it” only holds the place.",
   "doer.n8": "Nobody is named who forbids it.",
-  "doer": "Who does it? Where does the sentence put the doer?",
+  "doer": "Who does it? Where does the sentence put the doer? Tap one. Then tap the check mark.",
   "doer.f": "The sentence begins with the one who acts.",
   "doer.l": "First you hear what happens, then who does it.",
   "doer.n": "You learn that it happened, but not who did it."

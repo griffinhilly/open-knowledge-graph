@@ -108,4 +108,4 @@ At school in the US there can be a written plan, called a 504 plan or an IEP. A 
 
 If a grown-up hurts you, you need not find the right words. One sentence is enough: “Somebody is hurting me.” If the first does not help, tell the next.
 
-If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.
+If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO to that number. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.

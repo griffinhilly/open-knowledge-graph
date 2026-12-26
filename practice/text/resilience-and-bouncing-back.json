@@ -1,0 +1,126 @@
+{
+ "title": "Getting through hard times",
+ "intro": "You are learning where help comes from in a hard time, and what has to be stopped instead of borne.",
+ "errors": {
+  "part-as-p": {
+   "means": "Nearly every help has a person in it somewhere, so this is easy to choose.",
+   "next": "Ask whether the help is the company itself, or a thing that was changed."
+  },
+  "part-as-s": {
+   "means": "Taking an offer is something one does, even when the help comes from somewhere else.",
+   "next": "Ask who acts in the sentence."
+  },
+  "part-as-c": {
+   "means": "A change is made by people, and company can change a day too.",
+   "next": "Ask what is different now, even when nobody is there."
+  },
+  "saying-as-f": {
+   "means": "It can sound modest or calm, so it may seem fair.",
+   "next": "Ask whether it would still be right for somebody who is not better yet."
+  },
+  "saying-as-b": {
+   "means": "It makes a demand, even where you did not see one at first.",
+   "next": "Ask how it sounds to somebody who still cries every day."
+  },
+  "saying-as-v": {
+   "means": "It sounds kind and blames nobody, so it is easy to take as fair.",
+   "next": "Ask how the speaker could know."
+  }
+ },
+ "tasks": {
+  "where-does-the-help-lie": {
+   "title": "Where is the help?",
+   "about": "This checks that you can tell help from people, from what somebody does and from changes around them."
+  },
+  "fair-blame-or-promise": {
+   "title": "Fair, blame, or promise?",
+   "about": "This checks that you can hear what a saying about hard times really does."
+  },
+  "a-bridge-on-three-legs": {
+   "title": "A bridge on legs",
+   "materials": "a sheet of paper, two books of the same height, a cup, a few erasers or pencils as a load, more paper",
+   "setup": "An invented case: {w}.\nLay the sheet as a bridge between the two books, a hand’s width apart.",
+   "say": "Put the load on, one piece after another, until the bridge sags.\nFold or roll three pieces of paper into legs: people, doing, changes around.\nPut them under the bridge and load it again.\nWrite one piece of help on each leg. For example:\n{p}\nTake one leg away. Which can the bridge do without, and for how long?\nLast, a person is no bridge. Write two differences.",
+   "watch": [
+    {
+     "see": "If you wrote that the load itself could be made smaller.",
+     "means": "That is often the best help, and people forget it.",
+     "next": "Write who could take a piece of the load away here."
+    },
+    {
+     "see": "If the paper legs fall over.",
+     "means": "Flat paper cannot carry, but a folded or rolled leg can.",
+     "next": "Fold the piece like an accordion or roll it, and try again."
+    },
+    {
+     "see": "If you wrote “The bridge has to be stronger.”",
+     "means": "People often say that to the one who suffers.",
+     "next": "Change something else: the load, the legs or the width of the gap."
+    },
+    {
+     "see": "If the load is a person who hurts, threatens or touches you, or bullying that goes on.",
+     "means": "That is not an exercise. It has to stop, and a grown-up has to stop it.",
+     "next": "It is not your fault.\nYou may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence.\nCall 911 if there is danger now.\nTell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does.\nTo find the number of child-protection services or to talk it over first, call the Childhelp hotline, 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "If you think of hurting yourself or of not being alive, or you cannot bear it any more.",
+     "means": "It is serious, it is not your fault, and you need not carry it alone.",
+     "next": "Call 911 or go to the emergency room now if you have hurt yourself or are in danger now.\nSwallowed medicine or a cleaning product: call Poison Help, 1-800-222-1222, now. Call 911 if somebody is hard to wake, has a seizure or struggles to breathe.\nGo where another person is, away from anything that could hurt you.\nCall or text 988 in the US, day or night. You can do that yourself, alone, also when you are not sure that it is bad enough.\nThen tell a grown-up you trust right away.\nOutside the US, call your country’s emergency number."
+    }
+   ],
+   "safety": "Use light things only, nothing that breaks. The cases are invented, and nobody has to tell about a loss of their own.",
+   "values": {
+    "an aunt who calls every evening; writing a list for each day; the school lends books and a quiet desk": "People: an aunt who calls every evening.\nDoing: writing a list for each day.\nAround: the school lends books and a quiet desk.",
+    "a friend who watches films with him; exercises that the doctor allowed; the coach keeps his place": "People: a friend who watches films with him.\nDoing: exercises that the doctor allowed.\nAround: the coach keeps his place.",
+    "a sister who remembers him too; a box with his collar and photos; a day off from walking past the park": "People: a sister who remembers the dog too.\nDoing: making a box with his collar and photos.\nAround: a day off from walking past the park.",
+    "a teacher who explains again; asking early; an extra lesson in place of one other thing": "People: a teacher who explains again.\nDoing: asking early.\nAround: an extra lesson in place of one other thing."
+   }
+  },
+  "some-many-none": {
+   "title": "Some, many, none",
+   "materials": "squared paper and a pencil",
+   "setup": "A real study followed many people in the US for years. People with some hard events reported better health of mind than those with none, and better than those with many.\nThese points are invented, on a scale of 0 to 100:\n{n}",
+   "say": "Draw the four points and join them.\nSay the result in words.\nCheck:\n{r}\nWhat does the curve not tell? Think of who, which events, what came first and who had help.\nSomebody says, “So hardship is good for children.” Write two reasons why that does not follow.\nWrite a sentence that is true to the curve.",
+   "watch": [
+    {
+     "see": "If you wrote that many hard events went with poorer health.",
+     "means": "This half of the finding is often left out.",
+     "next": "Put it first in your sentence."
+    },
+    {
+     "see": "If you wrote “A little harm would do them good.”",
+     "means": "The study only looked back at what had happened. Nobody may hurt anybody to make them strong.",
+     "next": "Write what helps people after hard events: company, time, changes, treatment."
+    },
+    {
+     "see": "If you asked where you would be on the curve.",
+     "means": "It shows averages of many people, not the way of one.",
+     "next": "Cross out the word “I” and write “on average.”"
+    },
+    {
+     "see": "If you think of hurting yourself or of not being alive, or you cannot bear it any more.",
+     "means": "It is serious, it is not your fault, and you need not carry it alone.",
+     "next": "Call 911 or go to the emergency room now if you have hurt yourself or are in danger now.\nSwallowed medicine or a cleaning product: call Poison Help, 1-800-222-1222, now. Call 911 if somebody is hard to wake, has a seizure or struggles to breathe.\nGo where another person is, away from anything that could hurt you.\nCall or text 988 in the US, day or night. You can do that yourself, alone, also when you are not sure that it is bad enough.\nThen tell a grown-up you trust right away.\nOutside the US, call your country’s emergency number."
+    }
+   ],
+   "safety": "The points are invented. You need not count your own hard times.",
+   "values": {
+    "none 60, a few 70, some 65, many 40": "none 60, a few 70, some 65, many 40",
+    "highest at “a few”, lowest at “many”": "The curve is highest at “a few” and lowest at “many.”",
+    "highest at “some”, lowest at “many”": "The curve is highest at “some” and lowest at “many.”"
+   }
+  }
+ },
+ "lines": {
+  "part": "An invented person gets through a hard time. Where does this piece of help come from? Tap one. Then tap the check mark.",
+  "part.p": "Another person gives time, an ear or company.",
+  "part.s": "The person does it with their own hands or head.",
+  "part.c": "A rule, a date, a place or a burden is made different, so there is less to bear.",
+  "saying": "Here is a saying about hard times. What does it do? Tap one. Then tap the check mark.",
+  "saying.f": "It leaves room for pain, for help and for time.",
+  "saying.b": "It makes whoever is not over it feel guilty as well.",
+  "saying.v": "It says for sure that something good will come of it, and nobody can say that beforehand.",
+  "saying.w1": "It says for sure that something good will come of it, and nobody can say that beforehand. One long study found better health of mind with some hard events than with none or with many. That is no rule for one person.",
+  "saying.w2": "It says for sure that something good will come of it, and nobody can say that beforehand. For many it gets easier, but not for all, and some need treatment."
+ }
+}

@@ -25,60 +25,88 @@ status: validated
 # Body Paragraph Development
 
 ## Core Idea
-A fully developed body paragraph follows a claim-evidence-analysis (CEA) pattern: a topic sentence states the paragraph's claim, specific evidence supports it, and analysis explains how and why that evidence proves the claim. Development depth — the ratio of analysis to evidence — is what separates competent writing from superficial writing; underdeveloped paragraphs present evidence and move on, while strong paragraphs interrogate what the evidence means and how it connects to the thesis. Paragraph unity requires that every sentence advance the topic sentence's claim, with no detours into adjacent points that deserve their own paragraph.
+A body paragraph makes one point and makes your reader believe it. It answers three questions: what do you want to say, how do you know, and what does that show? A last sentence can link it to the claim of your whole text. Long is not the same as developed, since ten facts without a thought are only a list. You can change the order, but the jobs stay.
 
 ## How It's Best Learned
-Color-code a draft paragraph: highlight claims in one color, evidence in another, and analysis in a third. If analysis is absent or thin, the paragraph needs development. Practice writing two sentences of analysis for every piece of evidence before learning to calibrate the ratio by audience and genre.
+1. Write your point in one sentence.
+2. Write what somebody could check: a count, a case or a line from a text.
+3. Ask “What does that show?” and answer in one sentence.
+4. Ask “Could it mean something else?” and answer.
+5. Ask “What has this to do with my whole text?” and answer.
+6. Mark the point, the evidence and the explanation in three ways. Look for a missing one.
+7. Cut whatever says a thing twice.
+8. Read it aloud, or have it read to you.
+
+If you are stuck, ask a partner to say only “So what?” Alone, write that question in the margin.
+
+Example: “Two of the nine lamps are broken, both beside the steps. So people meet the darkest spot just where they can fall.”
 
 ## Common Misconceptions
-- A paragraph is long enough once it has a quote and a citation; without analysis connecting the evidence to the claim, the paragraph is incomplete regardless of length.
-- Each paragraph should contain only one piece of evidence; complex claims often require multiple pieces of evidence, each analyzed, to be persuasive.
+- “A paragraph is finished once it has a quotation.” Your reader still asks what the quotation shows.
+- “Longer is better developed.” A list of ten facts can lack the one thought it needs.
+- You may have heard “One paragraph, one piece of evidence.” Two pieces are fine if you explain each.
+- “The point must stand first.” That often helps, but the point can also stand last.
+- “Every body has three paragraphs.” A body has as many paragraphs as it has points.
 
 ## Questions
 
 ```yaml
-- question: "A student writes the following body paragraph: 'Education policy shapes student outcomes. Studies show that class size matters. One study found that smaller classes improved test scores by 15%. Another study found similar results in rural schools.' What is the most significant weakness of this paragraph?"
+- question: "“The captain is worried. He checks the sky twice in ten minutes. The ship is called the Anna.” What does this paragraph lack?"
   type: multiple-choice
   options:
-    - "The paragraph has too many pieces of evidence for a single topic"
-    - "The topic sentence is too broad to be proven in a single paragraph"
-    - "The paragraph presents evidence but contains no analysis explaining what the evidence means or how it proves the claim"
-    - "The paragraph would be stronger if it used direct quotes instead of paraphrases"
+    - "The point: it is never named."
+    - "Evidence: nothing here can be checked."
+    - "The explanation: why the looks matter."
+    - "Nothing: all three jobs are done here."
   answer: 2
-  explanation: "This paragraph has a topic sentence and two pieces of supporting evidence, but no analysis. After each statistic, the writer immediately moves to the next point rather than explaining what the evidence reveals, why it matters, or how it connects to the paragraph's claim. A reader receives the data but must supply the reasoning. Analysis would ask: What does a 15% improvement reveal about the mechanism by which class size affects learning? Without those explanations, the paragraph is underdeveloped regardless of how much evidence it contains."
+  explanation: "The point is the worry, and the evidence is the look at the sky. The name of the ship explains nothing about either one."
 
-- question: "In the CEA (Claim-Evidence-Analysis) pattern, what distinguishes analysis from a summary of the evidence?"
+- question: "Whole text: “Our school should repair, not buy.” Paragraph: a new chair costs 80 dollars, a new leg 6. Which last sentence links the two?"
   type: multiple-choice
   options:
-    - "Analysis is longer than summary and provides more factual detail about what happened"
-    - "Analysis explains why the evidence supports the claim and what it means, while summary only restates what the evidence says"
-    - "Analysis introduces new evidence to reinforce the first piece"
-    - "Analysis appears at the beginning of the paragraph as the topic sentence, before the evidence is presented"
+    - "The leg is cheaper than the chair is."
+    - "For one chair’s price we save thirteen."
+    - "Buying chairs also takes many weeks."
+    - "Chairs should have four strong legs."
   answer: 1
-  explanation: "Summary restates the evidence in different words: 'This shows that class sizes matter.' Analysis explains the mechanism: 'This 15% gain suggests that reduced class sizes allow teachers to identify individual learning gaps and adjust instruction accordingly.' Analysis explicitly names the connection between data and claim, answers the implicit reader question 'So what?', and makes the reasoning visible. It is not length that distinguishes analysis from summary, but the kind of thinking involved."
+  explanation: "80 divided by 6 is a little more than 13, so this turns the prices into a reason to repair. One option only repeats, one opens a new point and one leaves the subject."
 
-- question: "A body paragraph that includes a substantial direct quote and runs more than ten sentences is necessarily well-developed, even if it contains no explicit analysis."
-  type: true-false
-  answer: false
-  explanation: "Length is not development. A paragraph can be long and still consist entirely of topic sentence → evidence → more evidence → restatement, with no analysis ever connecting evidence to claim. The measure of development is whether the writer has explained why the evidence proves the claim and what it means for the argument. A ten-sentence paragraph with no analysis is still underdeveloped; a five-sentence paragraph with a clear claim, one piece of evidence, and two analytical sentences can be fully developed."
-
-- question: "A body paragraph that begins arguing that renewable energy reduces carbon emissions but ends discussing the economic costs of solar panels would benefit from being split into two separate paragraphs."
+- question: "A paragraph of three sentences can be fully developed."
   type: true-false
   answer: true
-  explanation: "This describes a failure of paragraph unity: one paragraph is doing the work of two. The topic sentence about carbon emissions makes a specific claim, and all subsequent sentences should advance that claim. Once the paragraph shifts to economic costs, it has introduced a second argument that deserves its own topic sentence, evidence, and analysis. Splitting the paragraph gives each argument room to develop fully. The test is simple: cover the topic sentence and ask whether each remaining sentence serves it."
+  explanation: "If the point, the evidence and the explanation are there, nothing is missing. Some teachers ask for more, so follow your task."
 
-- question: "Why is analysis — rather than evidence — the element that determines whether a body paragraph is developed or underdeveloped?"
+- question: "A paragraph on why the park needs lamps may end with the history of its roses."
+  type: true-false
+  answer: false
+  explanation: "The roses answer another question. Give them a paragraph of their own, or leave them out."
+
+- question: "Point: “Lina is generous.” Evidence: “She brings two sandwiches and eats one.” Write the missing sentence."
   type: short-answer
-  answer: "Evidence is only persuasive when accompanied by reasoning that explains how it proves the claim. A quote, statistic, or example does not speak for itself; the writer must interpret it, connecting it to the argument and explaining what it reveals that a reader might not supply independently. Without analysis, a paragraph becomes a collection of data points without an argument. Development depth is measured by the ratio of analytical reasoning to evidence — how thoroughly the writer has explained the 'so what?' of each piece of evidence."
-  explanation: "This question forces students to articulate why the common shortcut ('I included the quote, the paragraph is done') fails. Evidence is necessary but not sufficient. The analytical layer is where the writer's reasoning becomes visible — where the reader learns not just that something happened, but what it means for the argument being made."
+  answer: "For example: “Nobody packs a second one every day unless it is meant for somebody else.”"
+  explanation: "This sentence says what the second sandwich shows. “She is kind” would only repeat the point."
 ```
 
 ## Explainer
 
-You already know two of the key ingredients for a strong body paragraph: how to write a focused **topic sentence** that states what the paragraph proves, and how to select **evidence** that supports a claim. The challenge is what comes between — and the gap most writers leave there is analysis. Think of a paragraph as a small, self-contained persuasive argument: the topic sentence is the claim, the evidence is the data, and the analysis is the reasoning that explains why the data supports the claim. Without the reasoning, a reader receives your evidence but is left to supply the interpretation themselves — and they won't supply yours.
+A body paragraph has work to do. It makes one point and makes your reader believe it. To do that, it answers the questions that a reader would ask.
 
-The **CEA pattern** — Claim, Evidence, Analysis — is a structural model for ensuring nothing gets skipped. A topic sentence opens with the claim. Evidence (a quote, a statistic, a scene, an example) follows. Then comes analysis: not a summary of what the evidence says, but an explanation of what it *means* for the argument. Analysis answers implicit reader questions: "So what?" "How does this prove the claim?" "What does this example reveal that a different example wouldn't?" A single piece of evidence may require two or more analytical sentences to fully cash out its significance, depending on the complexity of what you're asking it to prove.
+Here is a paragraph growing, with invented numbers. It starts with a point: “Rain keeps bikes at home.” You could doubt that, so it needs support.
 
-**Development depth** — the ratio of analysis to evidence — is what distinguishes a developed paragraph from an underdeveloped one. A paragraph that presents a quote and immediately pivots to the next piece of evidence treats evidence as self-explanatory, which it rarely is. Developed analysis names the mechanism: "This reveals that..." or "The significance of this detail is..." or "What makes this example compelling is..." This kind of analytical pivot forces you to be explicit about the reasoning that a reader might not supply on their own. A useful starting discipline: write at least two sentences of analysis for every piece of evidence before calibrating the ratio by audience and purpose.
+Step 1 is evidence, something that somebody could check: “On Monday nineteen of us came by bike, on Tuesday four.”
 
-**Paragraph unity** is the complementary discipline. Every sentence in the paragraph should advance the same topic sentence claim. A paragraph that starts arguing X and drifts toward an adjacent point Y is two paragraphs collapsed into one — each deserves its own space to develop fully. The test is simple: cover the topic sentence and read each subsequent sentence. Does each one visibly serve the stated claim, or has the paragraph taken a detour? If detour, break at that point and start a new paragraph with a new topic sentence that captures what the second half is actually arguing. Underdevelopment and lack of unity are the two most common structural flaws in body paragraphs, and they are solved by the same discipline: identify what each paragraph claims, then build every sentence in service of that claim.
+Step 2 answers a reader who asks, “What has that to do with rain?” You write: “Monday was dry, Tuesday was wet.”
+
+Step 3 answers the next question, “Could it be something else?” You write: “Nothing else had changed between the two days.”
+
+Step 4 answers “So what?” Say that your whole text claims this: “Our school needs a roof over the bike stand.” Your link can be: “With a dry stand and a dry bag, some of the fifteen might ride even then.” The word “might” is right, because nobody has tried it yet.
+
+Step 5 is to read it as one paragraph: “Rain keeps bikes at home. On Monday nineteen of us came by bike, on Tuesday four. Monday was dry, Tuesday was wet. Nothing else had changed between the two days. With a dry stand and a dry bag, some of the fifteen might ride even then.”
+
+Five sentences do five jobs. A sentence saying that the bike stand is red would go out, since it does none of them.
+
+Schools have names for these jobs. You may hear “claim, evidence, analysis” or “point, evidence, explanation.” The names differ, but the jobs are the same.
+
+The order can change too. Your point may stand last, after the evidence, if the reader can still find it.
+
+No law says how many sentences you need. A paragraph ends when your reader has no more questions about this point.

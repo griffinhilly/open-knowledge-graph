@@ -1,0 +1,896 @@
+{
+ "topic": "separation-of-powers-principle",
+ "learner": "self",
+ "understand": {
+  "three": "three jobs: make laws (legislature), carry them out (executive), decide cases under them (courts)",
+  "sep": "separation: each job is given to other hands; Montesquieu argued in 1748 that there is no liberty where one body holds all three",
+  "checks": "checks: each branch also gets a tool that reaches into the work of another, such as a veto, a vote on a budget, a review by a court",
+  "why": "James Madison in 1788: people in office are no angels, so “ambition must be made to counteract ambition”",
+  "forms": "states do it differently: in a presidential system head of government and parliament are elected apart; in a parliamentary one the parliament chooses the head of government and can dismiss them, so two branches are partly fused",
+  "price": "it has a price: more stops, slower decisions; and paper alone does not do it, the people in the offices have to use their tools"
+ },
+ "can": {
+  "kinds": {
+   "claim": "recognize",
+   "does": "tells a branch at its own job from a check and from joined powers"
+  },
+  "tool": {
+   "claim": "transfer",
+   "does": "finds the branch or the tool for a case"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds a small constitution and tests it against a grab for power"
+  },
+  "price": {
+   "claim": "explain",
+   "does": "weighs quick action against safety"
+  }
+ },
+ "errors": {
+  "job-for-check": {
+   "looks": "takes a branch at its own work for a check",
+   "suggests": "a law made by the legislature stops nobody else",
+   "next": "ask: does this touch the work of another branch?"
+  },
+  "check-for-job": {
+   "looks": "overlooks that one branch holds back another",
+   "suggests": "reaching into another branch's work is what a check is",
+   "next": "ask: who is stopped or watched here, and by whom?"
+  },
+  "all-in-one-hand": {
+   "looks": "overlooks that one hand holds two jobs",
+   "suggests": "who makes the rule here also judges or enforces it",
+   "next": "write who does which of the three jobs"
+  },
+  "sees-one-hand-too-early": {
+   "looks": "takes strong power for all power",
+   "suggests": "a branch may be strong and still stand beside others",
+   "next": "ask: can another branch still say no?"
+  },
+  "wrong-branch": {
+   "looks": "mixes up the three jobs",
+   "suggests": "make, carry out, decide are three things",
+   "next": "ask: is this a rule for all, an action, or a judgment on a case?"
+  },
+  "slow-means-bad": {
+   "looks": "takes each stop for a fault",
+   "suggests": "the stop is there on purpose, at a price",
+   "next": "ask: what might have happened without it?"
+  },
+  "paper-is-enough": {
+   "looks": "takes the written rule for the thing itself",
+   "suggests": "a tool that nobody uses stops nobody",
+   "next": "ask: who would have to act?"
+  },
+  "goes-beyond-the-text": {
+   "looks": "says more than the text gives",
+   "suggests": "it may be true, but the text does not show it",
+   "next": "point to the words that say it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "own-work-or-a-brake",
+   "can": "kinds",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pow",
+    "groups": {
+     "j": "a branch does its own work",
+     "c": "one branch holds back another",
+     "o": "two or three powers lie in one hand"
+    },
+    "items": [
+     {
+      "t": "The assembly passes a law on clean rivers.",
+      "g": "j",
+      "w": "r1",
+      "e": {
+       "c": "job-for-check",
+       "o": "sees-one-hand-too-early"
+      }
+     },
+     {
+      "t": "The road office mends a bridge that the law has paid for.",
+      "g": "j",
+      "w": "r2",
+      "e": {
+       "c": "job-for-check",
+       "o": "sees-one-hand-too-early"
+      }
+     },
+     {
+      "t": "A judge hears two neighbors and decides who owns the hedge.",
+      "g": "j",
+      "w": "r3",
+      "e": {
+       "c": "job-for-check",
+       "o": "sees-one-hand-too-early"
+      }
+     },
+     {
+      "t": "Inspectors visit kitchens and look whether the hygiene law is kept.",
+      "g": "j",
+      "w": "r4",
+      "e": {
+       "c": "job-for-check",
+       "o": "sees-one-hand-too-early"
+      }
+     },
+     {
+      "t": "The assembly debates for three days whether helmets are to be required.",
+      "g": "j",
+      "w": "r5",
+      "e": {
+       "c": "job-for-check",
+       "o": "sees-one-hand-too-early"
+      }
+     },
+     {
+      "t": "The tax office sends out the bills under the law of last year.",
+      "g": "j",
+      "w": "r6",
+      "e": {
+       "c": "job-for-check",
+       "o": "sees-one-hand-too-early"
+      }
+     },
+     {
+      "t": "A court finds that the shop broke the contract and must pay.",
+      "g": "j",
+      "w": "r7",
+      "e": {
+       "c": "job-for-check",
+       "o": "sees-one-hand-too-early"
+      }
+     },
+     {
+      "t": "The minister hires forty nurses with the money granted for them.",
+      "g": "j",
+      "w": "r8",
+      "e": {
+       "c": "job-for-check",
+       "o": "sees-one-hand-too-early"
+      }
+     },
+     {
+      "t": "A committee of the assembly rewrites the draft on school meals.",
+      "g": "j",
+      "w": "r9",
+      "e": {
+       "c": "job-for-check",
+       "o": "sees-one-hand-too-early"
+      }
+     },
+     {
+      "t": "The police look for a stolen car.",
+      "g": "j",
+      "w": "r10",
+      "e": {
+       "c": "job-for-check",
+       "o": "sees-one-hand-too-early"
+      }
+     },
+     {
+      "t": "A court of appeal looks again at a verdict of a lower court.",
+      "g": "j",
+      "w": "r11",
+      "e": {
+       "c": "job-for-check",
+       "o": "sees-one-hand-too-early"
+      }
+     },
+     {
+      "t": "The president sends a law back unsigned. Now two thirds have to vote for it.",
+      "g": "c",
+      "w": "r12",
+      "e": {
+       "j": "check-for-job",
+       "o": "sees-one-hand-too-early"
+      }
+     },
+     {
+      "t": "The assembly refuses the money for a palace that the government had planned.",
+      "g": "c",
+      "w": "r13",
+      "e": {
+       "j": "check-for-job",
+       "o": "sees-one-hand-too-early"
+      }
+     },
+     {
+      "t": "The high court declares that a law breaks the constitution. It no longer counts.",
+      "g": "c",
+      "w": "r14",
+      "e": {
+       "j": "check-for-job",
+       "o": "sees-one-hand-too-early"
+      }
+     },
+     {
+      "t": "Before a judge can take office, the senate has to vote on the name that the president gives.",
+      "g": "c",
+      "w": "r15",
+      "e": {
+       "j": "check-for-job",
+       "o": "sees-one-hand-too-early"
+      }
+     },
+     {
+      "t": "Members of the assembly question the minister in public about a contract.",
+      "g": "c",
+      "w": "r16",
+      "e": {
+       "j": "check-for-job",
+       "o": "sees-one-hand-too-early"
+      }
+     },
+     {
+      "t": "A court orders the police to let a man go who was held without a warrant.",
+      "g": "c",
+      "w": "r17",
+      "e": {
+       "j": "check-for-job",
+       "o": "sees-one-hand-too-early"
+      }
+     },
+     {
+      "t": "The assembly removes the president after a trial for bribery.",
+      "g": "c",
+      "w": "r18",
+      "e": {
+       "j": "check-for-job",
+       "o": "sees-one-hand-too-early"
+      }
+     },
+     {
+      "t": "The ministry wants to read letters. It has to ask a judge first, and the judge says no.",
+      "g": "c",
+      "w": "r19",
+      "e": {
+       "j": "check-for-job",
+       "o": "sees-one-hand-too-early"
+      }
+     },
+     {
+      "t": "An auditor who reports to the assembly checks the bills of the army.",
+      "g": "c",
+      "w": "r20",
+      "e": {
+       "j": "check-for-job",
+       "o": "sees-one-hand-too-early"
+      }
+     },
+     {
+      "t": "The assembly votes that it no longer trusts the prime minister. The minister has to go.",
+      "g": "c",
+      "w": "r21",
+      "e": {
+       "j": "check-for-job",
+       "o": "sees-one-hand-too-early"
+      }
+     },
+     {
+      "t": "The government signs a treaty. It counts only when both houses have agreed.",
+      "g": "c",
+      "w": "r22",
+      "e": {
+       "j": "check-for-job",
+       "o": "sees-one-hand-too-early"
+      }
+     },
+     {
+      "t": "The governor writes the rules, collects the fines and hears the complaints.",
+      "g": "o",
+      "w": "r23",
+      "e": {
+       "j": "all-in-one-hand",
+       "c": "all-in-one-hand"
+      }
+     },
+     {
+      "t": "The king names the judges, dismisses them when he likes and signs all laws alone.",
+      "g": "o",
+      "w": "r24",
+      "e": {
+       "j": "all-in-one-hand",
+       "c": "all-in-one-hand"
+      }
+     },
+     {
+      "t": "The chief of the harbor police is also the only judge for what the harbor police do.",
+      "g": "o",
+      "w": "r25",
+      "e": {
+       "j": "all-in-one-hand",
+       "c": "all-in-one-hand"
+      }
+     },
+     {
+      "t": "After the emergency the marshal keeps on ruling by decree. The assembly has not met for six years.",
+      "g": "o",
+      "w": "r26",
+      "e": {
+       "j": "all-in-one-hand",
+       "c": "all-in-one-hand"
+      }
+     },
+     {
+      "t": "The party council decides on laws, gives orders to ministers and phones the judges before the verdict.",
+      "g": "o",
+      "w": "r27",
+      "e": {
+       "j": "all-in-one-hand",
+       "c": "all-in-one-hand"
+      }
+     },
+     {
+      "t": "The duke makes the hunting law, and his own steward judges those who break it.",
+      "g": "o",
+      "w": "r28",
+      "e": {
+       "j": "all-in-one-hand",
+       "c": "all-in-one-hand"
+      }
+     },
+     {
+      "t": "The mayor sets the parking fee, writes the tickets and decides on each objection.",
+      "g": "o",
+      "w": "r29",
+      "e": {
+       "j": "all-in-one-hand",
+       "c": "all-in-one-hand"
+      }
+     },
+     {
+      "t": "The assembly passes a law that a certain Mr. Boll is guilty and must pay.",
+      "g": "o",
+      "w": "r30",
+      "e": {
+       "j": "all-in-one-hand",
+       "c": "all-in-one-hand"
+      }
+     },
+     {
+      "t": "The minister changes the law overnight by a note and has it enforced in the morning.",
+      "g": "o",
+      "w": "r31",
+      "e": {
+       "j": "all-in-one-hand",
+       "c": "all-in-one-hand"
+      }
+     },
+     {
+      "t": "The director of the camp sets rules, guards them and decides punishments. No one outside is told.",
+      "g": "o",
+      "w": "r32",
+      "e": {
+       "j": "all-in-one-hand",
+       "c": "all-in-one-hand"
+      }
+     },
+     {
+      "t": "The general closes the court and says: “From now on I decide who is right.”",
+      "g": "o",
+      "w": "r33",
+      "e": {
+       "j": "all-in-one-hand",
+       "c": "all-in-one-hand"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-can-stop-it",
+   "can": "tool",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "who",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A new rule: all bicycles need a light.",
+      "a": "the legislature",
+      "no": {
+       "the courts": "wrong-branch",
+       "the executive": "wrong-branch"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Somebody without a light has an accident and argues with the driver about who pays.",
+      "a": "the courts",
+      "no": {
+       "the legislature": "wrong-branch",
+       "the police": "wrong-branch"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The law says: each school gets a nurse. Now they have to be found, hired and paid.",
+      "a": "the executive's",
+      "no": {
+       "the legislature's": "wrong-branch",
+       "that of the courts": "wrong-branch"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The president wants a war tax and orders it alone. The constitution leaves taxes to the assembly.",
+      "a": "A court can declare it void.",
+      "no": {
+       "The police can vote it down.": "wrong-branch",
+       "Nobody, for the president is elected.": "all-in-one-hand"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The assembly passes a law by a hair. The president dislikes it.",
+      "a": "the veto",
+      "no": {
+       "an arrest": "goes-beyond-the-text",
+       "a new court": "wrong-branch"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The veto has been used. The assembly still wants the law.",
+      "a": "a larger majority",
+      "no": {
+       "a new president": "goes-beyond-the-text",
+       "the consent of the police": "wrong-branch"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The government spends secretly. No money may flow without a vote of the assembly.",
+      "a": "the budget",
+      "no": {
+       "the veto": "wrong-branch",
+       "the verdict": "wrong-branch"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Judges are paid less each time they rule against the government.",
+      "a": "that they decide freely",
+      "no": {
+       "that they know the law": "goes-beyond-the-text",
+       "that they get enough cases": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The ruler dismisses a judge the day after a verdict.",
+      "a": "courts have to stand on their own",
+      "no": {
+       "laws have to be short": "goes-beyond-the-text",
+       "rulers have to be elected by everybody": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Madison wrote: “If men were angels, no government would be necessary.”",
+      "a": "People in office want power too.",
+      "no": {
+       "Good people will always be found.": "paper-is-enough",
+       "Angels should be asked.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Ambition must be made to counteract ambition.”",
+      "a": "Those in office guard against each other.",
+      "no": {
+       "People with ambition should be kept out of office.": "paper-is-enough",
+       "All should want the same thing.": "sees-one-hand-too-early"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "In a parliamentary system the head of government comes from the majority of the parliament.",
+      "a": "making and carrying out laws",
+      "no": {
+       "courts and police": "wrong-branch",
+       "the army and the church": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The parliament can dismiss the prime minister at any time by a vote.",
+      "a": "a check on the executive",
+      "no": {
+       "the end of all powers": "sees-one-hand-too-early",
+       "a verdict of a court": "wrong-branch"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "In a presidential system the president's party has no majority in the assembly. For months no budget passes.",
+      "a": "It takes long to act.",
+      "no": {
+       "All power is in one hand.": "sees-one-hand-too-early",
+       "The courts lose their work.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A flood comes. The government may act for thirty days without the assembly; then the assembly has to vote.",
+      "a": "so that quick power runs out",
+      "no": {
+       "so that the flood stops": "goes-beyond-the-text",
+       "so that the judges can have a rest": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The thirty days are over. The government goes on by decree and nobody protests.",
+      "a": "A rule needs people who use it.",
+      "no": {
+       "The rule was written too short.": "paper-is-enough",
+       "The flood was not so bad.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A land has a fine constitution with three branches. The ruling party chooses all three from its own members.",
+      "a": "who really decides",
+      "no": {
+       "how fine the paper is": "paper-is-enough",
+       "how old the party is": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A state is divided into a union and its regions, each with its own rights.",
+      "a": "by level, not by job",
+      "no": {
+       "between judges and police": "wrong-branch",
+       "between rich and poor": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The assembly has two houses. A law needs both.",
+      "a": "the assembly itself",
+      "no": {
+       "the police": "wrong-branch",
+       "the voters": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A newspaper finds out that a minister took money.",
+      "a": "no, but it can watch them",
+      "no": {
+       "yes, it is a kind of court": "wrong-branch",
+       "yes, it carries out laws": "wrong-branch"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“The court stopped a law that most people wanted. That is against democracy!”",
+      "a": "It protects rules that were agreed on before.",
+      "no": {
+       "Most people are always wrong.": "goes-beyond-the-text",
+       "Courts should make the laws, not assemblies.": "wrong-branch"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“A strong leader without a parliament gets things done.”",
+      "a": "Who then stops the wrong things?",
+      "no": {
+       "Nobody can lead alone.": "goes-beyond-the-text",
+       "Parliaments are always quick.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The assembly questions a minister for the tenth time on the same thing. Nothing comes of it.",
+      "a": "Checks can be misused for show.",
+      "no": {
+       "Checks have never helped anybody.": "slow-means-bad",
+       "Ministers should be judges.": "wrong-branch"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A president pardons somebody whom a court has sentenced.",
+      "a": "a reach into the courts' work",
+      "no": {
+       "a new law": "wrong-branch",
+       "a verdict of guilty": "wrong-branch"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The high court has no army and no purse. Its verdict goes against the government. The government obeys.",
+      "a": "that others respect the rule",
+      "no": {
+       "that judges are many": "goes-beyond-the-text",
+       "that it could send soldiers if need be": "paper-is-enough"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "In a club the treasurer keeps the money. Two others look at the books once a year.",
+      "a": "a check by others",
+      "no": {
+       "a law for all": "wrong-branch",
+       "power in one hand": "sees-one-hand-too-early"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "In a club the treasurer keeps the money and is the only one to check the books. “I am honest,” says the treasurer, and it is true.",
+      "a": "The next one may not be.",
+      "no": {
+       "The club has too many books.": "goes-beyond-the-text",
+       "Honest people cannot count.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The referee of the game belongs to one of the teams. The calls are all right.",
+      "a": "Judge and player should be two.",
+      "no": {
+       "Referees should not run so much.": "goes-beyond-the-text",
+       "The calls were wrong.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A land gives the drafting of all rules on medicine to an office of experts. The office also inspects and fines.",
+      "a": "Who can appeal, and to whom?",
+      "no": {
+       "Are the experts clever enough?": "paper-is-enough",
+       "Is medicine useful?": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two branches quarrel for a year about a law. In the end it is better than the first draft.",
+      "a": "that delay can pay",
+      "no": {
+       "that delay always pays": "goes-beyond-the-text",
+       "that nobody needs laws": "goes-beyond-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "build-a-land",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "land": "an island of 5,000 people with one harbor",
+      "grab": "the head of government says that a storm is coming and rules by decree"
+     },
+     {
+      "land": "a city state with rich merchants",
+      "grab": "the assembly halves the pay of a judge who annoyed it"
+     },
+     {
+      "land": "a mountain land with nine valleys",
+      "grab": "one party wins everything and fills all posts with friends"
+     },
+     {
+      "land": "a colony on a ship that travels for a hundred years",
+      "grab": "the captain says: on a ship there is only one who commands"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a made-up land: {land}",
+   "ask": "write who makes the laws, who carries them out, who judges, and how each of them gets the post | give each of the three one tool against another; draw arrows | now somebody grabs for more: {grab} | play it through: who notices, who can act, with which tool, how long does it take? | find the hole and mend it with one sentence | then ask: what gets slower through your sentence?",
+   "watch": [
+    {
+     "see": "all arrows start from one branch",
+     "means": "then that branch is the ruler",
+     "next": "give each at least one arrow out and one in"
+    },
+    {
+     "see": "nobody can act without everybody",
+     "means": "then nothing will happen in a storm",
+     "next": "allow quick power with an end date"
+    },
+    {
+     "see": "your brake depends on a good person",
+     "means": "the next one may be worse",
+     "next": "write the rule for the office"
+    },
+    {
+     "see": "the hole is that people do not use their tools",
+     "means": "no sentence can fully mend that",
+     "next": "ask: who outside could make noise?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "fast-or-safe",
+   "can": "price",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "a new illness spreads",
+      "other": "a law on who may vote"
+     },
+     {
+      "case": "a bank breaks down and people want their savings",
+      "other": "a new tax for a hundred years"
+     },
+     {
+      "case": "the majority wants to forbid a small religion's holiday",
+      "other": "a dam that has to be mended this week"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "two lands (made up) face the same thing: {case}",
+   "ask": "land P: the parliament chooses the head of government; its majority can act within days, and it can dismiss the head | land Q: president and assembly are elected apart; both have to agree | tell what happens in P and in Q during the first month | write the best praise for each, two sentences | write the worst thing that could happen in each | say which one you would choose for this case, and whether you would choose it for {other} too",
+   "watch": [
+    {
+     "see": "one land comes out as perfect",
+     "means": "each design has a price",
+     "next": "let a bad leader win the election there and tell it again"
+    },
+    {
+     "see": "you take P for a land without brakes",
+     "means": "courts, elections and the vote of no trust are there",
+     "next": "write who can stop the majority"
+    },
+    {
+     "see": "you take Q for a land where nothing happens",
+     "means": "two sides can agree, and often do",
+     "next": "write what would make them agree"
+    },
+    {
+     "see": "you think of a real land of today",
+     "means": "that would take many more facts",
+     "next": "stay with P and Q; the pattern is the point"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "living politicians and present quarrels": "left out on purpose",
+  "rule of law": "rule-of-law-concept",
+  "federalism": "named once",
+  "which system is better": "open; both cases on a card"
+ },
+ "sources": [
+  "https://avalon.law.yale.edu/18th_century/fed51.asp",
+  "https://en.wikipedia.org/wiki/Separation_of_powers",
+  "https://avalon.law.yale.edu/18th_century/fed78.asp"
+ ],
+ "lines": {
+  "pow.r1": "to make laws is its own task",
+  "pow.r2": "it carries out what was decided",
+  "pow.r3": "a case is settled under the law",
+  "pow.r4": "they carry out a law for restaurants, not for another branch",
+  "pow.r5": "a rule for all is being made",
+  "pow.r6": "it puts the law into action",
+  "pow.r7": "that is a judgment on one case",
+  "pow.r8": "the plan was approved and is now carried out",
+  "pow.r9": "drafting is a part of making laws",
+  "pow.r10": "they enforce the law in the street",
+  "pow.r11": "both are courts; no other branch is touched",
+  "pow.r12": "the veto reaches into the making of laws",
+  "pow.r13": "the purse stops a plan of the executive",
+  "pow.r14": "the court stops the lawmakers",
+  "pow.r15": "nobody fills the court alone",
+  "pow.r16": "they watch over the executive",
+  "pow.r17": "the court corrects the executive",
+  "pow.r18": "the strongest tool against the head of the executive",
+  "pow.r19": "the permission lies outside the ministry",
+  "pow.r20": "those who spend are checked by others",
+  "pow.r21": "in parliamentary systems this vote ends a government",
+  "pow.r22": "the last word lies with the assembly",
+  "pow.r23": "make, carry out and decide are all with one person",
+  "pow.r24": "courts that fear for their place are in his hand as well",
+  "pow.r25": "who acts there also decides whether it was right",
+  "pow.r26": "the marshal makes the rules and carries them out",
+  "pow.r27": "behind three doors sits one hand",
+  "pow.r28": "the steward is the duke's man, so both jobs are the duke's",
+  "pow.r29": "whoever objects meets the same person again",
+  "pow.r30": "lawmakers have here judged a single case",
+  "pow.r31": "the maker of the rule and the one who enforces it are one",
+  "pow.r32": "three jobs and no other eye",
+  "pow.r33": "the army now also judges",
+  "pow": "what does this scene from a made-up land show?",
+  "pow.j": "a branch does its own work",
+  "pow.c": "one branch holds back another",
+  "pow.o": "two or three powers lie in one hand",
+  "who.i1": "which branch does this belong to?",
+  "who.i1.why": "a rule for all is a law",
+  "who.i2": "who settles it?",
+  "who.i2.why": "one case under a law that exists already",
+  "who.i3": "whose work is that?",
+  "who.i3.why": "it puts the law into action",
+  "who.i4": "who can stop it, and how?",
+  "who.i4.why": "to be elected to one job does not give the right to the others",
+  "who.i5": "which tool is made for this?",
+  "who.i5.why": "it sends the law back; a larger majority can still pass it",
+  "who.i6": "what do many constitutions ask for now?",
+  "who.i6.why": "in the United States two thirds in both houses",
+  "who.i7": "what is the assembly's strongest tool?",
+  "who.i7.why": "without a grant the plan stands still",
+  "who.i8": "what is in danger?",
+  "who.i8.why": "so many constitutions forbid cutting a judge's pay",
+  "who.i9": "which part of the principle is hurt?",
+  "who.i9.why": "whoever fears for the post cannot say no",
+  "who.i10": "what does he build on?",
+  "who.i10.why": "so offices are set against each other instead of trusting in virtue",
+  "who.i11": "what is meant?",
+  "who.i11.why": "each defends the rights of the own office, and that holds the others back",
+  "who.i12": "what is less separate there?",
+  "who.i12.why": "the same party often leads both; the courts still stand apart",
+  "who.i13": "what is this?",
+  "who.i13.why": "fused does not mean without brakes",
+  "who.i14": "which price is paid here?",
+  "who.i14.why": "two elected branches can block each other",
+  "who.i15": "why the thirty days?",
+  "who.i15.why": "speed is given for a time and does not become a habit",
+  "who.i16": "what does this show?",
+  "who.i16.why": "on paper there is a brake, but nobody steps on it",
+  "who.i17": "what should one look at?",
+  "who.i17.why": "three doors help little if they lead to one room",
+  "who.i18": "which further division is that?",
+  "who.i18.why": "it is called federalism and can check power too",
+  "who.i19": "against whom does this work as a brake?",
+  "who.i19.why": "Madison held that the lawmakers are the strongest branch, so they should be divided",
+  "who.i20": "is the paper one of the three branches?",
+  "who.i20.why": "a free press has no office; it makes things known",
+  "who.i21": "which reply is fair?",
+  "who.i21.why": "how far courts should go here is argued about among those who favor both",
+  "who.i22": "what does Montesquieu's point answer?",
+  "who.i22.why": "quick for good is also quick for bad",
+  "who.i23": "what may a critic say with reason?",
+  "who.i23.why": "a tool can be used well or badly; that does not make it useless",
+  "who.i24": "what is it?",
+  "who.i24.why": "many states have it as mercy, and many argue about its limits",
+  "who.i25": "on what does the court's power rest?",
+  "who.i25.why": "Alexander Hamilton called the courts the least dangerous branch for this reason",
+  "who.i26": "what is copied here from the state?",
+  "who.i26.why": "no one checks the own books",
+  "who.i27": "what is still wrong?",
+  "who.i27.why": "rules are made for whoever holds the office, not for one person",
+  "who.i28": "why do people still object?",
+  "who.i28.why": "even right calls lose trust if the judge has a side",
+  "who.i29": "what would a friend of separation ask?",
+  "who.i29.why": "modern offices often join jobs, so a way to a court matters",
+  "who.i30": "what does this case speak for?",
+  "who.i30.why": "one case shows that it can; other delays only cost"
+ }
+}

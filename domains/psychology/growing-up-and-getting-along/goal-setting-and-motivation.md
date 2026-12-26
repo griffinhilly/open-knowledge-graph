@@ -20,63 +20,83 @@ status: draft
 # Goal-Setting and Motivation
 
 ## Core Idea
-A goal is something you want to achieve, and motivation is the energy that drives you toward it. Effective goals are specific and broken into steps — 'I will study math for 20 minutes each evening' is more useful than 'I will be better at math.' Motivation comes in two forms: intrinsic (driven by personal interest or values) and extrinsic (driven by rewards or consequences). Intrinsic motivation tends to last longer and feel more satisfying, but both types are useful.
+A goal says what you want, and a plan says when, where and how you begin. A plan works best when a moment sets it off: “If I hang up my coat, then I play the first line.” Motivation can come from inside, from interest, or from outside, from a reward or pressure. Often it is both. You may change a goal or let it go. No goal is worth pain, hunger or fear.
 
 ## How It's Best Learned
-Set a personal goal using the SMART framework (Specific, Measurable, Achievable, Relevant, Time-bound) and create an action plan with steps. Track progress weekly and adjust the plan as needed. Discuss the difference between intrinsic and extrinsic motivation and identify which type drives you in different areas of life. Study examples of people who achieved long-term goals and what kept them going.
+You can do this alone or with any partner. Make no goals about weight, food or looks.
+
+1. Choose a small goal that you can see when it is reached.
+2. Find a moment that comes every day anyway.
+3. Write “When ..., I ...” with a step that takes five minutes.
+4. Write one more for the thing that will get in the way: “If ..., then I ...”
+5. Try it for a week and make a mark for each time.
+6. If there are few marks, change the moment or the step.
+
+If you are stuck, make the step so small that it is nearly funny.
+
+If training hurts, or somebody forces you, stop and tell a grown-up you trust now. If somebody hurts you, tell a grown-up now. If the first does not help, tell the next. You can also call Childhelp, 1-800-422-4453, day or night, or text GO to that number. If it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.
 
 ## Common Misconceptions
-- Thinking motivation should feel constant and effortful; real motivation fluctuates, and discipline bridges the gaps.
-- Believing that if you do not achieve a goal, you failed; learning from the attempt and adjusting is itself a form of success.
-- Assuming that the biggest goals are the most important; small, consistent goals often lead to bigger changes over time.
+- “Whoever really wants it will do it.” Wanting helps. Without a moment and a place, it is easily forgotten.
+- “A goal must be big.” Small steps can be begun today.
+- You may hear “Rewards are always bad.” They can help with beginning and with amounts. Interest goes more with how well it is done.
+- “Motivated people always feel like it.” Nobody does. A plan carries you over such days.
+- “To give up a goal is to fail.” Goals may change, and letting one go makes room.
+- Some people say, “It must hurt.” Effort, yes. Pain, dizziness, hunger and fear are signs to stop.
 
 ## Questions
 
 ```yaml
-- question: "What makes a goal meaningful and achievable?"
+- question: "Which of these is an if-then plan?"
   type: multiple-choice
   options:
-    - "It's so big you probably can't reach it"
-    - "It's specific, measurable, and connected to something you actually care about"
-    - "It's whatever your parents want for you"
-    - "It's vague, like 'be better'"
-  answer: 1
-  explanation: "Goals that work are clear ('I want to improve my math grade to a B'), specific ('by the end of this semester'), and aligned with what you actually care about."
+    - "“After brushing my teeth, I read.”"
+    - "“I will read four books by May.”"
+    - "“I would like to read much more.”"
+    - "“Reading is important to me now.”"
+  answer: 0
+  explanation: "It ties the act to a moment that comes every day. “Four books by May” is a clear goal, but it does not say when the reading happens."
 
-- question: "Once you set a goal, you should never change it, even if you learn it's not the right goal for you."
-  type: true-false
-  answer: false
-  explanation: "False. Goals can change as you learn more about yourself and your priorities. Updating a goal isn't failure — it's good judgment."
-
-- question: "Having intrinsic motivation (doing something because you care about it) is better than extrinsic motivation (doing it for a reward)."
+- question: "Letting go of a goal can be a good decision."
   type: true-false
   answer: true
-  explanation: "True. You're more likely to stick with goals you care about for their own sake. External rewards can work short-term, but internal drive is more lasting."
+  explanation: "You may have learned that you want something else. That is different from a plan that does not work: there you change the way."
 
-- question: "When you're working toward a goal and it gets hard, what should you do?"
+- question: "Studies show that rewards always destroy interest."
+  type: true-false
+  answer: false
+  explanation: "In a review of 183 studies both went along with good results: interest more with how well, rewards more with how much. They need not fight each other."
+
+- question: "Samir plans two hours a day and has not managed one. He still wants to learn the language. What should he change first?"
   type: multiple-choice
   options:
-    - "Give up because it's too difficult"
-    - "Remind yourself why the goal matters, break it into smaller steps, and ask for help if you need it"
-    - "Judge yourself for struggling"
-    - "Expect it to be easy"
+    - "The language he learns"
+    - "The size of the step"
+    - "His strength of will"
+    - "The day of the test"
   answer: 1
-  explanation: "Goals are hard by definition. Remembering why it matters, breaking it down, and getting support are the strategies that keep you going."
+  explanation: "Twenty minutes, or five, can be begun. He still wants the goal, so there is no need to change that."
 
-- question: "Set a personal goal and describe the steps you'd take to achieve it."
+- question: "Leyla is hit when she comes home with second place. Her trainer says: “Set yourself a better goal.” What is wrong with this advice?"
   type: short-answer
-  answer: "Example: Goal is to make the soccer team. Steps: (1) Go to all tryouts. (2) Practice dribbling and shooting 3x/week. (3) Watch videos of my position. (4) Ask for feedback from coaches. (5) Stay confident even if I don't make it the first time."
-  explanation: "Good answers show a specific goal, concrete steps, and acknowledgment that achieving it takes effort and time."
+  answer: "Leyla’s goal is not the trouble. She is being hurt, and that has to stop. It is not her fault. She can tell another grown-up now, such as a teacher or a counselor, or call Childhelp, 1-800-422-4453, or text GO to that number. In danger now, she calls 911."
+  explanation: "A good answer does not change the plan but gets help."
 ```
 
 ## Explainer
 
-**Goal-setting is a skill**, not something that just happens naturally. Real goals are specific ('I want to improve my reading speed') not vague ('I want to be better'). They're connected to something you actually care about, not just something you think you *should* care about. And they have a timeline — 'by the end of the month' or 'by graduation' — so you know if you're on track.
+**Wish, goal, plan.** “I want to draw better” is a wish. “I will draw ten birds this month” is a goal. A plan says when, where and how you begin.
 
-**There's a difference between intrinsic and extrinsic motivation**. Extrinsic motivation is external — you do something *for* something: grades, money, approval, avoiding punishment. That works, but it usually doesn't last. Intrinsic motivation is internal — you do something *because* you care, because it matters to you, because it's interesting or fulfilling. That kind of motivation keeps you going even when it gets hard. The trick is connecting your goals to things you actually care about.
+**An example.** Olga wants to draw all ten birds from the park in a month. That is a clear goal, but no plan. She finds a moment: “When the soup is on, I draw one bird.” She plans for a hurdle: “If it rains, I draw from a photo.”
 
-**Break big goals into smaller steps**. If your goal is 'get into a good high school' or 'become a better writer,' that's huge and can feel overwhelming. But if you break it into smaller milestones — 'read a book a week,' 'get feedback on my essay' — then each step is manageable. You can actually *do* something, which feels good and keeps you motivated.
+In the first week she has two marks. The soup is not her job every day. So she takes another moment, after brushing her teeth. Now it works. She reaches eight birds, not ten, and has eight drawings.
 
-**Getting hard is normal, not a sign of failure**. Every meaningful goal involves struggle. You'll want to quit. You'll doubt yourself. You'll compare yourself to others who seem to be doing it easier. All of that is normal. The people who reach their goals aren't the ones without doubt — they're the ones who keep going anyway. They remember why it matters. They get help. They adjust their approach if something isn't working.
+**Why moments help.** You need not decide anew each time. Researchers put 94 studies together. People with if-then plans reached their goals clearly more often on average. It helps most when the plan is exact and the goal matters to you.
 
-**Goals change, and that's okay**. You might set a goal and then realize it's not actually what you want, or that you care about something else more. That's not failure — that's learning about yourself. Your job is to keep figuring out what actually matters to *you*, not what you think should matter, and then work toward that.
+**From inside and from outside.** Interest and values pull from inside. Rewards and pressure push from outside. A review of 183 studies found that interest went more with how well, and rewards more with how much.
+
+**When nothing works.** Change the step, the moment, the place or the help. When you no longer want the goal, you may let it go. Goals may change, and letting one go makes room.
+
+**When to stop.** If something hurts, or somebody forces or shames you, stop and tell a grown-up now. No goal is worth it. Effort, yes. Pain, dizziness, hunger and fear are signs to stop.
+
+If somebody hurts you, tell a grown-up now. If the first does not help, tell the next. You can also call Childhelp, 1-800-422-4453, day or night, or text GO to that number. If it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.

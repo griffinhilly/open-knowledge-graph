@@ -23,61 +23,92 @@ status: validated
 # Ingredient Substitution and Flexibility
 
 ## Core Idea
-Understanding ingredient functions enables smart substitutions when you lack specific items. Buttermilk can substitute with milk and lemon juice; eggs provide structure, binding, or moisture differently depending on quantity; similar vegetables often interchange in recipes. Flexibility prevents waste, saves money, and builds cooking confidence.
+A recipe is often a frame with places, such as something filling and something sharp. You can fill a place with what you have. Ask what the missing food does there. Soups and salads allow a lot, and cakes and breads allow little. For a guest with an allergy, the food is left out completely.
 
 ## How It's Best Learned
-Choose a simple recipe and vary one ingredient at a time, noting impacts on flavor, texture, appearance, and overall success.
+1. Choose a dish without baking.
+2. Write its places, not its foods.
+3. Look at what is there, what costs little and who will eat.
+4. Fill one place in a new way.
+5. Ask: is it harder, wetter or saltier? Then change the time or amount.
+6. Write down what you changed, one thing at a time.
+7. Taste, and note whether to keep it.
+
+Allergic to a food: leave it out completely, read every label, ask the person. A severe reaction (swollen face, tongue or throat, hard breathing, faint): tell a grown-up at once; epinephrine at once if it is there, then call 911.
+
+If you are stuck, ask: what would the dish lose without it? You can work alone or with any partner.
+
+Cooking is something to do with a grown-up, who does the work at the stove, with sharp knives and with raw meat.
 
 ## Common Misconceptions
-Every ingredient is irreplaceable; substitutes are always inferior; cooking science applies only to professional kitchens.
+- “Without the one thing it cannot be made.” Often only a smell is missing.
+- “Swaps are second best.” Many dishes began with what was there.
+- “Same amount, same time.” A potato is harder than a zucchini, and dried herbs are stronger than fresh.
+- “Flour is flour.” In a sauce often, but not in a loaf.
+- “A little will not hurt.” With an allergy, a trace can be too much.
 
 ## Questions
 
 ```yaml
-- question: "A recipe calls for buttermilk, but you only have regular milk. What is the most useful question to ask before substituting?"
+- question: "A recipe asks for buttermilk, and there is only milk. What do you ask first?"
   type: multiple-choice
   options:
-    - "Can I just leave out the buttermilk entirely?"
-    - "What function does buttermilk serve here — is it providing acidity for baking soda activation, or primarily adding moisture and tang?"
-    - "Is buttermilk more expensive than milk, and is the swap economical?"
-    - "What country did this recipe originate from?"
-  answer: 1
-  explanation: "The function-first approach is the key insight. Buttermilk serves as an acid: it reacts with baking soda to create lift, and it adds tang and slight tenderizing. Knowing this, you can replicate the function with 1 cup milk + 1 tablespoon lemon juice or vinegar. If you just swap plain milk without adding acid, the baking soda won't react properly and the recipe fails. Asking about function — not just ingredient name — is what makes the substitution intelligent."
+    - "What does buttermilk do here?"
+    - "Which of the two costs more?"
+    - "Which country is this dish from?"
+    - "How can I leave the milk out?"
+  answer: 0
+  explanation: "Buttermilk is sour and wakes up the baking soda. So milk with a spoon of vinegar can do its job, and plain milk cannot."
 
-- question: "A baker wants to replace all-purpose flour with almond flour in a yeast bread recipe. According to the concept of substitution hierarchy, this swap is best described as:"
+- question: "Which swap turns the dish into something else?"
   type: multiple-choice
   options:
-    - "Seamless — both are flours so they behave identically"
-    - "Noticeable but acceptable — the bread will taste slightly different but still work"
-    - "Functionally different enough to treat as a different recipe — almond flour lacks gluten and has different protein, fat, and moisture properties that will fundamentally change the structure"
-    - "Impossible — there is no substitute for all-purpose flour in bread"
+    - "Kale for collards in a soup"
+    - "Lime for lemon on a piece of fried fish"
+    - "Almond flour for wheat flour in a loaf"
+    - "Pears for apples in a crumble"
   answer: 2
-  explanation: "This is a substitution so fundamental that the result is essentially a different product. All-purpose flour develops gluten, which provides the elastic network that traps yeast gases and creates bread's chewy structure. Almond flour has no gluten. The result won't be 'bread with an almond flavor' — it will be a different product entirely, likely dense and fragile. The substitution hierarchy matters because treating this as a seamless swap will result in failure."
+  explanation: "Almond flour has no gluten, so nothing holds the gas. The others behave alike in their dish."
 
-- question: "Knowing that buttermilk's key function is providing acidity means you can substitute it with milk plus a small amount of vinegar or lemon juice in most recipes."
+- question: "Potatoes can take the place of zucchini in a pan if they are cut smaller or start earlier."
   type: true-false
   answer: true
-  explanation: "Buttermilk is simply acidified milk — the acidity is what does the functional work in most recipes (reacting with baking soda, tenderizing proteins, adding tang). Once you know the function, replicating it is straightforward: 1 cup milk + 1 tablespoon lemon juice or white vinegar, stirred and rested one minute, produces a functional substitute. This is the payoff of function-based thinking — you can derive substitutes rather than memorize isolated pairs."
+  explanation: "They do the same job, but they are harder. The time has to change."
 
-- question: "Any ingredient can be substituted seamlessly as long as you use the same quantity."
+- question: "A guest is allergic to nuts. Taking the nuts off that plate is enough."
   type: true-false
   answer: false
-  explanation: "Quantity is only one dimension of an ingredient's role. What matters is function. A cup of water and a cup of oil are the same quantity but serve completely different functions — fat carries flavor, adds richness, affects browning and moisture in ways water cannot. Similarly, a cup of almond flour and a cup of all-purpose flour are equal in volume but dramatically different in how they affect structure. Seamless substitution requires matching function, not just quantity."
+  explanation: "Traces stay on the food. Leave nuts out of the dish, use clean tools, read labels and ask the guest."
 
-- question: "Explain what it means to think about ingredient substitution in terms of 'function' rather than 'name,' and give one example of how this approach helps you make a successful substitution."
+- question: "What does it mean to write a dish as places and not as foods? Give an example."
   type: short-answer
-  answer: "Thinking by function means asking 'what job does this ingredient do in the recipe?' rather than 'what is this ingredient called?' Every ingredient serves a role: fat adds richness and moisture, acid provides lift and tang, eggs provide binding and structure, starch thickens, and so on. Once you identify the function, any ingredient that performs that function can be a candidate substitute. For example: knowing that Greek yogurt serves the same acid-and-fat function as sour cream means you can thin Greek yogurt with a little milk and substitute it in baked goods — a more useful insight than memorizing 'Greek yogurt replaces sour cream.'"
-  explanation: "The function framework compounds over time. Instead of memorizing dozens of one-off swap pairs, you build a mental model of ingredient categories (acids, fats, binders, liquids, aromatics) and what each contributes. Any time a recipe calls for a member of one of those categories, you can ask which alternatives would fulfill the same function, calibrated to the recipe's sensitivity."
+  answer: "You write what each part does. Fried rice is something filling, a protein, two small vegetables and something salty. Then barley, tofu and cabbage can fill it."
+  explanation: "The job stays, and the food may change."
 ```
 
 ## Explainer
 
-Recipes are not sacred texts — they are instructions that assume a particular set of ingredients is available. From reading recipes and recipe adaptation, you already know that ingredients serve specific roles. The key insight that makes substitution work is that **every ingredient has a function**, and finding a substitute means finding something that fulfills the same function well enough for your purpose. Once you think in terms of functions rather than ingredient names, you stop being stranded by a missing item and start improvising confidently.
+It is 6 p.m. The shelf is half empty, and the recipe wants five things you do not have. Do you give up?
 
-Start with the most common categories of function. **Acid** (lemon juice, vinegar, buttermilk) brightens flavors and, in baking, reacts with baking soda to create lift. If you have no lemon juice, any mild vinegar or even plain yogurt can substitute in most applications. **Fat** (butter, oil, cream) carries flavor, provides moisture, and affects texture. Melted butter and neutral oil are often interchangeable in baked goods, though butter adds flavor and oil adds more moisture. **Binding and structure** in baking usually come from eggs — the proteins set when heated, holding the crumb together. A flax egg (1 tablespoon ground flaxseed + 3 tablespoons water, rested five minutes) mimics the binding but not the lift; aquafaba (liquid from canned chickpeas) mimics egg whites' foaming properties. Neither is identical to a real egg, but either might be acceptable depending on what you're making.
+Think of a recipe as a frame with places. A place has a job, such as filling, green or sour. You can fill it with what you have.
 
-The concept of **substitution hierarchy** is useful: some swaps are seamless (one neutral oil for another, one dried thyme for dried oregano in a tomato sauce), some change the dish noticeably but acceptably (honey for maple syrup in a marinade), and some change the dish so fundamentally they should be treated as a different recipe (almond flour for all-purpose flour in a bread). Before substituting, ask two questions: what function does this ingredient serve, and how sensitive is the recipe to changes in that function? A forgiving stew can absorb almost any vegetable swap. A delicate French macaron is sensitive to the precise protein content and moisture level of almond flour and will fail with substitutions that seem equivalent on paper.
+**One example.** The recipe is noodle soup with chicken, bok choy and lime. The places are liquid, filling, protein, green and sour. On the shelf are a broth cube, rice noodles, tofu, spinach and lemon.
 
-The practical payoff goes beyond emergencies. Knowing that buttermilk is just milk made acidic (1 cup milk + 1 tablespoon lemon juice or vinegar, stirred and rested one minute) means you never need to buy it again if you already have milk. Knowing that Greek yogurt thinned with milk substitutes for sour cream in most baked goods means one ingredient covers two recipe needs. This kind of mental inventory — where you map functions to ingredient families rather than memorizing isolated pairs — compounds over time, reducing food waste, saving money, and building a kitchen confidence that makes cooking feel more like creative problem-solving and less like following instructions.
+- One guest is allergic to milk. You ask the guest and read every label, the cube’s too.
+- Tofu goes straight in.
+- Spinach goes in during the last minute.
+- The cube is salty, so salt comes last.
+
+The new list costs $3 in place of $11.
+
+Ask three questions of each swap. Is it harder? Is it wetter? Is it stronger? A yes may change the time or the amount.
+
+Soups, stews, salads and stir-fries are loose. Cakes and breads are tight, since each part does a job by weight. Some swaps fail there. Water cannot do the work of egg. Cornstarch cannot do the work of bread flour.
+
+An allergy is not a matter of taste. Leave the food out completely. Read every label, ask the person and use clean tools.
+
+Write down what you changed, one thing at a time. Then you can do it again.
+
+Swaps save money and food. They are not second best: many dishes were born from them.
 
 

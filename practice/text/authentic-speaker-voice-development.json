@@ -1,0 +1,105 @@
+{
+ "title": "Your own speaking voice",
+ "intro": "You are learning to speak in words you would really use, so that others can follow.",
+ "errors": {
+  "sound-as-s": {
+   "means": "It is easy to understand, so it can sound told even when it comes from an advertisement.",
+   "next": "Ask whether a friend could say this to you on the way home."
+  },
+  "sound-as-w": {
+   "means": "It is correct and has facts, so it can seem fine for a talk.",
+   "next": "Notice whether you had to go back to understand it."
+  },
+  "sound-as-b": {
+   "means": "It is short and lively, much like speech.",
+   "next": "Ask whether it would still work with “shoes” in place of “bees.”"
+  },
+  "remark-as-h": {
+   "means": "It points at something that did not work, which can sound like blame, or the other way round.",
+   "next": "Ask whether the speaker can use it tomorrow without becoming someone else."
+  },
+  "remark-as-c": {
+   "means": "It names something to change, so it can sound like good advice.",
+   "next": "Ask whether it is about being understood, or about being like others."
+  },
+  "remark-as-n": {
+   "means": "It is kind, and kindness can feel like help.",
+   "next": "Ask what the speaker would do differently tomorrow."
+  }
+ },
+ "tasks": {
+  "said-written-or-borrowed": {
+   "title": "Told, written, or ad?",
+   "about": "This checks that you can hear whether a sentence sounds told, written or ready-made."
+  },
+  "own-other-or-empty": {
+   "title": "Which remark helps?",
+   "about": "This checks that you can tell a useful remark from an empty one or a demand to change yourself."
+  },
+  "tell-it-then-write-it": {
+   "title": "Tell it, write it",
+   "materials": "paper and pencil; a recorder if you like",
+   "setup": "A written sentence:\n{t}",
+   "say": "Read it once and put it away.\nTell what it says to a friend, a pet or a chair, in your own words.\nWrite down exactly what you said.\nOne spoken version:\n{v}\nWhich words are yours? Which would you never use?\nTell it again for somebody of six, then for your teacher. What changes, and what stays?\nChoose the version that you could say in class.",
+   "watch": [
+    {
+     "see": "If your three versions differ, and all sound like you.",
+     "means": "Nobody has only one voice.",
+     "next": "Underline a word that is in all three."
+    },
+    {
+     "see": "If your spoken version is longer.",
+     "means": "That is usual, because talking repeats and explains.",
+     "next": "Keep one repetition and cut the rest."
+    },
+    {
+     "see": "If a fact got lost.",
+     "means": "That easily happens when you tell from memory.",
+     "next": "Look at the old sentence and put the fact back."
+    },
+    {
+     "see": "If you do not like your recorded voice.",
+     "means": "Nearly everybody is surprised by it at first.",
+     "next": "Do not judge the sound. Ask only whether you would say that."
+    }
+   ],
+   "safety": "Delete the recording when you like. Nobody has to post it. Signing, a speech device or a text read by a partner count just as well."
+  },
+  "borrow-a-tool": {
+   "title": "Borrow a tool",
+   "materials": "paper and pencil",
+   "setup": "A tool that many speakers use: {k}.\nAn example: {e}\nYour subject is something that you know well.",
+   "say": "Write two sentences in which you use the tool for your own subject.\nSay them five times, on different days or in a row.\nIs it still odd, or does it begin to fit?\nChange it until you would say it at home too.\nThen decide: keep, change or drop.\nWhat is the difference between borrowing a tool and copying a person?",
+   "watch": [
+    {
+     "see": "If it felt odd at first and less so the fifth time.",
+     "means": "That is how it goes with most new tools.",
+     "next": "Use it once in a real talk, and only once."
+    },
+    {
+     "see": "If it still feels wrong after five times.",
+     "means": "Not every tool suits every person.",
+     "next": "Drop it and take another. That is a decision, not a failure."
+    },
+    {
+     "see": "If you also took over the other speaker’s words or accent.",
+     "means": "Then it is an imitation, and an accent is not a costume.",
+     "next": "Keep only the tool and put your own words in."
+    }
+   ],
+   "safety": "Do not imitate accents or real people for a laugh."
+  }
+ },
+ "lines": {
+  "sound": "Here is a sentence from a talk about bees. How does it sound? Tap one. Then tap the check mark.",
+  "sound.s": "It is short, direct and in words one uses at a table.",
+  "sound.w": "It is packed as in a report. The ear has to hold too much at once.",
+  "sound.b": "It is a big ready-made phrase that would fit anything.",
+  "remark": "After a talk, somebody says this to the speaker. What does it do? Tap one. Then tap the check mark.",
+  "remark.h": "It says what the listener understood or missed, and leaves the speaker as they are.",
+  "remark.c": "It wants to swap the person, the accent or the manner, not to make the talk clearer.",
+  "remark.n": "Friendly or not, the speaker does not learn what to keep or change.",
+  "remark.w1": "It wants to swap the accent, not to make the talk clearer. An accent says nothing about how clever somebody is.",
+  "remark.w2": "A stutter is no fault in a talk, and nobody can switch it off on demand. The remark wants another person and does not help this one."
+ }
+}

@@ -1,0 +1,198 @@
+{
+ "title": "Rising action",
+ "intro": "You are learning to see how a plot climbs, as the goal gets harder or more comes to depend on it.",
+ "errors": {
+  "picks-effect-h": {
+   "means": "The news is bad, so the task may have seemed to grow.",
+   "next": "Ask whether something needed is missing now, or whether only more depends on it."
+  },
+  "picks-effect-s": {
+   "means": "Everything feels more serious, so more may have seemed to depend on it.",
+   "next": "Ask what would be lost by failing that could not be lost before."
+  },
+  "picks-effect-n": {
+   "means": "The event is quiet or happens somewhere else, so it may have seemed not to matter.",
+   "next": "Write the goal before and after the event, and look for a difference."
+  },
+  "takes-the-easy-way-out": {
+   "means": "You may want to help the character.",
+   "next": "Ask who has done something here, and what would be left to tell."
+  },
+  "takes-a-side-road": {
+   "means": "Excitement may have looked like rising action.",
+   "next": "Join the two sentences with “therefore” or “but” and see whether it works."
+  }
+ },
+ "tasks": {
+  "what-does-it-do-to-the-goal": {
+   "title": "What happens to the goal?",
+   "about": "This checks that you can tell a harder task from higher stakes."
+  },
+  "what-comes-next": {
+   "title": "What carries it on?",
+   "about": "This checks that you can find the event that grows out of what happened."
+  },
+  "and-then-and-then": {
+   "title": "And then, and then",
+   "materials": "paper and pencil",
+   "setup": "A plot:\n{p}\nA claim:\n{c}\nA hint:\n{x}",
+   "say": "Replace each “and then” with “therefore” or “but”. Where it does not work, the link is missing.\nChange the steps as little as you can until every link holds.\nWrite behind each step: harder, more at stake, or a pause.\nSay what is wrong with the claim.\nTry the test on a film. Where does it say “and then”?",
+   "watch": [
+    {
+     "see": "If you throw all the steps away:",
+     "means": "You could, but this is a repair.",
+     "next": "Keep each thing, and give it something to do."
+    },
+    {
+     "see": "If everything gets worse all the time:",
+     "means": "A pause lets the reader breathe.",
+     "next": "Put in one quiet step that prepares the next one."
+    },
+    {
+     "see": "If your step depends on a new stranger:",
+     "means": "Luck once is fine, but twice is too much.",
+     "next": "Let one of those who are already there do it."
+    }
+   ],
+   "values": {
+    "the rain can make the trunk slippery; the dog can run off with the string": "The rain can make the trunk slippery; the dog can run off with the string.",
+    "the watch can be the stolen one; the glove can lie at the wrong place": "The watch can be the stolen one; the glove can lie at the wrong place.",
+    "the paint can still be wet that evening; the stranger can be from another band": "The paint can still be wet that evening; the stranger can be from another band."
+   }
+  },
+  "three-steps-up": {
+   "title": "Three steps up",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The goal:\n{g}\nWho wants it:\n{w}",
+   "say": "Write one sentence on how it stands at the start.\nStep 1: something goes wrong because of what the character does.\nStep 2: it grows out of step 1, and more is at stake.\nStep 3: only one way is left, the one this character likes least.\nStop there. Do not solve it.\nRead it aloud, with “therefore” or “but” between the steps.",
+   "watch": [
+    {
+     "see": "If each step comes from outside, such as a storm or an illness:",
+     "means": "Then things only happen to the character.",
+     "next": "Let step 1 come from a choice."
+    },
+    {
+     "see": "If all three steps are the same size:",
+     "means": "Then nothing rises.",
+     "next": "Ask what could be lost now that was safe before."
+    },
+    {
+     "see": "If you solve it at once:",
+     "means": "That is tempting.",
+     "next": "Give the end to somebody else to write."
+    }
+   ],
+   "values": {
+    "to get back a book lent to the wrong person": "To get back a book lent to the wrong person.",
+    "a librarian who is afraid of dogs": "A librarian who is afraid of dogs.",
+    "to bake a cake for four hundred people": "To bake a cake for four hundred people.",
+    "a baker’s son who has never baked alone": "A baker’s son who has never baked alone.",
+    "to teach a parrot not to say one certain word": "To teach a parrot not to say one certain word.",
+    "a girl whose grandmother is coming to visit": "A girl whose grandmother is coming to visit.",
+    "to be the first to row round the island": "To be the first to row round the island.",
+    "two brothers who do not speak to each other": "Two brothers who do not speak to each other."
+   }
+  }
+ },
+ "lines": {
+  "effect": "What does the event do to the goal? Tap one. Then tap the check mark.",
+  "effect.h": "A tool, a helper, time or a way is gone.",
+  "effect.s": "The task is the same; to fail would cost more, or to succeed would bring more.",
+  "effect.n": "The task and what hangs on it are as before.",
+  "effect.w1": "A part that she needs is gone.",
+  "effect.w2": "He has to carry everything himself now.",
+  "effect.w3": "She has to do the same with less.",
+  "effect.w4": "The best trail has been cut.",
+  "effect.w5": "It is harder to learn without seeing it.",
+  "effect.w6": "It is farther away now.",
+  "effect.w7": "There is less time for the same work.",
+  "effect.w8": "One who may give it away knows about it.",
+  "effect.w9": "Water that they had counted on is missing.",
+  "effect.w10": "There is more to mend than before.",
+  "effect.w11": "There are two chances fewer.",
+  "effect.w12": "The repair is the same, and it means more now.",
+  "effect.w13": "The way is as long as before, but his brother’s freedom hangs on it.",
+  "effect.w14": "She has to cook as before, and now the inn depends on it.",
+  "effect.w15": "To search is no harder, but a mistake would cost more.",
+  "effect.w16": "The steps are the same, and somebody will be watching who matters to him.",
+  "effect.w17": "The roof is no higher, but it is about more than one cat.",
+  "effect.w18": "Until now it was a boat for one. Now all wait for it.",
+  "effect.w19": "To keep silent is no harder, but now the surprise would mean far more.",
+  "effect.w20": "The way is the same, and a valley hangs on it.",
+  "effect.w21": "Nothing has got harder, but more is to be won.",
+  "effect.w22": "The riddle is the same, and now a child is waiting.",
+  "effect.w23": "Loud, but the radio is no better or worse for it.",
+  "effect.w24": "It is a nice meeting, and the way is as before.",
+  "effect.w25": "It gives her a fright and takes nothing from her.",
+  "effect.w26": "A great fire, but not on this trail.",
+  "effect.w27": "A bicycle does not help or hinder him.",
+  "effect.w28": "The cat does not care, and neither does the ladder.",
+  "effect.w29": "Beautiful, but the boat is where it was.",
+  "effect.w30": "It has nothing to do with what she knows.",
+  "effect.w31": "The way, the water and the load are the same.",
+  "effect.w32": "Strange, but it changes nothing between the two.",
+  "effect.w33": "The riddle is no harder and no more important.",
+  "next.i1": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i1.why": "The request grows out of her lie and tightens it. The phone call would end it by luck.",
+  "next.i2": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i2.why": "The bench is his answer to what they did, and it makes the box hard to reach.",
+  "next.i3": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i3.why": "Her wish follows from the violin being hers, and now time presses.",
+  "next.i4": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i4.why": "The order comes from what he found, and it puts him in a tight spot.",
+  "next.i5": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i5.why": "The shriek comes from the lost snake. The trouble spreads.",
+  "next.i6": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i6.why": "Now he loses in front of his son as well. The faint would take the decision from him.",
+  "next.i7": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i7.why": "The truck follows from the letter in the box, and there is hardly any time.",
+  "next.i8": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i8.why": "Her hand at the switch is the answer to the no. More is at stake now.",
+  "next.i9": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i9.why": "The rain shows what the motor has cost. It grows out of her deed.",
+  "next.i10": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i10.why": "Now he is near the key and under her eyes. Both the hope and the danger rise.",
+  "next.i11": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i11.why": "The sheep run out because of the vote. What will it ask for next?",
+  "next.i12": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i12.why": "He picks her because of what she said. The lie now has a price.",
+  "next.i13": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i13.why": "The question grows out of the glove, and he must hide what he knows.",
+  "next.i14": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i14.why": "The left-over wheel shows itself at the worst moment.",
+  "next.i15": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i15.why": "The council’s wish follows from the oath and pulls her two ways.",
+  "next.i16": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i16.why": "Now his silence costs somebody else dearly.",
+  "next.i17": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i17.why": "The missing wood matters only now, in the fog.",
+  "next.i18": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i18.why": "Her joke has spread, and it now makes someone look foolish.",
+  "next.i19": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i19.why": "The call puts in danger what they have hidden.",
+  "next.i20": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i20.why": "The request hits just the thing that he has bet on.",
+  "next.i21": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i21.why": "His words come from their old quarrel, and here neither can walk away.",
+  "next.i22": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i22.why": "A real count can test him. That follows straight from the lie.",
+  "next.i23": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i23.why": "The skateboard explains the envelope and brings her brother into it.",
+  "next.i24": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i24.why": "His sadness reaches the audience. It has become worse because of what went before.",
+  "next.i25": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i25.why": "The rain makes the warning come true, step by step.",
+  "next.i26": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i26.why": "Now he sees what he has done, and the clock is running.",
+  "next.i27": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i27.why": "One of the two may be the wrong one. The dark has made it harder.",
+  "next.i28": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i28.why": "They need her now, and pride stands in the way on both sides.",
+  "next.i29": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i29.why": "The tale comes back to the one who told it.",
+  "next.i30": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i30.why": "What she did not say now puts many people in danger.",
+  "next.i31": "Which event carries the rising action on? Tap one. Then tap the check mark.",
+  "next.i31.why": "The king’s wish follows from its being his crown. Their secret has a deadline."
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "title": "Salt in cooking",
+ "intro": "You are learning what salt does besides tasting salty, and why the moment matters.",
+ "errors": {
+  "only-tastes-salty": {
+   "means": "You may see salt as a taste and nothing else, since the tongue notices that first.",
+   "next": "Ask yourself: did water come out, or did something bitter get weaker?"
+  },
+  "time-does-not-matter": {
+   "means": "You may think early and late are the same, since the amount is the same.",
+   "next": "Ask yourself: how long did it have to wander?"
+  },
+  "salt-goes-away": {
+   "means": "You may think salt boils off, is sucked up or cancels out when a dish tastes weaker.",
+   "next": "Ask yourself: where did it go?"
+  },
+  "a-spoon-is-a-spoon": {
+   "means": "You may swap salts by the spoon, since both say salt on the box.",
+   "next": "Ask yourself: what does a spoon of each weigh?"
+  },
+  "forgets-the-hidden-salt": {
+   "means": "You may overlook salt in a food, since cheese and sauce are not called salt.",
+   "next": "Read the list: what is salty before you begin?"
+  },
+  "more-is-better": {
+   "means": "You may add a lot at once because the food tasted dull.",
+   "next": "Add a pinch, stir and taste."
+  },
+  "took-it-for-slt-d": {
+   "means": "You may have seen water coming out because salt and water go together in your mind.",
+   "next": "Ask yourself: is anything wetter than before?"
+  },
+  "took-it-for-slt-i": {
+   "means": "You may have seen salt wandering in because the food touched it for a while.",
+   "next": "Ask yourself: is the inside mentioned?"
+  },
+  "took-it-for-slt-s": {
+   "means": "You may have seen salt lying on top because it is often sprinkled.",
+   "next": "Ask yourself: did it have time or water to go further?"
+  },
+  "took-it-for-slt-l": {
+   "means": "You may have seen changed tastes because the food tastes better in all of these.",
+   "next": "Ask yourself: does it name bitter, sweet or a smell?"
+  }
+ },
+ "tasks": {
+  "what-is-the-salt-doing": {
+   "title": "What is the salt doing?",
+   "about": "This checks that you can tell the four effects of salt apart."
+  },
+  "where-did-the-salt-go": {
+   "title": "Where did the salt go?",
+   "about": "This checks that you can explain what salt does when time or amount change."
+  },
+  "two-bowls-of-cabbage": {
+   "title": "Two bowls, one with salt",
+   "materials": "Two bowls of the same kind, {food}, ¼ teaspoon of salt, a clock, a spoon and paper",
+   "setup": "A cold test at the table: {food} in two bowls, the same amount in each.",
+   "say": "A grown-up does the cutting, or you tear it.\nPut the salt into one bowl only. Mix it in with clean hands.\nGuess: what will you see after 10 and after 30 minutes?\nLook, press with the spoon and tilt the bowl. How much liquid is there?\nTaste one piece from each: bite, salt and sweet.\nWhat you will probably see: {see}.\nDraw a plant cell and an arrow. Where did the water come from, and why?\nWhy was the second bowl needed?",
+   "watch": [
+    {
+     "see": "If both bowls look alike after 10 minutes:",
+     "means": "The pieces may be thick, or the salt little.",
+     "next": "Wait until 30 minutes, or cut thinner next time."
+    },
+    {
+     "see": "If the bowl without salt has a few drops too:",
+     "means": "Cutting opens some cells.",
+     "next": "Compare how much, not whether."
+    },
+    {
+     "see": "If you think that the salt melted into water:",
+     "means": "A quarter spoon of salt cannot make a puddle.",
+     "next": "Ask what lost weight."
+    },
+    {
+     "see": "If salt gets into a small cut on your finger:",
+     "means": "It stings and does no harm.",
+     "next": "Rinse with clean water."
+    }
+   ],
+   "safety": "Use only this little salt. Nobody eats salt by the spoon, and it is kept from small children and pets.\nUse only food that is ready to eat, washed, and nothing you are allergic to.\nA grown-up cuts and grates. The bowls go into the refrigerator or are eaten within 2 hours (1 hour above 90°F).\nWhoever has to keep salt low on a doctor’s advice does not taste the salted bowl.",
+   "values": {
+    "shredded cabbage": "shredded cabbage",
+    "a little brine after 10 minutes, soft and bendy strips after 30": "a little brine after 10 minutes, soft and bendy strips after 30",
+    "cucumber slices": "cucumber slices",
+    "beads after 10 minutes, a small puddle after 30": "beads after 10 minutes, a small puddle after 30",
+    "tomato pieces": "tomato pieces",
+    "juice after 5 minutes already, much more after 30": "juice after 5 minutes already, much more after 30",
+    "radish slices": "radish slices",
+    "pink drops, and a milder bite": "pink drops, and a milder bite",
+    "zucchini, grated raw": "zucchini, grated raw",
+    "much liquid when you press it after 30 minutes": "much liquid when you press it after 30 minutes"
+   }
+  },
+  "when-would-you-salt": {
+   "title": "When would you salt?",
+   "materials": "Paper only",
+   "setup": "The dish: {dish}\nThe wish: {wish}",
+   "say": "Draw a line from the start of the cooking to the table.\nMark where the salt goes in: once or in steps.\nAt each mark, write what it does: draws water, wanders in, sits on top or lifts other tastes.\nWhat would go wrong if it all went in at the other end?\nWhat in the dish is salty already?\nCompare with this answer:\n{key}\nChange the plan for a guest who must keep salt low.",
+   "watch": [
+    {
+     "see": "If salt stands only at the end:",
+     "means": "Then the middle stays bland.",
+     "next": "Ask which food needs time."
+    },
+    {
+     "see": "If salt stands only at the start:",
+     "means": "You cannot take it out again.",
+     "next": "Keep some for the last taste."
+    },
+    {
+     "see": "If you left it out for the guest and wrote nothing instead:",
+     "means": "The dish may be dull.",
+     "next": "Add something sour, a smell or a brown crust."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "boiled potatoes, eaten plain": "boiled potatoes, eaten plain",
+    "taste in the middle": "taste in the middle",
+    "into the water at the start; a few flakes at the table": "Into the water at the start.\nA few flakes at the table.",
+    "cucumber salad for noon, made at 11": "cucumber salad for noon, made at 11",
+    "crisp": "crisp",
+    "salt at noon; or salt at 11 and pour the water off": "Salt at noon, or salt at 11 and pour the water off.",
+    "bean soup that boils down for two hours": "bean soup that boils down for two hours",
+    "not too salty at the end": "not too salty at the end",
+    "a little early, the rest at the end, since the water leaves and the salt stays": "A little early and the rest at the end, since the water leaves and the salt stays.",
+    "roast chicken for Sunday, cooked by a grown-up": "roast chicken for Sunday, cooked by a grown-up",
+    "seasoned inside, brown skin": "seasoned inside, brown skin",
+    "salt on Saturday, in the refrigerator, lowest shelf; dry skin; none on Sunday": "Salt on Saturday, then into the refrigerator on the lowest shelf.\nDry skin, and no salt on Sunday.",
+    "noodles with feta, olives and tomato": "noodles with feta, olives and tomato",
+    "lively, not salty": "lively, not salty",
+    "a little in the water; then taste; feta and olives do the rest; lemon": "A little in the water, then taste.\nFeta and olives do the rest.\nAdd lemon."
+   }
+  }
+ },
+ "lines": {
+  "slt.d": "Drops, juice or brine show it.",
+  "slt.i": "Time carries it inside.",
+  "slt.s": "It is tasted as grains, at once.",
+  "slt.l": "No salty taste, but the rest is clearer.",
+  "slt.r1": "The salt drew the puddle out of them.",
+  "slt.r2": "That is how sauerkraut begins.",
+  "slt.r3": "Their juice came out.",
+  "slt.r4": "Those are drops from inside.",
+  "slt.r5": "Two hours of salt drew out much juice.",
+  "slt.r6": "It gets firmer as it loses water.",
+  "slt.r7": "Salt loosened it from the cells.",
+  "slt.r8": "Nobody added any liquid.",
+  "slt.r9": "Salt came in with the water.",
+  "slt.r10": "It had all night.",
+  "slt.r11": "It came in while they cooked.",
+  "slt.r12": "Hours in salty water did it.",
+  "slt.r13": "It moved through the white.",
+  "slt.r14": "It was dissolved in the water of the dough.",
+  "slt.r15": "Weeks were enough.",
+  "slt.r16": "Two days carry it that far.",
+  "slt.r17": "You bite on the grains.",
+  "slt.r18": "They are only stuck on.",
+  "slt.r19": "It is on the crust.",
+  "slt.r20": "It had no time at all.",
+  "slt.r21": "Loose grains fell to the bottom.",
+  "slt.r22": "The flakes are still whole.",
+  "slt.r23": "It came too late.",
+  "slt.r24": "It lay on the outside.",
+  "slt.r25": "Salt weakens bitter.",
+  "slt.r26": "A pinch brings the rest forward.",
+  "slt.r27": "Less bitter lets the sweet through.",
+  "slt.r28": "The grain comes forward.",
+  "slt.r29": "It stands against plain sweet.",
+  "slt.r30": "The bitter part is weaker.",
+  "slt.r31": "The tomato was there before.",
+  "slt.r32": "They were hidden.",
+  "slt": "What is the salt doing here? Tap one. Then tap the check mark.",
+  "slw.i1": "How much salt is in one cup now? Tap one. Then tap the check mark.",
+  "slw.i1.why": "6 grams in 6 cups.",
+  "slw.i2": "How salty is it now? Tap one. Then tap the check mark.",
+  "slw.i2.why": "The water left and the salt stayed: 8 ÷ 5 = 1.6.",
+  "slw.i3": "What is different? Tap one. Then tap the check mark.",
+  "slw.i3.why": "Water carried the salt into A.",
+  "slw.i4": "What is true? Tap one. Then tap the check mark.",
+  "slw.i4.why": "The boiling point rises by a tiny bit only.",
+  "slw.i5": "Why? Tap one. Then tap the check mark.",
+  "slw.i5.why": "Salt had drawn water out, and it had no time to go back.",
+  "slw.i6": "What do both have in common? Tap one. Then tap the check mark.",
+  "slw.i6.why": "In one the water went back in, in the other it had not come out yet.",
+  "slw.i7": "What is gained? Tap one. Then tap the check mark.",
+  "slw.i7.why": "Wet slices steam; wiping takes away some of the salt too.",
+  "slw.i8": "What will the guests find? Tap one. Then tap the check mark.",
+  "slw.i8.why": "Salt at the last minute, or pour the water off.",
+  "slw.i9": "What does the potato take? Tap one. Then tap the check mark.",
+  "slw.i9.why": "What is left is as salty as before; more unsalted soup helps.",
+  "slw.i10": "How much salt is in them now? Tap one. Then tap the check mark.",
+  "slw.i10.why": "Taste can be shifted, but no grain has left.",
+  "slw.i11": "How much fine salt is that? Tap one. Then tap the check mark.",
+  "slw.i11.why": "10 ÷ 18 is about 0.56.",
+  "slw.i12": "Why is that easier to follow than “2 teaspoons”? Tap one. Then tap the check mark.",
+  "slw.i12.why": "A scale does not care how coarse it is.",
+  "slw.i13": "What first? Tap one. Then tap the check mark.",
+  "slw.i13.why": "Hidden salt counts as well.",
+  "slw.i14": "What does the cook change? Tap one. Then tap the check mark.",
+  "slw.i14.why": "The butter brings some along.",
+  "slw.i15": "What was it for? Tap one. Then tap the check mark.",
+  "slw.i15.why": "Salt works below the point where you taste it.",
+  "slw.i16": "What happens? Tap one. Then tap the check mark.",
+  "slw.i16.why": "The beans keep what is inside them.",
+  "slw.i17": "What wakes up the dish? Tap one. Then tap the check mark.",
+  "slw.i17.why": "Sour and smells work without it.",
+  "slw.i18": "What is wise? Tap one. Then tap the check mark.",
+  "slw.i18.why": "Many hold potassium, and that can be dangerous for some people.",
+  "slw.i19": "What do you notice? Tap one. Then tap the check mark.",
+  "slw.i19.why": "Salt slows the yeast and tightens the dough.",
+  "slw.i20": "Who can still turn back? Tap one. Then tap the check mark.",
+  "slw.i20.why": "Small steps show when it is enough.",
+  "slw.i21": "What do you do? Tap one. Then tap the check mark.",
+  "slw.i21.why": "Salt has to dissolve and spread; hot food hides it a little.",
+  "slw.i22": "What did the second bowl show? Tap one. Then tap the check mark.",
+  "slw.i22.why": "The bowl without salt is the fair comparison.",
+  "slw.i23": "Where does it go slowly? Tap one. Then tap the check mark.",
+  "slw.i23.why": "Salt travels in water, and fat holds little.",
+  "slw.i24": "How much? Tap one. Then tap the check mark.",
+  "slw.i24.why": "9 ÷ 6 = 1½.",
+  "slw.i25": "What helps? Tap one. Then tap the check mark.",
+  "slw.i25.why": "The same salt is then spread over more food.",
+  "slw.i26": "What is different? Tap one. Then tap the check mark.",
+  "slw.i26.why": "A quarter of an hour is enough to draw juice.",
+  "slw.i27": "Why do the chips taste far saltier? Tap one. Then tap the check mark.",
+  "slw.i27.why": "The tongue meets surface salt at once.",
+  "slw.i28": "Which taste salty deep in the white? Tap one. Then tap the check mark.",
+  "slw.i28.why": "Wandering needs hours; they wait in the refrigerator.",
+  "slw.i29": "What can you do that others cannot? Tap one. Then tap the check mark.",
+  "slw.i29.why": "A food can have a little by nature.",
+  "slw.i30": "What do you say? Tap one. Then tap the check mark.",
+  "slw.i30.why": "Dab it with paper, a grown-up does it and washes hands."
+ }
+}

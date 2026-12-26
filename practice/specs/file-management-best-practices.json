@@ -1,0 +1,939 @@
+{
+ "topic": "file-management-best-practices",
+ "learner": "self",
+ "understand": {
+  "system": "names, places, copies and cleaning up are one system: a rule for each, written down once",
+  "three-two-one": "three copies, on two kinds of storage, one of them somewhere else",
+  "sync": "a synced folder is handy, and it passes a deletion on to all devices; a backup keeps an older state",
+  "test": "a backup counts only when a file has been brought back from it",
+  "delete": "delete what can be had again, keep what cannot; ask before you delete what belongs to others",
+  "private": "old devices and shared computers still hold files"
+ },
+ "can": {
+  "three-two-one-check": {
+   "claim": "transfer",
+   "does": "checks a plan against the rule and names the gap"
+  },
+  "would-it-come-back": {
+   "claim": "transfer",
+   "does": "thinks through loss, sync, versions, space and tests"
+  },
+  "one-page-of-rules": {
+   "claim": "produce",
+   "does": "writes a small set of rules for files and tests it with cases"
+  },
+  "five-bad-days": {
+   "claim": "transfer",
+   "does": "tests a plan against several kinds of loss"
+  }
+ },
+ "errors": {
+  "sync-is-backup": {
+   "looks": "takes the synced folder for a backup",
+   "suggests": "the file is on three devices, so it looks like three copies",
+   "next": "ask: what happens on the others if I delete it here?"
+  },
+  "same-roof": {
+   "looks": "keeps all copies in one place",
+   "suggests": "it is handy",
+   "next": "ask: what if the room burns, or the bag is stolen?"
+  },
+  "never-tested": {
+   "looks": "trusts the backup without trying it",
+   "suggests": "the program says “done”",
+   "next": "bring back one file today"
+  },
+  "deletes-the-only-one": {
+   "looks": "deletes something that exists once",
+   "suggests": "it looked like a copy",
+   "next": "ask: where else is it?"
+  },
+  "keeps-all": {
+   "looks": "keeps everything, since storage is cheap",
+   "suggests": "one never knows",
+   "next": "ask: could I find the right one among them?"
+  },
+  "slip-in-the-count": {
+   "looks": "the way is right, a number is not",
+   "suggests": "gigabytes and megabytes look alike",
+   "next": "write the unit behind each number"
+  },
+  "took-it-for-fil-f": {
+   "looks": "counts too few copies",
+   "suggests": "one counts the backups and forgets the first file",
+   "next": "count the file itself as number one"
+  },
+  "took-it-for-fil-k": {
+   "looks": "misses a second kind",
+   "suggests": "the things have different names",
+   "next": "ask: what is each one made of: laptop, stick, drive, cloud, paper?"
+  },
+  "took-it-for-fil-e": {
+   "looks": "misses a copy elsewhere",
+   "suggests": "the places seem close",
+   "next": "ask: would one fire reach all of them?"
+  },
+  "took-it-for-fil-g": {
+   "looks": "finds nothing missing",
+   "suggests": "it sounds like a lot of copies",
+   "next": "check the three numbers one after the other"
+  }
+ },
+ "tasks": [
+  {
+   "id": "three-two-one-check",
+   "can": "three-two-one-check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fil",
+    "groups": {
+     "f": "a further copy",
+     "k": "a second kind of storage",
+     "e": "one copy somewhere else",
+     "g": "nothing, all three are met"
+    },
+    "items": [
+     {
+      "t": "Photos on the phone, and in the cloud",
+      "g": "f",
+      "e": {
+       "k": "took-it-for-fil-k",
+       "e": "took-it-for-fil-e",
+       "g": "took-it-for-fil-g"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A poem on paper in your drawer, a photo of it on Grandma’s phone",
+      "g": "f",
+      "e": {
+       "k": "took-it-for-fil-k",
+       "e": "took-it-for-fil-e",
+       "g": "took-it-for-fil-g"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The film project lies on the school’s server only",
+      "g": "f",
+      "e": {
+       "k": "took-it-for-fil-k",
+       "e": "took-it-for-fil-e",
+       "g": "took-it-for-fil-g"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Songs on the laptop, and a disk with them at your uncle’s",
+      "g": "f",
+      "e": {
+       "k": "took-it-for-fil-k",
+       "e": "took-it-for-fil-e",
+       "g": "took-it-for-fil-g"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "An essay in the cloud, and a printed one at a friend’s home",
+      "g": "f",
+      "e": {
+       "k": "took-it-for-fil-k",
+       "e": "took-it-for-fil-e",
+       "g": "took-it-for-fil-g"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The team’s table is on Ana’s stick, which she carries with her",
+      "g": "f",
+      "e": {
+       "k": "took-it-for-fil-k",
+       "e": "took-it-for-fil-e",
+       "g": "took-it-for-fil-g"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Drawings on the tablet; every three weeks a drive at the club gets them as well",
+      "g": "f",
+      "e": {
+       "k": "took-it-for-fil-k",
+       "e": "took-it-for-fil-e",
+       "g": "took-it-for-fil-g"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A recording on the recorder, and since yesterday at your aunt’s on a disk",
+      "g": "f",
+      "e": {
+       "k": "took-it-for-fil-k",
+       "e": "took-it-for-fil-e",
+       "g": "took-it-for-fil-g"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A stick in your bag, one at home, one at Dad’s office",
+      "g": "k",
+      "e": {
+       "f": "took-it-for-fil-f",
+       "e": "took-it-for-fil-e",
+       "g": "took-it-for-fil-g"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The story on Nimbo cloud, Fern cloud and Lumo cloud, on no device",
+      "g": "k",
+      "e": {
+       "f": "took-it-for-fil-f",
+       "e": "took-it-for-fil-e",
+       "g": "took-it-for-fil-g"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Printed copies at home, at Grandma’s and at your friend’s, no file any more",
+      "g": "k",
+      "e": {
+       "f": "took-it-for-fil-f",
+       "e": "took-it-for-fil-e",
+       "g": "took-it-for-fil-g"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Photos on your phone, on Mom’s in another town, on a friend’s",
+      "g": "k",
+      "e": {
+       "f": "took-it-for-fil-f",
+       "e": "took-it-for-fil-e",
+       "g": "took-it-for-fil-g"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Three external drives of one model: on the desk, in the cellar and at Grandpa’s house",
+      "g": "k",
+      "e": {
+       "f": "took-it-for-fil-f",
+       "e": "took-it-for-fil-e",
+       "g": "took-it-for-fil-g"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Disks, all burned on one day: yours, your aunt’s in the city, your uncle’s in the hills",
+      "g": "k",
+      "e": {
+       "f": "took-it-for-fil-f",
+       "e": "took-it-for-fil-e",
+       "g": "took-it-for-fil-g"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Notes on memory cards, a red, a blue, a green; the green one lives in the locker at school",
+      "g": "k",
+      "e": {
+       "f": "took-it-for-fil-f",
+       "e": "took-it-for-fil-e",
+       "g": "took-it-for-fil-g"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The club’s list on Ana’s laptop, on Ben’s and on the one in the club house",
+      "g": "k",
+      "e": {
+       "f": "took-it-for-fil-f",
+       "e": "took-it-for-fil-e",
+       "g": "took-it-for-fil-g"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Laptop, stick and outer drive in one backpack",
+      "g": "e",
+      "e": {
+       "f": "took-it-for-fil-f",
+       "k": "took-it-for-fil-k",
+       "g": "took-it-for-fil-g"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Computer, drive beside it, printed album on the shelf above",
+      "g": "e",
+      "e": {
+       "f": "took-it-for-fil-f",
+       "k": "took-it-for-fil-k",
+       "g": "took-it-for-fil-g"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Phone, laptop and disk, each in another room of the flat",
+      "g": "e",
+      "e": {
+       "f": "took-it-for-fil-f",
+       "k": "took-it-for-fil-k",
+       "g": "took-it-for-fil-g"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Tablet, card and paper in the camper on vacation",
+      "g": "e",
+      "e": {
+       "f": "took-it-for-fil-f",
+       "k": "took-it-for-fil-k",
+       "g": "took-it-for-fil-g"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Two kinds of drives and the laptop in the fireproof box at home",
+      "g": "e",
+      "e": {
+       "f": "took-it-for-fil-f",
+       "k": "took-it-for-fil-k",
+       "g": "took-it-for-fil-g"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The band’s songs: recorder, laptop and stick, always in the rehearsal cellar",
+      "g": "e",
+      "e": {
+       "f": "took-it-for-fil-f",
+       "k": "took-it-for-fil-k",
+       "g": "took-it-for-fil-g"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Laptop on the desk, drive in the garage, disk in the garden shed",
+      "g": "e",
+      "e": {
+       "f": "took-it-for-fil-f",
+       "k": "took-it-for-fil-k",
+       "g": "took-it-for-fil-g"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Phone in your pocket, laptop and drive in your bag, on the same bus",
+      "g": "e",
+      "e": {
+       "f": "took-it-for-fil-f",
+       "k": "took-it-for-fil-k",
+       "g": "took-it-for-fil-g"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Laptop, a drive in the drawer, and the cloud",
+      "g": "g",
+      "e": {
+       "f": "took-it-for-fil-f",
+       "k": "took-it-for-fil-k",
+       "e": "took-it-for-fil-e"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Phone, printed album at home, a disk at Grandma’s in the next town",
+      "g": "g",
+      "e": {
+       "f": "took-it-for-fil-f",
+       "k": "took-it-for-fil-k",
+       "e": "took-it-for-fil-e"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Computer, stick at home, paper copy in the school locker",
+      "g": "g",
+      "e": {
+       "f": "took-it-for-fil-f",
+       "k": "took-it-for-fil-k",
+       "e": "took-it-for-fil-e"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Tablet, laptop at Dad’s, laptop’s own copy on a drive there",
+      "g": "g",
+      "e": {
+       "f": "took-it-for-fil-f",
+       "k": "took-it-for-fil-k",
+       "e": "took-it-for-fil-e"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Desk computer, two sticks, one of them at a friend’s home",
+      "g": "g",
+      "e": {
+       "f": "took-it-for-fil-f",
+       "k": "took-it-for-fil-k",
+       "e": "took-it-for-fil-e"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "School server, laptop at home, stick on your key ring",
+      "g": "g",
+      "e": {
+       "f": "took-it-for-fil-f",
+       "k": "took-it-for-fil-k",
+       "e": "took-it-for-fil-e"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Camera card, home computer, cloud",
+      "g": "g",
+      "e": {
+       "f": "took-it-for-fil-f",
+       "k": "took-it-for-fil-k",
+       "e": "took-it-for-fil-e"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Two drives at home, laptop, cloud",
+      "g": "g",
+      "e": {
+       "f": "took-it-for-fil-f",
+       "k": "took-it-for-fil-k",
+       "e": "took-it-for-fil-e"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "would-it-come-back",
+   "can": "would-it-come-back",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "bck",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A synced folder is on phone, laptop and tablet. You delete the essay on the phone.",
+      "a": "in none of the three folders",
+      "no": {
+       "on laptop and tablet": "sync-is-backup",
+       "on the tablet only": "sync-is-backup"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You save an empty page over your essay. The synced folder does what it does.",
+      "a": "an older version, if there is one",
+      "no": {
+       "the copy on the other device": "sync-is-backup",
+       "waiting until it repairs itself": "never-tested"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "What does a backup have that a synced folder may lack?",
+      "a": "an older state of the files",
+      "no": {
+       "a place on the same desk": "same-roof",
+       "the newest state on all devices": "sync-is-backup"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A drive has made backups for two years. Nobody ever took a file out of it.",
+      "a": "not whether it works",
+      "no": {
+       "it works, it says “done”": "never-tested",
+       "it is safe, since it is close": "same-roof"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "How do you test a backup without risk?",
+      "a": "bring one file back into a new folder",
+      "no": {
+       "delete the file and hope": "never-tested",
+       "erase the laptop, then restore": "deletes-the-only-one"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The backup runs on the first of each month. The laptop fails on the 28th.",
+      "a": "27 days",
+      "no": {
+       "1 day": "slip-in-the-count",
+       "nothing": "sync-is-backup"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "How often should an essay be saved elsewhere if you can bear to lose one day?",
+      "a": "each day",
+      "no": {
+       "each month": "never-tested",
+       "never, keep all drafts here": "keeps-all"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A house fire. Laptop and drive stood on one desk; photos were also at Grandma’s, from June.",
+      "a": "the photos up to June",
+      "no": {
+       "nothing": "same-roof",
+       "all photos up to today": "sync-is-backup"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Files on the laptop have been locked by a harmful program; the drive was plugged in all the time.",
+      "a": "its files are locked too",
+      "no": {
+       "nothing, it is a backup": "never-tested",
+       "it is safe, it stood close by": "same-roof"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Your phone has 128 GB, 120 are full. Photos fill 70, films from the app 35, apps 15.",
+      "a": "the films, they can be loaded again",
+      "no": {
+       "the photos, they are the most": "deletes-the-only-one",
+       "nothing, buy a larger phone": "keeps-all"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Free space: 6 GB. A film from the camera takes 400 MB for 5 minutes.",
+      "a": "75",
+      "no": {
+       "15": "slip-in-the-count",
+       "2,400": "slip-in-the-count"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A drive holds 500 GB. A full backup takes 80 GB.",
+      "a": "6",
+      "no": {
+       "7": "slip-in-the-count",
+       "420": "slip-in-the-count"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The first backup takes 80 GB, each later one only what is new: 2 GB.",
+      "a": "98 GB",
+      "no": {
+       "800 GB": "slip-in-the-count",
+       "100 GB": "slip-in-the-count"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The photo folder: IMG_1, IMG_1(1), IMG_1 copy. All look alike.",
+      "a": "compare size and date, open them",
+      "no": {
+       "delete the two with longer names": "deletes-the-only-one",
+       "keep all three, always": "keeps-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“Essay_final”, “Essay_final2”, “Essay_reallyfinal”.",
+      "a": "a date or a number in the name",
+      "no": {
+       "a fourth one with “new”": "keeps-all",
+       "only ever one file, no older one": "deletes-the-only-one"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Why 2026-03-09 and not 3-9-26?",
+      "a": "it sorts by time by itself",
+      "no": {
+       "it saves space": "slip-in-the-count",
+       "it protects from loss": "never-tested"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Your sister’s photos are on the shared computer. The disk is full.",
+      "a": "ask your sister first",
+      "no": {
+       "delete hers, yours matter more": "deletes-the-only-one",
+       "nothing, wait until it stops": "keeps-all"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The recycle bin is emptied. The file was only on this computer.",
+      "a": "maybe not; stop and ask for help",
+      "no": {
+       "yes, and nothing can be done, ever": "deletes-the-only-one",
+       "no, it comes back by itself": "never-tested"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You sell your old phone. You have deleted the photos.",
+      "a": "sign out, then a full reset",
+      "no": {
+       "only a cloth for the screen": "deletes-the-only-one",
+       "a last sync with the cloud": "sync-is-backup"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You worked at the library computer and saved the file to its desktop.",
+      "a": "send it, delete it, sign out",
+      "no": {
+       "leave it there as a backup": "keeps-all",
+       "close the lid, it will sync by itself": "sync-is-backup"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The desktop has 140 icons. A friend says: “That makes the screen slow.”",
+      "a": "you find nothing there",
+      "no": {
+       "each icon takes a gigabyte": "slip-in-the-count",
+       "none, all is in sight": "keeps-all"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A folder with 300 files, no order. You need the one from last Tuesday.",
+      "a": "sort by date",
+      "no": {
+       "open them one after the other": "keeps-all",
+       "delete all but the last ten": "deletes-the-only-one"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Folders in folders in folders: seven deep, each with one file.",
+      "a": "fewer levels, clear names",
+      "no": {
+       "an eighth level for the rest": "keeps-all",
+       "one file for all": "slip-in-the-count"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The group works on one table by mail: v1, v2, v2-Ben, v3-Lea.",
+      "a": "two people changed two copies",
+      "no": {
+       "they had no backup": "never-tested",
+       "the numbers are too small": "slip-in-the-count"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Your essay is due tomorrow. The cloud says: “not synced, no connection.”",
+      "a": "copy it onto a stick as well",
+      "no": {
+       "wait, it will sync at some time": "sync-is-backup",
+       "trust it, it has always worked": "never-tested"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Grandpa’s old films lie on tape. The player still works.",
+      "a": "soon no player may be left",
+      "no": {
+       "tapes take up too much room": "keeps-all",
+       "then the tapes can go into the trash today": "deletes-the-only-one"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A copy of the family papers goes to your aunt on a stick.",
+      "a": "a password on the stick",
+      "no": {
+       "that it syncs by itself": "sync-is-backup",
+       "that all photos go along": "keeps-all"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“I am careful, so I need no backup.”",
+      "a": "drives fail without anybody’s fault",
+      "no": {
+       "careful people have more files": "slip-in-the-count",
+       "one should keep everything": "keeps-all"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A list of rules for your files: 14 rules on two pages.",
+      "a": "nobody follows it for long",
+      "no": {
+       "it works, since it is complete": "never-tested",
+       "it needs six more rules": "keeps-all"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You have time for one thing today: rename 200 old files, or make a first copy of your photos elsewhere.",
+      "a": "the copy",
+      "no": {
+       "rename them, order comes first": "keeps-all",
+       "neither, delete them all": "deletes-the-only-one"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-page-of-rules",
+   "can": "one-page-of-rules",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a student with one laptop and little money",
+      "what": "school work, photos, 40 GB",
+      "key": "subject-topic-date; one folder a year; laptop, a stick on Fridays, a free cloud folder for school work; downloads emptied once a month"
+     },
+     {
+      "who": "a band of four",
+      "what": "recordings, song texts, 25 GB",
+      "key": "song-date-version; one shared folder; one person makes the copy on a drive that sleeps elsewhere; old takes go after the concert, all agree"
+     },
+     {
+      "who": "a family with a shared computer",
+      "what": "photos of ten years, papers, 300 GB",
+      "key": "year-month-event; each person a folder; a drive that runs weekly, a second one at an aunt’s; nobody deletes what belongs to others"
+     },
+     {
+      "who": "a school newspaper",
+      "what": "texts, pictures, 12 people",
+      "key": "issue-title-version; one place for all; one person per page; permission for pictures noted beside them"
+     },
+     {
+      "who": "a grandmother who writes her memories",
+      "what": "60 texts, old letters, no fast net",
+      "key": "number-title; laptop, stick, a printed copy at her daughter’s; new copy on the first of each month"
+     }
+    ]
+   },
+   "materials": "paper, a pencil; no computer needed",
+   "setup": "for: {who} | what there is: {what}",
+   "ask": "write one rule each for: name, place, copies, cleaning up | each rule in one line that a tired person can follow | who does what, on which day? what runs by itself? | test the rules: a new file comes in; a drive dies; somebody needs a file from last year | which rule broke? mend it | compare: {key} | show the page to somebody else: could they find a file by it?",
+   "watch": [
+    {
+     "see": "you have ten rules",
+     "means": "they will not last",
+     "next": "cross out all but four"
+    },
+    {
+     "see": "the copies hang on somebody’s memory",
+     "means": "people forget",
+     "next": "let it run by itself, or tie it to a day"
+    },
+    {
+     "see": "nobody ever takes a file out of the backup",
+     "means": "then nobody knows whether it works",
+     "next": "write a test day"
+    }
+   ],
+   "safety": "no real passwords, addresses or private file names on the page"
+  },
+  {
+   "id": "five-bad-days",
+   "can": "five-bad-days",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "plan": "laptop and a synced cloud folder",
+      "key": "deleted by mistake and locked files run through to the cloud unless old versions are kept; add a drive that is unplugged"
+     },
+     {
+      "plan": "laptop, a drive always plugged in, on one desk",
+      "key": "theft, fire and locked files take both; add a copy elsewhere and pull the plug"
+     },
+     {
+      "plan": "phone only",
+      "key": "each row is red; the first copy matters most"
+     },
+     {
+      "plan": "laptop, drive at home once a week, drive at Grandma’s each summer",
+      "key": "all rows have green; after a fire up to a year is missing; add a cloud folder for the newest"
+     },
+     {
+      "plan": "three sticks in three homes, copied each month",
+      "key": "all rows have green, but sticks get lost and age; add another kind"
+     }
+    ]
+   },
+   "materials": "squared paper, two colors",
+   "setup": "the plan: {plan}",
+   "ask": "draw a table with five rows: drive dies, theft, fire or water, deleted by mistake, locked by a harmful program | one column for each copy | mark green what survives, red what is lost | is there a row without any green? | add one thing that costs little and closes the gap | how old may the saved state be in each row? | compare: {key} | which of the five days is the most likely one in your view, and why?",
+   "watch": [
+    {
+     "see": "the synced folder is green in every row",
+     "means": "look at “deleted by mistake”",
+     "next": "follow the deletion from device to device"
+    },
+    {
+     "see": "a copy elsewhere is green, but two years old",
+     "means": "green is not enough",
+     "next": "write the date beside it"
+    },
+    {
+     "see": "you noticed that your own things exist once",
+     "means": "that is so for many",
+     "next": "ask a grown-up for a stick or a safe place, and copy the most important folder"
+    }
+   ],
+   "safety": "invented plans; no real passwords or private files"
+  }
+ ],
+ "left_out": {
+  "names and folders from the start": "organizing-files-into-folders",
+  "names for teams": "file-naming-and-organization-practices",
+  "kinds of storage": "backup-and-data-protection"
+ },
+ "sources": [
+  "https://www.cisa.gov/back-business-data (opened: three copies, two kinds of storage, one elsewhere; automatic; test the restore)",
+  "sister topics file-naming-and-organization-practices, backup-and-data-protection and file-management-and-organization",
+  "that a synced folder passes deletions and changes on to all devices: from memory and the sister topic; services differ in how long they keep old versions",
+  "that a drive that is nearly full slows a computer down: from memory",
+  "all sums: worked out by script",
+  "https://support.microsoft.com/en-us/office/restore-deleted-files-or-folders-in-onedrive-949ada80-0026-4db3-a953-c99083e6a84f and https://help.dropbox.com/delete-restore/recover-deleted-files-folders (opened: deleted files can be brought back for 30 days on personal plans)"
+ ],
+ "lines": {
+  "fil.f": "there are fewer than three",
+  "fil.k": "all are of one kind",
+  "fil.e": "one fire or thief gets all",
+  "fil.g": "three, two and one",
+  "fil.r1": "two, though of two kinds and in two places",
+  "fil.r2": "paper and phone make two",
+  "fil.r3": "one, wherever the server stands",
+  "fil.r4": "the laptop and the disk, no more",
+  "fil.r5": "two again",
+  "fil.r6": "a single small stick",
+  "fil.r7": "tablet, drive, and that is all",
+  "fil.r8": "recorder plus disk",
+  "fil.r9": "sticks, all of them",
+  "fil.r10": "cloud, cloud and cloud",
+  "fil.r11": "paper only",
+  "fil.r12": "one kind of thing, several owners",
+  "fil.r13": "bought together, they may also fail together",
+  "fil.r14": "they age alike",
+  "fil.r15": "cards, wherever they are",
+  "fil.r16": "each a laptop",
+  "fil.r17": "a thief takes one bag",
+  "fil.r18": "one room holds them all",
+  "fil.r19": "water from above finds every room",
+  "fil.r20": "the camper is one place",
+  "fil.r21": "the box can be carried away",
+  "fil.r22": "the cellar can flood",
+  "fil.r23": "one yard, one lightning strike",
+  "fil.r24": "you travel together with all of them",
+  "fil.r25": "all numbers fit",
+  "fil.r26": "even without the net",
+  "fil.r27": "paper counts as well",
+  "fil.r28": "tablet here, the rest there",
+  "fil.r29": "more than needed of one kind does no harm",
+  "fil.r30": "server, laptop, stick",
+  "fil.r31": "the card, the computer and a far place",
+  "fil.r32": "four are allowed",
+  "fil": "Three copies, two kinds of storage, one elsewhere. What is missing?",
+  "bck.i1": "Where is it still?",
+  "bck.i1.why": "sync copies the deleting too; look into the service’s trash soon",
+  "bck.i2": "What helps now?",
+  "bck.i2.why": "many services keep old versions for some weeks",
+  "bck.i3": "Which answer fits?",
+  "bck.i3.why": "you want to go back to yesterday",
+  "bck.i4": "What do you know about it?",
+  "bck.i4.why": "try it with one file",
+  "bck.i5": "Which way is good?",
+  "bck.i5.why": "then open it and compare",
+  "bck.i6": "How much work can be lost?",
+  "bck.i6.why": "from the last copy to the failure",
+  "bck.i7": "What fits?",
+  "bck.i7.why": "the answer lies in what you can bear to lose",
+  "bck.i8": "What is saved?",
+  "bck.i8.why": "the copy elsewhere has the state of its last visit",
+  "bck.i9": "What may have happened to the drive?",
+  "bck.i9.why": "Unplug the drive after each backup. If files are locked, tell a grown-up at once and pay nothing.",
+  "bck.i10": "What goes first?",
+  "bck.i10.why": "delete what can be had again",
+  "bck.i11": "About how many minutes fit?",
+  "bck.i11.why": "6,000 ÷ 400 = 15 pieces, each of 5 minutes",
+  "bck.i12": "How many full ones fit?",
+  "bck.i12.why": "500 ÷ 80 = 6.25",
+  "bck.i13": "How much do ten take together?",
+  "bck.i13.why": "80 + 9 × 2",
+  "bck.i14": "What do you do before deleting two?",
+  "bck.i14.why": "one may be the edited one",
+  "bck.i15": "What would help next time?",
+  "bck.i15.why": "the list then shows the order",
+  "bck.i16": "What does the first way do?",
+  "bck.i16.why": "year, month, day: from large to small",
+  "bck.i17": "What do you do?",
+  "bck.i17.why": "it is not yours to delete",
+  "bck.i18": "Is it certainly gone?",
+  "bck.i18.why": "parts may still be there until something new is written over them",
+  "bck.i19": "What else is needed?",
+  "bck.i19.why": "deleted things can sometimes be brought back",
+  "bck.i20": "What do you do before you leave?",
+  "bck.i20.why": "the next person sits down in a minute",
+  "bck.i21": "What is the better reason to clear it?",
+  "bck.i21.why": "on most computers icons cost little speed; a drive that is nearly full does slow it down",
+  "bck.i22": "What is quick?",
+  "bck.i22.why": "the computer knows the dates",
+  "bck.i23": "What would be better?",
+  "bck.i23.why": "each level is one more guess",
+  "bck.i24": "What went wrong?",
+  "bck.i24.why": "one shared file, or one person who joins them",
+  "bck.i25": "What is a safe step tonight?",
+  "bck.i25.why": "one more kind of storage",
+  "bck.i26": "Why copy them now?",
+  "bck.i26.why": "keep the old ones too until the copy has been watched",
+  "bck.i27": "What should be thought of?",
+  "bck.i27.why": "whoever finds a stick can read it",
+  "bck.i28": "What speaks against it?",
+  "bck.i28.why": "theft, water and age do not ask",
+  "bck.i29": "What will happen to it?",
+  "bck.i29.why": "four rules that you keep are worth more",
+  "bck.i30": "Which one?",
+  "bck.i30.why": "what is gone cannot be renamed"
+ }
+}

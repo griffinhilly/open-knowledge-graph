@@ -1,0 +1,880 @@
+{
+ "topic": "sensory-details-description",
+ "learner": "self",
+ "understand": {
+  "what": "a sensory detail is something you could see, hear, smell, taste or feel on the skin if you stood there",
+  "judge": "words such as beautiful, awful, cozy or strange are judgments: they say what somebody thinks of it, not what is there",
+  "choice": "one well-chosen detail can do more than five; it shows the place and also who is noticing it",
+  "who": "different people notice different things: a cook smells the burnt onion, a thief hears the loose board",
+  "notall": "no scene has to use all the senses; judgments are allowed, they only cannot do the work alone"
+ },
+ "can": {
+  "sense": {
+   "claim": "recognize",
+   "does": "tells a detail for the senses from a judgment"
+  },
+  "fit": {
+   "claim": "recognize",
+   "does": "picks the detail that this person would notice"
+  },
+  "cut": {
+   "claim": "explain",
+   "does": "cuts an overloaded passage down and gives reasons"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes one place through two people"
+  }
+ },
+ "errors": {
+  "picks-sense-e": {
+   "looks": "thinks one could see it although it is heard, smelled, felt, or only judged",
+   "suggests": "most descriptions are for the eyes",
+   "next": "could you notice it with your eyes shut? could a camera catch it?"
+  },
+  "picks-sense-o": {
+   "looks": "thinks of another sense although one sees it or only thinks it",
+   "suggests": "a word in it is borrowed from hearing or touching",
+   "next": "which part of the body would notice it?"
+  },
+  "picks-sense-j": {
+   "looks": "thinks it only judges although there is something to notice",
+   "suggests": "it sounds like praise or blame",
+   "next": "would two people who stand there have to agree?"
+  },
+  "takes-the-general-one": {
+   "looks": "picks a phrase that would fit any place",
+   "suggests": "takes a well-known phrase for a detail",
+   "next": "could this stand in a hundred other stories?"
+  },
+  "takes-what-another-would-notice": {
+   "looks": "picks a detail that another person would notice",
+   "suggests": "has thought of the place and not of the one who is there",
+   "next": "who is noticing this, and what is this person after?"
+  }
+ },
+ "jobs": [
+  "counterexample: a strong word that no sense can check, in game sense-or-judgment",
+  "find the error: card five-at-once",
+  "new use: card one-room-two-people"
+ ],
+ "left_out": {
+  "mood and tone": "the tone lesson",
+  "the place and what it does in the plot": "setting-place-and-time",
+  "body memory and distress": "left out"
+ },
+ "sources": [
+  "own passages",
+  "own spec: tone-in-literature (twin: there how a voice sounds; here what the senses get)"
+ ],
+ "lines": {
+  "sense": "what does this sentence give you?",
+  "sense.e": "you could see it if you stood there",
+  "sense.o": "you could notice it with your eyes shut",
+  "sense.j": "it says what somebody thinks of it",
+  "sense.w1": "Loud is borrowed here. An orange wall is something for the eyes.",
+  "sense.w2": "One sees the prints.",
+  "sense.w3": "You see which way they lean.",
+  "sense.w4": "A color and a shape.",
+  "sense.w5": "One can only see it, for nothing is heard.",
+  "sense.w6": "What we get is lips, not a sound.",
+  "sense.w7": "The line is something to look at.",
+  "sense.w8": "It is about looking through it, not about the taste.",
+  "sense.w9": "Light and color.",
+  "sense.w10": "Flour that one can see.",
+  "sense.w11": "A picture for the eyes.",
+  "sense.w12": "The skin notices it.",
+  "sense.w13": "The nose tells you.",
+  "sense.w14": "That is for the ears.",
+  "sense.w15": "Tongue and nose.",
+  "sense.w16": "One hears it without seeing it.",
+  "sense.w17": "The skin feels it.",
+  "sense.w18": "A sound that tells of empty rooms.",
+  "sense.w19": "It is about the bitter taste.",
+  "sense.w20": "The hand feels it.",
+  "sense.w21": "Three smells.",
+  "sense.w22": "The skin notices the draft.",
+  "sense.w23": "What does it look like? We do not learn that.",
+  "sense.w24": "It says what it did to somebody, not what is there.",
+  "sense.w25": "A feeling. No sense has caught anything yet.",
+  "sense.w26": "One person’s cozy is another one’s cramped.",
+  "sense.w27": "The nose is named, and yet we do not learn of what it smelled.",
+  "sense.w28": "It praises. How it sounded stays open.",
+  "sense.w29": "That is an opinion about the dress.",
+  "sense.w30": "A verdict. The town itself is not to be seen.",
+  "sense.w31": "Interesting in what way? Two people would see two faces.",
+  "sense.w32": "A comparison without any taste in it.",
+  "sense.w33": "It says what it is worth, not what one sees.",
+  "fit.i1": "which detail would this person be the first to notice?",
+  "fit.i1.why": "A tuner lives by the ear. Crumbs would strike somebody who cleans.",
+  "fit.i2": "which detail would this person be the first to notice?",
+  "fit.i2.why": "She is used to one smell each morning and misses it. The bolts are for an engineer.",
+  "fit.i3": "which detail would this person be the first to notice?",
+  "fit.i3.why": "It is hungry and close to the floor. Book titles tell it nothing.",
+  "fit.i4": "which detail would this person be the first to notice?",
+  "fit.i4.why": "A noise would betray him. The pattern on the wall does not matter to him.",
+  "fit.i5": "which detail would this person be the first to notice?",
+  "fit.i5.why": "What is missing is the rocking. The seam would strike a tailor.",
+  "fit.i6": "which detail would this person be the first to notice?",
+  "fit.i6.why": "She sees at once what a plant needs. Everybody would name the smell.",
+  "fit.i7": "which detail would this person be the first to notice?",
+  "fit.i7.why": "The pebbles press through the shoes. The key is for a musician.",
+  "fit.i8": "which detail would this person be the first to notice?",
+  "fit.i8.why": "She sees the fault in the clock. The rings are for somebody who counts birds.",
+  "fit.i9": "which detail would this person be the first to notice?",
+  "fit.i9.why": "He wants to know what is in it. The crack is for a potter.",
+  "fit.i10": "which detail would this person be the first to notice?",
+  "fit.i10.why": "By the echo she tells how big the square is. She cannot see the flags.",
+  "fit.i11": "which detail would this person be the first to notice?",
+  "fit.i11.why": "Half asleep, she notices what touches her. House numbers are for somebody who is looking for one.",
+  "fit.i12": "which detail would this person be the first to notice?",
+  "fit.i12.why": "She sees the thread. The accent is for a teacher of languages.",
+  "fit.i13": "which detail would this person be the first to notice?",
+  "fit.i13.why": "For him the gulls mean weather. The paint is for somebody who paints.",
+  "fit.i14": "which detail would this person be the first to notice?",
+  "fit.i14.why": "She is afraid of being heard. A label says nothing to her now.",
+  "fit.i15": "which detail would this person be the first to notice?",
+  "fit.i15.why": "From the air it shrinks fast. The moss is for a botanist.",
+  "fit.i16": "which detail would this person be the first to notice?",
+  "fit.i16.why": "He hears the beat and where it stumbles. The smell is for a hungry one.",
+  "fit.i17": "which detail would this person be the first to notice?",
+  "fit.i17.why": "She was small when she last saw them. The brand is for an inspector.",
+  "fit.i18": "which detail would this person be the first to notice?",
+  "fit.i18.why": "She is thirsty. For carvings she has no eyes now.",
+  "fit.i19": "which detail would this person be the first to notice?",
+  "fit.i19.why": "Wood is what he knows. The wine is for the cellar master.",
+  "fit.i20": "which detail would this person be the first to notice?",
+  "fit.i20.why": "It waits for one person and knows the smell of her shoe. It cannot read.",
+  "fit.i21": "which detail would this person be the first to notice?",
+  "fit.i21.why": "She still sees her board. The beetle is for somebody who collects them.",
+  "fit.i22": "which detail would this person be the first to notice?",
+  "fit.i22.why": "He checks whether somebody has been there. The copy is for an art dealer.",
+  "fit.i23": "which detail would this person be the first to notice?",
+  "fit.i23.why": "The smoke is bad for her voice. The price is for somebody who has to save.",
+  "fit.i24": "which detail would this person be the first to notice?",
+  "fit.i24.why": "She listens to how he is. The curtain is for whoever sewed it.",
+  "fit.i25": "which detail would this person be the first to notice?",
+  "fit.i25.why": "He hears bees. The coat is for a tailor.",
+  "fit.i26": "which detail would this person be the first to notice?",
+  "fit.i26.why": "He cannot look away from the pieces. The dust can wait.",
+  "fit.i27": "which detail would this person be the first to notice?",
+  "fit.i27.why": "She has lived without weight. The variety is for a fruit grower.",
+  "fit.i28": "which detail would this person be the first to notice?",
+  "fit.i28.why": "He counts, so that he can draw it later. He cannot see faces.",
+  "fit.i29": "which detail would this person be the first to notice?",
+  "fit.i29.why": "She looks for a sign of how it goes. The beams are for a carpenter.",
+  "fit.i30": "which detail would this person be the first to notice?",
+  "fit.i30.why": "At home a bell is always ringing somewhere. The generals are for somebody who loves history."
+ },
+ "tasks": [
+  {
+   "id": "sense-or-judgment",
+   "can": "sense",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sense",
+    "groups": {
+     "e": "something for the eyes",
+     "o": "something for another sense: ear, nose, tongue or skin",
+     "j": "a judgment: no sense can check it"
+    },
+    "items": [
+     {
+      "t": "A loud orange ran across all the walls.",
+      "g": "e",
+      "e": {
+       "o": "picks-sense-o",
+       "j": "picks-sense-j"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Her hands left ten gray prints on the tablecloth.",
+      "g": "e",
+      "e": {
+       "o": "picks-sense-o",
+       "j": "picks-sense-j"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The candle flames all leaned toward the door.",
+      "g": "e",
+      "e": {
+       "o": "picks-sense-o",
+       "j": "picks-sense-j"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Between the tiles stood a thin line of green.",
+      "g": "e",
+      "e": {
+       "o": "picks-sense-o",
+       "j": "picks-sense-j"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "His mouth said “welcome” without a sound.",
+      "g": "e",
+      "e": {
+       "o": "picks-sense-o",
+       "j": "picks-sense-j"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The silence was easy to see: thirty children with their lips pressed together.",
+      "g": "e",
+      "e": {
+       "o": "picks-sense-o",
+       "j": "picks-sense-j"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Smoke rose from the chimney in a straight line.",
+      "g": "e",
+      "e": {
+       "o": "picks-sense-o",
+       "j": "picks-sense-j"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The soup was so clear that one could read the maker’s name on the bottom of the bowl.",
+      "g": "e",
+      "e": {
+       "o": "picks-sense-o",
+       "j": "picks-sense-j"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Under the lamp the snow glittered blue.",
+      "g": "e",
+      "e": {
+       "o": "picks-sense-o",
+       "j": "picks-sense-j"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The baker’s arms were white to the elbows.",
+      "g": "e",
+      "e": {
+       "o": "picks-sense-o",
+       "j": "picks-sense-j"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Three of the chairs had their legs in the air.",
+      "g": "e",
+      "e": {
+       "o": "picks-sense-o",
+       "j": "picks-sense-j"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The bench was still warm.",
+      "g": "o",
+      "e": {
+       "e": "picks-sense-e",
+       "j": "picks-sense-j"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Somebody had been frying onions here, not long ago.",
+      "g": "o",
+      "e": {
+       "e": "picks-sense-e",
+       "j": "picks-sense-j"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The third stair creaked, the fourth did not.",
+      "g": "o",
+      "e": {
+       "e": "picks-sense-e",
+       "j": "picks-sense-j"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The air tasted of iron.",
+      "g": "o",
+      "e": {
+       "e": "picks-sense-e",
+       "j": "picks-sense-j"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Behind the wall a tap was dripping.",
+      "g": "o",
+      "e": {
+       "e": "picks-sense-e",
+       "j": "picks-sense-j"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The blanket scratched his chin.",
+      "g": "o",
+      "e": {
+       "e": "picks-sense-e",
+       "j": "picks-sense-j"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Every step rang, as if the house had been emptied.",
+      "g": "o",
+      "e": {
+       "e": "picks-sense-e",
+       "j": "picks-sense-j"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The black tea had been standing too long and pulled his tongue together.",
+      "g": "o",
+      "e": {
+       "e": "picks-sense-e",
+       "j": "picks-sense-j"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The handle was sticky.",
+      "g": "o",
+      "e": {
+       "e": "picks-sense-e",
+       "j": "picks-sense-j"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Wet dog, floor wax, oranges: that was the school after a rainy break.",
+      "g": "o",
+      "e": {
+       "e": "picks-sense-e",
+       "j": "picks-sense-j"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A cold draft crept over her ankles.",
+      "g": "o",
+      "e": {
+       "e": "picks-sense-e",
+       "j": "picks-sense-j"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "It was the most beautiful garden in the world.",
+      "g": "j",
+      "e": {
+       "e": "picks-sense-e",
+       "o": "picks-sense-o"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The hall was truly impressive, from one end to the other.",
+      "g": "j",
+      "e": {
+       "e": "picks-sense-e",
+       "o": "picks-sense-o"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Something about the house was not right.",
+      "g": "j",
+      "e": {
+       "e": "picks-sense-e",
+       "o": "picks-sense-o"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The room was cozy, much cozier than the one before.",
+      "g": "j",
+      "e": {
+       "e": "picks-sense-e",
+       "o": "picks-sense-o"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "It smelled awful in there.",
+      "g": "j",
+      "e": {
+       "e": "picks-sense-e",
+       "o": "picks-sense-o"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The music was simply wonderful.",
+      "g": "j",
+      "e": {
+       "e": "picks-sense-e",
+       "o": "picks-sense-o"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The dress did not suit the occasion in the least.",
+      "g": "j",
+      "e": {
+       "e": "picks-sense-e",
+       "o": "picks-sense-o"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "What a dull town! Not at all what she had hoped for.",
+      "g": "j",
+      "e": {
+       "e": "picks-sense-e",
+       "o": "picks-sense-o"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "She had an interesting face, he found, really interesting.",
+      "g": "j",
+      "e": {
+       "e": "picks-sense-e",
+       "o": "picks-sense-o"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "The food was better than at home, as he had to admit.",
+      "g": "j",
+      "e": {
+       "e": "picks-sense-e",
+       "o": "picks-sense-o"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "The view was worth the long climb.",
+      "g": "j",
+      "e": {
+       "e": "picks-sense-e",
+       "o": "picks-sense-o"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-notices-what",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fit",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A piano tuner enters a strange living room.",
+      "a": "the hum of the lamp, a little below A",
+      "no": {
+       "a nice big room with lots of furniture": "takes-the-general-one",
+       "the crumbs under the edge of the carpet": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A baker’s daughter wakes in a foreign city.",
+      "a": "that nothing smells of bread",
+      "no": {
+       "that everything here is so different": "takes-the-general-one",
+       "that the bridge has too few bolts": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A mouse looks out of its hole into the kitchen.",
+      "a": "the crumb behind the leg of the stove",
+      "no": {
+       "a very pretty kitchen": "takes-the-general-one",
+       "the title of the thickest cookbook": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A thief stands in the hall at night.",
+      "a": "which floorboard gives under the foot",
+      "no": {
+       "that it is a dark and stormy night": "takes-the-general-one",
+       "that the wallpaper is from last year": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A sailor who has been at sea for a year lies in a bed on land.",
+      "a": "that the bed stands still",
+      "no": {
+       "that beds are comfortable": "takes-the-general-one",
+       "that the sheet has a mending seam in blue": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A gardener visits her sister in the hospital.",
+      "a": "the dry earth in the flowerpot",
+      "no": {
+       "the typical hospital smell": "takes-the-general-one",
+       "the new model of the elevator": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A boy who has outgrown his only shoes goes to a feast.",
+      "a": "each pebble on the way there",
+      "no": {
+       "the wonderful mood of the feast": "takes-the-general-one",
+       "the key in which the band plays": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A clockmaker waits at the station.",
+      "a": "that the big hand jumps too late",
+      "no": {
+       "that time passes so slowly today": "takes-the-general-one",
+       "that the pigeons have rings on their feet": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A cook tastes the soup of a rival.",
+      "a": "a trace of orange peel",
+      "no": {
+       "that it is delicious": "takes-the-general-one",
+       "the crack in the glaze of the bowl": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A blind storyteller comes to a new square.",
+      "a": "how the walls echo",
+      "no": {
+       "that there are many people": "takes-the-general-one",
+       "that the flags are faded": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A child is carried home half asleep on her father’s shoulders.",
+      "a": "the scratch of his collar on her cheek",
+      "no": {
+       "a warm feeling of love": "takes-the-general-one",
+       "the number on the door of the house": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A tailor sits across from a minister.",
+      "a": "the button sewn on with the wrong thread",
+      "no": {
+       "an elegant man in a dark suit, very important": "takes-the-general-one",
+       "the minister’s slight accent": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A fisherman steps out of the door in the morning.",
+      "a": "that the gulls are sitting on land",
+      "no": {
+       "that it is a fine day": "takes-the-general-one",
+       "that the neighbor’s door has been painted": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A girl hides in a wardrobe while they look for her.",
+      "a": "her own breath, much too loud",
+      "no": {
+       "a scary darkness": "takes-the-general-one",
+       "the year on the label of the old coat": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A pilot climbs a mountain on foot for the first time.",
+      "a": "how long the valley stays the same size",
+      "no": {
+       "a breathtaking view": "takes-the-general-one",
+       "the kind of moss that grows on the stones": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A drummer walks through a factory.",
+      "a": "that the third machine is out of time",
+      "no": {
+       "an infernal noise": "takes-the-general-one",
+       "that the workers’ lunch smells of garlic": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A woman comes back to her school after forty years.",
+      "a": "how low the coat hooks are",
+      "no": {
+       "that a lot has changed here": "takes-the-general-one",
+       "the brand of the fire extinguisher": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A messenger has been running through the desert since dawn.",
+      "a": "the damp patch under a stone",
+      "no": {
+       "the endless sand": "takes-the-general-one",
+       "the fine carving on the gate": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A carpenter has dinner with a count.",
+      "a": "that one table leg is too short",
+      "no": {
+       "a splendid table": "takes-the-general-one",
+       "the year in which the wine was made": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A dog waits outside the supermarket.",
+      "a": "her shoe among a hundred others",
+      "no": {
+       "a lot of people": "takes-the-general-one",
+       "the special offer in the window": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A chess player sits in the park for the first time in weeks.",
+      "a": "that the shadows make squares",
+      "no": {
+       "the fresh green": "takes-the-general-one",
+       "which kind of beetle is climbing the bench": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A spy enters a hotel room.",
+      "a": "that the chair has been moved",
+      "no": {
+       "a room like any other": "takes-the-general-one",
+       "that the picture is a copy of a famous one": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A singer with a sore throat walks into the inn.",
+      "a": "the pipe smoke under the ceiling",
+      "no": {
+       "a merry crowd": "takes-the-general-one",
+       "the price of the beans on the board": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A night nurse sits by the bed.",
+      "a": "that the breathing has become even",
+      "no": {
+       "the quiet of the night": "takes-the-general-one",
+       "that the curtain is too short by a hand": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A beekeeper is a guest at a wedding.",
+      "a": "what the linden trees behind the tent hum like",
+      "no": {
+       "a dream wedding": "takes-the-general-one",
+       "the old-fashioned cut of the bridegroom’s coat": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A boy has broken his mother’s vase and hears her key.",
+      "a": "each of the white pieces",
+      "no": {
+       "a terrible moment": "takes-the-general-one",
+       "the dust on the lamp": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "An astronaut is back on earth and holds an apple.",
+      "a": "how heavy it is",
+      "no": {
+       "a perfectly normal apple": "takes-the-general-one",
+       "the name of the variety": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A mapmaker is led through a town blindfolded.",
+      "a": "two hundred steps, then a slope",
+      "no": {
+       "a strange town he does not know": "takes-the-general-one",
+       "the faces at the windows": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A girl has practiced a speech, and now she stands in front of the hall.",
+      "a": "the one man who is yawning",
+      "no": {
+       "a sea of faces": "takes-the-general-one",
+       "the way the roof beams are joined": "takes-what-another-would-notice"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A shepherd spends his first night in the city.",
+      "a": "that he hears no bell",
+      "no": {
+       "the lights of the big city": "takes-the-general-one",
+       "that the streets are named after generals": "takes-what-another-would-notice"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "five-at-once",
+   "can": "cut",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "“The beautiful, red, round, smooth, sweet-smelling apple lay on the old, brown, rough, squeaking table in the warm, bright, lovely kitchen.”",
+      "w": "a girl who has not eaten since yesterday",
+      "c": "“Now all the senses are in it, so it is perfect.”"
+     },
+     {
+      "p": "“The dark, gloomy, terrible, eerie forest was full of strange noises and nasty smells, and it was really frightening.”",
+      "w": "a boy who has lost his little sister in there",
+      "c": "“Frightening is a detail, because I feel it.”"
+     },
+     {
+      "p": "“The market was colorful and loud. It smelled of everything. There was so much to see, to hear and to taste.”",
+      "w": "an old man who used to have a stall here",
+      "c": "“There is something for each sense, so I can imagine it.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the passage: {p} | who is there: {w}",
+   "ask": "underline once what a sense can check, twice what is only a judgment | which two details would this person notice? keep these, or invent better ones | write it again in two sentences | what is wrong with this claim? {c} | read both versions aloud, and wait an hour: which one do you still see?",
+   "watch": [
+    {
+     "see": "you delete everything",
+     "means": "a passage with nothing in it is no better",
+     "next": "keep the one detail that only this place has"
+    },
+    {
+     "see": "you replace “terrible” with “horrible”",
+     "means": "that is still a judgment",
+     "next": "write what is there that is terrible"
+    },
+    {
+     "see": "your detail fits anybody",
+     "means": "it is good, but it says nothing about this person",
+     "next": "ask what he or she is looking for, or is afraid of"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-room-two-people",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a train compartment at night",
+      "a": "somebody who is running away",
+      "b": "somebody who is going home"
+     },
+     {
+      "p": "an old greenhouse",
+      "a": "a plant collector",
+      "b": "a boy who is looking for his cat"
+     },
+     {
+      "p": "the kitchen of a castle",
+      "a": "the new kitchen boy",
+      "b": "the queen, who has never been there"
+     },
+     {
+      "p": "an empty theater",
+      "a": "the actress on her last day",
+      "b": "the man who is to tear it down"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the place: {p} | two people: {a}; {b}",
+   "ask": "write 60 words through the eyes, ears and nose of the first | write 60 words about the same place through the second | do not say who it is and how he or she feels | use at least one sense besides sight in each | give both to a partner: who is who? alone, underline the word that gives it away | now sit in a real place for five minutes and write down what you notice first",
+   "watch": [
+    {
+     "see": "both notice the same",
+     "means": "then we do not learn who they are",
+     "next": "ask what each of them wants here"
+    },
+    {
+     "see": "you name the feeling: “sadly she looked round”",
+     "means": "then the details have nothing left to do",
+     "next": "swap the word for something she touches"
+    },
+    {
+     "see": "you taste or touch unknown things for the sake of the exercise",
+     "means": "leave that; some things make you ill or burn you",
+     "next": "use sight, hearing, and what you have eaten before"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

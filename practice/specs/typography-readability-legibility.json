@@ -1,0 +1,811 @@
+{
+ "topic": "typography-readability-legibility",
+ "learner": "self",
+ "understand": {
+  "leg": "legibility: how easily one letter or number can be told from another; the form of the letters, their size and their thickness decide",
+  "read": "readability: how easily your eye runs through lines and paragraphs; size, line length, line spacing and contrast decide together",
+  "one": "a text can have clear letters and still tire you; the setting can spoil the best typeface",
+  "alike": "look-alikes: capital I, small l and 1; capital O and 0; the pair rn and the letter m; they matter most in codes, names and numbers, where no neighboring word helps",
+  "long": "line length counts characters, spaces included; rule of thumb 45 to 75; the web standard for easy reading (level AAA) says at most 80",
+  "study": "in one study on screens, lines of 100 characters were read faster than lines of 25, understanding stayed about the same, and people called 55 the easiest; so a rule of thumb is a start, not a law",
+  "contrast": "the web standard asks for at least 4.5 to 1 for normal text, 3 to 1 for large text; the ratio is computed from the lightness of both colors, and it is not rounded up"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells trouble with single letters from trouble with lines and from trouble with the words"
+  },
+  "num": {
+   "claim": "explain",
+   "does": "works with line lengths and contrast ratios and judges claims"
+  },
+  "code": {
+   "claim": "produce",
+   "does": "makes a code that nobody misreads"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "tests two settings of one text fairly"
+  }
+ },
+ "errors": {
+  "mixes-letters-and-lines": {
+   "looks": "takes trouble with lines for trouble with letters, or the other way round",
+   "suggests": "both feel like “hard to read”",
+   "next": "does one sign look like another, or does the eye lose its way?"
+  },
+  "slips-with-the-count": {
+   "looks": "counts or divides wrongly",
+   "suggests": "spaces are easy to forget",
+   "next": "did you count the spaces, and did you divide?"
+  },
+  "goes-by-color-names": {
+   "looks": "judges contrast by how strong a color feels",
+   "suggests": "bright colors seem strong",
+   "next": "how light is each of the two?"
+  },
+  "makes-a-law-of-it": {
+   "looks": "takes a rule of thumb for a law, or one study for all",
+   "suggests": "a number sounds sure",
+   "next": "who read what, and where?"
+  },
+  "trusts-the-look": {
+   "looks": "thinks that a fine look is easy to read",
+   "suggests": "the page is pleasant",
+   "next": "could you find your place again?"
+  },
+  "kind-as-l": {
+   "looks": "takes other trouble for trouble with single letters",
+   "suggests": "letters are what one sees first",
+   "next": "which letter was taken for which?"
+  },
+  "kind-as-r": {
+   "looks": "puts trouble down to lines that are fine",
+   "suggests": "long texts seem hard in any case",
+   "next": "would shorter lines or more space cure it?"
+  },
+  "kind-as-w": {
+   "looks": "blames the words for something the eye met",
+   "suggests": "a slip in reading feels like a slip in thinking",
+   "next": "would it help if somebody read it aloud to you?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "letters-lines-or-words",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "l": "telling one letter or number from another",
+     "r": "following the lines and paragraphs",
+     "w": "understanding the words themselves"
+    },
+    "items": [
+     {
+      "t": "“Is this zero, or the O in ‘Otto’?”",
+      "g": "l",
+      "e": {
+       "r": "kind-as-r",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "“I typed 5 where the ticket had an S.”",
+      "g": "l",
+      "e": {
+       "r": "kind-as-r",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "“The dots in the 8 have filled with ink. Now it could be a 3 or a B.”",
+      "g": "l",
+      "e": {
+       "r": "kind-as-r",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "“From my seat I cannot tell whether the train goes from gate 6 or gate 8.”",
+      "g": "l",
+      "e": {
+       "r": "kind-as-r",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "“I wrote to Mr. Bums. His name is Burns.”",
+      "g": "l",
+      "e": {
+       "r": "kind-as-r",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "“The curly capital could be a T or an F.”",
+      "g": "l",
+      "e": {
+       "r": "kind-as-r",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "“With these thin strokes, c and e look the same to me.”",
+      "g": "l",
+      "e": {
+       "r": "kind-as-r",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "“Room 1l? Or room 11? Or is it Il?”",
+      "g": "l",
+      "e": {
+       "r": "kind-as-r",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "“The 7 has such a short top that I took it for a 1.”",
+      "g": "l",
+      "e": {
+       "r": "kind-as-r",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "“In that tiny print, a and o are both just dots.”",
+      "g": "l",
+      "e": {
+       "r": "kind-as-r",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "“The two halves of the K stand so far apart that I saw I and a hook.”",
+      "g": "l",
+      "e": {
+       "r": "kind-as-r",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "“I read the same row twice, five times on this page.”",
+      "g": "r",
+      "e": {
+       "l": "kind-as-l",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "“After ten minutes my eyes hurt, though every letter is crisp.”",
+      "g": "r",
+      "e": {
+       "l": "kind-as-l",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "“Each row holds only three words. It feels like hopping down stairs.”",
+      "g": "r",
+      "e": {
+       "l": "kind-as-l",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "“On the wide screen I need my finger to find the next row.”",
+      "g": "r",
+      "e": {
+       "l": "kind-as-l",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "“The rows are so tight that my eye slides into the one below.”",
+      "g": "r",
+      "e": {
+       "l": "kind-as-l",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "“The whole chapter is one block, with no place to rest.”",
+      "g": "r",
+      "e": {
+       "l": "kind-as-l",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "“Pale gray on white is all right for a title. For six pages it wears me out.”",
+      "g": "r",
+      "e": {
+       "l": "kind-as-l",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "“All 40 rows are centered. I look for each beginning anew.”",
+      "g": "r",
+      "e": {
+       "l": "kind-as-l",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "“The block runs right to the edge of the glass, with no margin to stop at.”",
+      "g": "r",
+      "e": {
+       "l": "kind-as-l",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "“A photo cuts through the middle, and I jump over it in every row.”",
+      "g": "r",
+      "e": {
+       "l": "kind-as-l",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "“Whole pages in slanting type slow me down.”",
+      "g": "r",
+      "e": {
+       "l": "kind-as-l",
+       "w": "kind-as-w"
+      }
+     },
+     {
+      "t": "“It says ‘levy’. What is a levy?”",
+      "g": "w",
+      "e": {
+       "l": "kind-as-l",
+       "r": "kind-as-r"
+      }
+     },
+     {
+      "t": "“The sentence has 70 words and three ‘not’s. Is it allowed now or forbidden?”",
+      "g": "w",
+      "e": {
+       "l": "kind-as-l",
+       "r": "kind-as-r"
+      }
+     },
+     {
+      "t": "“They write ABT, and nobody says what it stands for.”",
+      "g": "w",
+      "e": {
+       "l": "kind-as-l",
+       "r": "kind-as-r"
+      }
+     },
+     {
+      "t": "“Who is ‘he’ in this story, the uncle or the dog?”",
+      "g": "w",
+      "e": {
+       "l": "kind-as-l",
+       "r": "kind-as-r"
+      }
+     },
+     {
+      "t": "“My brother read it to me twice. I still don’t know which form I need.”",
+      "g": "w",
+      "e": {
+       "l": "kind-as-l",
+       "r": "kind-as-r"
+      }
+     },
+     {
+      "t": "“It tells me to ‘engage the lower unit’. Do they mean the pedal?”",
+      "g": "w",
+      "e": {
+       "l": "kind-as-l",
+       "r": "kind-as-r"
+      }
+     },
+     {
+      "t": "“Step 4 speaks of a bolt that was never named before.”",
+      "g": "w",
+      "e": {
+       "l": "kind-as-l",
+       "r": "kind-as-r"
+      }
+     },
+     {
+      "t": "“In German I would know it. My English is too new for this page.”",
+      "g": "w",
+      "e": {
+       "l": "kind-as-l",
+       "r": "kind-as-r"
+      }
+     },
+     {
+      "t": "“The recipe wants ‘a little’ of it. How much is that?”",
+      "g": "w",
+      "e": {
+       "l": "kind-as-l",
+       "r": "kind-as-r"
+      }
+     },
+     {
+      "t": "“The joke needs a movie that I have never seen.”",
+      "g": "w",
+      "e": {
+       "l": "kind-as-l",
+       "r": "kind-as-r"
+      }
+     },
+     {
+      "t": "“I can say every word of this law, and it means nothing to me.”",
+      "g": "w",
+      "e": {
+       "l": "kind-as-l",
+       "r": "kind-as-r"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lines-codes-and-contrast",
+   "can": "num",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A column is 480 pixels wide. One character takes 8 pixels on average.",
+      "a": "about 60",
+      "no": {
+       "about 48": "slips-with-the-count",
+       "about 488": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A column is 900 pixels wide. One character takes 9 pixels on average.",
+      "a": "make the column narrower",
+      "no": {
+       "make the column wider": "slips-with-the-count",
+       "leave it, for 900 is a round number": "trusts-the-look"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "One character takes 7 pixels on average. You want 60 characters in a line.",
+      "a": "420 pixels",
+      "no": {
+       "67 pixels": "slips-with-the-count",
+       "600 pixels": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“The owl sat on the old barn.”",
+      "a": "28",
+      "no": {
+       "22": "slips-with-the-count",
+       "7": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You enlarge the type of a column from 10 to 15 pixels per character. The column stays 600 pixels wide.",
+      "a": "from 60 down to 40",
+      "no": {
+       "from 60 up to 90": "slips-with-the-count",
+       "nothing, as the width stays": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A study on screens: lines of 100 characters were read faster than lines of 25. Understanding was about the same.",
+      "a": "In this study, very short lines cost time.",
+      "no": {
+       "Lines of 100 characters are best for all readers.": "makes-a-law-of-it",
+       "The length of a line never matters.": "makes-a-law-of-it"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "In the same study people called lines of 55 characters the easiest, though 100 were not read more slowly than 25.",
+      "a": "Feeling easy and being fast can differ.",
+      "no": {
+       "People always know what they read fastest.": "trusts-the-look",
+       "55 has now been proved to be the fastest.": "makes-a-law-of-it"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Gray letters on white reach 4.48 to 1. Normal text needs 4.5 to 1.",
+      "a": "no, not even by a little",
+      "no": {
+       "yes, it rounds to 4.5": "slips-with-the-count",
+       "yes, gray is always calm to read": "goes-by-color-names"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Yellow on white: about 1.1 to 1.\nYellow on black: about 19.6 to 1.",
+      "a": "It is almost as light as white.",
+      "no": {
+       "It is a strong color on any ground.": "goes-by-color-names",
+       "It is a dark color in the evening.": "goes-by-color-names"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Pure blue on black: about 2.4 to 1.\nPure blue on white: about 8.6 to 1.",
+      "a": "white",
+      "no": {
+       "black, for it makes colors glow": "goes-by-color-names",
+       "both pass": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Pure red words on a mid green ground: about 1.3 to 1.",
+      "a": "Both are about equally light.",
+      "no": {
+       "Red is a color for warnings only.": "goes-by-color-names",
+       "Green makes letters look smaller.": "goes-by-color-names"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A code on a ticket: O0l1I",
+      "a": "leave these signs out of all codes",
+      "no": {
+       "print the same code in a brighter red": "goes-by-color-names",
+       "add more space between the rows": "mixes-letters-and-lines"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“rn” is read as “m” in tight type.",
+      "a": "corn and com",
+      "no": {
+       "corn and cone": "mixes-letters-and-lines",
+       "corn and born": "mixes-letters-and-lines"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "In a novel, nobody takes “look” for “100k”. In a password many do.",
+      "a": "In a story the other words help you.",
+      "no": {
+       "In a password the letters are smaller.": "mixes-letters-and-lines",
+       "In a novel the paper is of better quality.": "trusts-the-look"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A typeface has very clear letters. The text is set in lines of 130 characters.",
+      "a": "clear letters, tiring lines",
+      "no": {
+       "easy reading, for the letters are clear": "mixes-letters-and-lines",
+       "letters that look alike": "mixes-letters-and-lines"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Font A: I l 1 all look like one bar.\nFont B: each has its own form.",
+      "a": "B, as mix-ups cost people the bus",
+      "no": {
+       "A, as bars look calm and modern": "trusts-the-look",
+       "either, as size is all that counts": "mixes-letters-and-lines"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Our menu is beautiful,” says the cook. Guests hold it under the lamp and ask the waiter.",
+      "a": "The type is hard to read in this room.",
+      "no": {
+       "The guests are not hungry yet.": "trusts-the-look",
+       "The guests dislike the pictures.": "trusts-the-look"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Test 1: text A, long lines, read at breakfast.\nTest 2: text B, short lines, read at midnight.",
+      "a": "Too many things differ.",
+      "no": {
+       "Too few letters were used.": "slips-with-the-count",
+       "Breakfast is no time for tests.": "makes-a-law-of-it"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two readers get the same page. One has weak eyes and enlarges the letters to twice the size.",
+      "a": "break the lines anew to fit the screen",
+      "no": {
+       "push the right half off the screen": "trusts-the-look",
+       "go back to the small size by itself": "makes-a-law-of-it"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A poster title: 9 characters, letters as tall as a hand.",
+      "a": "no, it is meant for running text",
+      "no": {
+       "yes, so add 36 more characters": "makes-a-law-of-it",
+       "yes, but only for old people": "makes-a-law-of-it"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Captions of 25 characters stand beside a drawing, two lines each.",
+      "a": "fine for so few words",
+      "no": {
+       "wrong: 45 is the least allowed": "makes-a-law-of-it",
+       "wrong: short lines blur letters": "mixes-letters-and-lines"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "White letters on a photo. Over the dark trees they are clear, over the snow they vanish.",
+      "a": "a dark band under all the letters",
+      "no": {
+       "a photo with even more snow": "goes-by-color-names",
+       "lines that are shorter by half": "mixes-letters-and-lines"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A text for deaf viewers: “[door slams]”, light gray on a film that changes all the time.",
+      "a": "white letters on a black strip",
+      "no": {
+       "gray letters, only much larger": "goes-by-color-names",
+       "letters in the color of the scene": "trusts-the-look"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Hyphens and spaces in a card number:\n4821 7730 1196 5042\n4821773011965042",
+      "a": "The eye finds its place in small groups.",
+      "no": {
+       "It has fewer digits than the second.": "slips-with-the-count",
+       "Its digits differ more in form.": "mixes-letters-and-lines"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Ada changes the leading, the line length and the typeface at once. Now the text reads better.",
+      "a": "that the new mix works better",
+      "no": {
+       "that the typeface made it better": "makes-a-law-of-it",
+       "that the leading made it better": "makes-a-law-of-it"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“Serifs are the little feet on letters. With them, every text is easier to read.”",
+      "a": "Who tested it, and with which texts?",
+      "no": {
+       "Are there feet on numbers as well?": "mixes-letters-and-lines",
+       "Which typeface has the prettiest feet?": "trusts-the-look"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Light letters on a dark screen, read in a dark bedroom. The same screen at noon in the park.",
+      "a": "The place of reading counts as well.",
+      "no": {
+       "Dark screens are better in all places.": "makes-a-law-of-it",
+       "The ratio of the two colors is all.": "goes-by-color-names"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A label is legible in the hand. On the top shelf, eight feet up, nobody can read it.",
+      "a": "the size of the letters",
+      "no": {
+       "the length of the lines": "mixes-letters-and-lines",
+       "the choice of words": "mixes-letters-and-lines"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Line A: 38 characters.\nLine B: 61 characters.\nLine C: 94 characters.",
+      "a": "only B",
+      "no": {
+       "A and B": "slips-with-the-count",
+       "B and C": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A whole page is set in capitals: “PLEASE KEEP THE DOOR SHUT AND …”",
+      "a": "same text, once in small letters, two groups",
+      "no": {
+       "same people, same text, read twice in a row": "makes-a-law-of-it",
+       "two texts, two groups, and a vote on beauty": "trusts-the-look"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-code-nobody-misreads",
+   "can": "code",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "twelve lockers at a swimming pool"
+     },
+     {
+      "x": "ten seats in a small theater"
+     },
+     {
+      "x": "twelve boxes of tools that people borrow"
+     }
+    ]
+   },
+   "materials": "paper, thin pencil, ruler",
+   "setup": "make codes for: {x}",
+   "ask": "write the letters A to Z and the digits 0 to 9 by hand, small and fast | circle all that can be taken for another one | cross out what you will not use | make the codes from the rest: as short as you can, and each one different in at least two places | write them small, step back until they are hard to read, and read them aloud | which ones did you get wrong? change those",
+   "watch": [
+    {
+     "see": "O and 0 are both still there",
+     "means": "one of them will be read as the other",
+     "next": "Leave both out."
+    },
+    {
+     "see": "two codes differ in one place only",
+     "means": "one slip then opens the wrong box",
+     "next": "Change a second sign as well."
+    },
+    {
+     "see": "you read all of them rightly",
+     "means": "you know them by heart, since you made them",
+     "next": "Try again tomorrow, or ask somebody who has not seen them."
+    }
+   ],
+   "safety": "clear the way behind you before you step back"
+  },
+  {
+   "id": "two-widths-one-text",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "two pages from a story you have not read"
+     },
+     {
+      "x": "two pages about an animal"
+     },
+     {
+      "x": "two pages about a journey"
+     }
+    ]
+   },
+   "materials": "a book, paper, pencil, ruler, a clock with seconds",
+   "setup": "text: {x}",
+   "ask": "copy the first five lines of page one into a column 5 centimeters wide | copy the next five lines into one 16 centimeters wide; same letters, same distance between the lines | count the characters in three lines of each, with spaces; write down the average | read each aloud once and time it; mark each place where you lost the line | work out the characters per second: average times number of lines gives all characters; divide that by the seconds | which was faster? which felt easier? are the two answers the same? | write what else could have made the difference",
+   "watch": [
+    {
+     "see": "the narrow one is slower",
+     "means": "short lines make many jumps back",
+     "next": "Count how many jumps each column needs."
+    },
+    {
+     "see": "the wide one is slower",
+     "means": "the way back to the next line is long",
+     "next": "Try it again with more room between the lines."
+    },
+    {
+     "see": "there is no difference",
+     "means": "that is a result too, and one short test cannot settle it",
+     "next": "Write “no difference for me with this text”."
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "room between the lines": "leading-and-line-spacing",
+  "names of the parts of letters": "typography-fundamentals",
+  "which typeface feels how": "typeface-classification-and-selection"
+ },
+ "sources": [
+  "https://journals.uc.edu/index.php/vl/article/view/5671 (opened: abstract of Dyson and Kipping 1998)",
+  "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html (opened)",
+  "https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html (opened by teen38)",
+  "contrast ratios computed by script from the WCAG formula"
+ ],
+ "lines": {
+  "kind": "A reader complains. What is hard here?",
+  "kind.l": "One sign can be taken for another. Clearer or larger letters would help.",
+  "kind.r": "Each letter is clear. The eye gets lost or tired between the lines.",
+  "kind.w": "Eyes and type did their work. What was said is not clear.",
+  "num.i1": "How many characters fit in a line?",
+  "num.i1.why": "480 divided by 8 is 60. That lies within the rule of thumb of 45 to 75.",
+  "num.i2": "Rule of thumb: 45 to 75 characters a line. What do you do?",
+  "num.i2.why": "900 divided by 9 is 100. A narrower column, or larger letters, brings it down.",
+  "num.i3": "How wide does the column have to be?",
+  "num.i3.why": "60 times 7 is 420.",
+  "num.i4": "How many characters does this line have, with spaces and the period?",
+  "num.i4.why": "21 letters, six spaces and one period make 28.",
+  "num.i5": "What happens to the characters in a line?",
+  "num.i5.why": "600 divided by 10 is 60, divided by 15 it is 40. Larger type makes shorter lines, counted in characters.",
+  "num.i6": "What may you say?",
+  "num.i6.why": "Two lengths were compared, in one test. More than that it does not show.",
+  "num.i7": "What does this show?",
+  "num.i7.why": "What people rate and what the clock says are two measures. Good to know both.",
+  "num.i8": "Does it pass?",
+  "num.i8.why": "The web standard says that the ratio is not rounded. A slightly darker gray does it.",
+  "num.i9": "What does this tell you about yellow?",
+  "num.i9.why": "Contrast compares lightness. Yellow is very light, so it needs a dark partner.",
+  "num.i10": "You want blue words in a normal size. Which ground?",
+  "num.i10.why": "2.4 is less than 4.5, and 8.6 is more. This blue is a dark color.",
+  "num.i11": "Red and green are so different. Why is this hard to read?",
+  "num.i11.why": "The eye reads mainly by light and dark. In a gray photo the words would nearly vanish.",
+  "num.i12": "You may change one thing for the next tickets. What helps most?",
+  "num.i12.why": "Without O, 0, l, 1 and I nobody has to guess.",
+  "num.i13": "Which word pair can be mixed up in this way?",
+  "num.i13.why": "Push r and n together, and co-r-n looks like co-m.",
+  "num.i14": "What is the difference?",
+  "num.i14.why": "You read words as a whole and expect them to make sense. A password has no sense to help you.",
+  "num.i15": "What is likely?",
+  "num.i15.why": "Legible letters are only half of it. On the way back from the right edge, the eye can miss the next line.",
+  "num.i16": "You make a sign with bus numbers and names. Which font?",
+  "num.i16.why": "Numbers and names are just the places where you cannot guess from the rest.",
+  "num.i17": "What do the guests’ actions tell you?",
+  "num.i17.why": "They seek more light. Larger type or more contrast would serve them better than ornament.",
+  "num.i18": "You want to know what line length does. What is wrong?",
+  "num.i18.why": "Change only the lines. Otherwise text and hour may have made the difference.",
+  "num.i19": "What should the page do?",
+  "num.i19.why": "If lines run off the screen, one must push the page to and fro for every line.",
+  "num.i20": "“A line needs at least 45 characters.” Does the rule apply?",
+  "num.i20.why": "You read a title at a glance. Line length matters when the eye has to go back again and again.",
+  "num.i21": "What do you think of these short lines?",
+  "num.i21.why": "Two lines make only one jump back. In a whole book of such lines it would become restless.",
+  "num.i22": "What cures it best?",
+  "num.i22.why": "Contrast must hold where each letter stands, not on average.",
+  "num.i23": "What is the safest setting?",
+  "num.i23.why": "The strip keeps the contrast the same, whatever the film shows.",
+  "num.i24": "Why is the first way easier to copy?",
+  "num.i24.why": "Both have 16 digits. The gaps let you check four at a time.",
+  "num.i25": "What does she know?",
+  "num.i25.why": "To learn which change did it, she would have to try them one at a time.",
+  "num.i26": "What would you ask first?",
+  "num.i26.why": "It is often said, but “every text” is a big claim. Size and spacing changed with it in many tests.",
+  "num.i27": "What does this teach about contrast?",
+  "num.i27.why": "Sun on the glass adds light everywhere and weakens the contrast that was planned.",
+  "num.i28": "What would you change?",
+  "num.i28.why": "Farther away, letters look smaller and their forms run together.",
+  "num.i29": "Which lies within the rule of thumb of 45 to 75?",
+  "num.i29.why": "38 is under 45, and 94 is over 75.",
+  "num.i30": "Which fair test shows whether this slows people down?",
+  "num.i30.why": "Whoever reads the same text a second time is faster anyway. So take two groups."
+ }
+}

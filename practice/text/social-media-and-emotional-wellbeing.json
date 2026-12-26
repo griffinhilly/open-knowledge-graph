@@ -1,0 +1,142 @@
+{
+ "title": "Social media and feelings",
+ "intro": "You are learning what happens online that helps or hurts, and what research can really say.",
+ "errors": {
+  "happen-as-v": {
+   "means": "People are together in an attack or a comparison too, so it can look like company.",
+   "next": "Ask whether each of them gains something here."
+  },
+  "happen-as-m": {
+   "means": "A feeling of being small can have other causes, and it can feel like comparing.",
+   "next": "Ask which two things are laid side by side."
+  },
+  "happen-as-t": {
+   "means": "Time goes by in many of these, so it can seem that something is pushed aside.",
+   "next": "Ask what did not happen because of it."
+  },
+  "happen-as-a": {
+   "means": "A mean feeling can come without anybody attacking.",
+   "next": "Ask whether somebody does something to another person here."
+  },
+  "study-as-f": {
+   "means": "A careful sentence can still go too far.",
+   "next": "Check each half of the sentence against what was found."
+  },
+  "study-as-d": {
+   "means": "The sentence names a harm, and some harms are real.",
+   "next": "Ask whether it speaks of some or of all, and of “can” or of “does.”"
+  },
+  "study-as-h": {
+   "means": "A small average can sound as if nobody were harmed.",
+   "next": "Ask about the single person who is attacked or cannot sleep."
+  }
+ },
+ "tasks": {
+  "what-is-happening-here": {
+   "title": "What happens here?",
+   "about": "This checks that you can tell company, comparing, lost time and attack apart."
+  },
+  "fits-too-dark-too-bright": {
+   "title": "Fair, dark, or bright?",
+   "about": "This checks that you can tell whether a sentence fits what research found."
+  },
+  "a-week-in-numbers": {
+   "title": "A week in dots",
+   "materials": "squared paper and a pencil",
+   "setup": "An invented week of {w}, five days:\n{d}",
+   "say": "Draw a dot for each day: minutes to the right, mood upward.\nWhat do you see?\nCheck:\n{o}\nWrite two different stories that could both explain the dots.\nWhat would you ask, or change for a week, to find out which is right?\nWhy are five days too few?\nLast, what would you change first here: the time, or what happens in that time?",
+   "watch": [
+    {
+     "see": "If you found a second explanation.",
+     "means": "That is how researchers think too.",
+     "next": "Write what one would see if it were right."
+    },
+    {
+     "see": "If you wrote at once “The phone makes people sad.”",
+     "means": "It may be so. Being sad may also lead to the phone.",
+     "next": "Turn the sentence round and see if it still fits the dots."
+    },
+    {
+     "see": "If you wanted to cut the time for Luis.",
+     "means": "The messages would go on.",
+     "next": "Write whom Luis can show them to."
+    },
+    {
+     "see": "If you think of hurting yourself or of not being alive, or you cannot bear it any more.",
+     "means": "It is serious, it is not your fault, and you need not carry it alone.",
+     "next": "Call 911 or go to the emergency room now if you have hurt yourself or are in danger now.\nSwallowed medicine or a cleaning product: call Poison Help, 1-800-222-1222, now. Call 911 if somebody is hard to wake, has a seizure or struggles to breathe.\nGo where another person is, away from anything that could hurt you.\nCall or text 988 in the US, day or night. You can do that yourself, alone, also when you are not sure that it is bad enough.\nThen tell a grown-up you trust right away.\nOutside the US, call your country’s emergency number."
+    }
+   ],
+   "safety": "The table is invented. You need not count or show your own time.",
+   "values": {
+    "minutes 30, 60, 90, 120, 150; mood from 1 to 5: 4, 4, 3, 3, 2; the day with 150 was the day after a quarrel": "Minutes: 30, 60, 90, 120, 150.\nMood from 1 to 5: 4, 4, 3, 3, 2.\nThe day with 150 minutes was the day after a quarrel.",
+    "more minutes on bad days; but the quarrel came first": "There are more minutes on bad days. But the quarrel came first.",
+    "minutes 100, 20, 90, 30, 110; mood 4, 2, 4, 2, 5; on the short days she was ill": "Minutes: 100, 20, 90, 30, 110.\nMood from 1 to 5: 4, 2, 4, 2, 5.\nOn the short days she was ill.",
+    "more minutes on good days; being ill may explain both": "There are more minutes on good days. Being ill may explain both.",
+    "minutes 60, 60, 60, 60, 60; mood 2, 4, 3, 5, 2; on days 1 and 5 mean messages came": "Minutes: 60, 60, 60, 60, 60.\nMood from 1 to 5: 2, 4, 3, 5, 2.\nOn days 1 and 5, mean messages came.",
+    "the time was always the same; what happened there made the difference": "The time was always the same. What happened there made the difference.",
+    "minutes 40, 45, 200, 190, 50; mood 4, 4, 3, 2, 4; on days 3 and 4 she slept five hours": "Minutes: 40, 45, 200, 190, 50.\nMood from 1 to 5: 4, 4, 3, 2, 4.\nOn days 3 and 4, she slept five hours.",
+    "long evenings, short nights; sleep may be the link": "The evenings were long and the nights short. Sleep may be the link."
+   }
+  },
+  "answer-for-somebody-online": {
+   "title": "Write an answer",
+   "materials": "paper and pencil",
+   "setup": "An invented letter:\n{l}",
+   "say": "Write five sentences: thank you for writing; it is not your fault; one fact; one step for now; who can help.\nFacts you may use:\n{f}\nCross out “just” and “you should have.”\nDoes the step still work if the writer is afraid?\nWhat must only a grown-up do here?",
+   "watch": [
+    {
+     "see": "If your answer names a person and a step for now.",
+     "means": "Then it can be used at once.",
+     "next": "Write the first sentence that the writer could say to that person."
+    },
+    {
+     "see": "If you wrote “Delete the app.”",
+     "means": "That can be right, but it also takes away friends and the proof.",
+     "next": "First keep the messages and show them, then decide."
+    },
+    {
+     "see": "If you wrote that the writer should have known.",
+     "means": "Then they will not write again.",
+     "next": "Put in its place “Whoever did that to you is in the wrong.”"
+    },
+    {
+     "see": "When somebody wants a private picture from you, has one, or threatens you with one.",
+     "means": "You did nothing wrong, also if you have sent one.",
+     "next": "Send nothing more, no picture and no money. Keep the account and the messages.\nTell a grown-up you trust now. Call 1-800-843-5678, day and night, or go to report.cybertip.org. takeitdown.ncmec.org helps to take pictures down, free, and you need not give your name.\nIf there is danger now, call 911."
+    },
+    {
+     "see": "If one of the letters is like yours, or a person online or near you hurts, presses or threatens you.",
+     "means": "That is not an exercise. It has to stop, and a grown-up has to stop it.",
+     "next": "It is not your fault.\nYou may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence.\nCall 911 if there is danger now.\nTell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does.\nTo find the number of child-protection services or to talk it over first, call the Childhelp hotline, 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "If you think of hurting yourself or of not being alive, or you cannot bear it any more.",
+     "means": "It is serious, it is not your fault, and you need not carry it alone.",
+     "next": "Call 911 or go to the emergency room now if you have hurt yourself or are in danger now.\nSwallowed medicine or a cleaning product: call Poison Help, 1-800-222-1222, now. Call 911 if somebody is hard to wake, has a seizure or struggles to breathe.\nGo where another person is, away from anything that could hurt you.\nCall or text 988 in the US, day or night. You can do that yourself, alone, also when you are not sure that it is bad enough.\nThen tell a grown-up you trust right away.\nOutside the US, call your country’s emergency number."
+    }
+   ],
+   "safety": "The letters are invented. Send nothing, and write to nobody you do not know.",
+   "values": {
+    "it is not your fault, and switching off does not end it; keep the messages, show them to a grown-up you trust, report them, block; if the first grown-up does nothing, tell the next": "It is not your fault, and switching off does not end it.\nKeep the messages and show them to a grown-up you trust now. Report them, then block.\nIf the first grown-up does nothing, tell the next.",
+    "an older person who asks for secrets and pictures does wrong, not you; send nothing more; keep the chat; tell a grown-up now; 1-800-843-5678, day and night, or report.cybertip.org": "An older person who asks for secrets and pictures does wrong, not you.\nSend nothing more, and keep the chat.\nTell a grown-up now.\nCall 1-800-843-5678, day and night, or go to report.cybertip.org.",
+    "such friends can be real support; stay safe: no address, no meeting alone, no pictures you would not show; if one asks for secrets or money, tell a grown-up": "Such friends can be real support.\nStay safe: give no address, do not meet them alone, and send no pictures that you would not show.\nIf one asks for secrets or money, tell a grown-up.",
+    "tell a grown-up now, and let them help to report and clear the page; call or text 988, day or night, also if you are not sure that it is bad enough; danger now: 911": "Tell a grown-up now, and let them help to report and clear the page.\nCall or text 988, day or night, also if you are not sure that it is bad enough.\nDanger now: 911.",
+    "pictures are chosen; muting Ava’s page is no insult to her; tell a grown-up now how bad the evenings are, do not wait for weeks; call or text 988, day or night, also if you are not sure that it is bad enough": "Pictures are chosen.\nMuting Ava’s page is no insult to her.\nTell a grown-up now how bad the evenings are. Do not wait for weeks.\nCall or text 988, day or night, also if you are not sure that it is bad enough."
+   }
+  }
+ },
+ "lines": {
+  "happen": "An invented person is online. What is happening here? Tap one. Then tap the check mark.",
+  "happen.v": "Somebody gives or gets company, help or fun with others.",
+  "happen.m": "Their own life, looks or numbers are held against a chosen piece of somebody else’s.",
+  "happen.t": "Sleep, movement, school or people in the room get less because of it.",
+  "happen.a": "One person hurts, threatens or presses another. The one it happens to is not to blame. Keep the messages and show them to a grown-up now. If the first does not help, tell the next.",
+  "study": "Here is what was found.\nA report of 2023: not enough evidence that social media changes young people’s health as a whole. It can harm and help single ones.\nA study of over 300,000 people: screen time went with at most 0.4 percent of the differences in well-being. Bullying weighed over four times as much.\nOn breaks, one review found a small gain, another none.\nDoes the sentence fit? Tap one. Then tap the check mark.",
+  "study.f": "It says as much as was found, and no more.",
+  "study.d": "It makes the harm bigger, surer or more general than anything that was found.",
+  "study.h": "It wipes away harm that was found or left open.",
+  "happen.w1": "The one who presses is in the wrong, not the one who is pressed, also if a picture was sent. Send nothing more and pay nothing. Keep the messages and tell a grown-up now. Call 1-800-843-5678, day and night, or go to report.cybertip.org.",
+  "happen.w2": "A threat is never the fault of the one who gets it. Keep the messages and tell a grown-up now. If the first does not help, tell the next. In danger now, call 911."
+ }
+}

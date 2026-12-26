@@ -99,7 +99,7 @@
   }
  },
  "lines": {
-  "told": "Is this story a myth, a legend or a folktale? Look at how it is told and heard.",
+  "told": "Is this story a myth, a legend or a folktale? Look at how it is told and heard. Tap one. Then tap the check mark.",
   "told.m": "It is held to be true, and it tells of the first times and of how things came to be.",
   "told.l": "It is told as something that happened to people, at a time or a place that you can name.",
   "told.f": "Teller and listeners take it as made up.",
@@ -133,7 +133,7 @@
   "told.w28": "Nobody minds, for it is fiction.",
   "told.w29": "No name, no claim.",
   "told.w30": "The teller himself says that it is made up.",
-  "word": "What does the word “myth” mean in this line?",
+  "word": "What does the word “myth” mean in this line? Tap one. Then tap the check mark.",
   "word.s": "You could put “old sacred story” in its place.",
   "word.b": "You could put “mistake that many people believe” in its place.",
   "word.w1": "It tells something; a mistake does not tell a story.",

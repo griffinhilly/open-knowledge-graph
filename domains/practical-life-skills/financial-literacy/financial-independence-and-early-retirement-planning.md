@@ -21,59 +21,91 @@ status: validated
 # Financial Independence and Early Retirement Planning
 
 ## Core Idea
-Financial independence—passive investment income exceeding living expenses—comes within reach mainly through high savings rates and patient investing; some people with high savings rates stop work long before 65; whether the money then lasts depends on returns, prices, health costs and the number of years, and is never certain.
+Financial independence means that money put aside could pay the costs of your life. Then paid work would be a choice. Two things count: what life costs, and what is put aside. A rule of thumb asks for 25 times the costs of a year, and it is no promise. For many people it is out of reach, and that is no lack of will. Many also like their work.
 
 ## How It's Best Learned
-Take yearly living expenses, times 25 for about 30 years and times about 29 to 33 for 40 years or more, to find your independence number, then explore scenarios showing how different savings rates change the timeline to financial independence.
+1. Invent a person and what life costs in a month.
+2. Multiply by 12. These are the costs of a year.
+3. Multiply by 25. This is the target of the rule of thumb.
+4. Lower the monthly costs by 100 and see what happens to the target.
+5. Let the person earn 200 a month on Fridays and work it out again.
+6. Let a bad year come, in which the savings fall by a fifth.
+7. Write what this person can steer and what nobody can.
+
+If you are stuck, ask: “Does this change every year, or only once?” Use invented people. It is a sum, not advice.
 
 ## Common Misconceptions
-- Thinking FIRE requires extreme deprivation; it's about intentional spending on priorities. - Assuming high income is necessary; high savings rate matters more than income level. - Believing FIRE is only for tech sector workers; it is not tied to one profession, but low pay, high rent, health costs or people to care for can put it out of reach, and that is no lack of discipline.
+- “High pay is enough.” Whoever spends it all puts nothing aside.
+- “The rule of 25 is a promise.” It comes from the past and from about 30 years.
+- “Everybody who really wants to can do it.” Rent, illness, low pay and care for others decide as well.
+- “Independent people do not work.” Many do, for they like it.
+- “It pays to save on food or doctors.” Health is never the place to save.
 
 ## Questions
 
 ```yaml
-- question: "Maria earns $150,000/year and saves 15% of it. Jordan earns $60,000/year and saves 50% of it. All else equal, who is on track to reach financial independence sooner?"
+- question: "Rule of thumb: 25 times the costs of a year. Nora’s costs are 1,000 dollars a month. Which target does the rule give?"
   type: multiple-choice
   options:
-    - "Maria, because her higher income means a larger absolute dollar amount saved each year"
-    - "Jordan, because a higher savings rate accelerates the path to FI more than raw income"
-    - "They will reach FI at the same time, since both invest in the same markets"
-    - "Maria, because she can afford a higher lifestyle in retirement and therefore a larger portfolio"
+    - "25,000 dollars"
+    - "300,000 dollars"
+    - "12,000 dollars"
+    - "120,000 dollars"
   answer: 1
-  explanation: "Savings rate, not income level, is the primary driver of FI timeline. Jordan saves $30,000/year (50% of $60K) while Maria saves only $22,500/year (15% of $150K). More importantly, Jordan's lower spending means a lower FI number (annual expenses × 25) — the target shrinks while investment pace accelerates. This dual effect makes savings rate the dominant variable, which is why moderate earners with high savings rates routinely reach FI before high earners who spend nearly everything."
+  explanation: "12 times 1,000 is 12,000. 25 times 12,000 is 300,000. 25,000 forgets the twelve months."
 
-- question: "A household has annual expenses of $60,000. According to the 25x rule, what is their financial independence number?"
+- question: "The costs of a year are 24,000 dollars. Savings bring 6,000 dollars in that year. Which share of the costs do they cover?"
   type: multiple-choice
   options:
-    - "$600,000"
-    - "$1,000,000"
-    - "$1,500,000"
-    - "$2,400,000"
-  answer: 2
-  explanation: "The 25x rule derives from the 4% safe withdrawal rate: historical research shows a diversified portfolio can sustain annual withdrawals of 4% of its initial value for at least 30 years. If you can withdraw 4% per year, you need a portfolio 25x your annual expenses (since 1 / 0.04 = 25). For $60,000/year: $60,000 × 25 = $1,500,000. Equivalently, $60,000 / 0.04 = $1,500,000. The option $1,000,000 is the FI number for $40,000/year expenses — a common confusion."
+    - "6%"
+    - "75%"
+    - "4%"
+    - "25%"
+  answer: 3
+  explanation: "6,000 shared by 24,000 is 0.25, and that is 25%. 75% is the part that is not covered."
 
-- question: "A higher income guarantees reaching financial independence sooner than someone with a lower income."
+- question: "Whoever cannot save half of the pay lacks discipline."
   type: true-false
   answer: false
-  explanation: "Income level alone does not determine the FI timeline — savings rate does. A high earner who spends most of their income has both a high FI number and low annual investment; a moderate earner with a 50%+ savings rate may reach FI decades earlier. The mathematics of compound growth means the FI timeline compresses dramatically with higher savings rates in ways that raw income cannot replicate without a correspondingly high savings rate."
+  explanation: "Rent, food, illness and care can take nearly all of a low pay. That is not a matter of will."
 
-- question: "The 4% rule says that a $1,000,000 portfolio has usually supported $40,000 a year for about 30 years; it does not promise 50 years."
+- question: "The rule “25 times the yearly costs” promises that the money will last for a whole life."
   type: true-false
-  answer: true
-  explanation: "The 4% rule states that a portfolio invested in a diversified mix of stocks and bonds can support annual withdrawals of 4% of its initial value for at least 30 years across nearly all historical market conditions. 4% of $1,000,000 is $40,000, and $40,000 times 25 is $1,000,000. The test covered about 30 years; for 40 years or more a lower rate, 3 to 3.5%, is commonly used, which needs about $1,140,000 to $1,330,000. Past markets do not promise future ones."
+  answer: false
+  explanation: "It comes from past markets and about 30 years. Nobody knows later prices and gains."
 
-- question: "Why does savings rate — rather than income level — determine how quickly someone reaches financial independence? Explain the underlying mechanism."
+- question: "Costs fall by 50 dollars a month for good. By how much does the target fall under the rule “25 times a year’s costs”? Why does it fall so much?"
   type: short-answer
-  answer: "Savings rate operates on both sides of the FI equation simultaneously. A higher savings rate means more money invested each year (accelerating portfolio growth) and lower annual spending (shrinking the FI number, since FI number = expenses × 25). As savings rate rises, the target decreases and progress toward it speeds up at the same time — a compounding advantage that income alone cannot replicate without a correspondingly high savings rate."
-  explanation: "This dual leverage — lower target, faster progress — explains why someone saving 70% of a modest income can outpace a high earner saving 10%. It also explains why Lean FIRE (very low expenses) requires a smaller portfolio than Fat FIRE: the FI number is entirely determined by spending, not earning. Every dollar you cut from your lifestyle both accelerates your investments and reduces what you need to accumulate."
+  answer: "15,000 dollars. The 50 dollars are saved in each month of every year that the rule counts."
+  explanation: "12 times 50 is 600. 25 times 600 is 15,000."
 ```
 
 ## Explainer
 
-You've learned to distinguish saving from investing and to set financial goals. **Financial independence** (FI) is the point at which your investment portfolio can probably cover your living expenses for the rest of your life (never certain) — at that point, paid work becomes optional. The **FIRE** framework (Financial Independence, Retire Early) gives this goal a concrete formula. It starts with one number: your annual living expenses. Times 25 gives the **FI number** for about 30 years without work; who stops decades early needs more, about 29 to 33 times yearly expenses. A household spending $50,000 per year needs a $1,250,000 portfolio; one spending $80,000 per year needs $2,000,000.
+At the market Dario, 58, says: “I still work because I want to, not because I must.” Lina, 13, asks what he means.
 
-The math behind the 25x rule comes from the **4% rule**, a guideline derived from historical market research: a portfolio invested in a diversified mix of stocks and bonds can support annual withdrawals of 4% of its initial value for at least 30 years without running out of money, across nearly all historical market conditions. If you multiply 4% by 25, you get 100% — so 4% of the portfolio covers the first year's expenses. At least 30 years is the whole claim: someone who stops at 40 may need 50 years or more, and a bad market in the first years does the most harm. This is the distinction between saving and investing that you already understand: savings accounts preserve money but don't meaningfully grow it, while long-term equity investments historically grow faster than inflation over decades.
+“What I have put aside could pay my costs,” he explains. That is called financial independence. It does not mean being rich, and it does not mean doing nothing.
 
-The most powerful variable in reaching FI is not income — it's **savings rate**: the percentage of your take-home pay that you save and invest. The relationship is dramatic. At 5% a year after inflation and a target of 25 times spending, someone saving 10% of their income takes about 51 years. Someone saving 50% takes roughly 17 years. Saving 70% takes about 9 years. Real returns vary, and stopping that early needs the higher target of 29 to 33 times. This is why high earners who spend almost everything they make never reach FI, while moderate earners who save aggressively can retire decades earlier. The mathematics of compound growth means every dollar invested in your 20s is worth dramatically more than a dollar invested in your 50s — time in the market multiplies your savings rate's effect.
+Which numbers does one need? First, what life costs. Dario needs 1,500 dollars a month.
+12 times 1,500 is 18,000 a year.
 
-FIRE comes in several variants calibrated to different lifestyles. **Lean FIRE** targets very low expenses (often under $40,000/year) and requires a smaller portfolio but significant lifestyle austerity. **Fat FIRE** targets a high-spending retirement (often $100,000+/year) and requires a larger portfolio, typically pursued by high earners. **Barista FIRE** is a middle path: reach a portfolio large enough to cover most expenses, then work part-time at something enjoyable to cover the remainder — this reduces the required portfolio size and eliminates the need for extreme savings rates. Most people pursuing FIRE are not seeking to lounge indefinitely; they're seeking the freedom to work on their own terms rather than out of financial necessity.
+Second, a rule of thumb: 25 times the costs of a year.
+25 times 18,000 is 450,000.
+
+That is a lot of money. It took him 35 years, and he had luck: he was healthy, and his rent was low.
+
+When his daughter moved out, his costs fell by 200 a month.
+12 times 200 is 2,400.
+25 times 2,400 is 60,000.
+
+The target fell by 60,000.
+
+Earning helps as well. Dario’s stand brings 300 a month. That is 3,600 a year that the savings need not pay.
+
+Is the rule sure? No. It was found by looking at markets of the past in the United States and at about 30 years. Prices can rise, savings can lose worth, and somebody can fall ill. Whoever needs the money for longer needs more. Nobody can promise that it lasts.
+
+Can everybody get there? No. When rent and food take nearly all of the pay, nothing is left to put aside. That is not a lack of will. Others care for parents or send money home. That is worth something that no table shows.
+
+Is it a goal for you? That is for you to find out much later. Many people like their work and never want to stop.
+
+One thing holds for all: nobody should save on food, medicine or rest for such a plan.

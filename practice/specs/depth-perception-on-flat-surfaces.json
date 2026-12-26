@@ -1,0 +1,981 @@
+{
+ "topic": "depth-perception-on-flat-surfaces",
+ "learner": "self",
+ "understand": {
+  "clues": "a flat picture gives clues to depth: overlap, size, place on the page, haze, and lines that run together",
+  "overlap": "overlap tells the order, not the distance; the order can be passed on from card to card",
+  "size": "of equal things, half as tall in the picture means twice as far",
+  "place": "on the ground, higher on the page means farther; for clouds and ceilings it is the other way round",
+  "test": "take one clue away and leave the rest: so you find out what it did in this picture",
+  "lost": "paper cannot give the shift of layers when you move your head, nor a different view for each eye",
+  "choice": "flatness can be the right choice; more clues are not a better picture",
+  "twin": "this page: remove a clue and see what is still told; clues that quarrel and other ways to order space are on depth-and-spatial-illusion"
+ },
+ "can": {
+  "lost": {
+   "claim": "recognize",
+   "does": "names the clue that a change took away"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "works out what the clues left over still tell, and what they do not"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "runs a fair test on a drawing"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "builds three planes and carries them over to paper"
+  }
+ },
+ "errors": {
+  "looks-at-the-thing-not-the-change": {
+   "looks": "names a clue that is still there",
+   "suggests": "the scene is easier to picture than the change",
+   "next": "ask: what was so before and is not so now?"
+  },
+  "size-for-place": {
+   "looks": "mixes up how large a thing is with where it stands",
+   "suggests": "both change with distance",
+   "next": "did its height change, or the spot of its foot?"
+  },
+  "air-for-size": {
+   "looks": "mixes up tone with size or place",
+   "suggests": "far things are small and pale at once",
+   "next": "did it get paler, or smaller?"
+  },
+  "misses-the-chain": {
+   "looks": "does not pass the order on",
+   "suggests": "only two cards touch",
+   "next": "A above B and B above C: what about A and C?"
+  },
+  "overlooks-what-is-said": {
+   "looks": "misses a fact that the text gives",
+   "suggests": "the text holds several facts",
+   "next": "read it once more, fact by fact"
+  },
+  "one-clue-decides": {
+   "looks": "lets one clue settle everything",
+   "suggests": "this clue is often right",
+   "next": "what do the other clues say?"
+  },
+  "size-beats-overlap": {
+   "looks": "trusts size more than covering",
+   "suggests": "large often means near",
+   "next": "can real sizes differ? can covering lie?"
+  },
+  "higher-is-always-farther": {
+   "looks": "uses the rule for the ground on clouds or ceilings, or on a page with no ground",
+   "suggests": "the rule works for fields and tables",
+   "next": "is the thing below or above your eyes?"
+  },
+  "sees-a-clue-where-none-is": {
+   "looks": "finds depth where nothing gives it",
+   "suggests": "the eye likes to see space",
+   "next": "name the clue"
+  },
+  "sees-no-clue": {
+   "looks": "overlooks a clue that is there",
+   "suggests": "the picture is flat or simple",
+   "next": "check covering, size, place and tone"
+  },
+  "says-too-much": {
+   "looks": "says more than the picture or the test shows",
+   "suggests": "a general rule sounds stronger",
+   "next": "stay with this picture"
+  },
+  "two-changes-at-once": {
+   "looks": "compares two scenes that differ in more than one thing",
+   "suggests": "both seem to fit the question",
+   "next": "change only the clue that you test"
+  },
+  "size-turned-round": {
+   "looks": "turns the rule for size round",
+   "suggests": "smaller and nearer are mixed up",
+   "next": "which looks smaller: the far one or the near one?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-clue-was-lost",
+   "can": "lost",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "lost",
+    "groups": {
+     "o": "overlap",
+     "s": "difference in size",
+     "p": "place on the page",
+     "a": "haze and paler tones"
+    },
+    "items": [
+     {
+      "t": "A tree stood in front of a barn. It was moved to the side, and now the whole barn shows.",
+      "g": "o",
+      "e": {
+       "s": "looks-at-the-thing-not-the-change",
+       "p": "looks-at-the-thing-not-the-change",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Three hills cut into one another. Now each hill is drawn whole, with sky between them.",
+      "g": "o",
+      "e": {
+       "s": "looks-at-the-thing-not-the-change",
+       "p": "looks-at-the-thing-not-the-change",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Paper fish lay across each other. They were spread out so that none touches its neighbor.",
+      "g": "o",
+      "e": {
+       "s": "looks-at-the-thing-not-the-change",
+       "p": "looks-at-the-thing-not-the-change",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A fence crossed the legs of the cows. The fence was erased, and the cows stand free.",
+      "g": "o",
+      "e": {
+       "s": "looks-at-the-thing-not-the-change",
+       "p": "looks-at-the-thing-not-the-change",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A crowd was painted head behind head. Now there is a gap round every person.",
+      "g": "o",
+      "e": {
+       "s": "looks-at-the-thing-not-the-change",
+       "p": "looks-at-the-thing-not-the-change",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A boat cut off a piece of the harbor wall. It now lies left of the wall, and size and tone are as before.",
+      "g": "o",
+      "e": {
+       "s": "looks-at-the-thing-not-the-change",
+       "p": "looks-at-the-thing-not-the-change",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The cup hid the handle of the jug. The cup was pushed aside; its foot is still on the same line.",
+      "g": "o",
+      "e": {
+       "s": "looks-at-the-thing-not-the-change",
+       "p": "looks-at-the-thing-not-the-change",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Two flat circles, one biting into the other. Now they lie side by side.",
+      "g": "o",
+      "e": {
+       "s": "looks-at-the-thing-not-the-change",
+       "p": "looks-at-the-thing-not-the-change",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A cloud passed in front of the moon. Now moon and cloud are drawn apart.",
+      "g": "o",
+      "e": {
+       "s": "looks-at-the-thing-not-the-change",
+       "p": "looks-at-the-thing-not-the-change",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Lamp posts got shorter toward the horizon. Now all are drawn equally tall; their feet stay where they were.",
+      "g": "s",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "p": "size-for-place",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The front sheep was as big as a fist, the last as a pea. Now each one is as big as a fist.",
+      "g": "s",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "p": "size-for-place",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Windows shrank along the street. They were redrawn, all as wide as the first.",
+      "g": "s",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "p": "size-for-place",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The far twin was half as tall as the near one. She was redrawn as tall as her sister, in the same spot.",
+      "g": "s",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "p": "size-for-place",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Sails in the bay: large, middle, small. Now three equal sails, still pale at the back.",
+      "g": "s",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "p": "size-for-place",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The tiles of a floor became narrower toward the back wall. Now each row is as deep as the first.",
+      "g": "s",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "p": "size-for-place",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "In the hallway the far door was a third as high as the near one. Now both reach the same height.",
+      "g": "s",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "p": "size-for-place",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Birds over the lake went from big to dots. The dots were replaced by big birds.",
+      "g": "s",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "p": "size-for-place",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The row of parked cars grew smaller up the hill. Now the last car is as long as the first.",
+      "g": "s",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "p": "size-for-place",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Two equal tents: the far one stood higher on the meadow. Now both stand on the lower edge of the sheet.",
+      "g": "p",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "s": "size-for-place",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The stones in the yard were spread from the bottom edge up to the wall. Now they lie in one line at the bottom.",
+      "g": "p",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "s": "size-for-place",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Players were spread over the field, some near the horizon. Now all feet touch one line.",
+      "g": "p",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "s": "size-for-place",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Ducks swam at different heights on the pond. Now they swim side by side on the lowest wave.",
+      "g": "p",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "s": "size-for-place",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The far wagon stood just below the horizon. It was slid down beside the near one, as small as before.",
+      "g": "p",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "s": "size-for-place",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Cups stood on a table seen from above, one higher up the sheet. Now both stand on the front edge.",
+      "g": "p",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "s": "size-for-place",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Haystacks rose step by step toward the skyline. Now they stand in one row along the bottom.",
+      "g": "p",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "s": "size-for-place",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The children on the beach stood here and there on the sand. Now they stand in one row, toes on one line.",
+      "g": "p",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "s": "size-for-place",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A path of stepping stones climbed up the page. The stones now lie level from left to right.",
+      "g": "p",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "s": "size-for-place",
+       "a": "looks-at-the-thing-not-the-change"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The far mountains were a soft blue-gray. They were painted as dark as the bush in front.",
+      "g": "a",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "s": "air-for-size",
+       "p": "air-for-size"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Behind the clear bridge there was a faint one. Now both have the same black lines.",
+      "g": "a",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "s": "air-for-size",
+       "p": "air-for-size"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The woods lost color from row to row. Now each row has the same strong green.",
+      "g": "a",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "s": "air-for-size",
+       "p": "air-for-size"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "The city at the back was only gray shapes. Now every brick is as sharp as at the front.",
+      "g": "a",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "s": "air-for-size",
+       "p": "air-for-size"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "The far island had almost the color of the sky. Now it is as brown as the rock in the front.",
+      "g": "a",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "s": "air-for-size",
+       "p": "air-for-size"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "A misty morning: near reeds dark, far reeds nearly white. Now all reeds are one dark tone.",
+      "g": "a",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "s": "air-for-size",
+       "p": "air-for-size"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "The last hill was so light that you could just see it. A pen has gone over it in full black.",
+      "g": "a",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "s": "air-for-size",
+       "p": "air-for-size"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "Towers faded with distance. A filter gave all of them the same contrast.",
+      "g": "a",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "s": "air-for-size",
+       "p": "air-for-size"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "The smoke made the back row of houses dull. The painter gave them the bright red of the first row.",
+      "g": "a",
+      "e": {
+       "o": "looks-at-the-thing-not-the-change",
+       "s": "air-for-size",
+       "p": "air-for-size"
+      },
+      "w": "r36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-can-still-be-told",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "ask": "order",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Four flat paper cards lie in layers. The hat hides a corner of the star. The cup hides a corner of the boat. The boat hides a corner of the star.",
+      "a": "the cup and the hat",
+      "no": {
+       "the cup and the star": "misses-the-chain",
+       "the boat and the star": "overlooks-what-is-said"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Four flat paper cards lie in layers. The bird hides a corner of the star. The key hides a corner of the star. The boat hides a corner of the bird.",
+      "a": "the boat and the key",
+      "no": {
+       "the boat and the star": "misses-the-chain",
+       "the bird and the star": "overlooks-what-is-said"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Four flat paper cards lie in layers. The drum hides a corner of the leaf. The leaf hides a corner of the hat. The boat hides a corner of the hat.",
+      "a": "the drum and the boat",
+      "no": {
+       "the drum and the hat": "misses-the-chain",
+       "the leaf and the hat": "overlooks-what-is-said"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Four flat paper cards lie in layers. The bird hides a corner of the key. The star hides a corner of the key. The moon hides a corner of the star.",
+      "a": "the moon and the bird",
+      "no": {
+       "the moon and the key": "misses-the-chain",
+       "the star and the key": "overlooks-what-is-said"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Four flat paper cards lie in layers. The hat hides a corner of the key. The cup hides a corner of the moon. The moon hides a corner of the hat.",
+      "a": "two",
+      "no": {
+       "one": "misses-the-chain",
+       "three": "misses-the-chain"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Four flat paper cards lie in layers. The star hides a corner of the drum. The drum hides a corner of the hat. The boat hides a corner of the star.",
+      "a": "three",
+      "no": {
+       "one": "misses-the-chain",
+       "two": "misses-the-chain"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Four flat paper cards lie in layers. The key hides a corner of the cup. The star hides a corner of the bird. The bird hides a corner of the key.",
+      "a": "two",
+      "no": {
+       "one": "misses-the-chain",
+       "three": "misses-the-chain"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Four flat paper cards lie in layers. The boat hides a corner of the hat. The moon hides a corner of the boat. The hat hides a corner of the key.",
+      "a": "three",
+      "no": {
+       "one": "misses-the-chain",
+       "two": "misses-the-chain"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The four flaps of a carton are tucked in: each one covers the next, and the last covers the first.",
+      "a": "It shows that the rule needs flat, untucked layers.",
+      "no": {
+       "It shows that covering tells nothing at all.": "says-too-much",
+       "It shows that the first flap lies above all others.": "misses-the-chain"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A photo of a road. Every clue agrees that the red car is far away. You cut the car out and paste it at the lower edge, as small as it was.",
+      "a": "a toy car close by",
+      "no": {
+       "a real car, still far away": "one-clue-decides",
+       "a car that floats in the sky": "overlooks-what-is-said"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Two equal trees. A is larger. B covers a part of A.",
+      "a": "B stands in front and is a smaller tree",
+      "no": {
+       "A stands in front, since it is larger": "size-beats-overlap",
+       "both stand at one distance": "overlooks-what-is-said"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You cover the lower half of a landscape with a sheet. Only the sky with three clouds is left.",
+      "a": "the one closest to the horizon",
+      "no": {
+       "the one closest to the top edge": "higher-is-always-farther",
+       "the largest one": "one-clue-decides"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Lamps hang from the ceiling of a long hall.",
+      "a": "lower than the others",
+      "no": {
+       "higher than the others": "higher-is-always-farther",
+       "at the same height as the others": "overlooks-what-is-said"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A poster shows three equal circles in one row, one tone, not touching.",
+      "a": "none",
+      "no": {
+       "one": "sees-a-clue-where-none-is",
+       "three": "sees-a-clue-where-none-is"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You may make only one change to these three circles, and one must seem to lie in front.",
+      "a": "slide one so that it covers a part of the next",
+      "no": {
+       "paint one of them in a strong, warm red": "one-clue-decides",
+       "put one a finger’s width higher": "higher-is-always-farther"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Without a vanishing point there is no depth.”",
+      "a": "overlapping hills that get paler",
+      "no": {
+       "a hallway whose edges meet in one spot": "overlooks-what-is-said",
+       "a single black square on white": "sees-a-clue-where-none-is"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“The more clues, the deeper the picture. So I will use all five in my pattern for wallpaper.”",
+      "a": "It never asks if the wallpaper needs depth.",
+      "no": {
+       "Wallpaper cannot show any clue at all.": "says-too-much",
+       "Five clues are fewer than three.": "overlooks-what-is-said"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Experiment: you take one clue away and show the picture to ten people. Nine still put the things in the same order.",
+      "a": "In this picture the other clues are enough.",
+      "no": {
+       "The lost clue never matters.": "says-too-much",
+       "The nine people were not careful.": "says-too-much"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You want to find out how much the haze does in your landscape.",
+      "a": "the same scene with haze and without it",
+      "no": {
+       "a hazy sea and a clear forest": "two-changes-at-once",
+       "a hazy scene and a clear one with bigger trees": "two-changes-at-once"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In a stage set the back houses are built smaller than the front ones. An actor walks to the back.",
+      "a": "The actor looks like a giant.",
+      "no": {
+       "The actor looks farther than the houses.": "overlooks-what-is-said",
+       "The houses seem to grow paler.": "air-for-size"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A game screen seen from above. A plane and its shadow on the ground. The gap between them gets wider.",
+      "a": "The plane climbs.",
+      "no": {
+       "The plane gets larger.": "one-clue-decides",
+       "The ground sinks into haze.": "air-for-size"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A picture of a flat desert at noon, with clear air. Two rocks are equally tall in the real desert. In the picture, one is half as tall as the other.",
+      "a": "size: the small one is farther",
+      "no": {
+       "haze: the small one is farther": "air-for-size",
+       "size: the small one is nearer": "overlooks-what-is-said"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A child draws a road as two lines that stay equally far apart. At the top of the sheet stands a small house.",
+      "a": "the small house high on the page",
+      "no": {
+       "the two lines that never meet": "sees-a-clue-where-none-is",
+       "nothing at all": "overlooks-what-is-said"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You shut one eye and hold a finger up in front of a far tree. The finger hides the tree.",
+      "a": "overlap",
+      "no": {
+       "the difference between two eyes": "overlooks-what-is-said",
+       "none of them": "sees-no-clue"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A flat photo is viewed with two eyes.",
+      "a": "Both eyes get the same picture.",
+      "no": {
+       "Photos cannot show any depth.": "sees-no-clue",
+       "Paper has too few colors.": "says-too-much"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Two pictures of one valley. In A only the sizes change with distance. In B sizes, places and tones change.",
+      "a": "Do viewers put things in order faster with B?",
+      "no": {
+       "Is B the better picture?": "says-too-much",
+       "Is A by a lazy painter?": "says-too-much"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You draw a row of ten equal posts going into the distance. Post 1 is 12 cm tall and post 2 is 6 cm.",
+      "a": "10 meters",
+      "no": {
+       "6 meters": "overlooks-what-is-said",
+       "2.5 meters": "size-turned-round"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Post 1 is 12 cm tall in the drawing and stands 5 meters away. Post 3 is 4 cm tall.",
+      "a": "15 meters",
+      "no": {
+       "20 meters": "overlooks-what-is-said",
+       "8 meters": "overlooks-what-is-said"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "An old Japanese screen shows a town. Bands of gold cloud hide some roofs and leave others free.",
+      "a": "They cover, and they leave open how far it is.",
+      "no": {
+       "They show that the weather was bad.": "says-too-much",
+       "They make far roofs paler.": "air-for-size"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You look at a drawing and cannot say which of two trees is nearer.",
+      "a": "check clue by clue what the drawing gives",
+      "no": {
+       "ask which tree is the prettier one": "says-too-much",
+       "take the taller tree, for tall means near": "one-clue-decides"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "take-one-away",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "three hills with a tree on each"
+     },
+     {
+      "v": "a beach with four people and two boats"
+     },
+     {
+      "v": "a street with five lamps and a dog"
+     }
+    ]
+   },
+   "materials": "thin paper that you can see through, or a window to trace on. Pencil, eraser, colored pencils. Two or three people to ask, if you like",
+   "setup": "your scene: {v}",
+   "ask": "draw it with four clues: near things cover far ones, are larger, stand lower on the ground and are darker | trace it four times; each time take one clue away and keep the other three | number the sheets on the back and mix them | ask yourself, or another person: put the things in order from near to far. Note how long it takes and what is unsure | which loss hurt most in this scene? | try the same with a second scene before you say anything about scenes in general",
+   "watch": [
+    {
+     "see": "two clues are gone at once",
+     "means": "moving a thing changes its place and often what it covers",
+     "next": "change one thing and check the other three"
+    },
+    {
+     "see": "nobody notices a loss",
+     "means": "the other clues are enough here",
+     "next": "take a second clue away"
+    },
+    {
+     "see": "the haze seems to do nothing",
+     "means": "the tones differ too little, or the scene is not deep",
+     "next": "make the last hill nearly as light as the paper"
+    },
+    {
+     "see": "you want to say: overlap is always the strongest",
+     "means": "one scene is one scene",
+     "next": "write: “In my scene ...”"
+    }
+   ],
+   "safety": "trace only at a window that is shut"
+  },
+  {
+   "id": "three-planes-in-a-box",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a harbor",
+      "a": "ropes and posts",
+      "b": "boats",
+      "c": "the far shore"
+     },
+     {
+      "s": "a forest",
+      "a": "big leaves",
+      "b": "tree trunks",
+      "c": "pale trees"
+     },
+     {
+      "s": "a city at night",
+      "a": "a window frame",
+      "b": "roofs",
+      "c": "faint towers"
+     }
+    ]
+   },
+   "materials": "a shoe box without its lid, stiff paper, scissors, tape, colored pencils",
+   "setup": "a small stage in a box: {s}. Front: {a}. Middle: {b}. Back: {c}",
+   "ask": "cut three flat layers and stand them one behind the other in the box | look in from the front with one eye; which clues to depth do you see? | now copy this view on flat paper: which of the clues can you take along, and how? | one clue gets lost on paper when you move your head: which one? | make the back layer paler, look again and say what has changed",
+   "watch": [
+    {
+     "see": "the back layer cannot be seen",
+     "means": "the front layers are too tall",
+     "next": "cut them lower, or cut windows into them"
+    },
+    {
+     "see": "you say that nothing gets lost on paper",
+     "means": "with one eye and a still head box and drawing are close",
+     "next": "move your head from side to side: in the box the layers shift"
+    },
+    {
+     "see": "the flat drawing looks deeper than the box",
+     "means": "the box is only a hand deep, the drawing can pretend more",
+     "next": "which clue did that?"
+    }
+   ],
+   "safety": "cut away from your hand, and close the scissors when you put them down"
+  }
+ ],
+ "left_out": {
+  "clues that contradict each other": "depth-and-spatial-illusion",
+  "how to construct lines to a point": "linear-perspective-1-and-2-point",
+  "why air makes things pale": "atmospheric-perspective-and-depth-illusion",
+  "layers on a screen": "depth-and-spatial-illusion-2d"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Depth_perception"
+ ],
+ "lines": {
+  "lost": "The picture was changed. Which clue to depth got lost?",
+  "lost.o": "Before, one thing hid a part of another. Now nothing hides anything.",
+  "lost.s": "Before, equal things had different sizes. Now they have one size.",
+  "lost.p": "Before, far things stood closer to the horizon. Now they stand on one line.",
+  "lost.a": "Before, far things were paler. Now all are equally clear.",
+  "lost.r1": "The barn is no longer hidden in part.",
+  "lost.r2": "No hill covers another any more.",
+  "lost.r3": "Nothing covers anything now.",
+  "lost.r4": "The fence was what lay in front.",
+  "lost.r5": "The heads no longer hide the shoulders behind them.",
+  "lost.r6": "Only the covering is gone.",
+  "lost.r7": "You see the whole handle now.",
+  "lost.r8": "Whole circles give no hint which lies in front.",
+  "lost.r9": "The bite out of the moon told what is in front.",
+  "lost.r10": "The feet still rise on the page. Only the heights are equal now.",
+  "lost.r11": "Equal sheep in unequal sizes gave the depth.",
+  "lost.r12": "Nothing gets smaller any more.",
+  "lost.r13": "Her spot is the same, but she no longer shrinks.",
+  "lost.r14": "The haze is still there. The shrinking is not.",
+  "lost.r15": "The rows no longer get tighter.",
+  "lost.r16": "Two equal doors in one size give no distance.",
+  "lost.r17": "One size for all, and the flock is flat.",
+  "lost.r18": "Their places on the hill are unchanged.",
+  "lost.r19": "On a meadow, higher on the page meant farther.",
+  "lost.r20": "The ground between bottom and wall is not used any more.",
+  "lost.r21": "One line for all feet means one distance.",
+  "lost.r22": "The height on the water told near from far.",
+  "lost.r23": "It is still small, but its foot is now as low as the near one.",
+  "lost.r24": "On a table top, higher on the sheet meant farther back.",
+  "lost.r25": "The steps up the field are gone.",
+  "lost.r26": "The sand has no near and far for them now.",
+  "lost.r27": "They cross the page and no longer lead into it.",
+  "lost.r28": "Dark against dark: the air between has vanished.",
+  "lost.r29": "The faint lines told of the air between.",
+  "lost.r30": "No row fades any more.",
+  "lost.r31": "Far bricks in full contrast seem to come near.",
+  "lost.r32": "It no longer melts into the sky.",
+  "lost.r33": "The mist is wiped away.",
+  "lost.r34": "Full black brings it out of the haze.",
+  "lost.r35": "The filter evened out what the air had done.",
+  "lost.r36": "Dull red had put them behind the smoke.",
+  "order.i1": "Which pair can you not put in order?",
+  "order.i1.why": "Both lie above the star, but nothing links the cup with the hat.",
+  "order.i2": "Which pair can you not put in order?",
+  "order.i2.why": "Both lie above the star, but nothing links the boat with the key.",
+  "order.i3": "Which pair can you not put in order?",
+  "order.i3.why": "Both lie above the hat, but nothing links the drum with the boat.",
+  "order.i4": "Which pair can you not put in order?",
+  "order.i4.why": "Both lie above the key, but nothing links the moon with the bird.",
+  "order.i5": "How many cards lie above the hat?",
+  "order.i5.why": "From the top: cup, moon, hat, key. Two come before the hat.",
+  "order.i6": "How many cards lie above the hat?",
+  "order.i6.why": "From the top: boat, star, drum, hat.",
+  "order.i7": "How many cards lie above the key?",
+  "order.i7.why": "From the top: star, bird, key, cup. Two come before the key.",
+  "order.i8": "How many cards lie above the key?",
+  "order.i8.why": "From the top: moon, boat, hat, key.",
+  "order.i9": "What does this do to the rule “A over B, B over C, so A over C”?",
+  "order.i9.why": "Bent or tucked parts can go round in a ring. Flat cards in a stack cannot.",
+  "order.i10": "What do most viewers see now?",
+  "order.i10.why": "Low on the page means near, and a small thing that is near must be small.",
+  "order.i11": "What is the likeliest reading?",
+  "order.i11.why": "Covering is hard to explain away. Real sizes can differ.",
+  "order.i12": "Which cloud seems farthest?",
+  "order.i12.why": "Above the eye the rule is turned round: far clouds sink toward the horizon.",
+  "order.i13": "Where on the page does the farthest lamp hang?",
+  "order.i13.why": "A ceiling comes down toward eye level as it goes back.",
+  "order.i14": "How many clues to depth does it give?",
+  "order.i14.why": "No covering, no shrinking, no steps on the page, no haze.",
+  "order.i15": "Which change works most surely?",
+  "order.i15.why": "What covers is read as being in front, in any style.",
+  "order.i16": "Which picture proves this wrong?",
+  "order.i16.why": "No line runs to a point, and the hills still lie one behind the other.",
+  "order.i17": "What is the weak step?",
+  "order.i17.why": "A flat pattern can be just right for a wall. Clues are tools, not points.",
+  "order.i18": "What may you conclude?",
+  "order.i18.why": "The result holds for this picture. In another one the same clue may carry more.",
+  "order.i19": "Which two versions do you compare?",
+  "order.i19.why": "Change only one thing, and the difference must come from it.",
+  "order.i20": "What goes wrong?",
+  "order.i20.why": "The houses pretend to be far away, but the actor keeps the real size.",
+  "order.i21": "What does the player see?",
+  "order.i21.why": "The shadow tells the height, though the plane has not changed.",
+  "order.i22": "Which clue speaks here, and what does it say?",
+  "order.i22.why": "They are equal in the real world, so the small picture means more distance.",
+  "order.i23": "What gives depth here?",
+  "order.i23.why": "The lines give none, but size and place do.",
+  "order.i24": "Which clue still works with one eye?",
+  "order.i24.why": "Covering needs no second eye. That is why it works on paper too.",
+  "order.i25": "Why does it look flatter than the real view?",
+  "order.i25.why": "In the real world each eye has its own view. On paper only the painted clues are left.",
+  "order.i26": "Which question can an experiment answer?",
+  "order.i26.why": "That can be measured. Which picture is better depends on what it is for.",
+  "order.i27": "Post 1 stands 5 meters from you. How far is post 2?",
+  "order.i27.why": "Half as tall in the picture means twice as far.",
+  "order.i28": "How far away is post 3?",
+  "order.i28.why": "A third of the height means three times the distance.",
+  "order.i29": "What can the clouds do for the space?",
+  "order.i29.why": "Covering gives an order. The hidden part lets places far apart stand close on one screen.",
+  "order.i30": "What is the best next step?",
+  "order.i30.why": "Covering, size, place, tone: often one of them is there after all, and sometimes none is."
+ }
+}

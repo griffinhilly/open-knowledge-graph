@@ -1,0 +1,225 @@
+{
+  "title": "Living with the land",
+  "intro": "You are learning how people get through hard seasons, and how they change the land as they do.",
+  "errors": {
+    "store-or-spread": {
+      "means": "Storing and spreading both help in a bad year, so they can look alike.",
+      "next": "Ask whether something is kept for later, or there are several sources at once."
+    },
+    "reshape-overlooked": {
+      "means": "Old walls, ditches and soil can look like nature, and the work on the land can slip past.",
+      "next": "Ask whether it would look so if nobody had worked there."
+    },
+    "move-overlooked": {
+      "means": "The animals, food or houses catch the eye, so the change of place can slip past.",
+      "next": "Ask where they are in the other season."
+    },
+    "mixes-the-ways": {
+      "means": "People often combine the ways, so another one can seem to fit too.",
+      "next": "Ask what exactly gets them through the bad time."
+    },
+    "one-year-decides": {
+      "means": "A big harvest or a big total stands out and can hide a single bad year.",
+      "next": "Check each year by itself."
+    },
+    "later-is-better": {
+      "means": "Something newer or more familiar can seem like a step up.",
+      "next": "Ask: better for what, and in which years?"
+    },
+    "no-side-effect": {
+      "means": "The first effect answers the problem, so it is easy to stop there.",
+      "next": "Ask: and then?"
+    },
+    "wild-means-untouched": {
+      "means": "Land full of trees or grass can look as if nobody ever worked it.",
+      "next": "Ask who lived there, and what they did."
+    },
+    "goes-beyond-the-text": {
+      "means": "The answer may sound sensible or true, though these words do not show it.",
+      "next": "Point to the words that say it."
+    }
+  },
+  "tasks": {
+    "four-ways-through-the-year": {
+      "title": "Four ways",
+      "about": "This checks whether you can tell four ways to live with hard seasons apart."
+    },
+    "and-what-comes-next": {
+      "title": "What comes next?",
+      "about": "This checks whether you can follow a change to the land and spot a claim that goes too far."
+    },
+    "ten-years-two-plans": {
+      "title": "Ten years, two plans",
+      "materials": "a coin, paper and pencil",
+      "setup": "One land has two plans:\n{plans}",
+      "say": "Draw a table with ten years. Toss a coin for each: heads is good, tails is bad.\nFill in these numbers:\n{num}\nA person needs 5 a year.\nFor each plan, count the hungry years and the sum.\nToss ten new years and compare.\nThen mix: half of each plan, or a store that carries 3 to the next year.\nIn which land would you choose which plan? What does each cost?",
+      "watch": [
+        {
+          "see": "If you look only at the sum:",
+          "means": "A sum hides the year when nobody has food.",
+          "next": "Circle every year under 5."
+        },
+        {
+          "see": "If nearly all your tosses were heads:",
+          "means": "Luck plays a large part in ten tosses.",
+          "next": "Toss again, or set three bad years in a row."
+        },
+        {
+          "see": "If your mixed plan is best every time:",
+          "means": "Mixing often helps, and it also costs.",
+          "next": "Write what has to be given up for it."
+        },
+        {
+          "see": "If you call one plan backward:",
+          "means": "The numbers know no forward or backward.",
+          "next": "Say in which land that plan does well."
+        }
+      ],
+      "values": {
+        "plan A waters one large field; plan B keeps goats and moves": "Plan A waters one large field.\nPlan B keeps goats and moves.",
+        "plan A grows one kind of corn; plan B grows six kinds of food": "Plan A grows one kind of corn.\nPlan B grows six kinds of food.",
+        "plan A fishes at one river mouth; plan B follows the fish along the coast": "Plan A fishes at one river mouth.\nPlan B follows the fish along the coast.",
+        "plan A: good 12, bad 1; plan B: good 7, bad 5": "Plan A: a good year gives 12, a bad year 1.\nPlan B: good 7, bad 5.",
+        "plan A: good 11, bad 2; plan B: good 7, bad 5": "Plan A: a good year gives 11, a bad year 2.\nPlan B: good 7, bad 5.",
+        "plan A: good 13, bad 0; plan B: good 8, bad 5": "Plan A: a good year gives 13, a bad year 0.\nPlan B: good 8, bad 5."
+      }
+    },
+    "who-made-this-place": {
+      "title": "Who made this place?",
+      "materials": "paper, two colors, and a picture or map if you like",
+      "setup": "The landscape is {place}.",
+      "say": "Draw it from the side or from above.\nUse one color for what nobody made, another for what people changed.\nA hint:\n{hint}\nPick one changed thing and tell its story in four steps.\nBefore, what people did, what the land did, what people must do now.\nWhat would it look like after fifty years without people?\nWrite one sentence an old settler there might say.",
+      "watch": [
+        {
+          "see": "If everything is in the first color:",
+          "means": "Old work can look like nature.",
+          "next": "Look for straight lines, stumps and rows."
+        },
+        {
+          "see": "If everything is in the second color:",
+          "means": "Rock, slope and rain are there without us.",
+          "next": "Mark what limits the people."
+        },
+        {
+          "see": "If your story ends when the wall stands:",
+          "means": "The land goes on working.",
+          "next": "Add who mends it and what it changed downhill."
+        },
+        {
+          "see": "If you cannot know the true story:",
+          "means": "A map, a museum or an older person may help.",
+          "next": "Mark guesses with a question mark."
+        }
+      ],
+      "values": {
+        "a park or a field you know, or a photo of one": "a park or a field you know, or a photo of one",
+        "a river with dikes in a picture or on a map": "a river with dikes, in a picture or on a map",
+        "a hillside with steps for rice or vines": "a hillside with steps for rice or vines",
+        "a forest with old walls in it": "a forest with old walls in it",
+        "straight lines, single kinds of trees, drains, paths": "Look for straight lines, single kinds of trees, drains and paths.",
+        "the river ran in bends once": "The river once ran in bends.",
+        "who carries the stones back up?": "Who carries the stones back up?",
+        "the walls once ran around fields": "The walls once ran around fields."
+      }
+    }
+  },
+  "lines": {
+    "way": "By which way do these people get through the hard season? Tap one. Then tap the check mark.",
+    "way.m": "they move",
+    "way.s": "they store",
+    "way.r": "they reshape the land",
+    "way.p": "they spread the risk",
+    "way.r1": "The herd and the herders change place with the seasons.",
+    "way.r2": "The cows are moved to where the grass is green at that time.",
+    "way.r3": "The herders take the cattle to where rain has brought fresh grass.",
+    "way.r4": "The families move the houses themselves to higher ground.",
+    "way.r5": "The camp leaves in time, so the place can rest.",
+    "way.r6": "The house is carried along to the winter place.",
+    "way.r7": "The keeper moves the hives to where the flowers are.",
+    "way.r8": "The crew follows the fish instead of waiting.",
+    "way.r9": "Dried food carries a good harvest into a bad year.",
+    "way.r10": "Smoked fish is kept for the months without salmon.",
+    "way.r11": "Rain of the wet months is kept for the dry ones.",
+    "way.r12": "Summer grass is kept as hay for the snowy months.",
+    "way.r13": "Grain from good years waits in the locked house.",
+    "way.r14": "Salt keeps the cabbage for the winter months.",
+    "way.r15": "Winter cold is kept in the ice for summer.",
+    "way.r16": "Food for the closed months is stored beforehand.",
+    "way.r17": "The slope itself has been changed into level fields.",
+    "way.r18": "The sea floor has been turned into farm fields.",
+    "way.r19": "The path of the water has been changed by a tunnel.",
+    "way.r20": "Fields have been built where there was only water.",
+    "way.r21": "Stone lines change how water runs off the slope.",
+    "way.r22": "People have changed the soil itself.",
+    "way.r23": "The rows of trees change how the wind hits the land.",
+    "way.r24": "Careful fire by trained people changes the land and keeps it open.",
+    "way.r25": "One field bears in a wet year and the other in a dry one.",
+    "way.r26": "No single kind of weather ruins all six kinds of beans.",
+    "way.r27": "The herd is shared among valleys that rarely fail at once.",
+    "way.r28": "Three sources of food and pay seldom fail together.",
+    "way.r29": "Luck and lack are shared among many families.",
+    "way.r30": "One lost job does not hit all three brothers.",
+    "way.r31": "Hail seldom hits all villages, so the others can help.",
+    "way.r32": "Several sources cost the best year but get through the worst.",
+    "next.i1.why": "Plan A has 2 years under 5 sacks, though its sum is 30.",
+    "next.i2.why": "Only plan B stays at 6 or more sacks in every year.",
+    "next.i3.why": "Here every year is good, so plan A’s 9 sacks beat 6 or 7 each time.",
+    "next.i4.why": "Year 2 brings nothing, and the 15 sacks of year 1 do not keep.",
+    "next.i5.why": "Years 1 and 2 leave 4 sacks each. That makes 8, and year 3 needs 7.",
+    "next.i6.why": "Only plan B stays at 5 or more sacks in every year.",
+    "next.i7.why": "Plan B gives 7 sacks each year and 8 are needed. In this steady land the fields do better.",
+    "next.i8.why": "The sums are 39 and 35, but plan A has two years with nothing.",
+    "next.i9.why": "The answer to one drought has set a new task for the neighbors.",
+    "next.i10.why": "The wall holds only as long as somebody mends it.",
+    "next.i11.why": "Charcoal, pots and rows of palms are traces of people.",
+    "next.i12.why": "The word “yet” turns two ways of living into a ladder.",
+    "next.i13.why": "The river no longer brings the mud that fed the soil.",
+    "next.i14.why": "Water passes from field to field, so nobody can plan alone.",
+    "next.i15.why": "When neighbors rest fields at once, the pests lose their food.",
+    "next.i16.why": "The same heat with two ways of life shows the place leaves a choice.",
+    "next.i17.why": "The lower the ground sinks, the more water must be lifted out.",
+    "next.i18.why": "Being made by people and being made on purpose are two claims.",
+    "next.i19.why": "Many small steps add up, and a shared rule can stop them.",
+    "next.i20.why": "Sand that is held in one place is missing in another.",
+    "next.i21.why": "A way fits or does not fit its years, whether new or old.",
+    "next.i22.why": "Roots and soil under trees let water in slowly.",
+    "next.i23.why": "Selling animals in time is part of the plan.",
+    "next.i24.why": "The meadows had taken up the high water before the paving.",
+    "next.i25.why": "When the yearly burning stopped, the trees came.",
+    "next.i26.why": "Work bound to a place can make it hard to leave.",
+    "next.i27.why": "Fur clothing made by the people of the place stood the cold.",
+    "next.i28.why": "The better seed depends on the years to come, which nobody knows.",
+    "next.i29.why": "Some effects show only for the grandchildren.",
+    "next.i30.why": "More now stands where the water would go if the wall breaks.",
+    "next.i1": "How many hungry years does plan A have? Tap one. Then tap the check mark.",
+    "next.i2": "Under which plan does nobody go hungry in any year? Tap one. Then tap the check mark.",
+    "next.i3": "Which plan gives more in each single year? Tap one. Then tap the check mark.",
+    "next.i4": "When does plan A first leave people hungry? Tap one. Then tap the check mark.",
+    "next.i5": "Does the store carry people through year 3? Tap one. Then tap the check mark.",
+    "next.i6": "Under which plan does nobody go hungry in any year? Tap one. Then tap the check mark.",
+    "next.i7": "Under which plan are people hungry every year? Tap one. Then tap the check mark.",
+    "next.i8": "Which sentence fits both plans? Tap one. Then tap the check mark.",
+    "next.i9": "What will the neighbors probably do next? Tap one. Then tap the check mark.",
+    "next.i10": "What is the price of reshaping land? Tap one. Then tap the check mark.",
+    "next.i11": "What did the traveler miss? Tap one. Then tap the check mark.",
+    "next.i12": "Which word goes too far? Tap one. Then tap the check mark.",
+    "next.i13": "What may farmers downstream need now? Tap one. Then tap the check mark.",
+    "next.i14": "What does the plan need most? Tap one. Then tap the check mark.",
+    "next.i15": "What had the old schedule done besides sharing water? Tap one. Then tap the check mark.",
+    "next.i16": "What does the second sentence show? Tap one. Then tap the check mark.",
+    "next.i17": "What follows for the farmers? Tap one. Then tap the check mark.",
+    "next.i18": "Which sentence keeps to that? Tap one. Then tap the check mark.",
+    "next.i19": "Why did nobody see it coming? Tap one. Then tap the check mark.",
+    "next.i20": "What may be the link? Tap one. Then tap the check mark.",
+    "next.i21": "What should one ask first? Tap one. Then tap the check mark.",
+    "next.i22": "What had the trees done? Tap one. Then tap the check mark.",
+    "next.i23": "What would a visitor misread? Tap one. Then tap the check mark.",
+    "next.i24": "Which chain fits? Tap one. Then tap the check mark.",
+    "next.i25": "What does the forest show? Tap one. Then tap the check mark.",
+    "next.i26": "Why is it hard for them to leave? Tap one. Then tap the check mark.",
+    "next.i27": "Who had the knowledge that counted there? Tap one. Then tap the check mark.",
+    "next.i28": "When is the old seed the better choice? Tap one. Then tap the check mark.",
+    "next.i29": "What kind of trouble is this? Tap one. Then tap the check mark.",
+    "next.i30": "What has grown along with the wall? Tap one. Then tap the check mark."
+  }
+}

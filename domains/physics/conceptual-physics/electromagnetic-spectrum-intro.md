@@ -23,16 +23,25 @@ status: validated
 # The Electromagnetic Spectrum
 
 ## Core Idea
-The electromagnetic (EM) spectrum is the full range of electromagnetic waves, organized by frequency and wavelength. From longest wavelength to shortest: radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, and gamma rays. All EM waves travel at the speed of light (about 300,000,000 m/s) in a vacuum. Visible light is just a tiny slice of this vast spectrum — most electromagnetic radiation is invisible to human eyes.
+Light is a wave, and it has many relatives you cannot see. From long to short they are radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays. All race through empty space at the same speed, about 300,000 kilometers a second. They differ only in length and in how many pass each second. Together they are called the electromagnetic spectrum.
 
 ## How It's Best Learned
-Use a prism to split white light into the visible spectrum. Compare a TV remote (infrared), a microwave oven, and a medical X-ray to see how different parts of the spectrum are used in daily life. Examine a chart of the full spectrum and discuss why different wavelengths interact differently with matter.
+Work alone or with any partner.
+
+1. Learn the seven names in order, from long to short.
+2. Draw a ladder on a strip of paper, from 1 kilometer to a hundredth of a nanometer. Each step is a tenth of the last. Put a known use on each part.
+3. Tilt an old CD under a ceiling lamp, and it spreads the white light into colors. Do not use sunlight or a laser with it.
+4. Work out one wavelength: 300 / megahertz = meters.
+5. If you get stuck, ask: is this longer or shorter than the light I see?
+
+Never look at the sun, into a laser or at an ultraviolet lamp.
 
 ## Common Misconceptions
-- Radio waves, X-rays, and visible light are completely different phenomena. (They are all the same type of wave — electromagnetic — just at different frequencies and wavelengths.)
-- Visible light is the most important part of the spectrum. (Visible light is just the range human eyes can detect. Radio, infrared, and other bands carry just as much energy and information.)
-- Higher frequency always means more dangerous. (While gamma rays and X-rays can damage cells, the danger depends on intensity and exposure time too. A powerful radio transmitter can also be harmful.)
-- Electromagnetic waves need a medium to travel. (Unlike sound, EM waves travel through empty space. This is how sunlight and radio signals reach us from space.)
+- “Radio waves are a kind of sound.” They are relatives of light and cross empty space.
+- “X-rays are faster than light.” In empty space all have the same speed.
+- “Radiation is always dangerous.” Lamp light is radiation too. The shortest waves can harm cells even in small amounts, since each packet carries much energy. Long ones harm mainly by heating, when they are very strong.
+- “In the dark nothing shines.” Every warm thing glows in infrared.
+- “Light needs air.” Sunlight crosses empty space.
 
 ## Questions
 
@@ -41,26 +50,44 @@ Use a prism to split white light into the visible spectrum. Compare a TV remote 
   type: multiple-choice
   options: ["Gamma rays", "Visible light", "Radio waves", "X-rays"]
   answer: 2
-  explanation: "Radio waves have the longest wavelengths (from about 1 millimeter to hundreds of kilometers) and the lowest frequencies in the electromagnetic spectrum."
+  explanation: "Radio waves have the longest wavelengths, from about a meter to many kilometers, and the lowest frequencies in the electromagnetic spectrum."
 
-- question: "All electromagnetic waves travel at the same speed in a vacuum."
+- question: "A radio signal and a flash of light leave the Moon together. The flash reaches Earth first."
   type: true-false
-  answer: true
-  explanation: "In a vacuum, all EM waves — from radio to gamma — travel at the speed of light, approximately 3 × 10⁸ m/s."
+  answer: false
+  explanation: "In empty space both have the same speed. They arrive together after a bit more than a second."
 
-- question: "What determines whether an electromagnetic wave is classified as visible light, infrared, or ultraviolet?"
+- question: "Station A sends at twice the frequency of station B. What can you say about the length and the speed of its waves?"
   type: short-answer
-  answer: "Its frequency (or equivalently, its wavelength). Visible light has frequencies between about 4.3 × 10¹⁴ Hz and 7.5 × 10¹⁴ Hz. Lower frequencies are infrared; higher frequencies are ultraviolet."
-  explanation: "The electromagnetic spectrum is organized by frequency and wavelength. Each named region (radio, microwave, infrared, visible, ultraviolet, X-ray, gamma) corresponds to a specific range of frequencies."
+  answer: "They are half as long and just as fast."
+  explanation: "Wavelength × frequency always gives the speed of light. With twice as many waves in a second, each is half as long."
 ```
 
 ## Explainer
-Light is something special, but not in the way most people think. Visible light — the rainbow of colors you can see — is just a tiny sliver of a much larger family of waves called the **electromagnetic (EM) spectrum**. Radio signals, the warmth from a fire, the colors of a sunset, the X-rays at a hospital, and the gamma rays from a nuclear reaction are all electromagnetic waves. They differ only in their frequency and wavelength.
+Your eyes catch only a thin slice of the light around you. What is the rest?
 
-The spectrum is usually listed from lowest frequency (longest wavelength) to highest frequency (shortest wavelength): **radio waves** → **microwaves** → **infrared** → **visible light** → **ultraviolet** → **X-rays** → **gamma rays**. Radio waves can have wavelengths of hundreds of meters, while gamma rays have wavelengths smaller than an atom. Despite this enormous range, all EM waves are the same fundamental phenomenon: oscillating electric and magnetic fields traveling through space.
+Light is a wave, and it belongs to a family called the electromagnetic spectrum. All its members are the same kind of wave under seven names. People set the borders between the names, and they overlap a little.
 
-One remarkable fact unites the entire spectrum: in a vacuum, all electromagnetic waves travel at exactly the same speed — the **speed of light**, approximately **3 × 10⁸ m/s** (300 million meters per second). This means the wave speed equation v = fλ takes a special form for light: c = fλ, where c is always the same. So a wave with a higher frequency must have a shorter wavelength, and vice versa.
+Here they are from long to short:
 
-**Visible light** occupies wavelengths from about 380 nm (violet) to 700 nm (red), where nm stands for nanometers (billionths of a meter). Just below visible red is **infrared**, which your skin detects as heat. Just above visible violet is **ultraviolet**, the component of sunlight that causes sunburns. Our eyes evolved to detect the narrow visible band because it is the range where the Sun emits the most energy and where Earth's atmosphere is most transparent.
+- Radio waves carry stations.
+- Microwaves serve ovens, phones and radar.
+- Infrared comes from warm things and from TV remotes.
+- Visible light is what you see.
+- Ultraviolet gives sunburn.
+- X-rays show bones.
+- Gamma rays come from the nuclei, or centers, of atoms.
 
-The different parts of the spectrum interact with matter in different ways, which is why they have such varied applications. Radio waves pass through walls (good for communication), microwaves are absorbed by water (good for heating food), infrared reveals heat signatures (used in night vision), X-rays pass through soft tissue but not bone (used in medical imaging), and gamma rays can penetrate almost anything (used to sterilize medical equipment). Understanding the EM spectrum reveals that the visible world is just a small window into a much richer electromagnetic universe.
+Visible light runs from about 380 nanometers (violet) to 700 (red). A nanometer is a millionth of a millimeter.
+
+Fewer long waves pass a point each second, and far more short ones do.
+
+In empty space they all have the same speed, about 300,000 kilometers a second. So if many waves pass each second, each one must be short. The number each second is the frequency, and the length of one wave is the wavelength. So wavelength × frequency = speed of light, and twice the frequency means half the wavelength.
+
+Try it. A station sends at 100 megahertz, which means 100 million waves a second. In that second they cover 300 million meters. So each wave is 300 / 100 = 3 meters long. At 200 megahertz, each is 1.5 meters.
+
+Light carries energy in small packets. The shorter the wave, the more energy in each packet. From the far ultraviolet on, one packet can knock an electron out of an atom. That can harm cells.
+
+How much harm is done also depends on the amount and the time. A dentist’s X-ray is a small dose.
+
+Sunlight comes from 150 million kilometers away. It crosses empty space in about 500 seconds. None of these waves needs any matter to travel through.

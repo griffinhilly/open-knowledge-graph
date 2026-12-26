@@ -22,47 +22,67 @@ status: validated
 # Primary Sources
 
 ## Core Idea
-A primary source is any document, artifact, image, or record created during the time period under study or by a direct participant in the events. Examples include letters, diaries, legal records, photographs, speeches, coins, and buildings. Primary sources are the raw material of historical inquiry — they do not speak for themselves but must be interpreted through careful contextualization. The evidentiary value of a primary source depends heavily on understanding who created it, for what purpose, and under what conditions.
+A primary source comes from the time you study, or from someone who was there. It can be a letter, a coin, a photo or a diary. It is close to the event, but close is not the same as right. Its maker may want something, not know it or remember it late, or its text may have changed. So ask: for which question is this source strong, and for which is it weak?
 
 ## How It's Best Learned
-Work directly with digitized archives (e.g., the Library of Congress or Europeana) to locate a primary source on a topic of interest. Practice asking: Who made this? When? For whom? What was left out? Compare two primary sources on the same event to see how they differ.
+1. Choose one short source from a library’s website or a book. A letter, an ad or a diary page will do.
+2. Write who made it, when and for whom.
+3. Test the four weak spots one by one. Did the maker want something, or not know? Was it remembered late, or changed later?
+4. Write one question for which it is strong and one for which it is weak.
+5. Find a second source on the same event by someone else.
+6. Write two sentences that both support and one that is open.
+
+If you are stuck and find no second source, write “According to ...” and go on.
 
 ## Common Misconceptions
-- Primary sources are not inherently more truthful than secondary ones; they carry their own biases and limitations.
-- A textbook written in 1920 about the Civil War is a secondary source, not a primary source, even though it is old.
+- “It is from that time, so it is true.” The Chicago Tribune printed the wrong winner in 1948.
+- “One lie, and the source is worthless.” A forged gift by Constantine shows what people of the 700s wanted.
+- “Nobody wrote about it, so it did not happen.” Few deaths were recorded in the fire of 1666, and the poor were often not counted.
+- “Three papers say it, so it is right.” They may have copied one report.
+- “Old means primary.” A schoolbook of 1920 about the Civil War is not from the war. It is still a primary source for schools of 1920.
 
 ## Questions
 
 ```yaml
-- question: "A historian studying the 1918 influenza pandemic would consider which of the following a primary source?"
+- question: "A newspaper prints on election night: “Dewey Defeats Truman.” Truman won. For which question is this page a good source?"
   type: multiple-choice
   options:
-    - "A 2005 medical history book analyzing the pandemic's death toll"
-    - "A nurse's diary written during her hospital service in October 1918"
-    - "A 1940 documentary film commemorating the pandemic's victims"
-    - "An encyclopedia article about the Spanish flu published in 1975"
-  answer: 1
-  explanation: "A primary source is created during the time period under study or by a direct participant. The 1918 diary was written by someone present during the events — it is a first-hand record from the period itself. The other options are all secondary sources: they were created after the fact, by people interpreting or commemorating rather than experiencing. The 1940 documentary and 1975 encyclopedia may themselves become primary sources for studying how people in those eras remembered the pandemic, but not for studying the pandemic itself."
+    - "Who in fact won the election of 1948?"
+    - "How many people voted?"
+    - "What did people expect that night?"
+    - "Why did voters like Truman?"
+  answer: 2
+  explanation: "A wrong forecast is still true evidence of what seemed sure at the time."
 
-- question: "Primary sources are inherently more reliable and truthful than secondary sources because they come directly from the time period being studied."
+- question: "A forged document can be a good source for the time in which it was forged."
   type: true-false
-  answer: false
-  explanation: "Primary sources have their own biases, limitations, and blind spots. A soldier's letter home is a primary source but may omit censored information, reflect personal perspective, or be strategically written knowing it would be read by authorities. A secondary source written by a careful historian using multiple primary sources may actually give a more accurate picture of events than any single primary source. The value of a primary source lies in its directness, not in any special claim to truth."
+  answer: true
+  explanation: "It shows what the forgers wanted people to believe; the Donation of Constantine tells us about the 700s."
 
-- question: "Why does the historical value of a primary source depend on understanding the context in which it was created rather than treating it as straightforward evidence?"
+- question: "A king has his great victory carved on a temple. The enemy’s texts tell of his retreat. What can you say, and what would you look for next?"
   type: short-answer
-  answer: "Every primary source is the product of choices: what the creator included, excluded, emphasized, and distorted — shaped by their purpose, audience, position, and the norms of their time and place. A government report, a private letter, and a public speech about the same event will differ not because one is lying but because each was created for different purposes and audiences. Without understanding those conditions of production, a historian risks misreading the source."
-  explanation: "This is the practice of source criticism — the basic discipline of historical method. It means asking: Who made this? For whom? When? Under what constraints? What was left out? A royal decree is evidence of what the king wanted proclaimed, not necessarily of what happened. A photograph shows what the photographer chose to frame. Recovering what a source can actually tell us requires situating it in its original context."
+  answer: "Both sides wanted to look good, so the victory was probably not as clear as the king says. I would look for a third source, such as a treaty or finds from the place."
+  explanation: "This is the case of Ramesses II and the Hittites at Kadesh; later they made a peace treaty."
 ```
 
 ## Explainer
 
-Historical inquiry differs from casual reading about the past in one fundamental respect: historians work directly with evidence. A primary source is that evidence — a document, image, object, or record created at the time of the events under study or by someone who participated in them. Letters, court records, photographs, newspapers, coins, buildings, paintings, and oral testimonies can all be primary sources depending on the question being asked. Understanding what makes something a primary source, and how to read one, is the entry point to doing history rather than just consuming it.
+Two friends tell about the same party. One says it was great. One says it was boring. Neither is lying.
 
-The category depends on the question, not the object itself. A 1920 textbook on the Civil War is a secondary source for studying the war — the author was not present and is interpreting earlier events. But that same textbook becomes a primary source for a historian studying how Americans remembered and taught the Civil War in the 1920s. The historical moment being studied, not the age or format of the document, determines whether a source is primary. This is why you can never classify something as a primary or secondary source in the abstract — only in relation to a specific historical question.
+A primary source comes from the time you study, or from someone who was there. Your question decides. A schoolbook of 1920 is a primary source for schools of 1920, but not for the Civil War.
 
-Primary sources are not raw, unmediated truth. Every source was created by someone, for a purpose, for a specific audience, under specific conditions — and all of those factors shape what it says and does not say. A general's battlefield dispatch is written for his commanding officer, not for posterity. A slave narrative recorded in the 1930s may reflect both genuine memory and decades of subsequent experience. A photograph captures what the photographer chose to frame. Reading a primary source well means asking not just "what does this say?" but "why does it say this, to whom, and what might it be leaving out?" This practice is called source criticism, and it is what distinguishes historical analysis from simply repeating what a document states.
+A source has four possible weak spots. The maker may want something, as a king does who carves his own victory. The maker could not know, like the Chicago paper that named the wrong winner. The memory may be late: Pliny described a volcano about 25 years afterward. Or the text changed on its way, as when a granddaughter prints a diary and cuts parts.
 
-The range of primary sources has expanded dramatically in recent decades. Historians once relied primarily on written records from literate elites — government documents, legal records, literary texts. But material culture analysis (studying objects and physical environments), oral history, demographic records, and now born-digital sources (emails, social media, web archives) have opened up the experiences of people who left few written records. The challenge is that each new source type brings its own interpretive conventions: a building "says" things differently than a letter, and an oral testimony recorded sixty years after the fact has its own evidentiary logic. Learning to read diverse source types is a central part of historical training.
+Now take Samuel Pepys and the London fire of 1666. What is it? A diary, written within days. Did he want something? He wrote in shorthand, mostly for himself.
 
-When you work with a primary source — whether in a classroom, archive, or digital collection — the productive questions to ask are: Who created this? What was their vantage point and purpose? Who was the intended audience? What conventions governed this type of document? What was the creator unable or unwilling to say? And crucially: what other sources can I read alongside this one to triangulate the evidence? No single primary source is the whole story; historical understanding is built from multiple sources read critically and in relation to each other.
+Could he know? He saw flames from the Tower and from a boat, but not the bakery where the fire began. Is it late memory? Hardly. Was it changed? It was printed much later, at first with cuts.
+
+So it is strong for what he saw and did, even that he buried his cheese. It is weak for who died. A second source is the London Gazette, a newspaper.
+
+Some sources are forged, or faked. The “diaries of Hitler” of 1983 were on paper that was too young. The Donation of Constantine used words that were too young.
+
+Sources also have silences. Who was not asked, or not counted?
+
+Around 1937, people who had been enslaved in the United States were interviewed. They had been there. Their memory was old, and it was risky to speak openly. Use these interviews with care, and do not throw them away.
+
+Write “according to ...” and “recorded.” These small words keep you honest.

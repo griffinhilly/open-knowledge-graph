@@ -1,0 +1,852 @@
+{
+ "topic": "egyptian-pantheon-gods-cosmology",
+ "learner": "self",
+ "understand": {
+  "what": "the gods of ancient Egypt were worshipped for some three thousand years; towns had their own chief gods and their own accounts of how the world began",
+  "join": "two gods could be joined in one name: Amun-Ra is Amun and Ra, and each could still be called on alone",
+  "side": "several accounts of one thing stood side by side; the scholar Henri Frankfort called it a multiplicity of approaches",
+  "forms": "one god could have several forms, jobs and moods; a picture tells what a god is like, not what he looks like",
+  "maat": "maat, right order, had to be kept up by gods, king and people against disorder",
+  "debate": "how far the living king was seen as a god is debated; Akhenaten put one god, the Aten, in the center for some years, and it was undone after him"
+ },
+ "can": {
+  "think": {
+   "claim": "recognize",
+   "does": "tells joining, standing side by side, and many forms apart"
+  },
+  "claim": {
+   "claim": "recognize",
+   "does": "chooses the sentence that the evidence carries"
+  },
+  "table": {
+   "claim": "explain",
+   "does": "explains what a tidy table of gods hides"
+  },
+  "read": {
+   "claim": "transfer",
+   "does": "reads a picture of a god as a statement about the god"
+  }
+ },
+ "errors": {
+  "picks-think-j": {
+   "looks": "sees a joining where several gods stand side by side or one god has several forms",
+   "suggests": "there is more than one thing in the sentence",
+   "next": "is there one god at the end, made of two?"
+  },
+  "picks-think-s": {
+   "looks": "sees several answers where one god changes form",
+   "suggests": "more than one picture is named",
+   "next": "how many gods are named for this one thing?"
+  },
+  "picks-think-f": {
+   "looks": "sees many forms of one god where several gods are meant",
+   "suggests": "one god is named first",
+   "next": "does everything in the sentence belong to the same god?"
+  },
+  "makes-it-one-fixed-system": {
+   "looks": "takes one town, one time or one text for all Egypt",
+   "suggests": "is used to tidy tables",
+   "next": "which place, and which time, does the evidence come from?"
+  },
+  "takes-the-picture-literally": {
+   "looks": "takes a picture or a story at its face value, or adds what is not there",
+   "suggests": "reads it like a photo",
+   "next": "what does the picture say about the god, and what do we really know?"
+  }
+ },
+ "jobs": [
+  "counterexample: a god who brings disorder and yet guards the sun, in game one-or-many",
+  "find the error: card the-tidy-table",
+  "new use: card read-a-god"
+ ],
+ "left_out": {
+  "death, judgment and the Duat": "egyptian-afterlife-pyramid-texts-duat",
+  "creation stories compared": "creation-myth lesson",
+  "whether a god is true": "not a question for this page"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ancient_Egyptian_deities",
+  "https://en.wikipedia.org/wiki/Maat",
+  "https://en.wikipedia.org/wiki/Ogdoad_(Egyptian)",
+  "some joined names (Khnum-Ra, Montu-Ra, Ptah-Sokar) from memory",
+  "https://en.wikipedia.org/wiki/Khnum",
+  "https://en.wikipedia.org/wiki/Montu",
+  "https://en.wikipedia.org/wiki/Atum",
+  "https://en.wikipedia.org/wiki/Ra",
+  "https://en.wikipedia.org/wiki/Taweret",
+  "https://en.wikipedia.org/wiki/Ptah-Seker-Osiris",
+  "https://en.wikipedia.org/wiki/Eye_of_Ra"
+ ],
+ "lines": {
+  "think": "which way of thinking about the gods do you see here?",
+  "think.j": "one name or one figure holds several gods",
+  "think.s": "one question, several answers, and none is struck out",
+  "think.f": "the god is the same, the form or the task differs",
+  "think.w1": "Two gods in one name.",
+  "think.w2": "The sun god and Horus are here one god.",
+  "think.w3": "Sobek has been joined with the sun.",
+  "think.w4": "Two Egyptian gods make a third.",
+  "think.w5": "The potter and the sun are one here.",
+  "think.w6": "Two neighbors have become one figure.",
+  "think.w7": "Three gods in one figure.",
+  "think.w8": "Two names are drawn together into one.",
+  "think.w9": "Two gods share one name: Montu-Ra.",
+  "think.w10": "Two gods of the dead have become one figure.",
+  "think.w11": "Two beginnings of the world, both handed down.",
+  "think.w12": "Two pictures for one sky.",
+  "think.w13": "Two answers, and neither is struck out.",
+  "think.w14": "Two gods for one task.",
+  "think.w15": "Two gods for one art.",
+  "think.w16": "Different goddesses play the same part.",
+  "think.w17": "Two groups for one beginning.",
+  "think.w18": "Two protectors for one king.",
+  "think.w19": "Two gods for one flood.",
+  "think.w20": "Two gods for one matter.",
+  "think.w21": "Two forms, one sun god.",
+  "think.w22": "Both belong to the same goddess.",
+  "think.w23": "Three forms of one goddess.",
+  "think.w24": "One god does harm and protects.",
+  "think.w25": "He is the same god in two ages.",
+  "think.w26": "One god has two tasks.",
+  "think.w27": "All of it is said of Isis.",
+  "think.w28": "Two duties of one god.",
+  "think.w29": "One god in two places.",
+  "think.w30": "A huntress and a maker, and still one goddess.",
+  "claim.i1": "which sentence does this bear out?",
+  "claim.i1.why": "The stone comes from the town of Ptah. Other towns told it in another way.",
+  "claim.i2": "which sentence does this bear out?",
+  "claim.i2.why": "The head is a sign: he guards what these animals disturb. Many gods had more than one animal.",
+  "claim.i3": "which sentence does this bear out?",
+  "claim.i3.why": "The change lasted for part of one reign and was undone.",
+  "claim.i4": "which sentence does this bear out?",
+  "claim.i4.why": "The tale shows that the gods were not thought to know everything. It sets no fixed order of rank.",
+  "claim.i5": "which sentence does this bear out?",
+  "claim.i5.why": "The sign passed from one to the other, so one has to read the name.",
+  "claim.i6": "which sentence does this bear out?",
+  "claim.i6.why": "Small figures of them show what people hoped for at home.",
+  "claim.i7": "which sentence does this bear out?",
+  "claim.i7.why": "It is one of several accounts. It tells of the beginning of the world, not of a flood in the town.",
+  "claim.i8": "which sentence does this bear out?",
+  "claim.i8.why": "When Thebes became powerful, its god did too. Earlier he was one among many.",
+  "claim.i9": "which sentence does this bear out?",
+  "claim.i9.why": "Maat stands for right order. The picture shows what the king has to give the gods.",
+  "claim.i10": "which sentence does this bear out?",
+  "claim.i10.why": "Size shows who matters, not how tall somebody was.",
+  "claim.i11": "which sentence does this bear out?",
+  "claim.i11.why": "The sources do not agree, so scholars discuss it.",
+  "claim.i12": "which sentence does this bear out?",
+  "claim.i12.why": "He was feared, and he was honored as well, above all in some places and times.",
+  "claim.i13": "which sentence does this bear out?",
+  "claim.i13.why": "On Crete she became a figure of its own. That says nothing about all the other gods.",
+  "claim.i14": "which sentence does this bear out?",
+  "claim.i14.why": "The picture says what the flood brings.",
+  "claim.i15": "which sentence does this bear out?",
+  "claim.i15.why": "Such groups of three are found in several towns, but not everywhere.",
+  "claim.i16": "which sentence does this bear out?",
+  "claim.i16.why": "Each picture says something about the sky. Nobody had to choose.",
+  "claim.i17": "which sentence does this bear out?",
+  "claim.i17.why": "There are many pictures of him, and still the hymn says that nobody knows his shape.",
+  "claim.i18": "which sentence does this bear out?",
+  "claim.i18.why": "The fight never ends for good. A cobra, on the other hand, guarded the king.",
+  "claim.i19": "which sentence does this bear out?",
+  "claim.i19.why": "Nine is also a way of saying many. The lists differ.",
+  "claim.i20": "which sentence does this bear out?",
+  "claim.i20.why": "Coming up and growing old are said in pictures. There are still other forms.",
+  "claim.i21": "which sentence does this bear out?",
+  "claim.i21.why": "It is one cup from one house. A wish is no proof that it came true.",
+  "claim.i22": "which sentence does this bear out?",
+  "claim.i22.why": "On other days few were let into the inner rooms. Prayers at home were possible as well.",
+  "claim.i23": "which sentence does this bear out?",
+  "claim.i23.why": "A comparison by visitors does not show where a god comes from.",
+  "claim.i24": "which sentence does this bear out?",
+  "claim.i24.why": "One could laugh about the gods and pray to them all the same.",
+  "claim.i25": "which sentence does this bear out?",
+  "claim.i25.why": "More than three thousand years lie between them.",
+  "claim.i26": "which sentence does this bear out?",
+  "claim.i26.why": "The ears stand for hearing. It is a prayer in stone.",
+  "claim.i27": "which sentence does this bear out?",
+  "claim.i27.why": "Elephantine lies where the Nile enters Egypt. Elsewhere others were thanked.",
+  "claim.i28": "which sentence does this bear out?",
+  "claim.i28.why": "It says what the world should be like. That people broke the rules we know from court records.",
+  "claim.i29": "which sentence does this bear out?",
+  "claim.i29.why": "The figure was a gift to the goddess. A cat in the house was still a cat.",
+  "claim.i30": "which sentence does this bear out?",
+  "claim.i30.why": "Each temple tied the beginning of the world to its own place."
+ },
+ "tasks": [
+  {
+   "id": "one-or-many",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "think",
+    "groups": {
+     "j": "two or more gods are joined in one",
+     "s": "several gods or stories stand side by side for the same thing",
+     "f": "one god has several forms or jobs"
+    },
+    "items": [
+     {
+      "t": "Amun means the hidden one, and Ra is the sun. In Thebes people prayed to Amun-Ra.",
+      "g": "j",
+      "e": {
+       "s": "picks-think-s",
+       "f": "picks-think-f"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "On a stone a falcon wears the sun: Horus and the sun god have become one, Horus of the two horizons.",
+      "g": "j",
+      "e": {
+       "s": "picks-think-s",
+       "f": "picks-think-f"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The crocodile god of the lake country carries a sun disk and is called Sobek-Ra.",
+      "g": "j",
+      "e": {
+       "s": "picks-think-s",
+       "f": "picks-think-f"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Under the Ptolemies Osiris and the holy bull Apis became one god with a Greek face, Serapis.",
+      "g": "j",
+      "e": {
+       "s": "picks-think-s",
+       "f": "picks-think-f"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "In the south priests gave the potter Khnum the name of the sun as well, and prayed to the two as one.",
+      "g": "j",
+      "e": {
+       "s": "picks-think-s",
+       "f": "picks-think-f"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Ptah of Memphis and Sokar, who guards the graves next door, appear as Ptah-Sokar.",
+      "g": "j",
+      "e": {
+       "s": "picks-think-s",
+       "f": "picks-think-f"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A small wooden figure in a grave stands for three at once: Ptah-Sokar-Osiris.",
+      "g": "j",
+      "e": {
+       "s": "picks-think-s",
+       "f": "picks-think-f"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Atum is the setting sun. In the Pyramid Texts his name and that of Ra are written together: Ra-Atum.",
+      "g": "j",
+      "e": {
+       "s": "picks-think-s",
+       "f": "picks-think-f"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The war god of Thebes and the sun god were honored there under one double name.",
+      "g": "j",
+      "e": {
+       "s": "picks-think-s",
+       "f": "picks-think-f"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Sokar of the graves and Osiris of the dead come together in one figure, Sokar-Osiris.",
+      "g": "j",
+      "e": {
+       "s": "picks-think-s",
+       "f": "picks-think-f"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "In one town they said that Atum began the world, in another that Ptah thought it up and spoke it.",
+      "g": "s",
+      "e": {
+       "j": "picks-think-j",
+       "f": "picks-think-f"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Who is the sky? One picture shows the goddess Nut, bending over the earth. Another shows a great cow.",
+      "g": "s",
+      "e": {
+       "j": "picks-think-j",
+       "f": "picks-think-f"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "How does Ra cross the sky? In a boat, says one text. A beetle rolls the sun, says another.",
+      "g": "s",
+      "e": {
+       "j": "picks-think-j",
+       "f": "picks-think-f"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Bes, with his tongue out, protected women giving birth. So did Taweret, half hippopotamus.",
+      "g": "s",
+      "e": {
+       "j": "picks-think-j",
+       "f": "picks-think-f"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Thoth was the lord of writing. The goddess Seshat was also shown with a pen.",
+      "g": "s",
+      "e": {
+       "j": "picks-think-j",
+       "f": "picks-think-f"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The angry eye of Ra has to be calmed. In some versions she is Sekhmet, in others Hathor or Tefnut.",
+      "g": "s",
+      "e": {
+       "j": "picks-think-j",
+       "f": "picks-think-f"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Eight gods of the first waters were honored in Hermopolis. In Heliopolis it was a family of nine.",
+      "g": "s",
+      "e": {
+       "j": "picks-think-j",
+       "f": "picks-think-f"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A cobra goddess guarded the king, and a vulture goddess did so too. He wore both on his brow.",
+      "g": "s",
+      "e": {
+       "j": "picks-think-j",
+       "f": "picks-think-f"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The Nile rises: Hapi has done it. The Nile rises: Khnum has let it go.",
+      "g": "s",
+      "e": {
+       "j": "picks-think-j",
+       "f": "picks-think-f"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Montu went to war with the king. So did Sekhmet, the lioness.",
+      "g": "s",
+      "e": {
+       "j": "picks-think-j",
+       "f": "picks-think-f"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Ra has the head of a falcon by day. In the night boat he has the head of a ram.",
+      "g": "f",
+      "e": {
+       "j": "picks-think-j",
+       "s": "picks-think-s"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Sekhmet sends sickness. Doctors prayed to her, for whoever sends it can also take it away.",
+      "g": "f",
+      "e": {
+       "j": "picks-think-j",
+       "s": "picks-think-s"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Hathor stands there as a cow, as a woman with cow’s horns, and in the sound of a rattle.",
+      "g": "f",
+      "e": {
+       "j": "picks-think-j",
+       "s": "picks-think-s"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Set killed his brother. The same Set stands at the bow of the boat of Ra and holds off the great snake.",
+      "g": "f",
+      "e": {
+       "j": "picks-think-j",
+       "s": "picks-think-s"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Horus is a falcon over the king. Horus is also a child on his mother’s lap.",
+      "g": "f",
+      "e": {
+       "j": "picks-think-j",
+       "s": "picks-think-s"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Khnum shapes bodies on his potter’s wheel. He guards the island of Elephantine too.",
+      "g": "f",
+      "e": {
+       "j": "picks-think-j",
+       "s": "picks-think-s"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Isis kneels as a mourner, flies as a bird, and knows spells that heal.",
+      "g": "f",
+      "e": {
+       "j": "picks-think-j",
+       "s": "picks-think-s"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Anubis watches over the wrapping of the dead, and he leads them to the scales.",
+      "g": "f",
+      "e": {
+       "j": "picks-think-j",
+       "s": "picks-think-s"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Osiris rules the dead. People also saw him in the grain that sprouts.",
+      "g": "f",
+      "e": {
+       "j": "picks-think-j",
+       "s": "picks-think-s"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Neith carries two crossed arrows. In some texts the same Neith makes the world.",
+      "g": "f",
+      "e": {
+       "j": "picks-think-j",
+       "s": "picks-think-s"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-may-one-say",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "claim",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A stone from Memphis says that Ptah made the world by his heart and his tongue.",
+      "a": "In Memphis people said so.",
+      "no": {
+       "All Egyptians believed only this.": "makes-it-one-fixed-system",
+       "Ptah had a very large tongue.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Anubis is shown with the head of a dog or jackal. Such animals prowled round the graves.",
+      "a": "The head tells of his work at the graves.",
+      "no": {
+       "Each god had one animal and kept to it.": "makes-it-one-fixed-system",
+       "Egyptians had seen a man with a dog’s head.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "King Akhenaten had the name of Amun chiseled out. After his death it was put back.",
+      "a": "For some years one god came first.",
+      "no": {
+       "From then on Egypt had only one god.": "makes-it-one-fixed-system",
+       "Amun himself had disappeared.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "In a tale Isis finds out the secret name of Ra and gains power over him.",
+      "a": "Gods could be outwitted in tales.",
+      "no": {
+       "Isis ranked above Ra at all times.": "makes-it-one-fixed-system",
+       "Ra had written his name down.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Hathor wears cow’s horns with a sun. Later Isis wears them too.",
+      "a": "Here only the written name tells them apart.",
+      "no": {
+       "Horns with a sun always mean Hathor.": "makes-it-one-fixed-system",
+       "The two goddesses shared one crown and took turns.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Bes and Taweret had no great temple of their own in early times, but many homes had their pictures.",
+      "a": "They mattered in people’s homes.",
+      "no": {
+       "Gods without temples were unimportant.": "makes-it-one-fixed-system",
+       "They lived in the houses as pets.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "In an account from Heliopolis, Atum rises out of dark waters.",
+      "a": "One old account begins with water.",
+      "no": {
+       "The account from Heliopolis was the law.": "makes-it-one-fixed-system",
+       "Heliopolis was once under water.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "New kings of Thebes made their town god Amun great in the whole country.",
+      "a": "A god could rise with his town.",
+      "no": {
+       "Amun had been the highest god from the start.": "makes-it-one-fixed-system",
+       "Amun moved to the capital in person.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "In the temple the king offers a small figure of Maat to the gods.",
+      "a": "He promises to keep right order.",
+      "no": {
+       "Every offering in Egypt was a small figure.": "makes-it-one-fixed-system",
+       "The goddess was as small as a hand.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A statue of a king is larger than all the people around him.",
+      "a": "The picture shows his rank.",
+      "no": {
+       "All artists drew all men by one scale.": "makes-it-one-fixed-system",
+       "The king was a giant.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Some texts call the king a god. On the temple walls he kneels before the gods himself.",
+      "a": "How divine he seemed is debated.",
+      "no": {
+       "Every Egyptian took him for a full god.": "makes-it-one-fixed-system",
+       "He could make it rain.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Set killed Osiris. Some kings bore his name: Seti means man of Set.",
+      "a": "Set was not simply the evil one.",
+      "no": {
+       "Set was hated at all times and places.": "makes-it-one-fixed-system",
+       "These kings were sons of Set.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "On the island of Crete artists took over the figure of Taweret and changed it.",
+      "a": "An image could travel beyond Egypt.",
+      "no": {
+       "All of Crete had Egypt’s gods.": "makes-it-one-fixed-system",
+       "A hippopotamus swam to Crete.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The Nile god Hapi is painted blue, with a full belly.",
+      "a": "They stand for water and plenty.",
+      "no": {
+       "All water gods had to be blue.": "makes-it-one-fixed-system",
+       "The people by the Nile were blue.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In Thebes there were Amun, his wife Mut and their son Khonsu.",
+      "a": "Thebes had put its gods in a family.",
+      "no": {
+       "All gods in Egypt came in threes.": "makes-it-one-fixed-system",
+       "The three had lived there as people.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "In one tomb the sky is a woman, on the next wall she is a cow.",
+      "a": "Two pictures could stand side by side.",
+      "no": {
+       "One of the two painters was wrong.": "makes-it-one-fixed-system",
+       "The painter had seen a cow in the sky.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A hymn says that Amun is hidden and that nobody knows his shape.",
+      "a": "A god could be more than his picture.",
+      "no": {
+       "No picture of Amun was allowed.": "makes-it-one-fixed-system",
+       "Amun was hiding from his enemies.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "On the walls the snake Apep attacks the sun’s boat every night.",
+      "a": "Order had to be won again and again.",
+      "no": {
+       "All snakes were seen as evil.": "makes-it-one-fixed-system",
+       "A real snake lived under the desert.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A priest lists nine gods for Heliopolis. In other lists there are more than nine.",
+      "a": "The number could differ.",
+      "no": {
+       "There were nine gods in Egypt.": "makes-it-one-fixed-system",
+       "The priest could not count.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In the evening the sun is an old man, in the morning a beetle.",
+      "a": "Forms tell what the sun is doing.",
+      "no": {
+       "The sun has these two forms, no more.": "makes-it-one-fixed-system",
+       "Beetles pushed the sun up.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "On a cup somebody has painted Bes, who guards the house.",
+      "a": "The owner hoped for his help.",
+      "no": {
+       "Every house was protected by Bes.": "makes-it-one-fixed-system",
+       "Bes himself drank from the cup.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "At a festival the god’s statue was carried by boat from one temple to another.",
+      "a": "People could be near the god that day.",
+      "no": {
+       "Gods were seen on that one day of the year only.": "makes-it-one-fixed-system",
+       "The statue rowed the boat itself.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Greek travelers called Amun by the name of Zeus.",
+      "a": "They compared two gods.",
+      "no": {
+       "Amun and Zeus have the same origin.": "makes-it-one-fixed-system",
+       "Zeus had moved to Egypt.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A story in a papyrus makes fun of quarreling gods in court.",
+      "a": "One could also tell merry tales of them.",
+      "no": {
+       "Egyptians did not take gods seriously.": "makes-it-one-fixed-system",
+       "The gods had a courthouse in town.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The oldest pictures of gods are more than five thousand years old, the last temple texts about sixteen hundred.",
+      "a": "In so long a time much could change.",
+      "no": {
+       "The belief stayed the same all that time.": "makes-it-one-fixed-system",
+       "The same priests wrote both.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A woman dedicates a small stone with ears on it to a god.",
+      "a": "She hopes that he will hear her.",
+      "no": {
+       "All stones with ears are the same age.": "makes-it-one-fixed-system",
+       "The god had several ears.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "In the south Khnum of Elephantine lets the flood come.",
+      "a": "There people asked Khnum for it.",
+      "no": {
+       "Khnum was in charge of all rivers.": "makes-it-one-fixed-system",
+       "He turned a tap in the rock.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Texts say that Maat was there when the world began.",
+      "a": "Order was seen as part of the world.",
+      "no": {
+       "Everyone in Egypt was always just.": "makes-it-one-fixed-system",
+       "She was the oldest woman in Egypt.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "In a museum there is a cat with a gold ring in its ear.",
+      "a": "A cat could be an image of Bastet.",
+      "no": {
+       "Every cat in Egypt was held to be a god.": "makes-it-one-fixed-system",
+       "Cats wore earrings every day.": "takes-the-picture-literally"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Many temples had their own story of the first hill.",
+      "a": "Each place could be where it began.",
+      "no": {
+       "One temple was right, the others lied.": "makes-it-one-fixed-system",
+       "The hill is still there today.": "takes-the-picture-literally"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-tidy-table",
+   "can": "table",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "Ra = sun. Set = evil. Hathor = cow. Thoth = ibis.",
+      "f": "Atum and Khepri also stand for the sun; Set guards the sun’s boat; Hathor is a woman, a cow and a lioness; Thoth can be a baboon",
+      "c": "“Set is the devil of the Egyptians.”"
+     },
+     {
+      "t": "1 Ra is the king of the gods. 2 Amun is his deputy. 3 Ptah is number three.",
+      "f": "each was the first in his own town; Amun rose with Thebes; Amun and Ra could be one",
+      "c": "“There must have been one god at the top.”"
+     },
+     {
+      "t": "The Egyptians believed that the world came from an egg.",
+      "f": "one account speaks of an egg, others of Atum on a hill, of Ptah’s word, of Khnum’s wheel; they come from different towns",
+      "c": "“If there are four accounts, three are mistakes.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "from a schoolbook: {t} | what one also knows: {f}",
+   "ask": "which facts do not fit into the table? | what is the table good for all the same? | write it again, and add where, when or “among other things” | answer this claim: {c} | draw a table of a person you know well: what does it leave out?",
+   "watch": [
+    {
+     "see": "you throw the table away",
+     "means": "to begin with it is useful",
+     "next": "write above it: “a first overview”"
+    },
+    {
+     "see": "you say “the Egyptians believed”",
+     "means": "which ones, and when?",
+     "next": "put in a town or a time"
+    },
+    {
+     "see": "you look for the right account",
+     "means": "people let several stand",
+     "next": "ask what each one explains well"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "read-a-god",
+   "can": "read",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "Taweret: a standing hippopotamus with lion’s paws and a round belly; she protects women giving birth",
+      "q": "a hippopotamus defends its young fiercely"
+     },
+     {
+      "g": "Khepri: a man with a beetle in place of a head; the rising sun",
+      "q": "the beetle rolls a ball before it, and young beetles come out of a ball"
+     },
+     {
+      "g": "Thoth: a man with the head of an ibis, a pen in his hand",
+      "q": "the ibis walks slowly and pokes about in the mud with its bill as if it were writing"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the god: {g} | a hint: {q}",
+   "ask": "what does the animal do that this god does as well? | write the picture as a sentence: “This god is like ..., because ...” | now draw something from your own day in this way: for example a figure for patience, or for the last bus | choose an animal or a thing for the head, and one thing for the hand | write a caption that explains both | why would “They worshipped animals” be too short a sentence?",
+   "watch": [
+    {
+     "see": "you laugh at the animal heads",
+     "means": "many people do at first",
+     "next": "read it like a word: what does it say?"
+    },
+    {
+     "see": "your figure is only funny",
+     "means": "also good",
+     "next": "ask what somebody would learn from it who does not know you"
+    },
+    {
+     "see": "you draw a god from a religion of today as a joke",
+     "means": "people hold it dear",
+     "next": "take an idea or a thing from daily life"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

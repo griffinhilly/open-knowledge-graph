@@ -1,0 +1,244 @@
+{
+ "title": "The electromagnetic spectrum",
+ "intro": "You are learning about light and the waves related to it, most of which you cannot see. You learn their order and how they differ.",
+ "errors": {
+  "multiplies-instead": {
+   "means": "You may have multiplied, although the waves share the way between them.",
+   "next": "Ask whether more waves each second makes them longer or shorter."
+  },
+  "divides-instead": {
+   "means": "You may have divided, although more seconds mean a longer way.",
+   "next": "Ask how far the wave goes in 2 seconds."
+  },
+  "divides-the-wrong-way": {
+   "means": "The two numbers may have swapped places.",
+   "next": "Ask first whether the answer should be above or below 1."
+  },
+  "subtracts-instead": {
+   "means": "You may have subtracted, although the two multiply to the speed.",
+   "next": "Write it down: length × number of waves = speed."
+  },
+  "doubles-or-halves": {
+   "means": "A factor of two may have gone astray.",
+   "next": "Write each step down, and halve only when a signal goes there and back."
+  },
+  "slips-a-place": {
+   "means": "A zero may have slipped.",
+   "next": "Count the zeros and estimate first."
+  },
+  "forgets-the-way-back": {
+   "means": "You may have given the whole trip, there and back.",
+   "next": "Halve it to get one way."
+  },
+  "turns-the-rule-round": {
+   "means": "You may have made the wave longer when more waves pass.",
+   "next": "Remember that the speed stays, so more waves must be shorter."
+  },
+  "thinks-nothing-changes": {
+   "means": "You may have treated both waves alike, although they differ.",
+   "next": "Remember that the speed stays, so shorter waves pass more often."
+  },
+  "one-band-off": {
+   "means": "You may have taken a neighbor, since the borders are close.",
+   "next": "Ask whether it is shorter or longer than light you can see."
+  },
+  "far-off": {
+   "means": "Your answer lands far away on the scale, perhaps from the sound of a name.",
+   "next": "Put the seven names in order first."
+  }
+ },
+ "tasks": {
+  "waves-by-the-million": {
+   "title": "Waves by the million",
+   "about": "This checks that you can work out wavelength, frequency and travel time."
+  },
+  "powers-of-ten": {
+   "title": "Powers of ten",
+   "about": "This checks that you can multiply and divide very large and very small numbers."
+  },
+  "which-part-of-the-spectrum": {
+   "title": "Which part is it?",
+   "about": "This checks that you can place a wave in the right part of the spectrum."
+  },
+  "a-ladder-of-tens": {
+   "title": "A ladder of tens",
+   "materials": "a long strip of paper, a ruler and a pencil",
+   "setup": "Mark steps 3 cm apart. Under them, from left to right, write:\n1 km, 100 m, 10 m, 1 m, 10 cm, 1 cm, 1 mm, 0.1 mm, 0.01 mm, 1,000 nm, 100 nm, 10 nm, 1 nm, 0.1 nm, 0.01 nm\nEach step is a tenth of the one before.",
+   "say": "1. Put these waves on the ladder:\n{w}.\n2. Check:\n{k}\n3. Write the name of the band above each.\n4. Mark visible light, 380 to 700 nm. How wide is it on your ladder? (Less than one step.)\n5. How many steps are there from {s}? How many times as long is that?\n6. Why would a ladder with equal centimeters need a sheet larger than your town?",
+   "watch": [
+    {
+     "see": "If you put equal distances between equal differences:",
+     "means": "Here each step means ten times.",
+     "next": "Ask what sits in the middle between 1 m and 1 cm: 10 cm."
+    },
+    {
+     "see": "If you mix up nanometers and millimeters:",
+     "means": "A million nanometers make a millimeter.",
+     "next": "Count six steps of ten."
+    },
+    {
+     "see": "If you say that the names have fuzzy borders:",
+     "means": "You are right, since people have drawn them.",
+     "next": "Find two books that differ."
+    }
+   ],
+   "safety": "Use paper only. Never look at the sun, into a laser or at an ultraviolet lamp.",
+   "values": {
+    "an FM station, 3 m; green light, 530 nm; a chest X-ray, 0.05 nm": "an FM station at 3 m, green light at 530 nm and a chest X-ray at 0.05 nm",
+    "a kitchen microwave oven, 12 cm; a TV remote, 940 nm; sunburn light, 300 nm": "a kitchen microwave oven at 12 cm, a TV remote at 940 nm and sunburn light at 300 nm",
+    "radar for rain, 10 cm; glow of a warm hand, 0.01 mm; violet light, 400 nm": "radar for rain at 10 cm, the glow of a warm hand at 0.01 mm and violet light at 400 nm",
+    "an AM station, 300 m; red light, 700 nm; a gamma ray, 0.01 nm": "an AM station at 300 m, red light at 700 nm and a gamma ray at 0.01 nm",
+    "Wi-Fi, 6 cm; heat from the ground, 0.01 mm; a dental X-ray, 0.03 nm": "Wi-Fi at 6 cm, heat from the ground at 0.01 mm and a dental X-ray at 0.03 nm",
+    "between 10 m and 1 m; between 1,000 and 100 nm; between 0.1 and 0.01 nm": "Between 10 m and 1 m, between 1,000 and 100 nm, and between 0.1 and 0.01 nm.",
+    "between 1 m and 10 cm; just right of 1,000 nm; between 1,000 and 100 nm": "Between 1 m and 10 cm, just right of 1,000 nm, and between 1,000 and 100 nm.",
+    "on the 10 cm mark; on the 0.01 mm mark; between 1,000 and 100 nm": "On the 10 cm mark, on the 0.01 mm mark, and between 1,000 and 100 nm.",
+    "between 1 km and 100 m; between 1,000 and 100 nm; at the right end": "Between 1 km and 100 m, between 1,000 and 100 nm, and at the right end.",
+    "between 10 cm and 1 cm; on the 0.01 mm mark; between 0.1 and 0.01 nm": "Between 10 cm and 1 cm, on the 0.01 mm mark, and between 0.1 and 0.01 nm.",
+    "1 m to 1 mm (3 steps, 1,000 times)": "1 m to 1 mm (3 steps, 1,000 times)",
+    "10 cm to 1,000 nm (5 steps, 100,000 times)": "10 cm to 1,000 nm (5 steps, 100,000 times)",
+    "10 m to 1 cm (3 steps, 1,000 times)": "10 m to 1 cm (3 steps, 1,000 times)",
+    "1 km to 1 mm (6 steps, a million times)": "1 km to 1 mm (6 steps, a million times)",
+    "1 cm to 0.01 mm (3 steps, 1,000 times)": "1 cm to 0.01 mm (3 steps, 1,000 times)"
+   }
+  },
+  "mend-the-headline": {
+   "title": "Mend the headline",
+   "materials": "paper and a pencil",
+   "setup": "A headline says:\n“{x}”",
+   "say": "1. Say what is true in it and what is false.\n2. Say which word it uses in two ways.\n3. Compare:\n{e}\n4. Write a headline that is just as short and true.\n5. Say what a reader would need to know about amount and time.",
+   "watch": [
+    {
+     "see": "If you call it nonsense and stop:",
+     "means": "A reader needs the reason.",
+     "next": "Name the band and its place on the ladder."
+    },
+    {
+     "see": "If you say that all radiation is dangerous:",
+     "means": "Light from a lamp is radiation too.",
+     "next": "Ask which bands can knock electrons out of atoms."
+    },
+    {
+     "see": "If you say that a harmless band can harm in a huge amount:",
+     "means": "You are right: very strong microwaves heat, which is why the oven door must be shut.",
+     "next": "Add the amount to your headline."
+    }
+   ],
+   "safety": "Use reading and writing only. In the sun, cover up and use sunscreen. Nobody takes an oven, a remote or a lamp apart.",
+   "values": {
+    "Phones give off radiation, the same stuff as from atom bombs!": "Phones give off radiation, the same stuff as from atom bombs!",
+    "Radio waves are sound that flies through the air.": "Radio waves are sound that flies through the air.",
+    "X-rays are faster than light, so they pass through you.": "X-rays are faster than light, so they pass through you.",
+    "In the dark, nothing around you shines.": "In the dark, nothing around you shines.",
+    "A cloudy day means no sunburn.": "A cloudy day means no sunburn.",
+    "a bomb sends out gamma rays, waves of far higher frequency, and fast particles too; a phone sends weak microwaves, and one packet of them cannot knock electrons out of atoms": "A bomb sends out gamma rays, waves of far higher frequency, and fast particles too. A phone sends weak microwaves. One packet of them cannot knock electrons out of atoms.",
+    "sound needs matter; radio crosses empty space; the set at home turns its pattern into sound": "Sound needs matter to travel in, while radio crosses empty space. The set at home turns its pattern into sound.",
+    "all have the same speed in empty space; X-rays pass because soft tissue takes up few of them": "All have the same speed in empty space. X-rays pass because soft tissue takes up few of them.",
+    "everything glows in infrared; your eyes just do not catch it": "Everything glows in infrared. Your eyes just do not catch it.",
+    "thin cloud lets much ultraviolet through; you cannot feel or see it": "Thin cloud lets much ultraviolet through, and you cannot feel or see it."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How long is one wave? (In one millionth of a second light goes 300 meters.) Tap one. Then tap the check mark.",
+  "num.i1.why": "100 waves share 300 meters: 300 / 100 = 3.",
+  "num.i2": "How long is one wave? (In one millionth of a second light goes 300 meters.) Tap one. Then tap the check mark.",
+  "num.i2.why": "150 waves share 300 meters: 300 / 150 = 2.",
+  "num.i3": "How long is one wave? (In one millionth of a second light goes 300 meters.) Tap one. Then tap the check mark.",
+  "num.i3.why": "50 waves share 300 meters: 300 / 50 = 6.",
+  "num.i4": "How long is one wave? (In one millionth of a second light goes 300 meters.) Tap one. Then tap the check mark.",
+  "num.i4.why": "600 waves share 300 meters: 300 / 600 = 0.5.",
+  "num.i5": "How long is one wave? (In one millionth of a second light goes 300 meters.) Tap one. Then tap the check mark.",
+  "num.i5.why": "75 waves share 300 meters: 300 / 75 = 4.",
+  "num.i6": "How many million waves leave each second? (Light goes 300 million meters a second.) Tap one. Then tap the check mark.",
+  "num.i6.why": "Each wave is 3 meters long: 300 / 3 = 100.",
+  "num.i7": "How many million waves leave each second? (Light goes 300 million meters a second.) Tap one. Then tap the check mark.",
+  "num.i7.why": "Each wave is 2 meters long: 300 / 2 = 150.",
+  "num.i8": "How many million waves leave each second? (Light goes 300 million meters a second.) Tap one. Then tap the check mark.",
+  "num.i8.why": "Each wave is 0.12 meters long: 300 / 0.12 = 2,500.",
+  "num.i9": "How many million waves leave each second? (Light goes 300 million meters a second.) Tap one. Then tap the check mark.",
+  "num.i9.why": "Each wave is 1.5 meters long: 300 / 1.5 = 200.",
+  "num.i10": "How many million waves leave each second? (Light goes 300 million meters a second.) Tap one. Then tap the check mark.",
+  "num.i10.why": "Each wave is 10 meters long: 300 / 10 = 30.",
+  "num.i11": "How long is the wave on its way? Tap one. Then tap the check mark.",
+  "num.i11.why": "It goes 300,000 km each second: 900,000 / 300,000 = 3 s.",
+  "num.i12": "How long is the wave on its way? Tap one. Then tap the check mark.",
+  "num.i12.why": "It goes 300,000 km each second: 1,500,000 / 300,000 = 5 s.",
+  "num.i13": "How long is the wave on its way? Tap one. Then tap the check mark.",
+  "num.i13.why": "It goes 300,000 km each second: 150,000,000 / 300,000 = 500 s.",
+  "num.i14": "How long is the wave on its way? Tap one. Then tap the check mark.",
+  "num.i14.why": "It goes 300,000 km each second: 4,500,000 / 300,000 = 15 s.",
+  "num.i15": "How far away is the asteroid? Tap one. Then tap the check mark.",
+  "num.i15.why": "There and back is 1,200,000 km, and one way is half: 600,000 km.",
+  "num.i16": "How far away is the asteroid? Tap one. Then tap the check mark.",
+  "num.i16.why": "There and back is 1,800,000 km, and one way is half: 900,000 km.",
+  "num.i17": "How far away is the asteroid? Tap one. Then tap the check mark.",
+  "num.i17.why": "There and back is 900,000 km, and one way is half: 450,000 km.",
+  "num.i18": "How far away is the asteroid? Tap one. Then tap the check mark.",
+  "num.i18.why": "There and back is 3,000,000 km, and one way is half: 1,500,000 km.",
+  "num.i19": "How long is wave B? Tap one. Then tap the check mark.",
+  "num.i19.why": "Speed is the same, so 3 times as many waves share the way: 12 / 3 = 4.",
+  "num.i20": "How long is wave B? Tap one. Then tap the check mark.",
+  "num.i20.why": "Speed is the same, so 2 times as many waves share the way: 800 / 2 = 400.",
+  "num.i21": "How long is wave B? Tap one. Then tap the check mark.",
+  "num.i21.why": "Speed is the same, so 4 times as many waves share the way: 60 / 4 = 15.",
+  "num.i22": "How long is wave B? Tap one. Then tap the check mark.",
+  "num.i22.why": "Speed is the same, so 5 times as many waves share the way: 0.5 / 5 = 0.1.",
+  "num.i23": "How many times as high is the frequency of violet? Tap one. Then tap the check mark.",
+  "num.i23.why": "The speed is the same: 700 / 400 = 1.75.",
+  "num.i24": "How many times as high is the frequency of violet? Tap one. Then tap the check mark.",
+  "num.i24.why": "The speed is the same: 1,200 / 400 = 3.",
+  "num.i25": "How many times as high is the frequency of X-ray? Tap one. Then tap the check mark.",
+  "num.i25.why": "The speed is the same: 500 / 0.5 = 1,000.",
+  "num.i26": "How many times as high is the frequency of red? Tap one. Then tap the check mark.",
+  "num.i26.why": "The speed is the same: 10,500 / 700 = 15.",
+  "num.i27": "How many waves fit on it, end to end? Tap one. Then tap the check mark.",
+  "num.i27.why": "The path is 30 cm and each wave 12 cm: 30 / 12 = 2.5.",
+  "num.i28": "How many waves fit on it, end to end? Tap one. Then tap the check mark.",
+  "num.i28.why": "The path is 6 cm and each wave 12 cm: 6 / 12 = 0.5.",
+  "num.i29": "How many waves fit on it, end to end? Tap one. Then tap the check mark.",
+  "num.i29.why": "The path is 300 cm and each wave 30 cm: 300 / 30 = 10.",
+  "num.i30": "How many waves fit on it, end to end? Tap one. Then tap the check mark.",
+  "num.i30.why": "The path is 36 cm and each wave 12 cm: 36 / 12 = 3.",
+  "band": "Which part of the spectrum is meant? Tap one. Then tap the check mark.",
+  "band.r1": "Cell phones use microwaves.",
+  "band.r2": "Only radio waves are meters long.",
+  "band.r3": "The oven works with microwaves about 12 cm long.",
+  "band.r4": "Radar uses microwaves.",
+  "band.r5": "Radio waves are at the low end of the frequencies.",
+  "band.r6": "Following planes is radar again, which uses microwaves.",
+  "band.r7": "Wi-Fi waves are about 12 or 6 cm long.",
+  "band.r8": "Astronomers catch waves centimeters long with big dishes.",
+  "band.r9": "A station at 98 megahertz sends waves about 3 meters long.",
+  "band.r10": "Things as warm as we are glow in it.",
+  "band.r11": "A remote blinks just beyond red.",
+  "band.r12": "It catches what warm walls send out.",
+  "band.r13": "Such waves are longer than red and far shorter than microwaves.",
+  "band.r14": "This is the heart of the greenhouse effect.",
+  "band.r15": "Most of what a fire sends out lies beyond red.",
+  "band.r16": "The name means below red.",
+  "band.r17": "A mouse is warm, so it glows in infrared.",
+  "band.r18": "The eardrum sends it out according to its warmth.",
+  "band.r19": "Green is a color, so it is visible.",
+  "band.r20": "This is near the middle of what we see.",
+  "band.r21": "The colors are its parts.",
+  "band.r22": "Nothing but the eye sets this slice apart.",
+  "band.r23": "Yellow is a color.",
+  "band.r24": "That is about 430 to 790 million million waves a second.",
+  "band.r25": "Reflecting all of it is what makes paper white.",
+  "band.r26": "Photosynthesis runs on visible light.",
+  "band.r27": "You can see the dot.",
+  "band.r28": "Ultraviolet waves are shorter than violet and harm the skin.",
+  "band.r29": "These are X-rays: bone takes up far more of them than flesh does.",
+  "band.r30": "Gamma rays come from atomic nuclei.",
+  "band.r31": "It is the ultraviolet part of sunlight.",
+  "band.r32": "Gamma rays and the shortest X-rays are that small.",
+  "band.r33": "It lies just beyond violet.",
+  "band.r34": "You get a small dose of X-rays now and then, but the dentist would get one with every patient.",
+  "band.r35": "Only the shortest waves carry enough in each packet.",
+  "band.r36": "Trained people aim X-rays or gamma rays at it.",
+  "band.r": "Waves longer than about 1 millimeter.",
+  "band.i": "Waves between microwaves and red light.",
+  "band.v": "Waves about 380 to 700 nanometers long.",
+  "band.u": "Waves shorter than violet light."
+ }
+}

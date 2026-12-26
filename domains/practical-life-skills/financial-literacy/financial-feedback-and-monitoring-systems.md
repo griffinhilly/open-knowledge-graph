@@ -24,53 +24,82 @@ status: validated
 # Financial Feedback and Monitoring Systems
 
 ## Core Idea
-Without regular feedback, financial behavior drifts from goals. Effective monitoring systems—tracking net worth quarterly, reviewing spending monthly, rebalancing annually—provide the data needed to stay on course. Feedback loops close the gap between intention and action, enabling course correction before small deviations become major problems.
+A plan needs feedback: you look at what really happens and compare it with what you wanted. The loop has four parts: target, measurement, comparison and correction. How often you look should fit how fast the thing changes. Being off the plan is news, not guilt. You may change what you do, or change the plan.
 
 ## Questions
 
 ```yaml
-- question: "A person checks her investment portfolio every day and adjusts her allocations whenever it drops more than 1%. What is the most likely consequence of this monitoring approach?"
+- question: "A price goes up and down a little every hour. Bill looks at it all day and changes his plan each time. What is he mostly reacting to?"
   type: multiple-choice
   options:
-    - "Better returns, because she catches downturns early and reallocates quickly"
-    - "Overreaction to normal short-term noise, leading to unnecessary and costly transactions"
-    - "No impact, because more frequent monitoring is always neutral"
-    - "Improved consistency with long-term goals, since she is staying engaged"
+    - "a trend that runs for some months"
+    - "noise, the usual ups and downs"
+    - "a mistake that he made in his target"
+    - "news about something in his own life"
   answer: 1
-  explanation: "Daily monitoring of investments causes overreaction to short-term volatility, which is normal and not meaningful signal. Investment accounts are better reviewed quarterly or annually because day-to-day swings are noise, not trend. Frequent trading triggered by noise erodes returns through transaction costs and taxes. The right cadence matches the signal frequency of the account type."
+  explanation: "Small swings come and go. A limit set ahead helps to see when something is really different."
 
-- question: "What is the primary purpose of a financial monitoring system?"
+- question: "Rosa wants to save 480 dollars in twelve months. After three months she has 90. Where does the year end at this pace?"
   type: multiple-choice
   options:
-    - "To eliminate all spending in non-essential categories"
-    - "To make actual financial behavior visible and comparable against goals, enabling early course correction"
-    - "To predict future investment returns based on past performance"
-    - "To automate bill payments and eliminate the need for manual oversight"
-  answer: 1
-  explanation: "Monitoring does not manage money for you — it makes current behavior visible against benchmarks so small deviations can be caught while they are still small. This is the thermostat function: measure, compare, and trigger corrective action. Automation, prediction, and spending elimination are separate concerns that monitoring alone does not accomplish."
+    - "90 dollars"
+    - "270 dollars"
+    - "360 dollars"
+    - "480 dollars"
+  answer: 2
+  explanation: "90 shared by 3 is 30. 12 times 30 is 360. 480 is what she wants, not where the pace leads."
 
-- question: "Monthly reviews are appropriate for checking and savings accounts because spending patterns change quickly and monthly deviations require prompt attention."
+- question: "Something that can go wrong within days should be checked more often than once a year."
   type: true-false
   answer: true
-  explanation: "Monthly cadence is correct for cash flow accounts because overspending in a given month creates real consequences (overdraft, missed savings) before an annual review would catch it. The key principle is matching review cadence to the speed at which that account's state changes meaningfully. Investment accounts change more slowly in terms of meaningful signal, so quarterly or annual review is sufficient."
+  explanation: "How often one looks should fit how fast it changes."
 
-- question: "The more frequently you review your finances, the better your financial outcomes will be, because you have more opportunities to catch problems."
+- question: "The more often somebody looks at the numbers, the better things go in any case."
   type: true-false
   answer: false
-  explanation: "Frequency of review has diminishing returns and can actively harm outcomes when applied to the wrong account types. Checking investment accounts daily generates anxiety and encourages overreaction to short-term volatility that is statistically normal. The goal is calibrated cadence: monthly for cash flow, quarterly for net worth, annually for structural decisions like asset allocation. Too frequent is as problematic as too infrequent."
+  explanation: "Too many looks make one react to usual swings, and looking alone changes nothing."
 
-- question: "Why should the cadence of financial monitoring differ by account type, rather than using a single uniform review schedule for all accounts?"
+- question: "Plan for food: 200 dollars a month, with a limit of 10% above. This month it was 215. Does the rule ask for a closer look? Show the sum."
   type: short-answer
-  answer: "Different account types have different signal frequencies. Checking and savings accounts reflect spending behavior that can go off-track within weeks, requiring monthly attention. Investment accounts fluctuate daily due to market noise, so monthly reviews would prompt overreaction to meaningless variation; quarterly or annual reviews distinguish trend from noise. Applying the wrong cadence — annual reviews for cash flow, daily checks for investments — either catches problems too late or triggers unnecessary action on non-problems."
-  explanation: "The principle is that monitoring should detect meaningful deviations, not react to every movement. Monthly cash flow review catches overspending before it compounds; quarterly investment review catches allocation drift without responding to volatility. The system is only useful if the cadence matches the type of signal that matters for each account."
+  answer: "No. The limit is 220 dollars, and 215 lies below it."
+  explanation: "10% of 200 is 20. 200 plus 20 is 220."
 ```
 
 ## Explainer
 
-Think of a financial monitoring system as a **thermostat for your money**. A thermostat does not change the temperature — it measures it and triggers action when the reading drifts from the target. Similarly, financial monitoring does not manage your finances for you; it makes your actual behavior visible so you can compare it to your goals and correct course. Without measurement, you only discover drift when the consequences arrive — an overdrawn account, a savings shortfall, a retirement fund that barely grew because you forgot to rebalance. The purpose of monitoring is to catch problems when they are still small.
+The school band wants 600 dollars for a trip in twelve months. In September they are full of zeal. In May somebody counts, and only 250 are there. That is too late.
 
-Your prerequisites — financial record-keeping and goal-setting — are the two legs that make monitoring possible. Records give you accurate data; goals give you a benchmark. Monitoring is the practice that brings them together on a regular schedule. The three standard **cadences** are monthly, quarterly, and annual. Monthly reviews focus on cash flow: did spending stay within budget categories, and did you save the planned amount? Quarterly reviews shift to the balance sheet: is net worth trending upward, and are account balances consistent with projections? Annual reviews address structure: does asset allocation still match your risk tolerance and timeline, and do tax-advantaged contributions need adjustment?
+The next year they do it another way. They think of a thermostat. It wants 68 degrees and measures 62. It compares the two and turns on the heater. Then it measures again.
 
-The most common monitoring failure is infrequency. Checking finances once a year is like checking the thermostat in December — you have already been cold for months. Conversely, checking daily creates anxiety and leads to overreaction to normal short-term noise. The right cadence varies by account type: savings and checking need monthly attention because spending patterns change quickly; investment accounts are better reviewed quarterly or annually because short-term volatility is noise rather than signal. Separating these cadences prevents the mistake of making investment decisions based on one bad spending month, or ignoring a persistent overspending pattern because the investment account is up.
+That is a feedback loop with four parts: target, measurement, comparison and correction.
 
-**Dashboards** — whether a spreadsheet, a personal finance app, or a simple paper log — are the practical tool that makes monitoring sustainable. The goal is to reduce the friction of data collection to near zero, so that reviewing your financial position takes minutes, not hours. When you set up your record-keeping system (your hard prerequisite), you laid the foundation for this; monitoring is simply the habit of returning to that data on a schedule. Over time, the trend lines become as informative as the individual readings — a net worth chart that bends upward is more motivating than any single month's numbers, and a spending category that consistently runs over budget tells you something about your real preferences that a budget alone cannot.
+**Target:** 600 in twelve months.
+600 shared by 12 is 50 a month.
+
+**Measurement:** Ella counts the box on the first Monday of each month. That takes five minutes.
+
+**Comparison:** after four months 140 are there.
+4 times 50 is 200.
+200 less 140 is 60.
+They are 60 behind.
+
+The pace so far shows where the year may end.
+140 shared by 4 is 35.
+12 times 35 is 420.
+
+**Correction:**
+600 less 140 is 460.
+8 months are left.
+460 shared by 8 is 57.50.
+
+Can they do that? They could also choose a shorter trip or a later date. All of that is allowed.
+
+How often should they look? Each day would be too much, for on some days nothing is sold, and that means nothing. Once a year was too seldom. Once a month fits.
+
+They set a limit, too. Up to 10 dollars off is usual, and nobody has to explain it. That keeps the peace.
+
+In March they are 45 behind. Nobody is scolded, for the number says something about the plan, not about people. They add a cake sale.
+
+Sometimes the plan is wrong, not the people. Then the target moves.
+
+A list alone changes nothing. What counts is the sentence “If this happens, we will do that.”

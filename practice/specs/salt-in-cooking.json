@@ -1,0 +1,942 @@
+{
+ "topic": "salt-in-cooking",
+ "learner": "self",
+ "understand": {
+  "four-things": "salt lifts other tastes and weakens bitter; it draws water out; it wanders in, given time; on the surface it is tasted at once",
+  "time": "the same amount does different things early and late",
+  "spread": "salt does not go away: it can only be spread through more food",
+  "weight": "spoons of fine and coarse salt are not equal, grams are",
+  "people": "some people have to keep salt low, and then sour things, smells and browning do the work"
+ },
+ "can": {
+  "what-is-the-salt-doing": {
+   "claim": "recognize",
+   "does": "tells the four effects of salt apart"
+  },
+  "where-did-the-salt-go": {
+   "claim": "explain",
+   "does": "explains and works out what salt does when time or amount change"
+  },
+  "two-bowls-of-cabbage": {
+   "claim": "explain",
+   "does": "sets up a fair comparison and explains where the water came from"
+  },
+  "when-would-you-salt": {
+   "claim": "transfer",
+   "does": "chooses the moment for salt and gives the reason"
+  }
+ },
+ "errors": {
+  "only-tastes-salty": {
+   "looks": "sees salt as a taste and nothing else",
+   "suggests": "the tongue notices that first",
+   "next": "ask: did water come out, or did something bitter get weaker?"
+  },
+  "time-does-not-matter": {
+   "looks": "thinks that early and late are the same",
+   "suggests": "the amount is the same",
+   "next": "ask: how long did it have to wander?"
+  },
+  "salt-goes-away": {
+   "looks": "thinks that salt boils off, is sucked up or cancels out",
+   "suggests": "the dish tastes weaker, so the salt seems gone",
+   "next": "ask: where did it go?"
+  },
+  "a-spoon-is-a-spoon": {
+   "looks": "swaps salts by the spoon",
+   "suggests": "both say salt on the box",
+   "next": "ask: what does a spoon of each weigh?"
+  },
+  "forgets-the-hidden-salt": {
+   "looks": "overlooks salt that is already in a food",
+   "suggests": "cheese and sauce are not called salt",
+   "next": "read the list: what is salty before you begin?"
+  },
+  "more-is-better": {
+   "looks": "adds a lot at once",
+   "suggests": "food tasted dull, so more seems right",
+   "next": "add a pinch, stir, taste"
+  },
+  "took-it-for-slt-d": {
+   "looks": "sees water coming out",
+   "suggests": "salt and water belong together in the mind",
+   "next": "ask: is anything wetter than before?"
+  },
+  "took-it-for-slt-i": {
+   "looks": "sees it wandering in",
+   "suggests": "the food was in contact with salt for a while",
+   "next": "ask: is the inside mentioned?"
+  },
+  "took-it-for-slt-s": {
+   "looks": "sees it lying on top",
+   "suggests": "salt is often sprinkled",
+   "next": "ask: did it have time or water to go further?"
+  },
+  "took-it-for-slt-l": {
+   "looks": "sees other tastes changed",
+   "suggests": "the food tastes better in all of these",
+   "next": "ask: does it name bitter, sweet or a smell?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-the-salt-doing",
+   "can": "what-is-the-salt-doing",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "slt",
+    "groups": {
+     "d": "pulling water out",
+     "i": "wandering in",
+     "s": "sitting on top",
+     "l": "changing how other tastes come through"
+    },
+    "items": [
+     {
+      "t": "Slices of cucumber lie in a puddle after 20 minutes",
+      "g": "d",
+      "e": {
+       "i": "took-it-for-slt-i",
+       "s": "took-it-for-slt-s",
+       "l": "took-it-for-slt-l"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Shredded cabbage gets limp and swims in its own brine",
+      "g": "d",
+      "e": {
+       "i": "took-it-for-slt-i",
+       "s": "took-it-for-slt-s",
+       "l": "took-it-for-slt-l"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Cut tomatoes have made their own dressing in the bowl",
+      "g": "d",
+      "e": {
+       "i": "took-it-for-slt-i",
+       "s": "took-it-for-slt-s",
+       "l": "took-it-for-slt-l"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Beads stand on the eggplant slices",
+      "g": "d",
+      "e": {
+       "i": "took-it-for-slt-i",
+       "s": "took-it-for-slt-s",
+       "l": "took-it-for-slt-l"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A radish salad was crisp at noon and is swimming at two",
+      "g": "d",
+      "e": {
+       "i": "took-it-for-slt-i",
+       "s": "took-it-for-slt-s",
+       "l": "took-it-for-slt-l"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Fish on a rack drips into the dish below, hour after hour",
+      "g": "d",
+      "e": {
+       "i": "took-it-for-slt-i",
+       "s": "took-it-for-slt-s",
+       "l": "took-it-for-slt-l"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Grated zucchini gives half a cup of liquid when it is pressed",
+      "g": "d",
+      "e": {
+       "i": "took-it-for-slt-i",
+       "s": "took-it-for-slt-s",
+       "l": "took-it-for-slt-l"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Lemons, packed in salt for a month, lie under their own juice",
+      "g": "d",
+      "e": {
+       "i": "took-it-for-slt-i",
+       "s": "took-it-for-slt-s",
+       "l": "took-it-for-slt-l"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Pasta from salty water has taste in the middle of each piece",
+      "g": "i",
+      "e": {
+       "d": "took-it-for-slt-d",
+       "s": "took-it-for-slt-s",
+       "l": "took-it-for-slt-l"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A chicken was sprinkled last night and is seasoned under the skin today",
+      "g": "i",
+      "e": {
+       "d": "took-it-for-slt-d",
+       "s": "took-it-for-slt-s",
+       "l": "took-it-for-slt-l"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Potatoes boiled in salty water are not bland when you break them",
+      "g": "i",
+      "e": {
+       "d": "took-it-for-slt-d",
+       "s": "took-it-for-slt-s",
+       "l": "took-it-for-slt-l"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Beans that soaked in salty water taste seasoned to the core",
+      "g": "i",
+      "e": {
+       "d": "took-it-for-slt-d",
+       "s": "took-it-for-slt-s",
+       "l": "took-it-for-slt-l"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "An egg, peeled, lies in soy sauce in the refrigerator overnight; the white is brown and salty inside",
+      "g": "i",
+      "e": {
+       "d": "took-it-for-slt-d",
+       "s": "took-it-for-slt-s",
+       "l": "took-it-for-slt-l"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Bread dough tastes the same in each bite",
+      "g": "i",
+      "e": {
+       "d": "took-it-for-slt-d",
+       "s": "took-it-for-slt-s",
+       "l": "took-it-for-slt-l"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The feta has lain in brine for weeks and is salty in the center",
+      "g": "i",
+      "e": {
+       "d": "took-it-for-slt-d",
+       "s": "took-it-for-slt-s",
+       "l": "took-it-for-slt-l"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A thick roast, sprinkled two days ago, is seasoned well below the crust",
+      "g": "i",
+      "e": {
+       "d": "took-it-for-slt-d",
+       "s": "took-it-for-slt-s",
+       "l": "took-it-for-slt-l"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Coarse flakes crunch on a slice of buttered bread",
+      "g": "s",
+      "e": {
+       "d": "took-it-for-slt-d",
+       "i": "took-it-for-slt-i",
+       "l": "took-it-for-slt-l"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A pretzel shows white crystals, and they fall off when you rub it",
+      "g": "s",
+      "e": {
+       "d": "took-it-for-slt-d",
+       "i": "took-it-for-slt-i",
+       "l": "took-it-for-slt-l"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Fries get a pinch when they come out of the pan, and the fingers feel it",
+      "g": "s",
+      "e": {
+       "d": "took-it-for-slt-d",
+       "i": "took-it-for-slt-i",
+       "l": "took-it-for-slt-l"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A boiled egg, dipped into a small heap, is salty only at the tip",
+      "g": "s",
+      "e": {
+       "d": "took-it-for-slt-d",
+       "i": "took-it-for-slt-i",
+       "l": "took-it-for-slt-l"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Popcorn: the last ones in the bowl are the saltiest",
+      "g": "s",
+      "e": {
+       "d": "took-it-for-slt-d",
+       "i": "took-it-for-slt-i",
+       "l": "took-it-for-slt-l"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Melon with two flakes on top: first a tiny crunch, then sweet",
+      "g": "s",
+      "e": {
+       "d": "took-it-for-slt-d",
+       "i": "took-it-for-slt-i",
+       "l": "took-it-for-slt-l"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Pasta was boiled without any; now it is sprinkled, and the middle is bland",
+      "g": "s",
+      "e": {
+       "d": "took-it-for-slt-d",
+       "i": "took-it-for-slt-i",
+       "l": "took-it-for-slt-l"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "On a chocolate square, a grain melts on the tongue before the rest",
+      "g": "s",
+      "e": {
+       "d": "took-it-for-slt-d",
+       "i": "took-it-for-slt-i",
+       "l": "took-it-for-slt-l"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A pinch in black coffee, and it seems less bitter",
+      "g": "l",
+      "e": {
+       "d": "took-it-for-slt-d",
+       "i": "took-it-for-slt-i",
+       "s": "took-it-for-slt-s"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Cookies taste more of butter and vanilla, though not salty",
+      "g": "l",
+      "e": {
+       "d": "took-it-for-slt-d",
+       "i": "took-it-for-slt-i",
+       "s": "took-it-for-slt-s"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Grapefruit with a few grains seems sweeter",
+      "g": "l",
+      "e": {
+       "d": "took-it-for-slt-d",
+       "i": "took-it-for-slt-i",
+       "s": "took-it-for-slt-s"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Oatmeal was like paste; one pinch, and you notice the oats",
+      "g": "l",
+      "e": {
+       "d": "took-it-for-slt-d",
+       "i": "took-it-for-slt-i",
+       "s": "took-it-for-slt-s"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Caramel with a little seems deeper and less sugary",
+      "g": "l",
+      "e": {
+       "d": "took-it-for-slt-d",
+       "i": "took-it-for-slt-i",
+       "s": "took-it-for-slt-s"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Bitter greens seem milder after a pinch and lemon",
+      "g": "l",
+      "e": {
+       "d": "took-it-for-slt-d",
+       "i": "took-it-for-slt-i",
+       "s": "took-it-for-slt-s"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "A thin tomato soup gets a pinch; now the tomato is clear",
+      "g": "l",
+      "e": {
+       "d": "took-it-for-slt-d",
+       "i": "took-it-for-slt-i",
+       "s": "took-it-for-slt-s"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Pumpkin pie without any tasted flat, with a pinch the spices are there",
+      "g": "l",
+      "e": {
+       "d": "took-it-for-slt-d",
+       "i": "took-it-for-slt-i",
+       "s": "took-it-for-slt-s"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-did-the-salt-go",
+   "can": "where-did-the-salt-go",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "slw",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Soup: 4 cups with 6 grams of salt. Two cups of unsalted broth are added.",
+      "a": "1 gram",
+      "no": {
+       "1½ grams": "salt-goes-away",
+       "2½ grams": "more-is-better"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Stew: 8 cups with 8 grams of salt. It boils down to 5 cups.",
+      "a": "1.6 grams in each cup",
+      "no": {
+       "1 gram, as before": "salt-goes-away",
+       "0.6 grams, salt boiled off": "salt-goes-away"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Two pots of pasta: A salts the water, B salts the finished plate. Same amount eaten.",
+      "a": "A tastes seasoned inside",
+      "no": {
+       "not a thing, salt is salt": "time-does-not-matter",
+       "B has lost its salt on the plate": "salt-goes-away"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A cook says: “Salt the water after boiling, or it will never boil.”",
+      "a": "a spoonful hardly changes the boiling",
+      "no": {
+       "the salt boils off first": "salt-goes-away",
+       "with more salt it boils cooler": "more-is-better"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Steak goes into the pan ten minutes after salting. It is wet, and it stays gray.",
+      "a": "the drops had to boil away first",
+      "no": {
+       "the salt colored it gray": "only-tastes-salty",
+       "it needed more salt": "more-is-better"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The same steak: salted last night, or salted in the last minute. Both brown well.",
+      "a": "a dry surface in the pan",
+      "no": {
+       "the same time under the salt": "time-does-not-matter",
+       "no salty taste": "only-tastes-salty"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Eggplant is salted, waits 30 minutes and is wiped dry.",
+      "a": "less water, better browning",
+      "no": {
+       "less salt than it had before": "salt-goes-away",
+       "a salty taste and nothing more": "only-tastes-salty"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A cucumber salad is made three hours early, salt and all.",
+      "a": "cucumbers in a pond",
+      "no": {
+       "crisper cucumbers than at first": "more-is-better",
+       "the same as fresh": "time-does-not-matter"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Put a potato in the soup, it sucks the salt out.”",
+      "a": "salty soup, water and salt together",
+      "no": {
+       "the salt, and leaves the water": "salt-goes-away",
+       "the salty taste only": "only-tastes-salty"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Sugar cancels salt.” Somebody adds sugar to salty beans.",
+      "a": "as much as before",
+      "no": {
+       "half as much": "salt-goes-away",
+       "none that matters": "salt-goes-away"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A spoon of coarse salt weighs 10 grams, a spoon of fine salt 18. The recipe means coarse: 1 spoon.",
+      "a": "a little over half a spoon",
+      "no": {
+       "one spoon": "a-spoon-is-a-spoon",
+       "nearly two spoons": "a-spoon-is-a-spoon"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The recipe says: 12 grams of salt.",
+      "a": "grams are the same for each kind",
+      "no": {
+       "a gram is smaller than a spoon": "a-spoon-is-a-spoon",
+       "grams taste less salty": "only-tastes-salty"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Noodles with soy sauce, olives and feta. The cook reaches for the salt.",
+      "a": "taste: three things are salty already",
+      "no": {
+       "a full spoon, noodles are bland": "more-is-better",
+       "salt at the end does nothing": "time-does-not-matter"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Unsalted butter or salted butter for cookies. The recipe says “unsalted, ½ teaspoon salt”. There is only salted.",
+      "a": "less extra salt",
+      "no": {
+       "more extra salt": "more-is-better",
+       "no amount at all, butter is butter": "a-spoon-is-a-spoon"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A pinch goes into cake batter. The cake does not taste salty.",
+      "a": "the other tastes come forward",
+      "no": {
+       "for no reason, it was far too little": "only-tastes-salty",
+       "to make the cake salty later": "more-is-better"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Beans are rinsed after they come from the can.",
+      "a": "some salty water leaves",
+      "no": {
+       "every grain of salt is gone": "salt-goes-away",
+       "the beans take up more salt": "only-tastes-salty"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The guest must keep salt low, on a doctor’s advice.",
+      "a": "lemon, herbs, toasted spices",
+      "no": {
+       "soy sauce and olives": "forgets-the-hidden-salt",
+       "a little salt more than usual": "more-is-better"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Somebody uses a “salt substitute” for a guest with kidney trouble.",
+      "a": "ask the guest and their doctor first",
+      "no": {
+       "use it like salt, it is the same": "a-spoon-is-a-spoon",
+       "use twice as much": "more-is-better"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Bread without salt.",
+      "a": "flat taste, dough rises fast",
+      "no": {
+       "less salty, and all else as ever": "only-tastes-salty",
+       "it cannot rise without any salt": "more-is-better"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A cook salts in three small steps and tastes each time. Another puts it all in at the end.",
+      "a": "the first",
+      "no": {
+       "both, it is the same amount": "time-does-not-matter",
+       "the second": "more-is-better"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You taste soup that is very hot, right after the salt went in. It seems weak.",
+      "a": "stir, wait, taste again",
+      "no": {
+       "add more at once, twice as much": "more-is-better",
+       "wait until the salt is gone": "salt-goes-away"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Two bowls of cut cabbage, one with salt. After 30 minutes one has a puddle.",
+      "a": "salt did it, not time alone",
+      "no": {
+       "that cabbage has no water in it": "only-tastes-salty",
+       "that waiting alone makes a puddle": "time-does-not-matter"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Salt was rubbed on a roast with a thick layer of fat.",
+      "a": "through the fat",
+      "no": {
+       "it goes equally fast everywhere": "time-does-not-matter",
+       "it stays nowhere, it melts off": "salt-goes-away"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Rice for 6 needs 1 teaspoon of salt. The cook makes it for 9.",
+      "a": "1½ teaspoons",
+      "no": {
+       "4 teaspoons": "more-is-better",
+       "1 teaspoon, it spreads": "time-does-not-matter"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A pot is far too salty.",
+      "a": "more of the same without salt",
+      "no": {
+       "boil it for longer": "salt-goes-away",
+       "a lid, so that it settles": "salt-goes-away"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Tomato slices: salted now and eaten now, or salted now and eaten in 15 minutes.",
+      "a": "the second lie in juice",
+      "no": {
+       "nothing at all": "time-does-not-matter",
+       "only the first are salty": "only-tastes-salty"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Chips have 1.5 grams of salt in a bag of 100 grams, bread has 1.2 grams in 100 grams.",
+      "a": "their salt lies outside",
+      "no": {
+       "chip salt is another, stronger salt": "a-spoon-is-a-spoon",
+       "bread has no salt in it": "forgets-the-hidden-salt"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Peeled eggs lie in soy sauce for a day, others for five minutes.",
+      "a": "the ones from the long bath",
+      "no": {
+       "both, soy sauce is strong": "time-does-not-matter",
+       "none, salt stays outside": "only-tastes-salty"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A label says “no salt added”. The food is tomatoes.",
+      "a": "set the amount yourself",
+      "no": {
+       "be sure that it has none at all": "forgets-the-hidden-salt",
+       "add double, to make up for it": "more-is-better"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Raw chicken was salted. Somebody rinses it under the tap, “to get the salt off”.",
+      "a": "do not rinse: drops carry germs",
+      "no": {
+       "good, now there is no salt in it": "salt-goes-away",
+       "rinse it twice, with warm water": "more-is-better"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-bowls-of-cabbage",
+   "can": "two-bowls-of-cabbage",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "food": "shredded cabbage",
+      "see": "a little brine after 10 minutes, soft and bendy strips after 30"
+     },
+     {
+      "food": "cucumber slices",
+      "see": "beads after 10 minutes, a small puddle after 30"
+     },
+     {
+      "food": "tomato pieces",
+      "see": "juice after 5 minutes already, much more after 30"
+     },
+     {
+      "food": "radish slices",
+      "see": "pink drops, and a milder bite"
+     },
+     {
+      "food": "zucchini, grated raw",
+      "see": "much liquid when you press it after 30 minutes"
+     }
+    ]
+   },
+   "materials": "two bowls of the same kind, {food}, ¼ teaspoon of salt, a clock, a spoon, paper",
+   "setup": "a cold experiment at the table: {food} in two bowls, the same amount in each",
+   "ask": "a grown-up does the cutting, or you tear it | salt into one bowl only, mixed in with clean hands | bet: what will you see after 10 and after 30 minutes? | look, press with the spoon, tilt the bowl: how much liquid? | taste one piece from each: bite, salt, sweet | what you will probably see: {see} | draw a plant cell and an arrow: where did the water come from, and why? | why was the second bowl needed?",
+   "watch": [
+    {
+     "see": "both bowls look alike after 10 minutes",
+     "means": "the pieces may be thick or the salt little",
+     "next": "wait until 30, or cut thinner next time"
+    },
+    {
+     "see": "the bowl without salt has a few drops too",
+     "means": "cutting opens some cells",
+     "next": "compare how much, not whether"
+    },
+    {
+     "see": "you think that the salt melted into water",
+     "means": "a quarter spoon of salt cannot make a puddle",
+     "next": "ask what lost weight"
+    },
+    {
+     "see": "salt gets into a small cut on your finger",
+     "means": "it stings and does no harm",
+     "next": "rinse with clean water"
+    }
+   ],
+   "safety": "use only this little salt; nobody eats salt by the spoon, and it is kept from small children and pets | only food that is ready to eat, washed, and nothing you are allergic to | a grown-up cuts and grates; the bowls go into the refrigerator or are eaten within 2 hours (1 hour above 90°F) | who has to keep salt low on a doctor’s advice does not taste the salted bowl"
+  },
+  {
+   "id": "when-would-you-salt",
+   "can": "when-would-you-salt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dish": "boiled potatoes, eaten plain",
+      "wish": "taste in the middle",
+      "key": "into the water at the start; a few flakes at the table"
+     },
+     {
+      "dish": "cucumber salad for noon, made at 11",
+      "wish": "crisp",
+      "key": "salt at noon; or salt at 11 and pour the water off"
+     },
+     {
+      "dish": "bean soup that boils down for two hours",
+      "wish": "not too salty at the end",
+      "key": "a little early, the rest at the end, since the water leaves and the salt stays"
+     },
+     {
+      "dish": "roast chicken for Sunday, cooked by a grown-up",
+      "wish": "seasoned inside, brown skin",
+      "key": "salt on Saturday, in the refrigerator, lowest shelf; dry skin; none on Sunday"
+     },
+     {
+      "dish": "noodles with feta, olives and tomato",
+      "wish": "lively, not salty",
+      "key": "a little in the water; then taste; feta and olives do the rest; lemon"
+     }
+    ]
+   },
+   "materials": "paper only",
+   "setup": "the dish: {dish} | the wish: {wish}",
+   "ask": "draw a line from the start of the cooking to the table | mark where the salt goes in: once or in steps | write what it does at each mark: draws water, wanders in, sits on top, lifts other tastes | what would go wrong if it all went in at the other end? | what in the dish is salty already? | compare: {key} | change the plan for a guest who must keep salt low",
+   "watch": [
+    {
+     "see": "salt stands only at the end",
+     "means": "then the middle stays bland",
+     "next": "which food needs time?"
+    },
+    {
+     "see": "salt stands only at the start",
+     "means": "you cannot take it out again",
+     "next": "keep some for the last taste"
+    },
+    {
+     "see": "you left it out for the guest and wrote nothing instead",
+     "means": "the dish may be dull",
+     "next": "add something sour, a smell, a brown crust"
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "what salt, sour and fat do": "basic-flavor-components-salt-acid-fat",
+  "salty water for meat": "marinating-and-brining",
+  "salt and health": "only named: some people have to keep it low"
+ },
+ "sources": [
+  "https://www.americastestkitchen.com/articles/3355-the-easiest-way-to-make-steak-taste-even-better and https://mccormick.com/articles/lifehacker/how-and-when-to-properly-season-a-steak (summary only: salt right before the pan or 40 minutes and more ahead)",
+  "https://pubmed.ncbi.nlm.nih.gov/9177340/ (summary only, from the sister topic: salt weakens bitter)",
+  "https://www.yahoo.com/lifestyle/rules-big-pot-blanching-true-100000285.html (opened: salted water mostly changes the taste of vegetables)",
+  "that fine and coarse salt differ by the spoon: from memory; the numbers in the tasks are given in the tasks",
+  "practice/SAFETY-FACTS.md: raw meat, burns, food out of the cold"
+ ],
+ "lines": {
+  "slt.d": "drops, juice or brine show it",
+  "slt.i": "time carries it inside",
+  "slt.s": "it is tasted as grains, at once",
+  "slt.l": "no salty taste, but the rest is clearer",
+  "slt.r1": "the salt drew the puddle out of them",
+  "slt.r2": "that is how sauerkraut begins",
+  "slt.r3": "their juice came out",
+  "slt.r4": "those are drops from inside",
+  "slt.r5": "two hours of salt drew out much juice",
+  "slt.r6": "it gets firmer as it loses water",
+  "slt.r7": "salt loosened it from the cells",
+  "slt.r8": "nobody added any liquid",
+  "slt.r9": "salt came in with the water",
+  "slt.r10": "it had all night",
+  "slt.r11": "it came in while they cooked",
+  "slt.r12": "hours in salty water did it",
+  "slt.r13": "it moved through the white",
+  "slt.r14": "it was dissolved in the water of the dough",
+  "slt.r15": "weeks were enough",
+  "slt.r16": "two days carry it that far",
+  "slt.r17": "you bite on the grains",
+  "slt.r18": "they are only stuck on",
+  "slt.r19": "it is on the crust",
+  "slt.r20": "it had no time at all",
+  "slt.r21": "loose grains fell to the bottom",
+  "slt.r22": "the flakes are still whole",
+  "slt.r23": "it came too late",
+  "slt.r24": "it lay on the outside",
+  "slt.r25": "salt weakens bitter",
+  "slt.r26": "a pinch brings the rest forward",
+  "slt.r27": "less bitter lets the sweet through",
+  "slt.r28": "the grain comes forward",
+  "slt.r29": "it stands against plain sweet",
+  "slt.r30": "the bitter part is weaker",
+  "slt.r31": "the tomato was there before",
+  "slt.r32": "they were hidden",
+  "slt": "What is the salt doing here?",
+  "slw.i1": "How much salt is in one cup now?",
+  "slw.i1.why": "6 grams in 6 cups",
+  "slw.i2": "How salty is it now?",
+  "slw.i2.why": "the water left and the salt stayed: 8 ÷ 5 = 1.6",
+  "slw.i3": "What is different?",
+  "slw.i3.why": "water carried the salt into A",
+  "slw.i4": "What is true?",
+  "slw.i4.why": "the boiling point rises by a tiny bit only",
+  "slw.i5": "Why?",
+  "slw.i5.why": "salt had drawn water out, and it had no time to go back",
+  "slw.i6": "What do both have in common?",
+  "slw.i6.why": "in one the water went back in, in the other it had not come out yet",
+  "slw.i7": "What is gained?",
+  "slw.i7.why": "wet slices steam; wiping takes away some of the salt too",
+  "slw.i8": "What will the guests find?",
+  "slw.i8.why": "salt at the last minute, or pour the water off",
+  "slw.i9": "What does the potato take?",
+  "slw.i9.why": "what is left is as salty as before; more unsalted soup helps",
+  "slw.i10": "How much salt is in them now?",
+  "slw.i10.why": "taste can be shifted, but no grain has left",
+  "slw.i11": "How much fine salt is that?",
+  "slw.i11.why": "10 ÷ 18 is about 0.56",
+  "slw.i12": "Why is that easier to follow than “2 teaspoons”?",
+  "slw.i12.why": "a scale does not care how coarse it is",
+  "slw.i13": "What first?",
+  "slw.i13.why": "hidden salt counts as well",
+  "slw.i14": "What does the cook change?",
+  "slw.i14.why": "the butter brings some along",
+  "slw.i15": "What was it for?",
+  "slw.i15.why": "salt works below the point where you taste it",
+  "slw.i16": "What happens?",
+  "slw.i16.why": "the beans keep what is inside them",
+  "slw.i17": "What wakes up the dish?",
+  "slw.i17.why": "sour and smells work without it",
+  "slw.i18": "What is wise?",
+  "slw.i18.why": "many hold potassium, and that can be dangerous for some people",
+  "slw.i19": "What do you notice?",
+  "slw.i19.why": "salt slows the yeast and tightens the dough",
+  "slw.i20": "Who can still turn back?",
+  "slw.i20.why": "small steps show when it is enough",
+  "slw.i21": "What do you do?",
+  "slw.i21.why": "salt has to dissolve and spread; hot food hides it a little",
+  "slw.i22": "What did the second bowl show?",
+  "slw.i22.why": "the bowl without salt is the fair comparison",
+  "slw.i23": "Where does it go slowly?",
+  "slw.i23.why": "salt travels in water, and fat holds little",
+  "slw.i24": "How much?",
+  "slw.i24.why": "9 ÷ 6 = 1½",
+  "slw.i25": "What helps?",
+  "slw.i25.why": "the same salt is then spread over more food",
+  "slw.i26": "What is different?",
+  "slw.i26.why": "a quarter of an hour is enough to draw juice",
+  "slw.i27": "Why do the chips taste far saltier?",
+  "slw.i27.why": "the tongue meets surface salt at once",
+  "slw.i28": "Which taste salty deep in the white?",
+  "slw.i28.why": "wandering needs hours; they wait in the refrigerator",
+  "slw.i29": "What can you do that others cannot?",
+  "slw.i29.why": "a food can have a little by nature",
+  "slw.i30": "What do you say?",
+  "slw.i30.why": "dab it with paper, a grown-up does it and washes hands"
+ }
+}

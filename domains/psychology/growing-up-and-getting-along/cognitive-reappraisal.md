@@ -63,7 +63,7 @@ If you are stuck, ask what you would say to a friend. If it gets too much, stop 
 - question: "If somebody hurts you, finding a kinder thought about it is the right first step."
   type: true-false
   answer: false
-  explanation: "Then the hurting has to stop, not your thought. Tell a grown-up you trust. Childhelp helps too: 1-800-422-4453, call or text GO."
+  explanation: "Then the hurting has to stop, not your thought. Tell a grown-up you trust. Childhelp helps too: 1-800-422-4453, call, or text GO to that number."
 
 - question: "Tara is late every week, since the app shows the wrong bus. What helps most?"
   type: multiple-choice
@@ -101,4 +101,4 @@ It is not painting pretty. After a failed test, “I lacked two chapters” is f
 
 Grief and fear may stay. If dark thoughts go on for days, tell a grown-up you trust. A doctor or counselor can help.
 
-If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.
+If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO to that number. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.

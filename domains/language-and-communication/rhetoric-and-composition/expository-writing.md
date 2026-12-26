@@ -28,60 +28,90 @@ status: validated
 # Expository Writing and Explanatory Prose
 
 ## Core Idea
-Expository writing aims to explain, inform, or clarify without arguing for a particular position. Common expository modes include process analysis (how something works or is done), compare-and-contrast (examining similarities and differences), cause-and-effect (tracing causal relationships), and definition/classification (categorizing and characterizing). Unlike persuasive writing, expository prose takes an authoritative, neutral stance — the goal is the reader's understanding, not their agreement. This does not mean opinions are absent; it means the text is organized around explanation rather than advocacy.
+Expository writing explains something and does not try to win anybody over. It has done its job when a reader who did not understand now does. You can explain through steps, causes, a comparison, a definition or kinds. Go in the order that your reader needs, not the order in which you learned it. Explain each special word where it first appears.
 
 ## How It's Best Learned
-Practice by explaining a complex concept you understand well to someone who does not — in writing. Then revise by asking: is every sentence oriented toward the reader's comprehension, or am I writing to demonstrate my own knowledge?
+1. Choose something that you know well: a game, a tool, a dish or a rule.
+2. Write one sentence: “After reading this, you will understand why ...”
+3. List the words that a newcomer does not know.
+4. Put the parts in the order in which one needs them.
+5. Write, and explain each new word at once.
+6. Read it as a newcomer. Stop at the first place where you have to guess.
+7. Mend that place with a missing step or a word.
+8. Let a partner do or draw what you wrote, or try it yourself a day later.
+
+If you are stuck, explain it aloud first, then write down what you said. Words such as “should” and “best” often show that you have begun to argue.
 
 ## Common Misconceptions
-- Expository writing is easier than argumentative writing because there is no thesis to defend; explanation requires its own rigorous structure and depth.
-- An expository essay has no central claim; it has an explanatory thesis that states what the essay will explain and why it matters.
+- “Explaining is easier than arguing.” You have to find the gaps that you cannot see yourself.
+- “An explaining text has no main sentence.” It has one, which says what the reader will understand.
+- You may think “I tell it in the order in which I found it out.” Your reader needs first what all the rest stands on.
+- “Hard words show that I know the subject.” They help only when they are explained.
+- “It needs five paragraphs.” It needs as many as there are parts.
 
 ## Questions
 
 ```yaml
-- question: "A student writes an essay explaining how vaccines produce immunity. She organizes it by describing her personal learning journey — starting with her confusion, then her first discovery, then subsequent realizations. What is the primary problem with this organizational approach?"
+- question: "“(1) A sonnet has fourteen lines. (2) The volta often comes after line eight. (3) There the poem changes its mind.” Where does a newcomer lose the thread first?"
   type: multiple-choice
   options:
-    - "The essay is organized around the writer's experience rather than the reader's need to understand the subject"
-    - "A vaccine explanation requires more scientific authority than a student can provide"
-    - "The essay lacks a clear thesis statement at the beginning"
-    - "Personal narrative is inherently incompatible with expository writing"
-  answer: 0
-  explanation: "This is writer-centered organization — the structure follows what the writer found interesting or the order she happened to learn things, rather than what sequence a reader needs to build genuine understanding. Good expository writing asks: what does the reader need to know first to make sense of what comes next? The foundational mechanism should come before the advanced consequence; simpler terms should be defined before they're used. The writer's discovery path is rarely the reader's optimal learning path."
-
-- question: "A process analysis essay explaining how a bill becomes law should primarily sequence its content based on:"
-  type: multiple-choice
-  options:
-    - "The most dramatic or politically interesting moments, placed first to engage readers"
-    - "The actual chronological sequence of steps in the legislative process"
-    - "The issues the writer finds most important about the legislative process"
-    - "The steps that are most controversial or debated, to signal the essay's depth"
+    - "at sentence 1"
+    - "at sentence 2"
+    - "at sentence 3"
+    - "nowhere at all"
   answer: 1
-  explanation: "Process analysis follows chronological or causal sequence because each step depends on the previous one. Skipping steps or reordering them to prioritize drama or the writer's interests creates a map the reader cannot follow. The test of good process exposition is: could a reader who had no prior knowledge follow these steps and understand how the process actually works? That requires respecting the actual sequence, not rearranging it for rhetorical effect."
+  explanation: "“Volta” is used before it is explained. Sentence 3 says what happens there, but one sentence too late."
 
-- question: "A well-written expository essay has an explanatory thesis — a claim about what the essay will explain and why it matters — even though it does not argue for a position."
+- question: "“Knots fall into three groups: those that stop, those that join and those that hold a loop.” How does this explain?"
+  type: multiple-choice
+  options:
+    - "by the steps of a process"
+    - "by causes and effects"
+    - "by comparing two things"
+    - "by sorting into kinds"
+  answer: 3
+  explanation: "Three kinds are named. Nothing is done step by step, and no reason is given."
+
+- question: "“In this text you will learn why bread rises” can be the main sentence of an explaining text."
   type: true-false
   answer: true
-  explanation: "One of the most common misconceptions is that expository writing has no thesis. It does — but the thesis is explanatory rather than argumentative. An expository thesis states what the essay will explain and frames why understanding it matters. 'This essay explains how the Federal Reserve uses interest rate policy to control inflation' is an explanatory thesis. It does not advocate for a position, but it provides the reader with a clear map of where the essay is going and what they should understand by the end."
+  explanation: "It says what the reader will understand. It need not be something that people quarrel about."
 
-- question: "Expository writing is easier than argumentative writing because there is no thesis to defend and no need for rigorous logical structure."
+- question: "If the writer understands the subject well, the reader will understand the text."
   type: true-false
   answer: false
-  explanation: "This misconception leads writers to produce disorganized, writer-centered explanations. Expository writing requires its own rigorous structure — one organized around the reader's growing comprehension rather than rhetorical persuasion. The difficulty is different: instead of building an airtight case, you must sequence information so that each step builds on the last, anticipate every point of confusion, and define terms before you use them. Many writers find this harder than argument because there is no clear adversarial target to organize around."
+  explanation: "Somebody who knows a thing well easily skips a step that seems obvious. The test is the reader."
 
-- question: "What is 'writer-centered explanation,' and why is it the primary failure mode of expository writing?"
+- question: "“Castle early in the game. The king is safer near the corner.” What must be explained first, and how would you do it?"
   type: short-answer
-  answer: "Writer-centered explanation organizes content around what the writer knows or finds interesting rather than around what the reader needs to understand. This often produces paragraphs that move from recent discoveries to foundational mechanisms (inverted from the reader's perspective), use terms before defining them, or skip steps because the writer finds them obvious. It fails because the measure of expository writing is not the writer's understanding — it is whether a reader who did not understand now does. Good expository revision means reading as a naïve reader and reorganizing to eliminate every moment of lost footing."
-  explanation: "The key test is: who is the organization serving? If the structure reflects the writer's knowledge hierarchy, it is writer-centered. If it reflects the reader's comprehension journey, it is reader-centered. The revision strategy is to mark every point of confusion a naïve reader would experience and then ask what information would have prevented that confusion, placed earlier in the text."
+  answer: "The move: when a chess player castles, the king goes two squares toward a rook, and the rook jumps to his other side. Only then does the advice make sense."
+  explanation: "Explain the word where it first appears, in words that need no chess."
 ```
 
 ## Explainer
 
-You already understand essay organization—how paragraphs follow from a thesis, how transitions signal logical relationships, and how evidence supports claims. You know that evidence and support are what underpin effective writing. Expository writing uses all of these structures, but redirects their purpose: instead of building a case for the reader to accept, you are building a map for the reader to navigate. The shift sounds subtle, but it changes every sentence-level decision.
+Expository writing explains. It is done when your reader understands something that was not clear before.
 
-The key concept in expository writing is **reader-centered organization**. Persuasive writing asks "how do I get the reader to agree?" Expository writing asks "what does the reader need to understand this, and in what order?" For a process analysis essay—explaining how a kidney functions, how a recession develops, or how a bill becomes law—you choose your sequence based on the reader's growing understanding, not on rhetorical momentum. You introduce terms before you use them. You explain simpler mechanisms before complex ones. You anticipate the reader's "wait, why?" and answer it before they ask.
+Here is one example. Explain castling in chess to somebody who has never played.
 
-Each expository mode has its own characteristic logic. **Process analysis** follows chronological or causal sequence—step leads to step, and skipping steps creates confusion. **Compare-and-contrast** can be organized point-by-point (examine A and B on criterion 1, then criterion 2) or block-by-block (describe A fully, then B fully, then synthesize). Point-by-point keeps the criteria salient; block-by-block allows each subject to be understood on its own terms first. **Cause-and-effect** analysis requires distinguishing proximate from distal causes and correlation from causation—a causal claim is only as strong as the mechanism you can describe. **Definition and classification** requires deciding which features are essential (something must have them to qualify) versus accidental (they can vary without affecting membership in the category).
+Step 1 is your main sentence: “After this you will understand why players often move two pieces at once near the start.”
 
-The common failure in expository writing is **writer-centered explanation**: organizing by what you know rather than by what the reader needs. A paragraph that moves from the most recent discovery to the foundational mechanism is logically inverted from the reader's perspective. Revision means reading as a naïve reader, marking every moment of confusion or lost footing, and then reorganizing to eliminate those moments. The test of good expository writing is not that the writer understands the subject; it is that a reader who did not understand now does.
+Step 2 is a first try: “Castle early, for the king is safer near the corner.” The newcomer stops at the first word.
+
+Step 3 finds what is needed first. There is a king. If he cannot escape, the game is lost. At the start he stands in the middle, where the lines soon open.
+
+Step 4 gives the word and the step: “Once in a game, the king may move two squares toward a rook, and the rook jumps over to his other side. This is called castling. Neither may have moved before, and no piece may stand between them.”
+
+Step 5 gives the reason: “Now the king stands behind his own pawns, and the rook is nearer to the middle.”
+
+Step 6 is to read it as a newcomer. What is a rook? Add this: “the piece that looks like a tower.”
+
+There are more conditions. The king may not be in check. He may not pass through or land on an attacked square. Say that you leave these out, or add them when your reader asks.
+
+Here you explained with steps and a reason. A comparison would be another way: “It is like stepping behind a wall.”
+
+When you know a thing well, you no longer see the gaps. So let somebody read your text who does not know it. Where that reader has to guess, something is missing.
+
+Keep your own opinion out. If you want to win your reader over, you are writing an argument. An explanation can tell of several views without taking a side.
+
+Schools often teach a five-paragraph form. Your explanation needs as many parts as the thing has, and no more.

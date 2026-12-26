@@ -1,0 +1,162 @@
+{
+ "title": "Setting up a still life",
+ "intro": "You are learning to choose things, places and light before you draw. Each choice serves what you want to practice.",
+ "errors": {
+  "changes-the-wrong-thing": {
+   "means": "You may be turning the wrong knob, because all three change the picture.",
+   "next": "Ask yourself: what exactly is hard to see or missing?"
+  },
+  "shadow-toward-the-lamp": {
+   "means": "You may let the shadow fall toward the lamp, because a plan is easily turned round.",
+   "next": "Ask yourself: where is the lamp? and what lies on the other side?"
+  },
+  "forgets-the-eye": {
+   "means": "You may be forgetting where you sit, because a plan shows the table from above.",
+   "next": "Ask yourself: what stands between you and the thing?"
+  },
+  "more-is-more": {
+   "means": "You may want more things or more lamps, because full looks rich.",
+   "next": "Ask yourself: what does the extra one help you to see?"
+  },
+  "one-way-only": {
+   "means": "You may take one set-up for the only right one, because books show it often.",
+   "next": "Ask yourself: right for which aim?"
+  },
+  "knob-as-c": {
+   "means": "You may want other things because new things always change something.",
+   "next": "Ask yourself: would the same things do, if they stood or were lit in another way?"
+  },
+  "knob-as-m": {
+   "means": "You may want to move things because moving is quickly done.",
+   "next": "Ask yourself: would it be cured if you sat elsewhere?"
+  },
+  "knob-as-l": {
+   "means": "You may blame the lamp because light changes everything.",
+   "next": "Ask yourself: what does the light do here that you do not want?"
+  }
+ },
+ "tasks": {
+  "which-knob-to-turn": {
+   "title": "Which knob to turn?",
+   "about": "This checks that you can tell whether to change the things, the places or the light."
+  },
+  "plans-from-above": {
+   "title": "Plans from above",
+   "about": "This checks that you can foresee a view and its shadows from a plan."
+  },
+  "a-table-for-one-aim": {
+   "title": "A table for one aim",
+   "materials": "things from your home that nobody misses for an hour, a box or tray as a stage, a flashlight or cool LED lamp, paper, pencil",
+   "setup": "Aim: practice {x}",
+   "say": "Write the aim at the top of the sheet. Choose three things that serve it, and say why for each. Place them, sit down and look with one eye. Do any edges just touch? Is one thing hidden? Move the lamp to three places and watch the shadows. Stop where the aim is served best. Mark the feet of things, lamp and chair. Make two small quick sketches from two seats. Choose one and write: “I take this, because for my aim …”",
+   "watch": [
+    {
+     "see": "If all things were chosen because they are pretty.",
+     "means": "That is allowed, but does it serve the aim?",
+     "next": "Swap one thing and compare."
+    },
+    {
+     "see": "If the shadows cross.",
+     "means": "A second light is on.",
+     "next": "Turn off the lamp on the ceiling, but keep your way free."
+    },
+    {
+     "see": "If everything stands in the middle in a row.",
+     "means": "The things do not speak to each other yet.",
+     "next": "Push one half behind another."
+    }
+   ],
+   "safety": "Use a flashlight or a cool LED lamp, never into eyes. Use no candle and no bulb that gets hot. Lay no cloth or paper over a lamp. Clear the floor before you darken the room, and put the cord where nobody trips. Take nothing of glass, nothing sharp and nothing hot. Ask before you take what belongs to others. Never look at the sun. Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after. Sharpen with a pencil sharpener, never with a knife or a loose blade."
+  },
+  "draw-it-before-you-see-it": {
+   "title": "Draw it before you see it",
+   "materials": "three things of different heights, none of glass, sharp or hot, paper, pencil, ruler, a flashlight or cool LED lamp",
+   "setup": "Plan: {x}",
+   "say": "Do not set it up yet. Draw the plan from above, with yourself at the bottom. Draw what you think you will see: what covers what, and whose foot stands highest on the sheet? Draw in where the three shadows will lie. Now set it up and sit down. Compare: tick what was right and circle what was not. Were you wrong about overlap, place on the sheet or shadow? Turn the plan by a quarter and predict once more.",
+   "watch": [
+    {
+     "see": "If the shadow lies on the side of the lamp.",
+     "means": "You drew it toward the light.",
+     "next": "Draw a line from the lamp through the thing, and go on."
+    },
+    {
+     "see": "If all feet stand at the same height on your sheet.",
+     "means": "You forgot that you look down a little.",
+     "next": "What is farther away stands higher."
+    },
+    {
+     "see": "If everything was right.",
+     "means": "Then make it harder.",
+     "next": "Take a fourth thing that is only half hidden."
+    }
+   ],
+   "safety": "Use a flashlight or a cool LED lamp, never into eyes. Use no candle and no bulb that gets hot. Lay no cloth or paper over a lamp. Clear the floor before you darken the room, and put the cord where nobody trips. Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after. Sharpen with a pencil sharpener, never with a knife or a loose blade."
+  }
+ },
+ "lines": {
+  "knob": "One change is enough. Which one cures it? Tap one. Then tap the check mark.",
+  "knob.c": "Wherever these things stand, and whatever the lamp does, what is missing stays missing.",
+  "knob.m": "Things and lamp may stay. Only the places are at fault.",
+  "knob.l": "Things and places may stay. The lamp is at fault.",
+  "plan.i1": "What do you see, if your eye is a little above the table? Tap one. Then tap the check mark.",
+  "plan.i1.why": "The cup is nearer and covers a part of the jug. The jug rises above it.",
+  "plan.i2": "What happens to the cup? Tap one. Then tap the check mark.",
+  "plan.i2.why": "The tall jug stands between you and the cup. Move one of them to the side.",
+  "plan.i3": "Where does the jug’s shadow lie? Tap one. Then tap the check mark.",
+  "plan.i3.why": "It falls away from the lamp.",
+  "plan.i4": "Where does the jug’s shadow lie? Tap one. Then tap the check mark.",
+  "plan.i4.why": "The lamp is behind the jug, so the shadow comes to the front.",
+  "plan.i5": "Where is the lamp? Tap one. Then tap the check mark.",
+  "plan.i5.why": "The shadow points away from you, so the light comes from your side.",
+  "plan.i6": "How long is the shadow? Tap one. Then tap the check mark.",
+  "plan.i6.why": "40 times 20 is 800, and 800 divided by 40 is 20.",
+  "plan.i7": "What happens to the shadow? Tap one. Then tap the check mark.",
+  "plan.i7.why": "40 times 20, divided by 20, is 40. A low lamp makes long shadows.",
+  "plan.i8": "Which one throws the longest shadow? Tap one. Then tap the check mark.",
+  "plan.i8.why": "With the same lamp and the same distance, the tallest thing throws the longest shadow.",
+  "plan.i9": "How many shadows does the pear throw on the table? Tap one. Then tap the check mark.",
+  "plan.i9.why": "Each lamp makes its own. Where one shadow lies, the other lamp still sends some light.",
+  "plan.i10": "Which light suits this aim best? Tap one. Then tap the check mark.",
+  "plan.i10.why": "From your side you see mainly lit parts. With four lamps, light and dark get mixed up.",
+  "plan.i11": "Which light helps? Tap one. Then tap the check mark.",
+  "plan.i11.why": "Against the light you see dark shapes with little inside. For this aim that is just right.",
+  "plan.i12": "What do you say to that? Tap one. Then tap the check mark.",
+  "plan.i12.why": "It shows colors and patterns evenly and hides shadows. For a pattern on a plate it may be the best.",
+  "plan.i13": "Which three? Tap one. Then tap the check mark.",
+  "plan.i13.why": "Smooth and shiny, rough and dull, soft and hairy: three quite different ways to answer the light.",
+  "plan.i14": "Which arrangement helps? Tap one. Then tap the check mark.",
+  "plan.i14.why": "Without a thing in front there is nothing to overlap.",
+  "plan.i15": "What can B teach that A cannot? Tap one. Then tap the check mark.",
+  "plan.i15.why": "A can teach much, too: three apples are never alike. But height and form hardly change there.",
+  "plan.i16": "What has changed? Tap one. Then tap the check mark.",
+  "plan.i16.why": "The sun moves on. Draw daylight pictures at the same hour, or use a lamp.",
+  "plan.i17": "What is the most likely cause? Tap one. Then tap the check mark.",
+  "plan.i17.why": "What covers what depends on your eye. Mark the feet of the chair with tape.",
+  "plan.i18": "Which way does the bottle seem to slide, compared with the jug? Tap one. Then tap the check mark.",
+  "plan.i18.why": "Try it with your thumb against a door: move your head to the right, and the thumb slides to the left.",
+  "plan.i19": "What makes it clear which one is in front? Tap one. Then tap the check mark.",
+  "plan.i19.why": "An edge that only touches says neither “in front” nor “beside”.",
+  "plan.i20": "Which group fills it with the least empty space? Tap one. Then tap the check mark.",
+  "plan.i20.why": "The sheet is higher than wide, and so is the group. You can also turn the sheet.",
+  "plan.i21": "If you could swap one for a different height, which swap gives three clear steps? Tap one. Then tap the check mark.",
+  "plan.i21.why": "24, 12, 5: each one about half of the last. The other two swaps leave heights that are nearly alike.",
+  "plan.i22": "How many such things do you put on the table? Tap one. Then tap the check mark.",
+  "plan.i22.why": "3 times 12 is 36, and four minutes remain for the shadows.",
+  "plan.i23": "What is the shadow in the picture? Tap one. Then tap the check mark.",
+  "plan.i23.why": "It takes room and joins things. Move the lamp, and the L gets another arm.",
+  "plan.i24": "Which change helps, without touching the shell? Tap one. Then tap the check mark.",
+  "plan.i24.why": "What stands alone, with a contrast around it, is easy to find.",
+  "plan.i25": "Which row goes from near to far? Tap one. Then tap the check mark.",
+  "plan.i25.why": "The lowest row of the plan is nearest to you. In the drawing, C’s foot stands lowest.",
+  "plan.i26": "Which one is farther away? Tap one. Then tap the check mark.",
+  "plan.i26.why": "On a table seen from above, what is farther away stands higher on the sheet.",
+  "plan.i27": "What do you write down or mark? Tap one. Then tap the check mark.",
+  "plan.i27.why": "Small pieces of tape do it. Then each evening begins with the same view.",
+  "plan.i28": "Where is the egg’s shadow? Tap one. Then tap the check mark.",
+  "plan.i28.why": "There is no side to which it could fall. The shadow is short and lies beneath the egg.",
+  "plan.i29": "What makes it a still life? Tap one. Then tap the check mark.",
+  "plan.i29.why": "Painters have used fish, books, bottles and shoes. What the things mean is up to you.",
+  "plan.i30": "What does this test tell you? Tap one. Then tap the check mark.",
+  "plan.i30.why": "Try it with each thing in turn. What stays has a reason."
+ }
+}

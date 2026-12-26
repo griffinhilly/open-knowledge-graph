@@ -1,0 +1,883 @@
+{
+ "topic": "heat-spots-and-pan-adjustment",
+ "learner": "self",
+ "understand": {
+  "pattern": "a pan has places that are hotter than others; the pattern comes from burner, metal and thickness, and it stays the same for one pan on one burner",
+  "metal": "copper and aluminum pass heat on fast, iron slowly, steel most slowly; thick pans even out more than thin ones",
+  "mend": "turning the pan, moving the food, a smaller or larger burner, less heat and more patience",
+  "rotate": "turning helps only against a pattern that is not round: a ring stays a ring; then food has to change places between middle and edge",
+  "evidence": "one brown spot can have many causes; two pictures from the same pan show the pattern",
+  "who": "a grown-up is at the stove; the reader reads the picture and plans"
+ },
+ "can": {
+  "what-makes-the-pattern": {
+   "claim": "recognize",
+   "does": "tells pan, burner and food apart as causes"
+  },
+  "read-the-toast": {
+   "claim": "transfer",
+   "does": "reads a pattern and chooses the change that fits it"
+  },
+  "map-from-a-picture": {
+   "claim": "transfer",
+   "does": "reads a pattern of browning, finds the cause and plans the remedy"
+  },
+  "fair-shares-of-heat": {
+   "claim": "produce",
+   "does": "plans turns so that every piece gets the same heat"
+  }
+ },
+ "errors": {
+  "blames-the-food": {
+   "looks": "looks for the cause in the food only",
+   "suggests": "the food is what one sees",
+   "next": "ask: is the same place dark each time?"
+  },
+  "turns-a-ring": {
+   "looks": "turns the pan although the pattern is a ring",
+   "suggests": "turning is the best known trick",
+   "next": "draw the ring, turn it: does it look any different?"
+  },
+  "more-heat-mends-it": {
+   "looks": "turns the heat up",
+   "suggests": "pale parts seem to need more",
+   "next": "ask: what happens to the dark parts then?"
+  },
+  "iron-is-even": {
+   "looks": "believes that heavy iron heats evenly",
+   "suggests": "it holds heat well, and that sounds alike",
+   "next": "ask: does it hold heat, or does it pass it on?"
+  },
+  "one-look-is-enough": {
+   "looks": "decides after a single try",
+   "suggests": "the picture was so clear",
+   "next": "ask: what would the second one look like?"
+  },
+  "slip-in-the-sum": {
+   "looks": "the way is right, a number is not",
+   "suggests": "several steps follow one another",
+   "next": "write the sum for each piece on its own line"
+  },
+  "took-it-for-spt-p": {
+   "looks": "looks to the pan",
+   "suggests": "the pan is what the food touches",
+   "next": "ask: would another pan on this burner do the same?"
+  },
+  "took-it-for-spt-b": {
+   "looks": "looks to the burner",
+   "suggests": "the heat comes from there",
+   "next": "ask: would it follow the pan to another burner?"
+  },
+  "took-it-for-spt-f": {
+   "looks": "looks to the food",
+   "suggests": "the food shows the result",
+   "next": "ask: do all pieces have the same size, wetness and room?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-makes-the-pattern",
+   "can": "what-makes-the-pattern",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "spt",
+    "groups": {
+     "p": "from the pan",
+     "b": "from the burner or the place on it",
+     "f": "from the food or how it lies"
+    },
+    "items": [
+     {
+      "t": "A thin camping pan has a black ring, and the thick pan on the same flame has none",
+      "g": "p",
+      "e": {
+       "b": "took-it-for-spt-b",
+       "f": "took-it-for-spt-f"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The middle bulges up, and the oil runs to the rim",
+      "g": "p",
+      "e": {
+       "b": "took-it-for-spt-b",
+       "f": "took-it-for-spt-f"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "On every stove in the house, the same corner of this pan stays pale",
+      "g": "p",
+      "e": {
+       "b": "took-it-for-spt-b",
+       "f": "took-it-for-spt-f"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A heavy iron pan is 375°F in the middle and 260 at the rim",
+      "g": "p",
+      "e": {
+       "b": "took-it-for-spt-b",
+       "f": "took-it-for-spt-f"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "An old steel pan rocks on the glass top and browns only where it touches",
+      "g": "p",
+      "e": {
+       "b": "took-it-for-spt-b",
+       "f": "took-it-for-spt-f"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A copper pan browns ten slices alike; a steel one of the same size does not",
+      "g": "p",
+      "e": {
+       "b": "took-it-for-spt-b",
+       "f": "took-it-for-spt-f"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A dent in the base leaves a pale coin on each pancake",
+      "g": "p",
+      "e": {
+       "b": "took-it-for-spt-b",
+       "f": "took-it-for-spt-f"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The new pan with an aluminum core lost the dark ring of the old one, same burner",
+      "g": "p",
+      "e": {
+       "b": "took-it-for-spt-b",
+       "f": "took-it-for-spt-f"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The handle side is cooler by the same amount on gas and on electric",
+      "g": "p",
+      "e": {
+       "b": "took-it-for-spt-b",
+       "f": "took-it-for-spt-f"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "With the lid of another brand nothing changes, with the other base all does",
+      "g": "p",
+      "e": {
+       "b": "took-it-for-spt-b",
+       "f": "took-it-for-spt-f"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The pan stood half beside the ring, and one half is pale",
+      "g": "b",
+      "e": {
+       "p": "took-it-for-spt-p",
+       "f": "took-it-for-spt-f"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "On the small burner there is a dark coin, on the large one there is none, same pan",
+      "g": "b",
+      "e": {
+       "p": "took-it-for-spt-p",
+       "f": "took-it-for-spt-f"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The left flame holes are clogged, and the left side stays white",
+      "g": "b",
+      "e": {
+       "p": "took-it-for-spt-p",
+       "f": "took-it-for-spt-f"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Move the pan to the next ring, and the dark side changes places",
+      "g": "b",
+      "e": {
+       "p": "took-it-for-spt-p",
+       "f": "took-it-for-spt-f"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The stove leans, the oil gathers at the front, and it does so with each pan",
+      "g": "b",
+      "e": {
+       "p": "took-it-for-spt-p",
+       "f": "took-it-for-spt-f"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A coil with one dead turn leaves a pale stripe in every pan",
+      "g": "b",
+      "e": {
+       "p": "took-it-for-spt-p",
+       "f": "took-it-for-spt-f"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A draft from the window bends the flame to the right, and the right side darkens",
+      "g": "b",
+      "e": {
+       "p": "took-it-for-spt-p",
+       "f": "took-it-for-spt-f"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A long pan for fish lies across one round burner; both ends are pale",
+      "g": "b",
+      "e": {
+       "p": "took-it-for-spt-p",
+       "f": "took-it-for-spt-f"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The dark spot sits above the flame in the thin pan and in the thick one",
+      "g": "b",
+      "e": {
+       "p": "took-it-for-spt-p",
+       "f": "took-it-for-spt-f"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "On this stove all pans burn in the center; at a friend’s house none does",
+      "g": "b",
+      "e": {
+       "p": "took-it-for-spt-p",
+       "f": "took-it-for-spt-f"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "One slice is twice as thick, and only that one is raw",
+      "g": "f",
+      "e": {
+       "p": "took-it-for-spt-p",
+       "b": "took-it-for-spt-b"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Wet mushrooms are pale, the dry ones beside them brown",
+      "g": "f",
+      "e": {
+       "p": "took-it-for-spt-p",
+       "b": "took-it-for-spt-b"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Twelve pieces are crammed in, and all of them are gray",
+      "g": "f",
+      "e": {
+       "p": "took-it-for-spt-p",
+       "b": "took-it-for-spt-b"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The sugary marinade is black, the plain pieces are fine",
+      "g": "f",
+      "e": {
+       "p": "took-it-for-spt-p",
+       "b": "took-it-for-spt-b"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A piece that came frozen from the pack is pale among brown ones",
+      "g": "f",
+      "e": {
+       "p": "took-it-for-spt-p",
+       "b": "took-it-for-spt-b"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Potato cubes of three sizes: the small are dark, the large are hard",
+      "g": "f",
+      "e": {
+       "p": "took-it-for-spt-p",
+       "b": "took-it-for-spt-b"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "One pancake has a pale edge where it lay on top of another",
+      "g": "f",
+      "e": {
+       "p": "took-it-for-spt-p",
+       "b": "took-it-for-spt-b"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The slices with butter on them brown, the bare ones do not, side by side",
+      "g": "f",
+      "e": {
+       "p": "took-it-for-spt-p",
+       "b": "took-it-for-spt-b"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The bumpy side of the bread shows dark dots only",
+      "g": "f",
+      "e": {
+       "p": "took-it-for-spt-p",
+       "b": "took-it-for-spt-b"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The fatty end of the chop is dark, the lean end pale, whichever way it lies",
+      "g": "f",
+      "e": {
+       "p": "took-it-for-spt-p",
+       "b": "took-it-for-spt-b"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-toast",
+   "can": "read-the-toast",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tst",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Nine slices of bread in a 3 by 3 square. The middle one is dark, the eight around it are pale.",
+      "a": "hot in the middle",
+      "no": {
+       "hot on one side": "turns-a-ring",
+       "one old slice": "blames-the-food"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The dark slice was swapped for a new one. The new middle slice gets dark as well.",
+      "a": "that the slice was to blame",
+      "no": {
+       "that the pan is iron": "iron-is-even",
+       "that the heat was too high": "more-heat-mends-it"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The middle is dark, the rim is pale. The cook turns the pan by half a turn.",
+      "a": "nothing: a round pattern stays round",
+      "no": {
+       "the rim gets the heat now": "turns-a-ring",
+       "it gets hotter all over": "more-heat-mends-it"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The left side is dark, the right side pale. The cook turns the pan by half a turn after 2 minutes.",
+      "a": "the sides even out",
+      "no": {
+       "nothing, bread is bread": "blames-the-food",
+       "the right side burns at once": "more-heat-mends-it"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Six pancakes lie around the rim, one in the middle. The middle one is done first.",
+      "a": "middle out, rim in",
+      "no": {
+       "more heat for the rim": "more-heat-mends-it",
+       "turn the whole pan": "turns-a-ring"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The outside pieces are pale, the inside ones brown. The cook turns the heat up.",
+      "a": "black inside, brown outside",
+      "no": {
+       "all are brown at the same time": "more-heat-mends-it",
+       "nothing, if the pan is iron": "iron-is-even"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A thin pan, high heat, food in after 20 seconds. Then: the same pan, medium heat, food in after 3 minutes.",
+      "a": "the second",
+      "no": {
+       "the first, it is hotter": "more-heat-mends-it",
+       "both, if the food is fresh": "blames-the-food"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Iron is the most even pan of all.”",
+      "a": "it stays hot when cold food goes in",
+      "no": {
+       "it spreads heat fastest of all": "iron-is-even",
+       "food decides, not the pan": "blames-the-food"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Copper, aluminum, iron, steel.",
+      "a": "copper",
+      "no": {
+       "iron": "iron-is-even",
+       "it depends on the food": "blames-the-food"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A pan has steel outside and an aluminum core.",
+      "a": "to spread the heat",
+      "no": {
+       "to keep the pan light": "iron-is-even",
+       "to add a taste": "blames-the-food"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You see one dark spot on one pancake.",
+      "a": "not much yet",
+      "no": {
+       "there is a hot spot there": "one-look-is-enough",
+       "the heat is too high": "more-heat-mends-it"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Three pancakes, all dark at the same spot, seen from the handle.",
+      "a": "that place of the pan is hot",
+      "no": {
+       "the batter has a lump each time": "blames-the-food",
+       "one more would prove the opposite": "one-look-is-enough"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The pan is turned a quarter. The dark spot on the next pancake is now at another place, seen from the handle.",
+      "a": "to the burner",
+      "no": {
+       "to the pan": "iron-is-even",
+       "to the batter": "blames-the-food"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The pan is turned a quarter. The dark spot stays at the same place, seen from the handle.",
+      "a": "to the pan",
+      "no": {
+       "to the burner": "turns-a-ring",
+       "to the batter": "blames-the-food"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Heat in the middle: 4 units a minute, at the rim 2. A piece lies 3 minutes in the middle, then 3 at the rim.",
+      "a": "18",
+      "no": {
+       "12": "slip-in-the-sum",
+       "24": "slip-in-the-sum"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The same pan. Piece B lies at the rim all the time and should get 18 units.",
+      "a": "9 minutes",
+      "no": {
+       "6 minutes": "slip-in-the-sum",
+       "36 minutes": "slip-in-the-sum"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Left side 5 units a minute, right side 3. The pan is turned by half a turn after 4 minutes, and stays for 4 more.",
+      "a": "32 units",
+      "no": {
+       "40 and 24 units": "slip-in-the-sum",
+       "16 units": "slip-in-the-sum"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The same pan, but the turn comes after 6 of 8 minutes.",
+      "a": "36 and 28 units",
+      "no": {
+       "32 and 32 units": "slip-in-the-sum",
+       "40 and 24 units": "slip-in-the-sum"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Four pieces, one hot place. Each should be there for the same time in 12 minutes.",
+      "a": "every 3 minutes",
+      "no": {
+       "every 4 minutes": "slip-in-the-sum",
+       "every 12 minutes": "slip-in-the-sum"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The pan is 12 inches wide, the burner 6.",
+      "a": "a pale rim",
+      "no": {
+       "an even pan, if it is iron": "iron-is-even",
+       "a dark rim": "more-heat-mends-it"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A cook shifts a wide pan every minute: a little left, a little right, forward, back.",
+      "a": "each part gets its turn",
+      "no": {
+       "to mix the food in the pan": "blames-the-food",
+       "to turn the ring around": "turns-a-ring"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The food is still pale at the rim, and guests are waiting.",
+      "a": "finish it in the oven, all sides hot",
+      "no": {
+       "full flame under the middle": "more-heat-mends-it",
+       "turn the pan faster": "turns-a-ring"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A nonstick pan is set on the heat, empty, “to find the hot spots”.",
+      "a": "no: the coating can give off fumes",
+      "no": {
+       "yes, but on full heat": "more-heat-mends-it",
+       "yes, coated pans are safe empty": "iron-is-even"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Somebody drips water into hot oil to look for the hot spot.",
+      "a": "stop, it spits and burns",
+      "no": {
+       "good, but use more water": "more-heat-mends-it",
+       "good, once is enough": "one-look-is-enough"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Oil starts to smoke at one spot.",
+      "a": "burner off, pan stays where it is",
+      "no": {
+       "adds cold water": "more-heat-mends-it",
+       "turns the pan and goes on": "turns-a-ring"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "There is a fire in the pan. You are alone in the kitchen.",
+      "a": "get out, shout for help",
+      "no": {
+       "throw a glass of water on it": "more-heat-mends-it",
+       "carry it to the sink": "turns-a-ring"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two cooks draw the map of the same pan. A: hot left. B: hot right. They used different burners.",
+      "a": "both, for their burner",
+      "no": {
+       "the one who drew first": "one-look-is-enough",
+       "neither, a good pan has no map": "iron-is-even"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Cookies on a tray: the back row is dark each time.",
+      "a": "front to back at half time",
+      "no": {
+       "ten degrees more for the front": "more-heat-mends-it",
+       "a new recipe with less sugar": "blames-the-food"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Sauce burns only at the center of the pot, although it is stirred at the sides.",
+      "a": "the way of the spoon",
+      "no": {
+       "more heat, less time": "more-heat-mends-it",
+       "the kind of tomatoes": "blames-the-food"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A pan is hot in a ring. The cook puts the thick pieces on the ring and the thin ones inside.",
+      "a": "thick ones need more heat",
+      "no": {
+       "both get the same heat": "slip-in-the-sum",
+       "the ring will move by itself": "turns-a-ring"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "map-from-a-picture",
+   "can": "map-from-a-picture",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "grid": "1 2 1 / 2 5 2 / 1 2 1",
+      "second": "the pan was turned by a quarter: 1 2 1 / 2 5 2 / 1 2 1",
+      "key": "hot in the middle; turning does nothing, since it is round; trade places or take a larger burner"
+     },
+     {
+      "grid": "4 2 1 / 4 2 1 / 4 2 1",
+      "second": "the pan was turned by half a turn: 1 2 4 / 1 2 4 / 1 2 4",
+      "key": "one side is hot; seen from the handle it changed sides, so it belongs to the burner; center the pan, or turn it halfway through"
+     },
+     {
+      "grid": "2 2 2 / 2 2 0 / 2 2 2",
+      "second": "the pan was turned by a quarter: 2 2 2 / 2 2 0 / 2 2 2",
+      "key": "a pale place that moves with the pan: a dent; do not put food there"
+     },
+     {
+      "grid": "3 3 3 / 3 3 3 / 3 3 3",
+      "second": "new bread, one wet slice in the middle: 3 3 3 / 3 1 3 / 3 3 3",
+      "key": "an even pan; the wet slice made the difference, so the cause is the food"
+     },
+     {
+      "grid": "1 4 1 / 4 1 4 / 1 4 1",
+      "second": "medium heat and three minutes of waiting before the bread: 2 3 2 / 3 2 3 / 2 3 2",
+      "key": "a ring from the flame; slow warming evened it out; then trade places"
+     }
+    ]
+   },
+   "materials": "squared paper, a brown pencil",
+   "setup": "nine slices lay in a pan, three rows of three, seen from the handle; 0 is white, 5 is black: {grid} | after a change: {second}",
+   "ask": "draw both squares and shade them | describe the pattern in four words | does the pattern belong to the pan, the burner or the bread? which number tells you? | choose a remedy: turn the pan, trade places, another burner, less heat, wait longer | say which remedy would do nothing here, and why | compare: {key} | shade the square that you expect after your remedy",
+   "watch": [
+    {
+     "see": "you turn a round pattern",
+     "means": "it looks the same after the turn",
+     "next": "cut the square out and try it with paper"
+    },
+    {
+     "see": "you name a cause from the first square alone",
+     "means": "many causes give the same picture",
+     "next": "use the second square as proof"
+    },
+    {
+     "see": "you want to try it at your own stove",
+     "means": "a grown-up does it, with bread and a steel or iron pan",
+     "next": "you stay 3 feet away and draw what comes out"
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "fair-shares-of-heat",
+   "can": "fair-shares-of-heat",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pan": "left 5 units a minute, right 3",
+      "pieces": "two, 10 minutes",
+      "key": "one change after 5 minutes: 25 + 15 = 40 for both"
+     },
+     {
+      "pan": "middle 6, rim 3",
+      "pieces": "one in the middle, two at the rim, 12 minutes",
+      "key": "each piece 4 minutes in the middle: 24 + 8 × 3 = 48 for all; two changes"
+     },
+     {
+      "pan": "back 4, front 2",
+      "pieces": "four, two at the back and two in front, 6 minutes",
+      "key": "one change after 3 minutes: 12 + 6 = 18 for all"
+     },
+     {
+      "pan": "hot place 8, all others 4",
+      "pieces": "four, one of them on the hot place, 8 minutes",
+      "key": "each 2 minutes on the hot place: 16 + 6 × 4 = 40 for all; three changes"
+     },
+     {
+      "pan": "left 5, middle 4, right 3",
+      "pieces": "three in a row, 6 minutes",
+      "key": "each 2 minutes in each place: 10 + 8 + 6 = 24 for all; two changes"
+     }
+    ]
+   },
+   "materials": "paper, a pencil; paper circles as pieces, if you like",
+   "setup": "the pan: {pan} | the pieces: {pieces}",
+   "ask": "make a table: minutes down, pieces across | write for each minute the units that each piece gets | change places until all have the same sum | how few changes are enough? | compare: {key} | now one change is forgotten: which piece burns, which stays pale? | write a rule in one sentence, with a reason, that holds for any number of pieces",
+   "watch": [
+    {
+     "see": "two pieces are equal and one is not",
+     "means": "they traded, and the third stood still",
+     "next": "let all move on by one place"
+    },
+    {
+     "see": "your changes come at uneven times",
+     "means": "then the hot place is not shared fairly",
+     "next": "divide the minutes by the number of pieces"
+    },
+    {
+     "see": "you found a way with fewer changes",
+     "means": "check the sums; it may be right",
+     "next": "show it to somebody"
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "which pan for which dish": "pan-selection-heat-management",
+  "when a pan is hot enough": "pan-preheating-and-readiness",
+  "trying it at the stove": "something a grown-up does"
+ },
+ "sources": [
+  "https://www.cooksillustrated.com/articles/334-perfect-cast-iron-steak (summary only: cast iron had hot and cool spots on every burner; aluminum conducts far better)",
+  "https://www.thedailymeal.com/1624364/cast-iron-heats-evenly-myth (summary only: 375°F in the middle, 250 to 275°F at the edge)",
+  "practice/SAFETY-FACTS.md: pan fire, burns, children 3 feet from the stove; nonstick pans never empty on the heat (sister topic)",
+  "the heat numbers in the drawings are invented; all sums worked out by script"
+ ],
+ "lines": {
+  "spt.p": "metal, thickness or shape",
+  "spt.b": "where the heat comes in",
+  "spt.f": "size, water or crowding",
+  "spt.r1": "the thin metal cannot spread the heat",
+  "spt.r2": "the base is no longer flat",
+  "spt.r3": "it follows the pan",
+  "spt.r4": "iron passes heat on slowly",
+  "spt.r5": "its base is warped",
+  "spt.r6": "copper passes heat on faster",
+  "spt.r7": "no contact there",
+  "spt.r8": "another metal",
+  "spt.r9": "the handle draws heat away, wherever it stands",
+  "spt.r10": "the base decides",
+  "spt.r11": "it was off center",
+  "spt.r12": "it changes with the burner",
+  "spt.r13": "no flame there",
+  "spt.r14": "it does not follow the pan",
+  "spt.r15": "the stove is not level",
+  "spt.r16": "the coil is broken there",
+  "spt.r17": "shut the window and it stops",
+  "spt.r18": "the ends have no heat below",
+  "spt.r19": "it stays with the flame",
+  "spt.r20": "it stays with the stove",
+  "spt.r21": "it needs more time",
+  "spt.r22": "water has to boil away first",
+  "spt.r23": "steam cannot get out",
+  "spt.r24": "sugar burns sooner",
+  "spt.r25": "it was colder",
+  "spt.r26": "size decides",
+  "spt.r27": "no contact with the pan",
+  "spt.r28": "fat carries heat into them",
+  "spt.r29": "just the bumps touch the metal",
+  "spt.r30": "it goes with the chop",
+  "spt": "Where does this come from?",
+  "tst.i1": "What pattern is it?",
+  "tst.i1.why": "the burner is small for this pan",
+  "tst.i2": "What does that rule out?",
+  "tst.i2.why": "the place stayed dark, the bread was new",
+  "tst.i3": "What changes?",
+  "tst.i3.why": "let food change places between middle and rim",
+  "tst.i4": "What happens?",
+  "tst.i4.why": "each half gets 2 minutes in the hot place",
+  "tst.i5": "What is the easiest order?",
+  "tst.i5.why": "the pieces trade places",
+  "tst.i6": "What comes next?",
+  "tst.i6.why": "more heat makes every place hotter",
+  "tst.i7": "Which is more even?",
+  "tst.i7.why": "slow warming gives heat time to spread; a steel or iron pan, never an empty nonstick one",
+  "tst.i8": "What is right in it?",
+  "tst.i8.why": "holding heat and spreading heat are two things",
+  "tst.i9": "Which spreads heat fastest?",
+  "tst.i9.why": "that is why some pans have a core of copper or aluminum",
+  "tst.i10": "What is the core for?",
+  "tst.i10.why": "steel is tough and slow, aluminum is quick",
+  "tst.i11": "What do you know about the pan?",
+  "tst.i11.why": "look whether the next pancake is dark in the same place",
+  "tst.i12": "What now?",
+  "tst.i12.why": "the same place three times is a pattern",
+  "tst.i13": "Where does the spot belong?",
+  "tst.i13.why": "it stayed over the same place of the stove",
+  "tst.i14": "Where does the spot belong?",
+  "tst.i14.why": "it moved along with the pan",
+  "tst.i15": "How many units does it get?",
+  "tst.i15.why": "3 × 4 + 3 × 2 = 18",
+  "tst.i16": "How long does it take?",
+  "tst.i16.why": "18 ÷ 2 = 9",
+  "tst.i17": "What does each side get?",
+  "tst.i17.why": "4 × 5 + 4 × 3 = 32 for both",
+  "tst.i18": "What do the two sides get?",
+  "tst.i18.why": "6 × 5 + 2 × 3 = 36, and 6 × 3 + 2 × 5 = 28",
+  "tst.i19": "When do they change?",
+  "tst.i19.why": "12 ÷ 4 = 3",
+  "tst.i20": "What do you expect?",
+  "tst.i20.why": "the flame does not reach the outer part",
+  "tst.i21": "Why?",
+  "tst.i21.why": "the ring moves, so its edge is spread out",
+  "tst.i22": "What is a good way?",
+  "tst.i22.why": "hot air comes from all sides; a grown-up moves the pan, if it is made for the oven",
+  "tst.i23": "What do you say?",
+  "tst.i23.why": "a coated pan never stands empty on the heat",
+  "tst.i24": "What do you say?",
+  "tst.i24.why": "water in hot oil jumps out of the pan",
+  "tst.i25": "What does the cook do?",
+  "tst.i25.why": "smoke comes before fire; no water, and a lid is at hand",
+  "tst.i26": "What do you do?",
+  "tst.i26.why": "do not fight it; if no grown-up comes at once, everyone leaves and calls 911 from outside",
+  "tst.i27": "Who is right?",
+  "tst.i27.why": "a map belongs to one pan on one burner",
+  "tst.i28": "What works like turning a pan?",
+  "tst.i28.why": "ovens have hot places as well; a grown-up turns the tray",
+  "tst.i29": "What should change?",
+  "tst.i29.why": "what lies over the hot place must not stay there",
+  "tst.i30": "Why is that clever?",
+  "tst.i30.why": "an uneven pan can be useful"
+ }
+}

@@ -1,0 +1,940 @@
+{
+ "topic": "exterior-siding-and-trim-maintenance",
+ "learner": "self",
+ "understand": {
+  "layers": "siding sheds most of the rain; a second layer behind it leads the rest down and out; so some openings at the bottom have to stay open",
+  "joints": "walls fail first where two things meet: at windows, doors, corners and pipes",
+  "early": "small gaps are cheap to close; hidden wet wood is dear to replace",
+  "round": "a walk around the house twice a year, from the ground, with notes and photos, shows what changes",
+  "urgent": "water that runs in now, or a part that may fall, comes before looks",
+  "who": "the reader looks, writes and tells; repairs, ladders and old paint are for grown-ups and trained people"
+ },
+ "can": {
+  "how-soon": {
+   "claim": "transfer",
+   "does": "puts findings in order of urgency and knows what has to stay as it is"
+  },
+  "the-walk-around": {
+   "claim": "explain",
+   "does": "thinks through layers, joints, costs and roles"
+  },
+  "twice-a-year-round": {
+   "claim": "produce",
+   "does": "makes a plan and a sheet for a walk around a building, from the ground"
+  },
+  "wall-in-layers": {
+   "claim": "explain",
+   "does": "uses a model of layers to explain where water goes"
+  }
+ },
+ "errors": {
+  "only-looks-count": {
+   "looks": "goes by how bad it looks",
+   "suggests": "peeling color catches the eye first",
+   "next": "ask: does water get in, or is it only not pretty?"
+  },
+  "seal-it-all": {
+   "looks": "wants to close every opening",
+   "suggests": "gaps are bad, so all gaps seem bad",
+   "next": "ask: how does the water behind it get out?"
+  },
+  "dry-inside-so-fine": {
+   "looks": "waits for a stain in the room",
+   "suggests": "what one cannot see seems not to be there",
+   "next": "ask: what lies between the outside and the room?"
+  },
+  "does-it-alone": {
+   "looks": "starts to work on it",
+   "suggests": "helping is good",
+   "next": "ask: is there old paint, a ladder, a wire or gray cement board?"
+  },
+  "one-look-tells-all": {
+   "looks": "decides from a single look",
+   "suggests": "the crack is there, so it seems clear",
+   "next": "ask: is it the same as last time?"
+  },
+  "took-it-for-sid-w": {
+   "looks": "calls it urgent",
+   "suggests": "damage to a house sounds serious",
+   "next": "ask: does water run in today, or could something fall?"
+  },
+  "took-it-for-sid-s": {
+   "looks": "puts it on the list for the season",
+   "suggests": "most repairs can wait a little",
+   "next": "ask: is it more than looks, and can it wait a few weeks?"
+  },
+  "took-it-for-sid-o": {
+   "looks": "only writes it down",
+   "suggests": "it seems harmless",
+   "next": "ask: is there a way for water to get in?"
+  },
+  "took-it-for-sid-l": {
+   "looks": "thinks that it belongs so",
+   "suggests": "many houses have it",
+   "next": "ask: what does this opening or edge do?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-soon",
+   "can": "how-soon",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sid",
+    "groups": {
+     "w": "tell a grown-up now",
+     "s": "a repair for this season",
+     "o": "photo, date, look again",
+     "l": "leave it: it belongs so"
+    },
+    "items": [
+     {
+      "t": "A strip of trim hangs by one nail above the front door",
+      "g": "w",
+      "e": {
+       "s": "took-it-for-sid-s",
+       "o": "took-it-for-sid-o",
+       "l": "took-it-for-sid-l"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "During the storm, water runs behind the siding at a hole as large as a hand",
+      "g": "w",
+      "e": {
+       "s": "took-it-for-sid-s",
+       "o": "took-it-for-sid-o",
+       "l": "took-it-for-sid-l"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The box around an outdoor lamp is torn off, and wires show",
+      "g": "w",
+      "e": {
+       "s": "took-it-for-sid-s",
+       "o": "took-it-for-sid-o",
+       "l": "took-it-for-sid-l"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A board under the window is so soft that water drips out of it",
+      "g": "w",
+      "e": {
+       "s": "took-it-for-sid-s",
+       "o": "took-it-for-sid-o",
+       "l": "took-it-for-sid-l"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Bricks lean outward over the walk to the back door",
+      "g": "w",
+      "e": {
+       "s": "took-it-for-sid-s",
+       "o": "took-it-for-sid-o",
+       "l": "took-it-for-sid-l"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A whole panel flaps in the wind, and more wind is forecast for tonight",
+      "g": "w",
+      "e": {
+       "s": "took-it-for-sid-s",
+       "o": "took-it-for-sid-o",
+       "l": "took-it-for-sid-l"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A branch has gone through the wall behind the bathroom",
+      "g": "w",
+      "e": {
+       "s": "took-it-for-sid-s",
+       "o": "took-it-for-sid-o",
+       "l": "took-it-for-sid-l"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Hard gray boards from 1960 are broken, and the pieces lie where the little ones play",
+      "g": "w",
+      "e": {
+       "s": "took-it-for-sid-s",
+       "o": "took-it-for-sid-o",
+       "l": "took-it-for-sid-l"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Sealant has pulled away from the side of a window, a gap like a coin’s edge",
+      "g": "s",
+      "e": {
+       "w": "took-it-for-sid-w",
+       "o": "took-it-for-sid-o",
+       "l": "took-it-for-sid-l"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Paint peels from a wooden corner board, bare wood shows",
+      "g": "s",
+      "e": {
+       "w": "took-it-for-sid-w",
+       "o": "took-it-for-sid-o",
+       "l": "took-it-for-sid-l"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Mortar is missing between a few bricks, as deep as a fingertip",
+      "g": "s",
+      "e": {
+       "w": "took-it-for-sid-w",
+       "o": "took-it-for-sid-o",
+       "l": "took-it-for-sid-l"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Around the garden tap the ring of sealant is split",
+      "g": "s",
+      "e": {
+       "w": "took-it-for-sid-w",
+       "o": "took-it-for-sid-o",
+       "l": "took-it-for-sid-l"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "One vinyl strip has come unhooked at its end and stands out a little",
+      "g": "s",
+      "e": {
+       "w": "took-it-for-sid-w",
+       "o": "took-it-for-sid-o",
+       "l": "took-it-for-sid-l"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A nail came out of a cement board on a house from 2015; there is a small hole now",
+      "g": "s",
+      "e": {
+       "w": "took-it-for-sid-w",
+       "o": "took-it-for-sid-o",
+       "l": "took-it-for-sid-l"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The lower end of the door trim is a little soft; it is dry this week",
+      "g": "s",
+      "e": {
+       "w": "took-it-for-sid-w",
+       "o": "took-it-for-sid-o",
+       "l": "took-it-for-sid-l"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Ivy has grown under the edge of two boards",
+      "g": "s",
+      "e": {
+       "w": "took-it-for-sid-w",
+       "o": "took-it-for-sid-o",
+       "l": "took-it-for-sid-l"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The door in full sun has faded more than the door in the shade",
+      "g": "o",
+      "e": {
+       "w": "took-it-for-sid-w",
+       "s": "took-it-for-sid-s",
+       "l": "took-it-for-sid-l"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A thin line in the paint, as fine as a hair, the same as in the photo from last fall",
+      "g": "o",
+      "e": {
+       "w": "took-it-for-sid-w",
+       "s": "took-it-for-sid-s",
+       "l": "took-it-for-sid-l"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Green film on the shady side, the wall is firm",
+      "g": "o",
+      "e": {
+       "w": "took-it-for-sid-w",
+       "s": "took-it-for-sid-s",
+       "l": "took-it-for-sid-l"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "White powder on the bricks after a wet winter",
+      "g": "o",
+      "e": {
+       "w": "took-it-for-sid-w",
+       "s": "took-it-for-sid-s",
+       "l": "took-it-for-sid-l"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Two boards differ a little in color since the repair",
+      "g": "o",
+      "e": {
+       "w": "took-it-for-sid-w",
+       "s": "took-it-for-sid-s",
+       "l": "took-it-for-sid-l"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Mud splashes along the lowest foot of the wall",
+      "g": "o",
+      "e": {
+       "w": "took-it-for-sid-w",
+       "s": "took-it-for-sid-s",
+       "l": "took-it-for-sid-l"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A shallow dent in the vinyl from a ball, no crack",
+      "g": "o",
+      "e": {
+       "w": "took-it-for-sid-w",
+       "s": "took-it-for-sid-s",
+       "l": "took-it-for-sid-l"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Rust streaks below a hook that holds firmly",
+      "g": "o",
+      "e": {
+       "w": "took-it-for-sid-w",
+       "s": "took-it-for-sid-s",
+       "l": "took-it-for-sid-l"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Small slots between bricks in the lowest row, every few feet",
+      "g": "l",
+      "e": {
+       "w": "took-it-for-sid-w",
+       "s": "took-it-for-sid-s",
+       "o": "took-it-for-sid-o"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The lower edge of each overlapping board is not sealed",
+      "g": "l",
+      "e": {
+       "w": "took-it-for-sid-w",
+       "s": "took-it-for-sid-s",
+       "o": "took-it-for-sid-o"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Vinyl strips slide a little when you push them sideways",
+      "g": "l",
+      "e": {
+       "w": "took-it-for-sid-w",
+       "s": "took-it-for-sid-s",
+       "o": "took-it-for-sid-o"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Tiny holes along the underside of each vinyl strip",
+      "g": "l",
+      "e": {
+       "w": "took-it-for-sid-w",
+       "s": "took-it-for-sid-s",
+       "o": "took-it-for-sid-o"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A bent metal strip above the window sticks out and is open below",
+      "g": "l",
+      "e": {
+       "w": "took-it-for-sid-w",
+       "s": "took-it-for-sid-s",
+       "o": "took-it-for-sid-o"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A hand of bare foundation shows between the soil and the first board",
+      "g": "l",
+      "e": {
+       "w": "took-it-for-sid-w",
+       "s": "took-it-for-sid-s",
+       "o": "took-it-for-sid-o"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "A round metal cover with flaps, warm air comes out when the dryer runs",
+      "g": "l",
+      "e": {
+       "w": "took-it-for-sid-w",
+       "s": "took-it-for-sid-s",
+       "o": "took-it-for-sid-o"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Between the ends of two long boards lies a thin gap with a metal strip behind it",
+      "g": "l",
+      "e": {
+       "w": "took-it-for-sid-w",
+       "s": "took-it-for-sid-s",
+       "o": "took-it-for-sid-o"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-walk-around",
+   "can": "the-walk-around",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "wlk",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Sealant at the window has a gap. The room inside is dry.",
+      "a": "nothing about the wall inside",
+      "no": {
+       "that no water has come in so far": "dry-inside-so-fine",
+       "that the wall is wet for sure": "one-look-tells-all"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Two houses: A has faded paint, B has fresh paint and an open joint at the door.",
+      "a": "B",
+      "no": {
+       "A": "only-looks-count",
+       "neither, both are dry inside": "dry-inside-so-fine"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“I close all gaps, then no water gets in.” He fills the slots at the bottom of the brick wall too.",
+      "a": "water behind the brick stays",
+      "no": {
+       "nothing, since it is dry in the room": "dry-inside-so-fine",
+       "the wall looks better and lasts longer": "only-looks-count"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A little rain always gets behind siding.",
+      "a": "a second layer behind it",
+      "no": {
+       "the wallpaper in the room": "dry-inside-so-fine",
+       "sealant on every edge": "seal-it-all"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Why do joints open again and again?",
+      "a": "two unlike materials",
+      "no": {
+       "only cheap paint": "only-looks-count",
+       "sealant that is too tight": "seal-it-all"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A crack was 2 inches long in April and is 5 in October.",
+      "a": "it grows, so it moves up the list",
+      "no": {
+       "it is ugly, as it was before": "only-looks-count",
+       "nothing, a crack is a crack": "one-look-tells-all"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A tube of sealant costs $8, work by a grown-up one hour. Rotten wood under a window costs $900.",
+      "a": "about 112",
+      "no": {
+       "about 9": "only-looks-count",
+       "about 892": "dry-inside-so-fine"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The house is from 1955. White paint flakes onto the porch, where a toddler plays.",
+      "a": "toddler away, grown-up told",
+      "no": {
+       "sweep and scrape the porch clean": "does-it-alone",
+       "paint over the flakes": "only-looks-count"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The house is from 2005. Paint is peeling.",
+      "a": "very unlikely: after 1978",
+      "no": {
+       "surely, since it peels": "one-look-tells-all",
+       "yes, paint from 2005 is old": "only-looks-count"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The gray boards are old and hard, and one has a crack. Uncle wants to cut out a piece.",
+      "a": "a sample first, by a trained person",
+      "no": {
+       "wet it well, and then it can be cut": "does-it-alone",
+       "it is not pretty, so cut it out": "only-looks-count"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You want to see a crack under the roof.",
+      "a": "from below, with a phone’s zoom",
+      "no": {
+       "from a ladder, just for a moment": "does-it-alone",
+       "not at all, it will be fine": "one-look-tells-all"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Paint blisters on one spot, right below the bathroom window.",
+      "a": "water comes from inside or from the joint",
+      "no": {
+       "the painter chose a bad color": "only-looks-count",
+       "the wall has too few seals at the bottom": "seal-it-all"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Vinyl siding: “no care needed, ever.”",
+      "a": "no paint, but it needs a look",
+      "no": {
+       "all of it: it never fades or cracks": "only-looks-count",
+       "it needs sealant on every edge": "seal-it-all"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The gutter spills over in one place. Below it the wall is green and wet.",
+      "a": "at the gutter",
+      "no": {
+       "at the green wall": "only-looks-count",
+       "at the slots below": "seal-it-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A sprinkler hits the same corner each morning.",
+      "a": "turn the sprinkler",
+      "no": {
+       "seal the whole corner": "seal-it-all",
+       "paint the corner green": "only-looks-count"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Soil was piled up against the lowest boards for a flower bed.",
+      "a": "wood takes water from the soil",
+      "no": {
+       "the flowers hide the boards": "only-looks-count",
+       "nothing, if the room is dry": "dry-inside-so-fine"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two contractors look at the same wall. One says: all new, $14,000. One says: three boards and joints, $900.",
+      "a": "ask both to show the reason, get a third",
+      "no": {
+       "take the expensive one, it must be better": "only-looks-count",
+       "take the cheap one, it is enough": "one-look-tells-all"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "There is money for one repair now: a joint above the window, $60, or new paint for the garage, $400.",
+      "a": "the joint",
+      "no": {
+       "the garage": "only-looks-count",
+       "neither, wait for a stain": "dry-inside-so-fine"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You walk around once in spring. Your neighbor says that fall is good as well.",
+      "a": "gaps get closed before winter",
+      "no": {
+       "the light is better for photos": "only-looks-count",
+       "stains dry up in fall": "dry-inside-so-fine"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A finding says: “crack, wall, bad.”",
+      "a": "place, size, date",
+      "no": {
+       "the name of the glue": "does-it-alone",
+       "the color of the wall": "only-looks-count"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "It rains hard, and you want to see where water runs.",
+      "a": "look out from a window",
+      "no": {
+       "stand below the loose trim": "does-it-alone",
+       "open the wall a little": "does-it-alone"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The metal strip above the window has a gap below. Dad wants to seal it.",
+      "a": "leave it open, it lets water out",
+      "no": {
+       "good, no gap should ever stay open": "seal-it-all",
+       "seal it in the color of the wall": "only-looks-count"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A brown stain on the ceiling after wind from the west, none after rain without wind.",
+      "a": "rain is driven in from the west side",
+      "no": {
+       "the ceiling paint is too old": "only-looks-count",
+       "it will not happen again": "one-look-tells-all"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Your family rents. The trim at the door is soft.",
+      "a": "the landlord, in writing, with a photo",
+      "no": {
+       "nobody, you mend it yourself": "does-it-alone",
+       "nobody, it is not your house": "dry-inside-so-fine"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The painter begins to sand a house from 1930 with the windows open and children in the garden.",
+      "a": "lead dust can get to them",
+      "no": {
+       "the garden gets dirty": "only-looks-count",
+       "none, it happens outside": "dry-inside-so-fine"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Woodpecker holes in a row, and the wood sounds hollow.",
+      "a": "insects, so a professional looks",
+      "no": {
+       "nothing, birds like the color": "only-looks-count",
+       "air, so fill it with foam": "seal-it-all"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Four window joints, each 10 feet around. One tube does 25 feet.",
+      "a": "2",
+      "no": {
+       "4": "only-looks-count",
+       "1": "one-look-tells-all"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A house has 12 findings.",
+      "a": "danger, water, then looks",
+      "no": {
+       "the ugliest first": "only-looks-count",
+       "in the order you found them": "one-look-tells-all"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A panel in the sun has bulged. It was nailed tightly.",
+      "a": "it grew in the heat and had no room",
+      "no": {
+       "the color was too dark to be pretty": "only-looks-count",
+       "it was sealed too little": "seal-it-all"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The door to the crawl space is open, and it smells of mold there.",
+      "a": "stay out and tell a grown-up",
+      "no": {
+       "go in with a flashlight and a mask": "does-it-alone",
+       "nothing, nobody lives there": "dry-inside-so-fine"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "twice-a-year-round",
+   "can": "twice-a-year-round",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "house": "a wooden house from 1940, painted, with a porch",
+      "rain": "storms from the west",
+      "key": "west side first; old paint: no sanding, no scraping, tell a grown-up about flakes; look below windows"
+     },
+     {
+      "house": "a brick house from 1985 with a wooden door frame",
+      "rain": "frost in winter",
+      "key": "mortar and door frame after winter; slots at the bottom stay open"
+     },
+     {
+      "house": "a rented duplex with vinyl siding",
+      "rain": "hot, dry summers",
+      "key": "unhooked and bulging strips on the south side; notes go to the landlord"
+     },
+     {
+      "house": "an apartment house with six floors",
+      "rain": "much wind",
+      "key": "you see the ground floor and your own window from inside; loose parts above: stay away and tell the building manager"
+     },
+     {
+      "house": "a mobile home with metal siding",
+      "rain": "long rain in spring",
+      "key": "screws, corners, seals around windows; the vents in the skirt stay open"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a phone or drawing",
+   "setup": "the building: {house} | the weather it gets: {rain}",
+   "ask": "draw the building from above and number the sides | mark the joints: windows, doors, corners, pipes, lamps | mark what has to stay open: slots, flaps, lower edges | make a table: number, place, size, date, photo, “now, season, watch, leave” | which side do you visit first, and why? | write three rules for yourself at the top | compare: {key} | if a grown-up agrees, do the walk with them once around your own home, from the ground",
+   "watch": [
+    {
+     "see": "your list has only things that look bad",
+     "means": "joints are easy to miss",
+     "next": "follow the edge of one window all around"
+    },
+    {
+     "see": "you would have to climb to see it",
+     "means": "then it is not yours",
+     "next": "zoom, or write: not seen"
+    },
+    {
+     "see": "you found flakes of old paint",
+     "means": "they may hold lead",
+     "next": "do not touch or sweep; wash your hands; tell a grown-up"
+    },
+    {
+     "see": "there is nothing to find",
+     "means": "that is a finding too",
+     "next": "write the date; next time you can compare"
+    }
+   ],
+   "safety": "Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up. | Hard gray cement siding on an older house may hold asbestos. Nobody can tell by looking. Do not cut, break, drill, sand or wash it with pressure; a trained professional takes a sample. | Look from the ground only. Ladders are for grown-ups, with no child on them or under them; the roof is for trained people."
+  },
+  {
+   "id": "wall-in-layers",
+   "can": "wall-in-layers",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "a joint beside the window is open; the bottom of the wall is open too",
+      "key": "much of it runs down the second layer and out; what gets to the frame stays longer"
+     },
+     {
+      "event": "the slots at the bottom were filled with sealant",
+      "key": "it gets in as before and cannot get out; the lowest wood stays wet"
+     },
+     {
+      "event": "the boards were hung the wrong way: the lower one laps over the upper one",
+      "key": "each lap is a funnel that leads water in"
+     },
+     {
+      "event": "the second layer is torn behind a missing board",
+      "key": "nothing stops it there; the wood gets wet in the first rain"
+     },
+     {
+      "event": "soil lies as high as the first board",
+      "key": "the way out is blocked, and the wood drinks from the ground"
+     }
+    ]
+   },
+   "materials": "paper, a pencil; for the model: cardboard, a plastic bag, tape, a spoon of water, a tray",
+   "setup": "what happened to the wall: {event}",
+   "ask": "draw a wall from the side: siding, gap, second layer, wood, room | draw the way of a drop with an arrow | where does it get out? where would it stay? | what would you see from outside, and what from the room? when? | compare: {key} | build it if you like: cardboard strips that overlap, plastic behind; drip water on it, once with the bottom open and once taped shut | finish the sentence: a wall may get wet behind its skin, as long as …",
+   "watch": [
+    {
+     "see": "your drop stops in the middle",
+     "means": "where to? it has weight",
+     "next": "let it run down until something stops it"
+    },
+    {
+     "see": "you made the wall tight on all sides",
+     "means": "then no drop gets out either",
+     "next": "leave a way at the bottom"
+    },
+    {
+     "see": "the stain in the room comes at once in your drawing",
+     "means": "often it takes months",
+     "next": "write what a person would see first"
+    }
+   ],
+   "safety": "cardboard and a spoon of water only, never on a real wall"
+  }
+ ],
+ "left_out": {
+  "how a patch is made": "siding-patch-and-repair",
+  "kinds of sealant": "exterior-caulking-and-sealant-maintenance",
+  "gutters and roof": "exterior-maintenance-roofing-and-gutters"
+ },
+ "sources": [
+  "practice/SAFETY-FACTS.md and the sister topics exterior-siding-repair and siding-patch-and-repair (lead, asbestos, ladder)",
+  "https://www.epa.gov/lead (through practice/SAFETY-FACTS.md: homes built before 1978)",
+  "weep holes in brick and the open lower edge of lap siding let water out: from memory and the sister topics; please check",
+  "how fast each kind of damage grows: from memory; the groups follow what lets water in now, what will, and what is only looks",
+  "prices are invented; all sums: worked out by script",
+  "https://inspectapedia.com/structure/Brick_Wall_Weep_Holes.php (opened: weep holes drain the wall and are kept free of obstructions)",
+  "https://basc.pnnl.gov/library/what-weep-hole-and-its-purpose (opened: drain and ventilation holes)"
+ ],
+ "lines": {
+  "sid.w": "water runs in, or something may fall or hurt",
+  "sid.s": "it will let water in if it stays",
+  "sid.o": "only looks, for now",
+  "sid.l": "it does its job this way",
+  "sid.r1": "it may come down on somebody",
+  "sid.r2": "it is getting wet inside at this moment",
+  "sid.r3": "wires: stay away, an electrician comes",
+  "sid.r4": "the wood is soaked already",
+  "sid.r5": "a wall that leans can fall",
+  "sid.r6": "it will tear off and take others along",
+  "sid.r7": "the way in is wide open",
+  "sid.r8": "they may hold asbestos: nobody touches them",
+  "sid.r9": "each rain can push a little in",
+  "sid.r10": "bare wood drinks water",
+  "sid.r11": "frost will make it deeper",
+  "sid.r12": "a joint that moves with each use",
+  "sid.r13": "wind can get under it later",
+  "sid.r14": "small, but it points into the wall",
+  "sid.r15": "it needs mending before the wet months",
+  "sid.r16": "it lifts them a bit more each month",
+  "sid.r17": "sun bleaches color",
+  "sid.r18": "it has not grown",
+  "sid.r19": "dirt and algae; it is washed off some day",
+  "sid.r20": "salts that dried on the outside",
+  "sid.r21": "new paint next to old",
+  "sid.r22": "rain bounces off the bare soil",
+  "sid.r23": "the skin is whole",
+  "sid.r24": "a stain that comes from the hook",
+  "sid.r25": "They let water and air out, so nobody plugs them.",
+  "sid.r26": "what got behind it can drip out there",
+  "sid.r27": "they need room to grow in the heat",
+  "sid.r28": "they were made so that water can leave",
+  "sid.r29": "it leads water over the frame",
+  "sid.r30": "wood has to stay off the ground",
+  "sid.r31": "the flaps have to move freely",
+  "sid.r32": "the strip catches the water, the gap lets boards move",
+  "sid": "You see this from the ground. What goes onto the list?",
+  "wlk.i1": "What does that tell you?",
+  "wlk.i1.why": "wood can be wet for months before a stain shows",
+  "wlk.i2": "Which needs work sooner?",
+  "wlk.i2.why": "an open joint lets water in, a pale wall does not",
+  "wlk.i3": "What will happen?",
+  "wlk.i3.why": "those slots are the way out",
+  "wlk.i4": "What takes care of it?",
+  "wlk.i4.why": "housewrap or felt, and openings at the bottom",
+  "wlk.i5": "What moves there?",
+  "wlk.i5.why": "heat and cold make wood, metal and plastic change size differently",
+  "wlk.i6": "What does the second photo add?",
+  "wlk.i6.why": "change says more than a single look",
+  "wlk.i7": "How many tubes would that buy?",
+  "wlk.i7.why": "900 ÷ 8 = 112.5",
+  "wlk.i8": "What comes first?",
+  "wlk.i8.why": "it may be lead paint; do not sweep or scrape; a trained person tests it",
+  "wlk.i9": "Is it lead paint?",
+  "wlk.i9.why": "lead paint for homes was banned in 1978 in the US",
+  "wlk.i10": "What do you say?",
+  "wlk.i10.why": "it may hold asbestos, and one cannot see it",
+  "wlk.i11": "How do you look?",
+  "wlk.i11.why": "ladders are for grown-ups",
+  "wlk.i12": "What is a good guess?",
+  "wlk.i12.why": "one spot with blisters has its own source",
+  "wlk.i13": "What is right about it?",
+  "wlk.i13.why": "strips come unhooked, joints at windows age",
+  "wlk.i14": "Where does the repair begin?",
+  "wlk.i14.why": "stop the source, then clean the wall",
+  "wlk.i15": "What costs nothing and helps?",
+  "wlk.i15.why": "water that never hits the wall needs no defense",
+  "wlk.i16": "What is wrong with it?",
+  "wlk.i16.why": "some inches of foundation should stay free",
+  "wlk.i17": "What is a good next step?",
+  "wlk.i17.why": "large gaps in price need reasons",
+  "wlk.i18": "Which one?",
+  "wlk.i18.why": "water comes before looks, and it is the cheaper one",
+  "wlk.i19": "Why fall?",
+  "wlk.i19.why": "spring shows what winter did",
+  "wlk.i20": "What does it lack?",
+  "wlk.i20.why": "somebody else should be able to find it and compare",
+  "wlk.i21": "What can you do?",
+  "wlk.i21.why": "rain shows the ways of water; stay clear of what may fall",
+  "wlk.i22": "What do you tell him?",
+  "wlk.i22.why": "water that got behind has to drip out above the window",
+  "wlk.i23": "What does the pattern suggest?",
+  "wlk.i23.why": "look at joints on that side",
+  "wlk.i24": "Who has to know?",
+  "wlk.i24.why": "note the date, keep a copy",
+  "wlk.i25": "What is the trouble?",
+  "wlk.i25.why": "The children go inside at once, and a grown-up stops the work. A lead-safe firm keeps dust in and people away.",
+  "wlk.i26": "What might live in there?",
+  "wlk.i26.why": "the bird is after something",
+  "wlk.i27": "How many tubes?",
+  "wlk.i27.why": "40 ÷ 25 = 1.6, so two tubes",
+  "wlk.i28": "How do you sort the list?",
+  "wlk.i28.why": "that is how a short budget goes furthest",
+  "wlk.i29": "Why did it bulge?",
+  "wlk.i29.why": "vinyl hangs loosely on its nails",
+  "wlk.i30": "What is your part?",
+  "wlk.i30.why": "it is no place for you"
+ }
+}

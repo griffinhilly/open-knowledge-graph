@@ -1,0 +1,921 @@
+{
+ "topic": "person-vs-society-conflict",
+ "learner": "self",
+ "understand": {
+  "what": "person against society: a rule, a custom or a shared opinion of many people stands between a character and what the character wants or is",
+  "forms": "it has different forms: a written law or rule; an unwritten custom (“one does not do that”); what people think of somebody before they know him or her",
+  "face": "society speaks through single people: a guard, an aunt, a teacher; test: would the next one say the same?",
+  "right": "the rule may be unjust, sensible or simply old; the kind of conflict does not say who is right",
+  "end": "the community can change, the character can give way, the character can leave, or both can stay as they are"
+ },
+ "can": {
+  "form": {
+   "claim": "recognize",
+   "does": "names the form in which society stands in the way"
+  },
+  "end": {
+   "claim": "recognize",
+   "does": "tells how it ends between the character and the community"
+  },
+  "rule": {
+   "claim": "explain",
+   "does": "gives the reason for a rule and the reason against it"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "shows a change in a community by small signs"
+  }
+ },
+ "errors": {
+  "picks-form-l": {
+   "looks": "sees a written rule where nobody has written one down",
+   "suggests": "what everybody does feels like a law",
+   "next": "could one look it up? who would punish it?"
+  },
+  "picks-form-c": {
+   "looks": "sees a habit of many where a law or an opinion about certain people speaks",
+   "suggests": "all three come from many people",
+   "next": "is it about how things are done, or about who somebody is?"
+  },
+  "picks-form-p": {
+   "looks": "sees an opinion about people where a rule or habit applies to all",
+   "suggests": "whoever is shut out seems to be disliked",
+   "next": "would it apply to everybody, or only to some?"
+  },
+  "picks-end-c": {
+   "looks": "sees a change of the community where one person has moved",
+   "suggests": "something has changed, so it looks as if all had",
+   "next": "would the next person have it easier?"
+  },
+  "picks-end-g": {
+   "looks": "thinks the character has given way although he or she goes on or goes away",
+   "suggests": "there is no loud protest",
+   "next": "does the character still do what he or she wanted to do?"
+  },
+  "picks-end-l": {
+   "looks": "sees a leaving where the character is still there",
+   "suggests": "to step aside looks like leaving",
+   "next": "where does the character live at the end?"
+  },
+  "picks-end-s": {
+   "looks": "thinks nothing is settled although one side has moved",
+   "suggests": "no one has spoken a final word",
+   "next": "what is different from the first day?"
+  }
+ },
+ "jobs": [
+  "counterexample: a rule that is sensible and still stands in the way, in the quiz and card two-sides-of-a-rule",
+  "find the error: card two-sides-of-a-rule",
+  "new use: card the-day-the-rule-fell"
+ ],
+ "left_out": {
+  "real cases of oppression as a puzzle": "they are no quiz material; the lesson speaks of them in one careful sentence",
+  "laws and rights of today": "other pages"
+ },
+ "sources": [
+  "own passages",
+  "own spec: conflict-types-overview (twin: there rule or person; here which form society takes, and what comes of it)"
+ ],
+ "lines": {
+  "form": "in what form does the community stand in the way here?",
+  "form.l": "it is written down, and somebody checks it",
+  "form.c": "nobody has written it down, and everybody keeps to it",
+  "form.p": "people think they know somebody because of the group he or she belongs to",
+  "form.w1": "It stands on the board, for all to read.",
+  "form.w2": "It is written in the statutes.",
+  "form.w3": "A decree with a seal is a written law.",
+  "form.w4": "He can read it in the book.",
+  "form.w5": "The order hangs there in writing.",
+  "form.w6": "This time it is in ink and can be torn off.",
+  "form.w7": "A charter is a written law of the town.",
+  "form.w8": "A constitution is the written ground law.",
+  "form.w9": "The contract says so.",
+  "form.w10": "The sign sets a rule for all dogs.",
+  "form.w11": "The rules were set down beforehand.",
+  "form.w12": "Nobody has written it down. One just knows it.",
+  "form.w13": "One does not laugh there, people feel.",
+  "form.w14": "Everybody keeps to it without a law.",
+  "form.w15": "People have always done it so and expect it.",
+  "form.w16": "It is what is done, and she does otherwise.",
+  "form.w17": "The silence reminds her of a habit.",
+  "form.w18": "All keep silent about it, and nobody has ordered it.",
+  "form.w19": "He has missed a custom that no one told him about.",
+  "form.w20": "No sign says so, and all go to the right.",
+  "form.w21": "It is what people expect of every captain.",
+  "form.w22": "A ring is what one gives, they feel.",
+  "form.w23": "They judge him by his village.",
+  "form.w24": "They think they know what she can do.",
+  "form.w25": "A cap says nothing about theft.",
+  "form.w26": "They have an opinion about all tall people.",
+  "form.w27": "They think that musicians run away without paying.",
+  "form.w28": "They judge the name, not the picture.",
+  "form.w29": "They hold her family against her.",
+  "form.w30": "They judge his face, not what he can do.",
+  "form.w31": "They have a fixed idea of quiet people.",
+  "form.w32": "They still see the thief in her.",
+  "form.w33": "He thinks he knows what a boy with such shoes will do.",
+  "end": "how does it end between the character and the community?",
+  "end.c": "the rule, the habit or the opinion is different now",
+  "end.g": "the character does what the others expect",
+  "end.l": "the rule stays, and the character is gone",
+  "end.s": "the rule stands, and so does the character",
+  "end.w1": "What was unheard of has become normal.",
+  "end.w2": "The rule has been dropped.",
+  "end.w3": "He speaks for the village, and it moves.",
+  "end.w4": "The written rule is another one now.",
+  "end.w5": "The habit has changed.",
+  "end.w6": "They have changed how they judge.",
+  "end.w7": "The crew has given up its opinion.",
+  "end.w8": "The law is gone.",
+  "end.w9": "She has stopped.",
+  "end.w10": "He does what the rule asks.",
+  "end.w11": "He has taken over the custom.",
+  "end.w12": "She follows the aunts.",
+  "end.w13": "He does what sons do there.",
+  "end.w14": "She takes it back to be allowed to stay.",
+  "end.w15": "He keeps to the date.",
+  "end.w16": "He has become one of those who keep silent.",
+  "end.w17": "She rings in another place.",
+  "end.w18": "He leaves, and it goes on without him.",
+  "end.w19": "He has moved away.",
+  "end.w20": "She lives by the coast now.",
+  "end.w21": "In the new country the law does not hold.",
+  "end.w22": "She has gone.",
+  "end.w23": "He found his place elsewhere, and home has not changed its mind.",
+  "end.w24": "She has another square now.",
+  "end.w25": "Neither side gives in.",
+  "end.w26": "It starts again every day.",
+  "end.w27": "She stays who she is, and so do they.",
+  "end.w28": "Both keep on.",
+  "end.w29": "He does not pay, and the rule stands.",
+  "end.w30": "He goes on asking, and they go on being silent.",
+  "end.w31": "They do not take it, and she does not stop.",
+  "end.w32": "Nobody turns round."
+ },
+ "tasks": [
+  {
+   "id": "which-form-has-it",
+   "can": "form",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "form",
+    "groups": {
+     "l": "a written rule or law",
+     "c": "a custom: what one does or does not do",
+     "p": "an opinion about certain people"
+    },
+    "items": [
+     {
+      "t": "On the board by the lake it says: no boats before the first of May. Arno’s boat has been ready since March.",
+      "g": "l",
+      "e": {
+       "c": "picks-form-c",
+       "p": "picks-form-p"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Suri has the best voice in the country. The statutes of the choir say that only members’ children may join.",
+      "g": "l",
+      "e": {
+       "c": "picks-form-c",
+       "p": "picks-form-p"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "In this kingdom a paper with a red seal decides who may own a horse. Wanda has a horse and no paper.",
+      "g": "l",
+      "e": {
+       "c": "picks-form-c",
+       "p": "picks-form-p"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“Paragraph nine,” says the clerk and turns the book round. Joost may not open his bakery on this street.",
+      "g": "l",
+      "e": {
+       "c": "picks-form-c",
+       "p": "picks-form-p"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Each window has to be dark by ten: so says the order that hangs in every doorway. Minh paints best at night.",
+      "g": "l",
+      "e": {
+       "c": "picks-form-c",
+       "p": "picks-form-p"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The new timetable of duties gives the bell to the men, in ink. Greta tears it off the wall.",
+      "g": "l",
+      "e": {
+       "c": "picks-form-c",
+       "p": "picks-form-p"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The town charter allows one bridge. Farah has drawn a second one that would save an hour’s walk.",
+      "g": "l",
+      "e": {
+       "c": "picks-form-c",
+       "p": "picks-form-p"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Nobody under forty can become a judge here, says the constitution. Bilal is thirty-one and knows every case.",
+      "g": "l",
+      "e": {
+       "c": "picks-form-c",
+       "p": "picks-form-p"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The contract of the island forbids selling land to strangers. Rosa’s buyer comes from the mainland.",
+      "g": "l",
+      "e": {
+       "c": "picks-form-c",
+       "p": "picks-form-p"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "“Dogs on a lead”: the sign is as old as the park. Kim’s dog has never bitten or chased anything.",
+      "g": "l",
+      "e": {
+       "c": "picks-form-c",
+       "p": "picks-form-p"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The exam rules allow no second try. Leon had a fever that day.",
+      "g": "l",
+      "e": {
+       "c": "picks-form-c",
+       "p": "picks-form-p"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "In Arno’s valley a guest is asked three times and says no twice. Arno says yes at once, and the room falls silent.",
+      "g": "c",
+      "e": {
+       "l": "picks-form-l",
+       "p": "picks-form-p"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Suri laughs at a funeral, because her uncle had loved jokes. All heads turn.",
+      "g": "c",
+      "e": {
+       "l": "picks-form-l",
+       "p": "picks-form-p"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "At this table the oldest speaks first. Wanda is the youngest, and she has seen the smoke.",
+      "g": "c",
+      "e": {
+       "l": "picks-form-l",
+       "p": "picks-form-p"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "In the harbor sons learn the trade of their fathers. Joost wants to make clocks. “And the nets?” everybody asks.",
+      "g": "c",
+      "e": {
+       "l": "picks-form-l",
+       "p": "picks-form-p"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "One wears black for a year, say the aunts. After a month Minh takes the yellow scarf from the drawer.",
+      "g": "c",
+      "e": {
+       "l": "picks-form-l",
+       "p": "picks-form-p"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Greta eats her soup before the others have sat down. Nobody says a word, and she hears it all the same.",
+      "g": "c",
+      "e": {
+       "l": "picks-form-l",
+       "p": "picks-form-p"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "“We do not talk about that,” Farah hears wherever she asks about the empty house.",
+      "g": "c",
+      "e": {
+       "l": "picks-form-l",
+       "p": "picks-form-p"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "New neighbors bring bread to every door. Bilal did not know. Now nobody says good morning to him.",
+      "g": "c",
+      "e": {
+       "l": "picks-form-l",
+       "p": "picks-form-p"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "On this square people walk in a circle in the evening, always to the right. Rosa walks to the left.",
+      "g": "c",
+      "e": {
+       "l": "picks-form-l",
+       "p": "picks-form-p"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "On this ship one keeps one’s tears for the cabin. Kim, the captain, is crying at the wheel, and all look away.",
+      "g": "c",
+      "e": {
+       "l": "picks-form-l",
+       "p": "picks-form-p"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Leon gives his bride a book in place of a ring. “A book!” says the whole street.",
+      "g": "c",
+      "e": {
+       "l": "picks-form-l",
+       "p": "picks-form-p"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "In the lower village there is a saying about the honesty of people from Upper Mill. Arno comes from there and has found the purse, and everyone smiles.",
+      "g": "p",
+      "e": {
+       "l": "picks-form-l",
+       "c": "picks-form-c"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "“A fisherman’s daughter, and she wants to write books?” Suri puts her book on the table. Nobody opens it.",
+      "g": "p",
+      "e": {
+       "l": "picks-form-l",
+       "c": "picks-form-c"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Wanda wears the green cap of the ferry people. As soon as something is missing in the inn, everyone looks at her.",
+      "g": "p",
+      "e": {
+       "l": "picks-form-l",
+       "c": "picks-form-c"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Somebody makes a joke about tall people and thinking. Joost, two heads taller than the rest, has already solved it.",
+      "g": "p",
+      "e": {
+       "l": "picks-form-l",
+       "c": "picks-form-c"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The innkeeper takes the money first from anybody with a violin case. The other guests pay afterward. Minh plays the violin.",
+      "g": "p",
+      "e": {
+       "l": "picks-form-l",
+       "c": "picks-form-c"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The jury reads the names before it looks at the pictures. Greta’s name sounds like the wrong side of the river.",
+      "g": "p",
+      "e": {
+       "l": "picks-form-l",
+       "c": "picks-form-c"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Farah’s grandfather was a pirate, two generations ago. When she comes on board, the crew counts the spoons.",
+      "g": "p",
+      "e": {
+       "l": "picks-form-l",
+       "c": "picks-form-c"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "“You look too young for a doctor,” they say, one after the other, and wait for somebody else. Bilal puts his bag down.",
+      "g": "p",
+      "e": {
+       "l": "picks-form-l",
+       "c": "picks-form-c"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "In Rosa’s class they think they know all about quiet people. So nobody asks her, and she knows the answer.",
+      "g": "p",
+      "e": {
+       "l": "picks-form-l",
+       "c": "picks-form-c"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Kim stole once and gave everything back eleven years ago. The shopkeepers still lock their drawers when she comes in.",
+      "g": "p",
+      "e": {
+       "l": "picks-form-l",
+       "c": "picks-form-c"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Shoes with holes in them: the salesman follows Leon from shelf to shelf.",
+      "g": "p",
+      "e": {
+       "l": "picks-form-l",
+       "c": "picks-form-c"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-does-it-end",
+   "can": "end",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "end",
+    "groups": {
+     "c": "the community changes",
+     "g": "the character gives way",
+     "l": "the character goes elsewhere",
+     "s": "nothing is settled: both stay as they are"
+    },
+    "items": [
+     {
+      "t": "At first Hild rang the bell alone. This year there are four names on the list, and nobody turns round any more.",
+      "g": "c",
+      "e": {
+       "g": "picks-end-g",
+       "l": "picks-end-l",
+       "s": "picks-end-s"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The council takes the sign off the gate. In the evening the first strangers sit under the lime tree.",
+      "g": "c",
+      "e": {
+       "g": "picks-end-g",
+       "l": "picks-end-l",
+       "s": "picks-end-s"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“We have always done it so,” says the old man. He thinks. “Then we will start doing it differently.”",
+      "g": "c",
+      "e": {
+       "g": "picks-end-g",
+       "l": "picks-end-l",
+       "s": "picks-end-s"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The choir has a new line in its statutes: whoever can sing may sing. Tadeo closes the book and smiles.",
+      "g": "c",
+      "e": {
+       "g": "picks-end-g",
+       "l": "picks-end-l",
+       "s": "picks-end-s"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "On her wedding day half the street wears yellow. A year ago they had hissed at Imke’s scarf.",
+      "g": "c",
+      "e": {
+       "g": "picks-end-g",
+       "l": "picks-end-l",
+       "s": "picks-end-s"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The jury now covers the names before it looks at the pictures.",
+      "g": "c",
+      "e": {
+       "g": "picks-end-g",
+       "l": "picks-end-l",
+       "s": "picks-end-s"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“We counted the spoons,” says the captain and grows red. “We were wrong.” The next pirate’s grandson is given his bunk without a word.",
+      "g": "c",
+      "e": {
+       "g": "picks-end-g",
+       "l": "picks-end-l",
+       "s": "picks-end-s"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The court strikes out paragraph nine. That very day two bakeries open.",
+      "g": "c",
+      "e": {
+       "g": "picks-end-g",
+       "l": "picks-end-l",
+       "s": "picks-end-s"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Hild hands back the bell rope. On Sunday she sits with the other women again and looks at her hands.",
+      "g": "g",
+      "e": {
+       "c": "picks-end-c",
+       "l": "picks-end-l",
+       "s": "picks-end-s"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "After the third fine he paints his door gray, like the others.",
+      "g": "g",
+      "e": {
+       "c": "picks-end-c",
+       "l": "picks-end-l",
+       "s": "picks-end-s"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Tadeo learns to say no twice before he says yes. In the end he does it without thinking.",
+      "g": "g",
+      "e": {
+       "c": "picks-end-c",
+       "l": "picks-end-l",
+       "s": "picks-end-s"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "She puts the yellow scarf back into the drawer and takes out the black one.",
+      "g": "g",
+      "e": {
+       "c": "picks-end-c",
+       "l": "picks-end-l",
+       "s": "picks-end-s"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "He becomes a fisherman. The unfinished clock lies in the box with the hooks.",
+      "g": "g",
+      "e": {
+       "c": "picks-end-c",
+       "l": "picks-end-l",
+       "s": "picks-end-s"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "“I made it up,” says Imke to the council, though it was true. She may stay in the choir.",
+      "g": "g",
+      "e": {
+       "c": "picks-end-c",
+       "l": "picks-end-l",
+       "s": "picks-end-s"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Arno puts his boat back into the shed until the first of May, this year and every year.",
+      "g": "g",
+      "e": {
+       "c": "picks-end-c",
+       "l": "picks-end-l",
+       "s": "picks-end-s"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "He has stopped asking about the empty house. When strangers ask, he says, “We do not talk about that.”",
+      "g": "g",
+      "e": {
+       "c": "picks-end-c",
+       "l": "picks-end-l",
+       "s": "picks-end-s"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Hild takes a rope with her. In the next town there is a tower, and nobody has rung there for years.",
+      "g": "l",
+      "e": {
+       "c": "picks-end-c",
+       "g": "picks-end-g",
+       "s": "picks-end-s"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The rule stays on the wall. Tadeo is on the ship; behind him the island gets smaller.",
+      "g": "l",
+      "e": {
+       "c": "picks-end-c",
+       "g": "picks-end-g",
+       "s": "picks-end-s"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "“Then I will bake where they want me,” he says. A week later there is a To Let sign in his window.",
+      "g": "l",
+      "e": {
+       "c": "picks-end-c",
+       "g": "picks-end-g",
+       "s": "picks-end-s"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The aunts are still wearing black. Letters come from the coast, on yellow paper.",
+      "g": "l",
+      "e": {
+       "c": "picks-end-c",
+       "g": "picks-end-g",
+       "s": "picks-end-s"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "At night she crosses the border with the horse. No one here asks for a paper with a red seal.",
+      "g": "l",
+      "e": {
+       "c": "picks-end-c",
+       "g": "picks-end-g",
+       "s": "picks-end-s"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "They wait for Imke at the feast. Her room is empty, and the key lies on the table.",
+      "g": "l",
+      "e": {
+       "c": "picks-end-c",
+       "g": "picks-end-g",
+       "s": "picks-end-s"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "He makes clocks now, three valleys away. At home they say that he is at sea.",
+      "g": "l",
+      "e": {
+       "c": "picks-end-c",
+       "g": "picks-end-g",
+       "s": "picks-end-s"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The village still walks to the right. Rosa walks to the left, on a square in another country.",
+      "g": "l",
+      "e": {
+       "c": "picks-end-c",
+       "g": "picks-end-g",
+       "s": "picks-end-s"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Every Sunday Hild rings. Every Sunday the council writes her a letter. There are ninety-one of them now.",
+      "g": "s",
+      "e": {
+       "c": "picks-end-c",
+       "g": "picks-end-g",
+       "l": "picks-end-l"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "He sets up his bakery stand each morning. The guard takes it down each noon. They greet each other.",
+      "g": "s",
+      "e": {
+       "c": "picks-end-c",
+       "g": "picks-end-g",
+       "l": "picks-end-l"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "She wears yellow. They wear black. At the table a chair on either side of her stays empty.",
+      "g": "s",
+      "e": {
+       "c": "picks-end-c",
+       "g": "picks-end-g",
+       "l": "picks-end-l"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "“No,” says the council, as it has for ten years. “Until tomorrow,” says Tadeo, as he has for ten years.",
+      "g": "s",
+      "e": {
+       "c": "picks-end-c",
+       "g": "picks-end-g",
+       "l": "picks-end-l"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The door is blue. The fine lies unpaid on the table, next to the last one.",
+      "g": "s",
+      "e": {
+       "c": "picks-end-c",
+       "g": "picks-end-g",
+       "l": "picks-end-l"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "He asks about the empty house. They talk about the weather. Next week he will ask again.",
+      "g": "s",
+      "e": {
+       "c": "picks-end-c",
+       "g": "picks-end-g",
+       "l": "picks-end-l"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "The jury has sent the picture back for the fourth time. Imke wraps up the fifth.",
+      "g": "s",
+      "e": {
+       "c": "picks-end-c",
+       "g": "picks-end-g",
+       "l": "picks-end-l"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Rosa walks to the left, the others to the right. Twice in each round they meet.",
+      "g": "s",
+      "e": {
+       "c": "picks-end-c",
+       "g": "picks-end-g",
+       "l": "picks-end-l"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-sides-of-a-rule",
+   "can": "rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "Nobody may light a fire on the hill, not even on the feast day.",
+      "w": "Sefa, who wants to light the fire as her grandmother did",
+      "x": "“The rule is against Sefa, so it is a bad rule.”",
+      "h": "dry grass; a village below"
+     },
+     {
+      "r": "Whoever wants to speak in the assembly has to have lived here for ten years.",
+      "w": "Dimitri, who has been here for two and has seen the crack in the dam",
+      "x": "“It is Dimitri against the woman who holds the bell.”",
+      "h": "people who come and go; somebody who is right"
+     },
+     {
+      "r": "In the school everyone writes with the right hand.",
+      "w": "Lotte, who writes with the left",
+      "x": "“It is Lotte against herself, because she is ashamed.”",
+      "h": "ink that smears; old desks"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the rule: {r} | it stands in the way of: {w}",
+   "ask": "write the best reason for the rule in one sentence; hint: {h} | write the best reason against it in one sentence | who speaks for the rule in a scene? would the next person at that post say the same? | what is wrong with this claim? {x} | change the rule in such a way that both reasons count | think of a rule in a book or film: which reason for it does the story leave out?",
+   "watch": [
+    {
+     "see": "you find no reason for the rule",
+     "means": "perhaps there is none any more",
+     "next": "ask what people were afraid of when they made it"
+    },
+    {
+     "see": "you think a good reason ends the matter",
+     "means": "a rule can have a reason and still hit the wrong person",
+     "next": "say whom it hits and whom it protects"
+    },
+    {
+     "see": "only the person at the gate is to blame",
+     "means": "he or she stands for the rule",
+     "next": "put somebody friendly at the gate; does it change anything?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-day-the-rule-fell",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "a town in which nobody whistles",
+      "s": "the first whistle, a window, the baker"
+     },
+     {
+      "c": "a ship on which the cook may not sit at the captain’s table",
+      "s": "a chair, a storm, a spoon"
+     },
+     {
+      "c": "a school in which nobody may run, not even at recess",
+      "s": "a ball, a calendar, a teacher"
+     },
+     {
+      "c": "a kingdom in which only the king may have a clock",
+      "s": "a rooster, a pocket, a late train"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the community: {c}",
+   "ask": "write how it is on an ordinary day, without explaining the rule | let one person do it differently | show in three small signs how the others begin to change; you can use: {s} | nobody holds a speech | write a second end in which nothing changes; what does the person do the next day? | which end do you find more likely, and why?",
+   "watch": [
+    {
+     "see": "everybody changes at once",
+     "means": "communities mostly move one by one",
+     "next": "who would be the second, and what would it cost that person?"
+    },
+    {
+     "see": "the rule is only silly",
+     "means": "then the end is easy",
+     "next": "give it one good reason"
+    },
+    {
+     "see": "the hero explains everything in a speech",
+     "means": "then there is nothing for the reader to do",
+     "next": "swap the speech for one deed"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

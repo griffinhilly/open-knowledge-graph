@@ -1,0 +1,821 @@
+{
+ "topic": "user-experience-fundamentals",
+ "learner": "self",
+ "understand": {
+  "whole": "user experience (UX) is everything a person lives through with a thing or service: before, during and after; the screen is only one part",
+  "parts": "UI is what you see, touch or hear; usability is how easily that works; UX holds both, and also the service behind it and the moment in which it is used",
+  "need": "start from what people need to get done, not from what the maker likes; a need can be met in many ways, a wish often names just one",
+  "maker": "makers know their thing too well to see it as new; watch people who do not know it",
+  "deeds": "what people do tells more than what they say they would do; a count shows where they stop, watching shows why",
+  "all": "plan for poor sight, one free hand, noise, haste, a screen reader; captions made for deaf people also help in a noisy room",
+  "fair": "a good experience leaves the choice to the person: they are told the price and the terms, and can say no as easily as yes"
+ },
+ "can": {
+  "place": {
+   "claim": "recognize",
+   "does": "tells whether trouble lies in the screen, in the service or in the moment"
+  },
+  "count": {
+   "claim": "explain",
+   "does": "reads counts, notes and small cases, and says what follows"
+  },
+  "map": {
+   "claim": "produce",
+   "does": "draws the whole way of a person through a service"
+  },
+  "ask": {
+   "claim": "transfer",
+   "does": "finds the need behind a wish by asking what happened last time"
+  }
+ },
+ "errors": {
+  "looks-only-at-the-screen": {
+   "looks": "mends the screen when the trouble lies elsewhere",
+   "suggests": "the screen is what one sees",
+   "next": "what happened before and after it?"
+  },
+  "trusts-the-maker": {
+   "looks": "takes the maker or a friend of the maker for a new user",
+   "suggests": "they know the thing best",
+   "next": "would a stranger know this?"
+  },
+  "slips-with-the-count": {
+   "looks": "reads the counts wrongly",
+   "suggests": "the largest number draws the eye",
+   "next": "how many were there before, how many after?"
+  },
+  "takes-words-for-deeds": {
+   "looks": "takes an opinion for what people do",
+   "suggests": "people sound sure",
+   "next": "did anybody see it happen?"
+  },
+  "blames-the-user": {
+   "looks": "puts the fault on the person",
+   "suggests": "the maker finds it easy",
+   "next": "how many others had the same trouble?"
+  },
+  "trouble-as-s": {
+   "looks": "puts trouble elsewhere down to the screen or the lock",
+   "suggests": "the screen is the part that is seen first",
+   "next": "would the trouble go away with a perfect screen and a perfect lock?"
+  },
+  "trouble-as-v": {
+   "looks": "blames the lender for something else",
+   "suggests": "the lender seems to be in charge of everything",
+   "next": "is it a rule, a stock or a repair, or is it a button or the weather?"
+  },
+  "trouble-as-u": {
+   "looks": "puts a fault of the thing down to the moment",
+   "suggests": "the person has a hard time in any case",
+   "next": "would the trouble be there on a calm, dry day, with both hands free?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "screen-service-or-moment",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "trouble",
+    "groups": {
+     "s": "in the screen or the lock",
+     "v": "in the service behind it",
+     "u": "in the person’s moment"
+    },
+    "items": [
+     {
+      "t": "“Unlock” and “Report damage” are two gray buttons of the same look.",
+      "g": "s",
+      "e": {
+       "v": "trouble-as-v",
+       "u": "trouble-as-u"
+      }
+     },
+     {
+      "t": "The map can only be moved with two fingers, and nothing says so.",
+      "g": "s",
+      "e": {
+       "v": "trouble-as-v",
+       "u": "trouble-as-u"
+      }
+     },
+     {
+      "t": "The price stands in pale, tiny type under a photo.",
+      "g": "s",
+      "e": {
+       "v": "trouble-as-v",
+       "u": "trouble-as-u"
+      }
+     },
+     {
+      "t": "A bell opens the bill. Many expect news behind it.",
+      "g": "s",
+      "e": {
+       "v": "trouble-as-v",
+       "u": "trouble-as-u"
+      }
+     },
+     {
+      "t": "After “Reserve” the page looks just as it did before.",
+      "g": "s",
+      "e": {
+       "v": "trouble-as-v",
+       "u": "trouble-as-u"
+      }
+     },
+     {
+      "t": "The date has to be typed as 2026-03-09, but the empty field is silent about that.",
+      "g": "s",
+      "e": {
+       "v": "trouble-as-v",
+       "u": "trouble-as-u"
+      }
+     },
+     {
+      "t": "You must find your town in a list of 900 names, with no way to search.",
+      "g": "s",
+      "e": {
+       "v": "trouble-as-v",
+       "u": "trouble-as-u"
+      }
+     },
+     {
+      "t": "One page calls it “dock”, the next one “station”. Both mean the same.",
+      "g": "s",
+      "e": {
+       "v": "trouble-as-v",
+       "u": "trouble-as-u"
+      }
+     },
+     {
+      "t": "“Do you not want to stop?” The answers are “Yes” and “No”.",
+      "g": "s",
+      "e": {
+       "v": "trouble-as-v",
+       "u": "trouble-as-u"
+      }
+     },
+     {
+      "t": "The lever seems to be fixed, though it has to be turned.",
+      "g": "s",
+      "e": {
+       "v": "trouble-as-v",
+       "u": "trouble-as-u"
+      }
+     },
+     {
+      "t": "“Back” throws away all that you have filled in.",
+      "g": "s",
+      "e": {
+       "v": "trouble-as-v",
+       "u": "trouble-as-u"
+      }
+     },
+     {
+      "t": "Three bikes are shown, and three are there. All have flat tires.",
+      "g": "v",
+      "e": {
+       "s": "trouble-as-s",
+       "u": "trouble-as-u"
+      }
+     },
+     {
+      "t": "You gave it back at noon. You pay until midnight, for that is the rule.",
+      "g": "v",
+      "e": {
+       "s": "trouble-as-s",
+       "u": "trouble-as-u"
+      }
+     },
+     {
+      "t": "Letters about lost money are never answered.",
+      "g": "v",
+      "e": {
+       "s": "trouble-as-s",
+       "u": "trouble-as-u"
+      }
+     },
+     {
+      "t": "Every station shuts at six. The concert ends at ten.",
+      "g": "v",
+      "e": {
+       "s": "trouble-as-s",
+       "u": "trouble-as-u"
+      }
+     },
+     {
+      "t": "The chain was reported in May. In June it is still broken.",
+      "g": "v",
+      "e": {
+       "s": "trouble-as-s",
+       "u": "trouble-as-u"
+      }
+     },
+     {
+      "t": "After rain, nobody dries or oils the bikes.",
+      "g": "v",
+      "e": {
+       "s": "trouble-as-s",
+       "u": "trouble-as-u"
+      }
+     },
+     {
+      "t": "You were charged twice, and it takes six weeks to get the money back.",
+      "g": "v",
+      "e": {
+       "s": "trouble-as-s",
+       "u": "trouble-as-u"
+      }
+     },
+     {
+      "t": "Small frames were never bought, so short riders go home on foot.",
+      "g": "v",
+      "e": {
+       "s": "trouble-as-s",
+       "u": "trouble-as-u"
+      }
+     },
+     {
+      "t": "On Mondays no van brings bikes to the school.",
+      "g": "v",
+      "e": {
+       "s": "trouble-as-s",
+       "u": "trouble-as-u"
+      }
+     },
+     {
+      "t": "At the help desk they may write things down but not change anything.",
+      "g": "v",
+      "e": {
+       "s": "trouble-as-s",
+       "u": "trouble-as-u"
+      }
+     },
+     {
+      "t": "Nobody clears the snow from the stands all winter.",
+      "g": "v",
+      "e": {
+       "s": "trouble-as-s",
+       "u": "trouble-as-u"
+      }
+     },
+     {
+      "t": "You wear thick gloves, and it is freezing.",
+      "g": "u",
+      "e": {
+       "s": "trouble-as-s",
+       "v": "trouble-as-v"
+      }
+     },
+     {
+      "t": "The low sun shines straight onto the glass.",
+      "g": "u",
+      "e": {
+       "s": "trouble-as-s",
+       "v": "trouble-as-v"
+      }
+     },
+     {
+      "t": "A baby is asleep on your right arm.",
+      "g": "u",
+      "e": {
+       "s": "trouble-as-s",
+       "v": "trouble-as-v"
+      }
+     },
+     {
+      "t": "Your train leaves in four minutes.",
+      "g": "u",
+      "e": {
+       "s": "trouble-as-s",
+       "v": "trouble-as-v"
+      }
+     },
+     {
+      "t": "The phone is down to two percent of its battery.",
+      "g": "u",
+      "e": {
+       "s": "trouble-as-s",
+       "v": "trouble-as-v"
+      }
+     },
+     {
+      "t": "Heavy rain runs over your fingers and the phone.",
+      "g": "u",
+      "e": {
+       "s": "trouble-as-s",
+       "v": "trouble-as-v"
+      }
+     },
+     {
+      "t": "The reading glasses broke this morning.",
+      "g": "u",
+      "e": {
+       "s": "trouble-as-s",
+       "v": "trouble-as-v"
+      }
+     },
+     {
+      "t": "Music from the fair is so loud that no beep can be heard.",
+      "g": "u",
+      "e": {
+       "s": "trouble-as-s",
+       "v": "trouble-as-v"
+      }
+     },
+     {
+      "t": "Your right hand is in a cast.",
+      "g": "u",
+      "e": {
+       "s": "trouble-as-s",
+       "v": "trouble-as-v"
+      }
+     },
+     {
+      "t": "It is your first day in this town, and you are lost.",
+      "g": "u",
+      "e": {
+       "s": "trouble-as-s",
+       "v": "trouble-as-v"
+      }
+     },
+     {
+      "t": "You are carrying a cake that must not tip.",
+      "g": "u",
+      "e": {
+       "s": "trouble-as-s",
+       "v": "trouble-as-v"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-notes-tell",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "notes",
+    "items": [
+     {
+      "id": "i1",
+      "show": "200 people open a form.\n180 finish page 1.\n90 finish page 2.\n85 finish page 3.",
+      "a": "on page 2",
+      "no": {
+       "on page 1": "slips-with-the-count",
+       "on page 3": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "100 people start.\nStep 1: 95 left.\nStep 2: 88 left.\nStep 3: 41 left.\nStep 4: 40 left.",
+      "a": "step 3",
+      "no": {
+       "step 4, for it has the fewest left": "slips-with-the-count",
+       "step 1, for it comes first": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "60 people start to borrow a tool, and 45 of them get it.",
+      "a": "a quarter",
+      "no": {
+       "three quarters": "slips-with-the-count",
+       "fifteen percent": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The count says that half of all people leave at the question “Customer number”.",
+      "a": "why they leave",
+      "no": {
+       "where they leave": "slips-with-the-count",
+       "how many leave": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Rosa built the ticket page. Three friends who helped her can all use it.",
+      "a": "how a stranger gets on with it",
+      "no": {
+       "whether her friends can use it": "trusts-the-maker",
+       "whether anybody at all can use it": "trusts-the-maker"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“I would use it every day,” says a neighbor about a drawing of an app.",
+      "a": "that he is friendly about the idea",
+      "no": {
+       "that he will use it every day": "takes-words-for-deeds",
+       "that the app is easy to use": "takes-words-for-deeds"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Do you like our new menu?” Nine of ten say yes. In the test, two of ten find the bus times.",
+      "a": "two of ten found the times",
+      "no": {
+       "nine of ten said they like it": "takes-words-for-deeds",
+       "neither, for the two cancel out": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A movie guide has a fine search. It holds only the films of the three largest makers.",
+      "a": "what is in the guide",
+      "no": {
+       "how the search looks": "looks-only-at-the-screen",
+       "how you typed the title": "blames-the-user"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A coffee machine with a clear, quick screen gives cold coffee.",
+      "a": "good interface, poor experience",
+      "no": {
+       "good experience, poor interface": "looks-only-at-the-screen",
+       "both good: the screen did its job": "looks-only-at-the-screen"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Videos get written captions for deaf viewers. A boy on a loud bus reads them too.",
+      "a": "Help made for some can serve many.",
+      "no": {
+       "Captions are really made for buses.": "blames-the-user",
+       "Deaf viewers do not need them.": "trusts-the-maker"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“People are too lazy to read our help text,” says the maker. 31 of 40 missed the same line.",
+      "a": "The line is in the wrong place.",
+      "no": {
+       "Those 31 are lazier than the other nine.": "blames-the-user",
+       "The help text should be longer.": "looks-only-at-the-screen"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A mother asks the library: “Please buy a bigger book cart.”",
+      "a": "“What happened last time you came?”",
+      "no": {
+       "“Which color should the cart be?”": "takes-words-for-deeds",
+       "“How big shall the new cart be?”": "takes-words-for-deeds"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“I need a faster elevator,” says a guest. The guests wait in an empty hall and stare at the door.",
+      "a": "something worth looking at in the hall",
+      "no": {
+       "a sign that says “Our elevator is fast”": "takes-words-for-deeds",
+       "a rule against complaints at the desk": "blames-the-user"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Three people tell a bus company what they want.",
+      "a": "I must know if the last bus has gone.",
+      "no": {
+       "I must have a red button at the top.": "takes-words-for-deeds",
+       "I must have an app with a bus map.": "looks-only-at-the-screen"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Before: finding the pool’s opening hours.\nDuring: swimming.\nAfter: ?",
+      "a": "getting back the locker coin",
+      "no": {
+       "asking whether dogs may come in": "looks-only-at-the-screen",
+       "choosing a lane": "looks-only-at-the-screen"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A mail-order shop tests its page for weeks. The box that arrives can be opened only with a saw.",
+      "a": "after the purchase",
+      "no": {
+       "before the purchase": "looks-only-at-the-screen",
+       "the purchase itself": "looks-only-at-the-screen"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A sign-up needs one click. To leave, you must phone on a weekday between 9 and 10.",
+      "a": "Saying no is made much harder than yes.",
+      "no": {
+       "One click is far too quick for a sign-up.": "blames-the-user",
+       "Phones are older than web pages.": "looks-only-at-the-screen"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Price on the page: 10 dollars. On the last page, after ten minutes of typing: 10 dollars plus 6 dollars “service”.",
+      "a": "show 16 dollars from the start",
+      "no": {
+       "make the last page prettier": "looks-only-at-the-screen",
+       "let people type faster": "blames-the-user"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Test on a table at noon: all fine. The app is for divers on a boat.",
+      "a": "wet hands, sun and waves",
+      "no": {
+       "the color of the table": "looks-only-at-the-screen",
+       "the name of the app": "looks-only-at-the-screen"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Five people try the paper form. Four fail at question 6. You change question 6.",
+      "a": "test again with other people",
+      "no": {
+       "print it, since the fault is mended": "trusts-the-maker",
+       "ask the same four if they are pleased": "takes-words-for-deeds"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A page shows a gray wheel for 9 seconds. Then the ticket comes.",
+      "a": "a line that says how long it takes",
+      "no": {
+       "a second wheel in another color": "looks-only-at-the-screen",
+       "a note that asks people to be patient": "blames-the-user"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Two museums. A: easy tickets, one hour in line. B: a clumsy ticket page, no line.",
+      "a": "asking about the whole visit",
+      "no": {
+       "comparing the two ticket pages": "looks-only-at-the-screen",
+       "reading the prizes that each has won": "trusts-the-maker"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Ivo is blind. A program reads the page aloud to him: “Button. Button. Button.”",
+      "a": "names for the buttons",
+      "no": {
+       "pictures on the buttons": "looks-only-at-the-screen",
+       "more buttons in a row": "looks-only-at-the-screen"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "An app for older gardeners was tried by six students aged 20.",
+      "a": "the choice of testers",
+      "no": {
+       "the number of plants": "slips-with-the-count",
+       "the month of the test": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Note 1: “Seems nervous.”\nNote 2: “Pressed the logo three times, then gave up.”\nNote 3: “Nice person.”",
+      "a": "note 2",
+      "no": {
+       "note 1, since feelings count most": "takes-words-for-deeds",
+       "notes 1 and 3 together": "takes-words-for-deeds"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A clinic’s form asks for the same address on four pages.",
+      "a": "ask once and carry it over",
+      "no": {
+       "print the four boxes larger": "looks-only-at-the-screen",
+       "explain on each page why it is needed again": "blames-the-user"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A shop asks: “How satisfied are you, from 1 to 5?” The average is 3.",
+      "a": "ask what happened on the last visit",
+      "no": {
+       "ask again until the average is 4": "takes-words-for-deeds",
+       "print the 3 on all bags": "trusts-the-maker"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Kofi says: “I designed it, so I can feel where people will get stuck.”",
+      "a": "He cannot forget what he knows.",
+      "no": {
+       "He has no feelings about his work.": "trusts-the-maker",
+       "He has worked on it too short a time.": "trusts-the-maker"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Many people press “Print” twice. The printer starts after 8 seconds, without a sign.",
+      "a": "the maker’s: show that it is printing",
+      "no": {
+       "the users’: they have to learn to wait": "blames-the-user",
+       "the paper maker’s: make thinner sheets": "looks-only-at-the-screen"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Plan A: one big test at the very end.\nPlan B: four small tests while it grows.",
+      "a": "Faults show while they are cheap to mend.",
+      "no": {
+       "Four tests always find four times as many faults.": "slips-with-the-count",
+       "At the end nobody may test any more.": "trusts-the-maker"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-way-before-and-after",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a girl with a leg in plaster",
+      "j": "borrows a book from the library"
+     },
+     {
+      "p": "an old man with a hearing aid",
+      "j": "buys a ticket for the train"
+     },
+     {
+      "p": "a boy who has just moved here",
+      "j": "joins a chess club"
+     },
+     {
+      "p": "a father with a stroller",
+      "j": "visits a swimming pool"
+     }
+    ]
+   },
+   "materials": "paper, pencil, ruler",
+   "setup": "the way of one person: {p} {j}",
+   "ask": "write the steps in a row, at least eight: two before, four during, two after | draw a line above them that goes up where it is easy and down where it is hard | at the lowest point write: what does the person want to do here? what stands in the way? | is it the thing itself, the service, or the moment? | write one change, and how you could find out whether it helps | alone: check with the real steps next time you do something like it",
+   "watch": [
+    {
+     "see": "all steps are on a screen",
+     "means": "the way starts earlier and ends later",
+     "next": "Add how the person hears of it, gets there and goes home."
+    },
+    {
+     "see": "the change is “be more careful”",
+     "means": "that asks the person to mend the design",
+     "next": "Change the thing or the service instead."
+    },
+    {
+     "see": "the line is flat",
+     "means": "then nothing stands out yet",
+     "next": "Which step would you least like to do in the rain?"
+    }
+   ],
+   "safety": "Use a made-up person. Nobody has to tell about an illness or a hard day of their own."
+  },
+  {
+   "id": "last-time-not-next-time",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "finding something in a cupboard"
+     },
+     {
+      "x": "packing a bag in the morning"
+     },
+     {
+      "x": "getting from here to a friend’s place"
+     },
+     {
+      "x": "remembering a birthday"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "talk about: {x}",
+   "ask": "ask a partner, or ask yourself and write the answers: “Tell me about the last time you did this.” | then: “What came first? And then? Where did you stop or go back?” | write down only what was done, not what you make of it | write the need in one sentence that names no thing: “You need to know …”, “You need to keep …” | find three quite different ways to meet it; one of them without any screen | choose one, and write what you would watch for in a test",
+   "watch": [
+    {
+     "see": "the answers begin with “I usually” or “I would”",
+     "means": "that is a guess, not a memory",
+     "next": "Go back to one single day."
+    },
+    {
+     "see": "the need already names an app",
+     "means": "that is one answer to it",
+     "next": "What would it have to do for the person?"
+    },
+    {
+     "see": "all three ways are nearly alike",
+     "means": "the first idea still holds you",
+     "next": "Try one with people, one with paper, one with a place."
+    }
+   ],
+   "safety": "Test only with people you know and who agree. No photos, no film, no names in the notes, nothing posted online. | Talk about small everyday things. Anyone may leave a question out."
+  }
+ ],
+ "left_out": {
+  "tests with users in detail": "design-iteration-testing-methods",
+  "the ten rules of thumb": "heuristic-evaluation-in-design",
+  "states of a button": "ui-design-fundamentals"
+ },
+ "sources": [
+  "https://www.nngroup.com/articles/definition-user-experience/ (opened: UX covers all of a person’s dealings with a firm, its services and products; the movie guide example)",
+  "https://www.deceptive.design/types (opened: hidden costs, hard to cancel)",
+  "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html (opened)",
+  "counts: own numbers, checked by hand and script"
+ ],
+ "lines": {
+  "trouble": "A town lends out bikes. Where does this trouble lie?",
+  "trouble.s": "The screen or the lock itself makes it hard. A change there would help everybody.",
+  "trouble.v": "Screen and lock may be fine. What the lender does, or leaves out, spoils the ride.",
+  "trouble.u": "It comes with the day or the person. No one did it wrong, but a good plan expects such moments.",
+  "notes.i1": "Where do most people stop?",
+  "notes.i1.why": "180 minus 90 is 90. On page 1 it is 20, on page 3 only 5.",
+  "notes.i2": "Which step would you watch first?",
+  "notes.i2.why": "Step 3 loses 47 people. Step 4 loses only one.",
+  "notes.i3": "What part of them did not get it?",
+  "notes.i3.why": "60 minus 45 is 15, and 15 of 60 is one quarter.",
+  "notes.i4": "What can the count not tell you?",
+  "notes.i4.why": "Counts show the place and the number. For the reason you have to watch or ask.",
+  "notes.i5": "What is still unknown?",
+  "notes.i5.why": "Helpers have seen how it was made. A new visitor has not.",
+  "notes.i6": "What do you know now?",
+  "notes.i6.why": "People guess badly about their own future. Watch what they do with a first version.",
+  "notes.i7": "Which of the two should you act on?",
+  "notes.i7.why": "Liking and finding are two things. People came for the bus times.",
+  "notes.i8": "You look for a small film. What spoils your visit?",
+  "notes.i8.why": "The page works well and still lets you down. The experience is more than the interface.",
+  "notes.i9": "What do you say about it?",
+  "notes.i9.why": "People came for warm coffee. The screen is only the way to it.",
+  "notes.i10": "What does this show?",
+  "notes.i10.why": "Many aids work like this, but they would be right for the few as well.",
+  "notes.i11": "What is the better guess?",
+  "notes.i11.why": "If so many miss it, look at the thing first and not at the people.",
+  "notes.i12": "Which question finds the need behind it?",
+  "notes.i12.why": "Perhaps she has twins on her arms. Then a seat at the desk might help more than a cart.",
+  "notes.i13": "Which idea takes care of the need without a new motor?",
+  "notes.i13.why": "The wish was speed. The need may be that the wait feels shorter. Test it before you believe it.",
+  "notes.i14": "Which sentence is a need, and not yet an answer to it?",
+  "notes.i14.why": "It says what must be found out. A sign, a call or an app could all do it.",
+  "notes.i15": "Which belongs to “after”?",
+  "notes.i15.why": "The visit does not end in the water. The last minutes are part of what people remember.",
+  "notes.i16": "Which part of the way was forgotten?",
+  "notes.i16.why": "The page was tested, the parcel was not. For the buyer it is one experience.",
+  "notes.i17": "What is unfair here?",
+  "notes.i17.why": "You have to be able to leave as easily as you came. This trick is known as “hard to cancel”.",
+  "notes.i18": "What should the maker change?",
+  "notes.i18.why": "Those who know the full price can decide. Showing it late counts on their tiredness.",
+  "notes.i19": "What does the test leave out?",
+  "notes.i19.why": "The place of use is part of the experience. A pencil list of such places helps you plan.",
+  "notes.i20": "What comes next?",
+  "notes.i20.why": "A repair can fail or bring a new fault. Those four already know the form.",
+  "notes.i21": "What would make this wait easier to bear?",
+  "notes.i21.why": "People who know how long can decide what to do. A wheel only says that something turns.",
+  "notes.i22": "What does it take to say which visit is better?",
+  "notes.i22.why": "The ticket page is one step. Waiting is another, and for many visitors it weighs more.",
+  "notes.i23": "What is missing?",
+  "notes.i23.why": "Each button needs a name in the program, such as “Send”. Then the reader can say it.",
+  "notes.i24": "What is the weak point of this test?",
+  "notes.i24.why": "Testers should come from the people it is made for. Six is not the trouble here.",
+  "notes.i25": "Which note helps the maker?",
+  "notes.i25.why": "It says where and what. The other two are guesses about the person.",
+  "notes.i26": "Which change respects the visitor’s time most?",
+  "notes.i26.why": "Larger boxes are filled in more easily, but still four times.",
+  "notes.i27": "What should it do to learn more?",
+  "notes.i27.why": "A number alone names no cause. A story of one visit does.",
+  "notes.i28": "What speaks against it?",
+  "notes.i28.why": "Whoever knows the answer no longer sees the riddle. More time makes this stronger, not weaker.",
+  "notes.i29": "Whose move is it?",
+  "notes.i29.why": "With no answer, a second press makes sense. The design taught them to do it.",
+  "notes.i30": "What speaks for plan B?",
+  "notes.i30.why": "A paper draft is changed in minutes. No rule says that four tests find four times as much."
+ }
+}

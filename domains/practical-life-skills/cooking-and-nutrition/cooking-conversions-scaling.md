@@ -40,44 +40,79 @@ status: validated
 # Cooking Conversions and Scaling
 
 ## Core Idea
-Cooking conversions translate between measurement systems (cups to milliliters, ounces to grams, tablespoons to teaspoons) so that any recipe from any source can be followed accurately. Scaling a recipe — doubling, halving, or adjusting to a different serving count — requires understanding which ingredients scale linearly (most do) and which do not (leavening agents, salt, and spices often need less-than-proportional increases). Weight-based measurements are more reliable than volume for dry ingredients because packing density varies.
+A recipe is made for a number of people, and you can fit it to any other number. Divide what you want by what it makes. That is the factor, and you multiply each amount by it. Changing a unit does not change the amount. Weight is steadier than cups, since flour can be packed. Heat and minutes do not grow with the people.
 
 ## How It's Best Learned
-Memorize the core equivalents first (1 cup = 240 mL, 1 oz = 28 g, 3 tsp = 1 tbsp, 16 tbsp = 1 cup) and keep a conversion chart posted in the kitchen. Practice by halving a familiar recipe, then doubling it, noting where the results differ from expectations. Use a kitchen scale to weigh flour measured by volume versus by weight and observe the variance.
+1. Choose a recipe that you like.
+2. Write what it makes and what you want. Divide.
+3. Multiply each amount on paper.
+4. Change odd numbers into spoons and cups that exist.
+5. Mark what does not grow: oven heat and thickness.
+6. Mark what to start low: strong spice and salt. For much larger baking, plan a test batch.
+7. On another day, at the table, spoon flour loosely into a cup and weigh it. Then scoop a cup and weigh that. Flour is raw, so do not taste it. Wash your hands and the table after.
+
+Handy numbers:
+
+- 3 teaspoons = 1 tablespoon
+- 16 tablespoons = 1 cup
+- 1 US cup is about 240 mL
+- 1 ounce is about 28 grams
+
+If you are stuck, ask: what does one person get? You can work alone or with any partner.
+
+Cooking is something to do with a grown-up, who does the work at the stove, with sharp knives and with raw meat.
 
 ## Common Misconceptions
-- Doubling a recipe means doubling everything equally — seasonings, leavening agents, and cooking times often need adjustment rather than strict doubling.
-- A cup is a cup worldwide — US customary cups (240 mL), imperial cups (284 mL), and metric cups (250 mL) differ enough to throw off baking recipes.
-- Volume measurements are precise enough for baking — a cup of flour can vary by 30% depending on scooping method, which is why professional bakers measure by weight.
+- “Three more people, three more cups.” Amounts are multiplied, not added.
+- “Twice the food, twice the time.” Two trays of cookies need the old time each. A deep cake needs more, but not twice.
+- “A cup is a cup.” A US cup is 240 mL, a metric cup 250, an old British one 284.
+- “Twice the food, twice the heat.” Heat is no amount.
+- “Baking powder and spice always grow with the sum.” For a much larger batch many bakers begin with less. Guides differ, so test.
 
 ## Questions
 
 ```yaml
-- question: "A cake recipe calls for 1½ teaspoons of baking powder and serves 8. You want to make it for 20 people. How much baking powder should you use?"
+- question: "Rice for 4 takes 3 cups of water. How much is it for 10?"
   type: multiple-choice
-  options: ["3¾ tsp (exact 2.5× scale)", "About 2½ tsp (less than proportional)", "3 tsp (double, rounding up)", "1½ tsp (leavening never scales)"]
+  options:
+    - "9 cups"
+    - "7½ cups"
+    - "30 cups"
+    - "2½ cups"
   answer: 1
-  explanation: "Leavening agents like baking powder don't scale linearly with the batch size. Using 3¾ tsp (exact 2.5×) would likely produce a dense, over-risen, or bitter result. Professional bakers typically use 75–80% of the proportional amount for large scale-ups. The other ingredients (flour, sugar, butter) do scale linearly, but leavening is a known exception."
+  explanation: "10 ÷ 4 = 2½, and 3 × 2½ = 7½. Adding 6 for six more people gives 9, and a different share for each."
 
-- question: "A US recipe calls for 1 cup of liquid. A UK baker measures 1 imperial cup. They have used the same amount of liquid."
+- question: "An old British cup and a US cup hold the same amount."
   type: true-false
   answer: false
-  explanation: "A US customary cup is 240 mL, while a UK imperial cup is approximately 284 mL — nearly 20% more. For most cooking this gap is forgiving, but in baking (where ratios of wet to dry ingredients are critical), using the wrong cup size can noticeably affect texture and rise. This is why reliable baking recipes increasingly specify weight in grams rather than cups."
+  explanation: "The old British cup held about 284 mL. The US cup holds about 240."
 
-- question: "A recipe uses 2 cups of all-purpose flour. You measure by scooping a cup directly from the bag. Why might your result differ from the recipe's intended amount, and how can you avoid the problem?"
+- question: "Two bakers both take 4 cups of flour. One bread is dry. How can that be?"
   type: short-answer
-  answer: "Scooping packs the flour, which can add 20–30% more flour than intended. The fix is to spoon flour lightly into the measuring cup and level it off, or better yet, use a kitchen scale and weigh the flour in grams."
-  explanation: "Volume measurements of dry ingredients are inherently imprecise because density varies with how the ingredient is packed. A scooped cup of flour weighs roughly 150 g, while a properly spooned cup weighs about 120 g — a 25% difference. That excess flour makes cakes dense and dry. Weight (mass) measurements eliminate packing variation entirely, which is why grams are the standard in professional baking."
+  answer: "One baker scooped and packed the flour, so more went into each cup, perhaps 150 grams in place of 120. A scale would have shown it."
+  explanation: "4 cups at 30 grams more are 120 grams too much."
 ```
 
 ## Explainer
 
-Cooking a recipe as written is straightforward, but two skills open up far more flexibility: converting between measurement systems and scaling recipes up or down. Both rely on the ratio and proportion concepts you've already learned — applied to a practical, edible context.
+Your class has a party. You have a soup recipe for 4, but 14 people come.
 
-**Unit conversions** are chain multiplications. The key equivalents to have in memory are: 3 teaspoons = 1 tablespoon, 16 tablespoons = 1 cup, 1 cup ≈ 240 mL (US), and 1 ounce ≈ 28 grams. To convert, multiply by a fraction equal to 1 — for example, to convert ¾ cup to tablespoons: ¾ cup × (16 tbsp / 1 cup) = 12 tablespoons. The units cancel just like variables in algebra. When a recipe from a different country uses metric measurements, the same chain-multiplication approach applies; the only trap is that "cup" means different volumes in US, UK, and Australian recipes, so weight-in-grams is far more reliable for anything precision-sensitive.
+**One example.** The recipe for 4 takes 2 cups of lentils, 6 cups of water and 1 teaspoon of cumin. First find the factor: 14 ÷ 4 = 3½. Then multiply each amount.
 
-**Scaling** is proportional reasoning applied to ingredients. To scale a recipe, calculate your scale factor (desired servings ÷ original servings) and multiply every ingredient quantity by that factor. Most ingredients — flour, sugar, butter, eggs, liquids — scale linearly and perfectly. A 2× recipe simply uses twice as much of each. This is the rule for the majority of what you'll scale.
+- Lentils: 7 cups.
+- Water: 21 cups. That is 21 ÷ 4 = 5¼ quarts. Is your pot large enough?
+- Cumin: 3½ teaspoons by the sum. Start with 2, then taste.
 
-The exceptions matter most in baking. **Leavening agents** (baking powder, baking soda, yeast) do not scale linearly: doubling a recipe doesn't require doubling the leavening. Too much leavening makes baked goods taste bitter or collapse after rising too fast. The standard guidance is to use about 75–80% of the proportional amount when scaling up significantly. **Salt and strong spices** behave similarly — scale them conservatively and adjust to taste. **Cooking time and temperature** almost never scale with batch size; a larger pan or more portions usually needs the same temperature but requires checking doneness empirically.
+What about the time? The big pot takes longer to boil. After that, test a lentil.
 
-Finally, the hidden variable in all of this is measurement precision. Volume measurements — especially of dry ingredients — are surprisingly unreliable because packing density varies. A "cup" of flour can range from 120 g (lightly spooned) to 160 g (scooped and packed) depending on technique. For everyday cooking, this variation is harmless. For baking, where the ratio of flour to liquid determines whether your cake rises or turns to a brick, it matters enormously. A kitchen scale measuring in grams removes this uncertainty completely, which is why professional bakers almost never use volume for dry ingredients. When you read a recipe in grams, trust it — it's being precise on purpose.
+Why does multiplying keep the taste? Each person gets the same share. Adding the same number to each amount changes the share.
+
+When you change units, the amount stays the same. A larger unit needs a smaller number: 21 cups become 5¼ quarts. Make a rough guess first, so a wrong answer stands out.
+
+Cups are not the same all over the world. A US cup holds about 240 mL. A metric cup holds 250, and an old British cup about 284.
+
+A cup measures room, and a scale measures weight. One cup of flour may weigh 120 grams or 150, if it is packed.
+
+Some numbers do not grow. Oven heat and thickness stay as they are. Time needs a new look. In baking, guides differ on how much baking powder a large batch needs. One small test batch decides.
+
+Large pots cool slowly. A grown-up puts leftover soup into shallow boxes. They go into the refrigerator within 2 hours, or 1 hour above 90°F.

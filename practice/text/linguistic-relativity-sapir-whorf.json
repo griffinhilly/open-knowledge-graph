@@ -1,0 +1,216 @@
+{
+ "title": "Does language shape thought?",
+ "intro": "You are learning to tell how strong a claim about language and thought is.",
+ "errors": {
+  "nudge-for-cage": {
+   "means": "A claim that language matters can sound total, even when its words leave a way out.",
+   "next": "Look for small words such as “tends,” “helps” or “more often.”"
+  },
+  "cage-for-nudge": {
+   "means": "Both speak of language affecting thought, so “cannot” and “never” can slip past.",
+   "next": "Ask whether these words leave any way out."
+  },
+  "label-for-nudge": {
+   "means": "A small effect can seem like no effect, especially when the thought stays possible.",
+   "next": "Ask what comes first here, the word or the thought, and whether the word changes anything."
+  },
+  "nudge-for-label": {
+   "means": "Talk about words can sound like talk about their effect.",
+   "next": "Ask whether anything would change with another language."
+  },
+  "no-word-no-idea": {
+   "means": "If you cannot name a thing in one word, it can seem that nobody there thinks of it.",
+   "next": "Ask whether one could say it in five words."
+  },
+  "one-word-says-all": {
+   "means": "A single striking word can seem to tell what a whole people is like.",
+   "next": "Ask what such a rule would say about your own language."
+  },
+  "goes-beyond-the-text": {
+   "means": "The answer may sound sensible or true, though these words do not show it.",
+   "next": "Point to the words that say it."
+  }
+ },
+ "tasks": {
+  "how-strong-is-the-claim": {
+   "title": "How strong is it?",
+   "about": "This checks whether you can tell how strong a claim about language and thought is."
+  },
+  "what-does-not-follow": {
+   "title": "What does not follow?",
+   "about": "This checks whether you can find the weak step in an argument from words."
+  },
+  "no-word-for-it": {
+   "title": "No word for it",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Here is an idea with no single everyday English word:\n{i}",
+   "say": "Say it in as few words as you can.\nTell about a time, real in a story or made up, when somebody feels or does this.\nCoin a word for it and use it in three sentences.\nGive it to a partner, or read it tomorrow. Is it clear?\nDid you have the idea before the word? What got easier with the word?\nWhich claim does your trial fit: cage, nudge or label?\nWhat can one trial not show?",
+   "watch": [
+    {
+     "see": "If you need twenty words:",
+     "means": "That is allowed.",
+     "next": "Keep the core and strike out the rest."
+    },
+    {
+     "see": "If you had never thought of it before this card:",
+     "means": "The card used words, so that proves little either way.",
+     "next": "Look for something you know well that has no name."
+    },
+    {
+     "see": "If your word makes you notice the thing more now:",
+     "means": "That would be a nudge.",
+     "next": "Ask whether it was not there before."
+    },
+    {
+     "see": "If you decide the strong claim is true:",
+     "means": "You have just thought of something without a word for it.",
+     "next": "Read the claim again, and note the word “cannot.”"
+    }
+   ],
+   "values": {
+    "the warm feeling of being indoors while it storms": "the warm feeling of being indoors while it storms",
+    "the wish to have said something clever an hour ago": "the wish to have said something clever an hour ago",
+    "the stretch between waking up and getting up": "the stretch between waking up and getting up",
+    "the wet print that a glass leaves on a table": "the wet print that a glass leaves on a table",
+    "the two people who both stop to let the other go first": "two people who both stop to let the other go first"
+   }
+  },
+  "three-at-one-table": {
+   "title": "Three at one table",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Three people talk about this case:\n{c}",
+   "say": "A thinks language fixes thought. B thinks it nudges. C thinks it only labels.\nWrite two sentences for each that the person would nod at.\nA hint:\n{h}\nLet each name one thing that is hard for their own view to explain.\nWhat would each have to see to change their mind?\nWhich claim could a study test most easily, and why?",
+   "watch": [
+    {
+     "see": "If person A sounds silly:",
+     "means": "Few hold the strong claim today, but it has a strong side.",
+     "next": "Let A say, “Try to think of justice without any word.”"
+    },
+    {
+     "see": "If person C has nothing to say:",
+     "means": "Many scholars of mind stand near C.",
+     "next": "Let C start with babies, or with translation."
+    },
+    {
+     "see": "If nobody would change their mind for anything:",
+     "means": "Then the claim cannot be tested.",
+     "next": "Write one thing that would count against it."
+    },
+    {
+     "see": "If you find B right at once:",
+     "means": "B also has things to explain.",
+     "next": "Ask how large a nudge must be to matter."
+    }
+   ],
+   "values": {
+    "a child grows up with two languages": "A child grows up with two languages.",
+    "a language dies out with its last speaker": "A language dies out with its last speaker.",
+    "a new word, such as “bullying,” is suddenly in all the papers": "A new word, such as “bullying,” is suddenly in all the papers.",
+    "a mathematician thinks for a week without a word": "A mathematician thinks for a week without a word.",
+    "A must say what happens to two worlds in one head": "A must say what happens to two worlds in one head.",
+    "C must say what is lost, if not thoughts": "C must say what is lost, if not thoughts.",
+    "B will say: now it is noticed; C will say: it was always there": "B will say that it is now noticed. C will say that it was always there.",
+    "A must explain it": "A must explain it."
+   }
+  }
+ },
+ "lines": {
+  "str": "How much does the speaker think that language does to thought? Tap one. Then tap the check mark.",
+  "str.c": "it fixes thought (determinism)",
+  "str.n": "it nudges thought (relativity)",
+  "str.l": "it only labels thoughts",
+  "str.r1": "Without the word there is no longing, so no way out is left.",
+  "str.r2": "Walls that no mind can cross make a cage.",
+  "str.r3": "The word “never” leaves no room for understanding.",
+  "str.r4": "The words “unable” and “ever” say the word decides what is possible.",
+  "str.r5": "The feeling is said to depend wholly on the word.",
+  "str.r6": "Saying what is not named does not exist is total.",
+  "str.r7": "Even dreams are said to be shut in by the language.",
+  "str.r8": "The thought becomes impossible, as the rulers plan in Orwell’s novel 1984.",
+  "str.r9": "A tense is made the condition for planning at all.",
+  "str.r10": "Locked worlds leave nothing that could be translated.",
+  "str.r11": "With no exception, language fixes what you see.",
+  "str.r12": "A bit quicker is an effect, not a wall.",
+  "str.r13": "A rule of grammar builds a habit of attention you “tend” to follow.",
+  "str.r14": "Practice makes speakers better at it, and others can learn it too.",
+  "str.r15": "The path is easy to follow and still possible to leave.",
+  "str.r16": "Help with memory is less than fixing and more than nothing.",
+  "str.r17": "Another language adds a way, and the first was no prison.",
+  "str.r18": "The word makes it easier, while the smell stays possible without it.",
+  "str.r19": "The word “may” claims only an influence on how one feels.",
+  "str.r20": "Words draw the eye first, but the rest is still there.",
+  "str.r21": "An effect that shrinks with time is a nudge.",
+  "str.r22": "The words “could” and “slightly” make a weak claim.",
+  "str.r23": "The thinking is the same, and only the sounds differ.",
+  "str.r24": "The word comes after the idea and changes nothing.",
+  "str.r25": "The sorting is there before any word names it.",
+  "str.r26": "The words are said to have no effect at all.",
+  "str.r27": "The language is like a coat that does nothing to the wearer.",
+  "str.r28": "Thought is said to have its own language that all share.",
+  "str.r29": "The difference is said to stop at the word list.",
+  "str.r30": "The word adds nothing to what the hunter sees.",
+  "str.r31": "Thinking is said not to depend on the language.",
+  "str.r32": "The new word is only a handle on what was there.",
+  "str.r33": "Life shapes the talk, and the talk shapes nothing.",
+  "flaw.i1.why": "Their knocking and waiting shows that they have the idea.",
+  "flaw.i2.why": "What one language says in a word, another says in several.",
+  "flaw.i3.why": "People feel it without the word, and English even borrowed the word.",
+  "flaw.i4.why": "Speakers mostly do not know where a word comes from.",
+  "flaw.i5.why": "Matching the paint needs the eye, not the color word.",
+  "flaw.i6.why": "Later scholars gave the name, since the two wrote no joint hypothesis.",
+  "flaw.i7.why": "A tenth of a second in one task is not a whole way of being.",
+  "flaw.i8.why": "An influence is one among many, so speakers can still differ.",
+  "flaw.i9.why": "Between a cage and nothing lies the nudge.",
+  "flaw.i10.why": "The word “cannot” belongs to the strong claim.",
+  "flaw.i11.why": "The work came long before the word for it.",
+  "flaw.i12.why": "The child had thoughts and made signs for them, though deaf children need sign language early.",
+  "flaw.i13.why": "Each language makes something easier, and the poet moves between them.",
+  "flaw.i14.why": "Some of the sound is lost, but the story still arrives.",
+  "flaw.i15.why": "One word can cover two things, as “uncle” does in English.",
+  "flaw.i16.why": "People who work with a thing need many words for it.",
+  "flaw.i17.why": "His main point was grammar patterns used in every sentence.",
+  "flaw.i18.why": "One report proves nothing, but it fits a nudge to attention.",
+  "flaw.i19.why": "Turning a shape in your mind needs no sentence.",
+  "flaw.i20.why": "One need not believe in a cage to see a loss.",
+  "flaw.i21.why": "The fair headline says what was found and no more.",
+  "flaw.i22.why": "A word’s grammar can color it, but both live by one sun.",
+  "flaw.i23.why": "A time word can do the job of a tense ending.",
+  "flaw.i24.why": "It pins a character on millions of people because of their language.",
+  "flaw.i25.why": "What one cannot say is hard to report, so this shows nothing.",
+  "flaw.i26.why": "Two locked worlds in one head would not go together.",
+  "flaw.i27.why": "No single word does not mean no translation.",
+  "flaw.i28.why": "The size of a claim should fit the size of the studies.",
+  "flaw.i29.why": "People can use old words in new ways, joke or coin new ones.",
+  "flaw.i30.why": "A phrase can outlive the belief that it came from.",
+  "flaw.i1": "What speaks against it? Tap one. Then tap the check mark.",
+  "flaw.i2": "What follows about English speakers? Tap one. Then tap the check mark.",
+  "flaw.i3": "What is wrong with the headline? Tap one. Then tap the check mark.",
+  "flaw.i4": "What does an old meaning tell about people today? Tap one. Then tap the check mark.",
+  "flaw.i5": "What shows that he sees it? Tap one. Then tap the check mark.",
+  "flaw.i6": "What does the history of the name say? Tap one. Then tap the check mark.",
+  "flaw.i7": "Where does the argument jump? Tap one. Then tap the check mark.",
+  "flaw.i8": "What does the word “shape” allow? Tap one. Then tap the check mark.",
+  "flaw.i9": "Which claim was forgotten? Tap one. Then tap the check mark.",
+  "flaw.i10": "What has happened here? Tap one. Then tap the check mark.",
+  "flaw.i11": "What were people like Newton before that? Tap one. Then tap the check mark.",
+  "flaw.i12": "Against which claim does this speak? Tap one. Then tap the check mark.",
+  "flaw.i13": "Which claim fits best? Tap one. Then tap the check mark.",
+  "flaw.i14": "What does the reader's reaction suggest? Tap one. Then tap the check mark.",
+  "flaw.i15": "What did the visitor overlook? Tap one. Then tap the check mark.",
+  "flaw.i16": "What does a long list of words show? Tap one. Then tap the check mark.",
+  "flaw.i17": "What did the page mix up? Tap one. Then tap the check mark.",
+  "flaw.i18": "Which claim does this fit? Tap one. Then tap the check mark.",
+  "flaw.i19": "What speaks against it? Tap one. Then tap the check mark.",
+  "flaw.i20": "Which point is missing? Tap one. Then tap the check mark.",
+  "flaw.i21": "Which headline would be fair? Tap one. Then tap the check mark.",
+  "flaw.i22": "What does the grammar of the word decide? Tap one. Then tap the check mark.",
+  "flaw.i23": "How does she show the time? Tap one. Then tap the check mark.",
+  "flaw.i24": "What is this? Tap one. Then tap the check mark.",
+  "flaw.i25": "Why is this no proof? Tap one. Then tap the check mark.",
+  "flaw.i26": "Which claim has a hard time with this? Tap one. Then tap the check mark.",
+  "flaw.i27": "What is the joke? Tap one. Then tap the check mark.",
+  "flaw.i28": "What would be fair to say? Tap one. Then tap the check mark.",
+  "flaw.i29": "What would the weak claim say about the plan? Tap one. Then tap the check mark.",
+  "flaw.i30": "What speaks against it? Tap one. Then tap the check mark."
+ }
+}

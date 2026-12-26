@@ -1,0 +1,252 @@
+{
+ "title": "Employee or own business",
+ "intro": "You are learning how an employee differs from somebody who runs a business. You also learn why the same number of dollars is not the same pay.",
+ "errors": {
+  "forgets-the-costs": {
+   "means": "You may have counted the whole price as pay and left out the costs.",
+   "next": "What must the person pay for the work?"
+  },
+  "forgets-unpaid-hours": {
+   "means": "You may have left out the hours that nobody pays for.",
+   "next": "Add the hours of offers, bills and driving."
+  },
+  "gives-the-costs": {
+   "means": "You may have given the costs, not what is left.",
+   "next": "The price less this sum."
+  },
+  "adds-the-costs": {
+   "means": "You may have added the costs to the price.",
+   "next": "Do costs come in or go out?"
+  },
+  "forgets-the-extra": {
+   "means": "You may have left out what the employer pays on top.",
+   "next": "What would one have to buy alone?"
+  },
+  "takes-one-side-only": {
+   "means": "You may have worked out only one side of the two.",
+   "next": "Now the other side, then the difference."
+  },
+  "name-decides": {
+   "means": "You may think that the name in the contract settles it.",
+   "next": "Who directs the work in truth?"
+  },
+  "untaxed-if-not-held-back": {
+   "means": "You may think that no tax is due because none was taken off.",
+   "next": "Who pays it now, and when?"
+  },
+  "one-sign-decides": {
+   "means": "You may have let one sign decide it all.",
+   "next": "Which other signs are there?"
+  },
+  "one-is-better": {
+   "means": "You may think that one way is better for everybody.",
+   "next": "For whom would it be the other way round?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again: what follows from it?"
+  },
+  "whatdoesthissignpointto-as-e": {
+   "means": "You may think that whoever is told what is wanted is an employee.",
+   "next": "Who decides how, when and with whose tools?"
+  },
+  "whatdoesthissignpointto-as-c": {
+   "means": "You may think that whoever works hard and alone runs a business.",
+   "next": "Could this person lose money on the job?"
+  },
+  "whatdoesthissignpointto-as-n": {
+   "means": "You may think that this detail could be found on both sides.",
+   "next": "Could it be just the same the other way round?"
+  }
+ },
+ "tasks": {
+  "what-does-this-sign-point-to": {
+   "title": "What does this sign point to?",
+   "about": "This checks that you can read the signs of the two ways of working."
+  },
+  "the-same-dollars-or-not": {
+   "title": "The same dollars, or not",
+   "about": "This checks that you can compare pay from a job and pay on contract."
+  },
+  "employee-or-own-business": {
+   "title": "Employee or own business?",
+   "about": "This checks that you can tell what counts, and what follows."
+  },
+  "both-sides-of-the-job": {
+   "title": "Both sides of the job",
+   "materials": "Paper and pencil.",
+   "setup": "Invented work:\n{p}",
+   "say": "1. Make two columns: signs of an employee, and signs of a business of one’s own.\n2. Sort the facts of the case into them.\n3. Write one question that would help most to decide.\n4. Change the case in two places, so that it clearly goes the other way.\n5. Now talk or write from both sides. If the worker runs a business, what does the worker gain, and what does the firm gain?\n6. Compare:\n{k}\n7. Write one sentence for the worker: what will be different in January, when the forms come?",
+   "watch": [
+    {
+     "see": "If you decided by the word in the contract:",
+     "means": "The name does not settle it.",
+     "next": "Ask who directs how the work is done."
+    },
+    {
+     "see": "If all facts landed in one column:",
+     "means": "Real cases are often mixed.",
+     "next": "Look for one fact that pulls the other way."
+    },
+    {
+     "see": "If you wrote that one way is simply better:",
+     "means": "That depends on the person.",
+     "next": "Write for whom it would be worse."
+    },
+    {
+     "see": "If you forgot the unpaid hours:",
+     "means": "They are easy to miss.",
+     "next": "Think of the way there, offers and bills."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "Nora writes texts for one firm, at home, when she likes; paid per text; no other customers": "Nora writes texts for one firm, at home, when she likes.\nPaid per text.\nNo other customers.",
+    "mixed: free hours and pay per piece point to a business of one’s own, one firm only and no end date to an employee; a good question: may she work for others?": "Mixed: free hours and pay per piece point to a business of one’s own, one firm only and no end date to an employee.\nA good question: may she work for others?",
+    "Ali delivers food with his own bike; an app gives him the orders and the price": "Ali delivers food with his own bike.\nAn app gives him the orders and the price.",
+    "mixed: own bike and free hours on one side, price and orders set by the app on the other; states judge this differently": "Mixed: own bike and free hours on one side, price and orders set by the app on the other.\nStates judge this differently.",
+    "Sam works in a store every day from 9 to 5; his contract says “contractor”": "Sam works in a store every day from 9 to 5.\nHis contract says “contractor”.",
+    "an employee: fixed hours, one firm, directed work; the name does not change it": "An employee: fixed hours, one firm, directed work.\nThe name does not change it.",
+    "mixed: hours and price are set by the hall, the way of teaching is hers; a good question: who loses money if nobody comes?": "Mixed: hours and price are set by the hall, the way of teaching is hers.\nA good question: who loses money if nobody comes?"
+   }
+  }
+ },
+ "lines": {
+  "whatdoesthissignpointto": "In the United States, which way of working does this sign point to? No single sign decides. Tap one. Then tap the check mark.",
+  "whatdoesthissignpointto.e": "The business directs the work or ties the worker to it.",
+  "whatdoesthissignpointto.c": "The person carries the costs and the risk, or chooses the way.",
+  "whatdoesthissignpointto.n": "This is found with both kinds of work.",
+  "thesamedollarsornot.i1": "What is left before taxes? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i1.why": "300 times 41 is 12,300.\n12,300 less 3,500 is 8,800.",
+  "thesamedollarsornot.i2": "What does one hour of work bring, before costs? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i2.why": "30 times 28 is 840.\n30 plus 10 is 40.\n840 shared by 40 is 21.",
+  "thesamedollarsornot.i3": "By how much is the higher one ahead, before taxes? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i3.why": "Job: 1,000 times 27 is 27,000.\n27,000 plus 1,500 is 28,500.\nContract: 1,000 times 35 is 35,000.\n35,000 less 1,500 is 33,500.\nDifference 5,000.",
+  "thesamedollarsornot.i4": "What is left before taxes? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i4.why": "900 times 26 is 23,400.\n23,400 less 1,900 is 21,500.",
+  "thesamedollarsornot.i5": "What does one hour of work bring, before costs? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i5.why": "10 times 42 is 420.\n10 plus 5 is 15.\n420 shared by 15 is 28.",
+  "thesamedollarsornot.i6": "By how much is the higher one ahead, before taxes? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i6.why": "Job: 1,000 times 22 is 22,000.\n22,000 plus 5,000 is 27,000.\nContract: 1,000 times 27 is 27,000.\n27,000 less 5,500 is 21,500.\nDifference 5,500.",
+  "thesamedollarsornot.i7": "What is left before taxes? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i7.why": "800 times 35 is 28,000.\n28,000 less 1,500 is 26,500.",
+  "thesamedollarsornot.i8": "What does one hour of work bring, before costs? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i8.why": "35 times 32 is 1,120.\n35 plus 5 is 40.\n1,120 shared by 40 is 28.",
+  "thesamedollarsornot.i9": "By how much is the higher one ahead, before taxes? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i9.why": "Job: 1,000 times 21 is 21,000.\n21,000 plus 4,500 is 25,500.\nContract: 1,000 times 24 is 24,000.\n24,000 less 2,500 is 21,500.\nDifference 4,000.",
+  "thesamedollarsornot.i10": "What is left before taxes? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i10.why": "950 times 45 is 42,750.\n42,750 less 800 is 41,950.",
+  "thesamedollarsornot.i11": "What does one hour of work bring, before costs? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i11.why": "9 times 24 is 216.\n9 plus 3 is 12.\n216 shared by 12 is 18.",
+  "thesamedollarsornot.i12": "By how much is the higher one ahead, before taxes? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i12.why": "Job: 1,000 times 16 is 16,000.\n16,000 plus 3,000 is 19,000.\nContract: 1,000 times 25 is 25,000.\n25,000 less 1,500 is 23,500.\nDifference 4,500.",
+  "thesamedollarsornot.i13": "What is left before taxes? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i13.why": "750 times 35 is 26,250.\n26,250 less 4,700 is 21,550.",
+  "thesamedollarsornot.i14": "What does one hour of work bring, before costs? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i14.why": "14 times 40 is 560.\n14 plus 6 is 20.\n560 shared by 20 is 28.",
+  "thesamedollarsornot.i15": "By how much is the higher one ahead, before taxes? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i15.why": "Job: 1,000 times 19 is 19,000.\n19,000 plus 2,000 is 21,000.\nContract: 1,000 times 24 is 24,000.\n24,000 less 6,000 is 18,000.\nDifference 3,000.",
+  "thesamedollarsornot.i16": "What is left before taxes? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i16.why": "300 times 33 is 9,900.\n9,900 less 2,800 is 7,100.",
+  "thesamedollarsornot.i17": "What does one hour of work bring, before costs? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i17.why": "35 times 16 is 560.\n35 plus 5 is 40.\n560 shared by 40 is 14.",
+  "thesamedollarsornot.i18": "By how much is the higher one ahead, before taxes? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i18.why": "Job: 1,000 times 30 is 30,000.\n30,000 plus 3,000 is 33,000.\nContract: 1,000 times 32 is 32,000.\n32,000 less 2,000 is 30,000.\nDifference 3,000.",
+  "thesamedollarsornot.i19": "What is left before taxes? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i19.why": "1,000 times 30 is 30,000.\n30,000 less 4,600 is 25,400.",
+  "thesamedollarsornot.i20": "What does one hour of work bring, before costs? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i20.why": "21 times 30 is 630.\n21 plus 9 is 30.\n630 shared by 30 is 21.",
+  "thesamedollarsornot.i21": "By how much is the higher one ahead, before taxes? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i21.why": "Job: 1,000 times 25 is 25,000.\n25,000 plus 4,000 is 29,000.\nContract: 1,000 times 34 is 34,000.\n34,000 less 1,500 is 32,500.\nDifference 3,500.",
+  "thesamedollarsornot.i22": "What is left before taxes? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i22.why": "1,000 times 18 is 18,000.\n18,000 less 3,800 is 14,200.",
+  "thesamedollarsornot.i23": "What does one hour of work bring, before costs? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i23.why": "16 times 20 is 320.\n16 plus 4 is 20.\n320 shared by 20 is 16.",
+  "thesamedollarsornot.i24": "By how much is the higher one ahead, before taxes? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i24.why": "Job: 1,000 times 24 is 24,000.\n24,000 plus 4,500 is 28,500.\nContract: 1,000 times 28 is 28,000.\n28,000 less 4,500 is 23,500.\nDifference 5,000.",
+  "thesamedollarsornot.i25": "What is left before taxes? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i25.why": "800 times 34 is 27,200.\n27,200 less 3,200 is 24,000.",
+  "thesamedollarsornot.i26": "What does one hour of work bring, before costs? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i26.why": "36 times 30 is 1,080.\n36 plus 4 is 40.\n1,080 shared by 40 is 27.",
+  "thesamedollarsornot.i27": "By how much is the higher one ahead, before taxes? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i27.why": "Job: 1,000 times 30 is 30,000.\n30,000 plus 4,500 is 34,500.\nContract: 1,000 times 33 is 33,000.\n33,000 less 4,000 is 29,000.\nDifference 5,500.",
+  "thesamedollarsornot.i28": "What is left before taxes? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i28.why": "350 times 40 is 14,000.\n14,000 less 3,400 is 10,600.",
+  "thesamedollarsornot.i29": "What does one hour of work bring, before costs? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i29.why": "8 times 39 is 312.\n8 plus 4 is 12.\n312 shared by 12 is 26.",
+  "thesamedollarsornot.i30": "By how much is the higher one ahead, before taxes? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i30.why": "Job: 1,000 times 16 is 16,000.\n16,000 plus 2,500 is 18,500.\nContract: 1,000 times 27 is 27,000.\n27,000 less 3,500 is 23,500.\nDifference 5,000.",
+  "thesamedollarsornot.i31": "What is left before taxes? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i31.why": "750 times 40 is 30,000.\n30,000 less 4,600 is 25,400.",
+  "thesamedollarsornot.i32": "What does one hour of work bring, before costs? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i32.why": "7 times 30 is 210.\n7 plus 3 is 10.\n210 shared by 10 is 21.",
+  "thesamedollarsornot.i33": "By how much is the higher one ahead, before taxes? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i33.why": "Job: 1,000 times 17 is 17,000.\n17,000 plus 3,500 is 20,500.\nContract: 1,000 times 20 is 20,000.\n20,000 less 5,500 is 14,500.\nDifference 6,000.",
+  "thesamedollarsornot.i34": "What is left before taxes? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i34.why": "850 times 34 is 28,900.\n28,900 less 2,700 is 26,200.",
+  "thesamedollarsornot.i35": "What does one hour of work bring, before costs? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i35.why": "25 times 24 is 600.\n25 plus 5 is 30.\n600 shared by 30 is 20.",
+  "thesamedollarsornot.i36": "By how much is the higher one ahead, before taxes? Tap one. Then tap the check mark.",
+  "thesamedollarsornot.i36.why": "Job: 1,000 times 17 is 17,000.\n17,000 plus 4,500 is 21,500.\nContract: 1,000 times 23 is 23,000.\n23,000 less 5,000 is 18,000.\nDifference 3,500.",
+  "employeeorownbusiness.i1": "What is right? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i1.why": "Nobody holds them back for her. They are still due.",
+  "employeeorownbusiness.i2": "What may the tax office think? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i2.why": "The real work counts, not the name.",
+  "employeeorownbusiness.i3": "What decides whether that is allowed? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i3.why": "Control, money matters and how the two are tied are looked at together.",
+  "employeeorownbusiness.i4": "What does the 22 leave out? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i4.why": "Insurance, days off and the second half of the payroll tax.",
+  "employeeorownbusiness.i5": "What about the 300? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i5.why": "Forms are only sent from a certain sum on. The income counts without one.",
+  "employeeorownbusiness.i6": "What is true? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i6.why": "It is an honest way of working, with rules of its own.",
+  "employeeorownbusiness.i7": "What is she most likely in the US? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i7.why": "A home can be an employer, too.",
+  "employeeorownbusiness.i8": "Where does the second half come from in a job? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i8.why": "Both programs get the same in the end.",
+  "employeeorownbusiness.i9": "What is wrong? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i9.why": "Many employees use a thing of their own.",
+  "employeeorownbusiness.i10": "What is she likely to miss? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i10.why": "In most states of the United States, contractors are not covered by workers’ compensation unless they buy it. That is insurance for harm from work.",
+  "employeeorownbusiness.i11": "What did she do last year? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i11.why": "One person can be an employee here and a business there.",
+  "employeeorownbusiness.i12": "What is fair to say? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i12.why": "That is why courts and states argue about such work.",
+  "employeeorownbusiness.i13": "What does the US tax office offer? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i13.why": "The worker or the firm can ask for a decision. It can take six months or more.",
+  "employeeorownbusiness.i14": "What does an hour of work bring? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i14.why": "25 times 30 is 750.\n750 shared by 30 is 25.",
+  "employeeorownbusiness.i15": "What is likely? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i15.why": "The same work under a new name.",
+  "employeeorownbusiness.i16": "Who is right? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i16.why": "Freedom and steadiness are worth different things to people.",
+  "employeeorownbusiness.i17": "What has she likely forgotten? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i17.why": "Nobody held it back. She has to keep a part.",
+  "employeeorownbusiness.i18": "Which way does this point? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i18.why": "One job, one price, an end.",
+  "employeeorownbusiness.i19": "What is missing? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i19.why": "The employer’s half, insurance, days off.",
+  "employeeorownbusiness.i20": "Does the key make her an employee? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i20.why": "Own tools, own prices, many customers.",
+  "employeeorownbusiness.i21": "What is he most like? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i21.why": "His own tool, his own customers. A parent helps with the papers.",
+  "employeeorownbusiness.i22": "What is likely? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i22.why": "And the income has to be reported in any case.",
+  "employeeorownbusiness.i23": "What could she lose? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i23.why": "Social Security counts what is reported. The wage laws hold for cash too.",
+  "employeeorownbusiness.i24": "What is true? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i24.why": "Both halves instead of one. A small part of it lowers the income tax.",
+  "employeeorownbusiness.i25": "What can Ada usually ask for that Bo often cannot? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i25.why": "In the US it is mostly for people who were employees.",
+  "employeeorownbusiness.i26": "What is the better question? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i26.why": "Knives are one sign among many.",
+  "employeeorownbusiness.i27": "On what is the self-employment tax counted? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i27.why": "Business costs come off first.",
+  "employeeorownbusiness.i28": "What is missing before one can choose? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i28.why": "The same number hides different things.",
+  "employeeorownbusiness.i29": "What are they likely? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i29.why": "Fixed hours and pay count, not the word friends.",
+  "employeeorownbusiness.i30": "What is wise? Tap one. Then tap the check mark.",
+  "employeeorownbusiness.i30.why": "A mistake, or somebody used his number. Tell a grown-up now."
+ }
+}

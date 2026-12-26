@@ -1,0 +1,219 @@
+{
+ "title": "Revising a draft",
+ "intro": "You are learning to revise from large things to small ones and to choose what to mend first. The drafts in the examples are invented.",
+ "errors": {
+  "sorts-it-as-w": {
+   "means": "You may have put it on the whole text because it sounds important.",
+   "next": "Ask whether the parts of the text would have to move or change."
+  },
+  "sorts-it-as-p": {
+   "means": "You may have put it on the paragraph because it names a place in the text.",
+   "next": "Ask whether something is missing between sentences, or only one sentence is meant."
+  },
+  "sorts-it-as-s": {
+   "means": "You may have put it on the sentence because it names a word or a sentence.",
+   "next": "Ask whether it is a matter of a rule, of style or of support."
+  },
+  "sorts-it-as-c": {
+   "means": "You may have taken it for a slip because it can be done fast.",
+   "next": "Ask whether a dictionary or a rule decides it."
+  },
+  "starts-with-the-slip": {
+   "means": "You may have started with a slip because it is quickly done.",
+   "next": "Ask whether this sentence will still be there after the large changes."
+  },
+  "polishes-too-soon": {
+   "means": "You may have polished a sentence first because that is fun and easy to see.",
+   "next": "Ask whether the paragraph around it stands yet."
+  },
+  "mends-a-part-before-the-whole": {
+   "means": "You may have mended one paragraph because its fault is real.",
+   "next": "First ask whether that paragraph could move or go."
+  }
+ },
+ "tasks": {
+  "how-large-is-this-change": {
+   "title": "How large is this change?",
+   "about": "This checks that you can tell which level a remark is about."
+  },
+  "what-first": {
+   "title": "What first?",
+   "about": "This checks that you can choose what to mend first in a draft."
+  },
+  "three-cold-readings": {
+   "title": "Three cold readings",
+   "materials": "a draft, paper and a pencil",
+   "setup": "Take {d}",
+   "say": "Pass 1: change nothing. Write what the draft says in one sentence and one line beside each part.\nPass 2: mark missing support and links, then write them.\nPass 3: read aloud and rebuild where you stumble.\nLast, look for slips. Ask a reader, or yourself tomorrow, “{q}”\nCheck three marks: something larger than a word changed, nothing repeats, and it reads without a stumble.\nWhich change helped most?",
+   "watch": [
+    {
+     "see": "If you corrected a comma in pass 1:",
+     "means": "That is fine, but it pulls you to the small things.",
+     "next": "Mark it and go on."
+    },
+    {
+     "see": "If you find nothing to change:",
+     "means": "You may know the text by heart.",
+     "next": "Read it from the last paragraph to the first, or in another font."
+    },
+    {
+     "see": "If everything seems bad:",
+     "means": "No draft is bad all through.",
+     "next": "Mark one sentence that stays."
+    },
+    {
+     "see": "If the text is worse now:",
+     "means": "That happens.",
+     "next": "Keep both, since the old version is still there."
+    }
+   ],
+   "values": {
+    "an old text of your own, at least a week old": "an old text of your own, at least a week old.",
+    "a text that you wrote for a lesson of this course": "a text that you wrote for a lesson of this course.",
+    "a letter or a long message that you have not sent yet": "a letter or a long message that you have not sent yet.",
+    "where did I get lost?": "Where did I get lost?",
+    "which sentence would nobody miss?": "Which sentence would nobody miss?",
+    "what does the reader have to do afterward?": "What does the reader have to do afterward?",
+    "which sentences belong to the point?": "Which sentences belong to the point?",
+    "this draft, invented: “Our library closes at three now. I like the smell of old books. At three we are still in school, so we can never go. My cousin’s library has a fish tank. It should be open until five on two days.”": "this invented draft: “Our library closes at three now. I like the smell of old books. At three we are still in school, so we can never go. My cousin’s library has a fish tank. It should be open until five on two days.”"
+   }
+  },
+  "cut-a-third": {
+   "title": "Cut a third",
+   "materials": "paper and a pencil",
+   "setup": "An invented draft: {t}",
+   "say": "Count the words. Keep {k}.\nCut strays, repeats and empty words. Join sentences.\nThree marks: claim and reason remain, a third is gone, it reads smoothly aloud.\nThen try your own page.",
+   "watch": [
+    {
+     "see": "If you cut the reason and kept the frills:",
+     "means": "The frills sounded nice.",
+     "next": "Ask what your reader would need in order to agree."
+    },
+    {
+     "see": "If it sounds like a telegram now:",
+     "means": "Too many small words are gone.",
+     "next": "Put back what your ear misses."
+    },
+    {
+     "see": "If you added new thoughts:",
+     "means": "That is another job.",
+     "next": "Note them on a separate sheet."
+    },
+    {
+     "see": "If you cannot let a sentence go:",
+     "means": "Everybody has one of those.",
+     "next": "Put it on the sheet, where it may start another text."
+    }
+   ],
+   "values": {
+    "the claim; wrong clock, missed buses": "the claim, the clock and the buses",
+    "you hear mistakes; it takes time and is worth it": "the gain and its cost",
+    "walkers and bikes share it; danger; a line": "the danger and the line",
+    "one does everything; when she is ill, nothing happens; a second leader": "the problem and the second leader"
+   }
+  }
+ },
+ "lines": {
+  "level": "On which level does this remark work? Tap one. Then tap the check mark.",
+  "level.w": "It touches what the text says or how its parts stand.",
+  "level.p": "It is about the inside of one paragraph or the step to the next.",
+  "level.s": "The thought stays, and it is said better.",
+  "level.c": "A rule settles it, and the sense stays the same.",
+  "level.w1": "The reader could not find the point of the whole text.",
+  "level.w2": "The order of the parts would have to change.",
+  "level.w3": "The remark asks what the whole text is meant to be.",
+  "level.w4": "The whole text misses the task.",
+  "level.w5": "The main point changes between the start and the end.",
+  "level.w6": "Two parts in different places would have to become one.",
+  "level.w7": "The reader of the whole text is not clear.",
+  "level.w8": "A whole part of the text may have to go.",
+  "level.w9": "A part of the text is missing.",
+  "level.p1": "A claim in this place has no support.",
+  "level.p2": "One thing in the paragraph does not belong there.",
+  "level.p3": "A link between two ideas is missing.",
+  "level.p4": "The number is given but not explained.",
+  "level.p5": "One paragraph holds two subjects and should be two.",
+  "level.p6": "The first line and the rest of the paragraph do not agree.",
+  "level.p7": "The paragraph needs an example to show what it means.",
+  "level.p8": "The quotation needs to be brought in with its speaker.",
+  "level.p9": "The step from one paragraph to the next is missing.",
+  "level.s1": "The same thought can be said in fewer words.",
+  "level.s2": "One word is repeated in a few lines.",
+  "level.s3": "One sentence carries too much.",
+  "level.s4": "A more exact word would say it better.",
+  "level.s5": "Five sentences start alike, so their sound is the problem.",
+  "level.s6": "The build of one sentence could be turned round.",
+  "level.s7": "The change is about where one sentence ends.",
+  "level.s8": "The same thing is said three times in a few words.",
+  "level.s9": "The change is about length and rhythm.",
+  "level.c1": "A dictionary settles this spelling.",
+  "level.c2": "A rule says that a comma goes there.",
+  "level.c3": "A word was typed twice.",
+  "level.c4": "A spelling rule decides between “its” and “it’s.”",
+  "level.c5": "A missing mark has to be added.",
+  "level.c6": "A rule says that names take capitals.",
+  "level.c7": "Two letters are in the wrong order.",
+  "level.c8": "A question needs a question mark.",
+  "level.c9": "The text should use one spelling all through.",
+  "first.i1": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i1.why": "Until the point is clear, nothing else can be judged.",
+  "first.i2": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i2.why": "First decide what the text is to be.",
+  "first.i3": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i3.why": "Without a request, the letter has no aim.",
+  "first.i4": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i4.why": "A new order changes the paragraphs too.",
+  "first.i5": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i5.why": "Do not polish a page that may go.",
+  "first.i6": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i6.why": "The whole stands, so the unsupported claim comes next.",
+  "first.i7": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i7.why": "A quotation needs explaining before any polish.",
+  "first.i8": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i8.why": "The paragraphs stand, so now the sentences have their turn.",
+  "first.i9": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i9.why": "You have to decide which of the two claims you mean.",
+  "first.i10": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i10.why": "The speech is too long by half, so a whole part must go.",
+  "first.i11": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i11.why": "The most important part of the directions is missing.",
+  "first.i12": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i12.why": "First find out how many reasons there really are.",
+  "first.i13": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i13.why": "Another reader means that the whole text changes.",
+  "first.i14": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i14.why": "All else stands, so the wrong name is what counts now.",
+  "first.i15": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i15.why": "In ten minutes you can fix slips, not rebuild the report.",
+  "first.i16": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i16.why": "The claim cannot stand without its main support.",
+  "first.i17": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i17.why": "The best reason should be where the reader meets it.",
+  "first.i18": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i18.why": "The comparison is missing one whole side.",
+  "first.i19": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i19.why": "The reader gets lost because the order jumps.",
+  "first.i20": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i20.why": "The text argues against nobody, so its whole aim is in doubt.",
+  "first.i21": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i21.why": "The paragraph is the largest thing that is still wrong.",
+  "first.i22": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i22.why": "One of the two endings has to go.",
+  "first.i23": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i23.why": "You need your point before you can choose words or examples.",
+  "first.i24": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i24.why": "A lost reader usually means a missing step or link.",
+  "first.i25": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i25.why": "The order works, but the tone could cost you the yes.",
+  "first.i26": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i26.why": "A lovely paragraph that does not belong has to go.",
+  "first.i27": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i27.why": "The report and its ending must say the same thing.",
+  "first.i28": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i28.why": "Without a date and place, nobody can come.",
+  "first.i29": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i29.why": "The large things are settled, so mend the sentence that trips you.",
+  "first.i30": "These things were noticed in a draft. Which one do you take first? Tap one. Then tap the check mark.",
+  "first.i30.why": "Going from three pages to one means whole parts must go."
+ }
+}

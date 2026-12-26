@@ -1,0 +1,892 @@
+{
+ "topic": "pathos-and-emotional-appeal",
+ "learner": "self",
+ "understand": {
+  "what": "pathos is the appeal to feeling: the text lets the reader feel what is at stake",
+  "all": "any feeling can be meant: joy, pride, hope, wonder, anger, fear, pity",
+  "fair": "fair: the feeling fits the facts and belongs to the question; foul: it is blown up beyond the facts, or it belongs to another matter",
+  "strip": "test: strike out the words of feeling; is a reason left?",
+  "none": "if no reason is left, the text may still be a good poem or a good thank-you; it is not yet an argument",
+  "how": "one person or one detail lets a reader feel what a number says; the number shows how large it is; both can stand together",
+  "old": "Aristotle treats the feelings of listeners as one of three ways to persuade, and he also warns: to move a judge to anger, envy or pity is like warping a carpenter’s rule before using it",
+  "self": "feeling moved is no sign that you were tricked, and no proof that the text is right"
+ },
+ "can": {
+  "fair": {
+   "claim": "explain",
+   "does": "judges an appeal to feeling by the facts and the question"
+  },
+  "strip": {
+   "claim": "transfer",
+   "does": "strikes out the words of feeling and sees what reason is left"
+  },
+  "person": {
+   "claim": "produce",
+   "does": "lets a reader feel a number through one person, without going beyond the facts"
+  },
+  "sort": {
+   "claim": "transfer",
+   "does": "tests a real appeal by three questions and rewrites it fairly"
+  }
+ },
+ "errors": {
+  "finds-it-as-f": {
+   "looks": "finds the appeal fair",
+   "suggests": "it moves you, or you agree with the aim",
+   "next": "put facts and words side by side: do they carry it? does it bear on the question?"
+  },
+  "finds-it-as-b": {
+   "looks": "finds it blown up",
+   "suggests": "the feeling is strong",
+   "next": "strong is not too strong: what do the facts say?"
+  },
+  "finds-it-as-o": {
+   "looks": "finds it off the point",
+   "suggests": "it tells of one person or uses a picture",
+   "next": "would this help to decide the question?"
+  },
+  "finds-a-reason-that-is-not-there": {
+   "looks": "names a reason that the text does not give",
+   "suggests": "one could think of it oneself",
+   "next": "show the words in the text that say it"
+  },
+  "overlooks-the-reason": {
+   "looks": "finds no reason though one stands there",
+   "suggests": "the feeling is louder",
+   "next": "is there a fact that would still count if it were said dryly?"
+  },
+  "takes-the-feeling-for-a-reason": {
+   "looks": "takes the feeling itself for a reason",
+   "suggests": "it is strong",
+   "next": "who would be convinced by it if they did not feel it already?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "fits-blown-up-or-off-the-point",
+   "can": "fair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fair",
+    "groups": {
+     "f": "Fair: the feeling fits the facts and the question",
+     "b": "Blown up: it goes beyond the facts",
+     "o": "Off the point: the feeling belongs to another matter"
+    },
+    "items": [
+     {
+      "t": "Question: a bench at the stop? Facts: Mr. Ito, 81, has a bad knee and stands there for up to half an hour.\n“Picture standing for half an hour with a bad knee.”",
+      "g": "f",
+      "w": "f1",
+      "e": {
+       "b": "finds-it-as-b",
+       "o": "finds-it-as-o"
+      }
+     },
+     {
+      "t": "Question: keep the reading hour? Facts: 14 children come; two learned to read there.\n“Think of the day the letters turned into a story for them.”",
+      "g": "f",
+      "w": "f2",
+      "e": {
+       "b": "finds-it-as-b",
+       "o": "finds-it-as-o"
+      }
+     },
+     {
+      "t": "Question: thank the volunteers? Facts: they shoveled the path each morning in January.\n“While we slept, they were out in the snow. Let us be proud of them.”",
+      "g": "f",
+      "w": "f3",
+      "e": {
+       "b": "finds-it-as-b",
+       "o": "finds-it-as-o"
+      }
+     },
+     {
+      "t": "Question: mend the railing? Facts: it broke last week when a visitor leaned on it; she caught hold of a post.\n“It could have ended badly. Let us not wait for a second time.”",
+      "g": "f",
+      "w": "f4",
+      "e": {
+       "b": "finds-it-as-b",
+       "o": "finds-it-as-o"
+      }
+     },
+     {
+      "t": "Question: save the old songbook? Facts: these songs stand in no other book; damp has eaten six pages.\n“When these pages are gone, no other book can give us the songs back.”",
+      "g": "f",
+      "w": "f5",
+      "e": {
+       "b": "finds-it-as-b",
+       "o": "finds-it-as-o"
+      }
+     },
+     {
+      "t": "Question: plant the lot? Facts: it has been bare since 1990; mint seeds are ready.\n“In June you could smell mint here instead of dust.”",
+      "g": "f",
+      "w": "f6",
+      "e": {
+       "b": "finds-it-as-b",
+       "o": "finds-it-as-o"
+      }
+     },
+     {
+      "t": "Question: give the prize to Lea’s bridge? Facts: hers held 90 pounds, the next best 40.\n“When the last weight went on, the whole hall held its breath, and it stood.”",
+      "g": "f",
+      "w": "f7",
+      "e": {
+       "b": "finds-it-as-b",
+       "o": "finds-it-as-o"
+      }
+     },
+     {
+      "t": "Question: change the rule on borrowed tools? Facts: a saw came back broken three times.\n“It is maddening to reach for a saw and find it bent.”",
+      "g": "f",
+      "w": "f8",
+      "e": {
+       "b": "finds-it-as-b",
+       "o": "finds-it-as-o"
+      }
+     },
+     {
+      "t": "Question: open the hall in the cold week? Facts: heating has failed in 30 homes.\n“Tonight thirty families will sit in their coats at the table.”",
+      "g": "f",
+      "w": "f9",
+      "e": {
+       "b": "finds-it-as-b",
+       "o": "finds-it-as-o"
+      }
+     },
+     {
+      "t": "Question: write to our old teacher? Facts: she taught here for 38 years and lives alone.\n“How glad she would be to see forty names she once wrote on the board.”",
+      "g": "f",
+      "w": "f10",
+      "e": {
+       "b": "finds-it-as-b",
+       "o": "finds-it-as-o"
+      }
+     },
+     {
+      "t": "Question: keep the night light in the stairwell? Facts: two people fell there in the dark.\n“Nobody likes to feel for a step with one foot.”",
+      "g": "f",
+      "w": "f11",
+      "e": {
+       "b": "finds-it-as-b",
+       "o": "finds-it-as-o"
+      }
+     },
+     {
+      "t": "Question: a bench at the stop? Facts: people wait six minutes at most.\n“How much longer must these poor souls suffer?”",
+      "g": "b",
+      "w": "b1",
+      "e": {
+       "f": "finds-it-as-f",
+       "o": "finds-it-as-o"
+      }
+     },
+     {
+      "t": "Question: a new color for the hall? Facts: some find the old green dull.\n“This green is crushing the spirit of a whole generation.”",
+      "g": "b",
+      "w": "b2",
+      "e": {
+       "f": "finds-it-as-f",
+       "o": "finds-it-as-o"
+      }
+     },
+     {
+      "t": "Question: move the fair by a week? Facts: the band has another date.\n“If we do not move it, our town will lose its soul.”",
+      "g": "b",
+      "w": "b3",
+      "e": {
+       "f": "finds-it-as-f",
+       "o": "finds-it-as-o"
+      }
+     },
+     {
+      "t": "Question: fix the vending machine? Facts: it kept a dollar twice.\n“Day after day we are being robbed in broad daylight!”",
+      "g": "b",
+      "w": "b4",
+      "e": {
+       "f": "finds-it-as-f",
+       "o": "finds-it-as-o"
+      }
+     },
+     {
+      "t": "Question: buy new goals? Facts: the nets have small holes.\n“Our children are playing in ruins.”",
+      "g": "b",
+      "w": "b5",
+      "e": {
+       "f": "finds-it-as-f",
+       "o": "finds-it-as-o"
+      }
+     },
+     {
+      "t": "Question: shorten the speeches? Facts: last year’s took eleven minutes.\n“Nobody who was there will ever get over that night.”",
+      "g": "b",
+      "w": "b6",
+      "e": {
+       "f": "finds-it-as-f",
+       "o": "finds-it-as-o"
+      }
+     },
+     {
+      "t": "Question: use the new glue? Facts: in one test it held a day longer.\n“A miracle has come into our lives.”",
+      "g": "b",
+      "w": "b7",
+      "e": {
+       "f": "finds-it-as-f",
+       "o": "finds-it-as-o"
+      }
+     },
+     {
+      "t": "Question: lock the bike room? Facts: one bell was taken in two years.\n“Be afraid: thieves rule our cellars.”",
+      "g": "b",
+      "w": "b8",
+      "e": {
+       "f": "finds-it-as-f",
+       "o": "finds-it-as-o"
+      }
+     },
+     {
+      "t": "Question: praise the team? Facts: it came fourth of nine.\n“You have written history; the world will speak of you.”",
+      "g": "b",
+      "w": "b9",
+      "e": {
+       "f": "finds-it-as-f",
+       "o": "finds-it-as-o"
+      }
+     },
+     {
+      "t": "Question: keep the wall clock? Facts: it is ten years old and works.\n“Whoever takes it down tears out the heart of this house.”",
+      "g": "b",
+      "w": "b10",
+      "e": {
+       "f": "finds-it-as-f",
+       "o": "finds-it-as-o"
+      }
+     },
+     {
+      "t": "Question: change the soup? Facts: three of fifty found it salty.\n“The whole table was in tears over this soup.”",
+      "g": "b",
+      "w": "b11",
+      "e": {
+       "f": "finds-it-as-f",
+       "o": "finds-it-as-o"
+      }
+     },
+     {
+      "t": "Question: is the bridge safe? Facts: the test is due this week.\n“My grandparents met on this bridge.”",
+      "g": "o",
+      "w": "o1",
+      "e": {
+       "f": "finds-it-as-f",
+       "b": "finds-it-as-b"
+      }
+     },
+     {
+      "t": "Question: which printer to buy? Facts: A costs less for each page than B.\n“The man who sells B has had such a hard year.”",
+      "g": "o",
+      "w": "o2",
+      "e": {
+       "f": "finds-it-as-f",
+       "b": "finds-it-as-b"
+      }
+     },
+     {
+      "t": "Question: did Tom break the window? Facts: a neighbor saw him elsewhere.\n“Look at this poor lady, sweeping up glass in the cold.”",
+      "g": "o",
+      "w": "o3",
+      "e": {
+       "f": "finds-it-as-f",
+       "b": "finds-it-as-b"
+      }
+     },
+     {
+      "t": "Question: is the new timetable better? Facts: two weeks of trial are done.\n“Our principal has given this school twenty years of love.”",
+      "g": "o",
+      "w": "o4",
+      "e": {
+       "f": "finds-it-as-f",
+       "b": "finds-it-as-b"
+      }
+     },
+     {
+      "t": "Question: which tent for the trip? Facts: A stood the storm test, B did not.\n“B has the color of my first pair of rain boots.”",
+      "g": "o",
+      "w": "o5",
+      "e": {
+       "f": "finds-it-as-f",
+       "b": "finds-it-as-b"
+      }
+     },
+     {
+      "t": "Question: raise the club fee? Facts: the rent goes up in May.\n“Remember how we laughed on the summer trip!”",
+      "g": "o",
+      "w": "o6",
+      "e": {
+       "f": "finds-it-as-f",
+       "b": "finds-it-as-b"
+      }
+     },
+     {
+      "t": "Question: was the goal offside? Facts: there is a video.\n“These boys have trained through ice and mud.”",
+      "g": "o",
+      "w": "o7",
+      "e": {
+       "f": "finds-it-as-f",
+       "b": "finds-it-as-b"
+      }
+     },
+     {
+      "t": "Question: which poem goes on the wall? Facts: the wall is for poems about our river.\n“She wrote this one, on trains, all in one sad night.”",
+      "g": "o",
+      "w": "o8",
+      "e": {
+       "f": "finds-it-as-f",
+       "b": "finds-it-as-b"
+      }
+     },
+     {
+      "t": "Question: how much salt goes into the dough? Facts: three loaves were tested.\n“My great-aunt baked with such love.”",
+      "g": "o",
+      "w": "o9",
+      "e": {
+       "f": "finds-it-as-f",
+       "b": "finds-it-as-b"
+      }
+     },
+     {
+      "t": "Question: should the pool open earlier? Facts: 40 people asked for it.\n“Our coach’s dog is ill, and we are all thinking of her.”",
+      "g": "o",
+      "w": "o10",
+      "e": {
+       "f": "finds-it-as-f",
+       "b": "finds-it-as-b"
+      }
+     },
+     {
+      "t": "Question: is the old map correct? Facts: two villages are missing on it.\n“Think of the monk who bent over it with cold fingers.”",
+      "g": "o",
+      "w": "o11",
+      "e": {
+       "f": "finds-it-as-f",
+       "b": "finds-it-as-b"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "strike-out-the-feeling",
+   "can": "strip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "strip",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“This poor, forgotten little bridge! Two of its boards are missing.”",
+      "a": "Two of the boards of the bridge are missing.",
+      "no": {
+       "The bridge is the oldest one.": "finds-a-reason-that-is-not-there",
+       "No reason is left.": "overlooks-the-reason"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Oh, how we love our lake! Who could ever say no to it?”",
+      "a": "No reason is left.",
+      "no": {
+       "The water in the lake is clean enough to drink.": "finds-a-reason-that-is-not-there",
+       "Everybody loves the lake, so the plan is good.": "takes-the-feeling-for-a-reason"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“It breaks my heart: the last bus leaves before the late shift ends.”",
+      "a": "The last bus is gone when the late shift ends.",
+      "no": {
+       "The bus is full on most evenings.": "finds-a-reason-that-is-not-there",
+       "It breaks the writer’s heart to see it.": "takes-the-feeling-for-a-reason"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Dare to dream! Dare to be more! Dare to choose Brill soap!”",
+      "a": "No reason is left.",
+      "no": {
+       "Brill soap costs less than other soaps in the shop.": "finds-a-reason-that-is-not-there",
+       "Brill makes your dreams come true.": "takes-the-feeling-for-a-reason"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“I am so proud of this team: three games, and not one foul.”",
+      "a": "They played three games without a single foul.",
+      "no": {
+       "They have won all three games.": "finds-a-reason-that-is-not-there",
+       "No reason is left.": "overlooks-the-reason"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“Shame on us! The ramp has been shut since March, and Ana cannot get in.”",
+      "a": "Ana cannot get in as long as the ramp is shut.",
+      "no": {
+       "We should all be ashamed of ourselves.": "takes-the-feeling-for-a-reason",
+       "A new ramp would not cost very much.": "finds-a-reason-that-is-not-there"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Think of the good old days! Think of our youth! Keep the kiosk!”",
+      "a": "No reason is left.",
+      "no": {
+       "The kiosk sells things that no other shop has.": "finds-a-reason-that-is-not-there",
+       "The old days were good, so the kiosk is good.": "takes-the-feeling-for-a-reason"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“What a joy it was to see 200 people sing in the rain!”",
+      "a": "200 people sang there in spite of the rain.",
+      "no": {
+       "Singing in the rain is good for you.": "finds-a-reason-that-is-not-there",
+       "No reason is left.": "overlooks-the-reason"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“I tremble when I think of that crossing. Cars pass there at fifty.”",
+      "a": "Cars drive at fifty at the place where people cross.",
+      "no": {
+       "The writer is afraid of the crossing.": "takes-the-feeling-for-a-reason",
+       "There was an accident at that crossing last year.": "finds-a-reason-that-is-not-there"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“How can you be so cold? Look into these eyes and vote yes!”",
+      "a": "No reason is left.",
+      "no": {
+       "The person in the picture needs a doctor.": "finds-a-reason-that-is-not-there",
+       "Whoever votes no has no heart.": "takes-the-feeling-for-a-reason"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Glorious bread! It is baked at four and sold by six.”",
+      "a": "The bread is sold within two hours.",
+      "no": {
+       "The bread is made with the best flour.": "finds-a-reason-that-is-not-there",
+       "No reason is left.": "overlooks-the-reason"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“It is a disgrace, a scandal, an insult to every one of us!”",
+      "a": "No reason is left.",
+      "no": {
+       "It must be very bad if somebody is so angry.": "takes-the-feeling-for-a-reason",
+       "It has cost the town a great deal of money.": "finds-a-reason-that-is-not-there"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“We waited, we hoped, we nearly wept: nine letters and no answer.”",
+      "a": "Nine letters got no answer.",
+      "no": {
+       "The office has too few people to answer.": "finds-a-reason-that-is-not-there",
+       "They nearly wept, so they are right.": "takes-the-feeling-for-a-reason"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“Lovely, lonely Alder Street! It has no tree from one end to the other.”",
+      "a": "There is not one tree on the whole street.",
+      "no": {
+       "Nobody goes for walks on Alder Street.": "finds-a-reason-that-is-not-there",
+       "No reason is left.": "overlooks-the-reason"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“Every true friend of music will understand. The rest may stay at home.”",
+      "a": "No reason is left.",
+      "no": {
+       "Good musicians will play at the concert.": "finds-a-reason-that-is-not-there",
+       "A true friend of music has to agree.": "takes-the-feeling-for-a-reason"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“My heart sank: the pages on our town had been cut from the book.”",
+      "a": "The pages on the town are missing from the book.",
+      "no": {
+       "The book is the only one on our town.": "finds-a-reason-that-is-not-there",
+       "The writer was sad about the book.": "takes-the-feeling-for-a-reason"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Imagine the smiles! Imagine the music! Imagine our fair in June!”",
+      "a": "No reason is left.",
+      "no": {
+       "In June the weather is drier than in August.": "finds-a-reason-that-is-not-there",
+       "Smiles show that June is the best month.": "takes-the-feeling-for-a-reason"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“Brave little shop! It lends chairs to anybody who holds a wedding.”",
+      "a": "The shop lends chairs to people who hold a wedding.",
+      "no": {
+       "The shop is cheaper than the big store.": "finds-a-reason-that-is-not-there",
+       "No reason is left.": "overlooks-the-reason"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“I was furious. The sign said ‘open’ and the door was locked.”",
+      "a": "The sign said one thing and the door another.",
+      "no": {
+       "The writer was furious.": "takes-the-feeling-for-a-reason",
+       "The shop is closed all week.": "finds-a-reason-that-is-not-there"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“After all that we have done for you, can you really refuse?”",
+      "a": "No reason is left.",
+      "no": {
+       "They have paid for everything so far.": "finds-a-reason-that-is-not-there",
+       "One owes a yes to those who ask with hurt.": "takes-the-feeling-for-a-reason"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“It gives me goose bumps: she found the mistake that forty readers had missed.”",
+      "a": "She found what forty readers missed.",
+      "no": {
+       "She has studied for many years to do this.": "finds-a-reason-that-is-not-there",
+       "It gives the writer goose bumps.": "takes-the-feeling-for-a-reason"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Oh no, not again! The roof let in water on eleven days this month.”",
+      "a": "Water came through the roof on eleven days.",
+      "no": {
+       "The roof is older than the house beside it.": "finds-a-reason-that-is-not-there",
+       "No reason is left.": "overlooks-the-reason"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“Our grandparents would weep if they saw this!”",
+      "a": "No reason is left.",
+      "no": {
+       "Things were better in our grandparents’ time.": "finds-a-reason-that-is-not-there",
+       "What makes grandparents weep is wrong.": "takes-the-feeling-for-a-reason"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“Hurry, hurry, before it is too late! Only you can save the day!”",
+      "a": "No reason is left.",
+      "no": {
+       "There are only a few of them left in the shop.": "finds-a-reason-that-is-not-there",
+       "Whoever hurries will be a hero.": "takes-the-feeling-for-a-reason"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“I could have hugged the man. He carried the cart up all four floors.”",
+      "a": "He carried the cart up four floors.",
+      "no": {
+       "He did it without wanting any money.": "finds-a-reason-that-is-not-there",
+       "No reason is left.": "overlooks-the-reason"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“This is the most beautiful idea that anybody has ever had.”",
+      "a": "No reason is left.",
+      "no": {
+       "The idea has worked in other places before.": "finds-a-reason-that-is-not-there",
+       "What is beautiful must also be right.": "takes-the-feeling-for-a-reason"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“Sad but true: of the forty lanterns, three still burn.”",
+      "a": "Only three of the forty lanterns still give light.",
+      "no": {
+       "The lanterns are too old to be mended.": "finds-a-reason-that-is-not-there",
+       "No reason is left.": "overlooks-the-reason"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“You will hate yourself if you miss this!”",
+      "a": "No reason is left.",
+      "no": {
+       "It takes place on one single evening only.": "finds-a-reason-that-is-not-there",
+       "Nobody wants to hate themselves, so one must go.": "takes-the-feeling-for-a-reason"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“Hope at last! The first seedlings are up after the fire.”",
+      "a": "Seedlings are growing again.",
+      "no": {
+       "The forest will be as it was in ten years.": "finds-a-reason-that-is-not-there",
+       "No reason is left.": "overlooks-the-reason"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“With tears of joy we tell you: the well has water, and it is clean.”",
+      "a": "There is water in the well, and it is clean.",
+      "no": {
+       "The well will never run dry again.": "finds-a-reason-that-is-not-there",
+       "The writers are crying with joy.": "takes-the-feeling-for-a-reason"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-person-one-number",
+   "can": "person",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "Of 60 people in the building, 9 cannot use the stairs when the elevator is out.",
+      "p": "somebody on the fifth floor with a bag of milk and bread"
+     },
+     {
+      "n": "The library had 4,000 visitors in the week when its heating worked and nobody else’s did.",
+      "p": "somebody who came for the warmth and left with a book"
+     },
+     {
+      "n": "The school garden gave 210 pounds of beans to the food shelf.",
+      "p": "somebody who opens a bag of beans at home"
+     },
+     {
+      "n": "On 31 of 90 evenings the last bus was more than twenty minutes late.",
+      "p": "somebody whose shift ends at eleven"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a fact, invented: {n} a person, invented: {p}",
+   "ask": "write three or four sentences about this one person: what do they do, what do they hold? | do not name a feeling: no sad, no terrible | then give the number in one sentence | write one sentence that says what should follow | check three marks: nothing in the scene goes beyond the number’s facts; the reader learns how many; the feeling belongs to what is to be decided | strike out the scene: is there still a reason? strike out the number: what is missing now? | write a second version that calls up another feeling: hope instead of pity, pride instead of anger",
+   "watch": [
+    {
+     "see": "the person has every trouble in the world",
+     "means": "the reader smells a trick",
+     "next": "keep the one trouble that the fact speaks of"
+    },
+    {
+     "see": "you wrote “imagine how terrible”",
+     "means": "you order the feeling",
+     "next": "show the hand, the bag, the stair"
+    },
+    {
+     "see": "only pity comes out",
+     "means": "there are more feelings",
+     "next": "what could one be glad or proud of here?"
+    },
+    {
+     "see": "you want to use a real person",
+     "means": "they may not want to be your example",
+     "next": "ask them, or invent and say so"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "fair-or-foul",
+   "can": "sort",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "an ad that you remember or find in print",
+      "h": "what is promised, and what has the thing to do with it?"
+     },
+     {
+      "a": "a poster or a letter that asks for help",
+      "h": "whom does it show, and does one learn how many and what the help will do?"
+     },
+     {
+      "a": "a speech or a scene from a film in which somebody wants to win others over",
+      "h": "which reason is left when the music stops?"
+     },
+     {
+      "a": "this text, invented: “Every night, somewhere, a dog cries. Will you be the one who walks past? Buy Barko, the food with heart.”",
+      "h": "what have crying dogs to do with this food?"
+     }
+    ]
+   },
+   "materials": "something to write with; the text or your memory of it",
+   "setup": "take {a}",
+   "ask": "copy the words or describe the picture that calls up a feeling | name the feeling | question 1: is it true, as far as you can check? | question 2: does it belong to what you are to decide? | question 3: is it as big as the facts? | think of: {h} | judge: fair, blown up or off the point, and say why in one sentence | rewrite it so that it is fair and still touches somebody | check two marks: your judgment names a fact or a missing fact; your version holds nothing you cannot show",
+   "watch": [
+    {
+     "see": "you say: it has feeling, so it is a trick",
+     "means": "feeling can fit the facts",
+     "next": "go through the three questions"
+    },
+    {
+     "see": "you like the aim, so you find it fair",
+     "means": "a good aim can be served with foul means",
+     "next": "would you judge the same words for the other side in the same way?"
+    },
+    {
+     "see": "your fair version is dull",
+     "means": "the facts can be told warmly",
+     "next": "look for one detail that is true"
+    },
+    {
+     "see": "you cannot check whether it is true",
+     "means": "say so",
+     "next": "write down what you would need to know"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the three appeals side by side": "rhetorical-triangle",
+  "how to make a reader see and hear": "descriptive-writing",
+  "tricks with fear online": "identifying-misinformation-and-bias",
+  "how strongly a reader ought to feel": "not scored"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/establishing_arguments/rhetorical_strategies.html",
+  "https://classics.mit.edu/Aristotle/rhetoric.1.i.html",
+  "https://classics.mit.edu/Aristotle/rhetoric.2.ii.html"
+ ],
+ "lines": {
+  "fair": "Judge the appeal by the facts given. What do you find?",
+  "fair.f": "what is felt has its ground in the facts, and it belongs to what is being decided",
+  "fair.b": "the facts are smaller than the feeling that is called for",
+  "fair.o": "it may be true and moving, and it does not help to decide this question",
+  "fair.f1": "the picture says what the fact means",
+  "fair.f2": "joy about something that did happen",
+  "fair.f3": "pride has a ground here",
+  "fair.f4": "the danger is real, and the railing is the question",
+  "fair.f5": "No other book has the songs, so losing them is a real danger.",
+  "fair.f6": "a hope that the plan can fulfill",
+  "fair.f7": "wonder about what was tested",
+  "fair.f8": "the anger has a cause, and the rule deals with it",
+  "fair.f9": "the picture is the fact, seen from inside",
+  "fair.f10": "a friendly guess that fits the facts and the question",
+  "fair.f11": "a small feeling for a real trouble",
+  "fair.b1": "six minutes are no suffering",
+  "fair.b2": "a dull color does not do that",
+  "fair.b3": "one band is missing; no soul is lost",
+  "fair.b4": "twice a dollar, and a machine",
+  "fair.b5": "small holes are no ruins",
+  "fair.b6": "eleven minutes can bore; that is all",
+  "fair.b7": "one day longer is good, not a miracle",
+  "fair.b8": "one bell in two years gives no ground for such fear",
+  "fair.b9": "fourth of nine deserves a warmer, smaller word",
+  "fair.b10": "for a ten-year-old clock that is far too much",
+  "fair.b11": "three of fifty found it salty; nobody wept",
+  "fair.o1": "it touches us and says nothing about bolts",
+  "fair.o2": "pity for the seller does not make pages cheaper",
+  "fair.o3": "her trouble is real; it does not show who did it",
+  "fair.o4": "gratitude to her is no judgment on a timetable",
+  "fair.o5": "a dear memory does not keep the rain out",
+  "fair.o6": "the joy of summer does not pay the rent or speak against paying",
+  "fair.o7": "their effort moves us; the line stays where it is",
+  "fair.o8": "how it was written does not say whether it is about the river",
+  "fair.o9": "love for the great-aunt does not measure salt",
+  "fair.o10": "sad, and another matter",
+  "fair.o11": "his cold fingers do not bring back two villages",
+  "strip.i1": "Strike out the words of feeling. What reason is left?",
+  "strip.i1.why": "the boards count, with or without pity",
+  "strip.i2": "Strike out the words of feeling. What reason is left?",
+  "strip.i2.why": "love is named, no fact",
+  "strip.i3": "Strike out the words of feeling. What reason is left?",
+  "strip.i3.why": "the times are the reason",
+  "strip.i4": "Strike out the words of feeling. What reason is left?",
+  "strip.i4.why": "three calls and not one fact on soap",
+  "strip.i5": "Strike out the words of feeling. What reason is left?",
+  "strip.i5.why": "no foul is not the same as three wins",
+  "strip.i6": "Strike out the words of feeling. What reason is left?",
+  "strip.i6.why": "the fact stands behind the shame",
+  "strip.i7": "Strike out the words of feeling. What reason is left?",
+  "strip.i7.why": "memory calls, and the kiosk is not described",
+  "strip.i8": "Strike out the words of feeling. What reason is left?",
+  "strip.i8.why": "the count and the rain say that people want it",
+  "strip.i9": "Strike out the words of feeling. What reason is left?",
+  "strip.i9.why": "the speed can be measured",
+  "strip.i10": "Strike out the words of feeling. What reason is left?",
+  "strip.i10.why": "yes to what? it is not even said",
+  "strip.i11": "Strike out the words of feeling. What reason is left?",
+  "strip.i11.why": "four and six are facts; “glorious” is not",
+  "strip.i12": "Strike out the words of feeling. What reason is left?",
+  "strip.i12.why": "one does not even learn what “it” is",
+  "strip.i13": "Strike out the words of feeling. What reason is left?",
+  "strip.i13.why": "the nine letters can be shown",
+  "strip.i14": "Strike out the words of feeling. What reason is left?",
+  "strip.i14.why": "no tree: that is easy to check",
+  "strip.i15": "Strike out the words of feeling. What reason is left?",
+  "strip.i15.why": "it praises those who agree and gives no ground",
+  "strip.i16": "Strike out the words of feeling. What reason is left?",
+  "strip.i16.why": "missing pages are a fact",
+  "strip.i17": "Strike out the words of feeling. What reason is left?",
+  "strip.i17.why": "smiles and music are possible in every month",
+  "strip.i18": "Strike out the words of feeling. What reason is left?",
+  "strip.i18.why": "the chairs do something for people",
+  "strip.i19": "Strike out the words of feeling. What reason is left?",
+  "strip.i19.why": "sign and door do not agree",
+  "strip.i20": "Strike out the words of feeling. What reason is left?",
+  "strip.i20.why": "guilt is called up; what was done and what is asked stay unsaid",
+  "strip.i21": "Strike out the words of feeling. What reason is left?",
+  "strip.i21.why": "that is a feat, with or without goose bumps",
+  "strip.i22": "Strike out the words of feeling. What reason is left?",
+  "strip.i22.why": "the count stands behind the sigh",
+  "strip.i23": "Strike out the words of feeling. What reason is left?",
+  "strip.i23.why": "what they would see is not told",
+  "strip.i24": "Strike out the words of feeling. What reason is left?",
+  "strip.i24.why": "hurry for what, and why too late? nothing is said",
+  "strip.i25": "Strike out the words of feeling. What reason is left?",
+  "strip.i25.why": "what he did is told; whether he wanted money is not",
+  "strip.i26": "Strike out the words of feeling. What reason is left?",
+  "strip.i26.why": "praise without a word on the idea",
+  "strip.i27": "Strike out the words of feeling. What reason is left?",
+  "strip.i27.why": "three of forty is a fact",
+  "strip.i28": "Strike out the words of feeling. What reason is left?",
+  "strip.i28.why": "fear of missing something, and not a word on what it is",
+  "strip.i29": "Strike out the words of feeling. What reason is left?",
+  "strip.i29.why": "the seedlings are there; the ten years are added",
+  "strip.i30": "Strike out the words of feeling. What reason is left?",
+  "strip.i30.why": "water and its state are the news"
+ }
+}

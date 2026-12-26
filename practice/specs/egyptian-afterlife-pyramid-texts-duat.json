@@ -1,0 +1,862 @@
+{
+ "topic": "egyptian-afterlife-pyramid-texts-duat",
+ "learner": "self",
+ "understand": {
+  "what": "the ancient Egyptians wrote spells to help the dead: first on the walls of royal pyramids (from about 2350 BC), then on coffins (from about 2100 BC), then on papyrus rolls, the Book of the Dead (from about 1550 BC)",
+  "who": "the circle grew from kings and queens to people who could pay for a coffin or a roll; most people could not",
+  "where": "the ideas changed as well: the king rises to the sky; later the dead pass through the Duat and are judged before Osiris",
+  "heart": "in Spell 125 the heart is weighed against the feather of Maat, the sign of right order; if it fails, Ammit eats it, and this person is gone",
+  "parts": "a person has several parts: the ka stays near the grave and needs food, the ba can fly out by day, the akh is the blessed dead",
+  "debate": "how far good deeds counted and how far knowing the spells did is debated by scholars"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "places a find among the three collections"
+  },
+  "name": {
+   "claim": "recognize",
+   "does": "knows the figures and parts of a person by what they do"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "corrects sentences that carry other beliefs into Egypt"
+  },
+  "map": {
+   "claim": "transfer",
+   "does": "uses the idea of a guide full of names and warnings for a place of today"
+  }
+ },
+ "errors": {
+  "picks-which-p": {
+   "looks": "thinks of the pyramids although the owner is no king or queen, or the text is on wood or papyrus",
+   "suggests": "Egypt makes one think of pyramids",
+   "next": "who is the owner, and what is it written on?"
+  },
+  "picks-which-c": {
+   "looks": "thinks of a coffin although it is a wall of a pyramid or a roll",
+   "suggests": "it is all about the dead",
+   "next": "is it wood, stone or papyrus? how old is it?"
+  },
+  "picks-which-b": {
+   "looks": "thinks of the famous book although the text is older or stands on something else",
+   "suggests": "it is the best-known name",
+   "next": "is there a roll, with pictures, or the scales?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes a neighbor for the one that is meant",
+   "suggests": "knows the field, but not who does what in it",
+   "next": "what does this one do that the other does not?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks one that has nothing to do with the clue",
+   "suggests": "has not met this one yet, or is guessing",
+   "next": "read the clue again: who does this in the lesson?"
+  }
+ },
+ "jobs": [
+  "counterexample: a text on a coffin that is no “Book of the Dead”, in game wall-coffin-or-roll",
+  "find the error: card not-heaven-not-hell",
+  "new use: card a-map-for-a-hard-place"
+ ],
+ "left_out": {
+  "the gods in general": "egyptian-pantheon-gods-cosmology",
+  "journeys to the dead elsewhere": "underworld-descent lesson",
+  "what the reader believes about death": "not asked",
+  "how a body was prepared": "not needed here"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Pyramid_Texts",
+  "https://en.wikipedia.org/wiki/Coffin_Texts",
+  "https://en.wikipedia.org/wiki/Book_of_the_Dead",
+  "https://en.wikipedia.org/wiki/Duat",
+  "https://en.wikipedia.org/wiki/Weighing_of_souls",
+  "https://en.wikipedia.org/wiki/Ammit",
+  "https://en.wikipedia.org/wiki/Aaru",
+  "https://www.britishmuseum.org/ (Papyrus of Ani, summary only)",
+  "https://www.smithsonianmag.com/smart-news/4000-year-old-guide-ancient-egyptian-underworld-may-be-oldest-illustrated-book-180973880/ (search summary only: coffin of a woman named Ankh)",
+  "https://www.encyclopedia.com/humanities/culture-magazines/mastaba-tombs-old-kingdom"
+ ],
+ "lines": {
+  "which": "to which collection does this belong?",
+  "which.p": "signs carved in the walls of a royal pyramid, from about 2350 BC",
+  "which.c": "spells on the coffins of people who could pay for one, from about 2100 BC",
+  "which.b": "spells on papyrus rolls, often with pictures, from about 1550 BC",
+  "which.w1": "The oldest of these texts stand in his pyramid.",
+  "which.w2": "King Teti is spoken to in his pyramid.",
+  "which.w3": "The king goes to the sky, and there are no drawings.",
+  "which.w4": "Gaston Maspero found the texts in the pyramids.",
+  "which.w5": "It is the earliest of the three.",
+  "which.w6": "The spell is about a king and his way to the sky.",
+  "which.w7": "A few queens had them in their pyramids.",
+  "which.w8": "It is a king’s name, on the wall of his own room.",
+  "which.w9": "They stood in the closed burial room of a king.",
+  "which.w10": "It is the way to the sky, for a king.",
+  "which.w11": "He is no king, and it is written on wood.",
+  "which.w12": "It is the Book of Two Ways, found on coffins.",
+  "which.w13": "The spells stand on her coffin.",
+  "which.w14": "The writing is on the inside of a coffin.",
+  "which.w15": "The circle of owners has grown, and it is on wood.",
+  "which.w16": "The planks are those of coffins.",
+  "which.w17": "On coffins there was little room.",
+  "which.w18": "It was found on a coffin.",
+  "which.w19": "Ink on wood close to the body means a coffin.",
+  "which.w20": "It is written on the lid of a coffin.",
+  "which.w21": "It is the Papyrus of Ani.",
+  "which.w22": "Rolls were made for stock and then sold.",
+  "which.w23": "No two rolls are the same.",
+  "which.w24": "The spell with the scales belongs to these rolls.",
+  "which.w25": "That is the old name of this collection.",
+  "which.w26": "Papyrus with pictures.",
+  "which.w27": "The strip is a papyrus roll.",
+  "which.w28": "A roll was wrapped up with the dead person.",
+  "which.w29": "The numbers belong to this collection.",
+  "which.w30": "Spell 30 asks the heart not to speak against its owner.",
+  "name": "who or what is it?",
+  "name.why": "every clue fits one name only",
+  "name.w1": "The heart was held to be the seat of thought and memory.",
+  "name.w2": "So it is what gets weighed.",
+  "name.w3": "It is the sign of Maat, right order.",
+  "name.w4": "By it one knows her.",
+  "name.w5": "Offerings were laid down for the ka.",
+  "name.w6": "The ka is the life force that needs feeding.",
+  "name.w7": "In the evening it returns to the body.",
+  "name.w8": "So people drew the part that can move about.",
+  "name.w9": "Whoever is an akh lives among the gods.",
+  "name.w10": "The Pyramid Texts already have this goal.",
+  "name.w11": "He is shown with the head of a dog or jackal.",
+  "name.w12": "He sees to it that the weighing is right.",
+  "name.w13": "The scribe of the gods has the head of an ibis.",
+  "name.w14": "It is the ibis, not the falcon.",
+  "name.w15": "He is the ruler of the dead.",
+  "name.w16": "One hoped to live on as he did.",
+  "name.w17": "So he is shown in the Papyrus of Ani.",
+  "name.w18": "The falcon is his sign.",
+  "name.w19": "She eats the heart that fails.",
+  "name.w20": "Whoever loses the heart to her is no more.",
+  "name.w21": "In the morning the sun god rises again.",
+  "name.w22": "The sun god takes him along.",
+  "name.w23": "The great snake stands for disorder.",
+  "name.w24": "For the sun has risen, so the snake did not win.",
+  "name.w25": "It is the world below through which the sun travels too.",
+  "name.w26": "The spells give the names.",
+  "name.w27": "It is the good place for those who have passed.",
+  "name.w28": "It is a life with fields and canals.",
+  "name.w29": "It answers in place of its owner.",
+  "name.w30": "They are to do the work in the Field of Reeds.",
+  "name.w31": "It is to protect the heart, and is shaped like a beetle.",
+  "name.w32": "Spell 30 is often written on it.",
+  "name.w33": "The pictures provide for the ka.",
+  "name.w34": "Here the living came to bring food."
+ },
+ "tasks": [
+  {
+   "id": "wall-coffin-or-roll",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "which",
+    "groups": {
+     "p": "the Pyramid Texts",
+     "c": "the Coffin Texts",
+     "b": "the Book of the Dead"
+    },
+    "items": [
+     {
+      "t": "Saqqara, the pyramid of King Unas: blue signs cover the walls round the stone box in which he lay.",
+      "g": "p",
+      "e": {
+       "c": "picks-which-c",
+       "b": "picks-which-b"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“Rise up, O Teti, you shall not die!” The words stand beside the king’s own burial room.",
+      "g": "p",
+      "e": {
+       "c": "picks-which-c",
+       "b": "picks-which-b"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The dead king is to climb a ladder to the sky, or to fly there. No picture goes with the signs.",
+      "g": "p",
+      "e": {
+       "c": "picks-which-c",
+       "b": "picks-which-b"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "In 1881 a French scholar crawls into one royal tomb after another and copies the columns on the walls.",
+      "g": "p",
+      "e": {
+       "c": "picks-which-c",
+       "b": "picks-which-b"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The oldest large collection of religious writing that we know, from before 2300 BC, made for a king.",
+      "g": "p",
+      "e": {
+       "c": "picks-which-c",
+       "b": "picks-which-b"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "If the ferryman will not take the king, he will sit on the wing of Thoth.",
+      "g": "p",
+      "e": {
+       "c": "picks-which-c",
+       "b": "picks-which-b"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Queen Neith, wife of Pepi II, got such texts as well, in a small pyramid of her own.",
+      "g": "p",
+      "e": {
+       "c": "picks-which-c",
+       "b": "picks-which-b"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The name of King Pepi stands in the spells, and the columns run down the wall of his burial room.",
+      "g": "p",
+      "e": {
+       "c": "picks-which-c",
+       "b": "picks-which-b"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Nobody was meant to read it any more: the room was closed when the king had been brought in.",
+      "g": "p",
+      "e": {
+       "c": "picks-which-c",
+       "b": "picks-which-b"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The ruler of Egypt is to join Ra in the sky, by wings or by stairs.",
+      "g": "p",
+      "e": {
+       "c": "picks-which-c",
+       "b": "picks-which-b"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "About 2000 BC an official of the king has the inside of his wooden box covered with spells.",
+      "g": "c",
+      "e": {
+       "p": "picks-which-p",
+       "b": "picks-which-b"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "On the floor, under the dead person, there is a map: one way by water, one by land.",
+      "g": "c",
+      "e": {
+       "p": "picks-which-p",
+       "b": "picks-which-b"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A woman who was never a queen lies among spells. The ink is on cedar wood.",
+      "g": "c",
+      "e": {
+       "p": "picks-which-p",
+       "b": "picks-which-b"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Two painted eyes look out of the side of the wooden box. Behind them, inside, there are long columns of ink.",
+      "g": "c",
+      "e": {
+       "p": "picks-which-p",
+       "b": "picks-which-b"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "For the first time such spells are not kept for the king: a governor by the Nile has them, on planks.",
+      "g": "c",
+      "e": {
+       "p": "picks-which-p",
+       "b": "picks-which-b"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Old royal spells and new ones are mixed on the planks. About 1,185 are known in all.",
+      "g": "c",
+      "e": {
+       "p": "picks-which-p",
+       "b": "picks-which-b"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The surface was small, not a long roll, so the writer shortened a spell and fitted it between two boards.",
+      "g": "c",
+      "e": {
+       "p": "picks-which-p",
+       "b": "picks-which-b"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The oldest known map of the world below was drawn for a woman called Ankh, on wood.",
+      "g": "c",
+      "e": {
+       "p": "picks-which-p",
+       "b": "picks-which-b"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Some three hundred years after Unas: the words are in ink on wood, and they lie close to the body.",
+      "g": "c",
+      "e": {
+       "p": "picks-which-p",
+       "b": "picks-which-b"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A spell on the lid over a rich landowner says that he will not have to work there.",
+      "g": "c",
+      "e": {
+       "p": "picks-which-p",
+       "b": "picks-which-b"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The scribe Ani and his wife stand before the scales. The picture is on a roll in London.",
+      "g": "b",
+      "e": {
+       "p": "picks-which-p",
+       "c": "picks-which-c"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The roll had been written in advance. Only the space for the name was filled in later.",
+      "g": "b",
+      "e": {
+       "p": "picks-which-p",
+       "c": "picks-which-c"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "One roll is a yard long, another more than forty. Each contains a different choice of spells.",
+      "g": "b",
+      "e": {
+       "p": "picks-which-p",
+       "c": "picks-which-c"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Spell 125 has a picture: a heart in one pan, a feather in the other.",
+      "g": "b",
+      "e": {
+       "p": "picks-which-p",
+       "c": "picks-which-c"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Its Egyptian name means something like “coming forth by day.” It was laid in the grave, rolled up.",
+      "g": "b",
+      "e": {
+       "p": "picks-which-p",
+       "c": "picks-which-c"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "About 1250 BC: columns of ink on papyrus, small colored pictures above, and the owner is a priest.",
+      "g": "b",
+      "e": {
+       "p": "picks-which-p",
+       "c": "picks-which-c"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "It cost perhaps half a year of a worker’s pay. No king was needed any more, only silver, and one got a strip of glued sheets.",
+      "g": "b",
+      "e": {
+       "p": "picks-which-p",
+       "c": "picks-which-c"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A singer from the temple of Amun lies there with the text beside her, wrapped up with her in linen.",
+      "g": "b",
+      "e": {
+       "p": "picks-which-p",
+       "c": "picks-which-c"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Scholars have given numbers to about 192 spells. No roll has them all.",
+      "g": "b",
+      "e": {
+       "p": "picks-which-p",
+       "c": "picks-which-c"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A beetle of green stone lies on the breast. The words on it are from Spell 30, which one also finds on papyrus.",
+      "g": "b",
+      "e": {
+       "p": "picks-which-p",
+       "c": "picks-which-c"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-or-what-is-it",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "name",
+    "choices": 4,
+    "pairs": [
+     {
+      "q": "It is laid on one pan of the scales, and the owner hopes that it will not speak against him.",
+      "a": "the heart",
+      "near": [
+       "the feather",
+       "the ka"
+      ],
+      "w": "w1"
+     },
+     {
+      "q": "It stands for what somebody has done and thought in life.",
+      "a": "the heart",
+      "near": [
+       "the ba",
+       "the feather"
+      ],
+      "w": "w2"
+     },
+     {
+      "q": "It is as light as can be, and still the other pan has to match it.",
+      "a": "the feather",
+      "near": [
+       "the heart",
+       "a shabti"
+      ],
+      "w": "w3"
+     },
+     {
+      "q": "The goddess Maat wears it on her head.",
+      "a": "the feather",
+      "near": [
+       "the scarab",
+       "the heart"
+      ],
+      "w": "w4"
+     },
+     {
+      "q": "It stays near the grave and needs bread and beer, or at least pictures of them.",
+      "a": "the ka",
+      "near": [
+       "the ba",
+       "the akh"
+      ],
+      "w": "w5"
+     },
+     {
+      "q": "Relatives bring food to the chapel of the tomb. For which part of the dead person?",
+      "a": "the ka",
+      "near": [
+       "the akh",
+       "the heart"
+      ],
+      "w": "w6"
+     },
+     {
+      "q": "It has a human head and wings, and flies out by day.",
+      "a": "the ba",
+      "near": [
+       "the ka",
+       "Thoth"
+      ],
+      "w": "w7"
+     },
+     {
+      "q": "On a picture a bird with the face of the dead man sits on the edge of the tomb.",
+      "a": "the ba",
+      "near": [
+       "Horus",
+       "the ka"
+      ],
+      "w": "w8"
+     },
+     {
+      "q": "It is what one becomes if all goes well: a shining, blessed dead person.",
+      "a": "the akh",
+      "near": [
+       "the ba",
+       "the ka"
+      ],
+      "w": "w9"
+     },
+     {
+      "q": "The spells are to turn the dead king into this.",
+      "a": "the akh",
+      "near": [
+       "the ka",
+       "a shabti"
+      ],
+      "w": "w10"
+     },
+     {
+      "q": "He leads the dead person by the hand to the scales.",
+      "a": "Anubis",
+      "near": [
+       "Osiris",
+       "Thoth"
+      ],
+      "w": "w11"
+     },
+     {
+      "q": "He kneels under the scales and checks the plummet.",
+      "a": "Anubis",
+      "near": [
+       "Thoth",
+       "Ammit"
+      ],
+      "w": "w12"
+     },
+     {
+      "q": "He writes down how the weighing turns out.",
+      "a": "Thoth",
+      "near": [
+       "Anubis",
+       "Osiris"
+      ],
+      "w": "w13"
+     },
+     {
+      "q": "Pen in hand, he stands beside the scales with the head of a bird.",
+      "a": "Thoth",
+      "near": [
+       "Horus",
+       "the ba"
+      ],
+      "w": "w14"
+     },
+     {
+      "q": "He sits on the throne, wrapped in white, and receives those who have passed.",
+      "a": "Osiris",
+      "near": [
+       "Ra",
+       "Anubis"
+      ],
+      "w": "w15"
+     },
+     {
+      "q": "The dead person is called by his name in the Book of the Dead.",
+      "a": "Osiris",
+      "near": [
+       "Thoth",
+       "Ra"
+      ],
+      "w": "w16"
+     },
+     {
+      "q": "Falcon-headed, he leads the person who has passed to the throne.",
+      "a": "Horus",
+      "near": [
+       "Thoth",
+       "Anubis"
+      ],
+      "w": "w17"
+     },
+     {
+      "q": "He is the son of Osiris and brings the dead before his father.",
+      "a": "Horus",
+      "near": [
+       "Ra",
+       "Anubis"
+      ],
+      "w": "w18"
+     },
+     {
+      "q": "Crocodile in front, lion in the middle, hippopotamus behind: she is waiting beside the scales.",
+      "a": "Ammit",
+      "near": [
+       "Apep",
+       "Anubis"
+      ],
+      "w": "w19"
+     },
+     {
+      "q": "There is no fire and no torment with her, only an end.",
+      "a": "Ammit",
+      "near": [
+       "Apep",
+       "Osiris"
+      ],
+      "w": "w20"
+     },
+     {
+      "q": "He travels by boat, twelve hours through the night.",
+      "a": "Ra",
+      "near": [
+       "Osiris",
+       "Horus"
+      ],
+      "w": "w21"
+     },
+     {
+      "q": "The dead king of the oldest texts wants to travel in his boat across the sky.",
+      "a": "Ra",
+      "near": [
+       "Osiris",
+       "Thoth"
+      ],
+      "w": "w22"
+     },
+     {
+      "q": "Every night he lies in wait for the boat of the sun.",
+      "a": "Apep",
+      "near": [
+       "Ammit",
+       "Anubis"
+      ],
+      "w": "w23"
+     },
+     {
+      "q": "Each morning shows that he has lost once more.",
+      "a": "Apep",
+      "near": [
+       "Ammit",
+       "Osiris"
+      ],
+      "w": "w24"
+     },
+     {
+      "q": "It has gates, lakes and guards, and one passes through it at night.",
+      "a": "the Duat",
+      "near": [
+       "the Field of Reeds",
+       "the tomb"
+      ],
+      "w": "w25"
+     },
+     {
+      "q": "Whoever wants to get through has to know the names of its gatekeepers.",
+      "a": "the Duat",
+      "near": [
+       "the tomb",
+       "the Field of Reeds"
+      ],
+      "w": "w26"
+     },
+     {
+      "q": "There the grain is taller than a man, and one lives as by the Nile, only better.",
+      "a": "the Field of Reeds",
+      "near": [
+       "the Duat",
+       "the tomb"
+      ],
+      "w": "w27"
+     },
+     {
+      "q": "Those who have passed plow and harvest there.",
+      "a": "the Field of Reeds",
+      "near": [
+       "the tomb",
+       "the Duat"
+      ],
+      "w": "w28"
+     },
+     {
+      "q": "“Here I am!” it is to call when there is work to do in the other world.",
+      "a": "a shabti",
+      "near": [
+       "the ka",
+       "the ba"
+      ],
+      "w": "w29"
+     },
+     {
+      "q": "A box in the tomb holds hundreds of them, small figures with hoes.",
+      "a": "a shabti",
+      "near": [
+       "the ba",
+       "the scarab"
+      ],
+      "w": "w30"
+     },
+     {
+      "q": "Made of stone, it lies on the breast and has a spell for the heart on its underside.",
+      "a": "the scarab",
+      "near": [
+       "the feather",
+       "a shabti"
+      ],
+      "w": "w31"
+     },
+     {
+      "q": "It is carved like a beetle and asks the heart to keep silent.",
+      "a": "the scarab",
+      "near": [
+       "a shabti",
+       "the heart"
+      ],
+      "w": "w32"
+     },
+     {
+      "q": "Its walls show bread, geese and beer, so that nothing is ever lacking.",
+      "a": "the tomb",
+      "near": [
+       "the Duat",
+       "the Field of Reeds"
+      ],
+      "w": "w33"
+     },
+     {
+      "q": "It is the house of the dead person, with a chapel for visitors.",
+      "a": "the tomb",
+      "near": [
+       "the Field of Reeds",
+       "the Duat"
+      ],
+      "w": "w34"
+     }
+    ]
+   }
+  },
+  {
+   "id": "not-heaven-not-hell",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "“The Egyptians believed in heaven and hell. Whoever had been bad burned forever.”",
+      "f": "the good place is the Field of Reeds, with work in the fields; at the scales a failed heart is eaten, and this person is gone; some other texts tell of lakes of fire"
+     },
+     {
+      "s": "“The soul is weighed, and it has to be lighter than a feather.”",
+      "f": "it is the heart; the scales should balance; a person has several parts, the ka and the ba among them"
+     },
+     {
+      "s": "“All Egyptians had a Book of the Dead, for they thought only of death.”",
+      "f": "a roll cost about half a year of a worker’s pay; most went without; in tombs one sees parties, geese and games, for people wanted all that to go on"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a sentence from a homework paper: {s} | what the sources say: {f}",
+   "ask": "which words come from another belief or from a movie? underline them | write the sentence again so that it is right | for which time and for which people does your sentence hold? add it | the dead person says, “I have not stolen.” Some scholars say: so a good life counted. Others say: so one had to know the right words. Write one reason for each | what can we not find out from such texts?",
+   "watch": [
+    {
+     "see": "you use the word soul",
+     "means": "it is handy, but it does not fit well",
+     "next": "write heart, ka or ba"
+    },
+    {
+     "see": "you find it all strange",
+     "means": "people were afraid for those they loved and wanted to help them",
+     "next": "look at the spell for bread and water"
+    },
+    {
+     "see": "a partner believes something else about death",
+     "means": "that is not the question here",
+     "next": "talk about what the Egyptians wrote"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-map-for-a-hard-place",
+   "can": "map",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "the first day at a new school",
+      "g": "the corridor with three stairs that all look the same"
+     },
+     {
+      "p": "a huge airport",
+      "g": "the gate where one has to take one’s shoes off"
+     },
+     {
+      "p": "an old library with a cellar",
+      "g": "the door that opens only if one asks politely"
+     }
+    ]
+   },
+   "materials": "paper and pencil, colors if you like",
+   "setup": "the place: {p}",
+   "ask": "the Egyptian spells give the names of gates and guards, so that nobody is helpless; make such a guide for this place | draw the way with at least four gates; one of them: {g} | give each gate a name that says what is difficult about it | write for each a short sentence that one says there | put a good place at the end, and draw what it has | why might it calm somebody to know the names? write two sentences",
+   "watch": [
+    {
+     "see": "your gates are only monsters",
+     "means": "the guards in the old texts let through whoever knows the name",
+     "next": "write what each of them wants to hear"
+    },
+    {
+     "see": "you make a guide for a dangerous dare",
+     "means": "leave that",
+     "next": "take a place where one has to go anyway"
+    },
+    {
+     "see": "it becomes a joke",
+     "means": "that is fine",
+     "next": "read it once more as if you were going there tomorrow for the first time"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

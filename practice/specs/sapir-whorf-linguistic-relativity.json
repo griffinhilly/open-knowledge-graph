@@ -1,0 +1,920 @@
+{
+ "topic": "sapir-whorf-linguistic-relativity",
+ "learner": "self",
+ "understand": {
+  "why": "two groups who speak two languages differ in much else: school, land, work, age; so a difference between them does not yet show that language made it",
+  "words": "if the task is solved with words, it shows how people talk, not how they think without talking",
+  "cause": "language may shape what people do, and what people do shapes language; to find the direction, change one thing and watch: teach new words, keep the mouth busy, compare two-language speakers in both languages",
+  "repeat": "one study with few people can be luck; others must find it again; some famous ones were not found again",
+  "beforehand": "say beforehand what you would expect if language matters and what if it does not; if both say the same, the test is useless",
+  "verdict": "a fair report names the task, the people, the size and what is still open"
+ },
+ "can": {
+  "flaw": {
+   "claim": "recognize",
+   "does": "finds the weak spot in a study"
+  },
+  "better": {
+   "claim": "transfer",
+   "does": "chooses the step that would settle a doubt"
+  },
+  "design": {
+   "claim": "produce",
+   "does": "plans a fair small test"
+  },
+  "headline": {
+   "claim": "explain",
+   "does": "writes a fair report on a result"
+  }
+ },
+ "errors": {
+  "other-difference": {
+   "looks": "overlooks that the groups differ in something besides language",
+   "suggests": "two groups are never alike in all but one thing",
+   "next": "write all that differs between them"
+  },
+  "task-is-talk": {
+   "looks": "overlooks that the task itself is done with words",
+   "suggests": "then you measure speaking",
+   "next": "ask: could one do it in silence?"
+  },
+  "too-little-data": {
+   "looks": "builds much on few people or one trial",
+   "suggests": "a few can differ by luck",
+   "next": "ask: how many, and did others find it too?"
+  },
+  "turns-the-cause": {
+   "looks": "overlooks that life may have shaped the language",
+   "suggests": "people make words for what they do",
+   "next": "ask: what was there first?"
+  },
+  "no-comparison": {
+   "looks": "overlooks that something to compare with is missing",
+   "suggests": "a number alone says nothing",
+   "next": "ask: compared with whom?"
+  },
+  "nothing-changes": {
+   "looks": "takes a test that would come out the same either way",
+   "suggests": "a test must be able to go wrong for a claim",
+   "next": "write both forecasts"
+  },
+  "goes-beyond-the-text": {
+   "looks": "says more than the text gives",
+   "suggests": "it may be true, but the text does not show it",
+   "next": "point to the words that say it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-is-the-hole",
+   "can": "flaw",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "hole",
+    "groups": {
+     "o": "the groups differ in something else",
+     "w": "the task is itself done by talking or writing",
+     "f": "small numbers, or no second success",
+     "d": "life may have shaped the language"
+    },
+    "items": [
+     {
+      "t": "Divers with many words for fish remember fish better than office workers who speak another language.",
+      "g": "o",
+      "w": "r1",
+      "e": {
+       "w": "other-difference",
+       "f": "other-difference",
+       "d": "other-difference"
+      }
+     },
+     {
+      "t": "Speakers of A sort shades faster. They were tested in the morning, speakers of B late at night.",
+      "g": "o",
+      "w": "r2",
+      "e": {
+       "w": "other-difference",
+       "f": "other-difference",
+       "d": "other-difference"
+      }
+     },
+     {
+      "t": "Children who speak A do better on a compass task. They walk to school over the hills; the others take a bus.",
+      "g": "o",
+      "w": "r3",
+      "e": {
+       "w": "other-difference",
+       "f": "other-difference",
+       "d": "other-difference"
+      }
+     },
+     {
+      "t": "Group A had used a touch screen for years. Group B saw one for the first time. A was quicker.",
+      "g": "o",
+      "w": "r4",
+      "e": {
+       "w": "other-difference",
+       "f": "other-difference",
+       "d": "other-difference"
+      }
+     },
+     {
+      "t": "The speakers of A were students of twenty, those of B retired people. A reacted faster to blues.",
+      "g": "o",
+      "w": "r5",
+      "e": {
+       "w": "other-difference",
+       "f": "other-difference",
+       "d": "other-difference"
+      }
+     },
+     {
+      "t": "Speakers of A remembered more plants. Two thirds of them were gardeners.",
+      "g": "o",
+      "w": "r6",
+      "e": {
+       "w": "other-difference",
+       "f": "other-difference",
+       "d": "other-difference"
+      }
+     },
+     {
+      "t": "Speakers of B judged distances better. All of them came from a sailing club.",
+      "g": "o",
+      "w": "r7",
+      "e": {
+       "w": "other-difference",
+       "f": "other-difference",
+       "d": "other-difference"
+      }
+     },
+     {
+      "t": "In A one counts by twelves. Its speakers did sums faster. Their schools give twice as many lessons in math.",
+      "g": "o",
+      "w": "r8",
+      "e": {
+       "w": "other-difference",
+       "f": "other-difference",
+       "d": "other-difference"
+      }
+     },
+     {
+      "t": "People are asked to describe a picture. Speakers of A name the doer more often, so “they see him more.”",
+      "g": "w",
+      "w": "r9",
+      "e": {
+       "o": "task-is-talk",
+       "f": "task-is-talk",
+       "d": "task-is-talk"
+      }
+     },
+     {
+      "t": "People call out the name of each color. Those with a short word for it are quicker, so “they see it sooner.”",
+      "g": "w",
+      "w": "r10",
+      "e": {
+       "o": "task-is-talk",
+       "f": "task-is-talk",
+       "d": "task-is-talk"
+      }
+     },
+     {
+      "t": "They wrote down what they recalled of a film. In A one must write when it happened, and they did.",
+      "g": "w",
+      "w": "r11",
+      "e": {
+       "o": "task-is-talk",
+       "f": "task-is-talk",
+       "d": "task-is-talk"
+      }
+     },
+     {
+      "t": "“Which of these two blues is more like a goluboy?” they were asked, and they chose by the word.",
+      "g": "w",
+      "w": "r12",
+      "e": {
+       "o": "task-is-talk",
+       "f": "task-is-talk",
+       "d": "task-is-talk"
+      }
+     },
+     {
+      "t": "They had to complete sentences about bridges. In one language they wrote “slim,” in the other “strong.”",
+      "g": "w",
+      "w": "r13",
+      "e": {
+       "o": "task-is-talk",
+       "f": "task-is-talk",
+       "d": "task-is-talk"
+      }
+     },
+     {
+      "t": "People explain aloud where the cup stands. Some say north, others say left. “So they think in different spaces.”",
+      "g": "w",
+      "w": "r14",
+      "e": {
+       "o": "task-is-talk",
+       "f": "task-is-talk",
+       "d": "task-is-talk"
+      }
+     },
+     {
+      "t": "A list of words was learned by heart. Speakers of A, with shorter words, kept more of them.",
+      "g": "w",
+      "w": "r15",
+      "e": {
+       "o": "task-is-talk",
+       "f": "task-is-talk",
+       "d": "task-is-talk"
+      }
+     },
+     {
+      "t": "They were asked to tell the story of a broken vase. In A one says “it broke itself,” and so they said.",
+      "g": "w",
+      "w": "r16",
+      "e": {
+       "o": "task-is-talk",
+       "f": "task-is-talk",
+       "d": "task-is-talk"
+      }
+     },
+     {
+      "t": "Three speakers of A and four of B took part. A was faster by a hair.",
+      "g": "f",
+      "w": "r17",
+      "e": {
+       "o": "too-little-data",
+       "w": "too-little-data",
+       "d": "too-little-data"
+      }
+     },
+     {
+      "t": "A famous result on time was tried again by two other teams. Neither found it.",
+      "g": "f",
+      "w": "r18",
+      "e": {
+       "o": "too-little-data",
+       "w": "too-little-data",
+       "d": "too-little-data"
+      }
+     },
+     {
+      "t": "One man who speaks A found his way home in the fog. “This shows what his language does.”",
+      "g": "f",
+      "w": "r19",
+      "e": {
+       "o": "too-little-data",
+       "w": "too-little-data",
+       "d": "too-little-data"
+      }
+     },
+     {
+      "t": "Out of twenty tasks one showed a difference. Only this one was reported.",
+      "g": "f",
+      "w": "r20",
+      "e": {
+       "o": "too-little-data",
+       "w": "too-little-data",
+       "d": "too-little-data"
+      }
+     },
+     {
+      "t": "They tested two sisters who speak A, and a cousin who speaks B.",
+      "g": "f",
+      "w": "r21",
+      "e": {
+       "o": "too-little-data",
+       "w": "too-little-data",
+       "d": "too-little-data"
+      }
+     },
+     {
+      "t": "The difference showed on Monday. On Tuesday, with the same people, it was gone.",
+      "g": "f",
+      "w": "r22",
+      "e": {
+       "o": "too-little-data",
+       "w": "too-little-data",
+       "d": "too-little-data"
+      }
+     },
+     {
+      "t": "The study was done once, in 1987, with eleven people. Nobody has done it since.",
+      "g": "f",
+      "w": "r23",
+      "e": {
+       "o": "too-little-data",
+       "w": "too-little-data",
+       "d": "too-little-data"
+      }
+     },
+     {
+      "t": "Five were tested. One of them was very slow and made the whole difference.",
+      "g": "f",
+      "w": "r24",
+      "e": {
+       "o": "too-little-data",
+       "w": "too-little-data",
+       "d": "too-little-data"
+      }
+     },
+     {
+      "t": "Skiers have many words for snow, and they notice kinds of snow. “The words made them notice.”",
+      "g": "d",
+      "w": "r25",
+      "e": {
+       "o": "turns-the-cause",
+       "w": "turns-the-cause",
+       "f": "turns-the-cause"
+      }
+     },
+     {
+      "t": "A people that trades by river names four kinds of current. “The names opened their eyes to the currents.”",
+      "g": "d",
+      "w": "r26",
+      "e": {
+       "o": "turns-the-cause",
+       "w": "turns-the-cause",
+       "f": "turns-the-cause"
+      }
+     },
+     {
+      "t": "Cooks who say “blanch” and “simmer” cook with more care. “The words brought the care.”",
+      "g": "d",
+      "w": "r27",
+      "e": {
+       "o": "turns-the-cause",
+       "w": "turns-the-cause",
+       "f": "turns-the-cause"
+      }
+     },
+     {
+      "t": "In a town where all is run by the clock there are many words for being late. “The words made them hurry.”",
+      "g": "d",
+      "w": "r28",
+      "e": {
+       "o": "turns-the-cause",
+       "w": "turns-the-cause",
+       "f": "turns-the-cause"
+      }
+     },
+     {
+      "t": "A people of the steppe names horses by coat, age and gait. “Its language taught it to see horses.”",
+      "g": "d",
+      "w": "r29",
+      "e": {
+       "o": "turns-the-cause",
+       "w": "turns-the-cause",
+       "f": "turns-the-cause"
+      }
+     },
+     {
+      "t": "Weavers say eleven words for red and match reds well. “It is due to the eleven words.”",
+      "g": "d",
+      "w": "r30",
+      "e": {
+       "o": "turns-the-cause",
+       "w": "turns-the-cause",
+       "f": "turns-the-cause"
+      }
+     },
+     {
+      "t": "Since many in the valley live by bees, there are nine words for swarms. “Nine words turned them into beekeepers.”",
+      "g": "d",
+      "w": "r31",
+      "e": {
+       "o": "turns-the-cause",
+       "w": "turns-the-cause",
+       "f": "turns-the-cause"
+      }
+     },
+     {
+      "t": "Teenagers have a dozen words for being embarrassed. “Hence they blush so much.”",
+      "g": "d",
+      "w": "r32",
+      "e": {
+       "o": "turns-the-cause",
+       "w": "turns-the-cause",
+       "f": "turns-the-cause"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-step-settles-it",
+   "can": "better",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "step",
+    "items": [
+     {
+      "id": "i1",
+      "show": "In a study of 2007 Russian speakers were quicker with two blues that have two names. Is it the words?",
+      "a": "the same task while repeating numbers",
+      "no": {
+       "the same task in another room": "nothing-changes",
+       "a text about the color blue": "task-is-talk"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "While they repeat numbers in their minds the edge is gone. While they keep a pattern of squares in mind it stays.",
+      "a": "It shows that not just any extra load does it.",
+      "no": {
+       "It gives people a rest between two rounds.": "goes-beyond-the-text",
+       "It teaches new color words.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Speakers of A know north better, and they live outdoors more.",
+      "a": "outdoor people who speak B",
+      "no": {
+       "more speakers of A indoors at night": "other-difference",
+       "people who speak neither and never go out": "other-difference"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You want to see whether words come first and the skill later.",
+      "a": "teach some people the words, others not",
+      "no": {
+       "ask people which they like better": "task-is-talk",
+       "count the words in two books": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Half of the learners get names for eight new shapes, half get the same shapes without names. Later all sort them.",
+      "a": "to have something to compare with",
+      "no": {
+       "to save time": "no-comparison",
+       "to be kind to those who learn slowly": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A study finds what the author hoped for.",
+      "a": "another team that finds it too",
+      "no": {
+       "a second article by the author on the same data": "too-little-data",
+       "a longer title": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Before the test Ada writes: “If words matter, A will be faster. If not, A and B will be equal.”",
+      "a": "Afterward one can explain anything.",
+      "no": {
+       "It makes the speakers of A faster.": "goes-beyond-the-text",
+       "It saves the test.": "nothing-changes"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Ben says: “If they are faster, words matter. If they are slower, words matter too.”",
+      "a": "No result could speak against him.",
+      "no": {
+       "He has too many people.": "too-little-data",
+       "He used a foreign language.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "People who grew up with two languages are tested in one on Monday, in the other on Friday.",
+      "a": "the persons",
+      "no": {
+       "the language": "goes-beyond-the-text",
+       "the day": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "In this Monday and Friday test all do language A first. On Friday all are quicker.",
+      "a": "practice",
+      "no": {
+       "the word for Friday": "goes-beyond-the-text",
+       "the color of the room": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The instructions for A were read by a friendly woman, those for B by a bored man.",
+      "a": "how the task is explained",
+      "no": {
+       "how old the two readers are": "other-difference",
+       "how long the word for “task” is": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A test of memory uses names of birds. Speakers of A do not have some of these birds.",
+      "a": "birds that nobody has seen",
+      "no": {
+       "more birds from the land of B": "other-difference",
+       "birds with their names below": "task-is-talk"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "People see two dots of color and press left or right, in silence.",
+      "a": "so that talk is not what is measured",
+      "no": {
+       "so that the task is a little harder": "goes-beyond-the-text",
+       "so that nobody has to be embarrassed": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The average time is 610 for A and 612 for B. In each group people differ by 200.",
+      "a": "The gap is tiny next to the spread.",
+      "no": {
+       "A sees blue much better than B does.": "too-little-data",
+       "B did not try.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A study found that a grammar with genders colors how one describes a key. Later, larger tries did not find it.",
+      "a": "“It could not be found again.”",
+      "no": {
+       "“Grammar decides how we see keys.”": "too-little-data",
+       "“Nobody should study grammar.”": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Speakers of A are asked in English, for the researcher speaks only that.",
+      "a": "The language to be tested is switched off.",
+      "no": {
+       "English has far too many words for this.": "goes-beyond-the-text",
+       "A is a rare language.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two villages speak one language. One uses the compass more, the other less.",
+      "a": "to see what land and habit do",
+      "no": {
+       "to see what language alone does": "turns-the-cause",
+       "to see who is cleverer": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "One village speaks two languages. Neighbors live alike and differ only in what they speak at home.",
+      "a": "Much is equal but the language.",
+      "no": {
+       "It is easy to get to.": "goes-beyond-the-text",
+       "All know each other.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Four-year-olds who know no word for “seven” match rows of seven dots by laying one beside each.",
+      "a": "that nothing works without the word",
+      "no": {
+       "that children like dots": "goes-beyond-the-text",
+       "that seven is always more than six": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“The people of A have no word for left. We asked nobody of them; it stands in a book of 1890.”",
+      "a": "asking speakers of A",
+      "no": {
+       "printing the book again": "goes-beyond-the-text",
+       "asking speakers of B": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A team visits a people, tests them and leaves. Later the people read about themselves: “simple minds.”",
+      "a": "Plan and check it with them.",
+      "no": {
+       "Leave out how many took part.": "goes-beyond-the-text",
+       "Choose a quieter village.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The result is a gain of a twentieth of a second. The headline: “Your language decides who you are.”",
+      "a": "the task and the size",
+      "no": {
+       "the feelings of the author": "goes-beyond-the-text",
+       "the oldest language": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Of twelve studies seven find an effect, five do not.",
+      "a": "“Results are mixed.”",
+      "no": {
+       "“Seven to five, so it is proved.”": "too-little-data",
+       "“Five found nothing, so it is wrong.”": "too-little-data"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“Only studies that found something get printed.”",
+      "a": "We do not see the misses.",
+      "no": {
+       "There is too much to read.": "goes-beyond-the-text",
+       "Printing costs money.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Speakers of A put events in a row from right to left. They also read from right to left.",
+      "a": "the way they write",
+      "no": {
+       "the clock on the wall": "goes-beyond-the-text",
+       "the length of the events": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You compare A and B and find no difference at all.",
+      "a": "None showed in this task.",
+      "no": {
+       "Language never matters.": "nothing-changes",
+       "The test was not worth it.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The person who measures knows who speaks A and hopes that A wins.",
+      "a": "not telling them who speaks A",
+      "no": {
+       "telling the people of A to hurry": "other-difference",
+       "measuring only once": "too-little-data"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Someone taught English speakers a way to speak of time from top to bottom, for some minutes. Then they answered in that way more often.",
+      "a": "New words can train a habit fast.",
+      "no": {
+       "English has no words for time.": "goes-beyond-the-text",
+       "Habits cannot change.": "nothing-changes"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“We tested 400 people from one university.”",
+      "a": "people like these students",
+      "no": {
+       "all who speak their language": "too-little-data",
+       "all people on earth": "too-little-data"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A speaks of the sea with fifty words. “Does it come from the words or from the life?” One group of A moved inland a hundred years ago.",
+      "a": "whether the words last without the sea",
+      "no": {
+       "whether the sea is salt": "goes-beyond-the-text",
+       "whether they were right to move": "goes-beyond-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "plan-a-small-test",
+   "can": "design",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "do names help to remember odd shapes?",
+      "a": "sees eight scribbles, each with an invented name",
+      "b": "sees the same scribbles as long, without a name"
+     },
+     {
+      "q": "do names help to sort shades?",
+      "a": "learns two names for light and dark green of one paint card",
+      "b": "looks at the same greens as long, without names"
+     },
+     {
+      "q": "do names help to know leaves again?",
+      "a": "learns the names of six leaves",
+      "b": "looks at the same six leaves as long, without names"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a question that you can try with a few people: {q}",
+   "ask": "write what you would see if the names help, and what if they do not; if both are the same, change the plan | build two groups that are alike: drawn by lot | group 1: {a}; group 2: {b} | measure in silence: let people point or sort, not talk | ask each person first whether they want to take part, and tell them afterward what it was about | write the numbers of both groups, then the sentence: with so few people I can say only that ... | name one thing that could have made the difference besides the names",
+   "watch": [
+    {
+     "see": "the group with names had more time",
+     "means": "then time may have done it",
+     "next": "give both the same number of minutes"
+    },
+    {
+     "see": "the results are what you hoped for",
+     "means": "that is when to be careful",
+     "next": "let somebody else count who does not know the groups"
+    },
+    {
+     "see": "no difference at all",
+     "means": "that is a result too",
+     "next": "write it down as gladly as the other"
+    },
+    {
+     "see": "somebody does not want to take part",
+     "means": "that is their right",
+     "next": "thank them and ask nobody twice"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-headlines",
+   "can": "headline",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "24 people who learned names for smells knew 2 of 20 more smells again than 24 who did not",
+      "h": "what else might the names have done: made them smell longer?"
+     },
+     {
+      "r": "60 speakers of a language with compass words pointed north with an error of 14 degrees, 60 others of 31",
+      "h": "who of them spends more time outdoors?"
+     },
+     {
+      "r": "A study on number words with 9 people was tried again with 200, and the difference was gone",
+      "h": "which of the two deserves the headline?"
+     },
+     {
+      "r": "Two-language speakers judged a film a little more kindly in their second language, 5.2 against 5.0 out of 10",
+      "h": "how large is the gap beside the scale?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the result (made up): {r}",
+   "ask": "write a loud headline that says too much, and underline the word that lies | write a fair one of at most twelve words | under it three sentences: who took part and how many, what they did, how large the difference was | then one sentence that begins: “We do not know yet whether ...” | your hint: {h} | read both headlines to somebody: which one would they click? what should a paper do about that?",
+   "watch": [
+    {
+     "see": "the fair headline is dull",
+     "means": "then make the question exciting, not the answer",
+     "next": "try: “Do names help the nose?”"
+    },
+    {
+     "see": "your loud one says always, proves, decides",
+     "means": "small words carry the lie",
+     "next": "swap one for “in this test”"
+    },
+    {
+     "see": "you leave out the number of people",
+     "means": "nine and nine hundred weigh differently",
+     "next": "put it into the first sentence"
+    },
+    {
+     "see": "you want to add a cause",
+     "means": "the result shows a difference; the cause needs a test of its own",
+     "next": "write “may” and say how to find out"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the claims": "linguistic-relativity-sapir-whorf",
+  "results on blue directions snow hopi": "linguistic-relativity-worldview",
+  "statistics beyond spread": "statistics pages",
+  "side of the eye": "another study looked at that; page error, left out"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/linguistics/whorfianism.html",
+  "https://doi.org/10.1371/journal.pone.0158725",
+  "https://langcog.stanford.edu/papers/winawer2007.pdf (summary only)",
+  "https://hira.hope.ac.uk/id/eprint/3058/ (repeat of 2020, summary only)",
+  "https://en.wikipedia.org/wiki/Linguistic_relativity"
+ ],
+ "lines": {
+  "hole.r1": "the divers also see fish every day",
+  "hole.r2": "tired people are slower in any language",
+  "hole.r3": "the walk trains it as well",
+  "hole.r4": "the practice with the screen could do it",
+  "hole.r5": "age makes a difference of its own",
+  "hole.r6": "the garden taught them the plants",
+  "hole.r7": "sailors judge distances all summer",
+  "hole.r8": "the lessons may explain it",
+  "hole.r9": "describing is speaking; it does not show what was seen",
+  "hole.r10": "the short word is just spoken sooner",
+  "hole.r11": "the grammar of writing asked for it",
+  "hole.r12": "the question itself put the word to work",
+  "hole.r13": "sentences show how one talks about bridges",
+  "hole.r14": "it only shows the usual way to say it",
+  "hole.r15": "short words are easier to say over to oneself",
+  "hole.r16": "the telling follows the grammar; what they remember was not tested",
+  "hole.r17": "with seven people luck decides",
+  "hole.r18": "what others cannot find again stands on weak feet",
+  "hole.r19": "one man on one evening is a story, not a study",
+  "hole.r20": "with twenty tries one hit may be chance",
+  "hole.r21": "three people of one family stand for nobody else",
+  "hole.r22": "what does not last a day should not be built upon",
+  "hole.r23": "it waits for a second try",
+  "hole.r24": "without that one person nothing is left",
+  "hole.r25": "they may have made the words because they noticed",
+  "hole.r26": "the boats needed it first, then came the names",
+  "hole.r27": "careful cooks may have sought the words",
+  "hole.r28": "trains and shifts may have come first",
+  "hole.r29": "whoever lives with horses looks closely and then finds names",
+  "hole.r30": "the dye pots may have called for the words",
+  "hole.r31": "the bees were there before the ninth word",
+  "hole.r32": "they may have made the words since it happens to them so often",
+  "hole": "the study claims that language made the difference. Where is its weakest spot?",
+  "hole.o": "the groups differ in something else",
+  "hole.w": "the task is itself done by talking or writing",
+  "hole.f": "small numbers, or no second success",
+  "hole.d": "life may have shaped the language",
+  "step.i1": "which second round would test that?",
+  "step.i1.why": "if inner speech does it, a busy inner voice should take the edge away; so it was in 2007",
+  "step.i2": "what does the pattern round add?",
+  "step.i2.why": "without it one could say: they were only distracted",
+  "step.i3": "who should be tested as well?",
+  "step.i3.why": "then only the language differs between two outdoor groups",
+  "step.i4": "what would you do?",
+  "step.i4.why": "whoever changes one thing sees what follows from it",
+  "step.i5": "why the half without names?",
+  "step.i5.why": "seeing the shapes often may help by itself",
+  "step.i6": "what makes the result firmer?",
+  "step.i6.why": "an independent try can fail, and that gives it weight",
+  "step.i7": "why is it good to write this first?",
+  "step.i7.why": "whoever fixes the forecast cannot bend it later",
+  "step.i8": "what is wrong with this test?",
+  "step.i8.why": "a claim that fits each result has not been tested",
+  "step.i9": "what stays the same in this way?",
+  "step.i9.why": "school, age and eyes are the same; only the language of the test changes",
+  "step.i10": "what else could explain it?",
+  "step.i10.why": "half of the people should begin with the other language",
+  "step.i11": "what should be made equal?",
+  "step.i11.why": "otherwise the tone may make the difference",
+  "step.i12": "which pictures would be fairer?",
+  "step.i12.why": "then nobody has a head start",
+  "step.i13": "why no speaking?",
+  "step.i13.why": "the hand answers before one looks for a word",
+  "step.i14": "what can one say?",
+  "step.i14.why": "a gap of 2 is lost among differences of 200",
+  "step.i15": "how would you report it?",
+  "step.i15.why": "a first result that others miss does not count for much",
+  "step.i16": "what is the trouble?",
+  "step.i16.why": "and misunderstandings may look like differences in thinking",
+  "step.i17": "what is this good for?",
+  "step.i17.why": "where the language is the same, it cannot be the cause",
+  "step.i18": "why is this village a find?",
+  "step.i18.why": "land, work and school are shared",
+  "step.i19": "what does the result speak against?",
+  "step.i19.why": "they do it by pairing one with one",
+  "step.i20": "what comes first?",
+  "step.i20.why": "speakers know best, and old lists have holes",
+  "step.i21": "what should have been done?",
+  "step.i21.why": "those who are tested can say what a task means to them, and have a right to it",
+  "step.i22": "what should the headline name?",
+  "step.i22.why": "a small gain in one task is just that",
+  "step.i23": "what is the fairest sentence?",
+  "step.i23.why": "next one asks how good each study was",
+  "step.i24": "why is that a problem?",
+  "step.i24.why": "then ten printed hits may stand beside a hundred silent misses",
+  "step.i25": "what could be behind it, besides speech?",
+  "step.i25.why": "script is a habit of eye and hand; one can test people who cannot read yet",
+  "step.i26": "what may you say?",
+  "step.i26.why": "another task or more people might still show one",
+  "step.i27": "what would help?",
+  "step.i27.why": "hope can sway the hand at the stopwatch",
+  "step.i28": "what does it suggest?",
+  "step.i28.why": "it also shows that nobody was locked in before",
+  "step.i29": "whom does the result speak for first?",
+  "step.i29.why": "students are young, schooled and used to tests",
+  "step.i30": "what can one learn from them?",
+  "step.i30.why": "they kept the language and changed the life"
+ }
+}

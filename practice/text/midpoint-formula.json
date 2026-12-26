@@ -1,0 +1,162 @@
+{
+ "title": "Midpoint formula",
+ "intro": "You are learning how to find the point exactly in the middle of a segment.",
+ "errors": {
+  "mixes-the-coordinates-of-one-point": {
+   "means": "x goes with x, and y goes with y.",
+   "next": "Write the two x-values side by side."
+  },
+  "gives-half-the-way-as-the-point": {
+   "means": "Half the way must be added to where you started.",
+   "next": "Ask from which point you take that step."
+  },
+  "adds-instead-of-doubling": {
+   "means": "The two ends together are twice the middle.",
+   "next": "Double the middle value first."
+  },
+  "rounds-without-reason": {
+   "means": "The middle may lie between two grid points.",
+   "next": "Check that it is as far from one end as from the other."
+  },
+  "takes-the-end-for-the-middle": {
+   "means": "The middle is known, and the other end lies as far beyond it.",
+   "next": "Find which point is named M."
+  },
+  "thinks-equally-far-is-enough": {
+   "means": "The midpoint must also lie on the segment.",
+   "next": "Check that your point lies between the ends."
+  },
+  "goes-to-the-wrong-side": {
+   "means": "The other end lies beyond the middle, seen from the end you know.",
+   "next": "Follow the way from the known end to the middle, then go on."
+  },
+  "halves-where-double-fits": {
+   "means": "The answer must be larger than the number you were given.",
+   "next": "Ask whether the answer should be larger or smaller."
+  },
+  "takes-half-without-reason": {
+   "means": "Nothing here is cut in half.",
+   "next": "Find a rule in the words that says something is halved."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim sounded right but was not tried out.",
+   "next": "Put in numbers, or try one case."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "the-middle": {
+   "title": "Find the middle",
+   "about": "This checks that you can find the midpoint of a segment."
+  },
+  "middle-or-length": {
+   "title": "Middle or length?",
+   "about": "This checks that you keep midpoint and length apart."
+  },
+  "halfway": {
+   "title": "Halfway",
+   "about": "This checks that you can find a missing end, use midpoints and find slips."
+  },
+  "halfway-on-paper": {
+   "title": "Halfway on paper",
+   "materials": "squared paper, a ruler, a pencil",
+   "setup": "Draw axes from −10 to 10. Mark A{a} and B{b}.",
+   "say": "1. Draw the segment. Guess the middle and mark it lightly.\n2. Go from A to B only sideways, then only up or down. Halve each way. Check half the step: {s}.\n3. Take half the step from A. Where do you land? Check: {m}.\n4. Take the mean of the x-values and of the y-values. Is it the same point?\n5. Measure from the point to A and to B.\n6. Make B the middle of a new segment that starts at A. Where does it end? Check: {c}. It may be off your paper.\n7. Explain why adding and halving matches half a step.",
+   "watch": [
+    {
+     "see": "If you gave half the step as the middle:",
+     "means": "The step begins at A, not at zero.",
+     "next": "Put your finger on A and walk the step."
+    },
+    {
+     "see": "If x and y got mixed:",
+     "means": "Only x belongs to the sideways way.",
+     "next": "Write the two x-values one below the other."
+    },
+    {
+     "see": "If the two distances differ a little:",
+     "means": "The ruler or the drawing is off by a little.",
+     "next": "Trust the calculation, which does not depend on the drawing."
+    },
+    {
+     "see": "If both ways agree:",
+     "means": "Halfway is the start plus half the difference.",
+     "next": "Try it with letters: x₁ + (x₂ − x₁)/2."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "midp.i1": "Where is the midpoint? Tap one. Then tap the check mark.",
+  "midp.i1.why": "The means are (2 + 8)/2 = 5 and (3 + 11)/2 = 7.",
+  "midp.i2": "Where is the midpoint? Tap one. Then tap the check mark.",
+  "midp.i2.why": "The means are (−4 + 6)/2 = 1 and (1 + 5)/2 = 3.",
+  "midp.i3": "Where is the midpoint? Tap one. Then tap the check mark.",
+  "midp.i3.why": "The means are (−3 − 9)/2 = −6 and (−7 + 1)/2 = −3.",
+  "midp.i4": "Where is the midpoint? Tap one. Then tap the check mark.",
+  "midp.i4.why": "The means are 2.5 and 5.5, and the middle need not be on a grid point.",
+  "midp.i5": "Where is the other end B? Tap one. Then tap the check mark.",
+  "midp.i5.why": "From A to M is 3 right and 4 up, and the same again reaches B.",
+  "midp.i6": "Where is the other end B? Tap one. Then tap the check mark.",
+  "midp.i6.why": "From A to M is 3 left and 4 up, so go that way once more.",
+  "midp.i7": "Where is the other end B? Tap one. Then tap the check mark.",
+  "midp.i7.why": "A is at zero, so B has double the coordinates of M.",
+  "midp.i8": "What is x? Tap one. Then tap the check mark.",
+  "midp.i8.why": "The mean of 3 and x is 5, so 3 + x = 10.",
+  "midp.i9": "Where is its center? Tap one. Then tap the check mark.",
+  "midp.i9.why": "The center of a circle is the middle of any diameter.",
+  "midp.i10": "How long is its radius? Tap one. Then tap the check mark.",
+  "midp.i10.why": "The diameter is √(64 + 36) = 10, and the radius is half.",
+  "midp.i11": "Where is the midpoint? Tap one. Then tap the check mark.",
+  "midp.i11.why": "The segment is upright, so x stays 2 and (5 − 9)/2 = −2.",
+  "midp.i12": "Where is the other end? Tap one. Then tap the check mark.",
+  "midp.i12.why": "The two ends lie opposite each other around zero.",
+  "midp.i13": "Is P the midpoint? Tap one. Then tap the check mark.",
+  "midp.i13.why": "A point beside the segment is not its midpoint, and each half is 4 units.",
+  "midp.i14": "How long is AB? Tap one. Then tap the check mark.",
+  "midp.i14.why": "AM and MB are equal, so AB is 2 × 6.",
+  "midp.i15": "Where is C? Tap one. Then tap the check mark.",
+  "midp.i15.why": "Halve AB to get (5, 3), then halve from A to that point.",
+  "midp.i16": "Where do the diagonals cross? Tap one. Then tap the check mark.",
+  "midp.i16.why": "Both diagonals of a rectangle share the same midpoint.",
+  "midp.i17": "Which point do you find first to get D? Tap one. Then tap the check mark.",
+  "midp.i17.why": "The diagonals AC and BD share their midpoint, which leads to D(2, 4).",
+  "midp.i18": "Where on the map? Tap one. Then tap the check mark.",
+  "midp.i18.why": "The means are (−10 + 14)/2 = 2 and (4 − 6)/2 = −1.",
+  "midp.i19": "Lin: the midpoint is (2, −3). What did Lin do? Tap one. Then tap the check mark.",
+  "midp.i19.why": "Half the differences is the step from A, while the middle is (5, 5).",
+  "midp.i20": "Tom: the midpoint is (5.5, 4.5). What did Tom do? Tap one. Then tap the check mark.",
+  "midp.i20.why": "(3 + 8)/2 = 5.5 and (7 + 2)/2 = 4.5 pair x with y.",
+  "midp.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "midp.i21.why": "−5 + 3 = −2, and half of that is −1.",
+  "midp.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "midp.i22.why": "M is the middle, not an end, so B is (8, 7).",
+  "midp.i23": "What happens to the midpoint? Tap one. Then tap the check mark.",
+  "midp.i23.why": "A sum does not depend on the order of its numbers.",
+  "midp.i24": "What happens to the midpoint? Tap one. Then tap the check mark.",
+  "midp.i24.why": "The mean of the two moves is (3 + 3)/2 = 3.",
+  "midp.i25": "What happens to the midpoint? Tap one. Then tap the check mark.",
+  "midp.i25.why": "Only one end moves, so the middle moves half as far.",
+  "midp.i26": "Which calculation gives the length of AB, not its middle? Tap one. Then tap the check mark.",
+  "midp.i26.why": "Length needs differences, but the middle needs sums.",
+  "midp.i27": "What do you know about the midpoint? Tap one. Then tap the check mark.",
+  "midp.i27.why": "3 + 8 = 11 is odd, so half of it is 5.5.",
+  "midp.i28": "Where is N? Tap one. Then tap the check mark.",
+  "midp.i28.why": "The means of A and M are (−2 + 2)/2 = 0 and (−1 + 3)/2 = 1.",
+  "midp.i29": "Where is it, whatever a is? Tap one. Then tap the check mark.",
+  "midp.i29.why": "a and −a add up to 0, and (6 + 10)/2 = 8.",
+  "midp.i30": "At which mark is the middle? Tap one. Then tap the check mark.",
+  "midp.i30.why": "The mean is (40 + 112)/2 = 76, while 36 is only half the way."
+ }
+}

@@ -1,0 +1,646 @@
+{
+ "topic": "cooking-conversions-scaling",
+ "learner": "self",
+ "understand": {
+  "factor": "the factor is what you want divided by what the recipe makes; every amount is multiplied by it",
+  "unit": "a change of unit keeps the amount: only the number and the name change",
+  "weight": "a cup measures room, a scale measures weight; a cup of flour may weigh 120 or 150 grams",
+  "not-scaled": "oven heat, thickness and time do not grow with the number of people; they are looked at anew",
+  "careful": "for much larger batches many bakers start with less baking powder, salt and strong spice than the sum says; guides differ on how much, so a test batch decides"
+ },
+ "can": {
+  "spoons-cups-grams": {
+   "claim": "produce",
+   "does": "changes spoons, cups, quarts and milliliters"
+  },
+  "same-taste-more-people": {
+   "claim": "produce",
+   "does": "finds the missing number when two mixtures have to match"
+  },
+  "the-cook-asks": {
+   "claim": "transfer",
+   "does": "scales a recipe, changes units and finds the error in a scaled one"
+  },
+  "one-recipe-three-tables": {
+   "claim": "transfer",
+   "does": "writes a scaled recipe that another person could cook from"
+  },
+  "why-does-it-hold": {
+   "claim": "explain",
+   "does": "explains why multiplying keeps the taste and adding does not"
+  }
+ },
+ "errors": {
+  "adds-a-fixed-amount": {
+   "looks": "adds the extra people to the amount",
+   "suggests": "three more people feels like three more spoons",
+   "next": "work out what one person gets, then multiply"
+  },
+  "goes-the-wrong-way": {
+   "looks": "multiplies where a division is needed, or the other way round",
+   "suggests": "may have mixed up which unit is the larger one",
+   "next": "ask first: should the new number be larger or smaller?"
+  },
+  "scales-heat-and-time": {
+   "looks": "multiplies the minutes or the degrees",
+   "suggests": "every number in a recipe looks the same",
+   "next": "ask: does this number measure an amount?"
+  },
+  "takes-room-for-weight": {
+   "looks": "treats cups as if they were a weight, or all cups as alike",
+   "suggests": "the word cup sounds exact",
+   "next": "ask: is that measured in a cup or on a scale?"
+  },
+  "stops-halfway": {
+   "looks": "gives a number from the middle of the sum",
+   "suggests": "there are two steps, and one is easy to forget",
+   "next": "read the question again when you have a number"
+  },
+  "keeps-the-number": {
+   "looks": "keeps the number and changes only the name",
+   "suggests": "the name of the unit is easy to overlook",
+   "next": "ask: how many small ones fill one large one?"
+  },
+  "one-place-off": {
+   "looks": "the digits are right and the place is not",
+   "suggests": "a zero got lost or came in",
+   "next": "make a rough guess first"
+  },
+  "adds-or-takes-instead": {
+   "looks": "adds or takes away the two numbers",
+   "suggests": "may have looked for any sum that uses both",
+   "next": "think of filling the larger measure again and again"
+  }
+ },
+ "tasks": [
+  {
+   "id": "spoons-cups-grams",
+   "can": "spoons-cups-grams",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "changeUnits",
+   "items": 8,
+   "params": {
+    "pairs": [
+     {
+      "big": "tablespoons",
+      "small": "teaspoons",
+      "k": 3
+     },
+     {
+      "big": "cups",
+      "small": "tablespoons",
+      "k": 16
+     },
+     {
+      "big": "quarts",
+      "small": "cups",
+      "k": 4
+     },
+     {
+      "big": "US cups",
+      "small": "milliliters",
+      "k": 240
+     },
+     {
+      "big": "pounds",
+      "small": "ounces",
+      "k": 16
+     },
+     {
+      "big": "kilograms",
+      "small": "grams",
+      "k": 1000
+     }
+    ],
+    "max": 9
+   }
+  },
+  {
+   "id": "same-taste-more-people",
+   "can": "same-taste-more-people",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "solve",
+     "table"
+    ]
+   }
+  },
+  {
+   "id": "the-cook-asks",
+   "can": "the-cook-asks",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "scl",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A soup for 4 takes 3 cups of beans. There are 10 people.",
+      "a": "7½ cups",
+      "no": {
+       "9 cups": "adds-a-fixed-amount",
+       "2½ cups": "stops-halfway"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Pancakes for 6 need 2 cups of milk. You want pancakes for 9.",
+      "a": "3 cups",
+      "no": {
+       "5 cups": "adds-a-fixed-amount",
+       "1½ cups": "stops-halfway"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A sauce for 8 uses ½ cup of yogurt. Two people eat.",
+      "a": "2 tablespoons",
+      "no": {
+       "2 cups": "goes-the-wrong-way",
+       "4 tablespoons": "stops-halfway"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A recipe wants ¾ cup of oats. The only measure is a tablespoon.",
+      "a": "12",
+      "no": {
+       "4": "goes-the-wrong-way",
+       "16": "stops-halfway"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Dressing: 2 tablespoons of vinegar for 1 batch. You make 8 batches.",
+      "a": "1 cup, filled once",
+      "no": {
+       "½ cup, filled once": "stops-halfway",
+       "a teaspoon, filled 5 times": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Porridge for 4 takes 2 cups of oats. Sam cooks for 6 and takes 4 cups: “two more people, two more cups.”",
+      "a": "added instead of multiplying",
+      "no": {
+       "used cups in place of a scale": "takes-room-for-weight",
+       "divided the cups by the people": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Cookies for 24 take 12 minutes. Lea bakes 48, on two trays, one after the other.",
+      "a": "about 12 minutes",
+      "no": {
+       "about 24 minutes": "scales-heat-and-time",
+       "about 6 minutes": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A flat cake is baked at 350°F. Tom doubles it and uses two pans.",
+      "a": "350°F",
+      "no": {
+       "700°F": "scales-heat-and-time",
+       "175°F": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A stew for 4 is made for 12 in one large pot.",
+      "a": "longer to heat up, then test it",
+      "no": {
+       "exactly three times as long": "scales-heat-and-time",
+       "a third of the time": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "All the batter for two cakes goes into one deep pan.",
+      "a": "the middle takes much longer",
+      "no": {
+       "it is done in the old time": "scales-heat-and-time",
+       "it weighs less than before": "takes-room-for-weight"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Anna’s cup of flour weighs 120 grams. Ben scoops his deep: 150 grams. The bread takes 4 cups.",
+      "a": "120 grams",
+      "no": {
+       "30 grams": "stops-halfway",
+       "nothing, both took 4 cups": "takes-room-for-weight"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The recipe says 240 grams of flour. A loosely filled cup holds about 120.",
+      "a": "about 2",
+      "no": {
+       "about 240": "goes-the-wrong-way",
+       "about 1": "takes-room-for-weight"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A recipe from Australia says: 2 tablespoons. There a tablespoon holds 20 mL, in the US 15.",
+      "a": "about 2⅔",
+      "no": {
+       "about 1½": "goes-the-wrong-way",
+       "exactly 2": "takes-room-for-weight"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A recipe says “1 cup of milk, 250 mL”. Your cup holds 240 mL.",
+      "a": "10 mL, two teaspoons",
+      "no": {
+       "nothing, a cup is a cup": "takes-room-for-weight",
+       "25 mL, five teaspoons": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The book is from Britain, 1930, and says “1 cup of water”. That cup held about 284 mL.",
+      "a": "284 mL",
+      "no": {
+       "240 mL": "takes-room-for-weight",
+       "44 mL": "stops-halfway"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“8 ounces of milk” and “8 ounces of cheese.”",
+      "a": "one is room, the other is weight",
+      "no": {
+       "none, an ounce is an ounce": "takes-room-for-weight",
+       "the cheese has to be doubled": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A lemonade: 1 part juice, 5 parts water. You want 12 cups in all.",
+      "a": "2 cups",
+      "no": {
+       "2.4 cups": "stops-halfway",
+       "7 cups": "adds-a-fixed-amount"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Chili for 6 has 2 teaspoons of hot pepper. You cook for 24.",
+      "a": "start with less than 8, then taste",
+      "no": {
+       "take 20, then add water": "adds-a-fixed-amount",
+       "cook it four times as long": "scales-heat-and-time"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A cook makes four times the muffins. Two baking guides give different amounts of baking powder.",
+      "a": "one small test batch first",
+      "no": {
+       "a hotter oven for all of them": "scales-heat-and-time",
+       "a larger cup for the flour": "takes-room-for-weight"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The factor comes out as 0.5.",
+      "a": "half of the recipe",
+      "no": {
+       "five times the recipe": "goes-the-wrong-way",
+       "the recipe less five spoons": "adds-a-fixed-amount"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A recipe for 12 is made for 9. Mia divides 12 by 9 and multiplies by 1⅓.",
+      "a": "too much of all things",
+      "no": {
+       "the right food, too hot": "scales-heat-and-time",
+       "the right amount, once rounded": "stops-halfway"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Half a recipe needs half of 3 eggs.",
+      "a": "one whole egg, half of a beaten one",
+      "no": {
+       "three eggs less one half spoon": "adds-a-fixed-amount",
+       "use 3 eggs and half the heat": "scales-heat-and-time"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A sauce for 3 needs ⅓ cup of cream. You cook for 6.",
+      "a": "⅔ cup",
+      "no": {
+       "3⅓ cups": "adds-a-fixed-amount",
+       "⅙ cup": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Salad for 10 takes 5 tomatoes. You are 4.",
+      "a": "2",
+      "no": {
+       "12": "goes-the-wrong-way",
+       "½": "stops-halfway"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A jug shows 500 mL. The recipe says 2 cups, US.",
+      "a": "yes, 480 mL would do",
+      "no": {
+       "no, 2 cups are 250 mL": "takes-room-for-weight",
+       "no, 2 cups are 960 mL": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "1 ounce is about 28 grams. A pack of cheese says 7 ounces.",
+      "a": "about 200",
+      "no": {
+       "about 4": "goes-the-wrong-way",
+       "about 35": "adds-a-fixed-amount"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A pot holds 4 quarts. Soup for 6 fills 2 quarts.",
+      "a": "no, it needs 5 quarts",
+      "no": {
+       "yes, it needs 3 quarts": "adds-a-fixed-amount",
+       "yes, it needs 2½ quarts": "stops-halfway"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Two notes: “Doubled: 3 cups flour, 1 cup milk, 2 teaspoons salt.” The recipe: 1½ cups, ½ cup, ½ teaspoon.",
+      "a": "the salt",
+      "no": {
+       "the flour": "takes-room-for-weight",
+       "the milk": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Bread dough rises 60 minutes. Now there is three times as much dough in the same warm room.",
+      "a": "about as long; look at the dough",
+      "no": {
+       "three hours, no less": "scales-heat-and-time",
+       "twenty minutes, no more": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A doubled stew is left in the deep pot to cool.",
+      "a": "it stays warm for longer",
+      "no": {
+       "it cools in the same time": "scales-heat-and-time",
+       "it weighs less when cold": "takes-room-for-weight"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "The recipe makes 18 rolls and needs 450 grams of flour. You want 10.",
+      "a": "250 grams",
+      "no": {
+       "442 grams": "adds-a-fixed-amount",
+       "25 grams": "stops-halfway"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Kai changes 6 teaspoons to tablespoons and writes 18.",
+      "a": "larger spoons, so fewer of them",
+      "no": {
+       "18 is too heavy for a spoon": "takes-room-for-weight",
+       "it should be 6 more, so 12": "adds-a-fixed-amount"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-recipe-three-tables",
+   "can": "one-recipe-three-tables",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rec": "for 4: 2 cups lentils, 6 cups water, 1 onion, 1 teaspoon cumin",
+      "tab": "2 people, 6 people, 14 people",
+      "key": "factors ½, 1½, 3½; lentils 1, 3 and 7 cups; water 3, 9 and 21 cups"
+     },
+     {
+      "rec": "for 6: 1½ cups flour, 1 cup milk, 2 eggs, 1 tablespoon oil",
+      "tab": "3 people, 9 people, 12 people",
+      "key": "factors ½, 1½, 2; flour ¾, 2¼ and 3 cups; milk ½, 1½ and 2 cups; eggs 1, 3 and 4"
+     },
+     {
+      "rec": "for 8: 4 cups cooked rice, 2 cups peas, ½ cup oil and vinegar, ¼ teaspoon chili",
+      "tab": "2 people, 12 people, 20 people",
+      "key": "factors ¼, 1½, 2½; rice 1, 6 and 10 cups; peas ½, 3 and 5 cups; dressing 2 tablespoons, ¾ cup and 1¼ cups"
+     },
+     {
+      "rec": "for 5: 500 grams potatoes, 250 mL broth, 100 grams cheese",
+      "tab": "3 people, 8 people, 20 people",
+      "key": "factors 0.6, 1.6 and 4; potatoes 300, 800 and 2,000 grams; broth 150, 400 and 1,000 mL; cheese 60, 160 and 400 grams"
+     },
+     {
+      "rec": "for 10: 5 cups oats, 1¼ cups oil, 2½ cups raisins",
+      "tab": "4 people, 6 people, 30 people",
+      "key": "factors 0.4, 0.6 and 3; oats 2, 3 and 15 cups; oil ½, ¾ and 3¾ cups; raisins 1, 1½ and 7½ cups"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a calculator if you like",
+   "setup": "the recipe: {rec} | the tables: {tab}",
+   "ask": "write the factor for each table | make a list for each: amount, unit, food | change odd numbers into measures that exist, such as ½ cup | put a star beside each number that does not grow: heat, thickness | put a wave beside strong spice, salt and baking powder: test or taste first | compare: {key} | cover the recipe: could a stranger cook from your list alone?",
+   "watch": [
+    {
+     "see": "all lists have the same number added",
+     "means": "each person would then get a different share",
+     "next": "work out the share of one person first"
+    },
+    {
+     "see": "a list says 0.4 of a spoon",
+     "means": "the sum is right, and no such spoon exists",
+     "next": "go down to a smaller spoon"
+    },
+    {
+     "see": "the oven heat was multiplied",
+     "means": "it is a number, but no amount of food",
+     "next": "draw a box around all amounts first"
+    },
+    {
+     "see": "your partner cannot follow the list",
+     "means": "a unit or a step is missing",
+     "next": "ask which line made them stop"
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "why-does-it-hold",
+   "can": "why-does-it-hold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "1 spoon of lemon, 4 of water",
+      "say": "“For more, I add 2 spoons to each.”",
+      "key": "adding gives 3 and 6, twice as strong: 1 to 2 in place of 1 to 4; times three gives 3 and 12"
+     },
+     {
+      "one": "2 spoons of oil, 1 of vinegar",
+      "say": "“I add 3 spoons to each.”",
+      "key": "adding gives 5 and 4, nearly half vinegar; times three gives 6 and 3"
+     },
+     {
+      "one": "3 cups of flour, 1 of water",
+      "say": "“I add 1 cup to each.”",
+      "key": "adding gives 4 and 2, a wet dough; times two gives 6 and 2"
+     },
+     {
+      "one": "4 spoons of cocoa, 2 of sugar",
+      "say": "“I take 1 spoon away from each.”",
+      "key": "taking away gives 3 and 1, more bitter; half gives 2 and 1"
+     },
+     {
+      "one": "1 cup of rice, 2 of water",
+      "say": "“Two more people, so 2 more cups of each.”",
+      "key": "adding gives 3 and 4, too dry; times three gives 3 and 6"
+     }
+    ]
+   },
+   "materials": "squared paper, two colors",
+   "setup": "one batch: {one} | somebody says: {say}",
+   "ask": "draw one batch as colored squares, one square for each spoon | draw the new batch in the way the person says | how many squares of the first color stand beside each square of the second? count in both drawings | draw it once more, now multiplied | compare: {key} | write a rule that is true for every recipe, and one example that shows why adding fails",
+   "watch": [
+    {
+     "see": "both drawings look alike to you",
+     "means": "the total grew in both",
+     "next": "put the squares into small groups: how many for each one?"
+    },
+    {
+     "see": "your rule names one recipe only",
+     "means": "a rule has to hold for all",
+     "next": "put letters or the word “each” into it"
+    },
+    {
+     "see": "you found a case where adding works",
+     "means": "when both amounts are equal, the mix stays 1 to 1",
+     "next": "say why that case is special"
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "measuring with cups and spoons": "measuring-ingredients-volume-basics",
+  "swaps": "recipe-adaptation-and-substitutions",
+  "an exact cut for baking powder": "good guides differ; it is named, not scored"
+ },
+ "sources": [
+  "https://ciafoodies.com/scaling-baking-recipes-up-and-down (opened: recipe factor; leaveners about 75 percent, spices about two thirds of the reckoned amount; test batch)",
+  "https://www.kingarthurbaking.com (120 g for a cup of flour; summary only)",
+  "cup sizes 240, 250 and 284 mL, Australian tablespoon 20 mL: https://en.wikipedia.org/wiki/Cup_(unit) (summary only)",
+  "that another guide cuts only 1/8 of the baking powder: summary only; good guides differ, so no exact cut is scored",
+  "https://www.cdc.gov/food-safety/prevention/index.html (through practice/SAFETY-FACTS.md)",
+  "all sums: worked out by script"
+ ],
+ "lines": {
+  "scl.i1": "How many cups?",
+  "scl.i1.why": "10 ÷ 4 = 2½, and 3 × 2½ = 7½",
+  "scl.i2": "How much milk?",
+  "scl.i2.why": "9 ÷ 6 = 1½, and 2 × 1½ = 3",
+  "scl.i3": "How much yogurt?",
+  "scl.i3.why": "2 is a quarter of 8; a quarter of ½ cup is ⅛ cup, and that is 2 tablespoons",
+  "scl.i4": "How many level tablespoons?",
+  "scl.i4.why": "a cup is 16 tablespoons, and ¾ of 16 is 12",
+  "scl.i5": "Which measure is quickest?",
+  "scl.i5.why": "2 × 8 = 16 tablespoons, and that is one cup",
+  "scl.i6": "What did Sam do wrong?",
+  "scl.i6.why": "6 ÷ 4 = 1½, and 2 × 1½ = 3 cups.",
+  "scl.i7": "How long does each tray stay in?",
+  "scl.i7.why": "each cookie is as thick as before, so each tray needs the old time",
+  "scl.i8": "At what heat?",
+  "scl.i8.why": "heat is not an amount of food; it stays",
+  "scl.i9": "What about the time?",
+  "scl.i9.why": "more food warms slowly, but each piece softens at its old pace",
+  "scl.i10": "What will happen?",
+  "scl.i10.why": "heat has a longer way to the center of a deep cake",
+  "scl.i11": "How far apart are they?",
+  "scl.i11.why": "30 grams for each cup, and there are 4 cups",
+  "scl.i12": "How many cups is that?",
+  "scl.i12.why": "240 ÷ 120 = 2",
+  "scl.i13": "How many US tablespoons is that?",
+  "scl.i13.why": "2 × 20 = 40 mL, and 40 ÷ 15 is about 2⅔",
+  "scl.i14": "What is missing?",
+  "scl.i14.why": "250 − 240 = 10, and a teaspoon holds about 5 mL",
+  "scl.i15": "How much is that in a measuring jug?",
+  "scl.i15.why": "the old imperial cup was larger; the jug shows mL whatever the cup was",
+  "scl.i16": "What is the difference?",
+  "scl.i16.why": "fluid ounces measure room; plain ounces measure weight",
+  "scl.i17": "How much juice?",
+  "scl.i17.why": "there are 6 parts, and 12 ÷ 6 = 2",
+  "scl.i18": "What is the careful way?",
+  "scl.i18.why": "the sum gives 8; strong spice is easy to add and hard to take out",
+  "scl.i19": "What helps most?",
+  "scl.i19.why": "guides differ here; one pan of muffins shows it before all the flour is used",
+  "scl.i20": "What kind of batch is it?",
+  "scl.i20.why": "below 1 means less than the recipe",
+  "scl.i21": "What did she get?",
+  "scl.i21.why": "she turned the fraction around; the factor is 9 ÷ 12 = ¾",
+  "scl.i22": "What is a good way?",
+  "scl.i22.why": "one beaten egg is about 3 tablespoons, so half is about 1½; the raw rest goes into the cold or is cooked",
+  "scl.i23": "How much cream?",
+  "scl.i23.why": "6 ÷ 3 = 2, and 2 × ⅓ = ⅔",
+  "scl.i24": "How many tomatoes?",
+  "scl.i24.why": "half a tomato each, times 4",
+  "scl.i25": "Is that enough?",
+  "scl.i25.why": "2 × 240 = 480",
+  "scl.i26": "About how many grams?",
+  "scl.i26.why": "7 × 28 = 196",
+  "scl.i27": "Will soup for 15 fit?",
+  "scl.i27.why": "15 ÷ 6 = 2½, and 2 × 2½ = 5",
+  "scl.i28": "Which line is wrong?",
+  "scl.i28.why": "½ × 2 = 1 teaspoon; 2 teaspoons is four times as much",
+  "scl.i29": "How long will it rise?",
+  "scl.i29.why": "yeast works in every part of the dough at the same time",
+  "scl.i30": "What is different from the small pot?",
+  "scl.i30.why": "a deep pot cools slowly; a grown-up puts it into shallow boxes and into the refrigerator within 2 hours (1 hour above 90°F)",
+  "scl.i31": "How much flour?",
+  "scl.i31.why": "450 ÷ 18 = 25 grams for each roll, times 10",
+  "scl.i32": "How can he see that it is wrong?",
+  "scl.i32.why": "three teaspoons fill one tablespoon: 6 ÷ 3 = 2"
+ }
+}

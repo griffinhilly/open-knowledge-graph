@@ -1,0 +1,191 @@
+{
+ "title": "The triangle inequality",
+ "intro": "You are learning which three lengths can close into a triangle, and why.",
+ "errors": {
+  "checks-one-sum-that-works": {
+   "means": "Only the two shorter sides against the longest decide.",
+   "next": "Find the longest side first."
+  },
+  "takes-the-ends-of-the-range": {
+   "means": "At the difference or the sum, the triangle is flat.",
+   "next": "Picture the triangle at that length."
+  },
+  "finds-one-end-of-the-range-only": {
+   "means": "A third side can also be too short.",
+   "next": "Try a third side of 1."
+  },
+  "needs-a-special-triangle": {
+   "means": "Any three lengths that fit the rule make a triangle.",
+   "next": "Add the two shorter lengths."
+  },
+  "mixes-up-side-and-angle-order": {
+   "means": "The largest angle lies across from the longest side.",
+   "next": "Find the side the angle does not touch."
+  },
+  "says-impossible-too-fast": {
+   "means": "The two shorter sides are long enough here.",
+   "next": "Add them again and compare with the longest."
+  },
+  "finds-one-case-only": {
+   "means": "A second case also fits all the facts.",
+   "next": "Look for another number or place that fits."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim sounded right but was not tried out.",
+   "next": "Put in numbers, or try one case."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "can-it-close": {
+   "title": "Can it close?",
+   "about": "This checks that you can decide if three lengths make a triangle."
+  },
+  "closes-flat-or-too-short": {
+   "title": "Triangle, flat or short",
+   "about": "This checks that you can tell a triangle from a flat line and a gap."
+  },
+  "the-third-side": {
+   "title": "The third side",
+   "about": "This checks that you can find the range of a third side and find slips."
+  },
+  "strips-that-close": {
+   "title": "Strips that close",
+   "materials": "strips of paper, a ruler, a pencil, scissors with round tips",
+   "setup": "Cut two strips of {a} cm and {b} cm. Cut others of 2, 3, 4 and so on up to {m} cm.",
+   "say": "1. Guess which third strips will close to a triangle with {a} and {b}.\n2. Try them. Write two lists: closes, and does not close.\n3. What happens at {lo} cm and at {hi} cm?\n4. Say the limits as a rule: the third side is more than … and less than …\n5. Where do {lo} and {hi} come from?\n6. Explain in two sentences why a side cannot be as long as the other two together.",
+   "watch": [
+    {
+     "see": "If {lo} or {hi} seems to close:",
+     "means": "Wide strips can overlap a little.",
+     "next": "Put their edges end to end and see that they lie flat."
+    },
+    {
+     "see": "If you found only the upper limit:",
+     "means": "A side can also be too short.",
+     "next": "Try a strip of 1 cm."
+    },
+    {
+     "see": "If your only reason is that you tried it:",
+     "means": "Trying shows what happens, not why.",
+     "next": "Ask which way between two points is the shortest."
+    },
+    {
+     "see": "If both limits are right:",
+     "means": "They are the difference and the sum.",
+     "next": "Find the limits for 20 and 35 without strips."
+    }
+   ],
+   "safety": "Cut with scissors while you sit at a table. Keep small strips away from very young children."
+  }
+ },
+ "lines": {
+  "fate": "You join three strips end to end. What happens? Tap one. Then tap the check mark.",
+  "fate.tri": "They make a triangle because the two shorter strips together are longer than the longest.",
+  "fate.flat": "They fall flat because the two shorter strips together are exactly the longest.",
+  "fate.short": "The ends never meet because the two shorter strips together are too short.",
+  "fate.w1": "3 + 5 = 8 is more than 6, so the ends meet.",
+  "fate.w2": "4 + 4 = 8 is more than 7, so the ends meet.",
+  "fate.w3": "2 + 9 = 11 is more than 10, so the ends meet.",
+  "fate.w4": "6 + 7 = 13 is more than 8, so the ends meet.",
+  "fate.w5": "5 + 5 = 10 is more than 9, so the ends meet.",
+  "fate.w6": "1.5 + 2 = 3.5 is more than 3, so the ends meet.",
+  "fate.w7": "10 + 11 = 21 is more than 20, so the ends meet.",
+  "fate.w8": "1 + 7 = 8 is more than 7, so the ends meet.",
+  "fate.w9": "3 + 8 = 11 is more than 9, so the ends meet.",
+  "fate.w10": "5 + 12 = 17 is more than 13, so the ends meet.",
+  "fate.w11": "6 + 6 = 12 is more than 11, so the ends meet.",
+  "fate.w12": "20 + 30 = 50 is more than 45, so the ends meet.",
+  "fate.w13": "3 + 5 = 8 is exactly 8, so the strips lie flat.",
+  "fate.w14": "4 + 4 = 8 is exactly 8, so the strips lie flat.",
+  "fate.w15": "2 + 9 = 11 is exactly 11, so the strips lie flat.",
+  "fate.w16": "6 + 7 = 13 is exactly 13, so the strips lie flat.",
+  "fate.w17": "5 + 5 = 10 is exactly 10, so the strips lie flat.",
+  "fate.w18": "1.5 + 2 = 3.5 is exactly 3.5, so the strips lie flat.",
+  "fate.w19": "10 + 11 = 21 is exactly 21, so the strips lie flat.",
+  "fate.w20": "1 + 7 = 8 is exactly 8, so the strips lie flat.",
+  "fate.w21": "5 + 12 = 17 is exactly 17, so the strips lie flat.",
+  "fate.w22": "3 + 6 = 9 is exactly 9, so the strips lie flat.",
+  "fate.w23": "20 + 30 = 50 is exactly 50, so the strips lie flat.",
+  "fate.w24": "2.5 + 4.5 = 7 is exactly 7, so the strips lie flat.",
+  "fate.w25": "3 + 5 = 8 is less than 9, so a gap stays.",
+  "fate.w26": "4 + 4 = 8 is less than 9, so a gap stays.",
+  "fate.w27": "2 + 8 = 10 is less than 11, so a gap stays.",
+  "fate.w28": "6 + 7 = 13 is less than 14, so a gap stays.",
+  "fate.w29": "5 + 5 = 10 is less than 12, so a gap stays.",
+  "fate.w30": "1.5 + 2 = 3.5 is less than 4, so a gap stays.",
+  "fate.w31": "10 + 11 = 21 is less than 23, so a gap stays.",
+  "fate.w32": "1 + 7 = 8 is less than 9, so a gap stays.",
+  "fate.w33": "5 + 12 = 17 is less than 18, so a gap stays.",
+  "fate.w34": "2 + 6 = 8 is less than 9, so a gap stays.",
+  "fate.w35": "20 + 30 = 50 is less than 55, so a gap stays.",
+  "fate.w36": "2.5 + 4 = 6.5 is less than 7, so a gap stays.",
+  "ineq.i1": "Which third side is possible? Tap one. Then tap the check mark.",
+  "ineq.i1.why": "It must be more than 3 and less than 13.",
+  "ineq.i2": "Between which numbers must the third side lie? Tap one. Then tap the check mark.",
+  "ineq.i2.why": "The ends are 8 − 5 and 8 + 5, both left out.",
+  "ineq.i3": "Between which numbers must the third side lie? Tap one. Then tap the check mark.",
+  "ineq.i3.why": "The ends are 6 − 6 = 0 and 6 + 6 = 12.",
+  "ineq.i4": "What is the smallest it can be? Tap one. Then tap the check mark.",
+  "ineq.i4.why": "It must be more than 9 − 4 = 5.",
+  "ineq.i5": "What is the largest it can be? Tap one. Then tap the check mark.",
+  "ineq.i5.why": "It must be less than 4 + 9 = 13.",
+  "ineq.i6": "How many lengths are possible? Tap one. Then tap the check mark.",
+  "ineq.i6.why": "The whole numbers from 5 to 9 fit.",
+  "ineq.i7": "How long is the third? Tap one. Then tap the check mark.",
+  "ineq.i7.why": "4, 4 and 9 cannot close, since 4 + 4 is less than 9.",
+  "ineq.i8": "How long can the third be? Tap one. Then tap the check mark.",
+  "ineq.i8.why": "Both 5, 5, 8 and 5, 8, 8 close.",
+  "ineq.i9": "What is wrong? Tap one. Then tap the check mark.",
+  "ineq.i9.why": "The two shorter sides give 2 + 3 = 5, less than 6.",
+  "ineq.i10": "Which check is enough? Tap one. Then tap the check mark.",
+  "ineq.i10.why": "The other two checks always hold, since c is the longest.",
+  "ineq.i11": "What do these strips make? Tap one. Then tap the check mark.",
+  "ineq.i11.why": "4 + 5 = 9, so the strips lie on the long one.",
+  "ineq.i12": "What do you know about the points? Tap one. Then tap the check mark.",
+  "ineq.i12.why": "The way over B is no longer than the straight way.",
+  "ineq.i13": "What can the straight way from home to the park not be? Tap one. Then tap the check mark.",
+  "ineq.i13.why": "It is at least 200 m and at most 800 m.",
+  "ineq.i14": "When is the straight way from home to the park exactly 200 m? Tap one. Then tap the check mark.",
+  "ineq.i14.why": "Then 500 − 300 = 200, with all three points in one line.",
+  "ineq.i15": "Which angle is the largest? Tap one. Then tap the check mark.",
+  "ineq.i15.why": "The longest side is BC, and A lies across from it.",
+  "ineq.i16": "Which side is the shortest? Tap one. Then tap the check mark.",
+  "ineq.i16.why": "The smallest angle is at C, and AB lies across from it.",
+  "ineq.i17": "Which rule says that this is shorter? Tap one. Then tap the check mark.",
+  "ineq.i17.why": "The path across is the third side of a triangle.",
+  "ineq.i18": "Do they make a triangle? Tap one. Then tap the check mark.",
+  "ineq.i18.why": "14 is more than 13, so it closes, low and wide.",
+  "ineq.i19": "Do they make a triangle? Tap one. Then tap the check mark.",
+  "ineq.i19.why": "1.1 is more than 1, and size does not matter.",
+  "ineq.i20": "What do they make? Tap one. Then tap the check mark.",
+  "ineq.i20.why": "1/3 + 1/6 = 1/2 exactly, so they lie flat.",
+  "ineq.i21": "For which x is there a triangle? Tap one. Then tap the check mark.",
+  "ineq.i21.why": "x must be more than 1 and less than 7.",
+  "ineq.i22": "Which is not possible? Tap one. Then tap the check mark.",
+  "ineq.i22.why": "6 cm would leave only 6 cm for the other two.",
+  "ineq.i23": "What is true of every side? Tap one. Then tap the check mark.",
+  "ineq.i23.why": "Each side is less than half of 20.",
+  "ineq.i24": "Which three make a triangle? Tap one. Then tap the check mark.",
+  "ineq.i24.why": "2 + 4 = 6 is more than 5.",
+  "ineq.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "ineq.i25.why": "At 5 and at 17 the triangle is flat.",
+  "ineq.i26": "What is missing? Tap one. Then tap the check mark.",
+  "ineq.i26.why": "4 + 5 = 9 is less than 10.",
+  "ineq.i27": "Can the ladder reach the top of the wall? Tap one. Then tap the check mark.",
+  "ineq.i27.why": "3 + 1 = 4 would need everything on one line.",
+  "ineq.i28": "Which lengths break this? Tap one. Then tap the check mark.",
+  "ineq.i28.why": "1 + 1 is far less than 5, so no angle can help.",
+  "ineq.i29": "Which is always true? Tap one. Then tap the check mark.",
+  "ineq.i29.why": "When B lies on the segment AC, both sides are equal.",
+  "ineq.i30": "Do they still make a triangle? Tap one. Then tap the check mark.",
+  "ineq.i30.why": "The shorter ones grow by 6 together, the longest by 3."
+ }
+}

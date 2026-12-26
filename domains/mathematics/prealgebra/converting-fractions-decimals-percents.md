@@ -21,61 +21,98 @@ status: validated
 # Converting Between Fractions, Decimals, and Percents
 
 ## Core Idea
-Fractions, decimals, and percents are three different representations of the same quantity. Being fluent in converting between them is critical for problem-solving because different contexts favor different representations. To convert a fraction to a decimal, divide numerator by denominator. To convert a decimal to a percent, multiply by 100. To convert a percent to a fraction, put it over 100 and simplify. Fluency with these conversions is a prerequisite for almost all quantitative reasoning in algebra, statistics, and real-world applications.
+A fraction, a decimal and a percent can be three names for one number: 3/4 = 0.75 = 75%.
+To turn a fraction into a decimal, divide the top by the bottom.
+To turn a decimal into a percent, multiply by 100, because **percent** means out of 100.
+To turn a percent into a fraction, put it over 100 and simplify.
 
 ## How It's Best Learned
-Build a reference chart with common equivalences (1/4 = 0.25 = 25%, 1/3 = 0.333... = 33.3%, etc.) and have students memorize benchmarks. Practice all six conversion directions systematically. Use visual models (number lines, grids) to show that the same point or region can be named three ways. Emphasize repeating decimals and how they relate to fractions (1/3, 1/6, 1/7).
+1. Make a small chart that you can fill in by thinking. Take 1/2, 1/4, 1/5 and 1/10, each with its decimal and percent.
+2. Build others from these. 3/4 is 3 times 25%, and 4/5 is 4 times 20%.
+3. For any fraction, divide. 5/8 = 5 ÷ 8 = 0.625 = 62.5%.
+4. Go the way back. 0.35 = 35/100 = 7/20.
+5. Divide 1 by 3. You get 0.333…, which never ends. Write the dots, or say that you round.
+6. Look at small percents. 0.5% is half of one percent: 0.005.
+7. After each one, ask if it is more or less than one half, and more or less than 1.
+
+If you are stuck, write the number out of 100.
 
 ## Common Misconceptions
-- Moving the decimal point the wrong direction when converting between decimals and percents (e.g., 0.5 = 5% instead of 50%).
-- Writing 1/3 as 0.33 and then as 33% without acknowledging the repeating decimal and rounding.
-- Thinking that 0.25% = 1/4 instead of recognizing that 0.25% = 0.0025 = 1/400.
+- “0.5 is 5%.” Multiply by 100: it is 50%.
+- “3/5 is 0.35.” A fraction is a division: 3 ÷ 5 = 0.6.
+- “0.25% is 1/4.” 1/4 is 25%. 0.25% is 0.0025, or 1/400.
+- “1/3 is 0.33.” That is rounded. The exact decimal is 0.333… without end.
+- “More than 100% is impossible.” One and a half wholes are 150%.
 
 ## Questions
 
 ```yaml
-- question: "A student converts 3/4 to a percent for a report on interest rates and writes '0.75%.' Why is this a significant error?"
+- question: "Lee writes 3/4 = 0.75%. What is right?"
   type: multiple-choice
   options:
-    - "It is not an error — 3/4 and 0.75% represent the same quantity"
-    - "The student moved the decimal in the wrong direction; 3/4 = 75%, not 0.75%"
-    - "Fractions cannot be directly converted to percents without using the midpoint formula"
-    - "The error is only stylistic — the value is correct but the notation is unusual"
-  answer: 1
-  explanation: "3/4 = 0.75 as a decimal, and converting to percent means multiplying by 100 (shifting the decimal two places right), giving 75%. Writing 0.75% would mean 0.75 per hundred, which equals 0.0075 — an entirely different quantity. In a real context like interest rates, this error is enormous: a 75% rate versus a 0.75% rate are very different financial realities."
+    - "0.75%, because 3 ÷ 4 = 0.75"
+    - "7.5%, because the point moves once"
+    - "75%, because 0.75 × 100 = 75"
+    - "34%, from the digits 3 and 4"
+  answer: 2
+  explanation: "3 ÷ 4 = 0.75 is the decimal. Percent means out of 100, so multiply by 100. The value 0.75% would be less than one hundredth."
 
-- question: "A savings account advertisement says it pays '0.5% annual interest.' A student calculates the annual interest on a $400 deposit as $200. What went wrong?"
+- question: "A bank pays 0.5% interest a year. How much is that on 400 dollars?"
   type: multiple-choice
   options:
-    - "Nothing — 0.5% of $400 is indeed $200"
-    - "The student treated 0.5% as 0.5 (one-half) instead of 0.005 (one-half of one percent)"
-    - "The student should have divided by 100 before multiplying, not after"
-    - "Percents cannot be applied to dollar amounts without a unit conversion"
+    - "200 dollars"
+    - "2 dollars"
+    - "20 dollars"
+    - "0.50 dollars"
   answer: 1
-  explanation: "0.5% means 0.5 per hundred, which as a decimal is 0.005. Multiplying $400 × 0.005 = $2.00. The student treated '0.5%' as though it were '0.5' (the decimal for 50%), computing $400 × 0.5 = $200. This is the classic magnitude error: confusing a number (0.5) with that same number expressed as a percent (0.5%). These differ by a factor of 100."
+  explanation: "0.5% is 0.005, and 0.005 × 400 = 2. The amount 200 is half of 400, which is 50%, and 20 is 5%."
 
-- question: "The decimal 0.333... (with 3 repeating infinitely) is not exactly equal to 1/3 — it is only an approximation."
+- question: "0.333…, with 3s that never stop, is only close to 1/3, not equal to it."
   type: true-false
   answer: false
-  explanation: "0.333... with the 3 repeating infinitely is exactly equal to 1/3. Repeating decimals are not approximations — they are the complete, exact decimal representation of fractions whose denominators have prime factors other than 2 and 5. The confusion arises because we often round 1/3 to 0.33 for practical purposes, but that rounded value is the approximation. The infinite repeating decimal is the exact equivalent."
+  explanation: "With the endless 3s it is exactly 1/3, so 3 × 0.333… is 1. The number 0.33 is the rounded one."
 
-- question: "To convert 0.25% to a fraction, you write it as 1/4."
+- question: "0.25% is the same as 1/4."
   type: true-false
   answer: false
-  explanation: "0.25% means 0.25 per hundred, which equals 0.0025 as a decimal, which equals 25/10000 = 1/400 — not 1/4. The fraction 1/4 equals 25%, not 0.25%. This is the core magnitude trap: the number 0.25 and the percent 0.25% look similar but differ by a factor of 100. Always complete the full conversion: percent → decimal (divide by 100) → fraction."
+  explanation: "1/4 is 25%. But 0.25% is 0.25 out of 100, which is 0.0025 or 1/400."
 
-- question: "A classmate tells you that converting fractions to percents is just 'moving the decimal point.' What is missing from this explanation, and what is the complete correct process?"
+- question: "A friend says that turning a fraction into a percent is “just moving the point”. What is missing?"
   type: short-answer
-  answer: "Moving the decimal handles converting between decimals and percents, but it is only one step. To convert a fraction to a percent: first divide the numerator by the denominator to get a decimal (3/4 = 0.75), then multiply by 100 by shifting the decimal two places right (0.75 → 75%). The missing piece is the first step — dividing numerator by denominator — and the direction matters: shift right (multiply by 100) to go decimal→percent, shift left (divide by 100) to go percent→decimal. Getting the direction wrong is the most common error."
-  explanation: "Percent literally means 'per hundred,' so multiplying by 100 converts a decimal into its equivalent 'per hundred' expression. Understanding why the rule works prevents reversing it."
+  answer: "First divide the top by the bottom to get a decimal. Then multiply by 100, which moves the point two places to the right: 3/4 = 0.75 = 75%."
+  explanation: "The fraction 3/4 has no point to move. The point moves two places because percent means out of 100."
 ```
 
 ## Explainer
 
-The central idea is that fractions, decimals, and percents are not different kinds of numbers — they are different notations for the same quantity. The fraction 3/4, the decimal 0.75, and the percent 75% all name the same point on the number line. Your prerequisites — understanding **decimal place value** and how to **multiply fractions** — give you everything you need to move fluently among these three representations.
+The fraction 3/4, the decimal 0.75 and the percent 75% look different. On a number line they are one point. They are three names for one number.
 
-The most reliable strategy is to understand what each notation literally means. A fraction a/b means "a divided by b," so dividing the numerator by the denominator always produces the decimal. A **percent** means "per hundred" (from the Latin *per centum*), so 75% literally means 75/100 = 0.75. These two anchors unlock all six conversion directions. Fraction to decimal: divide numerator by denominator. Decimal to percent: multiply by 100 (shift the decimal point two places right). Percent to decimal: divide by 100 (shift left two places). Decimal to fraction: read the place value and simplify (0.75 = 75/100 = 3/4). Fraction to percent: convert to decimal first, then multiply by 100. Percent to fraction: write it over 100 and simplify. Practicing all six directions in both directions is what builds true fluency.
+Each way from one name to another has a reason. A fraction is a division, so 3/4 means 3 ÷ 4. **Percent** means out of 100, so 75% is 75/100.
 
-One case deserves special attention: **repeating decimals**. When you divide 1 by 3, the result is 0.333..., which never terminates. This is not a computational error — it is the exact decimal expansion of 1/3. Any fraction in lowest terms whose denominator has prime factors other than 2 and 5 will produce a repeating decimal. Common examples to memorize: 1/3 = 0.333... ≈ 33.3%, 1/6 = 0.1666... ≈ 16.7%, 1/7 = 0.142857... ≈ 14.3%. Rounding is acceptable for approximate work, but always acknowledge that you are rounding — 1/3 is not exactly 0.33, and 33% is not exactly 1/3.
+Here is a worked example with 7/8.
 
-Watch magnitudes carefully, especially when percents are small. The familiar chain 3/4 → 0.75 → 75% works because 75% is close to 1 (a large chunk). But 0.25% is a very different thing: it equals 0.0025, which is 1/400 — not 1/4. Confusing "0.25" (a quarter) with "0.25 percent" (a tiny fraction) is a high-stakes error in real-world contexts like interest rates, tax rates, and probability. A simple sanity check: after any conversion, ask whether the result is "about the right size." Converting 3/4 and getting 0.75% should immediately feel wrong — three-quarters of something is a substantial portion, not a fraction of a percent.
+Divide the top by the bottom to get the decimal:
+7 ÷ 8 = 0.875
+Multiply by 100 to get the percent:
+0.875 × 100 = 87.5, so 87.5%
+Now go back:
+87.5/100 = 875/1,000
+Both 875 and 1,000 can be divided by 125, so this is 7/8.
+
+In short, these are the six ways:
+Fraction to decimal: divide the top by the bottom.
+Decimal to percent: multiply by 100.
+Percent to decimal: divide by 100.
+Percent to fraction: put it over 100 and simplify.
+Decimal to fraction: read it as tenths or hundredths, then simplify.
+Fraction to percent: find the decimal, then multiply by 100.
+
+Some decimals never end. For 1/3 you get 0.333…, and for 1/6 you get 0.1666…. With the dots they are exact. The numbers 0.33 and 33% are rounded.
+
+Which fractions have decimals that end? Write the fraction in simplest form. The decimal ends if the bottom can be built from 2s and 5s only, because 10 is 2 × 5. So 7/20 ends, and 5/6 does not.
+
+Watch small percents. 0.25% is not one quarter. It is 1/400. Interest of 0.5% on 400 dollars is 2 dollars, not 200.
+
+When you compare numbers in different forms, write them all as percents first. Take 0.4, 45% and 1/2. As percents they are 40%, 45% and 50%, so that is their order from small to large. The digits alone would mislead you.
+
+Check your answer by its size. The fraction 3/4 is most of a whole, so 0.75% cannot be right.

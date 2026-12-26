@@ -1,0 +1,1273 @@
+{
+ "topic": "financial-feedback-and-monitoring-systems",
+ "learner": "self",
+ "understand": {
+  "loop": "a feedback loop has four parts: a target, a measurement, a comparison, a correction; then it begins again",
+  "pace": "the pace so far, carried on, shows where the year may end; it is an estimate, not a promise",
+  "band": "a limit set ahead, such as 10%, separates usual ups and downs from something worth a look",
+  "often": "how often one looks should fit how fast the thing changes: too seldom finds trouble late, too often makes one react to noise",
+  "act": "a measurement without a decision changes nothing",
+  "mild": "the goal may be corrected as well as the behavior; being off the plan is information, not guilt"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "tells which part of the loop something is"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out pace, limit and correction"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds the slip in how somebody watches money"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "designs a check that takes five minutes"
+  }
+ },
+ "errors": {
+  "takes-what-is-there": {
+   "looks": "gives what is there now",
+   "suggests": "it is the number in front",
+   "next": "what comes in the months that are left?"
+  },
+  "adds-the-plan": {
+   "looks": "takes the plan for what will come",
+   "suggests": "the plan is what one wants",
+   "next": "what does the pace so far say?"
+  },
+  "one-month-more": {
+   "looks": "adds one month only",
+   "suggests": "half of the way",
+   "next": "how many months are left?"
+  },
+  "gives-the-band": {
+   "looks": "gives the size of the band",
+   "suggests": "half of the way",
+   "next": "the plan plus this band"
+  },
+  "takes-the-plan": {
+   "looks": "takes the plan itself for the limit",
+   "suggests": "everything above the plan is above it",
+   "next": "how much above is still all right here?"
+  },
+  "band-twice": {
+   "looks": "counts the band twice",
+   "suggests": "the percent was used two times",
+   "next": "plan plus band, once"
+  },
+  "shares-by-all-months": {
+   "looks": "shares by all the months",
+   "suggests": "the year has twelve",
+   "next": "how many months are left?"
+  },
+  "forgets-what-is-there": {
+   "looks": "starts from zero again",
+   "suggests": "the goal is the larger number",
+   "next": "what is there already?"
+  },
+  "gives-the-gap": {
+   "looks": "gives the whole gap",
+   "suggests": "the first step is right",
+   "next": "share it by the months that are left"
+  },
+  "noise-as-news": {
+   "looks": "takes a usual up or down for news",
+   "suggests": "each change looks like news",
+   "next": "has it left the band that was set?"
+  },
+  "looking-is-doing": {
+   "looks": "takes looking for doing",
+   "suggests": "the numbers are all there",
+   "next": "what is decided because of them?"
+  },
+  "too-late": {
+   "looks": "looks when it is over",
+   "suggests": "once a year sounds tidy",
+   "next": "how fast can this thing go wrong?"
+  },
+  "blames-the-person": {
+   "looks": "makes it a matter of guilt",
+   "suggests": "being off the plan feels bad",
+   "next": "what does the number say about the plan?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by the sound of it",
+   "next": "read the scene again: what follows from it?"
+  },
+  "whichpartoftheloop-as-t": {
+   "looks": "puts something else under “the target”",
+   "suggests": "may think that every number is a target",
+   "next": "is it what is wanted, or what is?"
+  },
+  "whichpartoftheloop-as-m": {
+   "looks": "puts something else under “the measurement”",
+   "suggests": "may take every sentence with a number for a measurement",
+   "next": "is it only what was found, with nothing set beside it?"
+  },
+  "whichpartoftheloop-as-c": {
+   "looks": "puts something else under “the comparison”",
+   "suggests": "may think that every number is already compared with something",
+   "next": "are two numbers or states set side by side?"
+  },
+  "whichpartoftheloop-as-a": {
+   "looks": "puts something else under “the correction”",
+   "suggests": "may take a wish for a change",
+   "next": "what is done differently now?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-part-of-the-loop",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "whichpartoftheloop",
+    "groups": {
+     "t": "the target",
+     "m": "the measurement",
+     "c": "the comparison",
+     "a": "the correction"
+    },
+    "items": [
+     {
+      "t": "“400 dollars for the trip by June”",
+      "g": "t",
+      "e": {
+       "m": "whichpartoftheloop-as-m",
+       "c": "whichpartoftheloop-as-c",
+       "a": "whichpartoftheloop-as-a"
+      }
+     },
+     {
+      "t": "No more than 60 a month for games",
+      "g": "t",
+      "e": {
+       "m": "whichpartoftheloop-as-m",
+       "c": "whichpartoftheloop-as-c",
+       "a": "whichpartoftheloop-as-a"
+      }
+     },
+     {
+      "t": "The club wants 20 new members this year",
+      "g": "t",
+      "e": {
+       "m": "whichpartoftheloop-as-m",
+       "c": "whichpartoftheloop-as-c",
+       "a": "whichpartoftheloop-as-a"
+      }
+     },
+     {
+      "t": "“Never below 100 in the account”",
+      "g": "t",
+      "e": {
+       "m": "whichpartoftheloop-as-m",
+       "c": "whichpartoftheloop-as-c",
+       "a": "whichpartoftheloop-as-a"
+      }
+     },
+     {
+      "t": "By Christmas the debt to Jo should be gone",
+      "g": "t",
+      "e": {
+       "m": "whichpartoftheloop-as-m",
+       "c": "whichpartoftheloop-as-c",
+       "a": "whichpartoftheloop-as-a"
+      }
+     },
+     {
+      "t": "Sales of 50 cakes a week are what we hope for",
+      "g": "t",
+      "e": {
+       "m": "whichpartoftheloop-as-m",
+       "c": "whichpartoftheloop-as-c",
+       "a": "whichpartoftheloop-as-a"
+      }
+     },
+     {
+      "t": "“I want to stay under 30 for lunch”",
+      "g": "t",
+      "e": {
+       "m": "whichpartoftheloop-as-m",
+       "c": "whichpartoftheloop-as-c",
+       "a": "whichpartoftheloop-as-a"
+      }
+     },
+     {
+      "t": "At least one free Saturday a month",
+      "g": "t",
+      "e": {
+       "m": "whichpartoftheloop-as-m",
+       "c": "whichpartoftheloop-as-c",
+       "a": "whichpartoftheloop-as-a"
+      }
+     },
+     {
+      "t": "The jar holds 215 dollars today",
+      "g": "m",
+      "e": {
+       "t": "whichpartoftheloop-as-t",
+       "c": "whichpartoftheloop-as-c",
+       "a": "whichpartoftheloop-as-a"
+      }
+     },
+     {
+      "t": "Lunch came to 38 last week",
+      "g": "m",
+      "e": {
+       "t": "whichpartoftheloop-as-t",
+       "c": "whichpartoftheloop-as-c",
+       "a": "whichpartoftheloop-as-a"
+      }
+     },
+     {
+      "t": "Counted on Sunday: 41 cakes sold",
+      "g": "m",
+      "e": {
+       "t": "whichpartoftheloop-as-t",
+       "c": "whichpartoftheloop-as-c",
+       "a": "whichpartoftheloop-as-a"
+      }
+     },
+     {
+      "t": "The meter shows 312",
+      "g": "m",
+      "e": {
+       "t": "whichpartoftheloop-as-t",
+       "c": "whichpartoftheloop-as-c",
+       "a": "whichpartoftheloop-as-a"
+      }
+     },
+     {
+      "t": "Seven receipts from May, 94 dollars together",
+      "g": "m",
+      "e": {
+       "t": "whichpartoftheloop-as-t",
+       "c": "whichpartoftheloop-as-c",
+       "a": "whichpartoftheloop-as-a"
+      }
+     },
+     {
+      "t": "In the account on Friday: 83.40",
+      "g": "m",
+      "e": {
+       "t": "whichpartoftheloop-as-t",
+       "c": "whichpartoftheloop-as-c",
+       "a": "whichpartoftheloop-as-a"
+      }
+     },
+     {
+      "t": "Nine people came to the meeting",
+      "g": "m",
+      "e": {
+       "t": "whichpartoftheloop-as-t",
+       "c": "whichpartoftheloop-as-c",
+       "a": "whichpartoftheloop-as-a"
+      }
+     },
+     {
+      "t": "The phone used 4 gigabytes in March",
+      "g": "m",
+      "e": {
+       "t": "whichpartoftheloop-as-t",
+       "c": "whichpartoftheloop-as-c",
+       "a": "whichpartoftheloop-as-a"
+      }
+     },
+     {
+      "t": "38 for lunch, and 30 were planned: 8 more",
+      "g": "c",
+      "e": {
+       "t": "whichpartoftheloop-as-t",
+       "m": "whichpartoftheloop-as-m",
+       "a": "whichpartoftheloop-as-a"
+      }
+     },
+     {
+      "t": "Half of the year is over, but only a third of the sum is there",
+      "g": "c",
+      "e": {
+       "t": "whichpartoftheloop-as-t",
+       "m": "whichpartoftheloop-as-m",
+       "a": "whichpartoftheloop-as-a"
+      }
+     },
+     {
+      "t": "41 cakes sold, 9 fewer than hoped for",
+      "g": "c",
+      "e": {
+       "t": "whichpartoftheloop-as-t",
+       "m": "whichpartoftheloop-as-m",
+       "a": "whichpartoftheloop-as-a"
+      }
+     },
+     {
+      "t": "May was cheaper than the plan by 6 dollars",
+      "g": "c",
+      "e": {
+       "t": "whichpartoftheloop-as-t",
+       "m": "whichpartoftheloop-as-m",
+       "a": "whichpartoftheloop-as-a"
+      }
+     },
+     {
+      "t": "The line of the plan lies above the line of the jar",
+      "g": "c",
+      "e": {
+       "t": "whichpartoftheloop-as-t",
+       "m": "whichpartoftheloop-as-m",
+       "a": "whichpartoftheloop-as-a"
+      }
+     },
+     {
+      "t": "83 is less than the 100 that should always be there",
+      "g": "c",
+      "e": {
+       "t": "whichpartoftheloop-as-t",
+       "m": "whichpartoftheloop-as-m",
+       "a": "whichpartoftheloop-as-a"
+      }
+     },
+     {
+      "t": "One free Saturday, just as wished",
+      "g": "c",
+      "e": {
+       "t": "whichpartoftheloop-as-t",
+       "m": "whichpartoftheloop-as-m",
+       "a": "whichpartoftheloop-as-a"
+      }
+     },
+     {
+      "t": "Last month the heating was near the plan, this month far above it",
+      "g": "c",
+      "e": {
+       "t": "whichpartoftheloop-as-t",
+       "m": "whichpartoftheloop-as-m",
+       "a": "whichpartoftheloop-as-a"
+      }
+     },
+     {
+      "t": "From now on lunch comes from home on Mondays",
+      "g": "a",
+      "e": {
+       "t": "whichpartoftheloop-as-t",
+       "m": "whichpartoftheloop-as-m",
+       "c": "whichpartoftheloop-as-c"
+      }
+     },
+     {
+      "t": "She moves the trip from June to August",
+      "g": "a",
+      "e": {
+       "t": "whichpartoftheloop-as-t",
+       "m": "whichpartoftheloop-as-m",
+       "c": "whichpartoftheloop-as-c"
+      }
+     },
+     {
+      "t": "A smaller cake, so that more people buy one",
+      "g": "a",
+      "e": {
+       "t": "whichpartoftheloop-as-t",
+       "m": "whichpartoftheloop-as-m",
+       "c": "whichpartoftheloop-as-c"
+      }
+     },
+     {
+      "t": "He sets 5 dollars more aside each week",
+      "g": "a",
+      "e": {
+       "t": "whichpartoftheloop-as-t",
+       "m": "whichpartoftheloop-as-m",
+       "c": "whichpartoftheloop-as-c"
+      }
+     },
+     {
+      "t": "They turn off the second fridge",
+      "g": "a",
+      "e": {
+       "t": "whichpartoftheloop-as-t",
+       "m": "whichpartoftheloop-as-m",
+       "c": "whichpartoftheloop-as-c"
+      }
+     },
+     {
+      "t": "The club puts up a sign at the library",
+      "g": "a",
+      "e": {
+       "t": "whichpartoftheloop-as-t",
+       "m": "whichpartoftheloop-as-m",
+       "c": "whichpartoftheloop-as-c"
+      }
+     },
+     {
+      "t": "Kim ends the game pass and keeps the music",
+      "g": "a",
+      "e": {
+       "t": "whichpartoftheloop-as-t",
+       "m": "whichpartoftheloop-as-m",
+       "c": "whichpartoftheloop-as-c"
+      }
+     },
+     {
+      "t": "The sum for lunch goes up to 35, for 30 was never real",
+      "g": "a",
+      "e": {
+       "t": "whichpartoftheloop-as-t",
+       "m": "whichpartoftheloop-as-m",
+       "c": "whichpartoftheloop-as-c"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pace-limit-correction",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pacelimitcorrection",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Yara has put aside $315 in the first 9 months, about the same each month. The goal for the year is $480.",
+      "a": "$420",
+      "no": {
+       "$795": "adds-the-plan",
+       "$3,780": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Jamal plans $60 a month for food and looks closer when it is more than 15% above.",
+      "a": "$69",
+      "no": {
+       "$75": "does-not-fit-the-scene",
+       "$78": "band-twice"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Goal for the year: $930. After 7 months Yara has $530.",
+      "a": "$80",
+      "no": {
+       "$400": "gives-the-gap",
+       "$186": "forgets-what-is-there"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "After 4 months $180 are in Kiri’s jar. Planned for the year: $660.",
+      "a": "$540",
+      "no": {
+       "$360": "does-not-fit-the-scene",
+       "$840": "adds-the-plan"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Rule of Mina: up to 5% above the plan is usual. The plan for power is $240.",
+      "a": "$252",
+      "no": {
+       "$264": "band-twice",
+       "$228": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Emre wants $275 by December 31. It is the last day of month 9, and $110 are there.",
+      "a": "$55",
+      "no": {
+       "$14": "shares-by-all-months",
+       "$92": "forgets-what-is-there"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Goal $660 in twelve months. Oren stands at $250 after 5 months.",
+      "a": "$600",
+      "no": {
+       "$500": "does-not-fit-the-scene",
+       "$300": "one-month-more"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Plan $80. Kiri asks why only if a month is over it by more than 5%.",
+      "a": "$84",
+      "no": {
+       "$76": "does-not-fit-the-scene",
+       "$4": "gives-the-band"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "5 months are over, $250 are saved, $845 are wanted for the full year. Kiri corrects the plan.",
+      "a": "$85",
+      "no": {
+       "$70": "forgets-what-is-there",
+       "$50": "shares-by-all-months"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Farah has put aside $240 in the first 6 months, about the same each month. The goal for the year is $660.",
+      "a": "$480",
+      "no": {
+       "$900": "adds-the-plan",
+       "$2,880": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Chloe plans $40 a month for food and looks closer when it is more than 25% above.",
+      "a": "$50",
+      "no": {
+       "$60": "band-twice",
+       "$65": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Goal for the year: $1,450. After 5 months Oren has $610.",
+      "a": "$120",
+      "no": {
+       "$207": "forgets-what-is-there",
+       "$122": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "After 3 months $105 are in Emre’s jar. Planned for the year: $480.",
+      "a": "$420",
+      "no": {
+       "$210": "does-not-fit-the-scene",
+       "$585": "adds-the-plan"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Rule of Hana: up to 5% above the plan is usual. The plan for power is $740.",
+      "a": "$777",
+      "no": {
+       "$814": "band-twice",
+       "$740": "takes-the-plan"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Hana wants $910 by December 31. It is the last day of month 6, and $190 are there.",
+      "a": "$120",
+      "no": {
+       "$152": "forgets-what-is-there",
+       "$76": "forgets-what-is-there"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Goal $1,140 in twelve months. Uma stands at $400 after 5 months.",
+      "a": "$960",
+      "no": {
+       "$800": "does-not-fit-the-scene",
+       "$480": "one-month-more"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Plan $220. Emre asks why only if a month is over it by more than 25%.",
+      "a": "$275",
+      "no": {
+       "$165": "does-not-fit-the-scene",
+       "$220": "takes-the-plan"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "6 months are over, $380 are saved, $830 are wanted for the full year. Kiri corrects the plan.",
+      "a": "$75",
+      "no": {
+       "$38": "shares-by-all-months",
+       "$63": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Uma has put aside $510 in the first 6 months, about the same each month. The goal for the year is $960.",
+      "a": "$1,020",
+      "no": {
+       "$6,120": "does-not-fit-the-scene",
+       "$1,470": "adds-the-plan"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Mina plans $40 a month for food and looks closer when it is more than 10% above.",
+      "a": "$44",
+      "no": {
+       "$48": "band-twice",
+       "$50": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Goal for the year: $235. After 9 months Sami has $40.",
+      "a": "$65",
+      "no": {
+       "$78": "forgets-what-is-there",
+       "$195": "gives-the-gap"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "After 4 months $160 are in Kiri’s jar. Planned for the year: $540.",
+      "a": "$480",
+      "no": {
+       "$200": "one-month-more",
+       "$700": "adds-the-plan"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Rule of Amara: up to 5% above the plan is usual. The plan for power is $120.",
+      "a": "$126",
+      "no": {
+       "$132": "band-twice",
+       "$6": "gives-the-band"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Viktor wants $275 by December 31. It is the last day of month 9, and $170 are there.",
+      "a": "$35",
+      "no": {
+       "$19": "does-not-fit-the-scene",
+       "$92": "forgets-what-is-there"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Goal $660 in twelve months. Oren stands at $240 after 6 months.",
+      "a": "$480",
+      "no": {
+       "$280": "one-month-more",
+       "$240": "takes-what-is-there"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Plan $540. Farah asks why only if a month is over it by more than 25%.",
+      "a": "$675",
+      "no": {
+       "$565": "does-not-fit-the-scene",
+       "$405": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "4 months are over, $290 are saved, $970 are wanted for the full year. Sami corrects the plan.",
+      "a": "$85",
+      "no": {
+       "$57": "shares-by-all-months",
+       "$73": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Yara has put aside $585 in the first 9 months, about the same each month. The goal for the year is $720.",
+      "a": "$780",
+      "no": {
+       "$7,020": "does-not-fit-the-scene",
+       "$1,305": "adds-the-plan"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Emre plans $40 a month for food and looks closer when it is more than 20% above.",
+      "a": "$48",
+      "no": {
+       "$56": "band-twice",
+       "$60": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Goal for the year: $210. After 7 months Emre has $60.",
+      "a": "$30",
+      "no": {
+       "$42": "forgets-what-is-there",
+       "$150": "gives-the-gap"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "After 2 months $120 are in Kiri’s jar. Planned for the year: $780.",
+      "a": "$720",
+      "no": {
+       "$1,440": "does-not-fit-the-scene",
+       "$180": "one-month-more"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Rule of Sami: up to 5% above the plan is usual. The plan for power is $580.",
+      "a": "$609",
+      "no": {
+       "$638": "band-twice",
+       "$551": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Tia wants $820 by December 31. It is the last day of month 7, and $420 are there.",
+      "a": "$80",
+      "no": {
+       "$68": "forgets-what-is-there",
+       "$164": "forgets-what-is-there"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Goal $240 in twelve months. Ben stands at $40 after 4 months.",
+      "a": "$120",
+      "no": {
+       "$50": "one-month-more",
+       "$80": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Plan $400. Emre asks why only if a month is over it by more than 5%.",
+      "a": "$420",
+      "no": {
+       "$405": "does-not-fit-the-scene",
+       "$380": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "6 months are over, $100 are saved, $670 are wanted for the full year. Chloe corrects the plan.",
+      "a": "$95",
+      "no": {
+       "$17": "does-not-fit-the-scene",
+       "$48": "shares-by-all-months"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "watching-and-acting",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "watchingandacting",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Dana writes down each cent for a year. Nothing else changes.",
+      "a": "the correction",
+      "no": {
+       "the measurement": "looking-is-doing",
+       "the paper": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The Kims look at the account once a year, in December. It was below zero in March.",
+      "a": "They looked too seldom.",
+      "no": {
+       "They looked too closely.": "noise-as-news",
+       "December has too few days.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Theo checks the price of his fund ten times a day and feels sick.",
+      "a": "usual ups and downs",
+      "no": {
+       "news he must act on": "noise-as-news",
+       "mistakes of the bank": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Food: plan 300, limit 10%. This month 315.",
+      "a": "carry on as planned",
+      "no": {
+       "ask at once what went wrong": "noise-as-news",
+       "cut the food in half next month": "blames-the-person"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Food: plan 300, limit 10%. Now three months in a row at 325.",
+      "a": "It is above the plan each time.",
+      "no": {
+       "It is always below the limit, so the plan is wrong by 325.": "does-not-fit-the-scene",
+       "Three is an unlucky number.": "noise-as-news"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“I missed the plan again. I am hopeless.” The plan was 20 a week for lunch; a lunch costs 6.",
+      "a": "the plan",
+      "no": {
+       "her character": "blames-the-person",
+       "the shape of her wallet": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A thermostat measures 62 degrees, wants 68 and turns on the heater.",
+      "a": "62 against 68",
+      "no": {
+       "in the heater": "looking-is-doing",
+       "in the wall": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A shop sells 90, 110, 95 and 105 a day. The owner writes a new plan each evening.",
+      "a": "looking at the week",
+      "no": {
+       "writing two plans each evening": "noise-as-news",
+       "closing on the days with 90": "noise-as-news"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Halfway through the year 300 of 1,000 are there.",
+      "a": "more each month, a later date or a lower goal",
+      "no": {
+       "hoping that it will turn out well": "looking-is-doing",
+       "hiding the number from oneself": "too-late"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Ana’s chart falls in July each year. “Something is wrong!” It is the week of the family trip.",
+      "a": "It was planned.",
+      "no": {
+       "July is always unlucky.": "noise-as-news",
+       "Her chart is broken.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Six numbers on the wall, and nobody can say what they are for.",
+      "a": "What would we do if this one fell?",
+      "no": {
+       "Which one has the best color?": "does-not-fit-the-scene",
+       "Could we add six more?": "looking-is-doing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Rio’s income changes each week. He plans with the average of a year.",
+      "a": "the lowest weeks",
+      "no": {
+       "the best week only": "does-not-fit-the-scene",
+       "the average of last year’s average": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "An app sends 30 messages a day about spending. Lou does not read them any more.",
+      "a": "Too many signals became noise.",
+      "no": {
+       "Lou got too few of them.": "looking-is-doing",
+       "Apps cannot count.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The savings target was set when Mom had two jobs. Now she has one.",
+      "a": "the target",
+      "no": {
+       "the clock": "does-not-fit-the-scene",
+       "the measurement": "looking-is-doing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Power bill: 80, 82, 79, 140.",
+      "a": "look for the reason of the 140",
+      "no": {
+       "wait a year whether it goes away": "too-late",
+       "say that 140 is nearly 80": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Jay looks at the money in his jar only when he wants to buy something.",
+      "a": "The answer comes when it is too late to save.",
+      "no": {
+       "The jar gets dusty.": "does-not-fit-the-scene",
+       "Looking makes the money less.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“We compare our spending with the neighbors’.”",
+      "a": "with our own plan",
+      "no": {
+       "with two more neighbors": "does-not-fit-the-scene",
+       "with people on television": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A report comes in April about last May.",
+      "a": "It is eleven months old.",
+      "no": {
+       "It is about a spring month.": "does-not-fit-the-scene",
+       "It has too few pages.": "looking-is-doing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Nia changes three things at once: the shop, the bus and the phone plan. Costs fall by 40.",
+      "a": "which change did it",
+      "no": {
+       "that costs fell": "does-not-fit-the-scene",
+       "that it was 40": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A family without money left at the month’s end tracks its spending. All of it is rent, food and heat.",
+      "a": "show what is missing when they ask for help",
+      "no": {
+       "prove that they waste money": "blames-the-person",
+       "fill the gap by themselves": "looking-is-doing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "After five months: 250 saved. Goal: 600 in a year.",
+      "a": "exactly on pace",
+      "no": {
+       "far behind, for 250 is less than half": "takes-what-is-there",
+       "done, for 250 is a lot": "takes-what-is-there"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A plan is met each month to the dollar, for two years.",
+      "a": "whether the target is too easy or the notes too kind",
+      "no": {
+       "whether months have dollars": "does-not-fit-the-scene",
+       "nothing, for perfect is perfect": "looking-is-doing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Two ways to check: one hour each day, or ten minutes on Sundays.",
+      "a": "the ten minutes",
+      "no": {
+       "the hour, for more is better": "looking-is-doing",
+       "neither, for May is far": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“My money looks bad today.” The account is 15 lower than yesterday, after buying food.",
+      "a": "An ordinary day.",
+      "no": {
+       "The start of a disaster.": "noise-as-news",
+       "A sign of a weak will.": "blames-the-person"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "An alarm goes off when the account is below 50. The rent of 600 is taken tomorrow.",
+      "a": "It rings far too late.",
+      "no": {
+       "It rings far too often.": "noise-as-news",
+       "It should ring at zero.": "too-late"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A club compares: planned 200, reached 260.",
+      "a": "yes, for one can learn from more as well",
+      "no": {
+       "no, only bad news counts": "does-not-fit-the-scene",
+       "no, for it is over": "looking-is-doing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Kai wants to spend less on snacks and measures his steps.",
+      "a": "the measurement to the target",
+      "no": {
+       "the shoes to the steps": "does-not-fit-the-scene",
+       "the target to the week": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A page promises: “Our tracker makes you save without doing anything.”",
+      "a": "It shows.",
+      "no": {
+       "It earns money.": "looking-is-doing",
+       "It decides what one needs.": "looking-is-doing"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Off the plan by 4 dollars, the family talks for two hours and fights.",
+      "a": "a limit below which nobody has to explain",
+      "no": {
+       "no more plans for the family": "does-not-fit-the-scene",
+       "a fine for each dollar over the plan": "blames-the-person"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Goal: 1,200 in 12 months. After 4 months 400. Then Uma lends a friend 200.",
+      "a": "write a new line from here on",
+      "no": {
+       "pretend that 400 are still there": "too-late",
+       "give up the friend": "blames-the-person"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "five-minutes-on-sunday",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper, pencil, a ruler",
+   "setup": "an invented person wants to keep an eye on something: {p}",
+   "ask": "write the target in one line, with a number and a date | say what will be measured, by whom, and where the number comes from | choose how often: every day, each week or each month; say why that fits | set a limit: how far off the plan is still usual? | write two sentences ahead: “If it is above the limit, then I ...” and “If it is below for three weeks, then I ...” | now the first five numbers come in: {n} | draw them beside the plan and say after which one something should happen | compare: {k}",
+   "watch": [
+    {
+     "see": "you reacted to every number",
+     "means": "then the limit has no use",
+     "next": "draw it as a line and react only above it"
+    },
+    {
+     "see": "your “then I ...” says “be more careful”",
+     "means": "that is a wish",
+     "next": "write something that one could see: a day, a place, an amount"
+    },
+    {
+     "see": "the check takes longer than five minutes",
+     "means": "then it will not last",
+     "next": "leave out one number"
+    },
+    {
+     "see": "the numbers never leave the limit",
+     "means": "that is good news",
+     "next": "is the limit so wide that nothing could ever leave it?"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Mo wants to spend at most 20 a week on snacks",
+      "n": "18, 23, 19, 21, 34",
+      "k": "with a limit of 25, only the 34 asks for a look"
+     },
+     {
+      "p": "the school kiosk wants to sell 40 rolls a day",
+      "n": "41, 38, 36, 33, 30",
+      "k": "no day is a shock, but it falls each day: that is a trend"
+     },
+     {
+      "p": "Aunt Ife wants 300 in her jar by Christmas, 25 a month",
+      "n": "25, 25, 10, 40, 25",
+      "k": "one low month and one high one: after five months 125 are there, as planned"
+     },
+     {
+      "p": "a band wants to stay below 60 a month for its practice room",
+      "n": "58, 59, 61, 60, 90",
+      "k": "the 90 is outside; the others swing round the plan"
+     },
+     {
+      "p": "Pavel wants to use less power: the plan is 70 a month",
+      "n": "72, 69, 71, 95, 97",
+      "k": "two high months in a row: winter, or something new in the wall socket? a grown-up can ask the power company"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "the notes themselves": "expense-tracking-and-categorization; financial-record-keeping-and-organization",
+  "a line of net worth": "net-worth-tracking",
+  "when to change investments": "no advice"
+ },
+ "sources": [
+  "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+  "plain reasoning for loop, pace and limit"
+ ],
+ "lines": {
+  "whichpartoftheloop": "which part of the loop is this?",
+  "whichpartoftheloop.t": "it says what somebody wants to reach",
+  "whichpartoftheloop.m": "it says what is, without a judgment",
+  "whichpartoftheloop.c": "what is and what is wanted stand side by side",
+  "whichpartoftheloop.a": "something is done differently from now on",
+  "pacelimitcorrection.i1": "Where does the year end at this pace?",
+  "pacelimitcorrection.i1.why": "315 shared by 9 is 35; 12 times 35 is 420",
+  "pacelimitcorrection.i2": "Above which amount does the closer look begin?",
+  "pacelimitcorrection.i2.why": "15% of 60 is 9; 60 plus 9 is 69",
+  "pacelimitcorrection.i3": "How much does each month left have to bring?",
+  "pacelimitcorrection.i3.why": "930 less 530 is 400; 12 less 7 is 5; 400 shared by 5 is 80",
+  "pacelimitcorrection.i4": "Where does the year end at this pace?",
+  "pacelimitcorrection.i4.why": "180 shared by 4 is 45; 12 times 45 is 540",
+  "pacelimitcorrection.i5": "Above which amount does the closer look begin?",
+  "pacelimitcorrection.i5.why": "5% of 240 is 12; 240 plus 12 is 252",
+  "pacelimitcorrection.i6": "How much does each month left have to bring?",
+  "pacelimitcorrection.i6.why": "275 less 110 is 165; 12 less 9 is 3; 165 shared by 3 is 55",
+  "pacelimitcorrection.i7": "Where does the year end at this pace?",
+  "pacelimitcorrection.i7.why": "250 shared by 5 is 50; 12 times 50 is 600",
+  "pacelimitcorrection.i8": "Above which amount does the closer look begin?",
+  "pacelimitcorrection.i8.why": "5% of 80 is 4; 80 plus 4 is 84",
+  "pacelimitcorrection.i9": "How much does each month left have to bring?",
+  "pacelimitcorrection.i9.why": "845 less 250 is 595; 12 less 5 is 7; 595 shared by 7 is 85",
+  "pacelimitcorrection.i10": "Where does the year end at this pace?",
+  "pacelimitcorrection.i10.why": "240 shared by 6 is 40; 12 times 40 is 480",
+  "pacelimitcorrection.i11": "Above which amount does the closer look begin?",
+  "pacelimitcorrection.i11.why": "25% of 40 is 10; 40 plus 10 is 50",
+  "pacelimitcorrection.i12": "How much does each month left have to bring?",
+  "pacelimitcorrection.i12.why": "1,450 less 610 is 840; 12 less 5 is 7; 840 shared by 7 is 120",
+  "pacelimitcorrection.i13": "Where does the year end at this pace?",
+  "pacelimitcorrection.i13.why": "105 shared by 3 is 35; 12 times 35 is 420",
+  "pacelimitcorrection.i14": "Above which amount does the closer look begin?",
+  "pacelimitcorrection.i14.why": "5% of 740 is 37; 740 plus 37 is 777",
+  "pacelimitcorrection.i15": "How much does each month left have to bring?",
+  "pacelimitcorrection.i15.why": "910 less 190 is 720; 12 less 6 is 6; 720 shared by 6 is 120",
+  "pacelimitcorrection.i16": "Where does the year end at this pace?",
+  "pacelimitcorrection.i16.why": "400 shared by 5 is 80; 12 times 80 is 960",
+  "pacelimitcorrection.i17": "Above which amount does the closer look begin?",
+  "pacelimitcorrection.i17.why": "25% of 220 is 55; 220 plus 55 is 275",
+  "pacelimitcorrection.i18": "How much does each month left have to bring?",
+  "pacelimitcorrection.i18.why": "830 less 380 is 450; 12 less 6 is 6; 450 shared by 6 is 75",
+  "pacelimitcorrection.i19": "Where does the year end at this pace?",
+  "pacelimitcorrection.i19.why": "510 shared by 6 is 85; 12 times 85 is 1,020",
+  "pacelimitcorrection.i20": "Above which amount does the closer look begin?",
+  "pacelimitcorrection.i20.why": "10% of 40 is 4; 40 plus 4 is 44",
+  "pacelimitcorrection.i21": "How much does each month left have to bring?",
+  "pacelimitcorrection.i21.why": "235 less 40 is 195; 12 less 9 is 3; 195 shared by 3 is 65",
+  "pacelimitcorrection.i22": "Where does the year end at this pace?",
+  "pacelimitcorrection.i22.why": "160 shared by 4 is 40; 12 times 40 is 480",
+  "pacelimitcorrection.i23": "Above which amount does the closer look begin?",
+  "pacelimitcorrection.i23.why": "5% of 120 is 6; 120 plus 6 is 126",
+  "pacelimitcorrection.i24": "How much does each month left have to bring?",
+  "pacelimitcorrection.i24.why": "275 less 170 is 105; 12 less 9 is 3; 105 shared by 3 is 35",
+  "pacelimitcorrection.i25": "Where does the year end at this pace?",
+  "pacelimitcorrection.i25.why": "240 shared by 6 is 40; 12 times 40 is 480",
+  "pacelimitcorrection.i26": "Above which amount does the closer look begin?",
+  "pacelimitcorrection.i26.why": "25% of 540 is 135; 540 plus 135 is 675",
+  "pacelimitcorrection.i27": "How much does each month left have to bring?",
+  "pacelimitcorrection.i27.why": "970 less 290 is 680; 12 less 4 is 8; 680 shared by 8 is 85",
+  "pacelimitcorrection.i28": "Where does the year end at this pace?",
+  "pacelimitcorrection.i28.why": "585 shared by 9 is 65; 12 times 65 is 780",
+  "pacelimitcorrection.i29": "Above which amount does the closer look begin?",
+  "pacelimitcorrection.i29.why": "20% of 40 is 8; 40 plus 8 is 48",
+  "pacelimitcorrection.i30": "How much does each month left have to bring?",
+  "pacelimitcorrection.i30.why": "210 less 60 is 150; 12 less 7 is 5; 150 shared by 5 is 30",
+  "pacelimitcorrection.i31": "Where does the year end at this pace?",
+  "pacelimitcorrection.i31.why": "120 shared by 2 is 60; 12 times 60 is 720",
+  "pacelimitcorrection.i32": "Above which amount does the closer look begin?",
+  "pacelimitcorrection.i32.why": "5% of 580 is 29; 580 plus 29 is 609",
+  "pacelimitcorrection.i33": "How much does each month left have to bring?",
+  "pacelimitcorrection.i33.why": "820 less 420 is 400; 12 less 7 is 5; 400 shared by 5 is 80",
+  "pacelimitcorrection.i34": "Where does the year end at this pace?",
+  "pacelimitcorrection.i34.why": "40 shared by 4 is 10; 12 times 10 is 120",
+  "pacelimitcorrection.i35": "Above which amount does the closer look begin?",
+  "pacelimitcorrection.i35.why": "5% of 400 is 20; 400 plus 20 is 420",
+  "pacelimitcorrection.i36": "How much does each month left have to bring?",
+  "pacelimitcorrection.i36.why": "670 less 100 is 570; 12 less 6 is 6; 570 shared by 6 is 95",
+  "watchingandacting.i1": "Which part of the loop is missing?",
+  "watchingandacting.i1.why": "a number helps only when something follows from it",
+  "watchingandacting.i2": "What was wrong with the plan?",
+  "watchingandacting.i2.why": "an account can run dry within weeks",
+  "watchingandacting.i3": "What does he see most of the time?",
+  "watchingandacting.i3.why": "a price that moves each minute is mostly noise",
+  "watchingandacting.i4": "What does the rule say?",
+  "watchingandacting.i4.why": "10% of 300 is 30; 315 lies below 330",
+  "watchingandacting.i5": "What may one see that the limit does not show?",
+  "watchingandacting.i5.why": "a small gap in one direction may be a trend",
+  "watchingandacting.i6": "What should be looked at first?",
+  "watchingandacting.i6.why": "five lunches at 6 are 30",
+  "watchingandacting.i7": "Where is the comparison?",
+  "watchingandacting.i7.why": "what is, beside what is wanted",
+  "watchingandacting.i8": "What would be calmer?",
+  "watchingandacting.i8.why": "the days swing round 100",
+  "watchingandacting.i9": "What are honest corrections?",
+  "watchingandacting.i9.why": "all three are allowed",
+  "watchingandacting.i10": "What does she know in truth?",
+  "watchingandacting.i10.why": "a dip with a known reason needs no alarm",
+  "watchingandacting.i11": "Which question helps?",
+  "watchingandacting.i11.why": "a number that changes no decision may go",
+  "watchingandacting.i12": "What should he watch as well?",
+  "watchingandacting.i12.why": "a good average does not pay the rent in a poor week",
+  "watchingandacting.i13": "What went wrong?",
+  "watchingandacting.i13.why": "one a week that matters is better",
+  "watchingandacting.i14": "Which part of the loop should move?",
+  "watchingandacting.i14.why": "life changed, so the plan may change",
+  "watchingandacting.i15": "What is a sensible reaction?",
+  "watchingandacting.i15.why": "far outside the usual range: weather, a new device, a mistake",
+  "watchingandacting.i16": "What is the risk?",
+  "watchingandacting.i16.why": "a fixed day each week shows it earlier",
+  "watchingandacting.i17": "Which comparison helps more?",
+  "watchingandacting.i17.why": "the neighbors have other pay, other needs, other plans",
+  "watchingandacting.i18": "What is wrong with it?",
+  "watchingandacting.i18.why": "feedback works while one can still turn the wheel",
+  "watchingandacting.i19": "What can she not tell?",
+  "watchingandacting.i19.why": "one change at a time shows more",
+  "watchingandacting.i20": "What can the numbers do for them?",
+  "watchingandacting.i20.why": "an office or a landlord can be shown a clear sheet; no plan can make 900 out of 700",
+  "watchingandacting.i21": "Is this on pace?",
+  "watchingandacting.i21.why": "250 shared by 5 is 50; 12 times 50 is 600",
+  "watchingandacting.i22": "What might one ask?",
+  "watchingandacting.i22.why": "real life mostly swings a little",
+  "watchingandacting.i23": "Which one will more likely still happen in May?",
+  "watchingandacting.i23.why": "a small habit lasts longer",
+  "watchingandacting.i24": "What is the reasonable view?",
+  "watchingandacting.i24.why": "buying food is what the money is for",
+  "watchingandacting.i25": "What is wrong with the alarm?",
+  "watchingandacting.i25.why": "the limit has to fit what is coming",
+  "watchingandacting.i26": "Is that worth a look, too?",
+  "watchingandacting.i26.why": "what worked can be done again",
+  "watchingandacting.i27": "What does not fit?",
+  "watchingandacting.i27.why": "one must measure what one wants to change",
+  "watchingandacting.i28": "What does a tracker really do?",
+  "watchingandacting.i28.why": "acting is left to the person",
+  "watchingandacting.i29": "What rule could help them?",
+  "watchingandacting.i29.why": "then small swings stay small",
+  "watchingandacting.i30": "What may she do with the plan?",
+  "watchingandacting.i30.why": "the loop begins again with what is there"
+ }
+}

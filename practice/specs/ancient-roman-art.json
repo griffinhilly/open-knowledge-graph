@@ -1,0 +1,892 @@
+{
+ "topic": "ancient-roman-art",
+ "learner": "self",
+ "understand": {
+  "message": "Roman works send messages: lived and served, more than human, or look what was done",
+  "style": "wrinkles and smooth faces are both choices; neither is a photo",
+  "power": "coins and statues carried one face through a huge empire",
+  "story": "reliefs tell events in long bands; the winners tell them",
+  "greek": "much was taken from Greece, often with force; Romans chose, changed and added",
+  "people": "freed people, women and people in Egypt had works made as well",
+  "survival": "what is left depends on sand, mistakes and reuse",
+  "color": "many marbles were painted"
+ },
+ "can": {
+  "message": {
+   "claim": "recognize",
+   "does": "finds the main message of a work from its signs"
+  },
+  "evidence": {
+   "claim": "explain",
+   "does": "says what a work can show and what it leaves out"
+  },
+  "tell": {
+   "claim": "produce",
+   "does": "tells an event in one band"
+  }
+ },
+ "errors": {
+  "sees-a-hero-in-every-portrait": {
+   "looks": "finds something divine where none is shown",
+   "suggests": "statues seem to lift people up",
+   "next": "is there a sign of a god?"
+  },
+  "looks-for-a-story": {
+   "looks": "takes a portrait for an event",
+   "suggests": "there are several things to see",
+   "next": "does something happen?"
+  },
+  "overlooks-the-divine-signs": {
+   "looks": "misses the sign of a god",
+   "suggests": "the face looks human",
+   "next": "feet, crown, eagle, thunderbolt: any of these?"
+  },
+  "overlooks-the-action": {
+   "looks": "misses that something happens",
+   "suggests": "people are standing in it",
+   "next": "who does what?"
+  },
+  "style-for-photo": {
+   "looks": "takes a style for a true report",
+   "suggests": "the detail convinces",
+   "next": "who chose this look, and why?"
+  },
+  "against-the-facts": {
+   "looks": "picks what the case rules out",
+   "suggests": "it is short",
+   "next": "hold it against the text"
+  },
+  "makes-up-a-story": {
+   "looks": "adds something without support",
+   "suggests": "it could be so",
+   "next": "where does it say so?"
+  },
+  "beside-the-question": {
+   "looks": "picks something true that does not answer",
+   "suggests": "it is near the topic",
+   "next": "read the question again"
+  },
+  "overlooks-a-given-fact": {
+   "looks": "misses a fact in the text",
+   "suggests": "there are several",
+   "next": "read it again"
+  },
+  "says-too-much": {
+   "looks": "claims more than the work shows",
+   "suggests": "bold sentences sound good",
+   "next": "what do you see, and what do you add?"
+  },
+  "fits-already": {
+   "looks": "picks a belief that the fact does not trouble",
+   "suggests": "it is about the same thing",
+   "next": "which belief would be surprised?"
+  },
+  "one-side-only": {
+   "looks": "takes the winner’s view or skips the scene",
+   "suggests": "the relief itself does it",
+   "next": "whose loss is it?"
+  },
+  "survival-for-reality": {
+   "looks": "takes what is left for all there was",
+   "suggests": "we see only what is left",
+   "next": "what does the ground do to wood?"
+  },
+  "trusts-the-name": {
+   "looks": "believes an old name",
+   "suggests": "famous names stick",
+   "next": "what is the proof?"
+  },
+  "picks-a-case-that-agrees": {
+   "looks": "picks a case that fits the claim",
+   "suggests": "it belongs to the topic",
+   "next": "would it trouble the claim?"
+  },
+  "trust-all-or-nothing": {
+   "looks": "trusts a source fully or not at all",
+   "suggests": "yes or no is easier",
+   "next": "what can the source know?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-the-message",
+   "can": "message",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "message",
+    "groups": {
+     "a": "“I have lived and served”",
+     "g": "“I am more than human”",
+     "d": "“Look what was done”"
+    },
+    "items": [
+     {
+      "t": "Marble head: deep furrows, thin hair, a firm mouth.",
+      "g": "a",
+      "e": {
+       "g": "sees-a-hero-in-every-portrait",
+       "d": "looks-for-a-story"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A man in a toga holds the busts of two older men, his father and grandfather perhaps.",
+      "g": "a",
+      "e": {
+       "g": "sees-a-hero-in-every-portrait",
+       "d": "looks-for-a-story"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A gravestone shows a couple hand in hand. The text says that both were once enslaved and set free.",
+      "g": "a",
+      "e": {
+       "g": "sees-a-hero-in-every-portrait",
+       "d": "looks-for-a-story"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The head of an old woman, with a plain knot of hair and tired eyes.",
+      "g": "a",
+      "e": {
+       "g": "sees-a-hero-in-every-portrait",
+       "d": "looks-for-a-story"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A stone list under a bust: tribune, judge, consul, in the order of the years.",
+      "g": "a",
+      "e": {
+       "g": "sees-a-hero-in-every-portrait",
+       "d": "looks-for-a-story"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The portrait of a banker shows a wart on the chin. Nobody smoothed it away.",
+      "g": "a",
+      "e": {
+       "g": "sees-a-hero-in-every-portrait",
+       "d": "looks-for-a-story"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "On a painted wood panel from Egypt, a young man looks at you as if you had just met.",
+      "g": "a",
+      "e": {
+       "g": "sees-a-hero-in-every-portrait",
+       "d": "looks-for-a-story"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A tomb portrait: a doctor with her box of tools, and her name.",
+      "g": "a",
+      "e": {
+       "g": "sees-a-hero-in-every-portrait",
+       "d": "looks-for-a-story"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The bust of a general, bald, with a scar and a stubborn chin.",
+      "g": "a",
+      "e": {
+       "g": "sees-a-hero-in-every-portrait",
+       "d": "looks-for-a-story"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A relief of a family: father, mother, and between them a small boy with a school roll.",
+      "g": "a",
+      "e": {
+       "g": "sees-a-hero-in-every-portrait",
+       "d": "looks-for-a-story"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A ruler of over seventy still has the smooth face of a man of thirty.",
+      "g": "g",
+      "e": {
+       "a": "overlooks-the-divine-signs",
+       "d": "looks-for-a-story"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The emperor stands barefoot in armor. A tiny Cupid rides a dolphin at his leg.",
+      "g": "g",
+      "e": {
+       "a": "overlooks-the-divine-signs",
+       "d": "looks-for-a-story"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "An eagle carries the dead emperor up into the sky.",
+      "g": "g",
+      "e": {
+       "a": "overlooks-the-divine-signs",
+       "d": "looks-for-a-story"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The empress wears the grain crown of the goddess Ceres.",
+      "g": "g",
+      "e": {
+       "a": "overlooks-the-divine-signs",
+       "d": "looks-for-a-story"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The head alone is over eight feet high. The eyes look over everyone, up to heaven.",
+      "g": "g",
+      "e": {
+       "a": "overlooks-the-divine-signs",
+       "d": "looks-for-a-story"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A coin shows the ruler with a crown of rays, like the sun god.",
+      "g": "g",
+      "e": {
+       "a": "overlooks-the-divine-signs",
+       "d": "looks-for-a-story"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A statue has the emperor’s face and Jupiter’s body, with scepter and thunderbolt.",
+      "g": "g",
+      "e": {
+       "a": "overlooks-the-divine-signs",
+       "d": "looks-for-a-story"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Commodus wears a lion’s skin over his head, as Hercules does.",
+      "g": "g",
+      "e": {
+       "a": "overlooks-the-divine-signs",
+       "d": "looks-for-a-story"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A cameo shows the ruler on a throne beside the goddess Roma, as her equal.",
+      "g": "g",
+      "e": {
+       "a": "overlooks-the-divine-signs",
+       "d": "looks-for-a-story"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Victory, a winged goddess, floats down and sets a wreath on his head.",
+      "g": "g",
+      "e": {
+       "a": "overlooks-the-divine-signs",
+       "d": "looks-for-a-story"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Soldiers fell trees, build a camp and cross a river on a bridge of boats.",
+      "g": "d",
+      "e": {
+       "a": "overlooks-the-action",
+       "g": "sees-a-hero-in-every-portrait"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "In a long band one emperor turns up again and again: at a speech, at a rite, on the march.",
+      "g": "d",
+      "e": {
+       "a": "overlooks-the-action",
+       "g": "sees-a-hero-in-every-portrait"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Men carry the great seven-armed lamp from Jerusalem through a gate.",
+      "g": "d",
+      "e": {
+       "a": "overlooks-the-action",
+       "g": "sees-a-hero-in-every-portrait"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "On a baker’s tomb people grind the grain, knead the dough and weigh the bread.",
+      "g": "d",
+      "e": {
+       "a": "overlooks-the-action",
+       "g": "sees-a-hero-in-every-portrait"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A chariot turns at the post. Behind it, another one breaks apart.",
+      "g": "d",
+      "e": {
+       "a": "overlooks-the-action",
+       "g": "sees-a-hero-in-every-portrait"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Envoys kneel, a treaty is made, and prisoners are led off.",
+      "g": "d",
+      "e": {
+       "a": "overlooks-the-action",
+       "g": "sees-a-hero-in-every-portrait"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A storm bursts. Rain pours down on the thirsty army, and the enemies run.",
+      "g": "d",
+      "e": {
+       "a": "overlooks-the-action",
+       "g": "sees-a-hero-in-every-portrait"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A family walks in a line to the altar. A child tugs at a cloak.",
+      "g": "d",
+      "e": {
+       "a": "overlooks-the-action",
+       "g": "sees-a-hero-in-every-portrait"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A Parthian hands back a captured army standard to a man in armor.",
+      "g": "d",
+      "e": {
+       "a": "overlooks-the-action",
+       "g": "sees-a-hero-in-every-portrait"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Workers with a crane lift a block. Others lay garlands on the finished roof.",
+      "g": "d",
+      "e": {
+       "a": "overlooks-the-action",
+       "g": "sees-a-hero-in-every-portrait"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-do-we-know",
+   "can": "evidence",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "ask": "know",
+    "items": [
+     {
+      "id": "i1",
+      "show": "An old Roman face has every wrinkle. A visitor says: “This is exactly how he looked.”",
+      "a": "Wrinkles could also be a style.",
+      "no": {
+       "The stone proves each single line of it.": "style-for-photo",
+       "Romans had no wrinkles in those days.": "against-the-facts"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Portraits of Augustus look young until his death at 75. People had coins with this face all over the empire.",
+      "a": "to show one lasting picture of power",
+      "no": {
+       "to show how he looked in each year": "style-for-photo",
+       "to hide that he had ever lived in Rome": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The marble Augustus from Prima Porta was found at his wife’s villa. It shows a Parthian giving back a Roman standard.",
+      "a": "the earliest time for the design",
+      "no": {
+       "the day on which the marble was found": "beside-the-question",
+       "the year when Augustus was born in Rome": "beside-the-question"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Trajan’s Column has about 155 scenes. Only a small part of them show fighting.",
+      "a": "marching, building, speeches and rites",
+      "no": {
+       "one long battle without a pause": "overlooks-a-given-fact",
+       "the daily life of people in Rome": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The band on Trajan’s Column winds up 30 meters. From the ground you can hardly make out the top.",
+      "a": "Nobody could follow it all from below.",
+      "no": {
+       "People walked round it 23 times to the top.": "says-too-much",
+       "The upper scenes had been left blank by the sculptors.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Trajan’s Column shows Dacians who fight bravely and lose. It was put up by the winners.",
+      "a": "how the Dacians saw the war",
+      "no": {
+       "how Roman soldiers built a bridge": "overlooks-a-given-fact",
+       "which emperor was being honored by it": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "On the Arch of Constantine, round reliefs from an older emperor’s time were used again. The heads were recut.",
+      "a": "It set him in line with admired emperors.",
+      "no": {
+       "It proved that he had built the older works.": "says-too-much",
+       "It hid the new arch from the eyes of the Senate.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A painted wooden disk shows an emperor, his wife and two boys. One boy’s face has been scraped off.",
+      "a": "His memory was meant to be wiped out.",
+      "no": {
+       "The paint fell off by chance in one round spot.": "makes-up-a-story",
+       "The painter could not do faces of children.": "against-the-facts"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A bronze rider, Marcus Aurelius, was not melted down in the Middle Ages. People took him for Constantine, the Christian emperor.",
+      "a": "a mistake about who it was",
+      "no": {
+       "a law that protected all bronze": "makes-up-a-story",
+       "its great weight and height": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Many marble statues in Rome follow Greek bronzes that are lost.",
+      "a": "Romans chose, changed and placed them.",
+      "no": {
+       "Romans had never met a single Greek artist.": "against-the-facts",
+       "Bronze is a kind of marble.": "against-the-facts"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Most sculptors in Rome after the conquest of Greece were Greeks. Many had been brought as slaves.",
+      "a": "that it came with war and forced labor",
+      "no": {
+       "that Greeks had made statues before": "overlooks-a-given-fact",
+       "that Rome lies in the middle of Italy": "beside-the-question"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The baker Eurysaces had probably been enslaved. His tomb is ten meters high and shows his bakery at work.",
+      "a": "“Only senators left great monuments.”",
+      "no": {
+       "“Bread was baked and eaten in ancient Rome.”": "fits-already",
+       "“Tombs stood by the roads.”": "fits-already"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "On the baker’s tomb the figures are short and simple. On the emperor’s altar they are tall and calm.",
+      "a": "They had different aims.",
+      "no": {
+       "The baker had bad eyes.": "makes-up-a-story",
+       "Short people lived near bakeries.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Four rulers in dark red stone hug in pairs. You can hardly tell one from another. Around the year 300 four men ruled together.",
+      "a": "The office counts, not the single man.",
+      "no": {
+       "The four were brothers from one and the same mother.": "makes-up-a-story",
+       "The stone was too hard for any face.": "against-the-facts"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The four rulers now stand at a corner of St. Mark’s in Venice. One foot is missing. A piece of a foot was found in Istanbul.",
+      "a": "where the group stood before",
+      "no": {
+       "that the group was made in Venice": "against-the-facts",
+       "that one ruler had lost a foot": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The Arch of Titus shows Romans with treasures from the Temple in Jerusalem, destroyed in the year 70.",
+      "a": "name whose loss is shown as a triumph",
+      "no": {
+       "praise the victory as the relief does": "one-side-only",
+       "skip the scene, since it is too sad": "one-side-only"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Tiny traces of yellow were found on the lamp in that relief.",
+      "a": "that Roman marble was bare and white",
+      "no": {
+       "that oil lamps were used in ancient Rome": "beside-the-question",
+       "that the arch is made of marble": "beside-the-question"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A floor in Pompeii shows Alexander in battle. Its model was probably a Greek painting that is lost.",
+      "a": "for a lost painting, and for a Roman’s taste",
+      "no": {
+       "for the exact course of the battle, hour by hour": "style-for-photo",
+       "for the way that Pompeii was destroyed": "beside-the-question"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "About nine hundred portraits on wood have come from graves in Roman Egypt.",
+      "a": "Dry sand keeps wood.",
+      "no": {
+       "Only Egyptians painted faces.": "survival-for-reality",
+       "Romans did not like wood.": "survival-for-reality"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The people on these panels wear Roman hair and clothes. Their bodies were wrapped as mummies.",
+      "a": "They lived with several traditions at once.",
+      "no": {
+       "They could not decide which people they were.": "says-too-much",
+       "The painters mixed up two graves.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Hair fashions changed quickly at the Roman court. Coins show the empresses with dates.",
+      "a": "It gives a likely date by her hair.",
+      "no": {
+       "It gives us her name and her age.": "says-too-much",
+       "It shows that she was an empress.": "says-too-much"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A portrait head was sold in 1900 with the name “Caesar”. No inscription, no record of where it was found.",
+      "a": "“Portrait of a man, once called Caesar”",
+      "no": {
+       "“Julius Caesar, as he really looked in life”": "trusts-the-name",
+       "“A forgery of the year 1900”": "says-too-much"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The Ara Pacis shows a goddess with babies, fruit and animals. It honors peace under Augustus.",
+      "a": "the wars that came before this peace",
+      "no": {
+       "the emperor for whom it was built": "overlooks-a-given-fact",
+       "the love of plants and gardens in Rome": "beside-the-question"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Children appear on the Ara Pacis in the walk to the altar. That is rare in earlier state art.",
+      "a": "to speak for families and the future",
+      "no": {
+       "to show that no nurse was free": "makes-up-a-story",
+       "to fill a gap in the stone": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“Rome only copied Greece.”",
+      "a": "a band of real wars, wound round a column",
+      "no": {
+       "a marble athlete after a Greek bronze": "picks-a-case-that-agrees",
+       "a temple porch with a row of Greek columns": "picks-a-case-that-agrees"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“Telling a story in stone was a Roman invention.”",
+      "a": "Assyrian walls with wars in long rows",
+      "no": {
+       "a Roman coin with a small ship": "beside-the-question",
+       "a Greek statue of one young athlete": "picks-a-case-that-agrees"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Families kept wax masks of ancestors and carried them at funerals, as Roman writers tell. None has survived.",
+      "a": "quite sure of the custom, not of their look",
+      "no": {
+       "sure of nothing at all, since no mask is left": "trust-all-or-nothing",
+       "sure of all, since writers never err": "trust-all-or-nothing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "An emperor’s portrait was sent to a town in Syria. A local sculptor copied it.",
+      "a": "He worked with his own habits and stone.",
+      "no": {
+       "He had met the emperor in person.": "makes-up-a-story",
+       "He wanted to insult the emperor.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A silver cup from Roman Britain shows Greek gods. It was made perhaps in the south and buried in the north.",
+      "a": "Things and pictures traveled far.",
+      "no": {
+       "Greek gods were first worshiped in Britain.": "against-the-facts",
+       "Britain had no smiths of its own.": "says-too-much"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You have one Roman face in front of you, no text.",
+      "a": "“This face is shown as old and experienced.”",
+      "no": {
+       "“This man was wise, strict and a good father.”": "style-for-photo",
+       "“This man was a senator from an old family.”": "says-too-much"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pocket-portraits",
+   "can": "message",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "three coins or bills of your country"
+     },
+     {
+      "t": "three photos of leaders on official websites"
+     },
+     {
+      "t": "a coin of Augustus, one of Nero and one of Trajan on a museum website"
+     }
+    ]
+   },
+   "materials": "paper, pencil; coins or a museum website",
+   "setup": "look closely at: {t}",
+   "ask": "write for each face: age, gaze, hair, clothes, signs around it | choose the message that fits best: served long, more than human, or a deed | name the sign that made you decide | what would the face lose if this sign were gone? | write one thing that the picture does not tell you about the person",
+   "watch": [
+    {
+     "see": "every face is “important”",
+     "means": "that is true of all coins",
+     "next": "important in which way? find the sign"
+    },
+    {
+     "see": "you describe the character",
+     "means": "faces invite this",
+     "next": "say: “he is shown as ...”"
+    },
+    {
+     "see": "none of the three fits",
+     "means": "modern pictures have other messages",
+     "next": "find your own words for it"
+    }
+   ],
+   "safety": "use official or museum pages only"
+  },
+  {
+   "id": "winding-story",
+   "can": "tell",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "how a meal is made, from shopping to washing up"
+     },
+     {
+      "s": "how a school play or a match was got ready"
+     },
+     {
+      "s": "how a garden or a treehouse came about"
+     }
+    ]
+   },
+   "materials": "a paper strip as long as your arm, a cardboard tube, pencil, tape",
+   "setup": "a story in one band: {s}",
+   "ask": "plan six scenes; most of them should show work, not the big moment | draw them one after the other with no frames between them | let the main person appear at least three times, with the same sign each time | use a tree, a wall or a turned back to part the scenes | wind the band round the tube and look at it from two steps away | write: what can a viewer follow, and what gets lost?",
+   "watch": [
+    {
+     "see": "one cannot tell where a scene ends",
+     "means": "that is the trouble with bands",
+     "next": "add a tree or let two people turn their backs to each other"
+    },
+    {
+     "see": "the main person is not found again",
+     "means": "the clothes change",
+     "next": "give a hat or a color that stays"
+    },
+    {
+     "see": "all scenes show the big moment",
+     "means": "it is the most exciting",
+     "next": "what had to happen before it?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "columns and capitals": "classical-orders-architecture",
+  "art after Rome": "byzantine-and-medieval-art"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Verism",
+  "https://en.wikipedia.org/wiki/Roman_portraiture",
+  "https://en.wikipedia.org/wiki/Augustus_of_Prima_Porta",
+  "https://en.wikipedia.org/wiki/Trajan's_Column",
+  "https://en.wikipedia.org/wiki/Ara_Pacis",
+  "https://en.wikipedia.org/wiki/Arch_of_Titus",
+  "https://en.wikipedia.org/wiki/Arch_of_Constantine",
+  "https://en.wikipedia.org/wiki/Column_of_Marcus_Aurelius",
+  "https://en.wikipedia.org/wiki/Severan_Tondo",
+  "https://en.wikipedia.org/wiki/Equestrian_Statue_of_Marcus_Aurelius",
+  "https://en.wikipedia.org/wiki/Tomb_of_Eurysaces_the_Baker",
+  "https://en.wikipedia.org/wiki/Portrait_of_the_Four_Tetrarchs",
+  "https://en.wikipedia.org/wiki/Fayum_mummy_portraits",
+  "https://en.wikipedia.org/wiki/Alexander_Mosaic",
+  "https://en.wikipedia.org/wiki/Roman_sculpture"
+ ],
+ "lines": {
+  "message": "What does this Roman work mainly say about a person?",
+  "message.a": "Age, work, family or office are shown. There is no sign of a god.",
+  "message.g": "Bare feet, a god’s sign, eternal youth or a flight to heaven lift the person up.",
+  "message.d": "An event is told: someone acts, and something happens.",
+  "message.r1": "The lines tell of years.",
+  "message.r2": "He points to his family and its past.",
+  "message.r3": "Their life and their bond are shown.",
+  "message.r4": "Age is shown with respect.",
+  "message.r5": "The offices are his pride.",
+  "message.r6": "The wart was left in on purpose.",
+  "message.r7": "He is shown as a person of his day.",
+  "message.r8": "Her work is shown.",
+  "message.r9": "Marks of age and service are shown.",
+  "message.r10": "Family and schooling are the pride here.",
+  "message.r11": "He does not age as others do.",
+  "message.r12": "Cupid is the son of Venus, and gods go barefoot.",
+  "message.r13": "He is taken up among the gods.",
+  "message.r14": "She takes on the sign of a goddess.",
+  "message.r15": "The size and the gaze go beyond a human being.",
+  "message.r16": "The rays belong to the sun god.",
+  "message.r17": "The thunderbolt is Jupiter’s sign.",
+  "message.r18": "He slips into the role of a hero and god.",
+  "message.r19": "He sits among gods.",
+  "message.r20": "A goddess honors him.",
+  "message.r21": "One action follows the next.",
+  "message.r22": "He appears many times, since time goes on.",
+  "message.r23": "The train of men with the spoils is the event.",
+  "message.r24": "The work is told step by step.",
+  "message.r25": "A race is under way.",
+  "message.r26": "Three moments of one story.",
+  "message.r27": "The rain changes the battle.",
+  "message.r28": "They are on their way to a rite.",
+  "message.r29": "The standard changes hands: something takes place.",
+  "message.r30": "The building goes up before our eyes.",
+  "know.i1": "What should you add?",
+  "know.i1.why": "Age stood for experience. Some scholars think that sculptors laid it on thickly.",
+  "know.i2": "What was the face for?",
+  "know.i2.why": "Few people ever saw him. The coin was the ruler for them.",
+  "know.i3": "What does the scene help to date?",
+  "know.i3.why": "The standards came back in 20 BC. So the design cannot be older.",
+  "know.i4": "What do most scenes show?",
+  "know.i4.why": "The army appears as order and work. That is a message, too.",
+  "know.i5": "What follows for “people read it like a comic strip”?",
+  "know.i5.why": "Buildings nearby may have given a closer view. Parts could be read, the whole hardly.",
+  "know.i6": "What can it not tell us?",
+  "know.i6.why": "No text of theirs has come down to us. The winners speak for them.",
+  "know.i7": "What did this do for Constantine?",
+  "know.i7.why": "That is one good reading. Others think of haste or lack of sculptors. It could be more than one.",
+  "know.i8": "What is the best explanation?",
+  "know.i8.why": "Geta was killed on his brother’s order, and his name and face were removed in many places.",
+  "know.i9": "What saved the statue?",
+  "know.i9.why": "Over twenty others like it were melted. What has survived is not always what mattered most.",
+  "know.i10": "What does “copy” hide?",
+  "know.i10.why": "Marble needs props that bronze does not. A copy in a bath tells a new story.",
+  "know.i11": "What should the sentence “Rome adopted Greek art” not hide?",
+  "know.i11.why": "“Adopted” sounds friendly. People were taken along with the statues.",
+  "know.i12": "Which belief does this correct?",
+  "know.i12.why": "A rich freedman told the city how he had made his fortune.",
+  "know.i13": "A visitor says: “So the baker’s sculptor was worse.” What is a better thought?",
+  "know.i13.why": "The baker wanted each step of the work to be clear. The altar wanted dignity.",
+  "know.i14": "What may the likeness mean?",
+  "know.i14.why": "Four equal faces say: we are one. A portrait of each would say the opposite.",
+  "know.i15": "What does the foot tell us?",
+  "know.i15.why": "Venetians took it during the crusade of 1204. The find fits the break.",
+  "know.i16": "How should a guide speak here?",
+  "know.i16.why": "For Jews the scene stands for a disaster. For Romans it was a parade.",
+  "know.i17": "What picture must we change?",
+  "know.i17.why": "The lamp was painted to look like gold.",
+  "know.i18": "For what is the floor a good source?",
+  "know.i18.why": "It is evidence for two times. Which part is Greek and which is Roman must be weighed.",
+  "know.i19": "Why so many from there and so few from Rome?",
+  "know.i19.why": "What we have depends on the ground as well. Rome had painted panels too, but damp ate them.",
+  "know.i20": "What does this show?",
+  "know.i20.why": "Names on the panels are often Greek. People do not fit into one drawer.",
+  "know.i21": "How does this help with a nameless portrait of a woman?",
+  "know.i21.why": "You compare her hair with dated coins. Someone may have kept an old fashion, so say “likely”.",
+  "know.i22": "What should the label say now?",
+  "know.i22.why": "A name sells well. Without the place of the find much is lost.",
+  "know.i23": "What was left out of this picture?",
+  "know.i23.why": "A picture of peace can be true and still leave out its price.",
+  "know.i24": "What might Augustus have wanted?",
+  "know.i24.why": "He also made laws to favor marriage and children. The two fit together.",
+  "know.i25": "Which work speaks against this best?",
+  "know.i25.why": "No Greek model is known for this form.",
+  "know.i26": "Which case calls for more care?",
+  "know.i26.why": "They are centuries older. New in Rome was the band that winds up a column.",
+  "know.i27": "How sure can we be about them?",
+  "know.i27.why": "Texts describe the use. What they looked like we have to guess.",
+  "know.i28": "Why does the copy look a little different?",
+  "know.i28.why": "The type was fixed, the hand was not. Both can be seen.",
+  "know.i29": "What does its road show?",
+  "know.i29.why": "The empire was a net of roads. An object can belong to several places.",
+  "know.i30": "What is the most honest sentence?",
+  "know.i30.why": "You can see the message. The character behind it stays unknown."
+ }
+}

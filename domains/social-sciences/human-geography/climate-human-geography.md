@@ -20,53 +20,86 @@ status: validated
 # Climate Change and Human Geography
 
 ## Core Idea
-Climate change is a geographic phenomenon with uneven spatial impacts—those least responsible often suffer most. Geographic location determines vulnerability to climate impacts while also determining adaptive capacity. Climate geography integrates physical processes with analysis of unequal power, resources, and responsibility.
+The climate is getting warmer, mostly because people burn coal, oil and gas. How hard this hits depends on the weather, who is in its way, and what they can do. So the same storm can wet one town and wreck another. Many of the lands that put out the least are among those hit hardest. Good warnings and plans save lives, also where there is little money.
+
+## How It's Best Learned
+
+You can do this alone or with any partner.
+
+1. Take one danger: flood, heat, drought or storm.
+2. Write three columns: what the weather does, who is in the way, and what helps or hinders them.
+3. Put two towns side by side with the same storm and different third columns.
+4. Ask who put out the gas. Count by country, by person and since 1850. Does the order change?
+5. Keep two questions apart: what is measured, and what is fair.
+6. Look for a place where fewer people die than before, and find out why.
+
+If you are stuck, ask what would happen if the warning came one day earlier.
+
+## Common Misconceptions
+
+- “Where the weather is worst, the harm is greatest.” Who is in the way, and what they can do, count as well.
+- “The land that is flooded caused it.” The gas spreads around the whole earth.
+- Some say “Only money saves lives.” Bangladesh has cut deaths in cyclones to a small part of what they were.
+- “There is one right way to count.” Counting per country, per person and over all time answers different questions.
+- You may hear “What is fair is as open as whether it gets warmer.” The warming is measured, while fair shares are argued about.
 
 ## Questions
 
 ```yaml
-- question: "Bangladesh faces severe flooding from rising sea levels, while Norway faces milder direct climate impacts. A student concludes that Norway must have lower greenhouse gas emissions. What is wrong with this reasoning?"
+- question: "A low country is flooded more and more often. Ben says: “Then it must have put out a lot of gas.” What does he miss?"
   type: multiple-choice
   options:
-    - "Nothing — countries with higher emissions always face greater physical climate risk"
-    - "Vulnerability and responsibility are spatially decoupled — high-emission wealthy nations often face less severe near-term impacts because they have greater adaptive capacity"
-    - "Norway is actually more vulnerable; sea-level rise is more dangerous in cold climates"
-    - "Emissions levels don't affect climate at the national scale — only global totals matter"
-  answer: 1
-  explanation: "The central geographic insight is that vulnerability and responsibility are spatially decoupled. Wealthy industrialized nations contributed most to cumulative emissions AND have the greatest adaptive capacity (financial resources, technical expertise, stable institutions, geographic buffers). Low-emission nations in low-lying or high-temperature zones face the worst physical impacts with the fewest options to respond. High emissions do not produce proportional local vulnerability — the relationship runs in the opposite direction."
+    - "Floods do not come from the sea."
+    - "Low countries have no factories."
+    - "The country has no neighbors."
+    - "The gas spreads around the earth."
+  answer: 3
+  explanation: "Where the gas is let out and where the harm comes are two different maps."
 
-- question: "A farmer in the Netherlands and a farmer in Bangladesh both face rising sea levels from the same global process. A geographer argues their situations differ fundamentally because of adaptive capacity. The best explanation for this difference is:"
+- question: "The same storm hits two towns. In the first two people die, in the second ninety. What would explain that best?"
   type: multiple-choice
   options:
-    - "The Netherlands faces physically worse sea-level rise than Bangladesh"
-    - "The physical threat is identical, but the Netherlands has centuries of investment in flood management, functional institutions, insurance markets, and fiscal resources that Bangladesh lacks"
-    - "Bangladesh farmers have more traditional ecological knowledge and thus better adapt locally"
-    - "The two farmers have identical adaptive capacity — sea level is a global phenomenon affecting all farmers equally"
-  answer: 1
-  explanation: "Adaptive capacity is shaped by layered social, economic, and political geography — not just physical geography. The Netherlands has centuries of dyke-building expertise, functioning insurance markets that enable compensation, property rights, and a state with technical and fiscal capacity to respond. Bangladesh lacks these structural advantages. Same physical threat, dramatically different options. This is what geographers mean when they say adaptive capacity is simultaneously physical and social."
+    - "a warning that came in time"
+    - "a sea that holds less salt"
+    - "a town with a longer name"
+    - "a storm with another date"
+  answer: 0
+  explanation: "The hazard was the same. The difference lies in who was in the way and in what people could do."
 
-- question: "Climate change is primarily a physical science problem, so geographers' main contribution is mapping which regions face which physical hazards."
+- question: "If we know how strong a storm is, we know how many people it will harm."
   type: true-false
   answer: false
-  explanation: "Mapping hazards is a starting point, not the geographer's distinctive contribution. The discipline asks why impacts distribute unevenly across places — which requires analyzing how adaptive capacity, historical emissions, colonial economic structures, political borders, and existing inequalities shape both exposure and options. Treating climate change as purely physical misses the social and power dynamics that make identical physical threats catastrophic in one place and manageable in another. 'Climate change affects everyone' is true but analytically empty; geography explains the pattern."
+  explanation: "It also depends on how many are in its way, on warnings, houses, roads and helpers."
 
-- question: "Climate migration is shaped by pre-existing geographic inequalities — including who can afford to relocate and which borders will accept climate-displaced people."
+- question: "After a flood the poorest may be the ones who cannot move away."
   type: true-false
   answer: true
-  explanation: "Migration in response to climate is not simply a physical response to environmental push factors. Who migrates, where they can go, and what they find on arrival depends on economic resources (can they afford to move?), political geography (which borders are open to climate-displaced people?), and social geography (what receiving communities exist and have infrastructure to absorb them?). These pre-existing inequalities mean climate migration compounds rather than equalizes geographic disparities — those with fewest options are most trapped in vulnerable places."
+  explanation: "Moving takes money, a place to go and somebody who lets you in."
 
-- question: "What does it mean to say that vulnerability and responsibility are 'spatially decoupled' in climate change, and why is this geographically significant?"
+- question: "Land A has 5 million people and puts out 100 million tons of gas a year. Land B has 100 million people and puts out 500 million tons. Who puts out more?"
   type: short-answer
-  answer: "Spatially decoupled means the places most responsible for cumulative greenhouse gas emissions are not the same places facing the most severe near-term climate impacts. Wealthy industrialized nations emitted most historical CO₂ and also have the greatest adaptive capacity — wealth, infrastructure, institutions, and geographic buffers. Low-emission nations in low-elevation or high-temperature zones face the worst physical impacts with the fewest resources to respond. This is geographically significant because it means climate change systematically burdens those who didn't cause the problem while protecting those who did — a pattern that reflects and reinforces the same inequalities produced by colonial industrialization and uneven global development."
-  explanation: "This insight transforms climate change from a universal threat into a problem of spatial justice. Understanding it requires holding physical geography (which places face which hazards), economic geography (who has adaptive resources), and political geography (who bears legal responsibility, which borders are open) simultaneously. That integration of physical and human geography to explain uneven outcomes is precisely the geographer's analytical mode."
+  answer: "In all, B: 500 against 100 million tons. Per person, A: 20 tons against 5."
+  explanation: "100 : 5 = 20 and 500 : 100 = 5. Both answers are true; they answer different questions."
 ```
 
 ## Explainer
 
-You've already learned how human communities adapt to their environments, and how spatial scale affects what geographic patterns are visible. Climate change is where these threads converge at global scope — but its impacts are fundamentally local and profoundly unequal. The geographer's distinctive contribution is to insist on that spatial specificity: "climate change affects everyone" is true but analytically empty. The discipline asks how impacts distribute across places, and why they distribute that way.
+A storm comes ashore at two towns. In one the cellars are wet. In the other the houses are gone. It was the same storm, so why?
 
-The central geographic insight is that **vulnerability and responsibility are spatially decoupled**. The countries that have emitted the most historical greenhouse gases — wealthy industrialized nations — are generally also the countries with the greatest adaptive capacity: financial reserves, technical expertise, stable institutions, and geographic buffers (higher elevation, lower temperatures). The countries facing the most severe near-term impacts — small island states, low-lying river deltas, Sahel communities — typically contributed least to cumulative emissions and have the fewest options to respond. This spatial injustice is not accidental; it is built into the geography of industrialization and colonial resource extraction that created the current world economy.
+The danger has three parts. The first is the hazard, what the weather does. The second is exposure, who and what is in its way. The third is adaptive capacity, which means the means to cope with it.
 
-**Adaptive capacity** varies across places for reasons that are simultaneously physical and social. A Bangladesh farmer facing sea-level rise has far fewer options than a Dutch farmer facing the same physical threat — not because the physics differs, but because the Netherlands has centuries of investment in dykes and water management, functioning insurance markets, property rights that enable compensation, and a state with technical capacity and fiscal resources. Geography here means more than map coordinates; it encompasses the layered social, economic, and political conditions that determine what options communities actually have when climate shifts.
+Picture two made-up towns, Anse and Bolm, on one shore. The wave is six feet high at both.
 
-**Climate migration** reveals how spatial injustice compounds. As some regions become less habitable through drought, flooding, or extreme heat, populations move — but migration is itself shaped by existing geographic inequalities. Who can afford to relocate? Which borders are open to climate-displaced people? What receiving communities have the infrastructure to absorb them? These questions link physical geography (which places face which hazards) to political geography (borders, sovereignty, and who gets to decide who belongs) and to economic geography (who has alternatives). The discipline's task is to hold all three dimensions together simultaneously — to understand climate change not just as an atmospheric process but as a social process that unfolds through and intensifies pre-existing geographic inequalities of power and vulnerability.
+Anse has its houses on the hill. It has a siren and a bus for the old.
+
+Bolm has its houses on the beach. It has no siren, and its road is under water.
+
+The hazard is the same. The exposure and the means to cope are different. In Anse 2 people die, and in Bolm 90. A siren costs less than one house.
+
+Here is a real case. In 1970 a cyclone, a huge spinning storm, killed 300,000 people or more in what is now Bangladesh. Then came warnings, thousands of shelters and tens of thousands of helpers. In 2007 a very strong one killed about 4,200. That is still a great sorrow, and also far fewer, roughly one death where there had been seventy. No two storms are alike, and such counts are uncertain. Researchers still name warnings, shelters and embankments, walls of earth by the water, as main reasons.
+
+Who put out the gas? Take all carbon dioxide, the main warming gas, from 1751 to 2017. About 25 percent came from the United States. About 22 percent came from the lands of the European Union with Britain. Most countries in Africa account for less than 0.01 percent each. Today China puts out the most in a year. Counted per person, the order changes again.
+
+So those who are hit hardest are often not those who put out most.
+
+What is fair? Some say each should pay by what it has put out. Some say by what it can afford. Others say all should cut where it is cheapest. That the climate warms because of people is settled. How to share the cost is not.

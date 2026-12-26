@@ -1,0 +1,1359 @@
+{
+ "topic": "tax-deductions-vs-credits",
+ "learner": "self",
+ "understand": {
+  "where": "a deduction comes off the income before the rate is used; a credit comes off the tax itself (IRS)",
+  "worth": "a deduction saves its amount times the rate on the top part of the income; a credit saves its full amount, as long as there is tax to lower",
+  "refundable": "a nonrefundable credit can bring the tax to zero and no further; a refundable one can pay out the rest",
+  "choice": "US: one takes the standard deduction or lists the single ones, whichever is larger; both at once is not possible; the standard one is 16,100 dollars for a single person in 2026 (IRS)",
+  "fair": "the same deduction saves more for somebody with a higher rate and nothing for somebody who owes no tax"
+ },
+ "can": {
+  "worth": {
+   "claim": "produce",
+   "does": "works out what a deduction or a credit saves"
+  },
+  "rest": {
+   "claim": "produce",
+   "does": "says what is left of the tax after a credit"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds the slip in what is said about deductions and credits"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "designs help for families and shows who gains by it"
+  }
+ },
+ "errors": {
+  "deduction-as-credit": {
+   "looks": "takes the whole deduction as saved",
+   "suggests": "true for a credit",
+   "next": "only the rate’s share of it is saved"
+  },
+  "gives-the-rest": {
+   "looks": "gives the part that is not saved",
+   "suggests": "the two parts stand side by side",
+   "next": "which part would have been tax?"
+  },
+  "takes-the-weaker": {
+   "looks": "takes the one that saves less",
+   "suggests": "may have compared the sums as they stand",
+   "next": "work out what each one saves, then compare"
+  },
+  "adds-both": {
+   "looks": "adds the two together",
+   "suggests": "more sounds better",
+   "next": "the text allows only one of them"
+  },
+  "takes-the-smaller": {
+   "looks": "takes the smaller sum",
+   "suggests": "small may sound careful",
+   "next": "which one makes the taxed income smaller?"
+  },
+  "gives-the-difference": {
+   "looks": "gives the difference",
+   "suggests": "half of another question",
+   "next": "the question asks for the sum itself"
+  },
+  "pays-out": {
+   "looks": "lets a credit pay out that cannot",
+   "suggests": "some credits do",
+   "next": "does the text say refundable?"
+  },
+  "stops-at-zero": {
+   "looks": "stops at zero though this credit can pay out",
+   "suggests": "most credits stop there",
+   "next": "what does refundable mean?"
+  },
+  "wrong-direction": {
+   "looks": "turns the direction round",
+   "suggests": "the number is right",
+   "next": "who gets the money: the person or the tax office?"
+  },
+  "credit-adds-to-the-tax": {
+   "looks": "lets the credit make the tax larger",
+   "suggests": "it sounds like something on a bill",
+   "next": "a credit comes off"
+  },
+  "ignores-the-tax": {
+   "looks": "passes over the tax that was due",
+   "suggests": "may have looked at the credit only",
+   "next": "first the credit wipes out the tax, then the rest counts"
+  },
+  "size-only": {
+   "looks": "goes by the size of the number",
+   "suggests": "a larger number looks better",
+   "next": "where does it come off: income or tax?"
+  },
+  "same-for-all": {
+   "looks": "thinks that it helps everybody alike",
+   "suggests": "the sum is the same for all",
+   "next": "which rate does this person pay?"
+  },
+  "mixes-up-the-rules": {
+   "looks": "mixes up two rules",
+   "suggests": "the words sound alike",
+   "next": "say in your own words what comes off where"
+  },
+  "spend-to-save": {
+   "looks": "thinks that spending pays for itself",
+   "suggests": "the word save is in it",
+   "next": "how much leaves the pocket, how much tax falls away?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-it-worth",
+   "can": "worth",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatisitworth",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The top part of Kiri’s income is taxed at 10%. A new deduction takes $1,400 off that part.",
+      "a": "$140",
+      "no": {
+       "$1,540": "adds-both",
+       "$1,260": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Rosa may take only one: a deduction of $3,300 or a credit of $480. The rate is 10%.",
+      "a": "$480",
+      "no": {
+       "$810": "adds-both",
+       "$3,300": "deduction-as-credit"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Made-up country: everybody may take off $12,000, or list the single deductions instead. Chloe’s list comes to $6,000.",
+      "a": "$12,000",
+      "no": {
+       "$6,000": "takes-the-smaller",
+       "$18,000": "adds-both"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Rate 15%. Ivo may deduct $3,600.",
+      "a": "$540",
+      "no": {
+       "$15": "mixes-up-the-rules",
+       "$3,600": "deduction-as-credit"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Choose one for Uma: $880 off the tax, or $2,500 off the income. Rate: 10%.",
+      "a": "$880",
+      "no": {
+       "$250": "takes-the-weaker",
+       "$1,130": "adds-both"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Jamal adds up the single deductions: $14,000. The standard deduction there is $13,000. Only one of the two is allowed.",
+      "a": "$14,000",
+      "no": {
+       "$1,000": "gives-the-difference",
+       "$27,000": "adds-both"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Emre finds a deduction of $1,100. The last dollars of income are taxed at 22%.",
+      "a": "$242",
+      "no": {
+       "$24.20": "mixes-up-the-rules",
+       "$22": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Offer for Viktor, rate 12%: credit $740 or deduction $1,200, not both.",
+      "a": "$740",
+      "no": {
+       "$596": "gives-the-difference",
+       "$144": "takes-the-weaker"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Standard deduction $8,000. List of Yara: $16,500. One must choose.",
+      "a": "$16,500",
+      "no": {
+       "$8,000": "takes-the-smaller",
+       "$8,500": "gives-the-difference"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The top part of Zoe’s income is taxed at 10%. A new deduction takes $2,500 off that part.",
+      "a": "$250",
+      "no": {
+       "$2,750": "adds-both",
+       "$2,250": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Diego may take only one: a deduction of $4,000 or a credit of $680. The rate is 30%.",
+      "a": "$1,200",
+      "no": {
+       "$1,880": "adds-both",
+       "$4,000": "deduction-as-credit"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Made-up country: everybody may take off $11,000, or list the single deductions instead. Uma’s list comes to $10,500.",
+      "a": "$11,000",
+      "no": {
+       "$500": "gives-the-difference",
+       "$10,500": "takes-the-smaller"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Rate 22%. Uma may deduct $200.",
+      "a": "$44",
+      "no": {
+       "$244": "adds-both",
+       "$4.40": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Choose one for Hana: $620 off the tax, or $1,600 off the income. Rate: 20%.",
+      "a": "$620",
+      "no": {
+       "$1,600": "deduction-as-credit",
+       "$300": "gives-the-difference"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Uma adds up the single deductions: $20,000. The standard deduction there is $12,000. Only one of the two is allowed.",
+      "a": "$20,000",
+      "no": {
+       "$8,000": "gives-the-difference",
+       "$32,000": "adds-both"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Nia finds a deduction of $1,900. The last dollars of income are taxed at 20%.",
+      "a": "$380",
+      "no": {
+       "$20": "mixes-up-the-rules",
+       "$38": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Offer for Wen, rate 25%: credit $240 or deduction $1,100, not both.",
+      "a": "$275",
+      "no": {
+       "$35": "gives-the-difference",
+       "$240": "takes-the-weaker"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Standard deduction $13,000. List of Amara: $21,500. One must choose.",
+      "a": "$21,500",
+      "no": {
+       "$13,000": "takes-the-smaller",
+       "$8,500": "gives-the-difference"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The top part of Mina’s income is taxed at 25%. A new deduction takes $900 off that part.",
+      "a": "$225",
+      "no": {
+       "$900": "deduction-as-credit",
+       "$1,125": "adds-both"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Emre may take only one: a deduction of $2,100 or a credit of $420. The rate is 25%.",
+      "a": "$525",
+      "no": {
+       "$945": "adds-both",
+       "$2,100": "deduction-as-credit"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Made-up country: everybody may take off $14,000, or list the single deductions instead. Emre’s list comes to $20,000.",
+      "a": "$20,000",
+      "no": {
+       "$34,000": "adds-both",
+       "$6,000": "gives-the-difference"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Rate 25%. Leo may deduct $1,100.",
+      "a": "$275",
+      "no": {
+       "$1,100": "deduction-as-credit",
+       "$25": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Choose one for Sami: $380 off the tax, or $2,300 off the income. Rate: 10%.",
+      "a": "$380",
+      "no": {
+       "$150": "gives-the-difference",
+       "$2,300": "deduction-as-credit"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Goran adds up the single deductions: $12,500. The standard deduction there is $12,000. Only one of the two is allowed.",
+      "a": "$12,500",
+      "no": {
+       "$24,500": "adds-both",
+       "$500": "gives-the-difference"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Leo finds a deduction of $500. The last dollars of income are taxed at 20%.",
+      "a": "$100",
+      "no": {
+       "$10": "mixes-up-the-rules",
+       "$20": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Offer for Hana, rate 25%: credit $320 or deduction $500, not both.",
+      "a": "$320",
+      "no": {
+       "$125": "takes-the-weaker",
+       "$195": "gives-the-difference"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Standard deduction $11,000. List of Leo: $19,500. One must choose.",
+      "a": "$19,500",
+      "no": {
+       "$11,000": "takes-the-smaller",
+       "$8,500": "gives-the-difference"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The top part of Uma’s income is taxed at 12%. A new deduction takes $2,300 off that part.",
+      "a": "$276",
+      "no": {
+       "$2,576": "adds-both",
+       "$2,300": "deduction-as-credit"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Oren may take only one: a deduction of $3,300 or a credit of $160. The rate is 20%.",
+      "a": "$660",
+      "no": {
+       "$3,300": "deduction-as-credit",
+       "$820": "adds-both"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Made-up country: everybody may take off $12,000, or list the single deductions instead. Oren’s list comes to $19,500.",
+      "a": "$19,500",
+      "no": {
+       "$7,500": "gives-the-difference",
+       "$12,000": "takes-the-smaller"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Rate 22%. Zoe may deduct $2,800.",
+      "a": "$616",
+      "no": {
+       "$2,184": "gives-the-rest",
+       "$22": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Choose one for Emre: $440 off the tax, or $3,700 off the income. Rate: 25%.",
+      "a": "$925",
+      "no": {
+       "$3,700": "deduction-as-credit",
+       "$440": "takes-the-weaker"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Farah adds up the single deductions: $7,000. The standard deduction there is $9,000. Only one of the two is allowed.",
+      "a": "$9,000",
+      "no": {
+       "$16,000": "adds-both",
+       "$2,000": "gives-the-difference"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Jamal finds a deduction of $2,500. The last dollars of income are taxed at 30%.",
+      "a": "$750",
+      "no": {
+       "$75": "mixes-up-the-rules",
+       "$30": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Offer for Wen, rate 30%: credit $720 or deduction $2,900, not both.",
+      "a": "$870",
+      "no": {
+       "$150": "gives-the-difference",
+       "$720": "takes-the-weaker"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Standard deduction $11,000. List of Diego: $14,000. One must choose.",
+      "a": "$14,000",
+      "no": {
+       "$3,000": "gives-the-difference",
+       "$11,000": "takes-the-smaller"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-left-of-the-tax",
+   "can": "rest",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatisleftofthetax",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Tax: $200. Farah has a nonrefundable credit of $450.",
+      "a": "nothing due, nothing back",
+      "no": {
+       "$450 come back": "pays-out",
+       "$250 still due": "wrong-direction"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Tax: $300. Oren has a refundable credit of $1,250.",
+      "a": "$950 come back",
+      "no": {
+       "nothing due, nothing back": "stops-at-zero",
+       "$1,250 come back": "ignores-the-tax"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Tax: $1,300. Emre has a refundable credit of $550.",
+      "a": "$750 still due",
+      "no": {
+       "nothing due, nothing back": "mixes-up-the-rules",
+       "$1,850 still due": "credit-adds-to-the-tax"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Amara owes $900 of tax. The credit of $950 is one that cannot be paid out.",
+      "a": "nothing due, nothing back",
+      "no": {
+       "$950 come back": "pays-out",
+       "$50 still due": "wrong-direction"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Hana owes $550 of tax. The credit of $950 can also be paid out.",
+      "a": "$400 come back",
+      "no": {
+       "nothing due, nothing back": "stops-at-zero",
+       "$400 still due": "wrong-direction"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Leo owes $900 of tax and may use a nonrefundable credit of $350.",
+      "a": "$550 still due",
+      "no": {
+       "$1,250 still due": "credit-adds-to-the-tax",
+       "$350 come back": "ignores-the-tax"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A credit of $300, nonrefundable. The tax of Jamal is $250.",
+      "a": "nothing due, nothing back",
+      "no": {
+       "$300 come back": "pays-out",
+       "$50 still due": "wrong-direction"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A credit of $1,500, refundable. The tax of Chloe is $450.",
+      "a": "$1,050 come back",
+      "no": {
+       "$1,500 come back": "ignores-the-tax",
+       "$1,050 still due": "wrong-direction"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A credit of $250, refundable. The tax of Zoe is $1,600.",
+      "a": "$1,350 still due",
+      "no": {
+       "$1,850 still due": "credit-adds-to-the-tax",
+       "$1,350 come back": "wrong-direction"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Tax: $600. Amara has a nonrefundable credit of $900.",
+      "a": "nothing due, nothing back",
+      "no": {
+       "$300 still due": "wrong-direction",
+       "$300 come back": "pays-out"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Tax: $600. Oren has a refundable credit of $1,350.",
+      "a": "$750 come back",
+      "no": {
+       "nothing due, nothing back": "stops-at-zero",
+       "$1,350 come back": "ignores-the-tax"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Tax: $1,250. Mina has a refundable credit of $250.",
+      "a": "$1,000 still due",
+      "no": {
+       "$1,500 still due": "credit-adds-to-the-tax",
+       "nothing due, nothing back": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Priya owes $150 of tax. The credit of $450 is one that cannot be paid out.",
+      "a": "nothing due, nothing back",
+      "no": {
+       "$450 come back": "pays-out",
+       "$300 still due": "wrong-direction"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Hana owes $750 of tax. The credit of $1,300 can also be paid out.",
+      "a": "$550 come back",
+      "no": {
+       "nothing due, nothing back": "stops-at-zero",
+       "$550 still due": "wrong-direction"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Leo owes $1,800 of tax and may use a nonrefundable credit of $400.",
+      "a": "$1,400 still due",
+      "no": {
+       "$2,200 still due": "credit-adds-to-the-tax",
+       "$400 come back": "ignores-the-tax"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A credit of $850, nonrefundable. The tax of Leo is $450.",
+      "a": "nothing due, nothing back",
+      "no": {
+       "$400 come back": "pays-out",
+       "$850 come back": "pays-out"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A credit of $850, refundable. The tax of Chloe is $750.",
+      "a": "$100 come back",
+      "no": {
+       "nothing due, nothing back": "stops-at-zero",
+       "$100 still due": "wrong-direction"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A credit of $300, nonrefundable. The tax of Goran is $700.",
+      "a": "$400 still due",
+      "no": {
+       "$400 come back": "wrong-direction",
+       "$300 come back": "ignores-the-tax"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Tax: $200. Ivo has a nonrefundable credit of $900.",
+      "a": "nothing due, nothing back",
+      "no": {
+       "$700 still due": "wrong-direction",
+       "$700 come back": "pays-out"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Tax: $450. Kiri has a refundable credit of $1,000.",
+      "a": "$550 come back",
+      "no": {
+       "$1,000 come back": "ignores-the-tax",
+       "$550 still due": "wrong-direction"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Tax: $1,550. Viktor has a refundable credit of $900.",
+      "a": "$650 still due",
+      "no": {
+       "$900 come back": "ignores-the-tax",
+       "nothing due, nothing back": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Zoe owes $600 of tax. The credit of $950 is one that cannot be paid out.",
+      "a": "nothing due, nothing back",
+      "no": {
+       "$350 still due": "wrong-direction",
+       "$950 come back": "pays-out"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Mina owes $200 of tax. The credit of $1,500 can also be paid out.",
+      "a": "$1,300 come back",
+      "no": {
+       "$1,500 come back": "ignores-the-tax",
+       "nothing due, nothing back": "stops-at-zero"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Jamal owes $1,000 of tax and may use a refundable credit of $100.",
+      "a": "$900 still due",
+      "no": {
+       "$900 come back": "wrong-direction",
+       "$100 come back": "ignores-the-tax"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A credit of $700, nonrefundable. The tax of Wen is $200.",
+      "a": "nothing due, nothing back",
+      "no": {
+       "$500 come back": "pays-out",
+       "$500 still due": "wrong-direction"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A credit of $1,000, refundable. The tax of Jamal is $650.",
+      "a": "$350 come back",
+      "no": {
+       "nothing due, nothing back": "stops-at-zero",
+       "$350 still due": "wrong-direction"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A credit of $300, refundable. The tax of Hana is $1,450.",
+      "a": "$1,150 still due",
+      "no": {
+       "nothing due, nothing back": "mixes-up-the-rules",
+       "$1,750 still due": "credit-adds-to-the-tax"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Tax: $150. Amara has a nonrefundable credit of $650.",
+      "a": "nothing due, nothing back",
+      "no": {
+       "$500 come back": "pays-out",
+       "$650 come back": "pays-out"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Tax: $350. Kiri has a refundable credit of $1,350.",
+      "a": "$1,000 come back",
+      "no": {
+       "$1,000 still due": "wrong-direction",
+       "$1,350 come back": "ignores-the-tax"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Tax: $700. Diego has a refundable credit of $400.",
+      "a": "$300 still due",
+      "no": {
+       "nothing due, nothing back": "mixes-up-the-rules",
+       "$1,100 still due": "credit-adds-to-the-tax"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Mina owes $250 of tax. The credit of $1,000 is one that cannot be paid out.",
+      "a": "nothing due, nothing back",
+      "no": {
+       "$750 still due": "wrong-direction",
+       "$750 come back": "pays-out"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Uma owes $900 of tax. The credit of $1,300 can also be paid out.",
+      "a": "$400 come back",
+      "no": {
+       "$1,300 come back": "ignores-the-tax",
+       "$400 still due": "wrong-direction"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Chloe owes $850 of tax and may use a nonrefundable credit of $450.",
+      "a": "$400 still due",
+      "no": {
+       "$400 come back": "wrong-direction",
+       "nothing due, nothing back": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "A credit of $900, nonrefundable. The tax of Ben is $350.",
+      "a": "nothing due, nothing back",
+      "no": {
+       "$550 still due": "wrong-direction",
+       "$900 come back": "pays-out"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "A credit of $1,500, refundable. The tax of Goran is $600.",
+      "a": "$900 come back",
+      "no": {
+       "$900 still due": "wrong-direction",
+       "$1,500 come back": "ignores-the-tax"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "A credit of $700, nonrefundable. The tax of Ben is $950.",
+      "a": "$250 still due",
+      "no": {
+       "nothing due, nothing back": "mixes-up-the-rules",
+       "$250 come back": "wrong-direction"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "income-or-tax",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "incomeortax",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A deduction of 1,000 or a credit of 300. The rate is 20%. “1,000 is more, so I take the deduction.”",
+      "a": "The credit saves 100 more than the deduction.",
+      "no": {
+       "The deduction saves 700 more.": "size-only",
+       "Both save the same in the end.": "same-for-all"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“I give 500 to the animal shelter to save taxes. Then I am 500 richer.” The rate is 10%.",
+      "a": "It holds 450 less.",
+      "no": {
+       "It holds 500 more.": "spend-to-save",
+       "It holds 50 more.": "spend-to-save"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Ella owes no tax at all. Her credit is nonrefundable.",
+      "a": "nothing this year",
+      "no": {
+       "the full amount in cash": "pays-out",
+       "half of its amount": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Two families get the same deduction of 2,000. One pays 10% on its last dollars, one 30%.",
+      "a": "the family at 30%",
+      "no": {
+       "the family at 10%, by 400 dollars": "mixes-up-the-rules",
+       "both save 2,000": "deduction-as-credit"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A town wants to give help that is worth the same to all who owe enough tax.",
+      "a": "a credit",
+      "no": {
+       "a deduction from income": "same-for-all",
+       "a higher rate": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Ben lists gifts of 3,000 and loan interest of 5,000. The standard deduction is 12,000.",
+      "a": "12,000, without the list",
+      "no": {
+       "8,000, with the list": "takes-the-smaller",
+       "20,000, list and standard deduction together": "adds-both"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“A credit is money that I have borrowed.”",
+      "a": "a sum that comes off the tax",
+      "no": {
+       "a loan from the tax office": "mixes-up-the-rules",
+       "a sum that is added on top": "credit-adds-to-the-tax"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Rate 25%. A deduction of 400. Mia writes “tax: 400 less.”",
+      "a": "income and tax",
+      "no": {
+       "credit and loan": "mixes-up-the-rules",
+       "rate and refund": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Tax 700, refundable credit 900. Leo says: “My tax is zero, that is all.”",
+      "a": "200 that are paid out",
+      "no": {
+       "900 that are paid out": "ignores-the-tax",
+       "200 that he still has to pay": "wrong-direction"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "An ad says: “This desk is a deduction, so it is free!” The rate is 20%, the desk costs 300.",
+      "a": "240 dollars",
+      "no": {
+       "60 dollars": "gives-the-rest",
+       "0 dollars": "spend-to-save"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Sol’s taxed income is 0 after the standard deduction. Now he finds one more deduction of 500.",
+      "a": "nothing",
+      "no": {
+       "500 are paid out to him": "pays-out",
+       "He owes 500 more.": "credit-adds-to-the-tax"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“Nobody with low pay gains from credits.”",
+      "a": "Some credits can be paid out.",
+      "no": {
+       "Low pay is always taxed most.": "mixes-up-the-rules",
+       "Credits raise the hourly wage.": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Two lines on a form: “subtract from income” and “subtract from tax.”",
+      "a": "on the second line",
+      "no": {
+       "on the first line": "mixes-up-the-rules",
+       "on both, half each": "adds-both"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A deduction of 1,000 saves Rita 220 dollars.",
+      "a": "22%",
+      "no": {
+       "78%": "gives-the-rest",
+       "10%": "size-only"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“To list my deductions is more work, so it must bring more.”",
+      "a": "which sum is larger",
+      "no": {
+       "which one fills more pages of the form": "size-only",
+       "who does the list": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A credit of 200 for a course. Tax before: 150. The credit is nonrefundable.",
+      "a": "150",
+      "no": {
+       "50": "gives-the-difference",
+       "200": "pays-out"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Ida’s credit saves 400. A friend with a much higher income has the same credit.",
+      "a": "400 as well",
+      "no": {
+       "more, since the rate is higher": "mixes-up-the-rules",
+       "nothing, since income is higher": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A web page: “Send 49 dollars and learn the secret credit for everybody!”",
+      "a": "look on irs.gov for free",
+      "no": {
+       "send it, for 49 is less than a credit": "spend-to-save",
+       "send half of it first": "spend-to-save"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Uncle Theo paid 900 for medicine. “Now I get 900 back from the tax office.”",
+      "a": "A deduction gives back only a part.",
+      "no": {
+       "Medicine always brings a credit of 900.": "deduction-as-credit",
+       "The tax office pays twice.": "pays-out"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The same rate for all, 10%. A deduction of 100 for each person.",
+      "a": "10 dollars",
+      "no": {
+       "100 dollars": "deduction-as-credit",
+       "90 dollars": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Tax 1,000. First a credit of 300, then one of 200.",
+      "a": "500",
+      "no": {
+       "700": "takes-the-smaller",
+       "1,500": "credit-adds-to-the-tax"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Refundable means that I can hand the credit back.”",
+      "a": "What is left of it is paid to you.",
+      "no": {
+       "You have to repay it in the next year.": "mixes-up-the-rules",
+       "It can be returned like a coat.": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A deduction of 600 saves 60. A credit of 60 saves 60.",
+      "a": "10%",
+      "no": {
+       "60%": "size-only",
+       "90%": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Jan writes the credit on the income line. The rate is 20%, the credit 500.",
+      "a": "400 dollars",
+      "no": {
+       "100 dollars": "gives-the-rest",
+       "nothing at all": "same-for-all"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A rule ends: “not more than your tax.”",
+      "a": "nonrefundable",
+      "no": {
+       "refundable": "pays-out",
+       "standard": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Kemal rents. A neighbor deducts interest on a home loan. “Why do I get nothing?”",
+      "a": "the standard deduction, for it is the larger one",
+      "no": {
+       "the neighbor’s deduction": "mixes-up-the-rules",
+       "half of his rent as a credit from the IRS": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“Last year the standard deduction was enough for me. So it will be each year.”",
+      "a": "when large deductible costs come up",
+      "no": {
+       "when the year has 366 days": "mixes-up-the-rules",
+       "never, the choice is for life": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Tax 500. Credit A: 400, nonrefundable. Credit B: 300, refundable. A is used first.",
+      "a": "200 are paid out to the person.",
+      "no": {
+       "Nothing is due or paid.": "stops-at-zero",
+       "700 are paid out.": "ignores-the-tax"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A lawmaker says: “We help every worker with 1,000 dollars.” It is a deduction, and the rate for most is 12%.",
+      "a": "For most it is 120 dollars.",
+      "no": {
+       "For most it is 880 dollars.": "gives-the-rest",
+       "For most it is really 1,000.": "deduction-as-credit"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two friends compare: “My deduction is larger.” “My credit is larger.” Nobody names a rate.",
+      "a": "the rate for the deduction",
+      "no": {
+       "the day on which the forms were sent": "mixes-up-the-rules",
+       "the age of the two friends": "mixes-up-the-rules"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-help-for-families",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper and pencil",
+   "setup": "a made-up country wants to help with {w}. Three invented people: Ama owes 100 in tax at a rate of 10%, Bo owes 1,000 at 20%, Cy owes 5,000 at 30%",
+   "ask": "plan A is a deduction of {d}; work out what each of the three saves, never more than the tax they owe | plan B is a nonrefundable credit of {c}; work it out again | plan C is the same credit, but refundable | draw the nine results as bars | write who gains most and who gains least under each plan | compare: {k} | write the best reason for each plan, in words its friends would use",
+   "watch": [
+    {
+     "see": "Ama saves more than 100 under plan B",
+     "means": "this credit cannot pay out",
+     "next": "stop at the tax she owes"
+    },
+    {
+     "see": "the three save the same under plan A",
+     "means": "the rate is missing",
+     "next": "take 10%, 20% and 30% of the deduction"
+    },
+    {
+     "see": "you called one plan the right one",
+     "means": "people weigh these things differently",
+     "next": "write what a friend of another plan would answer"
+    },
+    {
+     "see": "two bars look the same",
+     "means": "that can be true",
+     "next": "say in words why they are the same"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "books for school",
+      "d": "1,000",
+      "c": "200",
+      "k": "A: 100, 200, 300; B: 100, 200, 200; C: 200 for each of the three"
+     },
+     {
+      "w": "the way to work",
+      "d": "500",
+      "c": "150",
+      "k": "A: 50, 100, 150; B: 100, 150, 150; C: 150 for each"
+     },
+     {
+      "w": "care for small children",
+      "d": "2,000",
+      "c": "600",
+      "k": "A: 100, since Ama owes no more than that, then 400 and 600; B: 100, 600, 600; C: 600 for each"
+     },
+     {
+      "w": "heating in winter",
+      "d": "800",
+      "c": "80",
+      "k": "A: 80, 160, 240; B and C: 80 for each, for nobody owes less than 80"
+     },
+     {
+      "w": "a course for a new job",
+      "d": "3,000",
+      "c": "1,200",
+      "k": "A: 100, since Ama owes no more than that, then 600 and 900; B: 100, 1,000, 1,200; C: 1,200 for each"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "the whole return": "tax-filing-basics",
+  "which credits a family may take": "no advice; irs.gov or a free VITA helper answers",
+  "limits by income": "they change each year"
+ },
+ "sources": [
+  "https://www.irs.gov/credits-deductions-for-individuals",
+  "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill"
+ ],
+ "lines": {
+  "whatisitworth.i1": "How much tax does it save?",
+  "whatisitworth.i1.why": "10% of 1,400 is 140",
+  "whatisitworth.i2": "How much tax does the better one save?",
+  "whatisitworth.i2.why": "the deduction: 10% of 3,300 is 330; the credit saves 480; the better one saves 480",
+  "whatisitworth.i3": "Which amount lowers the taxed income most?",
+  "whatisitworth.i3.why": "you may take the larger of 12,000 and 6,000",
+  "whatisitworth.i4": "How much tax does it save?",
+  "whatisitworth.i4.why": "15% of 3,600 is 540",
+  "whatisitworth.i5": "How much tax does the better one save?",
+  "whatisitworth.i5.why": "the deduction: 10% of 2,500 is 250; the credit saves 880; the better one saves 880",
+  "whatisitworth.i6": "Which amount lowers the taxed income most?",
+  "whatisitworth.i6.why": "you may take the larger of 13,000 and 14,000",
+  "whatisitworth.i7": "How much tax does it save?",
+  "whatisitworth.i7.why": "22% of 1,100 is 242",
+  "whatisitworth.i8": "How much tax does the better one save?",
+  "whatisitworth.i8.why": "the deduction: 12% of 1,200 is 144; the credit saves 740; the better one saves 740",
+  "whatisitworth.i9": "Which amount lowers the taxed income most?",
+  "whatisitworth.i9.why": "you may take the larger of 8,000 and 16,500",
+  "whatisitworth.i10": "How much tax does it save?",
+  "whatisitworth.i10.why": "10% of 2,500 is 250",
+  "whatisitworth.i11": "How much tax does the better one save?",
+  "whatisitworth.i11.why": "the deduction: 30% of 4,000 is 1,200; the credit saves 680; the better one saves 1,200",
+  "whatisitworth.i12": "Which amount lowers the taxed income most?",
+  "whatisitworth.i12.why": "you may take the larger of 11,000 and 10,500",
+  "whatisitworth.i13": "How much tax does it save?",
+  "whatisitworth.i13.why": "22% of 200 is 44",
+  "whatisitworth.i14": "How much tax does the better one save?",
+  "whatisitworth.i14.why": "the deduction: 20% of 1,600 is 320; the credit saves 620; the better one saves 620",
+  "whatisitworth.i15": "Which amount lowers the taxed income most?",
+  "whatisitworth.i15.why": "you may take the larger of 12,000 and 20,000",
+  "whatisitworth.i16": "How much tax does it save?",
+  "whatisitworth.i16.why": "20% of 1,900 is 380",
+  "whatisitworth.i17": "How much tax does the better one save?",
+  "whatisitworth.i17.why": "the deduction: 25% of 1,100 is 275; the credit saves 240; the better one saves 275",
+  "whatisitworth.i18": "Which amount lowers the taxed income most?",
+  "whatisitworth.i18.why": "you may take the larger of 13,000 and 21,500",
+  "whatisitworth.i19": "How much tax does it save?",
+  "whatisitworth.i19.why": "25% of 900 is 225",
+  "whatisitworth.i20": "How much tax does the better one save?",
+  "whatisitworth.i20.why": "the deduction: 25% of 2,100 is 525; the credit saves 420; the better one saves 525",
+  "whatisitworth.i21": "Which amount lowers the taxed income most?",
+  "whatisitworth.i21.why": "you may take the larger of 14,000 and 20,000",
+  "whatisitworth.i22": "How much tax does it save?",
+  "whatisitworth.i22.why": "25% of 1,100 is 275",
+  "whatisitworth.i23": "How much tax does the better one save?",
+  "whatisitworth.i23.why": "the deduction: 10% of 2,300 is 230; the credit saves 380; the better one saves 380",
+  "whatisitworth.i24": "Which amount lowers the taxed income most?",
+  "whatisitworth.i24.why": "you may take the larger of 12,000 and 12,500",
+  "whatisitworth.i25": "How much tax does it save?",
+  "whatisitworth.i25.why": "20% of 500 is 100",
+  "whatisitworth.i26": "How much tax does the better one save?",
+  "whatisitworth.i26.why": "the deduction: 25% of 500 is 125; the credit saves 320; the better one saves 320",
+  "whatisitworth.i27": "Which amount lowers the taxed income most?",
+  "whatisitworth.i27.why": "you may take the larger of 11,000 and 19,500",
+  "whatisitworth.i28": "How much tax does it save?",
+  "whatisitworth.i28.why": "12% of 2,300 is 276",
+  "whatisitworth.i29": "How much tax does the better one save?",
+  "whatisitworth.i29.why": "the deduction: 20% of 3,300 is 660; the credit saves 160; the better one saves 660",
+  "whatisitworth.i30": "Which amount lowers the taxed income most?",
+  "whatisitworth.i30.why": "you may take the larger of 12,000 and 19,500",
+  "whatisitworth.i31": "How much tax does it save?",
+  "whatisitworth.i31.why": "22% of 2,800 is 616",
+  "whatisitworth.i32": "How much tax does the better one save?",
+  "whatisitworth.i32.why": "the deduction: 25% of 3,700 is 925; the credit saves 440; the better one saves 925",
+  "whatisitworth.i33": "Which amount lowers the taxed income most?",
+  "whatisitworth.i33.why": "you may take the larger of 9,000 and 7,000",
+  "whatisitworth.i34": "How much tax does it save?",
+  "whatisitworth.i34.why": "30% of 2,500 is 750",
+  "whatisitworth.i35": "How much tax does the better one save?",
+  "whatisitworth.i35.why": "the deduction: 30% of 2,900 is 870; the credit saves 720; the better one saves 870",
+  "whatisitworth.i36": "Which amount lowers the taxed income most?",
+  "whatisitworth.i36.why": "you may take the larger of 11,000 and 14,000",
+  "whatisleftofthetax.i1": "What is the result?",
+  "whatisleftofthetax.i1.why": "this credit brings the tax to zero; the rest of it is lost",
+  "whatisleftofthetax.i2": "What is the result?",
+  "whatisleftofthetax.i2.why": "the credit first wipes out the tax; 1,250 less 300 is 950, and that is paid out",
+  "whatisleftofthetax.i3": "What is the result?",
+  "whatisleftofthetax.i3.why": "1,300 less 550 is 750; the credit is used up before the tax is gone, so it does not matter which kind it is",
+  "whatisleftofthetax.i4": "What is the result?",
+  "whatisleftofthetax.i4.why": "this credit brings the tax to zero; the rest of it is lost",
+  "whatisleftofthetax.i5": "What is the result?",
+  "whatisleftofthetax.i5.why": "the credit first wipes out the tax; 950 less 550 is 400, and that is paid out",
+  "whatisleftofthetax.i6": "What is the result?",
+  "whatisleftofthetax.i6.why": "900 less 350 is 550; the credit is used up before the tax is gone, so it does not matter which kind it is",
+  "whatisleftofthetax.i7": "What is the result?",
+  "whatisleftofthetax.i7.why": "this credit brings the tax to zero; the rest of it is lost",
+  "whatisleftofthetax.i8": "What is the result?",
+  "whatisleftofthetax.i8.why": "the credit first wipes out the tax; 1,500 less 450 is 1,050, and that is paid out",
+  "whatisleftofthetax.i9": "What is the result?",
+  "whatisleftofthetax.i9.why": "1,600 less 250 is 1,350; the credit is used up before the tax is gone, so it does not matter which kind it is",
+  "whatisleftofthetax.i10": "What is the result?",
+  "whatisleftofthetax.i10.why": "this credit brings the tax to zero; the rest of it is lost",
+  "whatisleftofthetax.i11": "What is the result?",
+  "whatisleftofthetax.i11.why": "the credit first wipes out the tax; 1,350 less 600 is 750, and that is paid out",
+  "whatisleftofthetax.i12": "What is the result?",
+  "whatisleftofthetax.i12.why": "1,250 less 250 is 1,000; the credit is used up before the tax is gone, so it does not matter which kind it is",
+  "whatisleftofthetax.i13": "What is the result?",
+  "whatisleftofthetax.i13.why": "this credit brings the tax to zero; the rest of it is lost",
+  "whatisleftofthetax.i14": "What is the result?",
+  "whatisleftofthetax.i14.why": "the credit first wipes out the tax; 1,300 less 750 is 550, and that is paid out",
+  "whatisleftofthetax.i15": "What is the result?",
+  "whatisleftofthetax.i15.why": "1,800 less 400 is 1,400; the credit is used up before the tax is gone, so it does not matter which kind it is",
+  "whatisleftofthetax.i16": "What is the result?",
+  "whatisleftofthetax.i16.why": "this credit brings the tax to zero; the rest of it is lost",
+  "whatisleftofthetax.i17": "What is the result?",
+  "whatisleftofthetax.i17.why": "the credit first wipes out the tax; 850 less 750 is 100, and that is paid out",
+  "whatisleftofthetax.i18": "What is the result?",
+  "whatisleftofthetax.i18.why": "700 less 300 is 400; the credit is used up before the tax is gone, so it does not matter which kind it is",
+  "whatisleftofthetax.i19": "What is the result?",
+  "whatisleftofthetax.i19.why": "this credit brings the tax to zero; the rest of it is lost",
+  "whatisleftofthetax.i20": "What is the result?",
+  "whatisleftofthetax.i20.why": "the credit first wipes out the tax; 1,000 less 450 is 550, and that is paid out",
+  "whatisleftofthetax.i21": "What is the result?",
+  "whatisleftofthetax.i21.why": "1,550 less 900 is 650; the credit is used up before the tax is gone, so it does not matter which kind it is",
+  "whatisleftofthetax.i22": "What is the result?",
+  "whatisleftofthetax.i22.why": "this credit brings the tax to zero; the rest of it is lost",
+  "whatisleftofthetax.i23": "What is the result?",
+  "whatisleftofthetax.i23.why": "the credit first wipes out the tax; 1,500 less 200 is 1,300, and that is paid out",
+  "whatisleftofthetax.i24": "What is the result?",
+  "whatisleftofthetax.i24.why": "1,000 less 100 is 900; the credit is used up before the tax is gone, so it does not matter which kind it is",
+  "whatisleftofthetax.i25": "What is the result?",
+  "whatisleftofthetax.i25.why": "this credit brings the tax to zero; the rest of it is lost",
+  "whatisleftofthetax.i26": "What is the result?",
+  "whatisleftofthetax.i26.why": "the credit first wipes out the tax; 1,000 less 650 is 350, and that is paid out",
+  "whatisleftofthetax.i27": "What is the result?",
+  "whatisleftofthetax.i27.why": "1,450 less 300 is 1,150; the credit is used up before the tax is gone, so it does not matter which kind it is",
+  "whatisleftofthetax.i28": "What is the result?",
+  "whatisleftofthetax.i28.why": "this credit brings the tax to zero; the rest of it is lost",
+  "whatisleftofthetax.i29": "What is the result?",
+  "whatisleftofthetax.i29.why": "the credit first wipes out the tax; 1,350 less 350 is 1,000, and that is paid out",
+  "whatisleftofthetax.i30": "What is the result?",
+  "whatisleftofthetax.i30.why": "700 less 400 is 300; the credit is used up before the tax is gone, so it does not matter which kind it is",
+  "whatisleftofthetax.i31": "What is the result?",
+  "whatisleftofthetax.i31.why": "this credit brings the tax to zero; the rest of it is lost",
+  "whatisleftofthetax.i32": "What is the result?",
+  "whatisleftofthetax.i32.why": "the credit first wipes out the tax; 1,300 less 900 is 400, and that is paid out",
+  "whatisleftofthetax.i33": "What is the result?",
+  "whatisleftofthetax.i33.why": "850 less 450 is 400; the credit is used up before the tax is gone, so it does not matter which kind it is",
+  "whatisleftofthetax.i34": "What is the result?",
+  "whatisleftofthetax.i34.why": "this credit brings the tax to zero; the rest of it is lost",
+  "whatisleftofthetax.i35": "What is the result?",
+  "whatisleftofthetax.i35.why": "the credit first wipes out the tax; 1,500 less 600 is 900, and that is paid out",
+  "whatisleftofthetax.i36": "What is the result?",
+  "whatisleftofthetax.i36.why": "950 less 700 is 250; the credit is used up before the tax is gone, so it does not matter which kind it is",
+  "incomeortax.i1": "What is right?",
+  "incomeortax.i1.why": "20% of 1,000 is 200; the credit saves 300",
+  "incomeortax.i2": "What happens to the purse?",
+  "incomeortax.i2.why": "10% of 500 is 50; 500 less 50 is 450; a gift is still a gift",
+  "incomeortax.i3": "What does it bring her?",
+  "incomeortax.i3.why": "there is no tax that it could lower",
+  "incomeortax.i4": "Who saves more tax?",
+  "incomeortax.i4.why": "200 against 600 dollars",
+  "incomeortax.i5": "Which one fits?",
+  "incomeortax.i5.why": "a credit takes the same sum off each tax",
+  "incomeortax.i6": "What lowers his taxed income most?",
+  "incomeortax.i6.why": "3,000 plus 5,000 is 8,000, less than 12,000",
+  "incomeortax.i7": "What is it on a tax return?",
+  "incomeortax.i7.why": "the word has another meaning at a bank",
+  "incomeortax.i8": "What did she mix up?",
+  "incomeortax.i8.why": "the 400 come off the income; 25% of 400 is 100",
+  "incomeortax.i9": "What did he forget?",
+  "incomeortax.i9.why": "900 less 700 is 200",
+  "incomeortax.i10": "What does the buyer still carry?",
+  "incomeortax.i10.why": "20% of 300 is 60; 300 less 60 is 240",
+  "incomeortax.i11": "What does it change in his tax?",
+  "incomeortax.i11.why": "a tax of zero cannot be lowered by a deduction",
+  "incomeortax.i12": "What is left out?",
+  "incomeortax.i12.why": "refundable ones reach people who owe little or no tax",
+  "incomeortax.i13": "Where does a credit stand?",
+  "incomeortax.i13.why": "it comes after the tax has been worked out",
+  "incomeortax.i14": "What is the rate on her last dollars?",
+  "incomeortax.i14.why": "22% of 1,000 is 220",
+  "incomeortax.i15": "What decides?",
+  "incomeortax.i15.why": "work is not what counts; the larger sum lowers the income more",
+  "incomeortax.i16": "How much of the credit is used?",
+  "incomeortax.i16.why": "the last 50 find no tax and are lost",
+  "incomeortax.i17": "How much does it save the friend?",
+  "incomeortax.i17.why": "a credit does not depend on the rate; some credits do end above a certain income",
+  "incomeortax.i18": "What is wise?",
+  "incomeortax.i18.why": "real credits are public, with their rules",
+  "incomeortax.i19": "What is wrong with that?",
+  "incomeortax.i19.why": "and US rules allow it only for costs above a certain share of income",
+  "incomeortax.i20": "How much does each person who owes enough tax save?",
+  "incomeortax.i20.why": "with one rate for all, a deduction is worth the same to them",
+  "incomeortax.i21": "What is still due?",
+  "incomeortax.i21.why": "300 plus 200 is 500; 1,000 less 500 is 500",
+  "incomeortax.i22": "What does it mean?",
+  "incomeortax.i22.why": "after the tax is at zero, the rest comes as money",
+  "incomeortax.i23": "Which rate makes the two equal?",
+  "incomeortax.i23.why": "10% of 600 is 60",
+  "incomeortax.i24": "How much does the mistake cost him?",
+  "incomeortax.i24.why": "there it saves only 100: 20% of 500 is 100; 500 less 100 is 400",
+  "incomeortax.i25": "Which kind of credit is described?",
+  "incomeortax.i25.why": "it stops when the tax is at zero",
+  "incomeortax.i26": "What can Kemal most likely still take off in the United States in 2026?",
+  "incomeortax.i26.why": "it needs no loan and no list",
+  "incomeortax.i27": "When should one look again?",
+  "incomeortax.i27.why": "a home loan or very large gifts can make the list longer",
+  "incomeortax.i28": "What comes out?",
+  "incomeortax.i28.why": "500 less 400 is 100; 300 less 100 is 200",
+  "incomeortax.i29": "What is more exact?",
+  "incomeortax.i29.why": "12% of 1,000 is 120",
+  "incomeortax.i30": "What is missing to compare them?",
+  "incomeortax.i30.why": "without it, nobody knows what the deduction saves"
+ }
+}

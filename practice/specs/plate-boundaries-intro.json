@@ -1,0 +1,914 @@
+{
+ "topic": "plate-boundaries-intro",
+ "learner": "self",
+ "understand": {
+  "plate": "a plate is a stiff slab of crust and uppermost mantle (lithosphere); most carry both land and sea floor; seven are very large, many are smaller",
+  "three": "apart (divergent), toward each other (convergent), past each other (transform)",
+  "why-two": "toward each other: sea plate against land or a warmer, lighter sea plate: the denser one goes down (subduction): trench, volcanoes in a line, the strongest and deepest earthquakes; land against land: too light to sink far, so high mountains pile up, few volcanoes",
+  "melt": "the sinking plate gives off water; that makes the hot mantle above it melt more easily; the plate itself hardly melts; below a ridge the rising mantle melts because the pressure falls",
+  "speed": "about 1 to 10 cm a year: 1 cm a year is 10 km in a million years",
+  "zone": "a boundary is often a wide zone, not a line",
+  "inside": "some volcanoes, as in Hawaii, and some earthquakes lie far from any boundary",
+  "drive": "the pull of the cold sinking edge is thought to be the main drive; slow flow in the solid mantle and the push from the ridges play a part"
+ },
+ "can": {
+  "speed": {
+   "claim": "produce",
+   "does": "turns centimeters a year into kilometers and ages"
+  },
+  "which": {
+   "claim": "recognize",
+   "does": "names the kind of boundary from what is found there"
+  },
+  "section": {
+   "claim": "explain",
+   "does": "reads a line across a region and draws the plates under it"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a false claim with a place that breaks it"
+  }
+ },
+ "errors": {
+  "slips-a-place": {
+   "looks": "is off by ten or more",
+   "suggests": "a zero has slipped",
+   "next": "1 cm a year = 10 km in a million years"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "more time, more way",
+   "next": "how far in 1 million years?"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "how often does the yearly step fit?",
+   "next": "try one million years first"
+  },
+  "divides-the-wrong-way": {
+   "looks": "swaps the two",
+   "suggests": "way by time",
+   "next": "km on top"
+  },
+  "doubles-or-halves": {
+   "looks": "is off by two",
+   "suggests": "a factor of two went astray",
+   "next": "one side or both?"
+  },
+  "forgets-the-speed": {
+   "looks": "uses the distance only",
+   "suggests": "the speed is given too",
+   "next": "how many km in a million years?"
+  },
+  "forgets-the-two-sides": {
+   "looks": "gives the whole",
+   "suggests": "both sides move",
+   "next": "share it"
+  },
+  "thinks-the-ridge-pulls-none": {
+   "looks": "says 0",
+   "suggests": "new floor moves off both ways",
+   "next": "where else would the gap come from?"
+  },
+  "mixes-up-the-three": {
+   "looks": "takes another kind",
+   "suggests": "ask: apart, together, past?",
+   "next": "is floor made, lost, or neither?"
+  },
+  "mixes-up-sinking-and-piling": {
+   "looks": "takes the other kind of meeting",
+   "suggests": "ask what the plates carry at the edge",
+   "next": "sea floor can sink, thick land cannot"
+  }
+ },
+ "tasks": [
+  {
+   "id": "centimeters-to-oceans",
+   "can": "speed",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "120 km",
+      "no": {
+       "1,200 km": "slips-a-place",
+       "12,000 km": "slips-a-place"
+      },
+      "show": "Two plates move apart by 4 cm a year."
+     },
+     {
+      "id": "i2",
+      "a": "100 km",
+      "no": {
+       "4 km": "divides-instead",
+       "1,000 km": "slips-a-place"
+      },
+      "show": "The Pacific Plate slides along by 5 cm a year."
+     },
+     {
+      "id": "i3",
+      "a": "200 km",
+      "no": {
+       "20 km": "slips-a-place",
+       "32 km": "divides-instead"
+      },
+      "show": "A plate creeps north by 2.5 cm a year."
+     },
+     {
+      "id": "i4",
+      "a": "420 km",
+      "no": {
+       "4,200 km": "slips-a-place",
+       "840 km": "doubles-or-halves"
+      },
+      "show": "A sea plate moves toward a trench by 7 cm a year."
+     },
+     {
+      "id": "i5",
+      "a": "30 million years",
+      "no": {
+       "3 million years": "slips-a-place",
+       "480 million years": "multiplies-instead"
+      },
+      "show": "Sea floor lies 1,200 km from the ridge where it was made. It has moved 4 cm a year (10 × 4 km in a million years)."
+     },
+     {
+      "id": "i6",
+      "a": "30 million years",
+      "no": {
+       "120 million years": "multiplies-instead",
+       "300 million years": "slips-a-place"
+      },
+      "show": "Sea floor lies 600 km from the ridge where it was made. It has moved 2 cm a year (10 × 2 km in a million years)."
+     },
+     {
+      "id": "i7",
+      "a": "9 million years",
+      "no": {
+       "45 million years": "forgets-the-speed",
+       "225 million years": "multiplies-instead"
+      },
+      "show": "Sea floor lies 450 km from the ridge where it was made. It has moved 5 cm a year (10 × 5 km in a million years)."
+     },
+     {
+      "id": "i8",
+      "a": "100 million years",
+      "no": {
+       "10 million years": "slips-a-place",
+       "300 million years": "forgets-the-speed"
+      },
+      "show": "Sea floor lies 3,000 km from the ridge where it was made. It has moved 3 cm a year (10 × 3 km in a million years)."
+     },
+     {
+      "id": "i9",
+      "a": "4 m",
+      "no": {
+       "40 m": "slips-a-place",
+       "400 m": "slips-a-place"
+      },
+      "show": "A plate moves 5 cm a year."
+     },
+     {
+      "id": "i10",
+      "a": "2.1 m",
+      "no": {
+       "21 m": "slips-a-place",
+       "210 m": "slips-a-place"
+      },
+      "show": "A plate moves 3 cm a year."
+     },
+     {
+      "id": "i11",
+      "a": "1.5 m",
+      "no": {
+       "0.75 m": "doubles-or-halves",
+       "150 m": "slips-a-place"
+      },
+      "show": "A plate moves 2.5 cm a year."
+     },
+     {
+      "id": "i12",
+      "a": "7.5 m",
+      "no": {
+       "750 m": "slips-a-place",
+       "75 m": "slips-a-place"
+      },
+      "show": "A plate moves 10 cm a year."
+     },
+     {
+      "id": "i13",
+      "a": "150 years",
+      "no": {
+       "75 years": "doubles-or-halves",
+       "300 years": "doubles-or-halves"
+      },
+      "show": "Two plates should slide 4 cm a year but are stuck. In a great earthquake they jump 6 m at once."
+     },
+     {
+      "id": "i14",
+      "a": "200 years",
+      "no": {
+       "100 years": "doubles-or-halves",
+       "400 years": "doubles-or-halves"
+      },
+      "show": "Two plates should slide 2.5 cm a year but are stuck. In a great earthquake they jump 5 m at once."
+     },
+     {
+      "id": "i15",
+      "a": "60 years",
+      "no": {
+       "6 years": "slips-a-place",
+       "0.6 years": "slips-a-place"
+      },
+      "show": "Two plates should slide 5 cm a year but are stuck. In a great earthquake they jump 3 m at once."
+     },
+     {
+      "id": "i16",
+      "a": "200 years",
+      "no": {
+       "2 years": "slips-a-place",
+       "400 years": "doubles-or-halves"
+      },
+      "show": "Two plates should slide 4 cm a year but are stuck. In a great earthquake they jump 8 m at once."
+     },
+     {
+      "id": "i17",
+      "a": "2 cm a year",
+      "no": {
+       "0 cm a year": "thinks-the-ridge-pulls-none",
+       "4 cm a year": "forgets-the-two-sides"
+      },
+      "show": "A ridge makes new floor equally on both sides. The two plates part by 4 cm a year."
+     },
+     {
+      "id": "i18",
+      "a": "3 cm a year",
+      "no": {
+       "1.5 cm a year": "doubles-or-halves",
+       "0 cm a year": "thinks-the-ridge-pulls-none"
+      },
+      "show": "A ridge makes new floor equally on both sides. The two plates part by 6 cm a year."
+     },
+     {
+      "id": "i19",
+      "a": "5 cm a year",
+      "no": {
+       "10 cm a year": "forgets-the-two-sides",
+       "20 cm a year": "doubles-or-halves"
+      },
+      "show": "A ridge makes new floor equally on both sides. The two plates part by 10 cm a year."
+     },
+     {
+      "id": "i20",
+      "a": "1.5 cm a year",
+      "no": {
+       "0 cm a year": "thinks-the-ridge-pulls-none",
+       "3 cm a year": "forgets-the-two-sides"
+      },
+      "show": "A ridge makes new floor equally on both sides. The two plates part by 3 cm a year."
+     },
+     {
+      "id": "i21",
+      "a": "1.25 million years",
+      "no": {
+       "2.5 million years": "doubles-or-halves",
+       "12.5 million years": "slips-a-place"
+      },
+      "show": "A sea plate goes down a slanting way below its neighbor at 8 cm a year."
+     },
+     {
+      "id": "i22",
+      "a": "3 million years",
+      "no": {
+       "6 million years": "doubles-or-halves",
+       "30 million years": "slips-a-place"
+      },
+      "show": "A sea plate goes down a slanting way below its neighbor at 5 cm a year."
+     },
+     {
+      "id": "i23",
+      "a": "5 million years",
+      "no": {
+       "0.5 million years": "slips-a-place",
+       "8 million years": "multiplies-instead"
+      },
+      "show": "A sea plate goes down a slanting way below its neighbor at 4 cm a year."
+     },
+     {
+      "id": "i24",
+      "a": "6.5 million years",
+      "no": {
+       "65 million years": "slips-a-place",
+       "13 million years": "doubles-or-halves"
+      },
+      "show": "A sea plate goes down a slanting way below its neighbor at 10 cm a year."
+     },
+     {
+      "id": "i25",
+      "a": "4 cm a year",
+      "no": {
+       "8 cm a year": "doubles-or-halves",
+       "40 cm a year": "slips-a-place"
+      },
+      "show": "An ocean is 6,000 km wide. It began to open 150 million years ago."
+     },
+     {
+      "id": "i26",
+      "a": "1 cm a year",
+      "no": {
+       "0.1 cm a year": "slips-a-place",
+       "2 cm a year": "doubles-or-halves"
+      },
+      "show": "An ocean is 300 km wide. It began to open 30 million years ago."
+     },
+     {
+      "id": "i27",
+      "a": "3 cm a year",
+      "no": {
+       "0.33 cm a year": "divides-the-wrong-way",
+       "0.3 cm a year": "slips-a-place"
+      },
+      "show": "An ocean is 900 km wide. It began to open 30 million years ago."
+     },
+     {
+      "id": "i28",
+      "a": "5 cm a year",
+      "no": {
+       "50 cm a year": "slips-a-place",
+       "10 cm a year": "doubles-or-halves"
+      },
+      "show": "An ocean is 2,000 km wide. It began to open 40 million years ago."
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-kind-of-edge",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "which",
+    "groups": {
+     "d": "moving apart",
+     "o": "meeting: one dives under",
+     "h": "meeting: both pile up",
+     "t": "sliding past each other"
+    },
+    "items": [
+     {
+      "t": "The youngest rock lies in the middle, older rock on both sides.",
+      "g": "d",
+      "e": {
+       "o": "mixes-up-the-three",
+       "h": "mixes-up-the-three",
+       "t": "mixes-up-the-three"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A long valley in East Africa gets wider, with volcanoes along it.",
+      "g": "d",
+      "e": {
+       "o": "mixes-up-the-three",
+       "h": "mixes-up-the-three",
+       "t": "mixes-up-the-three"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "An underwater mountain chain winds through the Atlantic.",
+      "g": "d",
+      "e": {
+       "o": "mixes-up-the-three",
+       "h": "mixes-up-the-three",
+       "t": "mixes-up-the-three"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Iceland grows wider by about 2 cm a year.",
+      "g": "d",
+      "e": {
+       "o": "mixes-up-the-three",
+       "h": "mixes-up-the-three",
+       "t": "mixes-up-the-three"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Mantle rises, the pressure falls, and a part of it melts.",
+      "g": "d",
+      "e": {
+       "o": "mixes-up-the-three",
+       "h": "mixes-up-the-three",
+       "t": "mixes-up-the-three"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A narrow sea between Arabia and Africa is slowly becoming an ocean.",
+      "g": "d",
+      "e": {
+       "o": "mixes-up-the-three",
+       "h": "mixes-up-the-three",
+       "t": "mixes-up-the-three"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Lava pillows harden on the sea floor along a crack.",
+      "g": "d",
+      "e": {
+       "o": "mixes-up-the-three",
+       "h": "mixes-up-the-three",
+       "t": "mixes-up-the-three"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Shallow, mostly small earthquakes run along the middle of an ocean.",
+      "g": "d",
+      "e": {
+       "o": "mixes-up-the-three",
+       "h": "mixes-up-the-three",
+       "t": "mixes-up-the-three"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A deep trench lies beside a chain of volcanoes.",
+      "g": "o",
+      "e": {
+       "d": "mixes-up-the-three",
+       "h": "mixes-up-sinking-and-piling",
+       "t": "mixes-up-the-three"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Earthquakes start shallow at the coast and deeper and deeper inland.",
+      "g": "o",
+      "e": {
+       "d": "mixes-up-the-three",
+       "h": "mixes-up-sinking-and-piling",
+       "t": "mixes-up-the-three"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Water squeezed out of old sea floor makes the mantle above it melt.",
+      "g": "o",
+      "e": {
+       "d": "mixes-up-the-three",
+       "h": "mixes-up-sinking-and-piling",
+       "t": "mixes-up-the-three"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The Andes rise along the coast, with the Pacific floor beside them.",
+      "g": "o",
+      "e": {
+       "d": "mixes-up-the-three",
+       "h": "mixes-up-sinking-and-piling",
+       "t": "mixes-up-the-three"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The edge of Japan jumped in 2011 and pushed up a tsunami.",
+      "g": "o",
+      "e": {
+       "d": "mixes-up-the-three",
+       "h": "mixes-up-sinking-and-piling",
+       "t": "mixes-up-the-three"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Old sea floor is lost here, so hardly any is older than 200 million years.",
+      "g": "o",
+      "e": {
+       "d": "mixes-up-the-three",
+       "h": "mixes-up-sinking-and-piling",
+       "t": "mixes-up-the-three"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Old, cold sea floor meets younger, warmer sea floor.",
+      "g": "o",
+      "e": {
+       "d": "mixes-up-the-three",
+       "h": "mixes-up-sinking-and-piling",
+       "t": "mixes-up-the-three"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The Cascade volcanoes stand in a row behind the coast of Oregon.",
+      "g": "o",
+      "e": {
+       "d": "mixes-up-the-three",
+       "h": "mixes-up-sinking-and-piling",
+       "t": "mixes-up-the-three"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The Himalayas are still being pushed up by India.",
+      "g": "h",
+      "e": {
+       "d": "mixes-up-the-three",
+       "o": "mixes-up-sinking-and-piling",
+       "t": "mixes-up-the-three"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Remains of sea animals lie in rock 8 km above the sea, between two old continents.",
+      "g": "h",
+      "e": {
+       "d": "mixes-up-the-three",
+       "o": "mixes-up-sinking-and-piling",
+       "t": "mixes-up-the-three"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "India met Asia, and the crust there is about 70 km thick, twice as much as usual.",
+      "g": "h",
+      "e": {
+       "d": "mixes-up-the-three",
+       "o": "mixes-up-sinking-and-piling",
+       "t": "mixes-up-the-three"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "High folded mountains, strong earthquakes, hardly any volcanoes.",
+      "g": "h",
+      "e": {
+       "d": "mixes-up-the-three",
+       "o": "mixes-up-sinking-and-piling",
+       "t": "mixes-up-the-three"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A sea has closed, and now land presses against land.",
+      "g": "h",
+      "e": {
+       "d": "mixes-up-the-three",
+       "o": "mixes-up-sinking-and-piling",
+       "t": "mixes-up-the-three"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The Alps rose when Africa and Europe were squeezed together.",
+      "g": "h",
+      "e": {
+       "d": "mixes-up-the-three",
+       "o": "mixes-up-sinking-and-piling",
+       "t": "mixes-up-the-three"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Neither plate goes down far, for both are too light.",
+      "g": "h",
+      "e": {
+       "d": "mixes-up-the-three",
+       "o": "mixes-up-sinking-and-piling",
+       "t": "mixes-up-the-three"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Wide regions far behind the edge are crumpled as well, as in Tibet.",
+      "g": "h",
+      "e": {
+       "d": "mixes-up-the-three",
+       "o": "mixes-up-sinking-and-piling",
+       "t": "mixes-up-the-three"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A fence that crossed the line in 1906 was afterward broken and shifted sideways.",
+      "g": "t",
+      "e": {
+       "d": "mixes-up-the-three",
+       "o": "mixes-up-the-three",
+       "h": "mixes-up-the-three"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Los Angeles creeps toward San Francisco by a few cm a year.",
+      "g": "t",
+      "e": {
+       "d": "mixes-up-the-three",
+       "o": "mixes-up-the-three",
+       "h": "mixes-up-the-three"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A stream bends sharply where it crosses the fault, and then goes on.",
+      "g": "t",
+      "e": {
+       "d": "mixes-up-the-three",
+       "o": "mixes-up-the-three",
+       "h": "mixes-up-the-three"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Two plates grind along each other, and no volcano is near.",
+      "g": "t",
+      "e": {
+       "d": "mixes-up-the-three",
+       "o": "mixes-up-the-three",
+       "h": "mixes-up-the-three"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Crust is neither made nor used up on this line.",
+      "g": "t",
+      "e": {
+       "d": "mixes-up-the-three",
+       "o": "mixes-up-the-three",
+       "h": "mixes-up-the-three"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Short cracks join two shifted pieces of a mid-ocean ridge.",
+      "g": "t",
+      "e": {
+       "d": "mixes-up-the-three",
+       "o": "mixes-up-the-three",
+       "h": "mixes-up-the-three"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "A road is offset to the right by three meters after the shock.",
+      "g": "t",
+      "e": {
+       "d": "mixes-up-the-three",
+       "o": "mixes-up-the-three",
+       "h": "mixes-up-the-three"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Istanbul lies near a long fault along which Turkey moves westward.",
+      "g": "t",
+      "e": {
+       "d": "mixes-up-the-three",
+       "o": "mixes-up-the-three",
+       "h": "mixes-up-the-three"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-line-across-the-map",
+   "can": "section",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "deep trench, 200 km farther a row of volcanoes, then high land",
+      "a": "a sea plate dives under a land plate; its way slants down from the trench",
+      "p": "west coast of South America"
+     },
+     {
+      "n": "old floor, younger floor, a ridge with a crack, younger floor, old floor",
+      "a": "two plates move apart; mantle rises under the ridge",
+      "p": "middle of the Atlantic"
+     },
+     {
+      "n": "plain, folded hills, highest mountains, a wide high plain; no active volcano on the way",
+      "a": "two land plates press together; the crust is very thick under the heights",
+      "p": "from India to Tibet"
+     },
+     {
+      "n": "hills, a long straight valley, streams that all bend the same way, hills",
+      "a": "two plates slide past each other; the line goes straight down",
+      "p": "California"
+     },
+     {
+      "n": "deep sea, a trench, a bow of volcanic islands, a shallow sea",
+      "a": "old sea floor dives under younger sea floor",
+      "p": "the Mariana Islands"
+     }
+    ]
+   },
+   "materials": "paper, pencil; a map of the world if you have one",
+   "setup": "you travel along a straight line and note: {n}",
+   "ask": "draw the ground as a side view, with the sea level | mark what you met | draw the plates under it: how thick is each? an arrow for the way each moves | compare: {a} | at which spot would you expect earthquakes, and how deep? | name a real place that looks like this: {p} | what single extra finding would prove you wrong?",
+   "watch": [
+    {
+     "see": "you draw the edge of a plate at the coast",
+     "means": "coasts and edges are different things",
+     "next": "where is the row of earthquakes?"
+    },
+    {
+     "see": "you draw a sea of lava under the plates",
+     "means": "the mantle is solid and creeps",
+     "next": "draw melt only in small places where it can form"
+    },
+    {
+     "see": "you ask how the volcanoes can be so far from the trench",
+     "means": "well seen: the plate must first go down about 100 km",
+     "next": "draw the slanting plate and look above it"
+    }
+   ],
+   "safety": "paper only"
+  },
+  {
+   "id": "mend-the-plate-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "A plate is the same as a continent.",
+      "e": "the North American Plate reaches to the middle of the Atlantic; the Pacific Plate is nearly all sea floor"
+     },
+     {
+      "x": "Volcanoes stand only where plates meet.",
+      "e": "Hawaii lies thousands of kilometers from any edge, over a hot spot"
+     },
+     {
+      "x": "Where plates collide there are always volcanoes.",
+      "e": "in the Himalayas hardly any: land against land, nothing sinks deep enough"
+     },
+     {
+      "x": "The plate melts as it sinks, and that is the lava of the Andes.",
+      "e": "the plate gives off water; the mantle above it melts"
+     },
+     {
+      "x": "The plates swim on a sea of magma.",
+      "e": "the rock below is solid, hot and creeps slowly; melt is there only in small amounts"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "name a place that breaks the claim | compare: {e} | mend it with as few changed words as you can | what would a map of earthquakes show about it?",
+   "watch": [
+    {
+     "see": "you know a place at once",
+     "means": "one good place is enough to break a rule",
+     "next": "find a second one on another continent"
+    },
+    {
+     "see": "you say “usually” and stop",
+     "means": "say when it holds and when not",
+     "next": "what makes the difference: what the plates carry, or how they move?"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "jobs": {
+  "number": "centimeters-to-oceans",
+  "new place": "a-line-across-the-map",
+  "find the error and counterexample": "mend-the-plate-claim"
+ },
+ "left_out": {
+  "the three moves with towels": "tectonic-boundaries",
+  "evidence for drift": "continental-drift-intro"
+ },
+ "sources": [
+  "https://www.nps.gov/subjects/geology/plate-tectonics-types-of-plate-boundaries.htm",
+  "https://www.nps.gov/subjects/geology/plate-tectonics-subduction-zones.htm"
+ ],
+ "lines": {
+  "num.i1": "how far is that in 3 million years? (1 km = 100,000 cm)",
+  "num.i1.why": "1 cm a year is 10 km in a million years: 4 × 10 × 3 = 120",
+  "num.i2": "how far is that in 2 million years? (1 km = 100,000 cm)",
+  "num.i2.why": "1 cm a year is 10 km in a million years: 5 × 10 × 2 = 100",
+  "num.i3": "how far is that in 8 million years? (1 km = 100,000 cm)",
+  "num.i3.why": "1 cm a year is 10 km in a million years: 2.5 × 10 × 8 = 200",
+  "num.i4": "how far is that in 6 million years? (1 km = 100,000 cm)",
+  "num.i4.why": "1 cm a year is 10 km in a million years: 7 × 10 × 6 = 420",
+  "num.i5": "how old is it?",
+  "num.i5.why": "1,200 / 40 = 30",
+  "num.i6": "how old is it?",
+  "num.i6.why": "600 / 20 = 30",
+  "num.i7": "how old is it?",
+  "num.i7.why": "450 / 50 = 9",
+  "num.i8": "how old is it?",
+  "num.i8.why": "3,000 / 30 = 100",
+  "num.i9": "how far does it get in 80 years, a long human life?",
+  "num.i9.why": "5 × 80 = 400 cm = 4 m",
+  "num.i10": "how far does it get in 70 years, a long human life?",
+  "num.i10.why": "3 × 70 = 210 cm = 2.1 m",
+  "num.i11": "how far does it get in 60 years, a long human life?",
+  "num.i11.why": "2.5 × 60 = 150 cm = 1.5 m",
+  "num.i12": "how far does it get in 75 years, a long human life?",
+  "num.i12.why": "10 × 75 = 750 cm = 7.5 m",
+  "num.i13": "how many years of motion does the jump make up for?",
+  "num.i13.why": "6 m = 600 cm; 600 / 4 = 150",
+  "num.i14": "how many years of motion does the jump make up for?",
+  "num.i14.why": "5 m = 500 cm; 500 / 2.5 = 200",
+  "num.i15": "how many years of motion does the jump make up for?",
+  "num.i15.why": "3 m = 300 cm; 300 / 5 = 60",
+  "num.i16": "how many years of motion does the jump make up for?",
+  "num.i16.why": "8 m = 800 cm; 800 / 4 = 200",
+  "num.i17": "how fast does each plate move away from the ridge?",
+  "num.i17.why": "the 4 cm are shared by two sides: 2 each",
+  "num.i18": "how fast does each plate move away from the ridge?",
+  "num.i18.why": "the 6 cm are shared by two sides: 3 each",
+  "num.i19": "how fast does each plate move away from the ridge?",
+  "num.i19.why": "the 10 cm are shared by two sides: 5 each",
+  "num.i20": "how fast does each plate move away from the ridge?",
+  "num.i20.why": "the 3 cm are shared by two sides: 1.5 each",
+  "num.i21": "how long does a piece of it need for 100 km of that way?",
+  "num.i21.why": "8 cm a year is 80 km in a million years: 100 / 80 = 1.25",
+  "num.i22": "how long does a piece of it need for 150 km of that way?",
+  "num.i22.why": "5 cm a year is 50 km in a million years: 150 / 50 = 3",
+  "num.i23": "how long does a piece of it need for 200 km of that way?",
+  "num.i23.why": "4 cm a year is 40 km in a million years: 200 / 40 = 5",
+  "num.i24": "how long does a piece of it need for 650 km of that way?",
+  "num.i24.why": "10 cm a year is 100 km in a million years: 650 / 100 = 6.5",
+  "num.i25": "how fast did it widen on average?",
+  "num.i25.why": "6,000 / 150 = 40 km in a million years = 4 cm a year",
+  "num.i26": "how fast did it widen on average?",
+  "num.i26.why": "300 / 30 = 10 km in a million years = 1 cm a year",
+  "num.i27": "how fast did it widen on average?",
+  "num.i27.why": "900 / 30 = 30 km in a million years = 3 cm a year",
+  "num.i28": "how fast did it widen on average?",
+  "num.i28.why": "2,000 / 40 = 50 km in a million years = 5 cm a year",
+  "which": "what are the plates doing here?",
+  "which.r1": "new floor is made in the middle and moves off both ways",
+  "which.r2": "land is being split",
+  "which.r3": "the ridge where new floor is made",
+  "which.r4": "it lies on the ridge",
+  "which.r5": "that happens below a ridge",
+  "which.r6": "the Red Sea opens",
+  "which.r7": "new crust in the gap",
+  "which.r8": "thin young crust cracks there",
+  "which.r9": "the plate goes down at the trench; magma rises behind it",
+  "which.r10": "they follow the sinking plate",
+  "which.r11": "that feeds the volcanoes",
+  "which.r12": "the sea floor goes under South America",
+  "which.r13": "the stuck upper plate sprang back",
+  "which.r14": "it goes back into the mantle",
+  "which.r15": "the older one is denser and goes down",
+  "which.r16": "a small sea plate goes down there",
+  "which.r17": "both plates carry thick, light land here",
+  "which.r18": "the floor of a lost sea was folded up",
+  "which.r19": "two lands have been pushed together",
+  "which.r20": "nothing sinks deep enough to feed them",
+  "which.r21": "once the sea floor is used up, neither side sinks",
+  "which.r22": "land against land",
+  "which.r23": "light crust stays up",
+  "which.r24": "the squeeze reaches far inland",
+  "which.r25": "the San Andreas Fault jumped",
+  "which.r26": "the Pacific Plate slides along North America",
+  "which.r27": "its lower part was carried along",
+  "which.r28": "nothing opens and nothing sinks",
+  "which.r29": "it only slides",
+  "which.r30": "between the pieces the plates slide past",
+  "which.r31": "a sideways jump",
+  "which.r32": "the North Anatolian Fault slides sideways",
+  "which.d": "a gap opens and new crust fills it",
+  "which.o": "dense sea floor goes down",
+  "which.h": "two thick, light land plates",
+  "which.t": "crust is neither made nor lost"
+ }
+}

@@ -1,0 +1,881 @@
+{
+ "topic": "tonal-underpainting-for-oil-and-acrylic",
+ "learner": "self",
+ "understand": {
+  "map": "an underpainting in one color settles light and dark first; color comes later, in thin see-through layers",
+  "through": "a see-through layer lets the underlayer show, so the underpainting works along to the end; an opaque layer hides it",
+  "darker": "a see-through layer can make a place darker or change its color, but not lighter; so plan the underpainting lighter than the goal",
+  "scale": "tones from 1 (white) to 9 (black); our own simple rule for planning: each see-through layer makes it one step darker; test your own paint on a strip, for paints differ",
+  "warm": "a warm underlayer shows through a cool layer and changes it; which you like is a matter of taste",
+  "names": "grisaille (gri-ZIGH) is an underpainting in grays, verdaccio (ver-DAH-cho) one in greenish gray",
+  "order": "oil goes over acrylic that is quite dry; acrylic does not go over oil, for it does not hold well on it; in oil each layer has at least as much oil as the one below (“fat over lean”): that is adult work, only told here",
+  "safe": "learners use water-based student paint with the AP seal, thinned with water only; no oil paint, no thinner, no powder; for brown, a student brown; some browns carry a warning, so read the label and take one without"
+ },
+ "can": {
+  "tone": {
+   "claim": "recognize",
+   "does": "works out whether a plan ends at the right tone"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "explains order, layers and materials"
+  },
+  "under": {
+   "claim": "produce",
+   "does": "makes a tone strip and an underpainting"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "plans the underpainting backward from the goal"
+  }
+ },
+ "errors": {
+  "forgets-the-layers": {
+   "looks": "takes the tone underneath for the final tone",
+   "suggests": "it is what one sees now",
+   "next": "how many layers still come?"
+  },
+  "layer-makes-lighter": {
+   "looks": "expects a see-through layer to lighten",
+   "suggests": "the paint in the jar looks light",
+   "next": "can light pass through paint and come back stronger?"
+  },
+  "hides-the-map": {
+   "looks": "covers the underpainting with thick paint",
+   "suggests": "strong color looks finished",
+   "next": "what is left to be seen of the plan?"
+  },
+  "too-much-too-soon": {
+   "looks": "puts detail or color in too early",
+   "suggests": "details are fun",
+   "next": "is light and dark settled?"
+  },
+  "wrong-material": {
+   "looks": "takes a paint or thinner that is not for learners, or a wrong order",
+   "suggests": "books name it",
+   "next": "what does the label say, and what lies on what?"
+  },
+  "tone-as-f": {
+   "looks": "thinks that it fits, though it does not",
+   "suggests": "the numbers look similar",
+   "next": "tone underneath and layers: what do they make together?"
+  },
+  "tone-as-h": {
+   "looks": "expects it to end too light",
+   "suggests": "the underlayer is lighter than the goal, as it should be",
+   "next": "did you count all the layers?"
+  },
+  "tone-as-d": {
+   "looks": "expects it to end too dark",
+   "suggests": "layers do darken",
+   "next": "is the sum really above the goal?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "does-the-plan-reach-the-goal",
+   "can": "tone",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "tone",
+    "groups": {
+     "f": "right at the goal",
+     "h": "too light",
+     "d": "too dark"
+    },
+    "items": [
+     {
+      "t": "Goal for a clay jug: tone 5. Underneath: tone 3. Plan: two see-through layers.",
+      "g": "f",
+      "w": "w1",
+      "e": {
+       "h": "tone-as-h",
+       "d": "tone-as-d"
+      }
+     },
+     {
+      "t": "Underneath lies tone 5. Three see-through layers go over it. A pine at dusk shall end at tone 8.",
+      "g": "f",
+      "w": "w2",
+      "e": {
+       "h": "tone-as-h",
+       "d": "tone-as-d"
+      }
+     },
+     {
+      "t": "A lemon: goal 3, underpainting 2, then one see-through layer.",
+      "g": "f",
+      "w": "w3",
+      "e": {
+       "h": "tone-as-h",
+       "d": "tone-as-d"
+      }
+     },
+     {
+      "t": "Goal for a chestnut: tone 8. Underneath: tone 4. Plan: four see-through layers.",
+      "g": "f",
+      "w": "w4",
+      "e": {
+       "h": "tone-as-h",
+       "d": "tone-as-d"
+      }
+     },
+     {
+      "t": "Underneath lies tone 6. Two see-through layers go over it. A night sky shall end at tone 8.",
+      "g": "f",
+      "w": "w5",
+      "e": {
+       "h": "tone-as-h",
+       "d": "tone-as-d"
+      }
+     },
+     {
+      "t": "A green pear: goal 4, underpainting 1, then three see-through layers.",
+      "g": "f",
+      "w": "w6",
+      "e": {
+       "h": "tone-as-h",
+       "d": "tone-as-d"
+      }
+     },
+     {
+      "t": "Goal for a blackbird: tone 8. Underneath: tone 7. Plan: one see-through layer.",
+      "g": "f",
+      "w": "w7",
+      "e": {
+       "h": "tone-as-h",
+       "d": "tone-as-d"
+      }
+     },
+     {
+      "t": "Underneath lies tone 2. Four see-through layers go over it. A brick wall shall end at tone 6.",
+      "g": "f",
+      "w": "w8",
+      "e": {
+       "h": "tone-as-h",
+       "d": "tone-as-d"
+      }
+     },
+     {
+      "t": "A pumpkin at dusk: goal 6, underpainting 5, then one see-through layer.",
+      "g": "f",
+      "w": "w9",
+      "e": {
+       "h": "tone-as-h",
+       "d": "tone-as-d"
+      }
+     },
+     {
+      "t": "Goal for a fog bank: tone 3. Underneath: tone 1. Plan: two see-through layers.",
+      "g": "f",
+      "w": "w10",
+      "e": {
+       "h": "tone-as-h",
+       "d": "tone-as-d"
+      }
+     },
+     {
+      "t": "Underneath lies tone 4. Three see-through layers go over it. An old boot shall end at tone 7.",
+      "g": "f",
+      "w": "w11",
+      "e": {
+       "h": "tone-as-h",
+       "d": "tone-as-d"
+      }
+     },
+     {
+      "t": "Goal for a tree trunk: tone 6. Underneath: tone 2. Plan: two see-through layers.",
+      "g": "h",
+      "w": "w12",
+      "e": {
+       "f": "tone-as-f",
+       "d": "tone-as-d"
+      }
+     },
+     {
+      "t": "Underneath lies tone 3. One see-through layer goes over it. A stone bridge shall end at tone 5.",
+      "g": "h",
+      "w": "w13",
+      "e": {
+       "f": "tone-as-f",
+       "d": "tone-as-d"
+      }
+     },
+     {
+      "t": "A cellar door: goal 8, underpainting 5, then one see-through layer.",
+      "g": "h",
+      "w": "w14",
+      "e": {
+       "f": "tone-as-f",
+       "d": "tone-as-d"
+      }
+     },
+     {
+      "t": "Goal for a rain cloud: tone 7. Underneath: tone 1. Plan: three see-through layers.",
+      "g": "h",
+      "w": "w15",
+      "e": {
+       "f": "tone-as-f",
+       "d": "tone-as-d"
+      }
+     },
+     {
+      "t": "Underneath lies tone 4. Three see-through layers go over it. The inside of a jug shall end at tone 8.",
+      "g": "h",
+      "w": "w16",
+      "e": {
+       "f": "tone-as-f",
+       "d": "tone-as-d"
+      }
+     },
+     {
+      "t": "The inside of a cave: goal 9, underpainting 6, then one see-through layer.",
+      "g": "h",
+      "w": "w17",
+      "e": {
+       "f": "tone-as-f",
+       "d": "tone-as-d"
+      }
+     },
+     {
+      "t": "Goal for a barn door: tone 6. Underneath: tone 2. Plan: three see-through layers.",
+      "g": "h",
+      "w": "w18",
+      "e": {
+       "f": "tone-as-f",
+       "d": "tone-as-d"
+      }
+     },
+     {
+      "t": "Underneath lies tone 1. One see-through layer goes over it. A loaf of bread shall end at tone 4.",
+      "g": "h",
+      "w": "w19",
+      "e": {
+       "f": "tone-as-f",
+       "d": "tone-as-d"
+      }
+     },
+     {
+      "t": "A deep pond: goal 8, underpainting 3, then four see-through layers.",
+      "g": "h",
+      "w": "w20",
+      "e": {
+       "f": "tone-as-f",
+       "d": "tone-as-d"
+      }
+     },
+     {
+      "t": "Goal for a black kettle: tone 9. Underneath: tone 4. Plan: two see-through layers.",
+      "g": "h",
+      "w": "w21",
+      "e": {
+       "f": "tone-as-f",
+       "d": "tone-as-d"
+      }
+     },
+     {
+      "t": "Underneath lies tone 5. Two see-through layers go over it. A coal sack shall end at tone 8.",
+      "g": "h",
+      "w": "w22",
+      "e": {
+       "f": "tone-as-f",
+       "d": "tone-as-d"
+      }
+     },
+     {
+      "t": "Goal for a gray cat: tone 5. Underneath: tone 4. Plan: two see-through layers.",
+      "g": "d",
+      "w": "w23",
+      "e": {
+       "f": "tone-as-f",
+       "h": "tone-as-h"
+      }
+     },
+     {
+      "t": "Underneath lies tone 6. Three see-through layers go over it. A plum shall end at tone 7.",
+      "g": "d",
+      "w": "w24",
+      "e": {
+       "f": "tone-as-f",
+       "h": "tone-as-h"
+      }
+     },
+     {
+      "t": "A field: goal 5, underpainting 3, then three see-through layers.",
+      "g": "d",
+      "w": "w25",
+      "e": {
+       "f": "tone-as-f",
+       "h": "tone-as-h"
+      }
+     },
+     {
+      "t": "Goal for a wet black stone: tone 8. Underneath: tone 7. Plan: two see-through layers.",
+      "g": "d",
+      "w": "w26",
+      "e": {
+       "f": "tone-as-f",
+       "h": "tone-as-h"
+      }
+     },
+     {
+      "t": "Underneath lies tone 5. Three see-through layers go over it. A cork shall end at tone 5.",
+      "g": "d",
+      "w": "w27",
+      "e": {
+       "f": "tone-as-f",
+       "h": "tone-as-h"
+      }
+     },
+     {
+      "t": "A sand hill: goal 3, underpainting 2, then two see-through layers.",
+      "g": "d",
+      "w": "w28",
+      "e": {
+       "f": "tone-as-f",
+       "h": "tone-as-h"
+      }
+     },
+     {
+      "t": "Goal for a harbor wall: tone 7. Underneath: tone 8. Plan: one see-through layer.",
+      "g": "d",
+      "w": "w29",
+      "e": {
+       "f": "tone-as-f",
+       "h": "tone-as-h"
+      }
+     },
+     {
+      "t": "Underneath lies tone 3. Four see-through layers go over it. A brown egg in shade shall end at tone 5.",
+      "g": "d",
+      "w": "w30",
+      "e": {
+       "f": "tone-as-f",
+       "h": "tone-as-h"
+      }
+     },
+     {
+      "t": "A tin roof: goal 6, underpainting 6, then one see-through layer.",
+      "g": "d",
+      "w": "w31",
+      "e": {
+       "f": "tone-as-f",
+       "h": "tone-as-h"
+      }
+     },
+     {
+      "t": "Goal for a sand castle at dusk: tone 5. Underneath: tone 4. Plan: four see-through layers.",
+      "g": "d",
+      "w": "w32",
+      "e": {
+       "f": "tone-as-f",
+       "h": "tone-as-h"
+      }
+     },
+     {
+      "t": "Underneath lies tone 5. Two see-through layers go over it. A dry hedge shall end at tone 5.",
+      "g": "d",
+      "w": "w33",
+      "e": {
+       "f": "tone-as-f",
+       "h": "tone-as-h"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "think-backward",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "think",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Goal: tone 7. You want to use three see-through layers. Our rule: one step darker for each.",
+      "a": "4",
+      "no": {
+       "7": "forgets-the-layers",
+       "10": "layer-makes-lighter"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Goal: tone 3. Underneath there is tone 5 already, and it is dry.",
+      "a": "They cannot get it back to 3.",
+      "no": {
+       "Two of them bring it to 3.": "layer-makes-lighter",
+       "They bring it to 3 if they are yellow.": "layer-makes-lighter"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A leaf has a light half, tone 2, and a dark half, tone 5. One see-through green goes over both.",
+      "a": "3 steps, as before",
+      "no": {
+       "none, for all is green now": "hides-the-map",
+       "1 step, for each layer takes some": "forgets-the-layers"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The same leaf. One thick, opaque green goes over both halves.",
+      "a": "It is gone; you must begin anew.",
+      "no": {
+       "It shines through more strongly.": "hides-the-map",
+       "It gets two steps lighter.": "layer-makes-lighter"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The underpainting is burnt orange. A thin, see-through blue goes over it.",
+      "a": "a dulled, darker blue or brown-gray",
+      "no": {
+       "the pure blue from the tube": "hides-the-map",
+       "a lighter orange than before": "layer-makes-lighter"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Two test strips: blue over warm brown, blue over cool gray. Ida likes the first one, Tom the second.",
+      "a": "both, for this is a matter of taste",
+      "no": {
+       "Ida, for warm is always correct": "too-much-too-soon",
+       "Tom, for gray is always correct": "too-much-too-soon"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "After ten minutes of underpainting, Leo paints each eyelash. The big shadow of the hat is still missing.",
+      "a": "the shadow of the hat",
+      "no": {
+       "the lashes of the other eye": "too-much-too-soon",
+       "the red of the hatband": "too-much-too-soon"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“My underpainting looks like the finished picture, only paler and in one color.”",
+      "a": "No, large tones are enough for a map.",
+      "no": {
+       "Yes, each hair must be there.": "too-much-too-soon",
+       "No, it should show no light and dark.": "too-much-too-soon"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Underneath: acrylic, dry. On top: oil paint (a grown-up painter’s work).",
+      "a": "yes, oil may go over dry acrylic",
+      "no": {
+       "no, acrylic must always be on top": "wrong-material",
+       "yes, and the other way round as well": "wrong-material"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "In a book for grown-ups: “Lay in the tones with thinned oil paint.” You are 12 and work at the kitchen table.",
+      "a": "student acrylic, thinned with water",
+      "no": {
+       "oil paint, but with the window open": "wrong-material",
+       "oil paint with a thinner that has no smell": "wrong-material"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Two browns. A: AP seal, “conforms to ASTM D4236”, no warning. B: “Warning: harmful. Do not breathe dust.”",
+      "a": "A",
+      "no": {
+       "B, but only for thin layers": "wrong-material",
+       "B, as it will be covered later": "wrong-material"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A cheap jar of powder paint, no label. “Just stir it into water.”",
+      "a": "leave it and take a paint with a label",
+      "no": {
+       "stir it slowly, so that nothing flies": "wrong-material",
+       "use it for the lowest layer only": "wrong-material"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The underpainting is still damp. You brush a see-through layer over it.",
+      "a": "The lower paint smears.",
+      "no": {
+       "The lower paint gets lighter.": "layer-makes-lighter",
+       "Both layers dry twice as fast.": "forgets-the-layers"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Painter A begins with the brightest color. Painter B settles light and dark first and then adds color.",
+      "a": "solving one problem at a time",
+      "no": {
+       "doing without any test strip": "too-much-too-soon",
+       "leaving out the light places": "forgets-the-layers"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“All great painters worked over a gray underpainting.”",
+      "a": "“Some painters did, in some places and times.”",
+      "no": {
+       "“All of them did, but few people know it.”": "hides-the-map",
+       "“None of them did.”": "hides-the-map"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "An underpainting in grays only, white to black.",
+      "a": "grisaille",
+      "no": {
+       "verdaccio": "too-much-too-soon",
+       "collage": "hides-the-map"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Squint at your underpainting. You see one gray mush.",
+      "a": "pull light and dark farther apart",
+      "no": {
+       "add four see-through layers": "layer-makes-lighter",
+       "sharpen all the small lines": "too-much-too-soon"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Three places: sky 2, hill 4, cave 8. Over all three goes one see-through layer.",
+      "a": "3, 5, 9",
+      "no": {
+       "1, 3, 7": "layer-makes-lighter",
+       "2, 4, 8": "forgets-the-layers"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Goals: moon 1, cloud 4, wood 8. You want two layers over the cloud and three over the wood.",
+      "a": "moon 1, cloud 2, wood 5",
+      "no": {
+       "moon 1, cloud 6, wood 11": "layer-makes-lighter",
+       "moon 1, cloud 4, wood 8": "forgets-the-layers"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "By our rule tone 5 plus two layers is 7. On your test strip it looks like 6.",
+      "a": "what the strip shows",
+      "no": {
+       "the rule, for it has numbers": "forgets-the-layers",
+       "the mean of both, 6 and a half": "forgets-the-layers"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The darkest place in the goal is 6. Your underpainting has 6 there, and two layers are to follow.",
+      "a": "It will end too dark.",
+      "no": {
+       "It will end too light.": "layer-makes-lighter",
+       "Nothing, 6 is the goal.": "forgets-the-layers"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You want the white of a sail to stay as white as the paper.",
+      "a": "keep every layer off it",
+      "no": {
+       "lay two pale layers over it": "layer-makes-lighter",
+       "paint it gray first, then see-through white": "layer-makes-lighter"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A drawing in pencil, an underpainting, see-through color, small touches.",
+      "a": "drawing, underpainting, color, touches",
+      "no": {
+       "color, underpainting, drawing, touches": "hides-the-map",
+       "touches, color, underpainting, drawing": "too-much-too-soon"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Oil painters say “fat over lean”.",
+      "a": "Upper layers hold at least as much oil as lower ones.",
+      "no": {
+       "Thick layers go below thin ones.": "wrong-material",
+       "Oily cloths may lie on dry ones.": "wrong-material"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Under a face: green-gray. Over it: see-through pinks.",
+      "a": "It shows a little and cools the shadows.",
+      "no": {
+       "It turns the pink into pure red.": "layer-makes-lighter",
+       "It is needed, so that paint holds at all.": "wrong-material"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You have one brown and one hour.",
+      "a": "a study in tones",
+      "no": {
+       "no more than a test for colors": "too-much-too-soon",
+       "nothing without a second color": "hides-the-map"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "In a photo of a mug, the shadow side is tone 7 and the table behind it tone 7.",
+      "a": "The edge between them gets lost.",
+      "no": {
+       "The edge gets sharper there.": "too-much-too-soon",
+       "The mug gets lighter there.": "layer-makes-lighter"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“I’ll fix the tones later with color.”",
+      "a": "They let every mistake show.",
+      "no": {
+       "They are too dear to be used twice.": "wrong-material",
+       "They wash the mistakes away.": "hides-the-map"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A cool gray underpainting, one thin yellow over all of it.",
+      "a": "dark, with a greenish or brownish yellow",
+      "no": {
+       "just as bright as in the light places": "layer-makes-lighter",
+       "gray, with no yellow to be seen": "hides-the-map"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The brush lies in your paint water. It is noon, and you want a drink.",
+      "a": "the drink stands on another table",
+      "no": {
+       "the drink stands beside the paint water": "wrong-material",
+       "the drink stands behind the picture": "wrong-material"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-strip-before-the-picture",
+   "can": "under",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "black",
+      "b": "yellow"
+     },
+     {
+      "a": "brown",
+      "b": "blue"
+     },
+     {
+      "a": "dark blue",
+      "b": "red"
+     }
+    ]
+   },
+   "materials": "white cardboard, one dark water-based color, a second see-through color, a flat brush, a wide jar of water marked “paint”, pencil, newspaper under it",
+   "setup": "dark color: {a}; second color: {b}",
+   "ask": "lay down newspaper | paint nine boxes with the dark color, from nearly paper white to as dark as it gets; number them | let them dry | paint a thin band of the second color, with much water, across the lower half of all nine; let it dry | a second band across the lowest quarter | compare: how many boxes darker does one layer look? and two? | write your own rule: “With my paint, one layer is about … steps” | wash your hands",
+   "watch": [
+    {
+     "see": "the band hides the boxes",
+     "means": "the paint is too thick",
+     "next": "More water, less paint."
+    },
+    {
+     "see": "the boxes smear",
+     "means": "they were still damp",
+     "next": "Wait until the shine is gone, then ten more minutes."
+    },
+    {
+     "see": "boxes 5 to 9 look alike",
+     "means": "the paint got dark too quickly",
+     "next": "Take less paint for each box on a new strip."
+    }
+   ],
+   "safety": "paint only with the AP seal, the words “conforms to ASTM D4236” and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands with soap and water, never with thinner | no solvent or thinner at all, also none that is “odorless”; no powder pigments; no spray; no gels or other mediums stirred in, water only | real oil paint is not used on this card, also not the kind that mixes with water"
+  },
+  {
+   "id": "backward-from-the-goal",
+   "can": "plan",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a moon over a hill with a cave: goals 1, 5, 9"
+     },
+     {
+      "x": "a mug on a table before a wall: goals 3, 6, 8"
+     },
+     {
+      "x": "a boat on a lake in fog: goals 7, 4, 3"
+     }
+    ]
+   },
+   "materials": "the strip from the first card or our rule, paper, cardboard, water-based paint, water, brush",
+   "setup": "subject: {x}",
+   "ask": "sketch it with three large shapes and write the goal tone into each | choose a see-through color and the number of layers for each shape, none to three | work backward: goal minus layers; write the tone for underneath beside it | paint the underpainting in one color; let it dry | squint: do you still know what is what? if not, change it now | lay the layers, each one after the last is dry | compare with the goals: which shape missed its goal, and by how much?",
+   "watch": [
+    {
+     "see": "a number below 1 comes out",
+     "means": "that shape is too light for so many layers",
+     "next": "Take fewer layers there."
+    },
+    {
+     "see": "everything ended too dark",
+     "means": "paint dries, and layers add up",
+     "next": "Begin one step lighter next time."
+    },
+    {
+     "see": "the picture is dull but the tones fit",
+     "means": "then only the color is left to try",
+     "next": "Try another see-through color on a scrap."
+    }
+   ],
+   "safety": "paint only with the AP seal, the words “conforms to ASTM D4236” and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands with soap and water, never with thinner | no solvent or thinner at all, also none that is “odorless”; no powder pigments; no spray; no gels or other mediums stirred in, water only | real oil paint is not used on this card, also not the kind that mixes with water"
+  }
+ ],
+ "left_out": {
+  "painting in one color alone": "monochromatic-underpainting",
+  "layers over layers": "glazing-and-layering-in-painting",
+  "small plans of light and dark": "compositional-blocking-and-thumbnails"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Underpainting (opened: grisaille, verdaccio, imprimatura; van Eyck and Titian with several colors)",
+  "https://en.wikipedia.org/wiki/Glaze_(painting_technique) (opened: light passes the layer, comes back from below; dry first)",
+  "manganese in umber: museum and supplier pages refused the fetch, search summaries only; so it is no longer said; practice/SAFETY-FACTS.md for labels",
+  "tones worked out by script with our own rule"
+ ],
+ "lines": {
+  "tone": "Tones: 1 = white, 9 = black. Our rule: each see-through layer makes it one step darker. Where does this plan end?",
+  "tone.f": "Tone underneath and number of layers together give the goal.",
+  "tone.h": "It ends at a smaller number than the goal.",
+  "tone.d": "It ends at a larger number than the goal. A layer cannot take it back.",
+  "tone.w1": "3 and 2 make 5. That is the goal.",
+  "tone.w2": "5 and 3 make 8. That is the goal.",
+  "tone.w3": "2 and 1 make 3. That is the goal.",
+  "tone.w4": "4 and 4 make 8. That is the goal.",
+  "tone.w5": "6 and 2 make 8. That is the goal.",
+  "tone.w6": "1 and 3 make 4. That is the goal.",
+  "tone.w7": "7 and 1 make 8. That is the goal.",
+  "tone.w8": "2 and 4 make 6. That is the goal.",
+  "tone.w9": "5 and 1 make 6. That is the goal.",
+  "tone.w10": "1 and 2 make 3. That is the goal.",
+  "tone.w11": "4 and 3 make 7. That is the goal.",
+  "tone.w12": "2 and 2 make 4. The goal is 6, so it ends 2 steps too light.",
+  "tone.w13": "3 and 1 make 4. The goal is 5, so it ends 1 step too light.",
+  "tone.w14": "5 and 1 make 6. The goal is 8, so it ends 2 steps too light.",
+  "tone.w15": "1 and 3 make 4. The goal is 7, so it ends 3 steps too light.",
+  "tone.w16": "4 and 3 make 7. The goal is 8, so it ends 1 step too light.",
+  "tone.w17": "6 and 1 make 7. The goal is 9, so it ends 2 steps too light.",
+  "tone.w18": "2 and 3 make 5. The goal is 6, so it ends 1 step too light.",
+  "tone.w19": "1 and 1 make 2. The goal is 4, so it ends 2 steps too light.",
+  "tone.w20": "3 and 4 make 7. The goal is 8, so it ends 1 step too light.",
+  "tone.w21": "4 and 2 make 6. The goal is 9, so it ends 3 steps too light.",
+  "tone.w22": "5 and 2 make 7. The goal is 8, so it ends 1 step too light.",
+  "tone.w23": "4 and 2 make 6. The goal is 5, so it ends 1 step too dark.",
+  "tone.w24": "6 and 3 make 9. The goal is 7, so it ends 2 steps too dark.",
+  "tone.w25": "3 and 3 make 6. The goal is 5, so it ends 1 step too dark.",
+  "tone.w26": "7 and 2 make 9. The goal is 8, so it ends 1 step too dark.",
+  "tone.w27": "5 and 3 make 8. The goal is 5, so it ends 3 steps too dark.",
+  "tone.w28": "2 and 2 make 4. The goal is 3, so it ends 1 step too dark.",
+  "tone.w29": "8 and 1 make 9. The goal is 7, so it ends 2 steps too dark.",
+  "tone.w30": "3 and 4 make 7. The goal is 5, so it ends 2 steps too dark.",
+  "tone.w31": "6 and 1 make 7. The goal is 6, so it ends 1 step too dark.",
+  "tone.w32": "4 and 4 make 8. The goal is 5, so it ends 3 steps too dark.",
+  "tone.w33": "5 and 2 make 7. The goal is 5, so it ends 2 steps too dark.",
+  "think.i1": "Which tone goes underneath?",
+  "think.i1.why": "7 minus 3 is 4. You plan backward from the goal.",
+  "think.i2": "What can see-through layers do here?",
+  "think.i2.why": "They only take light away. An opaque light tone over it would help, and then you go on.",
+  "think.i3": "What is left of the difference, by our rule?",
+  "think.i3.why": "2 becomes 3 and 5 becomes 6. The map stays readable under the color.",
+  "think.i4": "What becomes of the map?",
+  "think.i4.why": "Opaque paint hides what lies under it. Then you have to paint light and dark anew.",
+  "think.i5": "What do you expect?",
+  "think.i5.why": "Both colors work along. Which paints you have decides how it looks, so make a test strip.",
+  "think.i6": "Who is right?",
+  "think.i6.why": "The strips show how they differ. What you prefer for this picture is your choice.",
+  "think.i7": "What comes first?",
+  "think.i7.why": "Large light and dark areas are the map. Small things follow, and later layers cover some of them anyway.",
+  "think.i8": "Is that needed?",
+  "think.i8.why": "Some painters go far, others stop early. Detail costs time and may vanish under the layers.",
+  "think.i9": "Does this order hold?",
+  "think.i9.why": "Oil holds on dry acrylic. Acrylic on oil may come off later.",
+  "think.i10": "What do you take instead?",
+  "think.i10.why": "Thinners harm by their vapor, even without a smell. Water-based paint shows the same idea.",
+  "think.i11": "Which one do you use?",
+  "think.i11.why": "Read the label and take the one without a warning. A student brown does the same job here.",
+  "think.i12": "What do you do?",
+  "think.i12.why": "Powder can be breathed in, and nobody knows what is in it.",
+  "think.i13": "What is likely to happen?",
+  "think.i13.why": "Each layer must be dry first. Touch the edge with a dry finger, or wait a while longer.",
+  "think.i14": "What does B’s way make easier?",
+  "think.i14.why": "Both ways lead to pictures. B does not have to judge tone and color at once.",
+  "think.i15": "How can this sentence be saved?",
+  "think.i15.why": "Others used brown, several colors, or none at all. “All” needs only one exception to fall.",
+  "think.i16": "What is it called?",
+  "think.i16.why": "The word comes from French “gris”, gray. Verdaccio is the greenish kind.",
+  "think.i17": "What do you change before any color comes?",
+  "think.i17.why": "If it cannot be read now, color will not save it.",
+  "think.i18": "What are they now, by our rule?",
+  "think.i18.why": "Each goes one step darker. The order stays the same.",
+  "think.i19": "What goes underneath?",
+  "think.i19.why": "Goal minus layers: 4 minus 2 and 8 minus 3. The moon gets no layer at all.",
+  "think.i20": "What do you use for your picture?",
+  "think.i20.why": "The rule is only a help for planning. Your paint and your water decide.",
+  "think.i21": "What will go wrong?",
+  "think.i21.why": "Two more steps make 8. Begin with 4.",
+  "think.i22": "What do you do with that place?",
+  "think.i22.why": "The paper is the lightest thing you have. Each layer takes some of its light.",
+  "think.i23": "In which order does Mia work?",
+  "think.i23.why": "From plan to detail. Under the color, the tones still show.",
+  "think.i24": "What does it mean?",
+  "think.i24.why": "Lean paint dries sooner. If it lay on top, it could crack while the lower layer still moves. For you this is only to know.",
+  "think.i25": "Why might a painter want the green-gray below?",
+  "think.i25.why": "Such underpaintings can be seen in old Italian pictures where the upper layer has faded.",
+  "think.i26": "What can you finish?",
+  "think.i26.why": "One color is enough to show light, form and depth. Such a study can stay as it is.",
+  "think.i27": "What will you see in your underpainting?",
+  "think.i27.why": "Same tone, no edge. You may leave it lost, or make the table a little lighter on purpose.",
+  "think.i28": "Why is that a weak plan with see-through layers?",
+  "think.i28.why": "Only opaque paint could cover them. It is less work to settle the tones first.",
+  "think.i29": "What will the picture be like in the dark places?",
+  "think.i29.why": "Little light comes back from the dark gray. So the yellow has little to shine with.",
+  "think.i30": "Which is right?",
+  "think.i30.why": "Two jars side by side get mixed up. Wash your hands before you drink or eat."
+ }
+}

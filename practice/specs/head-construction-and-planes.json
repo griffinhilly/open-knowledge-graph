@@ -1,0 +1,906 @@
+{
+ "topic": "head-construction-and-planes",
+ "learner": "self",
+ "understand": {
+  "build": "build the head before the features: a ball for the skull, its sides cut flat, the jaw added below; then you can turn it",
+  "planes": "planes: think of the head as a stone with a few flat faces: top, front, sides, underside, brow, cheekbone, sides and underside of the nose, chin",
+  "light": "how light a plane is depends on where it looks: straight at the lamp it is brightest, at a slant it gets less, edge-on or turned away it gets no direct light",
+  "numbers": "one drawing recipe, a start and no law: the flat oval on the side is two thirds of the ball high; its middle is the brow line, its top the hairline, its bottom the base of the nose; the chin lies one more third below",
+  "vary": "real heads differ in every one of these measures; no head is wrong or better; change the recipe to fit what you see",
+  "tilt": "if the head tips back, the ears seem to sink against the eyes; if it bows, they seem to climb",
+  "soft": "planes are a help for the mind; on a face they pass into one another softly, so draw them lightly"
+ },
+ "can": {
+  "light": {
+   "claim": "recognize",
+   "does": "tells how a lamp meets a plane of the head"
+  },
+  "build": {
+   "claim": "explain",
+   "does": "works out the building lines and finds faults in a built head"
+  },
+  "box": {
+   "claim": "produce",
+   "does": "makes a head of paper planes and lights it"
+  },
+  "turn": {
+   "claim": "transfer",
+   "does": "turns the built head into three positions"
+  }
+ },
+ "errors": {
+  "forgets-the-turn": {
+   "looks": "keeps the planes of the front view when the head has turned",
+   "suggests": "the front view is known best",
+   "next": "where does this plane look now?"
+  },
+  "slips-with-the-thirds": {
+   "looks": "works out the building lines wrongly",
+   "suggests": "parts of parts are tricky",
+   "next": "how long is one third of the oval?"
+  },
+  "features-first": {
+   "looks": "starts with eyes and mouth",
+   "suggests": "they are the most interesting",
+   "next": "what do they sit on?"
+  },
+  "recipe-is-law": {
+   "looks": "takes the recipe for the right head",
+   "suggests": "numbers sound sure",
+   "next": "what do you measure on this one?"
+  },
+  "hard-as-a-stone": {
+   "looks": "draws all edges of planes equally hard",
+   "suggests": "the planes are flat in the plan",
+   "next": "where does the form turn quickly, and where slowly?"
+  },
+  "meet-as-q": {
+   "looks": "forgets how far the plane is turned",
+   "suggests": "the plane gets some light",
+   "next": "draw an arrow out of the plane: does it end at the lamp?"
+  },
+  "meet-as-s": {
+   "looks": "sees a slant where the plane is edge-on, or faces the lamp",
+   "suggests": "something in between seems safe",
+   "next": "how far is the arrow from the lamp: nothing, half a right angle, a whole one?"
+  },
+  "meet-as-n": {
+   "looks": "gives up on a plane that still gets a part",
+   "suggests": "the plane is turned a little away",
+   "next": "is the angle really a right angle or more?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-does-the-light-meet-it",
+   "can": "light",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "meet",
+    "groups": {
+     "q": "full on: the plane looks at the lamp",
+     "s": "at a slant: it gets a part",
+     "n": "not at all: edge-on or turned away"
+    },
+    "items": [
+     {
+      "t": "The top of the head. The lamp hangs straight above it.",
+      "g": "q",
+      "w": "w1",
+      "e": {
+       "s": "meet-as-s",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "The underside of the chin. The lamp hangs straight above the head.",
+      "g": "n",
+      "w": "w2",
+      "e": {
+       "q": "meet-as-q",
+       "s": "meet-as-s"
+      }
+     },
+     {
+      "t": "The underside of the nose. The light comes from the floor, straight below.",
+      "g": "q",
+      "w": "w3",
+      "e": {
+       "s": "meet-as-s",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "The front of the face. The head looks at you, and the lamp stands right behind you.",
+      "g": "q",
+      "w": "w4",
+      "e": {
+       "s": "meet-as-s",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "The back of the head. The head looks at you, and the lamp stands behind you.",
+      "g": "n",
+      "w": "w5",
+      "e": {
+       "q": "meet-as-q",
+       "s": "meet-as-s"
+      }
+     },
+     {
+      "t": "The side of the head at the left of the picture. The lamp stands far out to the left, at the same height.",
+      "g": "q",
+      "w": "w6",
+      "e": {
+       "s": "meet-as-s",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "The side of the head at the right of the picture. The lamp stands far out to the left.",
+      "g": "n",
+      "w": "w7",
+      "e": {
+       "q": "meet-as-q",
+       "s": "meet-as-s"
+      }
+     },
+     {
+      "t": "The front of the face, looking at you. The lamp stands exactly to the left, as far forward as the head itself.",
+      "g": "n",
+      "w": "w8",
+      "e": {
+       "q": "meet-as-q",
+       "s": "meet-as-s"
+      }
+     },
+     {
+      "t": "The forehead leans back: it looks half forward, half up. The lamp hangs straight above.",
+      "g": "s",
+      "w": "w9",
+      "e": {
+       "q": "meet-as-q",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "The forehead leans back: it looks half forward, half up. The lamp is in front and just as far above.",
+      "g": "q",
+      "w": "w10",
+      "e": {
+       "s": "meet-as-s",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "A cheek plane that looks half to the left, half to you. The lamp stands far out to the left.",
+      "g": "s",
+      "w": "w11",
+      "e": {
+       "q": "meet-as-q",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "A cheek plane that looks half to the left, half to you. The lamp stands halfway between you and the left.",
+      "g": "q",
+      "w": "w12",
+      "e": {
+       "s": "meet-as-s",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "A cheek plane that looks half to the left, half to you. The lamp stands far out to the right.",
+      "g": "n",
+      "w": "w13",
+      "e": {
+       "q": "meet-as-q",
+       "s": "meet-as-s"
+      }
+     },
+     {
+      "t": "The top of the head. The lamp is up on the left, halfway between left and straight above.",
+      "g": "s",
+      "w": "w14",
+      "e": {
+       "q": "meet-as-q",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "The left side of a block head. The lamp is up on the left, halfway between left and straight above.",
+      "g": "s",
+      "w": "w15",
+      "e": {
+       "q": "meet-as-q",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "The right side of a block head. The lamp is up on the left.",
+      "g": "n",
+      "w": "w16",
+      "e": {
+       "q": "meet-as-q",
+       "s": "meet-as-s"
+      }
+     },
+     {
+      "t": "The front of a block head that looks at you. The lamp is up on the left, no nearer to you than the head.",
+      "g": "n",
+      "w": "w17",
+      "e": {
+       "q": "meet-as-q",
+       "s": "meet-as-s"
+      }
+     },
+     {
+      "t": "The hollow under the brow looks half forward, half down. The lamp hangs straight above.",
+      "g": "n",
+      "w": "w18",
+      "e": {
+       "q": "meet-as-q",
+       "s": "meet-as-s"
+      }
+     },
+     {
+      "t": "The hollow under the brow looks half forward, half down. The light stands low in front, as far below as forward.",
+      "g": "q",
+      "w": "w19",
+      "e": {
+       "s": "meet-as-s",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "The hollow under the brow looks half forward, half down. The lamp is straight in front.",
+      "g": "s",
+      "w": "w20",
+      "e": {
+       "q": "meet-as-q",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "The head looks to the left of the picture. Its face. The lamp stands far out to the left.",
+      "g": "q",
+      "w": "w21",
+      "e": {
+       "s": "meet-as-s",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "The head looks to the left of the picture. The back of the head. The lamp stands far out to the right.",
+      "g": "q",
+      "w": "w22",
+      "e": {
+       "s": "meet-as-s",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "The head looks to the left of the picture. The side with the ear that you see. The lamp stands behind you.",
+      "g": "q",
+      "w": "w23",
+      "e": {
+       "s": "meet-as-s",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "The head looks to the left of the picture. Its face. The lamp stands behind you.",
+      "g": "n",
+      "w": "w24",
+      "e": {
+       "q": "meet-as-q",
+       "s": "meet-as-s"
+      }
+     },
+     {
+      "t": "The face is turned halfway from you to the left. The front of the face. The lamp stands behind you.",
+      "g": "s",
+      "w": "w25",
+      "e": {
+       "q": "meet-as-q",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "The face is turned halfway from you to the left. The front of the face. The lamp stands far out to the left.",
+      "g": "s",
+      "w": "w26",
+      "e": {
+       "q": "meet-as-q",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "The face is turned halfway from you to the left. The front of the face. The lamp stands halfway between you and the left.",
+      "g": "q",
+      "w": "w27",
+      "e": {
+       "s": "meet-as-s",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "The face is turned halfway from you to the left. You also see the side of the head, turned half to the right. The lamp stands far out to the left.",
+      "g": "n",
+      "w": "w28",
+      "e": {
+       "q": "meet-as-q",
+       "s": "meet-as-s"
+      }
+     },
+     {
+      "t": "The face is turned halfway from you to the left. You also see the side of the head, turned half to the right. The lamp stands behind you.",
+      "g": "s",
+      "w": "w29",
+      "e": {
+       "q": "meet-as-q",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "The person lies on their back, and the face looks at the ceiling. The front of the face. The lamp hangs straight above.",
+      "g": "q",
+      "w": "w30",
+      "e": {
+       "s": "meet-as-s",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "The head is bowed until the face looks at the floor. The front of the face. The lamp hangs straight above.",
+      "g": "n",
+      "w": "w31",
+      "e": {
+       "q": "meet-as-q",
+       "s": "meet-as-s"
+      }
+     },
+     {
+      "t": "The head is bowed halfway: the face looks half to you, half down. The front of the face. The lamp stands behind you.",
+      "g": "s",
+      "w": "w32",
+      "e": {
+       "q": "meet-as-q",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "The slope of the nose that looks to the left and a little to you. The lamp stands far out to the right.",
+      "g": "n",
+      "w": "w33",
+      "e": {
+       "q": "meet-as-q",
+       "s": "meet-as-s"
+      }
+     },
+     {
+      "t": "The front of the chin looks at you and a little down. The lamp is in front and just as far above.",
+      "g": "s",
+      "w": "w34",
+      "e": {
+       "q": "meet-as-q",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "The top of the head. The sun stands behind the head, halfway up the sky.",
+      "g": "s",
+      "w": "w35",
+      "e": {
+       "q": "meet-as-q",
+       "n": "meet-as-n"
+      }
+     },
+     {
+      "t": "The front of the face, looking at you. The sun stands behind the head, halfway up the sky.",
+      "g": "n",
+      "w": "w36",
+      "e": {
+       "q": "meet-as-q",
+       "s": "meet-as-s"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "build-and-mend",
+   "can": "build",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "build",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Recipe: the oval on the side is two thirds as high as the ball.\nBall: 12 cm.",
+      "a": "8 cm",
+      "no": {
+       "4 cm": "slips-with-the-thirds",
+       "10 cm": "slips-with-the-thirds"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Recipe: the oval is two thirds as high as the ball.\nOval: 6 cm.",
+      "a": "9 cm",
+      "no": {
+       "4 cm": "slips-with-the-thirds",
+       "12 cm": "slips-with-the-thirds"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Oval: 10 cm high. The brow line runs through its middle, the base of the nose lies at its bottom.",
+      "a": "5 cm",
+      "no": {
+       "10 cm": "slips-with-the-thirds",
+       "3.3 cm": "slips-with-the-thirds"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Recipe: from brow line to base of nose is as far as from there to the chin.\nBrow line to nose: 4 cm.",
+      "a": "8 cm",
+      "no": {
+       "4 cm": "slips-with-the-thirds",
+       "12 cm": "slips-with-the-thirds"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Ball 12 cm, brow line through its middle. The chin lies 8 cm below the brow line.",
+      "a": "2 cm",
+      "no": {
+       "8 cm": "slips-with-the-thirds",
+       "4 cm": "slips-with-the-thirds"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Ball 9 cm, brow line through its middle. The chin lies 6 cm below the brow line.",
+      "a": "10.5 cm",
+      "no": {
+       "15 cm": "slips-with-the-thirds",
+       "9 cm": "slips-with-the-thirds"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Two eyes, a nose and a mouth are finished with care. The outline around them does not fit.",
+      "a": "the ball and the jaw",
+      "no": {
+       "the shading of the lips": "features-first",
+       "the lashes": "features-first"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A head turned halfway to the left. Its nose points left, but both halves of the face are drawn equally wide.",
+      "a": "the far half must get narrower",
+      "no": {
+       "the near half must get narrower": "forgets-the-turn",
+       "the nose must get longer": "features-first"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A head turned halfway to the left.",
+      "a": "the middle line of the face, moved left",
+      "no": {
+       "the lower edge of the far ear": "features-first",
+       "the outline of the hair on the right": "features-first"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The brow line of a head that looks up, on a ball seen from the front.",
+      "a": "upward in the middle",
+      "no": {
+       "downward in the middle": "forgets-the-turn",
+       "not at all; it stays level": "forgets-the-turn"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A head tips back and looks up.",
+      "a": "It seems to sink.",
+      "no": {
+       "It seems to climb.": "forgets-the-turn",
+       "It stays level with it.": "forgets-the-turn"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A head bows. You see much of the top of the skull.",
+      "a": "down, and closer together",
+      "no": {
+       "up, and farther apart": "forgets-the-turn",
+       "nowhere; only the hair changes": "forgets-the-turn"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Seen from below you see the underside of the chin and of the nose.",
+      "a": "the top of the head",
+      "no": {
+       "the front of the face": "forgets-the-turn",
+       "the sides of the nose": "forgets-the-turn"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You see the front of a head and its right side, but not its left one.",
+      "a": "3",
+      "no": {
+       "2": "forgets-the-turn",
+       "4": "forgets-the-turn"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The lamp is above and to the left. Someone shades the cheek at the left of the picture darkest and leaves the right one white.",
+      "a": "Light and dark have changed sides.",
+      "no": {
+       "The cheeks should both be gray.": "hard-as-a-stone",
+       "The lamp should be drawn as well.": "features-first"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The lamp hangs straight above the head.",
+      "a": "the top of the head",
+      "no": {
+       "the front of the chin": "forgets-the-turn",
+       "the hollow under the brow": "forgets-the-turn"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A model’s nose is shorter than the recipe says.",
+      "a": "the nose that you see",
+      "no": {
+       "the nose of the recipe": "recipe-is-law",
+       "something halfway between the two": "recipe-is-law"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“The recipe is two thirds, so heads that differ are drawn wrong by nature.”",
+      "a": "The recipe is ours, the heads are what they are.",
+      "no": {
+       "Yes, the ball is the true form of all heads.": "recipe-is-law",
+       "Yes, but only for grown-ups.": "recipe-is-law"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "All edges between planes are drawn as thick black lines. The head looks like a cut stone.",
+      "a": "shade the change step by step",
+      "no": {
+       "draw the lines twice as thick": "hard-as-a-stone",
+       "leave out the nose": "features-first"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Forehead to temple turns slowly. The edge of the brow over the hollow turns fast.",
+      "a": "at the brow",
+      "no": {
+       "at the temple": "hard-as-a-stone",
+       "at both, equally hard": "hard-as-a-stone"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A hat sits on the head in your drawing like a plate that hovers.",
+      "a": "It must go round the ball.",
+      "no": {
+       "It needs a prettier ribbon.": "features-first",
+       "It must be darker than the hair.": "hard-as-a-stone"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Glasses on a head turned halfway to the left.",
+      "a": "make the far one narrower",
+      "no": {
+       "make both equally wide": "forgets-the-turn",
+       "make the far one taller": "forgets-the-turn"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Step 1 ball. Step 2 cut off the sides. Step 3 brow line and middle line. Step 4 ?",
+      "a": "the jaw",
+      "no": {
+       "the lashes": "features-first",
+       "the shine in the eyes": "features-first"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The eyes sit on the outline of the egg like two stickers.",
+      "a": "It sets them back under the brow.",
+      "no": {
+       "It draws them twice as large.": "features-first",
+       "It moves them up to the hairline.": "slips-with-the-thirds"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Someone draws the mouth as a flat, straight sticker on a head turned halfway.",
+      "a": "The mouth bends round the teeth.",
+      "no": {
+       "The mouth has to be red.": "features-first",
+       "The mouth always smiles a little.": "features-first"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Ball first or egg first? Two books teach two ways.",
+      "a": "try both on the same statue",
+      "no": {
+       "take the older book": "recipe-is-law",
+       "take the one with more lines": "recipe-is-law"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The side of the skull is drawn round like a ball. The ear seems to slip off it.",
+      "a": "flattening the sides",
+      "no": {
+       "drawing the hairline": "features-first",
+       "darkening the ear": "hard-as-a-stone"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You draw a dragon’s head.",
+      "a": "ball, jaw and planes that you can turn",
+      "no": {
+       "the exact thirds of the recipe": "recipe-is-law",
+       "the order: first the eyes, then the rest": "features-first"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A face in a photo, light from the left. You turn the photo upside down.",
+      "a": "the right half",
+      "no": {
+       "the left half": "forgets-the-turn",
+       "the lower half": "forgets-the-turn"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The same head, drawn twice. Shadow under the nose: short in sketch A, down to the lip in sketch B. The lamp is in front of the face in both.",
+      "a": "In B the lamp is higher.",
+      "no": {
+       "In B the lamp is lower.": "forgets-the-turn",
+       "In B the lamp is brighter.": "hard-as-a-stone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-head-of-paper-planes",
+   "can": "box",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "from the upper left"
+     },
+     {
+      "l": "from straight above"
+     },
+     {
+      "l": "from low in front"
+     }
+    ]
+   },
+   "materials": "a small empty box (tea or toothpaste), paper, tape, pencil, blunt scissors, a flashlight or cool LED lamp",
+   "setup": "light: {l}",
+   "ask": "tape white paper round the box: front, sides, top, underside | fold a small wedge for the nose and a strip for the brow, and tape them on | bet first: number the planes from the lightest to the darkest for this light; write it down | darken the room a little and light the box | compare: which plane did you have in the wrong place? | draw the box head with three grays: full on, at a slant, turned away | turn the box until one edge points at you and do it again",
+   "watch": [
+    {
+     "see": "a plane turned away is not black",
+     "means": "light comes back from the wall and the table",
+     "next": "Hold a sheet of dark paper beside it, away from the lamp, and look again."
+    },
+    {
+     "see": "front and side look alike",
+     "means": "the lamp stands between them",
+     "next": "Move the lamp to one side."
+    },
+    {
+     "see": "your bet was wrong for the brow",
+     "means": "it hides the hollow under it from the lamp",
+     "next": "Draw the arrow out of the hollow: where does it look?"
+    }
+   ],
+   "safety": "a flashlight or a cool LED lamp, never into eyes; no candle, no bulb that gets hot; no cloth or paper laid over a lamp; clear the floor before you darken the room; put the cord where nobody trips | scissors: cut at a table, away from your fingers | do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  },
+  {
+   "id": "one-ball-three-turns",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "9 cm high; oval 6 cm; nose 3 cm below the brow line, chin 6 cm below it"
+     },
+     {
+      "b": "6 cm high; oval 4 cm; nose 2 cm below the brow line, chin 4 cm below it"
+     },
+     {
+      "b": "12 cm high; oval 8 cm; nose 4 cm below the brow line, chin 8 cm below it"
+     }
+    ]
+   },
+   "materials": "paper, pencil, ruler, something round to trace",
+   "setup": "ball: {b}",
+   "ask": "front view first: ball, brow line through the middle, middle line, jaw; no features | second: turned halfway to the left: draw the oval on the side that you see, and move the middle line | third: looking up: bend the brow line upward; what do you see of the underside of the chin? | the numbers hold for the front view; in the other two, which lengths look shorter? | give one of the three a brow, a wedge for the nose and two hollows for the eyes | change one measure of the recipe on purpose: whose head could this be? make somebody up",
+   "watch": [
+    {
+     "see": "the turned head looks flat",
+     "means": "the middle line is still straight",
+     "next": "Bend it round the ball, like a line on a globe."
+    },
+    {
+     "see": "the ear floats",
+     "means": "it has no flat side to sit on",
+     "next": "Draw the oval first, then the ear behind its middle."
+    },
+    {
+     "see": "all your heads look alike",
+     "means": "that is the recipe",
+     "next": "Change one third, and keep the change."
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | Made-up heads only. Nobody’s real face or head is measured, copied or judged, and there is no ideal."
+  }
+ ],
+ "left_out": {
+  "where the features lie from the front": "basic-facial-proportions-and-measuring",
+  "eyes, nose, mouth and ears one by one": "eye-structure-and-portrait-rendering, mouth-and-nose-structure, ear-structure-and-proportion",
+  "how a likeness comes about": "portraiture-structure-features-and-character"
+ },
+ "sources": [
+  "https://www.proko.com/course-lesson/how-to-draw-the-head-from-any-angle/notes (opened again by the first checker: the page says that it sums up and simplifies Andrew Loomis’ way; oval two thirds of the circle, brow line, hairline, nose, chin by doubling)",
+  "https://finearttutorials.com/guide/loomis-method/ (summary only)",
+  "light on planes computed by script from the direction of plane and lamp"
+ ],
+ "lines": {
+  "meet": "Think of a head built of flat planes. Left and right are those of the picture. How does the lamp’s light meet this plane?",
+  "meet.q": "Plane and lamp face each other. This is the brightest place.",
+  "meet.s": "The arrow out of the plane points partly toward the lamp.",
+  "meet.n": "No direct light. It is not black, though, for walls and sky send some light back.",
+  "meet.w1": "Top and lamp look straight at each other.",
+  "meet.w2": "It looks at the floor, away from the lamp.",
+  "meet.w3": "It looks down, right at the light. Light from below looks strange to us because we seldom see it.",
+  "meet.w4": "The face looks at you, and so at the lamp.",
+  "meet.w5": "The back looks away from you and the lamp.",
+  "meet.w6": "This side looks left, right at the lamp.",
+  "meet.w7": "It looks right, away from the lamp.",
+  "meet.w8": "The light runs along the face like a hand along a wall. A flat front gets none of it; only what sticks out catches some.",
+  "meet.w9": "Half of its direction points to the lamp. It gets some light, less than the top.",
+  "meet.w10": "Lamp and plane lie on one line, halfway between front and top.",
+  "meet.w11": "It is turned halfway to the lamp.",
+  "meet.w12": "The plane looks exactly where the lamp stands.",
+  "meet.w13": "The lamp is on the other side of the head.",
+  "meet.w14": "The light comes down on it slantwise.",
+  "meet.w15": "The light comes down on it slantwise. Top and left side get equal shares.",
+  "meet.w16": "It looks the other way.",
+  "meet.w17": "The lamp stands beside and above, not in front. The light only runs along the front.",
+  "meet.w18": "It looks downward, and the brow stands over it like a roof.",
+  "meet.w19": "The light comes from just the place where the hollow looks.",
+  "meet.w20": "It is turned halfway to the lamp.",
+  "meet.w21": "The face looks left, and there the lamp is.",
+  "meet.w22": "If the face looks left, the back of the head looks right.",
+  "meet.w23": "The side you see looks at you, and at the lamp behind you.",
+  "meet.w24": "The light goes past the face like wind along a wall. Only the side gets it.",
+  "meet.w25": "The face is turned half away from the lamp, so it gets a part.",
+  "meet.w26": "The face still has a quarter of the way to go before it looks at the lamp.",
+  "meet.w27": "Face and lamp are turned by the same amount.",
+  "meet.w28": "This side is turned away from the lamp.",
+  "meet.w29": "Side and front get equal shares, for the lamp stands in the middle between them.",
+  "meet.w30": "Now the face is the top.",
+  "meet.w31": "Now the face is the underside.",
+  "meet.w32": "It is turned halfway away from the lamp.",
+  "meet.w33": "The nose itself stands between it and the lamp.",
+  "meet.w34": "The light comes from above, and the chin leans away a little. It still gets a part.",
+  "meet.w35": "The sun comes from behind and above. The top gets it slantwise and shines like a rim.",
+  "meet.w36": "It looks away from the sun. What you still see comes from the sky and the ground.",
+  "build.i1": "How high is the oval?",
+  "build.i1.why": "One third of 12 is 4, two thirds are 8.",
+  "build.i2": "How high is the ball?",
+  "build.i2.why": "Two thirds are 6, so one third is 3 and the whole is 9.",
+  "build.i3": "How far is it from brow line to nose?",
+  "build.i3.why": "Half of the oval lies below its middle.",
+  "build.i4": "How far below the brow line is the chin?",
+  "build.i4.why": "4 down to the nose, and 4 more to the chin.",
+  "build.i5": "How far does the chin stick out below the ball?",
+  "build.i5.why": "From the middle to the bottom of the ball it is 6 cm. 8 minus 6 is 2.",
+  "build.i6": "How high is the head from top to chin?",
+  "build.i6.why": "4.5 above the brow line and 6 below it.",
+  "build.i7": "What was done too late?",
+  "build.i7.why": "The features sit on the big form. If it comes last, there may be no room for it.",
+  "build.i8": "What has to change?",
+  "build.i8.why": "The far half turns away from you. So less of it is seen.",
+  "build.i9": "Which line do you draw on the ball first to show the turn?",
+  "build.i9.why": "It bends over the ball like a line on a globe. Nose, mouth and chin hang on it.",
+  "build.i10": "Which way does this line bend?",
+  "build.i10.why": "Tip a ball with a ring around it back: the front of the ring climbs. On a bowed head it sinks.",
+  "build.i11": "What happens in the drawing to the ear, compared with the eye?",
+  "build.i11.why": "The face in front swings up, while the ear sits near the middle of the turn.",
+  "build.i12": "Where do the features go in the drawing?",
+  "build.i12.why": "The front of the face turns toward the floor and is seen at a slant.",
+  "build.i13": "Which plane do you no longer see?",
+  "build.i13.why": "If you look up at a box, its lid is hidden.",
+  "build.i14": "How many large planes of the block can be seen, if you also look down on it a little?",
+  "build.i14.why": "Front, one side and the top. Of a box you never see more than three faces at once.",
+  "build.i15": "What is wrong?",
+  "build.i15.why": "The left side looks at the lamp and gets the light.",
+  "build.i16": "Which plane gets the most light?",
+  "build.i16.why": "It looks up. The hollow lies under the brow as under a roof.",
+  "build.i17": "What do you draw?",
+  "build.i17.why": "The recipe gets you started. The likeness lies where the head differs from it.",
+  "build.i18": "What do you answer?",
+  "build.i18.why": "It is a handy number that a teacher chose. No head has to obey it.",
+  "build.i19": "What makes it softer?",
+  "build.i19.why": "The planes are a plan. On skin most of them pass into one another.",
+  "build.i20": "Where do you make the harder edge?",
+  "build.i20.why": "A fast turn gives a sharp change from light to dark.",
+  "build.i21": "What does it lack?",
+  "build.i21.why": "Its brim is a ring around the skull. On a tilted head the ring tilts as well.",
+  "build.i22": "What do you do with the two lenses?",
+  "build.i22.why": "The lens turns away along with its half of the face. Its height hardly changes.",
+  "build.i23": "What comes next, by this way of building?",
+  "build.i23.why": "From large to small: first all of the big form, and only then the features.",
+  "build.i24": "What does a built head do with them?",
+  "build.i24.why": "Eyes are balls in hollows. The brow and the nose stand out in front of them.",
+  "build.i25": "What does it forget?",
+  "build.i25.why": "Under the lips the teeth form a curve. So the far half looks shorter.",
+  "build.i26": "How do you decide?",
+  "build.i26.why": "Both are plans. See with which one you find the turn of the head sooner.",
+  "build.i27": "Which step was left out?",
+  "build.i27.why": "At the temples the skull is flatter than a ball. The ear sits at the back half of that flat side.",
+  "build.i28": "What can you take over from the built human head?",
+  "build.i28.why": "The way of building fits any head. The numbers belong to the one recipe.",
+  "build.i29": "Which half is now light, seen from you?",
+  "build.i29.why": "Half a turn swaps left and right as well as top and bottom. The planes have not changed.",
+  "build.i30": "What do you know about the lamps?",
+  "build.i30.why": "The steeper the light, the longer the shadow that the nose throws downward."
+ }
+}

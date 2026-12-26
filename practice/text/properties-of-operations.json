@@ -1,0 +1,179 @@
+{
+ "title": "Properties of operations",
+ "intro": "You are learning which moves in a sum or a product keep the value the same.",
+ "errors": {
+  "mixes-up-order-and-grouping": {
+   "means": "Commutative moves the numbers, but associative moves only the parentheses.",
+   "next": "Read both sides from left to right and compare the order."
+  },
+  "mixes-up-neutral-and-undo": {
+   "means": "Identity leaves a number as it is, but inverse brings back 0 or 1.",
+   "next": "Check if the result is the number itself, or 0 or 1."
+  },
+  "uses-a-property-where-it-fails": {
+   "means": "The order and grouping rules do not hold for subtraction or division.",
+   "next": "Try small numbers on both sides."
+  },
+  "takes-examples-for-a-proof": {
+   "means": "A rule must hold for all numbers, not just a few.",
+   "next": "Look for a case that breaks it."
+  },
+  "wrong-group": {
+   "means": "This property does not fit what changed between the two sides.",
+   "next": "Ask if numbers moved, parentheses moved, or something disappeared."
+  },
+  "skips-the-parentheses": {
+   "means": "The parentheses say what comes first.",
+   "next": "Find the part that stands in parentheses."
+  },
+  "adds-before-it-takes-away": {
+   "means": "Plus and minus have the same rank and go from left to right.",
+   "next": "Find the first step from the left."
+  },
+  "multiplies-before-it-divides": {
+   "means": "Times and divided by have the same rank and go from left to right.",
+   "next": "Find the first step from the left."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim sounded right but was not tried out.",
+   "next": "Put in numbers, or try one case."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  },
+  "misses-the-reason": {
+   "means": "A reason must make the answer certain, and this one does not.",
+   "next": "Ask if the answer would change without this fact."
+  }
+ },
+ "tasks": {
+  "grouping-that-matters": {
+   "title": "Grouping that matters",
+   "about": "This checks that you can work out sums where grouping changes the result."
+  },
+  "which-property": {
+   "title": "Which property?",
+   "about": "This checks that you can name the property a step uses."
+  },
+  "what-the-rules-allow": {
+   "title": "What the rules allow",
+   "about": "This checks that you can calculate cleverly, give reasons and find counterexamples."
+  },
+  "boxes-of-dots": {
+   "title": "Boxes of dots",
+   "materials": "squared paper, a pencil",
+   "setup": "The numbers are {a}, {b} and {c}.",
+   "say": "1. Draw {a} rows of {b} dots. Turn the paper a quarter. Why is the number still {p}?\n2. Name the property. Say why it works for any two whole numbers.\n3. Draw the rectangle {c} times, {q} dots. Find them as ({a} · {b}) · {c} and as {a} · ({b} · {c}).\n4. Since {b} · {c} = {r}, point to a group of {r}.\n5. Now try minus: ({a} − {b}) − {c} and {a} − ({b} − {c}). Are they equal?\n6. Invent an operation with the sign ⋆. Test whether order matters.",
+   "watch": [
+    {
+     "see": "If you say three examples show it is always true:",
+     "means": "Examples can only make you hopeful.",
+     "next": "Say what stays the same in the picture for any numbers."
+    },
+    {
+     "see": "If order and grouping get mixed up:",
+     "means": "In one the numbers change places, in the other only the parentheses move.",
+     "next": "Read both sides aloud from left to right."
+    },
+    {
+     "see": "If the group of {r} is hard to find:",
+     "means": "It runs through all the copies.",
+     "next": "Take one row from every copy."
+    },
+    {
+     "see": "If the two differences are not equal:",
+     "means": "That is right: they differ by twice {c}.",
+     "next": "Remember that one failing case is enough to stop the rule."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "which": "Which property does this step use? Tap one. Then tap the check mark.",
+  "which.com": "The commutative property changes the order in a sum or a product.",
+  "which.ass": "The associative property keeps the order and only moves the parentheses.",
+  "which.ide": "The identity property adds 0 or multiplies by 1, so nothing changes.",
+  "which.inv": "The inverse property makes a number and its partner give 0 or 1.",
+  "which.w3": "Inside the parentheses 2 and 7 changed places, and the parentheses stayed.",
+  "which.w4": "Inside the parentheses 5 and 2 changed places, and the parentheses stayed.",
+  "which.w5": "The sum a + b stays together and changes places with c.",
+  "which.w8": "The 0 stays on both sides and only changes places.",
+  "which.w9": "Nothing was worked out, and the two factors changed places.",
+  "which.w10": "The whole sum 4 + x changes places with the 2.",
+  "which.w17": "Nothing was worked out yet, and only the parentheses moved.",
+  "which.w18": "Nothing was worked out yet, and only the parentheses moved.",
+  "which.w19": "The 0 is still there, and only the parentheses moved.",
+  "which.w20": "Nothing was worked out yet, and only the parentheses moved.",
+  "which.w27": "2/2 is 1, and multiplying by 1 changes nothing.",
+  "which.w29": "Adding 0 leaves a number as it is, even a negative one.",
+  "which.w30": "Neither “times 1” nor “plus 0” changes the 12.",
+  "which.w38": "A number, here a + b, and its opposite add up to 0.",
+  "which.w39": "0.25 is 1/4, so it and 4 undo each other.",
+  "which.w40": "−7 + 7 became 0, because opposites add up to 0.",
+  "props.i1": "What is the cleverest first step? Tap one. Then tap the check mark.",
+  "props.i1.why": "Order and grouping may change in a product, and 25 · 4 = 100.",
+  "props.i2": "What is the cleverest first step? Tap one. Then tap the check mark.",
+  "props.i2.why": "Order and grouping may change in a sum, and 48 + 52 = 100.",
+  "props.i3": "Which one gives the same? Tap one. Then tap the check mark.",
+  "props.i3.why": "Read it as 83 + (−19) + 17, and each term keeps its sign.",
+  "props.i4": "Which one gives the same? Tap one. Then tap the check mark.",
+  "props.i4.why": "Dividing by 5 and by 2, in either order, is dividing by 10.",
+  "props.i5": "Which example shows that this is false? Tap one. Then tap the check mark.",
+  "props.i5.why": "9 − 4 is 5, but 4 − 9 is −5.",
+  "props.i6": "Which example shows that this is false? Tap one. Then tap the check mark.",
+  "props.i6.why": "The first pair gives 3 and 12.",
+  "props.i7": "What is wrong with her reason? Tap one. Then tap the check mark.",
+  "props.i7.why": "One case that works proves nothing, and 7 − 2 differs from 2 − 7.",
+  "props.i8": "Which property turned 5 + (−5) into 0? Tap one. Then tap the check mark.",
+  "props.i8.why": "A number and its opposite add up to 0.",
+  "props.i9": "Which property was used here? Tap one. Then tap the check mark.",
+  "props.i9.why": "Adding 0 leaves x as it is.",
+  "props.i10": "Which property was used here? Tap one. Then tap the check mark.",
+  "props.i10.why": "Only the parentheses moved, and nothing was worked out yet.",
+  "props.i11": "What must you add to −13 to get 0? Tap one. Then tap the check mark.",
+  "props.i11.why": "The opposite of −13 is 13.",
+  "props.i12": "What must you multiply 2/7 by to get 1? Tap one. Then tap the check mark.",
+  "props.i12.why": "2/7 · 7/2 = 14/14, so 7/2 is its reciprocal.",
+  "props.i13": "Which number has no reciprocal? Tap one. Then tap the check mark.",
+  "props.i13.why": "0 times any number is 0, never 1.",
+  "props.i14": "Which number is its own opposite? Tap one. Then tap the check mark.",
+  "props.i14.why": "0 + 0 = 0, while the opposite of 1 is −1.",
+  "props.i15": "Which step lets you put 3x and 2x side by side? Tap one. Then tap the check mark.",
+  "props.i15.why": "The commutative property turns 5 + 2x into 2x + 5.",
+  "props.i16": "What stayed the same on both sides? Tap one. Then tap the check mark.",
+  "props.i16.why": "6, 9 and 1 keep their order, and only the grouping changed.",
+  "props.i17": "What changed? Tap one. Then tap the check mark.",
+  "props.i17.why": "6 and 9 changed places, and both sides are 16.",
+  "props.i18": "What do you gain? Tap one. Then tap the check mark.",
+  "props.i18.why": "A sum may be turned around: −3 + 8 = 5.",
+  "props.i19": "Is this like a commutative operation? Tap one. Then tap the check mark.",
+  "props.i19.why": "Commutative means that swapping the order gives the same result.",
+  "props.i20": "Is ⋆ commutative? Tap one. Then tap the check mark.",
+  "props.i20.why": "a + b and b + a are the same, so their doubles are too.",
+  "props.i21": "Is it associative? Try 2, 8 and 4. Tap one. Then tap the check mark.",
+  "props.i21.why": "(2 ⋆ 8) ⋆ 4 is 4.5, but 2 ⋆ (8 ⋆ 4) is 4.",
+  "props.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "props.i22.why": "Grouping may not change in a subtraction, since 20 − 5 = 15.",
+  "props.i23": "What is true? Tap one. Then tap the check mark.",
+  "props.i23.why": "Order and grouping may both change in a sum.",
+  "props.i24": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "props.i24.why": "You go from left to right: 36 ÷ 6 = 6, and then 6 · 2 = 12.",
+  "props.i25": "Is this the identity property? Tap one. Then tap the check mark.",
+  "props.i25.why": "The 7 did not stay 7, and only 1 leaves a product unchanged.",
+  "props.i26": "Which property lies behind this? Tap one. Then tap the check mark.",
+  "props.i26.why": "You multiply by 2/2, which is 1, and that changes nothing.",
+  "props.i27": "Which split uses only order and grouping? Tap one. Then tap the check mark.",
+  "props.i27.why": "16 = 2 · 8, and then 15 and 2 are grouped.",
+  "props.i28": "What is the cleverest first step? Tap one. Then tap the check mark.",
+  "props.i28.why": "A number and its opposite add up to 0, so 17 is left.",
+  "props.i29": "How many examples prove a rule for all numbers? Tap one. Then tap the check mark.",
+  "props.i29.why": "There is always another case, so you need a reason for every number.",
+  "props.i30": "Which picture gives a reason for all whole numbers? Tap one. Then tap the check mark.",
+  "props.i30.why": "Turning makes rows into columns, and no dot is lost."
+ }
+}

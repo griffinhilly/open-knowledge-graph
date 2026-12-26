@@ -1,0 +1,939 @@
+{
+ "topic": "triangle-congruence-sss",
+ "learner": "self",
+ "understand": {
+  "congr": "congruent figures have the same shape and size: one can be moved, turned or flipped onto the other",
+  "sss": "when all three sides of one triangle match the three sides of another, the triangles are congruent",
+  "why": "with one side drawn, the third corner lies where two circles cross; they cross at one point above and its mirror image below",
+  "rigid": "so three fixed sides fix the angles: a triangle of sticks cannot be pushed out of shape, a four-sided frame can",
+  "aaa": "three equal angles fix only the shape, not the size",
+  "order": "name the corners in matching order: A with D, B with E, C with F"
+ },
+ "can": {
+  "decide": {
+   "claim": "recognize",
+   "does": "decides whether side lengths make two triangles congruent, different, or leave it open"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "finds matching parts, shared sides and missing facts, finds slips"
+  },
+  "stiff": {
+   "claim": "explain",
+   "does": "builds triangles and four-sided frames and explains why only one is stiff"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "constructs a triangle from three sides"
+  }
+ },
+ "errors": {
+  "goes-by-the-order-of-writing": {
+   "looks": "compares the sides in the order they are listed",
+   "suggests": "the order of writing does not matter; put them from short to long",
+   "next": "sort both lists first"
+  },
+  "thinks-two-sides-are-enough": {
+   "looks": "takes two equal pairs for a proof",
+   "suggests": "the angle between two sides can still open and close",
+   "next": "what holds the third side fixed?"
+  },
+  "thinks-angles-fix-the-size": {
+   "looks": "takes equal angles for equal triangles",
+   "suggests": "a small and a large triangle can have the same angles",
+   "next": "do you know any length?"
+  },
+  "says-open-although-it-is-settled": {
+   "looks": "says it is open although the sides settle it",
+   "suggests": "the facts given already decide: all three sides match, or one part that must match does not",
+   "next": "compare them one by one, sorted"
+  },
+  "says-no-although-it-is-open": {
+   "looks": "says the triangles must differ although equal ones would fit too",
+   "suggests": "not proved is not the same as proved different",
+   "next": "could two equal triangles have these parts?"
+  },
+  "goes-by-position": {
+   "looks": "thinks a turned or flipped triangle is another one",
+   "suggests": "moving, turning and flipping keep all lengths",
+   "next": "could you turn the paper?"
+  },
+  "matches-the-wrong-corners": {
+   "looks": "pairs corners that do not match",
+   "suggests": "equal sides show which corners go together",
+   "next": "which corner lies across from the equal side?"
+  },
+  "found-one-part-only": {
+   "looks": "finds one part of the whole and stops there",
+   "suggests": "more parts belong to it",
+   "next": "what else must be counted?"
+  },
+  "finds-one-case-only": {
+   "looks": "finds one case and stops",
+   "suggests": "a second case fits all the facts as well",
+   "next": "is there another place or another number that fits?"
+  },
+  "uses-one-fact-only": {
+   "looks": "uses one of the facts and forgets the other",
+   "suggests": "both facts must fit",
+   "next": "does your answer fit both sentences?"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "misses-the-reason": {
+   "looks": "names something true or likely that is not the reason",
+   "suggests": "a reason must make the answer certain",
+   "next": "ask: would the answer change if this were different?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "do-three-sides-decide",
+   "can": "decide",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "groups": {
+     "yes": "congruent, by SSS",
+     "no": "not congruent",
+     "open": "not settled yet"
+    },
+    "ask": "dec",
+    "items": [
+     {
+      "g": "yes",
+      "t": "sides 4, 6, 7 and sides 7, 4, 6",
+      "e": {
+       "no": "goes-by-the-order-of-writing",
+       "open": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "sides 5, 5, 8 and sides 8, 5, 5",
+      "e": {
+       "no": "goes-by-the-order-of-writing",
+       "open": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "two triangles, every side is 9",
+      "e": {
+       "no": "goes-by-the-order-of-writing",
+       "open": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "AB = DE, BC = EF, CA = FD",
+      "e": {
+       "no": "goes-by-the-order-of-writing",
+       "open": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "a kite ABCD: AB = AD and CB = CD, cut along AC",
+      "e": {
+       "no": "goes-by-position",
+       "open": "thinks-two-sides-are-enough"
+      },
+      "w": "w5"
+     },
+     {
+      "g": "yes",
+      "t": "a parallelogram cut along one diagonal",
+      "e": {
+       "no": "goes-by-position",
+       "open": "thinks-two-sides-are-enough"
+      },
+      "w": "w6"
+     },
+     {
+      "g": "yes",
+      "t": "sides 3, 4, 5 and the same triangle flipped over",
+      "e": {
+       "no": "goes-by-position",
+       "open": "says-open-although-it-is-settled"
+      },
+      "w": "w7"
+     },
+     {
+      "g": "yes",
+      "t": "sides 10, 12, 15 and sides 15, 12, 10",
+      "e": {
+       "no": "goes-by-the-order-of-writing",
+       "open": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "both: two sides of 6 and a distance around of 20",
+      "e": {
+       "no": "goes-by-the-order-of-writing",
+       "open": "thinks-two-sides-are-enough"
+      },
+      "w": "w9"
+     },
+     {
+      "g": "yes",
+      "t": "PQ = 7, QR = 9, RP = 11 and XY = 9, YZ = 11, ZX = 7",
+      "e": {
+       "no": "goes-by-the-order-of-writing",
+       "open": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "g": "yes",
+      "t": "M is the midpoint of BC and AB = AC: triangles ABM and ACM",
+      "e": {
+       "no": "goes-by-position",
+       "open": "thinks-two-sides-are-enough"
+      },
+      "w": "w11"
+     },
+     {
+      "g": "yes",
+      "t": "sides 1.5, 2, 2.5 and sides 3/2, 5/2, 2",
+      "e": {
+       "no": "goes-by-the-order-of-writing",
+       "open": "says-open-although-it-is-settled"
+      },
+      "w": "w12"
+     },
+     {
+      "g": "no",
+      "t": "sides 4, 6, 7 and sides 4, 6, 8",
+      "e": {
+       "yes": "thinks-two-sides-are-enough",
+       "open": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "g": "no",
+      "t": "sides 3, 4, 5 and sides 6, 8, 10",
+      "e": {
+       "yes": "thinks-angles-fix-the-size",
+       "open": "says-open-although-it-is-settled"
+      },
+      "w": "w14"
+     },
+     {
+      "g": "no",
+      "t": "one triangle is 20 around, the other 22",
+      "e": {
+       "yes": "may-be-guessing",
+       "open": "says-open-although-it-is-settled"
+      },
+      "w": "w15"
+     },
+     {
+      "g": "no",
+      "t": "sides 5, 5, 8 and sides 5, 8, 8",
+      "e": {
+       "yes": "goes-by-the-order-of-writing",
+       "open": "says-open-although-it-is-settled"
+      },
+      "w": "w16"
+     },
+     {
+      "g": "no",
+      "t": "the longest side is 9 in one, 10 in the other",
+      "e": {
+       "yes": "may-be-guessing",
+       "open": "says-open-although-it-is-settled"
+      },
+      "w": "w17"
+     },
+     {
+      "g": "no",
+      "t": "sides 7, 7, 7 and sides 7, 7, 6",
+      "e": {
+       "yes": "thinks-two-sides-are-enough",
+       "open": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "g": "no",
+      "t": "one has three equal sides, the other only two",
+      "e": {
+       "yes": "thinks-two-sides-are-enough",
+       "open": "says-open-although-it-is-settled"
+      },
+      "w": "w19"
+     },
+     {
+      "g": "no",
+      "t": "sides 8, 10, 12 and sides 12, 9, 10",
+      "e": {
+       "yes": "goes-by-the-order-of-writing",
+       "open": "says-open-although-it-is-settled"
+      },
+      "w": "w20"
+     },
+     {
+      "g": "no",
+      "t": "areas of 12 and 15 square cm",
+      "e": {
+       "yes": "may-be-guessing",
+       "open": "says-open-although-it-is-settled"
+      },
+      "w": "w21"
+     },
+     {
+      "g": "no",
+      "t": "sides 2, 3, 4 and sides 2.1, 3, 4",
+      "e": {
+       "yes": "thinks-two-sides-are-enough",
+       "open": "says-open-although-it-is-settled"
+      },
+      "w": "w22"
+     },
+     {
+      "g": "no",
+      "t": "the shortest side is 5 in one, 4 in the other",
+      "e": {
+       "yes": "may-be-guessing",
+       "open": "says-open-although-it-is-settled"
+      },
+      "w": "w23"
+     },
+     {
+      "g": "no",
+      "t": "a triangle and its copy, enlarged 1.5 times",
+      "e": {
+       "yes": "thinks-angles-fix-the-size",
+       "open": "says-open-although-it-is-settled"
+      },
+      "w": "w24"
+     },
+     {
+      "g": "open",
+      "t": "sides 6 and 9 in both, nothing else",
+      "e": {
+       "yes": "thinks-two-sides-are-enough",
+       "no": "says-no-although-it-is-open"
+      }
+     },
+     {
+      "g": "open",
+      "t": "angles 50°, 60°, 70° in both",
+      "e": {
+       "yes": "thinks-angles-fix-the-size",
+       "no": "says-no-although-it-is-open"
+      }
+     },
+     {
+      "g": "open",
+      "t": "both are 18 around, nothing else",
+      "e": {
+       "yes": "may-be-guessing",
+       "no": "says-no-although-it-is-open"
+      },
+      "w": "w27"
+     },
+     {
+      "g": "open",
+      "t": "AB = DE and BC = EF, nothing else",
+      "e": {
+       "yes": "thinks-two-sides-are-enough",
+       "no": "says-no-although-it-is-open"
+      }
+     },
+     {
+      "g": "open",
+      "t": "both have two sides of 8, nothing else",
+      "e": {
+       "yes": "thinks-two-sides-are-enough",
+       "no": "says-no-although-it-is-open"
+      },
+      "w": "w29"
+     },
+     {
+      "g": "open",
+      "t": "both have an area of 24 square cm, nothing else",
+      "e": {
+       "yes": "may-be-guessing",
+       "no": "says-no-although-it-is-open"
+      },
+      "w": "w30"
+     },
+     {
+      "g": "open",
+      "t": "all angles in both are 60°, no length is given",
+      "e": {
+       "yes": "thinks-angles-fix-the-size",
+       "no": "says-no-although-it-is-open"
+      }
+     },
+     {
+      "g": "open",
+      "t": "the longest side is 10 in both, nothing else",
+      "e": {
+       "yes": "thinks-two-sides-are-enough",
+       "no": "says-no-although-it-is-open"
+      }
+     },
+     {
+      "g": "open",
+      "t": "AB = AD in triangles ABC and ADC, nothing else",
+      "e": {
+       "yes": "thinks-two-sides-are-enough",
+       "no": "says-no-although-it-is-open"
+      },
+      "w": "w33"
+     },
+     {
+      "g": "open",
+      "t": "one side of 7 and an angle of 40° in both",
+      "e": {
+       "yes": "thinks-angles-fix-the-size",
+       "no": "says-no-although-it-is-open"
+      }
+     },
+     {
+      "g": "open",
+      "t": "sides 5, 6 and x; sides 5, 6 and y",
+      "e": {
+       "yes": "thinks-two-sides-are-enough",
+       "no": "says-no-although-it-is-open"
+      },
+      "w": "w35"
+     },
+     {
+      "g": "open",
+      "t": "both have three equal sides, no length is given",
+      "e": {
+       "yes": "thinks-angles-fix-the-size",
+       "no": "says-no-although-it-is-open"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-sides-at-work",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "sss",
+    "items": [
+     {
+      "id": "i1",
+      "show": "AB = DE, BC = EF, CA = FD",
+      "a": "the angle at E",
+      "no": {
+       "the angle at D": "matches-the-wrong-corners",
+       "the angle at F": "matches-the-wrong-corners"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "AB = 5, BC = 7, CA = 9 and XY = 7, YZ = 9, ZX = 5",
+      "a": "Z",
+      "no": {
+       "X": "goes-by-the-order-of-writing",
+       "Y": "matches-the-wrong-corners"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Triangles ABC and DEF are congruent, in this order. BC = 8.",
+      "a": "EF",
+      "no": {
+       "DE": "matches-the-wrong-corners",
+       "DF": "matches-the-wrong-corners"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Triangles ABC and DEF are congruent, in this order. AB = 6, EF = 4, CA = 7.",
+      "a": "17",
+      "no": {
+       "13": "found-one-part-only",
+       "34": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Triangles ABC and ABD share the side AB. AC = AD.",
+      "a": "BC = BD",
+      "no": {
+       "AB = CD": "matches-the-wrong-corners",
+       "AC = BD": "matches-the-wrong-corners"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "PQRS has PQ = RS and QR = SP. You draw PR.",
+      "a": "PQR and RSP",
+      "no": {
+       "PQR and PSR": "matches-the-wrong-corners",
+       "PQR and QRS": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "PQRS has PQ = RS and QR = SP. The triangles PQR and RSP are congruent.",
+      "a": "It is a parallelogram.",
+      "no": {
+       "It is always a rectangle.": "claims-too-much",
+       "All its sides are equal.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "In a triangle ABC, AB = AC. M is the midpoint of BC.",
+      "a": "The angles at B and C are equal.",
+      "no": {
+       "The angles at A and B are equal.": "matches-the-wrong-corners",
+       "AM is as long as BC.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "In a triangle ABC, AB = AC. M is the midpoint of BC.",
+      "a": "90°",
+      "no": {
+       "60°": "may-be-guessing",
+       "45°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Three sticks of 5, 6 and 7 are joined at the ends.",
+      "a": "no, the sides fix the angles",
+      "no": {
+       "yes, like any frame": "may-be-guessing",
+       "only when it lies flat": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Four sticks are joined to a square with loose corners.",
+      "a": "from corner to opposite corner",
+      "no": {
+       "along one of the sides": "may-be-guessing",
+       "across two neighbor sides, loosely": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Four equal sticks with loose corners",
+      "a": "many shapes",
+      "no": {
+       "only a square": "may-be-guessing",
+       "only two shapes": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Someone wants to use “SSSS” for four-sided figures.",
+      "a": "The same four sides fit different angles.",
+      "no": {
+       "Four sides are too many to measure.": "misses-the-reason",
+       "Four-sided figures are never congruent.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Sides of 4, 5 and 6: Ann draws it with 6 at the bottom, Ben with 4 at the bottom.",
+      "a": "They are congruent.",
+      "no": {
+       "Only the angles are equal.": "goes-by-position",
+       "They are different triangles.": "goes-by-position"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You draw a side of 7 cm, then circles of 5 cm and 4 cm around its ends.",
+      "a": "2",
+      "no": {
+       "1": "finds-one-case-only",
+       "0": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You draw a side of 9 cm, then circles of 3 cm and 4 cm around its ends.",
+      "a": "The circles do not meet.",
+      "no": {
+       "They cross in two points.": "may-be-guessing",
+       "They touch in one point.": "counts-a-flat-triangle"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two triangles have equal angles, 30°, 60° and 90°.",
+      "a": "that two matching sides are equal",
+      "no": {
+       "nothing, angles are enough": "thinks-angles-fix-the-size",
+       "that they point the same way": "goes-by-position"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Triangle 1: 6, 8, 10. Triangle 2: 8, 10, x.",
+      "a": "6",
+      "no": {
+       "8": "may-be-guessing",
+       "12": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Triangle 1: 5, 7, x. Triangle 2: 5, 7, 2x − 9.",
+      "a": "9",
+      "no": {
+       "5": "may-be-guessing",
+       "7": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two triangles have equal sides 6, 7 and 8. In one an angle is 58°.",
+      "a": "It has an angle of 58° too.",
+      "no": {
+       "It has no angle of 58°.": "goes-by-position",
+       "Its angles can be different.": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A bridge is made of triangles.",
+      "a": "Fixed sides keep their shape.",
+      "no": {
+       "Triangles need no corners.": "may-be-guessing",
+       "Triangles are always symmetric.": "misses-the-reason"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: ABC and DEF: AB = DE, BC = EF\nLine 2: so two pairs match\nLine 3: so ABC and DEF are congruent",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "thinks-two-sides-are-enough"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: ABC: 4, 5, 6. DEF: 6, 5, 4\nLine 2: first goes with first, but 4 is not 6\nLine 3: so they are not congruent",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "goes-by-the-order-of-writing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: kite ABCD with AB = AD, CB = CD\nLine 2: AC = AC\nLine 3: so ABC and ADC are congruent",
+      "a": "All lines are right.",
+      "no": {
+       "Line 2 says nothing useful.": "may-be-guessing",
+       "Line 3 needs an angle.": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You trace a triangle and flip the paper over.",
+      "a": "yes, all sides kept their length",
+      "no": {
+       "no, it is a mirror image": "goes-by-position",
+       "no, its angles changed": "goes-by-position"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "One triangular glass pane is missing in a window.",
+      "a": "the lengths of its three sides",
+      "no": {
+       "the sizes of its three angles": "thinks-angles-fix-the-size",
+       "the distance around it": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two triangles have equal areas of 30.",
+      "a": "not always, the sides can differ",
+      "no": {
+       "always, equal area is equal shape": "may-be-guessing",
+       "never, areas do not matter": "claims-too-much"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "AB = CD and AD = CB in a figure ABCD, and BD is drawn.",
+      "a": "CDB",
+      "no": {
+       "CBD": "matches-the-wrong-corners",
+       "ADB": "matches-the-wrong-corners"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two triangles have equal sides one by one.",
+      "a": "no, they follow from the sides",
+      "no": {
+       "yes, all three of them": "says-open-although-it-is-settled",
+       "yes, at least one of them": "says-open-although-it-is-settled"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The third corner C is 5 cm from A and 6 cm from B. AB is 8 cm.",
+      "a": "in two places",
+      "no": {
+       "in one place only": "finds-one-case-only",
+       "anywhere on a circle around A": "uses-one-fact-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "stiff-or-not",
+   "can": "stiff",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "8, 10 and 12 cm",
+      "f": "8, 10, 8 and 10 cm",
+      "d": "15 cm"
+     },
+     {
+      "t": "7, 9 and 11 cm",
+      "f": "9, 9, 9 and 9 cm",
+      "d": "14 cm"
+     },
+     {
+      "t": "6, 9 and 12 cm",
+      "f": "6, 9, 6 and 9 cm",
+      "d": "12 cm"
+     },
+     {
+      "t": "10, 10 and 7 cm",
+      "f": "7, 10, 7 and 10 cm",
+      "d": "13 cm"
+     }
+    ]
+   },
+   "materials": "strips of stiff paper or cardboard, a ruler, a pencil, tape or paper fasteners, round-tip scissors",
+   "setup": "cut strips and mark lengths of {t}; for the frame cut four strips: {f}",
+   "ask": "join the three strips at the marks so that the corners can still turn; push at the corners: what happens? | trace the triangle; turn it, flip it, trace again: is it the same triangle? | join the four strips; push: how many shapes can you make? trace two of them | add one strip from corner to corner ({d} between the marks): what happens now? | find a triangle that holds something stiff: a shelf, a bridge, a gate | explain with the word “angle” why three sides are enough for a triangle and four are not enough for a frame",
+   "watch": [
+    {
+     "see": "the triangle bends a little",
+     "means": "the paper bends, not the angle",
+     "next": "lay it flat and push again"
+    },
+    {
+     "see": "the flipped triangle is called another one",
+     "means": "mirror images are congruent",
+     "next": "lay one on the other after flipping"
+    },
+    {
+     "see": "the reason is “triangles are strong”",
+     "means": "that says what, not why",
+     "next": "if the sides cannot change, can an angle open?"
+    },
+    {
+     "see": "the frame is stiff with the extra strip",
+     "means": "it has become two triangles",
+     "next": "show them"
+    }
+   ],
+   "safety": "scissors at a table; fasteners have points; keep small parts away from very young children"
+  },
+  {
+   "id": "draw-it-from-three-sides",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "6 cm, 7 cm and 8 cm",
+      "b": "8 cm",
+      "r": "6 cm and 7 cm",
+      "n": "5 cm, 6 cm and 12 cm"
+     },
+     {
+      "s": "5 cm, 7 cm and 9 cm",
+      "b": "9 cm",
+      "r": "5 cm and 7 cm",
+      "n": "4 cm, 5 cm and 10 cm"
+     },
+     {
+      "s": "5 cm, 12 cm and 13 cm",
+      "b": "13 cm",
+      "r": "5 cm and 12 cm",
+      "n": "3 cm, 8 cm and 12 cm"
+     },
+     {
+      "s": "8 cm, 8 cm and 5 cm",
+      "b": "5 cm",
+      "r": "8 cm and 8 cm",
+      "n": "4 cm, 4 cm and 9 cm"
+     }
+    ]
+   },
+   "materials": "paper, a ruler, a compass or a strip of cardboard with holes, a pencil, scissors with round tips",
+   "setup": "the sides are {s}; the long side of the paper lies across",
+   "ask": "draw the side of {b} in the middle of the page | from its ends draw arcs with radius {r}, one from each end, above and below the side | join one crossing point with both ends; check the sides | join the other crossing point too; how does it lie to the first? | cut out one and lay it on the other: do they fit? | now try {n}: what goes wrong, and why?",
+   "watch": [
+    {
+     "see": "the arcs do not cross in the first case",
+     "means": "an arc is too short or one radius is off",
+     "next": "measure the opening again"
+    },
+    {
+     "see": "the second triangle is called another one",
+     "means": "it is the mirror image",
+     "next": "fold along the side of {b}"
+    },
+    {
+     "see": "the last three lengths make no triangle",
+     "means": "the two shorter ones together are too short",
+     "next": "which length must their sum pass?"
+    }
+   ],
+   "safety": "a compass has a point: work on a pad and close it when you finish; scissors at a table"
+  }
+ ],
+ "left_out": {
+  "finding the matching corner in a drawing": "congruent shows drawings for the rule only; used on the SAS page",
+  "proofs in two columns": "later course"
+ },
+ "sources": [
+  "https://mathworld.wolfram.com/SSSTheorem.html",
+  "https://en.wikipedia.org/wiki/Congruence_(geometry)"
+ ],
+ "lines": {
+  "dec": "What do you know about the two triangles?",
+  "dec.yes": "All three sides match, one by one.",
+  "dec.no": "In congruent triangles all matching sides are equal. Here one side finds no partner.",
+  "dec.open": "The facts fit equal triangles and also different ones.",
+  "dec.w5": "AC belongs to both triangles, so it is the third pair.",
+  "dec.w6": "Opposite sides are equal, and the diagonal belongs to both.",
+  "dec.w7": "Flipping keeps all lengths.",
+  "dec.w9": "The third side is 20 − 12 = 8 in both.",
+  "dec.w11": "BM = CM, and AM belongs to both.",
+  "dec.w12": "3/2 = 1.5 and 5/2 = 2.5.",
+  "dec.w14": "The shape is the same, but the second one is twice as large.",
+  "dec.w15": "Equal sides would give equal distances around.",
+  "dec.w16": "Sorted: 5, 5, 8 and 5, 8, 8. The middle ones differ.",
+  "dec.w17": "The longest sides would have to match.",
+  "dec.w19": "Three equal sides cannot match two equal ones and another.",
+  "dec.w20": "Sorted: 8, 10, 12 and 9, 10, 12.",
+  "dec.w21": "Congruent triangles cover the same area.",
+  "dec.w22": "Close is not equal.",
+  "dec.w23": "The shortest sides would have to match.",
+  "dec.w24": "The angles are equal, but every side is longer.",
+  "dec.w27": "5, 6, 7 and 4, 6, 8 are both 18 around.",
+  "dec.w29": "The third side may be 3 in one and 12 in the other.",
+  "dec.w30": "Base 6 with height 8, or base 12 with height 4.",
+  "dec.w33": "AC belongs to both. For the third pair you need CB = CD.",
+  "dec.w35": "It depends on whether x and y are equal.",
+  "dec.w36": "Same shape, but one may be larger.",
+  "sss.i1": "Which angle equals the angle at B?",
+  "sss.i1.why": "B lies between AB and BC, E between DE and EF.",
+  "sss.i2": "Which corner matches A?",
+  "sss.i2.why": "A lies between the sides 5 and 9. So does Z.",
+  "sss.i3": "Which side is also 8?",
+  "sss.i3.why": "The second and third letters go with the second and third.",
+  "sss.i4": "How far is it around DEF?",
+  "sss.i4.why": "DE = 6, EF = 4, FD = 7.",
+  "sss.i5": "Which fact is missing for SSS?",
+  "sss.i5.why": "AB is one pair, AC and AD the second. The third is BC and BD.",
+  "sss.i6": "Which two triangles are congruent by SSS?",
+  "sss.i6.why": "PQ = RS, QR = SP, and RP = PR. The order of the letters must fit.",
+  "sss.i7": "What does that tell about the shape?",
+  "sss.i7.why": "Equal angles at the diagonal make the opposite sides parallel.",
+  "sss.i8": "What do you learn from ABM and ACM?",
+  "sss.i8.why": "By SSS the two halves are congruent, so B matches C.",
+  "sss.i9": "How large is the angle AMB?",
+  "sss.i9.why": "AMB and AMC are equal by SSS, and together they make 180°.",
+  "sss.i10": "Can the triangle be pushed into another shape?",
+  "sss.i10.why": "A triangle with these sides has only one shape.",
+  "sss.i11": "How do you make it stiff with one stick?",
+  "sss.i11.why": "The stick along the diagonal makes two triangles.",
+  "sss.i12": "Which shapes can they make?",
+  "sss.i12.why": "The angles can change while the sides stay.",
+  "sss.i13": "Why does that fail?",
+  "sss.i13.why": "A square frame can be pushed to a leaning shape.",
+  "sss.i14": "How do the drawings compare?",
+  "sss.i14.why": "Turning a triangle does not change it.",
+  "sss.i15": "In how many points do they cross?",
+  "sss.i15.why": "One above and one below. The two triangles are mirror images, so they are congruent.",
+  "sss.i16": "What happens?",
+  "sss.i16.why": "3 + 4 is less than 9. There is no such triangle.",
+  "sss.i17": "What can you add to make them congruent for sure?",
+  "sss.i17.why": "One length fixes the size.",
+  "sss.i18": "Which x makes them congruent?",
+  "sss.i18.why": "Sorted, both must be 6, 8, 10.",
+  "sss.i19": "For which x are they congruent?",
+  "sss.i19.why": "x = 2x − 9 gives x = 9. The sides are 5, 7 and 9.",
+  "sss.i20": "What do you know about the other?",
+  "sss.i20.why": "Congruent triangles agree in every part.",
+  "sss.i21": "Why triangles?",
+  "sss.i21.why": "A frame of four sides could fold, unless a stick crosses it.",
+  "sss.i22": "Where is the first mistake?",
+  "sss.i22.why": "The third pair is missing: CA and FD.",
+  "sss.i23": "Where does the thinking go wrong?",
+  "sss.i23.why": "Sorted, both are 4, 5, 6.",
+  "sss.i24": "What is true?",
+  "sss.i24.why": "The shared side is the third pair.",
+  "sss.i25": "Is the flipped one congruent to the first?",
+  "sss.i25.why": "Congruent means same shape and size. A flip is allowed.",
+  "sss.i26": "Choose one.",
+  "sss.i26.why": "Three sides fix the pane. Angles do not tell the size.",
+  "sss.i27": "Are they congruent?",
+  "sss.i27.why": "Base 10 with height 6 and base 12 with height 5 both give 30.",
+  "sss.i28": "Which angle equals the angle ABD?",
+  "sss.i28.why": "Triangles ABD and CDB: A with C, B with D, D with B.",
+  "sss.i29": "Do you also have to check the angles?",
+  "sss.i29.why": "Only one triangle can be made from three given sides, apart from its mirror image.",
+  "sss.i30": "Where can C lie?",
+  "sss.i30.why": "Two circles cross in two points, mirror images across AB."
+ }
+}

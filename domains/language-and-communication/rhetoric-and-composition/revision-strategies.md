@@ -25,45 +25,78 @@ status: validated
 # Revision Strategies and the Writing Process
 
 ## Core Idea
-Revision is the rethinking and restructuring of a draft's argument, organization, and evidence — it is conceptually distinct from proofreading, which addresses surface errors. The writing process is recursive rather than linear: writers cycle through drafting, getting feedback, revising globally (thesis, structure, argument), then locally (paragraph development, transitions), and finally editing for style and correctness. Writers who skip directly to proofreading often polish a fundamentally broken argument rather than fixing it.
+To revise is to look again: does your text say what it should? Go from large to small, with the whole text first, then paragraphs, sentences and slips. A sentence that you polish today may be cut tomorrow, so polish late. Distance helps, so wait a day, read aloud or ask a reader one question. To cut is part of it, and you can keep what you cut on another sheet.
 
 ## How It's Best Learned
-Establish a layered revision protocol: first pass for argument (Does the thesis hold throughout?), second for structure (Does the organization serve the argument?), third for evidence (Is every claim supported?), fourth for cohesion, and fifth for surface correctness. Delay proofreading until the argument is sound.
+1. Leave the draft alone for a day, or at least over a meal.
+2. Write in one sentence what it is to say.
+3. Write one line beside each paragraph: what does it do?
+4. Move, cut and add now, before you polish.
+5. Look at each paragraph: is there support, is it explained and is there one subject?
+6. Read aloud. Where you stumble, rebuild the sentence.
+7. Look for slips last, best on paper or in another font.
+8. Ask a reader one question: “Where did you get lost?”
+
+Keep the old version, so you can dare something. If you have little time, take the largest fault and then the slips. You can do this alone or with any partner.
 
 ## Common Misconceptions
-- Revision means fixing grammar and spelling; global revision — reconsidering the thesis, restructuring sections, cutting or adding evidence — is the more important and harder work.
-- Good writers get it right on the first draft; published writers routinely revise 5–10 times, and the quality of their work comes from the revision, not the initial draft.
+- “Revising means correcting mistakes.” That is proofreading, and revising first asks what the text says.
+- “Good writers need no second version.” Many published writers speak of a lot of versions.
+- You may think “If I change much, the first draft was bad.” A first draft shows you what you want to say.
+- “Longer is better.” Often a text gets better when a third goes.
+- “My reader has to find all the faults.” Ask one question, and you decide what to change.
+- “It must be perfect.” It must do its work.
 
 ## Questions
 
 ```yaml
-- question: "According to a layered revision protocol, which task should a writer complete LAST?"
+- question: "You notice in your draft on the pool: it is not clear whether you are for or against it, a comma is missing and “nice” comes three times. What do you mend first?"
   type: multiple-choice
-  options: ["Checking whether every claim is supported by evidence", "Reconsidering whether the thesis holds throughout the essay", "Correcting grammar, spelling, and punctuation", "Evaluating whether the organizational structure serves the argument"]
-  answer: 2
-  explanation: "Surface-level proofreading (grammar, spelling, punctuation) belongs at the end of revision, after the argument, structure, and evidence are sound. Proofreading a fundamentally broken argument simply polishes flawed reasoning. Doing it last also prevents wasted effort — there is no point perfecting a sentence that may be cut in a structural revision."
+  options:
+    - "the missing comma"
+    - "the word “nice”"
+    - "all at the same time"
+    - "the main point"
+  answer: 3
+  explanation: "Sentences may go or change once the point is clear, and their commas and words go with them."
 
-- question: "Revision and proofreading are essentially the same process, just applied to different levels of writing — both involve finding and fixing errors."
+- question: "“You say the lake is dirty. How do you know?” This remark is about a slip."
   type: true-false
   answer: false
-  explanation: "Revision and proofreading are conceptually distinct, not just differently scaled. Revision involves rethinking — reconsidering the thesis, restructuring the argument, cutting or adding evidence, and improving paragraph development. These are creative and analytical acts. Proofreading is corrective — it addresses surface errors in an argument already judged sound. Treating them as the same leads writers to skip the harder global work and go directly to surface fixes."
+  explanation: "Support is missing, so the paragraph needs work. For a slip, a dictionary or a rule is enough."
 
-- question: "Why is the writing process described as 'recursive' rather than 'linear,' and what does that mean for how a writer should approach drafting and revision?"
+- question: "Shorten to half the words or fewer, and keep the thought: “In my personal opinion I think that the clock, which is very old, should be repaired.”"
   type: short-answer
-  answer: "The writing process is recursive because writers cycle back to earlier stages repeatedly — a revision of structure may require redrafting paragraphs, which may reveal that the thesis needs rethinking. There is no single forward path from outline to final draft. For a writer, this means treating a draft not as a document to be polished but as a hypothesis to be tested: each revision pass may expose deeper issues that require returning to earlier decisions about argument or organization."
-  explanation: "A linear model (outline → draft → proofread) sets writers up to resist changes at later stages because they feel like backtracking. A recursive model normalizes iteration and makes the writer more willing to cut, restructure, or reconceive — which is exactly what separates strong final drafts from weak ones."
+  answer: "For example: “The old clock should be repaired.”"
+  explanation: "This goes from sixteen words to six. “In my personal opinion I think” says one thing three times, and your reader can see that the claim is yours."
 ```
 
 ## Explainer
 
-One of the biggest misconceptions beginning writers carry is that revision means reading over what you wrote and fixing the errors you notice. This is actually proofreading — a valuable final step, but not revision. Real revision is rethinking: reconsidering whether your thesis actually holds under scrutiny, whether your sections are in the most effective order, whether your evidence actually supports each claim, and whether a reader unfamiliar with your thinking can follow the argument you thought you made. These are analytical decisions, not corrections, and they require a different kind of attention.
+Revising means looking again at what your text says. Fixing spelling comes at the end.
 
-The distinction between **global revision** and **local revision** is crucial. Global revision addresses the essay at the level of argument and structure: Does the thesis still hold after you wrote the body? Does each section contribute to the thesis or drift into tangents? Is the organizational sequence logical — does each paragraph build on the last? Global revision may require cutting entire sections, adding new paragraphs, reordering the body, or rewriting the thesis. Local revision works within paragraphs: Is each claim supported? Are transitions clear? Is the evidence introduced properly and explained? Only after both levels are addressed does it make sense to move to surface editing — polishing sentences, then finally proofreading for mechanical errors.
+Here is an invented draft: “Our library closes at three now. I like the smell of old books. At three we are still in school, so we can never go. My cousin’s library has a fish tank. It should be open until five on two days.”
 
-This layered approach — argument first, structure second, evidence third, cohesion fourth, surface last — is not just an efficiency hack. It prevents the worst outcome in revision: polishing a fundamentally broken argument. Writers who proofread first invest their attention in sentences that may need to be cut entirely. By checking the argument before the sentences, you ensure that everything you polish is worth keeping.
+Step 1 asks what it is to say: “The library should be open until five on two days.”
 
-The writing process is **recursive** rather than linear. You do not simply proceed from outline to draft to revision to done. Instead, a structural revision often exposes a gap in your evidence; filling that gap may reveal a weakness in the thesis; reconsidering the thesis may change what the conclusion should say. This cycling is not failure — it is how good arguments get built. The practical implication is to resist the feeling that revising the thesis "late" in the process means you have made an error. It means you have learned something from your own draft, which is exactly what drafts are for.
+Step 2 puts one line beside each sentence: news, my liking, reason, cousin, request.
 
-One of the most effective revision techniques is reading your own essay as if you were a skeptical reader encountering the argument for the first time. After writing, you are too close to your own reasoning to see the gaps — you know what you meant, so your brain fills in the logical steps you skipped. Creating distance (waiting a day, reading aloud, having someone else read it) forces you to encounter the text as written rather than as intended. This gap between what you meant and what you wrote is where revision happens.
+Step 3 looks at the whole. The liking and the fish tank do not serve the point. Out they go, onto a spare sheet. The request comes at the end, and “it” could be the cousin’s library.
+
+Step 4 looks at the paragraph. The reason stands. What is missing? How many of us would come: “Nineteen of us would come after school.”
+
+Step 5 rebuilds the sentences:
+
+“Since our library now closes at three, nobody from our school can go there on a weekday. Nineteen of us would like to. Please keep it open until five on two days.”
+
+Step 6 looks for slips. Read it once more, aloud.
+
+Compare the two. Five sentences became three, and they say more. Had you begun with the commas, you would have polished the fish tank.
+
+Large before small is a rule of thumb. A slip that jumps out may be mended at once. Just do not let it keep you from the large things.
+
+Distance helps. You know what you meant, so you may not see what is missing. Wait a day if you can, or ask a reader where they got lost.
+
+A text is done when it does its work. It does not have to be perfect.
 
 

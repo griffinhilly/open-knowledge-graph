@@ -22,53 +22,86 @@ status: validated
 # Micro-Interactions and User Feedback
 
 ## Core Idea
-Micro-interactions are brief, purposeful animations or state changes (button hover, form validation, loading indicators) that provide immediate feedback and guide user behavior. They should feel natural and fast (100–500ms) to enhance rather than distract from the experience.
+A micro-interaction is one small thing with one task, such as a switch that clicks and lights up. It has four parts: what sets it off, the rule, the answer you notice and what happens afterward. An answer within about a tenth of a second feels immediate. If nobody would miss a motion or a sound, leave it out. It must not flash fast, and it should not speak through color alone.
+
+## How It's Best Learned
+
+1. Choose one small thing you use every day, such as an alarm clock.
+2. Write four lines: trigger, rule, feedback and loop.
+3. Act it out. Do only what is written.
+4. Try the odd cases: twice in a row, by accident, not for a week.
+5. Mend the line that failed.
+6. Check it for somebody who cannot see and for somebody who cannot hear.
+
+Work on paper only, with no flashing lights. A partner can be the user. If you work alone, your left hand is the user and your right hand the machine.
+
+If you are stuck, ask how it stops. That line is missing most often.
+
+## Common Misconceptions
+
+- “A micro-interaction is an animation.” A click, a buzz or a word can be the answer too.
+- “The more, the livelier.” Seen forty times a day, each show is a wait.
+- “Only people can set it off.” A full tank or a time can do it as well.
+- “If it looks right, it works right.” The rule behind it decides what counts and when.
+- “It has to keep people coming back.” A fair one serves the user and has an end.
 
 ## Questions
 
 ```yaml
-- question: "After a user submits a contact form, the page appears completely unchanged — no animation, no message, no color shift. What design problem does this illustrate?"
+- question: "A lamp goes on at each clap. In a theater it flickers all evening. Which part has to change?"
   type: multiple-choice
   options:
-    - "The form violates accessibility guidelines by not using sufficient color contrast in its fields"
-    - "The absence of a micro-interaction leaves the feedback loop open, creating cognitive uncertainty about whether the submission succeeded"
-    - "The page needs a loading spinner to indicate that the server is processing the request before anything else"
-    - "The design fails because it lacks visual variety and will feel boring to users over time"
+    - "the feedback: a softer light"
+    - "the rule: what counts as a signal"
+    - "the trigger: a louder clap"
+    - "nothing, for it does what it should"
   answer: 1
-  explanation: "When an action produces no visible change, users are left asking: did it work? Should I click again? This is the feedback loop problem micro-interactions are designed to solve. A brief checkmark, color shift, or confirmation message closes the loop — the user knows the system received their action. Option C is a related fix but misidentifies the core problem, which is the absence of any feedback at all, not specifically the absence of a spinner."
+  explanation: "The lamp answers each clap rightly. The rule must say which claps are meant for it."
 
-- question: "A designer proposes a button-press animation that takes 800 milliseconds to complete. What is the main problem with this timing?"
+- question: "A check mark needs two seconds to draw itself, and you must wait for it. You finish 30 tasks a day. How long do you wait?"
   type: multiple-choice
   options:
-    - "It exceeds the 500ms upper threshold where animations feel sluggish and become obstacles rather than aids"
-    - "It is too fast — users will miss the animation entirely and won't understand the button's state change"
-    - "Animations above 300ms must use CSS transitions rather than JavaScript or they will create accessibility issues"
-    - "The timing is fine as long as the animation is visually interesting and matches the brand aesthetic"
-  answer: 0
-  explanation: "Effective micro-interactions fall in the 100–500ms window. Below 100ms feels instantaneous and users may miss the feedback; above 500ms starts to feel sluggish and the animation becomes an obstacle to the user's next action. An 800ms animation on a button press would frustrate users who are moving quickly through a task — they would experience it as lag, not polish. The goal is imperceptible responsiveness, not noticeable animation."
+    - "15 seconds"
+    - "32 seconds"
+    - "1 minute"
+    - "15 minutes"
+  answer: 2
+  explanation: "30 times 2 is 60 seconds. A mark that takes a fifth of a second would cost 6 seconds."
 
-- question: "A micro-interaction that users never consciously notice — but that makes the interface feel reliably responsive — is a successful design."
+- question: "A micro-interaction can be good although nobody talks about it."
   type: true-false
   answer: true
-  explanation: "This is explicitly the goal stated in the explainer: 'The best micro-interactions are so well-timed that users never consciously notice them — they simply feel that the interface works.' Micro-interactions are not meant to draw attention to themselves. When they work correctly, they disappear into the background of the experience, leaving only the feeling that the interface is trustworthy and responsive."
+  explanation: "It has one small job. If the job is done and nobody is held up, that is enough."
 
-- question: "Adding more micro-interactions to an interface always improves the user experience because they make the interface feel more alive and polished."
+- question: "The more buttons sparkle and ring, the easier a program is to use."
   type: true-false
   answer: false
-  explanation: "Micro-interactions must serve a communicative purpose — closing a specific feedback loop. Gratuitous animations slow down user flows, add visual noise, distract from content, and can make an interface feel condescending or toy-like. Each micro-interaction should answer a specific question a user might have about the system state. More is not better; purposeful is better."
+  explanation: "One clear answer is enough. The rest takes time and draws the eye away."
 
-- question: "Explain what it means to 'close the feedback loop' in micro-interaction design, and give an example of an interface that fails to do this."
+- question: "Describe a kitchen timer by its four parts: trigger, rule, feedback, loop."
   type: short-answer
-  answer: "Closing the feedback loop means giving users visible confirmation that the system received and acted on their input. Every user action raises an implicit question — 'did that work?' — and a micro-interaction answers it immediately through visual, auditory, or haptic feedback. An interface that fails to close the loop: a form submission button that doesn't change appearance after being clicked, leaving the user uncertain whether to click again; or a toggle switch with no animation, where users can't tell which state they're in after interacting."
-  explanation: "The feedback loop concept comes from control systems: action → system response → user perception of response → next action. When the response step is missing or delayed, users can't regulate their own behavior. They either abandon the task (frustration), repeat the action (double-clicks, double-submissions), or experience anxiety about whether the interface works. Micro-interactions are the mechanism for keeping that loop closed."
+  answer: "For example: you turn it to six minutes; it counts down and can be stopped at any time; it rings when the time is up; it stops ringing after a minute and is ready again."
+  explanation: "Each part answers one question: what starts it, what counts, what do I notice, what happens then?"
 ```
 
 ## Explainer
 
-Every time you tap a button on your phone and feel a subtle pulse, or watch a heart icon briefly expand when you "like" a post, you are experiencing a **micro-interaction**. These are the smallest unit of interactive design — tiny moments where the interface responds to a user action with visual, auditory, or haptic feedback. Building on the UI design fundamentals you already know, micro-interactions layer responsive behavior onto static interface elements, transforming a flat layout into something that feels alive and communicative.
+You pull the cord on a bus. There is a click, and “Stopping” lights up in front. This is a micro-interaction: one small thing with one task.
 
-A micro-interaction follows a consistent four-part structure: a **trigger** (the user taps, hovers, or scrolls), **rules** (what happens in response), **feedback** (the visible or felt change), and a **loop or mode** (whether the interaction repeats or changes over time). Consider a password field: the trigger is the user typing, the rule checks character requirements, the feedback is a real-time strength meter turning from red to green, and the loop updates with each keystroke. This structure ensures that every micro-interaction serves a clear communicative purpose rather than being decoration.
+It has four parts. The trigger sets it off: you pull the cord. The rule says what happens and when not: a second pull changes nothing. The feedback is what you notice: the click and the sign. The loop says what happens afterward: the sign goes out after the stop.
 
-Timing is everything. Drawing on motion design and animation principles, effective micro-interactions occupy a narrow window — typically **100 to 500 milliseconds**. Below 100ms, the change feels instantaneous and the user may miss the feedback entirely. Above 500ms, the animation starts to feel sluggish and becomes an obstacle rather than an aid. A button that takes a full second to animate its pressed state will frustrate users who are trying to move quickly. The best micro-interactions are so well-timed that users never consciously notice them — they simply feel that the interface "works."
+A trigger can come from you, or from the machine itself. A battery that falls below ten percent can set off a warning.
 
-The real power of micro-interactions is **reducing cognitive uncertainty**. When a user submits a form and nothing visibly changes, they wonder: did it work? Should I click again? A brief checkmark animation or a subtle color shift answers that question instantly, without requiring the user to read a confirmation message. Loading spinners, progress bars, pull-to-refresh animations, and toggle switches all serve this same function — they close the feedback loop between action and system response. The goal is never to impress with flashy animation but to make the interface feel predictable, responsive, and trustworthy at every point of contact.
+Here is an example to plan: a plant pot that asks for water.
+
+First, the trigger is that the soil is dry. Second, the rule: it asks only between eight in the morning and eight at night. It also waits for a whole dry day. Third, the feedback is a small drop that lights up and stays on. It does not flash. Fourth, the loop: the drop goes out when the soil is wet.
+
+Now test your plan. What if you are away for a week? The lamp would use up the battery. So it rests after a day and shows the drop again when somebody comes near.
+
+Time matters too. An answer within about a tenth of a second feels immediate. What you see often should be short.
+
+Give the news to two senses, such as sight and hearing, so that nobody is left out.
+
+Ask whom the small thing serves. A flame on a screen that “dies” if you stay away serves the maker.
+
+Not everything is a micro-interaction. A picture that only stands there is none, because nothing sets it off. Booking a whole trip is more than one.

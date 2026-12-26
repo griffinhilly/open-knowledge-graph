@@ -35,7 +35,7 @@ Work alone or with any partner.
 
 If you are stuck, say only: “Please get a teacher.”
 
-If you have seen something real, tell a grown-up you trust today. If the first does not help, tell the next.
+If you have seen something real, tell a grown-up you trust right away. If the first does not help, tell the next.
 
 ## Common Misconceptions
 - "With many people around, help is sure." Each one may be waiting for the others.
@@ -108,4 +108,4 @@ Ines did not step in between them. She gave one person one task, and she was the
 
 If you were afraid or froze, that is common. The one who hurts is to blame, not you. You can still tell a grown-up.
 
-If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.
+If somebody hurts you, Childhelp is 1-800-422-4453: call day or night, or text GO to that number. If it all gets too much, or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.

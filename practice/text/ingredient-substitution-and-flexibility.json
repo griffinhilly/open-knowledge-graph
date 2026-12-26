@@ -1,0 +1,226 @@
+{
+ "title": "Swapping ingredients",
+ "intro": "You are learning what each food does in a dish, so you can fill its place with something else.",
+ "errors": {
+  "swaps-by-name": {
+   "means": "You may swap because the names or looks are alike, such as two white things.",
+   "next": "Ask yourself: what does it do in this dish?"
+  },
+  "forgets-time-and-water": {
+   "means": "You may swap one for one and forget time and water, since the shape is the same.",
+   "next": "Ask yourself: is it harder, wetter or saltier than the first one?"
+  },
+  "takes-tight-for-loose": {
+   "means": "You may treat a cake like a soup, since most dishes allow a swap.",
+   "next": "Ask yourself: does something have to rise or set here?"
+  },
+  "nothing-can-change": {
+   "means": "You may give up over one missing thing, since a recipe looks like a law.",
+   "next": "Ask yourself: what would be lost without it?"
+  },
+  "forgets-the-guest": {
+   "means": "You may think of the pot and forget a guest’s allergy or rule.",
+   "next": "Read the label and ask before the cooking starts."
+  },
+  "took-it-for-swp-o": {
+   "means": "You may have thought nothing changes because the two foods look or sound alike.",
+   "next": "Compare how hard, how wet and how salty they are."
+  },
+  "took-it-for-swp-c": {
+   "means": "You may have expected a change because a careful cook expects one.",
+   "next": "Ask yourself: is there really a difference in hardness, water or strength?"
+  },
+  "took-it-for-swp-x": {
+   "means": "You may have thought the dish was lost because the recipe names something else.",
+   "next": "Ask yourself: does anything here have to rise, set or hold together?"
+  }
+ },
+ "tasks": {
+  "how-big-is-the-change": {
+   "title": "How big is the change?",
+   "about": "This checks that you can tell an easy swap from one that needs care or fails."
+  },
+  "the-shelf-is-half-empty": {
+   "title": "The shelf is half empty",
+   "about": "This checks that you can find a swap that fits the dish, the money and the people."
+  },
+  "dish-with-empty-places": {
+   "title": "A dish with empty places",
+   "materials": "Paper and a pencil",
+   "setup": "The dish: {dish}\nThe shelf: {shelf}",
+   "say": "Write the dish as places, not as foods: “something filling”, “something green”.\nFill the places from the shelf.\nBeside each new food, write: straight in, later, earlier, less or cooked first.\nFill the frame again for a person who may not eat one of the things.\nFill it a third time with foods from your own neighborhood.\nCompare with this answer:\n{key}\nGive the frame, without foods, to a partner. What would they cook? Alone, fill it once more.",
+   "watch": [
+    {
+     "see": "If your places have names of foods:",
+     "means": "Then only that food fits.",
+     "next": "Write what it does: crisp, sour or filling."
+    },
+    {
+     "see": "If one place stays empty:",
+     "means": "Some places may stay empty.",
+     "next": "Ask what the dish would lose."
+    },
+    {
+     "see": "If you put a cake on this list:",
+     "means": "Cakes are tight.",
+     "next": "Write which two parts may change and which may not."
+    },
+    {
+     "see": "If the guest’s food shares a spoon with the rest:",
+     "means": "For an allergy that is too much.",
+     "next": "Use a clean pan and spoon, and serve the guest’s plate first."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "fried rice: rice, egg, peas, carrots, soy sauce, spring onion": "fried rice: rice, egg, peas, carrots, soy sauce, spring onion",
+    "cooked barley from yesterday, cabbage, corn, an egg, vinegar, an onion": "cooked barley from yesterday, cabbage, corn, an egg, vinegar, an onion",
+    "filling, protein, two small vegetables, something salty, something sharp; cabbage in earlier than corn": "Filling, protein, two small vegetables, something salty, something sharp.\nCabbage goes in earlier than corn.",
+    "noodle soup: broth, noodles, chicken, bok choy, lime": "noodle soup: broth, noodles, chicken, bok choy, lime",
+    "rice noodles, tofu, spinach, lemon, broth cubes": "rice noodles, tofu, spinach, lemon, broth cubes",
+    "liquid, filling, protein, green, sour; spinach in the last minute; cubes are salty, so salt last": "Liquid, filling, protein, green, sour.\nSpinach goes in during the last minute.\nCubes are salty, so salt last.",
+    "bean tacos: tortillas, black beans, cheese, lettuce, salsa": "bean tacos: tortillas, black beans, cheese, lettuce, salsa",
+    "flat bread, lentils, yogurt, raw cabbage, canned tomato": "flat bread, lentils, yogurt, raw cabbage, canned tomato",
+    "wrap, soft and savory, creamy, crisp, sharp; lentils are cooked first": "Wrap, soft and savory, creamy, crisp, sharp.\nLentils are cooked first.",
+    "potato salad: potatoes, egg, pickles, mayonnaise, herbs": "potato salad: potatoes, egg, pickles, mayonnaise, herbs",
+    "white beans in a can, cucumber, vinegar, oil, dried dill": "white beans in a can, cucumber, vinegar, oil, dried dill",
+    "filling, something rich, something sour, a smell; no egg needed; a third as much dried dill": "Filling, something rich, something sour, a smell.\nNo egg is needed.\nUse a third as much dried dill.",
+    "baked oatmeal: oats, milk, egg, banana, cinnamon": "baked oatmeal: oats, milk, egg, banana, cinnamon",
+    "oats, water, peanut butter, apples, no egg": "oats, water, peanut butter, apples, no egg",
+    "this one is half tight: egg holds it; without it, spoon it warm from the bowl; peanut butter only if nobody is allergic": "This one is half tight, since egg holds it.\nWithout egg, spoon it warm from the bowl.\nPeanut butter only if nobody is allergic."
+   }
+  },
+  "it-is-not-the-real-one": {
+   "title": "“It is not the real one”",
+   "materials": "Paper and a pencil",
+   "setup": "Somebody says: {say}",
+   "say": "Write what is right in it.\nWrite what it overlooks.\nGive one example from a kitchen, with the job of the food.\nWrite a three-sentence answer that the person would like to read.\nCompare with this answer:\n{key}\nSwitch sides. What would they answer?",
+   "watch": [
+    {
+     "see": "If your answer only says no:",
+     "means": "Then nobody learns how it works.",
+     "next": "Add one swap that would work."
+    },
+    {
+     "see": "If you agree with the person now:",
+     "means": "They may have a point.",
+     "next": "Write down for which dish it is true."
+    },
+    {
+     "see": "If it is about an allergy:",
+     "means": "Taste does not matter then.",
+     "next": "Say it briefly and firmly."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "curries of many regions use none: yogurt, tomato or broth; it is another curry": "Curries of many regions use none: they use yogurt, tomato or broth.\nIt is another curry.",
+    "in a sauce fine, in a loaf not: nothing holds the gas": "In a sauce it is fine.\nIn a loaf it is not, since nothing holds the gas.",
+    "it can: a trace may be enough for a severe reaction; so none at all": "It can: a trace may be enough for a severe reaction.\nSo none at all.",
+    "so is every kitchen; many famous dishes began with what was there": "So is every kitchen.\nMany famous dishes began with what was there.",
+    "potatoes are harder; cut them small, start earlier, test with a fork": "Potatoes are harder.\nCut them small, start earlier and test with a fork.",
+    "“Without coconut milk it is not a real curry.”": "“Without coconut milk it is not a real curry.”",
+    "“Flour is flour. I took rice flour for the bread.”": "“Flour is flour. I took rice flour for the bread.”",
+    "“A tiny bit of peanut will not hurt your friend.”": "“A tiny bit of peanut will not hurt your friend.”",
+    "“Poor people’s food is full of swaps.”": "“Poor people’s food is full of swaps.”",
+    "“The recipe says 20 minutes, so my potatoes get 20 minutes, like the zucchini did.”": "“The recipe says 20 minutes, so my potatoes get 20 minutes, like the zucchini did.”"
+   }
+  }
+ },
+ "lines": {
+  "swp.o": "They behave alike here.",
+  "swp.c": "It works with one change.",
+  "swp.x": "The job is not done any more.",
+  "swp.r1": "Both are tough leaves that soften slowly.",
+  "swp.r2": "Same size, same softness.",
+  "swp.r3": "Both are sour and fresh.",
+  "swp.r4": "Both are there for the crunch.",
+  "swp.r5": "They cook alike.",
+  "swp.r6": "Both are firm fruit, cut in slices.",
+  "swp.r7": "Nearly the same shape, about the same time.",
+  "swp.r8": "Two firm roots of one size.",
+  "swp.r9": "They brown at about the same pace.",
+  "swp.r10": "Both about as sour.",
+  "swp.r11": "They need soaking and more than an hour first.",
+  "swp.r12": "Potatoes take far longer to get soft.",
+  "swp.r13": "It holds much water and is pressed out first.",
+  "swp.r14": "About a third as much.",
+  "swp.r15": "A spoon of fine salt holds more.",
+  "swp.r16": "More water, about twice the time.",
+  "swp.r17": "Far wetter, so it cooks down longer.",
+  "swp.r18": "It is sweeter, so less will do.",
+  "swp.r19": "Cut thinner or put in earlier.",
+  "swp.r20": "Add it bit by bit, since it is salty and dark.",
+  "swp.r21": "Nothing is left to hold the air.",
+  "swp.r22": "No gluten, so it cannot hold the gas.",
+  "swp.r23": "The layers need a fat that is firm when cold.",
+  "swp.r24": "Too little fat to hold the bubbles.",
+  "swp.r25": "Nothing makes the gas.",
+  "swp.r26": "Bitter, and little to hold it up.",
+  "swp.r27": "It falls apart into threads.",
+  "swp.r28": "The dough tears when it is pulled.",
+  "swp.r29": "There is not enough sugar to melt and brown.",
+  "swp.r30": "Nothing sour is left.",
+  "swp": "A cook makes this swap. What else has to change? Tap one. Then tap the check mark.",
+  "shf.i1": "What does the cook do? Tap one. Then tap the check mark.",
+  "shf.i1.why": "The place in the dish is “small vegetables”.",
+  "shf.i2": "What is lost without it? Tap one. Then tap the check mark.",
+  "shf.i2.why": "Celery is one of several smells here; onion and carrot carry on.",
+  "shf.i3": "Which swap does the same job? Tap one. Then tap the check mark.",
+  "shf.i3.why": "Buttermilk is sour, and the baking soda needs something sour.",
+  "shf.i4": "Which one needs more care? Tap one. Then tap the check mark.",
+  "shf.i4.why": "In a cake eggs hold and lift; a stew is loose.",
+  "shf.i5": "What changes besides the price? Tap one. Then tap the check mark.",
+  "shf.i5.why": "They drink the liquid; add more and taste.",
+  "shf.i6": "What does the same job for less? Tap one. Then tap the check mark.",
+  "shf.i6.why": "The job is a soft, nutty body.",
+  "shf.i7": "What does the cook do? Tap one. Then tap the check mark.",
+  "shf.i7.why": "Traces stay behind; the guest knows what is safe.",
+  "shf.i8": "What fits? Tap one. Then tap the check mark.",
+  "shf.i8.why": "Heat does not take the milk protein away; and ask about coconut.",
+  "shf.i9": "What is a good plan? Tap one. Then tap the check mark.",
+  "shf.i9.why": "The job is smoke; and the fat of the bacon stays in the pot if it is only lifted out.",
+  "shf.i10": "What is right? Tap one. Then tap the check mark.",
+  "shf.i10.why": "No honey before the first birthday, also not cooked in.",
+  "shf.i11": "What changes? Tap one. Then tap the check mark.",
+  "shf.i11.why": "Spinach falls together in a minute.",
+  "shf.i12": "How will they be done in time? Tap one. Then tap the check mark.",
+  "shf.i12.why": "Thick, hard pieces need longer; small ones do not.",
+  "shf.i13": "How can they help? Tap one. Then tap the check mark.",
+  "shf.i13.why": "The job is a thick, smooth body.",
+  "shf.i14": "What is different? Tap one. Then tap the check mark.",
+  "shf.i14.why": "Same place, same job, slightly another taste.",
+  "shf.i15": "What does the cook ask first? Tap one. Then tap the check mark.",
+  "shf.i15.why": "Both are fresh leaves; for some people cilantro tastes like soap.",
+  "shf.i16": "What will happen? Tap one. Then tap the check mark.",
+  "shf.i16.why": "It has a little less protein, so the net is weaker.",
+  "shf.i17": "What will happen? Tap one. Then tap the check mark.",
+  "shf.i17.why": "Starch alone makes no net.",
+  "shf.i18": "What is the trouble? Tap one. Then tap the check mark.",
+  "shf.i18.why": "Ready by tomorrow; tonight red lentils would do, 20 minutes.",
+  "shf.i19": "What has to happen first? Tap one. Then tap the check mark.",
+  "shf.i19.why": "Raw kidney beans hold a poison that low heat leaves in; a grown-up boils them in fresh water.",
+  "shf.i20": "How much? Tap one. Then tap the check mark.",
+  "shf.i20.why": "About a third, since the water is gone.",
+  "shf.i21": "What was the cause? Tap one. Then tap the check mark.",
+  "shf.i21.why": "Change one thing, taste, then the next.",
+  "shf.i22": "What happens? Tap one. Then tap the check mark.",
+  "shf.i22.why": "Nuts hold nothing up.",
+  "shf.i23": "What happens? Tap one. Then tap the check mark.",
+  "shf.i23.why": "A small amount can have a large job.",
+  "shf.i24": "What does a tight budget say? Tap one. Then tap the check mark.",
+  "shf.i24.why": "The place asks for color and crunch.",
+  "shf.i25": "What is a loose way to use it? Tap one. Then tap the check mark.",
+  "shf.i25.why": "The frame stays: pasta, a vegetable, something sharp.",
+  "shf.i26": "What does the cook check? Tap one. Then tap the check mark.",
+  "shf.i26.why": "Drain it, taste, and salt later; it is cooked already.",
+  "shf.i27": "What is still open? Tap one. Then tap the check mark.",
+  "shf.i27.why": "Many oats meet wheat on the way; the label must say it.",
+  "shf.i28": "What is worth a try? Tap one. Then tap the check mark.",
+  "shf.i28.why": "Half of all things keeps the balance.",
+  "shf.i29": "What does he do? Tap one. Then tap the check mark.",
+  "shf.i29.why": "A firm fat does the job; people have a right to know what they eat.",
+  "shf.i30": "What does the cook write down? Tap one. Then tap the check mark.",
+  "shf.i30.why": "Then the swap can be used again."
+ }
+}

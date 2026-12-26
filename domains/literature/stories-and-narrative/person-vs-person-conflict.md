@@ -19,61 +19,92 @@ status: draft
 # Person vs. Person: Conflict Between Characters
 
 ## Core Idea
-Person vs. person conflict occurs when two or more characters have opposing goals or values, creating tension between them. This can range from physical combat to quiet disagreement, from betrayal to competition. The conflict is resolved when one character wins, they find common ground, or the relationship fundamentally changes.
+In person against person, two characters want things that do not go together, and each of them acts. The quarrel is a chain of moves. A move can sharpen it, ease it or leave it as it was. Both sides can have good reasons, and nobody has to shout. It can end with one winner, a compromise, a new idea that serves both, or nothing settled.
 
 ## How It's Best Learned
-Trace a person-vs-person conflict through a story from beginning to resolution. What does each character want? How do their goals clash? What moments escalate the conflict? How is it finally resolved?
+You can do this alone or with any partner.
+
+1. Write one sentence for each side that begins “I want …”.
+2. Write down the moves in order, one line each.
+3. Mark each move: sharper, easier, or the same as before. Do not go by how loud it is.
+4. Find the step at which it could have gone another way.
+5. Look under the demand. Why does this person want it?
+6. Name the end: one gets it, half and half, a new idea, or open.
+
+If you are stuck, stand on the other side for a moment. Tell the last step from there.
 
 ## Common Misconceptions
-- Thinking person-vs-person conflict must be violent or hate-filled; it can be between allies or loved ones with conflicting goals.
-- Confusing the conflict with a single argument; conflict unfolds across the story and involves multiple interactions.
-- Assuming one side must be 'right'—the most interesting person-vs-person conflicts involve legitimate opposing perspectives.
+- “They have to hate each other.” Two sisters who love their father can want different things for him.
+- “Whoever shouts makes it worse.” If both shout what they shout every day, nothing has moved. A silent hand on the lock can change everything.
+- “One of them must be right.” Both can have a good reason.
+- “A quarrel is one scene.” It is a chain, and most chains begin before the first loud word.
+- “A compromise is the best end.” Both give something up. A new idea may cost neither of them anything, and sometimes there is none.
 
 ## Questions
 
 ```yaml
-- question: Two sisters both want to care for their aging parent. One wants the parent to live in their home, close and supervised. The other wants the parent to maintain independence in their own home as long as possible. Both sisters love their parent and want what's best, but their approaches conflict. Is this person vs. person conflict?
+- question: "Two farmers shout “Mine!” about a shared well, as on every market day. One morning one of them silently puts a lock on it. Which move sharpens the quarrel?"
   type: multiple-choice
   options:
-  - No, they don't hate each other
-  - Yes, this is person vs. person conflict. The conflict isn't about hate or villainy—it's about opposing goals (independence vs. security, closeness vs. autonomy). The sisters genuinely care for each other and the parent, but they disagree on what's best. This makes the conflict morally complex and emotionally nuanced
-  - Conflict only happens between enemies
-  - Disagreement isn't conflict
+  - "The shouting"
+  - "The lock"
+  - "Both in the same way"
+  - "Neither of them"
   answer: 1
-  explanation: Person vs. person conflict is about opposing goals or values, not about hate. The most interesting such conflicts often involve loved ones or allies who have legitimate, incompatible perspectives. This makes the conflict harder to resolve because there's no clear 'right answer.'
+  explanation: "The shouting changes nothing, for it is the same every time. After the lock the other farmer has no water."
 
-- question: A protagonist and antagonist face off in a single dramatic confrontation. The protagonist wins, and the story ends. Is this effective person vs. person conflict?
+- question: "He wants to sell the boat because he needs money. She wants to sail. They take guests out to the island, and she steers. What kind of ending is this?"
   type: multiple-choice
   options:
-  - Yes, because the protagonist won
-  - Maybe not. Effective person vs. person conflict usually unfolds over time, through multiple interactions and escalations. A single confrontation might feel abrupt or unearned. Readers need to see the conflict building, characters trying different approaches, stakes rising. This gives the final confrontation weight
-  - A single scene can never show conflict
-  - The protagonist must always win
-  answer: 1
-  explanation: Conflict is a structure, not a moment. A powerful person vs. person conflict unfolds across the story, building through multiple interactions. Characters respond to each other, escalate, attempt resolution, only to find conflict deepening. This makes the climactic confrontation feel earned and significant.
+  - "One gets it"
+  - "Each gives up a part"
+  - "A new idea serves both"
+  - "It stays open"
+  answer: 2
+  explanation: "He earns money, and she sails. Neither had to give up what mattered."
 
-- question: 'True or False: In good person vs. person conflict, one side is clearly right and the other is clearly wrong.'
+- question: "If nobody shouts and nobody is angry, there is no person against person conflict."
   type: true-false
   answer: false
-  explanation: The most interesting conflicts involve legitimate opposing perspectives. One character wants safety; another wants freedom. One values tradition; another values innovation. Both perspectives have merit. Good conflict acknowledges the strength of both sides' positions, making resolution complex and meaningful.
+  explanation: "Two polite people can want things that do not go together. A silent move can weigh more than a loud word."
 
-- question: 'True or False: Person vs. person conflict must involve action or visible confrontation.'
+- question: "In a compromise each side gets less than it asked for."
   type: true-false
-  answer: false
-  explanation: Conflict can be entirely internal or subtle. A character might wage quiet resistance through avoiding, undermining, or slowly changing circumstances. Conflict can exist in subtext—what's not said, who's avoided, what's withheld. Quiet conflict is often more powerful than overt confrontation.
+  answer: true
+  explanation: "That is what sets it apart from a new idea in which nobody has to give up what matters."
 
-- question: A character deeply loves another character but disagrees with their life choices. Over the story, this leads to arguments, distance, the character trying to force change, the loved one feeling controlled, mutual hurt, and gradual estrangement. Neither character is evil; both are trying to do what they think is right. How does this show the complexity of person vs. person conflict?
+- question: "One brother wants to keep the piano that nobody plays, the other needs the room. What could each of them really need?"
   type: short-answer
-  answer: This demonstrates that person vs. person conflict rooted in love and disagreement can be more painful and complex than conflict with clear antagonism. Both characters act from care—they think they're helping, protecting, or preventing harm. But their approaches conflict. Neither is simply wrong. The tragedy is that good intentions clash, and trying to force resolution creates harm. This shows that the most devastating person vs. person conflicts aren't between enemies; they're between people who care but can't bridge their fundamental disagreement. The conflict reveals something true about how love and control, autonomy and care, can be in tension.
-  explanation: This tests understanding that person vs. person conflict explores relationships and values. The deepest such conflicts aren't about external battles but about the impossibility of reconciling different visions of what's right, even between people who love each other.
+  answer: "The first may need a memory of the person who played it. The second needs a place to work. A picture or one key of the piano might serve the first need."
+  explanation: "Several answers are good. The point is to ask why somebody wants a thing."
 ```
 
 ## Explainer
 
-Person vs. person conflict is the foundation of most narratives. Two characters want different things, and their opposing desires create tension that drives the plot forward. But the nature of this conflict is more subtle than good versus evil. The most compelling person vs. person conflicts pit characters with legitimate competing values against each other. One character values honesty; another values protection. One wants to preserve what was; another wants to build what's new. Both perspectives are understandable.
+Two sisters pull at one pumpkin. “Mine!” “Mine!” They could cut it in half. Then somebody asks what each one wants it for. One wants to carve the shell. The other wants to cook what is inside.
 
-The power of person vs. person conflict lies in what it reveals about human nature and values. When characters must make choices that benefit themselves but harm others, or that protect loved ones but violate their autonomy, readers see characters grappling with genuine moral complexity. A parent who wants to shield a child from dangerous knowledge faces someone who demands truth. Both desires are legitimate. That's where interesting conflict lives—in the space where multiple right answers contradict each other.
+In person against person, two characters want things that do not go together. Each of them acts to get what they want.
 
-Person vs. person conflict unfolds over time through escalation and changed circumstances. It's rarely resolved in a single confrontation. Instead, characters respond to each other's actions, try different approaches, attempt compromise or understanding, only to find the core disagreement persists or deepens. Each interaction changes how characters see each other and raises the stakes. By the story's climax, the conflict has become complex—it's not just about the original disagreement but about hurt, misunderstanding, or recognition that the relationship itself has changed.
+Whatever somebody does or says in a quarrel is a move. A move can sharpen the quarrel: one farmer puts a lock on the shared well. A move can ease it: a pot of soup stands on the fence post. Or it can leave it where it was: both shout what they shout on every market day.
 
-Importantly, person vs. person conflict doesn't always resolve neatly. Sometimes characters reach understanding; sometimes they compromise; sometimes they accept irreconcilable difference; sometimes they sever the relationship. The resolution depends on the characters and what the story is exploring. A story might show that conflict destroys a relationship, or that conflict deepens understanding, or that some conflicts are simply unresolvable. Each resolution teaches readers something about how people navigate disagreement and how relationships transform under pressure.
+Loudness is a poor sign. The lock makes no noise at all.
+
+Here is an example.
+
+“Kai and Ruben both want the front room. While Kai is out, Ruben paints it green. Kai says nothing and puts his bed in the hall. In the evening Ruben brings him a blanket. ‘Take it in the winter,’ he says, ‘you are always cold.’”
+
+Step 1: both want the room.
+
+Step 2: the paint sharpens the quarrel.
+
+Step 3: the bed in the hall is a silent move that keeps it going.
+
+Step 4: the blanket and the offer ease it.
+
+Step 5: if Kai says yes, each has given up a part. That is a compromise.
+
+A quarrel can end in four ways. One gets it: there is one seat in the boat, and one person sits in it. Each gives up a part: a price of thirty instead of twenty or forty. A new idea serves both, like the one with the pumpkin. Or it stays open: a vote ends seven to seven.
+
+A demand is what somebody asks for. A need is why they ask. To find a new idea, look at the needs.
+
+Not every quarrel in a story has to be settled. An open end can be honest.

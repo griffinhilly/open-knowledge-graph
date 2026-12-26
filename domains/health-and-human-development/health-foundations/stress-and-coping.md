@@ -21,56 +21,82 @@ status: validated
 
 ## Core Idea
 
-Stress is the body's natural response to challenges, threats, or demands -- anything that requires you to adapt or respond. In small amounts, stress is helpful: it sharpens focus, boosts energy, and motivates action (like studying harder before a test). But when stress is too intense, lasts too long, or feels unmanageable, it becomes harmful -- causing headaches, stomach problems, sleep trouble, difficulty concentrating, and emotional distress. The stress response (fight-or-flight) is a real physical process involving hormones like adrenaline and cortisol that prepare your body for emergency action. Coping strategies are the tools you use to manage stress: some are healthy (exercise, talking to someone, problem-solving) and some are unhealthy (avoiding problems, lashing out, substance use). Learning to identify stress and choose healthy coping strategies is a life skill.
+Stress is how your body gets ready for a demand: your heart and breath speed up and your muscles tighten. For a short time this is usual and can help. If it goes on for weeks without rest, it can bring headaches, bad sleep and trouble paying attention. You can cope by working on the cause or by making the feeling easier, and often you need both. When somebody hurts you, you need not cope with it: tell a grown-up now, because it has to stop.
 
 ## How It's Best Learned
 
-Start by normalizing stress: everyone experiences it, and it's not a sign of weakness. Have students brainstorm their own stress triggers (school, friendships, family, sports) and notice that many are shared. Teach the physiology: the stress response (heart racing, sweaty palms, tense muscles) is the same fight-or-flight system that helped our ancestors survive -- it's not a malfunction. Then move to coping strategy practice: deep breathing exercises in class, journaling about stressors, creating personal "coping toolkits." Distinguish between problem-focused coping (addressing the source of stress) and emotion-focused coping (managing your feelings about it).
+You can do this alone or with any partner.
+
+1. Take an invented person who is under stress.
+2. Write what makes the stress.
+3. Ask who can change it: the person, somebody else or nobody.
+4. In list one, write a step that works on the cause.
+5. In list two, write something that makes the feeling easier.
+6. Look a week ahead. Does one of the steps bring a new trouble?
+
+If you are stuck, ask what a friend could take over.
+
+Do anything with breathing gently, without holding the breath. Stop when dizzy, and leave out what feels bad. If the cause is somebody who hurts or frightens the person, there is only one step: tell a grown-up now. If signs last for weeks, tell a grown-up and ask a doctor.
+
+If somebody hurts you, tell a grown-up now. If the first does not help, tell the next. You can also call Childhelp, 1-800-422-4453, day or night, or text GO to that number. If it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.
 
 ## Common Misconceptions
 
-- Thinking stress is always bad -- moderate stress (eustress) improves performance and motivation. The goal is managing stress, not eliminating it entirely.
-- Believing strong people don't feel stressed -- everyone experiences stress; resilience is about managing it effectively, not about not feeling it.
-- Thinking coping strategies must eliminate the stressor -- sometimes you can't change the situation, and managing your emotional response is the healthiest option.
+- “Stress is always bad.” A short alarm can help you to wake up and begin.
+- “Strong people have no stress.” Everybody has that alarm.
+- You may hear “Whoever copes badly has only themselves to blame.” Loads differ, and some people carry far more than others.
+- “Only solving it counts.” Where nobody can change the cause, ease for the feeling is right.
+- “If I can stand it, it is all right.” Blows and threats are not to be stood. They have to stop.
+- Some people say, “It is only stress.” Tell a grown-up and a doctor about signs that stay for weeks.
 
 ## Questions
 
 ```yaml
-- question: "A student has a big test tomorrow. Their heart is racing, palms are sweaty, and they feel energized but anxious. What is causing these physical symptoms?"
+- question: "Just before a race Bea’s heart pounds. What is going on?"
   type: multiple-choice
   options:
-    - "They are getting sick from studying too much"
-    - "The stress response is releasing hormones like adrenaline that prepare the body for action"
-    - "They drank too much caffeine"
-    - "Anxiety is a purely mental experience with no physical effects"
-  answer: 1
-  explanation: "These symptoms are the fight-or-flight stress response in action. The brain perceives the upcoming test as a challenge and signals the adrenal glands to release adrenaline and cortisol. Adrenaline increases heart rate and blood pressure (racing heart, sweaty palms), tenses muscles, and sharpens focus. This response evolved to prepare the body for physical danger, but it activates for psychological stressors too. In moderate amounts, it can actually help performance."
+    - "Her body is getting ready to act"
+    - "Her heart is too weak for running"
+    - "She has trained too little for it"
+    - "Her thoughts have no effect on it"
+  answer: 0
+  explanation: "Hormones such as adrenaline speed up the heart, so that the muscles get more oxygen. Afterward it slows down again. Chest pain or fainting would be different: then a grown-up is told at once, and 911 is called."
 
-- question: "The healthiest approach to stress is to avoid all stressful situations so you never feel stressed."
+- question: "If nobody can change the cause, there is nothing one can do about the stress."
   type: true-false
   answer: false
-  explanation: "Complete stress avoidance is neither possible nor desirable. Some stress (eustress) is beneficial -- it motivates you to prepare for tests, practice for competitions, and solve problems. Avoiding all challenges would mean never growing or achieving. The healthiest approach is developing coping strategies that help you manage stress when it occurs: distinguishing between stressors you can change (problem-focused coping) and those you can't (emotion-focused coping), and building a toolkit of healthy responses."
+  explanation: "One can make the feeling easier: company, music, moving, sleep, talking. That is called emotion-focused coping."
 
-- question: "What is the difference between problem-focused coping and emotion-focused coping? Give an example of when each would be appropriate."
+- question: "What is the difference between coping that works on the cause and coping that makes the feeling easier? Give an example of each, and a case in which neither is the answer."
   type: short-answer
-  answer: "Problem-focused coping addresses the source of stress directly (e.g., if you're stressed about a test, you study more or ask for help with the material). Emotion-focused coping manages your emotional response when you can't change the situation (e.g., if you're stressed about a parent's illness, you use deep breathing, talk to a counselor, or journal about your feelings). Problem-focused coping works best when you have some control over the stressor; emotion-focused coping works best when you don't."
-  explanation: "Both coping types are healthy and necessary. Problem-focused coping is effective when action can change the situation. Emotion-focused coping is effective when the situation is outside your control. Using both types flexibly -- choosing the right tool for the situation -- is the hallmark of good stress management. Unhealthy coping (avoidance, aggression, substance use) differs from both healthy types because it neither addresses the problem nor constructively manages the emotions."
+  answer: "Work on the cause: Milo moves one of his dates. Make the feeling easier: he listens to music while waiting for news. Neither: somebody beats him. That is not for him to cope with; a grown-up has to stop it."
+  explanation: "A good answer names who can change the cause. The school words are problem-focused and emotion-focused."
 ```
 
 ## Explainer
 
-Everybody feels stressed sometimes. The important thing is understanding **what stress actually is**, **why your body responds the way it does**, and **what you can do about it**.
+**What your body does.** Something asks a lot of you, and your body gets ready. Hormones such as adrenaline and cortisol are released. Your heart and breath speed up, and your muscles tense. Afterward it calms down. This is stress.
 
-**Stress** is your body's response to any demand or challenge that requires you to adapt. The challenge could be physical (a difficult hike), social (a conflict with a friend), academic (a major test), or emotional (worry about the future). When your brain perceives a challenge, it activates the **stress response** -- also called the fight-or-flight response.
+**Short and long.** A short burst is usual and can help. Stress that goes on for weeks without rest is different. It may bring headaches, stomach trouble, bad sleep and poor attention.
 
-Here's what happens physically: your brain's alarm system (the amygdala) signals the hypothalamus, which triggers your adrenal glands to release **adrenaline** and **cortisol**. Adrenaline increases your heart rate, raises blood pressure, and sharpens your senses. Cortisol increases blood sugar for quick energy and temporarily suppresses non-urgent functions like digestion and immune response. Your muscles tense. Your breathing quickens. You become hyper-alert. This system evolved to help our ancestors survive immediate physical dangers -- like escaping a predator. The problem is that it activates for modern stressors (tests, social conflicts, busy schedules) the same way it would for a charging bear.
+**Two ways to cope.** Problem-focused coping works on the cause. Emotion-focused coping makes the feeling easier. Which one helps depends on who can change the cause. Often you use both.
 
-In moderate, short-lived doses, stress is **actually helpful**. This is called **eustress** -- the positive stress that motivates you to study, practice, prepare, and perform. The sharpened focus and increased energy of a mild stress response can make you perform better. But when stress is **too intense, too prolonged, or feels unmanageable**, it becomes **distress**. Chronic distress causes headaches, stomach problems, sleep disruption, difficulty concentrating, irritability, and weakened immune function. Over time, it can contribute to anxiety, depression, and physical health problems.
+**An example.** Hugo’s mother is ill, and three essays are due.
 
-The key difference between people who handle stress well and those who don't isn't the amount of stress they experience -- it's their **coping strategies**. Two main types exist:
+What can he change? The dates. He asks for one more week.
 
-**Problem-focused coping** tackles the source of stress directly. Stressed about a test? Make a study plan. Conflict with a friend? Have an honest conversation. Overwhelmed by too many commitments? Drop one activity. This works best when you have some control over the situation.
+What can he not change? The illness.
 
-**Emotion-focused coping** manages your emotional response when you can't change the situation. A parent is ill? You can't cure them, but you can manage your anxiety through deep breathing, talking to a counselor, journaling, exercising, or spending time with supportive people. This isn't "giving up" -- it's intelligently directing your energy toward what you can control (your response) instead of what you can't (the situation).
+What helps the feeling? He sits with his grandmother, listens to music and talks with the counselor.
 
-**Unhealthy coping** -- avoiding problems, bottling emotions, lashing out at others, turning to substances -- may feel relieving in the moment but makes things worse over time. The goal is to build a personal toolkit of healthy strategies you can reach for when stress hits.
+What would bring trouble later? Saying that he had handed the essays in.
+
+In the evening his shoulders let go a little. The worry stays, and he does not carry it alone.
+
+**Relief that costs later.** Lying, shouting, not eating, smoking or not sleeping may seem to help for a moment. Then they add trouble. Whoever does this is not bad and may ask for help.
+
+**Loads differ.** Some people carry far more than others. How much stress you have does not depend only on your skill.
+
+**When it is not about coping.** Blows, threats or somebody touching you are not things to cope with. It is not your fault. Tell a grown-up now, because it has to stop.
+
+If somebody hurts you, tell a grown-up now. If the first does not help, tell the next. You can also call Childhelp, 1-800-422-4453, day or night, or text GO to that number. If it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.

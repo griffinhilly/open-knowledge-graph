@@ -1,0 +1,874 @@
+{
+ "topic": "medians-and-centroids",
+ "learner": "self",
+ "understand": {
+  "median": "a median goes from a corner to the middle of the opposite side",
+  "meet": "the three medians meet in one point inside, the centroid",
+  "ratio": "the centroid cuts each median in two parts, 2 to 1; the longer part is at the corner",
+  "mean": "in coordinates the centroid is the mean of the three x-values and the mean of the three y-values",
+  "balance": "a triangle of even cardboard balances on its centroid",
+  "area": "a median cuts the triangle in two parts of equal area; all three make six equal parts",
+  "differ": "median: to the middle; height: at a right angle; angle bisector: halves the angle"
+ },
+ "can": {
+  "part": {
+   "claim": "produce",
+   "does": "finds lengths on a median"
+  },
+  "name": {
+   "claim": "recognize",
+   "does": "tells median, height, angle bisector and perpendicular bisector apart"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "finds the centroid from three corners, uses equal areas, finds slips"
+  },
+  "balance": {
+   "claim": "explain",
+   "does": "finds the balance point of a cardboard triangle"
+  }
+ },
+ "errors": {
+  "mixes-up-median-and-height": {
+   "looks": "takes a median for a height or the other way around",
+   "suggests": "a median ends in the middle, a height meets the side at a right angle",
+   "next": "what do you know about the end: middle or right angle?"
+  },
+  "mixes-up-median-and-bisector": {
+   "looks": "takes a median for an angle bisector or the other way around",
+   "suggests": "one halves the side, the other the angle",
+   "next": "what is cut into two equal parts?"
+  },
+  "mixes-up-middle-lines": {
+   "looks": "mixes up median and perpendicular bisector",
+   "suggests": "both go through the middle of a side; the median comes from a corner",
+   "next": "does it begin at a corner?"
+  },
+  "mixes-up-right-angle-lines": {
+   "looks": "mixes up height and perpendicular bisector",
+   "suggests": "both stand at a right angle; the height comes from a corner, the other goes through the middle",
+   "next": "where does it start, where does it end?"
+  },
+  "takes-the-centroid-for-the-middle-of-the-median": {
+   "looks": "puts the centroid in the middle of the median",
+   "suggests": "it lies two thirds from the corner",
+   "next": "which part is longer?"
+  },
+  "swaps-the-two-thirds": {
+   "looks": "puts the longer part at the side",
+   "suggests": "the longer part is at the corner",
+   "next": "where is the triangle wider?"
+  },
+  "takes-one-side-only": {
+   "looks": "averages only two of the three corners",
+   "suggests": "that gives the middle of a side",
+   "next": "how many corners pull on the point?"
+  },
+  "mixes-up-a-corner-and-a-side-line": {
+   "looks": "takes a bisector of an angle for one of a side",
+   "suggests": "one cuts an angle, the other a side",
+   "next": "what is cut in half?"
+  },
+  "thinks-the-parts-differ": {
+   "looks": "thinks a median cuts off unequal areas",
+   "suggests": "both parts have half the base and the same height",
+   "next": "compare base and height"
+  },
+  "doubles-where-half-fits": {
+   "looks": "doubles where half is right",
+   "suggests": "the answer must be smaller than the given number",
+   "next": "should it be larger or smaller?"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "two-to-one",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "similar",
+   "items": 8,
+   "params": {
+    "forms": [
+     "centroid"
+    ]
+   }
+  },
+  {
+   "id": "which-line-is-it",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "groups": {
+     "med": "a median",
+     "alt": "a height",
+     "bis": "an angle bisector",
+     "per": "a perpendicular bisector"
+    },
+    "ask": "line",
+    "items": [
+     {
+      "g": "med",
+      "t": "AM, and M is the middle of BC",
+      "e": {
+       "alt": "mixes-up-median-and-height",
+       "bis": "mixes-up-median-and-bisector",
+       "per": "mixes-up-middle-lines"
+      }
+     },
+     {
+      "g": "med",
+      "t": "from C to the point of AB that is equally far from A and B",
+      "e": {
+       "alt": "mixes-up-median-and-height",
+       "bis": "mixes-up-median-and-bisector",
+       "per": "mixes-up-middle-lines"
+      }
+     },
+     {
+      "g": "med",
+      "t": "BD, with D on AC and AD = DC",
+      "e": {
+       "alt": "mixes-up-median-and-height",
+       "bis": "mixes-up-median-and-bisector",
+       "per": "mixes-up-middle-lines"
+      }
+     },
+     {
+      "g": "med",
+      "t": "a line from B that cuts the triangle into two equal areas",
+      "e": {
+       "alt": "mixes-up-median-and-height",
+       "bis": "mixes-up-median-and-bisector",
+       "per": "mixes-up-middle-lines"
+      },
+      "w": "w4"
+     },
+     {
+      "g": "med",
+      "t": "from A through the balance point of the triangle",
+      "e": {
+       "alt": "mixes-up-median-and-height",
+       "bis": "mixes-up-median-and-bisector",
+       "per": "mixes-up-middle-lines"
+      },
+      "w": "w5"
+     },
+     {
+      "g": "med",
+      "t": "CK, with AB = 12 and AK = 6, K on AB",
+      "e": {
+       "alt": "mixes-up-median-and-height",
+       "bis": "mixes-up-median-and-bisector",
+       "per": "mixes-up-middle-lines"
+      },
+      "w": "w6"
+     },
+     {
+      "g": "med",
+      "t": "A(0, 5) to (3, 0), with B(1, 0) and C(5, 0)",
+      "e": {
+       "alt": "mixes-up-median-and-height",
+       "bis": "mixes-up-median-and-bisector",
+       "per": "mixes-up-middle-lines"
+      },
+      "w": "w7"
+     },
+     {
+      "g": "med",
+      "t": "A(2, 7) to (4, 1), with B(0, 1) and C(8, 1)",
+      "e": {
+       "alt": "mixes-up-median-and-height",
+       "bis": "mixes-up-median-and-bisector",
+       "per": "mixes-up-middle-lines"
+      },
+      "w": "w8"
+     },
+     {
+      "g": "alt",
+      "t": "AH, with H on BC and a right angle at H",
+      "e": {
+       "med": "mixes-up-median-and-height",
+       "bis": "mixes-up-median-and-bisector",
+       "per": "mixes-up-right-angle-lines"
+      },
+      "w": "w9"
+     },
+     {
+      "g": "alt",
+      "t": "the shortest way from C to the line AB",
+      "e": {
+       "med": "mixes-up-median-and-height",
+       "bis": "mixes-up-median-and-bisector",
+       "per": "mixes-up-right-angle-lines"
+      }
+     },
+     {
+      "g": "alt",
+      "t": "from B, meeting AC at 90°, 2 cm from A and 7 cm from C",
+      "e": {
+       "med": "mixes-up-median-and-height",
+       "bis": "mixes-up-median-and-bisector",
+       "per": "mixes-up-right-angle-lines"
+      },
+      "w": "w11"
+     },
+     {
+      "g": "alt",
+      "t": "the line from A you need for the area with base BC",
+      "e": {
+       "med": "mixes-up-median-and-height",
+       "bis": "mixes-up-median-and-bisector",
+       "per": "mixes-up-right-angle-lines"
+      }
+     },
+     {
+      "g": "alt",
+      "t": "from C it meets the line AB outside the triangle, at 90°",
+      "e": {
+       "med": "mixes-up-median-and-height",
+       "bis": "mixes-up-median-and-bisector",
+       "per": "mixes-up-right-angle-lines"
+      },
+      "w": "w13"
+     },
+     {
+      "g": "alt",
+      "t": "A(2, 7) to (2, 1), with B(0, 1) and C(8, 1)",
+      "e": {
+       "med": "mixes-up-median-and-height",
+       "bis": "mixes-up-median-and-bisector",
+       "per": "mixes-up-right-angle-lines"
+      },
+      "w": "w14"
+     },
+     {
+      "g": "alt",
+      "t": "A(0, 5) to (0, 0), with B(1, 0) and C(5, 0)",
+      "e": {
+       "med": "mixes-up-median-and-height",
+       "bis": "mixes-up-median-and-bisector",
+       "per": "mixes-up-right-angle-lines"
+      },
+      "w": "w15"
+     },
+     {
+      "g": "alt",
+      "t": "the side AB, when the angle at B is 90°, seen from A to BC",
+      "e": {
+       "med": "mixes-up-median-and-height",
+       "bis": "mixes-up-median-and-bisector",
+       "per": "mixes-up-right-angle-lines"
+      },
+      "w": "w16"
+     },
+     {
+      "g": "bis",
+      "t": "AD, and the angles BAD and DAC are equal",
+      "e": {
+       "med": "mixes-up-median-and-bisector",
+       "alt": "may-be-guessing",
+       "per": "mixes-up-a-corner-and-a-side-line"
+      }
+     },
+     {
+      "g": "bis",
+      "t": "from B, making 35° with BA and 35° with BC",
+      "e": {
+       "med": "mixes-up-median-and-bisector",
+       "alt": "may-be-guessing",
+       "per": "mixes-up-a-corner-and-a-side-line"
+      }
+     },
+     {
+      "g": "bis",
+      "t": "the fold when side CA is laid on side CB",
+      "e": {
+       "med": "mixes-up-median-and-bisector",
+       "alt": "may-be-guessing",
+       "per": "mixes-up-a-corner-and-a-side-line"
+      }
+     },
+     {
+      "g": "bis",
+      "t": "all its points are equally far from the sides AB and AC",
+      "e": {
+       "med": "mixes-up-median-and-bisector",
+       "alt": "may-be-guessing",
+       "per": "mixes-up-a-corner-and-a-side-line"
+      },
+      "w": "w20"
+     },
+     {
+      "g": "bis",
+      "t": "from A to the center of the circle inside that touches all three sides",
+      "e": {
+       "med": "mixes-up-median-and-bisector",
+       "alt": "may-be-guessing",
+       "per": "mixes-up-a-corner-and-a-side-line"
+      },
+      "w": "w21"
+     },
+     {
+      "g": "bis",
+      "t": "the angle at C is 80°, and the line inside from C makes 40° with CB",
+      "e": {
+       "med": "mixes-up-median-and-bisector",
+       "alt": "may-be-guessing",
+       "per": "mixes-up-a-corner-and-a-side-line"
+      },
+      "w": "w22"
+     },
+     {
+      "g": "bis",
+      "t": "angle A is 90°, and the line inside from A makes 45° with AB",
+      "e": {
+       "med": "mixes-up-median-and-bisector",
+       "alt": "may-be-guessing",
+       "per": "mixes-up-a-corner-and-a-side-line"
+      },
+      "w": "w23"
+     },
+     {
+      "g": "bis",
+      "t": "from B it cuts the angle ABC into two parts of the same size",
+      "e": {
+       "med": "mixes-up-median-and-bisector",
+       "alt": "may-be-guessing",
+       "per": "mixes-up-a-corner-and-a-side-line"
+      }
+     },
+     {
+      "g": "per",
+      "t": "through the middle of AB, at 90° to AB, missing C",
+      "e": {
+       "med": "mixes-up-middle-lines",
+       "alt": "mixes-up-right-angle-lines",
+       "bis": "mixes-up-a-corner-and-a-side-line"
+      }
+     },
+     {
+      "g": "per",
+      "t": "all its points are equally far from B and C",
+      "e": {
+       "med": "mixes-up-middle-lines",
+       "alt": "mixes-up-right-angle-lines",
+       "bis": "mixes-up-a-corner-and-a-side-line"
+      },
+      "w": "w26"
+     },
+     {
+      "g": "per",
+      "t": "the fold when corner A is laid on corner B",
+      "e": {
+       "med": "mixes-up-middle-lines",
+       "alt": "mixes-up-right-angle-lines",
+       "bis": "mixes-up-a-corner-and-a-side-line"
+      }
+     },
+     {
+      "g": "per",
+      "t": "the upright line x = 4, with B(0, 1), C(8, 1) and A(2, 7)",
+      "e": {
+       "med": "mixes-up-middle-lines",
+       "alt": "mixes-up-right-angle-lines",
+       "bis": "mixes-up-a-corner-and-a-side-line"
+      },
+      "w": "w28"
+     },
+     {
+      "g": "per",
+      "t": "from the middle of AC at 90° to AC, ending on BC",
+      "e": {
+       "med": "mixes-up-middle-lines",
+       "alt": "mixes-up-right-angle-lines",
+       "bis": "mixes-up-a-corner-and-a-side-line"
+      },
+      "w": "w29"
+     },
+     {
+      "g": "per",
+      "t": "the line joining the crossings of two equal circles around A and C",
+      "e": {
+       "med": "mixes-up-middle-lines",
+       "alt": "mixes-up-right-angle-lines",
+       "bis": "mixes-up-a-corner-and-a-side-line"
+      },
+      "w": "w30"
+     },
+     {
+      "g": "per",
+      "t": "it halves BC at a right angle and meets AB, not A",
+      "e": {
+       "med": "mixes-up-middle-lines",
+       "alt": "mixes-up-right-angle-lines",
+       "bis": "mixes-up-a-corner-and-a-side-line"
+      }
+     },
+     {
+      "g": "per",
+      "t": "the flat line y = 3, with A(5, 0), B(5, 6) and C(1, 1)",
+      "e": {
+       "med": "mixes-up-middle-lines",
+       "alt": "mixes-up-right-angle-lines",
+       "bis": "mixes-up-a-corner-and-a-side-line"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-corners-one-point",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "cent",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A(0, 0), B(6, 0), C(3, 9)",
+      "a": "(3, 3)",
+      "no": {
+       "(3, 4.5)": "takes-the-centroid-for-the-middle-of-the-median",
+       "(9, 9)": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A(1, 2), B(7, 4), C(4, 9)",
+      "a": "(4, 5)",
+      "no": {
+       "(4, 3)": "takes-one-side-only",
+       "(6, 7.5)": "divides-by-the-wrong-count"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A(−3, 1), B(5, −2), C(4, 7)",
+      "a": "(2, 2)",
+      "no": {
+       "(4, 3 1/3)": "loses-the-minus",
+       "(3, 3)": "divides-by-the-wrong-count"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A(0, 0), B(5, 1), C(3, 4)",
+      "a": "(8/3, 5/3)",
+      "no": {
+       "(4, 5/2)": "divides-by-the-wrong-count",
+       "(8, 5)": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A(2, 1), B(8, 3) and the centroid (4, 4)",
+      "a": "(2, 8)",
+      "no": {
+       "(5, 2)": "takes-one-side-only",
+       "(6, 7)": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A median is 12 cm long.",
+      "a": "8 cm",
+      "no": {
+       "6 cm": "takes-the-centroid-for-the-middle-of-the-median",
+       "4 cm": "swaps-the-two-thirds"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A median is 12 cm long.",
+      "a": "4 cm",
+      "no": {
+       "6 cm": "takes-the-centroid-for-the-middle-of-the-median",
+       "8 cm": "swaps-the-two-thirds"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "From a corner to the centroid it is 10 cm.",
+      "a": "15 cm",
+      "no": {
+       "20 cm": "takes-the-centroid-for-the-middle-of-the-median",
+       "30 cm": "swaps-the-two-thirds"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "AM is a median of triangle ABC. BC is 14 cm.",
+      "a": "7 cm",
+      "no": {
+       "14 cm": "may-be-guessing",
+       "28 cm": "doubles-where-half-fits"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "AM is a median. BM = 2x + 1 and MC = 9.",
+      "a": "4",
+      "no": {
+       "8": "forgets-to-halve",
+       "5": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The area of ABC is 30. AM is a median.",
+      "a": "15",
+      "no": {
+       "10": "may-be-guessing",
+       "It depends on the angles.": "thinks-the-parts-differ"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The three medians cut a triangle of area 30 into six parts.",
+      "a": "5",
+      "no": {
+       "They are all different.": "thinks-the-parts-differ",
+       "10": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "G is the centroid of ABC. The area of ABC is 30.",
+      "a": "10",
+      "no": {
+       "15": "takes-the-centroid-for-the-middle-of-the-median",
+       "5": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A triangle has one angle of 140°.",
+      "a": "inside",
+      "no": {
+       "outside": "may-be-guessing",
+       "on the longest side": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In triangle ABC, AB = AC.",
+      "a": "It is also a height and an angle bisector.",
+      "no": {
+       "It is longer than all the sides.": "may-be-guessing",
+       "It is also parallel to BC.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The median from A is also the height from A.",
+      "a": "AB = AC",
+      "no": {
+       "BC is the longest side": "may-be-guessing",
+       "the angle at A is 90°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A cardboard triangle lies on the tip of a finger and stays level.",
+      "a": "the centroid",
+      "no": {
+       "the middle of the longest side": "may-be-guessing",
+       "the point equally far from all sides": "mixes-up-median-and-bisector"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You draw two medians of a triangle.",
+      "a": "no, it goes through the same point",
+      "no": {
+       "yes, it may pass elsewhere": "may-be-guessing",
+       "yes, one is needed for each corner": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Medians, heights, angle bisectors",
+      "a": "only the heights",
+      "no": {
+       "only the medians": "mixes-up-median-and-height",
+       "all of them": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A right triangle has legs 6 and 8.",
+      "a": "5",
+      "no": {
+       "4.8": "mixes-up-median-and-height",
+       "10": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A(0, 0), B(8, 0), C(2, 6)",
+      "a": "(4, 0)",
+      "no": {
+       "(2, 0)": "mixes-up-median-and-height",
+       "(5, 3)": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A(0, 0), B(8, 0), C(2, 6)",
+      "a": "(5, 3)",
+      "no": {
+       "(4, 0)": "may-be-guessing",
+       "(3, 3)": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Every corner of a triangle is moved 3 up.",
+      "a": "It moves 3 up.",
+      "no": {
+       "It moves 1 up.": "may-be-guessing",
+       "It stays.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Only corner C is moved 3 up.",
+      "a": "It moves 1 up.",
+      "no": {
+       "It moves 3 up.": "may-be-guessing",
+       "It stays.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: A(1, 1), B(4, 2), C(7, 9)\nLine 2: x: (1 + 4 + 7)/3 = 4\nLine 3: y: (1 + 2 + 9)/2 = 6",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "divides-by-the-wrong-count"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: median 18 cm\nLine 2: the centroid cuts it 2 to 1\nLine 3: so 6 cm at the corner and 12 cm at the side",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "swaps-the-two-thirds"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Line 1: AM is a median\nLine 2: so M is the middle of BC\nLine 3: so AM meets BC at 90°",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "mixes-up-median-and-height"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The centroid of a triangle is at (0, 0). Two corners are (3, 5) and (−7, 1).",
+      "a": "(4, −6)",
+      "no": {
+       "(−4, 6)": "takes-the-wrong-sign",
+       "(−2, 3)": "takes-one-side-only"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The medians of one triangle",
+      "a": "3",
+      "no": {
+       "1": "may-be-guessing",
+       "6": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The part of the median near the side is 5 cm long.",
+      "a": "10 cm",
+      "no": {
+       "5 cm": "takes-the-centroid-for-the-middle-of-the-median",
+       "2.5 cm": "swaps-the-two-thirds"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "balance-a-triangle",
+   "can": "balance",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "12, 14 and 16 cm",
+      "l": "about 10.3 cm to the longest side"
+     },
+     {
+      "t": "5, 11 and 12 cm",
+      "l": "about 6.1 cm to the longest side"
+     },
+     {
+      "t": "9, 12 and 15 cm",
+      "l": "7.5 cm to the longest side"
+     },
+     {
+      "t": "15, 15 and 10 cm",
+      "l": "about 14.1 cm to the shortest side"
+     }
+    ]
+   },
+   "materials": "stiff cardboard, a ruler, a pencil, a compass or a strip of cardboard, round-tip scissors, a pencil with a flat end or an eraser on it",
+   "setup": "draw the longest side of a triangle with sides {t}; from its ends draw arcs as long as the other sides, by compass or holed strip; join the crossing to both ends; cut the triangle out",
+   "ask": "guess the balance point and mark it lightly | mark the middle of each side; draw the three medians ({l}): do they meet? | lay the point on the flat end of the pencil: does the triangle stay level? | measure both parts of each median; divide the longer by the shorter | balance it along one median on the edge of the ruler: what does this say about the two halves? | now draw the three heights: is it the same point? | explain why the centroid lies nearer to the sides than to the corners",
+   "watch": [
+    {
+     "see": "the medians make a small triangle",
+     "means": "a middle is off by a little",
+     "next": "measure the sides again"
+    },
+    {
+     "see": "it tips toward one corner",
+     "means": "the hole or cut may be uneven, or the cardboard bent",
+     "next": "move the pencil a millimeter: which way is better?"
+    },
+    {
+     "see": "the parts are about 2 to 1",
+     "means": "measuring gives 1.9 or 2.1",
+     "next": "which part is at the corner, in all three?"
+    },
+    {
+     "see": "the heights meet elsewhere",
+     "means": "they are other lines",
+     "next": "for which triangle would both points be the same?"
+    }
+   ],
+   "safety": "a compass has a point: work on a pad; scissors at a table, cut away from the body"
+  }
+ ],
+ "left_out": {
+  "the centroid from three corners with fresh numbers": "no generator form; the list has six",
+  "heights and their meeting point": "a topic of its own"
+ },
+ "sources": [
+  "https://dergipark.org.tr (article 1790910, summary only)"
+ ],
+ "lines": {
+  "line": "Triangle ABC. Which line is described?",
+  "line.med": "It goes from a corner to the middle of the opposite side.",
+  "line.alt": "It goes from a corner and meets the line of the opposite side at a right angle.",
+  "line.bis": "It cuts the angle at a corner into two equal parts.",
+  "line.per": "It passes the middle of a side at a right angle. It need not touch a corner.",
+  "line.w4": "Equal areas need equal bases, so it ends in the middle.",
+  "line.w5": "The balance point is the centroid, where the medians meet.",
+  "line.w6": "6 is half of 12, so K is the middle.",
+  "line.w7": "(1 + 5)/2 = 3. A right angle would need (0, 0).",
+  "line.w8": "(0 + 8)/2 = 4. A right angle would need (2, 1).",
+  "line.w9": "From a corner, at a right angle to the opposite side.",
+  "line.w11": "A right angle, but not the middle.",
+  "line.w13": "This happens with an angle over 90° at A or B.",
+  "line.w14": "It goes straight down to a flat side. The middle would be (4, 1).",
+  "line.w15": "It meets the line BC at a right angle, outside the triangle.",
+  "line.w16": "In a right triangle a short side is a height.",
+  "line.w20": "Equal distance from two sides belongs to the angle between them.",
+  "line.w21": "That center is equally far from AB and AC.",
+  "line.w22": "40° is half of 80°.",
+  "line.w23": "45° is half of 90°.",
+  "line.w26": "Equal distance from two points belongs to the segment between them.",
+  "line.w28": "It passes (4, 1), the middle of BC, but not A.",
+  "line.w29": "Middle and right angle, but no corner.",
+  "line.w30": "Both crossings are equally far from A and C.",
+  "line.w32": "It passes (5, 3), the middle of the upright side AB, but not C.",
+  "cent.i1": "Where is the centroid?",
+  "cent.i1.why": "(0 + 6 + 3)/3 = 3 and (0 + 0 + 9)/3 = 3.",
+  "cent.i2": "Where is the centroid?",
+  "cent.i2.why": "12/3 = 4 and 15/3 = 5.",
+  "cent.i3": "Where is the centroid?",
+  "cent.i3.why": "6/3 = 2 and 6/3 = 2.",
+  "cent.i4": "Where is the centroid?",
+  "cent.i4.why": "The sums are 8 and 5. Divide by 3. The point need not be on the grid.",
+  "cent.i5": "Where is C?",
+  "cent.i5.why": "The sums must be 12 and 12: 12 − 10 = 2 and 12 − 4 = 8.",
+  "cent.i6": "How far is the centroid from the corner?",
+  "cent.i6.why": "Two thirds of 12.",
+  "cent.i7": "How far is the centroid from the side, along the median?",
+  "cent.i7.why": "One third of 12.",
+  "cent.i8": "How long is the whole median?",
+  "cent.i8.why": "10 cm are two thirds. One third is 5.",
+  "cent.i9": "How long is BM?",
+  "cent.i9.why": "M is the middle of BC.",
+  "cent.i10": "What is x?",
+  "cent.i10.why": "2x + 1 = 9.",
+  "cent.i11": "What is the area of ABM?",
+  "cent.i11.why": "BM is half of BC, and the height is the same.",
+  "cent.i12": "How large is each part?",
+  "cent.i12.why": "All six have the same area, though not the same shape.",
+  "cent.i13": "What is the area of GBC?",
+  "cent.i13.why": "G is a third as high above BC as A.",
+  "cent.i14": "Where is its centroid?",
+  "cent.i14.why": "Every median runs inside, so they meet inside.",
+  "cent.i15": "What is special about the median from A?",
+  "cent.i15.why": "The triangle is symmetric about this line.",
+  "cent.i16": "What follows?",
+  "cent.i16.why": "The two halves are congruent by SAS.",
+  "cent.i17": "Which point is over the finger?",
+  "cent.i17.why": "It is the balance point of an even plate.",
+  "cent.i18": "Do you need the third to find the centroid?",
+  "cent.i18.why": "All three always meet in one point.",
+  "cent.i19": "Which of them can meet outside the triangle?",
+  "cent.i19.why": "With an angle over 90° the heights meet outside. The other two always meet inside.",
+  "cent.i20": "How long is the median to the longest side?",
+  "cent.i20.why": "The longest side is 10. Its middle is equally far from all three corners. 4.8 is the height.",
+  "cent.i21": "Where does the median from C end?",
+  "cent.i21.why": "It ends in the middle of AB. At (2, 0) the height ends.",
+  "cent.i22": "Where does the median from A end?",
+  "cent.i22.why": "It ends in the middle of BC.",
+  "cent.i23": "What happens to the centroid?",
+  "cent.i23.why": "The sum of the y-values grows by 9, and 9/3 = 3.",
+  "cent.i24": "What happens to the centroid?",
+  "cent.i24.why": "The sum grows by 3, and 3/3 = 1.",
+  "cent.i25": "Where is the first mistake?",
+  "cent.i25.why": "Three corners, so divide by 3: 4.",
+  "cent.i26": "Where is the first mistake?",
+  "cent.i26.why": "The longer part is at the corner: 12 and 6.",
+  "cent.i27": "Where is the first mistake?",
+  "cent.i27.why": "Only when AB = AC is there a right angle.",
+  "cent.i28": "Where is the third?",
+  "cent.i28.why": "All x-values must add up to 0, and all y-values too.",
+  "cent.i29": "Choose one.",
+  "cent.i29.why": "One from each corner.",
+  "cent.i30": "How long is the part at the corner?",
+  "cent.i30.why": "2 to 1, the longer part at the corner."
+ }
+}

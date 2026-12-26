@@ -1,0 +1,1214 @@
+{
+ "topic": "financial-constraint-optimization",
+ "learner": "self",
+ "understand": {
+  "three": "a problem of this kind has three parts: a goal, choices, and limits",
+  "hard": "some limits stand fast for now, such as the pay of this month; others can be moved, such as a day or a brand",
+  "best": "optimization means looking for the best mix within the limits, not for the most of one thing",
+  "per": "the most expensive or the cheapest is not always best; worth per dollar and what fits together count",
+  "slack": "some room must stay free, for surprises come",
+  "basics": "food, home, warmth and medicine are no numbers to be cut; if they alone cost more than there is, the plan is not at fault: then help or more money is needed",
+  "who": "the points in a game are set by a person; another person would set others"
+ },
+ "can": {
+  "limit": {
+   "claim": "recognize",
+   "does": "tells goal, fixed limit and movable limit apart"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "finds the best mix within a sum, the room left, the sum that is missing"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds the slip in how somebody deals with a tight budget"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "solves an invented problem and moves one limit"
+  }
+ },
+ "errors": {
+  "over-the-limit": {
+   "looks": "takes a mix that costs too much",
+   "suggests": "it has the most points",
+   "next": "add up the prices first"
+  },
+  "dearest-first": {
+   "looks": "takes the most valuable one and stops",
+   "suggests": "it looks like the best",
+   "next": "would two smaller ones bring more together?"
+  },
+  "leaves-points-behind": {
+   "looks": "takes a mix that fits but is not the best",
+   "suggests": "it is within the limit",
+   "next": "is there another one with more points?"
+  },
+  "forgets-one-cost": {
+   "looks": "leaves out one of the costs",
+   "suggests": "there are several",
+   "next": "tick each number"
+  },
+  "gives-the-costs": {
+   "looks": "gives the costs",
+   "suggests": "half of the way",
+   "next": "what is there, less these costs?"
+  },
+  "gives-what-is-there": {
+   "looks": "gives what is there",
+   "suggests": "it is the first number",
+   "next": "what comes off?"
+  },
+  "forgets-the-reserve": {
+   "looks": "forgets the part that should stay free",
+   "suggests": "it buys nothing",
+   "next": "how much was to be kept back?"
+  },
+  "sign-turned": {
+   "looks": "turns too much into too little",
+   "suggests": "the two numbers are right",
+   "next": "which one is larger?"
+  },
+  "moves-the-fixed": {
+   "looks": "wants to move what stands fast",
+   "suggests": "one would like to",
+   "next": "who could change it this week?"
+  },
+  "fixes-the-movable": {
+   "looks": "takes a movable limit for a fixed one",
+   "suggests": "it has always been like that",
+   "next": "who said that it has to be so?"
+  },
+  "cuts-the-basics": {
+   "looks": "cuts food, warmth or medicine",
+   "suggests": "each number looks the same",
+   "next": "what happens to people if it falls?"
+  },
+  "blames-the-person": {
+   "looks": "takes a lack of money for a lack of skill",
+   "suggests": "tips are easy to give",
+   "next": "do the basics fit into the sum at all?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by the sound of it",
+   "next": "read the scene again: what follows from it?"
+  },
+  "goalfenceorgate-as-h": {
+   "looks": "puts something else under “a limit that stands fast this month”",
+   "suggests": "may think that every limit is a wall",
+   "next": "who could change it by the end of the month?"
+  },
+  "goalfenceorgate-as-s": {
+   "looks": "puts something else under “a limit that can be moved”",
+   "suggests": "may think that every limit can be moved if you only ask",
+   "next": "who has set it, and could one ask?"
+  },
+  "goalfenceorgate-as-g": {
+   "looks": "puts something else under “the goal”",
+   "suggests": "may think that every wish is the goal",
+   "next": "does it say what “best” means here?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "goal-fence-or-gate",
+   "can": "limit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "goalfenceorgate",
+    "groups": {
+     "h": "a limit that stands fast this month",
+     "s": "a limit that can be moved",
+     "g": "the goal"
+    },
+    "items": [
+     {
+      "t": "The pay comes on the 30th and is 1,400 dollars",
+      "g": "h",
+      "e": {
+       "s": "goalfenceorgate-as-s",
+       "g": "goalfenceorgate-as-g"
+      }
+     },
+     {
+      "t": "The day has 24 hours",
+      "g": "h",
+      "e": {
+       "s": "goalfenceorgate-as-s",
+       "g": "goalfenceorgate-as-g"
+      }
+     },
+     {
+      "t": "The fine is due by law on the 15th, and the office gives no more time",
+      "g": "h",
+      "e": {
+       "s": "goalfenceorgate-as-s",
+       "g": "goalfenceorgate-as-g"
+      }
+     },
+     {
+      "t": "He is allergic to nuts, so none in the kitchen",
+      "g": "h",
+      "e": {
+       "s": "goalfenceorgate-as-s",
+       "g": "goalfenceorgate-as-g"
+      }
+     },
+     {
+      "t": "The van holds six people",
+      "g": "h",
+      "e": {
+       "s": "goalfenceorgate-as-s",
+       "g": "goalfenceorgate-as-g"
+      }
+     },
+     {
+      "t": "She needs her medicine each day",
+      "g": "h",
+      "e": {
+       "s": "goalfenceorgate-as-s",
+       "g": "goalfenceorgate-as-g"
+      }
+     },
+     {
+      "t": "The only bus goes at 7:10",
+      "g": "h",
+      "e": {
+       "s": "goalfenceorgate-as-s",
+       "g": "goalfenceorgate-as-g"
+      }
+     },
+     {
+      "t": "The exam is on May 4, for everybody in the state",
+      "g": "h",
+      "e": {
+       "s": "goalfenceorgate-as-s",
+       "g": "goalfenceorgate-as-g"
+      }
+     },
+     {
+      "t": "The freezer holds four boxes",
+      "g": "h",
+      "e": {
+       "s": "goalfenceorgate-as-s",
+       "g": "goalfenceorgate-as-g"
+      }
+     },
+     {
+      "t": "The lease runs until August and has been signed",
+      "g": "h",
+      "e": {
+       "s": "goalfenceorgate-as-s",
+       "g": "goalfenceorgate-as-g"
+      }
+     },
+     {
+      "t": "They have always bought the red brand",
+      "g": "s",
+      "e": {
+       "h": "goalfenceorgate-as-h",
+       "g": "goalfenceorgate-as-g"
+      }
+     },
+     {
+      "t": "The party is planned for Friday, but Saturday would do",
+      "g": "s",
+      "e": {
+       "h": "goalfenceorgate-as-h",
+       "g": "goalfenceorgate-as-g"
+      }
+     },
+     {
+      "t": "“I would like it new, though used is all right”",
+      "g": "s",
+      "e": {
+       "h": "goalfenceorgate-as-h",
+       "g": "goalfenceorgate-as-g"
+      }
+     },
+     {
+      "t": "Dinner out each Sunday, out of habit",
+      "g": "s",
+      "e": {
+       "h": "goalfenceorgate-as-h",
+       "g": "goalfenceorgate-as-g"
+      }
+     },
+     {
+      "t": "The phone plan can be changed any day",
+      "g": "s",
+      "e": {
+       "h": "goalfenceorgate-as-h",
+       "g": "goalfenceorgate-as-g"
+      }
+     },
+     {
+      "t": "His cousin asked for the money by the 10th, “or a bit later”",
+      "g": "s",
+      "e": {
+       "h": "goalfenceorgate-as-h",
+       "g": "goalfenceorgate-as-g"
+      }
+     },
+     {
+      "t": "Blue would be nicer than green",
+      "g": "s",
+      "e": {
+       "h": "goalfenceorgate-as-h",
+       "g": "goalfenceorgate-as-g"
+      }
+     },
+     {
+      "t": "She walks only on dry days",
+      "g": "s",
+      "e": {
+       "h": "goalfenceorgate-as-h",
+       "g": "goalfenceorgate-as-g"
+      }
+     },
+     {
+      "t": "The club meets at Ana’s, but Ben has a large room, too",
+      "g": "s",
+      "e": {
+       "h": "goalfenceorgate-as-h",
+       "g": "goalfenceorgate-as-g"
+      }
+     },
+     {
+      "t": "Two channels are paid for, and one is hardly watched",
+      "g": "s",
+      "e": {
+       "h": "goalfenceorgate-as-h",
+       "g": "goalfenceorgate-as-g"
+      }
+     },
+     {
+      "t": "To get the most warm dinners for the money",
+      "g": "g",
+      "e": {
+       "h": "goalfenceorgate-as-h",
+       "s": "goalfenceorgate-as-s"
+      }
+     },
+     {
+      "t": "The trip should cost as little as it can",
+      "g": "g",
+      "e": {
+       "h": "goalfenceorgate-as-h",
+       "s": "goalfenceorgate-as-s"
+      }
+     },
+     {
+      "t": "To have the largest cushion by December",
+      "g": "g",
+      "e": {
+       "h": "goalfenceorgate-as-h",
+       "s": "goalfenceorgate-as-s"
+      }
+     },
+     {
+      "t": "As much free time as possible on weekends",
+      "g": "g",
+      "e": {
+       "h": "goalfenceorgate-as-h",
+       "s": "goalfenceorgate-as-s"
+      }
+     },
+     {
+      "t": "Get the most hours of music lessons for 200 dollars",
+      "g": "g",
+      "e": {
+       "h": "goalfenceorgate-as-h",
+       "s": "goalfenceorgate-as-s"
+      }
+     },
+     {
+      "t": "The debt should be gone as early as possible",
+      "g": "g",
+      "e": {
+       "h": "goalfenceorgate-as-h",
+       "s": "goalfenceorgate-as-s"
+      }
+     },
+     {
+      "t": "The least waste of food in the week",
+      "g": "g",
+      "e": {
+       "h": "goalfenceorgate-as-h",
+       "s": "goalfenceorgate-as-s"
+      }
+     },
+     {
+      "t": "To reach the most people with one poster",
+      "g": "g",
+      "e": {
+       "h": "goalfenceorgate-as-h",
+       "s": "goalfenceorgate-as-s"
+      }
+     },
+     {
+      "t": "“The more friends can come along, the better”",
+      "g": "g",
+      "e": {
+       "h": "goalfenceorgate-as-h",
+       "s": "goalfenceorgate-as-s"
+      }
+     },
+     {
+      "t": "Hardly any late fees, best of all none",
+      "g": "g",
+      "e": {
+       "h": "goalfenceorgate-as-h",
+       "s": "goalfenceorgate-as-s"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "best-mix-room-and-gap",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "bestmixroomandgap",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Budget $45. paint: $15, 4 points; a ball: $5, 8 points; a kite: $25, 10 points; seeds: $30, 12 points. Rosa may take each one once.",
+      "a": "22 points",
+      "no": {
+       "34 points": "over-the-limit",
+       "24 points": "over-the-limit"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Emre has $1,900 for the month. Rent $1,100, food $400, bus $140; $20 should stay free for surprises.",
+      "a": "$240",
+      "no": {
+       "$1,660": "gives-the-costs",
+       "$380": "forgets-one-cost"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Uma’s family has $1,480 this month. Rent $760, food $560, heat and medicine $200. Nothing else is on the list.",
+      "a": "$40",
+      "no": {
+       "$1,520": "gives-the-costs",
+       "$200": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Budget $25. music: $15, 4 points; cakes: $25, 11 points; games: $20, 5 points; lamps: $5, 8 points. Viktor may take each one once.",
+      "a": "13 points",
+      "no": {
+       "11 points": "dearest-first",
+       "19 points": "over-the-limit"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Month of Oren: $1,400 come in. $30 are kept back. Rent $500, food $400, power $120.",
+      "a": "$350",
+      "no": {
+       "$175": "does-not-fit-the-scene",
+       "$470": "forgets-one-cost"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Only basics: rent $840, food $360, heat $100. In Sami’s home $1,080 come in.",
+      "a": "$220",
+      "no": {
+       "$100": "does-not-fit-the-scene",
+       "$320": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Budget $40. a tent: $40, 4 points; a map: $5, 6 points; ropes: $30, 10 points; a picnic: $15, 7 points. Emre may take each one once.",
+      "a": "16 points",
+      "no": {
+       "13 points": "leaves-points-behind",
+       "10 points": "dearest-first"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Rent $1,100, food $425, phone $160, a reserve of $140: Sami has $2,150.",
+      "a": "$325",
+      "no": {
+       "$165": "does-not-fit-the-scene",
+       "$465": "forgets-the-reserve"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "$880 come in. Rent takes $680, food $540, power and medicine $140. Ivo adds it up.",
+      "a": "$480",
+      "no": {
+       "$340": "forgets-one-cost",
+       "$140": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Budget $25. paint: $15, 2 points; a ball: $25, 6 points; a kite: $10, 9 points; seeds: $20, 8 points. Tia may take each one once.",
+      "a": "11 points",
+      "no": {
+       "25 points": "over-the-limit",
+       "17 points": "over-the-limit"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Ben has $2,350 for the month. Rent $500, food $150, bus $90; $100 should stay free for surprises.",
+      "a": "$1,510",
+      "no": {
+       "$1,610": "forgets-the-reserve",
+       "$1,600": "forgets-one-cost"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Hana’s family has $1,520 this month. Rent $1,080, food $500, heat and medicine $200. Nothing else is on the list.",
+      "a": "$260",
+      "no": {
+       "$1,780": "gives-the-costs",
+       "$1,520": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Budget $50. music: $15, 8 points; cakes: $10, 2 points; games: $25, 10 points; lamps: $40, 11 points. Mina may take each one once.",
+      "a": "20 points",
+      "no": {
+       "21 points": "over-the-limit",
+       "11 points": "dearest-first"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Month of Tia: $1,900 come in. $100 are kept back. Rent $900, food $525, power $110.",
+      "a": "$265",
+      "no": {
+       "$365": "forgets-the-reserve",
+       "$165": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Only basics: rent $1,060, food $200, heat $60. In Uma’s home $840 come in.",
+      "a": "$480",
+      "no": {
+       "$420": "forgets-one-cost",
+       "$840": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Budget $40. a tent: $10, 5 points; a map: $25, 6 points; ropes: $20, 3 points; a picnic: $30, 4 points. Goran may take each one once.",
+      "a": "11 points",
+      "no": {
+       "8 points": "leaves-points-behind",
+       "6 points": "dearest-first"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Rent $350, food $350, phone $20, a reserve of $50: Diego has $2,650.",
+      "a": "$1,880",
+      "no": {
+       "$1,860": "does-not-fit-the-scene",
+       "$1,830": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "$980 come in. Rent takes $820, food $400, power and medicine $160. Wen adds it up.",
+      "a": "$400",
+      "no": {
+       "$160": "does-not-fit-the-scene",
+       "$240": "forgets-one-cost"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Budget $50. paint: $5, 7 points; a ball: $25, 10 points; a kite: $15, 4 points; seeds: $35, 11 points. Diego may take each one once.",
+      "a": "21 points",
+      "no": {
+       "32 points": "over-the-limit",
+       "22 points": "over-the-limit"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Mina has $2,400 for the month. Rent $450, food $150, bus $50; $40 should stay free for surprises.",
+      "a": "$1,710",
+      "no": {
+       "$1,750": "forgets-the-reserve",
+       "$1,760": "forgets-one-cost"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Amara’s family has $940 this month. Rent $1,020, food $260, heat and medicine $40. Nothing else is on the list.",
+      "a": "$380",
+      "no": {
+       "$420": "does-not-fit-the-scene",
+       "$940": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Budget $50. music: $20, 3 points; cakes: $15, 8 points; games: $30, 5 points; lamps: $45, 4 points. Jamal may take each one once.",
+      "a": "13 points",
+      "no": {
+       "20 points": "over-the-limit",
+       "8 points": "dearest-first"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Month of Rosa: $1,550 come in. $150 are kept back. Rent $600, food $450, power $180.",
+      "a": "$170",
+      "no": {
+       "$20": "does-not-fit-the-scene",
+       "$320": "forgets-the-reserve"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Only basics: rent $1,020, food $420, heat $40. In Priya’s home $1,220 come in.",
+      "a": "$260",
+      "no": {
+       "$300": "does-not-fit-the-scene",
+       "$130": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Budget $50. a tent: $20, 12 points; a map: $25, 7 points; ropes: $5, 3 points; a picnic: $40, 11 points. Oren may take each one once.",
+      "a": "22 points",
+      "no": {
+       "19 points": "leaves-points-behind",
+       "12 points": "dearest-first"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Rent $1,050, food $175, phone $20, a reserve of $40: Leo has $2,000.",
+      "a": "$715",
+      "no": {
+       "$755": "forgets-the-reserve",
+       "$675": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "$1,140 come in. Rent takes $800, food $560, power and medicine $40. Yara adds it up.",
+      "a": "$260",
+      "no": {
+       "$130": "does-not-fit-the-scene",
+       "$220": "forgets-one-cost"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Budget $30. paint: $10, 7 points; a ball: $25, 9 points; a kite: $5, 12 points; seeds: $20, 8 points. Diego may take each one once.",
+      "a": "21 points",
+      "no": {
+       "36 points": "over-the-limit",
+       "27 points": "over-the-limit"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Uma has $2,550 for the month. Rent $300, food $350, bus $190; $90 should stay free for surprises.",
+      "a": "$1,620",
+      "no": {
+       "$1,710": "forgets-the-reserve",
+       "$1,810": "forgets-one-cost"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Hana’s family has $860 this month. Rent $540, food $360, heat and medicine $140. Nothing else is on the list.",
+      "a": "$180",
+      "no": {
+       "$1,040": "gives-the-costs",
+       "$860": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Budget $45. music: $10, 11 points; cakes: $40, 12 points; games: $25, 2 points; lamps: $35, 9 points. Oren may take each one once.",
+      "a": "20 points",
+      "no": {
+       "12 points": "dearest-first",
+       "34 points": "over-the-limit"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Month of Sami: $1,550 come in. $30 are kept back. Rent $950, food $400, power $120.",
+      "a": "$50",
+      "no": {
+       "$25": "does-not-fit-the-scene",
+       "$1,500": "gives-the-costs"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Only basics: rent $880, food $280, heat $80. In Tia’s home $1,040 come in.",
+      "a": "$200",
+      "no": {
+       "$100": "does-not-fit-the-scene",
+       "$1,040": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Budget $25. a tent: $5, 2 points; a map: $20, 7 points; ropes: $25, 5 points; a picnic: $10, 10 points. Priya may take each one once.",
+      "a": "12 points",
+      "no": {
+       "10 points": "dearest-first",
+       "9 points": "leaves-points-behind"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Rent $750, food $550, phone $30, a reserve of $20: Rosa has $2,800.",
+      "a": "$1,450",
+      "no": {
+       "$1,350": "gives-the-costs",
+       "$1,430": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "$980 come in. Rent takes $680, food $320, power and medicine $160. Jamal adds it up.",
+      "a": "$180",
+      "no": {
+       "$160": "does-not-fit-the-scene",
+       "$90": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "tight-but-how",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tightbuthow",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Budget 30. A: 20 dollars, 9 points. B: 15, 7. C: 15, 6. “I take A, it has the most points.”",
+      "a": "B with C",
+      "no": {
+       "A with B": "over-the-limit",
+       "A alone": "dearest-first"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A family has 900. Rent, food and heat cost 1,050. A video says: “You just have to budget better.”",
+      "a": "No plan can close this gap.",
+      "no": {
+       "The video is right.": "blames-the-person",
+       "They have 150 left.": "sign-turned"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“To save the most, I stopped heating my room.” It is January, and she coughs.",
+      "a": "It left out her health.",
+      "no": {
+       "It saved too little.": "cuts-the-basics",
+       "It began too late in winter.": "cuts-the-basics"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Bus pass 45 a month, or 2.50 a ride. Omar rides 14 times.",
+      "a": "single rides",
+      "no": {
+       "the pass": "dearest-first",
+       "both the same": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A bus pass costs 45 a month, a single ride 2.50. Omar now rides 20 times a month.",
+      "a": "the pass",
+      "no": {
+       "single rides": "leaves-points-behind",
+       "neither": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“We cannot do it, the party has to be on Friday.” Nobody has asked the guests.",
+      "a": "the day",
+      "no": {
+       "the guests": "does-not-fit-the-scene",
+       "the wall": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Large bag of rice: 12 dollars for 20 pounds. Small bag: 2 dollars for 2 pounds. Eva has 5 dollars until Friday.",
+      "a": "small bags",
+      "no": {
+       "the large one, it is cheaper": "over-the-limit",
+       "neither, rice is no goal": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A plan uses each dollar to the last cent. On the 9th a shoe breaks.",
+      "a": "some room",
+      "no": {
+       "one more goal": "does-not-fit-the-scene",
+       "a better calculator": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Lea gives “piano” 9 points and “soccer” 3. Her brother does it the other way round.",
+      "a": "each for themselves",
+      "no": {
+       "the older one": "does-not-fit-the-scene",
+       "whoever adds faster": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“If we earned more, all would be easy, so let us plan with 2,000.” 1,500 come in.",
+      "a": "It moves a limit that stands fast now.",
+      "no": {
+       "It has too many zeros.": "does-not-fit-the-scene",
+       "It plans for too little.": "moves-the-fixed"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Goal: many warm meals. The Kims choose the cheapest food, and nobody eats it.",
+      "a": "what a meal is worth to them",
+      "no": {
+       "what a dollar is": "does-not-fit-the-scene",
+       "how warm it was": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Two limits: 60 dollars and 3 hours. A plan costs 40 and takes 5 hours.",
+      "a": "no, the time is broken",
+      "no": {
+       "yes, 40 is less than 60": "forgets-one-cost",
+       "yes, one of two is enough": "forgets-one-cost"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Raising the budget from 50 to 60 brings no better mix.",
+      "a": "The money was not the limit that held them back.",
+      "no": {
+       "They cannot count.": "blames-the-person",
+       "More money is always better.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Nia tries all mixes of three things.",
+      "a": "8",
+      "no": {
+       "3": "leaves-points-behind",
+       "6": "leaves-points-behind"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“I always take the cheapest.” Shoes for 15 last two months, shoes for 40 last a year.",
+      "a": "90",
+      "no": {
+       "15": "forgets-one-cost",
+       "30": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Shoes for 15 last two months, shoes for 40 last a year. Some people still buy the pair for 15.",
+      "a": "They do not have 40 today.",
+      "no": {
+       "They cannot add.": "blames-the-person",
+       "They like new shoes.": "blames-the-person"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A list of 20 tips for saving. Aunt Mo does all of them already.",
+      "a": "nothing new",
+      "no": {
+       "20 times as much": "does-not-fit-the-scene",
+       "proof that she wastes money": "blames-the-person"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The trip should be as cheap as possible. The cheapest one leaves out Grandma, who cannot walk far.",
+      "a": "that all should be able to come",
+      "no": {
+       "that Grandma pays more": "does-not-fit-the-scene",
+       "that the trip is long": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A: 10 dollars, 8 points. B: 30 dollars, 15 points.",
+      "a": "A",
+      "no": {
+       "B": "dearest-first",
+       "both the same": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Budget 30. A: 10 dollars, 8 points. B: 30 dollars, 15 points. Each one only once.",
+      "a": "B",
+      "no": {
+       "A": "leaves-points-behind",
+       "both": "over-the-limit"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“I save an hour of driving by paying 6 dollars more.”",
+      "a": "if the hour is worth more to him",
+      "no": {
+       "always, time is money": "does-not-fit-the-scene",
+       "never, for 6 dollars are 6 dollars": "fixes-the-movable"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The plan says 0 for fun. After two weeks they give up.",
+      "a": "a small sum for fun",
+      "no": {
+       "0 for food as well": "cuts-the-basics",
+       "twice as many rules": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A brother wants to skip his asthma spray for a week to pay for a present.",
+      "a": "The spray is no place to save.",
+      "no": {
+       "A week is all right.": "cuts-the-basics",
+       "The present should be a larger one.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Three jobs offer the same pay. One is 10 minutes away, two are an hour away.",
+      "a": "the way",
+      "no": {
+       "nothing, for pay is pay": "forgets-one-cost",
+       "the name of the firm": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“The best plan is the one with the most money left.”",
+      "a": "for people with another goal",
+      "no": {
+       "for people who can count well": "does-not-fit-the-scene",
+       "for nobody": "leaves-points-behind"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The van holds six, and nine want to come.",
+      "a": "how often it drives",
+      "no": {
+       "how many the van holds": "moves-the-fixed",
+       "what day it was yesterday": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "After a raise of 100 nothing more is left at the end of the month. The rent rose by 100.",
+      "a": "It stayed the same.",
+      "no": {
+       "It grew by 100.": "forgets-one-cost",
+       "It fell by all of the 100.": "sign-turned"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Jo has found a good mix. Then the price of milk rises.",
+      "a": "work it out again",
+      "no": {
+       "keep it for ever": "fixes-the-movable",
+       "leave out drinking": "cuts-the-basics"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A computer finds the “best” meal plan: beans, 21 times a week.",
+      "a": "that people want a change",
+      "no": {
+       "that beans are food": "does-not-fit-the-scene",
+       "that a week has 7 days": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“We are bad at planning,” says Mrs. Diaz. She feeds five people on very little and has no debts.",
+      "a": "that she plans very well",
+      "no": {
+       "that she is right": "blames-the-person",
+       "that five people are too many": "blames-the-person"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pack-the-best-day",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper, scissors, pencil",
+   "setup": "an invented group plans a day. Limits: {l}",
+   "ask": "write each thing on a slip, with its price and its points: {p} | find a mix that keeps all limits, and write down its points | look for a better one; write each try down, also the bad ones | compare: {k} | now move one limit a little: does a better mix appear? | give your own points to the things: what is the best mix now? | write one sentence: what do the points not know?",
+   "watch": [
+    {
+     "see": "you began with the most points",
+     "means": "many people do",
+     "next": "what else would fit if this one stayed out?"
+    },
+    {
+     "see": "one limit is kept and one is broken",
+     "means": "they hold at the same time",
+     "next": "write both sums under each try"
+    },
+    {
+     "see": "your best mix is another one than on the card",
+     "means": "check the sums; if they are right, you have found something",
+     "next": "write it down"
+    },
+    {
+     "see": "moving the limit changed nothing",
+     "means": "that is a finding",
+     "next": "then another limit holds you back"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "30 dollars",
+      "p": "boat ride 20, 9 points; museum 15, 8; ice cream 5, 4; ball game 10, 5",
+      "k": "museum, ball game and ice cream: 30 dollars, 17 points"
+     },
+     {
+      "l": "40 dollars",
+      "p": "climbing hall 25, 10 points; swimming 15, 7; lunch 15, 8; cards 5, 2",
+      "k": "climbing hall and lunch: 40 dollars, 18 points"
+     },
+     {
+      "l": "20 dollars",
+      "p": "cinema 12, 7 points; bus to the lake 8, 6; picnic 10, 6; kite 6, 2",
+      "k": "cinema and bus: 20 dollars, 13 points"
+     },
+     {
+      "l": "25 dollars and 4 hours",
+      "p": "zoo 15, 3 hours, 9 points; minigolf 10, 1 hour, 5; hike 0, 3 hours, 7; pizza 10, 1 hour, 6",
+      "k": "zoo and pizza: 25 dollars, 4 hours, 15 points"
+     },
+     {
+      "l": "50 dollars",
+      "p": "concert 35, 11 points; paint and paper 20, 8; pancakes 15, 6; games night 10, 5",
+      "k": "paint, pancakes and games night: 45 dollars, 19 points"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "goals over months": "financial-goal-hierarchy-and-trade-offs",
+  "formulas": "math pages on linear programming",
+  "which plan is right for a family": "never scored"
+ },
+ "sources": [
+  "plain reasoning; every best mix found by a script that tries all of them",
+  "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/"
+ ],
+ "lines": {
+  "goalfenceorgate": "an invented person plans this month; what is this in the plan?",
+  "goalfenceorgate.h": "nobody in the scene can move it now",
+  "goalfenceorgate.s": "it is a habit, a wish or an agreement",
+  "goalfenceorgate.g": "it says what should come out as large or as small as possible",
+  "bestmixroomandgap.i1": "What is the highest number of points within the budget?",
+  "bestmixroomandgap.i1.why": "the best mix is paint, a ball and a kite: it costs 45 dollars and brings 22 points",
+  "bestmixroomandgap.i2": "How much room is left for choices?",
+  "bestmixroomandgap.i2.why": "1,100 plus 400 is 1,500; 1,500 plus 140 is 1,640; 1,640 plus 20 is 1,660; 1,900 less 1,660 is 240",
+  "bestmixroomandgap.i3": "How much is missing, however one plans?",
+  "bestmixroomandgap.i3.why": "760 plus 560 is 1,320; 1,320 plus 200 is 1,520; 1,520 less 1,480 is 40",
+  "bestmixroomandgap.i4": "What is the highest number of points within the budget?",
+  "bestmixroomandgap.i4.why": "the best mix is games and lamps: it costs 25 dollars and brings 13 points",
+  "bestmixroomandgap.i5": "How much room is left for choices?",
+  "bestmixroomandgap.i5.why": "500 plus 400 is 900; 900 plus 120 is 1,020; 1,020 plus 30 is 1,050; 1,400 less 1,050 is 350",
+  "bestmixroomandgap.i6": "How much is missing, however one plans?",
+  "bestmixroomandgap.i6.why": "840 plus 360 is 1,200; 1,200 plus 100 is 1,300; 1,300 less 1,080 is 220",
+  "bestmixroomandgap.i7": "What is the highest number of points within the budget?",
+  "bestmixroomandgap.i7.why": "the best mix is a map and ropes: it costs 35 dollars and brings 16 points",
+  "bestmixroomandgap.i8": "How much room is left for choices?",
+  "bestmixroomandgap.i8.why": "1,100 plus 425 is 1,525; 1,525 plus 160 is 1,685; 1,685 plus 140 is 1,825; 2,150 less 1,825 is 325",
+  "bestmixroomandgap.i9": "How much is missing, however one plans?",
+  "bestmixroomandgap.i9.why": "680 plus 540 is 1,220; 1,220 plus 140 is 1,360; 1,360 less 880 is 480",
+  "bestmixroomandgap.i10": "What is the highest number of points within the budget?",
+  "bestmixroomandgap.i10.why": "the best mix is paint and a kite: it costs 25 dollars and brings 11 points",
+  "bestmixroomandgap.i11": "How much room is left for choices?",
+  "bestmixroomandgap.i11.why": "500 plus 150 is 650; 650 plus 90 is 740; 740 plus 100 is 840; 2,350 less 840 is 1,510",
+  "bestmixroomandgap.i12": "How much is missing, however one plans?",
+  "bestmixroomandgap.i12.why": "1,080 plus 500 is 1,580; 1,580 plus 200 is 1,780; 1,780 less 1,520 is 260",
+  "bestmixroomandgap.i13": "What is the highest number of points within the budget?",
+  "bestmixroomandgap.i13.why": "the best mix is music, cakes and games: it costs 50 dollars and brings 20 points",
+  "bestmixroomandgap.i14": "How much room is left for choices?",
+  "bestmixroomandgap.i14.why": "900 plus 525 is 1,425; 1,425 plus 110 is 1,535; 1,535 plus 100 is 1,635; 1,900 less 1,635 is 265",
+  "bestmixroomandgap.i15": "How much is missing, however one plans?",
+  "bestmixroomandgap.i15.why": "1,060 plus 200 is 1,260; 1,260 plus 60 is 1,320; 1,320 less 840 is 480",
+  "bestmixroomandgap.i16": "What is the highest number of points within the budget?",
+  "bestmixroomandgap.i16.why": "the best mix is a tent and a map: it costs 35 dollars and brings 11 points",
+  "bestmixroomandgap.i17": "How much room is left for choices?",
+  "bestmixroomandgap.i17.why": "350 plus 350 is 700; 700 plus 20 is 720; 720 plus 50 is 770; 2,650 less 770 is 1,880",
+  "bestmixroomandgap.i18": "How much is missing, however one plans?",
+  "bestmixroomandgap.i18.why": "820 plus 400 is 1,220; 1,220 plus 160 is 1,380; 1,380 less 980 is 400",
+  "bestmixroomandgap.i19": "What is the highest number of points within the budget?",
+  "bestmixroomandgap.i19.why": "the best mix is paint, a ball and a kite: it costs 45 dollars and brings 21 points",
+  "bestmixroomandgap.i20": "How much room is left for choices?",
+  "bestmixroomandgap.i20.why": "450 plus 150 is 600; 600 plus 50 is 650; 650 plus 40 is 690; 2,400 less 690 is 1,710",
+  "bestmixroomandgap.i21": "How much is missing, however one plans?",
+  "bestmixroomandgap.i21.why": "1,020 plus 260 is 1,280; 1,280 plus 40 is 1,320; 1,320 less 940 is 380",
+  "bestmixroomandgap.i22": "What is the highest number of points within the budget?",
+  "bestmixroomandgap.i22.why": "the best mix is cakes and games: it costs 45 dollars and brings 13 points",
+  "bestmixroomandgap.i23": "How much room is left for choices?",
+  "bestmixroomandgap.i23.why": "600 plus 450 is 1,050; 1,050 plus 180 is 1,230; 1,230 plus 150 is 1,380; 1,550 less 1,380 is 170",
+  "bestmixroomandgap.i24": "How much is missing, however one plans?",
+  "bestmixroomandgap.i24.why": "1,020 plus 420 is 1,440; 1,440 plus 40 is 1,480; 1,480 less 1,220 is 260",
+  "bestmixroomandgap.i25": "What is the highest number of points within the budget?",
+  "bestmixroomandgap.i25.why": "the best mix is a tent, a map and ropes: it costs 50 dollars and brings 22 points",
+  "bestmixroomandgap.i26": "How much room is left for choices?",
+  "bestmixroomandgap.i26.why": "1,050 plus 175 is 1,225; 1,225 plus 20 is 1,245; 1,245 plus 40 is 1,285; 2,000 less 1,285 is 715",
+  "bestmixroomandgap.i27": "How much is missing, however one plans?",
+  "bestmixroomandgap.i27.why": "800 plus 560 is 1,360; 1,360 plus 40 is 1,400; 1,400 less 1,140 is 260",
+  "bestmixroomandgap.i28": "What is the highest number of points within the budget?",
+  "bestmixroomandgap.i28.why": "the best mix is a ball and a kite: it costs 30 dollars and brings 21 points",
+  "bestmixroomandgap.i29": "How much room is left for choices?",
+  "bestmixroomandgap.i29.why": "300 plus 350 is 650; 650 plus 190 is 840; 840 plus 90 is 930; 2,550 less 930 is 1,620",
+  "bestmixroomandgap.i30": "How much is missing, however one plans?",
+  "bestmixroomandgap.i30.why": "540 plus 360 is 900; 900 plus 140 is 1,040; 1,040 less 860 is 180",
+  "bestmixroomandgap.i31": "What is the highest number of points within the budget?",
+  "bestmixroomandgap.i31.why": "the best mix is music and lamps: it costs 45 dollars and brings 20 points",
+  "bestmixroomandgap.i32": "How much room is left for choices?",
+  "bestmixroomandgap.i32.why": "950 plus 400 is 1,350; 1,350 plus 120 is 1,470; 1,470 plus 30 is 1,500; 1,550 less 1,500 is 50",
+  "bestmixroomandgap.i33": "How much is missing, however one plans?",
+  "bestmixroomandgap.i33.why": "880 plus 280 is 1,160; 1,160 plus 80 is 1,240; 1,240 less 1,040 is 200",
+  "bestmixroomandgap.i34": "What is the highest number of points within the budget?",
+  "bestmixroomandgap.i34.why": "the best mix is a tent and a picnic: it costs 15 dollars and brings 12 points",
+  "bestmixroomandgap.i35": "How much room is left for choices?",
+  "bestmixroomandgap.i35.why": "750 plus 550 is 1,300; 1,300 plus 30 is 1,330; 1,330 plus 20 is 1,350; 2,800 less 1,350 is 1,450",
+  "bestmixroomandgap.i36": "How much is missing, however one plans?",
+  "bestmixroomandgap.i36.why": "680 plus 320 is 1,000; 1,000 plus 160 is 1,160; 1,160 less 980 is 180",
+  "tightbuthow.i1": "Which mix is better?",
+  "tightbuthow.i1.why": "15 plus 15 is 30; 7 plus 6 is 13",
+  "tightbuthow.i2": "What does the sum say?",
+  "tightbuthow.i2.why": "1,050 less 900 is 150; help or more money is needed, and asking is right",
+  "tightbuthow.i3": "What went wrong with her goal?",
+  "tightbuthow.i3.why": "the least money is not the same as the best life",
+  "tightbuthow.i4": "Which is cheaper for him?",
+  "tightbuthow.i4.why": "14 times 2.50 is 35",
+  "tightbuthow.i5": "Which is cheaper now?",
+  "tightbuthow.i5.why": "20 times 2.50 is 50, and the pass costs 45",
+  "tightbuthow.i6": "What was taken for a wall?",
+  "tightbuthow.i6.why": "it may be movable; asking costs nothing",
+  "tightbuthow.i7": "Which one can she take?",
+  "tightbuthow.i7.why": "the large one is cheaper by the pound, but it does not fit into her week",
+  "tightbuthow.i8": "What did the plan lack?",
+  "tightbuthow.i8.why": "a bit of slack is a part of a good plan",
+  "tightbuthow.i9": "Who has the right points?",
+  "tightbuthow.i9.why": "points say what matters to a person",
+  "tightbuthow.i10": "What is wrong with this plan?",
+  "tightbuthow.i10.why": "one can work on it, but this month has 1,500",
+  "tightbuthow.i11": "What did they measure badly?",
+  "tightbuthow.i11.why": "food that stays on the plate is no meal",
+  "tightbuthow.i12": "Does it fit?",
+  "tightbuthow.i12.why": "all limits hold at once",
+  "tightbuthow.i13": "What does that show?",
+  "tightbuthow.i13.why": "perhaps it was time or room",
+  "tightbuthow.i14": "How many are there, with “nothing” as one of them?",
+  "tightbuthow.i14.why": "each thing is in or out: 2 times 2 times 2",
+  "tightbuthow.i15": "What do the cheap ones cost in a year?",
+  "tightbuthow.i15.why": "6 times 15 is 90; still, one must have the 40 at once",
+  "tightbuthow.i16": "What does the sum leave out?",
+  "tightbuthow.i16.why": "being short of money can make things more expensive",
+  "tightbuthow.i17": "What do the tips bring her?",
+  "tightbuthow.i17.why": "where nothing is left to cut, cutting does not help",
+  "tightbuthow.i18": "What is missing in the list of limits?",
+  "tightbuthow.i18.why": "a limit that nobody has said is easily broken",
+  "tightbuthow.i19": "Which one brings more points per dollar?",
+  "tightbuthow.i19.why": "0.8 against 0.5",
+  "tightbuthow.i20": "Which choice has the most points?",
+  "tightbuthow.i20.why": "A would leave 20 dollars unused; both would cost 40",
+  "tightbuthow.i21": "When is that a good trade?",
+  "tightbuthow.i21.why": "time is a limit as well",
+  "tightbuthow.i22": "What might a better plan say?",
+  "tightbuthow.i22.why": "a plan has to be one that people can live with",
+  "tightbuthow.i23": "What should be said?",
+  "tightbuthow.i23.why": "tell a grown-up now; a pharmacy or clinic may know cheaper ways",
+  "tightbuthow.i24": "What makes the difference?",
+  "tightbuthow.i24.why": "time and fares belong to the costs",
+  "tightbuthow.i25": "For whom does that not hold?",
+  "tightbuthow.i25.why": "what is “best” has to be said first",
+  "tightbuthow.i26": "What could be changed?",
+  "tightbuthow.i26.why": "the size of the van stands fast today; the number of trips does not",
+  "tightbuthow.i27": "What happened to their room?",
+  "tightbuthow.i27.why": "100 less 100 is 0",
+  "tightbuthow.i28": "What should be done with the plan?",
+  "tightbuthow.i28.why": "a best mix is best only for these prices",
+  "tightbuthow.i29": "What did nobody tell it?",
+  "tightbuthow.i29.why": "a program knows only the limits it was given",
+  "tightbuthow.i30": "What does her sheet show?",
+  "tightbuthow.i30.why": "tight limits ask for more skill, not less"
+ }
+}

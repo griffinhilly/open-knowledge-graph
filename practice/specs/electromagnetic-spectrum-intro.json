@@ -1,0 +1,1010 @@
+{
+ "topic": "electromagnetic-spectrum-intro",
+ "learner": "self",
+ "understand": {
+  "one": "radio, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays are one kind of wave; only wavelength and frequency differ",
+  "order": "that is the order from long waves to short ones, from few waves a second to many",
+  "speed": "in empty space all go about 300,000 km in a second and need no matter",
+  "rule": "wavelength × frequency = speed of light; so twice the frequency means half the wavelength",
+  "see": "our eyes catch only wavelengths of about 380 to 700 nanometers, a tiny part",
+  "energy": "the higher the frequency, the more energy in each packet (photon); from the far ultraviolet on it can knock electrons out of atoms and harm cells; how much harm also depends on the amount and the time",
+  "borders": "the borders between the names are set by people and overlap a little"
+ },
+ "can": {
+  "length": {
+   "claim": "produce",
+   "does": "works out wavelength, frequency and travel time"
+  },
+  "powers": {
+   "claim": "produce",
+   "does": "reckons with powers of ten"
+  },
+  "band": {
+   "claim": "recognize",
+   "does": "finds the band from a use, a size or an effect"
+  },
+  "ladder": {
+   "claim": "explain",
+   "does": "places waves on a scale of steps of ten"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a false headline about radiation"
+  }
+ },
+ "errors": {
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "the waves share the way",
+   "next": "more waves in a second: longer or shorter ones?"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "more seconds, longer way",
+   "next": "how far in 2 seconds?"
+  },
+  "divides-the-wrong-way": {
+   "looks": "swaps the two numbers",
+   "suggests": "the way goes on top",
+   "next": "should the answer be above or below 1?"
+  },
+  "subtracts-instead": {
+   "looks": "subtracts",
+   "suggests": "the two multiply to the speed",
+   "next": "write: length × number = speed"
+  },
+  "doubles-or-halves": {
+   "looks": "is off by two",
+   "suggests": "a factor of two went astray",
+   "next": "write each step down, and halve only when a signal goes there and back."
+  },
+  "slips-a-place": {
+   "looks": "is off by ten",
+   "suggests": "a zero has slipped",
+   "next": "count the zeros"
+  },
+  "forgets-the-way-back": {
+   "looks": "gives the whole way",
+   "suggests": "the signal goes there and back",
+   "next": "halve it"
+  },
+  "turns-the-rule-round": {
+   "looks": "makes the wave longer",
+   "suggests": "more waves a second must be shorter",
+   "next": "the speed cannot change"
+  },
+  "thinks-nothing-changes": {
+   "looks": "leaves it",
+   "suggests": "frequency and length go together",
+   "next": "what stays the same is the speed"
+  },
+  "one-band-off": {
+   "looks": "takes a neighbor",
+   "suggests": "the borders are near, or the use misleads",
+   "next": "is it shorter or longer than light you can see?"
+  },
+  "far-off": {
+   "looks": "lands far away on the scale",
+   "suggests": "may go by the sound of the name",
+   "next": "put the seven names in order first"
+  }
+ },
+ "tasks": [
+  {
+   "id": "waves-by-the-million",
+   "can": "length",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "3 m",
+      "no": {
+       "6 m": "doubles-or-halves",
+       "200 m": "subtracts-instead"
+      },
+      "show": "A radio station sends at 100 megahertz: 100 million waves a second."
+     },
+     {
+      "id": "i2",
+      "a": "2 m",
+      "no": {
+       "1 m": "doubles-or-halves",
+       "4 m": "doubles-or-halves"
+      },
+      "show": "A radio station sends at 150 megahertz: 150 million waves a second."
+     },
+     {
+      "id": "i3",
+      "a": "6 m",
+      "no": {
+       "0.17 m": "divides-the-wrong-way",
+       "3 m": "doubles-or-halves"
+      },
+      "show": "A radio station sends at 50 megahertz: 50 million waves a second."
+     },
+     {
+      "id": "i4",
+      "a": "0.5 m",
+      "no": {
+       "180,000 m": "multiplies-instead",
+       "1 m": "doubles-or-halves"
+      },
+      "show": "A radio station sends at 600 megahertz: 600 million waves a second."
+     },
+     {
+      "id": "i5",
+      "a": "4 m",
+      "no": {
+       "0.25 m": "divides-the-wrong-way",
+       "22,500 m": "multiplies-instead"
+      },
+      "show": "A radio station sends at 75 megahertz: 75 million waves a second."
+     },
+     {
+      "id": "i6",
+      "a": "100 million",
+      "no": {
+       "50 million": "doubles-or-halves",
+       "0.01 million": "divides-the-wrong-way"
+      },
+      "show": "A wave from a sender is 3 meters long."
+     },
+     {
+      "id": "i7",
+      "a": "150 million",
+      "no": {
+       "600 million": "multiplies-instead",
+       "298 million": "subtracts-instead"
+      },
+      "show": "A wave from a sender is 2 meters long."
+     },
+     {
+      "id": "i8",
+      "a": "2,500 million",
+      "no": {
+       "36 million": "multiplies-instead",
+       "5,000 million": "doubles-or-halves"
+      },
+      "show": "A wave from a sender is 0.12 meters long."
+     },
+     {
+      "id": "i9",
+      "a": "200 million",
+      "no": {
+       "0.005 million": "divides-the-wrong-way",
+       "100 million": "doubles-or-halves"
+      },
+      "show": "A wave from a sender is 1.5 meters long."
+     },
+     {
+      "id": "i10",
+      "a": "30 million",
+      "no": {
+       "290 million": "subtracts-instead",
+       "60 million": "doubles-or-halves"
+      },
+      "show": "A wave from a sender is 10 meters long."
+     },
+     {
+      "id": "i11",
+      "a": "3 s",
+      "no": {
+       "1.5 s": "doubles-or-halves",
+       "6 s": "doubles-or-halves"
+      },
+      "show": "A signal goes to a probe 900,000 km away. Light and radio go 300,000 km each second."
+     },
+     {
+      "id": "i12",
+      "a": "5 s",
+      "no": {
+       "2.5 s": "doubles-or-halves",
+       "0.5 s": "slips-a-place"
+      },
+      "show": "A telescope floats 1,500,000 km from Earth. Light and radio go 300,000 km each second."
+     },
+     {
+      "id": "i13",
+      "a": "500 s",
+      "no": {
+       "45,000,000 s": "multiplies-instead",
+       "1,000 s": "doubles-or-halves"
+      },
+      "show": "The Sun is about 150,000,000 km away. Light and radio go 300,000 km each second."
+     },
+     {
+      "id": "i14",
+      "a": "15 s",
+      "no": {
+       "7.5 s": "doubles-or-halves",
+       "1,350,000 s": "multiplies-instead"
+      },
+      "show": "A picture is sent home over 4,500,000 km. Light and radio go 300,000 km each second."
+     },
+     {
+      "id": "i15",
+      "a": "600,000 km",
+      "no": {
+       "300,000 km": "doubles-or-halves",
+       "75,000 km": "divides-instead"
+      },
+      "show": "A radar signal comes back from an asteroid after 4 seconds. It goes 300,000 km a second."
+     },
+     {
+      "id": "i16",
+      "a": "900,000 km",
+      "no": {
+       "1,800,000 km": "forgets-the-way-back",
+       "3,600,000 km": "doubles-or-halves"
+      },
+      "show": "A radar signal comes back from an asteroid after 6 seconds. It goes 300,000 km a second."
+     },
+     {
+      "id": "i17",
+      "a": "450,000 km",
+      "no": {
+       "225,000 km": "doubles-or-halves",
+       "900,000 km": "forgets-the-way-back"
+      },
+      "show": "A radar signal comes back from an asteroid after 3 seconds. It goes 300,000 km a second."
+     },
+     {
+      "id": "i18",
+      "a": "1,500,000 km",
+      "no": {
+       "30,000 km": "divides-instead",
+       "750,000 km": "doubles-or-halves"
+      },
+      "show": "A radar signal comes back from an asteroid after 10 seconds. It goes 300,000 km a second."
+     },
+     {
+      "id": "i19",
+      "a": "4 m",
+      "no": {
+       "36 m": "turns-the-rule-round",
+       "9 m": "subtracts-instead"
+      },
+      "show": "Wave A is 12 meters long. Wave B has 3 times the frequency. Both cross empty space."
+     },
+     {
+      "id": "i20",
+      "a": "400 m",
+      "no": {
+       "200 m": "doubles-or-halves",
+       "798 m": "subtracts-instead"
+      },
+      "show": "Wave A is 800 meters long. Wave B has 2 times the frequency. Both cross empty space."
+     },
+     {
+      "id": "i21",
+      "a": "15 m",
+      "no": {
+       "240 m": "turns-the-rule-round",
+       "60 m": "thinks-nothing-changes"
+      },
+      "show": "Wave A is 60 meters long. Wave B has 4 times the frequency. Both cross empty space."
+     },
+     {
+      "id": "i22",
+      "a": "0.1 m",
+      "no": {
+       "0.5 m": "thinks-nothing-changes",
+       "2.5 m": "turns-the-rule-round"
+      },
+      "show": "Wave A is 0.5 meters long. Wave B has 5 times the frequency. Both cross empty space."
+     },
+     {
+      "id": "i23",
+      "a": "1.75 times",
+      "no": {
+       "just as high": "thinks-nothing-changes",
+       "3.5 times": "doubles-or-halves"
+      },
+      "show": "Wavelength of red: 700 nanometers; of violet: 400."
+     },
+     {
+      "id": "i24",
+      "a": "3 times",
+      "no": {
+       "0.33 times": "divides-the-wrong-way",
+       "1.5 times": "doubles-or-halves"
+      },
+      "show": "Wavelength of infrared: 1,200 nanometers; of violet: 400."
+     },
+     {
+      "id": "i25",
+      "a": "1,000 times",
+      "no": {
+       "just as high": "thinks-nothing-changes",
+       "2,000 times": "doubles-or-halves"
+      },
+      "show": "Wavelength of green: 500 nanometers; of X-ray: 0.5."
+     },
+     {
+      "id": "i26",
+      "a": "15 times",
+      "no": {
+       "just as high": "thinks-nothing-changes",
+       "30 times": "doubles-or-halves"
+      },
+      "show": "Wavelength of infrared from your skin: 10,500 nanometers; of red: 700."
+     },
+     {
+      "id": "i27",
+      "a": "2.5",
+      "no": {
+       "25": "slips-a-place",
+       "5": "doubles-or-halves"
+      },
+      "show": "Waves in a kitchen microwave oven are about 12 cm long. Think of a path of 0.3 meters."
+     },
+     {
+      "id": "i28",
+      "a": "0.5",
+      "no": {
+       "5": "slips-a-place",
+       "0.72": "multiplies-instead"
+      },
+      "show": "Waves in a kitchen microwave oven are about 12 cm long. Think of a path of 0.06 meters."
+     },
+     {
+      "id": "i29",
+      "a": "10",
+      "no": {
+       "5": "doubles-or-halves",
+       "90": "multiplies-instead"
+      },
+      "show": "A radar wave is 30 cm long. Think of a path of 3 meters."
+     },
+     {
+      "id": "i30",
+      "a": "3",
+      "no": {
+       "4.32": "multiplies-instead",
+       "30": "slips-a-place"
+      },
+      "show": "Waves in a kitchen microwave oven are about 12 cm long. Think of a path of 0.36 meters."
+     }
+    ]
+   }
+  },
+  {
+   "id": "powers-of-ten",
+   "can": "powers",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sci",
+   "items": 8,
+   "params": {
+    "forms": [
+     "times",
+     "over"
+    ],
+    "small": 0.5
+   }
+  },
+  {
+   "id": "which-part-of-the-spectrum",
+   "can": "band",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "band",
+    "groups": {
+     "r": "radio waves or microwaves",
+     "i": "infrared",
+     "v": "visible light",
+     "u": "ultraviolet, X-rays or gamma rays"
+    },
+    "items": [
+     {
+      "t": "It brings a phone call to a tower.",
+      "g": "r",
+      "e": {
+       "i": "one-band-off",
+       "v": "far-off",
+       "u": "far-off"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "One wave is as long as a bus.",
+      "g": "r",
+      "e": {
+       "i": "one-band-off",
+       "v": "far-off",
+       "u": "far-off"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "It turns water molecules in soup to and fro in a kitchen oven.",
+      "g": "r",
+      "e": {
+       "i": "one-band-off",
+       "v": "far-off",
+       "u": "far-off"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "It passes through clouds, so a satellite can map the ground at night.",
+      "g": "r",
+      "e": {
+       "i": "one-band-off",
+       "v": "far-off",
+       "u": "far-off"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "It has the fewest waves each second of all.",
+      "g": "r",
+      "e": {
+       "i": "one-band-off",
+       "v": "far-off",
+       "u": "far-off"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A dish at an airport follows planes with it.",
+      "g": "r",
+      "e": {
+       "i": "one-band-off",
+       "v": "far-off",
+       "u": "far-off"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Wi-Fi sends your pages with it.",
+      "g": "r",
+      "e": {
+       "i": "one-band-off",
+       "v": "far-off",
+       "u": "far-off"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Its waves are 21 cm long and come from cold hydrogen in space.",
+      "g": "r",
+      "e": {
+       "i": "one-band-off",
+       "v": "far-off",
+       "u": "far-off"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The music station is found at 98 megahertz.",
+      "g": "r",
+      "e": {
+       "i": "one-band-off",
+       "v": "far-off",
+       "u": "far-off"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A warm hand sends it out, also in the dark.",
+      "g": "i",
+      "e": {
+       "r": "one-band-off",
+       "v": "one-band-off",
+       "u": "far-off"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A TV remote blinks with it, and you see nothing.",
+      "g": "i",
+      "e": {
+       "r": "one-band-off",
+       "v": "one-band-off",
+       "u": "far-off"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A camera shows where a house loses warmth.",
+      "g": "i",
+      "e": {
+       "r": "one-band-off",
+       "v": "one-band-off",
+       "u": "far-off"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Waves of a hundredth of a millimeter, sent out by the warm ground.",
+      "g": "i",
+      "e": {
+       "r": "one-band-off",
+       "v": "one-band-off",
+       "u": "far-off"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Carbon dioxide in the air soaks it up and sends it out again.",
+      "g": "i",
+      "e": {
+       "r": "one-band-off",
+       "v": "one-band-off",
+       "u": "far-off"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "You feel it on your cheeks beside a campfire, more than you see.",
+      "g": "i",
+      "e": {
+       "r": "one-band-off",
+       "v": "one-band-off",
+       "u": "far-off"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "It lies next to red, on the longer side.",
+      "g": "i",
+      "e": {
+       "r": "one-band-off",
+       "v": "one-band-off",
+       "u": "far-off"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A snake with pits on its face finds a mouse by it at night.",
+      "g": "i",
+      "e": {
+       "r": "one-band-off",
+       "v": "one-band-off",
+       "u": "far-off"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "An ear thermometer reads it without touching the eardrum.",
+      "g": "i",
+      "e": {
+       "r": "one-band-off",
+       "v": "one-band-off",
+       "u": "far-off"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A leaf sends back the green part and uses much of the rest.",
+      "g": "v",
+      "e": {
+       "r": "far-off",
+       "i": "one-band-off",
+       "u": "one-band-off"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Its waves are about 550 nanometers long.",
+      "g": "v",
+      "e": {
+       "r": "far-off",
+       "i": "one-band-off",
+       "u": "one-band-off"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A prism spreads it into a band of colors.",
+      "g": "v",
+      "e": {
+       "r": "far-off",
+       "i": "one-band-off",
+       "u": "one-band-off"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "It is a thin slice of the whole, and our eyes are made for it.",
+      "g": "v",
+      "e": {
+       "r": "far-off",
+       "i": "one-band-off",
+       "u": "one-band-off"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A yellow street lamp gives nearly all of its useful output in it.",
+      "g": "v",
+      "e": {
+       "r": "far-off",
+       "i": "one-band-off",
+       "u": "one-band-off"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "From red to violet its frequency not quite doubles.",
+      "g": "v",
+      "e": {
+       "r": "far-off",
+       "i": "one-band-off",
+       "u": "one-band-off"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A white sheet of paper reflects all of it about equally.",
+      "g": "v",
+      "e": {
+       "r": "far-off",
+       "i": "one-band-off",
+       "u": "one-band-off"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Plants near the surface of the sea live on it.",
+      "g": "v",
+      "e": {
+       "r": "far-off",
+       "i": "one-band-off",
+       "u": "one-band-off"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A laser pointer dot on a slide is made of it.",
+      "g": "v",
+      "e": {
+       "r": "far-off",
+       "i": "one-band-off",
+       "u": "one-band-off"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "It gives you a sunburn on a bright day, also through thin cloud.",
+      "g": "u",
+      "e": {
+       "r": "far-off",
+       "i": "far-off",
+       "v": "one-band-off"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "It passes through flesh and is stopped by bone.",
+      "g": "u",
+      "e": {
+       "r": "far-off",
+       "i": "far-off",
+       "v": "one-band-off"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "An atomic nucleus sends it out when it falls apart.",
+      "g": "u",
+      "e": {
+       "r": "far-off",
+       "i": "far-off",
+       "v": "one-band-off"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "The ozone layer holds back most of it.",
+      "g": "u",
+      "e": {
+       "r": "far-off",
+       "i": "far-off",
+       "v": "one-band-off"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Its waves are smaller than an atom.",
+      "g": "u",
+      "e": {
+       "r": "far-off",
+       "i": "far-off",
+       "v": "one-band-off"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Bees see patterns in it on flowers that look plain to us.",
+      "g": "u",
+      "e": {
+       "r": "far-off",
+       "i": "far-off",
+       "v": "one-band-off"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "A dentist steps out of the room before switching it on.",
+      "g": "u",
+      "e": {
+       "r": "far-off",
+       "i": "far-off",
+       "v": "one-band-off"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "It can knock electrons out of atoms.",
+      "g": "u",
+      "e": {
+       "r": "far-off",
+       "i": "far-off",
+       "v": "one-band-off"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "Doctors aim it at a tumor to kill the cells.",
+      "g": "u",
+      "e": {
+       "r": "far-off",
+       "i": "far-off",
+       "v": "one-band-off"
+      },
+      "w": "r36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-ladder-of-tens",
+   "can": "ladder",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "an FM station, 3 m; green light, 530 nm; a chest X-ray, 0.05 nm",
+      "k": "between 10 m and 1 m; between 1,000 and 100 nm; between 0.1 and 0.01 nm",
+      "s": "1 m to 1 mm (3 steps, 1,000 times)"
+     },
+     {
+      "w": "a kitchen microwave oven, 12 cm; a TV remote, 940 nm; sunburn light, 300 nm",
+      "k": "between 1 m and 10 cm; just right of 1,000 nm; between 1,000 and 100 nm",
+      "s": "10 cm to 1,000 nm (5 steps, 100,000 times)"
+     },
+     {
+      "w": "radar for rain, 10 cm; glow of a warm hand, 0.01 mm; violet light, 400 nm",
+      "k": "on the 10 cm mark; on the 0.01 mm mark; between 1,000 and 100 nm",
+      "s": "10 m to 1 cm (3 steps, 1,000 times)"
+     },
+     {
+      "w": "an AM station, 300 m; red light, 700 nm; a gamma ray, 0.01 nm",
+      "k": "between 1 km and 100 m; between 1,000 and 100 nm; at the right end",
+      "s": "1 km to 1 mm (6 steps, a million times)"
+     },
+     {
+      "w": "Wi-Fi, 6 cm; heat from the ground, 0.01 mm; a dental X-ray, 0.03 nm",
+      "k": "between 10 cm and 1 cm; on the 0.01 mm mark; between 0.1 and 0.01 nm",
+      "s": "1 cm to 0.01 mm (3 steps, 1,000 times)"
+     }
+    ]
+   },
+   "materials": "a long strip of paper, a ruler, a pencil",
+   "setup": "mark steps 3 cm apart and write under them, from left to right: 1 km, 100 m, 10 m, 1 m, 10 cm, 1 cm, 1 mm, then 0.1 mm, 0.01 mm, 1,000 nm, 100 nm, 10 nm, 1 nm, 0.1 nm, 0.01 nm | each step is a tenth of the last",
+   "ask": "place these waves on the ladder: {w} | check: {k} | write the band above each | mark visible light, 380 to 700 nm: how wide is it on your ladder? less than one step | how many steps are there from {s}? how many times as long is that? | why would a ladder with equal centimeters need a sheet larger than your town?",
+   "watch": [
+    {
+     "see": "you put equal distances between equal differences",
+     "means": "each step here means ten times",
+     "next": "what is in the middle between 1 m and 1 cm? 10 cm"
+    },
+    {
+     "see": "you mix up nanometers and millimeters",
+     "means": "a million nanometers make a millimeter",
+     "next": "count six steps"
+    },
+    {
+     "see": "you say that the names have fuzzy borders",
+     "means": "right: people have drawn them",
+     "next": "find two books that differ"
+    }
+   ],
+   "safety": "paper only; never look at the sun, into a laser or at an ultraviolet lamp"
+  },
+  {
+   "id": "mend-the-headline",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Phones give off radiation, the same stuff as from atom bombs!",
+      "e": "a bomb sends out gamma rays, waves of far higher frequency, and fast particles too; a phone sends weak microwaves, and one packet of them cannot knock electrons out of atoms"
+     },
+     {
+      "x": "Radio waves are sound that flies through the air.",
+      "e": "sound needs matter; radio crosses empty space; the set at home turns its pattern into sound"
+     },
+     {
+      "x": "X-rays are faster than light, so they pass through you.",
+      "e": "all have the same speed in empty space; X-rays pass because soft tissue takes up few of them"
+     },
+     {
+      "x": "In the dark, nothing around you shines.",
+      "e": "everything glows in infrared; your eyes just do not catch it"
+     },
+     {
+      "x": "A cloudy day means no sunburn.",
+      "e": "thin cloud lets much ultraviolet through; you cannot feel or see it"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a headline says: “{x}”",
+   "ask": "what is true in it, what is false? | which word does it use in two ways? | compare: {e} | write a headline that is just as short and true | what would a reader need to know about amount and time?",
+   "watch": [
+    {
+     "see": "you call it nonsense and stop",
+     "means": "a reader needs the reason",
+     "next": "name the band and its place on the ladder"
+    },
+    {
+     "see": "you say that all radiation is dangerous",
+     "means": "light from a lamp is radiation too",
+     "next": "which bands can knock electrons out of atoms?"
+    },
+    {
+     "see": "you say that a harmless band can harm in a huge amount",
+     "means": "right: very strong microwaves heat, which is why the oven door must be shut",
+     "next": "add the amount to your headline"
+    }
+   ],
+   "safety": "reading and writing only; sun: cover up and use sunscreen; nobody takes an oven, a remote or a lamp apart"
+  }
+ ],
+ "jobs": {
+  "number": "waves-by-the-million and powers-of-ten",
+  "new place": "waves-by-the-million (asteroid radar)",
+  "find the error and counterexample": "mend-the-headline"
+ },
+ "left_out": {
+  "why light slows in glass": "reflection-and-refraction-conceptual",
+  "electric and magnetic fields in the wave": "named only"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/15-1-the-electromagnetic-spectrum",
+  "https://science.nasa.gov/ems/01_intro/"
+ ],
+ "lines": {
+  "num.i1": "how long is one wave? (in one millionth of a second light goes 300 meters)",
+  "num.i1.why": "100 waves share 300 meters: 300 / 100 = 3",
+  "num.i2": "how long is one wave? (in one millionth of a second light goes 300 meters)",
+  "num.i2.why": "150 waves share 300 meters: 300 / 150 = 2",
+  "num.i3": "how long is one wave? (in one millionth of a second light goes 300 meters)",
+  "num.i3.why": "50 waves share 300 meters: 300 / 50 = 6",
+  "num.i4": "how long is one wave? (in one millionth of a second light goes 300 meters)",
+  "num.i4.why": "600 waves share 300 meters: 300 / 600 = 0.5",
+  "num.i5": "how long is one wave? (in one millionth of a second light goes 300 meters)",
+  "num.i5.why": "75 waves share 300 meters: 300 / 75 = 4",
+  "num.i6": "how many million waves leave each second? (light goes 300 million meters a second)",
+  "num.i6.why": "300 / 3 = 100",
+  "num.i7": "how many million waves leave each second? (light goes 300 million meters a second)",
+  "num.i7.why": "300 / 2 = 150",
+  "num.i8": "how many million waves leave each second? (light goes 300 million meters a second)",
+  "num.i8.why": "300 / 0.12 = 2,500",
+  "num.i9": "how many million waves leave each second? (light goes 300 million meters a second)",
+  "num.i9.why": "300 / 1.5 = 200",
+  "num.i10": "how many million waves leave each second? (light goes 300 million meters a second)",
+  "num.i10.why": "300 / 10 = 30",
+  "num.i11": "how long is the wave on its way?",
+  "num.i11.why": "900,000 / 300,000 = 3",
+  "num.i12": "how long is the wave on its way?",
+  "num.i12.why": "1,500,000 / 300,000 = 5",
+  "num.i13": "how long is the wave on its way?",
+  "num.i13.why": "150,000,000 / 300,000 = 500",
+  "num.i14": "how long is the wave on its way?",
+  "num.i14.why": "4,500,000 / 300,000 = 15",
+  "num.i15": "how far away is the asteroid?",
+  "num.i15.why": "there and back is 1,200,000 km; half of it is one way",
+  "num.i16": "how far away is the asteroid?",
+  "num.i16.why": "there and back is 1,800,000 km; half of it is one way",
+  "num.i17": "how far away is the asteroid?",
+  "num.i17.why": "there and back is 900,000 km; half of it is one way",
+  "num.i18": "how far away is the asteroid?",
+  "num.i18.why": "there and back is 3,000,000 km; half of it is one way",
+  "num.i19": "how long is wave B?",
+  "num.i19.why": "the speed is the same, so 3 times as many waves share the way: 12 / 3 = 4",
+  "num.i20": "how long is wave B?",
+  "num.i20.why": "the speed is the same, so 2 times as many waves share the way: 800 / 2 = 400",
+  "num.i21": "how long is wave B?",
+  "num.i21.why": "the speed is the same, so 4 times as many waves share the way: 60 / 4 = 15",
+  "num.i22": "how long is wave B?",
+  "num.i22.why": "the speed is the same, so 5 times as many waves share the way: 0.5 / 5 = 0.1",
+  "num.i23": "how many times as high is the frequency of violet?",
+  "num.i23.why": "700 / 400 = 1.75",
+  "num.i24": "how many times as high is the frequency of violet?",
+  "num.i24.why": "1,200 / 400 = 3",
+  "num.i25": "how many times as high is the frequency of X-ray?",
+  "num.i25.why": "500 / 0.5 = 1,000",
+  "num.i26": "how many times as high is the frequency of red?",
+  "num.i26.why": "10,500 / 700 = 15",
+  "num.i27": "how many waves fit on it, end to end?",
+  "num.i27.why": "30 cm / 12 cm = 2.5",
+  "num.i28": "how many waves fit on it, end to end?",
+  "num.i28.why": "6 cm / 12 cm = 0.5",
+  "num.i29": "how many waves fit on it, end to end?",
+  "num.i29.why": "300 cm / 30 cm = 10",
+  "num.i30": "how many waves fit on it, end to end?",
+  "num.i30.why": "36 cm / 12 cm = 3",
+  "band": "which part of the spectrum is meant?",
+  "band.r1": "cell phones use microwaves",
+  "band.r2": "meters: only radio waves are that long",
+  "band.r3": "the oven works with waves about 12 cm long",
+  "band.r4": "radar uses microwaves",
+  "band.r5": "the low end of the frequencies",
+  "band.r6": "radar again",
+  "band.r7": "about 12 or 6 cm long",
+  "band.r8": "centimeters: astronomers catch them with big dishes",
+  "band.r9": "about 3 meters long",
+  "band.r10": "things as warm as we are glow in it",
+  "band.r11": "just beyond red",
+  "band.r12": "it catches what warm walls send out",
+  "band.r13": "longer than red, far shorter than microwaves",
+  "band.r14": "this is the heart of the greenhouse effect",
+  "band.r15": "most of what a fire sends out lies beyond red",
+  "band.r16": "the name means below red",
+  "band.r17": "the mouse is warm",
+  "band.r18": "the eardrum sends it out according to its warmth",
+  "band.r19": "green is a color, so it is visible",
+  "band.r20": "near the middle of what we see",
+  "band.r21": "the colors are its parts",
+  "band.r22": "nothing but the eye sets it apart",
+  "band.r23": "yellow is a color",
+  "band.r24": "about 430 to 790 million million waves a second",
+  "band.r25": "that is what makes it white",
+  "band.r26": "photosynthesis runs on it",
+  "band.r27": "you see the dot",
+  "band.r28": "shorter than violet, harmful to skin",
+  "band.r29": "X-rays",
+  "band.r30": "gamma rays",
+  "band.r31": "the ultraviolet part of sunlight",
+  "band.r32": "gamma rays and the shortest X-rays",
+  "band.r33": "just beyond violet",
+  "band.r34": "X-rays: a small dose for you, many for the dentist",
+  "band.r35": "only the shortest waves carry enough in each packet",
+  "band.r36": "X-rays or gamma rays, by trained people",
+  "band.r": "longer than about 1 millimeter",
+  "band.i": "between microwaves and red light",
+  "band.v": "about 380 to 700 nanometers",
+  "band.u": "shorter than violet light"
+ }
+}

@@ -23,63 +23,91 @@ status: draft
 # Resilience and Bouncing Back
 
 ## Core Idea
-Resilience is the ability to recover from setbacks, adapt to difficult circumstances, and keep going even when things are hard. Resilience is not about being tough or never feeling pain — it is about having the skills, support, and mindset to get back up after being knocked down. Resilient people feel the full weight of their challenges; the difference is they also know that hard times are temporary and that they have the resources to get through them.
+Resilience means getting through something hard and finding your footing again. It is not a test of strength: other people, time and changes around you carry a large part. You may be sad, angry or tired for as long as you are. Some things are not there to be borne. When somebody hurts, threatens or bullies you, a grown-up has to stop it.
 
 ## How It's Best Learned
-Study real stories of resilience — people who overcame failure, loss, or adversity. Identify the factors that helped them: supportive relationships, problem-solving skills, sense of purpose, and positive self-talk. Create personal 'resilience maps' that list your own support systems, strengths, and coping strategies. Discuss that resilience is built through experience, not born into you.
+You can do this alone or with any partner. You need not use a story of your own.
+
+1. Choose somebody from a book or a film who gets through a hard time.
+2. Draw three columns: people, what they did, what was changed around them.
+3. Fill in what you find.
+4. See which column is nearly empty. Often it is the third.
+5. Write one change that would have made the load smaller.
+6. Look for a sentence in the story that says “Be strong.” Write a fairer one.
+
+If you are stuck, ask who else is in the scene.
+
+If somebody hurts you, tell a grown-up now. If the first does not help, tell the next. You can also call Childhelp, 1-800-422-4453, day or night, or text GO to that number. If it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.
 
 ## Common Misconceptions
-- Thinking resilient people do not feel pain, sadness, or fear; resilience is about what you do with those feelings, not the absence of them.
-- Believing resilience means handling everything alone; relying on others for support is a key component of resilience.
-- Assuming resilience is a personality trait you either have or lack; resilience is a set of skills that can be learned and strengthened at any age.
+- “Strong people do not cry.” They do. Crying and getting through go together.
+- “You have to do it alone.” Most people who got through had somebody who stood by them.
+- You may hear “You have it or you do not.” It depends on people, skills and conditions, and all three can change.
+- “What does not kill you makes you stronger.” Many hard events can do harm, and help makes a difference. Nobody can say how one person will do.
+- “Every bad thing teaches you something.” Some things are simply bad, and you owe nobody a lesson.
+- Some people think, “If I hold out, the other one will stop.” Whoever hurts you has to be stopped by grown-ups, so tell one now.
 
 ## Questions
 
 ```yaml
-- question: "What is resilience?"
+- question: "Which change makes the load itself smaller?"
   type: multiple-choice
   options:
-    - "Never having problems or feeling sad"
-    - "The ability to get through difficult times and bounce back"
-    - "Being tough all the time"
-    - "Ignoring your feelings"
-  answer: 1
-  explanation: "Resilience is the capacity to face challenges, feel pain, and recover — not by being invincible, but by being able to move forward."
+    - "She writes in her diary"
+    - "A friend brings some cards"
+    - "The school moves the test"
+    - "Her aunt calls each night"
+  answer: 2
+  explanation: "With another date there is less to bear in that week. The other three help her to carry it, which counts too."
 
-- question: "Resilient people don't struggle or feel scared."
+- question: "Somebody who stays in bed for a day after bad news can still be resilient."
   type: true-false
-  answer: false
-  explanation: "False. Resilient people struggle and feel scared. They just keep going anyway and find their way through it."
+  answer: true
+  explanation: "Resting and being sad are part of it. If it goes on for weeks, a doctor or counselor can help."
 
-- question: "Having a support system makes it harder to be resilient because you're relying on others."
+- question: "Most children who did well in spite of great hardship had at least one grown-up who stood by them."
   type: true-false
-  answer: false
-  explanation: "False. Having people who support you actually makes you *more* resilient. You don't have to handle everything alone."
+  answer: true
+  explanation: "That is what researchers at Harvard found when they put many studies together. It is no private strength alone."
 
-- question: "What helps build resilience?"
+- question: "Noor is ill. Somebody says: “You must be a fighter now.” What is unfair about this sentence?"
   type: multiple-choice
   options:
-    - "Never facing challenges"
-    - "Getting through hard things, learning from them, and having people who believe in you"
-    - "Pretending to be fine"
-    - "Giving up when things are hard"
-  answer: 1
-  explanation: "Resilience builds through facing challenges, getting support, learning, and proving to yourself that you can handle hard things."
+    - "It is far too short to help"
+    - "It is not true of athletes"
+    - "It was said by a grown-up"
+    - "It makes a duty of being ill"
+  answer: 3
+  explanation: "Whoever is tired or sad then feels like a loser too. A kinder sentence would be: “You need not be strong here.”"
 
-- question: "Describe a time you bounced back from something difficult. What helped you?"
+- question: "Two older boys hit Jonas every day. A trainer says: “That will make you resilient.” Write what is wrong with it."
   type: short-answer
-  answer: "Examples: I failed at something and tried again. I had a bad experience but talked to someone. A friend supported me through a hard time. I learned something that helped next time."
-  explanation: "Good answers show experiencing something hard, getting through it, and identifying what helped you move forward."
+  answer: "Blows are not training. They have to stop, and grown-ups have to stop them. Many hard events can do harm. Jonas is not to blame. He tells another grown-up now, such as a teacher or a counselor, or calls Childhelp, 1-800-422-4453, or texts GO to that number. In danger now, he calls 911."
+  explanation: "A good answer says who has to act: the grown-ups, not Jonas."
 ```
 
 ## Explainer
 
-**Resilience is not about being tough**. It's not about not crying or not being scared or pretending everything is fine. Resilience is about being able to *feel* pain and still keep going. It's the ability to go through something hard, let it affect you, and then recover and move forward. Think of a tree in the wind — it bends, it gets pushed around, it might lose branches, but it doesn't snap. That's resilience.
+**What it means.** Resilience is getting through something hard and finding a footing again, with help.
 
-**Hard things make you more resilient**. You build resilience by actually going through challenges, not by avoiding them. Every time you face something scary and get through it, you prove to yourself that you're capable. Every time something bad happens and you find a way forward, you build trust in yourself. That's the opposite of 'life was easy so I'm resilient' — it's 'life was hard and I found a way.'
+**Three sources.** Help comes from people, from what you do and from what is changed around you. Researchers at Harvard put many studies together. Children who did well had mostly had at least one grown-up who stood by them.
 
-**Support matters**. You might think resilience means handling everything alone, but that's actually the opposite. People with strong support systems — friends, family, mentors, counselors — are more resilient because they don't have to figure everything out solo. Asking for help isn't weakness. It's using the tools and people available to you. The most resilient people are often the ones who know how to reach out.
+**An example.** Mira’s home burns. Nobody is hurt. In the first week she sleeps badly and cries in class.
 
-**Learning from hard times is key**. Something bad happens. That hurts. But then you ask: What did I learn? What do I do differently next time? How did I grow? That reflection is what turns a difficult experience into resilience-building rather than just pain. You're extracting meaning and learning.
+People: her aunt calls every evening.
 
-**Resilience is built over time**. You don't wake up resilient. You build it through small and big challenges. You discover that you can handle more than you thought. You realize that hard feelings don't last forever. You learn that setbacks aren't permanent. All of that accumulates into a core belief: 'I can handle hard things.' And that belief changes how you approach challenges going forward.
+Doing: Mira writes a short list each day.
+
+Changes: the school lends books and moves a test.
+
+After two months she laughs again. At the smell of smoke she still gets frightened. That is what getting through can look like.
+
+**No calendar.** It goes up and down. Whoever is not up again yet has not failed. You may be sad, angry or tired for as long as you are. Crying and getting through go together.
+
+**Is hardship good for people?** One long study in the US followed many people. Those with some hard events reported better health of mind than those with none. It was also better than for those with many. Nobody can say from this how one person will do. You owe no thanks and no lesson for something bad.
+
+**What must be stopped.** Blows, threats, touching and bullying are not things to bear. It is not your fault. A grown-up has to stop it, so tell one now.
+
+**More help.** If sadness or fear stays for weeks, a doctor or counselor can help.
+
+If somebody hurts you, tell a grown-up now. If the first does not help, tell the next. You can also call Childhelp, 1-800-422-4453, day or night, or text GO to that number. If it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.

@@ -1,0 +1,166 @@
+{
+ "title": "Feedback: how a machine answers",
+ "intro": "You are learning to judge and write the answers that machines give. A good one lets people know what to do next.",
+ "errors": {
+  "only-says-that": {
+   "means": "You may take “something is wrong” for enough, since a red box gets noticed.",
+   "next": "Ask yourself: what is wrong, and what can the person do?"
+  },
+  "wrong-weight": {
+   "means": "You may be making much of a small matter, or little of a great one. Loud can seem safe and quiet polite.",
+   "next": "Ask yourself: what is lost if it is missed?"
+  },
+  "comes-too-late": {
+   "means": "You may be overlooking the wait, because the answer does come in the end.",
+   "next": "Ask yourself: what does the person think meanwhile?"
+  },
+  "says-done-too-soon": {
+   "means": "You may be reporting what has not happened yet, because it nearly always works.",
+   "next": "Ask yourself: how does the program know?"
+  },
+  "blames-the-user": {
+   "means": "You may be putting the fault on the person, because the person typed it.",
+   "next": "Ask yourself: what could the form have said before?"
+  },
+  "fault-as-l": {
+   "means": "You may blame the wait because any bad answer costs time, though the words are at fault.",
+   "next": "Ask yourself: would it be fine if it came at once?"
+  },
+  "fault-as-u": {
+   "means": "You may ask for clearer words because clear words are always good, though time or weight is wrong.",
+   "next": "Ask yourself: does the user know now what to do?"
+  },
+  "fault-as-b": {
+   "means": "You may find it too loud because it interrupts.",
+   "next": "Ask yourself: what would be lost if it were quieter?"
+  },
+  "fault-as-s": {
+   "means": "You may find it too quiet because small signs are easily missed, though the matter is small.",
+   "next": "Ask yourself: what does it cost to miss this one?"
+  }
+ },
+ "tasks": {
+  "what-is-wrong-with-the-answer": {
+   "title": "What is wrong with it?",
+   "about": "This checks that you can name the main fault of an answer."
+  },
+  "the-right-answer": {
+   "title": "The right answer",
+   "about": "This checks that you can choose an answer that fits what happened."
+  },
+  "the-form-as-a-talk": {
+   "title": "The form as a talk",
+   "materials": "paper, pencil, slips of paper",
+   "setup": "Form: {x}",
+   "say": "Write the form on a sheet, large. Write slips for what it can say: while a box is filled in, after a mistake and while it is sending. Write slips for when it has arrived and when it failed. Act it: one person fills it in, the other is the form and answers only with slips. Alone, change chairs. The person makes three mistakes on purpose: a wrong number, an empty box, sending it twice. Is there a slip for each? If not, write it. Read all slips aloud, one after another. Do they make sense if you cannot see the form?",
+   "watch": [
+    {
+     "see": "If the form says only “wrong”.",
+     "means": "The person has to guess.",
+     "next": "Write what would be right."
+    },
+    {
+     "see": "If there is no slip between sending and arriving.",
+     "means": "The person will press again.",
+     "next": "Add “Sending …”."
+    },
+    {
+     "see": "If the slip for “failed” says nothing about what was typed.",
+     "means": "People fear that all is lost.",
+     "next": "Say whether it has been kept."
+    }
+   ],
+   "safety": "Use made-up names. No real addresses or numbers."
+  },
+  "mend-three-messages": {
+   "title": "Mend three messages",
+   "materials": "paper and pencil",
+   "setup": "Messages:\n{x}",
+   "say": "For each message, make up what may have happened and write it down. Which fault is it: too late, unclear, too loud or too quiet? Write a new message of at most 15 words: what happened, and what can I do now? Choose where it stands and how strong it is. Order your three new messages by weight. Read them without the story, to a partner or to yourself tomorrow. Is it clear what to do?",
+   "watch": [
+    {
+     "see": "If your message begins with “You have failed to …”.",
+     "means": "It blames.",
+     "next": "Begin with the thing: “The date is missing.”"
+    },
+    {
+     "see": "If it says what is wrong but not what to do.",
+     "means": "The person is still stuck.",
+     "next": "Add one step."
+    },
+    {
+     "see": "If all three are equally loud.",
+     "means": "Then none stands out.",
+     "next": "What is lost if number 1 is missed? And number 3?"
+    }
+   ]
+  }
+ },
+ "lines": {
+  "fault": "What is the main fault of this answer? Tap one. Then tap the check mark.",
+  "fault.l": "What it says is clear, and its weight is right. But for too long nobody knew anything.",
+  "fault.u": "It is there in time and is noticed. Still the user does not know how to go on.",
+  "fault.b": "Right and in time, but it stops people for a trifle.",
+  "fault.s": "Right and in time, but so small that a great loss can pass unseen.",
+  "answer.i1": "Which message helps most? Tap one. Then tap the check mark.",
+  "answer.i1.why": "It names what is wrong and where to look. The other two only say that something is.",
+  "answer.i2": "What is the worst part? Tap one. Then tap the check mark.",
+  "answer.i2.why": "What people have typed must be kept. One slip should cost one repair.",
+  "answer.i3": "Which answer is best? Tap one. Then tap the check mark.",
+  "answer.i3.why": "It gives the likely cause, and before you send it.",
+  "answer.i4": "Which order of answers fits? Tap one. Then tap the check mark.",
+  "answer.i4.why": "First: I have it. Then: it is done. In silence, people press again.",
+  "answer.i5": "What should it say? Tap one. Then tap the check mark.",
+  "answer.i5.why": "People rely on “Sent”. An answer must tell the state as it is.",
+  "answer.i6": "How many orders arrive? Tap one. Then tap the check mark.",
+  "answer.i6.why": "100 and 30 more. An answer at once, and a button that rests while it works, would prevent the 30.",
+  "answer.i7": "What is the best answer? Tap one. Then tap the check mark.",
+  "answer.i7.why": "A small matter that can be taken back needs no question before.",
+  "answer.i8": "What fits this weight? Tap one. Then tap the check mark.",
+  "answer.i8.why": "Say: “312 photos and all messages will be gone for good.” Then people can decide.",
+  "answer.i9": "What had the question taught? Tap one. Then tap the check mark.",
+  "answer.i9.why": "A question that comes always is no longer heard. Keep it for what cannot be undone.",
+  "answer.i10": "What is better about the first pair? Tap one. Then tap the check mark.",
+  "answer.i10.why": "You can decide without going back to the text.",
+  "answer.i11": "What does the second button do? Tap one. Then tap the check mark.",
+  "answer.i11.why": "A fair button says “No, thanks”. This trick is known as confirmshaming.",
+  "answer.i12": "When should it check? Tap one. Then tap the check mark.",
+  "answer.i12.why": "Before you have finished, any address is wrong. After the box you still have it in mind.",
+  "answer.i13": "What must the maker do? Tap one. Then tap the check mark.",
+  "answer.i13.why": "A message can be spoken without taking her away from her place. That is what the web standard asks for.",
+  "answer.i14": "Who is left alone with it? Tap one. Then tap the check mark.",
+  "answer.i14.why": "Add a sign and a sentence beside the box. They help all others as well.",
+  "answer.i15": "What is missing? Tap one. Then tap the check mark.",
+  "answer.i15.why": "The message belongs where the repair is made. A list on top with links can help in addition.",
+  "answer.i16": "What do people learn from this? Tap one. Then tap the check mark.",
+  "answer.i16.why": "A bar that does not tell the truth is worse than the sentence “This takes about three minutes”.",
+  "answer.i17": "Why is the second one better? Tap one. Then tap the check mark.",
+  "answer.i17.why": "You can act on it at once. Blame repairs nothing.",
+  "answer.i18": "What should happen, and when? Tap one. Then tap the check mark.",
+  "answer.i18.why": "What makes the task impossible must be said first.",
+  "answer.i19": "What do you need to hear from the machine? Tap one. Then tap the check mark.",
+  "answer.i19.why": "If it does not know, it must say so. Paying again could cost you twice.",
+  "answer.i20": "What do click and lamp tell him that the plate cannot tell yet? Tap one. Then tap the check mark.",
+  "answer.i20.why": "The effect is slow. The sign that it has begun comes at once.",
+  "answer.i21": "Which row goes from quiet to loud? Tap one. Then tap the check mark.",
+  "answer.i21.why": "The first can wait for hours, the second for minutes, the third not at all: with smoke, everybody gets out at once and calls 911 from outside.",
+  "answer.i22": "What will happen after some weeks? Tap one. Then tap the check mark.",
+  "answer.i22.why": "If all is loud, nothing is. Let the ring stand for the one that matters.",
+  "answer.i23": "What is missing under the joke? Tap one. Then tap the check mark.",
+  "answer.i23.why": "People are worried. Say what has happened to their money and what to do before midnight.",
+  "answer.i24": "What would you add so that the user can go on? Tap one. Then tap the check mark.",
+  "answer.i24.why": "“This file has 12 MB. The limit is 10 MB.” Now one can shrink it.",
+  "answer.i25": "What do people want to know? Tap one. Then tap the check mark.",
+  "answer.i25.why": "“Choose a day to go on” would tell them.",
+  "answer.i26": "What does this answer tell you? Tap one. Then tap the check mark.",
+  "answer.i26.why": "It answers before the act, so that you can still change your mind.",
+  "answer.i27": "What could be the reason? Tap one. Then tap the check mark.",
+  "answer.i27.why": "“We have your form. You will hear from us by Friday” closes the matter.",
+  "answer.i28": "What would be a safer answer? Tap one. Then tap the check mark.",
+  "answer.i28.why": "It repeats what it understood. If it heard 50, you notice at once.",
+  "answer.i29": "Which change is the best one? Tap one. Then tap the check mark.",
+  "answer.i29.why": "Some people need more time. A warning with “I need more time” costs nothing.",
+  "answer.i30": "What would be a true answer? Tap one. Then tap the check mark.",
+  "answer.i30.why": "It says what is done, what is not, and why."
+ }
+}

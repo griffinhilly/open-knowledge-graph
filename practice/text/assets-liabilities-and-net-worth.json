@@ -1,0 +1,255 @@
+{
+ "title": "What is owned and what is owed",
+ "intro": "You are learning to list what somebody owns and owes. You also learn what the difference says, and what it does not.",
+ "errors": {
+  "forgets-the-loan": {
+   "means": "You may have left out the loan on the thing.",
+   "next": "How much of it still belongs to the lender?"
+  },
+  "gives-the-loan": {
+   "means": "You may have given the loan, not what is left.",
+   "next": "What is left when it comes off the worth?"
+  },
+  "adds-the-debt": {
+   "means": "You may have added a debt instead of taking it off.",
+   "next": "Does a debt make the sum larger or smaller?"
+  },
+  "takes-the-debt-off-twice": {
+   "means": "You may have taken the debt off a second time.",
+   "next": "Go back from the end: what was there before the debt came off?"
+  },
+  "one-side-only": {
+   "means": "You may have looked at one side of the list only.",
+   "next": "What does the other one do?"
+  },
+  "sign-turned": {
+   "means": "You may have turned a gain and a loss round.",
+   "next": "Did the household gain or lose by it?"
+  },
+  "price-paid": {
+   "means": "You may have used the old price.",
+   "next": "What would it bring today?"
+  },
+  "pay-is-worth": {
+   "means": "You may think that high pay means a high net worth.",
+   "next": "What is left on the day of the list?"
+  },
+  "debt-is-shame": {
+   "means": "You may have judged a person by a number.",
+   "next": "What does the number leave out?"
+  },
+  "any-debt-same": {
+   "means": "You may think that all debts are alike.",
+   "next": "Does a thing stand behind it?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again: what follows from it?"
+  },
+  "whatkindoflineisit-as-m": {
+   "means": "You may take everything that is worth something for money.",
+   "next": "Would it have to be sold first?"
+  },
+  "whatkindoflineisit-as-t": {
+   "means": "You may think that everything owned has to be sold first.",
+   "next": "Is it money already, or does it need a buyer?"
+  },
+  "whatkindoflineisit-as-s": {
+   "means": "You may think that every debt has a thing behind it.",
+   "next": "Which thing could the lender take?"
+  },
+  "whatkindoflineisit-as-u": {
+   "means": "You may think that a debt is never more than a promise.",
+   "next": "Does the text name something that the lender could take?"
+  }
+ },
+ "tasks": {
+  "what-kind-of-line-is-it": {
+   "title": "What kind of line is it?",
+   "about": "This checks that you can sort what is owned and owed."
+  },
+  "what-is-really-theirs": {
+   "title": "What is really theirs?",
+   "about": "This checks that you can work out net worth."
+  },
+  "owning-owing-earning": {
+   "title": "Owning, owing, earning",
+   "about": "This checks that you can say what the list shows and what it leaves out."
+  },
+  "a-household-on-two-sheets": {
+   "title": "A household on a sheet",
+   "materials": "Paper and pencil.",
+   "setup": "An invented household on one day:\n{p}",
+   "say": "1. Take a sheet and fold it: owned on the left, owed on the right.\n2. Write each line in. For things, write what they would bring today.\n3. Mark the debts that have a thing behind them, and draw a line to that thing.\n4. Work out the net worth, which is what is owned less what is owed. Compare:\n{k}\n5. Now this happens:\n{e}\n6. Write the sheet again and say which side moved.\n7. Write three things that matter for this household and do not stand on the sheet.",
+   "watch": [
+    {
+     "see": "If the old price stands on the left:",
+     "means": "That is what was paid, not what the thing is worth.",
+     "next": "Write what a buyer would give today."
+    },
+    {
+     "see": "If both sides moved and the sum stayed the same:",
+     "means": "That is right for a swap.",
+     "next": "Say what was swapped for what."
+    },
+    {
+     "see": "If you wrote a comment about the person:",
+     "means": "The sheet knows nothing about luck or illness.",
+     "next": "Write a question instead."
+    },
+    {
+     "see": "If something that is only rented stands on the left:",
+     "means": "It belongs to somebody else.",
+     "next": "Strike it out, but a deposit may stay."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "the Silvas rent; savings 900; a car worth 3,000 with 1,200 still owed; a card with 400": "The Silvas rent.\nSavings 900.\nA car worth 3,000 with 1,200 still owed.\nA card with 400.",
+    "Bea: a house worth 120,000 with 95,000 still owed; an account with 2,000; a student loan of 9,000": "Bea: a house worth 120,000 with 95,000 still owed.\nAn account with 2,000.\nA student loan of 9,000.",
+    "Idris, 22: a laptop worth 250; 150 in cash; a loan for his course of 7,000": "Idris, 22: a laptop worth 250.\n150 in cash.\nA loan for his course of 7,000.",
+    "Mrs. Lind, 70: a small house without a loan, worth 80,000; an account with 5,000; a dentist’s bill of 600": "Mrs. Lind, 70: a small house without a loan, worth 80,000.\nAn account with 5,000.\nA dentist’s bill of 600.",
+    "Rui drives a taxi: car worth 11,000 with 12,500 still owed; savings 700; the boss owes him 300": "Rui drives a taxi: car worth 11,000 with 12,500 still owed.\nSavings 700.\nThe boss owes him 300."
+   }
+  }
+ },
+ "lines": {
+  "whatkindoflineisit": "A line in the list of an invented household. What kind is it? Tap one. Then tap the check mark.",
+  "whatkindoflineisit.m": "It is money already, or somebody must pay it.",
+  "whatkindoflineisit.t": "It is worth something only when a buyer comes.",
+  "whatkindoflineisit.s": "The lender may take the thing if the debt is not paid.",
+  "whatkindoflineisit.u": "The lender has only the promise and the law.",
+  "whatisreallytheirs.i1": "What part of the worth is really the owner’s? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i1.why": "10,500 less 8,500 is 2,000.",
+  "whatisreallytheirs.i2": "How much is owned in all? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i2.why": "What is owned, less 6,800, gives 5,700. So 5,700 plus 6,800 is 12,500.",
+  "whatisreallytheirs.i3": "By how much did the net worth change? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i3.why": "The things lost 2,700 of their value, and the debt fell by 900. 2,700 less 900 is 1,800, so net worth fell by 1,800.",
+  "whatisreallytheirs.i4": "What part of the worth is really the owner’s? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i4.why": "28,000 less 17,000 is 11,000.",
+  "whatisreallytheirs.i5": "How much is owned in all? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i5.why": "What is owned, less 400, gives 7,500. So 7,500 plus 400 is 7,900.",
+  "whatisreallytheirs.i6": "By how much did the net worth change? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i6.why": "The debt fell by 1,400, and the things lost 1,100 of their value. 1,400 less 1,100 is 300, so net worth rose by 300.",
+  "whatisreallytheirs.i7": "What part of the worth is really the owner’s? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i7.why": "29,000 less 3,500 is 25,500.",
+  "whatisreallytheirs.i8": "How much is owned in all? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i8.why": "What is owned, less 5,600, gives 4,000. So 4,000 plus 5,600 is 9,600.",
+  "whatisreallytheirs.i9": "By how much did the net worth change? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i9.why": "The debt fell by 1,800, and the things lost 1,100 of their value. 1,800 less 1,100 is 700, so net worth rose by 700.",
+  "whatisreallytheirs.i10": "What part of the worth is really the owner’s? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i10.why": "14,000 less 11,000 is 3,000.",
+  "whatisreallytheirs.i11": "How much is owned in all? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i11.why": "What is owned, less 3,400, gives 1,800. So 1,800 plus 3,400 is 5,200.",
+  "whatisreallytheirs.i12": "By how much did the net worth change? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i12.why": "The things lost 2,700 of their value, and the debt fell by 1,300. 2,700 less 1,300 is 1,400, so net worth fell by 1,400.",
+  "whatisreallytheirs.i13": "What part of the worth is really the owner’s? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i13.why": "8,500 less 2,000 is 6,500.",
+  "whatisreallytheirs.i14": "How much is owned in all? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i14.why": "What is owned, less 3,200, gives 3,400. So 3,400 plus 3,200 is 6,600.",
+  "whatisreallytheirs.i15": "By how much did the net worth change? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i15.why": "The things lost 1,200 of their value, and the debt fell by 200. 1,200 less 200 is 1,000, so net worth fell by 1,000.",
+  "whatisreallytheirs.i16": "What part of the worth is really the owner’s? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i16.why": "19,500 less 5,500 is 14,000.",
+  "whatisreallytheirs.i17": "How much is owned in all? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i17.why": "What is owned, less 2,900, gives 7,400. So 7,400 plus 2,900 is 10,300.",
+  "whatisreallytheirs.i18": "By how much did the net worth change? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i18.why": "The debt fell by 2,400, and the things lost 300 of their value. 2,400 less 300 is 2,100, so net worth rose by 2,100.",
+  "whatisreallytheirs.i19": "What part of the worth is really the owner’s? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i19.why": "The loan is 4,500 larger than the worth, so the part is below zero.",
+  "whatisreallytheirs.i20": "How much is owned in all? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i20.why": "What is owned, less 2,200, gives 1,000. So 1,000 plus 2,200 is 3,200.",
+  "whatisreallytheirs.i21": "By how much did the net worth change? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i21.why": "The debt fell by 1,900, and the things lost 1,400 of their value. 1,900 less 1,400 is 500, so net worth rose by 500.",
+  "whatisreallytheirs.i22": "What part of the worth is really the owner’s? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i22.why": "18,000 less 2,000 is 16,000.",
+  "whatisreallytheirs.i23": "How much is owned in all? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i23.why": "What is owned, less 1,000, gives 4,500. So 4,500 plus 1,000 is 5,500.",
+  "whatisreallytheirs.i24": "By how much did the net worth change? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i24.why": "The things lost 3,000 of their value, and the debt fell by 900. 3,000 less 900 is 2,100, so net worth fell by 2,100.",
+  "whatisreallytheirs.i25": "What part of the worth is really the owner’s? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i25.why": "21,500 less 9,000 is 12,500.",
+  "whatisreallytheirs.i26": "How much is owned in all? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i26.why": "What is owned, less 6,200, gives 7,900. So 7,900 plus 6,200 is 14,100.",
+  "whatisreallytheirs.i27": "By how much did the net worth change? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i27.why": "The debt fell by 2,600, and the things lost 700 of their value. 2,600 less 700 is 1,900, so net worth rose by 1,900.",
+  "whatisreallytheirs.i28": "What part of the worth is really the owner’s? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i28.why": "The loan is 11,500 larger than the worth, so the part is below zero.",
+  "whatisreallytheirs.i29": "How much is owned in all? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i29.why": "What is owned, less 300, gives 3,900. So 3,900 plus 300 is 4,200.",
+  "whatisreallytheirs.i30": "By how much did the net worth change? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i30.why": "The things lost 1,600 of their value, and the debt fell by 1,300. 1,600 less 1,300 is 300, so net worth fell by 300.",
+  "whatisreallytheirs.i31": "What part of the worth is really the owner’s? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i31.why": "28,000 less 2,000 is 26,000.",
+  "whatisreallytheirs.i32": "How much is owned in all? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i32.why": "What is owned, less 2,900, gives 6,400. So 6,400 plus 2,900 is 9,300.",
+  "whatisreallytheirs.i33": "By how much did the net worth change? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i33.why": "The things lost 2,500 of their value, and the debt fell by 2,400. 2,500 less 2,400 is 100, so net worth fell by 100.",
+  "whatisreallytheirs.i34": "What part of the worth is really the owner’s? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i34.why": "9,500 less 2,500 is 7,000.",
+  "whatisreallytheirs.i35": "How much is owned in all? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i35.why": "What is owned, less 1,300, gives 3,000. So 3,000 plus 1,300 is 4,300.",
+  "whatisreallytheirs.i36": "By how much did the net worth change? Tap one. Then tap the check mark.",
+  "whatisreallytheirs.i36.why": "The things lost 800 of their value, and the debt fell by 600. 800 less 600 is 200, so net worth fell by 200.",
+  "owningowingearning.i1": "What does the pay leave out? Tap one. Then tap the check mark.",
+  "owningowingearning.i1.why": "Pay is a flow. Net worth is what stands there on one day.",
+  "owningowingearning.i2": "What should stand there? Tap one. Then tap the check mark.",
+  "owningowingearning.i2.why": "The list asks for the worth of this day.",
+  "owningowingearning.i3": "What is a fair answer? Tap one. Then tap the check mark.",
+  "owningowingearning.i3.why": "The list does not show her training or her pay.",
+  "owningowingearning.i4": "What do they own of it? Tap one. Then tap the check mark.",
+  "owningowingearning.i4.why": "200,000 less 150,000 is 50,000.",
+  "owningowingearning.i5": "Which one can cost Ines her car? Tap one. Then tap the check mark.",
+  "owningowingearning.i5.why": "The car stands behind this one.",
+  "owningowingearning.i6": "What happened to his net worth? Tap one. Then tap the check mark.",
+  "owningowingearning.i6.why": "500 less owned, 500 less owed.",
+  "owningowingearning.i7": "What can one read from that? Tap one. Then tap the check mark.",
+  "owningowingearning.i7.why": "Renting is a way to live. Many choose it or need it.",
+  "owningowingearning.i8": "What is wrong? Tap one. Then tap the check mark.",
+  "owningowingearning.i8.why": "A leased car goes back in the end.",
+  "owningowingearning.i9": "What is one reason? Tap one. Then tap the check mark.",
+  "owningowingearning.i9.why": "The lender carries more risk of losing the money.",
+  "owningowingearning.i10": "What should each write? Tap one. Then tap the check mark.",
+  "owningowingearning.i10.why": "6,000 shared by 2 is 3,000.",
+  "owningowingearning.i11": "Which number fits the list? Tap one. Then tap the check mark.",
+  "owningowingearning.i11.why": "That is what it brings today.",
+  "owningowingearning.i12": "What does the list alone not tell? Tap one. Then tap the check mark.",
+  "owningowingearning.i12.why": "A list is a picture of one day.",
+  "owningowingearning.i13": "What about the net worth? Tap one. Then tap the check mark.",
+  "owningowingearning.i13.why": "The list goes up, the purse does not.",
+  "owningowingearning.i14": "What does his net worth not show? Tap one. Then tap the check mark.",
+  "owningowingearning.i14.why": "The number has no place for it.",
+  "owningowingearning.i15": "What is wrong with that? Tap one. Then tap the check mark.",
+  "owningowingearning.i15.why": "Only what is owned on that day counts.",
+  "owningowingearning.i16": "What happens if he sells it for that? Tap one. Then tap the check mark.",
+  "owningowingearning.i16.why": "5,000 less 3,500 is 1,500.",
+  "owningowingearning.i17": "What does this leave out? Tap one. Then tap the check mark.",
+  "owningowingearning.i17.why": "A loan for a tool can bring work. An expensive one can be a burden for years.",
+  "owningowingearning.i18": "What is her net worth? Tap one. Then tap the check mark.",
+  "owningowingearning.i18.why": "4,000 less 4,000 is 0.",
+  "owningowingearning.i19": "What is wrong with this idea? Tap one. Then tap the check mark.",
+  "owningowingearning.i19.why": "And it is private, too.",
+  "owningowingearning.i20": "What does the lender keep? Tap one. Then tap the check mark.",
+  "owningowingearning.i20.why": "The thing stands behind the debt.",
+  "owningowingearning.i21": "By how much did it fall? Tap one. Then tap the check mark.",
+  "owningowingearning.i21.why": "900 more owed, 400 more owned. 900 less 400 is 500.",
+  "owningowingearning.i22": "How does the list change when he adds it? Tap one. Then tap the check mark.",
+  "owningowingearning.i22.why": "A claim to money is something owned.",
+  "owningowingearning.i23": "What did they get for it? Tap one. Then tap the check mark.",
+  "owningowingearning.i23.why": "A number can fall for a good reason.",
+  "owningowingearning.i24": "What may explain it without any blame? Tap one. Then tap the check mark.",
+  "owningowingearning.i24.why": "Starts differ.",
+  "owningowingearning.i25": "What does he put at risk? Tap one. Then tap the check mark.",
+  "owningowingearning.i25.why": "If he does not pay, it may be taken.",
+  "owningowingearning.i26": "Which one? Tap one. Then tap the check mark.",
+  "owningowingearning.i26.why": "4,000 against 1,000.",
+  "owningowingearning.i27": "What about the 500? Tap one. Then tap the check mark.",
+  "owningowingearning.i27.why": "What one only keeps for others is not owned.",
+  "owningowingearning.i28": "What would be more careful? Tap one. Then tap the check mark.",
+  "owningowingearning.i28.why": "Health, time, people and pay are not in it.",
+  "owningowingearning.i29": "By how much does the debt fall? Tap one. Then tap the check mark.",
+  "owningowingearning.i29.why": "150 less 30 is 120.\nInterest is the price of the loan.",
+  "owningowingearning.i30": "Is net worth the right number? Tap one. Then tap the check mark.",
+  "owningowingearning.i30.why": "A house or a car does not pay a bill by tomorrow."
+ }
+}

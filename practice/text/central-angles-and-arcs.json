@@ -1,0 +1,189 @@
+{
+ "title": "Central angles and arcs",
+ "intro": "You are learning how an angle at the center of a circle measures a piece of the circle.",
+ "errors": {
+  "mixes-up-degrees-and-length": {
+   "means": "Degrees give the part of the circle, but a length depends on the radius too.",
+   "next": "Ask whether the question wants “what part” or “how far”."
+  },
+  "takes-the-other-arc": {
+   "means": "Two points cut a circle into two arcs that add up to 360°.",
+   "next": "Check which way around is meant."
+  },
+  "misjudges-half-a-circle": {
+   "means": "Half a circle is 180°, which is one half, or 30 minutes on a clock.",
+   "next": "Compare your arc with half a circle."
+  },
+  "thinks-the-larger-circle-has-more-degrees": {
+   "means": "Every full circle has 360°, whatever its size.",
+   "next": "Ask what part of its own circle each arc is."
+  },
+  "uses-the-area-for-the-length": {
+   "means": "The crust is a length, but the slice is an area.",
+   "next": "Decide whether the question asks about the crust or the slice."
+  },
+  "takes-half-without-reason": {
+   "means": "Nothing here is cut in half.",
+   "next": "Find a rule in the words that says something is halved."
+  },
+  "takes-180-for-the-whole-turn": {
+   "means": "A full turn has 360°, not 180°.",
+   "next": "Start from the degrees in a whole circle."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "angles-around-the-center": {
+   "title": "Angles around the center",
+   "about": "This checks that you can find central angles that fill a circle."
+  },
+  "as-far-as-the-arc-goes": {
+   "title": "As far as the arc",
+   "about": "This checks that you can find the length of an arc."
+  },
+  "small-half-or-large": {
+   "title": "Minor, half or major",
+   "about": "This checks that you can tell minor arcs, semicircles and major arcs apart."
+  },
+  "part-of-the-circle": {
+   "title": "Part of the circle",
+   "about": "This checks that you can use arcs and central angles, and find slips."
+  },
+  "make-a-sector": {
+   "title": "Make a slice",
+   "materials": "paper, a compass or string and a pencil, a ruler, a protractor, scissors with round tips, string",
+   "setup": "On a firm pad, draw a circle of radius {r} cm, with a compass or a swung string. Make a {a} slice.",
+   "say": "1. Which part of the circle is the slice? Check: {p}.\n2. Guess the arc’s length, then measure it with string.\n3. Calculate that part of 2 × π × {r}, about {l} cm.\n4. Draw a second circle, same center, radius half as large again. Lengthen the angle’s sides.\n5. How many degrees and how long is the new arc? About {b} cm?\n6. Cut out the small slice. How many like it fill its circle?\n7. How do degrees and length of an arc differ?",
+   "watch": [
+    {
+     "see": "If string and calculation differ by a few millimeters:",
+     "means": "The string slips on a curve.",
+     "next": "Use a thicker thread and lay it down slowly."
+    },
+    {
+     "see": "If you say the outer arc has more degrees:",
+     "means": "It is longer, but the angle is the same.",
+     "next": "Ask what part of its own circle each arc is."
+    },
+    {
+     "see": "If the slices do not fill the circle:",
+     "means": "The angle is a little off.",
+     "next": "Measure it again from the center."
+    },
+    {
+     "see": "If you use both words correctly:",
+     "means": "You can now try it with a clock.",
+     "next": "Find how far the tip of a hand goes in 5 minutes."
+    }
+   ],
+   "safety": "A compass has a sharp point: work on a firm pad and close it when you finish. Cut with scissors while you sit at a table."
+  }
+ },
+ "lines": {
+  "arc": "What kind of arc is it? Tap one. Then tap the check mark.",
+  "arc.min": "A minor arc is less than half of the circle, under 180°.",
+  "arc.semi": "A semicircle is exactly half of the circle, 180°.",
+  "arc.maj": "A major arc is more than half of the circle, over 180°.",
+  "arc.w3": "2/5 of 360° is 144°, which is under 180°.",
+  "arc.w4": "What is left is 360 − 200 = 160°, which is under 180°.",
+  "arc.w5": "The arc is 3 × 45° = 135°, which is under 180°.",
+  "arc.w6": "The hand passes 25 × 6° = 150°, which is under 180°.",
+  "arc.w7": "The arc is 4 × 30° = 120°, which is under 180°.",
+  "arc.w8": "Half would be 50%, and 45% is less.",
+  "arc.w9": "Half of 12 cm is 6 cm, and 5 cm is less.",
+  "arc.w10": "The arc is 4 × 40° = 160°, which is under 180°.",
+  "arc.w11": "The arc is 5 × 30° = 150°, which is under 180°.",
+  "arc.w12": "The arc is 0.4 × 360° = 144°, which is under 180°.",
+  "arc.w14": "A diameter cuts the circle into two equal halves.",
+  "arc.w15": "What is left is 360 − 180 = 180°, exactly half.",
+  "arc.w16": "The slices 4 of 8 make exactly half of the pizza.",
+  "arc.w17": "The hand passes 30 × 6° = 180°, exactly half.",
+  "arc.w18": "The arc is 6 × 30° = 180°, exactly half.",
+  "arc.w20": "The length 6 cm is exactly half of 12 cm.",
+  "arc.w21": "The arc is 4 × 45° = 180°, exactly half.",
+  "arc.w22": "The arc is 6 × 30° = 180°, exactly half.",
+  "arc.w23": "The fraction 3/6 is the same as one half.",
+  "arc.w24": "The whole way around is 2 × π × r, so π × r is half.",
+  "arc.w27": "Half of 7 parts is 3.5, and 4 parts are more.",
+  "arc.w28": "What is left is 360 − 170 = 190°, which is over 180°.",
+  "arc.w29": "The arc is 5 × 45° = 225°, which is over 180°.",
+  "arc.w30": "The hand passes 35 × 6° = 210°, which is over 180°.",
+  "arc.w31": "The arc is 7 × 30° = 210°, which is over 180°.",
+  "arc.w32": "Half would be 50%, and 55% is more.",
+  "arc.w33": "Half of 12 cm is 6 cm, and 7 cm is more.",
+  "arc.w34": "The arc is 4 × 50° = 200°, which is over 180°.",
+  "arc.w35": "The arc is 8 × 30° = 240°, which is over 180°.",
+  "arc.w36": "The arc is 0.6 × 360° = 216°, which is over 180°.",
+  "arcs.i1": "How many degrees does its minor arc have? Tap one. Then tap the check mark.",
+  "arcs.i1.why": "An arc has the same number of degrees as its central angle.",
+  "arcs.i2": "How many degrees does the major arc have? Tap one. Then tap the check mark.",
+  "arcs.i2.why": "Both arcs make a full circle, and 360 − 80 = 280.",
+  "arcs.i3": "How many degrees does the arc from C on to A have? Tap one. Then tap the check mark.",
+  "arcs.i3.why": "The three arcs make a full circle, so 360 − 70 − 95 = 195.",
+  "arcs.i4": "How long is the arc, in terms of π? Tap one. Then tap the check mark.",
+  "arcs.i4.why": "The arc is 1/9 of the way around, and 1/9 of 18π is 2π.",
+  "arcs.i5": "How long is the arc, in terms of π? Tap one. Then tap the check mark.",
+  "arcs.i5.why": "The way around is 12π, and a quarter of that is 3π.",
+  "arcs.i6": "How large is the slice, in terms of π? Tap one. Then tap the check mark.",
+  "arcs.i6.why": "The whole area is 36π, and a sixth of that is 6π.",
+  "arcs.i7": "What is true? Tap one. Then tap the check mark.",
+  "arcs.i7.why": "Both are the same part, but the way around Q is 5 times as long.",
+  "arcs.i8": "Which arc has more degrees? Tap one. Then tap the check mark.",
+  "arcs.i8.why": "The same 3 cm is a larger part of the small circle.",
+  "arcs.i9": "How large is the angle of each slice at the center? Tap one. Then tap the check mark.",
+  "arcs.i9.why": "Eight equal slices share 360°, and 360 ÷ 8 = 45.",
+  "arcs.i10": "How many degrees does the arc of the rest have? Tap one. Then tap the check mark.",
+  "arcs.i10.why": "Five slices are left, and 5 × 45 = 225.",
+  "arcs.i11": "How many degrees does its tip pass? Tap one. Then tap the check mark.",
+  "arcs.i11.why": "Each minute is 6°, and 25 × 6 = 150.",
+  "arcs.i12": "About how far does it go? Tap one. Then tap the check mark.",
+  "arcs.i12.why": "It goes a quarter of 20π cm, which is about 15.7 cm.",
+  "arcs.i13": "How many degrees does the arc have? Tap one. Then tap the check mark.",
+  "arcs.i13.why": "A fifth of the full circle is 360 ÷ 5 = 72.",
+  "arcs.i14": "What part of the circle is it? Tap one. Then tap the check mark.",
+  "arcs.i14.why": "The part is 120 out of 360, which is one third.",
+  "arcs.i15": "How large is the central angle? Tap one. Then tap the check mark.",
+  "arcs.i15.why": "The arc is a quarter of the way around, so the angle is a quarter of 360°.",
+  "arcs.i16": "How long is the whole way around? Tap one. Then tap the check mark.",
+  "arcs.i16.why": "The circle holds 12 arcs of 30°, and 12 × 2 = 24.",
+  "arcs.i17": "What is x? Tap one. Then tap the check mark.",
+  "arcs.i17.why": "The angles fill the circle, so 6x = 360.",
+  "arcs.i18": "How large is the central angle? Tap one. Then tap the check mark.",
+  "arcs.i18.why": "The part is 35% of 360°, and 0.35 × 360 = 126.",
+  "arcs.i19": "What happens to the arc length? Tap one. Then tap the check mark.",
+  "arcs.i19.why": "The arc is now twice the part of the same circle.",
+  "arcs.i20": "What happens to the degrees of the arc? Tap one. Then tap the check mark.",
+  "arcs.i20.why": "The part of the circle has not changed, so neither have the degrees.",
+  "arcs.i21": "What happens to the arc length? Tap one. Then tap the check mark.",
+  "arcs.i21.why": "The way around doubles, and the arc is the same part of it.",
+  "arcs.i22": "Is it a central angle? Tap one. Then tap the check mark.",
+  "arcs.i22.why": "A central angle needs its corner at the center.",
+  "arcs.i23": "How long is the chord? Tap one. Then tap the check mark.",
+  "arcs.i23.why": "Two equal radii with 60° between them make a triangle with all sides equal.",
+  "arcs.i24": "What does “arc AB” alone not tell? Tap one. Then tap the check mark.",
+  "arcs.i24.why": "Two points leave two arcs, so a third point on the arc names it.",
+  "arcs.i25": "How far did you run? Tap one. Then tap the check mark.",
+  "arcs.i25.why": "270 out of 360 is three quarters, and 3/4 of 400 is 300.",
+  "arcs.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "arcs.i26.why": "144π is the area. The way around is 24π, and 1/12 of that is 2π.",
+  "arcs.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "arcs.i27.why": "Both arcs make 360°, so the other one is 250°.",
+  "arcs.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "arcs.i28.why": "An arc of 160° is less than half, so it is a minor arc.",
+  "arcs.i29": "Through what angle does it turn in 1 hour? Tap one. Then tap the check mark.",
+  "arcs.i29.why": "A full turn takes 24 hours, and 360 ÷ 24 = 15.",
+  "arcs.i30": "About how long is the arc of its outer edge? Tap one. Then tap the check mark.",
+  "arcs.i30.why": "It is a quarter of 160π cm, about 126 cm."
+ }
+}

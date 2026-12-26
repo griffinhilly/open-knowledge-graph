@@ -166,7 +166,7 @@
   "mirror.i23.why": "The two normals stand at 90° to each other: 90 − 40 = 50.",
   "mirror.i24": "Two mirrors stand in a corner at 90°. At what angle to its normal does the ray meet the second one? Tap one. Then tap the check mark.",
   "mirror.i24.why": "The two normals stand at 90° to each other: 90 − 75 = 15.",
-  "bend": "How does the wave go on? (a number in brackets is the speed of light there, in thousands of km per second).",
+  "bend": "How does the wave go on? (a number in brackets is the speed of light there, in thousands of km per second). Tap one. Then tap the check mark.",
   "bend.t": "It meets the edge at a slant and gets slower.",
   "bend.a": "It meets the edge at a slant and gets faster.",
   "bend.s": "It comes head-on, or its speed does not change.",

@@ -1,0 +1,267 @@
+{
+ "title": "Which goal comes first",
+ "intro": "You are learning to put goals in order when the money is not enough for all of them at once.",
+ "errors": {
+  "only-the-first": {
+   "means": "You may have stopped when the first goal was done.",
+   "next": "When is the second one done?"
+  },
+  "only-the-second": {
+   "means": "You may have left out what happens before the second goal begins.",
+   "next": "What happens before it begins?"
+  },
+  "side-by-side": {
+   "means": "You may have split the money, although here one goal comes after the other.",
+   "next": "Here one comes after the other."
+  },
+  "takes-it-all": {
+   "means": "You may have given all of the money to one goal.",
+   "next": "Which part goes to this one?"
+  },
+  "other-part": {
+   "means": "You may have given the part for the other goal.",
+   "next": "Which goal is asked for?"
+  },
+  "gives-the-paid-off": {
+   "means": "You may have given the debt, not the cost of waiting.",
+   "next": "What does one month of waiting cost?"
+  },
+  "one-month-only": {
+   "means": "You may have counted one month only.",
+   "next": "How many months does it wait?"
+  },
+  "forgets-the-surprise": {
+   "means": "You may have used the plan from before the surprise.",
+   "next": "How many months does it eat?"
+  },
+  "gives-the-delay": {
+   "means": "You may have given only the months that are added.",
+   "next": "Old months plus these."
+  },
+  "loudest-first": {
+   "means": "You may have put first what is on your mind most.",
+   "next": "What happens if it waits?"
+  },
+  "numbers-decide-all": {
+   "means": "You may think that numbers alone decide what is right.",
+   "next": "What matters to this person?"
+  },
+  "all-or-nothing": {
+   "means": "You may think that one goal has to get everything.",
+   "next": "Could each get a part?"
+  },
+  "blames-the-person": {
+   "means": "You may have judged the person when little or nothing was left over.",
+   "next": "What was left over at all?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again: what follows from it?"
+  },
+  "whatspeaksforfirst-as-d": {
+   "means": "You may think that everything wanted soon has a fixed day.",
+   "next": "Is there a day after which it is over?"
+  },
+  "whatspeaksforfirst-as-c": {
+   "means": "You may think that whatever costs much will soon cost more.",
+   "next": "Does it cost more next month than today?"
+  },
+  "whatspeaksforfirst-as-b": {
+   "means": "You may think that whatever is useful protects you.",
+   "next": "What could happen tomorrow, and who would suffer?"
+  },
+  "whatspeaksforfirst-as-w": {
+   "means": "You may think that it can wait because nothing has happened yet.",
+   "next": "What would be lost by waiting half a year?"
+  }
+ },
+ "tasks": {
+  "what-speaks-for-first": {
+   "title": "What speaks for first?",
+   "about": "This checks that you can tell why a goal might come early."
+  },
+  "one-after-the-other": {
+   "title": "One after the other",
+   "about": "This checks that you can work out when goals are done."
+  },
+  "what-comes-first": {
+   "title": "What comes first?",
+   "about": "This checks that you can think about an order and its price."
+  },
+  "two-orders-one-purse": {
+   "title": "Two orders, one purse",
+   "materials": "Paper, scissors and a pencil.",
+   "setup": "An invented person has {s} dollars a month for these goals:\n{p}",
+   "say": "1. Write each goal on a slip of paper with its sum.\n2. Write on each slip: a fixed day? More expensive by waiting? Bad without it?\n3. Lay the slips in an order and work out in which month each goal is done.\n4. Compare one order:\n{k}\n5. Now lay a different order, and work it out again.\n6. Write for each order one sentence that defends it.\n7. Now this happens:\n{e}\n8. Move the slips and say what moved, and why.",
+   "watch": [
+    {
+     "see": "If you found only one order that makes sense:",
+     "means": "Another person may see it another way.",
+     "next": "Ask what would matter most to that person."
+    },
+    {
+     "see": "If two goals run in the same month:",
+     "means": "That is allowed.",
+     "next": "Share the monthly sum between them."
+    },
+    {
+     "see": "If a goal with a fixed day comes too late:",
+     "means": "The order or the sum has to change.",
+     "next": "Look for a slip that could wait instead."
+    },
+    {
+     "see": "If you wrote “just earn more”:",
+     "means": "That is not always possible.",
+     "next": "First try with the money that is there."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "exam fee 100, due in month 2; headphones 150; a debt of 100 to a friend": "Exam fee 100, due in month 2.\nHeadphones 150.\nA debt of 100 to a friend.",
+    "a cushion of 240; a card debt of 160 at 2% a month; a bike for 320": "A cushion of 240.\nA card debt of 160 at 2% a month.\nA bike for 320.",
+    "a gift of 80 for a wedding in month 3; paint for the room 60; a course for 200": "A gift of 80 for a wedding in month 3.\nPaint for the room 60.\nA course for 200.",
+    "winter tires 400, needed in month 4; a trip 300; 200 for the parents abroad": "Winter tires 400, needed in month 4.\nA trip 300.\n200 for the parents abroad.",
+    "a coat 75, it is fall; a game 50; a cushion of 100": "A coat 75, it is fall.\nA game 50.\nA cushion of 100."
+   }
+  }
+ },
+ "lines": {
+  "whatspeaksforfirst": "What speaks most for doing this early, if anything does? Tap one. Then tap the check mark.",
+  "whatspeaksforfirst.d": "After that day it is too late.",
+  "whatspeaksforfirst.c": "The price grows with every month.",
+  "whatspeaksforfirst.b": "It protects against something that may happen at any time.",
+  "whatspeaksforfirst.w": "Waiting costs little, and no day is missed.",
+  "oneaftertheother.i1": "After how many months is the second one done? Tap one. Then tap the check mark.",
+  "oneaftertheother.i1.why": "175 plus 375 is 550.\n550 shared by 25 is 22.",
+  "oneaftertheother.i2": "After how many months is the bike paid? Tap one. Then tap the check mark.",
+  "oneaftertheother.i2.why": "50% of 150 is 75.\n525 shared by 75 is 7.",
+  "oneaftertheother.i3": "How much does the waiting cost? Tap one. Then tap the check mark.",
+  "oneaftertheother.i3.why": "3% of 2,800 is 84.\n9 times 84 is 756.",
+  "oneaftertheother.i4": "How many months does it take now, from the start? Tap one. Then tap the check mark.",
+  "oneaftertheother.i4.why": "700 plus 150 is 850.\n850 shared by 50 is 17.",
+  "oneaftertheother.i5": "After how many months is the second one done? Tap one. Then tap the check mark.",
+  "oneaftertheother.i5.why": "600 plus 550 is 1,150.\n1,150 shared by 50 is 23.",
+  "oneaftertheother.i6": "After how many months is the bike paid? Tap one. Then tap the check mark.",
+  "oneaftertheother.i6.why": "75% of 60 is 45.\n630 shared by 45 is 14.",
+  "oneaftertheother.i7": "How much does the waiting cost? Tap one. Then tap the check mark.",
+  "oneaftertheother.i7.why": "2% of 1,100 is 22.\n6 times 22 is 132.",
+  "oneaftertheother.i8": "How many months does it take now, from the start? Tap one. Then tap the check mark.",
+  "oneaftertheother.i8.why": "100 plus 160 is 260.\n260 shared by 20 is 13.",
+  "oneaftertheother.i9": "After how many months is the second one done? Tap one. Then tap the check mark.",
+  "oneaftertheother.i9.why": "500 plus 100 is 600.\n600 shared by 50 is 12.",
+  "oneaftertheother.i10": "After how many months is the bike paid? Tap one. Then tap the check mark.",
+  "oneaftertheother.i10.why": "60% of 120 is 72.\n1,440 shared by 72 is 20.",
+  "oneaftertheother.i11": "How much does the waiting cost? Tap one. Then tap the check mark.",
+  "oneaftertheother.i11.why": "2% of 1,100 is 22.\n7 times 22 is 154.",
+  "oneaftertheother.i12": "How many months does it take now, from the start? Tap one. Then tap the check mark.",
+  "oneaftertheother.i12.why": "100 plus 50 is 150.\n150 shared by 25 is 6.",
+  "oneaftertheother.i13": "After how many months is the second one done? Tap one. Then tap the check mark.",
+  "oneaftertheother.i13.why": "560 plus 960 is 1,520.\n1,520 shared by 80 is 19.",
+  "oneaftertheother.i14": "After how many months is the bike paid? Tap one. Then tap the check mark.",
+  "oneaftertheother.i14.why": "60% of 60 is 36.\n288 shared by 36 is 8.",
+  "oneaftertheother.i15": "How much does the waiting cost? Tap one. Then tap the check mark.",
+  "oneaftertheother.i15.why": "1% of 2,500 is 25.\n3 times 25 is 75.",
+  "oneaftertheother.i16": "How many months does it take now, from the start? Tap one. Then tap the check mark.",
+  "oneaftertheother.i16.why": "360 plus 160 is 520.\n520 shared by 40 is 13.",
+  "oneaftertheother.i17": "After how many months is the second one done? Tap one. Then tap the check mark.",
+  "oneaftertheother.i17.why": "180 plus 120 is 300.\n300 shared by 60 is 5.",
+  "oneaftertheother.i18": "After how many months is the bike paid? Tap one. Then tap the check mark.",
+  "oneaftertheother.i18.why": "25% of 120 is 30.\n210 shared by 30 is 7.",
+  "oneaftertheother.i19": "How much does the waiting cost? Tap one. Then tap the check mark.",
+  "oneaftertheother.i19.why": "3% of 2,200 is 66.\n6 times 66 is 396.",
+  "oneaftertheother.i20": "How many months does it take now, from the start? Tap one. Then tap the check mark.",
+  "oneaftertheother.i20.why": "80 plus 60 is 140.\n140 shared by 20 is 7.",
+  "oneaftertheother.i21": "After how many months is the second one done? Tap one. Then tap the check mark.",
+  "oneaftertheother.i21.why": "120 plus 600 is 720.\n720 shared by 40 is 18.",
+  "oneaftertheother.i22": "After how many months is the bike paid? Tap one. Then tap the check mark.",
+  "oneaftertheother.i22.why": "50% of 100 is 50.\n300 shared by 50 is 6.",
+  "oneaftertheother.i23": "How much does the waiting cost? Tap one. Then tap the check mark.",
+  "oneaftertheother.i23.why": "1% of 2,800 is 28.\n3 times 28 is 84.",
+  "oneaftertheother.i24": "How many months does it take now, from the start? Tap one. Then tap the check mark.",
+  "oneaftertheother.i24.why": "120 plus 100 is 220.\n220 shared by 20 is 11.",
+  "oneaftertheother.i25": "After how many months is the second one done? Tap one. Then tap the check mark.",
+  "oneaftertheother.i25.why": "50 plus 125 is 175.\n175 shared by 25 is 7.",
+  "oneaftertheother.i26": "After how many months is the bike paid? Tap one. Then tap the check mark.",
+  "oneaftertheother.i26.why": "50% of 150 is 75.\n1,275 shared by 75 is 17.",
+  "oneaftertheother.i27": "How much does the waiting cost? Tap one. Then tap the check mark.",
+  "oneaftertheother.i27.why": "3% of 700 is 21.\n3 times 21 is 63.",
+  "oneaftertheother.i28": "How many months does it take now, from the start? Tap one. Then tap the check mark.",
+  "oneaftertheother.i28.why": "350 plus 100 is 450.\n450 shared by 25 is 18.",
+  "oneaftertheother.i29": "After how many months is the second one done? Tap one. Then tap the check mark.",
+  "oneaftertheother.i29.why": "300 plus 150 is 450.\n450 shared by 25 is 18.",
+  "oneaftertheother.i30": "After how many months is the bike paid? Tap one. Then tap the check mark.",
+  "oneaftertheother.i30.why": "60% of 150 is 90.\n1,350 shared by 90 is 15.",
+  "oneaftertheother.i31": "How much does the waiting cost? Tap one. Then tap the check mark.",
+  "oneaftertheother.i31.why": "2% of 700 is 14.\n3 times 14 is 42.",
+  "oneaftertheother.i32": "How many months does it take now, from the start? Tap one. Then tap the check mark.",
+  "oneaftertheother.i32.why": "150 plus 90 is 240.\n240 shared by 30 is 8.",
+  "oneaftertheother.i33": "After how many months is the second one done? Tap one. Then tap the check mark.",
+  "oneaftertheother.i33.why": "200 plus 80 is 280.\n280 shared by 40 is 7.",
+  "oneaftertheother.i34": "After how many months is the bike paid? Tap one. Then tap the check mark.",
+  "oneaftertheother.i34.why": "50% of 100 is 50.\n800 shared by 50 is 16.",
+  "oneaftertheother.i35": "How much does the waiting cost? Tap one. Then tap the check mark.",
+  "oneaftertheother.i35.why": "3% of 1,900 is 57.\n8 times 57 is 456.",
+  "oneaftertheother.i36": "How many months does it take now, from the start? Tap one. Then tap the check mark.",
+  "oneaftertheother.i36.why": "160 plus 200 is 360.\n360 shared by 40 is 9.",
+  "whatcomesfirst.i1": "What should she look at first? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i1.why": "The game can wait, the fee cannot.",
+  "whatcomesfirst.i2": "What does this order cost? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i2.why": "The price of an order can be worked out.",
+  "whatcomesfirst.i3": "What does the page not know? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i3.why": "Basics go before all goals.",
+  "whatcomesfirst.i4": "Is that a mistake? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i4.why": "Numbers show the price, not what is right.",
+  "whatcomesfirst.i5": "What could she try? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i5.why": "Then the first one gets finished.",
+  "whatcomesfirst.i6": "Which thought is in the way? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i6.why": "12 times 15 is 180 in a year.",
+  "whatcomesfirst.i7": "What speaks for the brakes? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i7.why": "Safety goes before looks.",
+  "whatcomesfirst.i8": "What is missing in truth? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i8.why": "A plan cannot order what is not there.",
+  "whatcomesfirst.i9": "What may the family do with the list? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i9.why": "A list serves life, not the other way round.",
+  "whatcomesfirst.i10": "What will she regret? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i10.why": "A fixed day passes.",
+  "whatcomesfirst.i11": "Which one costs more by waiting? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i11.why": "3% of 300 is 9.\n1% of 300 is 3.",
+  "whatcomesfirst.i12": "What helps before voting? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i12.why": "Then both see more than their own side.",
+  "whatcomesfirst.i13": "What is the trick? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i13.why": "The offer creates a hurry that was not there.",
+  "whatcomesfirst.i14": "When is the first goal done if they run side by side? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i14.why": "With half of the money it takes twice as long.",
+  "whatcomesfirst.i15": "When is the second goal done? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i15.why": "Only the first one is done sooner in a row.",
+  "whatcomesfirst.i16": "What was the cushion for? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i16.why": "Now it can be filled again.",
+  "whatcomesfirst.i17": "What is right? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i17.why": "What counts as a goal is decided by the one who has it.",
+  "whatcomesfirst.i18": "What does it lack to be put in an order? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i18.why": "Without them nobody can say when it is done.",
+  "whatcomesfirst.i19": "Which one gets more expensive by waiting? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i19.why": "The wall suffers more each week. Another sale will come.",
+  "whatcomesfirst.i20": "What do people often forget? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i20.why": "Otherwise they vanish into small things.",
+  "whatcomesfirst.i21": "What do we not know? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i21.why": "Perhaps he plays in a band that earns something, perhaps it is joy.",
+  "whatcomesfirst.i22": "Which question settles it best? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i22.why": "Wet feet each day against a book that waits.",
+  "whatcomesfirst.i23": "What is this order meant to do? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i23.why": "The one with the highest rate goes first.",
+  "whatcomesfirst.i24": "What may speak for it? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i24.why": "It can cost a bit more interest. Some hold out better this way.",
+  "whatcomesfirst.i25": "What was forgotten? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i25.why": "A small part for it makes a plan last.",
+  "whatcomesfirst.i26": "Must it all go to one? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i26.why": "For example 100, 120 and 80.",
+  "whatcomesfirst.i27": "What is true here? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i27.why": "Not every price is in dollars.",
+  "whatcomesfirst.i28": "Why is that a poor way? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i28.why": "An order needs a reason.",
+  "whatcomesfirst.i29": "What does the picture want to say? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i29.why": "Small spending fills all the room by itself.",
+  "whatcomesfirst.i30": "What is this called? Tap one. Then tap the check mark.",
+  "whatcomesfirst.i30.why": "Each choice costs the other one, at least for a time."
+ }
+}

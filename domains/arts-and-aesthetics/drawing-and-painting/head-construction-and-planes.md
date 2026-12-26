@@ -26,59 +26,86 @@ status: validated
 # Head Construction and Planes
 
 ## Core Idea
-The human head can be understood as a three-dimensional geometric form composed of planes. Conceptualizing the head as egg-shaped or cubic allows artists to rotate it in space convincingly and understand how light hits different facial surfaces. Plane awareness also makes facial anatomy less overwhelming by breaking the head into manageable structural units.
+You can build a head before you draw a face: a ball with flat sides, and a jaw. Then think of a few flat planes, such as top, front, sides, brow and cheekbones. A plane that looks at the lamp is light, and one that looks away is dark. So you can turn the head and still place light and shadow. The measures are only a start, for every head differs.
 
 ## How It's Best Learned
-Draw the head as a simple egg or cube shape first, then subdivide into planes for cheekbones, jawline, and forehead. Study cast drawings to see how plane edges catch light.
+1. Draw a ball lightly.
+2. Flatten the side: an oval, two thirds as high as the ball.
+3. Draw the brow line through the middle, bent round the ball. Add the middle line of the face.
+4. Put the nose at the height of the oval’s lower edge. Put the chin as far below the nose as the nose is below the brow line.
+5. Join chin and side with the jaw.
+6. Mark top, front, side, brow and cheekbone with thin lines.
+7. Choose a lamp and shade what looks away from it.
+8. Only now add eyes, nose and mouth.
+
+Draw made-up heads only; nobody is measured. A partner can guess where your lamp is.
+
+If you are stuck, tape paper round a small box. Light it with a flashlight or a cool LED lamp and draw that. Lay nothing over the lamp.
 
 ## Common Misconceptions
-Making planes too angular or exaggerated. Maintain planes as subtle guidance; real faces transition smoothly between them.
+- “Begin with the eyes.” They need something to sit on.
+- “The recipe shows the right head.” It is a start; real heads differ in every measure.
+- “A plane turned away is black.” Light from walls and sky still reaches it.
+- “Planes must be seen in the finished drawing.” Most of them pass softly into one another.
+- “A turned head is the front view, only narrower.” The near side stays wide and the far one shrinks.
 
 ## Questions
 
 ```yaml
-- question: "An artist is struggling to draw a head turned three-quarters to the left from imagination. The features look plausible individually but the head feels flat and unconvincing. What is the most likely root cause, and what should the artist do first?"
+- question: "A drawn head is turned halfway. Each feature looks fine, but the head seems flat. What was most likely left out?"
   type: multiple-choice
   options:
-    - "The artist is drawing the features too large; scale them down for better proportion"
-    - "The artist probably skipped constructing the underlying 3D geometric form; features placed without an armature cannot rotate convincingly in space"
-    - "The artist needs more reference photos of heads at that specific angle"
-    - "The artist should start with the eyes since they anchor the rest of the face"
+    - "the lashes and the shine in the eyes"
+    - "the ball with its flat sides and the bent middle line"
+    - "a thicker outline around the whole head and the neck"
+    - "the color of the hair"
   answer: 1
-  explanation: "Features drawn without a constructed underlying form cannot 'sit' in three-dimensional space — they appear as flat shapes that lack the curvature and foreshortening of a solid volume. The construction method (sphere plus jaw) establishes the overall shape and angle first, solving the hardest problem before any feature is placed. If the form is wrong, no amount of careful feature rendering will fix the portrait. This is the key insight: features belong to a form, they do not exist independently."
+  explanation: "The features need a form to sit on. The bent lines show how it turns."
 
-- question: "An artist is rendering a head with light coming from directly above. The forehead reads as brightly lit, but the area just below the brow ridge falls into shadow even though it is not much lower on the head. Why?"
+- question: "A lamp hangs straight above a head. Why is it dark under the brow?"
   type: multiple-choice
   options:
-    - "The skin below the brow ridge is naturally darker in pigmentation"
-    - "The brow ridge is a forward-projecting plane that faces the light source; the area beneath it faces downward and away, and is also cast into shadow by the overhanging plane"
-    - "The artist made an error — all parts of the face at the same height should receive equal light from overhead"
-    - "The shadow occurs because the eyes create a dark region around the orbit"
-  answer: 1
-  explanation: "This is the practical payoff of plane thinking: each plane faces a direction, and that orientation determines how much light it receives relative to the light source. The brow ridge projects forward and upward, catching overhead light directly. The area immediately below it faces partially downward and is additionally cast in shadow by the brow ridge itself. Without plane awareness, this lighting pattern looks arbitrary; with it, the behavior is entirely predictable from the geometry."
+    - "the skin there is always dark"
+    - "eyes take in all the light"
+    - "the hollow looks down, and the brow is its roof"
+    - "the lamp is too weak to reach that far down"
+  answer: 2
+  explanation: "A plane that looks away from the lamp gets no direct light. The brow also stands in the way."
 
-- question: "The planes of the human head are artistic conventions that help organize a drawing but do not correspond to actual anatomical structures beneath the skin."
-  type: true-false
-  answer: false
-  explanation: "This is the key misconception to avoid. The planes of the head are not invented for artistic convenience — they correspond to the bony structure of the skull. The sharp plane change at the cheekbone follows the zygomatic arch; the brow ridge plane corresponds to the supraorbital ridge; the chin's bottom plane follows the mandible. This is why plane awareness makes lighting predictable rather than arbitrary: you are observing how the skull's geometry interacts with light, not applying an artificial grid."
-
-- question: "In head construction, establishing the overall three-dimensional form before placing any features helps ensure that every facial element sits correctly in space and can be drawn convincingly from any angle."
+- question: "The planes follow the form of the skull roughly, but they are a simple plan."
   type: true-false
   answer: true
-  explanation: "This is the core principle of construction-based drawing. The underlying form — typically a sphere representing the cranium combined with a jaw wedge — acts as an armature. Once the form is correctly positioned and angled, features are placed on its surface, following its curvature and foreshortening. This means a correctly constructed head can be drawn from any angle or from imagination, because the artist understands the form rather than copying shapes from a fixed reference."
+  explanation: "Brow, cheekbone and jaw lie close under the skin. Where exactly one plane ends is a choice of the person who draws."
 
-- question: "Why does understanding the head as a three-dimensional geometric form made of planes make it possible to draw convincing heads from imagination or from unusual angles, rather than only from direct observation?"
+- question: "It helps to draw the big form of the head before the features."
+  type: true-false
+  answer: true
+  explanation: "Eyes, nose and mouth then get their place and their turn from it."
+
+- question: "A ball is 12 cm high. By the recipe, how high is the oval on its side, and how far below the brow line are nose and chin? Is that so on every head?"
   type: short-answer
-  answer: "When you understand the head as a form — a sphere-cranium with a jaw attached, subdivided into planes corresponding to the bony structure — you can mentally rotate that form in space and predict how it will look from any viewpoint. The planes tell you which surfaces face the viewer, which are in shadow, and how features foreshorten. Without the underlying form, you are dependent on copying what you see from a single fixed reference; with it, you can construct the head in any orientation because you know what you are building, not just what it looks like from one angle."
-  explanation: "This distinction — between copying appearances and understanding form — is the fundamental difference between surface observation and constructive drawing. Loomis's method and similar approaches exist precisely because memorizing what a head looks like from one angle doesn't transfer to other angles. Understanding the geometry transfers completely, enabling confident invention and correction."
+  answer: "The oval is 8 cm. The nose lies 4 cm below the brow line and the chin 8 cm. Real heads differ, so I would measure and change it."
+  explanation: "Two thirds of 12 is 8. The brow line runs through the middle of the oval."
 ```
 
 ## Explainer
 
-You already know how to give flat shapes the illusion of three-dimensional volume, and you can measure facial proportions accurately. **Head construction** brings these skills together by teaching you to think of the head not as a collection of features (eyes, nose, mouth) but as a solid geometric form that you can rotate in space and light from any direction. The features sit on the surface of this form — they do not float independently.
+A face with fine eyes can still look like a mask. The head under it is missing.
 
-The simplest starting construction is an **egg shape** tilted slightly forward, combined with a flat plane for the face. Andrew Loomis popularized a method where you begin with a sphere (representing the cranium), slice off the sides to create the temporal area, then attach a wedge-shaped jaw. This gives you a three-dimensional armature that you can tip, turn, and tilt before placing a single feature. The power of this approach is that it solves the hardest problem in head drawing — getting the overall shape and angle right — before you worry about whether the nostril is the right width. If the underlying construction is wrong, no amount of detail will save the portrait.
+So build the head first. Draw a ball for the skull and cut its sides flat. Add a brow line, a middle line and a jaw.
 
-Once you have the basic volume, you subdivide it into **planes** — flat facets that approximate the surface of the head the way a cut gemstone approximates a sphere. The forehead has a front plane and two side planes that turn toward the temples. The cheekbone creates a sharp plane change from the front of the face to the side. The brow ridge casts a shadow below it because it is a forward-projecting plane. The chin has a bottom plane that faces downward and catches less light. These planes are not arbitrary — they correspond to the bony structure underneath the skin. When you understand them, lighting the head becomes logical rather than mysterious: each plane faces a direction, receives more or less light based on that direction, and the transitions between planes create the structure you see in a well-rendered portrait.
+Here is an example with a ball 12 cm high. The oval on the side is two thirds of that, so 8 cm. The brow line runs through its middle. The hairline is 4 cm above it. The base of the nose is 4 cm below it. The chin is another 4 cm down. So it lies 8 cm below the brow line and 2 cm below the ball. The whole head is 14 cm high.
 
-The practical workflow is: construct the big form first (sphere plus jaw), then indicate the major plane changes (forehead to side plane, cheekbone, brow ridge, chin), then place features within that structure. The features themselves follow the curvature of the form — the eyes sit in sockets that are recesses in the skull, the nose projects forward from the face plane, and the mouth wraps around the cylinder of the teeth and jaw. By building from large form to planes to features, you ensure that everything sits correctly in three-dimensional space. This approach also makes drawing the head from imagination possible, because you are constructing a form you understand rather than copying shapes you see.
+This is a simple form of a recipe by the illustrator Andrew Loomis. Heads differ, and no head is wrong. Change the recipe to fit what you see.
+
+Next, think of planes, like a stone with a few faces. They are the top, front, sides, brow, cheekbones and the underside of nose and chin.
+
+Now add light. Draw an arrow out of each plane. If it points at the lamp, the plane is brightest. At a slant, it gets less. Edge-on or turned away, it gets no light straight from the lamp.
+
+With a lamp above, the top is light. The hollows under the brow are dark, and so is the underside of nose and chin.
+
+Turn the head, and the middle line bends round the ball. The far half gets narrower. When the head tips back, the brow line bends upward and the ear seems to sink.
+
+Features come last, and they follow the form. Eyes sit back under the brow. The mouth bends round the teeth.
+
+At the end, keep the edges of the planes soft.

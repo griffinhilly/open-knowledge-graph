@@ -1,0 +1,232 @@
+{
+ "title": "Keeping your files safe",
+ "intro": "You are learning to name, place, copy and clean up files, so that nothing you need gets lost.",
+ "errors": {
+  "sync-is-backup": {
+   "means": "You may take the synced folder for a backup, since the file shows on three devices.",
+   "next": "Ask yourself: what happens on the others if I delete it here?"
+  },
+  "same-roof": {
+   "means": "You may keep all copies in one place because it is handy.",
+   "next": "Ask yourself: what if the room burns, or the bag is stolen?"
+  },
+  "never-tested": {
+   "means": "You may trust a backup untried, since the program says “done”.",
+   "next": "Bring back one file today."
+  },
+  "deletes-the-only-one": {
+   "means": "You may delete something that exists once, since it looked like a copy.",
+   "next": "Ask yourself: where else is it?"
+  },
+  "keeps-all": {
+   "means": "You may keep everything because storage is cheap and one never knows.",
+   "next": "Ask yourself: could I find the right one among them?"
+  },
+  "slip-in-the-count": {
+   "means": "Your way may be right and a number not, since gigabytes and megabytes look alike.",
+   "next": "Write the unit behind each number."
+  },
+  "took-it-for-fil-f": {
+   "means": "You may have counted the backups and forgotten the first file.",
+   "next": "Count the file itself as number one."
+  },
+  "took-it-for-fil-k": {
+   "means": "You may have looked for a second kind because the things have different names.",
+   "next": "Ask yourself: what is each one made of: laptop, stick, drive, cloud or paper?"
+  },
+  "took-it-for-fil-e": {
+   "means": "You may have looked for a copy elsewhere because the places seem close.",
+   "next": "Ask yourself: would one fire reach all of them?"
+  },
+  "took-it-for-fil-g": {
+   "means": "You may have found nothing missing because it sounds like many copies.",
+   "next": "Check the three numbers one after the other."
+  }
+ },
+ "tasks": {
+  "three-two-one-check": {
+   "title": "Three, two, one",
+   "about": "This checks that you can test a plan against the rule and name the gap."
+  },
+  "would-it-come-back": {
+   "title": "Would it come back?",
+   "about": "This checks that you can think through loss, sync, versions, space and tests."
+  },
+  "one-page-of-rules": {
+   "title": "One page of rules",
+   "materials": "Paper and a pencil. No computer is needed.",
+   "setup": "For: {who}\nWhat there is: {what}",
+   "say": "Write one rule each for names, places, copies and cleaning up.\nKeep each rule to one line that a tired person can follow.\nWho does what, and on which day? What runs by itself?\nTest the rules: a new file comes in, a drive dies, somebody needs a file from last year.\nWhich rule broke? Mend it.\nCompare with this answer:\n{key}\nShow the page to a partner, or return to it tomorrow. Could a file be found by it?",
+   "watch": [
+    {
+     "see": "If you have ten rules:",
+     "means": "They will not last.",
+     "next": "Cross out all but four."
+    },
+    {
+     "see": "If the copies hang on somebody’s memory:",
+     "means": "People forget.",
+     "next": "Let it run by itself, or tie it to a day."
+    },
+    {
+     "see": "If nobody ever takes a file out of the backup:",
+     "means": "Then nobody knows whether it works.",
+     "next": "Write down a test day."
+    }
+   ],
+   "safety": "No real passwords, addresses or private file names on the page.",
+   "values": {
+    "a student with one laptop and little money": "a student with one laptop and little money",
+    "school work, photos, 40 GB": "school work and photos, 40 GB",
+    "subject-topic-date; one folder a year; laptop, a stick on Fridays, a free cloud folder for school work; downloads emptied once a month": "Name: subject, topic, date. One folder a year.\nCopies: laptop, a stick on Fridays, a free cloud folder for school work.\nCleaning: downloads emptied once a month.",
+    "a band of four": "a band of four",
+    "recordings, song texts, 25 GB": "recordings and song texts, 25 GB",
+    "song-date-version; one shared folder; one person makes the copy on a drive that sleeps elsewhere; old takes go after the concert, all agree": "Name: song, date, version. One shared folder.\nOne person makes the copy on a drive that stays elsewhere.\nOld takes go after the concert, if all agree.",
+    "a family with a shared computer": "a family with a shared computer",
+    "photos of ten years, papers, 300 GB": "photos of ten years and papers, 300 GB",
+    "year-month-event; each person a folder; a drive that runs weekly, a second one at an aunt’s; nobody deletes what belongs to others": "Name: year, month, event. A folder for each person.\nA drive runs weekly, and a second one stays at an aunt’s.\nNobody deletes what belongs to others.",
+    "a school newspaper": "a school newspaper",
+    "texts, pictures, 12 people": "texts and pictures, 12 people",
+    "issue-title-version; one place for all; one person per page; permission for pictures noted beside them": "Name: issue, title, version. One place for all, one person per page.\nPermission for pictures is noted beside them.",
+    "a grandmother who writes her memories": "a grandmother who writes her memories",
+    "60 texts, old letters, no fast net": "60 texts, old letters, no fast net",
+    "number-title; laptop, stick, a printed copy at her daughter’s; new copy on the first of each month": "Name: number and title.\nLaptop, stick, and a printed copy at her daughter’s.\nA new copy on the first of each month."
+   }
+  },
+  "five-bad-days": {
+   "title": "Five bad days",
+   "materials": "Squared paper and two colors",
+   "setup": "The plan: {plan}",
+   "say": "Draw a table with five rows: drive dies, theft, fire or water, deleted by mistake, locked by a harmful program.\nGive each copy a column.\nMark green what survives and red what is lost.\nIs there a row without any green?\nAdd one thing that costs little and closes the gap.\nHow old may the saved state be in each row?\nCompare with this answer:\n{key}\nWhich of the five days is the most likely for you, and why?",
+   "watch": [
+    {
+     "see": "If the synced folder is green in every row:",
+     "means": "Look at “deleted by mistake”.",
+     "next": "Follow the deletion from device to device."
+    },
+    {
+     "see": "If a copy elsewhere is green but two years old:",
+     "means": "Green is not enough.",
+     "next": "Write the date beside it."
+    },
+    {
+     "see": "If you notice that your own things exist once:",
+     "means": "That is so for many people.",
+     "next": "Ask a grown-up for a stick or a safe place, and copy the most important folder."
+    }
+   ],
+   "safety": "Invented plans only. No real passwords or private files.",
+   "values": {
+    "laptop and a synced cloud folder": "laptop and a synced cloud folder",
+    "deleted by mistake and locked files run through to the cloud unless old versions are kept; add a drive that is unplugged": "A mistake or locked files run through to the cloud, unless old versions are kept.\nAdd a drive that is unplugged.",
+    "laptop, a drive always plugged in, on one desk": "laptop and a drive that is always plugged in, on one desk",
+    "theft, fire and locked files take both; add a copy elsewhere and pull the plug": "Theft, fire and locked files take both.\nAdd a copy elsewhere and pull the plug.",
+    "phone only": "phone only",
+    "each row is red; the first copy matters most": "Each row is red.\nThe first copy matters most.",
+    "laptop, drive at home once a week, drive at Grandma’s each summer": "laptop, a drive at home once a week, a drive at Grandma’s each summer",
+    "all rows have green; after a fire up to a year is missing; add a cloud folder for the newest": "All rows have green.\nAfter a fire, up to a year is missing.\nAdd a cloud folder for the newest files.",
+    "three sticks in three homes, copied each month": "three sticks in three homes, copied each month",
+    "all rows have green, but sticks get lost and age; add another kind": "All rows have green, but sticks get lost and age.\nAdd another kind."
+   }
+  }
+ },
+ "lines": {
+  "fil.f": "There are fewer than three.",
+  "fil.k": "All are of one kind.",
+  "fil.e": "One fire or thief gets all.",
+  "fil.g": "Three, two and one.",
+  "fil.r1": "Two, though of two kinds and in two places.",
+  "fil.r2": "Paper and phone make two.",
+  "fil.r3": "One, wherever the server stands.",
+  "fil.r4": "The laptop and the disk, no more.",
+  "fil.r5": "Two again.",
+  "fil.r6": "A single small stick.",
+  "fil.r7": "Tablet, drive, and that is all.",
+  "fil.r8": "Recorder plus disk.",
+  "fil.r9": "Sticks, all of them.",
+  "fil.r10": "Cloud, cloud and cloud.",
+  "fil.r11": "Paper only.",
+  "fil.r12": "One kind of thing, several owners.",
+  "fil.r13": "Bought together, they may also fail together.",
+  "fil.r14": "They age alike.",
+  "fil.r15": "Cards, wherever they are.",
+  "fil.r16": "Each a laptop.",
+  "fil.r17": "A thief takes one bag.",
+  "fil.r18": "One room holds them all.",
+  "fil.r19": "Water from above finds every room.",
+  "fil.r20": "The camper is one place.",
+  "fil.r21": "The box can be carried away.",
+  "fil.r22": "The cellar can flood.",
+  "fil.r23": "One yard, one lightning strike.",
+  "fil.r24": "You travel together with all of them.",
+  "fil.r25": "All numbers fit.",
+  "fil.r26": "Even without the net.",
+  "fil.r27": "Paper counts as well.",
+  "fil.r28": "Tablet here, the rest there.",
+  "fil.r29": "More than needed of one kind does no harm.",
+  "fil.r30": "Server, laptop, stick.",
+  "fil.r31": "The card, the computer and a far place.",
+  "fil.r32": "Four are allowed.",
+  "fil": "Three copies, two kinds of storage, one elsewhere. What is missing? Tap one. Then tap the check mark.",
+  "bck.i1": "Where is it still? Tap one. Then tap the check mark.",
+  "bck.i1.why": "Sync copies the deleting too; look into the service’s trash soon.",
+  "bck.i2": "What helps now? Tap one. Then tap the check mark.",
+  "bck.i2.why": "Many services keep old versions for some weeks.",
+  "bck.i3": "Which answer fits? Tap one. Then tap the check mark.",
+  "bck.i3.why": "You want to go back to yesterday.",
+  "bck.i4": "What do you know about it? Tap one. Then tap the check mark.",
+  "bck.i4.why": "Try it with one file.",
+  "bck.i5": "Which way is good? Tap one. Then tap the check mark.",
+  "bck.i5.why": "Then open it and compare.",
+  "bck.i6": "How much work can be lost? Tap one. Then tap the check mark.",
+  "bck.i6.why": "From the last copy to the failure.",
+  "bck.i7": "What fits? Tap one. Then tap the check mark.",
+  "bck.i7.why": "The answer lies in what you can bear to lose.",
+  "bck.i8": "What is saved? Tap one. Then tap the check mark.",
+  "bck.i8.why": "The copy elsewhere has the state of its last visit.",
+  "bck.i9": "What may have happened to the drive? Tap one. Then tap the check mark.",
+  "bck.i9.why": "Unplug the drive after each backup. If files are locked, tell a grown-up at once and pay nothing.",
+  "bck.i10": "What goes first? Tap one. Then tap the check mark.",
+  "bck.i10.why": "Delete what can be had again.",
+  "bck.i11": "About how many minutes fit? Tap one. Then tap the check mark.",
+  "bck.i11.why": "6,000 ÷ 400 = 15 pieces, and each is 5 minutes.",
+  "bck.i12": "How many full ones fit? Tap one. Then tap the check mark.",
+  "bck.i12.why": "500 ÷ 80 = 6.25.",
+  "bck.i13": "How much do ten take together? Tap one. Then tap the check mark.",
+  "bck.i13.why": "80 + 9 × 2.",
+  "bck.i14": "What do you do before deleting two? Tap one. Then tap the check mark.",
+  "bck.i14.why": "One may be the edited one.",
+  "bck.i15": "What would help next time? Tap one. Then tap the check mark.",
+  "bck.i15.why": "The list then shows the order.",
+  "bck.i16": "What does the first way do? Tap one. Then tap the check mark.",
+  "bck.i16.why": "Year, month, day: from large to small.",
+  "bck.i17": "What do you do? Tap one. Then tap the check mark.",
+  "bck.i17.why": "It is not yours to delete.",
+  "bck.i18": "Is it certainly gone? Tap one. Then tap the check mark.",
+  "bck.i18.why": "Parts may still be there until something new is written over them.",
+  "bck.i19": "What else is needed? Tap one. Then tap the check mark.",
+  "bck.i19.why": "Deleted things can sometimes be brought back.",
+  "bck.i20": "What do you do before you leave? Tap one. Then tap the check mark.",
+  "bck.i20.why": "The next person sits down in a minute.",
+  "bck.i21": "What is the better reason to clear it? Tap one. Then tap the check mark.",
+  "bck.i21.why": "On most computers icons cost little speed; a drive that is nearly full does slow it down.",
+  "bck.i22": "What is quick? Tap one. Then tap the check mark.",
+  "bck.i22.why": "The computer knows the dates.",
+  "bck.i23": "What would be better? Tap one. Then tap the check mark.",
+  "bck.i23.why": "Each level is one more guess.",
+  "bck.i24": "What went wrong? Tap one. Then tap the check mark.",
+  "bck.i24.why": "One shared file, or one person who joins them.",
+  "bck.i25": "What is a safe step tonight? Tap one. Then tap the check mark.",
+  "bck.i25.why": "One more kind of storage.",
+  "bck.i26": "Why copy them now? Tap one. Then tap the check mark.",
+  "bck.i26.why": "Keep the old ones too until the copy has been watched.",
+  "bck.i27": "What should be thought of? Tap one. Then tap the check mark.",
+  "bck.i27.why": "Whoever finds a stick can read it.",
+  "bck.i28": "What speaks against it? Tap one. Then tap the check mark.",
+  "bck.i28.why": "Theft, water and age do not ask.",
+  "bck.i29": "What will happen to it? Tap one. Then tap the check mark.",
+  "bck.i29.why": "Four rules that you keep are worth more.",
+  "bck.i30": "Which one? Tap one. Then tap the check mark.",
+  "bck.i30.why": "What is gone cannot be renamed."
+ }
+}

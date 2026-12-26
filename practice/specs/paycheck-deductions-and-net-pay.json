@@ -1,0 +1,1265 @@
+{
+ "topic": "paycheck-deductions-and-net-pay",
+ "learner": "self",
+ "understand": {
+  "order": "some lines come off before income tax is worked out, some after; the order changes what arrives",
+  "before": "a line taken before tax makes the taxed pay smaller, so take-home pay falls by less than the line",
+  "after": "a line taken after tax lowers take-home pay by its full amount",
+  "fixed": "US: Social Security 6.2% (up to a yearly limit of pay) and Medicare 1.45% are set by law; income tax on the stub is an estimate that form W-4 steers; allowances are no longer part of the W-4 (IRS)",
+  "choice": "insurance, a retirement plan, a gift: the worker can choose these or turn them down; most can be changed only at certain times",
+  "less": "a smaller net pay is not a mistake of the worker; nobody has to sign up for a line they cannot spare"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "tells who can change a line, and how"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out net pay with a line taken before or after tax"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds what is wrong in what is said about net pay"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "shows what one change does to the pay of an invented worker"
+  }
+ },
+ "errors": {
+  "taxes-the-gross": {
+   "looks": "takes the tax from all of the gross pay",
+   "suggests": "gross pay is the first number one sees",
+   "next": "which line comes off before the tax is worked out?"
+  },
+  "forgets-the-tax": {
+   "looks": "leaves out the tax",
+   "suggests": "the line with the dollar sign catches the eye",
+   "next": "what does the tax take from what is left?"
+  },
+  "forgets-the-line": {
+   "looks": "leaves out the line that is not a tax",
+   "suggests": "may have thought of taxes only",
+   "next": "go through all the lines and tick them"
+  },
+  "gives-what-is-taken": {
+   "looks": "gives what is taken off",
+   "suggests": "may have answered another question",
+   "next": "is the question about what goes, or what arrives?"
+  },
+  "takes-the-full-line": {
+   "looks": "lets take-home pay fall by the whole line",
+   "suggests": "true only for a line taken after tax",
+   "next": "how much tax is no longer due on this money?"
+  },
+  "gives-the-tax-saved": {
+   "looks": "gives the tax that is saved",
+   "suggests": "half of the way",
+   "next": "take it from the line itself"
+  },
+  "adds-the-tax": {
+   "looks": "adds the tax on top of the line",
+   "suggests": "the word tax sounds like more to pay",
+   "next": "does the taxed pay grow or shrink here?"
+  },
+  "wrong-order": {
+   "looks": "turns the order round",
+   "suggests": "both ways use the same numbers",
+   "next": "is this line taken before the tax or after it?"
+  },
+  "thinks-all-is-fixed": {
+   "looks": "thinks that nothing on the stub can be changed",
+   "suggests": "the stub looks final",
+   "next": "which lines can the worker turn down?"
+  },
+  "thinks-all-is-choice": {
+   "looks": "thinks that every line is a choice",
+   "suggests": "some lines are",
+   "next": "which lines does the law set for everybody?"
+  },
+  "more-off-is-lost": {
+   "looks": "thinks that money which does not arrive is gone",
+   "suggests": "it is missing on payday",
+   "next": "where does this line go, and for whom?"
+  },
+  "reads-too-much-into-it": {
+   "looks": "draws more from it than it says",
+   "suggests": "it sounds likely",
+   "next": "what does the text really tell?"
+  },
+  "whocanchangethisline-as-f": {
+   "looks": "puts something else under “taken off the pay at a rate set by law”",
+   "suggests": "may think that whatever is called a tax has a fixed rate",
+   "next": "does a form of the worker change this amount?"
+  },
+  "whocanchangethisline-as-w": {
+   "looks": "puts something else under “an estimate that a worker’s form steers”",
+   "suggests": "may think that every form is a W-4",
+   "next": "is this about guessing the income tax of the year?"
+  },
+  "whocanchangethisline-as-y": {
+   "looks": "puts something else under “the worker may say no to it”",
+   "suggests": "may take a line for a choice because not everybody has it",
+   "next": "could the worker have said no?"
+  },
+  "whocanchangethisline-as-e": {
+   "looks": "puts something else under “the employer pays it on top”",
+   "suggests": "may think that the employer pays whatever goes to a program",
+   "next": "whose money is it before it is paid?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-can-change-this-line",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "whocanchangethisline",
+    "groups": {
+     "f": "taken off the pay at a rate set by law",
+     "w": "an estimate that a worker’s form steers",
+     "y": "the worker may say no to it",
+     "e": "the employer pays it on top"
+    },
+    "items": [
+     {
+      "t": "6.2% off the pay for Social Security",
+      "g": "f",
+      "e": {
+       "w": "whocanchangethisline-as-w",
+       "y": "whocanchangethisline-as-y",
+       "e": "whocanchangethisline-as-e"
+      }
+     },
+     {
+      "t": "1.45% off the pay for Medicare",
+      "g": "f",
+      "e": {
+       "w": "whocanchangethisline-as-w",
+       "y": "whocanchangethisline-as-y",
+       "e": "whocanchangethisline-as-e"
+      }
+     },
+     {
+      "t": "7.65% off the pay for the two programs together",
+      "g": "f",
+      "e": {
+       "w": "whocanchangethisline-as-w",
+       "y": "whocanchangethisline-as-y",
+       "e": "whocanchangethisline-as-e"
+      }
+     },
+     {
+      "t": "The rate for a program that pays people who have retired",
+      "g": "f",
+      "e": {
+       "w": "whocanchangethisline-as-w",
+       "y": "whocanchangethisline-as-y",
+       "e": "whocanchangethisline-as-e"
+      }
+     },
+     {
+      "t": "The rate for a program that pays for care, mostly from age 65 on",
+      "g": "f",
+      "e": {
+       "w": "whocanchangethisline-as-w",
+       "y": "whocanchangethisline-as-y",
+       "e": "whocanchangethisline-as-e"
+      }
+     },
+     {
+      "t": "The share for Social Security, the same at a bakery and at a bank",
+      "g": "f",
+      "e": {
+       "w": "whocanchangethisline-as-w",
+       "y": "whocanchangethisline-as-y",
+       "e": "whocanchangethisline-as-e"
+      }
+     },
+     {
+      "t": "A tax of 1.45% that has no upper limit of pay",
+      "g": "f",
+      "e": {
+       "w": "whocanchangethisline-as-w",
+       "y": "whocanchangethisline-as-y",
+       "e": "whocanchangethisline-as-e"
+      }
+     },
+     {
+      "t": "A tax of 6.2% that stops above a yearly limit of pay",
+      "g": "f",
+      "e": {
+       "w": "whocanchangethisline-as-w",
+       "y": "whocanchangethisline-as-y",
+       "e": "whocanchangethisline-as-e"
+      }
+     },
+     {
+      "t": "Federal income tax taken off in March",
+      "g": "w",
+      "e": {
+       "f": "whocanchangethisline-as-f",
+       "y": "whocanchangethisline-as-y",
+       "e": "whocanchangethisline-as-e"
+      }
+     },
+     {
+      "t": "The income tax line after Ines wrote that she has a second job",
+      "g": "w",
+      "e": {
+       "f": "whocanchangethisline-as-f",
+       "y": "whocanchangethisline-as-y",
+       "e": "whocanchangethisline-as-e"
+      }
+     },
+     {
+      "t": "More income tax each payday, because Jo asked for 10 dollars extra",
+      "g": "w",
+      "e": {
+       "f": "whocanchangethisline-as-f",
+       "y": "whocanchangethisline-as-y",
+       "e": "whocanchangethisline-as-e"
+      }
+     },
+     {
+      "t": "Less for the federal government each payday, since the form names a new child",
+      "g": "w",
+      "e": {
+       "f": "whocanchangethisline-as-f",
+       "y": "whocanchangethisline-as-y",
+       "e": "whocanchangethisline-as-e"
+      }
+     },
+     {
+      "t": "The federal tax line that shrank after a wedding and a new form",
+      "g": "w",
+      "e": {
+       "f": "whocanchangethisline-as-f",
+       "y": "whocanchangethisline-as-y",
+       "e": "whocanchangethisline-as-e"
+      }
+     },
+     {
+      "t": "Tax held back all year so that nothing is due in spring",
+      "g": "w",
+      "e": {
+       "f": "whocanchangethisline-as-f",
+       "y": "whocanchangethisline-as-y",
+       "e": "whocanchangethisline-as-e"
+      }
+     },
+     {
+      "t": "A sum held back now and settled by the tax return",
+      "g": "w",
+      "e": {
+       "f": "whocanchangethisline-as-f",
+       "y": "whocanchangethisline-as-y",
+       "e": "whocanchangethisline-as-e"
+      }
+     },
+     {
+      "t": "The line that was too high all year, so money came back",
+      "g": "w",
+      "e": {
+       "f": "whocanchangethisline-as-f",
+       "y": "whocanchangethisline-as-y",
+       "e": "whocanchangethisline-as-e"
+      }
+     },
+     {
+      "t": "Dental insurance from May on",
+      "g": "y",
+      "e": {
+       "f": "whocanchangethisline-as-f",
+       "w": "whocanchangethisline-as-w",
+       "e": "whocanchangethisline-as-e"
+      }
+     },
+     {
+      "t": "4% of the pay for a retirement plan",
+      "g": "y",
+      "e": {
+       "f": "whocanchangethisline-as-f",
+       "w": "whocanchangethisline-as-w",
+       "e": "whocanchangethisline-as-e"
+      }
+     },
+     {
+      "t": "5 dollars a payday for the food bank",
+      "g": "y",
+      "e": {
+       "f": "whocanchangethisline-as-f",
+       "w": "whocanchangethisline-as-w",
+       "e": "whocanchangethisline-as-e"
+      }
+     },
+     {
+      "t": "The monthly bus pass bought through the job",
+      "g": "y",
+      "e": {
+       "f": "whocanchangethisline-as-f",
+       "w": "whocanchangethisline-as-w",
+       "e": "whocanchangethisline-as-e"
+      }
+     },
+     {
+      "t": "Extra life insurance for a husband",
+      "g": "y",
+      "e": {
+       "f": "whocanchangethisline-as-f",
+       "w": "whocanchangethisline-as-w",
+       "e": "whocanchangethisline-as-e"
+      }
+     },
+     {
+      "t": "Money for a health account that is filled before tax",
+      "g": "y",
+      "e": {
+       "f": "whocanchangethisline-as-f",
+       "w": "whocanchangethisline-as-w",
+       "e": "whocanchangethisline-as-e"
+      }
+     },
+     {
+      "t": "Union dues that Sam signed up for",
+      "g": "y",
+      "e": {
+       "f": "whocanchangethisline-as-f",
+       "w": "whocanchangethisline-as-w",
+       "e": "whocanchangethisline-as-e"
+      }
+     },
+     {
+      "t": "The savings club of the department",
+      "g": "y",
+      "e": {
+       "f": "whocanchangethisline-as-f",
+       "w": "whocanchangethisline-as-w",
+       "e": "whocanchangethisline-as-e"
+      }
+     },
+     {
+      "t": "A second 6.2% for Social Security that is not taken from the pay",
+      "g": "e",
+      "e": {
+       "f": "whocanchangethisline-as-f",
+       "w": "whocanchangethisline-as-w",
+       "y": "whocanchangethisline-as-y"
+      }
+     },
+     {
+      "t": "The other half of 15.3%, which the stub does not take from the worker",
+      "g": "e",
+      "e": {
+       "f": "whocanchangethisline-as-f",
+       "w": "whocanchangethisline-as-w",
+       "y": "whocanchangethisline-as-y"
+      }
+     },
+     {
+      "t": "80 dollars that the bakery adds for health insurance",
+      "g": "e",
+      "e": {
+       "f": "whocanchangethisline-as-f",
+       "w": "whocanchangethisline-as-w",
+       "y": "whocanchangethisline-as-y"
+      }
+     },
+     {
+      "t": "A match: 50 cents for each dollar the worker puts away",
+      "g": "e",
+      "e": {
+       "f": "whocanchangethisline-as-f",
+       "w": "whocanchangethisline-as-w",
+       "y": "whocanchangethisline-as-y"
+      }
+     },
+     {
+      "t": "The company’s own part of the Medicare tax",
+      "g": "e",
+      "e": {
+       "f": "whocanchangethisline-as-f",
+       "w": "whocanchangethisline-as-w",
+       "y": "whocanchangethisline-as-y"
+      }
+     },
+     {
+      "t": "The cost of insurance against accidents at work, in most states",
+      "g": "e",
+      "e": {
+       "f": "whocanchangethisline-as-f",
+       "w": "whocanchangethisline-as-w",
+       "y": "whocanchangethisline-as-y"
+      }
+     },
+     {
+      "t": "The premium for a basic life insurance that all staff get for nothing",
+      "g": "e",
+      "e": {
+       "f": "whocanchangethisline-as-f",
+       "w": "whocanchangethisline-as-w",
+       "y": "whocanchangethisline-as-y"
+      }
+     },
+     {
+      "t": "A yearly payment by the firm into every worker’s plan",
+      "g": "e",
+      "e": {
+       "f": "whocanchangethisline-as-f",
+       "w": "whocanchangethisline-as-w",
+       "y": "whocanchangethisline-as-y"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "before-tax-or-after-tax",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "beforetaxoraftertax",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Kiri earns $1,000 gross in a made-up country. $30 for insurance come off before tax. The tax takes 10% of the rest.",
+      "a": "$873",
+      "no": {
+       "$970": "forgets-the-tax",
+       "$900": "forgets-the-line"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Ben puts $240 a month into a plan before tax. The tax rate is 15%.",
+      "a": "$204",
+      "no": {
+       "$240": "takes-the-full-line",
+       "$276": "adds-the-tax"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Yara earns $1,000 gross. The tax takes 15% of it. After that, $80 go to a food bank.",
+      "a": "$770",
+      "no": {
+       "$920": "forgets-the-tax",
+       "$782": "wrong-order"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Gross pay $1,450. First $120 for a health plan, then 10% tax on what is left. This is Ivo’s stub.",
+      "a": "$1,197",
+      "no": {
+       "$1,305": "forgets-the-line",
+       "$1,185": "taxes-the-gross"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A line of $100 is taken before tax. Without it, Diego would have paid 20% tax on that money.",
+      "a": "$80",
+      "no": {
+       "$120": "adds-the-tax",
+       "$20": "gives-the-tax-saved"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Gross $1,450, tax 20%. Hana’s bus pass for $25 is taken after tax.",
+      "a": "$1,135",
+      "no": {
+       "$315": "gives-what-is-taken",
+       "$1,425": "forgets-the-tax"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Pay stub of Zoe: gross $1,200; before tax $90; tax 10% of what remains.",
+      "a": "$999",
+      "no": {
+       "$990": "taxes-the-gross",
+       "$111": "gives-what-is-taken"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Tax rate 20%. New line for Nia, before tax: $220.",
+      "a": "$176",
+      "no": {
+       "$44": "gives-the-tax-saved",
+       "$264": "adds-the-tax"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Stub of Amara: $1,400 gross; 20% tax on all of it; then $90 for a savings club.",
+      "a": "$1,030",
+      "no": {
+       "$1,310": "forgets-the-tax",
+       "$1,048": "wrong-order"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Tia earns $1,300 gross in a made-up country. $80 for insurance come off before tax. The tax takes 25% of the rest.",
+      "a": "$915",
+      "no": {
+       "$1,220": "forgets-the-tax",
+       "$975": "forgets-the-line"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Ben puts $100 a month into a plan before tax. The tax rate is 10%.",
+      "a": "$90",
+      "no": {
+       "$100": "takes-the-full-line",
+       "$110": "adds-the-tax"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Mina earns $1,150 gross. The tax takes 10% of it. After that, $70 go to a food bank.",
+      "a": "$965",
+      "no": {
+       "$972": "wrong-order",
+       "$1,080": "forgets-the-tax"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Gross pay $650. First $40 for a health plan, then 15% tax on what is left. This is Ivo’s stub.",
+      "a": "$518.50",
+      "no": {
+       "$610": "forgets-the-tax",
+       "$512.50": "taxes-the-gross"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A line of $210 is taken before tax. Without it, Viktor would have paid 30% tax on that money.",
+      "a": "$147",
+      "no": {
+       "$273": "adds-the-tax",
+       "$63": "gives-the-tax-saved"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Gross $700, tax 10%. Goran’s bus pass for $45 is taken after tax.",
+      "a": "$585",
+      "no": {
+       "$630": "forgets-the-line",
+       "$115": "gives-what-is-taken"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Pay stub of Goran: gross $500; before tax $100; tax 25% of what remains.",
+      "a": "$300",
+      "no": {
+       "$200": "gives-what-is-taken",
+       "$100": "gives-what-is-taken"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Tax rate 20%. New line for Oren, before tax: $140.",
+      "a": "$112",
+      "no": {
+       "$168": "adds-the-tax",
+       "$28": "gives-the-tax-saved"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Stub of Ben: $500 gross; 10% tax on all of it; then $25 for a savings club.",
+      "a": "$425",
+      "no": {
+       "$427.50": "wrong-order",
+       "$475": "forgets-the-tax"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Jamal earns $550 gross in a made-up country. $140 for insurance come off before tax. The tax takes 20% of the rest.",
+      "a": "$328",
+      "no": {
+       "$440": "forgets-the-line",
+       "$410": "forgets-the-tax"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Mina puts $100 a month into a plan before tax. The tax rate is 25%.",
+      "a": "$75",
+      "no": {
+       "$125": "adds-the-tax",
+       "$100": "takes-the-full-line"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Ben earns $1,450 gross. The tax takes 20% of it. After that, $75 go to a food bank.",
+      "a": "$1,085",
+      "no": {
+       "$1,375": "forgets-the-tax",
+       "$1,100": "wrong-order"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Gross pay $1,050. First $50 for a health plan, then 10% tax on what is left. This is Rosa’s stub.",
+      "a": "$900",
+      "no": {
+       "$100": "gives-what-is-taken",
+       "$1,000": "forgets-the-tax"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A line of $50 is taken before tax. Without it, Hana would have paid 15% tax on that money.",
+      "a": "$42.50",
+      "no": {
+       "$50": "takes-the-full-line",
+       "$7.50": "gives-the-tax-saved"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Gross $950, tax 10%. Yara’s bus pass for $30 is taken after tax.",
+      "a": "$825",
+      "no": {
+       "$920": "forgets-the-tax",
+       "$125": "gives-what-is-taken"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Pay stub of Mina: gross $500; before tax $40; tax 25% of what remains.",
+      "a": "$345",
+      "no": {
+       "$115": "gives-what-is-taken",
+       "$335": "taxes-the-gross"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Tax rate 20%. New line for Chloe, before tax: $30.",
+      "a": "$24",
+      "no": {
+       "$36": "adds-the-tax",
+       "$30": "takes-the-full-line"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Stub of Goran: $1,400 gross; 20% tax on all of it; then $80 for a savings club.",
+      "a": "$1,040",
+      "no": {
+       "$360": "gives-what-is-taken",
+       "$1,120": "forgets-the-line"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Priya earns $1,000 gross in a made-up country. $20 for insurance come off before tax. The tax takes 15% of the rest.",
+      "a": "$833",
+      "no": {
+       "$850": "forgets-the-line",
+       "$980": "forgets-the-tax"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Priya puts $80 a month into a plan before tax. The tax rate is 15%.",
+      "a": "$68",
+      "no": {
+       "$80": "takes-the-full-line",
+       "$92": "adds-the-tax"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Sami earns $550 gross. The tax takes 20% of it. After that, $25 go to a food bank.",
+      "a": "$415",
+      "no": {
+       "$525": "forgets-the-tax",
+       "$420": "wrong-order"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Gross pay $650. First $160 for a health plan, then 10% tax on what is left. This is Tia’s stub.",
+      "a": "$441",
+      "no": {
+       "$425": "taxes-the-gross",
+       "$585": "forgets-the-line"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "A line of $60 is taken before tax. Without it, Emre would have paid 15% tax on that money.",
+      "a": "$51",
+      "no": {
+       "$60": "takes-the-full-line",
+       "$9": "gives-the-tax-saved"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Gross $500, tax 20%. Uma’s bus pass for $70 is taken after tax.",
+      "a": "$330",
+      "no": {
+       "$400": "forgets-the-line",
+       "$170": "gives-what-is-taken"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Pay stub of Diego: gross $950; before tax $90; tax 15% of what remains.",
+      "a": "$731",
+      "no": {
+       "$129": "gives-what-is-taken",
+       "$219": "gives-what-is-taken"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Tax rate 20%. New line for Sami, before tax: $110.",
+      "a": "$88",
+      "no": {
+       "$110": "takes-the-full-line",
+       "$132": "adds-the-tax"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Stub of Hana: $450 gross; 25% tax on all of it; then $60 for a savings club.",
+      "a": "$277.50",
+      "no": {
+       "$390": "forgets-the-tax",
+       "$292.50": "wrong-order"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-line-really-cost",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatdoesthelinereallycost",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“The plan takes 100 before tax, so I have 100 less.” The tax rate is 20%.",
+      "a": "80 less arrives, since the tax falls too.",
+      "no": {
+       "120 less arrives.": "adds-the-tax",
+       "100 less arrives.": "takes-the-full-line"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Everything on my stub is fixed by the government.” One line says dental insurance.",
+      "a": "dental",
+      "no": {
+       "Medicare": "thinks-all-is-choice",
+       "Social Security": "thinks-all-is-choice"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Noor asks payroll to stop Social Security, for she would rather save on her own.",
+      "a": "The law asks for it in this job.",
+      "no": {
+       "It can stop at the end of a month.": "thinks-all-is-choice",
+       "It stops once she has saved enough.": "thinks-all-is-choice"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A gift of 10 dollars comes off after tax. The rate is 25%.",
+      "a": "10 dollars",
+      "no": {
+       "7.50 dollars": "wrong-order",
+       "12.50 dollars": "adds-the-tax"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“I get 600 back each spring, so my net pay was right all year.”",
+      "a": "Too much was held back during the year.",
+      "no": {
+       "The job paid too little during the year.": "reads-too-much-into-it",
+       "The tax office adds a bonus.": "reads-too-much-into-it"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Two cooks earn the same gross. Kofi’s net is 90 lower.",
+      "a": "Their chosen lines may differ.",
+      "no": {
+       "Kofi works less carefully.": "reads-too-much-into-it",
+       "One of the stubs has to be wrong.": "reads-too-much-into-it"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Lena moves 50 a month into a retirement plan. “Those 50 are gone.”",
+      "a": "They are still hers, only put away for later.",
+      "no": {
+       "They now belong to her employer.": "more-off-is-lost",
+       "They were a tax with another name.": "more-off-is-lost"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The raise was 100 a month. Only 74 more arrive.",
+      "a": "Taxes take a part of new pay, too.",
+      "no": {
+       "Payroll must have kept it by mistake.": "reads-too-much-into-it",
+       "A raise is paid out in parts.": "reads-too-much-into-it"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“I will fill in the W-4 so that nothing is held back. Then I pay no tax.”",
+      "a": "The tax of the year is still due.",
+      "no": {
+       "The form is only for new workers.": "thinks-all-is-fixed",
+       "The employer then pays it for her.": "more-off-is-lost"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "An old guide says: “Claim two allowances on your W-4.”",
+      "a": "The form no longer asks for allowances.",
+      "no": {
+       "Two is still the usual number.": "reads-too-much-into-it",
+       "Only students still have to write down allowances there.": "reads-too-much-into-it"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Ravi’s rent is 700. His new job pays 900 gross. “I have 200 left over.”",
+      "a": "the lines between gross and net",
+      "no": {
+       "the pay of his last job": "reads-too-much-into-it",
+       "the gross pay of the landlord": "reads-too-much-into-it"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The insurance line grew from 60 to 85 in January.",
+      "a": "read the letter about this year’s plan",
+      "no": {
+       "stop going to work until it is settled": "reads-too-much-into-it",
+       "nothing, since lines never change": "thinks-all-is-fixed"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Mila wants 30 more in her pocket each payday. Payroll says: “Your W-4 is the form for that.”",
+      "a": "how much income tax is held back",
+      "no": {
+       "how high her hourly wage is from now on": "reads-too-much-into-it",
+       "her share for Medicare": "thinks-all-is-choice"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Before tax: 40 for insurance. “So insurance costs me nothing.”",
+      "a": "It costs less than 40, but not zero.",
+      "no": {
+       "It costs exactly the tax rate.": "gives-the-tax-saved",
+       "It costs more than 40 in the end.": "adds-the-tax"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A stub shows “retirement 5%.” Tarik never agreed, but a letter from May says all new staff start at 5%.",
+      "a": "tell the plan what he wants instead",
+      "no": {
+       "nothing, for it is set by law for all": "thinks-all-is-fixed",
+       "ask the tax office to end it": "thinks-all-is-fixed"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Ana’s stub: gross 1,000, before tax 100, tax 90, which is 10%.",
+      "a": "900",
+      "no": {
+       "810": "wrong-order",
+       "1,000": "taxes-the-gross"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“My friend nets 85% of the gross pay. So will I.”",
+      "a": "Other lines, state or family change it.",
+      "no": {
+       "Net pay is drawn by lot for new workers.": "reads-too-much-into-it",
+       "Friends must have the same net.": "reads-too-much-into-it"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Zoe can choose: 60 a month insurance through the job before tax, or 60 a month for the same cover, paid from her net pay.",
+      "a": "the one through the job",
+      "no": {
+       "the one she pays herself": "wrong-order",
+       "both leave the same": "takes-the-full-line"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Net pay fell by 45 in the week of the holiday. Omar is paid by the hour.",
+      "a": "at the number of hours",
+      "no": {
+       "at the tax law": "reads-too-much-into-it",
+       "at last year’s W-2": "reads-too-much-into-it"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“The employer pays 7.65% for me. It is on my stub, so it was taken from me.”",
+      "a": "It is paid on top of the wage.",
+      "no": {
+       "It comes back to her in spring.": "reads-too-much-into-it",
+       "It was taken from her net pay.": "more-off-is-lost"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A family needs each dollar now. The job offers a savings line.",
+      "a": "They may say no for now.",
+      "no": {
+       "They must take it to keep the job.": "thinks-all-is-fixed",
+       "They are careless if they say no to it.": "reads-too-much-into-it"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Marta’s net is 1,240. She plans with 1,240 for July. In July she joins a plan with 100 before tax, at 20% tax.",
+      "a": "1,160",
+      "no": {
+       "1,140": "takes-the-full-line",
+       "1,220": "gives-the-tax-saved"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Someone on the phone: “This is payroll. Read me your account number, or your net pay is lost.”",
+      "a": "hang up and call the known number",
+      "no": {
+       "read it out, for it is about pay": "reads-too-much-into-it",
+       "give only the first half of the number": "reads-too-much-into-it"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Gross 800. Social Security shows 49.60.",
+      "a": "6.2% of 800",
+      "no": {
+       "1.45% of 800": "wrong-order",
+       "6.2% of the net pay": "wrong-order"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“If I give 20 to the food bank through my pay, my boss pays 20 less.”",
+      "a": "the worker, from the pay",
+      "no": {
+       "the boss, from the profit": "more-off-is-lost",
+       "the tax office": "more-off-is-lost"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Pavel takes a second job. Both bosses hold back tax as if it were his only one.",
+      "a": "Some tax may still be due with the yearly return.",
+      "no": {
+       "Both jobs pay the tax back to him.": "reads-too-much-into-it",
+       "Medicare is taken only once.": "thinks-all-is-choice"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A worker is paid in cash each Friday and gets no stub.",
+      "a": "notes of hours, wage and cash",
+      "no": {
+       "nothing helps, cash has no gross": "reads-too-much-into-it",
+       "the pay stub of a friend": "reads-too-much-into-it"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Insurance 50 before tax, savings club 50 after tax. The rate is 20%.",
+      "a": "the savings club",
+      "no": {
+       "the insurance, by 10 dollars": "wrong-order",
+       "neither, both are 50": "takes-the-full-line"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“The more is taken off, the worse the job.” Job A takes 90 for good insurance, job B offers none.",
+      "a": "what the lines pay for, and who gets the money",
+      "no": {
+       "how many lines the stub has": "reads-too-much-into-it",
+       "the color of the stub, which differs by firm": "reads-too-much-into-it"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The contract says 3,000 a month. Iris asks a tool on the web what arrives. It says 2,430.",
+      "a": "as an estimate until the first stub",
+      "no": {
+       "as a promise by the employer to her": "reads-too-much-into-it",
+       "as her new gross pay": "gives-what-is-taken"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-change-on-the-stub",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper, pencil, a calculator",
+   "setup": "an invented worker in a made-up country with one tax of 20%: {p}",
+   "ask": "write the stub: gross, before tax, taxed pay, tax, after tax, net | work out each line and show the sum | now this changes: {e} | guess first: does the net move by the full amount, by less, or by more? | work out the new net and compare: {k} | write one sentence for the worker that explains the difference",
+   "watch": [
+    {
+     "see": "your guess was the full amount, and the line comes before tax",
+     "means": "the tax falls too",
+     "next": "20% of the line is no longer taken"
+    },
+    {
+     "see": "the net grew after a new line was added",
+     "means": "a sign may be turned",
+     "next": "go through the lines: what comes off, what stays?"
+    },
+    {
+     "see": "both versions gave the same net",
+     "means": "the change may be missing in one of the sums",
+     "next": "mark the changed line in color and work down from there"
+    },
+    {
+     "see": "you wrote that the worker should not take the line",
+     "means": "that is their choice, and it depends on much that is not told here",
+     "next": "write what the line costs, and leave the choice open"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Jo: gross 1,000; insurance 100 before tax; nothing after tax",
+      "e": "Jo adds 50 for a plan before tax",
+      "k": "before 720, after 680"
+     },
+     {
+      "p": "Amal: gross 1,200; nothing before tax; 30 for a club after tax",
+      "e": "the club goes up to 50",
+      "k": "before 930, after 910"
+     },
+     {
+      "p": "Finn: gross 800; insurance 50 before tax; 20 for a food bank after tax",
+      "e": "Finn gets a raise of 100",
+      "k": "before 580, after 660"
+     },
+     {
+      "p": "Rosa: gross 1,500; insurance 200 before tax; a bus pass for 40 after tax",
+      "e": "the bus pass can now be paid before tax",
+      "k": "before 1,000, after 1,008"
+     },
+     {
+      "p": "Teo: gross 600; nothing before tax; nothing after tax",
+      "e": "Teo signs up for insurance, 60 before tax",
+      "k": "before 480, after 432"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "the names of the lines, year to date": "understanding-pay-stubs",
+  "what the benefits are worth": "employer-benefits-evaluation-and-selection",
+  "whether to join a plan": "no advice",
+  "which lines are also free of Social Security and Medicare tax": "too particular; the games use a made-up country with one tax"
+ },
+ "sources": [
+  "https://www.irs.gov/taxtopics/tc751",
+  "https://www.irs.gov/newsroom/faqs-on-the-2020-form-w-4",
+  "https://www.irs.gov/publications/p15b"
+ ],
+ "lines": {
+  "whocanchangethisline": "a US worker looks at the pay: what is true of this line?",
+  "whocanchangethisline.f": "the law sets one rate for nearly all jobs, and it comes off the worker’s pay; no form at work changes it",
+  "whocanchangethisline.w": "form W-4 tells the employer how to estimate the income tax",
+  "whocanchangethisline.y": "the worker can choose it, change it or turn it down",
+  "whocanchangethisline.e": "this comes out of the employer’s money, not out of the worker’s pay",
+  "beforetaxoraftertax.i1": "How much arrives?",
+  "beforetaxoraftertax.i1.why": "1,000 less 30 is 970; 10% of 970 is 97; 970 less 97 is 873",
+  "beforetaxoraftertax.i2": "By how much does take-home pay fall?",
+  "beforetaxoraftertax.i2.why": "15% of 240 is 36, tax that is no longer taken; 240 less 36 is 204",
+  "beforetaxoraftertax.i3": "What is the net pay?",
+  "beforetaxoraftertax.i3.why": "15% of 1,000 is 150; 1,000 less 150 is 850; 850 less 80 is 770",
+  "beforetaxoraftertax.i4": "How much arrives?",
+  "beforetaxoraftertax.i4.why": "1,450 less 120 is 1,330; 10% of 1,330 is 133; 1,330 less 133 is 1,197",
+  "beforetaxoraftertax.i5": "By how much does take-home pay fall?",
+  "beforetaxoraftertax.i5.why": "20% of 100 is 20, tax that is no longer taken; 100 less 20 is 80",
+  "beforetaxoraftertax.i6": "What is the net pay?",
+  "beforetaxoraftertax.i6.why": "20% of 1,450 is 290; 1,450 less 290 is 1,160; 1,160 less 25 is 1,135",
+  "beforetaxoraftertax.i7": "How much arrives?",
+  "beforetaxoraftertax.i7.why": "1,200 less 90 is 1,110; 10% of 1,110 is 111; 1,110 less 111 is 999",
+  "beforetaxoraftertax.i8": "By how much does take-home pay fall?",
+  "beforetaxoraftertax.i8.why": "20% of 220 is 44, tax that is no longer taken; 220 less 44 is 176",
+  "beforetaxoraftertax.i9": "What is the net pay?",
+  "beforetaxoraftertax.i9.why": "20% of 1,400 is 280; 1,400 less 280 is 1,120; 1,120 less 90 is 1,030",
+  "beforetaxoraftertax.i10": "How much arrives?",
+  "beforetaxoraftertax.i10.why": "1,300 less 80 is 1,220; 25% of 1,220 is 305; 1,220 less 305 is 915",
+  "beforetaxoraftertax.i11": "By how much does take-home pay fall?",
+  "beforetaxoraftertax.i11.why": "10% of 100 is 10, tax that is no longer taken; 100 less 10 is 90",
+  "beforetaxoraftertax.i12": "What is the net pay?",
+  "beforetaxoraftertax.i12.why": "10% of 1,150 is 115; 1,150 less 115 is 1,035; 1,035 less 70 is 965",
+  "beforetaxoraftertax.i13": "How much arrives?",
+  "beforetaxoraftertax.i13.why": "650 less 40 is 610; 15% of 610 is 91.50; 610 less 91.50 is 518.50",
+  "beforetaxoraftertax.i14": "By how much does take-home pay fall?",
+  "beforetaxoraftertax.i14.why": "30% of 210 is 63, tax that is no longer taken; 210 less 63 is 147",
+  "beforetaxoraftertax.i15": "What is the net pay?",
+  "beforetaxoraftertax.i15.why": "10% of 700 is 70; 700 less 70 is 630; 630 less 45 is 585",
+  "beforetaxoraftertax.i16": "How much arrives?",
+  "beforetaxoraftertax.i16.why": "500 less 100 is 400; 25% of 400 is 100; 400 less 100 is 300",
+  "beforetaxoraftertax.i17": "By how much does take-home pay fall?",
+  "beforetaxoraftertax.i17.why": "20% of 140 is 28, tax that is no longer taken; 140 less 28 is 112",
+  "beforetaxoraftertax.i18": "What is the net pay?",
+  "beforetaxoraftertax.i18.why": "10% of 500 is 50; 500 less 50 is 450; 450 less 25 is 425",
+  "beforetaxoraftertax.i19": "How much arrives?",
+  "beforetaxoraftertax.i19.why": "550 less 140 is 410; 20% of 410 is 82; 410 less 82 is 328",
+  "beforetaxoraftertax.i20": "By how much does take-home pay fall?",
+  "beforetaxoraftertax.i20.why": "25% of 100 is 25, tax that is no longer taken; 100 less 25 is 75",
+  "beforetaxoraftertax.i21": "What is the net pay?",
+  "beforetaxoraftertax.i21.why": "20% of 1,450 is 290; 1,450 less 290 is 1,160; 1,160 less 75 is 1,085",
+  "beforetaxoraftertax.i22": "How much arrives?",
+  "beforetaxoraftertax.i22.why": "1,050 less 50 is 1,000; 10% of 1,000 is 100; 1,000 less 100 is 900",
+  "beforetaxoraftertax.i23": "By how much does take-home pay fall?",
+  "beforetaxoraftertax.i23.why": "15% of 50 is 7.50, tax that is no longer taken; 50 less 7.50 is 42.50",
+  "beforetaxoraftertax.i24": "What is the net pay?",
+  "beforetaxoraftertax.i24.why": "10% of 950 is 95; 950 less 95 is 855; 855 less 30 is 825",
+  "beforetaxoraftertax.i25": "How much arrives?",
+  "beforetaxoraftertax.i25.why": "500 less 40 is 460; 25% of 460 is 115; 460 less 115 is 345",
+  "beforetaxoraftertax.i26": "By how much does take-home pay fall?",
+  "beforetaxoraftertax.i26.why": "20% of 30 is 6, tax that is no longer taken; 30 less 6 is 24",
+  "beforetaxoraftertax.i27": "What is the net pay?",
+  "beforetaxoraftertax.i27.why": "20% of 1,400 is 280; 1,400 less 280 is 1,120; 1,120 less 80 is 1,040",
+  "beforetaxoraftertax.i28": "How much arrives?",
+  "beforetaxoraftertax.i28.why": "1,000 less 20 is 980; 15% of 980 is 147; 980 less 147 is 833",
+  "beforetaxoraftertax.i29": "By how much does take-home pay fall?",
+  "beforetaxoraftertax.i29.why": "15% of 80 is 12, tax that is no longer taken; 80 less 12 is 68",
+  "beforetaxoraftertax.i30": "What is the net pay?",
+  "beforetaxoraftertax.i30.why": "20% of 550 is 110; 550 less 110 is 440; 440 less 25 is 415",
+  "beforetaxoraftertax.i31": "How much arrives?",
+  "beforetaxoraftertax.i31.why": "650 less 160 is 490; 10% of 490 is 49; 490 less 49 is 441",
+  "beforetaxoraftertax.i32": "By how much does take-home pay fall?",
+  "beforetaxoraftertax.i32.why": "15% of 60 is 9, tax that is no longer taken; 60 less 9 is 51",
+  "beforetaxoraftertax.i33": "What is the net pay?",
+  "beforetaxoraftertax.i33.why": "20% of 500 is 100; 500 less 100 is 400; 400 less 70 is 330",
+  "beforetaxoraftertax.i34": "How much arrives?",
+  "beforetaxoraftertax.i34.why": "950 less 90 is 860; 15% of 860 is 129; 860 less 129 is 731",
+  "beforetaxoraftertax.i35": "By how much does take-home pay fall?",
+  "beforetaxoraftertax.i35.why": "20% of 110 is 22, tax that is no longer taken; 110 less 22 is 88",
+  "beforetaxoraftertax.i36": "What is the net pay?",
+  "beforetaxoraftertax.i36.why": "25% of 450 is 112.50; 450 less 112.50 is 337.50; 337.50 less 60 is 277.50",
+  "whatdoesthelinereallycost.i1": "What is right?",
+  "whatdoesthelinereallycost.i1.why": "the 100 would have been taxed with 20; only the rest is missing",
+  "whatdoesthelinereallycost.i2": "Which line shows that this is wrong?",
+  "whatdoesthelinereallycost.i2.why": "the worker can turn that line down",
+  "whatdoesthelinereallycost.i3": "What will payroll answer?",
+  "whatdoesthelinereallycost.i3.why": "payroll cannot drop a tax that the law sets",
+  "whatdoesthelinereallycost.i4": "By how much does take-home pay fall?",
+  "whatdoesthelinereallycost.i4.why": "after tax means that no tax is saved on this payday",
+  "whatdoesthelinereallycost.i5": "What does the 600 show?",
+  "whatdoesthelinereallycost.i5.why": "the estimate on the stub was too high",
+  "whatdoesthelinereallycost.i6": "What may one think?",
+  "whatdoesthelinereallycost.i6.why": "insurance, a plan or a new W-4 can explain it",
+  "whatdoesthelinereallycost.i7": "What is more exact?",
+  "whatdoesthelinereallycost.i7.why": "her own part of such a plan belongs to her; early use can cost tax and a penalty",
+  "whatdoesthelinereallycost.i8": "What happened to the rest?",
+  "whatdoesthelinereallycost.i8.why": "each new dollar passes the same lines as the old ones",
+  "whatdoesthelinereallycost.i9": "What is overlooked?",
+  "whatdoesthelinereallycost.i9.why": "the form steers when it is paid, not whether",
+  "whatdoesthelinereallycost.i10": "What is true today in the US?",
+  "whatdoesthelinereallycost.i10.why": "they were dropped when the form was redrawn for 2020 (IRS)",
+  "whatdoesthelinereallycost.i11": "What did he not think of?",
+  "whatdoesthelinereallycost.i11.why": "rent is paid from what arrives, not from the gross pay",
+  "whatdoesthelinereallycost.i12": "What is the best first step?",
+  "whatdoesthelinereallycost.i12.why": "prices of a plan often change with the new year",
+  "whatdoesthelinereallycost.i13": "What can the form change?",
+  "whatdoesthelinereallycost.i13.why": "it does not change the tax of the year",
+  "whatdoesthelinereallycost.i14": "What is right?",
+  "whatdoesthelinereallycost.i14.why": "only the tax on the 40 is saved",
+  "whatdoesthelinereallycost.i15": "What can he do?",
+  "whatdoesthelinereallycost.i15.why": "some plans begin by themselves, and a worker may opt out or change the share",
+  "whatdoesthelinereallycost.i16": "Which sum was taxed?",
+  "whatdoesthelinereallycost.i16.why": "the 100 left the pay before the tax was worked out",
+  "whatdoesthelinereallycost.i17": "Why may that fail?",
+  "whatdoesthelinereallycost.i17.why": "some states take income tax and others do not; family and insurance count too",
+  "whatdoesthelinereallycost.i18": "Which one leaves her more?",
+  "whatdoesthelinereallycost.i18.why": "the same price, but no income tax is taken on the first one",
+  "whatdoesthelinereallycost.i19": "Where should he look first?",
+  "whatdoesthelinereallycost.i19.why": "fewer hours mean less gross pay",
+  "whatdoesthelinereallycost.i20": "What is right?",
+  "whatdoesthelinereallycost.i20.why": "the stub only informs about it",
+  "whatdoesthelinereallycost.i21": "What is a fair answer?",
+  "whatdoesthelinereallycost.i21.why": "a chosen line is a choice, also when it is a useful one",
+  "whatdoesthelinereallycost.i22": "With what should she plan?",
+  "whatdoesthelinereallycost.i22.why": "80 less arrives: 1,240 less 80 is 1,160",
+  "whatdoesthelinereallycost.i23": "What is careful?",
+  "whatdoesthelinereallycost.i23.why": "payroll has the number; false calls about pay are common; tell a grown-up now",
+  "whatdoesthelinereallycost.i24": "Which check fits?",
+  "whatdoesthelinereallycost.i24.why": "6.2% of 800 is 49.60",
+  "whatdoesthelinereallycost.i25": "Who really pays the 20?",
+  "whatdoesthelinereallycost.i25.why": "the employer only passes the money on",
+  "whatdoesthelinereallycost.i26": "What may follow in spring?",
+  "whatdoesthelinereallycost.i26.why": "together he may earn more than each stub assumes",
+  "whatdoesthelinereallycost.i27": "What helps to know the net and the gross?",
+  "whatdoesthelinereallycost.i27.why": "without a stub, the worker’s own notes are the proof; the wage laws hold for cash pay too",
+  "whatdoesthelinereallycost.i28": "Which line lowers take-home pay more?",
+  "whatdoesthelinereallycost.i28.why": "50 against 40, for no tax is saved on the club",
+  "whatdoesthelinereallycost.i29": "What is missing in this thought?",
+  "whatdoesthelinereallycost.i29.why": "a lower net can hold cover that one would otherwise have to buy alone",
+  "whatdoesthelinereallycost.i30": "How should she treat the 2,430?",
+  "whatdoesthelinereallycost.i30.why": "state, plan and form can change it"
+ }
+}

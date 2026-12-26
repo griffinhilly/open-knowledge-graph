@@ -1,0 +1,185 @@
+{
+  "title": "Meaning and reference",
+  "intro": "You are learning how two expressions can lead to one thing and still tell you different things.",
+  "errors": {
+    "same-thing-so-same-sense": {
+      "means": "Two expressions that look alike or go together can seem to match more closely than they do.",
+      "next": "Ask whether somebody could know one and not know that it leads where the other does."
+    },
+    "other-words-so-other-thing": {
+      "means": "The words look so different that they can seem to point to different things.",
+      "next": "Ask what each of them points to."
+    },
+    "same-way-in": {
+      "means": "Different words can seem to take different routes, even when they do not.",
+      "next": "Ask whether knowing one already tells you the other."
+    },
+    "thinks-the-swap-is-always-safe": {
+      "means": "Two names for one thing feel as if they could always trade places.",
+      "next": "Look for words such as “believes,” “knows,” “wants” or “is afraid.”"
+    },
+    "thinks-the-swap-is-never-safe": {
+      "means": "Once some swaps fail, every swap can start to look risky.",
+      "next": "Ask whether anybody’s view plays a part here."
+    }
+  },
+  "tasks": {
+    "one-thing-or-two": {
+      "title": "One thing or two?",
+      "about": "This checks whether you can sort pairs by thing and by sense."
+    },
+    "may-you-swap": {
+      "title": "May you swap?",
+      "about": "This checks whether you can see when swapping names can turn a truth into a falsehood."
+    },
+    "five-ways-to-one-thing": {
+      "title": "Five ways to one",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "The thing is {x}.",
+      "say": "Write five expressions that all pick out this thing. Use no name twice.\nBeside each, write what leads there: place, time, looks, use or story.\nInvent two people who know different ways. Write their talk, where they do not notice they mean the same.\nNow let time pass:\n{t}\nWhich expressions still pick out this thing, another thing or nothing?\nWrite one sentence on what stayed the same in the words that lead elsewhere.",
+      "watch": [
+        {
+          "see": "If all five say how it looks:",
+          "means": "Looks are one way among many.",
+          "next": "Add one by place and one by its story."
+        },
+        {
+          "see": "If a name is among those that lead elsewhere:",
+          "means": "Names tend to stay with their bearer.",
+          "next": "Ask what makes a name stick when a description slips off."
+        },
+        {
+          "see": "If your two people notice at once:",
+          "means": "Then they know too much.",
+          "next": "Take away something that one of them knows."
+        },
+        {
+          "see": "If you say the words have changed their meaning:",
+          "means": "The thing has changed, and the words lead there by the same rule.",
+          "next": "Write the rule, starting “The tallest means ...”"
+        }
+      ],
+      "values": {
+        "the moon": "the moon",
+        "the tallest building of an invented city": "the tallest building of an invented city",
+        "a coat in an invented story": "a coat in an invented story",
+        "the eldest of three brothers in a tale": "the eldest of three brothers in a tale",
+        "a second moon is caught by the earth": "A second moon is caught by the earth.",
+        "a taller one is built, and the old one burns down": "A taller one is built, and the old one burns down.",
+        "it is sold, dyed and worn by somebody else": "It is sold, dyed and worn by somebody else.",
+        "he leaves, and a fourth brother is found who is older still": "He leaves, and a fourth brother is found who is older still."
+      }
+    },
+    "what-is-in-a-name": {
+      "title": "What is in a name?",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "The question: does the name {n} mean more than the one who bears it?",
+      "say": "Voice A says yes: a name has a sense, a way of thinking of its bearer. Best argument: you can learn something new from “{e}.”\nVoice B says no: a name just points. Best argument:\n{b}\nWrite eight lines of talk. Each voice must answer once.\nA may answer that people link different ways to one name. B may answer that you learned a fact about words.\nWhich question did neither answer? Your view may come last.",
+      "watch": [
+        {
+          "see": "If voice B sounds foolish:",
+          "means": "Many philosophers today hold a view like it.",
+          "next": "Let B begin."
+        },
+        {
+          "see": "If both say the same thing twice:",
+          "means": "Each argument deserves an answer.",
+          "next": "Write “But how do you explain that ...?”"
+        },
+        {
+          "see": "If you want to know who won:",
+          "means": "The matter is open.",
+          "next": "Write which argument you would like to hear more about."
+        },
+        {
+          "see": "If you mix up the name and its bearer:",
+          "means": "The name goes in quotation marks, the bearer without.",
+          "next": "Count the letters in “Everest,” then ask how tall Everest is."
+        }
+      ],
+      "values": {
+        "“Mark Twain”": "“Mark Twain”",
+        "“Everest”": "“Everest”",
+        "“Edo”": "“Edo”",
+        "Mark Twain is Samuel Clemens": "Mark Twain is Samuel Clemens",
+        "Everest is Chomolungma": "Everest is Chomolungma",
+        "Edo is Tokyo": "Edo is Tokyo",
+        "even if he had never written a line, he would have been Mark Twain's bearer, that very man": "Even if he had never written a line, that very man would have borne the name Mark Twain.",
+        "if another mountain turned out to be higher, Everest would still be this one": "If another mountain turned out higher, Everest would still be this one.",
+        "people who know nothing true about Edo can still speak of it": "People who know nothing true about Edo can still speak of it."
+      }
+    }
+  },
+  "lines": {
+    "pair": "What do the two expressions share? Tap one. Then tap the check mark.",
+    "pair.s": "the thing and the sense",
+    "pair.t": "the thing, but not the sense",
+    "pair.d": "not even the thing",
+    "pair.r1": "Knowing the one number word tells you the other.",
+    "pair.r2": "Both reach him by the same family path.",
+    "pair.r3": "Being a Tuesday just is having this place in the week.",
+    "pair.r4": "The second only says what the first word means.",
+    "pair.r5": "The two words have one and the same content.",
+    "pair.r6": "Both give the same share in the same way.",
+    "pair.r7": "A translation keeps the content the same.",
+    "pair.r8": "The shape is given in the same way, with nothing to look up.",
+    "pair.r9": "A fortnight just is two weeks.",
+    "pair.r10": "The second only says what the first expression means.",
+    "pair.r11": "They reach water by different ways, since one may never have heard of seas.",
+    "pair.r12": "One goes by government and the other by a tower, both to Paris.",
+    "pair.r13": "That they are one man is history, not something the words say.",
+    "pair.r14": "Two different sums reach the same number.",
+    "pair.r15": "The book first came out without her name, so one could know one and not the other.",
+    "pair.r16": "You may cheer the singer and not know that it is your neighbor.",
+    "pair.r17": "Length and place are two different ways to the Nile.",
+    "pair.r18": "You may read of Edo and not know that it is Tokyo.",
+    "pair.r19": "Green shoes do not tell you who came first, though both mean her.",
+    "pair.r20": "Size and looks are two different ways to Jupiter.",
+    "pair.r21": "One is our moon and the other is Mercury, so the things differ.",
+    "pair.r22": "The first is my brother, not my father.",
+    "pair.r23": "One river runs through London and the other is the Seine.",
+    "pair.r24": "The same word picks out a different day each time.",
+    "pair.r25": "The same word picks out a different person each time.",
+    "pair.r26": "The words only sound alike and name different things.",
+    "pair.r27": "The same words pick out a different person at each time.",
+    "pair.r28": "The two names share letters but name different places.",
+    "pair.r29": "Eight planets are counted today, so the description picks out eight.",
+    "pair.r30": "The same measure holds different things.",
+    "pair.r31": "Twins are two different people.",
+    "swap": "The two names in brackets stand for one and the same. If the sentence is true, does it have to stay true after the swap? Tap one. Then tap the check mark.",
+    "swap.ok": "yes, the truth stays",
+    "swap.no": "no, it could become false",
+    "swap.r1": "The limp is in his leg, whatever you call him.",
+    "swap.r2": "He worked on the boat under any name.",
+    "swap.r3": "The number of people belongs to the town itself.",
+    "swap.r4": "The stone hits the thing, whatever words describe it.",
+    "swap.r5": "Her height is measured and does not depend on anyone’s thought.",
+    "swap.r6": "In the story one body is on the scale.",
+    "swap.r7": "The number can be divided by four under any description.",
+    "swap.r8": "His birthday is his, as a brother and as a mayor.",
+    "swap.r9": "Where lightning strikes has nothing to do with names.",
+    "swap.r10": "Whoever drops a glove drops it under each name.",
+    "swap.r11": "Who stood where is a fact about people.",
+    "swap.r12": "The heat is there, whatever one calls the planet.",
+    "swap.r13": "Who painted it is a fact about the picture itself.",
+    "swap.r14": "The houses stand side by side however he is described.",
+    "swap.r15": "The tree stays an oak under each description.",
+    "swap.r16": "The ring lies in the ground, whatever it is called.",
+    "swap.r17": "Ina may not know that the man is her uncle, so her hope may differ.",
+    "swap.r18": "Readers may know the one name and never have heard the other.",
+    "swap.r19": "Doubting that the city by the river is by a river would be odd.",
+    "swap.r20": "The police do not know yet that the porter is the thief.",
+    "swap.r21": "In the story Lois does not know that Clark is Superman.",
+    "swap.r22": "Sam does not guess that the author is the grumpy neighbor.",
+    "swap.r23": "Nobody is surprised that a cousin is a cousin.",
+    "swap.r24": "Nobody was surprised that the morning star is the morning star.",
+    "swap.r25": "Grandma has not seen that the beast is the cat she likes.",
+    "swap.r26": "Forgetting that 12 is 12 is another matter.",
+    "swap.r27": "The king does not know that his cook wrote the song.",
+    "swap.r28": "Tara did not know who would sit there when she promised.",
+    "swap.r29": "He wonders about something that “Dr. Moll is Dr. Moll” would not raise.",
+    "swap.r30": "The children may not know who is inside the costume.",
+    "swap.r31": "Nobody told them that Rosa was born in the mill.",
+    "swap.r32": "In her dream there is no well, and she does not link the two."
+  }
+}

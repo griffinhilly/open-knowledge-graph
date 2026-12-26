@@ -20,61 +20,92 @@ status: draft
 # Static vs. Dynamic Characters: Growth and Consistency
 
 ## Core Idea
-A dynamic character changes significantly over the course of a story, learning something new or becoming a different person. A static character remains essentially the same throughout, maintaining their beliefs, values, and personality despite the events that occur. Both can be equally important to a story.
+A dynamic character is different within at the end, because a belief or a value has changed. A static character is the same within, however much has happened. To stay the same can be a feat, if the story presses hard. An unchanged character can be a fixed point, move others or show what it costs not to change.
 
 ## How It's Best Learned
-Compare two characters from different stories: one who clearly changes and one who remains consistent. Discuss why the author might have chosen to make one character dynamic and another static, and what purpose each serves in the narrative.
+You can do this alone or with any partner.
+
+1. Write one sentence that the character would have said on the first page.
+2. Ask whether the character would still say it on the last page.
+3. If not, the character is dynamic. Write the new sentence.
+4. If so, the character is static. Ask what pressed on this belief: much, or nothing?
+5. Look at the people around. Has one of them changed, and because of whom?
+6. Take the unchanged character out. What would the story lose?
+
+If you are stuck, leave out what happened outside, such as moves, prizes and injuries.
 
 ## Common Misconceptions
-- Thinking static characters are poorly written; static characters can be purposefully designed for their role.
-- Confusing dynamic with simply experiencing events; a character must change internally, not just be affected by external circumstances.
-- Assuming the protagonist is always dynamic; protagonists can be static if the story focuses on how others perceive them.
+- “Static means badly written.” Some of the strongest characters hold while everything pulls at them.
+- “Static means flat.” Flat means few sides. A character can have many sides and stay the same.
+- “So much has happened to her that she must be dynamic.” What counts is what she believes, not what she went through.
+- “Dynamic means better.” One can become worse, too.
+- “The main character has to change.” Sometimes everybody changes except the main character.
 
 ## Questions
 
 ```yaml
-- question: A character enters a story cynical and bitter about love, believing relationships always fail. Throughout the story, they meet someone, hesitate because of their cynicism, but gradually open up, experience genuine connection, and by the end believe love is possible. Is this a dynamic character, and what defines their change?
+- question: "The captain breaks his leg, loses his hat and finds a treasure. He believes in luck before and after. What kind of character is he?"
   type: multiple-choice
   options:
-  - No, they didn't do anything special
-  - Yes, this is a dynamic character. They changed internally—their core belief transformed from 'love is impossible' to 'love is possible.' This internal change in worldview is what makes a character dynamic, not the external events. The relationship is the catalyst, but the character's internal transformation is the change
-  - Just meeting someone isn't change
-  - External events always create character change
-  answer: 1
-  explanation: Dynamic characters show internal transformation. External events are catalysts, but what matters is whether the character's beliefs, understanding, or values genuinely shift. A character who experiences events but doesn't change internally is not dynamic, even if circumstances change.
+  - "Dynamic, for a lot happens to him"
+  - "Dynamic, for he is rich now"
+  - "Static, for his belief is the same"
+  - "Static, for he is badly written"
+  answer: 2
+  explanation: "What happens to him is outside. What he believes has not changed."
 
-- question: A wise mentor character appears in a story. Throughout, they provide guidance and wisdom. They don't change—they maintain their values and perspective from beginning to end. Other characters change because of their influence, but the mentor remains consistent. Is this a failure of characterization?
+- question: "Each day Ines says good morning to a man who hates everybody. On day two hundred he says it first. What is the unchanged Ines for in this story?"
   type: multiple-choice
   options:
-  - Yes, all characters should change
-  - No, this is a purposeful use of a static character. The mentor's consistency is their value—their unwavering principles are what allow them to guide others. Making the mentor dynamic might undermine their role. Static characters serve important functions, especially as anchors or models
-  - Static characters are always boring
-  - Mentors must change to be interesting
-  answer: 1
-  explanation: Static characters are often purposefully designed. A character who remains true to their principles can be powerful precisely because they're consistent. Understanding why an author made a character static shows sophisticated character design.
+  - "She moves the other to change"
+  - "She shows what staying the same costs"
+  - "She shows that nobody changes"
+  - "She is there to fill the pages"
+  answer: 0
+  explanation: "He would not have changed without her steady greeting. She loses nothing by it."
 
-- question: 'True or False: A character who experiences many traumatic events and shows emotional scars has necessarily experienced character development.'
+- question: "A character who becomes meaner in the course of a story is dynamic."
+  type: true-false
+  answer: true
+  explanation: "Dynamic means changed within. It does not say in which direction."
+
+- question: "A static character is the same as a flat character."
   type: true-false
   answer: false
-  explanation: A character can be profoundly affected by events without changing fundamentally. They might be damaged or traumatized, but if their core beliefs and values remain the same, they're static, not dynamic. Dynamic change is internal transformation, not just emotional impact.
+  explanation: "Flat means that we see few sides. Static means that nothing within changes. A character with many sides can stay the same."
 
-- question: 'True or False: The protagonist of a story is always dynamic.'
-  type: true-false
-  answer: false
-  explanation: Some protagonists remain static—they maintain their values and beliefs throughout. The story might focus on how their consistency affects others, or on how events reveal who they've always been. Dynamic is not required for protagonists.
-
-- question: A story features a character who is kind and noble at the beginning. Throughout the story, they face pressures and temptations to become corrupt. However, they resist. They remain kind despite pressure, refusing to compromise their values. By the end, they are kind and noble, unchanged. Is this static characterization, or is something else happening?
+- question: "They offer a cook a lot of money to change her soup. She refuses. Why is she more than “boring”, although she does not change?"
   type: short-answer
-  answer: 'This is static characterization, but it''s not empty. The character is dynamic in the sense that they''re tested and they choose—repeatedly—to maintain their values. The story is showing their strength and conviction. There''s dramatic tension in whether they''ll change (and they don''t). This can be powerful: readers watch a character resisting corruption and maintaining integrity under pressure. The internal work is not changing values but choosing to uphold them despite temptation. Some stories find power in characters who refuse to be corrupted, whose consistency is their heroism.'
-  explanation: This tests understanding that static characters can still have dramatic and emotional arcs. A character facing temptation but refusing to yield shows internal struggle and strength. Static doesn't mean simple or boring—it means the core character remains consistent, even as they're tested.
+  answer: "She is tested. The money pulls at her, and she holds to what matters to her. That shows us who she is."
+  explanation: "To stay the same under pressure is a choice. An untested character would show us less."
 ```
 
 ## Explainer
 
-Dynamic and static characters are narrative tools, not moral judgments. A dynamic character transforms internally over the story—their beliefs change, their understanding deepens, their values shift. A static character remains essentially the same, maintaining their core self despite the story's events. Both are valid and often necessary in stories.
+There are two offers. Edwin may become director if he forgets what he saw. Nils may become director if he forgets too. Edwin says, “I saw it.” Nils says, “One gets used to it.”
 
-Dynamic characters show the human capacity for growth and change. When readers watch a character transform—learning something, overcoming a fear, changing a belief—that transformation resonates because it mirrors human potential for change. A character who becomes braver, kinder, wiser, or more understanding shows growth that many readers recognize in themselves. Dynamic character arcs explore what it takes to change and what change requires.
+A dynamic character has changed within: a belief or a value is new. Nils once could not bear injustice. He has changed, for the worse.
 
-Static characters serve equally important functions. A character who remains true to their principles throughout a story can be admirable—they show integrity and conviction. A character whose values endure despite pressure shows strength. A character who sees clearly and remains unchanged while others transform around them might be the stable center the story needs. Some of the most memorable characters are static: they're the mentor who doesn't need to change, the moral compass that remains true, the friend whose loyalty doesn't waver.
+A static character is the same within. Edwin was honest and is honest.
 
-The distinction between dynamic and static is important for understanding authorial choice. When a protagonist is dynamic, the story explores transformation. When a protagonist is static, the story explores consistency. When secondary characters are static while the protagonist is dynamic, this creates contrast: the protagonist changes while others remain fixed. When multiple characters are dynamic, the story explores how change ripples through relationships. Understanding why an author made certain characters dynamic or static reveals what the story is exploring about human nature, growth, and value. This is sophisticated character analysis that goes beyond simple notions of "good characters change."
+A static character may be tested or not. Edwin is tested, for the big house tempts him. A conductor who calls out each stop twice in every chapter is not tested.
+
+Do not count events. A captain can lose ship, teeth and good name, and trust nobody at the start and at the end.
+
+Here is an example.
+
+“Every New Year the neighbor invites the whole house. In the first year Mr. Rossi sends regrets. Then he is ill, and people he hardly knows bring him soup. In the ninth year he brings the chairs.”
+
+Step 1: on page one the neighbor’s view is “All are welcome.”
+
+Step 2: on the last page it is the same, so the neighbor is static.
+
+Step 3: on page one Mr. Rossi’s view is “Leave me alone.”
+
+Step 4: on the last page he brings chairs, so he is dynamic.
+
+Step 5: what is the neighbor for? The soup has changed Mr. Rossi, not the invitation. But the same invitation comes back each year. By it we can measure how far Mr. Rossi has come.
+
+An unchanged character can do three jobs. One is a fixed point, like the neighbor. One is a force: Ines says good morning until the man says it first. One is a warning: the painter who never says sorry has full walls and no friends.
+
+“Static” and “flat” answer two questions. Has anything changed? How many sides are there? Neither word is a grade.

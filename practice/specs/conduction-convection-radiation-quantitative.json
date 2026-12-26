@@ -1,0 +1,994 @@
+{
+ "topic": "conduction-convection-radiation-quantitative",
+ "learner": "self",
+ "understand": {
+  "rule": "heat through a wall each second = conductivity × area × temperature difference / thickness",
+  "each": "area and difference: twice as much gives twice the flow; thickness: twice as much gives half",
+  "stuff": "conductivity differs hugely: copper about 390, glass 0.84, wood about 0.1, still air 0.023 (joules a second for each meter and degree)",
+  "moving": "moving air or water carries heat off faster than still air or water; warmed air is pushed up by cooler, denser air",
+  "waves": "every thing radiates; the amount grows with the fourth power of the temperature counted from absolute zero, so twice the temperature gives 16 times as much",
+  "room": "at room temperature too waves carry a good share: for a person sitting still indoors often the largest",
+  "net": "at equal temperature things still send waves to each other, but nothing flows on balance",
+  "insulate": "insulation makes no heat; it slows the flow, in both directions"
+ },
+ "can": {
+  "flow": {
+   "claim": "produce",
+   "does": "works out heat flow and how it changes"
+  },
+  "more": {
+   "claim": "recognize",
+   "does": "says whether a change makes the flow larger, smaller or neither"
+  },
+  "budget": {
+   "claim": "transfer",
+   "does": "finds the weakest spot of a house or box with numbers"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "breaks a false claim with a number"
+  }
+ },
+ "errors": {
+  "turns-the-rule-round": {
+   "looks": "goes the wrong way",
+   "suggests": "thickness hinders; area and difference help",
+   "next": "would a thicker coat let out more?"
+  },
+  "thinks-nothing-changes": {
+   "looks": "leaves the number",
+   "suggests": "something in the rule has changed",
+   "next": "which of the four parts is it?"
+  },
+  "subtracts-instead": {
+   "looks": "subtracts",
+   "suggests": "the rule works with times and share",
+   "next": "how many times as thick?"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "how many times means divide",
+   "next": "which number goes on top?"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "each second adds the same amount",
+   "next": "how much in 2 seconds?"
+  },
+  "halves-it": {
+   "looks": "is too small by a factor",
+   "suggests": "one factor too many",
+   "next": "ask which part of the rule changed, and count that change only once."
+  },
+  "doubles-it": {
+   "looks": "is too large by two",
+   "suggests": "one factor too many",
+   "next": "ask which part of the rule changed, and count that change only once."
+  },
+  "adds-degrees-to-joules": {
+   "looks": "adds unlike things",
+   "suggests": "degrees, meters and joules cannot be added",
+   "next": "compare how many times"
+  },
+  "forgets-the-time": {
+   "looks": "gives one second",
+   "suggests": "the flow goes on",
+   "next": "times the seconds"
+  },
+  "leaves-one-part-out": {
+   "looks": "uses only some of the numbers",
+   "suggests": "one part is missing",
+   "next": "tick off each number as you use it"
+  },
+  "slips-a-place": {
+   "looks": "is ten times off",
+   "suggests": "a decimal point has slipped",
+   "next": "dividing by 0.1 makes it ten times larger"
+  },
+  "counts-one-step-too-many": {
+   "looks": "goes one step too far",
+   "suggests": "miscounted",
+   "next": "write down each step"
+  },
+  "takes-it-in-step": {
+   "looks": "says twice as hot, twice as much",
+   "suggests": "for waves it grows far faster",
+   "next": "times itself, four factors"
+  },
+  "multiplies-by-four": {
+   "looks": "multiplies by 4",
+   "suggests": "four factors are not times four",
+   "next": "2 × 2 × 2 × 2, not 2 × 4"
+  },
+  "stops-too-early": {
+   "looks": "uses too few factors",
+   "suggests": "it takes four",
+   "next": "count the factors"
+  },
+  "thinks-nothing-is-left": {
+   "looks": "says 0",
+   "suggests": "the two parts do not fill the whole",
+   "next": "add them first"
+  },
+  "thinks-it-hinders": {
+   "looks": "says less",
+   "suggests": "this helps heat to pass",
+   "next": "what does the change do to area, difference, material or motion?"
+  },
+  "thinks-it-helps": {
+   "looks": "says more",
+   "suggests": "this hinders the flow",
+   "next": "what does the change do to area, difference, material or motion?"
+  },
+  "sees-a-change-that-is-none": {
+   "looks": "expects a change",
+   "suggests": "nothing in the rule has changed",
+   "next": "compare difference, area, thickness and material before and after"
+  },
+  "misses-the-change": {
+   "looks": "says it stays",
+   "suggests": "one part of the rule has changed",
+   "next": "go through the parts one by one"
+  }
+ },
+ "tasks": [
+  {
+   "id": "joules-each-second",
+   "can": "flow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "60 J/s",
+      "no": {
+       "240 J/s": "turns-the-rule-round",
+       "120 J/s": "thinks-nothing-changes"
+      },
+      "show": "120 joules leave through a wall each second. The wall is made 2 times as thick."
+     },
+     {
+      "id": "i2",
+      "a": "30 J/s",
+      "no": {
+       "15 J/s": "halves-it",
+       "87 J/s": "subtracts-instead"
+      },
+      "show": "90 joules leave through a wall each second. The wall is made 3 times as thick."
+     },
+     {
+      "id": "i3",
+      "a": "50 J/s",
+      "no": {
+       "12.5 J/s": "halves-it",
+       "25 J/s": "halves-it"
+      },
+      "show": "200 joules leave through a wall each second. The wall is made 4 times as thick."
+     },
+     {
+      "id": "i4",
+      "a": "30 J/s",
+      "no": {
+       "120 J/s": "turns-the-rule-round",
+       "58 J/s": "subtracts-instead"
+      },
+      "show": "60 joules leave through a wall each second. The wall is made 2 times as thick."
+     },
+     {
+      "id": "i5",
+      "a": "100 J/s",
+      "no": {
+       "50 J/s": "thinks-nothing-changes",
+       "200 J/s": "doubles-it"
+      },
+      "show": "Inside 20 °C, outside 10 °C: a window loses 50 joules a second."
+     },
+     {
+      "id": "i6",
+      "a": "90 J/s",
+      "no": {
+       "10 J/s": "turns-the-rule-round",
+       "40 J/s": "adds-degrees-to-joules"
+      },
+      "show": "Inside 20 °C, outside 15 °C: a window loses 30 joules a second."
+     },
+     {
+      "id": "i7",
+      "a": "240 J/s",
+      "no": {
+       "480 J/s": "doubles-it",
+       "320 J/s": "counts-one-step-too-many"
+      },
+      "show": "Inside 22 °C, outside 12 °C: a window loses 80 joules a second."
+     },
+     {
+      "id": "i8",
+      "a": "50 J/s",
+      "no": {
+       "29 J/s": "adds-degrees-to-joules",
+       "75 J/s": "counts-one-step-too-many"
+      },
+      "show": "Inside 18 °C, outside 14 °C: a window loses 25 joules a second."
+     },
+     {
+      "id": "i9",
+      "a": "3,000 J",
+      "no": {
+       "50 J": "forgets-the-time",
+       "110 J": "adds-degrees-to-joules"
+      },
+      "show": "Heat flows through a lid at 50 joules a second."
+     },
+     {
+      "id": "i10",
+      "a": "2,400 J",
+      "no": {
+       "110 J": "adds-degrees-to-joules",
+       "4,800 J": "doubles-it"
+      },
+      "show": "Heat flows through a lid at 80 joules a second."
+     },
+     {
+      "id": "i11",
+      "a": "1,200 J",
+      "no": {
+       "0.12 J": "divides-instead",
+       "2,400 J": "doubles-it"
+      },
+      "show": "Heat flows through a lid at 12 joules a second."
+     },
+     {
+      "id": "i12",
+      "a": "3,000 J",
+      "no": {
+       "200 J": "forgets-the-time",
+       "13.33 J": "divides-instead"
+      },
+      "show": "Heat flows through a lid at 200 joules a second."
+     },
+     {
+      "id": "i13",
+      "a": "800 J/s",
+      "no": {
+       "8,000 J/s": "slips-a-place",
+       "1,600 J/s": "doubles-it"
+      },
+      "show": "A wall of brick: conductivity 0.8, 10 square meters, 0.2 meters thick, 20 degrees difference."
+     },
+     {
+      "id": "i14",
+      "a": "200 J/s",
+      "no": {
+       "2 J/s": "turns-the-rule-round",
+       "400 J/s": "doubles-it"
+      },
+      "show": "A wall of wood: conductivity 0.1, 10 square meters, 0.1 meters thick, 20 degrees difference."
+     },
+     {
+      "id": "i15",
+      "a": "200 J/s",
+      "no": {
+       "2 J/s": "turns-the-rule-round",
+       "20 J/s": "leaves-one-part-out"
+      },
+      "show": "A wall of glass wool: conductivity 0.04, 20 square meters, 0.1 meters thick, 25 degrees difference."
+     },
+     {
+      "id": "i16",
+      "a": "200 J/s",
+      "no": {
+       "400 J/s": "doubles-it",
+       "2,000 J/s": "slips-a-place"
+      },
+      "show": "A wall of brick: conductivity 0.8, 5 square meters, 0.3 meters thick, 15 degrees difference."
+     },
+     {
+      "id": "i17",
+      "a": "8 times",
+      "no": {
+       "0.08 times": "multiplies-instead",
+       "16 times": "doubles-it"
+      },
+      "show": "Conductivity of brick: 0.8; of wood: 0.1. Two plates, same size, same temperatures."
+     },
+     {
+      "id": "i18",
+      "a": "28 times",
+      "no": {
+       "378 times": "subtracts-instead",
+       "56 times": "doubles-it"
+      },
+      "show": "Conductivity of copper: 392; of stainless steel: 14. Two plates, same size, same temperatures."
+     },
+     {
+      "id": "i19",
+      "a": "15 times",
+      "no": {
+       "150 times": "slips-a-place",
+       "30 times": "doubles-it"
+      },
+      "show": "Conductivity of water: 0.6; of glass wool: 0.04. Two plates, same size, same temperatures."
+     },
+     {
+      "id": "i20",
+      "a": "22 times",
+      "no": {
+       "11 times": "halves-it",
+       "220 times": "slips-a-place"
+      },
+      "show": "Conductivity of ice: 2.2; of snow: 0.1. Two plates, same size, same temperatures."
+     },
+     {
+      "id": "i21",
+      "a": "16 times",
+      "no": {
+       "2 times": "takes-it-in-step",
+       "8 times": "multiplies-by-four"
+      },
+      "show": "A thing is heated from 300 to 600 kelvins, counted from absolute zero."
+     },
+     {
+      "id": "i22",
+      "a": "81 times",
+      "no": {
+       "9 times": "stops-too-early",
+       "243 times": "counts-one-step-too-many"
+      },
+      "show": "A thing is heated from 200 to 600 kelvins, counted from absolute zero."
+     },
+     {
+      "id": "i23",
+      "a": "256 times",
+      "no": {
+       "16 times": "multiplies-by-four",
+       "1,024 times": "counts-one-step-too-many"
+      },
+      "show": "A thing is heated from 250 to 1,000 kelvins, counted from absolute zero."
+     },
+     {
+      "id": "i24",
+      "a": "5.0625 times",
+      "no": {
+       "3.375 times": "stops-too-early",
+       "2.25 times": "stops-too-early"
+      },
+      "show": "A thing is heated from 400 to 600 kelvins, counted from absolute zero."
+     },
+     {
+      "id": "i25",
+      "a": "10 J/s",
+      "no": {
+       "70 J/s": "leaves-one-part-out",
+       "30 J/s": "subtracts-instead"
+      },
+      "show": "A person sitting still in a cool room gives off 100 joules a second: 60 by waves, 30 to the moving air."
+     },
+     {
+      "id": "i26",
+      "a": "15 J/s",
+      "no": {
+       "0 J/s": "thinks-nothing-is-left",
+       "55 J/s": "leaves-one-part-out"
+      },
+      "show": "A person sitting still in a cool room gives off 120 joules a second: 65 by waves, 40 to the moving air."
+     },
+     {
+      "id": "i27",
+      "a": "15 J/s",
+      "no": {
+       "7.5 J/s": "halves-it",
+       "0 J/s": "thinks-nothing-is-left"
+      },
+      "show": "A person sitting still in a cool room gives off 90 joules a second: 50 by waves, 25 to the moving air."
+     },
+     {
+      "id": "i28",
+      "a": "20 J/s",
+      "no": {
+       "65 J/s": "leaves-one-part-out",
+       "40 J/s": "subtracts-instead"
+      },
+      "show": "A person sitting still in a cool room gives off 150 joules a second: 85 by waves, 45 to the moving air."
+     },
+     {
+      "id": "i29",
+      "a": "120 J/s",
+      "no": {
+       "60 J/s": "thinks-nothing-changes",
+       "240 J/s": "doubles-it"
+      },
+      "show": "One square meter of a window loses 60 joules a second."
+     },
+     {
+      "id": "i30",
+      "a": "135 J/s",
+      "no": {
+       "48 J/s": "adds-degrees-to-joules",
+       "15 J/s": "turns-the-rule-round"
+      },
+      "show": "One square meter of a window loses 45 joules a second."
+     },
+     {
+      "id": "i31",
+      "a": "120 J/s",
+      "no": {
+       "480 J/s": "counts-one-step-too-many",
+       "240 J/s": "doubles-it"
+      },
+      "show": "One square meter of a window loses 30 joules a second."
+     },
+     {
+      "id": "i32",
+      "a": "100 J/s",
+      "no": {
+       "20 J/s": "thinks-nothing-changes",
+       "200 J/s": "doubles-it"
+      },
+      "show": "One square meter of a window loses 20 joules a second."
+     }
+    ]
+   }
+  },
+  {
+   "id": "more-less-or-the-same",
+   "can": "more",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "more",
+    "groups": {
+     "m": "faster",
+     "l": "slower",
+     "s": "as before"
+    },
+    "items": [
+     {
+      "t": "It gets colder outdoors; the room is kept at 20 °C.",
+      "g": "m",
+      "e": {
+       "l": "thinks-it-hinders",
+       "s": "misses-the-change"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A fan starts to blow over a bowl of hot soup.",
+      "g": "m",
+      "e": {
+       "l": "thinks-it-hinders",
+       "s": "misses-the-change"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The foam in a cooler gets soaked with water.",
+      "g": "m",
+      "e": {
+       "l": "thinks-it-hinders",
+       "s": "misses-the-change"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A wooden spoon in hot tea is swapped for a silver one.",
+      "g": "m",
+      "e": {
+       "l": "thinks-it-hinders",
+       "s": "misses-the-change"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A small window is swapped for a large one of the same kind.",
+      "g": "m",
+      "e": {
+       "l": "thinks-it-hinders",
+       "s": "misses-the-change"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The cushion on a cold iron bench is taken away, and you sit down again.",
+      "g": "m",
+      "e": {
+       "l": "thinks-it-hinders",
+       "s": "misses-the-change"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A down jacket is pressed flat under a strap.",
+      "g": "m",
+      "e": {
+       "l": "thinks-it-hinders",
+       "s": "misses-the-change"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A glowing iron bar is heated still more, from orange to white.",
+      "g": "m",
+      "e": {
+       "l": "thinks-it-hinders",
+       "s": "misses-the-change"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Somebody stirs the cold bath water around your legs.",
+      "g": "m",
+      "e": {
+       "l": "thinks-it-hinders",
+       "s": "misses-the-change"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Hot soup is poured from a tall mug into a wide, flat plate.",
+      "g": "m",
+      "e": {
+       "l": "thinks-it-hinders",
+       "s": "misses-the-change"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The wall of an ice house loses half of its thickness.",
+      "g": "m",
+      "e": {
+       "l": "thinks-it-hinders",
+       "s": "misses-the-change"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A second blanket goes on the bed.",
+      "g": "l",
+      "e": {
+       "m": "thinks-it-helps",
+       "s": "misses-the-change"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Air is pumped out from between two walls of a bottle.",
+      "g": "l",
+      "e": {
+       "m": "thinks-it-helps",
+       "s": "misses-the-change"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The heater goes down from 24 to 18 °C on a cold day.",
+      "g": "l",
+      "e": {
+       "m": "thinks-it-helps",
+       "s": "misses-the-change"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "At night a thick curtain is drawn across the big window.",
+      "g": "l",
+      "e": {
+       "m": "thinks-it-helps",
+       "s": "misses-the-change"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The tea has cooled from 80 to 40 °C.",
+      "g": "l",
+      "e": {
+       "m": "thinks-it-helps",
+       "s": "misses-the-change"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A copper pipe gets a coat of foam.",
+      "g": "l",
+      "e": {
+       "m": "thinks-it-helps",
+       "s": "misses-the-change"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Shiny foil is laid between a hot radiator and a cold outer wall.",
+      "g": "l",
+      "e": {
+       "m": "thinks-it-helps",
+       "s": "misses-the-change"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The wind drops on a freezing day.",
+      "g": "l",
+      "e": {
+       "m": "thinks-it-helps",
+       "s": "misses-the-change"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A gap between two panes is filled with argon, not air.",
+      "g": "l",
+      "e": {
+       "m": "thinks-it-helps",
+       "s": "misses-the-change"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Penguins crowd close together.",
+      "g": "l",
+      "e": {
+       "m": "thinks-it-helps",
+       "s": "misses-the-change"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "An iron pan handle is swapped for a wooden one.",
+      "g": "l",
+      "e": {
+       "m": "thinks-it-helps",
+       "s": "misses-the-change"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Room 20 and street 0 °C become room 25 and street 5 °C.",
+      "g": "s",
+      "e": {
+       "m": "sees-a-change-that-is-none",
+       "l": "sees-a-change-that-is-none"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Two windows of 1 m² each, of the same glass, take the place of one of 2 m².",
+      "g": "s",
+      "e": {
+       "m": "sees-a-change-that-is-none",
+       "l": "sees-a-change-that-is-none"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "You read the same wall off in degrees Fahrenheit.",
+      "g": "s",
+      "e": {
+       "m": "sees-a-change-that-is-none",
+       "l": "sees-a-change-that-is-none"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "An hour goes by, and both sides are held at the same temperatures.",
+      "g": "s",
+      "e": {
+       "m": "sees-a-change-that-is-none",
+       "l": "sees-a-change-that-is-none"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A wall is turned round: its inside now faces the street.",
+      "g": "s",
+      "e": {
+       "m": "sees-a-change-that-is-none",
+       "l": "sees-a-change-that-is-none"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The label “warm wool” is sewn onto a cotton blanket.",
+      "g": "s",
+      "e": {
+       "m": "sees-a-change-that-is-none",
+       "l": "sees-a-change-that-is-none"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The room is heated by gas instead of electricity, both to 20 °C.",
+      "g": "s",
+      "e": {
+       "m": "sees-a-change-that-is-none",
+       "l": "sees-a-change-that-is-none"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Two bricks of the same kind that touch in a wall change places.",
+      "g": "s",
+      "e": {
+       "m": "sees-a-change-that-is-none",
+       "l": "sees-a-change-that-is-none"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Inside and outside change places: 0 °C in, 20 °C out.",
+      "g": "s",
+      "e": {
+       "m": "sees-a-change-that-is-none",
+       "l": "sees-a-change-that-is-none"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "The lid of a pot is lifted and put straight back.",
+      "g": "s",
+      "e": {
+       "m": "sees-a-change-that-is-none",
+       "l": "sees-a-change-that-is-none"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "A brick wall gets longer in the drawing because the scale changes.",
+      "g": "s",
+      "e": {
+       "m": "sees-a-change-that-is-none",
+       "l": "sees-a-change-that-is-none"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-leak",
+   "can": "budget",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a small house in winter",
+      "l": "roof 900, walls 1,200, windows 800, gaps with moving air 600",
+      "q": "the walls",
+      "r": "total 3,500; walls from 1,200 to 600: saves 600, a sixth of all; closing the gaps could save as much"
+     },
+     {
+      "p": "a cooler with ice (here the heat comes in, so the numbers are gains)",
+      "l": "lid 12, sides 20, bottom 4, a gap at the lid 14",
+      "q": "the bottom",
+      "r": "total 50; bottom from 4 to 2: saves 2; the gap is the better place to begin"
+     },
+     {
+      "p": "a mug of tea",
+      "l": "open top 60, sides 25, bottom 5",
+      "q": "the sides",
+      "r": "total 90; sides from 25 to 12.5: saves 12.5; a lid does far more"
+     },
+     {
+      "p": "a school room",
+      "l": "windows 1,500, outer wall 500, roof 700, open door 300",
+      "q": "the roof insulation",
+      "r": "total 3,000; roof from 700 to 350: saves 350; windows lose half of all"
+     },
+     {
+      "p": "a tent at night",
+      "l": "cloth by waves and wind 200, ground under the mat 80, open flap 120",
+      "q": "the mat",
+      "r": "total 400; mat from 80 to 40: saves 40; close the flap first, but leave a vent open for fresh air"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a calculator if you like",
+   "setup": "the place: {p} | losses in joules each second: {l}",
+   "ask": "work out the total and the share of each part in percent, roughly | which part would you mend first? | your friend wants to double the thickness of {q}: how many joules a second does that save? | compare: {r} | which of the three ways does your plan slow: touch, flow or waves? | why does no plan bring the loss to zero while the difference stays?",
+   "watch": [
+    {
+     "see": "you mend the part with the poorest material though little passes there",
+     "means": "the size of the loss decides, not the look",
+     "next": "order the parts by joules a second"
+    },
+    {
+     "see": "you halve the total instead of the one part",
+     "means": "only that part gets thicker",
+     "next": "write the other parts down unchanged"
+    },
+    {
+     "see": "you say it depends on cost and use as well",
+     "means": "right: a cheap small step may come first",
+     "next": "name what you would need to know"
+    }
+   ],
+   "safety": "paper only; nobody opens a wall or touches insulation: old insulation can hold asbestos"
+  },
+  {
+   "id": "break-it-with-a-number",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Insulation makes warmth.",
+      "e": "a blanket round an ice cube keeps the ice longer; it slows the flow, whichever way it goes"
+     },
+     {
+      "x": "Radiation only matters for very hot things such as the Sun.",
+      "e": "a person sitting still indoors gives off more by waves than in most other ways, often about half; a clear night cools the ground by waves"
+     },
+     {
+      "x": "A metal bench is colder than a wooden one beside it.",
+      "e": "after a night outdoors both have the same temperature; metal conducts heat hundreds of times better, so it takes heat from your skin faster"
+     },
+     {
+      "x": "Heat rises.",
+      "e": "heat goes from warm to cold in every direction, also down; warm air rises because cooler, denser air pushes it up"
+     },
+     {
+      "x": "Black things always send out more heat than white ones.",
+      "e": "color tells about visible light only; at room temperature most paints, black or white, send out infrared about equally well; bare shiny metal sends out little"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: “{x}”",
+   "ask": "look for a number or a case that breaks it | compare: {e} | write the sentence so that it holds | for whom would the false sentence be a costly mistake?",
+   "watch": [
+    {
+     "see": "you answer with a feeling only",
+     "means": "a number convinces more",
+     "next": "use the conductivities: copper 390, glass 0.84, wood 0.1, still air 0.023"
+    },
+    {
+     "see": "you say that cold comes in",
+     "means": "heat goes out; it is one stream with one direction",
+     "next": "draw one arrow from warm to cold"
+    },
+    {
+     "see": "you ask what else plays a part",
+     "means": "good: most cases mix two or three ways",
+     "next": "name the largest one first"
+    }
+   ],
+   "safety": "thinking and writing; do not try it on a stove, an oven, ice or metal in frost"
+  }
+ ],
+ "jobs": {
+  "number": "joules-each-second",
+  "new place": "find-the-leak",
+  "find the error and counterexample": "break-it-with-a-number",
+  "general rule": "more-less-or-the-same"
+ },
+ "left_out": {
+  "telling the three ways apart": "thermal-energy-transfer-mechanisms",
+  "kelvins": "named only as degrees counted from absolute zero"
+ },
+ "sources": [
+  "https://openstax.org/books/college-physics-2e/pages/14-5-conduction"
+ ],
+ "lines": {
+  "num.i1": "how many joules a second now, with the same temperatures?",
+  "num.i1.why": "thicker means less, in step: 120 / 2 = 60",
+  "num.i2": "how many joules a second now, with the same temperatures?",
+  "num.i2.why": "thicker means less, in step: 90 / 3 = 30",
+  "num.i3": "how many joules a second now, with the same temperatures?",
+  "num.i3.why": "thicker means less, in step: 200 / 4 = 50",
+  "num.i4": "how many joules a second now, with the same temperatures?",
+  "num.i4.why": "thicker means less, in step: 60 / 2 = 30",
+  "num.i5": "and when it is 0 °C outside?",
+  "num.i5.why": "the difference grows from 10 to 20 degrees, 2 times as much: 100",
+  "num.i6": "and when it is 5 °C outside?",
+  "num.i6.why": "the difference grows from 5 to 15 degrees, 3 times as much: 90",
+  "num.i7": "and when it is −8 °C outside?",
+  "num.i7.why": "the difference grows from 10 to 30 degrees, 3 times as much: 240",
+  "num.i8": "and when it is 10 °C outside?",
+  "num.i8.why": "the difference grows from 4 to 8 degrees, 2 times as much: 50",
+  "num.i9": "how much passes in 60 seconds?",
+  "num.i9.why": "50 × 60 = 3,000",
+  "num.i10": "how much passes in 30 seconds?",
+  "num.i10.why": "80 × 30 = 2,400",
+  "num.i11": "how much passes in 100 seconds?",
+  "num.i11.why": "12 × 100 = 1,200",
+  "num.i12": "how much passes in 15 seconds?",
+  "num.i12.why": "200 × 15 = 3,000",
+  "num.i13": "joules a second = conductivity × area × difference / thickness; how many?",
+  "num.i13.why": "0.8 × 10 × 20 / 0.2 = 800",
+  "num.i14": "joules a second = conductivity × area × difference / thickness; how many?",
+  "num.i14.why": "0.1 × 10 × 20 / 0.1 = 200",
+  "num.i15": "joules a second = conductivity × area × difference / thickness; how many?",
+  "num.i15.why": "0.04 × 20 × 25 / 0.1 = 200",
+  "num.i16": "joules a second = conductivity × area × difference / thickness; how many?",
+  "num.i16.why": "0.8 × 5 × 15 / 0.3 = 200",
+  "num.i17": "how many times as fast does heat pass the brick?",
+  "num.i17.why": "0.8 / 0.1 = 8",
+  "num.i18": "how many times as fast does heat pass the copper?",
+  "num.i18.why": "392 / 14 = 28",
+  "num.i19": "how many times as fast does heat pass the water?",
+  "num.i19.why": "The comparison is 0.6 / 0.04 = 15.",
+  "num.i20": "how many times as fast does heat pass the ice?",
+  "num.i20.why": "2.2 / 0.1 = 22",
+  "num.i21": "how many times as much does it radiate? (the temperature counts four times over: × itself, again and again)",
+  "num.i21.why": "2 × 2 × 2 × 2 = 16",
+  "num.i22": "how many times as much does it radiate? (the temperature counts four times over: × itself, again and again)",
+  "num.i22.why": "3 × 3 × 3 × 3 = 81",
+  "num.i23": "how many times as much does it radiate? (the temperature counts four times over: × itself, again and again)",
+  "num.i23.why": "4 × 4 × 4 × 4 = 256",
+  "num.i24": "how many times as much does it radiate? (the temperature counts four times over: × itself, again and again)",
+  "num.i24.why": "1.5 × 1.5 × 1.5 × 1.5 = 5.0625",
+  "num.i25": "how much is left for all other ways?",
+  "num.i25.why": "100 − 60 − 30 = 10; at rest indoors waves carry a large share",
+  "num.i26": "how much is left for all other ways?",
+  "num.i26.why": "120 − 65 − 40 = 15; at rest indoors waves carry a large share",
+  "num.i27": "how much is left for all other ways?",
+  "num.i27.why": "90 − 50 − 25 = 15; at rest indoors waves carry a large share",
+  "num.i28": "how much is left for all other ways?",
+  "num.i28.why": "150 − 85 − 45 = 20; at rest indoors waves carry a large share",
+  "num.i29": "and a window of 2 square meters of the same kind?",
+  "num.i29.why": "2 × 60 = 120",
+  "num.i30": "and a window of 3 square meters of the same kind?",
+  "num.i30.why": "3 × 45 = 135",
+  "num.i31": "and a window of 4 square meters of the same kind?",
+  "num.i31.why": "4 × 30 = 120",
+  "num.i32": "and a window of 5 square meters of the same kind?",
+  "num.i32.why": "5 × 20 = 100",
+  "more": "does heat flow faster, slower or as before, right after this change?",
+  "more.r1": "the difference grows",
+  "more.r2": "moving air carries off more than still air",
+  "more.r3": "water conducts many times better than the trapped air",
+  "more.r4": "silver conducts thousands of times better than wood",
+  "more.r5": "more area",
+  "more.r6": "The layer of still air in the cushion is gone.",
+  "more.r7": "less trapped air and a thinner layer",
+  "more.r8": "hotter things radiate far more",
+  "more.r9": "the warmed layer at your skin is carried off",
+  "more.r10": "far more surface",
+  "more.r11": "half as thick, twice the flow",
+  "more.r12": "a thicker layer with more trapped air",
+  "more.r13": "no matter, so neither touch nor flow",
+  "more.r14": "the difference shrinks",
+  "more.r15": "another layer, and still air behind it",
+  "more.r16": "the difference to the room is much smaller",
+  "more.r17": "foam is a poor conductor",
+  "more.r18": "it sends most of the waves back",
+  "more.r19": "still air takes less from your face than moving air",
+  "more.r20": "argon conducts less than air",
+  "more.r21": "less surface of each bird meets the wind",
+  "more.r22": "wood conducts hundreds of times worse",
+  "more.r23": "the difference is still 20 degrees; only through the wall, by touch, is that exact",
+  "more.r24": "the area is the same, if the kind of glass is",
+  "more.r25": "another scale, the same flow",
+  "more.r26": "a steady difference gives a steady flow",
+  "more.r27": "thickness, material and difference stay",
+  "more.r28": "a word changes no conductivity",
+  "more.r29": "the wall does not know where the warmth comes from",
+  "more.r30": "Material, thickness and difference are all the same as before.",
+  "more.r31": "same size of difference, the other direction",
+  "more.r32": "after that nothing is different",
+  "more.r33": "the real wall is the same",
+  "more.m": "something in the rule has grown that helps the flow",
+  "more.l": "something now hinders the flow more",
+  "more.s": "difference, area, thickness, material and motion have not changed"
+ }
+}

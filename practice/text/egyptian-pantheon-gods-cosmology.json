@@ -1,0 +1,191 @@
+{
+ "title": "The gods of ancient Egypt",
+ "intro": "You are learning how the ancient Egyptians thought about their many gods, in different towns and times.",
+ "errors": {
+  "picks-think-j": {
+   "means": "There is more than one thing in the sentence, so it may have looked like a joining.",
+   "next": "Ask whether there is one god at the end, made of two."
+  },
+  "picks-think-s": {
+   "means": "More than one picture is named, so it may have looked like several answers.",
+   "next": "Ask how many gods are named for this one thing."
+  },
+  "picks-think-f": {
+   "means": "One god is named first, so it may have seemed to be all about that god.",
+   "next": "Ask whether everything in the sentence belongs to the same god."
+  },
+  "makes-it-one-fixed-system": {
+   "means": "Tidy tables can make one town or time look like all of Egypt.",
+   "next": "Ask which place and which time the evidence comes from."
+  },
+  "takes-the-picture-literally": {
+   "means": "A picture can be read like a photo.",
+   "next": "Ask what the picture says about the god, and what we really know."
+  }
+ },
+ "tasks": {
+  "one-or-many": {
+   "title": "One or many?",
+   "about": "This checks that you can see how gods were joined, set side by side or given forms."
+  },
+  "what-may-one-say": {
+   "title": "What may one say?",
+   "about": "This checks that you can say no more than a source shows."
+  },
+  "the-tidy-table": {
+   "title": "The tidy table",
+   "materials": "paper and pencil",
+   "setup": "From a schoolbook:\n{t}\nWhat one also knows:\n{f}\nA claim:\n{c}",
+   "say": "Say which facts do not fit into the table.\nSay what the table is good for all the same.\nWrite it again, and add where, when or “among other things”.\nAnswer the claim.\nDraw such a table of a person you know well. What does it leave out?",
+   "watch": [
+    {
+     "see": "If you throw the table away:",
+     "means": "To begin with it is useful.",
+     "next": "Write above it “a first overview”."
+    },
+    {
+     "see": "If you say “the Egyptians believed”:",
+     "means": "That leaves open which ones, and when.",
+     "next": "Put in a town or a time."
+    },
+    {
+     "see": "If you look for the right account:",
+     "means": "People let several stand.",
+     "next": "Ask what each one explains well."
+    }
+   ],
+   "values": {
+    "Atum and Khepri also stand for the sun; Set guards the sun’s boat; Hathor is a woman, a cow and a lioness; Thoth can be a baboon": "Atum and Khepri also stand for the sun; Set guards the sun’s boat; Hathor is a woman, a cow and a lioness; Thoth can be a baboon.",
+    "each was the first in his own town; Amun rose with Thebes; Amun and Ra could be one": "Each was the first in his own town; Amun rose with Thebes; Amun and Ra could be one.",
+    "one account speaks of an egg, others of Atum on a hill, of Ptah’s word, of Khnum’s wheel; they come from different towns": "One account speaks of an egg, others of Atum on a hill, of Ptah’s word, of Khnum’s wheel; they come from different towns."
+   }
+  },
+  "read-a-god": {
+   "title": "Read a god",
+   "materials": "paper and pencil",
+   "setup": "The god:\n{g}\nA hint:\n{q}",
+   "say": "Say what the animal does that this god does too.\nWrite “This god is like …, because …”.\nNow draw a figure from your day in this way, such as one for patience.\nChoose an animal or thing for the head, and one thing for the hand.\nWrite a caption that explains both.\nSay why “They worshipped animals” is too short.",
+   "watch": [
+    {
+     "see": "If you laugh at the animal heads:",
+     "means": "Many people do at first.",
+     "next": "Read the head like a word. What does it say?"
+    },
+    {
+     "see": "If your figure is only funny:",
+     "means": "That is good too.",
+     "next": "Ask what somebody who does not know you would learn from it."
+    },
+    {
+     "see": "If you draw a god from a religion of today as a joke:",
+     "means": "People hold it dear.",
+     "next": "Take an idea or a thing from daily life."
+    }
+   ],
+   "values": {
+    "Taweret: a standing hippopotamus with lion’s paws and a round belly; she protects women giving birth": "Taweret: a standing hippopotamus with lion’s paws and a round belly; she protects women giving birth.",
+    "a hippopotamus defends its young fiercely": "A hippopotamus defends its young fiercely.",
+    "Khepri: a man with a beetle in place of a head; the rising sun": "Khepri: a man with a beetle in place of a head; the rising sun.",
+    "the beetle rolls a ball before it, and young beetles come out of a ball": "The beetle rolls a ball before it, and young beetles come out of a ball.",
+    "Thoth: a man with the head of an ibis, a pen in his hand": "Thoth: a man with the head of an ibis, a pen in his hand.",
+    "the ibis walks slowly and pokes about in the mud with its bill as if it were writing": "The ibis walks slowly and pokes about in the mud with its bill as if it were writing."
+   }
+  }
+ },
+ "lines": {
+  "think": "Which way of thinking about the gods do you see here? Tap one. Then tap the check mark.",
+  "think.j": "One name or one figure holds several gods.",
+  "think.s": "One question, several answers, and none is struck out.",
+  "think.f": "The god is the same, the form or the task differs.",
+  "think.w1": "Two gods in one name.",
+  "think.w2": "The sun god and Horus are here one god.",
+  "think.w3": "Sobek has been joined with the sun.",
+  "think.w4": "Two Egyptian gods make a third.",
+  "think.w5": "The potter and the sun are one here.",
+  "think.w6": "Two neighbors have become one figure.",
+  "think.w7": "Three gods in one figure.",
+  "think.w8": "Two names are drawn together into one.",
+  "think.w9": "Two gods share one name: Montu-Ra.",
+  "think.w10": "Two gods of the dead have become one figure.",
+  "think.w11": "Two beginnings of the world, both handed down.",
+  "think.w12": "Two pictures for one sky.",
+  "think.w13": "Two answers, and neither is struck out.",
+  "think.w14": "Two gods for one task.",
+  "think.w15": "Two gods for one art.",
+  "think.w16": "Different goddesses play the same part.",
+  "think.w17": "Two groups for one beginning.",
+  "think.w18": "Two protectors for one king.",
+  "think.w19": "Two gods for one flood.",
+  "think.w20": "Two gods for one matter.",
+  "think.w21": "Two forms, one sun god.",
+  "think.w22": "Both belong to the same goddess.",
+  "think.w23": "Three forms of one goddess.",
+  "think.w24": "One god does harm and protects.",
+  "think.w25": "He is the same god in two ages.",
+  "think.w26": "One god has two tasks.",
+  "think.w27": "All of it is said of Isis.",
+  "think.w28": "Two duties of one god.",
+  "think.w29": "One god in two places.",
+  "think.w30": "A huntress and a maker, and still one goddess.",
+  "claim.i1": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i1.why": "The stone comes from the town of Ptah. Other towns told it in another way.",
+  "claim.i2": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i2.why": "The head is a sign: he guards what these animals disturb. Many gods had more than one animal.",
+  "claim.i3": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i3.why": "The change lasted for part of one reign and was undone.",
+  "claim.i4": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i4.why": "The tale shows that the gods were not thought to know everything. It sets no fixed order of rank.",
+  "claim.i5": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i5.why": "The sign passed from one to the other, so one has to read the name.",
+  "claim.i6": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i6.why": "Small figures of them show what people hoped for at home.",
+  "claim.i7": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i7.why": "It is one of several accounts. It tells of the beginning of the world, not of a flood in the town.",
+  "claim.i8": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i8.why": "When Thebes became powerful, its god did too. Earlier he was one among many.",
+  "claim.i9": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i9.why": "Maat stands for right order. The picture shows what the king has to give the gods.",
+  "claim.i10": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i10.why": "Size shows who matters, not how tall somebody was.",
+  "claim.i11": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i11.why": "The sources do not agree, so scholars discuss it.",
+  "claim.i12": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i12.why": "He was feared, and he was honored as well, above all in some places and times.",
+  "claim.i13": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i13.why": "On Crete she became a figure of its own. That says nothing about all the other gods.",
+  "claim.i14": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i14.why": "The picture says what the flood brings.",
+  "claim.i15": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i15.why": "Such groups of three are found in several towns, but not everywhere.",
+  "claim.i16": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i16.why": "Each picture says something about the sky. Nobody had to choose.",
+  "claim.i17": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i17.why": "There are many pictures of him, and still the hymn says that nobody knows his shape.",
+  "claim.i18": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i18.why": "The fight never ends for good. A cobra, on the other hand, guarded the king.",
+  "claim.i19": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i19.why": "Nine is also a way of saying many. The lists differ.",
+  "claim.i20": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i20.why": "Coming up and growing old are said in pictures. There are still other forms.",
+  "claim.i21": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i21.why": "It is one cup from one house. A wish is no proof that it came true.",
+  "claim.i22": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i22.why": "On other days few were let into the inner rooms. Prayers at home were possible as well.",
+  "claim.i23": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i23.why": "A comparison by visitors does not show where a god comes from.",
+  "claim.i24": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i24.why": "One could laugh about the gods and pray to them all the same.",
+  "claim.i25": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i25.why": "More than three thousand years lie between them.",
+  "claim.i26": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i26.why": "The ears stand for hearing. It is a prayer in stone.",
+  "claim.i27": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i27.why": "Elephantine lies where the Nile enters Egypt. Elsewhere others were thanked.",
+  "claim.i28": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i28.why": "It says what the world should be like. That people broke the rules we know from court records.",
+  "claim.i29": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i29.why": "The figure was a gift to the goddess. A cat in the house was still a cat.",
+  "claim.i30": "Which sentence does this bear out? Tap one. Then tap the check mark.",
+  "claim.i30.why": "Each temple tied the beginning of the world to its own place."
+ }
+}

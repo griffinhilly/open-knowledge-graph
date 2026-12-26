@@ -23,61 +23,85 @@ status: validated
 # Heat Spots and Pan Adjustment
 
 ## Core Idea
-Most pans heat unevenly with distinct hotter and cooler spots; recognizing these patterns and rotating the pan or adjusting burner position prevents burning and ensures uniform cooking. Different pan materials and burner types create different heat distribution patterns.
+Most pans are hotter in some places than in others. The pattern comes from the burner and from the metal, and it comes back each time. If you know the pattern, the food can change places, or the pan can be turned. Turning helps against a hot side, not against a hot ring.
 
 ## How It's Best Learned
-An adult puts a dry, empty stainless steel or cast-iron pan on medium heat for a minute or two and lets a few drops of water fall from the fingertips; the drops vanish first at the hottest spots. Use no oil or fat in the pan: water in hot oil spits and burns. Do not leave an empty pan on the heat, and never heat a nonstick pan empty: overheated coating gives off harmful fumes. Practice rotating and adjusting position to even out heat distribution with different pan materials and burners.
+1. A grown-up lays slices of bread in a dry steel or iron pan on medium heat and stays beside it.
+2. You stay 3 feet away.
+3. The heat goes off when the first slice is brown.
+4. When the slices have cooled, lay them out as they lay in the pan. Draw the shades.
+5. The grown-up turns the pan by a quarter and does it again with new bread.
+6. Did the dark place move with the pan, or stay with the burner?
+7. Write down the remedy.
+
+Use no oil and no water for this. A nonstick pan never stands empty on the heat, since an overheated coating gives off harmful fumes. With no bread at hand, use the squares from the card. You can draw and decide alone or with any partner.
+
+If you are stuck, ask: is the pattern round, or on one side?
+
+Cooking is something to do with a grown-up, who does the work at the stove, with sharp knives and with raw meat.
 
 ## Common Misconceptions
-- All pans distribute heat evenly (thin pans have significant hot spots; thicker pans distribute better but still vary)
-- Rotating a pan is unnecessary (uneven heat causes uneven browning and cooking)
-- Electric burners are worse than gas (electric can be, but all burners create some uneven heating)
+- “Iron heats evenly.” It holds heat well but passes it on slowly, so it has hot places too.
+- “Turning always helps.” A ring stays a ring, so let middle and rim trade places.
+- “Pale parts need more heat.” Then the dark parts burn.
+- “Only gas has hot places.” Coils and induction make patterns too.
+- “One dark spot tells all.” See whether it comes back in the same place.
 
 ## Questions
 
 ```yaml
-- question: "A cook places a thin stainless steel pan over a gas burner on high heat and immediately adds food — some sections scorch while adjacent food barely cooks. The same recipe in a thick triple-clad pan preheated slowly over medium heat cooks evenly. What best explains the difference?"
+- question: "The middle of the pan browns first, the rim stays pale. What helps?"
   type: multiple-choice
   options:
-    - "Gas burners are chemically incompatible with thin stainless steel and require cast iron or carbon steel"
-    - "The thin pan concentrates heat at flame contact points with no time for lateral distribution; the thick pan's aluminum core spreads heat evenly, and slow preheating allows distribution to occur before food is added"
-    - "High heat always causes uneven cooking regardless of pan material or technique"
-    - "Triple-clad pans generate their own uniform heat independently of the burner pattern"
+    - "Turning the pan by half a turn"
+    - "Trading places: middle and rim"
+    - "Turning the heat up a little"
+    - "Using older bread the next time"
   answer: 1
-  explanation: "Two variables interact here. First, material: thin stainless steel conducts heat poorly laterally — it may be 50–100°F hotter directly above the flame ring than at the center or edges. Thick triple-clad pans with an aluminum core distribute heat far more evenly. Second, preheating speed: loading a cold pan immediately onto high heat gives no time for heat to spread before food arrives; slow preheating over medium heat allows the metal to equilibrate. The combination of thick material and slow preheat minimizes hot-spot effects."
+  explanation: "A round pattern looks the same after a turn, and more heat burns the middle. Only a change of places evens it out."
 
-- question: "A cook says: 'I only need to rotate my pan when using a gas burner — electric burners heat in a uniform circle, so there are no hot spots.' What is wrong with this claim?"
+- question: "You turn the pan by a quarter, and the dark place moves along with the pan. What causes it?"
   type: multiple-choice
   options:
-    - "The cook is correct; electric burners produce more uniform heat than gas flame rings"
-    - "All burners create uneven heat because they apply heat at discrete contact points, not uniformly across the pan bottom — electric coils and induction elements also create distinct hot zones, just in different patterns"
-    - "The cook is right for induction burners but wrong for standard electric resistance coils"
-    - "Pan rotation is only necessary for cast iron; other materials distribute heat well enough without it"
-  answer: 1
-  explanation: "Every burner type applies heat at discrete contact points: a gas flame concentrates heat in the ring pattern; an electric coil creates hot zones along the coil spiral; even induction elements have a coil geometry that creates uneven field intensity. The pan material then determines how well that localized heat spreads laterally. A thin pan over any burner type will show hot-spot patterns — the specific geometry differs, but the physics is the same."
+    - "The burner"
+    - "The food"
+    - "The pan"
+    - "The room"
+  answer: 2
+  explanation: "A burner stays where it is, so its pattern would not move along with the pan."
 
-- question: "Slowly preheating a pan before adding food helps reduce cooking unevenness because it gives the metal more time to conduct heat laterally from direct contact points toward cooler areas."
+- question: "Warming a steel pan slowly gives the heat time to spread."
   type: true-false
   answer: true
-  explanation: "Heat conduction through metal is a time-dependent process — the thermal gradient (hot at contact point, cooler at edges) flattens out over time as energy spreads laterally. A pan placed on high heat and loaded immediately shows its maximum temperature differential. The same pan preheated slowly over medium heat gives the metal time to approach a more uniform temperature before food is introduced. This is why recipes often specify preheating a pan before adding ingredients. It holds for stainless steel and cast iron; a nonstick pan is not preheated empty."
+  explanation: "Heat wanders through the metal. With high heat and no wait, only the places above the flame are hot."
 
-- question: "Cast iron is the best choice when you need perfectly even heat distribution across a pan's surface, because it is one of the best conductors of heat among common cookware materials."
+- question: "Heavy iron is the metal that spreads heat fastest."
   type: true-false
   answer: false
-  explanation: "Cast iron is actually a relatively poor conductor of heat — that's why it heats unevenly and slowly. Its value is heat retention (it holds heat well once hot) and high heat capacity. Copper is the best conductor among common cookware materials; aluminum is second. This is why the best heat-distributing pans are triple-clad with an aluminum or copper core. Cast iron, once fully and evenly heated (which takes time), holds that heat steadily — but achieving even initial heating requires patience and careful technique."
+  explanation: "Copper and aluminum are much faster. Iron is good at staying hot."
 
-- question: "Why does pan rotation help prevent uneven cooking, and what is happening physically when you rotate the pan?"
+- question: "The left side gives 5 units of heat a minute, the right side 3. When is the pan turned if the food needs 8 minutes, and what does each side get?"
   type: short-answer
-  answer: "Pan rotation works by redistributing which parts of the food sit over the hot zones. Since the hot-spot pattern is fixed relative to the burner, rotating the pan moves different sections of food over the hottest and coolest areas in sequence, averaging out the heat exposure over time. No single area of the food remains over the concentrated heat source long enough to scorch while other areas receive consistently less heat."
-  explanation: "The underlying physics: a gas burner produces a ring of flame, creating a circular hot zone in the pan. Food sitting directly over the flame ring receives more energy than food at the center or outer edges. Rotating the pan 90° shifts the food relative to this pattern — previously over-the-flame sections move away; previously cool sections rotate over the heat. Over multiple rotations, each part of the food spends roughly equal time over hot and cool zones, producing more even browning."
+  answer: "After 4 minutes. Each side gets 4 × 5 + 4 × 3 = 32 units."
+  explanation: "Half of the time in each place makes the shares equal."
 ```
 
 ## Explainer
 
-From your study of pan selection and heat management, you know that different pan materials transfer heat at different rates — cast iron holds heat well but heats slowly and unevenly, stainless steel is responsive but prone to hot spots, copper distributes heat most evenly. **Heat spots** arise because burners apply heat at discrete points (a gas flame ring, a coiled electric element, an induction coil), not uniformly across the entire pan bottom. The pan material then determines how well that localized heat spreads laterally before reaching the food.
+Nine slices of toast come out of one pan. One is black, and eight are pale. Why?
 
-The physics is straightforward: heat conducted through metal follows a gradient — highest at the flame contact point, dropping off radially. A thin stainless pan may be 50–100°F hotter directly above the burner ring than at the center or outer edges. To see it, brown food you would cook anyway: lay a layer of bread slices in a dry pan on medium heat. The slices over the hot spots darken first, and those between stay lighter. Stay beside the pan, and turn the heat off when the first slice is brown. The pattern stays the same for one pan on one burner.
+Pans have hot places. A flame ring, a coil or an induction ring heats only part of the base. The metal then passes the heat on. Thin metal spreads it badly, and a bent base touches unevenly.
 
-The most reliable fix is **pan rotation**: periodically shifting the pan's position on the burner (90° turns every minute or two) redistributes which parts of the food sit over the hot zones. This technique is especially important for larger pans on smaller burners, where the outer edges of the pan barely receive any direct heat. Alternatively, starting on lower heat and allowing a stainless steel or cast-iron pan to **preheat slowly** gives the metal time to conduct heat toward cooler zones before any food is added. Stay beside it, and do not preheat a nonstick pan empty: put the food or oil in first and keep the heat low to medium. A properly preheated pan shows more uniform temperature than one placed over high heat and loaded immediately.
+**One example.** Each row of toast shows 4, 2, 1, from dark to pale. The pan is hot on the left. A grown-up turns it by half a turn and tries new bread. Seen from the handle, the dark side is now on the right. So the pattern stayed with the stove: it belongs to the burner. The pan stood off center. The grown-up puts it in the middle. The next rows show 2, 3, 2. Now a turn would do nothing, so the pieces trade places.
 
-Choosing the right pan for the task is the upstream fix. Thick-bottomed pans — triple-clad stainless with an aluminum core, or seasoned cast iron — distribute heat far more evenly than thin stamped-steel pans. When pan rotation isn't practical (baking a frittata in the oven, finishing a sauce), the material choice matters more. Understanding the hot-spot pattern of *your specific pan on your specific burner* is a skill built through observation: watch where food browns first, where it lags behind, and adjust your rotation strategy accordingly.
+Turning can share heat. One side gives 5 units a minute, the other 3. Turn after half of 8 minutes, and both sides get 32.
+
+Pan or burner? Turn the pan by a quarter. A pan’s own spot moves with it.
+
+Holding heat and passing it on are two things. Iron holds heat well. Copper and aluminum pass it on fast, so some pans have an aluminum core.
+
+Warm a steel or iron pan slowly. Never let a nonstick pan stand empty on the heat.
+
+A hot place can be useful: thick pieces go there.
+
+A grown-up works at the stove. If oil smokes, the burner goes off. For a fire in a pan, get out and shout for a grown-up. Do not fight the fire, and put no water on it. If no grown-up comes at once, or the fire does not go out, everyone leaves the home and calls 911 from outside.

@@ -1,0 +1,221 @@
+{
+ "title": "GDP and national income",
+ "intro": "You are learning what GDP adds up, what it leaves out and what it cannot tell you.",
+ "errors": {
+  "counts-it-twice": {
+   "means": "Each sale is real money, so it can seem that each one should be added.",
+   "next": "Ask whether this is sold on as part of something else."
+  },
+  "money-moved-is-made": {
+   "means": "A payment can look like buying something, even when nothing new was made.",
+   "next": "Ask what was produced for this money, this year."
+  },
+  "no-price-no-count": {
+   "means": "The work is real and useful, so it can seem that it must be in the figure.",
+   "next": "Ask whether anybody paid for it."
+  },
+  "price-overlooked": {
+   "means": "A service leaves no object behind, or the buyer is unusual, so it can seem not to count.",
+   "next": "Ask whether it was made now and sold to its user."
+  },
+  "forgets-a-part": {
+   "means": "With several numbers to add and take away, one can easily slip past.",
+   "next": "Tick off each number in the text."
+  },
+  "sign-of-imports": {
+   "means": "Imports are things people buy, so it can seem right to add them.",
+   "next": "Ask whether it was made here."
+  },
+  "more-is-better": {
+   "means": "More output often goes with better lives, so one can stand in for the other.",
+   "next": "Ask who got it, and what it cost."
+  },
+  "goes-beyond-the-text": {
+   "means": "The answer may sound sensible or true, though these words do not show it.",
+   "next": "Point to the words that say it."
+  }
+ },
+ "tasks": {
+  "in-or-out-of-gdp": {
+   "title": "In GDP or not?",
+   "about": "This checks whether you can decide what goes into GDP, and why."
+  },
+  "one-sum-three-ways": {
+   "title": "One sum, three ways",
+   "about": "This checks whether you can find the sum in three ways and read it."
+  },
+  "a-village-year": {
+   "title": "A village year",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "In a made-up village live these people:\n{who}",
+   "say": "For one year, write what each sells, to whom and for how much.\nStrike out all that is sold on as part of something else.\nAdd the final sales. That is GDP by spending.\nCheck it: add the value each one added.\nThen this happens:\n{event}\nDoes GDP change, and by how much?\nList three useful things done in the village that your figure misses.",
+   "watch": [
+    {
+     "see": "If your two sums differ:",
+     "means": "Something was counted twice or left out.",
+     "next": "Go along the chain and ask what each paid for material."
+    },
+    {
+     "see": "If the teacher or doctor is missing:",
+     "means": "Paid services count, also when the village pays.",
+     "next": "Add the pay."
+    },
+    {
+     "see": "If a gift, the old coat or the sale of the inn is in the sum:",
+     "means": "Only new production counts.",
+     "next": "Ask whether it was made this year."
+    },
+    {
+     "see": "When you find things that the figure misses:",
+     "means": "People who reckon it for whole countries meet the same trouble.",
+     "next": "Say whether you would add them, and how you would price them."
+    }
+   ],
+   "values": {
+    "a farmer, a miller, a baker, a teacher paid by the village": "a farmer, a miller, a baker and a teacher paid by the village",
+    "a shepherd, a weaver, a tailor, a doctor": "a shepherd, a weaver, a tailor and a doctor",
+    "a fisher, a smokehouse, an inn, a boat builder": "a fisher, a smokehouse, an inn and a boat builder",
+    "the baker's sister now bakes at home for free for ten families": "The baker’s sister now bakes at home for free for ten families.",
+    "the tailor sells a coat that she made three years ago and wore herself": "The tailor sells a coat that she made three years ago and wore herself.",
+    "the inn is sold to a new owner for $50,000": "The inn is sold to a new owner for $50,000."
+   }
+  },
+  "what-the-number-keeps-quiet": {
+   "title": "What the number hides",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A made-up headline says:\n“{h}”",
+   "say": "Write what is certainly true if the headline is right.\nWrite three questions it leaves open. One hint:\n{hint}\nInvent two stories behind the same number: most people better off, or most not.\nChoose one more figure to print beside it, and say why.\nAnswer somebody who says “GDP is useless.”\nThen answer somebody who says “GDP is all that counts.”",
+   "watch": [
+    {
+     "see": "If both stories sound alike:",
+     "means": "The number is the same, but the lives are not.",
+     "next": "Write who has more in each story."
+    },
+    {
+     "see": "If you write that GDP lies:",
+     "means": "It answers one question and is silent on others.",
+     "next": "Write which question it answers."
+    },
+    {
+     "see": "If your second figure is an average too:",
+     "means": "An average hides who gets how much.",
+     "next": "Add one that shows the spread."
+    },
+    {
+     "see": "If you stop at money:",
+     "means": "Health, time, clean water and safety count for many people.",
+     "next": "Add one that has no price."
+    }
+   ],
+   "values": {
+    "Our GDP grew by 5 percent!": "Our GDP grew by 5 percent!",
+    "We are ten times as rich as our neighbor!": "We are ten times as rich as our neighbor!",
+    "The dam has raised GDP by 2 percent!": "The dam has raised GDP by 2 percent!",
+    "Growth is back after the fire!": "Growth is back after the fire!",
+    "did prices or the number of people grow too?": "Did prices or the number of people grow too?",
+    "how many people live in each?": "How many people live in each?",
+    "what was there before the lake?": "What was there before the lake?",
+    "what was lost?": "What was lost?"
+   }
+  }
+ },
+ "lines": {
+  "gdp": "Does this go into this year's GDP of the country where it happens? Tap one. Then tap the check mark.",
+  "gdp.f": "yes, as a final good or service",
+  "gdp.p": "not by itself: it is part of a later price",
+  "gdp.m": "no: nothing new was made for it",
+  "gdp.n": "no: it was made, but not for sale",
+  "gdp.r1": "A haircut is a service sold to the person who uses it.",
+  "gdp.r2": "A new refrigerator is made this year and bought to be used.",
+  "gdp.r3": "The state is the final buyer of the new bridge.",
+  "gdp.r4": "An oven that stays in the bakery counts as investment.",
+  "gdp.r5": "A plane sold abroad was still made inside the country.",
+  "gdp.r6": "The hotel night is produced here, whoever pays for it.",
+  "gdp.r7": "The dentist’s treatment is a service that is sold.",
+  "gdp.r8": "GDP goes by where the car is made, not by who owns the firm.",
+  "gdp.r9": "The cost of the tomatoes is inside the price of the pizza.",
+  "gdp.r10": "The flour is counted when the loaf is sold.",
+  "gdp.r11": "The price of the car already holds the steel.",
+  "gdp.r12": "The paper is inside the price of the book.",
+  "gdp.r13": "The buttons are sold again as part of the coats.",
+  "gdp.r14": "The laundry’s pay is inside the guests’ bill.",
+  "gdp.r15": "Each screen is counted inside the phone.",
+  "gdp.r16": "The oak is sold on in the form of chairs.",
+  "gdp.r17": "The gift moves money, but nothing new is produced.",
+  "gdp.r18": "The bike was counted in the year when it was new.",
+  "gdp.r19": "The pension pays for no new work now.",
+  "gdp.r20": "A share is a piece of ownership that changes hands.",
+  "gdp.r21": "The prize moves money that others paid in.",
+  "gdp.r22": "The old house is not new, though the agent’s fee would count.",
+  "gdp.r23": "Swapping money makes nothing new.",
+  "gdp.r24": "The scholarship is a gift of money, not a sale.",
+  "gdp.r25": "Home cooking has no price, unlike a restaurant meal.",
+  "gdp.r26": "The care is real, but nobody pays for it.",
+  "gdp.r27": "The cleaning helps, but it is not sold.",
+  "gdp.r28": "Her own roof work has no price, though a roofer’s would count.",
+  "gdp.r29": "Nursing at home is real work without a price.",
+  "gdp.r30": "The articles are used by millions but are not sold.",
+  "gdp.r31": "The singing has no price, though a hired choir would count.",
+  "gdp.r32": "The favor has no price, though the same work for pay would count.",
+  "sum.i1.why": "Only the final sale of $120 counts, the same as 20 plus 30 plus 70.",
+  "sum.i2.why": "The sawmill adds 70 minus 30, which is $40.",
+  "sum.i3.why": "The stages add 100, 80 and 220, which is $400.",
+  "sum.i4.why": "Only the final sale of $90 counts, the same as 15 plus 25 plus 50.",
+  "sum.i5.why": "The sawmill adds 100 minus 60, which is $40.",
+  "sum.i6.why": "The stages add 200, 60 and 240, which is $500.",
+  "sum.i7.why": "Only the final sale of $80 counts, the same as 10 plus 25 plus 45.",
+  "sum.i8.why": "The sawmill adds 140 minus 50, which is $90.",
+  "sum.i9.why": "The stages add 80, 30 and 190, which is $300.",
+  "sum.i10.why": "Spending plus exports minus imports gives $1,000 million.",
+  "sum.i11.why": "Spending plus exports minus imports gives $1,100 million.",
+  "sum.i12.why": "Spending plus exports minus imports gives $700 million.",
+  "sum.i13.why": "The other parts make 1100, so investment is the remaining $200 million.",
+  "sum.i14.why": "The other parts make 700, so investment is the remaining $120 million.",
+  "sum.i15.why": "Spending plus exports minus imports gives $400 million.",
+  "sum.i16.why": "The four incomes add to $800 million, since spending becomes earnings.",
+  "sum.i17.why": "The four incomes add to $500 million, since spending becomes earnings.",
+  "sum.i18.why": "The four incomes add to $1,400 million, since spending becomes earnings.",
+  "sum.i19.why": "Having goods ready for the buyer is a service worth 100 minus 70.",
+  "sum.i20.why": "Only the prices grew, since the island made the same 100 kites.",
+  "sum.i21.why": "Take off the $200 million and add the $50 million to get $750 million.",
+  "sum.i22.why": "GDP adds up prices, whether for a thing or a service.",
+  "sum.i23.why": "GDP is one sum and does not say who gets what.",
+  "sum.i24.why": "The new work counts, but the loss of the old houses is not taken off.",
+  "sum.i25.why": "GDP counts the sale and says nothing about what is left.",
+  "sum.i26.why": "Work that gets a price enters the figure, even if nothing more is cooked.",
+  "sum.i27.why": "Home work is left out of GDP, and the extra figure shows its size.",
+  "sum.i28.why": "Ten times $40,000 minus nine times $10,000 leaves $310,000.",
+  "sum.i29.why": "GDP goes by place of work, so it counts in land B.",
+  "sum.i30.why": "The figure is made to show whether output rose or fell.",
+  "sum.i1": "How much does all this add to GDP? Tap one. Then tap the check mark.",
+  "sum.i2": "How much value does the sawmill add? Tap one. Then tap the check mark.",
+  "sum.i3": "You add up the value added at all three stages: what do you get? Tap one. Then tap the check mark.",
+  "sum.i4": "How much does all this add to GDP? Tap one. Then tap the check mark.",
+  "sum.i5": "How much value does the sawmill add? Tap one. Then tap the check mark.",
+  "sum.i6": "You add up the value added at all three stages: what do you get? Tap one. Then tap the check mark.",
+  "sum.i7": "How much does all this add to GDP? Tap one. Then tap the check mark.",
+  "sum.i8": "How much value does the sawmill add? Tap one. Then tap the check mark.",
+  "sum.i9": "You add up the value added at all three stages: what do you get? Tap one. Then tap the check mark.",
+  "sum.i10": "How large is GDP? Tap one. Then tap the check mark.",
+  "sum.i11": "How large is GDP? Tap one. Then tap the check mark.",
+  "sum.i12": "How large is GDP? Tap one. Then tap the check mark.",
+  "sum.i13": "How much do firms invest? Tap one. Then tap the check mark.",
+  "sum.i14": "How much do firms invest? Tap one. Then tap the check mark.",
+  "sum.i15": "How large is GDP? Tap one. Then tap the check mark.",
+  "sum.i16": "How large is GDP by the incomes? Tap one. Then tap the check mark.",
+  "sum.i17": "How large is GDP by the incomes? Tap one. Then tap the check mark.",
+  "sum.i18": "How large is GDP by the incomes? Tap one. Then tap the check mark.",
+  "sum.i19": "How much value does the shop add? Tap one. Then tap the check mark.",
+  "sum.i20": "What happened to the number of things made? Tap one. Then tap the check mark.",
+  "sum.i21": "What is its gross national income? Tap one. Then tap the check mark.",
+  "sum.i22": "What can you say? Tap one. Then tap the check mark.",
+  "sum.i23": "What does the GDP figure show of the difference? Tap one. Then tap the check mark.",
+  "sum.i24": "What does the rise leave out? Tap one. Then tap the check mark.",
+  "sum.i25": "What does the figure not show? Tap one. Then tap the check mark.",
+  "sum.i26": "What happens to GDP? Tap one. Then tap the check mark.",
+  "sum.i27": "What does this show? Tap one. Then tap the check mark.",
+  "sum.i28": "How much does the tenth earn? Tap one. Then tap the check mark.",
+  "sum.i29": "In whose GDP is her work? Tap one. Then tap the check mark.",
+  "sum.i30": "What does the figure do well? Tap one. Then tap the check mark."
+ }
+}

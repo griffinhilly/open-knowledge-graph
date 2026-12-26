@@ -1,0 +1,780 @@
+{
+ "topic": "empathy-across-differences",
+ "learner": "self",
+ "understand": {
+  "idea": "empathy: understanding what something is like for another person, and caring about it",
+  "ask": "imagining alone often misses; asking and listening tells more",
+  "study": "in one study couples guessed each other’s opinions; those who imagined hard were no better, a little worse and too sure; those who asked made far fewer mistakes",
+  "pity": "pity looks down on a person; empathy meets them as an equal",
+  "agree": "understanding is not agreeing, and it excuses nothing",
+  "limits": "nobody owes you their story; “I would rather not say” is a full answer",
+  "safe": "nobody has to understand or feel for a person who hurts them"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells asking, assuming and pity apart"
+  },
+  "source": {
+   "claim": "explain",
+   "does": "names where a piece of knowledge about a person comes from"
+  },
+  "try": {
+   "claim": "explain",
+   "does": "tests how far imagining reaches"
+  },
+  "question": {
+   "claim": "produce",
+   "does": "writes a question that lets the other one choose"
+  }
+ },
+ "errors": {
+  "tell-as-a": {
+   "looks": "chose “leaves room and wants to learn more” where it does not fit",
+   "suggests": "a friendly tone can hide a ready-made answer",
+   "next": "ask: could the other one still say something that surprises the listener?"
+  },
+  "tell-as-s": {
+   "looks": "chose “is sure already what it is like” where it does not fit",
+   "suggests": "it can sound understanding, since the listener talks about feelings",
+   "next": "look for the place where the listener could have asked"
+  },
+  "tell-as-p": {
+   "looks": "chose “looks down with pity” where it does not fit",
+   "suggests": "a remark about something hard can sound like pity even when it is not",
+   "next": "ask: would the listener say it like this to somebody they look up to?"
+  },
+  "source-as-h": {
+   "looks": "chose “from Teo himself” where it does not fit",
+   "suggests": "it is about Teo, but nobody has heard it from him",
+   "next": "ask: when did Teo say or show it?"
+  },
+  "source-as-i": {
+   "looks": "chose “from her own imagination” where it does not fit",
+   "suggests": "knowledge that is short or a bit vague can feel like a guess",
+   "next": "ask: did somebody else tell or write it?"
+  },
+  "source-as-m": {
+   "looks": "chose “from something about many people” where it does not fit",
+   "suggests": "a general report can sound as if it were about one person",
+   "next": "ask: would the sentence be the same if Teo had never moved in?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "ask-assume-or-pity",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "tell",
+    "groups": {
+     "a": "leaves room and wants to learn more",
+     "s": "is sure already what it is like",
+     "p": "looks down with pity"
+    },
+    "items": [
+     {
+      "t": "“What is a normal Saturday like for you?”",
+      "g": "a",
+      "e": {
+       "s": "tell-as-s",
+       "p": "tell-as-p"
+      }
+     },
+     {
+      "t": "“I have never moved house. I am curious how it was.”",
+      "g": "a",
+      "e": {
+       "s": "tell-as-s",
+       "p": "tell-as-p"
+      }
+     },
+     {
+      "t": "“Tell me the word that you would use for it.”",
+      "g": "a",
+      "e": {
+       "s": "tell-as-s",
+       "p": "tell-as-p"
+      }
+     },
+     {
+      "t": "“Did I get that right, or is it different?”",
+      "g": "a",
+      "e": {
+       "s": "tell-as-s",
+       "p": "tell-as-p"
+      }
+     },
+     {
+      "t": "“You said it was loud. Loud in what way?”",
+      "g": "a",
+      "e": {
+       "s": "tell-as-s",
+       "p": "tell-as-p"
+      }
+     },
+     {
+      "t": "“Is there something people always ask wrongly?”",
+      "g": "a",
+      "e": {
+       "s": "tell-as-s",
+       "p": "tell-as-p"
+      }
+     },
+     {
+      "t": "“I thought it was about the food. It was not?”",
+      "g": "a",
+      "e": {
+       "s": "tell-as-s",
+       "p": "tell-as-p"
+      }
+     },
+     {
+      "t": "“Tell me as much as you like, or nothing.”",
+      "g": "a",
+      "e": {
+       "s": "tell-as-s",
+       "p": "tell-as-p"
+      }
+     },
+     {
+      "t": "“What would have helped on that day?”",
+      "g": "a",
+      "e": {
+       "s": "tell-as-s",
+       "p": "tell-as-p"
+      }
+     },
+     {
+      "t": "“I know the festival only from pictures. What happens first?”",
+      "g": "a",
+      "e": {
+       "s": "tell-as-s",
+       "p": "tell-as-p"
+      }
+     },
+     {
+      "t": "“You laughed just now. What was funny about it?”",
+      "g": "a",
+      "e": {
+       "s": "tell-as-s",
+       "p": "tell-as-p"
+      }
+     },
+     {
+      "t": "“I had a cold once, so I know what your illness is like.”",
+      "g": "s",
+      "e": {
+       "a": "tell-as-a",
+       "p": "tell-as-p"
+      }
+     },
+     {
+      "t": "“You must be so happy to live here now.”",
+      "g": "s",
+      "e": {
+       "a": "tell-as-a",
+       "p": "tell-as-p"
+      }
+     },
+     {
+      "t": "“Your brother came home late? Then you two had a quarrel.”",
+      "g": "s",
+      "e": {
+       "a": "tell-as-a",
+       "p": "tell-as-p"
+      }
+     },
+     {
+      "t": "“Everybody misses their old school. You do too.”",
+      "g": "s",
+      "e": {
+       "a": "tell-as-a",
+       "p": "tell-as-p"
+      }
+     },
+     {
+      "t": "“I would be furious, so you are furious.”",
+      "g": "s",
+      "e": {
+       "a": "tell-as-a",
+       "p": "tell-as-p"
+      }
+     },
+     {
+      "t": "“No need to explain. I saw a film about it.”",
+      "g": "s",
+      "e": {
+       "a": "tell-as-a",
+       "p": "tell-as-p"
+      }
+     },
+     {
+      "t": "“You get up at five? You are surely in a bad mood.”",
+      "g": "s",
+      "e": {
+       "a": "tell-as-a",
+       "p": "tell-as-p"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“You two share a desk! So you think the same.”",
+      "g": "s",
+      "e": {
+       "a": "tell-as-a",
+       "p": "tell-as-p"
+      }
+     },
+     {
+      "t": "“You did not cry, so it was not so bad.”",
+      "g": "s",
+      "e": {
+       "a": "tell-as-a",
+       "p": "tell-as-p"
+      }
+     },
+     {
+      "t": "“My aunt has that as well. You feel just like her.”",
+      "g": "s",
+      "e": {
+       "a": "tell-as-a",
+       "p": "tell-as-p"
+      }
+     },
+     {
+      "t": "“You are quiet today, which means you are cross with me.”",
+      "g": "s",
+      "e": {
+       "a": "tell-as-a",
+       "p": "tell-as-p"
+      }
+     },
+     {
+      "t": "“Poor thing, how do you even get through a day?”",
+      "g": "p",
+      "e": {
+       "a": "tell-as-a",
+       "s": "tell-as-s"
+      }
+     },
+     {
+      "t": "“I could never live like that. How awful for you.”",
+      "g": "p",
+      "e": {
+       "a": "tell-as-a",
+       "s": "tell-as-s"
+      }
+     },
+     {
+      "t": "“Let me do it. For somebody like you it is too hard.”",
+      "g": "p",
+      "e": {
+       "a": "tell-as-a",
+       "s": "tell-as-s"
+      }
+     },
+     {
+      "t": "“How brave of you to go shopping with that wheelchair!”",
+      "g": "p",
+      "e": {
+       "a": "tell-as-a",
+       "s": "tell-as-s"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“You can have my old one. You poor thing have so little.”",
+      "g": "p",
+      "e": {
+       "a": "tell-as-a",
+       "s": "tell-as-s"
+      }
+     },
+     {
+      "t": "“At least you have your smile, you sad little family.”",
+      "g": "p",
+      "e": {
+       "a": "tell-as-a",
+       "s": "tell-as-s"
+      }
+     },
+     {
+      "t": "“I tell everybody your sad story, so that they are nice to you.”",
+      "g": "p",
+      "e": {
+       "a": "tell-as-a",
+       "s": "tell-as-s"
+      }
+     },
+     {
+      "t": "“It is a wonder that you turned out so well, coming from there.”",
+      "g": "p",
+      "e": {
+       "a": "tell-as-a",
+       "s": "tell-as-s"
+      }
+     },
+     {
+      "t": "“We let you win, because you have it hard enough.”",
+      "g": "p",
+      "e": {
+       "a": "tell-as-a",
+       "s": "tell-as-s"
+      }
+     },
+     {
+      "t": "“Oh dear, only one parent. You poor, poor child.”",
+      "g": "p",
+      "e": {
+       "a": "tell-as-a",
+       "s": "tell-as-s"
+      }
+     },
+     {
+      "t": "“A big hand for somebody like you, just for coming here!”",
+      "g": "p",
+      "e": {
+       "a": "tell-as-a",
+       "s": "tell-as-s"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-do-they-know",
+   "can": "source",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "source",
+    "groups": {
+     "h": "from Teo himself",
+     "i": "from her own imagination",
+     "m": "from something about many people"
+    },
+    "items": [
+     {
+      "t": "Teo wrote on a note: “Please knock loudly.”",
+      "g": "h",
+      "e": {
+       "i": "source-as-i",
+       "m": "source-as-m"
+      }
+     },
+     {
+      "t": "At the door he said that he likes the evening best.",
+      "g": "h",
+      "e": {
+       "i": "source-as-i",
+       "m": "source-as-m"
+      }
+     },
+     {
+      "t": "She saw the photo of his old street, and he named each house.",
+      "g": "h",
+      "e": {
+       "i": "source-as-i",
+       "m": "source-as-m"
+      }
+     },
+     {
+      "t": "“I do not miss the snow,” he told her on the stairs.",
+      "g": "h",
+      "e": {
+       "i": "source-as-i",
+       "m": "source-as-m"
+      }
+     },
+     {
+      "t": "In his talk at the library he told how he learned to sail.",
+      "g": "h",
+      "e": {
+       "i": "source-as-i",
+       "m": "source-as-m"
+      }
+     },
+     {
+      "t": "She asked if the drum bothers him. He shook his head and laughed.",
+      "g": "h",
+      "e": {
+       "i": "source-as-i",
+       "m": "source-as-m"
+      }
+     },
+     {
+      "t": "She has his message: “Sundays I am with my sister.”",
+      "g": "h",
+      "e": {
+       "i": "source-as-i",
+       "m": "source-as-m"
+      }
+     },
+     {
+      "t": "She was corrected by him: the name is Teo, not Theo.",
+      "g": "h",
+      "e": {
+       "i": "source-as-i",
+       "m": "source-as-m"
+      }
+     },
+     {
+      "t": "He signed to her that he had already eaten.",
+      "g": "h",
+      "e": {
+       "i": "source-as-i",
+       "m": "source-as-m"
+      }
+     },
+     {
+      "t": "He turned down the invitation and gave his reason.",
+      "g": "h",
+      "e": {
+       "i": "source-as-i",
+       "m": "source-as-m"
+      }
+     },
+     {
+      "t": "On his own web page he tells why he gave up his shop.",
+      "g": "h",
+      "e": {
+       "i": "source-as-i",
+       "m": "source-as-m"
+      }
+     },
+     {
+      "t": "Nadia would be lonely in a new house, so he must be lonely.",
+      "g": "i",
+      "e": {
+       "h": "source-as-h",
+       "m": "source-as-m"
+      }
+     },
+     {
+      "t": "Eyes closed, Nadia pictures his first day here.",
+      "g": "i",
+      "e": {
+       "h": "source-as-h",
+       "m": "source-as-m"
+      }
+     },
+     {
+      "t": "He looked at the floor. That means sad, Nadia tells herself.",
+      "g": "i",
+      "e": {
+       "h": "source-as-h",
+       "m": "source-as-m"
+      }
+     },
+     {
+      "t": "In his place she would want visitors every day.",
+      "g": "i",
+      "e": {
+       "h": "source-as-h",
+       "m": "source-as-m"
+      }
+     },
+     {
+      "t": "His light is on at three. He probably worries.",
+      "g": "i",
+      "e": {
+       "h": "source-as-h",
+       "m": "source-as-m"
+      }
+     },
+     {
+      "t": "She thinks about how she felt at camp and puts him in her place.",
+      "g": "i",
+      "e": {
+       "h": "source-as-h",
+       "m": "source-as-m"
+      }
+     },
+     {
+      "t": "He bought two chairs. In her mind a wife is coming soon.",
+      "g": "i",
+      "e": {
+       "h": "source-as-h",
+       "m": "source-as-m"
+      }
+     },
+     {
+      "t": "Nadia writes a story about what he may have left behind.",
+      "g": "i",
+      "e": {
+       "h": "source-as-h",
+       "m": "source-as-m"
+      }
+     },
+     {
+      "t": "Since she loves cake, she is certain that a cake will please him.",
+      "g": "i",
+      "e": {
+       "h": "source-as-h",
+       "m": "source-as-m"
+      }
+     },
+     {
+      "t": "He hums, and she decides that he is happy here.",
+      "g": "i",
+      "e": {
+       "h": "source-as-h",
+       "m": "source-as-m"
+      }
+     },
+     {
+      "t": "His mother must have been strict, going by his neat shoes.",
+      "g": "i",
+      "e": {
+       "h": "source-as-h",
+       "m": "source-as-m"
+      }
+     },
+     {
+      "t": "A report says that many people who move need a year to feel at home.",
+      "g": "m",
+      "e": {
+       "h": "source-as-h",
+       "i": "source-as-i"
+      }
+     },
+     {
+      "t": "She reads how families in his old country often eat.",
+      "g": "m",
+      "e": {
+       "h": "source-as-h",
+       "i": "source-as-i"
+      }
+     },
+     {
+      "t": "A film shows three men who grew up by the same sea.",
+      "g": "m",
+      "e": {
+       "h": "source-as-h",
+       "i": "source-as-i"
+      }
+     },
+     {
+      "t": "In a survey, six of ten newcomers wished for more visits.",
+      "g": "m",
+      "e": {
+       "h": "source-as-h",
+       "i": "source-as-i"
+      }
+     },
+     {
+      "t": "At the museum she learns about the work in such harbors.",
+      "g": "m",
+      "e": {
+       "h": "source-as-h",
+       "i": "source-as-i"
+      }
+     },
+     {
+      "t": "A teacher explains which holidays are kept in that region.",
+      "g": "m",
+      "e": {
+       "h": "source-as-h",
+       "i": "source-as-i"
+      }
+     },
+     {
+      "t": "A podcast lets sailors tell about their nights at sea.",
+      "g": "m",
+      "e": {
+       "h": "source-as-h",
+       "i": "source-as-i"
+      }
+     },
+     {
+      "t": "An atlas shows how cold the winters are there.",
+      "g": "m",
+      "e": {
+       "h": "source-as-h",
+       "i": "source-as-i"
+      }
+     },
+     {
+      "t": "A song from his city speaks of leaving home.",
+      "g": "m",
+      "e": {
+       "h": "source-as-h",
+       "i": "source-as-i"
+      }
+     },
+     {
+      "t": "A study counts how many older people live alone.",
+      "g": "m",
+      "e": {
+       "h": "source-as-h",
+       "i": "source-as-i"
+      }
+     },
+     {
+      "t": "The travel guide says how people there greet one another.",
+      "g": "m",
+      "e": {
+       "h": "source-as-h",
+       "i": "source-as-i"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "guess-then-ask",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "food and drink",
+      "q": "warm or cold breakfast? soup or salad? sweet or salty?",
+      "n": "guessed right 5 of 10; was sure of 9"
+     },
+     {
+      "t": "a free Saturday",
+      "q": "early or late? inside or outside? alone or with others?",
+      "n": "guessed right 6 of 10; was sure of 8"
+     },
+     {
+      "t": "noise and quiet",
+      "q": "music while working? window open? radio in the kitchen?",
+      "n": "guessed right 4 of 10; was sure of 8"
+     },
+     {
+      "t": "plans and surprises",
+      "q": "a list or no list? a surprise party? the same seat each time?",
+      "n": "guessed right 5 of 10; was sure of 10"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "subject: {t} | questions such as: {q} | alone: use these invented results of Sami, who guessed for his cousin: {n}",
+   "ask": "write ten small questions with two answers each, nothing private | before asking, write what your partner will say, and how many of your guesses you are sure of | now ask, and count | compare the two numbers: how sure, how right? | where did you guess wrong because you would have chosen it yourself? | finish the sentence: imagining is good for ..., asking is good for ...",
+   "watch": [
+    {
+     "see": "you were right less often than you were sure",
+     "means": "that is the usual result; in a study with couples the ones who only imagined were the most overconfident",
+     "next": "mark the two guesses that surprised you most and ask why"
+    },
+    {
+     "see": "you got nearly all right",
+     "means": "you may know this person well, or the questions were easy",
+     "next": "try it with questions about which you have never talked"
+    },
+    {
+     "see": "your partner does not want to answer one",
+     "means": "that is allowed, and it is no rudeness",
+     "next": "cross it out and take another one"
+    },
+    {
+     "see": "you were sure of few and right in few",
+     "means": "then you judged your own knowledge well",
+     "next": "write down which one question would have told you most"
+    }
+   ],
+   "safety": "tastes and habits only; nothing about family, faith, body, money or grief"
+  },
+  {
+   "id": "a-question-with-a-way-out",
+   "can": "question",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Mina comes back to class after three weeks. Nobody knows why.",
+      "q": "“Good to see you. Do you want the notes, or company at lunch, or neither?”",
+      "x": "“What was wrong with you?” in front of everybody"
+     },
+     {
+      "s": "Joel’s family has a holiday that you do not know. He yawns all morning.",
+      "q": "“Was it a late night? I would like to hear about it, if you feel like telling.”",
+      "x": "“Why do you people do that?”"
+     },
+     {
+      "s": "A new boy speaks with his hands and an interpreter.",
+      "q": "you look at him, not at the interpreter: “What is the best way to get your attention?”",
+      "x": "“Can he read?” said to the interpreter"
+     },
+     {
+      "s": "Rosa says: “At home nobody may know that I am late.” She looks frightened.",
+      "q": "“Are you safe at home? You need not tell me all of it. I will come with you to somebody who can help.”; then a grown-up is told now, also if she asks for silence",
+      "x": "“Strict parents are normal.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented scene: {s}",
+   "ask": "what do you know, and what would you only be guessing? | write one question that leaves room for “no” | one way: {q} | not like this: {x} | what makes the difference: the place, the words, or who hears it? | then change sides: write what you would like to be asked, and what not",
+   "watch": [
+    {
+     "see": "your question can be answered with “I would rather not say”",
+     "means": "then the other one is free to choose",
+     "next": "add what you will do if the answer is no: you stay friendly"
+    },
+    {
+     "see": "your question begins with “why do you people”",
+     "means": "it asks one person to answer for many",
+     "next": "ask about this person: “What is it like for you?”"
+    },
+    {
+     "see": "you wrote about yourself first: “I had that, too”",
+     "means": "it can bring you closer, or push the other story aside",
+     "next": "put the question first and your own story after it, if they want it"
+    },
+    {
+     "see": "the scene with Rosa is like yours, or somebody wants you to understand why they hurt you",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust right away | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "invented people; nobody has to tell about themselves"
+  }
+ ],
+ "left_out": {
+  "groups, customs and languages": "cultural-identity-and-belonging has them",
+  "judging a person by a group": "understanding-stereotypes-and-bias has it"
+ },
+ "sources": [
+  "https://behavioralscientist.org/be-mindwise-perspective-taking-vs-perspective-getting/",
+  "https://cris.iucc.ac.il/en/publications/perspective-mistaking-accurately-understanding-the-mind-of-anothe/ (summary only)"
+ ],
+ "lines": {
+  "tell": "somebody tells about their life. what does the listener do with it?",
+  "tell.a": "the listener does not know the answer yet and lets the other one tell it",
+  "tell.s": "the listener puts an own picture in the place of the other one’s story",
+  "tell.p": "the sentence makes the other one small, as if there were nothing to them but the hard part",
+  "tell.w1": "The listener puts their own picture in the place of the other one’s story. Some who get up early are cross and some are not. One could ask.",
+  "tell.w2": "the sentence makes the other one small, as if there were nothing to them but the hard part | shopping is an ordinary thing to do",
+  "source": "Nadia wants to understand her new neighbor, Teo. where does this knowledge come from?",
+  "source.h": "Teo said, wrote or showed it himself, so it is about him",
+  "source.i": "Nadia worked it out from herself; it may be right, and nobody has checked it",
+  "source.m": "it is about people in general; Teo may be like that or quite different"
+ }
+}

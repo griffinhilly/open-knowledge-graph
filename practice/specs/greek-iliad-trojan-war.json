@@ -1,0 +1,905 @@
+{
+ "topic": "greek-iliad-trojan-war",
+ "learner": "self",
+ "understand": {
+  "what": "the Iliad is a long Greek poem, 24 books, probably written down in the eighth or seventh century BC, after a long time of singing; the Greeks called its poet Homer, about whom nothing certain is known",
+  "scope": "it tells of a few weeks in the tenth year of the war: from the anger of Achilles to the funeral of Hector",
+  "not": "the judgment of Paris, the death of Achilles, the wooden horse and the fall of the city are told elsewhere",
+  "both": "it gives both sides a face: Hector says goodbye to wife and child, and Priam and Achilles weep together",
+  "dig": "at Hisarlik in Turkey there is a city of many layers; walls, fire and arrowheads can be dug up, but not Achilles; whether there was a Trojan War is disputed among scholars"
+ },
+ "can": {
+  "scope": {
+   "claim": "recognize",
+   "does": "knows what the poem tells and what other tellings tell"
+  },
+  "sure": {
+   "claim": "recognize",
+   "does": "tells apart what is found, what is disputed and what only the poems say"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "puts the main steps of the poem in order"
+  },
+  "ground": {
+   "claim": "explain",
+   "does": "corrects a headline about Troy"
+  },
+  "side": {
+   "claim": "transfer",
+   "does": "tells a scene from the other side"
+  }
+ },
+ "errors": {
+  "picks-scope-b": {
+   "looks": "puts it before the poem although the poem tells it, or it comes later",
+   "suggests": "it is part of the well-known tale of Troy",
+   "next": "is the quarrel between Achilles and Agamemnon already over by then?"
+  },
+  "picks-scope-i": {
+   "looks": "looks for it in the poem although other tellings have it",
+   "suggests": "the poem is about Troy, so all of Troy seems to be in it",
+   "next": "is Hector still alive, or just being buried?"
+  },
+  "picks-scope-a": {
+   "looks": "puts it after the poem although it is told in it or before it",
+   "suggests": "it is a dramatic scene",
+   "next": "can it only happen when Hector is dead and buried?"
+  },
+  "picks-sure-f": {
+   "looks": "thinks it has been found although it is disputed or only told",
+   "suggests": "it is about a place one can visit",
+   "next": "what exactly was found? does it say that much?"
+  },
+  "picks-sure-d": {
+   "looks": "thinks it is disputed although it is plain, or nothing at all points to it",
+   "suggests": "one often hears both",
+   "next": "is there a find that both sides talk about?"
+  },
+  "picks-sure-p": {
+   "looks": "thinks only the poems say so although there are finds",
+   "suggests": "the names come from the poem",
+   "next": "what would one have to dig up to know it?"
+  },
+  "starts-at-the-end": {
+   "looks": "gives the steps from last to first",
+   "suggests": "may have read the question the other way round",
+   "next": "which one could stand without the others?"
+  },
+  "swaps-two-steps": {
+   "looks": "has two steps the wrong way round",
+   "suggests": "may know the scenes but not what each one needs",
+   "next": "what must already have happened for this step?"
+  }
+ },
+ "jobs": [
+  "counterexample: a famous scene that is not in the poem, in game before-in-or-after",
+  "find the error: card what-the-ground-says",
+  "new use: card the-other-gate"
+ ],
+ "left_out": {
+  "the journey home of Odysseus": "greek-odyssey lesson",
+  "the fate of the captured women": "named in one careful sentence, not used in a task",
+  "details of killing": "left out"
+ },
+ "sources": [
+  "https://www.gutenberg.org/ebooks/2199 (Iliad, tr. Samuel Butler)",
+  "https://en.wikipedia.org/wiki/Iliad",
+  "https://en.wikipedia.org/wiki/Trojan_War",
+  "https://en.wikipedia.org/wiki/Troy",
+  "https://en.wikipedia.org/wiki/Historicity_of_the_Iliad"
+ ],
+ "lines": {
+  "scope": "when does it happen?",
+  "scope.b": "it lies back in the past when the poem starts",
+  "scope.i": "it lies between the quarrel and the funeral of Hector",
+  "scope.a": "when it happens, Hector has been buried",
+  "scope.w1": "It is the old beginning of the trouble. The Iliad only hints at it.",
+  "scope.w2": "When the poem begins she has long been in Troy.",
+  "scope.w3": "That is told of the time before they sailed.",
+  "scope.w4": "It happens before the voyage to Troy.",
+  "scope.w5": "The quarrel over it begins long before the war.",
+  "scope.w6": "The oath is older than the war.",
+  "scope.w7": "That is the landing, nine years before the poem.",
+  "scope.w8": "The poem begins in the tenth year.",
+  "scope.w9": "It is his childhood.",
+  "scope.w10": "So the war comes about.",
+  "scope.w11": "With this quarrel the poem begins.",
+  "scope.w12": "It is told in book 6.",
+  "scope.w13": "It is told in book 16.",
+  "scope.w14": "It is told in book 18.",
+  "scope.w15": "It is told in book 3.",
+  "scope.w16": "It is told in book 9.",
+  "scope.w17": "It is told in book 19.",
+  "scope.w18": "Priam goes to Achilles in book 24.",
+  "scope.w19": "It is told in book 22.",
+  "scope.w20": "It is told in book 23.",
+  "scope.w21": "The poem foretells it. It happens later.",
+  "scope.w22": "The Odyssey and the Aeneid tell of it, not the Iliad.",
+  "scope.w23": "Virgil tells it in the Aeneid.",
+  "scope.w24": "Achilles has to be dead for that.",
+  "scope.w25": "They arrive after the funeral of Hector.",
+  "scope.w26": "He speaks of the horse. Virgil tells it.",
+  "scope.w27": "One needs him when his father is dead.",
+  "scope.w28": "The Odyssey tells of it.",
+  "scope.w29": "He comes when Hector is no longer there.",
+  "scope.w30": "The poem ends before the city falls.",
+  "sure": "how do we stand with this sentence?",
+  "sure.f": "one can see it, measure it or read it today",
+  "sure.d": "something was found, and it is not clear what it means",
+  "sure.p": "no find could show it, or none does",
+  "sure.w1": "One can see them in the digging trenches.",
+  "sure.w2": "Parts of them are still standing.",
+  "sure.w3": "His trench can be seen to this day.",
+  "sure.w4": "The layer it came from has been dated.",
+  "sure.w5": "The clay tablets can be read.",
+  "sure.w6": "They have been dug up.",
+  "sure.w7": "Digging and measuring have shown it.",
+  "sure.w8": "Their town was found, and later people honored heroes there.",
+  "sure.w9": "It stands on stones with writing that were found there.",
+  "sure.w10": "It is known how large the area is and how much of it is open.",
+  "sure.w11": "Fire and arrowheads are there. Attack, uprising or accident is debated.",
+  "sure.w12": "There are leaning walls. Whether a quake was the only cause is debated.",
+  "sure.w13": "The word is on the tablets. Many agree, and it is not proved.",
+  "sure.w14": "Many scholars think so, and it cannot be fully proved.",
+  "sure.w15": "Some think that there was one, or several. Others see no proof.",
+  "sure.w16": "After the digs of the 1990s scholars quarreled about just that.",
+  "sure.w17": "The names are alike. What follows from it is debated.",
+  "sure.w18": "A helmet of boar’s tusks is one example. How much more there is, they do not agree.",
+  "sure.w19": "The text gives signs for one and for many. It has been debated for two hundred years.",
+  "sure.w20": "Some say so. Others think of the seventh century, or of later.",
+  "sure.w21": "No find speaks of her.",
+  "sure.w22": "One cannot dig up speed, and there is no trace of him.",
+  "sure.w23": "A moment such as this leaves nothing behind.",
+  "sure.w24": "The number is in the poems. No layer shows it.",
+  "sure.w25": "Only the poems tell of it.",
+  "sure.w26": "The poem counts them. Nobody has found them.",
+  "sure.w27": "We hear it from the poem alone.",
+  "sure.w28": "That is a scene of the last book.",
+  "sure.w29": "The poem tells it, and no grave shows it.",
+  "sure.w30": "Later poets tell it. No wood has been found.",
+  "order1": "the chief thread of the Iliad: which order is right?",
+  "order1.why": "each step brings about the next",
+  "order2": "the story of the shield: which order is right?",
+  "order2.why": "the old armor has to be lost before new armor is needed",
+  "order3": "how the poem came to us: which order is right?",
+  "order3.why": "it was sung before it was written, and copied before it was printed",
+  "order4": "the digging at Hisarlik: which order is right?",
+  "order4.why": "the hill had to be recognized before anybody dug there"
+ },
+ "tasks": [
+  {
+   "id": "before-in-or-after",
+   "can": "scope",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "scope",
+    "groups": {
+     "b": "before the Iliad begins",
+     "i": "in the Iliad itself",
+     "a": "after its last line"
+    },
+    "items": [
+     {
+      "t": "Three goddesses ask Paris which of them is the fairest.",
+      "g": "b",
+      "e": {
+       "i": "picks-scope-i",
+       "a": "picks-scope-a"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Helen leaves Sparta with Paris. Whether she wants to, the tellings do not agree.",
+      "g": "b",
+      "e": {
+       "i": "picks-scope-i",
+       "a": "picks-scope-a"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Odysseus pretends to be mad so that he does not have to go to war.",
+      "g": "b",
+      "e": {
+       "i": "picks-scope-i",
+       "a": "picks-scope-a"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The ships lie at Aulis, and there is no wind.",
+      "g": "b",
+      "e": {
+       "i": "picks-scope-i",
+       "a": "picks-scope-a"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A golden apple is thrown among the wedding guests.",
+      "g": "b",
+      "e": {
+       "i": "picks-scope-i",
+       "a": "picks-scope-a"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The suitors swear to stand by whoever marries Helen.",
+      "g": "b",
+      "e": {
+       "i": "picks-scope-i",
+       "a": "picks-scope-a"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The first Greek jumps ashore and is killed at once.",
+      "g": "b",
+      "e": {
+       "i": "picks-scope-i",
+       "a": "picks-scope-a"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "For nine years they have camped before the walls and taken small towns.",
+      "g": "b",
+      "e": {
+       "i": "picks-scope-i",
+       "a": "picks-scope-a"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Achilles is brought up by a centaur.",
+      "g": "b",
+      "e": {
+       "i": "picks-scope-i",
+       "a": "picks-scope-a"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Menelaus asks his brother to help him get his wife back.",
+      "g": "b",
+      "e": {
+       "i": "picks-scope-i",
+       "a": "picks-scope-a"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Achilles and Agamemnon quarrel, and Achilles goes to his tent.",
+      "g": "i",
+      "e": {
+       "b": "picks-scope-b",
+       "a": "picks-scope-a"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "On the wall Hector takes off his helmet, because it frightens his little son.",
+      "g": "i",
+      "e": {
+       "b": "picks-scope-b",
+       "a": "picks-scope-a"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Patroclus puts on the armor of his friend and drives the enemy back.",
+      "g": "i",
+      "e": {
+       "b": "picks-scope-b",
+       "a": "picks-scope-a"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Hephaestus makes a shield with two cities, a dance and a harvest on it.",
+      "g": "i",
+      "e": {
+       "b": "picks-scope-b",
+       "a": "picks-scope-a"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Helen stands on the wall and tells the old king who the men below are.",
+      "g": "i",
+      "e": {
+       "b": "picks-scope-b",
+       "a": "picks-scope-a"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Three men go to Achilles with rich gifts, and he says no.",
+      "g": "i",
+      "e": {
+       "b": "picks-scope-b",
+       "a": "picks-scope-a"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A horse speaks and tells its master that his death is near.",
+      "g": "i",
+      "e": {
+       "b": "picks-scope-b",
+       "a": "picks-scope-a"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A king goes by night to his enemy to ask for his son.",
+      "g": "i",
+      "e": {
+       "b": "picks-scope-b",
+       "a": "picks-scope-a"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Zeus lifts golden scales. The side of Hector sinks.",
+      "g": "i",
+      "e": {
+       "b": "picks-scope-b",
+       "a": "picks-scope-a"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "At the games for Patroclus they race, box and throw.",
+      "g": "i",
+      "e": {
+       "b": "picks-scope-b",
+       "a": "picks-scope-a"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "An arrow hits Achilles, and he dies.",
+      "g": "a",
+      "e": {
+       "b": "picks-scope-b",
+       "i": "picks-scope-i"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A wooden horse stands before the gate.",
+      "g": "a",
+      "e": {
+       "b": "picks-scope-b",
+       "i": "picks-scope-i"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Aeneas carries his old father on his back out of the burning city.",
+      "g": "a",
+      "e": {
+       "b": "picks-scope-b",
+       "i": "picks-scope-i"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Ajax and Odysseus both want the armor of the dead Achilles.",
+      "g": "a",
+      "e": {
+       "b": "picks-scope-b",
+       "i": "picks-scope-i"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The Amazons come to help Troy, with their queen Penthesilea.",
+      "g": "a",
+      "e": {
+       "b": "picks-scope-b",
+       "i": "picks-scope-i"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The priest Laocoon warns that one should not trust the Greeks, not even when they bring gifts.",
+      "g": "a",
+      "e": {
+       "b": "picks-scope-b",
+       "i": "picks-scope-i"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The son of Achilles is fetched from his island.",
+      "g": "a",
+      "e": {
+       "b": "picks-scope-b",
+       "i": "picks-scope-i"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Odysseus sails away and needs ten years to get home.",
+      "g": "a",
+      "e": {
+       "b": "picks-scope-b",
+       "i": "picks-scope-i"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Memnon arrives with an army to help his uncle Priam.",
+      "g": "a",
+      "e": {
+       "b": "picks-scope-b",
+       "i": "picks-scope-i"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Troy burns. The survivors are led to the ships.",
+      "g": "a",
+      "e": {
+       "b": "picks-scope-b",
+       "i": "picks-scope-i"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "found-disputed-or-only-told",
+   "can": "sure",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sure",
+    "groups": {
+     "f": "found: the ground or old letters show it",
+     "d": "disputed: there are finds, and scholars read them differently",
+     "p": "told: only the poems say so"
+    },
+    "items": [
+     {
+      "t": "On the hill of Hisarlik cities lie one above the other, nine main layers.",
+      "g": "f",
+      "e": {
+       "d": "picks-sure-d",
+       "p": "picks-sure-p"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "One of the layers has mighty sloping walls.",
+      "g": "f",
+      "e": {
+       "d": "picks-sure-d",
+       "p": "picks-sure-p"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Schliemann dug so fast that he destroyed much of what lay above.",
+      "g": "f",
+      "e": {
+       "d": "picks-sure-d",
+       "p": "picks-sure-p"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The gold that Schliemann called “Priam’s Treasure” is about a thousand years older than the time in which the war is set.",
+      "g": "f",
+      "e": {
+       "d": "picks-sure-d",
+       "p": "picks-sure-p"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Hittite letters speak of a place called Wilusa.",
+      "g": "f",
+      "e": {
+       "d": "picks-sure-d",
+       "p": "picks-sure-p"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A layer from about 1180 BC has traces of fire, and arrowheads.",
+      "g": "f",
+      "e": {
+       "d": "picks-sure-d",
+       "p": "picks-sure-p"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Below the hill there was a lower town with a ditch round it.",
+      "g": "f",
+      "e": {
+       "d": "picks-sure-d",
+       "p": "picks-sure-p"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Around the year 700 BC Greeks settled on the hill.",
+      "g": "f",
+      "e": {
+       "d": "picks-sure-d",
+       "p": "picks-sure-p"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The Greek town on the hill bore the name Ilion.",
+      "g": "f",
+      "e": {
+       "d": "picks-sure-d",
+       "p": "picks-sure-p"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Only a small part of the lower town has been dug up so far.",
+      "g": "f",
+      "e": {
+       "d": "picks-sure-d",
+       "p": "picks-sure-p"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Fire destroyed the city about 1180 BC. It was an attack.",
+      "g": "d",
+      "e": {
+       "f": "picks-sure-f",
+       "p": "picks-sure-p"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The strong city before the burned one fell in an earthquake.",
+      "g": "d",
+      "e": {
+       "f": "picks-sure-f",
+       "p": "picks-sure-p"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The Ahhiyawa of the Hittite letters are Homer’s Achaeans.",
+      "g": "d",
+      "e": {
+       "f": "picks-sure-f",
+       "p": "picks-sure-p"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Wilusa is the same word as Ilios, the other name of Troy.",
+      "g": "d",
+      "e": {
+       "f": "picks-sure-f",
+       "p": "picks-sure-p"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Some war of Greeks against this city lies behind the poem.",
+      "g": "d",
+      "e": {
+       "f": "picks-sure-f",
+       "p": "picks-sure-p"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The lower town was a great trading city.",
+      "g": "d",
+      "e": {
+       "f": "picks-sure-f",
+       "p": "picks-sure-p"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Alaksandu of Wilusa in the treaty has to do with Alexandros, another name for Paris.",
+      "g": "d",
+      "e": {
+       "f": "picks-sure-f",
+       "p": "picks-sure-p"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The poem keeps memories of real weapons from a much older time.",
+      "g": "d",
+      "e": {
+       "f": "picks-sure-f",
+       "p": "picks-sure-p"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "One single poet made the Iliad.",
+      "g": "d",
+      "e": {
+       "f": "picks-sure-f",
+       "p": "picks-sure-p"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The poem was written down in the eighth century BC.",
+      "g": "d",
+      "e": {
+       "f": "picks-sure-f",
+       "p": "picks-sure-p"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The war broke out over Helen, the wife of Menelaus.",
+      "g": "p",
+      "e": {
+       "f": "picks-sure-f",
+       "d": "picks-sure-d"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Achilles was the fastest of all the Greeks before Troy.",
+      "g": "p",
+      "e": {
+       "f": "picks-sure-f",
+       "d": "picks-sure-d"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Hector laughed when his little son cried at the sight of the helmet.",
+      "g": "p",
+      "e": {
+       "f": "picks-sure-f",
+       "d": "picks-sure-d"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The siege of the city went on for ten whole years.",
+      "g": "p",
+      "e": {
+       "f": "picks-sure-f",
+       "d": "picks-sure-d"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Paris was better with the bow than with the sword.",
+      "g": "p",
+      "e": {
+       "f": "picks-sure-f",
+       "d": "picks-sure-d"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A thousand ships and more came over the sea.",
+      "g": "p",
+      "e": {
+       "f": "picks-sure-f",
+       "d": "picks-sure-d"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Andromache had begged Hector to stay with her on the wall.",
+      "g": "p",
+      "e": {
+       "f": "picks-sure-f",
+       "d": "picks-sure-d"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Achilles gave back the body of Hector out of pity.",
+      "g": "p",
+      "e": {
+       "f": "picks-sure-f",
+       "d": "picks-sure-d"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Apollo sent a plague into the camp because of his priest.",
+      "g": "p",
+      "e": {
+       "f": "picks-sure-f",
+       "d": "picks-sure-d"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "It was Odysseus who had the idea of the wooden horse.",
+      "g": "p",
+      "e": {
+       "f": "picks-sure-f",
+       "d": "picks-sure-d"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-follows-what",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 8,
+   "params": {
+    "lines": [
+     {
+      "id": "order1",
+      "steps": [
+       "Achilles quarrels with Agamemnon",
+       "Achilles stays in his tent",
+       "Patroclus goes out in his armor",
+       "Hector kills Patroclus",
+       "Achilles goes back to fight Hector",
+       "Priam asks for the body of his son"
+      ]
+     },
+     {
+      "id": "order2",
+      "steps": [
+       "Achilles lends his armor",
+       "Hector takes it from Patroclus",
+       "Thetis goes to Hephaestus",
+       "Hephaestus makes a new shield",
+       "Achilles meets Hector"
+      ]
+     },
+     {
+      "id": "order3",
+      "steps": [
+       "singers tell of Troy",
+       "the poem is written down",
+       "scribes copy it by hand",
+       "it is printed",
+       "it is translated into English and read on screens"
+      ]
+     },
+     {
+      "id": "order4",
+      "steps": [
+       "Frank Calvert thinks that Troy is under the hill",
+       "Schliemann digs a deep trench",
+       "Dörpfeld finds the great walls",
+       "Korfmann looks for the lower town"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-ground-says",
+   "can": "ground",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "TROY FOUND: HOMER WAS RIGHT!",
+      "f": "a hill with nine main layers; walls; a layer with traces of fire and arrowheads from about 1180 BC",
+      "c": "“If the city is real, Achilles was real too.”"
+     },
+     {
+      "h": "GOLD OF KING PRIAM IN MUSEUM",
+      "f": "gold from a layer about a thousand years older than the time of the war",
+      "c": "“The finder must know whose it was.”"
+     },
+     {
+      "h": "ALL MADE UP: THERE NEVER WAS A TROJAN WAR",
+      "f": "letters of the Hittites name Wilusa and speak of quarrels in that region; no tablet tells of ten years or of Helen",
+      "c": "“What is not proved did not happen.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a headline: {h} | what is known: {f}",
+   "ask": "what in the headline is shown by the finds? what goes beyond them? | write a headline that is true and still makes one curious | answer the claim: {c} | what would have to be found for you to believe more? | why is the poem worth reading even if there was no such war? write two sentences | think of a film that is “based on a true story”: which sentence would you like to check?",
+   "watch": [
+    {
+     "see": "you say “then it is all a lie”",
+     "means": "a poem is no news report, and no lie either",
+     "next": "ask what it is true about: war, grief, pride"
+    },
+    {
+     "see": "you say “there must be something in it”",
+     "means": "perhaps",
+     "next": "name the find on which you build it"
+    },
+    {
+     "see": "your headline has become dull",
+     "means": "try it with a question",
+     "next": "“Who set fire to the city on the hill?” is honest"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-other-gate",
+   "can": "side",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Priam asks Achilles for his son: “Think of your father, O Achilles like unto the gods, who is such even as I am, on the sad threshold of old age.”",
+      "w": "the driver who waits outside with the mules"
+     },
+     {
+      "s": "Hector says goodbye: “with what face should I look upon the Trojans, men or women, if I shirked battle like a coward?”",
+      "w": "Andromache, his wife"
+     },
+     {
+      "s": "Achilles weighs two lives: “If I stay here and fight, I shall not return alive but my name will live for ever: whereas if I go home my name will die, but it will be long ere death shall take me.”",
+      "w": "his old father, far away, who knows nothing of it"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a passage from the Iliad, in the English of Samuel Butler: {s}",
+   "ask": "say in one sentence what is at stake here | write the scene in 150 words as this person sees it: {w} | nobody is only good or only bad | use one thing that the person holds in his or her hand | what does your person want to tell the heroes, and why not aloud? | read both aloud, first the old passage, then yours",
+   "watch": [
+    {
+     "see": "it turns into a battle scene",
+     "means": "others have done that",
+     "next": "stay with the one who waits"
+    },
+    {
+     "see": "your person knows how it will end",
+     "means": "the listeners knew it, the people in the poem mostly do not",
+     "next": "let him or her hope for something"
+    },
+    {
+     "see": "war in the news is close to you",
+     "means": "then you need not write about it",
+     "next": "take a scene from the games in book 23, or leave this card out; talk to somebody you trust if it weighs on you"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

@@ -7,7 +7,7 @@
   "fault": "if somebody hurts you, it is never your fault, and it is never too late to tell",
   "secret": "a surprise ends soon and makes people glad; when somebody is hurt, in danger or wants to hurt themselves, tell a grown-up at once, whatever was promised",
   "friend": "a friend in danger is not yours to rescue: stay with them if you can, fetch a grown-up; 911 if it is now",
-  "numbers": "911 danger now; 988 call or text, when somebody wants to hurt themselves or cannot bear it any more; Crisis Text Line, HOME to 741741; Poison Help 1-800-222-1222; Childhelp 1-800-422-4453, call or text GO, when somebody hurts a child; National Center for Missing & Exploited Children 1-800-843-5678, when somebody has or wants a picture of the child’s body",
+  "numbers": "911 danger now; 988 call or text, when somebody wants to hurt themselves or cannot bear it any more; Crisis Text Line, HOME to 741741; Poison Help 1-800-222-1222; Childhelp 1-800-422-4453, call, or text GO to that number, when somebody hurts a child; National Center for Missing & Exploited Children 1-800-843-5678, when somebody has or wants a picture of the child’s body",
   "adult": "it is for grown-ups to notice and to act; asking is not a duty that a child can fail",
   "limits": "hotlines keep it to themselves as a rule; they may send help in great danger, and may have to pass on that a child is being hurt"
  },
@@ -182,7 +182,7 @@
    },
    "materials": "paper and pencil | an adult makes one of their own beside child",
    "setup": "draw yourself in the middle, or write your name",
-   "ask": "ask: whom could you go to {when}? | put them round you, near or far, as you like; places may stay empty | try to have {try} | ask: and if that one is away, or does not help, or is the trouble? whom then? | add two numbers: 988, when it is too much to bear; Childhelp 1-800-422-4453, call or text GO, when somebody hurts you | an adult shows own map: grown-ups ask for help too | the map belongs to child; nobody marks it",
+   "ask": "ask: whom could you go to {when}? | put them round you, near or far, as you like; places may stay empty | try to have {try} | ask: and if that one is away, or does not help, or is the trouble? whom then? | add two numbers: 988, when it is too much to bear; Childhelp 1-800-422-4453, call, or text GO to that number, when somebody hurts you | an adult shows own map: grown-ups ask for help too | the map belongs to child; nobody marks it",
    "watch": [
     {
      "see": "has people in several places",
@@ -403,7 +403,7 @@
    },
    "materials": "paper, pencil, tape",
    "setup": "write it together | say: it is good to have this and seldom need it",
-   "ask": "write and talk about each: 911: somebody is in danger now, a fire, somebody will not wake up | 988: call or text, day or night, when somebody thinks of ending their life or cannot bear it any more; also when you are worried about somebody | Childhelp, 1-800-422-4453: call day or night, or text GO: when somebody hurts you or another child, at home or anywhere, or you are worried that somebody does; no name needed; it takes no reports, so 911 if it is happening now | Crisis Text Line: text HOME to 741741, day or night: the same kind of trouble as 988, when writing is easier | National Center for Missing & Exploited Children, 1-800-843-5678, day or night: somebody has a picture of your body, asks for one or threatens to show it | Poison Help: 1-800-222-1222, somebody swallowed or breathed in something harmful | our own people with their numbers: {own} | our address | ask: which one if you are not sure? answer: a grown-up near you; if nobody is there and it is urgent, 911 | hang it {place}",
+   "ask": "write and talk about each: 911: somebody is in danger now, a fire, somebody will not wake up | 988: call or text, day or night, when somebody thinks of ending their life or cannot bear it any more; also when you are worried about somebody | Childhelp, 1-800-422-4453: call day or night, or text GO to that number: when somebody hurts you or another child, at home or anywhere, or you are worried that somebody does; no name needed; it takes no reports, so 911 if it is happening now | Crisis Text Line: text HOME to 741741, day or night: the same kind of trouble as 988, when writing is easier | National Center for Missing & Exploited Children, 1-800-843-5678, day or night: somebody has a picture of your body, asks for one or threatens to show it | Poison Help: 1-800-222-1222, somebody swallowed or breathed in something harmful | our own people with their numbers: {own} | our address | ask: which one if you are not sure? answer: a grown-up near you; if nobody is there and it is urgent, 911 | hang it {place}",
    "watch": [
     {
      "see": "knows which number is for what",

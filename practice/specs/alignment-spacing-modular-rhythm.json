@@ -1,0 +1,907 @@
+{
+ "topic": "alignment-spacing-modular-rhythm",
+ "learner": "self",
+ "understand": {
+  "beat": "spacing has a beat, like music: even (all gaps alike), a pattern that returns (small, small, large), or a growth by a rule",
+  "say": "gaps carry meaning: small inside a group, clearly larger between groups; a gap that differs without a reason looks like a slip",
+  "start": "to find a gap between two places, subtract: from 34 to 46 it is 12",
+  "base": "base rhythm: all heights are multiples of one step, such as the distance between two lines of text; then lines in neighboring columns stand side by side",
+  "round": "a thing that does not fit the step gets some extra room below, up to the next multiple",
+  "grow": "a scale can add the same amount (8, 16, 24, 32) or multiply by the same number (8, 12, 18, 27); 8, 16, 24, 32, 48, 64 does neither all the way",
+  "why": "few sizes make it easier to decide and to keep order; that the eye loves certain ratios has not been shown"
+ },
+ "can": {
+  "beat": {
+   "claim": "recognize",
+   "does": "hears the beat in a row of gaps or places"
+  },
+  "step": {
+   "claim": "explain",
+   "does": "works with a base step, gaps and heights"
+  },
+  "strip": {
+   "claim": "produce",
+   "does": "builds a page strip with a beat and one meant break"
+  },
+  "find": {
+   "claim": "transfer",
+   "does": "finds and names the rhythm of a real page"
+  }
+ },
+ "errors": {
+  "reads-places-as-gaps": {
+   "looks": "takes places for gaps",
+   "suggests": "both are rows of numbers",
+   "next": "how far is it from one place to the next?"
+  },
+  "forgets-the-multiple": {
+   "looks": "does not go up to the next multiple",
+   "suggests": "the height itself seems to be enough",
+   "next": "which multiple comes next?"
+  },
+  "all-gaps-alike": {
+   "looks": "makes all gaps the same",
+   "suggests": "the same looks tidy",
+   "next": "how would one see which things belong together?"
+  },
+  "makes-a-law-of-it": {
+   "looks": "believes that a ratio is beautiful by itself",
+   "suggests": "it is often told",
+   "next": "who has tested it?"
+  },
+  "slips-in-the-sum": {
+   "looks": "adds or multiplies wrongly",
+   "suggests": "many small numbers",
+   "next": "did you count the gaps as well as the things?"
+  },
+  "beat-as-e": {
+   "looks": "hears an even beat where there is none",
+   "suggests": "some gaps are alike",
+   "next": "are all of them the same, down to the last?"
+  },
+  "beat-as-p": {
+   "looks": "hears a pattern where there is none",
+   "suggests": "two gaps in the row look familiar",
+   "next": "which group of two or three comes again, without a change?"
+  },
+  "beat-as-g": {
+   "looks": "sees a rule where none runs through",
+   "suggests": "the numbers get larger, as places always do",
+   "next": "did you subtract? is it the same step or the same factor each time?"
+  },
+  "beat-as-n": {
+   "looks": "gives up before the rule is found",
+   "suggests": "the row looks wild at first sight",
+   "next": "have you written down the steps between the numbers?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-beat-is-it",
+   "can": "beat",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "beat",
+    "groups": {
+     "e": "even: all gaps alike",
+     "p": "a pattern that comes again",
+     "g": "growing or shrinking by a rule",
+     "n": "no rule"
+    },
+    "items": [
+     {
+      "t": "Gaps between the blocks of a page, from top to bottom: 12, 12, 12, 12, 12, 12",
+      "g": "e",
+      "w": "w1",
+      "e": {
+       "p": "beat-as-p",
+       "g": "beat-as-g",
+       "n": "beat-as-n"
+      }
+     },
+     {
+      "t": "The left edges of the photos stand at 0, 9, 18, 27, 36, 45 mm.",
+      "g": "e",
+      "w": "w2",
+      "e": {
+       "p": "beat-as-p",
+       "g": "beat-as-g",
+       "n": "beat-as-n"
+      }
+     },
+     {
+      "t": "Room after each paragraph, in points: 16, 16, 16, 16, 16, 16",
+      "g": "e",
+      "w": "w3",
+      "e": {
+       "p": "beat-as-p",
+       "g": "beat-as-g",
+       "n": "beat-as-n"
+      }
+     },
+     {
+      "t": "Posts on the plan of a fence stand at 20, 27, 34, 41, 48, 55, 62 cm.",
+      "g": "e",
+      "w": "w4",
+      "e": {
+       "p": "beat-as-p",
+       "g": "beat-as-g",
+       "n": "beat-as-n"
+      }
+     },
+     {
+      "t": "Space between the stripes of a cloth, in mm: 14, 14, 14, 14, 14",
+      "g": "e",
+      "w": "w5",
+      "e": {
+       "p": "beat-as-p",
+       "g": "beat-as-g",
+       "n": "beat-as-n"
+      }
+     },
+     {
+      "t": "Lines on a poster lie at 8, 33, 58, 83, 108, 133 cm from the top.",
+      "g": "e",
+      "w": "w6",
+      "e": {
+       "p": "beat-as-p",
+       "g": "beat-as-g",
+       "n": "beat-as-n"
+      }
+     },
+     {
+      "t": "The beads on a string sit at 5, 23, 41, 59, 77, 95, 113 mm.",
+      "g": "e",
+      "w": "w7",
+      "e": {
+       "p": "beat-as-p",
+       "g": "beat-as-g",
+       "n": "beat-as-n"
+      }
+     },
+     {
+      "t": "White rows between the parts of a list, in pixels: 11, 11, 11, 11, 11",
+      "g": "e",
+      "w": "w8",
+      "e": {
+       "p": "beat-as-p",
+       "g": "beat-as-g",
+       "n": "beat-as-n"
+      }
+     },
+     {
+      "t": "The left edges of the photos stand at 20, 28, 36, 60, 68, 76, 100 mm.",
+      "g": "p",
+      "w": "w9",
+      "e": {
+       "e": "beat-as-e",
+       "g": "beat-as-g",
+       "n": "beat-as-n"
+      }
+     },
+     {
+      "t": "Room after each paragraph, in points: 6, 18, 6, 18, 6, 18",
+      "g": "p",
+      "w": "w10",
+      "e": {
+       "e": "beat-as-e",
+       "g": "beat-as-g",
+       "n": "beat-as-n"
+      }
+     },
+     {
+      "t": "Posts on the plan of a fence stand at 8, 18, 28, 58, 68, 78, 108 cm.",
+      "g": "p",
+      "w": "w11",
+      "e": {
+       "e": "beat-as-e",
+       "g": "beat-as-g",
+       "n": "beat-as-n"
+      }
+     },
+     {
+      "t": "Space between the stripes of a cloth, in mm: 4, 12, 4, 12, 4, 12",
+      "g": "p",
+      "w": "w12",
+      "e": {
+       "e": "beat-as-e",
+       "g": "beat-as-g",
+       "n": "beat-as-n"
+      }
+     },
+     {
+      "t": "Lines on a poster lie at 30, 35, 40, 60, 65, 70, 90 cm from the top.",
+      "g": "p",
+      "w": "w13",
+      "e": {
+       "e": "beat-as-e",
+       "g": "beat-as-g",
+       "n": "beat-as-n"
+      }
+     },
+     {
+      "t": "The beads on a string sit at 10, 26, 66, 82, 122, 138, 178 mm.",
+      "g": "p",
+      "w": "w14",
+      "e": {
+       "e": "beat-as-e",
+       "g": "beat-as-g",
+       "n": "beat-as-n"
+      }
+     },
+     {
+      "t": "White rows between the parts of a list, in pixels: 7, 14, 7, 14, 7, 14",
+      "g": "p",
+      "w": "w15",
+      "e": {
+       "e": "beat-as-e",
+       "g": "beat-as-g",
+       "n": "beat-as-n"
+      }
+     },
+     {
+      "t": "Gaps between the blocks of a page, from top to bottom: 12, 6, 30, 12, 6, 30",
+      "g": "p",
+      "w": "w16",
+      "e": {
+       "e": "beat-as-e",
+       "g": "beat-as-g",
+       "n": "beat-as-n"
+      }
+     },
+     {
+      "t": "Room after each paragraph, in points: 4, 8, 16, 32, 64",
+      "g": "g",
+      "w": "w17",
+      "e": {
+       "e": "beat-as-e",
+       "p": "beat-as-p",
+       "n": "beat-as-n"
+      }
+     },
+     {
+      "t": "Posts on the plan of a fence stand at 30, 38, 50, 68, 95 cm.",
+      "g": "g",
+      "w": "w18",
+      "e": {
+       "e": "beat-as-e",
+       "p": "beat-as-p",
+       "n": "beat-as-n"
+      }
+     },
+     {
+      "t": "Space between the stripes of a cloth, in mm: 5, 10, 15, 20, 25",
+      "g": "g",
+      "w": "w19",
+      "e": {
+       "e": "beat-as-e",
+       "p": "beat-as-p",
+       "n": "beat-as-n"
+      }
+     },
+     {
+      "t": "Lines on a poster lie at 0, 6, 15, 27, 42, 60 cm from the top.",
+      "g": "g",
+      "w": "w20",
+      "e": {
+       "e": "beat-as-e",
+       "p": "beat-as-p",
+       "n": "beat-as-n"
+      }
+     },
+     {
+      "t": "The beads on a string sit at 12, 14, 20, 38, 92 mm.",
+      "g": "g",
+      "w": "w21",
+      "e": {
+       "e": "beat-as-e",
+       "p": "beat-as-p",
+       "n": "beat-as-n"
+      }
+     },
+     {
+      "t": "White rows between the parts of a list, in pixels: 40, 32, 24, 16, 8",
+      "g": "g",
+      "w": "w22",
+      "e": {
+       "e": "beat-as-e",
+       "p": "beat-as-p",
+       "n": "beat-as-n"
+      }
+     },
+     {
+      "t": "Gaps between the blocks of a page, from top to bottom: 3, 6, 12, 24, 48",
+      "g": "g",
+      "w": "w23",
+      "e": {
+       "e": "beat-as-e",
+       "p": "beat-as-p",
+       "n": "beat-as-n"
+      }
+     },
+     {
+      "t": "The left edges of the photos stand at 8, 18, 32, 50, 72, 98 mm.",
+      "g": "g",
+      "w": "w24",
+      "e": {
+       "e": "beat-as-e",
+       "p": "beat-as-p",
+       "n": "beat-as-n"
+      }
+     },
+     {
+      "t": "Posts on the plan of a fence stand at 0, 16, 40, 59, 76, 106, 127 cm.",
+      "g": "n",
+      "w": "w25",
+      "e": {
+       "e": "beat-as-e",
+       "p": "beat-as-p",
+       "g": "beat-as-g"
+      }
+     },
+     {
+      "t": "Space between the stripes of a cloth, in mm: 8, 13, 9, 20, 11, 12",
+      "g": "n",
+      "w": "w26",
+      "e": {
+       "e": "beat-as-e",
+       "p": "beat-as-p",
+       "g": "beat-as-g"
+      }
+     },
+     {
+      "t": "Lines on a poster lie at 20, 25, 31, 45, 54, 75, 82 cm from the top.",
+      "g": "n",
+      "w": "w27",
+      "e": {
+       "e": "beat-as-e",
+       "p": "beat-as-p",
+       "g": "beat-as-g"
+      }
+     },
+     {
+      "t": "The beads on a string sit at 15, 27, 39, 56, 68, 91, 121 mm.",
+      "g": "n",
+      "w": "w28",
+      "e": {
+       "e": "beat-as-e",
+       "p": "beat-as-p",
+       "g": "beat-as-g"
+      }
+     },
+     {
+      "t": "White rows between the parts of a list, in pixels: 30, 11, 26, 24, 9, 15",
+      "g": "n",
+      "w": "w29",
+      "e": {
+       "e": "beat-as-e",
+       "p": "beat-as-p",
+       "g": "beat-as-g"
+      }
+     },
+     {
+      "t": "Gaps between the blocks of a page, from top to bottom: 4, 9, 8, 22, 10, 13",
+      "g": "n",
+      "w": "w30",
+      "e": {
+       "e": "beat-as-e",
+       "p": "beat-as-p",
+       "g": "beat-as-g"
+      }
+     },
+     {
+      "t": "The left edges of the photos stand at 30, 48, 55, 74, 105, 117, 127 mm.",
+      "g": "n",
+      "w": "w31",
+      "e": {
+       "e": "beat-as-e",
+       "p": "beat-as-p",
+       "g": "beat-as-g"
+      }
+     },
+     {
+      "t": "Room after each paragraph, in points: 6, 20, 15, 8, 26, 11",
+      "g": "n",
+      "w": "w32",
+      "e": {
+       "e": "beat-as-e",
+       "p": "beat-as-p",
+       "g": "beat-as-g"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "work-with-one-step",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "step",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Base step: 24 pixels. A photo is 200 pixels high. The next line of text shall stand on the step again.",
+      "a": "216 pixels",
+      "no": {
+       "200 pixels": "forgets-the-multiple",
+       "224 pixels": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Base step: 20 pixels. A box is 130 pixels high.",
+      "a": "10 pixels",
+      "no": {
+       "20 pixels": "forgets-the-multiple",
+       "30 pixels": "forgets-the-multiple"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Two columns with lines every 18 pixels. In the left one a heading takes 36 pixels, in the right one 30.",
+      "a": "only in the left one",
+      "no": {
+       "only in the right one": "forgets-the-multiple",
+       "in both": "forgets-the-multiple"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Three photos, each 40 mm wide. Gaps of 6 mm between them.",
+      "a": "132 mm",
+      "no": {
+       "138 mm": "slips-in-the-sum",
+       "144 mm": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A row of 5 cards, 30 mm wide each, fills 190 mm. All gaps between them are the same.",
+      "a": "10 mm",
+      "no": {
+       "8 mm": "slips-in-the-sum",
+       "6 mm": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Gaps in a form: 8, 8, 8, 32, 8, 8, 32, 8, 8, 8",
+      "a": "3",
+      "no": {
+       "2": "slips-in-the-sum",
+       "10": "reads-places-as-gaps"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Label to its box: 16 pixels.\nBox to the next label: 16 pixels.",
+      "a": "which box a label belongs to",
+      "no": {
+       "how many boxes there are": "all-gaps-alike",
+       "how wide the boxes are": "reads-places-as-gaps"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Label to its box: 6 pixels. Box to the next label: ?",
+      "a": "24 pixels",
+      "no": {
+       "8 pixels": "all-gaps-alike",
+       "6 pixels": "all-gaps-alike"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Gaps on a page: 16, 16, 16, 19, 16, 16",
+      "a": "It is a slip.",
+      "no": {
+       "It is a new part of the page.": "all-gaps-alike",
+       "It is the most important gap.": "makes-a-law-of-it"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Gaps in a program for a concert: 5, 5, 25, 5, 5, 25, 5, 5",
+      "a": "one of the two 25s",
+      "no": {
+       "one of the first 5s": "reads-places-as-gaps",
+       "all of the 5s": "all-gaps-alike"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The scale of a page: 8, 16, 24, 32, 48, 64",
+      "a": "no: 24 is one and a half times 16",
+      "no": {
+       "yes: all are multiples of 8": "makes-a-law-of-it",
+       "yes: 64 is twice 32": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Start 8, times 1.5 each time.",
+      "a": "8, 12, 18, 27",
+      "no": {
+       "8, 12, 16, 20": "slips-in-the-sum",
+       "8, 9.5, 11, 12.5": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“These gaps are beautiful because they follow the ratio 1.5.”",
+      "a": "The ratio makes order. Beauty is another question.",
+      "no": {
+       "Yes, the eye measures the ratio and rejoices.": "makes-a-law-of-it",
+       "No, only the ratio 2 is beautiful.": "makes-a-law-of-it"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Text lines stand at 40, 64, 88, 112 pixels.",
+      "a": "136",
+      "no": {
+       "152": "reads-places-as-gaps",
+       "224": "reads-places-as-gaps"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Beats of a drum: strong, weak, weak, strong, weak, weak.",
+      "a": "30, 10, 10, 30, 10, 10",
+      "no": {
+       "30, 10, 30, 10, 30, 10": "slips-in-the-sum",
+       "10, 20, 30, 40, 50, 60": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A list of 12 names, all gaps alike. Four people belong to each team.",
+      "a": "after names 4 and 8",
+      "no": {
+       "after names 3 and 6": "slips-in-the-sum",
+       "before name 1 and after name 12": "all-gaps-alike"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A page has 14 different gaps between 7 and 40 pixels.",
+      "a": "choose three or four and use only these",
+      "no": {
+       "make all 14 the same": "all-gaps-alike",
+       "add a fifteenth in the middle": "makes-a-law-of-it"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A poem: gaps of 6 between lines, 18 between verses. The poet leaves 60 before the last line.",
+      "a": "It makes the reader stop there.",
+      "no": {
+       "It shows that a line has been lost.": "makes-a-law-of-it",
+       "It joins the last two lines.": "reads-places-as-gaps"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The page has a steady beat. The maker breaks it at nine places “to make it lively”.",
+      "a": "None of them stands out.",
+      "no": {
+       "All nine stand out strongly.": "makes-a-law-of-it",
+       "The beat gets steadier.": "all-gaps-alike"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Left edges in mm: title 20, photo 20, text 23, caption 20.",
+      "a": "the text, 3 mm to the left",
+      "no": {
+       "the text, 23 mm to the left": "reads-places-as-gaps",
+       "the title, 3 mm to the right": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A column of prices: 7.50, 12.00, 105.25.",
+      "a": "at the decimal point",
+      "no": {
+       "at their left edges": "all-gaps-alike",
+       "at their middles": "all-gaps-alike"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Lines every 6 mm. A drawing is 31 mm high and stands between two lines of text.",
+      "a": "6",
+      "no": {
+       "5": "forgets-the-multiple",
+       "5 and a little": "forgets-the-multiple"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Rule: twice as much room above a heading as below it. There are 36 mm in all for both.",
+      "a": "24 mm",
+      "no": {
+       "18 mm": "all-gaps-alike",
+       "12 mm": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Room above a heading: 12. Room below it: 30.",
+      "a": "the one above",
+      "no": {
+       "the one below": "reads-places-as-gaps",
+       "both alike": "all-gaps-alike"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A list has 3 teams of 3 names. The gap is 4 mm inside a team and 16 mm between teams.",
+      "a": "56 mm",
+      "no": {
+       "72 mm": "slips-in-the-sum",
+       "20 mm": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Gaps: 4, 4, 4, 12, 4, 4, 4\nThe last group gets one more thing.",
+      "a": "4, 4, 4, 12, 4, 4, 4, 4",
+      "no": {
+       "4, 4, 4, 12, 4, 4, 4, 12": "slips-in-the-sum",
+       "4, 4, 4, 16, 4, 4, 4": "reads-places-as-gaps"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“Our base step is 8 pixels.” The text has lines every 20 pixels.",
+      "a": "20 is no multiple of 8.",
+      "no": {
+       "8 is too small for a base step.": "reads-places-as-gaps",
+       "20 is an even number.": "makes-a-law-of-it"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You read the page aloud. Where the gap is small you go on, where it is large you take a breath.",
+      "a": "whether the gaps fit the sense",
+      "no": {
+       "whether the ratio is beautiful": "makes-a-law-of-it",
+       "whether the margins are alike": "all-gaps-alike"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Card one: gaps 5 and 15. Card two: gaps 10 and 30.",
+      "a": "The large gap is three times the small one.",
+      "no": {
+       "The large gap is 10 more than the small one.": "slips-in-the-sum",
+       "Both have the same amount of empty room.": "reads-places-as-gaps"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A sign is read from right to left, as in Hebrew or Arabic.",
+      "a": "at the right one",
+      "no": {
+       "at the left one, as always": "all-gaps-alike",
+       "at no edge at all": "makes-a-law-of-it"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-strip-with-a-beat",
+   "can": "strip",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "even: 3, 3, 3, 3, 3, 3 centimeters"
+     },
+     {
+      "b": "pattern: 1, 1, 4 centimeters, again and again"
+     },
+     {
+      "b": "growing: 1, 2, 3, 4, 5, 6 centimeters"
+     }
+    ]
+   },
+   "materials": "a long strip of paper, about 60 centimeters (tape two sheets together), ruler, pencil, slips of paper, blunt scissors, glue stick",
+   "setup": "beat: {b}",
+   "ask": "cut seven slips, each 3 centimeters high; write on them the parts of a story, a recipe or a song | lay them on the strip, from top to bottom, with gaps in this beat; do not glue yet | tap the beat on the table: a short tap for a small gap, a wait for a large one | now move one slip, and only one, so that it breaks the beat on purpose | write on the back why this is the place for a break | glue it down",
+   "watch": [
+    {
+     "see": "the break is hardly to be seen",
+     "means": "it looks like a slip",
+     "next": "Make the gap at least twice as large."
+    },
+    {
+     "see": "the large gap cuts one thought in two",
+     "means": "the beat and the sense pull against each other",
+     "next": "Move the slips, not the rule."
+    },
+    {
+     "see": "the growing row runs off the strip",
+     "means": "growth takes room quickly",
+     "next": "Begin with half a centimeter."
+    }
+   ],
+   "safety": "scissors: cut at a table, away from your fingers"
+  },
+  {
+   "id": "find-the-hidden-step",
+   "can": "find",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a page of a schoolbook"
+     },
+     {
+      "x": "a cereal box or another package"
+     },
+     {
+      "x": "a page of a magazine or a leaflet"
+     },
+     {
+      "x": "a printed timetable"
+     }
+    ]
+   },
+   "materials": "something printed: {x}; ruler, paper",
+   "setup": "measure: {x}",
+   "ask": "measure from line to line of the running text: this is your step | measure ten gaps: between paragraphs, above and below headings, beside pictures | write them as so many steps: 1, 2, 1 and a half … | which values come again and again? which come only once? | choose one that comes once: is there a reason for it? | say the beat of the page in one sentence, such as “one step inside, three steps between the parts” | draw it as a strip of small and large boxes",
+   "watch": [
+    {
+     "see": "nothing is an exact multiple",
+     "means": "a ruler is off by half a millimeter, and some pages have no such step",
+     "next": "Write “about”, and see whether the values still form two or three heaps."
+    },
+    {
+     "see": "all values differ",
+     "means": "then this page has no rhythm in its gaps, or you measured different kinds",
+     "next": "Compare only gaps of one kind."
+    },
+    {
+     "see": "you find a large gap at a small matter",
+     "means": "it may be a slip, or paper left over",
+     "next": "Look at the next page: does it come again?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which lines do things share": "alignment-and-proximity-in-layout",
+  "scales for type sizes": "modular-scale-typography",
+  "rules shared by many pages": "grid-language-and-systems-thinking"
+ },
+ "sources": [
+  "plain arithmetic, rows made and checked by script",
+  "https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html (opened by teen38)"
+ ],
+ "lines": {
+  "beat": "What is the beat of these gaps?",
+  "beat.e": "Every step is the same.",
+  "beat.p": "The same group of steps returns.",
+  "beat.g": "Each step follows from the one before by the same rule.",
+  "beat.n": "Nothing returns and nothing runs through.",
+  "beat.w1": "Each step is 12. The beat is even.",
+  "beat.w2": "Each step is 9. The beat is even.",
+  "beat.w3": "Each step is 16. The beat is even.",
+  "beat.w4": "Each step is 7. The beat is even.",
+  "beat.w5": "Each step is 14. The beat is even.",
+  "beat.w6": "Each step is 25. The beat is even.",
+  "beat.w7": "Each step is 18. The beat is even.",
+  "beat.w8": "Each step is 11. The beat is even.",
+  "beat.w9": "The steps are 8, 8, 24, 8, 8, 24. The same group comes again.",
+  "beat.w10": "The steps are 6, 18, 6, 18, 6, 18. The same group comes again.",
+  "beat.w11": "The steps are 10, 10, 30, 10, 10, 30. The same group comes again.",
+  "beat.w12": "The steps are 4, 12, 4, 12, 4, 12. The same group comes again.",
+  "beat.w13": "The steps are 5, 5, 20, 5, 5, 20. The same group comes again.",
+  "beat.w14": "The steps are 16, 40, 16, 40, 16, 40. The same group comes again.",
+  "beat.w15": "The steps are 7, 14, 7, 14, 7, 14. The same group comes again.",
+  "beat.w16": "The steps are 12, 6, 30, 12, 6, 30. The same group comes again.",
+  "beat.w17": "The steps are 4, 8, 16, 32, 64: each is twice the one before.",
+  "beat.w18": "The steps are 8, 12, 18, 27: each is one and a half times the one before.",
+  "beat.w19": "The steps are 5, 10, 15, 20, 25: each is 5 more than the last.",
+  "beat.w20": "The steps are 6, 9, 12, 15, 18: each is 3 more than the last.",
+  "beat.w21": "The steps are 2, 6, 18, 54: each is three times the one before.",
+  "beat.w22": "The steps are 40, 32, 24, 16, 8: each is 8 less than the last.",
+  "beat.w23": "The steps are 3, 6, 12, 24, 48: each is twice the one before.",
+  "beat.w24": "The steps are 10, 14, 18, 22, 26: each is 4 more than the last.",
+  "beat.w25": "The steps are 16, 24, 19, 17, 30, 21. No group comes again, and no rule makes one from the last.",
+  "beat.w26": "The steps are 8, 13, 9, 20, 11, 12. No group comes again, and no rule makes one from the last.",
+  "beat.w27": "The steps are 5, 6, 14, 9, 21, 7. No group comes again, and no rule makes one from the last.",
+  "beat.w28": "The steps are 12, 12, 17, 12, 23, 30. No group comes again, and no rule makes one from the last.",
+  "beat.w29": "The steps are 30, 11, 26, 24, 9, 15. No group comes again, and no rule makes one from the last.",
+  "beat.w30": "The steps are 4, 9, 8, 22, 10, 13. No group comes again, and no rule makes one from the last.",
+  "beat.w31": "The steps are 18, 7, 19, 31, 12, 10. No group comes again, and no rule makes one from the last.",
+  "beat.w32": "The steps are 6, 20, 15, 8, 26, 11. No group comes again, and no rule makes one from the last.",
+  "step.i1": "How much room must photo and gap take together?",
+  "step.i1.why": "The multiples of 24 are 192, 216, 240. 216 is the first one that holds the photo, so the gap is 16.",
+  "step.i2": "How much extra room goes below it, so that all stays on the step?",
+  "step.i2.why": "The next multiple of 20 after 130 is 140.",
+  "step.i3": "In which one do the next lines stay in step with the other lines of the page?",
+  "step.i3.why": "36 is two times 18. With 30 the lines below shift by 6 to the wrong place.",
+  "step.i4": "How wide is the whole row?",
+  "step.i4.why": "3 times 40 is 120, and there are only two gaps: 12.",
+  "step.i5": "How wide is one gap?",
+  "step.i5.why": "5 times 30 is 150, so 40 mm are left. Five cards have four gaps.",
+  "step.i6": "How many groups of fields are there?",
+  "step.i6.why": "Each large gap parts two groups. Two large gaps make three groups.",
+  "step.i7": "What will the eye not be able to tell?",
+  "step.i7.why": "Each label lies just as near to the box above it. Make one gap small and the other large.",
+  "step.i8": "Which gap says most clearly that a new pair begins?",
+  "step.i8.why": "24 is four times as much. 8 beside 6 looks like a slip of the hand.",
+  "step.i9": "What will a careful reader think about the 19?",
+  "step.i9.why": "A meant difference is made large enough to be seen as meant.",
+  "step.i10": "Which gap could you make larger to show the break in the middle of the evening?",
+  "step.i10.why": "There a part ends already. The small gaps hold single pieces together.",
+  "step.i11": "Somebody writes: “Each step multiplies by the same number.” Is it true?",
+  "step.i11.why": "From 8 to 16 it doubles, from 16 to 24 it does not. All are multiples of 8, which is something else.",
+  "step.i12": "Which row is it?",
+  "step.i12.why": "8 times 1.5 is 12, and 12 times 1.5 is 18. 8, 12, 16, 20 adds 4 each time, and 8, 9.5, 11, 12.5 adds 1.5.",
+  "step.i13": "Which answer is fair?",
+  "step.i13.why": "A rule helps to keep few sizes. That people love a certain ratio for itself has not been shown.",
+  "step.i14": "Where will the next line stand?",
+  "step.i14.why": "The step is 24, and 112 plus 24 is 136.",
+  "step.i15": "Which row of gaps on a page has the same beat?",
+  "step.i15.why": "One large, two small, and again. 30, 10, 30, 10 would go strong, weak, strong, weak.",
+  "step.i16": "You may change two gaps. Which ones?",
+  "step.i16.why": "That cuts the list into three groups of four.",
+  "step.i17": "What is the first step to more order?",
+  "step.i17.why": "With all alike, no group can be seen. With a few, each can have one meaning.",
+  "step.i18": "What does the one large gap do?",
+  "step.i18.why": "A break in a steady beat is heard. It works because it happens once.",
+  "step.i19": "What becomes of the breaks?",
+  "step.i19.why": "A break needs a beat around it. Nine breaks leave no beat.",
+  "step.i20": "Which one do you move, and how far?",
+  "step.i20.why": "Three things share the line at 20. The text is only 3 mm away from it, which looks like a slip.",
+  "step.i21": "Where should they line up, so that one can compare them quickly?",
+  "step.i21.why": "Then ones stand under ones and tens under tens. A long number sticks out to the left.",
+  "step.i22": "How many steps does it need?",
+  "step.i22.why": "Five steps are only 30 mm. Six are 36, so 5 mm of room are left over.",
+  "step.i23": "How much goes above?",
+  "step.i23.why": "Three equal parts of 12: two above, one below. So the heading clings to its own text.",
+  "step.i24": "To which text does the heading seem to belong?",
+  "step.i24.why": "It lies nearer to it. Turn the two gaps round.",
+  "step.i25": "How much room do all the gaps take together?",
+  "step.i25.why": "Nine names have eight gaps. Six small ones make 24 mm, and two large ones make 32 mm.",
+  "step.i26": "Which row is right?",
+  "step.i26.why": "A new thing inside a group brings one more small gap.",
+  "step.i27": "What does not fit together?",
+  "step.i27.why": "After 40 pixels, two lines and five steps meet, but between them they drift. Lines every 24 would fit.",
+  "step.i28": "What can this test tell you?",
+  "step.i28.why": "A breath in the middle of a thought shows a gap at the wrong place.",
+  "step.i29": "What do the two cards have in common?",
+  "step.i29.why": "15 is three times 5, and 30 is three times 10. The second card is just the first one, twice as large.",
+  "step.i30": "At which edge does the running text line up?",
+  "step.i30.why": "The eye goes back to where the lines begin. In these scripts that is on the right."
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "title": "Rotations",
+ "intro": "You are learning how points move when a figure turns around a center.",
+ "errors": {
+  "swaps-without-a-sign": {
+   "means": "Only swapping the numbers is a reflection in the diagonal, not a turn.",
+   "next": "Say in which quarter the point must land."
+  },
+  "forgets-the-center": {
+   "means": "The turn is around the center that is given.",
+   "next": "Count the steps across and up from that center."
+  },
+  "thinks-the-figure-changes": {
+   "means": "Turning moves a figure but does not stretch it.",
+   "next": "Think of what a traced copy keeps."
+  },
+  "mixes-up-turn-and-reflection": {
+   "means": "A turn keeps the letters going around in the same direction.",
+   "next": "Read A, B, C around and compare the direction."
+  },
+  "turns-in-the-other-direction": {
+   "means": "Clockwise follows the hands of a clock, counterclockwise goes against them.",
+   "next": "Picture which way the hand of a clock moves."
+  },
+  "turns-by-another-angle": {
+   "means": "A quarter turn is 90°, a half turn 180°, three quarters 270°.",
+   "next": "Say in which quarter it should end."
+  },
+  "multiplies-where-adding-fits": {
+   "means": "Turns that follow one another are added.",
+   "next": "Ask if the parts are put together or repeated."
+  },
+  "takes-180-for-the-whole-turn": {
+   "means": "A full turn has 360°, not 180°.",
+   "next": "Start from the degrees in a whole circle."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "quarter-and-half-turns": {
+   "title": "Quarter and half turns",
+   "about": "This checks that you can turn a point a quarter or half turn."
+  },
+  "turn-or-flip": {
+   "title": "Turn or flip?",
+   "about": "This checks that you keep turns apart from reflections in a diagonal."
+  },
+  "turn-it": {
+   "title": "Turn it",
+   "about": "This checks that you can turn around other centers, find the angle and find slips."
+  },
+  "turn-with-thin-paper": {
+   "title": "Turn with thin paper",
+   "materials": "squared paper, thin paper you can see through, two pencils",
+   "setup": "Draw axes and the triangle A{a}, B{b}, C{c}. Trace it and the axes on the thin paper.",
+   "say": "1. Guess in which quarter corner A lands after a turn of {d}.\n2. Hold the thin paper with a pencil at (0, 0). Turn until the axes lie on each other again.\n3. Read off the three new corners. Check: {e}.\n4. Compare old and new numbers. Which rule do you see? Check: {r}.\n5. Trace one corner’s way across and up with your finger. What became of each step?\n6. Now turn around corner A instead. Which point stays?\n7. Explain it to a partner without the word “rule”.",
+   "watch": [
+    {
+     "see": "If corner A landed in another quarter:",
+     "means": "The turn went the other way.",
+     "next": "Turn against the hands of a clock for counterclockwise."
+    },
+    {
+     "see": "If the numbers are swapped but a sign is off:",
+     "means": "The paper may have slipped at the center.",
+     "next": "Check one corner’s distance from (0, 0) before and after."
+    },
+    {
+     "see": "If you flipped the paper over:",
+     "means": "That is a reflection, not a turn.",
+     "next": "Keep the same side up."
+    },
+    {
+     "see": "If the rule fits all three corners:",
+     "means": "A reason shows why it fits every point.",
+     "next": "Follow what happens to one step to the right."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "rot.i1": "Where does it land? Tap one. Then tap the check mark.",
+  "rot.i1.why": "The 5 across becomes 5 down, and the 2 up becomes 2 right.",
+  "rot.i2": "Where does it land? Tap one. Then tap the check mark.",
+  "rot.i2.why": "The turn takes the point from the upper left to the upper right quarter.",
+  "rot.i3": "Where does it land? Tap one. Then tap the check mark.",
+  "rot.i3.why": "A turn of 270° one way equals 90° the other way.",
+  "rot.i4": "Where does it land? Tap one. Then tap the check mark.",
+  "rot.i4.why": "A half turn leads to the opposite side of the center.",
+  "rot.i5": "Where does it land? Tap one. Then tap the check mark.",
+  "rot.i5.why": "The turn takes the right arm of the axes to the upper one.",
+  "rot.i6": "Where does it land? Tap one. Then tap the check mark.",
+  "rot.i6.why": "The turn takes the lower arm of the axes to the right one.",
+  "rot.i7": "Where does it land? Tap one. Then tap the check mark.",
+  "rot.i7.why": "From the center it is 3 right, 3 up, which turns to 3 left, 3 up.",
+  "rot.i8": "Where does it land? Tap one. Then tap the check mark.",
+  "rot.i8.why": "From the center it is 2 right, 3 down, which turns to 2 left, 3 up.",
+  "rot.i9": "Where does it land? Tap one. Then tap the check mark.",
+  "rot.i9.why": "From the center it is 3 down, which turns clockwise to 3 left.",
+  "rot.i10": "Which turn is it? Tap one. Then tap the check mark.",
+  "rot.i10.why": "(x, y) became (−y, x), which is the counterclockwise quarter turn.",
+  "rot.i11": "Which turn is it? Tap one. Then tap the check mark.",
+  "rot.i11.why": "(x, y) became (y, −x), which is the clockwise quarter turn.",
+  "rot.i12": "Which move around or across (0, 0) can it be? Tap one. Then tap the check mark.",
+  "rot.i12.why": "The numbers were swapped without any new sign.",
+  "rot.i13": "What are the sides now? Tap one. Then tap the check mark.",
+  "rot.i13.why": "A turn changes only the place, not the lengths.",
+  "rot.i14": "How far from the center is it now? Tap one. Then tap the check mark.",
+  "rot.i14.why": "The point moves along a circle around the center.",
+  "rot.i15": "Which single turn is the same? Tap one. Then tap the check mark.",
+  "rot.i15.why": "Three quarter turns make 270°, the same as 90° the other way.",
+  "rot.i16": "Which single turn is the same? Tap one. Then tap the check mark.",
+  "rot.i16.why": "Turns the same way add up: 50 + 30 = 80.",
+  "rot.i17": "Which clockwise turn ends at the same place? Tap one. Then tap the check mark.",
+  "rot.i17.why": "The two ways together make 360°, and 360 − 140 = 220.",
+  "rot.i18": "Which turn is it? Tap one. Then tap the check mark.",
+  "rot.i18.why": "Half a turn either way ends at the same place.",
+  "rot.i19": "What is the smallest turn after which it looks the same? Tap one. Then tap the check mark.",
+  "rot.i19.why": "A square has four equal sides, and 360 ÷ 4 = 90.",
+  "rot.i20": "What is the smallest turn after which it looks the same? Tap one. Then tap the check mark.",
+  "rot.i20.why": "The figure has six equal sides, and 360 ÷ 6 = 60.",
+  "rot.i21": "What is the smallest turn after which it looks the same? Tap one. Then tap the check mark.",
+  "rot.i21.why": "After 90° it stands upright instead of lying flat.",
+  "rot.i22": "Through what angle does it turn? Tap one. Then tap the check mark.",
+  "rot.i22.why": "Each hour mark is 30°, and 4 × 30 = 120.",
+  "rot.i23": "What do you know about the triangle AOA′? Tap one. Then tap the check mark.",
+  "rot.i23.why": "The turn is the angle at O, and A keeps its distance.",
+  "rot.i24": "Which points stay where they are? Tap one. Then tap the check mark.",
+  "rot.i24.why": "A turn leaves only the center in place.",
+  "rot.i25": "Which way do A′, B′, C′ go after a turn of 90° clockwise? Tap one. Then tap the check mark.",
+  "rot.i25.why": "A turn never reverses the order, but a reflection does.",
+  "rot.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "rot.i26.why": "−y is −(−5) = 5, so the point is (5, 3).",
+  "rot.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "rot.i27.why": "That rule is for counterclockwise, so the point is (1, −4).",
+  "rot.i28": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "rot.i28.why": "Count 2 left from the center (5, 3) to reach (3, 3).",
+  "rot.i29": "Where is the center? Tap one. Then tap the check mark.",
+  "rot.i29.why": "In a half turn the center is halfway between A and A′.",
+  "rot.i30": "Where is B′? Tap one. Then tap the check mark.",
+  "rot.i30.why": "A shows a turn of 90° counterclockwise, so (4, 1) goes to (−1, 4)."
+ }
+}

@@ -1,0 +1,973 @@
+{
+ "topic": "detecting-fake-websites-and-scams",
+ "learner": "self",
+ "understand": {
+  "address": "the owner of a site stands right before the last ending, up to the first single slash; what comes before it can be made up freely",
+  "padlock": "the padlock says that the line is private, not who sits at the other end",
+  "four-places": "address, offer, payment and company details are checked one after the other",
+  "outside": "the best proof comes from outside the page: a search, a phone book, people who bought there",
+  "not-one-sign": "one small oddity is no proof, two or three together are; a small real shop can look plain",
+  "after": "after an order at a fake shop: a grown-up calls the card company, keeps proof, changes the password"
+ },
+ "can": {
+  "where-is-the-crack": {
+   "claim": "recognize",
+   "does": "finds which part of a page speaks against it"
+  },
+  "would-you-order": {
+   "claim": "transfer",
+   "does": "reads addresses, weighs signs and chooses the next step"
+  },
+  "how-much-too-cheap": {
+   "claim": "produce",
+   "does": "works out how far a price lies below the usual one"
+  },
+  "file-on-a-shop": {
+   "claim": "transfer",
+   "does": "examines an invented shop in four places and gives a reasoned verdict"
+  },
+  "the-parcel-that-never-came": {
+   "claim": "transfer",
+   "does": "plans the steps after an order at a doubtful shop"
+  }
+ },
+ "errors": {
+  "padlock-means-honest": {
+   "looks": "trusts the padlock",
+   "suggests": "a lock stands for safety",
+   "next": "ask: safe from whom?"
+  },
+  "reads-the-first-name": {
+   "looks": "reads the known name at the front of the address",
+   "suggests": "we read from the left",
+   "next": "find the first single slash and go left from there"
+  },
+  "looks-good-is-good": {
+   "looks": "trusts a page because it is pretty, or doubts one because it is plain",
+   "suggests": "good looks seem to cost work",
+   "next": "ask: what could I check outside this page?"
+  },
+  "price-blinds": {
+   "looks": "sees only how cheap it is",
+   "suggests": "luck feels good",
+   "next": "compare with two other shops"
+  },
+  "any-way-to-pay": {
+   "looks": "thinks that all ways of paying are alike",
+   "suggests": "the sum is the same",
+   "next": "ask: can I get it back if nothing comes?"
+  },
+  "one-sign-is-proof": {
+   "looks": "decides from one small thing",
+   "suggests": "it stood out",
+   "next": "ask: is there a second one?"
+  },
+  "took-it-for-fak-a": {
+   "looks": "looks at the address",
+   "suggests": "many warnings begin with the address",
+   "next": "ask: does this line say anything about where the page lives?"
+  },
+  "took-it-for-fak-o": {
+   "looks": "looks at the offer",
+   "suggests": "offers are made to attract",
+   "next": "ask: is it about the goods and the price at all?"
+  },
+  "took-it-for-fak-p": {
+   "looks": "looks at the payment",
+   "suggests": "money is always close",
+   "next": "ask: does it say how the money moves?"
+  },
+  "took-it-for-fak-c": {
+   "looks": "looks for the company",
+   "suggests": "one wants to know who it is",
+   "next": "ask: does it tell of people, place or terms?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-is-the-crack",
+   "can": "where-is-the-crack",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fak",
+    "groups": {
+     "a": "in the address",
+     "o": "in the offer",
+     "p": "in the way to pay",
+     "c": "in who is behind it"
+    },
+    "items": [
+     {
+      "t": "nimbo.shop-deals.example, though Nimbo’s own page is nimbo.example",
+      "g": "a",
+      "e": {
+       "o": "took-it-for-fak-o",
+       "p": "took-it-for-fak-p",
+       "c": "took-it-for-fak-c"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "brightb1ke.example with a number in the name of Bright Bike",
+      "g": "a",
+      "e": {
+       "o": "took-it-for-fak-o",
+       "p": "took-it-for-fak-p",
+       "c": "took-it-for-fak-c"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "harborbooks-example.help-order.example",
+      "g": "a",
+      "e": {
+       "o": "took-it-for-fak-o",
+       "p": "took-it-for-fak-p",
+       "c": "took-it-for-fak-c"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The button says starquest.example, the browser then shows star-quest-gifts.example",
+      "g": "a",
+      "e": {
+       "o": "took-it-for-fak-o",
+       "p": "took-it-for-fak-p",
+       "c": "took-it-for-fak-c"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "rivershoes.example.pay-now.example",
+      "g": "a",
+      "e": {
+       "o": "took-it-for-fak-o",
+       "p": "took-it-for-fak-p",
+       "c": "took-it-for-fak-c"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The bookmark opens lunatoys.example; the ad opened lunatoyz.example",
+      "g": "a",
+      "e": {
+       "o": "took-it-for-fak-o",
+       "p": "took-it-for-fak-p",
+       "c": "took-it-for-fak-c"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "192.0.2.44/nimbo is where the button leads",
+      "g": "a",
+      "e": {
+       "o": "took-it-for-fak-o",
+       "p": "took-it-for-fak-p",
+       "c": "took-it-for-fak-c"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "bluefinn.example, and the real one has a single n",
+      "g": "a",
+      "e": {
+       "o": "took-it-for-fak-o",
+       "p": "took-it-for-fak-p",
+       "c": "took-it-for-fak-c"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "fernandpot.example, its true address, has a new tablet for $39; all others ask about $400",
+      "g": "o",
+      "e": {
+       "a": "took-it-for-fak-a",
+       "p": "took-it-for-fak-p",
+       "c": "took-it-for-fak-c"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "“99% off, only for you, only today,” and tomorrow the same",
+      "g": "o",
+      "e": {
+       "a": "took-it-for-fak-a",
+       "p": "took-it-for-fak-p",
+       "c": "took-it-for-fak-c"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A game that comes out next spring, “in stock, ships now”",
+      "g": "o",
+      "e": {
+       "a": "took-it-for-fak-a",
+       "p": "took-it-for-fak-p",
+       "c": "took-it-for-fak-c"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "rivershoes.example, spelled right: all 200 pairs in all sizes and colors, each at $12, while others are sold out",
+      "g": "o",
+      "e": {
+       "a": "took-it-for-fak-a",
+       "p": "took-it-for-fak-p",
+       "c": "took-it-for-fak-c"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "“Guaranteed to grow muscles in 3 days, or double your money”",
+      "g": "o",
+      "e": {
+       "a": "took-it-for-fak-a",
+       "p": "took-it-for-fak-p",
+       "c": "took-it-for-fak-c"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "“You are visitor 1,000,000: choose your phone”",
+      "g": "o",
+      "e": {
+       "a": "took-it-for-fak-a",
+       "p": "took-it-for-fak-p",
+       "c": "took-it-for-fak-c"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Concert seats in the first row, half price, a day before the sold-out show",
+      "g": "o",
+      "e": {
+       "a": "took-it-for-fak-a",
+       "p": "took-it-for-fak-p",
+       "c": "took-it-for-fak-c"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A “free” puppy, and then $300 for a crate, and then $200 for a vaccine",
+      "g": "o",
+      "e": {
+       "a": "took-it-for-fak-a",
+       "p": "took-it-for-fak-p",
+       "c": "took-it-for-fak-c"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "At the end only gift cards are taken",
+      "g": "p",
+      "e": {
+       "a": "took-it-for-fak-a",
+       "o": "took-it-for-fak-o",
+       "c": "took-it-for-fak-c"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "At luma.example, no copy of anybody: “Card is broken today, please send it by transfer app to Mike”",
+      "g": "p",
+      "e": {
+       "a": "took-it-for-fak-a",
+       "o": "took-it-for-fak-o",
+       "c": "took-it-for-fak-c"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "ticketfox.example takes only coins from a crypto wallet",
+      "g": "p",
+      "e": {
+       "a": "took-it-for-fak-a",
+       "o": "took-it-for-fak-o",
+       "c": "took-it-for-fak-c"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "10% less if you “send it to a friend” in the app, so that no protection applies",
+      "g": "p",
+      "e": {
+       "a": "took-it-for-fak-a",
+       "o": "took-it-for-fak-o",
+       "c": "took-it-for-fak-c"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The form wants the card number and also the PIN",
+      "g": "p",
+      "e": {
+       "a": "took-it-for-fak-a",
+       "o": "took-it-for-fak-o",
+       "c": "took-it-for-fak-c"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "“Wire half now, half later,” to an account in another name",
+      "g": "p",
+      "e": {
+       "a": "took-it-for-fak-a",
+       "o": "took-it-for-fak-o",
+       "c": "took-it-for-fak-c"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The checkout asks you to read the code from your bank’s text into the chat",
+      "g": "p",
+      "e": {
+       "a": "took-it-for-fak-a",
+       "o": "took-it-for-fak-o",
+       "c": "took-it-for-fak-c"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "After the order: “It did not work, pay again, here is a new link”",
+      "g": "p",
+      "e": {
+       "a": "took-it-for-fak-a",
+       "o": "took-it-for-fak-o",
+       "c": "took-it-for-fak-c"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The page “About us” tells of “Your Company Name Here”",
+      "g": "c",
+      "e": {
+       "a": "took-it-for-fak-a",
+       "o": "took-it-for-fak-o",
+       "p": "took-it-for-fak-p"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "At kitefox.example: no street, no phone, only a form that never answers",
+      "g": "c",
+      "e": {
+       "a": "took-it-for-fak-a",
+       "o": "took-it-for-fak-o",
+       "p": "took-it-for-fak-p"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The terms for returns are from another shop, with its name still in them",
+      "g": "c",
+      "e": {
+       "a": "took-it-for-fak-a",
+       "o": "took-it-for-fak-o",
+       "p": "took-it-for-fak-p"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "potterhill.example, “since 1987”, but the site was set up three weeks ago",
+      "g": "c",
+      "e": {
+       "a": "took-it-for-fak-a",
+       "o": "took-it-for-fak-o",
+       "p": "took-it-for-fak-p"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Forty reviews on one day, all with five stars and the same words",
+      "g": "c",
+      "e": {
+       "a": "took-it-for-fak-a",
+       "o": "took-it-for-fak-o",
+       "p": "took-it-for-fak-p"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The street exists, and on the map there is a parking lot",
+      "g": "c",
+      "e": {
+       "a": "took-it-for-fak-a",
+       "o": "took-it-for-fak-o",
+       "p": "took-it-for-fak-p"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "“Our team”: the same faces are shown on a page that sells stock photos",
+      "g": "c",
+      "e": {
+       "a": "took-it-for-fak-a",
+       "o": "took-it-for-fak-o",
+       "p": "took-it-for-fak-p"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A search for the name plus “complaint” brings page after page of angry buyers",
+      "g": "c",
+      "e": {
+       "a": "took-it-for-fak-a",
+       "o": "took-it-for-fak-o",
+       "p": "took-it-for-fak-p"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "would-you-order",
+   "can": "would-you-order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "ord",
+    "items": [
+     {
+      "id": "i1",
+      "show": "nimbo.example.secure-login.example/start",
+      "a": "secure-login.example",
+      "no": {
+       "nimbo.example": "reads-the-first-name",
+       "start": "reads-the-first-name"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "shop.nimbo.example/nimbo-sale",
+      "a": "nimbo.example",
+      "no": {
+       "shop": "reads-the-first-name",
+       "nimbo-sale": "reads-the-first-name"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "sale.example/nimbo.example/tablets",
+      "a": "sale.example",
+      "no": {
+       "nimbo.example": "reads-the-first-name",
+       "tablets": "reads-the-first-name"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The padlock is shown.",
+      "a": "others cannot read along on the way",
+      "no": {
+       "the shop is honest": "padlock-means-honest",
+       "the police checked the shop": "padlock-means-honest"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The browser warns: “not secure.” It is a village museum with opening hours only.",
+      "a": "read, but type nothing in",
+      "no": {
+       "it is a fake museum": "one-sign-is-proof",
+       "type away, it is only a museum": "looks-good-is-good"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A page is ugly, with spelling mistakes. It belongs to the bakery on your street, and the phone number is right.",
+      "a": "plain, but real",
+      "no": {
+       "fake, since it is ugly": "looks-good-is-good",
+       "fake, one mistake is enough": "one-sign-is-proof"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A page is beautiful. Nothing is known about the owner.",
+      "a": "nothing yet",
+      "no": {
+       "real, it cost much work": "looks-good-is-good",
+       "real, if it has a padlock": "padlock-means-honest"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Headphones: $89 here, $95 and $92 elsewhere.",
+      "a": "it is in the usual range",
+      "no": {
+       "it is a trap, it is cheaper": "price-blinds",
+       "it is a must, buy at once": "price-blinds"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Headphones: $19 here, about $90 elsewhere.",
+      "a": "look very closely, or leave",
+      "no": {
+       "a lucky day": "price-blinds",
+       "fine, if the photos are good": "looks-good-is-good"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "How do you compare? $19 against $95:",
+      "a": "80%",
+      "no": {
+       "19%": "price-blinds",
+       "76%": "price-blinds"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Only 2 left! 14 people are looking!” You load the page again: “Only 2 left! 14 people.”",
+      "a": "the numbers are painted on",
+      "no": {
+       "you have to be quick": "price-blinds",
+       "the shop is fake for certain": "one-sign-is-proof"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The search shows the shop first, with the little word “sponsored”.",
+      "a": "somebody paid for it",
+      "no": {
+       "it is the best one": "looks-good-is-good",
+       "it has been checked": "padlock-means-honest"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You want to visit a shop that you know.",
+      "a": "your own bookmark",
+      "no": {
+       "the link in the text message": "reads-the-first-name",
+       "the ad with its logo": "looks-good-is-good"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You type the address by hand: rivreshoes.example.",
+      "a": "a slip leads to another site",
+      "no": {
+       "nothing, typing is always safe": "padlock-means-honest",
+       "nothing, river stands in front": "reads-the-first-name"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A credit card or a transfer app, for an unknown shop. A grown-up asks you.",
+      "a": "the credit card",
+      "no": {
+       "the app": "any-way-to-pay",
+       "both the same": "any-way-to-pay"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The shop wants a gift card.",
+      "a": "leave",
+      "no": {
+       "it saves on fees": "any-way-to-pay",
+       "it is modern": "price-blinds"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The bank’s app shows a code: “Approve $480 to Lumo?” You are buying for $19.",
+      "a": "refuse, stop, tell a grown-up",
+      "no": {
+       "approve, it will be corrected": "any-way-to-pay",
+       "approve, it is still cheap": "price-blinds"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The reviews on the page are all glorious.",
+      "a": "on other sites, with the word “complaint”",
+      "no": {
+       "at the newest ones on this page": "looks-good-is-good",
+       "nowhere, 5 stars are enough": "one-sign-is-proof"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "One buyer writes: “Came late, but came.” Two hundred others are content.",
+      "a": "little",
+      "no": {
+       "all: do not buy there": "one-sign-is-proof",
+       "nothing, throw it out": "looks-good-is-good"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Shop A: $40, returns within 30 days, address, phone. Shop B: $31, no address, returns “as we like”.",
+      "a": "somebody to turn to",
+      "no": {
+       "nothing, B is cheaper": "price-blinds",
+       "a prettier page": "looks-good-is-good"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "$24 for the shirt, $18 shipping, $6 “handling”. Elsewhere: $41, all included.",
+      "a": "elsewhere, by $7",
+      "no": {
+       "here, by $17": "price-blinds",
+       "here, by $7": "price-blinds"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The promise was: delivery in 10 days. Now it is day 35, and nobody answers.",
+      "a": "disputes the charge with the card company",
+      "no": {
+       "pays again for faster shipping": "any-way-to-pay",
+       "waits for another year": "one-sign-is-proof"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You ordered with your game password. The shop was fake.",
+      "a": "a new password in the game",
+      "no": {
+       "nothing, it was behind a padlock": "padlock-means-honest",
+       "a bad review": "looks-good-is-good"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A page looks like your school’s sign-in. The address: school.example.signin-page.example",
+      "a": "leave, tell the school",
+      "no": {
+       "sign in, school stands in front": "reads-the-first-name",
+       "sign in, if there is a padlock": "padlock-means-honest"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The site asks: “Allow messages?” before you see anything.",
+      "a": "no; later, if ever",
+      "no": {
+       "yes, all sites ask": "looks-good-is-good",
+       "it must be a fake": "one-sign-is-proof"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“Your browser is too old. Download the update here,” says a page with free films.",
+      "a": "from the browser’s own settings",
+      "no": {
+       "from the page that notices it": "looks-good-is-good",
+       "from any page with a padlock": "padlock-means-honest"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two signs: price a little low, address right. Three others are fine: phone, terms, reviews elsewhere.",
+      "a": "probably real, ask a grown-up to pay",
+      "no": {
+       "fake, since one sign is odd": "one-sign-is-proof",
+       "buy two at once": "price-blinds"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Price far too low, no phone number, gift card only.",
+      "a": "sure enough to leave",
+      "no": {
+       "not at all, each could be chance": "one-sign-is-proof",
+       "look at the design first": "looks-good-is-good"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You are quite sure that a page is a copy of a real shop.",
+      "a": "the real shop, and ReportFraud.ftc.gov",
+      "no": {
+       "nobody, you did not buy": "looks-good-is-good",
+       "all your friends, with the link": "one-sign-is-proof"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Your cousin paid the fake shop by card yesterday. “My parents will be furious.”",
+      "a": "let us tell them now",
+      "no": {
+       "wait and see whether it comes": "any-way-to-pay",
+       "they need not know": "looks-good-is-good"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-much-too-cheap",
+   "can": "how-much-too-cheap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "change",
+     "down",
+     "rate"
+    ]
+   }
+  },
+  {
+   "id": "file-on-a-shop",
+   "can": "file-on-a-shop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "shop": "Nimbo Outlet",
+      "url": "nimbo.outlet-now.example/tablets",
+      "offer": "tablet $49, elsewhere about $400",
+      "pay": "gift card or crypto",
+      "who": "no phone, no street",
+      "key": "leave; the owner is outlet-now, and all four places are bad"
+     },
+     {
+      "shop": "Fern & Pot",
+      "url": "fernandpot.example/shop",
+      "offer": "flowerpots $14, elsewhere $12 to $18",
+      "pay": "card",
+      "who": "street, phone, a blurry photo, one spelling mistake",
+      "key": "probably real and small; a grown-up calls the number, then orders"
+     },
+     {
+      "shop": "River Shoes",
+      "url": "rivershoes.example/sale",
+      "offer": "shoes $45 in place of $60, last season",
+      "pay": "card; returns 30 days",
+      "who": "street, phone, reviews elsewhere mixed",
+      "key": "order with a grown-up; a mix of reviews is a good sign"
+     },
+     {
+      "shop": "Ticket Fox",
+      "url": "ticketfox.example/tonight",
+      "offer": "sold-out show, front row, $40",
+      "pay": "transfer app to a person",
+      "who": "opened two weeks ago",
+      "key": "leave; the address is no copy of anybody, but offer, payment and age speak against it"
+     },
+     {
+      "shop": "Harbor Books",
+      "url": "harborbooks.example.login-help.example",
+      "offer": "none; “sign in to keep your points”",
+      "pay": "none",
+      "who": "the logo of the real shop",
+      "key": "leave, tell the real shop; the owner is login-help; it wants the password, not money"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the invented shop: {shop} | address: {url} | offer: {offer} | payment: {pay} | about the shop: {who}",
+   "ask": "underline the owner in the address | write for each of the four places: fine, odd or bad, and why | what could you check outside the page? write two ways | give a verdict: order, ask first, leave | how sure are you, from 1 to 5, and what would change it? | compare: {key} | give the file to somebody without your verdict: do they come to the same one?",
+   "watch": [
+    {
+     "see": "you decided from the first line",
+     "means": "one place is not enough",
+     "next": "fill in all four, then judge"
+    },
+    {
+     "see": "the plain little shop got “fake”",
+     "means": "plain is not dishonest",
+     "next": "what did the outside check say?"
+    },
+    {
+     "see": "you want to try whether the address exists",
+     "means": "these are made up",
+     "next": "never test a suspicious address; ask a grown-up"
+    }
+   ],
+   "safety": "made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts"
+  },
+  {
+   "id": "the-parcel-that-never-came",
+   "can": "the-parcel-that-never-came",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "paid by credit card 5 weeks ago, promised in 10 days, no answer to two mails",
+      "key": "now: tell a grown-up, who calls the card company and disputes the charge; keep order, mails and screenshots; report it"
+     },
+     {
+      "case": "paid by transfer app this morning; now the page is gone",
+      "key": "at once: tell a grown-up, who reports it in the app, asks to have it reversed and calls the bank; screenshots; report it"
+     },
+     {
+      "case": "nothing paid, but the usual password was typed in at “sign in”",
+      "key": "at once: tell a grown-up; new password on the real page and wherever it was the same or similar; second step on"
+     },
+     {
+      "case": "the parcel came, with a cheap copy in it",
+      "key": "tell a grown-up; photos; do not rush to send it back at your own cost; ask the shop in writing, then the card company"
+     },
+     {
+      "case": "paid with a gift card; the shop wants a second one “for customs”",
+      "key": "no second one; tell a grown-up, who calls the gift card company at once, number on the back, and asks for the money back; keep card and receipt; report it"
+     }
+    ]
+   },
+   "materials": "paper, a pencil",
+   "setup": "what happened: {case}",
+   "ask": "draw a line with the days | what is urgent today, what can wait? | who does each step? a grown-up speaks with bank and card company | what has to be kept: list it | write the message to the card company in three sentences: what was ordered, when, what went wrong | compare: {key} | what would you do differently before the next order? one thing",
+   "watch": [
+    {
+     "see": "the first step is a new order elsewhere",
+     "means": "the money can wait less than the shirt",
+     "next": "card company first"
+    },
+    {
+     "see": "nobody at home knows of it yet",
+     "means": "telling is the first step",
+     "next": "say: I ordered something, and it went wrong"
+    },
+    {
+     "see": "you wrote “my own fault”",
+     "means": "the cheat is the one who cheated",
+     "next": "cross it out"
+    }
+   ],
+   "safety": "made-up examples only: no real names, addresses, birthdays, schools, passwords or accounts | if you clicked, typed a password or paid: that happens to careful people too, and it is not your fault | tell a grown-up you trust at once; if the first one does not help, tell another | the owner of the account changes the password on the real site and everywhere the same or a similar one was used, and turns on a second step | a card or bank number: a grown-up calls the number on the back of the card at once | a file was opened: a grown-up updates the security program and lets it search the device"
+  }
+ ],
+ "left_out": {
+  "parts of an address in full": "understanding-urls-web-addresses",
+  "messages and calls": "recognizing-online-scams-fraud",
+  "downloads": "safe-downloads-and-source-verification"
+ },
+ "sources": [
+  "https://consumer.ftc.gov/articles/online-shopping (opened: search the name with complaint or scam; reviews in several places; total cost and return policy; credit card gives the best protection; https is no proof; no gift card, wire or app payment to a seller who insists; keep records; ships as promised or within 30 days)",
+  "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed (opened)",
+  "how an address is read: sister topics understanding-urls-web-addresses and website-anatomy-and-links",
+  "shops, prices and addresses are invented; addresses end in .example, which no real site uses; all sums: worked out by script"
+ ],
+ "lines": {
+  "fak.a": "the owner’s part is another name",
+  "fak.o": "price or promise cannot be true",
+  "fak.p": "the money could not come back",
+  "fak.c": "no one you could reach",
+  "fak.r1": "the part before the ending is shop-deals",
+  "fak.r2": "a 1 in place of an i",
+  "fak.r3": "the owner is help-order",
+  "fak.r4": "button and place differ",
+  "fak.r5": "the known name stands in front, and pay-now owns it",
+  "fak.r6": "one letter at the end",
+  "fak.r7": "only numbers, no name at all",
+  "fak.r8": "a doubled letter",
+  "fak.r9": "a tenth of the usual price",
+  "fak.r10": "today never ends",
+  "fak.r11": "nobody can have it yet",
+  "fak.r12": "too much of all",
+  "fak.r13": "no body works like that",
+  "fak.r14": "every visitor is the millionth",
+  "fak.r15": "why would they still be there?",
+  "fak.r16": "free grows more expensive with each mail",
+  "fak.r17": "whoever has the numbers has the money",
+  "fak.r18": "a shop is not called Mike",
+  "fak.r19": "nobody can call that back",
+  "fak.r20": "the discount costs you the protection",
+  "fak.r21": "the PIN is for the machine only, never for a page",
+  "fak.r22": "who is that other name?",
+  "fak.r23": "with it they approve something else",
+  "fak.r24": "twice paid, nothing shipped",
+  "fak.r25": "the template was never filled in",
+  "fak.r26": "nobody to be found",
+  "fak.r27": "copied text",
+  "fak.r28": "the dates do not fit",
+  "fak.r29": "written by one hand",
+  "fak.r30": "no shop there",
+  "fak.r31": "borrowed people",
+  "fak.r32": "others were there before you",
+  "fak": "An invented page looks like a known shop. Where does it give itself away?",
+  "ord.i1": "Who owns this page?",
+  "ord.i1.why": "go to the first single slash, then read to the left",
+  "ord.i2": "Who owns this page?",
+  "ord.i2.why": "shop is a room inside nimbo’s house",
+  "ord.i3": "Who owns this page?",
+  "ord.i3.why": "after the first single slash all is only a folder",
+  "ord.i4": "What do you know now?",
+  "ord.i4.why": "fake shops have padlocks too",
+  "ord.i5": "What is sensible?",
+  "ord.i5.why": "the missing lock says something about the line, not about the owner",
+  "ord.i6": "What do you conclude?",
+  "ord.i6.why": "the proof came from outside: you know the bakery",
+  "ord.i7": "What do you conclude?",
+  "ord.i7.why": "a good look can be copied in minutes",
+  "ord.i8": "What does the price tell?",
+  "ord.i8.why": "small differences are normal; other checks still count",
+  "ord.i9": "What does the price tell?",
+  "ord.i9.why": "far below all others is a warning",
+  "ord.i10": "How much less is that?",
+  "ord.i10.why": "76 of 95 dollars are missing, and 76 ÷ 95 = 0.8",
+  "ord.i11": "What do you learn?",
+  "ord.i11.why": "real shops use such tricks too, so go on checking",
+  "ord.i12": "What does the first place mean?",
+  "ord.i12.why": "go to the address that you know",
+  "ord.i13": "Which way is safest?",
+  "ord.i13.why": "a bookmark goes where you once were",
+  "ord.i14": "What can go wrong?",
+  "ord.i14.why": "copycats buy addresses with common slips",
+  "ord.i15": "Which gives better chances to get money back?",
+  "ord.i15.why": "a wrong charge on a card can be disputed",
+  "ord.i16": "What does that say about the shop?",
+  "ord.i16.why": "no real shop insists on that",
+  "ord.i17": "What now?",
+  "ord.i17.why": "sum and name have to match what you buy",
+  "ord.i18": "Where do you look next?",
+  "ord.i18.why": "on its own page the shop chooses what you see",
+  "ord.i19": "How much does this one weigh?",
+  "ord.i19.why": "look for a pattern, not for one voice",
+  "ord.i20": "What do the $9 buy you at A?",
+  "ord.i20.why": "Cheap gets expensive when nothing comes.",
+  "ord.i21": "Which is cheaper?",
+  "ord.i21.why": "24 + 18 + 6 = 48",
+  "ord.i22": "What does the grown-up do?",
+  "ord.i22.why": "keep order, mails and screenshots",
+  "ord.i23": "What is urgent beside the money?",
+  "ord.i23.why": "They try it everywhere, so change it wherever it was the same.",
+  "ord.i24": "What do you do?",
+  "ord.i24.why": "signin-page is the owner",
+  "ord.i25": "What is a good habit?",
+  "ord.i25.why": "such messages can push ads and scares",
+  "ord.i26": "Where do real updates come from?",
+  "ord.i26.why": "the file could be anything",
+  "ord.i27": "What do you think?",
+  "ord.i27.why": "weigh all of them",
+  "ord.i28": "How sure can you be?",
+  "ord.i28.why": "three signs that point the same way",
+  "ord.i29": "Who should know?",
+  "ord.i29.why": "do not pass the link on; others would tap it",
+  "ord.i30": "What do you say?",
+  "ord.i30.why": "the first days count, and it happens to careful people"
+ }
+}

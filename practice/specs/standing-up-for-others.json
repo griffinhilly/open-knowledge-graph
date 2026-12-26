@@ -287,7 +287,7 @@
      {
       "id": "coach",
       "show": "The coach calls Omar a stupid pig before the whole team.",
-      "a": "Tell a grown-up you trust today",
+      "a": "Tell a grown-up you trust right away",
       "no": {
        "Shout back at the coach": "steps-into-danger",
        "Say to Omar: he does that to everybody": "looks-away"

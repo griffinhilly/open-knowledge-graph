@@ -1,0 +1,227 @@
+{
+ "title": "Citing your sources",
+ "intro": "You are learning when to name a source and how to write it in MLA and APA style. The books, authors and pages in the examples are invented.",
+ "errors": {
+  "says-it-as-n": {
+   "means": "You may have thought it needs nothing because it is short or you wrote it down yourself.",
+   "next": "Ask where you got it from and whether a reader could ask who says so."
+  },
+  "says-it-as-s": {
+   "means": "You may have chosen the source because the sentence deals with facts.",
+   "next": "Ask whose words these are and whether there is a source other than you."
+  },
+  "says-it-as-q": {
+   "means": "You may have chosen quotation marks because it comes from outside or somebody speaks.",
+   "next": "Ask whether the exact words are taken over."
+  },
+  "mixes-the-two-styles": {
+   "means": "You may have taken the form of the other style, since both name nearly the same things.",
+   "next": "MLA uses author and page. APA uses author, year, and “p.” with a page."
+  },
+  "loses-a-part": {
+   "means": "You may have accepted a form because it looks finished, though a part is missing or misplaced.",
+   "next": "Go through the parts: who, title, publisher, year and page."
+  },
+  "guesses-a-rule": {
+   "means": "You may have made up a rule that seems sensible but that neither style has.",
+   "next": "Look at the pattern and see what stands there and in which order."
+  },
+  "cites-the-unseen": {
+   "means": "You may have cited something that you never opened, because the entry looks complete.",
+   "next": "Ask what you had before you when you wrote it."
+  },
+  "thinks-no-source-is-needed": {
+   "means": "You may have thought nothing need be named because the words are yours or no author is known.",
+   "next": "Ask whether your reader could find it."
+  }
+ },
+ "tasks": {
+  "does-it-need-a-source": {
+   "title": "Does it need a source?",
+   "about": "This checks that you can tell what needs no source, a source, or quotation marks too."
+  },
+  "which-form-is-right": {
+   "title": "Which form is right?",
+   "about": "This checks that you can pick the right MLA or APA form."
+  },
+  "book-in-hand": {
+   "title": "Book in hand",
+   "materials": "paper, a pencil and {b}",
+   "setup": "Take {b}. Two patterns, invented:\nMLA, 9th edition: Rowe, Dana. Lamps of the Coast. Harbor Press, 2015.\nAPA, 7th edition: Rowe, D. (2015). Lamps of the coast. Harbor Press.",
+   "say": "Find author, title, publisher and year. {l}.\nWrite both entries and underline each title, which stands for italics.\n{p}, with quotation marks and page. Write the brackets for it both ways.\nCheck three marks: signs and order match, the bracket name starts the entry, and the copy is exact.\nMark what the styles share and where they differ.",
+   "watch": [
+    {
+     "see": "If there are several years:",
+     "means": "The page may list printings.",
+     "next": "Take the year of your edition, as a rule the newest one with the copyright sign."
+    },
+    {
+     "see": "If you wrote the web shop as the publisher:",
+     "means": "The shop only sells the book.",
+     "next": "Look at the title page."
+    },
+    {
+     "see": "If your APA title has capitals on every word:",
+     "means": "That is the MLA way.",
+     "next": "In APA, capitalize the first word, the first after a colon and names."
+    },
+    {
+     "see": "If a generator would do it faster:",
+     "means": "It can help, and it makes mistakes.",
+     "next": "Check what it gives against the pattern."
+    }
+   ],
+   "values": {
+    "a nonfiction book from home, school or the library": "a nonfiction book from home, school or the library",
+    "a cookbook or a craft book": "a cookbook or a craft book",
+    "a novel": "a novel",
+    "a book with two authors, if you can find one, otherwise any book": "a book with two authors, or any book if you find none",
+    "copy one short sentence that you like": "Copy one short sentence that you like",
+    "copy one piece of advice": "Copy one piece of advice",
+    "copy one line that a figure says": "Copy one line that a character says",
+    "copy one fact": "Copy one fact",
+    "on the title page and its back": "Look on the title page and its back",
+    "look for the author on the cover, then check the title page": "Look for the author on the cover, then check the title page",
+    "the year is often on the back of the title page": "The year is often on the back of the title page",
+    "keep the order of the authors as on the title page": "Keep the order of the authors as on the title page"
+   }
+  },
+  "back-to-the-source": {
+   "title": "Back to the source",
+   "materials": "paper, a pencil, and a library or the web",
+   "setup": "Take {c}.",
+   "say": "Write the claim in your own words. First ask, “{s}” Then look for that source and open it.\nDoes it really say so? Copy the sentence with quotation marks and page or paragraph.\nWrite who found what, with brackets in your school’s style, or MLA. Write the entry.\nCheck three marks: you name only what you saw, a reader could find the place, and you claim no more than the source.\nIf the trail ends, write, “I could not find where this comes from.”",
+   "watch": [
+    {
+     "see": "If the source says something smaller:",
+     "means": "That is common.",
+     "next": "Correct your claim, not the source."
+    },
+    {
+     "see": "If every page copies the same sentence:",
+     "means": "Many copies are one source.",
+     "next": "Look for the oldest one, or one that names somebody."
+    },
+    {
+     "see": "If an AI chat gives a perfect-looking entry:",
+     "means": "It may be made up.",
+     "next": "Look for that book in a library catalog."
+    },
+    {
+     "see": "If you found nothing:",
+     "means": "That is a result too.",
+     "next": "Leave the claim out, or say that it has no source."
+    }
+   ],
+   "values": {
+    "a surprising fact from a magazine, a museum sign or a package": "a surprising fact from a magazine, a museum sign or a package",
+    "a fact from an encyclopedia article": "a fact from an encyclopedia article",
+    "a saying under which a famous name stands": "a saying with a famous name under it",
+    "a fact that somebody at home tells you": "a fact that somebody at home tells you",
+    "who says it there? whom do they name?": "Who says it there, and whom do they name?",
+    "which source is named at the end of the sentence or the page?": "Which source is named at the end of the sentence or the page?",
+    "where and when is it said to have been said?": "Where and when was it said, according to this page?",
+    "where do they have it from?": "Where do they have it from?"
+   }
+  }
+ },
+ "lines": {
+  "need": "You write this sentence in a report. What does it need? Tap one. Then tap the check mark.",
+  "need.n": "Everybody knows it, or you saw, did or thought it yourself.",
+  "need.s": "The fact or idea comes from somebody, and the words are yours.",
+  "need.q": "The words themselves come from somebody.",
+  "need.n1": "Everybody knows how many days a week has.",
+  "need.n2": "You counted the bikes yourself, so say when and where.",
+  "need.n3": "This is your own view of the ending.",
+  "need.n4": "Everybody knows this without looking it up.",
+  "need.n5": "This is the result of your own test.",
+  "need.n6": "The picture is your own, and saying so is enough.",
+  "need.n7": "This is common knowledge.",
+  "need.n8": "This is your own remark, and the book is named anyway.",
+  "need.n9": "Everybody knows this, since no figure is given.",
+  "need.n10": "This is your own plan.",
+  "need.n11": "This needs no proof.",
+  "need.s1": "Somebody found out this figure.",
+  "need.s2": "Your reader must be able to find the study.",
+  "need.s3": "Somebody looked into the word, so the words are yours but the finding is theirs.",
+  "need.s4": "The idea belongs to one person, who should be named.",
+  "need.s5": "Putting it in your own words does not make the thought yours.",
+  "need.s6": "Few people know these dates, so say where they stand.",
+  "need.s7": "The idea is your friend’s, so name the friend.",
+  "need.s8": "The work behind the drawing belongs to somebody else.",
+  "need.s9": "The order of the headings came from the tool, so say so and ask if it is allowed.",
+  "need.s10": "A talk can be a source, so name the person and the day.",
+  "need.s11": "Somebody must have said this, so name who.",
+  "need.q1": "The words “a borrowed coat” are Rowe’s own.",
+  "need.q2": "The words “tired but honest” are taken one by one from the report.",
+  "need.q3": "These are her exact words from the interview.",
+  "need.q4": "This is a line of the poem.",
+  "need.q5": "The words are not yours, so say where they come from and check that the tool is allowed.",
+  "need.q6": "The sentence is your friend’s, so name your friend and ask them.",
+  "need.q7": "These are the words of the sign.",
+  "need.q8": "Somebody thought of this wording.",
+  "need.q9": "These are the exact words of the diary.",
+  "need.q10": "The second half is copied from the rule word for word.",
+  "need.q11": "Even a short phrase can be somebody’s own.",
+  "form.i1": "Rowe’s book is invented: Dana Rowe, Lamps of the Coast, Harbor Press, 2015. Which form is right? Tap one. Then tap the check mark.",
+  "form.i1.why": "MLA gives author and page, with no comma and no “p.”",
+  "form.i2": "Rowe’s book is invented: Dana Rowe, Lamps of the Coast, Harbor Press, 2015. Which form is right? Tap one. Then tap the check mark.",
+  "form.i2.why": "APA gives author, year and, for a quotation, the page with “p.”",
+  "form.i3": "Rowe’s book is invented: Dana Rowe, Lamps of the Coast, Harbor Press, 2015. Which form is right? Tap one. Then tap the check mark.",
+  "form.i3.why": "The name is already in your sentence, so MLA needs only the page.",
+  "form.i4": "Rowe’s book is invented: Dana Rowe, Lamps of the Coast, Harbor Press, 2015. Which form is right? Tap one. Then tap the check mark.",
+  "form.i4.why": "In APA, the year follows the name and the page follows the quotation.",
+  "form.i5": "Rowe’s book is invented: Dana Rowe, Lamps of the Coast, Harbor Press, 2015. Which form is right? Tap one. Then tap the check mark.",
+  "form.i5.why": "MLA gives author, title, publisher and year; in print the title is in italics.",
+  "form.i6": "Rowe’s book is invented: Dana Rowe, Lamps of the Coast, Harbor Press, 2015. Which form is right? Tap one. Then tap the check mark.",
+  "form.i6.why": "APA puts the year right after the author; in print the title is in italics.",
+  "form.i7": "Rowe’s book is invented: Dana Rowe, Lamps of the Coast, Harbor Press, 2015. Which form is right? Tap one. Then tap the check mark.",
+  "form.i7.why": "The thought is Rowe’s, whoever chose the words, so MLA gives name and page.",
+  "form.i8": "What does the sentence need? Tap one. Then tap the check mark.",
+  "form.i8.why": "What you saw yourself needs no source, but say how you counted.",
+  "form.i9": "A web page, invented, names no author. Which form is right? Tap one. Then tap the check mark.",
+  "form.i9.why": "With no author, MLA uses the title, shortened in the text.",
+  "form.i10": "A web page, invented, shows no date. Which form is right? Tap one. Then tap the check mark.",
+  "form.i10.why": "APA writes “n.d.,” which means no date.",
+  "form.i11": "A web page, invented, has no page numbers. Which form is right? Tap one. Then tap the check mark.",
+  "form.i11.why": "With no page numbers, MLA gives the name alone, and printer pages do not count.",
+  "form.i12": "A web page, invented, has no page numbers. Which form is right? Tap one. Then tap the check mark.",
+  "form.i12.why": "With no page numbers, APA lets you name the paragraph.",
+  "form.i13": "In which style is this invented entry written? Tap one. Then tap the check mark.",
+  "form.i13.why": "MLA writes the full first name, the page title in quotation marks and the date near the end. In print, the name of the website is in italics.",
+  "form.i14": "In which style is this invented entry written? Tap one. Then tap the check mark.",
+  "form.i14.why": "APA writes the initial and puts the date in brackets after the author. In print, the title of the page is in italics.",
+  "form.i15": "What stands above the list? Tap one. Then tap the check mark.",
+  "form.i15.why": "MLA calls the list at the end “Works Cited.”",
+  "form.i16": "What is missing in this invented APA entry? Tap one. Then tap the check mark.",
+  "form.i16.why": "Author, year, title and publisher are all there.",
+  "form.i17": "What is missing in this MLA entry? Tap one. Then tap the check mark.",
+  "form.i17.why": "MLA wants the publisher before the year: Harbor Press, 2015.",
+  "form.i18": "What is missing in this APA entry? Tap one. Then tap the check mark.",
+  "form.i18.why": "APA puts the year right after the author.",
+  "form.i19": "What is missing in this MLA entry? Tap one. Then tap the check mark.",
+  "form.i19.why": "Author, title, publisher and year are all there, in the order that MLA uses.",
+  "form.i20": "What is missing in this APA entry? Tap one. Then tap the check mark.",
+  "form.i20.why": "After the date in APA comes the title of the page: “Night ferries.”",
+  "form.i21": "The report is in MLA style. What is missing? Tap one. Then tap the check mark.",
+  "form.i21.why": "Each name in the text needs an entry, and Rowe has none.",
+  "form.i22": "The report is in APA style. What is missing? Tap one. Then tap the check mark.",
+  "form.i22.why": "The list holds the works that your text uses, so nothing there stands alone.",
+  "form.i23": "What belongs in the list at the end? Tap one. Then tap the check mark.",
+  "form.i23.why": "MLA does not treat the tool as an author, so the entry starts with the title part: a description or your prompt.",
+  "form.i24": "What do you do? Tap one. Then tap the check mark.",
+  "form.i24.why": "A tool can name books that do not exist or tell wrongly what they say, so cite the book after you have opened it.",
+  "form.i25": "What do you do? Tap one. Then tap the check mark.",
+  "form.i25.why": "Naming Jo takes half a sentence and is fair.",
+  "form.i26": "What do you do? Tap one. Then tap the check mark.",
+  "form.i26.why": "Name what you had in your hands, or better, find Rowe’s book.",
+  "form.i27": "The book, invented, has two authors. Which form is right? Tap one. Then tap the check mark.",
+  "form.i27.why": "MLA writes “and” between two authors and uses no comma.",
+  "form.i28": "The book, invented, has two authors. Which form is right? Tap one. Then tap the check mark.",
+  "form.i28.why": "APA writes “&” in brackets and a comma before the year.",
+  "form.i29": "In what order do they stand? Tap one. Then tap the check mark.",
+  "form.i29.why": "The list is in alphabetical order by the first word of each entry.",
+  "form.i30": "Rowe’s book is invented: Dana Rowe, Lamps of the Coast, Harbor Press, 2015. Which form is right? Tap one. Then tap the check mark.",
+  "form.i30.why": "MLA puts two sources in one pair of brackets, with a semicolon between them."
+ }
+}

@@ -1,0 +1,540 @@
+{
+ "topic": "volume-of-prisms",
+ "learner": "self",
+ "understand": {
+  "prism": "a prism has two equal, parallel ends (the bases); cut across anywhere, it has the same shape",
+  "rule": "volume = area of the base × length between the bases, V = B × h",
+  "why": "a layer one unit thick holds as many cubes as the base has squares; h layers make the whole",
+  "base": "the base is the shape that repeats, not always the side it lies on",
+  "units": "volume is counted in cubic units; a cube with edge 10 cm holds 1,000 cubic cm, one liter"
+ },
+ "can": {
+  "basic": {
+   "claim": "produce",
+   "does": "works out volumes of boxes and simple prisms"
+  },
+  "tri": {
+   "claim": "produce",
+   "does": "works out the volume of prisms on a triangle"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "finds base, missing height or change of volume, finds slips"
+  },
+  "build": {
+   "claim": "explain",
+   "does": "explains the rule with layers of a real or drawn prism"
+  }
+ },
+ "errors": {
+  "takes-the-side-it-stands-on": {
+   "looks": "takes the side below for the base",
+   "suggests": "the base is the shape that stays the same when you cut across",
+   "next": "which two faces are equal and opposite, with straight edges between them?"
+  },
+  "uses-a-length-of-the-base-as-height": {
+   "looks": "takes the height of the triangle for the length of the prism",
+   "suggests": "there are two heights: one in the base, one between the bases",
+   "next": "point to each of them"
+  },
+  "counts-in-square-units": {
+   "looks": "gives a volume in square units",
+   "suggests": "volume counts cubes",
+   "next": "how many cubes, not squares?"
+  },
+  "scales-both-sides": {
+   "looks": "lets the factor work more often than it should",
+   "suggests": "only the lengths that really change bring in the factor",
+   "next": "which lengths changed, and how many times?"
+  },
+  "forgets-the-units": {
+   "looks": "mixes centimeters, meters and liters",
+   "suggests": "change one length first, then count in all three directions",
+   "next": "how many centimeters are in one meter?"
+  },
+  "scales-a-volume-like-a-length": {
+   "looks": "multiplies the volume by the factor of one length",
+   "suggests": "every length that grows brings its factor",
+   "next": "which of the three lengths grow?"
+  },
+  "found-one-part-only": {
+   "looks": "finds one part of the whole and stops there",
+   "suggests": "more parts belong to it",
+   "next": "what else must be counted?"
+  },
+  "multiplies-where-adding-fits": {
+   "looks": "multiplies parts that must be added",
+   "suggests": "the parts lie beside each other or follow one another",
+   "next": "are the parts put together or repeated?"
+  },
+  "takes-half-without-reason": {
+   "looks": "takes half although nothing is cut in half",
+   "suggests": "the words do not speak of a half here",
+   "next": "which rule says that something is halved?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "box-and-prism",
+   "can": "basic",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "solid",
+   "items": 8,
+   "params": {
+    "forms": [
+     "box",
+     "prism"
+    ]
+   }
+  },
+  {
+   "id": "on-a-triangle",
+   "can": "tri",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "solid",
+   "items": 8,
+   "params": {
+    "forms": [
+     "prism"
+    ]
+   }
+  },
+  {
+   "id": "layer-on-layer",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "pris",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The base of a prism is 12 square cm. Its height is 5 cm.",
+      "a": "60 cubic cm",
+      "no": {
+       "60 square cm": "counts-in-square-units",
+       "17 cubic cm": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A prism has a volume of 84 and a height of 7.",
+      "a": "12",
+      "no": {
+       "77": "subtracts-instead-of-dividing",
+       "588": "multiplies-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A tank is 50 cm long and 20 cm wide. 30,000 cubic cm of water go in.",
+      "a": "30 cm",
+      "no": {
+       "60 cm": "may-be-guessing",
+       "300 cm": "decimal-point-off"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A tent is a prism. Its front is a triangle 2 m wide and 1.5 m high. It is 3 m long.",
+      "a": "4.5 cubic m",
+      "no": {
+       "9 cubic m": "forgets-to-halve",
+       "6.5 cubic m": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A tent lies on its rectangular floor. Its front is a triangle.",
+      "a": "the triangle in front",
+      "no": {
+       "the floor, it is below": "takes-the-side-it-stands-on",
+       "any of the five faces": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A prism stands on a six-sided base of 24 square cm and is 10 cm high.",
+      "a": "240 cubic cm",
+      "no": {
+       "1,440 cubic cm": "may-be-guessing",
+       "34 cubic cm": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i7",
+      "a": "a box of cereal",
+      "no": {
+       "an ice cream cone": "may-be-guessing",
+       "a ball": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "a pyramid",
+      "no": {
+       "a cube": "may-be-guessing",
+       "a brick": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The height of a prism is doubled. The base stays.",
+      "a": "It doubles.",
+      "no": {
+       "It becomes 4 times as large.": "scales-both-sides",
+       "It becomes 8 times as large.": "scales-both-sides"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A box is made twice as long, twice as wide and twice as high.",
+      "a": "It becomes 8 times as large.",
+      "no": {
+       "It doubles.": "scales-a-volume-like-a-length",
+       "It becomes 6 times as large.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A box is made twice as long, but only half as high.",
+      "a": "It stays the same.",
+      "no": {
+       "It doubles.": "found-one-part-only",
+       "It is halved.": "found-one-part-only"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A box and a prism on a triangle have the same base length, width and height.",
+      "a": "The prism has half the volume.",
+      "no": {
+       "Both are the same.": "forgets-to-halve",
+       "The prism has a third.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A box holds 3 layers. Each layer has 4 rows of 6 cubes.",
+      "a": "72",
+      "no": {
+       "13": "adds-instead-of-multiplying",
+       "24": "found-one-part-only"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "1 cubic meter",
+      "a": "1,000,000",
+      "no": {
+       "100": "forgets-the-units",
+       "10,000": "counts-in-square-units"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A cube with an edge of 10 cm",
+      "a": "1 liter",
+      "no": {
+       "10 liters": "may-be-guessing",
+       "100 liters": "counts-in-square-units"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "An L-shaped base has the parts 4 by 2 and 3 by 2. The prism is 5 high.",
+      "a": "70",
+      "no": {
+       "14": "found-one-part-only",
+       "240": "multiplies-where-adding-fits"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A prism has a volume of 90. Its triangle base is 6 wide and 5 high.",
+      "a": "6",
+      "no": {
+       "3": "forgets-to-halve",
+       "60": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A right triangle with sides 3, 4 and 5 is the base. The prism is 10 high.",
+      "a": "60",
+      "no": {
+       "120": "forgets-to-halve",
+       "100": "takes-the-slanted-side-for-the-height"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Line 1: triangle 8 wide, 3 high; prism 10 long\nLine 2: the base is 8 × 3 = 24\nLine 3: 24 × 10 = 240",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Line 1: box 5 by 4 by 3\nLine 2: 5 × 4 = 20\nLine 3: 20 × 3 = 60\nLine 4: 60 square cm",
+      "a": "in line 4",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "in line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: triangle 6 wide, 4 high; prism 9 long\nLine 2: base 6 × 4 ÷ 2 = 12\nLine 3: 12 × 4 = 48",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "uses-a-length-of-the-base-as-height"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A box can be filled, wrapped or tied up.",
+      "a": "How much sand fits into the box?",
+      "no": {
+       "How much paper covers the box?": "mixes-up-volume-and-surface",
+       "How much string goes around the box?": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A pack of 200 sheets is pushed so that it leans.",
+      "a": "It stays the same.",
+      "no": {
+       "It gets smaller.": "may-be-guessing",
+       "It gets larger.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A leaning prism has a base of 15. Its height straight up is 8, its slanted edge is 9.",
+      "a": "120",
+      "no": {
+       "135": "takes-the-slanted-side-for-the-height",
+       "1,080": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Box A is 2 by 3 by 10. Box B is 4 by 4 by 4.",
+      "a": "B, 64 to 60",
+      "no": {
+       "A, it is much longer": "may-be-guessing",
+       "Both hold the same.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A chocolate bar is a prism 20 cm long. Each end has an area of 4 square cm.",
+      "a": "80 cubic cm",
+      "no": {
+       "24 cubic cm": "adds-instead-of-multiplying",
+       "40 cubic cm": "takes-half-without-reason"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A prism is cut straight across into 3 equal pieces.",
+      "a": "Each has a third of the volume.",
+      "no": {
+       "Each has a third of the base.": "may-be-guessing",
+       "Each has the full volume.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A pool is 10 m long and 4 m wide. The water is 1.5 m deep.",
+      "a": "60 cubic m",
+      "no": {
+       "40 cubic m": "found-one-part-only",
+       "15.5 cubic m": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A stone sinks in a box of water, 20 cm by 10 cm. The water goes up 2 cm.",
+      "a": "400 cubic cm",
+      "no": {
+       "200 cubic cm": "found-one-part-only",
+       "32 cubic cm": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A ramp is a prism. From the side it is a triangle 2 m long and 0.5 m high. It is 3 m wide.",
+      "a": "1.5 cubic m",
+      "no": {
+       "3 cubic m": "forgets-to-halve",
+       "5.5 cubic m": "adds-instead-of-multiplying"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "layers-of-a-prism",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "a rectangle 5 cm by 3 cm",
+      "h": "4",
+      "a": "15",
+      "v": "60"
+     },
+     {
+      "b": "an L made of a 4 by 2 and a 2 by 2 rectangle (cm)",
+      "h": "5",
+      "a": "12",
+      "v": "60"
+     },
+     {
+      "b": "a right triangle with short sides 6 cm and 4 cm",
+      "h": "3",
+      "a": "12",
+      "v": "36"
+     },
+     {
+      "b": "a right triangle with short sides 8 cm and 5 cm",
+      "h": "4",
+      "a": "20",
+      "v": "80"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil, a ruler; small cubes or square sticky notes if you have them",
+   "setup": "the base is {b}; the prism is {h} layers high, each layer 1 cm thick",
+   "ask": "draw the base on squared paper and find its area ({a} square centimeters) | how many cubes of 1 cm lie on it in one layer? cut cubes count by their part | how many in {h} layers? ({v}) | sketch the prism standing, then lying on another side; mark the base in both | find a real box or package that is a prism; measure it and find its volume | explain in three sentences why it is always base area times height, whatever the shape of the base",
+   "watch": [
+    {
+     "see": "the base changes when the prism lies down",
+     "means": "the base is the shape that repeats",
+     "next": "where would you cut to get equal slices?"
+    },
+    {
+     "see": "the triangle comes out twice too large",
+     "means": "half of the rectangle is missing",
+     "next": "draw the rectangle around it"
+    },
+    {
+     "see": "“length times width times height” for every shape",
+     "means": "that fits boxes only",
+     "next": "start with the area of the base, whatever its shape"
+    },
+    {
+     "see": "only the outside cubes were counted",
+     "means": "cubes in the middle count too",
+     "next": "how many cubes are in one full layer?"
+    }
+   ],
+   "safety": "small cubes: keep them away from very young children"
+  }
+ ],
+ "left_out": {
+  "bases with five or more sides, and leaning prisms, fresh numbers": "solid has boxes and triangle prisms only",
+  "pyramids": "later topic"
+ },
+ "sources": [
+  "https://ejmste.com/article/10994 (partly read)"
+ ],
+ "lines": {
+  "pris.i1": "What is the volume?",
+  "pris.i1.why": "5 layers with 12 cubes each.",
+  "pris.i2": "What is the area of its base?",
+  "pris.i2.why": "12 × 7 = 84.",
+  "pris.i3": "How high is the water?",
+  "pris.i3.why": "The base is 1,000 square cm, and 30,000 ÷ 1,000 = 30.",
+  "pris.i4": "What is the volume?",
+  "pris.i4.why": "Front: 2 × 1.5 ÷ 2 = 1.5. Then 1.5 × 3.",
+  "pris.i5": "Which face is the base of the prism?",
+  "pris.i5.why": "The triangle repeats all along the tent. The floor does not.",
+  "pris.i6": "What is the volume?",
+  "pris.i6.why": "Any base works: area × height. The number of sides does not matter.",
+  "pris.i7": "Which of these is a prism?",
+  "pris.i7.why": "It has two equal, parallel ends with straight edges between them.",
+  "pris.i8": "Which one is not a prism?",
+  "pris.i8.why": "A pyramid gets smaller toward its top. Its cuts are not all equal.",
+  "pris.i9": "What happens to the volume?",
+  "pris.i9.why": "Twice as many layers.",
+  "pris.i10": "What happens to the volume?",
+  "pris.i10.why": "2 × 2 × 2 = 8.",
+  "pris.i11": "What happens to the volume?",
+  "pris.i11.why": "2 × 1/2 = 1.",
+  "pris.i12": "How do the volumes compare?",
+  "pris.i12.why": "The triangle is half of the rectangle in every layer.",
+  "pris.i13": "How many cubes are that?",
+  "pris.i13.why": "One layer: 24 cubes. Three layers: 72.",
+  "pris.i14": "How many cubic centimeters is that?",
+  "pris.i14.why": "100 × 100 × 100.",
+  "pris.i15": "How much water does it hold?",
+  "pris.i15.why": "10 × 10 × 10 = 1,000 cubic cm, one liter.",
+  "pris.i16": "What is the volume?",
+  "pris.i16.why": "The base is 8 + 6 = 14, and 14 × 5 = 70.",
+  "pris.i17": "How long is the prism?",
+  "pris.i17.why": "The base is 15, and 90 ÷ 15 = 6.",
+  "pris.i18": "What is the volume?",
+  "pris.i18.why": "Base: 3 × 4 ÷ 2 = 6.",
+  "pris.i19": "Where is the first mistake?",
+  "pris.i19.why": "The triangle is half of 24: 12. The volume is 120.",
+  "pris.i20": "Where is the first mistake?",
+  "pris.i20.why": "It counts cubes, so cubic cm.",
+  "pris.i21": "Where is the first mistake?",
+  "pris.i21.why": "The length between the two triangles is 9, not 4: 108.",
+  "pris.i22": "Choose one.",
+  "pris.i22.why": "Filling is volume, covering is surface.",
+  "pris.i23": "What happens to its volume?",
+  "pris.i23.why": "The same sheets lie on each other, and the height straight up is the same.",
+  "pris.i24": "What is its volume?",
+  "pris.i24.why": "The straight height between the bases counts, not the slanted edge.",
+  "pris.i25": "Which holds more?",
+  "pris.i25.why": "2 × 3 × 10 = 60 and 4 × 4 × 4 = 64.",
+  "pris.i26": "What is its volume?",
+  "pris.i26.why": "The area of the end is given, so there is nothing to halve.",
+  "pris.i27": "What is true of the pieces?",
+  "pris.i27.why": "The base stays, the length becomes a third.",
+  "pris.i28": "How much water is in it?",
+  "pris.i28.why": "10 × 4 × 1.5 = 60.",
+  "pris.i29": "What is the volume of the stone?",
+  "pris.i29.why": "The stone moves as much water as it needs space: 20 × 10 × 2.",
+  "pris.i30": "How much concrete does it need?",
+  "pris.i30.why": "Side: 2 × 0.5 ÷ 2 = 0.5. Then 0.5 × 3."
+ }
+}

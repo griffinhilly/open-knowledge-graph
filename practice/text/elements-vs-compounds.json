@@ -1,0 +1,251 @@
+{
+ "title": "Elements and compounds",
+ "intro": "You are learning how elements, compounds and mixtures differ, and how to read the formula of a substance.",
+ "errors": {
+  "counts-kinds-not-atoms": {
+   "means": "You may have counted the kinds of atoms instead of the atoms.",
+   "next": "Add up the small numbers."
+  },
+  "counts-atoms-not-kinds": {
+   "means": "You may have counted the atoms instead of the kinds.",
+   "next": "Count how many different symbols there are."
+  },
+  "counts-one-kind-only": {
+   "means": "You may have counted one kind of atom and left the others.",
+   "next": "Go through the whole formula."
+  },
+  "miscounts": {
+   "means": "Your count is a little off, perhaps at a symbol with no small number.",
+   "next": "Touch each symbol once and remember that none means 1."
+  },
+  "leaves-one-part-out": {
+   "means": "You may have left one part out.",
+   "next": "Tick off each part as you count it."
+  },
+  "forgets-the-small-number": {
+   "means": "You may have counted one atom in each molecule.",
+   "next": "Look at the small number and ask how many 1 molecule has."
+  },
+  "counts-every-kind": {
+   "means": "You may have counted all the atoms, although one kind is asked for.",
+   "next": "Find the symbol that the question names."
+  },
+  "adds-instead": {
+   "means": "You may have added where things come in fixed groups.",
+   "next": "Ask how many groups there are and how much each one brings."
+  },
+  "doubles-or-halves": {
+   "means": "Your answer is twice or half what it should be, so a step may have been done twice or left out.",
+   "next": "Put each step on its own line, and look for a 2 that the question does not give."
+  },
+  "uses-up-one-kind-only": {
+   "means": "You may have looked at only one kind of atom.",
+   "next": "Ask how many the hydrogen allows, then how many the oxygen allows."
+  },
+  "gives-the-other-part": {
+   "means": "You may have given the hydrogen when the oxygen was asked.",
+   "next": "Remember that 8 of every 9 grams are oxygen."
+  },
+  "thinks-half-and-half": {
+   "means": "You may have shared the weight in halves.",
+   "next": "Use the ratio of 1 to 8 and see what 9 grams give."
+  },
+  "forgets-the-ratio": {
+   "means": "You may have taken three for each iron or aluminum.",
+   "next": "Count pairs, with 3 for each 2."
+  },
+  "turns-the-ratio": {
+   "means": "You may have turned the ratio around.",
+   "next": "Check with 2 metal atoms and see that the other kind outnumbers them."
+  },
+  "takes-molecule-for-compound": {
+   "means": "You may have taken a molecule to mean a compound.",
+   "next": "Count the kinds of atoms, not the atoms."
+  },
+  "takes-it-for-an-element": {
+   "means": "You may have taken this for an element.",
+   "next": "Ask what it can be split into."
+  },
+  "takes-it-for-a-mixture": {
+   "means": "You may have taken this for a mixture.",
+   "next": "Ask whether it can have a little more of one part."
+  },
+  "takes-a-mixture-for-pure": {
+   "means": "You may have taken a mixture for one pure substance.",
+   "next": "Ask whether there could be more of one part in another sample."
+  }
+ },
+ "tasks": {
+  "read-the-formula": {
+   "title": "Read the formula",
+   "about": "This checks that you can count atoms and elements and use fixed ratios."
+  },
+  "element-compound-mixture": {
+   "title": "Element, compound, mixture",
+   "about": "This checks that you can tell elements, compounds and mixtures apart."
+  },
+  "the-unknown-stuff": {
+   "title": "The unknown sample",
+   "materials": "paper and a pencil",
+   "setup": "On a label in a lab it says:\n“{n}”",
+   "say": "1. Decide whether it is an element, a compound or a mixture, or whether you cannot tell yet.\n2. Say which words decided it.\n3. Compare:\n{a}\n4. Write the next test you would ask the lab to do, and what each result would tell.\n5. Think about how one can be sure that something is an element. Only by trying to split it in many ways: water was once taken for one.",
+   "watch": [
+    {
+     "see": "If you decide by color or looks:",
+     "means": "Looks do not show the kinds of atoms.",
+     "next": "Ask about the ratio, splitting and boiling."
+    },
+    {
+     "see": "If you say “I cannot tell yet”:",
+     "means": "That is often the best answer.",
+     "next": "Name the one thing you must know."
+    },
+    {
+     "see": "If you use the steady ratio:",
+     "means": "That is the strongest sign.",
+     "next": "Say what a mixture would show instead."
+    }
+   ],
+   "safety": "Use paper only, since these are lab reports and not things to try. Do not heat, burn or split anything at home.",
+   "values": {
+    "gray powder; a magnet pulls out one part, a yellow part stays": "Gray powder. A magnet pulls out one part, and a yellow part stays.",
+    "a mixture: a magnet does not break bonds": "It is a mixture, because a magnet does not break bonds.",
+    "clear liquid; salt stays behind when it has dried up; each sample has a different amount": "Clear liquid. Salt stays behind when it has dried up, and each sample has a different amount.",
+    "a mixture, such as sea water": "It is a mixture, such as sea water.",
+    "colorless gas; burns; always gives only water when it burns": "Colorless gas that burns and always gives only water when it burns.",
+    "it holds hydrogen and no carbon; probably the element hydrogen, but test whether it can be split": "It holds hydrogen and no carbon. It is probably the element hydrogen, but test whether it can be split.",
+    "white crystals; melted and split by current they always give a soft metal and a green gas in the same ratio": "White crystals. Melted and split by current, they always give a soft metal and a green gas in the same ratio.",
+    "a compound: two elements in a fixed ratio, such as salt": "It is a compound of two elements in a fixed ratio, such as salt.",
+    "colorless gas; molecules of two atoms": "Colorless gas whose molecules have two atoms.",
+    "not yet: two equal atoms, an element (N₂); two different ones, a compound (CO)": "You cannot tell yet. Two equal atoms make an element (N₂), and two different ones make a compound (CO)."
+   }
+  },
+  "break-the-simple-rule": {
+   "title": "Break the rule",
+   "materials": "paper and a pencil",
+   "setup": "A rule from a notebook:\n“{x}”",
+   "say": "1. Find an example that fits the rule.\n2. Now find one that breaks it.\n3. Compare:\n{e}\n4. Mend the rule.\n5. Draw your example with circles, one pattern for each kind of atom.",
+   "watch": [
+    {
+     "see": "If you find only examples that fit:",
+     "means": "A rule falls with a single case that does not fit.",
+     "next": "Look among gases with one symbol, or among crystals."
+    },
+    {
+     "see": "If your circles show the difference at once:",
+     "means": "A drawing like that is strong proof of what you mean.",
+     "next": "Let somebody else sort your drawings."
+    }
+   ],
+   "safety": "Use paper only.",
+   "values": {
+    "Every molecule is a compound.": "Every molecule is a compound.",
+    "Every compound is made of molecules.": "Every compound is made of molecules.",
+    "A compound acts like a blend of its elements.": "A compound acts like a blend of its elements.",
+    "What looks the same all through is pure.": "What looks the same all through is pure.",
+    "Boiling splits water into hydrogen and oxygen.": "Boiling splits water into hydrogen and oxygen.",
+    "O₂ and N₂ are molecules with one kind of atom: elements": "O₂ and N₂ are molecules with one kind of atom, so they are elements.",
+    "salt is one endless pattern of sodium and chloride, 1 to 1, without molecules": "Salt is one endless pattern of sodium and chloride, 1 to 1, without molecules.",
+    "sodium reacts fiercely with water and chlorine is a poison gas; salt is on your food": "Sodium reacts fiercely with water and chlorine is a poison gas, yet salt is on your food.",
+    "brass, clear salt water and air look even and are mixtures": "Brass, clear salt water and air look even, but they are mixtures.",
+    "the bubbles are water as a gas; the molecules stay whole": "The bubbles are water as a gas, and the molecules stay whole."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How many atoms is it made of? Tap one. Then tap the check mark.",
+  "num.i1.why": "The sum is 6 + 12 + 6 = 24. No small number means 1.",
+  "num.i2": "How many atoms is it made of? Tap one. Then tap the check mark.",
+  "num.i2.why": "The sum is 3 + 8 = 11. No small number means 1.",
+  "num.i3": "How many atoms is it made of? Tap one. Then tap the check mark.",
+  "num.i3.why": "The sum is 2 + 2 = 4. No small number means 1.",
+  "num.i4": "How many atoms is it made of? Tap one. Then tap the check mark.",
+  "num.i4.why": "The sum is 1 + 4 = 5. No small number means 1.",
+  "num.i5": "How many elements are in it? Tap one. Then tap the check mark.",
+  "num.i5.why": "Carbon, hydrogen and oxygen make 3, so it is a compound.",
+  "num.i6": "How many elements are in it? Tap one. Then tap the check mark.",
+  "num.i6.why": "There is only oxygen, so it is an element, though it is a molecule.",
+  "num.i7": "How many elements are in it? Tap one. Then tap the check mark.",
+  "num.i7.why": "Carbon and oxygen make 2, so it is a compound.",
+  "num.i8": "How many elements are in it? Tap one. Then tap the check mark.",
+  "num.i8.why": "Nitrogen and hydrogen make 2, so it is a compound.",
+  "num.i9": "How many hydrogen atoms are in them? Tap one. Then tap the check mark.",
+  "num.i9.why": "Each molecule has 2, so 50 × 2 = 100.",
+  "num.i10": "How many oxygen atoms are in them? Tap one. Then tap the check mark.",
+  "num.i10.why": "Each molecule has 2, so 30 × 2 = 60.",
+  "num.i11": "How many hydrogen atoms are in them? Tap one. Then tap the check mark.",
+  "num.i11.why": "Each molecule has 3, so 20 × 3 = 60.",
+  "num.i12": "How many hydrogen atoms are in them? Tap one. Then tap the check mark.",
+  "num.i12.why": "Each molecule has 4, so 25 × 4 = 100.",
+  "num.i13": "How many water molecules can they form at most? Tap one. Then tap the check mark.",
+  "num.i13.why": "The hydrogen is enough for 6 and the oxygen for 6. The smaller number counts: 6.",
+  "num.i14": "How many water molecules can they form at most? Tap one. Then tap the check mark.",
+  "num.i14.why": "The hydrogen is enough for 10 and the oxygen for 4. The smaller number counts: 4.",
+  "num.i15": "How many water molecules can they form at most? Tap one. Then tap the check mark.",
+  "num.i15.why": "The hydrogen is enough for 8 and the oxygen for 30. The smaller number counts: 8.",
+  "num.i16": "How many water molecules can they form at most? Tap one. Then tap the check mark.",
+  "num.i16.why": "The hydrogen is enough for 4 and the oxygen for 5. The smaller number counts: 4.",
+  "num.i17": "How many grams of oxygen does it get? Tap one. Then tap the check mark.",
+  "num.i17.why": "Take 18 / 9 = 2, then 8 × 2 = 16. The ratio never changes.",
+  "num.i18": "How many grams of oxygen does it get? Tap one. Then tap the check mark.",
+  "num.i18.why": "Take 36 / 9 = 4, then 8 × 4 = 32. The ratio never changes.",
+  "num.i19": "How many grams of oxygen does it get? Tap one. Then tap the check mark.",
+  "num.i19.why": "Take 90 / 9 = 10, then 8 × 10 = 80. The ratio never changes.",
+  "num.i20": "How many grams of oxygen does it get? Tap one. Then tap the check mark.",
+  "num.i20.why": "Take 27 / 9 = 3, then 8 × 3 = 24. The ratio never changes.",
+  "num.i21": "How many grams of carbon dioxide form? Tap one. Then tap the check mark.",
+  "num.i21.why": "The 6 g of carbon bind 16 g of oxygen, which makes 22 g in all.",
+  "num.i22": "How many grams of carbon dioxide form? Tap one. Then tap the check mark.",
+  "num.i22.why": "The 12 g of carbon bind 32 g of oxygen, which makes 44 g in all.",
+  "num.i23": "How many grams of carbon dioxide form? Tap one. Then tap the check mark.",
+  "num.i23.why": "The 30 g of carbon bind 80 g of oxygen, which makes 110 g in all.",
+  "num.i24": "How many grams of carbon dioxide form? Tap one. Then tap the check mark.",
+  "num.i24.why": "The 15 g of carbon bind 40 g of oxygen, which makes 55 g in all.",
+  "num.i25": "How many chloride does it have? Tap one. Then tap the check mark.",
+  "num.i25.why": "The sum is 30 × 1 = 30. A crystal has a fixed ratio, not molecules.",
+  "num.i26": "How many chloride does it have? Tap one. Then tap the check mark.",
+  "num.i26.why": "The sum is 12 × 2 = 24. A crystal has a fixed ratio, not molecules.",
+  "num.i27": "How many oxide does it have? Tap one. Then tap the check mark.",
+  "num.i27.why": "The sum is 14 × 1.5 = 21. A crystal has a fixed ratio, not molecules.",
+  "num.i28": "How many oxide does it have? Tap one. Then tap the check mark.",
+  "num.i28.why": "The sum is 20 × 1.5 = 30. A crystal has a fixed ratio, not molecules.",
+  "which": "What is it? Tap one. Then tap the check mark.",
+  "which.r1": "All three atoms are of one kind.",
+  "which.r2": "These are single atoms of one kind.",
+  "which.r3": "The molecule holds two equal atoms.",
+  "which.r4": "The wire holds copper atoms only.",
+  "which.r5": "One kind of atom sits in a firm pattern.",
+  "which.r6": "The rings hold eight equal atoms.",
+  "which.r7": "Each box in the periodic table stands for such a substance.",
+  "which.r8": "It is one kind of atom, though it is a liquid.",
+  "which.r9": "It has the same kind of atom as diamond, in another order.",
+  "which.r10": "The metal is on its own here, and salt is something else.",
+  "which.r11": "There are many grains but only one kind of atom.",
+  "which.r12": "Carbon and oxygen are bonded 1 to 2.",
+  "which.r13": "The ratio is fixed at 1 to 1, though salt has no molecules.",
+  "which.r14": "It is always 2 hydrogen to 1 oxygen.",
+  "which.r15": "Four kinds of atoms sit in a fixed ratio.",
+  "which.r16": "Iron and oxygen are bonded together.",
+  "which.r17": "The ratio of calcium to oxygen never changes.",
+  "which.r18": "Carbon and hydrogen are bonded 1 to 4.",
+  "which.r19": "Three kinds of atoms sit in a fixed ratio.",
+  "which.r20": "It is one substance, yet it holds two kinds of atoms.",
+  "which.r21": "Silicon and oxygen are bonded 1 to 2.",
+  "which.r22": "The magnesium has bonded to oxygen.",
+  "which.r23": "Damp air has more water, so the shares can change.",
+  "which.r24": "The salt can be 3 percent or 4.",
+  "which.r25": "Makers choose how much tin goes in.",
+  "which.r26": "Only 14 parts of 24 are gold, and the rest are other metals.",
+  "which.r27": "A magnet pulls the iron out again.",
+  "which.r28": "You may add more sugar.",
+  "which.r29": "The grains are different substances.",
+  "which.r30": "Fat, water, sugar and more are not always equally much.",
+  "which.r31": "There are many recipes for it.",
+  "which.r32": "The gas escapes little by little, so the share changes.",
+  "which.r33": "There may be more or less zinc.",
+  "which.r34": "Every handful is different.",
+  "which.e": "It has only one kind of atom.",
+  "which.c": "It has several kinds of atoms bonded in a fixed ratio.",
+  "which.m": "It has several substances side by side, in any ratio."
+ }
+}

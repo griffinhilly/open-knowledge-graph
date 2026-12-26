@@ -1,0 +1,235 @@
+{
+ "title": "Marinades and salt",
+ "intro": "You are learning how deep a marinade goes, what salt and sour do, and how to keep raw food safe.",
+ "errors": {
+  "thinks-it-soaks-through": {
+   "means": "You may expect the flavor to reach the middle, since the food lies in liquid like a sponge.",
+   "next": "Picture a cut through the piece: how deep is the colored edge?"
+  },
+  "longer-is-better": {
+   "means": "You may add hours to get more, since time helps in many things.",
+   "next": "Ask yourself: what does the sour part do to the surface meanwhile?"
+  },
+  "sour-means-safe": {
+   "means": "You may take sourness for cooking, since fish turns white as in a pan.",
+   "next": "Ask yourself: what did the thermometer say?"
+  },
+  "forgets-the-raw-juice": {
+   "means": "You may use again what touched raw meat, since it smells good.",
+   "next": "Ask yourself: what did it touch?"
+  },
+  "forgets-the-cold": {
+   "means": "You may let it wait on the counter, since it is only for a while.",
+   "next": "Ask yourself: how long is it out, all together?"
+  },
+  "mixes-up-the-parts": {
+   "means": "You may give one part the job of another, since all is in one bowl.",
+   "next": "Name what is sour, what is salty and what is oil."
+  },
+  "took-it-for-mar-k": {
+   "means": "You may have said it is fine because the plan sounds like a real recipe.",
+   "next": "Check three things: is it cold, what touched raw food, and how long is it in something sour?"
+  },
+  "took-it-for-mar-s": {
+   "means": "You may have called it unsafe because raw food makes you careful, which is good.",
+   "next": "Ask yourself: which rule is broken: cold, clean or cooked?"
+  },
+  "took-it-for-mar-t": {
+   "means": "You may have expected a bad bite because sour and salty things can do that.",
+   "next": "Ask yourself: how thick is it, and how long does it lie there?"
+  },
+  "took-it-for-mar-n": {
+   "means": "You may have expected no effect because it looks too simple.",
+   "next": "Ask yourself: is the piece thin, or did the salt have hours?"
+  }
+ },
+ "tasks": {
+  "check-the-plan": {
+   "title": "Check the plan",
+   "about": "This checks that you can tell a sound plan from an unsafe, too long or useless one."
+  },
+  "what-happens-in-the-bowl": {
+   "title": "What happens in the bowl?",
+   "about": "This checks that you can explain depth, time and safety of marinades and salt."
+  },
+  "count-back-from-dinner": {
+   "title": "Count back from dinner",
+   "materials": "Paper, a pencil and a ruler",
+   "setup": "Dinner: {when}\nThe plan: {plan}",
+   "say": "Draw a line that ends at dinner.\nGo backwards: rest, cooking, drying off, time in the bowl, mixing and shopping.\nBeside each stretch, write cold or warm. Add up the warm ones.\nWrite a name beside each step. Raw meat, blades and heat are for a grown-up.\nDraw two jars, one for the raw food and one for the table. When is the second one filled?\nCompare with this answer:\n{key}\nWhat would change if dinner were two hours late?",
+   "watch": [
+    {
+     "see": "If the table sauce comes from the bowl at the end:",
+     "means": "It has met raw meat.",
+     "next": "Move that step before the meat."
+    },
+    {
+     "see": "If there is a warm stretch of an hour:",
+     "means": "It counts toward the two hours in all, or one hour above 90°F.",
+     "next": "Shorten it, or put it into the cold."
+    },
+    {
+     "see": "If your name stands beside raw meat:",
+     "means": "That job is for a grown-up.",
+     "next": "Take the mixing, the clock and the table."
+    },
+    {
+     "see": "If the thick piece gets only half an hour:",
+     "means": "Then it is seasoned outside only.",
+     "next": "Say so in the plan, or salt it the day before."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "chicken legs in yogurt; 12 to 24 hours in the cold; 45 minutes in the oven": "Chicken legs in yogurt.\n12 to 24 hours in the cold.\n45 minutes in the oven.",
+    "into the bowl between Thursday 5:45 p.m. and Friday 5:45 a.m.; oven 5:45 p.m.; done at 165°F, not at a time; two hours late: it stays in the cold": "Into the bowl between Thursday 5:45 p.m. and Friday 5:45 a.m.\nOven at 5:45 p.m.\nIt is done at 165°F, not at a time.\nTwo hours late: it stays in the cold.",
+    "shrimp in lemon; 20 minutes in the cold; 5 minutes in the pan": "Shrimp in lemon.\n20 minutes in the cold.\n5 minutes in the pan.",
+    "into the bowl at 12:35, pan at 12:55; two hours late: do not start the lemon yet": "Into the bowl at 12:35, pan at 12:55.\nTwo hours late: do not start the lemon yet.",
+    "turkey breast, dry salt; 24 hours in the cold; 90 minutes in the oven; 15 minutes of rest": "Turkey breast, dry salt.\n24 hours in the cold.\n90 minutes in the oven.\n15 minutes of rest.",
+    "oven 10:15 a.m., salt Saturday 10:15 a.m.; lowest shelf, dish with a rim": "Salt on Saturday at 10:15 a.m., oven at 10:15 a.m. on Sunday.\nLowest shelf, in a dish with a rim.",
+    "tofu slices in soy sauce and ginger; 1 hour in the cold; 10 minutes in the pan": "Tofu slices in soy sauce and ginger.\n1 hour in the cold.\n10 minutes in the pan.",
+    "into the bowl at 5:50, pan at 6:50; the reader can do all but the sharp knife and the pan; soy sauce often holds wheat": "Into the bowl at 5:50, pan at 6:50.\nYou can do all but the sharp knife and the pan.\nSoy sauce often holds wheat.",
+    "mushrooms and peppers in oil and vinegar; 30 minutes; 25 minutes on a tray in the oven": "Mushrooms and peppers in oil and vinegar.\n30 minutes.\n25 minutes on a tray in the oven.",
+    "into the bowl at 5:05, oven at 5:35; a grown-up at the oven door": "Into the bowl at 5:05, oven at 5:35.\nA grown-up is at the oven door.",
+    "Friday 6:30 p.m.": "Friday 6:30 p.m.",
+    "Saturday 1 p.m.": "Saturday 1 p.m.",
+    "Sunday 12 noon": "Sunday 12 noon",
+    "Wednesday 7 p.m.": "Wednesday 7 p.m.",
+    "Tuesday 6 p.m.": "Tuesday 6 p.m."
+   }
+  },
+  "how-deep-does-it-go": {
+   "title": "How deep does it go?",
+   "materials": "Squared paper, two colors, and a calculator if you like",
+   "setup": "A piece seen from the end: {size} squares.\nThe marinade reaches {deep} squares deep from every side.",
+   "say": "Draw the piece. One square is 1 millimeter of real food, or make it as large as your paper allows.\nColor the edge that the marinade reaches.\nCount the colored squares and all the squares.\nWhich share is that?\nNow cut the piece in half and count again. The cut makes new edges.\nCompare with this answer:\n{key}\nWrite one sentence: why do cooks cut before they marinate, and what can salt do that garlic cannot?",
+   "watch": [
+    {
+     "see": "If you took the depth away from one side only:",
+     "means": "The liquid comes from all sides.",
+     "next": "Take it off twice: left and right, top and bottom."
+    },
+    {
+     "see": "If the cut did not change your number:",
+     "means": "The new edges are missing.",
+     "next": "Draw both halves apart."
+    },
+    {
+     "see": "If you ask whether 2 millimeters is right for every food:",
+     "means": "It is not. Thin, wet or cut foods take more.",
+     "next": "Write what would change it."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "inside 16 × 16 = 256, edge 144 of 400: 36%; two halves of 10 by 20: inside 6 × 16 = 96 each, edge 208 of 400: 52%": "Inside: 16 × 16 = 256. Edge: 144 of 400, or 36%.\nTwo halves of 10 by 20: inside 6 × 16 = 96 each.\nEdge: 208 of 400, or 52%.",
+    "inside 6 × 26 = 156, edge 144 of 300: 48%; two halves of 10 by 15: inside 6 × 11 = 66 each, edge 168 of 300: 56%": "Inside: 6 × 26 = 156. Edge: 144 of 300, or 48%.\nTwo halves of 10 by 15: inside 6 × 11 = 66 each.\nEdge: 168 of 300, or 56%.",
+    "inside 6 × 6 = 36, edge 108 of 144: 75%; two halves of 6 by 12: inside 0, edge all": "Inside: 6 × 6 = 36. Edge: 108 of 144, or 75%.\nTwo halves of 6 by 12: nothing inside, all is edge.",
+    "inside 36 × 16 = 576, edge 224 of 800: 28%; two halves of 20 by 20: edge 288 of 800: 36%": "Inside: 36 × 16 = 576. Edge: 224 of 800, or 28%.\nTwo halves of 20 by 20: edge 288 of 800, or 36%.",
+    "inside 24 × 24 = 576, edge 324 of 900: 36%; two halves of 15 by 30: inside 9 × 24 = 216 each, edge 468 of 900: 52%": "Inside: 24 × 24 = 576. Edge: 324 of 900, or 36%.\nTwo halves of 15 by 30: inside 9 × 24 = 216 each.\nEdge: 468 of 900, or 52%.",
+    "20 by 20": "20 by 20",
+    "10 by 30": "10 by 30",
+    "12 by 12": "12 by 12",
+    "40 by 20": "40 by 20",
+    "30 by 30": "30 by 30"
+   }
+  }
+ },
+ "lines": {
+  "mar.k": "Cold, clean and long enough.",
+  "mar.s": "Germs get time or a way.",
+  "mar.t": "Too much sour time.",
+  "mar.n": "No time, or no way in.",
+  "mar.r1": "Thin pieces, cold, and soy sauce is salty.",
+  "mar.r2": "Short enough for something so tender.",
+  "mar.r3": "Yogurt is mild, and all of it stays cold.",
+  "mar.r4": "Salt gets hours, and nothing drips.",
+  "mar.r5": "The jar never meets raw juice.",
+  "mar.r6": "They are thin and drink fast.",
+  "mar.r7": "That is a quick pickle, eaten soon.",
+  "mar.r8": "Salt had time, and the heat is right.",
+  "mar.r9": "Four hours warm are more than two.",
+  "mar.r10": "Raw juice on food that is ready to eat.",
+  "mar.r11": "Sour does not cook: it counts as raw fish.",
+  "mar.r12": "It touched raw chicken.",
+  "mar.r13": "Drops can fall on the salad.",
+  "mar.r14": "The bowl is full of raw juice.",
+  "mar.r15": "The plate still holds raw juice.",
+  "mar.r16": "60°F is not cold enough.",
+  "mar.r17": "The surface goes chalky and falls apart.",
+  "mar.r18": "Small and tender, far too long in something sour.",
+  "mar.r19": "The fruit cuts up the protein until it is mush.",
+  "mar.r20": "Delicate pieces turn rubbery.",
+  "mar.r21": "The outside gets soft and sour.",
+  "mar.r22": "The fruit goes on working all night.",
+  "mar.r23": "All you taste in the end is sour.",
+  "mar.r24": "Too short, and herbs hardly go in.",
+  "mar.r25": "The skin keeps it out.",
+  "mar.r26": "Herb smell stays outside, and no salt goes in.",
+  "mar.r27": "The inside never met it.",
+  "mar.r28": "Parsley lies on top and does not wander.",
+  "mar.r29": "Nothing goes through the dry skin.",
+  "mar.r30": "It never touches the meat.",
+  "mar": "Somebody plans this. What do you say? Tap one. Then tap the check mark.",
+  "brn.i1": "Where is the red? Tap one. Then tap the check mark.",
+  "brn.i1.why": "Most colors and smells stay in the outer few millimeters.",
+  "brn.i2": "Which one takes on more flavor? Tap one. Then tap the check mark.",
+  "brn.i2.why": "More surface for each bite.",
+  "brn.i3": "Which of them goes in deepest? Tap one. Then tap the check mark.",
+  "brn.i3.why": "Salt is tiny and dissolves; most of the others stay near the surface.",
+  "brn.i4": "Which one is likely to be juicier? Tap one. Then tap the check mark.",
+  "brn.i4.why": "Salt changes the protein so that it squeezes out less juice.",
+  "brn.i5": "Where did the water go? Tap one. Then tap the check mark.",
+  "brn.i5.why": "Salt first draws water out; the salty water is then taken up again.",
+  "brn.i6": "What has happened? Tap one. Then tap the check mark.",
+  "brn.i6.why": "Sour changes protein; it does not kill all germs and parasites.",
+  "brn.i7": "What do you say? Tap one. Then tap the check mark.",
+  "brn.i7.why": "Raw meat grows germs in the warm, also in something sour.",
+  "brn.i8": "What happens to it? Tap one. Then tap the check mark.",
+  "brn.i8.why": "It is full of raw juice; our rule is to never use it again.",
+  "brn.i9": "How does it work safely? Tap one. Then tap the check mark.",
+  "brn.i9.why": "What never met the raw meat is clean.",
+  "brn.i10": "Which one fits? Tap one. Then tap the check mark.",
+  "brn.i10.why": "Yogurt is only mildly sour and forgives a night.",
+  "brn.i11": "Why? Tap one. Then tap the check mark.",
+  "brn.i11.why": "Enzymes are helpers that cut protein; heat destroys them.",
+  "brn.i12": "What helps more? Tap one. Then tap the check mark.",
+  "brn.i12.why": "Salt and thin pieces bring taste to each bite.",
+  "brn.i13": "Why the difference? Tap one. Then tap the check mark.",
+  "brn.i13.why": "Delicate protein is changed quickly by something sour.",
+  "brn.i14": "How much salt for 2,500 grams of water? Tap one. Then tap the check mark.",
+  "brn.i14.why": "2,500 ÷ 1,000 = 2.5, and 2.5 × 50 = 125.",
+  "brn.i15": "What about the amount? Tap one. Then tap the check mark.",
+  "brn.i15.why": "Fine salt packs closer, so a cup of it holds more salt.",
+  "brn.i16": "What about more salt? Tap one. Then tap the check mark.",
+  "brn.i16.why": "Read the label: some meat is salted before it is sold. Nobody tastes raw chicken to find out.",
+  "brn.i17": "Where does it stand? Tap one. Then tap the check mark.",
+  "brn.i17.why": "If it leaks, nothing below gets the drops.",
+  "brn.i18": "By when should it be cooked? Tap one. Then tap the check mark.",
+  "brn.i18.why": "Raw chicken keeps 1 to 2 days in the cold, marinade or not.",
+  "brn.i19": "What now? Tap one. Then tap the check mark.",
+  "brn.i19.why": "Four hours warm are too long; heat does not take away every poison.",
+  "brn.i20": "What is wrong? Tap one. Then tap the check mark.",
+  "brn.i20.why": "A clean brush and sauce that was set aside.",
+  "brn.i21": "What is different? Tap one. Then tap the check mark.",
+  "brn.i21.why": "Salt draws water out and seasons.",
+  "brn.i22": "What should happen first? Tap one. Then tap the check mark.",
+  "brn.i22.why": "Water has to boil away before anything browns; a grown-up dries it and throws the paper away.",
+  "brn.i23": "What was it? Tap one. Then tap the check mark.",
+  "brn.i23.why": "Lower heat, or honey near the end.",
+  "brn.i24": "What is more likely? Tap one. Then tap the check mark.",
+  "brn.i24.why": "Sour works at the surface; tough cuts get soft by slow cooking.",
+  "brn.i25": "What becomes easier? Tap one. Then tap the check mark.",
+  "brn.i25.why": "Cooked beans still go into the cold within two hours.",
+  "brn.i26": "What is needed? Tap one. Then tap the check mark.",
+  "brn.i26.why": "Rinsing does not take an allergen away, and it spreads raw juice.",
+  "brn.i27": "What is your part? Tap one. Then tap the check mark.",
+  "brn.i27.why": "The mixing comes first, before anything raw is near.",
+  "brn.i28": "Which rings first? Tap one. Then tap the check mark.",
+  "brn.i28.why": "Shrimp 15 to 30 minutes; the others stand a night.",
+  "brn.i29": "What is different? Tap one. Then tap the check mark.",
+  "brn.i29.why": "Salt needs time to wander.",
+  "brn.i30": "What do you say? Tap one. Then tap the check mark.",
+  "brn.i30.why": "The taste test comes before the meat."
+ }
+}

@@ -360,7 +360,7 @@
      {
       "id": "secret",
       "show": "A coach says: “Our rule is that you tell nobody at home what we do here.”",
-      "a": "Tell a grown-up you trust, today.",
+      "a": "Tell a grown-up you trust right away.",
       "no": {
        "Keep the rule, for he is the coach.": "rule-is-rule",
        "Wait until you are older.": "rule-is-rule"

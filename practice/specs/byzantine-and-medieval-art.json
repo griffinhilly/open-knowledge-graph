@@ -1,0 +1,932 @@
+{
+ "topic": "byzantine-and-medieval-art",
+ "learner": "self",
+ "understand": {
+  "kinds": "icons, mosaics, painted books and glass differ in material, light and use",
+  "light": "many works were made for moving light or daylight from behind; a photo hides this",
+  "aim": "a front view and a gold ground can serve prayer; that is a choice, but “all” and “always” are wrong",
+  "icons": "the Council of 787 allowed honor for images and kept worship for God; the honor goes to the person shown",
+  "sides": "in the quarrel over images both sides argued from faith; one side’s texts survive mostly through the other",
+  "limits": "who paid, who looked and what gold meant must be shown case by case",
+  "names": "Byzantine and medieval are names given later"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells the four kinds of work by how they were made and used"
+  },
+  "weigh": {
+   "claim": "explain",
+   "does": "tests common claims about this art against a fact"
+  },
+  "light": {
+   "claim": "transfer",
+   "does": "finds out what moving light does to a shining ground"
+  },
+  "page": {
+   "claim": "produce",
+   "does": "plans a page where letter, size and margin do some work"
+  }
+ },
+ "errors": {
+  "gold-means-one-thing": {
+   "looks": "takes gold as the sign of one kind of work",
+   "suggests": "gold occurs in icons, mosaics and books",
+   "next": "what is the gold lying on?"
+  },
+  "overlooks-the-support": {
+   "looks": "does not notice what the work is made on",
+   "suggests": "the picture is more striking",
+   "next": "wood, wall, skin or glass?"
+  },
+  "overlooks-the-light": {
+   "looks": "does not ask where the light comes from",
+   "suggests": "most pictures are lit from the front",
+   "next": "does light fall on it, or come through?"
+  },
+  "picks-a-case-that-agrees": {
+   "looks": "picks an example that fits the claim it should test",
+   "suggests": "it belongs to the topic",
+   "next": "would the claim be in trouble if this were true?"
+  },
+  "wrong-time": {
+   "looks": "uses a case from another time",
+   "suggests": "it shows the right thing",
+   "next": "check the century"
+  },
+  "mixes-honor-and-worship": {
+   "looks": "does not keep honor and worship apart",
+   "suggests": "both show in the same gestures",
+   "next": "what goes to the person, what to God alone?"
+  },
+  "one-side-only": {
+   "looks": "tells only one side or drops one",
+   "suggests": "one side is easier to follow",
+   "next": "what would the other side say?"
+  },
+  "source-without-care": {
+   "looks": "trusts or rejects a source without asking",
+   "suggests": "it is old, or in print",
+   "next": "who wrote it, and for whom?"
+  },
+  "makes-up-a-story": {
+   "looks": "gives a cause that nothing supports",
+   "suggests": "it sounds like a story",
+   "next": "which word in the text points to it?"
+  },
+  "overlooks-a-given-fact": {
+   "looks": "misses a fact that the text gives",
+   "suggests": "there are several facts",
+   "next": "read it again slowly"
+  },
+  "modern-eyes": {
+   "looks": "judges by today’s habits",
+   "suggests": "you know today’s pictures best",
+   "next": "what was it for at that time?"
+  },
+  "goes-past-the-evidence": {
+   "looks": "lets one person speak for all",
+   "suggests": "the source is strong for one person",
+   "next": "for whom does it speak?"
+  },
+  "flat-means-early": {
+   "looks": "dates by style alone",
+   "suggests": "many flat works are early",
+   "next": "were both ways used at one time?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-kind-of-work",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 11,
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "i": "icon on a wood panel",
+     "m": "wall mosaic",
+     "b": "page of a handmade book",
+     "g": "stained glass"
+    },
+    "items": [
+     {
+      "t": "The colors were bound with egg yolk and laid on in thin coats. The board is slightly bent with age.",
+      "g": "i",
+      "e": {
+       "m": "overlooks-the-support",
+       "b": "overlooks-the-support",
+       "g": "overlooks-the-light"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A family keeps it in a corner of the room. They light a lamp before it and pray there.",
+      "g": "i",
+      "e": {
+       "m": "overlooks-the-support",
+       "b": "overlooks-the-support",
+       "g": "overlooks-the-light"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The board is carried through the streets on a feast day. People bow to it as it passes.",
+      "g": "i",
+      "e": {
+       "m": "overlooks-the-support",
+       "b": "overlooks-the-support",
+       "g": "overlooks-the-light"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Linen was glued to the wood. Many coats of fine white ground were rubbed smooth on it.",
+      "g": "i",
+      "e": {
+       "m": "overlooks-the-support",
+       "b": "overlooks-the-support",
+       "g": "overlooks-the-light"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The back shows two wooden bars, set in to stop the boards from bending.",
+      "g": "i",
+      "e": {
+       "m": "overlooks-the-support",
+       "b": "overlooks-the-support",
+       "g": "overlooks-the-light"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A visitor in church kisses the edge of its frame. The painted face looks straight out.",
+      "g": "i",
+      "e": {
+       "m": "overlooks-the-support",
+       "b": "overlooks-the-support",
+       "g": "overlooks-the-light"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A later painter copied it, board for board, for another church. The copy is honored too.",
+      "g": "i",
+      "e": {
+       "m": "overlooks-the-support",
+       "b": "overlooks-the-support",
+       "g": "overlooks-the-light"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Centuries of lamp smoke have browned the varnish. Cleaning brought out a face in egg colors.",
+      "g": "i",
+      "e": {
+       "m": "overlooks-the-support",
+       "b": "overlooks-the-support",
+       "g": "overlooks-the-light"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Gold cubes were set at slightly different angles. The wall glitters when you walk by.",
+      "g": "m",
+      "e": {
+       "i": "gold-means-one-thing",
+       "b": "overlooks-the-support",
+       "g": "overlooks-the-light"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Workers pressed glass cubes into wet plaster, patch by patch, high on a scaffold.",
+      "g": "m",
+      "e": {
+       "i": "overlooks-the-support",
+       "b": "overlooks-the-support",
+       "g": "overlooks-the-light"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Up close the emperor’s cheek falls apart into pink, white and green cubes.",
+      "g": "m",
+      "e": {
+       "i": "overlooks-the-support",
+       "b": "overlooks-the-support",
+       "g": "overlooks-the-light"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Some cubes fell out. Their empty beds can still be seen in the plaster.",
+      "g": "m",
+      "e": {
+       "i": "overlooks-the-support",
+       "b": "overlooks-the-support",
+       "g": "overlooks-the-light"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The curved half dome over the altar is covered with it. Gold leaf is sealed between layers of glass.",
+      "g": "m",
+      "e": {
+       "i": "gold-means-one-thing",
+       "b": "overlooks-the-support",
+       "g": "overlooks-the-light"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A count was made of the pieces in one square meter: about ten thousand.",
+      "g": "m",
+      "e": {
+       "i": "overlooks-the-support",
+       "b": "overlooks-the-support",
+       "g": "overlooks-the-light"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "To save cost, the makers left wider gaps between the pieces high up on the wall.",
+      "g": "m",
+      "e": {
+       "i": "overlooks-the-support",
+       "b": "overlooks-the-support",
+       "g": "overlooks-the-light"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "In Ravenna, Justinian and his court stand on a church wall. The faces are set piece by piece.",
+      "g": "m",
+      "e": {
+       "i": "overlooks-the-support",
+       "b": "overlooks-the-support",
+       "g": "overlooks-the-light"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The first letter fills half the sheet. Birds and vines climb through it.",
+      "g": "b",
+      "e": {
+       "i": "overlooks-the-support",
+       "m": "overlooks-the-support",
+       "g": "overlooks-the-support"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Ruled lines, made with a dry point, still show between the rows of writing.",
+      "g": "b",
+      "e": {
+       "i": "overlooks-the-support",
+       "m": "overlooks-the-support",
+       "g": "overlooks-the-support"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A calf’s skin was scraped, stretched and dried. Two people wrote on it with quills.",
+      "g": "b",
+      "e": {
+       "i": "overlooks-the-support",
+       "m": "overlooks-the-support",
+       "g": "overlooks-the-support"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A few holes from the skin remain. The scribe simply wrote around them.",
+      "g": "b",
+      "e": {
+       "i": "overlooks-the-support",
+       "m": "overlooks-the-support",
+       "g": "overlooks-the-support"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "It was kept shut for most of the year. So its blue is as fresh as on the first day.",
+      "g": "b",
+      "e": {
+       "i": "overlooks-the-support",
+       "m": "overlooks-the-support",
+       "g": "overlooks-the-support"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "In the margin a tired writer notes that his hand is cold.",
+      "g": "b",
+      "e": {
+       "i": "overlooks-the-support",
+       "m": "overlooks-the-support",
+       "g": "overlooks-the-support"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "You turn it over and find the text going on at the back.",
+      "g": "b",
+      "e": {
+       "i": "overlooks-the-support",
+       "m": "overlooks-the-support",
+       "g": "overlooks-the-support"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Gold leaf was rubbed with a smooth tooth until it shone. Below it stand four lines of a psalm.",
+      "g": "b",
+      "e": {
+       "i": "gold-means-one-thing",
+       "m": "overlooks-the-support",
+       "g": "overlooks-the-support"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "At noon it throws red and blue patches on the floor. At night it looks black from inside.",
+      "g": "g",
+      "e": {
+       "i": "overlooks-the-light",
+       "m": "overlooks-the-light",
+       "b": "overlooks-the-support"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Strips of lead run round every blue piece. Iron bars hold it against the wind.",
+      "g": "g",
+      "e": {
+       "i": "overlooks-the-light",
+       "m": "overlooks-the-light",
+       "b": "overlooks-the-support"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The blue comes from cobalt that was melted into the material itself.",
+      "g": "g",
+      "e": {
+       "i": "overlooks-the-light",
+       "m": "overlooks-the-light",
+       "b": "overlooks-the-support"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Faces and folds were drawn with a dark, gritty paint and then baked in a kiln.",
+      "g": "g",
+      "e": {
+       "i": "overlooks-the-light",
+       "m": "overlooks-the-light",
+       "b": "overlooks-the-support"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A storm broke three pieces. Rain came in on the choir until they were replaced.",
+      "g": "g",
+      "e": {
+       "i": "overlooks-the-light",
+       "m": "overlooks-the-light",
+       "b": "overlooks-the-support"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "In wartime it was taken down, packed in crates and set back between the stone bars.",
+      "g": "g",
+      "e": {
+       "i": "overlooks-the-light",
+       "m": "overlooks-the-light",
+       "b": "overlooks-the-support"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "From outside it is dull and gray. The story can be read only from inside.",
+      "g": "g",
+      "e": {
+       "i": "overlooks-the-light",
+       "m": "overlooks-the-light",
+       "b": "overlooks-the-support"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A cloud passes, and the whole nave turns darker and bluer.",
+      "g": "g",
+      "e": {
+       "i": "overlooks-the-light",
+       "m": "overlooks-the-light",
+       "b": "overlooks-the-support"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "weigh-the-claim",
+   "can": "weigh",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "ask": "claim",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“They painted flat figures because they had forgotten how to do better.”",
+      "a": "the Paris Psalter, with shaded figures in a landscape",
+      "no": {
+       "an icon with a gold ground and a stiff, front view": "picks-a-case-that-agrees",
+       "a Roman wall painting from before the year 79": "wrong-time"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“All Byzantine art is flat.”",
+      "a": "one shaded figure of the time",
+      "no": {
+       "ten more flat figures of the time": "picks-a-case-that-agrees",
+       "a modern photo of Istanbul": "wrong-time"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "An icon shows a saint. The Council of 787 said: honor given to the image goes to the person shown.",
+      "a": "bowing to the image, but not worship of it",
+      "no": {
+       "worship of the wood and paint themselves": "mixes-honor-and-worship",
+       "looking at it, but no sign of honor": "mixes-honor-and-worship"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The emperors who banned icons feared the worship of things. The defenders said that God had become visible in Christ.",
+      "a": "Both sides argued from their faith.",
+      "no": {
+       "One side had faith and the other hated art.": "one-side-only",
+       "Neither side cared about religion at all.": "one-side-only"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Little is left of what the icon breakers wrote. Most of it we know from their opponents.",
+      "a": "use it with care and say where it comes from",
+      "no": {
+       "trust it fully, for enemies know each other": "source-without-care",
+       "leave the icon breakers out of the story": "one-side-only"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Gold leaf is so thin that one coin gives a very large sheet.",
+      "a": "A gold ground was always the costliest part.",
+      "no": {
+       "A gold ground makes you think of light.": "picks-a-case-that-agrees",
+       "A gold ground shines in the light of candles.": "picks-a-case-that-agrees"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Candles burn in front of a panel with a gold ground.",
+      "a": "The ground flickers, and the figure stands dark or bright.",
+      "no": {
+       "The gold melts a little, and the figure begins to sink.": "makes-up-a-story",
+       "The paint changes its color for good, from red to blue.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Pope Gregory wrote about 600 that pictures can teach those who do not read.",
+      "a": "that all pictures were made only for them",
+      "no": {
+       "that pictures can teach a story": "overlooks-a-given-fact",
+       "that people without letters can learn from them": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "High windows at Chartres tell long stories. From the floor you can hardly make out the scenes.",
+      "a": "that they only served to teach",
+      "no": {
+       "that they were made of glass": "makes-up-a-story",
+       "that they show any stories at all": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Bakers, furriers and other trades appear at the foot of some windows in Chartres.",
+      "a": "A picture of bakers is not a receipt.",
+      "no": {
+       "Bakers were not allowed to go to church.": "makes-up-a-story",
+       "There was no bread in the town then.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The Bible in pictures for poor preachers, the Biblia pauperum, was a printed or painted book.",
+      "a": "Books were too dear, and the pages have much text.",
+      "no": {
+       "Poor people did not like pictures of the Bible.": "makes-up-a-story",
+       "It showed only plants and animals.": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "One book from about 800 used the skins of about 150 calves or more.",
+      "a": "They had herds, land and time.",
+      "no": {
+       "They lived without any animals.": "overlooks-a-given-fact",
+       "They wanted a cheap book for each home.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A king in a book is twice as large as his servants.",
+      "a": "rank",
+      "no": {
+       "distance": "modern-eyes",
+       "age": "modern-eyes"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Christ is large in the middle of a carved doorway. The people below are tiny.",
+      "a": "compare who is large in other doorways",
+      "no": {
+       "measure the people who walk through today": "makes-up-a-story",
+       "ask which figure looks the kindest": "modern-eyes"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "San Vitale in Ravenna shows Justinian with a halo. As far as we know, he was never in the city.",
+      "a": "that he is present as ruler and in the church’s rite",
+      "no": {
+       "that he came to the opening and stood right there": "source-without-care",
+       "that he laid the mosaic with his own hands": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Hagia Sophia was a church from 537, later a mosque, then a museum, and is a mosque again since 2020.",
+      "a": "Its meaning has changed with its users.",
+      "no": {
+       "It lost all meaning after the first change.": "one-side-only",
+       "Only its first use really counts.": "one-side-only"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Suger of Saint-Denis wrote in the 1140s that shining things lift the mind to higher light.",
+      "a": "what Suger wanted his choir to do",
+      "no": {
+       "what each visitor to the choir really felt": "goes-past-the-evidence",
+       "what all builders in Europe were thinking": "goes-past-the-evidence"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A handbook says: “Gothic churches are dark.” You read that Saint-Denis was praised for its light.",
+      "a": "find out how many windows are still old",
+      "no": {
+       "decide that the old writer was blind": "makes-up-a-story",
+       "decide that the handbook must be right": "source-without-care"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Medieval painters seldom signed. We have some names from contracts.",
+      "a": "that we have to look in other sources",
+      "no": {
+       "that the maker was ashamed of the work": "modern-eyes",
+       "that nobody in particular made it": "modern-eyes"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In a book of the 1100s a nun is painted inside a large letter. The words say that Guda wrote and painted the book.",
+      "a": "“Only men made books.”",
+      "no": {
+       "“Books were made by hand.”": "picks-a-case-that-agrees",
+       "“Nuns could read.”": "picks-a-case-that-agrees"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two pictures of Mary: one flat on gold, one with a landscape and shadows. The label gives no date.",
+      "a": "Not safely, since styles overlap.",
+      "no": {
+       "Yes, the flat one must be older by centuries.": "flat-means-early",
+       "Yes, the one with shadows must be modern.": "flat-means-early"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Orthodox painters today still make icons by rules handed down for centuries.",
+      "a": "Icons are a living art.",
+      "no": {
+       "Icons ended in the year 1453.": "wrong-time",
+       "Icons are copies without any value.": "modern-eyes"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "An icon stands in a museum case, under a spotlight, with a number.",
+      "a": "how people meet it",
+      "no": {
+       "what the panel is made of": "overlooks-a-given-fact",
+       "who is shown on it": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“Medieval” comes from words for “middle age”. Scholars of the 1400s used such words for the time before them.",
+      "a": "that people then did not live in a “middle”",
+      "no": {
+       "that the time had a beginning and an end": "overlooks-a-given-fact",
+       "that kings and churches existed at that time": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The people we call Byzantines called themselves Romans.",
+      "a": "It is a name given by others, later.",
+      "no": {
+       "It is what they shouted at their feasts.": "makes-up-a-story",
+       "It means that they came from Italy.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Monks at one time and place filled pages with knots and beasts. There is almost no empty space.",
+      "a": "What did the makers want a reader to do here?",
+      "no": {
+       "Why did they not know how to stop?": "modern-eyes",
+       "Who would hang this up at home now?": "modern-eyes"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A picture has no shadows, and all the figures look at you.",
+      "a": "bring the figure face to face with you",
+      "no": {
+       "show that the painter was in a hurry": "modern-eyes",
+       "hide what the figure is wearing": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You want to know if a gold ground means “heaven” in one certain picture.",
+      "a": "texts and other pictures from the same place and time",
+      "no": {
+       "the price of gold on the day when you ask": "wrong-time",
+       "the feeling that you have when you see gold": "modern-eyes"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "In a sermon of the year 867, a preacher in today’s Istanbul praised a new church picture of Mary for how lifelike it was.",
+      "a": "What looks stiff to us could look alive to them.",
+      "no": {
+       "The preacher had never seen the picture himself.": "source-without-care",
+       "The picture must have been much newer.": "wrong-time"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Jews, Muslims and Christians all made rich books in medieval Spain. Some workshops shared patterns.",
+      "a": "the books and buildings of the other faiths",
+      "no": {
+       "the books that Christian monks painted": "overlooks-a-given-fact",
+       "the glass in the windows of cathedrals": "overlooks-a-given-fact"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "light-that-moves",
+   "can": "light",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a sheet of gold paper or a smooth candy wrapper"
+     },
+     {
+      "w": "a sheet of aluminum foil, colored yellow with a marker"
+     }
+    ]
+   },
+   "materials": "stiff paper, scissors, glue, dark pencils, a flashlight; a phone or camera if you have one",
+   "setup": "make a small panel with a shining ground from {w}",
+   "ask": "draw a simple figure that looks straight ahead: a runner, a musician or yourself | cut it out and glue it on the shining sheet | darken the room and move the flashlight slowly round the panel | write down what the ground does and what the figure does | take a photo, or imagine one: what is lost in it? | write two sentences for a museum: how should such a panel be lit, and why?",
+   "watch": [
+    {
+     "see": "the foil only dazzles",
+     "means": "the light hits it straight on",
+     "next": "hold the light low, from the side"
+    },
+    {
+     "see": "you say: “gold means rich”",
+     "means": "that is one meaning of many",
+     "next": "what did you see the gold do?"
+    },
+    {
+     "see": "you say: “it needs a landscape”",
+     "means": "you judge it by another aim",
+     "next": "what would a landscape take away here?"
+    }
+   ],
+   "safety": "use a flashlight, no candles"
+  },
+  {
+   "id": "story-page",
+   "can": "page",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a day when a promise was kept"
+     },
+     {
+      "s": "how a city got its river"
+     },
+     {
+      "s": "a fable with a fox"
+     }
+    ]
+   },
+   "materials": "paper, ruler, pencil, pen, colors",
+   "setup": "a page for a handmade book. Story: {s}",
+   "ask": "rule lines lightly and leave a large box for the first letter | write four to six lines of the story | draw the letter so large that something from the story fits in it | make one figure larger than the rest; decide what the size should tell | add a small note in the margin, as a scribe might | write on the back: what does the page do that the text alone does not?",
+   "watch": [
+    {
+     "see": "the picture only repeats the words",
+     "means": "that is the easy way",
+     "next": "what can the letter add?"
+    },
+    {
+     "see": "the large figure is just near",
+     "means": "sizes usually mean distance for you",
+     "next": "give a sign that it is rank"
+    },
+    {
+     "see": "the text does not fit",
+     "means": "the lines were not counted first",
+     "next": "count words per line, as the scribes did"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "signs of the saints": "religious-iconography-in-art-history",
+  "size as rank": "art-history-iconography",
+  "what came before in Rome": "ancient-roman-art",
+  "the return of deep space": "linear-perspective-renaissance"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Icon",
+  "https://en.wikipedia.org/wiki/Gold_ground",
+  "https://en.wikipedia.org/wiki/Second_Council_of_Nicaea",
+  "https://en.wikipedia.org/wiki/Byzantine_Iconoclasm",
+  "https://en.wikipedia.org/wiki/Hagia_Sophia",
+  "https://en.wikipedia.org/wiki/Basilica_of_San_Vitale",
+  "https://en.wikipedia.org/wiki/Paris_Psalter",
+  "https://en.wikipedia.org/wiki/Book_of_Kells",
+  "https://en.wikipedia.org/wiki/Illuminated_manuscript",
+  "https://en.wikipedia.org/wiki/Stained_glass",
+  "https://en.wikipedia.org/wiki/Chartres_Cathedral",
+  "https://en.wikipedia.org/wiki/Basilica_of_Saint-Denis",
+  "https://en.wikipedia.org/wiki/Biblia_pauperum",
+  "https://en.wikipedia.org/wiki/Middle_Ages"
+ ],
+ "lines": {
+  "kind": "Read the note about making or use. Which kind of work is it?",
+  "kind.i": "Most icons were painted on a wood panel, often with colors bound in egg.",
+  "kind.m": "A mosaic is set from many small cubes pressed into plaster.",
+  "kind.b": "A handmade book is written and painted on prepared animal skin.",
+  "kind.g": "Stained glass is lit from behind and held together by strips of lead.",
+  "kind.r1": "Egg colors on a board: that is a painted panel.",
+  "kind.r2": "A panel fits in a room, and people pray before it.",
+  "kind.r3": "A panel can be carried in a procession.",
+  "kind.r4": "This is how a panel was made ready for paint.",
+  "kind.r5": "Bars on the back belong to a wood panel.",
+  "kind.r6": "A framed panel can hang within reach.",
+  "kind.r7": "Panels were copied so that others could pray before them.",
+  "kind.r8": "Varnish over egg colors points to a panel.",
+  "kind.r9": "Tilted cubes throw light in many directions.",
+  "kind.r10": "Cubes in plaster make a mosaic.",
+  "kind.r11": "The cheek is built from cubes.",
+  "kind.r12": "Only a mosaic leaves beds of cubes.",
+  "kind.r13": "Gold cubes were made like this, with leaf under glass.",
+  "kind.r14": "Thousands of pieces per square meter are cubes.",
+  "kind.r15": "High up, no one sees the gaps between cubes.",
+  "kind.r16": "The panel in San Vitale is set from small pieces.",
+  "kind.r17": "A giant first letter starts a text.",
+  "kind.r18": "Lines were ruled for the scribe.",
+  "kind.r19": "Quills on calf skin make a page.",
+  "kind.r20": "Skin has natural holes. Scribes worked round them.",
+  "kind.r21": "A closed book keeps light away from the colors.",
+  "kind.r22": "Notes in the margin come from scribes.",
+  "kind.r23": "Text on both sides belongs to a leaf.",
+  "kind.r24": "Gold above lines of text: a painted page.",
+  "kind.r25": "It needs daylight from outside.",
+  "kind.r26": "Lead and iron hold a window.",
+  "kind.r27": "The color is in the glass, not on it.",
+  "kind.r28": "Dark paint was fired onto the glass.",
+  "kind.r29": "A window keeps out rain.",
+  "kind.r30": "Windows sit between bars of stone.",
+  "kind.r31": "Daylight has to come through it.",
+  "kind.r32": "Its light changes with the sky.",
+  "claim.i1": "Which work speaks against this?",
+  "claim.i1.why": "It was made in Constantinople in the 900s. The old skill was known there.",
+  "claim.i2": "What does it take to correct this?",
+  "claim.i2.why": "“All” falls with a single good example. Say “often” or “many”.",
+  "claim.i3": "What did the council allow?",
+  "claim.i3.why": "Worship was for God alone. This difference carried the whole decision.",
+  "claim.i4": "What is a fair summary?",
+  "claim.i4.why": "You can report both reasons without picking a side.",
+  "claim.i5": "What should a historian do?",
+  "claim.i5.why": "A quotation by an enemy can be shortened or bent.",
+  "claim.i6": "Which belief does this put in doubt?",
+  "claim.i6.why": "Good blue could cost more. Gold mattered for its light and its meaning.",
+  "claim.i7": "What happens that a photo cannot show?",
+  "claim.i7.why": "The panel was made for moving light. A photo freezes one moment.",
+  "claim.i8": "What did he not write?",
+  "claim.i8.why": "His letter defends pictures against a bishop who had smashed some. It does not give their only use.",
+  "claim.i9": "What does this make you doubt?",
+  "claim.i9.why": "They also filled the room with colored light and honored the saints.",
+  "claim.i10": "Why is “the bakers paid for it” not certain?",
+  "claim.i10.why": "Many historians now doubt that the guilds paid. The church may have chosen the scenes.",
+  "claim.i11": "Why was it hardly a book for the poorest?",
+  "claim.i11.why": "The name is misleading. It was used mostly by clergy and other readers.",
+  "claim.i12": "What does that tell about its makers?",
+  "claim.i12.why": "Such a book cost a great deal. It was treated like a treasure.",
+  "claim.i13": "What may the size mean?",
+  "claim.i13.why": "Large can mean important. It can also be needed for the design. Check other pages.",
+  "claim.i14": "How would you test “large means important” here?",
+  "claim.i14.why": "If kings, angels and saints follow the same order, the rule holds.",
+  "claim.i15": "What does the picture claim?",
+  "claim.i15.why": "The picture stands in for him. It is not a report of a visit.",
+  "claim.i16": "Which sentence is fair?",
+  "claim.i16.why": "People have cared for it in several faiths. Each use left traces.",
+  "claim.i17": "For what is this strong evidence?",
+  "claim.i17.why": "He paid for it and wrote about it. Visitors may have felt other things.",
+  "claim.i18": "What is the best next step?",
+  "claim.i18.why": "Later glass, dirt or blocked windows can make a church darker than it was.",
+  "claim.i19": "What follows from a missing signature?",
+  "claim.i19.why": "Bills, letters and notes in books can name a maker.",
+  "claim.i20": "Which claim does this help to correct?",
+  "claim.i20.why": "Guda was a nun in Germany. Other women who made books are known as well.",
+  "claim.i21": "Can you date them by style alone?",
+  "claim.i21.why": "Flat gold grounds were still used when others painted landscapes.",
+  "claim.i22": "Which sentence fits?",
+  "claim.i22.why": "They are made and prayed before now, not only in museums.",
+  "claim.i23": "What has changed most?",
+  "claim.i23.why": "It was made for prayer and candlelight. The case turns it into something to look at.",
+  "claim.i24": "What does the name hide?",
+  "claim.i24.why": "They thought of themselves as living now. The name was given later.",
+  "claim.i25": "What does this tell you about “Byzantine”?",
+  "claim.i25.why": "Their empire was the eastern half of the Roman Empire, and it went on until 1453.",
+  "claim.i26": "What is the best question about these pages?",
+  "claim.i26.why": "Slow looking may have been the point. The question starts from their aim.",
+  "claim.i27": "What may the front view do?",
+  "claim.i27.why": "For someone at prayer this matters more than depth.",
+  "claim.i28": "What helps most?",
+  "claim.i28.why": "Gold also stands behind rulers and in letters. Its meaning is not fixed.",
+  "claim.i29": "What does this teach us?",
+  "claim.i29.why": "Our eyes are trained by photos. Theirs were not.",
+  "claim.i30": "What does “medieval art” leave out if it means churches only?",
+  "claim.i30.why": "They belong to the same time and the same towns."
+ }
+}

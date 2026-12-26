@@ -1,0 +1,254 @@
+{
+ "title": "Tax in layers",
+ "intro": "You are learning how income tax is worked out in layers. You also learn the rate on your next dollar and the average rate.",
+ "errors": {
+  "top-rate-on-all": {
+   "means": "You may have taxed all of the income at the top rate.",
+   "next": "How much lies in each layer?"
+  },
+  "forgets-a-layer": {
+   "means": "You may have left out one of the layers.",
+   "next": "Write one line for each layer."
+  },
+  "first-rate-on-all": {
+   "means": "You may have used the first rate for all of it.",
+   "next": "What happens above the first line?"
+  },
+  "wrong-layer": {
+   "means": "You may have put the new money in the wrong layer.",
+   "next": "In which layer does the new money land?"
+  },
+  "taxes-it-all-again": {
+   "means": "You may have taxed the old income again, not only the new dollars.",
+   "next": "Only the new dollars are asked for."
+  },
+  "gives-what-is-kept": {
+   "means": "You may have given what is kept, not the tax.",
+   "next": "Is the tax asked for, or the rest?"
+  },
+  "average-of-the-rates": {
+   "means": "You may have taken the middle of the rates.",
+   "next": "Share the whole tax by the whole income."
+  },
+  "marginal-for-average": {
+   "means": "You may have given the rate on the next dollar as the average.",
+   "next": "That is the next dollar; the question is about all of them."
+  },
+  "raise-is-a-loss": {
+   "means": "You may think that a raise into a higher bracket can leave you with less.",
+   "next": "Which dollars pay the higher rate?"
+  },
+  "lines-never-move": {
+   "means": "You may think that the table stays the same while prices rise.",
+   "next": "What can the pay buy now?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again: what follows from it?"
+  },
+  "whichrateanswersit-as-m": {
+   "means": "You may think that the rate on the next dollar answers every question.",
+   "next": "Is it about a change, or about all of the income?"
+  },
+  "whichrateanswersit-as-a": {
+   "means": "You may think that the average rate is always the number to use.",
+   "next": "Is it about everything, or only about some new dollars?"
+  },
+  "whichrateanswersit-as-n": {
+   "means": "You may think that no rate is meant because the question does not name one.",
+   "next": "Would a rate of any kind help here?"
+  }
+ },
+ "tasks": {
+  "which-rate-answers-it": {
+   "title": "Which rate answers it?",
+   "about": "This checks that you can tell which rate a question needs."
+  },
+  "pour-it-into-the-layers": {
+   "title": "Pour it into the layers",
+   "about": "This checks that you can work out tax layer by layer."
+  },
+  "what-the-layers-say": {
+   "title": "What the layers say",
+   "about": "This checks that you can tell what follows from a table of layers."
+  },
+  "build-your-own-layers": {
+   "title": "Build your own layers",
+   "materials": "Paper, pencil and a ruler.",
+   "setup": "A made-up country with these layers:\n{t}\nThree invented people have this much taxed income: Ama 8,000, Bo 20,000, Cy 60,000.",
+   "say": "1. Draw three tall glasses with lines at the edges of the layers, and fill them.\n2. Work out the tax of each person, layer by layer.\n3. Work out each average rate, which is the tax shared by the income.\n4. Compare:\n{k}\n5. Each of the three earns 1,000 more. How much of it does each keep?\n6. Now change one rate or one line. Before you work it out, say who will notice it.\n7. Write one reason why somebody would like your change and one why somebody would not.",
+   "watch": [
+    {
+     "see": "If Cy’s tax is the top rate times 60,000:",
+     "means": "The lower layers were lost.",
+     "next": "Fill the glass from below, line by line."
+    },
+    {
+     "see": "If an average rate is above the top rate:",
+     "means": "That cannot happen.",
+     "next": "Look for a tax that was counted twice."
+    },
+    {
+     "see": "If your change touches none of the three:",
+     "means": "That is worth knowing.",
+     "next": "Ask how high an income would have to be."
+    },
+    {
+     "see": "If you wrote that one table is the fair one:",
+     "means": "People weigh fairness in different ways.",
+     "next": "Write what the other side would say."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "10% up to 10,000; 20% up to 40,000; 30% above": "10% up to 10,000.\n20% up to 40,000.\n30% above.",
+    "Ama 800, Bo 3,000, Cy 13,000; 10%, 15% and about 21.7%": "Ama 800, Bo 3,000, Cy 13,000.\n10%, 15% and about 21.7%.",
+    "0% up to 10,000; 25% above": "0% up to 10,000.\n25% above.",
+    "Ama 0, Bo 2,500, Cy 12,500; 0%, 12.5% and about 20.8%": "Ama 0, Bo 2,500, Cy 12,500.\n0%, 12.5% and about 20.8%.",
+    "Ama 1,200, Bo 3,000, Cy 9,000; 15% for each": "Ama 1,200, Bo 3,000, Cy 9,000.\n15% for each.",
+    "5% up to 20,000; 10% up to 50,000; 40% above": "5% up to 20,000.\n10% up to 50,000.\n40% above.",
+    "Ama 400, Bo 1,000, Cy 8,000; 5%, 5% and about 13.3%": "Ama 400, Bo 1,000, Cy 8,000.\n5%, 5% and about 13.3%.",
+    "12% up to 8,000; 22% above": "12% up to 8,000.\n22% above.",
+    "Ama 960, Bo 3,600, Cy 12,400; 12%, 18% and about 20.7%": "Ama 960, Bo 3,600, Cy 12,400.\n12%, 18% and about 20.7%."
+   }
+  }
+ },
+ "lines": {
+  "whichrateanswersit": "Which number do you need to answer this? Tap one. Then tap the check mark.",
+  "whichrateanswersit.m": "It is about a change: a bit more or a bit less income.",
+  "whichrateanswersit.a": "It is about the whole tax and the whole income.",
+  "whichrateanswersit.n": "The answer lies somewhere else.",
+  "pouritintothelayers.i1": "How much is the tax in all? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i1.why": "10% of 10,000 is 1,000.\n20% of 10,000 is 2,000.\n30% of 6,000 is 1,800.\nTogether 4,800.",
+  "pouritintothelayers.i2": "How much tax falls on the new money? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i2.why": "The new 1,500 lie in the layer of 30%. 30% of 1,500 is 450.",
+  "pouritintothelayers.i3": "What is the average rate? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i3.why": "10,400 shared by 80,000 is 0.13, and that is 13%.",
+  "pouritintothelayers.i4": "How much is the tax in all? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i4.why": "10% of 10,000 is 1,000.\n20% of 20,000 is 4,000.\n30% of 19,000 is 5,700.\nTogether 10,700.",
+  "pouritintothelayers.i5": "How much tax falls on the new money? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i5.why": "The new 1,000 lie in the layer of 30%. 30% of 1,000 is 300.",
+  "pouritintothelayers.i6": "What is the average rate? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i6.why": "4,500 shared by 25,000 is 0.18, and that is 18%.",
+  "pouritintothelayers.i7": "How much is the tax in all? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i7.why": "10% of 10,000 is 1,000.\n20% of 10,000 is 2,000.\n30% of 8,000 is 2,400.\nTogether 5,400.",
+  "pouritintothelayers.i8": "How much tax falls on the new money? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i8.why": "The new 600 lie in the layer of 30%. 30% of 600 is 180.",
+  "pouritintothelayers.i9": "What is the average rate? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i9.why": "3,000 shared by 20,000 is 0.15, and that is 15%.",
+  "pouritintothelayers.i10": "How much is the tax in all? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i10.why": "10% of 10,000 is 1,000.\n20% of 20,000 is 4,000.\n30% of 9,000 is 2,700.\nTogether 7,700.",
+  "pouritintothelayers.i11": "How much tax falls on the new money? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i11.why": "The new 300 lie in the layer of 30%. 30% of 300 is 90.",
+  "pouritintothelayers.i12": "What is the average rate? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i12.why": "15,200 shared by 80,000 is 0.19, and that is 19%.",
+  "pouritintothelayers.i13": "How much is the tax in all? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i13.why": "10% of 10,000 is 1,000.\n20% of 10,000 is 2,000.\n30% of 12,000 is 3,600.\nTogether 6,600.",
+  "pouritintothelayers.i14": "How much tax falls on the new money? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i14.why": "The new 500 lie in the layer of 30%. 30% of 500 is 150.",
+  "pouritintothelayers.i15": "What is the average rate? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i15.why": "4,200 shared by 30,000 is 0.14, and that is 14%.",
+  "pouritintothelayers.i16": "How much is the tax in all? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i16.why": "10% of 10,000 is 1,000.\n20% of 20,000 is 4,000.\n30% of 16,000 is 4,800.\nTogether 9,800.",
+  "pouritintothelayers.i17": "How much tax falls on the new money? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i17.why": "The new 1,300 lie in the layer of 20%. 20% of 1,300 is 260.",
+  "pouritintothelayers.i18": "What is the average rate? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i18.why": "1,800 shared by 20,000 is 0.09, and that is 9%.",
+  "pouritintothelayers.i19": "How much is the tax in all? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i19.why": "10% of 10,000 is 1,000.\n20% of 10,000 is 2,000.\n30% of 7,000 is 2,100.\nTogether 5,100.",
+  "pouritintothelayers.i20": "How much tax falls on the new money? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i20.why": "The new 1,500 lie in the layer of 20%. 20% of 1,500 is 300.",
+  "pouritintothelayers.i21": "What is the average rate? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i21.why": "2,600 shared by 20,000 is 0.13, and that is 13%.",
+  "pouritintothelayers.i22": "How much is the tax in all? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i22.why": "10% of 10,000 is 1,000.\n20% of 10,000 is 2,000.\n30% of 17,000 is 5,100.\nTogether 8,100.",
+  "pouritintothelayers.i23": "How much tax falls on the new money? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i23.why": "The new 400 lie in the layer of 20%. 20% of 400 is 80.",
+  "pouritintothelayers.i24": "What is the average rate? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i24.why": "5,400 shared by 60,000 is 0.09, and that is 9%.",
+  "pouritintothelayers.i25": "How much is the tax in all? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i25.why": "10% of 10,000 is 1,000.\n20% of 10,000 is 2,000.\n30% of 5,000 is 1,500.\nTogether 4,500.",
+  "pouritintothelayers.i26": "How much tax falls on the new money? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i26.why": "The new 400 lie in the layer of 30%. 30% of 400 is 120.",
+  "pouritintothelayers.i27": "What is the average rate? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i27.why": "2,600 shared by 20,000 is 0.13, and that is 13%.",
+  "pouritintothelayers.i28": "How much is the tax in all? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i28.why": "10% of 10,000 is 1,000.\n20% of 20,000 is 4,000.\n30% of 6,000 is 1,800.\nTogether 6,800.",
+  "pouritintothelayers.i29": "How much tax falls on the new money? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i29.why": "The new 800 lie in the layer of 10%. 10% of 800 is 80.",
+  "pouritintothelayers.i30": "What is the average rate? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i30.why": "7,200 shared by 60,000 is 0.12, and that is 12%.",
+  "pouritintothelayers.i31": "How much is the tax in all? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i31.why": "10% of 10,000 is 1,000.\n20% of 20,000 is 4,000.\n30% of 8,000 is 2,400.\nTogether 7,400.",
+  "pouritintothelayers.i32": "How much tax falls on the new money? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i32.why": "The new 1,000 lie in the layer of 20%. 20% of 1,000 is 200.",
+  "pouritintothelayers.i33": "What is the average rate? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i33.why": "3,600 shared by 20,000 is 0.18, and that is 18%.",
+  "pouritintothelayers.i34": "How much is the tax in all? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i34.why": "10% of 10,000 is 1,000.\n20% of 10,000 is 2,000.\n30% of 13,000 is 3,900.\nTogether 6,900.",
+  "pouritintothelayers.i35": "How much tax falls on the new money? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i35.why": "The new 300 lie in the layer of 20%. 20% of 300 is 60.",
+  "pouritintothelayers.i36": "What is the average rate? Tap one. Then tap the check mark.",
+  "pouritintothelayers.i36.why": "2,750 shared by 25,000 is 0.11, and that is 11%.",
+  "whatthelayerssay.i1": "What did it cost Bella? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i1.why": "22% of 1,000 is 220.\n1,000 less 220 is 780.",
+  "whatthelayerssay.i2": "What is true if he fills two layers? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i2.why": "The first layer pays 10%.",
+  "whatthelayerssay.i3": "How do her two rates compare? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i3.why": "With one layer the average is the same as the rate on the next dollar.",
+  "whatthelayerssay.i4": "What can he buy after tax? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i4.why": "More of his pay lies in the higher layer, while things cost 5% more.",
+  "whatthelayerssay.i5": "What is that meant to prevent? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i5.why": "Pay that only follows prices should not climb the layers.",
+  "whatthelayerssay.i6": "How much tax does the last dollar cost? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i6.why": "One dollar lies in the second layer.",
+  "whatthelayerssay.i7": "What did it? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i7.why": "Such help can end or shrink when pay grows. A bracket cannot do that.",
+  "whatthelayerssay.i8": "Can both be true for one person? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i8.why": "One rate is about the next dollar, and the other is about all dollars.",
+  "whatthelayerssay.i9": "Which rate tells what it saves? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i9.why": "The deduction takes the last dollars away.",
+  "whatthelayerssay.i10": "What do they pay on their first 10,000 of taxed wages? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i10.why": "Everybody passes the same layers from below.",
+  "whatthelayerssay.i11": "How do next-dollar and average rate differ? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i11.why": "With one rate there are no layers.",
+  "whatthelayerssay.i12": "Which rate holds for the last 1,000? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i12.why": "3,200 less 3,000 is 200.\n200 is 20% of 1,000.",
+  "whatthelayerssay.i13": "What happens in the end? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i13.why": "Held back is not the same as due.",
+  "whatthelayerssay.i14": "On which dollars is this true? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i14.why": "Those below it keep 10%.",
+  "whatthelayerssay.i15": "How much goes into the layers? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i15.why": "40,000 less 16,000 is 24,000.",
+  "whatthelayerssay.i16": "What does the picture get wrong if one is not careful? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i16.why": "The income fills all three steps.",
+  "whatthelayerssay.i17": "What does he need? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i17.why": "Saturday pay lies on top of the rest.",
+  "whatthelayerssay.i18": "What went wrong? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i18.why": "1,000 and 1,000 are 2,000.",
+  "whatthelayerssay.i19": "What went wrong? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i19.why": "The 5,000 above the line pay 20%.",
+  "whatthelayerssay.i20": "What is right? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i20.why": "The top layer is empty for her.",
+  "whatthelayerssay.i21": "What does that mean for a person? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i21.why": "State rules come on top, and they differ.",
+  "whatthelayerssay.i22": "Is she richer before tax? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i22.why": "10% of 30,000 is 3,000.",
+  "whatthelayerssay.i23": "Why must one look at the right table? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i23.why": "A single person, a couple and one parent with children have different tables.",
+  "whatthelayerssay.i24": "Which one is it? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i24.why": "The lower layers pull it down.",
+  "whatthelayerssay.i25": "Is this right for income tax alone? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i25.why": "A part of each new dollar is kept.",
+  "whatthelayerssay.i26": "What is the trouble with it? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i26.why": "They are changed for prices each year.",
+  "whatthelayerssay.i27": "At which rate does the first 2,000 of the fall save tax? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i27.why": "From 32,000 down to 30,000 he leaves the upper layer.",
+  "whatthelayerssay.i28": "How much is the tax? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i28.why": "All of it lies in the layer of 0%.",
+  "whatthelayerssay.i29": "What should be added instead? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i29.why": "Rates of different layers cannot be added.",
+  "whatthelayerssay.i30": "What can sums decide here? Tap one. Then tap the check mark.",
+  "whatthelayerssay.i30.why": "What is fair is a question of values."
+ }
+}

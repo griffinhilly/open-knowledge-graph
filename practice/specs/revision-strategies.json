@@ -1,0 +1,963 @@
+{
+ "topic": "revision-strategies",
+ "learner": "self",
+ "understand": {
+  "see": "to revise is to look again at what the text says; proofreading, looking for slips, comes last",
+  "levels": "four levels, from large to small: the whole text (point, parts, order), the paragraph (support, links, one subject), the sentence (words, length, repetition), slips (spelling, commas, typing)",
+  "order": "large before small, because a sentence that you polish may be cut later",
+  "rule": "that is a good rule of thumb, not a law; a slip that you see may be mended on the way",
+  "distance": "distance helps: a day, another font or paper, reading aloud, a reader",
+  "ask": "a reader helps most when you ask one question, for example: where did you get lost?",
+  "outline": "write one line beside each paragraph: the gaps show",
+  "cut": "to cut is part of it; keep what you cut in another file or on a sheet, so it costs nothing",
+  "enough": "a text is done when it does its work, not when it is perfect"
+ },
+ "can": {
+  "level": {
+   "claim": "explain",
+   "does": "puts a reader’s remark on the right level"
+  },
+  "first": {
+   "claim": "transfer",
+   "does": "decides what to mend first in a draft"
+  },
+  "cold": {
+   "claim": "produce",
+   "does": "reads a draft in three passes, from large to small"
+  },
+  "cut": {
+   "claim": "transfer",
+   "does": "cuts a text by a third and keeps what it says"
+  }
+ },
+ "errors": {
+  "sorts-it-as-w": {
+   "looks": "puts it on the level of the whole text",
+   "suggests": "it sounds important",
+   "next": "would the parts of the text have to move or change?"
+  },
+  "sorts-it-as-p": {
+   "looks": "puts it on the level of the paragraph",
+   "suggests": "it names a place in the text",
+   "next": "is something missing between sentences, or is only one sentence meant?"
+  },
+  "sorts-it-as-s": {
+   "looks": "puts it on the level of the sentence",
+   "suggests": "it names a word or a sentence",
+   "next": "is it a matter of a rule, of style, or of support?"
+  },
+  "sorts-it-as-c": {
+   "looks": "takes it for a slip",
+   "suggests": "it can be done fast",
+   "next": "does a dictionary or a rule decide it?"
+  },
+  "starts-with-the-slip": {
+   "looks": "starts with a slip",
+   "suggests": "it is done quickly",
+   "next": "will this sentence still be there when the large things are done?"
+  },
+  "polishes-too-soon": {
+   "looks": "polishes a sentence first",
+   "suggests": "it is fun and can be seen",
+   "next": "does the paragraph around it stand yet?"
+  },
+  "mends-a-part-before-the-whole": {
+   "looks": "mends one paragraph before the point or the order is clear",
+   "suggests": "it is a real fault",
+   "next": "could this paragraph move or go?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-large-is-this-change",
+   "can": "level",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "level",
+    "groups": {
+     "w": "The whole text: point, parts, order",
+     "p": "A paragraph: support, link, one subject",
+     "s": "A sentence: words, length, repetition",
+     "c": "A slip: spelling, comma, typing"
+    },
+    "items": [
+     {
+      "t": "“At the end I did not know whether you are for or against the pool.”",
+      "g": "w",
+      "w": "w1",
+      "e": {
+       "p": "sorts-it-as-p",
+       "s": "sorts-it-as-s",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“Your best reason comes on page four; most people will stop at two.”",
+      "g": "w",
+      "w": "w2",
+      "e": {
+       "p": "sorts-it-as-p",
+       "s": "sorts-it-as-s",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“Half of it is about your trip, and the title promises a guide to tents.”",
+      "g": "w",
+      "w": "w3",
+      "e": {
+       "p": "sorts-it-as-p",
+       "s": "sorts-it-as-s",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“You answer another question than the one in the task.”",
+      "g": "w",
+      "w": "w4",
+      "e": {
+       "p": "sorts-it-as-p",
+       "s": "sorts-it-as-s",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“Beginning and ending claim two different things.”",
+      "g": "w",
+      "w": "w5",
+      "e": {
+       "p": "sorts-it-as-p",
+       "s": "sorts-it-as-s",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“The part on prices is told twice, once early and once late.”",
+      "g": "w",
+      "w": "w6",
+      "e": {
+       "p": "sorts-it-as-p",
+       "s": "sorts-it-as-s",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“Who is this for? You explain chess and then use club slang.”",
+      "g": "w",
+      "w": "w7",
+      "e": {
+       "p": "sorts-it-as-p",
+       "s": "sorts-it-as-s",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“The story starts for me on page two; what comes before could go.”",
+      "g": "w",
+      "w": "w8",
+      "e": {
+       "p": "sorts-it-as-p",
+       "s": "sorts-it-as-s",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“You promise three reasons and give two.”",
+      "g": "w",
+      "w": "w9",
+      "e": {
+       "p": "sorts-it-as-p",
+       "s": "sorts-it-as-s",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“You say the lake is dirty. How do you know?”",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "w": "sorts-it-as-w",
+       "s": "sorts-it-as-s",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“The bit about your cousin has nothing to do with the rest of this paragraph.”",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "w": "sorts-it-as-w",
+       "s": "sorts-it-as-s",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“I do not see how you get from the bees to the price of honey.”",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "w": "sorts-it-as-w",
+       "s": "sorts-it-as-s",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“After the number I waited for a sentence that says what it means.”",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "w": "sorts-it-as-w",
+       "s": "sorts-it-as-s",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“There are two subjects in here; I would break after the third line.”",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "w": "sorts-it-as-w",
+       "s": "sorts-it-as-s",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“The first line speaks of noise, the rest of light.”",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "w": "sorts-it-as-w",
+       "s": "sorts-it-as-s",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“Here you need an example, or I cannot picture it.”",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "w": "sorts-it-as-w",
+       "s": "sorts-it-as-s",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“This quotation drops from the sky. Who says it?”",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "w": "sorts-it-as-w",
+       "s": "sorts-it-as-s",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“The new paragraph starts as if the last one had not been there.”",
+      "g": "p",
+      "w": "p9",
+      "e": {
+       "w": "sorts-it-as-w",
+       "s": "sorts-it-as-s",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“‘Due to the fact that’ could simply be ‘because.’”",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "w": "sorts-it-as-w",
+       "p": "sorts-it-as-p",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“You use ‘very’ four times in three lines.”",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "w": "sorts-it-as-w",
+       "p": "sorts-it-as-p",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“I had to read the one with the three ‘whiches’ twice.”",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "w": "sorts-it-as-w",
+       "p": "sorts-it-as-p",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“‘Went quickly’ is pale; did he run, rush or trot?”",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "w": "sorts-it-as-w",
+       "p": "sorts-it-as-p",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“Five sentences in a row begin with ‘Then.’”",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "w": "sorts-it-as-w",
+       "p": "sorts-it-as-p",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“‘Was opened by her’: why not ‘she opened’?”",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "w": "sorts-it-as-w",
+       "p": "sorts-it-as-p",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“This one is lovely, but it would be stronger if it stopped at ‘rain.’”",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "w": "sorts-it-as-w",
+       "p": "sorts-it-as-p",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“‘In my personal opinion I think’ says one thing three times.”",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "w": "sorts-it-as-w",
+       "p": "sorts-it-as-p",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“Two short sentences here would hit harder than the long one.”",
+      "g": "s",
+      "w": "s9",
+      "e": {
+       "w": "sorts-it-as-w",
+       "p": "sorts-it-as-p",
+       "c": "sorts-it-as-c"
+      }
+     },
+     {
+      "t": "“‘Recieve’ should be ‘receive.’”",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "w": "sorts-it-as-w",
+       "p": "sorts-it-as-p",
+       "s": "sorts-it-as-s"
+      }
+     },
+     {
+      "t": "“There is a comma missing after ‘Yes.’”",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "w": "sorts-it-as-w",
+       "p": "sorts-it-as-p",
+       "s": "sorts-it-as-s"
+      }
+     },
+     {
+      "t": "“You typed ‘the the’ in line two.”",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "w": "sorts-it-as-w",
+       "p": "sorts-it-as-p",
+       "s": "sorts-it-as-s"
+      }
+     },
+     {
+      "t": "“In line four it must be ‘its,’ without the apostrophe.”",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "w": "sorts-it-as-w",
+       "p": "sorts-it-as-p",
+       "s": "sorts-it-as-s"
+      }
+     },
+     {
+      "t": "“The quotation marks open and never close.”",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "w": "sorts-it-as-w",
+       "p": "sorts-it-as-p",
+       "s": "sorts-it-as-s"
+      }
+     },
+     {
+      "t": "“‘Alder’ needs a capital letter, being the name of a town.”",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "w": "sorts-it-as-w",
+       "p": "sorts-it-as-p",
+       "s": "sorts-it-as-s"
+      }
+     },
+     {
+      "t": "“It says ‘form’ where you surely mean ‘from.’”",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "w": "sorts-it-as-w",
+       "p": "sorts-it-as-p",
+       "s": "sorts-it-as-s"
+      }
+     },
+     {
+      "t": "“The question on page three ends with a period.”",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "w": "sorts-it-as-w",
+       "p": "sorts-it-as-p",
+       "s": "sorts-it-as-s"
+      }
+     },
+     {
+      "t": "“You wrote ‘grey’ once and ‘gray’ everywhere else.”",
+      "g": "c",
+      "w": "c9",
+      "e": {
+       "w": "sorts-it-as-w",
+       "p": "sorts-it-as-p",
+       "s": "sorts-it-as-s"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-first",
+   "can": "first",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "first",
+    "items": [
+     {
+      "id": "i1",
+      "show": "An essay on the pool",
+      "a": "it is not clear whether the writer is for or against",
+      "no": {
+       "“pool” is once spelled “pol” in the second paragraph": "starts-with-the-slip",
+       "two sentences start with “However” and sound alike": "polishes-too-soon"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A guide to tents",
+      "a": "half of it tells of the writer’s trip",
+      "no": {
+       "one paragraph on ropes lacks a good example": "mends-a-part-before-the-whole",
+       "the word “good” comes often": "polishes-too-soon"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A letter to the bus company",
+      "a": "it does not say what the company should do",
+      "no": {
+       "the sentence about the rain is too long": "polishes-too-soon",
+       "a comma is missing in the greeting": "starts-with-the-slip"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A report on crows",
+      "a": "the parts come in the order of the web pages read",
+      "no": {
+       "the paragraph on nests has two subjects in it": "mends-a-part-before-the-whole",
+       "“their” stands for “there”": "starts-with-the-slip"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A story",
+      "a": "the first page could go without loss",
+      "no": {
+       "on page one, “walked slowly” could be “crept”": "polishes-too-soon",
+       "the name of the town is misspelled on page one": "starts-with-the-slip"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "An essay, order and point are fine",
+      "a": "one claim has no support at all",
+      "no": {
+       "one word comes four times in the first part": "polishes-too-soon",
+       "a quotation mark is missing": "starts-with-the-slip"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A review, the point is clear",
+      "a": "the quotation has no word of explanation",
+      "no": {
+       "a period is missing at the end": "starts-with-the-slip",
+       "the first sentence is a little pale and could be livelier": "polishes-too-soon"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A text whose paragraphs all stand well",
+      "a": "three sentences say the same thing twice over",
+      "no": {
+       "the page number is missing": "starts-with-the-slip",
+       "the title could sound a little nicer": "polishes-too-soon"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "An essay on homework",
+      "a": "beginning and end claim different things",
+      "no": {
+       "the second paragraph needs a number as support": "mends-a-part-before-the-whole",
+       "a sentence has three “whiches”": "polishes-too-soon"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A speech of ten minutes; five are allowed",
+      "a": "a whole part has to go",
+      "no": {
+       "two words are hard to pronounce when read aloud": "polishes-too-soon",
+       "the link between parts one and two is weak": "mends-a-part-before-the-whole"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Directions for a game",
+      "a": "how one wins is not said anywhere",
+      "no": {
+       "step three has a typing slip": "starts-with-the-slip",
+       "step five could be put more briefly and clearly": "polishes-too-soon"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "An essay with four reasons",
+      "a": "the second and the fourth are one reason",
+      "no": {
+       "the third needs an example": "mends-a-part-before-the-whole",
+       "“definitely” is misspelled near the end": "starts-with-the-slip"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "An article for first graders",
+      "a": "it is written for people who know the subject",
+      "no": {
+       "one paragraph starts without a link": "mends-a-part-before-the-whole",
+       "a dash is used in place of a comma in line three": "starts-with-the-slip"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A thank-you letter, clear and complete",
+      "a": "the name of the person is spelled wrong",
+      "no": {
+       "it could be made into two letters": "mends-a-part-before-the-whole",
+       "“very glad” could be “delighted”": "polishes-too-soon"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A report due in ten minutes, sound on the whole",
+      "a": "read it once for slips",
+      "no": {
+       "try a new order for all the parts": "mends-a-part-before-the-whole",
+       "look for a prettier word for “big”": "polishes-too-soon"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A draft on the town clock",
+      "a": "the paragraph that the claim rests on is missing",
+      "no": {
+       "the title could be wittier and a little shorter": "polishes-too-soon",
+       "“tower” is typed with two r’s": "starts-with-the-slip"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "An essay in which the best reason hides in the last line",
+      "a": "move that reason up and build on it",
+      "no": {
+       "check whether the commas in the last line are right": "starts-with-the-slip",
+       "give the last line a better rhythm": "polishes-too-soon"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A comparison of two bikes",
+      "a": "weight is given for one bike only",
+      "no": {
+       "the word “bike” comes nine times on one page": "polishes-too-soon",
+       "a bracket is not closed": "starts-with-the-slip"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A biography",
+      "a": "it leaps from 1950 to 1920 and back without reason",
+      "no": {
+       "one paragraph lacks a source": "mends-a-part-before-the-whole",
+       "“born” is typed “bron” in the first sentence, and it looks bad": "starts-with-the-slip"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "An opinion piece",
+      "a": "it fights a view that nobody holds",
+      "no": {
+       "the third paragraph ends weakly": "mends-a-part-before-the-whole",
+       "five sentences in a row begin with “I”": "polishes-too-soon"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A draft that reads well; one paragraph has two subjects",
+      "a": "split the paragraph or take one subject out",
+      "no": {
+       "change “nice” to “fine”": "polishes-too-soon",
+       "check whether the date in the heading is right": "starts-with-the-slip"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A story with two endings, both in the text",
+      "a": "decide on one ending",
+      "no": {
+       "cut the adjectives in the second": "polishes-too-soon",
+       "put the missing comma in the first of them": "starts-with-the-slip"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A text about bees; you no longer know why you began it",
+      "a": "write in one sentence what it is to say",
+      "no": {
+       "look for a stronger verb in line one": "polishes-too-soon",
+       "add an example to the second paragraph": "mends-a-part-before-the-whole"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "An essay; the reader says: “I got lost on page two.”",
+      "a": "find out whether a step or a link is missing there",
+      "no": {
+       "run the spelling check on page two": "starts-with-the-slip",
+       "make page two sound more lively with new verbs": "polishes-too-soon"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A petition, well built; it says “you people” to the readers",
+      "a": "change the words that will annoy them",
+      "no": {
+       "change the order of the reasons": "mends-a-part-before-the-whole",
+       "check whether “petition” has one t or two": "starts-with-the-slip"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A draft with a lovely paragraph that belongs to another subject",
+      "a": "take it out and keep it elsewhere",
+      "no": {
+       "polish its last sentence until it shines": "polishes-too-soon",
+       "check the commas in it": "starts-with-the-slip"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A report; the conclusion speaks of dogs, the report of cats",
+      "a": "settle what the report found out",
+      "no": {
+       "check “conclusion” for spelling": "starts-with-the-slip",
+       "give the part on fur one more number": "mends-a-part-before-the-whole"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "An invitation; date and place are missing",
+      "a": "put in date and place",
+      "no": {
+       "choose a warmer word than “invite” for the start": "polishes-too-soon",
+       "check the comma after “Dear all”": "starts-with-the-slip"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A finished essay, read aloud: you stumble at one sentence",
+      "a": "mend this one",
+      "no": {
+       "go through the order of all parts again": "mends-a-part-before-the-whole",
+       "change the font of the heading": "starts-with-the-slip"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A draft of three pages; the task said one",
+      "a": "decide which one point stays",
+      "no": {
+       "replace long words by short ones on every page": "polishes-too-soon",
+       "correct the slips on page three": "starts-with-the-slip"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-cold-readings",
+   "can": "cold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "an old text of your own, at least a week old",
+      "q": "where did I get lost?"
+     },
+     {
+      "d": "a text that you wrote for a lesson of this course",
+      "q": "which sentence would nobody miss?"
+     },
+     {
+      "d": "a letter or a long message that you have not sent yet",
+      "q": "what does the reader have to do afterward?"
+     },
+     {
+      "d": "this draft, invented: “Our library closes at three now. I like the smell of old books. At three we are still in school, so we can never go. My cousin’s library has a fish tank. It should be open until five on two days.”",
+      "q": "which sentences belong to the point?"
+     }
+    ]
+   },
+   "materials": "the draft, paper, pencil",
+   "setup": "take {d}",
+   "ask": "pass 1, the whole: do not touch a word; write in one sentence what it says; write one line beside each part; does each serve the sentence? | pass 2, the parts: where is support missing, or a link? mark it, then write it | pass 3, the sentences: read aloud; where you stumble, rebuild | last, look for slips | question for a reader or for yourself tomorrow: {q} | check three marks: something larger than a word has changed; nothing is there twice; read aloud, it runs without a stumble | write down which change helped the most",
+   "watch": [
+    {
+     "see": "in pass 1 you corrected a comma",
+     "means": "that is fine, and it pulls you down to the small things",
+     "next": "mark it and go on"
+    },
+    {
+     "see": "you find nothing to change",
+     "means": "you know the text by heart",
+     "next": "read it from the last paragraph to the first, or in another font"
+    },
+    {
+     "see": "everything seems bad",
+     "means": "no draft is good all through",
+     "next": "mark one sentence that stays"
+    },
+    {
+     "see": "the text is worse now",
+     "means": "that happens",
+     "next": "the old version is still there: keep both"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "cut-a-third",
+   "can": "cut",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "“In my personal opinion I think that the old clock should be repaired. It is a clock that is very old. Many people look at it every day when they go past it on their way. Because it is wrong, some of them miss the bus. My uncle also has a clock. If it were repaired, nobody would have to miss the bus any more because of it.”",
+      "k": "the claim; wrong clock, missed buses"
+     },
+     {
+      "t": "“There are a lot of reasons why reading aloud is good. One reason why it is good is that you hear mistakes. When you read silently, you do not hear them, because you are reading silently. Reading aloud takes more time, that is true. But the time is worth it, since you find the mistakes that you would not have found.”",
+      "k": "you hear mistakes; it takes time and is worth it"
+     },
+     {
+      "t": "“The path by the river is a path that is used by many walkers. It is also used by bikes. The bikes are fast. The walkers are slow. This leads to the fact that there are often situations that are dangerous. A line down the middle of the path would be a possibility that could help with this.”",
+      "k": "walkers and bikes share it; danger; a line"
+     },
+     {
+      "t": "“What I want to say in this text is that our choir needs a second leader. Our leader does everything alone. She does the notes, she does the hall, she does the letters, and she does the rehearsals as well. When she was ill, there was no rehearsal. There was nobody there who could have led it. A second leader would change that.”",
+      "k": "one does everything; when she is ill, nothing happens; a second leader"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a draft, invented: {t}",
+   "ask": "count the words | write in the margin what must stay; compare: {k} | cut first what does not belong, then what is said twice, then empty words | join sentences where it helps | count again: the goal is two thirds of the words or fewer | check three marks: the claim and its reason are still there; a third is gone; read aloud, it does not sound chopped | now do it with a page of your own; put what you cut on a separate sheet",
+   "watch": [
+    {
+     "see": "you cut the reason and kept the frills",
+     "means": "the frills sounded nice",
+     "next": "what would the reader need to agree?"
+    },
+    {
+     "see": "it sounds like a telegram now",
+     "means": "too many small words are gone",
+     "next": "put back what the ear misses"
+    },
+    {
+     "see": "you added new thoughts",
+     "means": "that is another job",
+     "next": "note them on the sheet"
+    },
+    {
+     "see": "you cannot let a sentence go",
+     "means": "everybody has such a one",
+     "next": "put it on the sheet; perhaps it starts another text"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "reverse outline as a tool for order": "essay-organization",
+  "one subject for each paragraph": "topic-sentences-and-unity",
+  "commas, agreement and other slips": "lessons in grammar-and-syntax"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/the_writing_process/proofreading/steps_for_revising.html"
+ ],
+ "lines": {
+  "level": "On which level does this remark work?",
+  "level.w": "it touches what the text is to say, or how its parts stand",
+  "level.p": "it concerns the inside of one paragraph or the step to the next",
+  "level.s": "the thought stays; it is said better",
+  "level.c": "a rule settles it, and the sense stays the same",
+  "level.w1": "the point is missing",
+  "level.w2": "the parts have to move",
+  "level.w3": "what is the text to be?",
+  "level.w4": "it touches everything",
+  "level.w5": "the main point wavers",
+  "level.w6": "two parts have to become one",
+  "level.w7": "the reader of the whole text is unclear",
+  "level.w8": "a whole part is in question",
+  "level.w9": "a part of the text is missing",
+  "level.p1": "support is missing at this place",
+  "level.p2": "something strange in one paragraph",
+  "level.p3": "a link is missing",
+  "level.p4": "the explanation is missing",
+  "level.p5": "one paragraph should be two",
+  "level.p6": "opening and content of one paragraph do not agree",
+  "level.p7": "one paragraph lacks something to see",
+  "level.p8": "a quotation is not brought in",
+  "level.p9": "the step between two paragraphs",
+  "level.s1": "same thought, fewer words",
+  "level.s2": "repetition of one word",
+  "level.s3": "one sentence is overloaded",
+  "level.s4": "a more exact word",
+  "level.s5": "it is about the sound of the sentences",
+  "level.s6": "the build of one sentence",
+  "level.s7": "the end of one sentence",
+  "level.s8": "doubled words",
+  "level.s9": "length and rhythm",
+  "level.c1": "spelling",
+  "level.c2": "a rule decides it",
+  "level.c3": "a typing slip",
+  "level.c4": "spelling by rule",
+  "level.c5": "a missing sign",
+  "level.c6": "a rule for names",
+  "level.c7": "two letters have changed places",
+  "level.c8": "the wrong sign",
+  "level.c9": "both spellings exist; one text keeps to one",
+  "first.i1": "These things were noticed in a draft. Which one do you take first?",
+  "first.i1.why": "as long as the point is open, all else hangs in the air",
+  "first.i2": "These things were noticed in a draft. Which one do you take first?",
+  "first.i2.why": "first the question of what the text is to be",
+  "first.i3": "These things were noticed in a draft. Which one do you take first?",
+  "first.i3.why": "without the request, the letter has no aim",
+  "first.i4": "These things were noticed in a draft. Which one do you take first?",
+  "first.i4.why": "when the order changes, the paragraphs change with it",
+  "first.i5": "These things were noticed in a draft. Which one do you take first?",
+  "first.i5.why": "why polish a page that may go?",
+  "first.i6": "These things were noticed in a draft. Which one do you take first?",
+  "first.i6.why": "the whole stands, so the paragraph is next",
+  "first.i7": "These things were noticed in a draft. Which one do you take first?",
+  "first.i7.why": "support comes before polish",
+  "first.i8": "These things were noticed in a draft. Which one do you take first?",
+  "first.i8.why": "now the sentences have their turn",
+  "first.i9": "These things were noticed in a draft. Which one do you take first?",
+  "first.i9.why": "which of the two claims is it to be?",
+  "first.i10": "These things were noticed in a draft. Which one do you take first?",
+  "first.i10.why": "perhaps it is part two that goes",
+  "first.i11": "These things were noticed in a draft. Which one do you take first?",
+  "first.i11.why": "the most important part is missing",
+  "first.i12": "These things were noticed in a draft. Which one do you take first?",
+  "first.i12.why": "first find out how many reasons there are",
+  "first.i13": "These things were noticed in a draft. Which one do you take first?",
+  "first.i13.why": "another reader means another text",
+  "first.i14": "These things were noticed in a draft. Which one do you take first?",
+  "first.i14.why": "all else stands, and a wrong name hurts; now the slip is what counts",
+  "first.i15": "These things were noticed in a draft. Which one do you take first?",
+  "first.i15.why": "with ten minutes, the large work cannot be finished; the slips can",
+  "first.i16": "These things were noticed in a draft. Which one do you take first?",
+  "first.i16.why": "without its main support, the claim falls",
+  "first.i17": "These things were noticed in a draft. Which one do you take first?",
+  "first.i17.why": "one often finds the point at the end of the first draft",
+  "first.i18": "These things were noticed in a draft. Which one do you take first?",
+  "first.i18.why": "the comparison has a hole in it",
+  "first.i19": "These things were noticed in a draft. Which one do you take first?",
+  "first.i19.why": "the reader gets lost in the order",
+  "first.i20": "These things were noticed in a draft. Which one do you take first?",
+  "first.i20.why": "it has no real opponent, so the whole is in question",
+  "first.i21": "These things were noticed in a draft. Which one do you take first?",
+  "first.i21.why": "the paragraph is the largest thing that is not right yet",
+  "first.i22": "These things were noticed in a draft. Which one do you take first?",
+  "first.i22.why": "one of the two goes, with its commas",
+  "first.i23": "These things were noticed in a draft. Which one do you take first?",
+  "first.i23.why": "the sentence tells you which example you need",
+  "first.i24": "These things were noticed in a draft. Which one do you take first?",
+  "first.i24.why": "getting lost comes from missing steps, seldom from commas",
+  "first.i25": "These things were noticed in a draft. Which one do you take first?",
+  "first.i25.why": "order and reasons stand; the tone could cost the yes",
+  "first.i26": "These things were noticed in a draft. Which one do you take first?",
+  "first.i26.why": "lovely is not the question; does it belong?",
+  "first.i27": "These things were noticed in a draft. Which one do you take first?",
+  "first.i27.why": "body and end have to speak of the same thing",
+  "first.i28": "These things were noticed in a draft. Which one do you take first?",
+  "first.i28.why": "without them nobody can come",
+  "first.i29": "These things were noticed in a draft. Which one do you take first?",
+  "first.i29.why": "the large things are settled; the tongue finds the knot",
+  "first.i30": "These things were noticed in a draft. Which one do you take first?",
+  "first.i30.why": "from three pages to one, whole parts must go"
+ }
+}

@@ -1,0 +1,215 @@
+{
+ "title": "Art made at the same time",
+ "intro": "You are learning to set works from different places side by side. You check dates and look for a trace before you say who learned from whom.",
+ "errors": {
+  "overlooks-the-trace": {
+   "means": "The trace stands in a side remark, so you may have passed it.",
+   "next": "Look for a purchase, a copy or a letter."
+  },
+  "overlooks-the-dates": {
+   "means": "The likeness can seem stronger than the dates.",
+   "next": "Check which work is older and who was alive."
+  },
+  "likeness-is-proof": {
+   "means": "Two works can look so alike that contact seems sure.",
+   "next": "Ask if the likeness could have come about twice."
+  },
+  "missing-is-impossible": {
+   "means": "Nothing was found, so it can seem that nothing could happen.",
+   "next": "Ask if the dates forbid it."
+  },
+  "counts-the-wrong-span": {
+   "means": "There are four dates, so it is easy to count the wrong years.",
+   "next": "Count from the later birth to the earlier death."
+  },
+  "makes-up-a-story": {
+   "means": "Your answer could be so, but nothing supports it.",
+   "next": "Point to the words that say it."
+  },
+  "beside-the-question": {
+   "means": "You chose something near the topic that does not help.",
+   "next": "Ask if it would change the answer."
+  },
+  "overlooks-a-given-fact": {
+   "means": "One small word, such as “but,” can change the answer.",
+   "next": "Read the sentence again."
+  },
+  "against-the-facts": {
+   "means": "Your choice sounds familiar, but the text rules it out.",
+   "next": "Hold it against the text."
+  },
+  "europe-as-clock": {
+   "means": "Many books measure time by Europe, so this can feel natural.",
+   "next": "Ask if your answer works with another region in the middle."
+  },
+  "says-too-much": {
+   "means": "A short rule is pleasing, but one case cannot carry it.",
+   "next": "Ask if the text means all cases or some."
+  },
+  "one-cause-only": {
+   "means": "One arrow is easier to draw than two.",
+   "next": "Ask if both causes can be true."
+  },
+  "trusts-one-source": {
+   "means": "A voice about its own life can seem to settle the matter.",
+   "next": "Ask what else there is."
+  },
+  "fits-already": {
+   "means": "You chose a belief that this fact does not trouble.",
+   "next": "Ask which belief would be surprised by the fact."
+  }
+ },
+ "tasks": {
+  "could-they-have-met": {
+   "title": "Could they have learned?",
+   "about": "This checks that you can say if contact is shown, possible or ruled out. Many of the cases are made up."
+  },
+  "side-by-side": {
+   "title": "Side by side",
+   "about": "This checks that you can compare two works and say what follows."
+  },
+  "two-cities-one-year": {
+   "title": "Two cities, one time",
+   "materials": "Paper and pencil; a museum website with a timeline of art, or a library book",
+   "setup": "The year is about {y}.\nPlace A: {a}.\nPlace B: {b}.",
+   "say": "Find one work from each place, made within twenty years of that year. Ask both the same three questions: who made it, who paid and what was it for? List two things that are alike and two that differ. Look for a trace of contact: a copy, a purchase, a letter or a traveler. Then choose shown, possible or ruled out, and give your reason in one sentence.",
+   "watch": [
+    {
+     "see": "If one place gets all your questions:",
+     "means": "You know more about it.",
+     "next": "Ask each question twice, once for each side."
+    },
+    {
+     "see": "If you write “they are alike, so ...”:",
+     "means": "The likeness is strong.",
+     "next": "Check if the tool or the topic could cause it."
+    },
+    {
+     "see": "If you find no trace:",
+     "means": "That is normal.",
+     "next": "Write how and where you looked."
+    }
+   ],
+   "safety": "Use museum websites or library books."
+  },
+  "timeline-without-a-center": {
+   "title": "A timeline without a center",
+   "materials": "A long strip of paper, a ruler and colored pencils",
+   "setup": "Years: {r}.\nPlaces: {p}.",
+   "say": "Draw one line for the years, with plain numbers and no names of periods. Give each place its own row, and draw lots for which row comes first. Enter two works per place, with date and maker or people. Draw an arrow only where you have a trace, and a dotted one where contact is just possible. Write what your strip shows that a book with one row would hide.",
+   "watch": [
+    {
+     "see": "If your European row is full and the others are empty:",
+     "means": "The first book you opened was about Europe.",
+     "next": "Look for the empty rows on purpose."
+    },
+    {
+     "see": "If an arrow has no reason:",
+     "means": "It looked right to you.",
+     "next": "Write the trace on the arrow, or make it dotted."
+    },
+    {
+     "see": "If a period name slipped in:",
+     "means": "It is the habit.",
+     "next": "Ask which row this name belongs to."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "met": "Did B learn from A? Go only by what is said here. Tap one. Then tap the check mark.",
+  "met.s": "There is a trace of contact: a copy, a purchase, a letter or a record.",
+  "met.p": "The times allow it, but nothing here shows a link.",
+  "met.n": "The times or places given here do not allow it.",
+  "met.r1": "A copy is a clear trace.",
+  "met.r2": "The drawing itself shows its model.",
+  "met.r3": "The purchase comes before the likeness.",
+  "met.r4": "The letter names what was passed on.",
+  "met.r5": "The list puts the book into the workshop.",
+  "met.r6": "She had them before her eyes.",
+  "met.r7": "The pay book proves that they worked together.",
+  "met.r8": "The material itself traveled.",
+  "met.r9": "The diary tells of the visit and the plan.",
+  "met.r10": "The painter says where it is from.",
+  "met.r11": "The jars alone could be chance.",
+  "met.r12": "Someone could have traveled. We do not know.",
+  "met.r13": "In Paris he could have seen prints. It is not shown here.",
+  "met.r14": "She could have seen one, but no more than that.",
+  "met.r15": "Ships make it possible. Spirals are also easy to invent.",
+  "met.r16": "Near in time and place, but no trace.",
+  "met.r17": "They could have known each other’s work.",
+  "met.r18": "Without dates it is open who came first.",
+  "met.r19": "Silence is no proof for or against.",
+  "met.r20": "Both may go back to the sky and not to each other.",
+  "met.r21": "B was done before A existed.",
+  "met.r22": "B was dead before A began.",
+  "met.r23": "Nobody in 1912 could have seen the cave.",
+  "met.r24": "While B lived, no one was shown them.",
+  "met.r25": "A ruin of 1100 cannot follow a plan of 1200.",
+  "met.r26": "In 1529 the mosaic still lay under the ground.",
+  "met.r27": "There were no photos to learn from.",
+  "met.r28": "The mask is older than the style.",
+  "met.r29": "The list proves that B is older.",
+  "met.r30": "The sketch was in the mail before the doors opened.",
+  "side.i1": "“Hokusai, Hiroshige and the Impressionists worked at the same time.” What is right? Tap one. Then tap the check mark.",
+  "side.i1.why": "The prints lived on and were collected. The makers were dead.",
+  "side.i2": "For about how many years were both alive? Tap one. Then tap the check mark.",
+  "side.i2.why": "From 1774 to 1840. The later birth and the earlier death count.",
+  "side.i3": "About how old was Monet when Hiroshige died? Tap one. Then tap the check mark.",
+  "side.i3.why": "1858 minus 1840 is 18. His birthday came a month later, so he was still 17.",
+  "side.i4": "What can you compare all the same? Tap one. Then tap the check mark.",
+  "side.i4.why": "You need no contact to compare. You only must not claim one.",
+  "side.i5": "What is a sound conclusion? Tap one. Then tap the check mark.",
+  "side.i5.why": "How it came about in each place is the next question.",
+  "side.i6": "What does the “but” explain? Tap one. Then tap the check mark.",
+  "side.i6.why": "A small door is still a door. Prints with European perspective are older than 1850.",
+  "side.i7": "What is wrong with that? Tap one. Then tap the check mark.",
+  "side.i7.why": "In China it was made under the Kangxi emperor. Use names from its own place, or plain dates.",
+  "side.i8": "Which choice is fairest to all regions? Tap one. Then tap the check mark.",
+  "side.i8.why": "Years belong to nobody. Names of periods can be written into the boxes.",
+  "side.i9": "What does the phrase “around 1800 art was becoming Romantic” leave out? Tap one. Then tap the check mark.",
+  "side.i9.why": "It may fit parts of Europe. “Art” is too large a word here.",
+  "side.i10": "What makes such a show useful to a historian? Tap one. Then tap the check mark.",
+  "side.i10.why": "A catalog turns “maybe” into “was there”. It does not tell what a visitor took home.",
+  "side.i11": "What kind of sentence is this? Tap one. Then tap the check mark.",
+  "side.i11.why": "You can say what he saw and what he painted. You cannot run the story again.",
+  "side.i12": "What could cause the likeness besides contact? Tap one. Then tap the check mark.",
+  "side.i12.why": "A loom makes steps easy and curves hard. The tool alone can lead to like patterns.",
+  "side.i13": "What is the most useful shared question? Tap one. Then tap the check mark.",
+  "side.i13.why": "One question for both keeps the comparison fair.",
+  "side.i14": "What do the plaques prove? Tap one. Then tap the check mark.",
+  "side.i14.why": "It is contact that you can see. It does not show who taught whom.",
+  "side.i15": "Before you speak of influence, what do you check? Tap one. Then tap the check mark.",
+  "side.i15.why": "Two groups can have like aims at one time. Travel, photos and letters would show a link.",
+  "side.i16": "What will visitors take from it? Tap one. Then tap the check mark.",
+  "side.i16.why": "Hanging side by side is already a claim. A label should say what is known.",
+  "side.i17": "What may you say about the cut-off figures? Tap one. Then tap the check mark.",
+  "side.i17.why": "Two possible sources do not cancel each other. He may also have tried it out himself.",
+  "side.i18": "What is the strongest objection? Tap one. Then tap the check mark.",
+  "side.i18.why": "The simpler the form, the less it proves. A strange detail in both would weigh more.",
+  "side.i19": "Why does this weigh more than a shared circle? Tap one. Then tap the check mark.",
+  "side.i19.why": "Rare details are good traces. Copyists often pass on mistakes.",
+  "side.i20": "What do you do with her sentence? Tap one. Then tap the check mark.",
+  "side.i20.why": "She may have forgotten, or not want to say it. Both facts belong in your notes.",
+  "side.i21": "What does this moment show? Tap one. Then tap the check mark.",
+  "side.i21.why": "What was old at home was fresh abroad.",
+  "side.i22": "Which common story does this widen? Tap one. Then tap the check mark.",
+  "side.i22.why": "Asia had its own roads. Tokyo and Calcutta talked with each other.",
+  "side.i23": "What would a reader wrongly believe about Egypt after 300 BC? Tap one. Then tap the check mark.",
+  "side.i23.why": "The line moves on, but the people stayed and went on making things.",
+  "side.i24": "What is good about this sentence? Tap one. Then tap the check mark.",
+  "side.i24.why": "What it still needs is a date, for “Middle Ages” is a European name.",
+  "side.i25": "Which plan holds together best? Tap one. Then tap the check mark.",
+  "side.i25.why": "Who made it, who bought it, what was new? So nobody becomes the yardstick.",
+  "side.i26": "What does this sentence hide? Tap one. Then tap the check mark.",
+  "side.i26.why": "A continent influences nobody. A mask from one place, in one shop in Paris, can.",
+  "side.i27": "Which two things make this a strong case? Tap one. Then tap the check mark.",
+  "side.i27.why": "Road plus trace: that is what you look for each time.",
+  "side.i28": "What does a careful reader ask? Tap one. Then tap the check mark.",
+  "side.i28.why": "“In the air” is a picture. Something had to carry the idea.",
+  "side.i29": "What do you write? Tap one. Then tap the check mark.",
+  "side.i29.why": "It tells what you did. “There was none” would need far more.",
+  "side.i30": "What does this tell about taking over ideas? Tap one. Then tap the check mark.",
+  "side.i30.why": "A new tool does not wipe out the old ones."
+ }
+}

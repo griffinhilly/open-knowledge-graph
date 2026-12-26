@@ -1,0 +1,198 @@
+{
+ "title": "Spacing and rhythm on a page",
+ "intro": "You are learning to hear the beat in the gaps on a page. You use it to show what belongs together.",
+ "errors": {
+  "reads-places-as-gaps": {
+   "means": "You may be taking places for gaps. Both are rows of numbers.",
+   "next": "Ask yourself: how far is it from one place to the next?"
+  },
+  "forgets-the-multiple": {
+   "means": "You may be stopping at the height itself and not going up to the next multiple of the step.",
+   "next": "Ask yourself: which multiple comes next?"
+  },
+  "all-gaps-alike": {
+   "means": "You may be making all gaps the same, because the same looks tidy.",
+   "next": "Ask yourself: how would one see which things belong together?"
+  },
+  "makes-a-law-of-it": {
+   "means": "You may be taking a ratio to be beautiful by itself. That is often said.",
+   "next": "Ask yourself: who has tested it?"
+  },
+  "slips-in-the-sum": {
+   "means": "You may have slipped in adding or multiplying. There are many small numbers here.",
+   "next": "Ask yourself: did you count the gaps as well as the things?"
+  },
+  "beat-as-e": {
+   "means": "You may hear an even beat because some of the gaps are alike.",
+   "next": "Ask yourself: are all of them the same, down to the last?"
+  },
+  "beat-as-p": {
+   "means": "You may hear a pattern because two gaps in the row look familiar.",
+   "next": "Ask yourself: which group of two or three comes again, without a change?"
+  },
+  "beat-as-g": {
+   "means": "You may see a rule because the numbers get larger, as places always do.",
+   "next": "Ask yourself: did you subtract? is it the same step or the same factor each time?"
+  },
+  "beat-as-n": {
+   "means": "You may have stopped before finding the rule. The row can look wild at first sight.",
+   "next": "Ask yourself: have you written down the steps between the numbers?"
+  }
+ },
+ "tasks": {
+  "which-beat-is-it": {
+   "title": "What is the beat?",
+   "about": "This checks that you can hear the beat in a row of gaps or places."
+  },
+  "work-with-one-step": {
+   "title": "Work with one step",
+   "about": "This checks that you can work with a base step, gaps and heights."
+  },
+  "a-strip-with-a-beat": {
+   "title": "A strip with a beat",
+   "materials": "a long strip of paper, about 60 centimeters (tape two sheets together), ruler, pencil, paper for slips, blunt scissors, glue stick",
+   "setup": "Beat: {b}",
+   "say": "Cut seven slips, each 3 centimeters high. Write on them the parts of a story, a recipe or a song. Lay them on the strip, from top to bottom, with gaps in this beat. Do not glue yet. Tap the beat on the table: a short tap for a small gap, a wait for a large one. Now move one slip, and only one, so that it breaks the beat on purpose. Write on the back why this is the place for a break. Glue it down.",
+   "watch": [
+    {
+     "see": "If the break is hardly to be seen.",
+     "means": "It looks like a slip.",
+     "next": "Make the gap at least twice as large."
+    },
+    {
+     "see": "If the large gap cuts one thought in two.",
+     "means": "The beat and the sense pull against each other.",
+     "next": "Move the slips, not the rule."
+    },
+    {
+     "see": "If the growing row runs off the strip.",
+     "means": "Growth takes room quickly.",
+     "next": "Begin with half a centimeter."
+    }
+   ],
+   "safety": "Scissors: cut at a table, away from your fingers."
+  },
+  "find-the-hidden-step": {
+   "title": "Find the hidden step",
+   "materials": "something printed: {x}; ruler, paper",
+   "setup": "Measure: {x}",
+   "say": "Measure from line to line of the running text: this is your step. Measure ten gaps: between paragraphs, above and below headings and beside pictures. Write them as so many steps: 1, 2, 1 and a half … Which values come again and again? Which come only once? Choose one that comes once. Is there a reason for it? Say the beat of the page in one sentence, such as “one step inside, three steps between the parts”. Draw it as a strip of small and large boxes.",
+   "watch": [
+    {
+     "see": "If nothing is an exact multiple.",
+     "means": "A ruler is off by half a millimeter, and some pages have no such step.",
+     "next": "Write “about”, and see whether the values still form two or three heaps."
+    },
+    {
+     "see": "If all values differ.",
+     "means": "Then this page has no rhythm in its gaps, or you measured different kinds.",
+     "next": "Compare only gaps of one kind."
+    },
+    {
+     "see": "If you find a large gap at a small matter.",
+     "means": "It may be a slip, or paper left over.",
+     "next": "Look at the next page: does it come again?"
+    }
+   ]
+  }
+ },
+ "lines": {
+  "beat": "What is the beat of these gaps? Tap one. Then tap the check mark.",
+  "beat.e": "Every step is the same.",
+  "beat.p": "The same group of steps returns.",
+  "beat.g": "Each step follows from the one before by the same rule.",
+  "beat.n": "Nothing returns and nothing runs through.",
+  "beat.w1": "Each step is 12. The beat is even.",
+  "beat.w2": "Each step is 9. The beat is even.",
+  "beat.w3": "Each step is 16. The beat is even.",
+  "beat.w4": "Each step is 7. The beat is even.",
+  "beat.w5": "Each step is 14. The beat is even.",
+  "beat.w6": "Each step is 25. The beat is even.",
+  "beat.w7": "Each step is 18. The beat is even.",
+  "beat.w8": "Each step is 11. The beat is even.",
+  "beat.w9": "The steps are 8, 8, 24, 8, 8, 24. The same group comes again.",
+  "beat.w10": "The steps are 6, 18, 6, 18, 6, 18. The same group comes again.",
+  "beat.w11": "The steps are 10, 10, 30, 10, 10, 30. The same group comes again.",
+  "beat.w12": "The steps are 4, 12, 4, 12, 4, 12. The same group comes again.",
+  "beat.w13": "The steps are 5, 5, 20, 5, 5, 20. The same group comes again.",
+  "beat.w14": "The steps are 16, 40, 16, 40, 16, 40. The same group comes again.",
+  "beat.w15": "The steps are 7, 14, 7, 14, 7, 14. The same group comes again.",
+  "beat.w16": "The steps are 12, 6, 30, 12, 6, 30. The same group comes again.",
+  "beat.w17": "The steps are 4, 8, 16, 32, 64: each is twice the one before.",
+  "beat.w18": "The steps are 8, 12, 18, 27: each is one and a half times the one before.",
+  "beat.w19": "The steps are 5, 10, 15, 20, 25: each is 5 more than the last.",
+  "beat.w20": "The steps are 6, 9, 12, 15, 18: each is 3 more than the last.",
+  "beat.w21": "The steps are 2, 6, 18, 54: each is three times the one before.",
+  "beat.w22": "The steps are 40, 32, 24, 16, 8: each is 8 less than the last.",
+  "beat.w23": "The steps are 3, 6, 12, 24, 48: each is twice the one before.",
+  "beat.w24": "The steps are 10, 14, 18, 22, 26: each is 4 more than the last.",
+  "beat.w25": "The steps are 16, 24, 19, 17, 30, 21. No group comes again, and no rule makes one from the last.",
+  "beat.w26": "The steps are 8, 13, 9, 20, 11, 12. No group comes again, and no rule makes one from the last.",
+  "beat.w27": "The steps are 5, 6, 14, 9, 21, 7. No group comes again, and no rule makes one from the last.",
+  "beat.w28": "The steps are 12, 12, 17, 12, 23, 30. No group comes again, and no rule makes one from the last.",
+  "beat.w29": "The steps are 30, 11, 26, 24, 9, 15. No group comes again, and no rule makes one from the last.",
+  "beat.w30": "The steps are 4, 9, 8, 22, 10, 13. No group comes again, and no rule makes one from the last.",
+  "beat.w31": "The steps are 18, 7, 19, 31, 12, 10. No group comes again, and no rule makes one from the last.",
+  "beat.w32": "The steps are 6, 20, 15, 8, 26, 11. No group comes again, and no rule makes one from the last.",
+  "step.i1": "How much room must photo and gap take together? Tap one. Then tap the check mark.",
+  "step.i1.why": "The multiples of 24 are 192, 216, 240. 216 is the first one that holds the photo, so the gap is 16.",
+  "step.i2": "How much extra room goes below it, so that all stays on the step? Tap one. Then tap the check mark.",
+  "step.i2.why": "The next multiple of 20 after 130 is 140.",
+  "step.i3": "In which one do the next lines stay in step with the other lines of the page? Tap one. Then tap the check mark.",
+  "step.i3.why": "36 is two times 18. With 30 the lines below shift by 6 to the wrong place.",
+  "step.i4": "How wide is the whole row? Tap one. Then tap the check mark.",
+  "step.i4.why": "3 times 40 is 120, and there are only two gaps: 12.",
+  "step.i5": "How wide is one gap? Tap one. Then tap the check mark.",
+  "step.i5.why": "5 times 30 is 150, so 40 mm are left. Five cards have four gaps.",
+  "step.i6": "How many groups of fields are there? Tap one. Then tap the check mark.",
+  "step.i6.why": "Each large gap parts two groups. Two large gaps make three groups.",
+  "step.i7": "What will the eye not be able to tell? Tap one. Then tap the check mark.",
+  "step.i7.why": "Each label lies just as near to the box above it. Make one gap small and the other large.",
+  "step.i8": "Which gap says most clearly that a new pair begins? Tap one. Then tap the check mark.",
+  "step.i8.why": "24 is four times as much. 8 beside 6 looks like a slip of the hand.",
+  "step.i9": "What will a careful reader think about the 19? Tap one. Then tap the check mark.",
+  "step.i9.why": "A meant difference is made large enough to be seen as meant.",
+  "step.i10": "Which gap could you make larger to show the break in the middle of the evening? Tap one. Then tap the check mark.",
+  "step.i10.why": "There a part ends already. The small gaps hold single pieces together.",
+  "step.i11": "Somebody writes: “Each step multiplies by the same number.” Is it true? Tap one. Then tap the check mark.",
+  "step.i11.why": "From 8 to 16 it doubles, from 16 to 24 it does not. All are multiples of 8, which is something else.",
+  "step.i12": "Which row is it? Tap one. Then tap the check mark.",
+  "step.i12.why": "8 times 1.5 is 12, and 12 times 1.5 is 18. 8, 12, 16, 20 adds 4 each time, and 8, 9.5, 11, 12.5 adds 1.5.",
+  "step.i13": "Which answer is fair? Tap one. Then tap the check mark.",
+  "step.i13.why": "A rule helps to keep few sizes. That people love a certain ratio for itself has not been shown.",
+  "step.i14": "Where will the next line stand? Tap one. Then tap the check mark.",
+  "step.i14.why": "The step is 24, and 112 plus 24 is 136.",
+  "step.i15": "Which row of gaps on a page has the same beat? Tap one. Then tap the check mark.",
+  "step.i15.why": "One large, two small, and again. 30, 10, 30, 10 would go strong, weak, strong, weak.",
+  "step.i16": "You may change two gaps. Which ones? Tap one. Then tap the check mark.",
+  "step.i16.why": "That cuts the list into three groups of four.",
+  "step.i17": "What is the first step to more order? Tap one. Then tap the check mark.",
+  "step.i17.why": "With all alike, no group can be seen. With a few, each can have one meaning.",
+  "step.i18": "What does the one large gap do? Tap one. Then tap the check mark.",
+  "step.i18.why": "A break in a steady beat is heard. It works because it happens once.",
+  "step.i19": "What becomes of the breaks? Tap one. Then tap the check mark.",
+  "step.i19.why": "A break needs a beat around it. Nine breaks leave no beat.",
+  "step.i20": "Which one do you move, and how far? Tap one. Then tap the check mark.",
+  "step.i20.why": "Three things share the line at 20. The text is only 3 mm away from it, which looks like a slip.",
+  "step.i21": "Where should they line up, so that one can compare them quickly? Tap one. Then tap the check mark.",
+  "step.i21.why": "Then ones stand under ones and tens under tens. A long number sticks out to the left.",
+  "step.i22": "How many steps does it need? Tap one. Then tap the check mark.",
+  "step.i22.why": "Five steps are only 30 mm. Six are 36, so 5 mm of room are left over.",
+  "step.i23": "How much goes above? Tap one. Then tap the check mark.",
+  "step.i23.why": "Three equal parts of 12: two above, one below. So the heading clings to its own text.",
+  "step.i24": "To which text does the heading seem to belong? Tap one. Then tap the check mark.",
+  "step.i24.why": "It lies nearer to it. Turn the two gaps round.",
+  "step.i25": "How much room do all the gaps take together? Tap one. Then tap the check mark.",
+  "step.i25.why": "Nine names have eight gaps. Six small ones make 24 mm, and two large ones make 32 mm.",
+  "step.i26": "Which row is right? Tap one. Then tap the check mark.",
+  "step.i26.why": "A new thing inside a group brings one more small gap.",
+  "step.i27": "What does not fit together? Tap one. Then tap the check mark.",
+  "step.i27.why": "After 40 pixels, two lines and five steps meet, but between them they drift. Lines every 24 would fit.",
+  "step.i28": "What can this test tell you? Tap one. Then tap the check mark.",
+  "step.i28.why": "A breath in the middle of a thought shows a gap at the wrong place.",
+  "step.i29": "What do the two cards have in common? Tap one. Then tap the check mark.",
+  "step.i29.why": "15 is three times 5, and 30 is three times 10. The second card is just the first one, twice as large.",
+  "step.i30": "At which edge does the running text line up? Tap one. Then tap the check mark.",
+  "step.i30.why": "The eye goes back to where the lines begin. In these scripts that is on the right."
+ }
+}

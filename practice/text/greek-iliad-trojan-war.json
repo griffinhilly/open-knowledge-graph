@@ -1,0 +1,188 @@
+{
+ "title": "The Iliad and Troy",
+ "intro": "You are learning what the Iliad tells, what it leaves to other tellings, and what digging can show.",
+ "errors": {
+  "picks-scope-b": {
+   "means": "It is part of the well-known tale of Troy, so it may have seemed to come earlier.",
+   "next": "Ask whether the quarrel between Achilles and Agamemnon is already over by then."
+  },
+  "picks-scope-i": {
+   "means": "The poem is about Troy, so all of Troy may seem to be in it.",
+   "next": "Ask whether Hector is still alive, or just being buried."
+  },
+  "picks-scope-a": {
+   "means": "It is a dramatic scene, so it may have seemed to come at the end.",
+   "next": "Ask whether it can only happen when Hector is dead and buried."
+  },
+  "picks-sure-f": {
+   "means": "It is about a place one can visit, so it may have seemed to be found.",
+   "next": "Ask what exactly was found, and whether it says that much."
+  },
+  "picks-sure-d": {
+   "means": "One often hears both sides, so it may have seemed disputed.",
+   "next": "Ask whether there is a find that both sides talk about."
+  },
+  "picks-sure-p": {
+   "means": "The names come from the poem, so it may have seemed only told.",
+   "next": "Ask what one would have to dig up to know it."
+  },
+  "starts-at-the-end": {
+   "means": "You may have read the question the other way round.",
+   "next": "Ask which step could stand without the others."
+  },
+  "swaps-two-steps": {
+   "means": "You may know the scenes but not yet what each one needs.",
+   "next": "Ask what must already have happened for this step."
+  }
+ },
+ "tasks": {
+  "before-in-or-after": {
+   "title": "Before, in or after?",
+   "about": "This checks that you know what the Iliad tells and what it does not."
+  },
+  "found-disputed-or-only-told": {
+   "title": "Found, disputed or told?",
+   "about": "This checks that you can tell finds from debate and from poetry."
+  },
+  "what-follows-what": {
+   "title": "What follows what?",
+   "about": "This checks that you can put the steps of a story or a history in order."
+  },
+  "what-the-ground-says": {
+   "title": "What the ground says",
+   "materials": "paper and pencil",
+   "setup": "A headline:\n{h}\nWhat is known:\n{f}\nA claim:\n{c}",
+   "say": "Say what in the headline the finds show, and what goes beyond them.\nWrite a headline that is true and still makes one curious.\nAnswer the claim.\nSay what would have to be found for you to believe more.\nWrite two sentences on why the poem is worth reading even without such a war.\nPick a sentence to check in a film “based on a true story”.",
+   "watch": [
+    {
+     "see": "If you say “then it is all a lie”:",
+     "means": "A poem is no news report, and no lie either.",
+     "next": "Ask what it is true about: war, grief or pride."
+    },
+    {
+     "see": "If you say “there must be something in it”:",
+     "means": "Perhaps there is.",
+     "next": "Name the find on which you build it."
+    },
+    {
+     "see": "If your headline has become dull:",
+     "means": "It can still be honest and lively.",
+     "next": "Try a question, such as “Who set fire to the city on the hill?”"
+    }
+   ],
+   "values": {
+    "a hill with nine main layers; walls; a layer with traces of fire and arrowheads from about 1180 BC": "A hill with nine main layers; walls; a layer with traces of fire and arrowheads from about 1180 BC.",
+    "GOLD OF KING PRIAM IN MUSEUM": "GOLD OF KING PRIAM IN MUSEUM.",
+    "gold from a layer about a thousand years older than the time of the war": "Gold from a layer about a thousand years older than the time of the war.",
+    "ALL MADE UP: THERE NEVER WAS A TROJAN WAR": "ALL MADE UP: THERE NEVER WAS A TROJAN WAR.",
+    "letters of the Hittites name Wilusa and speak of quarrels in that region; no tablet tells of ten years or of Helen": "Letters of the Hittites name Wilusa and speak of quarrels in that region; no tablet tells of ten years or of Helen."
+   }
+  },
+  "the-other-gate": {
+   "title": "The other gate",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "From the Iliad, in the English of Samuel Butler:\n{s}\nWho sees it:\n{w}",
+   "say": "Say in one sentence what is at stake here.\nWrite the scene in 150 words as this person sees it.\nNobody is only good or only bad.\nUse one thing that the person holds.\nSay what this person wants to tell the heroes, and why not aloud.\nRead both aloud, the old passage first.",
+   "watch": [
+    {
+     "see": "If it turns into a battle scene:",
+     "means": "Others have done that.",
+     "next": "Stay with the one who waits."
+    },
+    {
+     "see": "If your person knows how it will end:",
+     "means": "The listeners knew it, but the people in the poem mostly do not.",
+     "next": "Let your person hope for something."
+    },
+    {
+     "see": "If war in the news is close to you:",
+     "means": "Then you need not write about it.",
+     "next": "Take a scene from the games in book 23, or leave this card out. Talk to somebody you trust if it weighs on you."
+    }
+   ],
+   "values": {
+    "the driver who waits outside with the mules": "The driver who waits outside with the mules.",
+    "Andromache, his wife": "Andromache, his wife.",
+    "his old father, far away, who knows nothing of it": "His old father, far away, who knows nothing of it."
+   }
+  }
+ },
+ "lines": {
+  "scope": "When does it happen? Tap one. Then tap the check mark.",
+  "scope.b": "It lies back in the past when the poem starts.",
+  "scope.i": "It lies between the quarrel and the funeral of Hector.",
+  "scope.a": "When it happens, Hector has been buried.",
+  "scope.w1": "It is the old beginning of the trouble. The Iliad only hints at it.",
+  "scope.w2": "When the poem begins she has long been in Troy.",
+  "scope.w3": "That is told of the time before they sailed.",
+  "scope.w4": "It happens before the voyage to Troy.",
+  "scope.w5": "The quarrel over it begins long before the war.",
+  "scope.w6": "The oath is older than the war.",
+  "scope.w7": "That is the landing, nine years before the poem.",
+  "scope.w8": "The poem begins in the tenth year.",
+  "scope.w9": "It is his childhood.",
+  "scope.w10": "So the war comes about.",
+  "scope.w11": "With this quarrel the poem begins.",
+  "scope.w12": "It is told in book 6.",
+  "scope.w13": "It is told in book 16.",
+  "scope.w14": "It is told in book 18.",
+  "scope.w15": "It is told in book 3.",
+  "scope.w16": "It is told in book 9.",
+  "scope.w17": "It is told in book 19.",
+  "scope.w18": "Priam goes to Achilles in book 24.",
+  "scope.w19": "It is told in book 22.",
+  "scope.w20": "It is told in book 23.",
+  "scope.w21": "The poem foretells it. It happens later.",
+  "scope.w22": "The Odyssey and the Aeneid tell of it, not the Iliad.",
+  "scope.w23": "Virgil tells it in the Aeneid.",
+  "scope.w24": "Achilles has to be dead for that.",
+  "scope.w25": "They arrive after the funeral of Hector.",
+  "scope.w26": "He speaks of the horse. Virgil tells it.",
+  "scope.w27": "One needs him when his father is dead.",
+  "scope.w28": "The Odyssey tells of it.",
+  "scope.w29": "He comes when Hector is no longer there.",
+  "scope.w30": "The poem ends before the city falls.",
+  "sure": "How do we stand with this sentence? Tap one. Then tap the check mark.",
+  "sure.f": "One can see it, measure it or read it today.",
+  "sure.d": "Something was found, and it is not clear what it means.",
+  "sure.p": "No find could show it, or none does.",
+  "sure.w1": "One can see them in the digging trenches.",
+  "sure.w2": "Parts of them are still standing.",
+  "sure.w3": "His trench can be seen to this day.",
+  "sure.w4": "The layer it came from has been dated.",
+  "sure.w5": "The clay tablets can be read.",
+  "sure.w6": "They have been dug up.",
+  "sure.w7": "Digging and measuring have shown it.",
+  "sure.w8": "Their town was found, and later people honored heroes there.",
+  "sure.w9": "It stands on stones with writing that were found there.",
+  "sure.w10": "It is known how large the area is and how much of it is open.",
+  "sure.w11": "Fire and arrowheads are there. Attack, uprising or accident is debated.",
+  "sure.w12": "There are leaning walls. Whether a quake was the only cause is debated.",
+  "sure.w13": "The word is on the tablets. Many agree, and it is not proved.",
+  "sure.w14": "Many scholars think so, and it cannot be fully proved.",
+  "sure.w15": "Some think that there was one, or several. Others see no proof.",
+  "sure.w16": "After the digs of the 1990s scholars quarreled about just that.",
+  "sure.w17": "The names are alike. What follows from it is debated.",
+  "sure.w18": "A helmet of boar’s tusks is one example. How much more there is, they do not agree.",
+  "sure.w19": "The text gives signs for one and for many. It has been debated for two hundred years.",
+  "sure.w20": "Some say so. Others think of the seventh century, or of later.",
+  "sure.w21": "No find speaks of her.",
+  "sure.w22": "One cannot dig up speed, and there is no trace of him.",
+  "sure.w23": "A moment such as this leaves nothing behind.",
+  "sure.w24": "The number is in the poems. No layer shows it.",
+  "sure.w25": "Only the poems tell of it.",
+  "sure.w26": "The poem counts them. Nobody has found them.",
+  "sure.w27": "We hear it from the poem alone.",
+  "sure.w28": "That is a scene of the last book.",
+  "sure.w29": "The poem tells it, and no grave shows it.",
+  "sure.w30": "Later poets tell it. No wood has been found.",
+  "order1": "The chief thread of the Iliad: which order is right? Tap them in order. Then tap the check mark.",
+  "order1.why": "Each step brings about the next.",
+  "order2": "The story of the shield: which order is right? Tap them in order. Then tap the check mark.",
+  "order2.why": "The old armor has to be lost before new armor is needed.",
+  "order3": "How the poem came to us: which order is right? Tap them in order. Then tap the check mark.",
+  "order3.why": "It was sung before it was written, and copied before it was printed.",
+  "order4": "The digging at Hisarlik: which order is right? Tap them in order. Then tap the check mark.",
+  "order4.why": "The hill had to be recognized before anybody dug there."
+ }
+}

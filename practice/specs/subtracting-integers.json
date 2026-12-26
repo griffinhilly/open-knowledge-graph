@@ -1,0 +1,537 @@
+{
+ "topic": "subtracting-integers",
+ "learner": "self",
+ "understand": {
+  "opposite": "a − b is the same as a + (−b): subtracting a number is adding its opposite",
+  "why": "subtraction asks which number must be added to b to get a; from −5 to 3 it is 8 steps, so 3 − (−5) = 8",
+  "line": "subtracting a positive number goes left, subtracting a negative number goes right",
+  "differ": "a − b and b − a are opposites",
+  "case": "“two negatives make a positive” is not a rule for every sum: −3 − 5 is −8; only subtracting a negative turns into adding"
+ },
+ "can": {
+  "small": {
+   "claim": "produce",
+   "does": "subtracts integers up to 12"
+  },
+  "large": {
+   "claim": "produce",
+   "does": "subtracts integers up to 40"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses differences for temperature, height and time, finds missing numbers, tests claims, finds slips"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "shows with counters and with a number line why subtracting a negative adds"
+  }
+ },
+ "errors": {
+  "uses-two-negatives-everywhere": {
+   "looks": "makes the answer positive because two minus signs are there",
+   "suggests": "the rule belongs to subtracting a negative number only",
+   "next": "which minus is “take away”, and is the number after it negative?"
+  },
+  "changes-the-first-number-too": {
+   "looks": "changes the sign of the first number",
+   "suggests": "only the number after the minus is turned into its opposite",
+   "next": "copy the first number, then rewrite the rest"
+  },
+  "gives-the-end-not-the-change": {
+   "looks": "gives a start or an end value, not the difference",
+   "suggests": "a difference says how far and which way",
+   "next": "end minus start"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  },
+  "misses-the-reason": {
+   "looks": "names something true or likely that is not the reason",
+   "suggests": "a reason must make the answer certain",
+   "next": "ask: would the answer change if this were different?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "take-away-below-zero",
+   "can": "small",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "signed",
+   "items": 8,
+   "params": {
+    "forms": [
+     "int"
+    ],
+    "ops": [
+     "−"
+    ],
+    "max": 12
+   }
+  },
+  {
+   "id": "larger-numbers",
+   "can": "large",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "signed",
+   "items": 8,
+   "params": {
+    "forms": [
+     "int"
+    ],
+    "ops": [
+     "−"
+    ],
+    "max": 40
+   }
+  },
+  {
+   "id": "differences-in-use",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "diff",
+    "items": [
+     {
+      "id": "i1",
+      "show": "−4 − (−9)",
+      "a": "−4 + 9",
+      "no": {
+       "−4 − 9": "subtracts-instead-of-adding",
+       "4 + 9": "changes-the-first-number-too"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "−7 − 3",
+      "a": "−7 + (−3)",
+      "no": {
+       "7 + (−3)": "changes-the-first-number-too",
+       "−7 + 3": "uses-two-negatives-everywhere"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "It is −6 °F in the morning and 11 °F at noon.",
+      "a": "17 degrees",
+      "no": {
+       "5 degrees": "subtracts-the-sizes",
+       "11 degrees": "gives-the-end-not-the-change"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "It is 4 °C in the evening and −9 °C at night.",
+      "a": "−13 degrees",
+      "no": {
+       "−5 degrees": "subtracts-the-sizes",
+       "13 degrees": "turns-the-subtraction-around"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A diver is at −18 meters and a bird at 7 meters.",
+      "a": "25 meters",
+      "no": {
+       "11 meters": "subtracts-the-sizes",
+       "−25 meters": "thinks-distance-can-be-negative"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The lowest point of a valley is at −85 meters, a hill beside it at −20 meters.",
+      "a": "65 meters",
+      "no": {
+       "105 meters": "adds-the-sizes",
+       "−65 meters": "turns-the-subtraction-around"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "? − (−4) = 10",
+      "a": "6",
+      "no": {
+       "14": "subtracts-instead-of-adding",
+       "−14": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "−3 − ? = −10",
+      "a": "7",
+      "no": {
+       "−7": "takes-the-wrong-sign",
+       "13": "subtracts-the-sizes"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "5 − ? = 12",
+      "a": "−7",
+      "no": {
+       "7": "loses-the-minus",
+       "17": "adds-the-sizes"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "−8 − 5 = 13, says Finn, because two negatives make a positive.",
+      "a": "−8 − 5 = −13; a positive number is taken away",
+      "no": {
+       "Finn is right.": "uses-two-negatives-everywhere",
+       "−8 − 5 = −3; the sizes are 3 apart": "subtracts-the-sizes"
+      }
+     },
+     {
+      "id": "i11",
+      "a": "2 − (−6)",
+      "no": {
+       "−2 − 6": "uses-two-negatives-everywhere",
+       "−2 + (−6)": "uses-two-negatives-everywhere"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "a − b = 7",
+      "a": "−7",
+      "no": {
+       "7": "turns-the-subtraction-around",
+       "0": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i13",
+      "a": "3 − 9",
+      "no": {
+       "3 − (−9)": "subtracts-instead-of-adding",
+       "−3 − (−9)": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "a": "6 − (−2)",
+      "no": {
+       "6 + (−2)": "may-be-guessing",
+       "−6 − (−2)": "ignores-the-minus"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“When you subtract, the answer is smaller than the first number.”",
+      "a": "1 − (−3)",
+      "no": {
+       "1 − 3": "does-not-test-the-claim",
+       "−1 − 3": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Subtracting a negative number always gives a positive answer.”",
+      "a": "−9 − (−4)",
+      "no": {
+       "−4 − (−9)": "does-not-test-the-claim",
+       "9 − (−4)": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Line 1: −5 − (−8)\nLine 2: = 5 + 8\nLine 3: = 13",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Line 1: −6 − 7 + 2\nLine 2: = −6 − 9\nLine 3: = −15",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Line 1: 4 − (−3) − 5\nLine 2: = 4 + 3 − 5\nLine 3: = 4 − 2\nLine 4: = 2",
+      "a": "All lines are right.",
+      "no": {
+       "Line 2 is wrong.": "uses-two-negatives-everywhere",
+       "Line 3 is wrong.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A pile of counters: 5 plus, 2 minus. It is worth 3. You take away the 2 minus counters.",
+      "a": "5",
+      "no": {
+       "1": "subtracts-instead-of-adding",
+       "3": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A pile has 4 plus counters only. You must take away 3 minus counters.",
+      "a": "Put in 3 pairs of plus and minus first.",
+      "no": {
+       "Take away 3 plus counters.": "subtracts-instead-of-adding",
+       "It cannot be done at all.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You owe 12 dollars. A debt of 5 dollars is taken off your list.",
+      "a": "−7 dollars",
+      "no": {
+       "−17 dollars": "subtracts-instead-of-adding",
+       "7 dollars": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "10 − (−10)",
+      "a": "20",
+      "no": {
+       "0": "subtracts-instead-of-adding",
+       "−20": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "−10 − (−10)",
+      "a": "0",
+      "no": {
+       "−20": "subtracts-instead-of-adding",
+       "20": "changes-the-first-number-too"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "0 − (−13)",
+      "a": "13",
+      "no": {
+       "−13": "loses-the-minus",
+       "0": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The pattern: 6 − 2 = 4, 6 − 1 = 5, 6 − 0 = 6, 6 − (−1) = ?",
+      "a": "7",
+      "no": {
+       "5": "subtracts-instead-of-adding",
+       "−7": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A game starts at 0. Round 1: −15 points. After round 2 the score is −4.",
+      "a": "11 points",
+      "no": {
+       "−11 points": "turns-the-subtraction-around",
+       "−19 points": "adds-the-sizes"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Two cities have −3 °C and −14 °C.",
+      "a": "11",
+      "no": {
+       "17": "adds-the-sizes",
+       "−17": "thinks-distance-can-be-negative"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "x = −5 and y = −2",
+      "a": "−3",
+      "no": {
+       "−7": "subtracts-instead-of-adding",
+       "3": "turns-the-subtraction-around"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The elevator is on floor −2 and goes to floor 9. Every floor has a number, also 0.",
+      "a": "11",
+      "no": {
+       "7": "subtracts-the-sizes",
+       "12": "counts-the-marks"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Why is 8 − (−3) equal to 11?",
+      "a": "From −3 to 8 are 11 steps.",
+      "no": {
+       "Two minus signs look like a plus.": "misses-the-reason",
+       "8 and 3 are both positive.": "misses-the-reason"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "take-away-what-pulls-down",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "3 − (−4)",
+      "s": "3 plus",
+      "z": "4",
+      "r": "7",
+      "o": "3 + 4"
+     },
+     {
+      "q": "−5 − (−2)",
+      "s": "5 minus",
+      "z": "0",
+      "r": "−3",
+      "o": "−5 + 2"
+     },
+     {
+      "q": "−2 − 4",
+      "s": "2 minus",
+      "z": "4",
+      "r": "−6",
+      "o": "−2 + (−4)"
+     },
+     {
+      "q": "2 − 6",
+      "s": "2 plus",
+      "z": "4",
+      "r": "−4",
+      "o": "2 + (−6)"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, about 20 small bits of paper; write + on half of them and − on the others",
+   "setup": "the question: {q}; a + and a − together are worth 0",
+   "ask": "guess first: will the answer be larger or smaller than the first number? | lay out the first number: {s} | is there enough to take away what the question says? if not, put in pairs of + and − until there is (you need {z} pairs) | take it away, clear the pairs, count: {r} | check on a number line drawn from −10 to 10 | write the sum that does the same: {o} | explain in two sentences to a friend who says “two negatives make a positive” when that rule fits and when it does not",
+   "watch": [
+    {
+     "see": "something was added without its partner",
+     "means": "a pair is worth 0, a single bit is not",
+     "next": "always put in one + and one − together"
+    },
+    {
+     "see": "the reason is only “two minuses make a plus”",
+     "means": "that is a memory aid, not a reason",
+     "next": "what happens to the pile when bits that pull it down are taken away?"
+    },
+    {
+     "see": "−5 − 2 came out as 7",
+     "means": "the rule was used where no negative number is subtracted",
+     "next": "look at the number after the take-away sign"
+    },
+    {
+     "see": "number line and bits agree",
+     "means": "two pictures of one fact",
+     "next": "now make a question whose answer is −1"
+    }
+   ],
+   "safety": "small bits: keep them away from very young children"
+  }
+ ],
+ "left_out": {
+  "three or more numbers in a row, fresh each time": "no form of signed; the list has two",
+  "fractions and decimals below zero": "rational-numbers-operations"
+ },
+ "sources": [
+  "https://www.wits.ac.za/media/wits-university/faculties-and-schools/humanities/wits-school-of-education/documents/maths-connect/learner-errors-in-integers.pdf",
+  "https://sci.sdsu.edu/crmse/projectz/documents/integers-7th-grade.pdf (summary only)"
+ ],
+ "lines": {
+  "diff.i1": "Which sum is the same?",
+  "diff.i1.why": "Only the second number turns into its opposite. The result is 5.",
+  "diff.i2": "Which sum is the same?",
+  "diff.i2.why": "The opposite of 3 is −3. The result is −10.",
+  "diff.i3": "By how much did it get warmer?",
+  "diff.i3.why": "End minus start: 11 − (−6) = 17.",
+  "diff.i4": "What is the change?",
+  "diff.i4.why": "End minus start: −9 − 4 = −13. It got colder.",
+  "diff.i5": "How far apart in height are they?",
+  "diff.i5.why": "7 − (−18) = 25.",
+  "diff.i6": "How much higher is the hill?",
+  "diff.i6.why": "−20 − (−85) = −20 + 85 = 65.",
+  "diff.i7": "Which number is missing?",
+  "diff.i7.why": "Subtracting −4 adds 4, and 6 + 4 = 10.",
+  "diff.i8": "Which number is missing?",
+  "diff.i8.why": "From −3 to −10 are 7 steps left, so 7 is taken away.",
+  "diff.i9": "Which number is missing?",
+  "diff.i9.why": "The answer is larger than 5, so a negative number was taken away.",
+  "diff.i10": "What is true?",
+  "diff.i10.why": "“Minus a negative” turns into plus. Here the number after the minus is 5, not −5.",
+  "diff.i11": "In which one may you change “minus a negative” into plus?",
+  "diff.i11.why": "Only here a negative number is subtracted.",
+  "diff.i12": "What is b − a?",
+  "diff.i12.why": "Turning a subtraction around gives the opposite.",
+  "diff.i13": "Which answer is negative?",
+  "diff.i13.why": "They are −6, 12 and 6.",
+  "diff.i14": "Which answer is the largest?",
+  "diff.i14.why": "They are 8, 4 and −4.",
+  "diff.i15": "Which one breaks this?",
+  "diff.i15.why": "1 − (−3) = 4, larger than 1.",
+  "diff.i16": "Which one breaks this?",
+  "diff.i16.why": "−9 + 4 = −5. The answer grows, but it can stay below zero.",
+  "diff.i17": "Where is the first mistake?",
+  "diff.i17.why": "The first number stays: −5 + 8 = 3.",
+  "diff.i18": "Where is the first mistake?",
+  "diff.i18.why": "Work from left to right: −13 + 2 = −11.",
+  "diff.i19": "What is true?",
+  "diff.i19.why": "3 − 5 = −2, and 4 + (−2) is 4 − 2.",
+  "diff.i20": "What is it worth now?",
+  "diff.i20.why": "3 − (−2) = 5. Taking away what pulls down makes it larger.",
+  "diff.i21": "How can you do it?",
+  "diff.i21.why": "A pair is worth 0. After taking 3 minus away, 7 plus are left: 4 − (−3) = 7.",
+  "diff.i22": "What is your balance now?",
+  "diff.i22.why": "−12 − (−5) = −12 + 5.",
+  "diff.i23": "What is it?",
+  "diff.i23.why": "Taking away −10 is adding 10.",
+  "diff.i24": "What is it?",
+  "diff.i24.why": "A number minus itself is 0.",
+  "diff.i25": "What is it?",
+  "diff.i25.why": "From −13 up to 0 are 13 steps.",
+  "diff.i26": "What comes next?",
+  "diff.i26.why": "Each time one less is taken away, so the answer is one more.",
+  "diff.i27": "What was round 2 worth?",
+  "diff.i27.why": "New minus old: −4 − (−15) = 11.",
+  "diff.i28": "How many degrees are between them?",
+  "diff.i28.why": "−3 − (−14) = 11.",
+  "diff.i29": "What is x − y?",
+  "diff.i29.why": "−5 − (−2) = −5 + 2.",
+  "diff.i30": "How many floors does it go up?",
+  "diff.i30.why": "9 − (−2) = 11.",
+  "diff.i31": "Which reason fits best?",
+  "diff.i31.why": "8 − (−3) asks what must be added to −3 to reach 8."
+ }
+}

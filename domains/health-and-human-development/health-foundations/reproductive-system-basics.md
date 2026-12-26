@@ -96,4 +96,4 @@ Bodies differ in size, shape and timing. Some people are born with organs, genes
 
 **Ask a doctor or nurse** if there is no period by 15, or 90 days without one after they began. If a pregnancy is possible, do not wait: ask this week, also if somebody forced you. Ask too about a new pad every hour or two, more than seven days, or strong pain. Sudden strong pain in a testicle means the emergency room at once, also at night.
 
-Sexual touch by a grown-up or anybody much older is never all right, also if you said yes. It is never your fault. Tell a grown-up you trust. Childhelp is 1-800-422-4453: call day or night, or text GO. In danger now, call 911.
+Sexual touch by a grown-up or anybody much older is never all right, also if you said yes. It is never your fault. Tell a grown-up you trust. Childhelp is 1-800-422-4453: call day or night, or text GO to that number. In danger now, call 911.

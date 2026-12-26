@@ -1,0 +1,205 @@
+{
+  "title": "Authority and legitimacy",
+  "intro": "You are learning why people take some orders as rightful, and where that belief can be doubted.",
+  "errors": {
+    "custom-for-person": {
+      "means": "A leader in an old line is still one human being, so the pull can seem to be personal.",
+      "next": "Ask whether it would hold with another person of the same line."
+    },
+    "custom-for-rule": {
+      "means": "Old ways and written rules both tell people what to do, whoever they are.",
+      "next": "Ask whether it was passed and could be looked up, or has just always been so."
+    },
+    "person-for-office": {
+      "means": "There is one named person in view, so respect for a place and trust in that person can blur.",
+      "next": "Swap in another person and see whether people would still listen."
+    },
+    "office-for-person": {
+      "means": "A post is always filled by somebody, so the person can seem to be the whole story.",
+      "next": "Ask what happens on the day this person leaves."
+    },
+    "legal-so-accepted": {
+      "means": "Legal and accepted often come together, so it is easy to treat them as one.",
+      "next": "Ask what the rules say first, and then what the people do."
+    },
+    "accepted-so-legal": {
+      "means": "When many go along with something, it can look as if a rule must permit it.",
+      "next": "Ask whether any rule allows it."
+    },
+    "not-legal-so-not-accepted": {
+      "means": "You may be judging by the rules alone and passing over how people respond.",
+      "next": "Look for signs that people go along with it."
+    },
+    "overlooks-the-rule": {
+      "means": "The mood of the people is vivid, so how the thing came about is easy to pass over.",
+      "next": "Look for a vote, a paper or a court, and ask whether rules were kept."
+    },
+    "halves-swapped": {
+      "means": "The two names mirror each other, so they are easy to swap.",
+      "next": "Take each half by itself: what do the rules say, and what do the people do?"
+    }
+  },
+  "tasks": {
+    "which-ground": {
+      "title": "Which ground?",
+      "about": "This checks whether you can find the ground that a claim or doubt is about."
+    },
+    "by-the-book-or-by-heart": {
+      "title": "Legal or accepted?",
+      "about": "This checks whether you can keep legal and accepted apart."
+    },
+    "when-the-founder-is-gone": {
+      "title": "When the founder is gone",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "A made-up story:\n{g} followed one extraordinary person. Now this person is gone.",
+      "say": "Write why people followed: which deeds, which words?\nThree ways are proposed:\n1 The founder’s {kin} takes over.\n2 Someone with the same gift is sought.\n3 Statutes, written rules, with elections are drawn up.\nFor each, write what people would say for it and against it.\nChoose one. Tell the first year, including this:\n{test}\nDoes the group now stand on custom, a person or rules? Was something lost?",
+      "watch": [
+        {
+          "see": "If you choose elections because that is just how it is done:",
+          "means": "Something may get lost with that choice.",
+          "next": "Let a member say, “The founder never needed a vote.”"
+        },
+        {
+          "see": "If the relative takes over and everybody is content:",
+          "means": "A gift does not have to run in a family.",
+          "next": "Ask what happens at the heir’s first mistake."
+        },
+        {
+          "see": "If the search for a second gifted person fails:",
+          "means": "Weber saw this as the weak point.",
+          "next": "Say who decides in the meantime."
+        },
+        {
+          "see": "If you mix all three ways:",
+          "means": "Real rule is mostly a mix.",
+          "next": "Write which one carries the most weight."
+        }
+      ],
+      "values": {
+        "a group that rescued people at sea": "A group that rescued people at sea",
+        "a wandering theater": "A wandering theater",
+        "a village that was founded in the desert": "A village founded in the desert",
+        "a movement for clean rivers": "A movement for clean rivers",
+        "daughter": "daughter",
+        "brother": "brother",
+        "grandson": "grandson",
+        "closest friend": "closest friend",
+        "a storm in which two leaders give two orders": "A storm comes, and two leaders give two different orders.",
+        "a play fails, and half want to leave": "A play fails, and half the members want to leave.",
+        "the well runs low": "The well runs low.",
+        "a rich donor wants a seat": "A rich donor wants a seat on the council."
+      }
+    },
+    "the-first-year": {
+      "title": "The first year",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "A made-up story:\nA new council takes over after {what}.",
+      "say": "On day one, who believes in it, who waits, and who is against it?\nThe council can do only three of these in a year:\npublish the accounts\nhold a vote\nmend the wells\nhonor the old customs\nhear complaints\npunish the old rulers\npromise much\nSay whom each choice wins and loses.\nThen comes the bad day:\n{bad}\nWhat helps the council now: being legal, being accepted, or force?\nHow would you find out whether people accept it, without asking only its friends?",
+      "watch": [
+        {
+          "see": "If you choose only things that please:",
+          "means": "Mended wells help, but the next drought will come.",
+          "next": "Add one choice that makes decisions fair."
+        },
+        {
+          "see": "If you believe that force would be enough:",
+          "means": "Force has a price every day.",
+          "next": "Write what it costs and who watches the guards."
+        },
+        {
+          "see": "If you ask only people in the square:",
+          "means": "Those who are afraid are not standing there.",
+          "next": "Find a way to ask in secret."
+        },
+        {
+          "see": "If you start to think of a real state of today:",
+          "means": "That would need far more facts.",
+          "next": "Keep to the made-up one."
+        }
+      ],
+      "values": {
+        "a long rule of one family": "a long rule by one family",
+        "a civil quarrel between two valleys": "a civil quarrel between two valleys",
+        "the end of a foreign rule": "the end of a foreign rule",
+        "a flood that swept away the old order": "a flood that swept away the old order",
+        "the old family comes back with a flag and tears": "The old family comes back with a flag and tears.",
+        "a council member from the smaller valley is caught stealing": "A council member from the smaller valley is caught stealing.",
+        "the borders were drawn by others, and one town does not want to belong": "Others drew the borders, and one town does not want to belong.",
+        "the promised houses are late by half a year": "The promised houses are half a year late."
+      }
+    }
+  },
+  "lines": {
+    "gr": "Somebody claims to be obeyed, or somebody doubts it. Which ground is it about? Tap one. Then tap the check mark.",
+    "gr.c": "custom",
+    "gr.p": "an extraordinary person",
+    "gr.r": "rules and offices",
+    "gr.r1": "The claim of this family rests on how long it has been so.",
+    "gr.r2": "What the grandparents did before is treated as reason enough.",
+    "gr.r3": "The doubt is that this breaks with what has always been.",
+    "gr.r4": "The only reason given for bowing is habit.",
+    "gr.r5": "The order of seats is treated as holy because of its age.",
+    "gr.r6": "The doubt is that the chief hurt the old ways that hold up the place.",
+    "gr.r7": "The right to ring the bell comes from how old the practice is.",
+    "gr.r8": "The doubt holds an older past against the present one.",
+    "gr.r9": "The beginning is lost, and that makes the habit strong.",
+    "gr.r10": "The doubt is about a usage that was broken.",
+    "gr.r11": "A deed that others cannot do has won people’s trust.",
+    "gr.r12": "The pull comes from the man himself and how he speaks.",
+    "gr.r13": "Trust built on wonders shrinks when the wonders fail.",
+    "gr.r14": "People hold that she was chosen by more than people.",
+    "gr.r15": "Everything hangs on one human being.",
+    "gr.r16": "The trust is in her and cannot simply be passed on.",
+    "gr.r17": "The doubt is that the picture of the hero is damaged.",
+    "gr.r18": "People follow him without any post or old custom.",
+    "gr.r19": "The question comes up because the gift of one person was everything.",
+    "gr.r20": "The trust was in her sure judgment, and it failed once.",
+    "gr.r21": "The post counts here, whatever the face.",
+    "gr.r22": "The rule about the count decides, whoever holds the keys.",
+    "gr.r23": "The objection quotes a written paragraph.",
+    "gr.r24": "The doubt is whether the voting procedure was kept.",
+    "gr.r25": "The post has a holder and an end date.",
+    "gr.r26": "The right to give orders ends with the service.",
+    "gr.r27": "The complaint is that a rule for judges was broken.",
+    "gr.r28": "Even an objection follows a set path here.",
+    "gr.r29": "The office hands its rights to whoever holds it.",
+    "gr.r30": "The complaint is that rules were not changed by the rules.",
+    "two": "How does this stand, in a made-up town? Tap one. Then tap the check mark.",
+    "two.l": "by the rules, but not accepted",
+    "two.a": "accepted, but not by the rules",
+    "two.b": "both",
+    "two.n": "neither",
+    "two.r1": "The fee was passed correctly, yet most households refuse it.",
+    "two.r2": "The governor’s papers are good, yet people turn away.",
+    "two.r3": "The verdict is in due form, yet the village pays it no heed.",
+    "two.r4": "The council is still in office, yet people have stopped believing in it.",
+    "two.r5": "The curfew is law, yet those who should enforce it look away.",
+    "two.r6": "The statutes were kept, yet the members were not won over.",
+    "two.r7": "The law gives the well to a company, yet people feel it is theirs.",
+    "two.r8": "The election was valid, yet most people feel it does not speak for them.",
+    "two.r9": "No law gives the court its power, yet people obey it.",
+    "two.r10": "The assembly was banned, yet the streets follow its speakers.",
+    "two.r11": "She holds no post, yet people heed her.",
+    "two.r12": "The leaders have no legal right, yet their passes are honored.",
+    "two.r13": "The term was broken, yet the members wanted it so.",
+    "two.r14": "Nobody decided the toll, yet people take it as right.",
+    "two.r15": "The state does not count the marriage, yet the village does.",
+    "two.r16": "The list has no force in law, yet all the herders keep to it.",
+    "two.r17": "The count was kept, and even those who lost go along.",
+    "two.r18": "The rule was passed properly, and people keep it.",
+    "two.r19": "The ruling was in due form, and even the loser accepts it.",
+    "two.r20": "Her power stays within the law, and the people carry it.",
+    "two.r21": "The tax was decided openly, and nearly all pay it.",
+    "two.r22": "The vote followed the statutes, and even the old team goes along.",
+    "two.r23": "The order comes from a court, and the crowd lets it happen.",
+    "two.r24": "The proper path was kept, and the loser calls it fair.",
+    "two.r25": "No rule allows the band’s demand, and people pay only from fear.",
+    "two.r26": "The paper is forged, and nobody believes the claim.",
+    "two.r27": "The constitution was broken, and the city shows its anger.",
+    "two.r28": "No rule allows the guard’s demand, and people find it wrong.",
+    "two.r29": "The vote was false, and even friends have turned away.",
+    "two.r30": "No vote backs the raise, and the members reject it.",
+    "two.r31": "The court ruled against the gate, and the people refuse it too.",
+    "two.r32": "The count was changed in secret, and the town does not accept it."
+  }
+}

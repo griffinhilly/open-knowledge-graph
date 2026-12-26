@@ -1,0 +1,216 @@
+{
+  "title": "What the studies found",
+  "intro": "You are learning what studies of language and thought have found, and which stories grew in retelling.",
+  "errors": {
+    "studies-show-less": {
+      "means": "A sentence about words can slide into one about minds without your noticing.",
+      "next": "Ask which task would show this."
+    },
+    "found-in-studies": {
+      "means": "A surprising result can sound like one of the tall tales.",
+      "next": "Ask whether the sentence stays close to what was measured."
+    },
+    "retold-until-grown": {
+      "means": "Stories heard many times can sound like something that was found.",
+      "next": "Ask who counted, what and where. Is it right about the language?"
+    },
+    "my-left-is-fixed": {
+      "means": "Left and right feel like places, though they turn with your body.",
+      "next": "Turn on the spot and see what stays."
+    },
+    "turned-the-wrong-way": {
+      "means": "The four directions are easy to go round backward.",
+      "next": "Draw a small compass: north, east, south, west run clockwise."
+    },
+    "half-turn-forgotten": {
+      "means": "The side behind you is easy to mix up with the side in front.",
+      "next": "Point ahead first, then take the opposite side."
+    },
+    "goes-beyond-the-text": {
+      "means": "The answer may sound sensible or true, though these words do not show it.",
+      "next": "Point to the words that say it."
+    }
+  },
+  "tasks": {
+    "found-or-grown": {
+      "title": "Found or grown?",
+      "about": "This checks whether you can tell a found result from a tale that grew."
+    },
+    "north-of-the-cup": {
+      "title": "North of the cup",
+      "about": "This checks whether you can change between body directions and compass directions."
+    },
+    "an-hour-without-left": {
+      "title": "Without left or right",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "Use a room, a yard or a shared table. Your task:\n{t}",
+      "say": "Find north with a map or a phone and mark it with a sign.\nFor as long as you like, up to an hour, say only north, south, east and west. Use them for small things too.\nDo the task.\nNote three moments: when was it slow, when did it go by itself, what did you begin to notice?\nDid the words change what you can see, or what you pay attention to?\nWhat can this trial not show about people who talk this way from childhood?",
+      "watch": [
+        {
+          "see": "If you are slow and get cross:",
+          "means": "Speakers who grew up with it have had years of practice.",
+          "next": "Do only one task."
+        },
+        {
+          "see": "If north turns when you turn:",
+          "means": "That is left and right in new words.",
+          "next": "Look at your sign for north."
+        },
+        {
+          "see": "If you feel that you now think like another people:",
+          "means": "An hour of words is not a life in a language.",
+          "next": "Write what you noticed, and no more."
+        },
+        {
+          "see": "If your partner laughs at how it sounds:",
+          "means": "Many languages do it this way, fully or partly.",
+          "next": "Give one English case: “the north side of the street.”"
+        }
+      ],
+      "values": {
+        "lay a table and tell a partner where each thing goes": "Lay a table and tell a partner where each thing goes.",
+        "guide a partner to a hidden shoe": "Guide a partner to a hidden shoe.",
+        "draw the room from memory and write the four sides at the edge": "Draw the room from memory and write the four sides at the edge.",
+        "lay five things in a row, turn to another table and lay them again in both ways": "Lay five things in a row. Turn to another table and lay them again in both ways."
+      }
+    },
+    "how-many-words-for-snow": {
+      "title": "Words for snow",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "The word to count is {w}.",
+      "say": "In five minutes, write all the English words you find for it.\nDo two forms of one word count twice? Do words made of two parts count? Do phrases?\nCount three times, by three rules:\n{r}\nWrite the three numbers side by side.\nBoas gave four snow roots in 1911. Later papers wrote fifty and a hundred. Counting by dialect, with built words, others get 40 or 53.\nA newspaper wants to print “They have a hundred words for snow.” Write what should stand there.",
+      "watch": [
+        {
+          "see": "If your three numbers differ widely:",
+          "means": "That is just the point.",
+          "next": "Write each number with its rule."
+        },
+        {
+          "see": "If you want to know the true number:",
+          "means": "Without a rule there is none.",
+          "next": "Choose a rule and give your reason."
+        },
+        {
+          "see": "If you write that the story is a lie:",
+          "means": "There are many such words, and only the count and what people made of it are shaky.",
+          "next": "Correct the number and keep the respect."
+        },
+        {
+          "see": "If you find more words than for other things:",
+          "means": "You may have looked harder, or the matter may be important to many.",
+          "next": "Ask a person who skis or sails how many they use."
+        }
+      ],
+      "values": {
+        "snow": "snow",
+        "rain": "rain",
+        "walking": "walking",
+        "wind": "wind",
+        "only roots; also built words such as snowdrift; also phrases such as wet snow": "only roots\nalso built words, such as snowdrift\nalso phrases, such as wet snow",
+        "only roots; also built words such as raindrop; also phrases such as light rain": "only roots\nalso built words, such as raindrop\nalso phrases, such as light rain",
+        "only roots; also words for the way it looks, such as limp; also phrases such as go on foot": "only roots\nalso words for the way it looks, such as limp\nalso phrases, such as go on foot",
+        "only roots; also built words such as windstorm; also phrases such as cold wind": "only roots\nalso built words, such as windstorm\nalso phrases, such as cold wind"
+      }
+    }
+  },
+  "lines": {
+    "claim": "What stands behind this sentence? Tap one. Then tap the check mark.",
+    "claim.y": "it stays close to what was found",
+    "claim.r": "a wrong report about a language",
+    "claim.n": "a leap from words to minds",
+    "claim.r1": "It was measured in 2007, though a repeat in 2020 reported no such gain.",
+    "claim.r2": "The repeat of 2020 reported no gain, so the first result is less sure.",
+    "claim.r3": "The language does this for small things nearby too, as was seen.",
+    "claim.r4": "It was seen in some tasks, though the cause is argued over.",
+    "claim.r5": "Boas’s handbook of 1911 holds these four roots.",
+    "claim.r6": "Malotki’s book of some 600 pages lists a great many Hopi time words.",
+    "claim.r7": "Inuit languages do build long words, which makes counting hard.",
+    "claim.r8": "Two teams reported that the result was not found again.",
+    "claim.r9": "It was found that names help most when memory is unsure.",
+    "claim.r10": "The disagreement is real: land, habits and the task may all matter.",
+    "claim.r11": "Hopi does have such words, and time words fill many pages.",
+    "claim.r12": "The number grew in retelling, with no count of so many roots.",
+    "claim.r13": "Boas gave four roots, and the fifty came much later.",
+    "claim.r14": "English has many words, such as sleet, slush, powder and blizzard.",
+    "claim.r15": "There are several Inuit and Yupik languages, and many speakers dislike that old name.",
+    "claim.r16": "Hundreds of people spoke the language at the census of 2021.",
+    "claim.r17": "Russian has two everyday words for blue, siniy and goluboy.",
+    "claim.r18": "The quarrel was about forms for time, not about Hopi having verbs.",
+    "claim.r19": "English speakers do use north and south for roads and coasts.",
+    "claim.r20": "The language has words for hands and does not use them for places.",
+    "claim.r21": "How a language orders time does not show how its speakers feel it.",
+    "claim.r22": "The study measured speed with squares, not how anyone sees the sky.",
+    "claim.r23": "Daily practice helps, but anybody can still lose the way.",
+    "claim.r24": "The way people speak of time does not show what they feel.",
+    "claim.r25": "Words for the wind show what people talk about, not how well they hear.",
+    "claim.r26": "Whole lands plan and save in languages without a future form.",
+    "claim.r27": "Words show what people deal with, not how finely they feel.",
+    "claim.r28": "The length of a sentence does not show the length of a thought.",
+    "claim.r29": "Eyes are the same, and the difference was in fast choices.",
+    "claim.r30": "One false example does not answer the whole question.",
+    "side.i1.why": "Facing north, your right side is east.",
+    "side.i2.why": "Facing south, your left side is east.",
+    "side.i3.why": "The front points the way you face, which is east.",
+    "side.i4.why": "Behind you is the opposite of west, which is east.",
+    "side.i5.why": "Walking south, your right side is west.",
+    "side.i6.why": "Walking east, your left side is north.",
+    "side.i7.why": "Walking west, your right side is north.",
+    "side.i8.why": "Walking north, your left side is west.",
+    "side.i9.why": "Facing east, the south is on your right.",
+    "side.i10.why": "Facing north, the south is behind you.",
+    "side.i11.why": "Facing south, the south is in front of you.",
+    "side.i12.why": "Facing west, the south is on your left.",
+    "side.i13.why": "You face east, and west is behind you, so turn round.",
+    "side.i14.why": "You already face west, so walk straight on.",
+    "side.i15.why": "Facing south, the east is on your left.",
+    "side.i16.why": "The cup stays west, and after the half turn west is your right.",
+    "side.i17.why": "You turned but the lamp stayed, so it is still in the south.",
+    "side.i18.why": "The shoe stays west, which is behind you once you face east.",
+    "side.i19.why": "The book stays in the south, whichever way you turn.",
+    "side.i20.why": "The apple stays east, which is now in front of you.",
+    "side.i21.why": "The bell stays in the east, whichever way you turn.",
+    "side.i22.why": "The body order stays, though the compass row is turned round.",
+    "side.i23.why": "The red card lay east, and east is now on your right.",
+    "side.i24.why": "Facing east, your left side is north, and “one” lies on the left.",
+    "side.i25.why": "The bird card lay south, and south is now on your right.",
+    "side.i26.why": "The body order stays, though the compass row is turned round.",
+    "side.i27.why": "Your friend’s left is your right, so the row is turned round.",
+    "side.i28.why": "You now face west, so your right side is north, and the star lies there.",
+    "side.i29.why": "Facing west, north is on your right, so the nut changes places with the twig.",
+    "side.i30.why": "“Lay them as before” can be meant in two ways.",
+    "side.i31.why": "Land and daily habits differ too, so either could be the cause.",
+    "side.i32.why": "The usual way is a habit and not a limit.",
+    "side.i1": "On which side of you is it by the compass? Tap one. Then tap the check mark.",
+    "side.i2": "On which side of you is it by the compass? Tap one. Then tap the check mark.",
+    "side.i3": "On which side of you is it by the compass? Tap one. Then tap the check mark.",
+    "side.i4": "On which side of you is it by the compass? Tap one. Then tap the check mark.",
+    "side.i5": "From which side does it blow? Tap one. Then tap the check mark.",
+    "side.i6": "From which side does it blow? Tap one. Then tap the check mark.",
+    "side.i7": "From which side does it blow? Tap one. Then tap the check mark.",
+    "side.i8": "From which side does it blow? Tap one. Then tap the check mark.",
+    "side.i9": "Where is it for your body? Tap one. Then tap the check mark.",
+    "side.i10": "Where is it for your body? Tap one. Then tap the check mark.",
+    "side.i11": "Where is it for your body? Tap one. Then tap the check mark.",
+    "side.i12": "Where is it for your body? Tap one. Then tap the check mark.",
+    "side.i13": "What do you do? Tap one. Then tap the check mark.",
+    "side.i14": "What do you do? Tap one. Then tap the check mark.",
+    "side.i15": "What do you do? Tap one. Then tap the check mark.",
+    "side.i16": "Where is it for your body now? Tap one. Then tap the check mark.",
+    "side.i17": "To which side of you is it by the compass now? Tap one. Then tap the check mark.",
+    "side.i18": "Where is it for your body now? Tap one. Then tap the check mark.",
+    "side.i19": "To which side of you is it by the compass now? Tap one. Then tap the check mark.",
+    "side.i20": "Where is it for your body now? Tap one. Then tap the check mark.",
+    "side.i21": "To which side of you is it by the compass now? Tap one. Then tap the check mark.",
+    "side.i22": "What is the order from left to right now? Tap one. Then tap the check mark.",
+    "side.i23": "What is the order from left to right now? Tap one. Then tap the check mark.",
+    "side.i24": "Which card lies farthest to the north? Tap one. Then tap the check mark.",
+    "side.i25": "What is the order from left to right now? Tap one. Then tap the check mark.",
+    "side.i26": "What is the order from left to right now? Tap one. Then tap the check mark.",
+    "side.i27": "In which order does your friend see them, from left to right? Tap one. Then tap the check mark.",
+    "side.i28": "Which card lies farthest to the north now? Tap one. Then tap the check mark.",
+    "side.i29": "What is the order from left to right now? Tap one. Then tap the check mark.",
+    "side.i30": "Who has made a mistake? Tap one. Then tap the check mark.",
+    "side.i31": "What makes it hard to say that language is the cause? Tap one. Then tap the check mark.",
+    "side.i32": "What does this show? Tap one. Then tap the check mark."
+  }
+}

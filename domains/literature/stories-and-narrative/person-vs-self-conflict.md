@@ -20,61 +20,94 @@ status: draft
 # Person vs. Self: Internal Struggle
 
 ## Core Idea
-Person vs. self conflict is internal struggle within a character—doubt, fear, temptation, competing desires, or moral dilemmas. The character battles their own thoughts, feelings, or values. Resolution comes when the character makes a difficult decision, overcomes a fear, or accepts a truth about themselves.
+In person against self, two things within one character pull in different directions. It can be a wish and a fear, a wish and a promise, or two wishes that cannot both come true. Being sad or tired is not enough, for there have to be two sides. It is settled when the character chooses and acts. It can also stay open, or events can take the choice away.
 
 ## How It's Best Learned
-Identify a character wrestling with an internal conflict: Do they want conflicting things? Are they afraid of something? Do they face a moral choice? How does this internal struggle influence their actions and decisions throughout the story?
+You can do this alone or with any partner.
+
+1. Write what the character wants.
+2. Write “but”, and find what within the character pulls the other way.
+3. Name the second side: a fear, a duty or promise, or another wish.
+4. Ask whether it would still be hard if nobody stood in the way. Then it is within.
+5. Look for the deed that shows it, such as something begun and stopped.
+6. Look at the end. Is it chosen, still open, or decided by something else?
+
+If you are stuck, let the two sides talk to each other, two lines each.
 
 ## Common Misconceptions
-- Thinking internal conflict is less dramatic than external conflict; powerful stories often turn on internal struggles.
-- Confusing person-vs-self with confusion or indecision; person-vs-self is about genuine internal opposition or tension.
-- Assuming internal conflicts are resolved through thought alone; often they require the character to take action despite fear or doubt.
+- “She cries, so it is an inner conflict.” A feeling is one thing. Two things have to pull.
+- “He is only making up his mind about lunch.” Right, that is a choice without weight. A conflict costs something either way.
+- “It is solved once the character has thought it through.” In a story, mostly a deed shows it.
+- “In the end the character always decides.” Sometimes the shop is sold before he has answered.
+- “Nothing happens in such a story.” A hand on a door handle can be the most exciting moment.
 
 ## Questions
 
 ```yaml
-- question: 'A character desperately wants to stay with their abusive partner because they love them and fear being alone. The character also knows the relationship is damaging and knows they deserve better. This creates constant internal conflict: staying means suffering, leaving means facing fear and loneliness. Is this person vs. self conflict, and what makes it complex?'
+- question: "Bo wants to run after the kite. In his arms is the baby that his aunt gave him to hold. Which two things pull?"
   type: multiple-choice
   options:
-  - No, this is an external problem
-  - Yes, this is person vs. self conflict. It's not confusion about what to do; it's genuine opposition between two legitimate desires and fears. The character wants safety AND wants love. Wants freedom AND fears abandonment. The conflict is internal because the character is at war with themselves, not just trying to choose between options. This is what makes it so painful and complex
-  - This is just sadness
-  - Internal conflict can't be this serious
+  - "A wish and a fear"
+  - "A wish and a duty"
+  - "Two wishes"
+  - "His aunt and the wind"
   answer: 1
-  explanation: Person vs. self involves genuine internal opposition—competing drives that pull in different directions. The character wants contradictory things, and that contradiction creates real conflict, not just difficulty. The drama is internal, not external.
+  explanation: "He wants to run, and he has been trusted with the baby. Nothing in the lines says that he is afraid."
 
-- question: A character is offered a promotion that would require moving away from family, whom they love and feel responsibility toward. The character is ambitious and this promotion represents achievement they've dreamed of. Staying would disappoint them professionally; leaving would hurt their family. Does this create genuine person vs. self conflict, or is it just a difficult choice?
+- question: "Farid wonders whether to keep the shop. Then a letter says that it has been sold. How does his inner conflict end?"
   type: multiple-choice
   options:
-  - It's just a difficult choice—not real conflict
-  - This has elements of both. It's definitely a difficult choice (external pressure). But if the character's internal values genuinely pull in opposite directions—if ambition and loyalty are both core to who they are—then it becomes person vs. self conflict. The character isn't just weighing options; they're wrestling with incompatible versions of what they think they should be
-  - External and internal conflict can't overlap
-  - All choices are person vs. self conflict
-  answer: 1
-  explanation: The distinction between a difficult choice and person vs. self conflict is whether the character's core values genuinely conflict. If the character is torn between two things they truly value, that's person vs. self. If they're just choosing between options they don't deeply care about, that's not conflict—it's decision-making.
+  - "He decides to sell the shop"
+  - "It stays open for good"
+  - "An outside event ends it"
+  - "He decides to stay after all"
+  answer: 2
+  explanation: "He never chose. The letter took the choice away from him."
 
-- question: 'True or False: A character can resolve internal conflict through thought and reflection alone.'
+- question: "A character who is certain about wanting two things that shut each other out can have an inner conflict."
+  type: true-false
+  answer: true
+  explanation: "He need not be unsure about either wish. The trouble is that both cannot come true."
+
+- question: "A character has to lose all fear before an inner conflict can be settled."
   type: true-false
   answer: false
-  explanation: Internal conflicts are often resolved through action—through making a choice and living with the consequences, or through trying and discovering what they actually need, or through action forcing clarity. Pure reflection sometimes clarifies, but meaningful resolution usually requires the character to do something, to face their fear, or to commit despite doubt.
+  explanation: "Kenji’s knees shake, and he says it all the same. The deed settles it, not the feeling."
 
-- question: 'True or False: Person vs. self conflict must involve doubt or uncertainty.'
-  type: true-false
-  answer: false
-  explanation: A character can have person vs. self conflict while being quite certain about what they want—but that certainty creates conflict with another part of themselves that wants something different or fears the consequences. A character can be absolutely sure they want to leave their marriage while simultaneously being absolutely sure they love their spouse. The certainty on both sides creates the conflict.
-
-- question: A character wants to tell the truth about something, both because they believe in honesty and because they want to unburden themselves. However, they also fear hurting the person they'd tell, and they fear rejection and judgment. Throughout the story, the character practices saying the words, rehearses in the mirror, gets close to confessing, then backs away. Finally, they confess. What role does the internal conflict play in the story's power?
+- question: "“Gwen set two cups on the table. She put one back.” How does this show an inner conflict?"
   type: short-answer
-  answer: The repeated near-confessions and failures, driven by internal conflict, make the final confession earned and meaningful. If the character had confessed immediately, it would be action. But showing the character wrestling internally—wanting to speak AND wanting to avoid harm, wanting to be brave AND wanting to protect themselves—makes readers feel the difficulty. When they finally confess, it's not easy or simple; it's an act of courage against genuine internal opposition. The internal conflict makes the moment powerful because we see what it cost.
-  explanation: This tests understanding that internal conflict creates dramatic tension even when external events are minimal. The character's internal struggle IS the story. Showing this struggle through repeated attempts and failures illustrates the conflict's power and makes the resolution meaningful.
+  answer: "The second cup shows that she wanted somebody to come. Putting it back shows the other side. Both pulls are in one small deed."
+  explanation: "A writer cannot show a thought directly. A deed that is begun and stopped shows two sides at once."
 ```
 
 ## Explainer
 
-Person vs. self conflict is internal and invisible, yet it can be more powerful than any external battle. When a character struggles internally—wrestling with fear, doubt, temptation, or conflicting desires—readers experience dramatic tension rooted in psychology rather than action. The character becomes a battleground where competing impulses fight for dominance. Will fear win or courage? Will temptation win or principle? Will love win or self-protection?
+The letter from her sister lies on the table. Dora turns it over and does not open it. Nobody is stopping her.
 
-Internal conflicts often feel more authentic than external ones because they mirror real human experience. People constantly navigate competing desires: the wish to be honest and the wish to protect feelings; the desire to be safe and the desire to take risks; the need for belonging and the need for independence. Stories that show characters wrestling with these contradictions feel true because these contradictions are true. They're not obstacles to overcome; they're the fundamental structure of being human.
+In person against self, two things within one character pull in different directions. The school word is internal conflict. Internal means inside.
 
-Importantly, internal conflict isn't resolved through passive reflection. A character who sits and thinks deeply might clarify their values, but genuine internal conflict is resolved through action—through choosing despite doubt, through facing fear and doing it anyway, through accepting a truth even though accepting costs something. A character who wants to confess something but fears rejection must actually confess to resolve the conflict. A character who wants to leave a situation but fears the unknown must actually leave. Resolution requires risk.
+There are three common pairs. One is a wish and a fear. Ilan wants to sing, but what if they laugh? Another is a wish and a duty. He could be at the concert, but he has promised to sit with his brother. The third is two wishes. There is one ticket, a brother in the north and a friend in the south.
 
-Internal conflict can manifest in many ways in narrative. Sometimes it's expressed through dialogue (the character debates with another person), through action (the character tries one thing, fails, tries another), through physical symptom (the character's body shows the conflict), or through narration (in first person, the character describes the battle). The best stories show internal conflict through all these modes, making the invisible struggle visible. They trust readers to understand that the most important battles happen inside, in the space between wanting one thing and doing another.
+Here is a test. If nobody stood in the way, would it still be hard? If so, the conflict is within.
+
+Here is an example.
+
+“Edda has carried the stolen book for a week. She takes it to the library, walks once round the shelves and carries it home.”
+
+Step 1: she wants to be rid of the book.
+
+Step 2: but something holds her back, most likely the fear of being caught.
+
+Step 3: nobody stops her, so the conflict is within.
+
+Step 4: the walk round the shelves shows both sides.
+
+Step 5: at the end it is still open.
+
+It could end in three ways. She lays the book on the desk and stays there: she has chosen. She carries it home again: it stays open. The librarian opens her bag: the choice is taken away.
+
+A choice can be made with shaking knees. The fear does not have to go first.
+
+Nobody can see a thought. So writers use things: a ring put on and taken off, or two cups on the table and one put back.
+
+The inner conflict often sits inside an outer one. The harbor master forbids sailing, and the captain asks himself whether to obey.

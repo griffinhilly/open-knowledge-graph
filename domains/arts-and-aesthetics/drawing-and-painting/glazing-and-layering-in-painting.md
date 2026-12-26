@@ -28,59 +28,83 @@ status: validated
 # Glazing and Layering in Painting
 
 ## Core Idea
-Glazing applies transparent layers of paint over dried layers, modifying color and creating luminosity without disturbing the underpainting. This classical technique allows artists to build rich colors through optical mixing rather than direct mixing on the palette. Each transparent layer adds depth and complexity while preserving underlying form. Glazing requires patience and proper medium selection.
+Glazing means a thin, see-through layer of color over a dry one. Light goes through it, comes back from below and passes it again. So you see both layers together. Each layer makes a place darker or changes its color, and none makes it lighter. You thin your paint with water only.
 
 ## How It's Best Learned
-Start with an opaque underpainting, then apply single transparent colors mixed with a water-based acrylic glazing medium. Allow each to dry before adding subsequent layers.
+1. Take watercolor or student paint and much water, or colored pencils. Use only paint with the AP seal, the words “conforms to ASTM D4236” and no warning on the label. Use no medium, no oil and no thinner.
+2. Draw a square of 4 by 4 boxes on white cardboard.
+3. Paint four stripes in one direction. Wait until they are dry.
+4. Lay the same four colors across them, thin, one stroke each.
+5. Bet before you look: which box is darkest, and which is green?
+6. Then make a small picture: a drawing, then light and dark in one color. Let it dry. Lay one thin color over all of it, but leave the lightest place free.
+7. Paint is not for eating. Cover cuts first. Never put the brush in your mouth. Put paint water in a wide, marked jar that nobody drinks from, and pour it away right after. Keep food and drinks off the table. Wash your hands.
+
+You can do this alone or compare charts with a partner. If you are stuck, lay light strokes of two colored pencils one over the other.
 
 ## Common Misconceptions
-Applying thick paint and expecting transparent effects. Glazes must be thin and diluted. Over-glazing muddies color.
+- “See-through paint is see-through however thick it is.” It must be thin as well.
+- “One more layer will make it lighter.” Each one takes light away.
+- “A glaze hides mistakes.” They show through.
+- “If it no longer shines, it is dry.” Feel whether it is still cool.
+- “Without a special medium it does not work.” Water is enough on paper.
 
 ## Questions
 
 ```yaml
-- question: "A painter mixes Alizarin Crimson (a transparent pigment) with a large amount of linseed oil and applies it over a dry yellow underpainting. The result is a warm, luminous orange that seems to glow from within. Why does this look different from simply mixing red and yellow paint on the palette?"
+- question: "A thin blue goes over dry yellow, and you see green. Why?"
   type: multiple-choice
   options:
-    - "Linseed oil adds a warm tint that physical palette mixing cannot produce"
-    - "Optical mixing preserves each color layer's vibrancy — light passes through the transparent glaze, bounces off the opaque underlayer, and returns through the glaze — while palette mixing averages the pigments and often dulls them"
-    - "The glazing method uses less paint, so the colors appear more saturated"
-    - "Transparent pigments are inherently more vivid than opaque ones, regardless of application method"
-  answer: 1
-  explanation: "The luminosity of glazing comes from optical mixing: light physically travels through the transparent glaze layer, reflects off the opaque underlayer, and passes back out through the glaze. This double-pass through the color creates depth and vibrancy that palette mixing cannot replicate. Palette mixing physically combines pigments, which absorbs more light wavelengths and tends to dull the result. Option D is a misconception — transparency vs. opacity describes how pigments interact with light, not their inherent vividness."
+    - "the blue dries the yellow a second time"
+    - "the two paints stir each other up while they dry"
+    - "you see the yellow through the blue"
+    - "blue paint always has some green in it"
+  answer: 2
+  explanation: "Light passes the blue, comes back from the yellow and passes the blue once more."
 
-- question: "An artist's underpainting has several value errors — some midtones are too light and shadows are poorly defined. She plans to fix these problems by applying multiple glaze layers. What outcome should she expect?"
+- question: "A shadow in your picture is dry and has turned out too dark. What does a thin, see-through yellow do there?"
   type: multiple-choice
   options:
-    - "Glazing will fix the value errors because transparent layers can be built up to darken areas as needed"
-    - "Glazing will enrich the color but will not fix the value errors — the glaze is transparent, so underlying flaws remain visible, and a sound underpainting is required for glazing to work"
-    - "Applying six or more glaze layers over the problem areas will gradually correct the values"
-    - "Glazing over errors is the classical technique; Old Masters used glazes to correct underpaintings throughout"
-  answer: 1
-  explanation: "Glazing modifies color; it does not replace or conceal the underpainting. Because glazes are transparent, every flaw in the underpainting shows through. Value errors, poor structure, and drawing mistakes in the underpainting remain visible beneath any number of glaze layers. Option C represents the temptation to over-glaze — but applying too many layers in the same area muddies the color rather than fixing it. The underpainting must be sound before glazing begins."
+    - "it makes the shadow lighter"
+    - "it hides the shadow"
+    - "it washes the shadow away"
+    - "it makes it darker still"
+  answer: 3
+  explanation: "Each layer takes away light. For light places, leave the paper free."
 
-- question: "Glazing can be performed with any paint consistency — thick or thin — as long as a transparent pigment is used."
+- question: "See-through color shows the layer below even if you put it on as thick as jam."
   type: true-false
   answer: false
-  explanation: "Glazes must be thin and diluted with a glazing medium (linseed oil and solvent for oils, or acrylic glazing medium). Applying thick paint — even with a transparent pigment — prevents the underlayer from showing through effectively and defeats the purpose of glazing. The transparency comes from both the pigment's inherent transparency AND the thinness of the application. Thick applications of transparent pigments create semi-opaque effects rather than true glazes."
+  explanation: "It must be see-through and thin. In a thick layer too little light comes back."
 
-- question: "Glazing exploits optical mixing: each transparent layer modifies color without destroying the visual information in the layers beneath."
+- question: "If the layer below is still wet, a new layer can stir it up."
   type: true-false
   answer: true
-  explanation: "This is precisely the mechanism that makes glazing valuable. Because the paint is applied transparently, the underlayer remains visible and participates in the final color. A blue glaze over a yellow underpainting shifts it toward green — but the yellow's value structure (lights and darks) still shows through, maintaining form. This allows artists to separate value building (done in the underpainting) from color development (done through glazing), a division of labor at the heart of the classical layered painting method."
+  explanation: "The colors run into each other. Wait until the paper no longer feels cool."
 
-- question: "Why must the underpainting be fully resolved before an artist begins glazing, and what goes wrong if glazing is attempted over a weak or incomplete underpainting?"
+- question: "A film lets half of the light through and lies on white paper. How much of the light comes back to your eye, and what does this tell you about many layers?"
   type: short-answer
-  answer: "Glazes are transparent — they modify what is beneath them but cannot hide it. If the underpainting has value errors, poor drawing, or structural problems, those flaws will show through every glaze layer. Additionally, applying many glazes to compensate for a weak foundation eventually muddies the color as each layer absorbs more light. The classical workflow separates value building (done opaquely in the underpainting) from color enrichment (done transparently through glazes) precisely because each phase requires a solid foundation from the phase before it."
-  explanation: "The discipline this requires — finishing the underpainting properly before touching a glaze — is one of the harder habits for new painters to develop, because glazing seems like it should offer correction opportunities. Understanding that transparency reveals rather than conceals is the conceptual key."
+  answer: "One quarter, because the light passes the film twice. Many layers get dark very quickly."
+  explanation: "Half of a half is a quarter. With two films it is only one sixteenth."
 ```
 
 ## Explainer
 
-Your understanding of paint transparency and opacity is the key that unlocks glazing. You know that some pigments are inherently transparent (like Phthalo Blue or Alizarin Crimson) while others are opaque (like Titanium White or Mars Black). Glazing is the technique of applying **thin, transparent layers** of paint over dried opaque or semi-opaque layers, allowing the underlayer to show through and modify the color optically. The result is a luminous depth that direct palette mixing cannot achieve — the light passes through the transparent layer, bounces off the opaque layer beneath, and returns through the glaze again, creating a glow that seems to come from within the painting.
+Lay a see-through blue film over a yellow page. You see green, though nothing was stirred.
 
-Think of glazing like looking through colored glass. If you place a sheet of red cellophane over a yellow surface, you see a warm orange — but it is a different, more luminous orange than if you had mixed red and yellow paint on your palette. That is because **optical mixing** preserves the vibrancy of each color layer, while physical mixing on the palette averages the pigments and often dulls them. This is why the Old Masters — Vermeer, Rembrandt, Titian — built paintings in layers: an opaque underpainting to establish value and form, then successive transparent glazes to develop color richness. Each layer of glaze shifts the hue, deepens the shadows, or warms the light without obliterating what came before.
+Why? Light passes the film, comes back from the page and passes the film again. A glaze works the same way. It is a thin, see-through layer of color over a dry one.
 
-The practical workflow connects directly to your underpainting knowledge. Start with a monochromatic or limited-color underpainting that establishes all your values — the lights, darks, and midtones of your subject. Let it dry completely. Then mix a small amount of transparent pigment with a generous amount of **glazing medium** (for a learner, a water-based acrylic one with the AP seal; adult oil painters use linseed oil and solvent, with windows open and no flame, and cloths with linseed oil can catch fire by themselves, so they go at once under water in a metal can with a tight lid). The medium thins the paint enough that the underlayer remains clearly visible. Apply this mixture in an even, thin coat across the area you want to modify. A blue glaze over a yellow underpainting shifts it toward green; a warm red glaze over cool shadows enriches them without making them darker. Each layer must dry before the next is applied — in oils this can take days, in acrylics just minutes.
+Because light passes twice, each layer takes away light twice. Think of a film that lets half of the light through. Say that the white page sends back all light. Half gets in, and half of that gets out. That is one quarter. With two such films it is one sixteenth.
 
-The critical mistake to avoid is treating glazing as a shortcut for color correction. Glazing **modifies** color; it does not **replace** it. If your underpainting values are wrong — too light, too dark, or poorly structured — no amount of glazing will fix them. The underpainting must be sound because the glaze is transparent: every flaw shows through. Similarly, applying too many glaze layers in the same area eventually muddies the color rather than enriching it, because each layer absorbs a fraction of the light. Three to five well-planned glazes over a strong underpainting produce far better results than ten hasty ones over a weak foundation. Discipline in the underpainting stage is what makes glazing sing.
+A paler film lets 80 of 100 parts through. After both ways, 64 parts are left. So thin, pale layers give you more steps.
+
+Three things can happen to the layer below. It can show and stay, like dry yellow under thin blue. It can be hidden, like a drawing under thick paint. It can be stirred up, like wet red under a brush full of water.
+
+So wait. First the shine goes. The cool feeling goes later, and only then is the paper ready.
+
+Here is an order of work for a ball. First make the drawing. Then paint light and dark in one color and let it dry. Then lay thin red over it. The ball stays round under the red.
+
+Leave light places free. In a picture of a lamp, a spot without the orange layer seems to shine.
+
+Many colors on top of each other turn brown and dark. Stop early.
+
+Your tools are water, student paint with the AP seal and no warning on the label, or colored pencils. Painters who work in oil use oil and thinner. Their vapor can harm, and oily cloths can catch fire. That is only for trained grown-ups.

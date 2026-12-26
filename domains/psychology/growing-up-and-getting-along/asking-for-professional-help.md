@@ -20,63 +20,87 @@ status: draft
 # Asking for Professional Help
 
 ## Core Idea
-Just as you see a doctor for a broken bone, seeing a counselor or therapist for mental health challenges is smart and responsible self-care. Professional help is not just for emergencies — it can help with ongoing stress, anxiety, sadness, relationship problems, or anything that affects your well-being. Asking for professional help does not mean you are broken or weak. It means you are taking your mental health as seriously as your physical health.
+Some troubles are too big or last too long for you and your friends. Then there are people whose job it is to help: a school counselor, a doctor, a therapist, or a line to call or text. You need not be sure that it is bad enough. Most of what you tell a school counselor stays there. But when somebody is in danger or is being harmed, it has to be passed on to keep that person safe. You may ask about this before you begin.
 
 ## How It's Best Learned
-Learn about the different types of mental health professionals (counselors, psychologists, social workers) and what they do. Discuss the signs that someone might benefit from professional help — persistent sadness, overwhelming anxiety, withdrawal from activities, difficulty functioning. Practice how to start the conversation: 'I've been feeling ___ and I think talking to someone could help.' Identify school and community resources available to you.
+You can do this alone or with any partner. You need not say to anybody whether it is about you.
+
+1. Find out how one gets to the counselor at a school. The office, a teacher or the website can tell.
+2. Write one sentence for an invented student: “I have been feeling ..., and I would like to talk to somebody.”
+3. Write a second one: “What stays between us, and what would you have to pass on?”
+4. Read both aloud.
+5. Write a version for a note or a message.
+6. Write down whom the student asks next if the first has no time.
+
+If you are stuck, begin with “I do not know how to say it.” Helpers know that beginning.
+
+If somebody hurts you, tell a grown-up now. If the first does not help, tell the next. You can also call Childhelp, 1-800-422-4453, day or night, or text GO to that number. If it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.
 
 ## Common Misconceptions
-- Thinking therapy is only for people with serious mental illness; therapy helps people at every level of need, from mild stress to major challenges.
-- Believing that going to therapy means your problems are worse than other people's; everyone's struggles are valid and deserve support.
-- Assuming that talking to a professional is the same as talking to a friend; professionals are trained in techniques and perspectives that friends cannot provide.
+- “You have to be very ill for that.” People go with small troubles and with big ones.
+- “They will tell my parents all of it.” As a rule they do not. They pass on what is needed when somebody is in danger, so ask first.
+- “If it has to be passed on, I am being punished.” It is there to protect you.
+- You may have heard “If I call 988, the police will come.” A trained counselor answers and listens. About 2 in 100 calls led to an emergency service. It happens against the caller’s will only as a last resort.
+- “The first one was no help, so nobody can help.” Go to the next. It was not your fault.
+- Some people think, “A friend is enough.” Friends are good to have. For danger, illness or things that last, a trained person is needed too.
 
 ## Questions
 
 ```yaml
-- question: "Which of these is a sign that someone might benefit from professional help?"
+- question: "Tariq has slept badly for a month, and he is not sure whether that is bad enough for the counselor. What is true?"
   type: multiple-choice
   options:
-    - "Feeling occasional stress about homework"
-    - "Having persistent sadness that lasts weeks"
-    - "Getting nervous before a test"
-    - "Disagreeing with a friend once"
-  answer: 1
-  explanation: "Persistent sadness lasting weeks is a signal to reach out for support, while occasional stress or single conflicts are normal parts of life."
+    - "He may go right now"
+    - "He should wait another month"
+    - "He needs a doctor’s note first"
+    - "He has to be sure first"
+  answer: 0
+  explanation: "Nobody has to be sure or very ill. The counselor can help to find out what is needed."
 
-- question: "A psychologist and a school counselor are different types of mental health professionals who can help you."
-  type: true-false
-  answer: true
-  explanation: "True. Different mental health professionals have different training and approaches, and the right fit depends on your specific needs and situation."
-
-- question: "Going to therapy means there is something seriously wrong with you."
+- question: "A school counselor always has to keep to themselves whatever a student says."
   type: true-false
   answer: false
-  explanation: "False. Therapy helps people at every level of need — from managing mild stress to handling major challenges. It's a tool for wellness, not a sign of being broken."
+  explanation: "Most of it stays there. If somebody is in danger or is being harmed, the counselor must get others to help, and should tell the student so."
 
-- question: "If you wanted to talk to a school counselor, what would be a good first step?"
+- question: "You may ask a counselor what stays private before you tell your story."
+  type: true-false
+  answer: true
+  explanation: "It is a good first question. Counselors are supposed to explain the limits, and the rules differ from place to place."
+
+- question: "What happens when somebody texts 988?"
   type: multiple-choice
   options:
-    - "Tell your parents you're avoiding school"
-    - "Ask your teacher or school nurse how to set up a meeting"
-    - "Wait until you're in a crisis"
-    - "Only talk to friends about your struggles"
+    - "A program sends advice, and that is all"
+    - "A counselor asks if they are safe"
+    - "The school gets a message at once"
+    - "They have to give their full name"
   answer: 1
-  explanation: "Teachers, school nurses, or office staff can direct you to the counselor and often help set up that first appointment. Starting early is better than waiting."
+  explanation: "After a few automatic messages a trained counselor writes back, asks if they are safe and listens. It is free and confidential."
 
-- question: "List two types of feelings or situations where talking to a professional could help."
+- question: "Mateo told a teacher that his aunt hits him. The teacher said: “She surely did not mean it.” What can Mateo do, and whose fault is it that it did not help?"
   type: short-answer
-  answer: "Examples: ongoing anxiety, difficulty sleeping, persistent sadness, relationship conflict, feeling overwhelmed by school, struggling with identity questions, or dealing with loss."
-  explanation: "Good answers recognize that professional help covers both mental health challenges (anxiety, sadness) and life transitions or relationship issues, not just emergencies."
+  answer: "It is not Mateo’s fault. He can tell another grown-up now, such as the counselor or the nurse, or call Childhelp, 1-800-422-4453, or text GO to that number. In danger now he calls 911."
+  explanation: "A good answer has a next person and does not blame Mateo."
 ```
 
 ## Explainer
 
-**Professional help is a form of self-care**, just like going to a doctor when you have the flu or a broken bone. A counselor, psychologist, or therapist is trained to listen without judgment and help you understand your feelings in new ways. When you're struggling with something — whether it's anxiety, sadness, confusion about friendships, or big questions about who you are — talking to a professional can give you tools and perspective you can't get from friends alone.
+**Who does what.** A school counselor listens, helps with school and with troubles, and knows other places. A doctor checks your health. A therapist talks with you regularly, and you set goals together. Sometimes your parents join, and sometimes not. There are also lines to call or text.
 
-**Many different professionals can help**, and they work in different settings. A **school counselor** is often your closest resource and can meet with you during the school day. A **psychologist** or **therapist** works in private practice or clinics and might specialize in certain areas like anxiety or family conflict. A **social worker** helps connect you to community resources. It's okay to try talking to one person and then switch to another if the fit isn't right.
+**An example.** Tariq has slept badly for a month. He asks at the office how to get to the counselor. On Tuesday at ten he sits there and asks, “What stays between us?”
 
-**Asking for help is a sign of strength**, not weakness. Some teens worry that going to therapy means something is seriously wrong with them or that they're broken in some way. Actually, the most emotionally intelligent teens are the ones who notice when they need support and take action. Your struggles are yours alone — you don't need to compare them to someone else's or wait until things are really bad.
+She explains: “Most of it. If you or somebody else is in danger, or somebody harms you, I must get others to help. I should tell you first, if I can. A court can also make me pass something on, and rules differ by state.”
 
-**Starting the conversation is the hard part**, but it gets easier. You might say to a parent, school counselor, or trusted adult: 'I've been feeling [anxious/sad/confused] and I think it would help to talk to someone.' Many therapists have experience talking to teens about exactly the things that worry you — friends, identity, family, school pressure, and change.
+He tells her about the nights. She asks about home, school and health. They agree on two things to try, and on next Tuesday. She also asks him to see a doctor.
 
-**Therapy is not forever**. You go for as long as you need. Some teens meet with a counselor for a few weeks, others for months. You have a say in how long it lasts and what you work on. The goal is to give you skills and insights so you feel more confident handling life's challenges.
+**Private or passed on.** Passing something on is there to keep people safe. Rules differ by state and school, so ask.
+
+**988.** You can call or text it, day or night, for free. First comes a greeting or a few automatic messages. Then a trained counselor asks if you are safe and listens. About 2 in 100 calls led to an emergency service. That happens against the caller’s will only as a last resort.
+
+**Childhelp, 1-800-422-4453.** It listens and gives advice. It takes no reports, but it can help you find out where to report. You do not need proof. You will not be asked for names or an address. They may have to pass on what you say if you tell them who and where a child is being harmed. The same holds if you say that you are going to end your life. You may ask about this first.
+
+**When harm is reported.** Trained people look into it and find ways to keep you safe. It can be hard for a while. It is not your fault.
+
+**If it does not fit.** If the first one does not help, go to the next. You can stop, change or go back later.
+
+If somebody hurts you, tell a grown-up now. If the first does not help, tell the next. You can also call Childhelp, 1-800-422-4453, day or night, or text GO to that number. If it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.

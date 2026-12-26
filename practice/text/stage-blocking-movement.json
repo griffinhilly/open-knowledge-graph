@@ -1,0 +1,119 @@
+{
+ "title": "Stage blocking",
+ "intro": "You are learning how moves and places on a stage tell something, with or against the words.",
+ "errors": {
+  "means-as-d": {
+   "means": "Some space changes in nearly every move, so distance is easy to choose.",
+   "next": "Ask whether it would still work if they stayed equally far apart."
+  },
+  "means-as-h": {
+   "means": "Whoever sits down or gets up also changes the distance a little, and the other way round.",
+   "next": "Picture a photo from the side."
+  },
+  "means-as-f": {
+   "means": "Looking away can feel like distance, so the two are easy to mix.",
+   "next": "Ask whether the feet stay where they are."
+  },
+  "means-as-o": {
+   "means": "Whoever is apart is also far away, so the two are easy to mix.",
+   "next": "Ask whether there is a group from which one is missing."
+  },
+  "says-as-s": {
+   "means": "The move is clear and strong, so it may seem to add nothing new.",
+   "next": "Ask whether you would know it from the words alone."
+  },
+  "says-as-o": {
+   "means": "The move may not fit at first sight, even when it does not contradict.",
+   "next": "Ask whether one of the two is a lie or a mistake."
+  },
+  "says-as-m": {
+   "means": "Something in it surprises, as with an opposite.",
+   "next": "Ask whether both can be true at the same time."
+  }
+ },
+ "tasks": {
+  "which-means": {
+   "title": "Which means is it?",
+   "about": "This checks that you can name what a move works with."
+  },
+  "same-opposite-or-more": {
+   "title": "Same, opposite, or more?",
+   "about": "This checks that you can tell how a move stands to the words."
+  },
+  "one-line-three-moves": {
+   "title": "One line, three moves",
+   "materials": "paper, a pencil, two coins, a line for the door",
+   "setup": "Two people are two coins.\nA line:\n{l}",
+   "say": "Lay the coins for the beginning of the scene.\nMove only one coin and say the line. Do this three times, each time another way.\nWrite what you would believe each time.\nCompare:\n{p}\nWhich of your moves fits only this line, and which would fit any?\nShow all three to somebody without explaining, and ask what is going on.",
+   "watch": [
+    {
+     "see": "If your three moves gave three different stories.",
+     "means": "Then the move carries the sense, not the voice.",
+     "next": "Write which means you used: distance, height, facing or apart."
+    },
+    {
+     "see": "If somebody else read a move differently.",
+     "means": "A move has no fixed meaning.",
+     "next": "Ask what they saw. Change one thing, not all of it."
+    },
+    {
+     "see": "If all three moves are steps nearer or away.",
+     "means": "Distance is what one thinks of first.",
+     "next": "Try only turning, or only sitting down."
+    }
+   ],
+   "safety": "Use coins. Whoever tries it with people walks on a clear floor. Nobody is touched, pushed or blocked who has not agreed.",
+   "values": {
+    "hands it over and stays: a gift; lays it down and leaves: an ending; holds on to it: they would rather not": "Hands it over and stays: a gift.\nLays it down and leaves: an ending.\nHolds on to it: would rather not give it.",
+    "gets up at once: means it; sits down again: does not want to; goes to the window first: fears somebody outside": "Gets up at once: means it.\nSits down again: does not want to go.\nGoes to the window first: fears somebody outside.",
+    "stands close: a threat; points from far away: shy; sits down beside it on the floor: a joke or a peace offer": "Stands close: a threat.\nPoints from far away: shy.\nSits down on the floor beside it: a joke or a peace offer.",
+    "runs up: joy; does not turn around: knew it by the steps; steps behind the table: a trap or fear": "Runs up: joy.\nDoes not turn around: knew it by the steps.\nSteps behind the table: a trap or fear."
+   }
+  },
+  "a-scene-without-words": {
+   "title": "A scene without words",
+   "materials": "squared paper, a pencil, coins",
+   "setup": "A scene of thirty seconds, without words:\n{s}",
+   "say": "Draw the room from above: doors, furniture and the side of the audience.\nMark each person with a letter and each move with a numbered arrow.\nWrite one line for each number: what, not why.\nOne way:\n{p}\nGive the plan to somebody, who moves the coins by it.\nWhat did they understand differently? Mend one arrow or one line.",
+   "watch": [
+    {
+     "see": "If the other one played it as you meant it.",
+     "means": "Then your plan is exact enough.",
+     "next": "Take out one note and see if it still works."
+    },
+    {
+     "see": "If you wrote “She is sad.”",
+     "means": "One cannot draw that. The plan needs what she does.",
+     "next": "Write the act: “sits down with her back to the door.”"
+    },
+    {
+     "see": "If two arrows cross at the same number.",
+     "means": "Two people would collide.",
+     "next": "Give one of them the next number."
+    },
+    {
+     "see": "If nobody can say where the audience sits.",
+     "means": "Then one does not know who sees what.",
+     "next": "Draw a line and write “house” there."
+    }
+   ],
+   "safety": "Work on paper. If the scene is played, walk, do not run, and climb on nothing.",
+   "values": {
+    "in at the door; stops; two steps to the table; looks at the back door; lays the book down, takes it up again; out faster than in": "1. In at the door.\n2. Stops.\n3. Two steps to the table.\n4. Looks at the back door.\n5. Lays the book down and picks it up again.\n6. Goes out faster than they came in.",
+    "both see the seat from two sides; both start; both stop and offer it; both stay beside it": "1. Both see the seat from two sides.\n2. Both start toward it.\n3. Both stop and offer it.\n4. Both stay beside it.",
+    "stands; one glance; half a turn; back; one step; back; at the end faces fully the wrong way": "1. Stands.\n2. One glance.\n3. Half a turn, then back.\n4. One step, then back.\n5. At the end faces fully the wrong way."
+   }
+  }
+ },
+ "lines": {
+  "means": "Think about this move on the stage. What does it work with above all? Tap one. Then tap the check mark.",
+  "means.d": "The space between two people gets larger or smaller.",
+  "means.h": "Somebody is higher or lower than before, or than another person.",
+  "means.f": "Turned toward, away or past: only the direction changes.",
+  "means.o": "Several are together, and one is not among them.",
+  "says": "Here are words and a move. How does the move stand to the words? Tap one. Then tap the check mark.",
+  "says.s": "It underlines what the words say.",
+  "says.o": "The words and the move cannot both be meant. That is what you notice.",
+  "says.m": "The words stay true, and the move tells one thing more."
+ }
+}

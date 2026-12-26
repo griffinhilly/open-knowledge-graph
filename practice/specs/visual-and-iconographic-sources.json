@@ -1,0 +1,953 @@
+{
+ "topic": "visual-and-iconographic-sources",
+ "learner": "self",
+ "understand": {
+  "hand": "pictures are shaped in four places: view and moment, arranging, later change, words beside them",
+  "real": "an unchanged photo can still show something staged",
+  "aim": "an aim does not make a picture worthless; it tells you what to test",
+  "background": "things in the background are often more reliable, since nobody had a reason to bend them",
+  "missing": "who is missing may just not have paid",
+  "fake": "a changed or false picture is a source for what its makers wanted",
+  "symbol": "a sign must be checked for its time and place",
+  "first": "write down what is there before you say what it means"
+ },
+ "can": {
+  "hand": {
+   "claim": "recognize",
+   "does": "finds the place where a picture was shaped"
+  },
+  "use": {
+   "claim": "explain",
+   "does": "says what a picture can support and what not"
+  },
+  "show": {
+   "claim": "produce",
+   "does": "makes two true pictures that say different things"
+  }
+ },
+ "errors": {
+  "choosing-or-arranging": {
+   "looks": "mixes up choosing a view with moving things",
+   "suggests": "both happen before the picture is taken",
+   "next": "was anything touched?"
+  },
+  "before-or-after": {
+   "looks": "mixes up what happened before and after the picture was made",
+   "suggests": "both change what you see",
+   "next": "was the picture finished already?"
+  },
+  "overlooks-the-words": {
+   "looks": "does not separate picture and words",
+   "suggests": "you take in both at once",
+   "next": "cover the words: what is left?"
+  },
+  "picture-as-window": {
+   "looks": "takes a picture for a view of the past",
+   "suggests": "it looks real",
+   "next": "what did the maker know and want?"
+  },
+  "against-the-text": {
+   "looks": "picks what the text rules out",
+   "suggests": "it is short",
+   "next": "read it again"
+  },
+  "says-too-much": {
+   "looks": "claims more than the case shows",
+   "suggests": "one case seems enough",
+   "next": "what is certain, what is likely?"
+  },
+  "makes-up-a-story": {
+   "looks": "adds something without support",
+   "suggests": "it could be so",
+   "next": "where does it say so?"
+  },
+  "overlooks-a-given-fact": {
+   "looks": "misses a fact in the text",
+   "suggests": "there are several",
+   "next": "read it again"
+  },
+  "beside-the-question": {
+   "looks": "picks something true that does not help",
+   "suggests": "it is near the topic",
+   "next": "would it change the answer?"
+  },
+  "purpose-means-lie": {
+   "looks": "throws a source away because of its aim",
+   "suggests": "a lie makes you angry",
+   "next": "what can one still learn from it?"
+  },
+  "one-side-only": {
+   "looks": "listens to one side",
+   "suggests": "one side is easier",
+   "next": "who else had something to say?"
+  },
+  "missing-means-absent": {
+   "looks": "takes “not shown” for “not there”",
+   "suggests": "you see only what is shown",
+   "next": "who could have been left out?"
+  },
+  "fixed-code": {
+   "looks": "uses a sign list as a code",
+   "suggests": "lists are handy",
+   "next": "does it hold for this time and place?"
+  },
+  "trusts-the-caption": {
+   "looks": "believes the words more than the picture",
+   "suggests": "captions sound official",
+   "next": "does the picture fit the words?"
+  },
+  "trust-all-or-nothing": {
+   "looks": "trusts or rejects a source as a whole",
+   "suggests": "it is simpler",
+   "next": "for which question is it good?"
+  },
+  "same-source-twice": {
+   "looks": "tests a source by its own twin",
+   "suggests": "two sound like more than one",
+   "next": "who else had another reason to speak?"
+  },
+  "picks-a-case-that-agrees": {
+   "looks": "picks a case that fits the claim",
+   "suggests": "it belongs to the topic",
+   "next": "would it trouble the claim?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-the-hand-came-in",
+   "can": "hand",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 11,
+   "params": {
+    "ask": "hand",
+    "groups": {
+     "v": "by the choice of view or moment",
+     "s": "by arranging things beforehand",
+     "l": "by a change afterward",
+     "w": "by the words beside it"
+    },
+    "items": [
+     {
+      "t": "The square was half empty. The photo was taken low, from behind the one full row.",
+      "g": "v",
+      "e": {
+       "s": "choosing-or-arranging",
+       "l": "before-or-after",
+       "w": "overlooks-the-words"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The mayor blinked for a moment. This one of forty shots went into the paper.",
+      "g": "v",
+      "e": {
+       "s": "choosing-or-arranging",
+       "l": "before-or-after",
+       "w": "overlooks-the-words"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The hotel’s photo shows pool and palms. The highway lies just outside the left edge.",
+      "g": "v",
+      "e": {
+       "s": "choosing-or-arranging",
+       "l": "before-or-after",
+       "w": "overlooks-the-words"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The fish looks as long as the man, for he stretches it out toward the lens.",
+      "g": "v",
+      "e": {
+       "s": "choosing-or-arranging",
+       "l": "before-or-after",
+       "w": "overlooks-the-words"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "From a window high up, the crowd turns into dots. Nobody has a face.",
+      "g": "v",
+      "e": {
+       "s": "choosing-or-arranging",
+       "l": "before-or-after",
+       "w": "overlooks-the-words"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "She waited four hours until a single ray of sun fell on the ruined house.",
+      "g": "v",
+      "e": {
+       "s": "choosing-or-arranging",
+       "l": "before-or-after",
+       "w": "overlooks-the-words"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The map maker shows only the coast. The towns behind the hills are left out.",
+      "g": "v",
+      "e": {
+       "s": "choosing-or-arranging",
+       "l": "before-or-after",
+       "w": "overlooks-the-words"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "He took the picture of the rally only as people went home.",
+      "g": "v",
+      "e": {
+       "s": "choosing-or-arranging",
+       "l": "before-or-after",
+       "w": "overlooks-the-words"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A photographer moved a cow’s skull a few steps and then took more pictures of it.",
+      "g": "s",
+      "e": {
+       "v": "choosing-or-arranging",
+       "l": "before-or-after",
+       "w": "overlooks-the-words"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The family put on their best clothes and sat stiffly in front of a painted garden.",
+      "g": "s",
+      "e": {
+       "v": "choosing-or-arranging",
+       "l": "before-or-after",
+       "w": "overlooks-the-words"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Two girls pinned paper fairies to a twig and stood beside them.",
+      "g": "s",
+      "e": {
+       "v": "choosing-or-arranging",
+       "l": "before-or-after",
+       "w": "overlooks-the-words"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A soldier was asked to raise the flag once more, now that the light was good.",
+      "g": "s",
+      "e": {
+       "v": "choosing-or-arranging",
+       "l": "before-or-after",
+       "w": "overlooks-the-words"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The painter laid a skull, a candle and a watch on the table, all from his cupboard.",
+      "g": "s",
+      "e": {
+       "v": "choosing-or-arranging",
+       "l": "before-or-after",
+       "w": "overlooks-the-words"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The workers were lined up by height, with clean aprons. The foreman stood in the middle.",
+      "g": "s",
+      "e": {
+       "v": "choosing-or-arranging",
+       "l": "before-or-after",
+       "w": "overlooks-the-words"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The farmer had his cattle brushed and led to the front of the barn for the portrait.",
+      "g": "s",
+      "e": {
+       "v": "choosing-or-arranging",
+       "l": "before-or-after",
+       "w": "overlooks-the-words"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "For the painting, the ruler borrowed armor that he had never worn in battle.",
+      "g": "s",
+      "e": {
+       "v": "choosing-or-arranging",
+       "l": "before-or-after",
+       "w": "overlooks-the-words"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A man walks beside the leader at a canal. In the later print there is only water.",
+      "g": "l",
+      "e": {
+       "v": "before-or-after",
+       "s": "before-or-after",
+       "w": "overlooks-the-words"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A thumb at the edge bothered the photographer. She had it removed from the negative.",
+      "g": "l",
+      "e": {
+       "v": "before-or-after",
+       "s": "before-or-after",
+       "w": "overlooks-the-words"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "More smoke was copied into the sky over the burning city.",
+      "g": "l",
+      "e": {
+       "v": "before-or-after",
+       "s": "before-or-after",
+       "w": "overlooks-the-words"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Two hundred years on, a painter gave the bare saint a cloth and a new background.",
+      "g": "l",
+      "e": {
+       "v": "before-or-after",
+       "s": "before-or-after",
+       "w": "overlooks-the-words"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The old black-and-white postcard was colored by a stranger who had never seen the dress.",
+      "g": "l",
+      "e": {
+       "v": "before-or-after",
+       "s": "before-or-after",
+       "w": "overlooks-the-words"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The left third was cut away. Only the arm of another person is still on the shoulder.",
+      "g": "l",
+      "e": {
+       "v": "before-or-after",
+       "s": "before-or-after",
+       "w": "overlooks-the-words"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Two photos were joined, so that the singer now stands in front of the tower.",
+      "g": "l",
+      "e": {
+       "v": "before-or-after",
+       "s": "before-or-after",
+       "w": "overlooks-the-words"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A filter made the skin smoother and the eyes larger before the picture was posted.",
+      "g": "l",
+      "e": {
+       "v": "before-or-after",
+       "s": "before-or-after",
+       "w": "overlooks-the-words"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "One photo of a full street. Paper A: “Joy”. Paper B: “Mob”.",
+      "g": "w",
+      "e": {
+       "v": "overlooks-the-words",
+       "s": "overlooks-the-words",
+       "l": "overlooks-the-words"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Under the photo of a woman with bread stands “Thief caught”. The shop says that she had paid.",
+      "g": "w",
+      "e": {
+       "v": "overlooks-the-words",
+       "s": "overlooks-the-words",
+       "l": "overlooks-the-words"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A picture of a flood from 1997 is passed on with the line “This morning”.",
+      "g": "w",
+      "e": {
+       "v": "overlooks-the-words",
+       "s": "overlooks-the-words",
+       "l": "overlooks-the-words"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The museum card calls the unknown lady “The Unhappy Bride”.",
+      "g": "w",
+      "e": {
+       "v": "overlooks-the-words",
+       "s": "overlooks-the-words",
+       "l": "overlooks-the-words"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A drawing of a machine: the text calls it “a cure for all pains”.",
+      "g": "w",
+      "e": {
+       "v": "overlooks-the-words",
+       "s": "overlooks-the-words",
+       "l": "overlooks-the-words"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "An engraving of a street fight bears the title “The Bloody Massacre”.",
+      "g": "w",
+      "e": {
+       "v": "overlooks-the-words",
+       "s": "overlooks-the-words",
+       "l": "overlooks-the-words"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "A photo of a calm lake. The article beside it is about poison in the water.",
+      "g": "w",
+      "e": {
+       "v": "overlooks-the-words",
+       "s": "overlooks-the-words",
+       "l": "overlooks-the-words"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "An old portrait was labeled “a pirate” to sell better. He was a cloth merchant.",
+      "g": "w",
+      "e": {
+       "v": "overlooks-the-words",
+       "s": "overlooks-the-words",
+       "l": "overlooks-the-words"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-may-i-take-from-it",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "ask": "use",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Dürer’s woodcut of a rhinoceros from 1515 has plates like armor and a small horn on its back. He had never seen the animal.",
+      "a": "for what people in Europe believed it looked like",
+      "no": {
+       "for how rhinos in India looked at that time": "picture-as-window",
+       "for how well Dürer could see and draw live animals": "against-the-text"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Books showed Dürer’s rhinoceros long after live ones had been seen in Europe.",
+      "a": "A strong picture can outlive better facts.",
+      "no": {
+       "The newest picture always wins in the end.": "against-the-text",
+       "Nobody in Europe had looked at real ones.": "against-the-text"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Roger Fenton took two photos of one road in the Crimean War, 1855. In one the cannonballs lie in the ditch, in the other also on the road.",
+      "a": "that somebody moved the balls between the shots",
+      "no": {
+       "that Fenton wanted to fool the readers of his time": "says-too-much",
+       "that a battle took place between the two": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A researcher found that the photo with the empty road came first.",
+      "a": "why the balls were put on the road",
+      "no": {
+       "whether the balls were ever on the road at all": "against-the-text",
+       "whether there are two photos of this road": "against-the-text"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Two girls photographed “fairies” in 1917. In the 1980s they said that these had been paper cutouts.",
+      "a": "They wanted to, and trusted the camera.",
+      "no": {
+       "Many other people had met the fairies too.": "makes-up-a-story",
+       "No one knew how to fake a photo.": "says-too-much"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Around 1920 a photo expert looked at the fairy negatives. He found no sign of a trick in them.",
+      "a": "that the thing in front of the camera was real",
+      "no": {
+       "that nobody had scratched the glass plate": "overlooks-a-given-fact",
+       "that the photo had been taken outdoors in summer": "beside-the-question"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Dorothea Lange photographed a mother with her children in 1936. The picture became famous as Migrant Mother. Her name was found only in 1978.",
+      "a": "who she was and what she thought of it",
+      "no": {
+       "that there was much poverty in the country in the 1930s": "overlooks-a-given-fact",
+       "that the picture had been taken in California in spring": "beside-the-question"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Lange was paid by a government office that wanted help for poor farm families.",
+      "a": "They are evidence, made for a purpose.",
+      "no": {
+       "They are false, since someone paid for them.": "purpose-means-lie",
+       "They show how all farm families lived then.": "says-too-much"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Lewis Hine photographed children at work in mills around 1908. He wrote down names, ages and heights.",
+      "a": "facts that can be checked in other records",
+      "no": {
+       "proof that he liked the children": "beside-the-question",
+       "a good reason not to look at the photos": "against-the-text"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Mill owners called Hine’s photos unfair. He wanted a law against child labor.",
+      "a": "use them, and set factory records beside them",
+      "no": {
+       "drop them, since he had an aim": "purpose-means-lie",
+       "use only what the owners of the mills said": "one-side-only"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A Mercator map lets a ship steer along straight lines. Greenland looks as large as Africa. Africa is about 14 times larger.",
+      "a": "It is right for steering and wrong for sizes.",
+      "no": {
+       "It is wrong and should never be used again.": "purpose-means-lie",
+       "It is right, so Greenland must be huge.": "picture-as-window"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The Bayeux Tapestry tells how William won England in 1066. It was probably ordered by his half brother.",
+      "a": "how the winners wanted to explain the war",
+      "no": {
+       "the exact words that Harold spoke": "picture-as-window",
+       "what Harold thought in secret that day": "picture-as-window"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The Bayeux Tapestry also shows ships, tools, meals and saddles.",
+      "a": "Hardly anyone had a reason to bend them.",
+      "no": {
+       "Ships are much easier to stitch than people.": "makes-up-a-story",
+       "They are stitched in better and finer wool.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Paul Revere’s print of 1770 shows soldiers in a neat row, firing at an order into a calm crowd. Witnesses told of a confused scene.",
+      "a": "how Patriots wanted the event to be seen",
+      "no": {
+       "how the soldiers stood that night": "picture-as-window",
+       "how many people lived in Boston in 1770": "beside-the-question"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In a Soviet photo of 1937 Yezhov walks beside Stalin. After his fall he is missing from new prints.",
+      "a": "whom the state wanted to be forgotten",
+      "no": {
+       "nothing at all, since a fake is worthless": "purpose-means-lie",
+       "that Yezhov had never been at the canal": "picture-as-window"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A painting shows a rich merchant with globe, fur and books. The furniture belonged to the painter.",
+      "a": "not much, but something about his wishes",
+      "no": {
+       "that it was full of globes and books": "picture-as-window",
+       "that he had bought the painter’s chairs": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Paintings from one town show merchants again and again, and hardly any porters.",
+      "a": "Those who could pay were painted.",
+      "no": {
+       "The town had hardly any porters.": "missing-means-absent",
+       "Porters did not like pictures of themselves.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "An old photo shows a street without a single person. It was taken around 1840 with a very long exposure.",
+      "a": "They moved and left no trace on the plate.",
+      "no": {
+       "They had all been sent away.": "makes-up-a-story",
+       "Nobody lived in that street at the time.": "missing-means-absent"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "People in portraits of the 1850s look grim.",
+      "a": "Holding still was the custom, and so was a serious face.",
+      "no": {
+       "They did not know how one laughs in those days.": "says-too-much",
+       "They were angry with the inventor of the camera.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In a medieval picture a king is twice as tall as his servants.",
+      "a": "his rank",
+      "no": {
+       "his real height in feet": "picture-as-window",
+       "his age in years": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A dog lies at the feet of a stone lady on a tomb.",
+      "a": "check what dogs mean on tombs of her time",
+      "no": {
+       "write “loyalty”, for the list says so": "fixed-code",
+       "write “hunter”, for dogs help to hunt": "fixed-code"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Suppose a museum shows a photo from a colony: “Natives at work, 1905.” The picture was sold as a postcard.",
+      "a": "who took it, who sold it, and that no one is named",
+      "no": {
+       "how much the postcard cost at that time": "beside-the-question",
+       "nothing at all, since old titles must stay just as they are": "trusts-the-caption"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A flood picture is shared online with today’s date. You search for the picture and find it in a report of 1997.",
+      "a": "The picture is real, and the claim is false.",
+      "no": {
+       "The picture was made by a computer this morning.": "says-too-much",
+       "The report of 1997 was false as well.": "against-the-text"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A computer-made “photo from 1890” shows a street. The shop signs have letters that spell nothing.",
+      "a": "nothing at all",
+      "no": {
+       "what streets looked like then": "picture-as-window",
+       "that people could not spell": "picture-as-window"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You have two drawings of a battle. One is by a man who was there, one by an artist in the capital.",
+      "a": "each for different things",
+      "no": {
+       "only the first, for he saw it all": "trust-all-or-nothing",
+       "only the second, for he drew better": "trust-all-or-nothing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Ten photos of one parade were taken by ten people. Nine show rain, one shows sun.",
+      "a": "find out when each one was taken",
+      "no": {
+       "throw the one with the sun away at once": "trust-all-or-nothing",
+       "take the one that you like best of all": "beside-the-question"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A company’s album of 1900 shows its workers at clean tables, smiling.",
+      "a": "letters or complaints by the workers",
+      "no": {
+       "a second album by the same company": "same-source-twice",
+       "a new photo of the empty hall today": "beside-the-question"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Before you say what a picture means, you write down what is on it, corner by corner.",
+      "a": "You notice what does not fit your first idea.",
+      "no": {
+       "The picture gets older while you write.": "makes-up-a-story",
+       "Then you need not ask who made it.": "says-too-much"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A caption says “Harvest, August 1945”. The people in the photo stand in deep snow in Germany.",
+      "a": "doubt the caption and look for the origin",
+      "no": {
+       "believe it, for captions come from experts": "trusts-the-caption",
+       "decide that they harvested in deep snow": "trusts-the-caption"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Someone says: “All pictures lie, so they are useless as sources.”",
+      "a": "a painting that shows how a plow was used",
+      "no": {
+       "a poster that promises eternal youth to everyone": "picks-a-case-that-agrees",
+       "a photo of a flood with a false date": "picks-a-case-that-agrees"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-true-photos",
+   "can": "show",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "your room or your desk",
+      "a": "tidy and calm",
+      "b": "crowded and wild"
+     },
+     {
+      "p": "a park bench and what is around it",
+      "a": "lonely",
+      "b": "in the middle of life"
+     },
+     {
+      "p": "your kitchen table",
+      "a": "a busy place",
+      "b": "nobody was here all day"
+     }
+    ]
+   },
+   "materials": "a phone or camera, or paper with a small cardboard frame to look through; pencil",
+   "setup": "place: {p}. Two pictures: one says “{a}”, the other says “{b}”",
+   "ask": "move nothing: choose only the spot, the edge and the moment | make both pictures | write a caption for each one that is true | now swap the captions: what happens? | write down what lies just outside the frame in both | which one would a historian need to understand the place?",
+   "watch": [
+    {
+     "see": "something was moved after all",
+     "means": "it is quicker",
+     "next": "put it back and look for another spot"
+    },
+    {
+     "see": "the captions do the work, not the pictures",
+     "means": "words are strong",
+     "next": "cover the words: can one still see the difference?"
+    },
+    {
+     "see": "you say that one of them is the true one",
+     "means": "one of them fits your view",
+     "next": "what does each leave out?"
+    }
+   ],
+   "safety": "no people in the picture without asking them, and keep the pictures to yourself"
+  },
+  {
+   "id": "picture-file",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "What did people wear to work?"
+     },
+     {
+      "q": "How did children play?"
+     },
+     {
+      "q": "How did people cross the river?"
+     }
+    ]
+   },
+   "materials": "a free picture collection of a library or museum, paper, pencil",
+   "setup": "your question: {q}",
+   "ask": "find one picture, at least a hundred years old, that could answer it | write down corner by corner what you see, before you read the caption | read the caption: who made it, when, for whom? | decide where the maker’s hand came in: view, arranging, later change, words | write one thing you may take from it and one thing you may not | name one other source that could test it",
+   "watch": [
+    {
+     "see": "the list begins with a meaning",
+     "means": "meanings come faster than things",
+     "next": "cross it out and write the thing itself"
+    },
+    {
+     "see": "you find no maker",
+     "means": "that is common",
+     "next": "write “maker not given” and be more careful"
+    },
+    {
+     "see": "everything in it is treated as true, or nothing",
+     "means": "all or nothing is easier",
+     "next": "what had nobody a reason to change?"
+    }
+   ],
+   "safety": "use the pages of libraries and museums"
+  }
+ ],
+ "left_out": {
+  "signs in paintings": "art-history-iconography",
+  "sorting primary and secondary": "source-and-evidence-classification"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dürer's_Rhinoceros",
+  "https://en.wikipedia.org/wiki/Valley_of_the_Shadow_of_Death_(Roger_Fenton)",
+  "https://en.wikipedia.org/wiki/Cottingley_Fairies",
+  "https://en.wikipedia.org/wiki/Migrant_Mother",
+  "https://en.wikipedia.org/wiki/Lewis_Hine",
+  "https://en.wikipedia.org/wiki/Mercator_projection",
+  "https://en.wikipedia.org/wiki/Bayeux_Tapestry",
+  "https://en.wikipedia.org/wiki/Boston_Massacre",
+  "https://en.wikipedia.org/wiki/Nikolai_Yezhov",
+  "https://en.wikipedia.org/wiki/Censorship_of_images_in_the_Soviet_Union",
+  "https://en.wikipedia.org/wiki/Arthur_Rothstein"
+ ],
+ "lines": {
+  "hand": "Where was this picture shaped the most?",
+  "hand.v": "Nothing was moved or altered. The maker chose where to stand and when.",
+  "hand.s": "People or things were put in place first.",
+  "hand.l": "The finished picture was changed.",
+  "hand.w": "The picture stayed the same. The words tell you what to think.",
+  "hand.r1": "The place to stand made the square look full.",
+  "hand.r2": "One moment out of forty was picked.",
+  "hand.r3": "The edge of the frame cuts the highway off.",
+  "hand.r4": "Near things look large. The view does it.",
+  "hand.r5": "The high place takes the faces away.",
+  "hand.r6": "She chose the moment and moved nothing.",
+  "hand.r7": "The choice of what to include shaped the map.",
+  "hand.r8": "Another hour would have shown another rally.",
+  "hand.r9": "He moved the skull, not only the camera.",
+  "hand.r10": "Clothes and garden were arranged for the picture.",
+  "hand.r11": "The fairies were put there.",
+  "hand.r12": "The act was done again for the camera.",
+  "hand.r13": "The table was arranged to be painted.",
+  "hand.r14": "Somebody put them in a row.",
+  "hand.r15": "The scene was made ready.",
+  "hand.r16": "The armor was put on for the picture.",
+  "hand.r17": "He was taken out afterward.",
+  "hand.r18": "The negative was altered later.",
+  "hand.r19": "The smoke came in later.",
+  "hand.r20": "Someone painted over it later.",
+  "hand.r21": "The colors were added later.",
+  "hand.r22": "The picture was cut after it was made.",
+  "hand.r23": "The two were put together later.",
+  "hand.r24": "The picture was altered before it went out.",
+  "hand.r25": "One picture, two titles.",
+  "hand.r26": "The caption accuses. The photo does not.",
+  "hand.r27": "The false date sits in the text.",
+  "hand.r28": "The name puts a story into your head.",
+  "hand.r29": "The claim is in the text.",
+  "hand.r30": "The title tells you whose side to take.",
+  "hand.r31": "Beside this text the calm looks sinister.",
+  "hand.r32": "The label made him a pirate.",
+  "use.i1": "For what is the print good evidence?",
+  "use.i1.why": "He worked from a letter and a sketch. The print was copied for over two hundred years.",
+  "use.i2": "What does this teach about pictures?",
+  "use.i2.why": "Copyists copied the print and not the animal.",
+  "use.i3": "What is certain without any more research?",
+  "use.i3.why": "Which came first and why had to be studied. Stones that had slipped gave the clue.",
+  "use.i4": "What is still open?",
+  "use.i4.why": "Fenton may have wanted a stronger picture. Soldiers also gathered balls for use.",
+  "use.i5": "Why did many people believe the photos in 1920?",
+  "use.i5.why": "Experts looked for tricks in the negative. The trick stood in front of the lens.",
+  "use.i6": "What did this not prove?",
+  "use.i6.why": "A true photo of a paper fairy is still a photo of paper.",
+  "use.i7": "What did the caption leave out for decades?",
+  "use.i7.why": "Florence Owens Thompson was Cherokee. She said that parts of the story were wrong.",
+  "use.i8": "What follows for her photos?",
+  "use.i8.why": "A purpose does not make a photo false. It tells you why this one was picked.",
+  "use.i9": "What do his notes add?",
+  "use.i9.why": "A name can be found in a school list or a census. A face alone cannot.",
+  "use.i10": "What is the fairest use?",
+  "use.i10.why": "Both sides wanted something. Records from another source help to weigh them.",
+  "use.i11": "Is the map wrong?",
+  "use.i11.why": "No flat map keeps everything. Ask what it was drawn for.",
+  "use.i12": "A scene shows Harold swearing an oath to William. What is it good evidence for?",
+  "use.i12.why": "If Harold broke an oath, William was in the right. English sources tell it differently.",
+  "use.i13": "Why can these be more reliable than the oath?",
+  "use.i13.why": "What stands in the background is often drawn from daily life. Check it against finds.",
+  "use.i14": "For what is the print strong evidence?",
+  "use.i14.why": "It was sold within weeks and stirred people up. The design was by Henry Pelham.",
+  "use.i15": "What can a historian learn from the changed print?",
+  "use.i15.why": "The lie is a source, too: it shows what was dangerous to show.",
+  "use.i16": "What can you say about the merchant’s house?",
+  "use.i16.why": "He wanted to look learned and rich. The things came from the studio.",
+  "use.i17": "What do you conclude?",
+  "use.i17.why": "Look for the porters in tax lists, court records and tools.",
+  "use.i18": "Where are the people?",
+  "use.i18.why": "Who walked on was too quick for the slow plate.",
+  "use.i19": "A student writes: “They were unhappy.” What else could it be?",
+  "use.i19.why": "Smiling was not yet a habit for portraits. Diaries tell more about moods.",
+  "use.i20": "What does the size tell?",
+  "use.i20.why": "The picture follows a rule that viewers knew. It is no record of his height.",
+  "use.i21": "You find a list: “dog = loyalty”. What do you still have to do?",
+  "use.i21.why": "She may also have had this very dog. Some tombs give its name.",
+  "use.i22": "What should you add to the card?",
+  "use.i22.why": "The people did not choose this title. Some museums now look for their names.",
+  "use.i23": "What do you now know?",
+  "use.i23.why": "A true photo with a false caption is a very common kind of fake.",
+  "use.i24": "What does the picture prove about 1890?",
+  "use.i24.why": "It was put together from many pictures. It can show what we imagine today.",
+  "use.i25": "Which one do you trust?",
+  "use.i25.why": "The first may know the ground, the second the uniforms and the wishes of the court. Compare.",
+  "use.i26": "What is the best next step?",
+  "use.i26.why": "The sun may have come out for five minutes. Do not vote, check the times.",
+  "use.i27": "What other source would test this best?",
+  "use.i27.why": "They had another reason to speak. The album was made to impress buyers.",
+  "use.i28": "What is the use of this?",
+  "use.i28.why": "The eye jumps to the middle. The corners often hold the surprise.",
+  "use.i29": "What do you do first?",
+  "use.i29.why": "Archives mix up labels. The back of the print or the film number may help.",
+  "use.i30": "Which case speaks against this?",
+  "use.i30.why": "Even a picture with an aim holds things that nobody thought of hiding."
+ }
+}

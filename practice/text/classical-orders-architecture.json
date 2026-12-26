@@ -1,0 +1,219 @@
+{
+ "title": "The classical orders",
+ "intro": "You are learning to tell the orders of columns apart. You read the top, count in widths and ask what a column does.",
+ "errors": {
+  "overlooks-the-top": {
+   "means": "The shaft is the largest part, so you may have gone by it.",
+   "next": "Look at the top first."
+  },
+  "scroll-or-leaf": {
+   "means": "Scrolls and leaves are both curly, so they are easy to swap.",
+   "next": "Ask if you see two big spirals or a bell of leaves."
+  },
+  "scroll-and-leaf": {
+   "means": "Corinthian tops have small curls too, so they can look mixed.",
+   "next": "Check that both the scrolls and the leaves are large."
+  },
+  "stops-at-one-sign": {
+   "means": "One sign is often enough, so you may have stopped too soon.",
+   "next": "Look for a second sign."
+  },
+  "adds-instead-of-times": {
+   "means": "You may have added the two numbers that stand side by side.",
+   "next": "For “six times as tall,” multiply the width by six."
+  },
+  "takes-another-order": {
+   "means": "Several numbers are in play, and you may have used another order’s ratio.",
+   "next": "Find the order named, then use its number."
+  },
+  "turns-the-ratio-round": {
+   "means": "Thick and tall can get mixed up, so the ratio turns round.",
+   "next": "Picture two columns of one height and compare their widths."
+  },
+  "counts-corners-twice": {
+   "means": "Each corner belongs to two sides, so it is easy to count twice.",
+   "next": "Mark the columns that you counted two times."
+  },
+  "overlooks-a-given-fact": {
+   "means": "There are several numbers or dates, and one may have slipped.",
+   "next": "Read the text again."
+  },
+  "says-too-much": {
+   "means": "A rule made from one hint sounds learned.",
+   "next": "Say only what a careful guide would say."
+  },
+  "makes-up-a-story": {
+   "means": "Your cause could have been so, but nothing supports it.",
+   "next": "Point to where the text says it."
+  },
+  "decoration-for-support": {
+   "means": "Columns often carry, so decoration can look like support.",
+   "next": "Look at what is behind the column."
+  },
+  "picks-a-case-that-agrees": {
+   "means": "Your case belongs to the topic and fits the claim, so it cannot test it.",
+   "next": "Pick a case that would trouble the claim."
+  },
+  "judges-by-likeness": {
+   "means": "Likeness is easy to see, so you may ask only how good the copy is.",
+   "next": "Ask what each building was for."
+  }
+ },
+ "tasks": {
+  "name-the-order": {
+   "title": "Name the order",
+   "about": "This checks that you can name an order from a short note."
+  },
+  "measure-and-argue": {
+   "title": "Measure and argue",
+   "about": "This checks that you can use the unit and test claims about columns."
+  },
+  "column-walk": {
+   "title": "A column walk",
+   "materials": "Paper, pencil and ruler",
+   "setup": "Look for columns here: {p}.",
+   "say": "Draw one column from foot to top, about as long as your hand. Look at the top first: cushion, scrolls, leaves, or scrolls and leaves? Then check the foot and the shaft. In your picture, see how often the foot’s width fits into the height. Name the order, or write what is still missing. Does the column carry something, or only decorate?",
+   "watch": [
+    {
+     "see": "If your number does not fit the book:",
+     "means": "Real columns vary, and photos from below shorten them.",
+     "next": "Decide by the top and use the number only as a hint."
+    },
+    {
+     "see": "If you say Ionic because you see a foot:",
+     "means": "Three orders have one.",
+     "next": "Look at the top."
+    },
+    {
+     "see": "If you see no order at all:",
+     "means": "Many modern columns have none.",
+     "next": "Write “none of the five” and say why."
+    }
+   ],
+   "safety": "Stay on the sidewalk and do not climb on steps or walls."
+  },
+  "paper-order": {
+   "title": "Your own order",
+   "materials": "Paper, ruler, pencil, scissors and glue",
+   "setup": "Your unit is the width at the foot: {d}.\nYour column is {r} times as tall as this unit.",
+   "say": "Work out the height and draw the column on paper. Design a top from something that grows or lives near you. Choose hollows, strips or nothing for the shaft, and decide on a foot. Set three equal columns in a row, with gaps of one, two or three units. Lay a beam across. Write which gap looks steady and which looks weak. Name your order and write its rule in one line.",
+   "watch": [
+    {
+     "see": "If all your columns look alike:",
+     "means": "Only the top changed.",
+     "next": "Change the ratio and see what a thicker shaft does."
+    },
+    {
+     "see": "If your rule is missing:",
+     "means": "The drawing came first.",
+     "next": "Write the number a friend would need to draw it again."
+    },
+    {
+     "see": "If you want to know which gap is correct:",
+     "means": "There is no single answer, and Vitruvius lists several.",
+     "next": "Say what your gap is for."
+    }
+   ],
+   "safety": "Cut away from your hand."
+  }
+ },
+ "lines": {
+  "order": "A note from a sketchbook. Which order is it? Tap one. Then tap the check mark.",
+  "order.d": "A plain cushion on top, sharp ridges on the shaft, and in Greece no foot.",
+  "order.i": "Two large scrolls and no rows of leaves.",
+  "order.c": "A tall bell of leaves; any curls at the corners are small.",
+  "order.o": "Large scrolls and rows of leaves on one capital.",
+  "order.r1": "No foot and sharp ridges: Greek Doric.",
+  "order.r2": "Cushion and slab are the plain capital.",
+  "order.r3": "Bars and panels in turn belong to a Doric frieze.",
+  "order.r4": "The thick, short build is typical.",
+  "order.r5": "Twenty hollows with sharp edges are the usual Greek number.",
+  "order.r6": "The lowest story carries the plainest order.",
+  "order.r7": "Bowl and tile are cushion and slab.",
+  "order.r8": "Outside, the Parthenon follows this order.",
+  "order.r9": "Two curls and no leaves.",
+  "order.r10": "The capital has a front and a side.",
+  "order.r11": "Flat strips between the hollows, and curls.",
+  "order.r12": "The “horns” are the scrolls.",
+  "order.r13": "Curls without leaves.",
+  "order.r14": "Only a capital with a front and a side has this trouble.",
+  "order.r15": "Scrolls rule; a band of flowers is no bell of leaves.",
+  "order.r16": "The middle story carries this order.",
+  "order.r17": "Leaves cover the bell, and the curls stay thin.",
+  "order.r18": "The tale explains the leafy capital.",
+  "order.r19": "Leaves on all sides, and no front.",
+  "order.r20": "The porch has leafy capitals with small curls.",
+  "order.r21": "This is the capital that Jefferson did not copy.",
+  "order.r22": "The upper row of half columns carries leaves.",
+  "order.r23": "The monument of Lysicrates is known for this.",
+  "order.r24": "A tall bell, leaves and stalks.",
+  "order.r25": "Leaves and large scrolls together.",
+  "order.r26": "Two capitals in one.",
+  "order.r27": "This arch is a well-known early case.",
+  "order.r28": "A mixture of leaves and large curls.",
+  "order.r29": "The large scrolls change the answer.",
+  "order.r30": "The rows of leaves change the answer.",
+  "order.r31": "Four fat curls over leaves.",
+  "order.r32": "It joins scrolls and leaves.",
+  "measure.i1": "How tall is the column? Tap one. Then tap the check mark.",
+  "measure.i1.why": "6 times 1.5 is 9.",
+  "measure.i2": "How tall is the column? Tap one. Then tap the check mark.",
+  "measure.i2.why": "8 times 1.5 is 12.",
+  "measure.i3": "How tall is the column? Tap one. Then tap the check mark.",
+  "measure.i3.why": "10 times 0.5 is 5.",
+  "measure.i4": "Which order do its proportions suggest? Tap one. Then tap the check mark.",
+  "measure.i4.why": "12 divided by 2 is 6. Check the capital as well, for ratios varied.",
+  "measure.i5": "Which order do its proportions suggest? Tap one. Then tap the check mark.",
+  "measure.i5.why": "8 divided by 0.8 is 10.",
+  "measure.i6": "Which one is wider at the foot? Tap one. Then tap the check mark.",
+  "measure.i6.why": "The same height divided by a smaller number gives more width.",
+  "measure.i7": "What happens to the height of the column? Tap one. Then tap the check mark.",
+  "measure.i7.why": "The width at the foot is the unit. All parts grow with it.",
+  "measure.i8": "How many columns stand round the outside? Tap one. Then tap the check mark.",
+  "measure.i8.why": "8 + 8 + 17 + 17 is 50. The four corners were counted twice, so 46.",
+  "measure.i9": "What does this show? Tap one. Then tap the check mark.",
+  "measure.i9.why": "The orders were habits that builders improved, not laws from the start.",
+  "measure.i10": "What trend do you see? Tap one. Then tap the check mark.",
+  "measure.i10.why": "Measured columns show it better than any book of rules.",
+  "measure.i11": "What can his book not tell us directly? Tap one. Then tap the check mark.",
+  "measure.i11.why": "He knew older books that are lost. Still, he was no witness.",
+  "measure.i12": "What carries most of the weight? Tap one. Then tap the check mark.",
+  "measure.i12.why": "Here the orders give the wall a rhythm. Elsewhere columns really carry the roof.",
+  "measure.i13": "Which fact calls for a “mostly”? Tap one. Then tap the check mark.",
+  "measure.i13.why": "A frieze without bars and panels is an Ionic habit. The builders mixed.",
+  "measure.i14": "What does this rule out? Tap one. Then tap the check mark.",
+  "measure.i14.why": "The choice was open. Site, use and taste could all play a part.",
+  "measure.i15": "How should you use this today? Tap one. Then tap the check mark.",
+  "measure.i15.why": "It tells how he thought about proportion. It is no fact about columns or people.",
+  "measure.i16": "What is the best way to pass it on? Tap one. Then tap the check mark.",
+  "measure.i16.why": "It may be a pretty invention. Leafy tops were known in Egypt long before.",
+  "measure.i17": "Which sentence is careful? Tap one. Then tap the check mark.",
+  "measure.i17.why": "There are several ideas: the eye, the look of strength, plain habit.",
+  "measure.i18": "What did this do for certain? Tap one. Then tap the check mark.",
+  "measure.i18.why": "Water runs down a curve. What it did for the eye is still discussed.",
+  "measure.i19": "How sure is this? Tap one. Then tap the check mark.",
+  "measure.i19.why": "Shape and ancient writers speak for it. Finds are missing.",
+  "measure.i20": "It is hardly Greek Doric. Which clue tells you? Tap one. Then tap the check mark.",
+  "measure.i20.why": "Greek Doric had none. Romans added one, and called the plainest kind Tuscan.",
+  "measure.i21": "What are they doing? Tap one. Then tap the check mark.",
+  "measure.i21.why": "They hold nothing. They borrow the look of old and rich buildings.",
+  "measure.i22": "Where does this help a builder? Tap one. Then tap the check mark.",
+  "measure.i22.why": "Both streets see a front. The Ionic one needs a special corner piece.",
+  "measure.i23": "Which case tests this? Tap one. Then tap the check mark.",
+  "measure.i23.why": "Meaning comes from place and use as well. One such case breaks “every”.",
+  "measure.i24": "What follows? Tap one. Then tap the check mark.",
+  "measure.i24.why": "Paint on capitals and friezes is well proved. How much was painted is studied piece by piece.",
+  "measure.i25": "What is a fair label for the one in London? Tap one. Then tap the check mark.",
+  "measure.i25.why": "Lord Elgin’s men took it in the early 1800s. A label can say this without a shout.",
+  "measure.i26": "You measure ten Roman ruins. The numbers never match quite. What is likely? Tap one. Then tap the check mark.",
+  "measure.i26.why": "Writers liked order. Builders followed site, stone and money.",
+  "measure.i27": "What do the holes suggest? Tap one. Then tap the check mark.",
+  "measure.i27.why": "Columns were stacked. Remains of wooden pegs have been found in such holes.",
+  "measure.i28": "What can you say? Tap one. Then tap the check mark.",
+  "measure.i28.why": "Ionic, Corinthian and Composite shafts look alike below. The top decides.",
+  "measure.i29": "Which question should come first for each? Tap one. Then tap the check mark.",
+  "measure.i29.why": "The same column could speak of a republic, a king or an empire.",
+  "measure.i30": "Corinthian or Composite: what do you need? Tap one. Then tap the check mark.",
+  "measure.i30.why": "Large scrolls would sit there. Without it the question stays open."
+ }
+}

@@ -21,53 +21,90 @@ status: validated
 # Geography of Economic Production and Distribution
 
 ## Core Idea
-Economic activity is geographically organized through systems of production, trade, and consumption that connect distant places. Unequal global economic relationships mean production often occurs in low-wage regions while consumption and profits concentrate in wealthy regions. Understanding economic geography reveals how geographic inequalities are produced and maintained.
+The things you use were made in many places. Each step, from raw material to shop, stands where it does for a reason. The steps keep very different parts of the price. Often design and sale keep more than digging, sewing and putting together. If you know the chain, you can ask who gains, who pays and what could change.
+
+## How It's Best Learned
+
+You can do this alone or with any partner.
+
+1. Take one thing near you and read its label.
+2. Write the steps it must have gone through, from material to shop.
+3. For each step ask what holds it in its place: material, buyers, others in the trade, or lower pay?
+4. Invent a price and share it out among the steps.
+5. Ask what each step paid and what it got. The difference is the value it added.
+6. Stop one step, such as a port, and follow the trouble along the chain.
+
+If you are stuck, ask what would be heavy, spoiled or dear to carry.
+
+## Common Misconceptions
+
+- “‘Made in’ names the place of the whole product.” It names the last large step.
+- “Factories go where pay is lowest.” Pay is one reason, and material, buyers, skill and neighbors count too.
+- You may hear “The shop keeps what the farmer does not get.” Many stages lie between them.
+- “Clusters grow forever.” High rents and full roads push some firms away.
+- Some say “A chain only harms” or “A chain only helps.” Ask who gains, who pays, and what else they could do.
 
 ## Questions
 
 ```yaml
-- question: "A multinational corporation assembles smartphones in a low-wage country using components from many nations, while design and marketing occur in a wealthy country. What does economic geography predict about where most economic value goes?"
+- question: "A phone leaves a country at $240. Work there added $9, and the parts came from abroad. How much value was added there?"
   type: multiple-choice
   options:
-    - "Value is distributed roughly equally across all countries, since each contributes to production"
-    - "The assembly country captures the most value because it performs the most physical labor"
-    - "Most value flows to the design, branding, and marketing country, because those high-value stages concentrate in wealthy regions"
-    - "Value distribution depends entirely on negotiated trade agreements between the countries involved"
+    - "$240"
+    - "$231"
+    - "$9"
+    - "$249"
   answer: 2
-  explanation: "Economic geography shows that commodity chains distribute value unequally by stage. Raw material extraction and assembly capture the least value per unit; design, branding, intellectual property, and retail capture the most. Since the high-value stages are disproportionately located in wealthy countries, the global production system systematically channels profits toward already-wealthy regions — not because of negotiation failures, but as a structural feature of where each stage is located."
+  explanation: "The $240 includes parts that others made. Only what the work there added counts: $9."
 
-- question: "A city becomes a major software development hub, attracting more tech companies, specialized engineers, and supporting services over time. Which economic geography concept does this illustrate?"
+- question: "Thirty workshops in a town blow glass. A new one opens there too, though rents are high. What draws it?"
   type: multiple-choice
   options:
-    - "Commodity chain — the sequence of activities from raw material to final consumer"
-    - "Agglomeration — the self-reinforcing spatial concentration of economic activity"
-    - "Spatial neutrality — markets distributing activity evenly across geography"
-    - "Trade agreement — formal arrangements that direct investment to specific regions"
-  answer: 1
-  explanation: "Agglomeration is the tendency of economic activity to concentrate spatially because proximity reduces costs and enables knowledge spillovers. Once a cluster forms, it attracts more firms, specialized labor, and infrastructure — making it still more attractive for further investment. Silicon Valley is the canonical example. This directly refutes spatial neutrality: markets are not geographically even; they concentrate in self-reinforcing ways that entrench geographic advantages."
+    - "the lower pay found in the town"
+    - "the sand found under the town"
+    - "a law about glass"
+    - "skilled people and suppliers"
+  answer: 3
+  explanation: "Firms of one trade share people, suppliers and know-how. This is called agglomeration. High rent speaks against low cost as the reason."
 
-- question: "Agglomeration occurs because geographic concentration of economic activity makes a location progressively less attractive as competition and congestion increase."
-  type: true-false
-  answer: false
-  explanation: "Agglomeration is self-reinforcing, not self-limiting: concentration attracts more concentration. As economic activity clusters in a location, it draws in supply chains, specialized labor pools, and supporting infrastructure, making the location *more* attractive for further investment. While congestion and rising costs can eventually slow agglomeration in mature clusters, the core dynamic is positive feedback — existing concentration attracts more activity rather than dispersing it."
-
-- question: "The geography of distribution infrastructure — ports, highways, cold storage chains — can determine which agricultural regions can export perishables and which cannot."
+- question: "A cluster of firms can draw more firms and, later, push some away."
   type: true-false
   answer: true
-  explanation: "Distribution is not passive logistics — it is a geographic system with real constraints. Regions without cold storage and efficient port access cannot export perishables; manufacturing regions without reliable highway and container shipping cannot compete globally. Infrastructure gaps are therefore a persistent source of economic disadvantage. This is one of the ways colonial-era infrastructure (built to extract resources, not serve local populations) continues to shape economic geography and inequality today."
+  explanation: "Skilled people and suppliers pull. High rents and full roads push. Which one is stronger can change."
 
-- question: "What is agglomeration in economic geography, and why is it self-reinforcing rather than self-correcting?"
+- question: "Two regions grow equally good berries. Without a cold store and a road to the port, one of them can hardly sell fresh berries overseas."
+  type: true-false
+  answer: true
+  explanation: "Berries spoil. The way to the buyer is part of production geography, not an extra."
+
+- question: "A mill gets $12 for the cloth it wove. It paid $7 for the yarn. How much value did it add, and what is that value used for?"
   type: short-answer
-  answer: "Agglomeration is the spatial concentration of economic activity in a location because proximity reduces costs and enables knowledge spillovers. It is self-reinforcing because each new firm or worker that joins the cluster makes it more attractive — deepening the specialized labor pool, expanding supply chain infrastructure, and intensifying knowledge exchange — which draws still more activity. Advantage compounds rather than dispersing."
-  explanation: "Self-reinforcing agglomeration explains why geographic economic inequality tends to persist: market forces did not automatically spread Silicon Valley's advantage to other regions — instead, concentration deepened. Understanding this challenges the assumption that markets naturally spread economic activity evenly, which is a foundational insight of economic geography and a key reason geographic inequality is so difficult to reverse."
+  answer: "$5. It pays the workers, the machines, the rent and the profit."
+  explanation: "Value added is what a stage gets minus what it paid for the material."
 ```
 
 ## Explainer
 
-From your prerequisite work on spatial scale, you understand that geographic processes operate simultaneously at local, regional, and global scales — and that decisions made at one scale shape conditions at others. Economic geography puts that framework to work: the question is not just where things are produced and consumed, but *why* that spatial organization exists and what it produces in terms of inequality and power.
+The pair of shoes on your feet has probably traveled more than you have.
 
-The core insight of economic geography is that markets are not spatially neutral. Production concentrates where labor is cheapest, where raw materials are accessible, or where infrastructure enables it — and those advantages tend to be self-reinforcing. Once a manufacturing cluster forms (say, textiles in Bangladesh or electronics in the Pearl River Delta), it attracts supply chains, specialized labor, and supporting infrastructure, making it still more attractive for further investment. Geographers call this **agglomeration**: the tendency of economic activity to concentrate spatially because proximity reduces costs and enables knowledge spillovers. Agglomeration explains why Silicon Valley exists rather than high-tech innovation being evenly distributed, and why garment factories concentrate in particular cities in low-wage countries.
+The way of a thing from material to shop is called a commodity chain. Each step is where it is for a reason.
 
-The global spatial pattern that emerges from these dynamics is deeply unequal. In **commodity chains** — the sequence of activities from raw material extraction through production, distribution, and retail — each stage captures different amounts of value. Raw material extraction typically captures the least; design, branding, and retail capture the most. Because the high-value stages are disproportionately located in wealthy countries, the geographic organization of production systematically channels profits and wages toward already-wealthy regions. A smartphone assembled in Vietnam contains components from a dozen countries and is designed and marketed in California; most of the price you pay flows to California, not to the assembly workers or the miners extracting cobalt in Congo. This is not incidental — it is the structural logic of the global production system.
+Some steps stay near the material, because sugar beets are heavy. Some stay near the buyers, because bread must be fresh. Some stay near others in the trade, as makers of watch parts do. Some go where pay is lower, because sewing takes many hands.
 
-Understanding economic production geography also means understanding that **distribution** is not passive logistics — it is itself a geographic system that shapes what gets where. Transportation networks, customs regimes, trade agreements, and warehouse locations all determine which markets can be served and at what cost. The geography of distribution infrastructure (ports, highways, cold storage chains) determines which agricultural regions can export perishables and which cannot, which manufacturing regions can access global markets and which are locked into local ones. Economic inequality, on this view, is partly a story about who built infrastructure, where, and in whose interest — which connects forward to the geography of colonialism and postcolonial legacies you will encounter next.
+Firms of one trade draw each other. This is called agglomeration. Skilled people, suppliers and ideas are close by. It feeds itself until rents and traffic get too high.
+
+Here is an example with made-up numbers. A pair of shoes sells for $80. The leather stage keeps $4, sewing $8, shipping $4, the brand $36 and the shop $28.
+
+First, check the sum. It is $80.
+
+Second, find a share. Sewing keeps $8 of $80, which is 10 percent.
+
+Third, look at the brand. It keeps 45 percent. Out of that it pays designers, tests and ads, and keeps the rest as profit.
+
+Fourth, look at the shop. It pays rent and staff out of its part.
+
+A real case shows the same point. A team studied one phone of 2016. They found that work in China added about $8.50 of its value. Yet the phone left China at about $240, because its parts came from many lands.
+
+Getting goods to buyers is called distribution. A region without a cold store cannot sell fresh berries far away. Many old railroads run from a mine to the coast, because they were built for those who shipped the ore.
+
+Is it all fair? People disagree. Some say such plants bring jobs and incomes that did not exist before. Others say low pay, danger and dirt stay in one place while the profit goes to another. Both can point to facts. A good question to ask is “Compared with what?”

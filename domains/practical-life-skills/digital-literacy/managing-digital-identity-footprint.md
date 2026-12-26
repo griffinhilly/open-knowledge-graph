@@ -39,7 +39,7 @@ Do this with a parent or another grown-up.
 7. If you want, ask kindly for the removal of what others posted.
 8. Keep what you are proud of.
 
-If you find something that frightens you, or a private picture, tell a grown-up you trust today.
+If you find something that frightens you, or a private picture, tell a grown-up you trust right away.
 
 If you are stuck, ask which one fact would help a stranger to find you, and begin with it.
 
@@ -109,4 +109,4 @@ You can also ask. Ask the person who posted it, the site and the search engine. 
 
 In the US, a site that knows somebody is under 13 needs a parent’s yes before it collects data. Other countries have other rules.
 
-Some things are more serious, such as a private picture or a threat. Pass nothing on, and tell a grown-up you trust today. It is never your fault, also when you answered, sent something or paid. Send nothing more, pay nothing and do not go to meet them. Report the account to the site, then block it, and keep the messages. In the US, use report.cybertip.org or call 1-800-843-5678, day and night. Free help to take pictures down without uploading them is at takeitdown.ncmec.org. Call 911 if there is danger now.
+Some things are more serious, such as a private picture or a threat. Pass nothing on, and tell a grown-up you trust right away. It is never your fault, also when you answered, sent something or paid. Send nothing more, pay nothing and do not go to meet them. Report the account to the site, then block it, and keep the messages. In the US, use report.cybertip.org or call 1-800-843-5678, day and night. Free help to take pictures down without uploading them is at takeitdown.ncmec.org. Call 911 if there is danger now.

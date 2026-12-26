@@ -24,61 +24,86 @@ status: validated
 # Life Insurance Types
 
 ## Core Idea
-Life insurance pays a death benefit to named beneficiaries and comes in three main forms. Term life covers a fixed period (typically 10-30 years) with low premiums and no cash value — it is pure insurance. Whole life provides lifelong coverage with a cash value component that grows at a guaranteed rate, but premiums are 5-15 times higher than term for the same death benefit. Universal life offers flexible premiums and an adjustable death benefit, with cash value tied to market or interest rates. The needs-based approach to sizing coverage calculates how much income replacement, debt payoff, and future obligations (like children's education) your dependents would require, rather than relying on rules of thumb like "ten times your salary."
+Life insurance pays money to a named person when the insured one dies. Term life covers a set number of years. Whole life is meant to last for life at a fixed price, and it has a saved part. Universal life lets you change the payments within limits. It matters when others live on somebody’s pay or work. Many people do not need it, and many families have none.
 
 ## How It's Best Learned
-Calculate the actual financial gap your family would face: total outstanding debts, years of income replacement needed, future education costs, minus existing assets and savings. Then compare term life quotes for that amount against whole life quotes — the premium difference illustrates why most financial advisors recommend "buy term and invest the difference."
+1. Invent a family of four and write each name in a circle.
+2. Draw arrows. Who helps whom with money, and who with care?
+3. Find the person with the most arrows going out.
+4. Write a sheet: yearly need, times the years, plus debts, less savings.
+5. Work out the gap for 10 years at 15,000, with debts of 4,000 and savings of 9,000.
+6. Let ten years pass and do it again.
+7. Write next to term, whole and universal how long each one is meant to last.
+
+If you are stuck, ask: “Who would lack money, and for how long?” Use an invented family. If it makes you sad, stop and talk with somebody.
 
 ## Common Misconceptions
-- Everyone needs life insurance; if no one depends on your income, life insurance provides little value — it is primarily an income-replacement tool, not a universal need.
-- Whole life is a good investment because it builds cash value; the internal rate of return on whole life cash value is typically 1-3%, and early surrender charges can make accessing that value expensive — separate investing almost always outperforms.
-- You cannot get life insurance if you have health problems; many conditions are insurable at higher premiums (rated policies), and guaranteed-issue policies exist, though at reduced coverage amounts and higher cost.
+- “A term policy that pays nothing was money lost.” It was cover for those years, like a fire insurance without a fire.
+- “Everybody needs life insurance.” The question is who would lack money.
+- “Only the one who earns needs cover.” Care at home would have to be paid for, too.
+- “The sum shows what a life is worth.” It only replaces money.
+- “The family gets the full sum, loan or no loan.” A loan on the policy that is not paid back comes off.
 
 ## Questions
 
 ```yaml
-- question: "A 28-year-old professional has no spouse, no children, and no one who depends on their income. Their financial advisor recommends they buy life insurance immediately. How should they evaluate this advice?"
+- question: "Ines wants cover for the 15 years in which she still pays off her house, and no longer. Which kind has this shape?"
   type: multiple-choice
   options:
-    - "Accept it — life insurance is a universal need since death is unpredictable"
-    - "Decline — life insurance is an income-replacement tool and without dependents, there is no income to replace"
-    - "Buy whole life for the investment component, since they don't need the death benefit"
-    - "Buy a small term policy as a precaution even without dependents"
+    - "whole life"
+    - "term life"
+    - "universal life"
+    - "none of them"
   answer: 1
-  explanation: "Life insurance exists to replace the income that dependents would lose if you died. Without anyone depending on your income, there is no financial gap to fill. The misconception that everyone needs life insurance treats it as a universal product rather than a targeted solution for income replacement. Whole life as an investment (option C) is also inadvisable — the internal rate of return on cash value is typically 1-3%, far below what separate investing achieves."
+  explanation: "Term life covers a set number of years. The other two are meant to last much longer."
 
-- question: "Why can a 30-year-old typically buy $500,000 in 20-year term life coverage for $20-30 per month, while an equivalent whole life policy might cost $200-400 per month?"
+- question: "A family would need 10,000 dollars a year for 4 years and has debts of 5,000. Savings: 8,000. How large is the gap?"
   type: multiple-choice
   options:
-    - "Term policies pay lower death benefits than advertised"
-    - "Term insurance companies take on more risk than whole life insurers"
-    - "Term premiums cover only the mortality risk; whole life premiums fund both the death benefit and a cash value savings component"
-    - "Whole life premiums are set high to discourage cancellation"
+    - "45,000 dollars"
+    - "40,000 dollars"
+    - "37,000 dollars"
+    - "53,000 dollars"
   answer: 2
-  explanation: "Term life is cheap because it is pure insurance — the premium covers only the actuarial cost of dying during the policy period. No cash accumulates; if you outlive the term, nothing is returned. Whole life premiums fund both the death benefit and a savings component (the cash value), making them fundamentally a bundled insurance-plus-investment product. The cost difference illustrates exactly why 'buy term and invest the difference' can outperform whole life: separating the insurance function (cheap term) from the savings function (low-cost index funds) optimizes each independently."
+  explanation: "4 times 10,000 is 40,000. 40,000 plus 5,000 is 45,000. 45,000 less 8,000 is 37,000."
 
-- question: "The 'buy term and invest the difference' strategy assumes that the premium savings from choosing term over whole life, when invested, will typically outperform the cash value growth of whole life insurance."
-  type: true-false
-  answer: true
-  explanation: "This is exactly correct. Whole life cash value typically grows at 1-3% annually (the guaranteed crediting rate), and early surrender charges further reduce accessible returns. The premium difference between whole life and equivalent term coverage — invested in low-cost diversified index funds over 20-30 years — will almost always produce significantly higher wealth. This is the core argument behind recommending term insurance for most people."
-
-- question: "Everyone needs life insurance because death is unpredictable and a death benefit usually provides value to the policyholder's estate."
+- question: "Somebody whose pay nobody else lives on always needs as much life insurance as a parent of three."
   type: true-false
   answer: false
-  explanation: "Life insurance is an income-replacement tool, not a universal financial product. If no one depends on your income — no children, no spouse, no dependents — there is no financial gap for a death benefit to fill. While a death benefit does go to named beneficiaries, the question is whether the ongoing premium cost is worth that transfer given no surviving dependents need income replacement. For people without dependents, the premium money is typically better deployed elsewhere. The estate-planning framing (option above) can be a legitimate use case for high-net-worth individuals, but for most people the primary question is: who depends on my income?"
+  explanation: "The question is who would lack money, and for how long."
 
-- question: "How should a person calculate how much life insurance they actually need, and why is a simple rule of thumb like 'ten times your salary' unreliable?"
+- question: "If the insured person is alive at the end of a term policy, an ordinary policy pays nothing back."
+  type: true-false
+  answer: true
+  explanation: "It was cover for a set time, like a fire insurance in a year without a fire."
+
+- question: "A whole life policy pays 60,000 dollars. A loan of 4,000 on it, with 200 of interest, was never paid back. How much does the family get, and why not the full sum?"
   type: short-answer
-  answer: "The needs-based approach calculates the actual financial gap: sum outstanding debts (mortgage, loans), years of income replacement needed (until children are independent or partner can sustain themselves), future obligations (college costs, etc.), then subtract existing savings and assets. The result is the coverage needed. 'Ten times salary' is unreliable because it ignores individual circumstances — a person with no debt and substantial savings needs far less than one with a large mortgage and young children, even if both earn the same salary."
-  explanation: "The rule-of-thumb approach produces either over-insurance (wasteful premiums) or under-insurance (insufficient protection). The needs-based calculation is more accurate because life insurance is solving a specific problem: keeping your dependents financially whole. That problem has a specific size that depends on your actual debts, obligations, and existing resources — not your salary alone."
+  answer: "55,800 dollars. The unpaid loan and its interest come off before anything is paid."
+  explanation: "4,000 plus 200 is 4,200. 60,000 less 4,200 is 55,800."
 ```
 
 ## Explainer
 
-From your study of insurance principles, you understand the core mechanism: a large pool of people each pay small premiums, and that pooled money pays out to the few who suffer the insured loss. Life insurance applies this to the financial consequences of death — specifically, the loss of income that dependents would face. The first question is always whether anyone depends on your income to meet their financial needs. If the answer is no, life insurance has little value; it is not a savings vehicle or a status product — it is an income-replacement tool.
+Mina is 13. At breakfast she sees a letter that says “Your life insurance.” She is frightened. “Is Dad ill?” No, he is well, and he explains.
 
-**Term life insurance** is the purest expression of insurance's purpose. You pay a fixed monthly premium for a defined period — say 20 years — and if you die during that term, your **beneficiaries** receive the **death benefit**. If you outlive the term, the policy expires and you paid for coverage you didn't use — exactly like car insurance you didn't file a claim on. There is no cash component, no investment, no residual value. This simplicity is why term is cheap: a healthy 30-year-old can typically buy $500,000 in 20-year term coverage for $20-30 per month. The premium is affordable precisely because it covers only the risk of death, nothing else.
+“If I died, you two would miss me most of all. No money helps with that. But the rent would have to be paid, too. For that there is a contract. We pay a bit each month, and the insurer would pay a sum to the person named in it.” The word for this person is beneficiary.
 
-**Whole life insurance** adds a **cash value** component alongside the death benefit. Part of each premium funds the insurance; the rest accumulates in a savings account that grows at a guaranteed (usually low) rate. The appeal is superficially compelling: you get lifetime coverage plus a growing savings balance you can borrow against. The problem is cost. Whole life premiums for the same death benefit as a term policy run 5 to 15 times higher. That premium difference — if invested in a low-cost index fund instead of paid to an insurer — would almost certainly outgrow the whole life cash value by a wide margin. This is the logic behind "buy term and invest the difference": separate the insurance function (term) from the savings function (investments) and optimize each independently.
+How large should the sum be? The family would need 12,000 dollars a year for 8 years.
+8 times 12,000 is 96,000.
+Debts of 6,000 come on top.
+96,000 plus 6,000 is 102,000.
+10,000 are saved.
+102,000 less 10,000 is 92,000.
 
-**Universal life** sits between term and whole life, offering flexible premiums and an adjustable death benefit with cash value tied to market or interest-rate performance. It introduces more complexity — and with complexity comes more ways for a policy to underperform its illustration. When evaluating any permanent life insurance, focus on the **internal rate of return** on the cash value, which is typically disclosed in the policy illustration. Compare that return to what the same dollars would earn in a simple index fund. The comparison rarely favors the insurance product. The right framework for most people is straightforward: calculate the income gap your family would face if you died today (debts + years of income replacement + future obligations minus existing savings), buy term coverage for that amount, and invest separately for long-term wealth.
+That is the gap. It is an estimate, not the worth of a person.
+
+Theirs is a term policy, which runs 10 years. If he is alive then, nothing is paid out. “So the money is gone?” asks Mina. It is like a fire insurance when the house does not burn: the family was covered.
+
+Whole life is meant to last for life. Its price is fixed, and a part is saved. For the same sum it costs much more than term at first. Universal life can be changed within limits, but it can end if too little is paid in.
+
+Who needs it? The question is who would lack money. A parent who earns nothing and looks after children counts as well. Most children do not need a policy. Mina’s grandmother has none, for her children have grown up.
+
+Many families cannot pay for one. In the United States, children of a worker who died can often get money from Social Security. There are also people who help.
+
+Mina asks where the paper is. That is a good question, for one person should know.

@@ -1,0 +1,511 @@
+{
+ "topic": "triangle-congruence-sas",
+ "learner": "self",
+ "understand": {
+  "sas": "two sides and the angle between them fix a triangle: SAS",
+  "between": "the angle must lie between the two sides, formed by them",
+  "why": "the angle fixes how far the two sides open, so the ends and the third side are fixed too",
+  "ssa": "two sides and an angle that is not between can fit two different triangles",
+  "ssaok": "it fits only one when the side across from the angle is the longer one, or the angle is 90 degrees or more",
+  "all": "tests that work: SSS, SAS, ASA, AAS; not enough: AAA, and SSA in general"
+ },
+ "can": {
+  "rule": {
+   "claim": "recognize",
+   "does": "names the test that shows two triangles congruent, or says that none fits"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "finds the angle between two sides, uses SAS to find lengths, knows when SSA fails"
+  },
+  "pond": {
+   "claim": "explain",
+   "does": "measures a length across something with two congruent triangles"
+  }
+ },
+ "errors": {
+  "takes-any-angle-for-the-one-between": {
+   "looks": "uses an angle that is not between the two sides",
+   "suggests": "the angle between AB and BC is at B, the letter they share",
+   "next": "which corner do both sides touch?"
+  },
+  "thinks-equal-angles-give-the-size": {
+   "looks": "takes three equal angles for a proof",
+   "suggests": "a larger triangle can have the same angles",
+   "next": "is any length known?"
+  },
+  "thinks-ssa-never-works": {
+   "looks": "says SSA can never settle anything",
+   "suggests": "with a right angle, or when the side across is the longer one, only one triangle fits",
+   "next": "how many triangles can you draw?"
+  },
+  "thinks-ssa-always-works": {
+   "looks": "takes SSA for a proof",
+   "suggests": "the free side can swing to two places",
+   "next": "draw the side that can swing"
+  },
+  "pairs-the-wrong-parts": {
+   "looks": "matches parts that do not belong together",
+   "suggests": "matching sides lie across from equal angles",
+   "next": "write both triangles in matching order"
+  },
+  "doubles-without-reason": {
+   "looks": "doubles a number that should stay",
+   "suggests": "nothing here is there twice",
+   "next": "what does the drawing or the sentence say about the two lengths?"
+  },
+  "doubles-where-half-fits": {
+   "looks": "doubles where half is right",
+   "suggests": "the answer must be smaller than the given number",
+   "next": "should it be larger or smaller?"
+  },
+  "uses-one-fact-only": {
+   "looks": "uses one of the facts and forgets the other",
+   "suggests": "both facts must fit",
+   "next": "does your answer fit both sentences?"
+  },
+  "claims-too-much": {
+   "looks": "says always, or never, where it is only sometimes",
+   "suggests": "some examples fit, others do not",
+   "next": "look for one case that breaks it"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-test-fits",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "congruent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "rule"
+    ]
+   }
+  },
+  {
+   "id": "the-angle-between",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "sas",
+    "items": [
+     {
+      "id": "i1",
+      "show": "You know AB and BC.",
+      "a": "the angle at B",
+      "no": {
+       "the angle at A": "takes-any-angle-for-the-one-between",
+       "the angle at C": "takes-any-angle-for-the-one-between"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You know the angle at Q in triangle PQR.",
+      "a": "QP and QR",
+      "no": {
+       "PQ and PR": "takes-any-angle-for-the-one-between",
+       "PR and QR": "takes-any-angle-for-the-one-between"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "AB = DE, the angles at A and D are equal.",
+      "a": "AC = DF",
+      "no": {
+       "BC = EF": "takes-any-angle-for-the-one-between",
+       "AC = EF": "pairs-the-wrong-parts"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "AB = DE, the angles at A and D are equal, BC = EF.",
+      "a": "none, it is SSA",
+      "no": {
+       "SAS, two sides and an angle": "thinks-ssa-always-works",
+       "SSS, the third side follows": "thinks-ssa-always-works"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "AB = 8, BC = 6, the angle at A is 40°.",
+      "a": "2",
+      "no": {
+       "1": "thinks-ssa-always-works",
+       "none": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "AB = 5, BC = 8, the angle at A is 40°.",
+      "a": "1",
+      "no": {
+       "2": "thinks-ssa-never-works",
+       "none": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "AB = 8, AC = 6, the angle at A is 40°.",
+      "a": "1",
+      "no": {
+       "2": "thinks-ssa-never-works",
+       "none": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "AB = 10, BC = 3, the angle at A is 40°.",
+      "a": "none",
+      "no": {
+       "1": "thinks-ssa-always-works",
+       "2": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The angle at A is 90°. AB = 6 and BC = 10 in both triangles.",
+      "a": "yes, only one fits",
+      "no": {
+       "no, SSA never settles it": "thinks-ssa-never-works",
+       "only if BC is 6 too": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The angles are 50°, 60° and 70° in both triangles.",
+      "a": "not always, the size is open",
+      "no": {
+       "yes, all angles match": "thinks-equal-angles-give-the-size",
+       "never, a side is missing": "claims-too-much"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Two sides of 5 and 9. You open the angle between them more and more.",
+      "a": "It gets longer.",
+      "no": {
+       "It stays the same.": "may-be-guessing",
+       "It gets shorter.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The lines AC and BD cross at M. MA = MC and MB = MD.",
+      "a": "SAS, the angles at M are equal",
+      "no": {
+       "SSS, all three sides are given": "pairs-the-wrong-parts",
+       "AAA, they look the same": "thinks-equal-angles-give-the-size"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The lines AC and BD cross at M. MA = MC and MB = MD. AB is 12 m.",
+      "a": "12 m",
+      "no": {
+       "24 m": "doubles-without-reason",
+       "6 m": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A pond lies between A and B. From M you go to C and D with MC = MA and MD = MB, straight on.",
+      "a": "CD",
+      "no": {
+       "MC": "pairs-the-wrong-parts",
+       "AD": "pairs-the-wrong-parts"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "ABC has AB = AC. The line from A halves the angle at A and meets BC at D.",
+      "a": "SAS: AB = AC, equal angles, AD shared",
+      "no": {
+       "AAA: all angles look equal": "thinks-equal-angles-give-the-size",
+       "SSA: two sides and the angle at B": "takes-any-angle-for-the-one-between"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "ABC has AB = AC. The line from A halves the angle at A and meets BC at D. BC = 14.",
+      "a": "7",
+      "no": {
+       "14": "may-be-guessing",
+       "28": "doubles-where-half-fits"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A square ABCD with its diagonal AC",
+      "a": "AB = AD, 90° at B and D, BC = DC",
+      "no": {
+       "AB = AD, AC shared, 45° at C": "takes-any-angle-for-the-one-between",
+       "three equal angles in both": "thinks-equal-angles-give-the-size"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The sides of 7 cm and 10 cm meet at 60°.",
+      "a": "Their triangles are congruent.",
+      "no": {
+       "They only have the same shape.": "may-be-guessing",
+       "They can be quite different.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "One triangle has sides 7 and 10 and an angle of 60°, another too.",
+      "a": "no, the angle may lie elsewhere",
+      "no": {
+       "yes, two sides and an angle: SAS": "takes-any-angle-for-the-one-between",
+       "no, SAS would need two angles": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two angles and the side between them match.",
+      "a": "ASA",
+      "no": {
+       "SAS": "may-be-guessing",
+       "AAA": "thinks-equal-angles-give-the-size"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two angles and a side that is not between them match.",
+      "a": "yes, the third angle follows",
+      "no": {
+       "no, the side must be between": "thinks-ssa-never-works",
+       "no, two angles say nothing": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: AB = DE, BC = EF, angle A = angle D\nLine 2: two sides and an angle match\nLine 3: so SAS",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "takes-any-angle-for-the-one-between"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Line 1: PQ = XY, QR = YZ\nLine 2: angle Q = angle Y\nLine 3: so SAS\nLine 4: so PR = XZ",
+      "a": "All lines are right.",
+      "no": {
+       "Line 3 is wrong, Q is not between.": "takes-any-angle-for-the-one-between",
+       "Line 4 does not follow.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: ABC and DEF are congruent, in this order\nLine 2: AB = 4, so DE = 4\nLine 3: angle C = 70°, so angle E = 70°",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "pairs-the-wrong-parts"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A gate 90 cm wide opens at a hinge to 50°.",
+      "a": "width and angle",
+      "no": {
+       "only the width": "uses-one-fact-only",
+       "only the angle": "uses-one-fact-only"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The clock hands are 8 cm and 12 cm long.",
+      "a": "at 10:00",
+      "no": {
+       "at 4:00": "may-be-guessing",
+       "at 6:00": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You swing side BC around B like a compass, to reach the ray from A.",
+      "a": "SSA can fit two triangles",
+      "no": {
+       "SAS can fit two triangles": "may-be-guessing",
+       "SSS can fit two triangles": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Two triangles have two equal pairs of sides and equal areas.",
+      "a": "no, two shapes are possible",
+      "no": {
+       "yes, the area replaces the angle": "may-be-guessing",
+       "yes, that is the same as SSS": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A triangular shelf must fit exactly into a gap.",
+      "a": "its three angles",
+      "no": {
+       "its three sides": "thinks-equal-angles-give-the-size",
+       "two sides and the angle between": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "AB = DE, BC = EF and AC = DF.",
+      "a": "no, that is SSS",
+      "no": {
+       "yes, the one at B": "may-be-guessing",
+       "yes, all three": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "across-the-pond",
+   "can": "pond",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "a table",
+      "h": "half as far: MC is half of MA"
+     },
+     {
+      "o": "a bed or a sofa",
+      "h": "a third as far: MC is a third of MA"
+     },
+     {
+      "o": "a large box",
+      "h": "half as far: MC is half of MA"
+     },
+     {
+      "o": "a flower bed or a rug that is the “pond”",
+      "h": "half as far: MC is half of MA"
+     }
+    ]
+   },
+   "materials": "5 small things as marks (stones, books), a tape measure or string, paper",
+   "setup": "indoors on the floor or in a yard you know: put two marks A and B on the two sides of {o}, so that you cannot measure straight across",
+   "ask": "choose a point M from which you can walk straight to A and to B | go from A to M and on in the same line, just as far: mark C; do the same from B: mark D | sketch it from above; mark equal lengths | measure CD; how long is AB, and why? name the test | check AB with a string held straight and level above the thing: how close were you? | if there is no room, go only {h}, and the same for D: what does CD tell you then?",
+   "watch": [
+    {
+     "see": "CD and AB differ a lot",
+     "means": "A, M and C are perhaps not in one line",
+     "next": "look along the line from A over M, and correct C"
+    },
+    {
+     "see": "the reason is “it looks the same”",
+     "means": "name the parts",
+     "next": "which two sides, and which angle between them?"
+    },
+    {
+     "see": "the angle at A is named",
+     "means": "the angle must lie between the measured sides",
+     "next": "where do both lines cross?"
+    },
+    {
+     "see": "with the shorter way the lengths are equal parts of AB",
+     "means": "the shape is the same, not the size",
+     "next": "that is similar, not congruent"
+    }
+   ],
+   "safety": "no real pond, road or ditch: use a thing on dry, flat ground; keep the string off the walkway afterwards"
+  }
+ ],
+ "left_out": {
+  "finding a missing side with fresh numbers in a drawing": "congruent asks for the rule only; the list has some",
+  "proofs in two columns": "later course"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Congruence_(geometry)",
+  "https://mathworld.wolfram.com/SSSTheorem.html"
+ ],
+ "lines": {
+  "sas.i1": "Which angle do you need for SAS?",
+  "sas.i1.why": "AB and BC meet at B.",
+  "sas.i2": "Which two sides do you need for SAS?",
+  "sas.i2.why": "Both must begin at Q.",
+  "sas.i3": "Which pair completes SAS?",
+  "sas.i3.why": "The angle at A lies between AB and AC.",
+  "sas.i4": "Which test is that?",
+  "sas.i4.why": "BC lies across from A, so the angle is not between.",
+  "sas.i5": "How many different triangles fit?",
+  "sas.i5.why": "BC can swing to two places on the ray from A, because 6 is less than 8 but long enough.",
+  "sas.i6": "How many different triangles fit?",
+  "sas.i6.why": "BC, across from the angle, is the longer one. It meets the ray from A only once.",
+  "sas.i7": "How many different triangles fit?",
+  "sas.i7.why": "The angle lies between the two sides: SAS.",
+  "sas.i8": "How many different triangles fit?",
+  "sas.i8.why": "BC is too short to reach the ray from A.",
+  "sas.i9": "Are they congruent?",
+  "sas.i9.why": "AC must be 8 in both, by a² + b² = c².",
+  "sas.i10": "Are they congruent?",
+  "sas.i10.why": "They have the same shape, but one may be larger.",
+  "sas.i11": "What happens to the third side?",
+  "sas.i11.why": "That is why the angle between must be fixed.",
+  "sas.i12": "Why are the triangles MAB and MCD congruent?",
+  "sas.i12.why": "Angles opposite each other at a crossing are equal, and they lie between the sides.",
+  "sas.i13": "How long is CD?",
+  "sas.i13.why": "The triangles MAB and MCD are congruent.",
+  "sas.i14": "What do you measure to know AB?",
+  "sas.i14.why": "CD matches AB in the congruent triangles.",
+  "sas.i15": "Why are ABD and ACD congruent?",
+  "sas.i15.why": "The halved angle lies between the equal side and AD.",
+  "sas.i16": "How long is BD?",
+  "sas.i16.why": "ABD and ACD are congruent, so BD = CD.",
+  "sas.i17": "Which facts give SAS for ABC and ADC?",
+  "sas.i17.why": "The right angles lie between the sides.",
+  "sas.i18": "Anna and Ben both draw this triangle. What is true?",
+  "sas.i18.why": "Two sides and the angle between them fix everything.",
+  "sas.i19": "Are they congruent for sure?",
+  "sas.i19.why": "In one the 60° may lie between, in the other across from the 10.",
+  "sas.i20": "Which test is it?",
+  "sas.i20.why": "The letters tell the order: angle, side, angle.",
+  "sas.i21": "Is that enough?",
+  "sas.i21.why": "The angles add up to 180°, so the third one matches too.",
+  "sas.i22": "Where is the first mistake?",
+  "sas.i22.why": "The angle at A is not between AB and BC. B would be.",
+  "sas.i23": "What is true?",
+  "sas.i23.why": "Q lies between PQ and QR, and matching sides are equal.",
+  "sas.i24": "Where is the first mistake?",
+  "sas.i24.why": "C is the third letter, so it matches F.",
+  "sas.i25": "What fixes how wide the gap is?",
+  "sas.i25.why": "Hinge to post 90, hinge to edge 90, and 50° between: SAS.",
+  "sas.i26": "When is the distance between their tips the same as at 2:00?",
+  "sas.i26.why": "At both times the angle between the hands is 60°.",
+  "sas.i27": "What does it show when it meets the ray twice?",
+  "sas.i27.why": "AB, BC and the angle at A stay the same in both.",
+  "sas.i28": "Are they congruent for sure?",
+  "sas.i28.why": "Sides 5 and 5 with 60° or with 120° between them have equal areas, but the third sides differ.",
+  "sas.i29": "Choose one.",
+  "sas.i29.why": "Angles do not tell the size.",
+  "sas.i30": "Do you still need an angle?",
+  "sas.i30.why": "Three sides already fix the triangle."
+ }
+}

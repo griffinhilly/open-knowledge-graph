@@ -1,0 +1,167 @@
+{
+ "title": "Progressive disclosure in tools",
+ "intro": "You are learning to decide what a tool shows first and what waits one step away. You count the cost of each hidden thing.",
+ "errors": {
+  "mixes-up-the-ways": {
+   "means": "You may be taking one way of showing for another, because all of them show things later.",
+   "next": "Ask yourself: who or what makes the next part appear?"
+  },
+  "counts-the-first-day-only": {
+   "means": "You may be thinking of newcomers only, because an empty screen looks friendly.",
+   "next": "Ask yourself: what does it cost on day 100?"
+  },
+  "slips-with-the-count": {
+   "means": "You may have worked out the taps wrongly. Taps are easily forgotten.",
+   "next": "Ask yourself: how many uses, how many taps each?"
+  },
+  "hides-what-is-urgent": {
+   "means": "You may be hiding stop, undo or a warning because it is seldom used.",
+   "next": "Ask yourself: what if you need it in one second?"
+  },
+  "too-many-doors": {
+   "means": "You may be adding level after level, because each step seems small.",
+   "next": "Ask yourself: where are you after three doors?"
+  },
+  "way-as-c": {
+   "means": "You may think of a closed part because something shows up later, though the tool decides.",
+   "next": "Ask yourself: could you have opened it whenever you liked, or left it shut?"
+  },
+  "way-as-w": {
+   "means": "You may think of steps because one thing follows another. A part can be a matter of choice or need.",
+   "next": "Ask yourself: does each person see every part?"
+  },
+  "way-as-k": {
+   "means": "You may think that something depended on an answer or an event because it was not there at first.",
+   "next": "Ask yourself: who would never get to see it, and why?"
+  },
+  "way-as-a": {
+   "means": "You may overlook that something waits, because much can be seen already.",
+   "next": "Ask yourself: is there anything you do not see yet?"
+  }
+ },
+ "tasks": {
+  "how-does-it-appear": {
+   "title": "How does it appear?",
+   "about": "This checks that you can tell the ways of showing things apart."
+  },
+  "taps-levels-and-limits": {
+   "title": "Taps, levels and limits",
+   "about": "This checks that you can weigh what hiding something costs."
+  },
+  "fronts-and-drawers": {
+   "title": "Fronts and drawers",
+   "materials": "paper, pencil, slips of paper, blunt scissors",
+   "setup": "Tool: {x}",
+   "say": "Uses in a month: {n}\nWrite each function on a slip. Think of up to five more and guess their numbers. Draw the front. Put on it what is used most, six slips at most. The rest goes into one drawer. Give it a name that says what is in it. Look at the front again: is something missing that is needed at once, though seldom? Work out how many extra taps your drawer costs in a month. Which slip would you move, and what would that save?",
+   "watch": [
+    {
+     "see": "If stop or undo lies in the drawer.",
+     "means": "Seldom does not mean unimportant.",
+     "next": "Ask: what if you need it in one second?"
+    },
+    {
+     "see": "If the drawer is called “More”.",
+     "means": "Nobody knows what is in it.",
+     "next": "Name two things that are inside."
+    },
+    {
+     "see": "If all slips are in front.",
+     "means": "Then the eye has to search each time.",
+     "next": "Which four are used least?"
+    }
+   ],
+   "safety": "Scissors: cut at a table, away from your fingers."
+  },
+  "one-long-form-three-shapes": {
+   "title": "One form, three shapes",
+   "materials": "paper and pencil",
+   "setup": "Form: {x}",
+   "say": "Questions: {q}\nShape 1: all on one sheet, as they are. Shape 2: two or three steps with a title and “1 of …”, with what belongs together in one step. Shape 3: questions that open only after a “yes”. Draw an arrow from the answer to the new box. Make up two people with different answers and lead both through shape 3. How many questions does each one get? Which shape would you give to somebody who fills it in once? And to somebody who does it 50 times a day?",
+   "watch": [
+    {
+     "see": "If a question opens that does not fit the answer.",
+     "means": "The arrow starts at the wrong box.",
+     "next": "Say it as a sentence: “If …, then ask …”"
+    },
+    {
+     "see": "If a step holds only one question.",
+     "means": "Then it costs a tap for nothing.",
+     "next": "Join it to its neighbor."
+    },
+    {
+     "see": "If a question makes you wonder why they ask.",
+     "means": "Perhaps nobody needs the answer.",
+     "next": "Cross it out, and see whether anything is missing."
+    }
+   ],
+   "safety": "Use made-up people and answers. No real names, addresses or phone numbers."
+  }
+ },
+ "lines": {
+  "way": "How does this tool show its parts? Tap one. Then tap the check mark.",
+  "way.c": "The rest is there for all, but you must open it yourself. You may leave it shut.",
+  "way.w": "Everybody gets the same steps in the same order. No step is skipped.",
+  "way.k": "It is not needed by everybody or at all times. Something that has just happened makes it show up.",
+  "way.a": "Every part can be seen from the first moment.",
+  "plan.i1": "How many more taps is that in 5 days? Tap one. Then tap the check mark.",
+  "plan.i1.why": "40 times 5 is 200. What is used so often should stay in front.",
+  "plan.i2": "What speaks for hiding it one step away? Tap one. Then tap the check mark.",
+  "plan.i2.why": "Its label must still be easy to find, best with a sign that people know without reading the language.",
+  "plan.i3": "Which two? Tap one. Then tap the check mark.",
+  "plan.i3.why": "160 of 170 uses are covered. The other two wait one tap away.",
+  "plan.i4": "What share of all uses needs an extra tap? Tap one. Then tap the check mark.",
+  "plan.i4.why": "15 plus 5 is 20 of 100 uses.",
+  "plan.i5": "So shall it go into the menu? Tap one. Then tap the check mark.",
+  "plan.i5.why": "Counting uses is not enough. Ask also what happens if somebody finds it too late.",
+  "plan.i6": "What would you change? Tap one. Then tap the check mark.",
+  "plan.i6.why": "It is needed only then, but at once. That is showing by need.",
+  "plan.i7": "What is most likely to happen on this way? Tap one. Then tap the check mark.",
+  "plan.i7.why": "Each door hides the one before. Two levels are mostly the limit.",
+  "plan.i8": "What makes step by step a poor choice here? Tap one. Then tap the check mark.",
+  "plan.i8.why": "You would jump back and forth. Show both on one screen, or carry the number over.",
+  "plan.i9": "Why does step by step suit this task? Tap one. Then tap the check mark.",
+  "plan.i9.why": "Nobody has to look back, and nobody has to learn it by heart.",
+  "plan.i10": "How many taps on buttons does one screen save in a day? Tap one. Then tap the check mark.",
+  "plan.i10.why": "Six taps become one, so five are saved each time. 60 times 5 is 300.",
+  "plan.i11": "What should be added? Tap one. Then tap the check mark.",
+  "plan.i11.why": "People want to know how far it is. “Almost done” on page 2 would be untrue.",
+  "plan.i12": "What happens? Tap one. Then tap the check mark.",
+  "plan.i12.why": "A finger does not hover. A small question mark that can be tapped works everywhere.",
+  "plan.i13": "What must it say instead? Tap one. Then tap the check mark.",
+  "plan.i13.why": "“Advanced, closed” tells a blind user that there is more, and how to get it.",
+  "plan.i14": "What is the kinder way? Tap one. Then tap the check mark.",
+  "plan.i14.why": "Then nobody has to write “none”. Ask at all only if the office truly needs it.",
+  "plan.i15": "What is better about B? Tap one. Then tap the check mark.",
+  "plan.i15.why": "Both hide the same number. B tells you where they are.",
+  "plan.i16": "What is lost? Tap one. Then tap the check mark.",
+  "plan.i16.why": "Better leave the known things where they are, and add the new ones beside them.",
+  "plan.i17": "What will annoy people? Tap one. Then tap the check mark.",
+  "plan.i17.why": "The eye goes to the old place and finds something else. Fixed places are faster.",
+  "plan.i18": "What is wrong with this split? Tap one. Then tap the check mark.",
+  "plan.i18.why": "Yes and no belong side by side, with the same size. Making both hard helps nobody.",
+  "plan.i19": "Where should it be? Tap one. Then tap the check mark.",
+  "plan.i19.why": "It changes what people decide. Such a line must not wait.",
+  "plan.i20": "What does it say to somebody who has played for ten years? Tap one. Then tap the check mark.",
+  "plan.i20.why": "One way past the first steps serves both. Nobody is held up.",
+  "plan.i21": "What does the test show? Tap one. Then tap the check mark.",
+  "plan.i21.why": "4 is less than 11, and 1 is equal to 1. For a tool from “All tools” it might look different.",
+  "plan.i22": "What is still not known? Tap one. Then tap the check mark.",
+  "plan.i22.why": "Test also the seldom tasks. There the hidden part has its price.",
+  "plan.i23": "For how many questions does cutting into steps make the most sense? Tap one. Then tap the check mark.",
+  "plan.i23.why": "Three fit on one screen at a glance. Ten can be grouped into two or three steps.",
+  "plan.i24": "What do you want to do now? Tap one. Then tap the check mark.",
+  "plan.i24.why": "A way back that forgets everything is a punishment.",
+  "plan.i25": "What should it allow? Tap one. Then tap the check mark.",
+  "plan.i25.why": "Showing less at a time must not mean locking people in. The oven may need heating early.",
+  "plan.i26": "How is that different from showing less at first? Tap one. Then tap the check mark.",
+  "plan.i26.why": "Taking out can be right, too. But who needs one of the 200 can no longer get to it.",
+  "plan.i27": "What do the longer times prove? Tap one. Then tap the check mark.",
+  "plan.i27.why": "The count went up for a bad reason. The way out belongs in front.",
+  "plan.i28": "What is hard about this first question? Tap one. Then tap the check mark.",
+  "plan.i28.why": "Better ask nothing: show the simple side, and let the rest be opened at any time.",
+  "plan.i29": "What would help them? Tap one. Then tap the check mark.",
+  "plan.i29.why": "The average is not every home. Let people choose what lies in front.",
+  "plan.i30": "What should happen? Tap one. Then tap the check mark.",
+  "plan.i30.why": "They were there only because of the tick. Without it they make no sense."
+ }
+}

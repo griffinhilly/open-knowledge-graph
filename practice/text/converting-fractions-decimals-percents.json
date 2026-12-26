@@ -1,0 +1,148 @@
+{
+ "title": "Fractions, decimals and percents",
+ "intro": "You are learning to see one number under three names: a fraction, a decimal and a percent.",
+ "errors": {
+  "reads-the-percent-as-the-decimal": {
+   "means": "The percent sign still asks you to divide by 100.",
+   "next": "Ask if the number is more or less than 1%."
+  },
+  "takes-the-rounded-number-for-exact": {
+   "means": "A rounded decimal is close, but 1/3 goes on without end.",
+   "next": "Multiply 0.33 by 3 and see if you get 1."
+  },
+  "goes-by-the-digits": {
+   "means": "The forms differ, so the digits cannot be compared as they stand.",
+   "next": "Write all the numbers as percents first."
+  },
+  "thinks-over-100-is-impossible": {
+   "means": "100% is one whole, and more than one whole is more than 100%.",
+   "next": "Work out how many percent two wholes make."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim sounded right but was not tried out.",
+   "next": "Put in numbers, or try one case."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  },
+  "misses-the-reason": {
+   "means": "A reason must make the answer certain, and this one does not.",
+   "next": "Ask if the answer would change without this fact."
+  }
+ },
+ "tasks": {
+  "to-a-decimal": {
+   "title": "To a decimal",
+   "about": "This checks that you can turn fractions and percents into decimals."
+  },
+  "to-percent-and-fraction": {
+   "title": "Percent and fraction",
+   "about": "This checks that you can turn numbers into percents and simple fractions."
+  },
+  "three-names-one-number": {
+   "title": "Three names, one number",
+   "about": "This checks that you can compare and estimate across the three forms and find slips."
+  },
+  "three-names-on-a-strip": {
+   "title": "Three names on a strip",
+   "materials": "a strip of paper about as long as your hand, a pencil",
+   "setup": "Mark the left end 0 and the right end 1. You will fold the strip into {n} equal parts.",
+   "say": "1. Fold it in half, and again, until you have {n} parts. Write the fraction at each fold.\n2. Find {f}. Divide to get its decimal, then find its percent. Check: {d} and {p}. Write both at the same fold.\n3. Do the same for one other fold.\n4. Now the trap: where on the strip is {o}?\n5. Say why one fold can carry three names.\n6. Write three numbers in three different forms. A partner, or you tomorrow, puts them in order.",
+   "watch": [
+    {
+     "see": "If you put {o} at the fold of {f}:",
+     "means": "The percent sign was left out of the count.",
+     "next": "It is less than 1%, so mark it very close to the left end."
+    },
+    {
+     "see": "If your decimal comes out larger than 1:",
+     "means": "The division went the other way.",
+     "next": "Divide the top number by the bottom number."
+    },
+    {
+     "see": "If your reason is only that you move the point:",
+     "means": "That is true, but it does not say why two places.",
+     "next": "Say that percent means out of 100, and two places are times 100."
+    },
+    {
+     "see": "If your folds are not equal:",
+     "means": "Thick paper can slip.",
+     "next": "Fold edge to edge again, since the numbers hold for equal parts."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "names.i1": "Which one is not equal to the others? Tap one. Then tap the check mark.",
+  "names.i1.why": "Both 3/5 and 0.60 are 60%, but 0.6% is under one percent.",
+  "names.i2": "Which is the largest? Tap one. Then tap the check mark.",
+  "names.i2.why": "As a percent 3/8 is 37.5%, just above 37% and 35%.",
+  "names.i3": "Which is the smallest? Tap one. Then tap the check mark.",
+  "names.i3.why": "As percents they are 9%, 10% and 12.5%.",
+  "names.i4": "Which list goes from small to large? Tap one. Then tap the check mark.",
+  "names.i4.why": "As percents the numbers are 40, 45 and 50.",
+  "names.i5": "How much is that? Tap one. Then tap the check mark.",
+  "names.i5.why": "1% of 400 is 4 dollars, and half a percent is half of that.",
+  "names.i6": "What is 0.25% as a fraction? Tap one. Then tap the check mark.",
+  "names.i6.why": "0.25 out of 100 is 25/10,000, which is 1/400.",
+  "names.i7": "Which statement is true? Tap one. Then tap the check mark.",
+  "names.i7.why": "0.33 is a little less than 1/3, since 3 × 0.33 = 0.99.",
+  "names.i8": "Which fraction has a decimal that ends? Tap one. Then tap the check mark.",
+  "names.i8.why": "7/20 is 35/100, but 3 stays in the bottom of the others.",
+  "names.i9": "How do you see that 4/9 is less than 50%? Tap one. Then tap the check mark.",
+  "names.i9.why": "Half of 9 is 4.5, and 4 is less.",
+  "names.i10": "What percent is that? Tap one. Then tap the check mark.",
+  "names.i10.why": "7 out of 20 is the same part as 35 out of 100.",
+  "names.i11": "Which result is better? Tap one. Then tap the check mark.",
+  "names.i11.why": "Compare parts of the whole: 72 out of 100 beats 70.",
+  "names.i12": "What percent is that? Tap one. Then tap the check mark.",
+  "names.i12.why": "5 ÷ 8 = 0.625, and 0.625 × 100 = 62.5.",
+  "names.i13": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "names.i13.why": "0.15 × 100 = 15, so the percent is 15%.",
+  "names.i14": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "names.i14.why": "8 hundredths are 0.08, not 0.8.",
+  "names.i15": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "names.i15.why": "Three digits after the point mean thousandths, so 375/1,000.",
+  "names.i16": "What did Kim do? Tap one. Then tap the check mark.",
+  "names.i16.why": "The fraction 3/5 is 3 ÷ 5 = 0.6, not the digits 3 and 5.",
+  "names.i17": "What did Kim do? Tap one. Then tap the check mark.",
+  "names.i17.why": "Dividing 5 by 4 gives 1.25, but 4/5 is less than 1.",
+  "names.i18": "What is 2.4 as a percent? Tap one. Then tap the check mark.",
+  "names.i18.why": "One whole is 100%, and 2.4 × 100 = 240.",
+  "names.i19": "What percent of the goal is that? Tap one. Then tap the check mark.",
+  "names.i19.why": "60/50 = 1.2, which is more than the whole goal.",
+  "names.i20": "Which is closest to 1/3? Tap one. Then tap the check mark.",
+  "names.i20.why": "1/3 is 33.33… percent, nearest to 33%.",
+  "names.i21": "Which offer is better? Tap one. Then tap the check mark.",
+  "names.i21.why": "1/4 is 25%, which takes off more than 20%.",
+  "names.i22": "What is 3/8 as a percent? Tap one. Then tap the check mark.",
+  "names.i22.why": "Three eighths are 3 times 12.5%.",
+  "names.i23": "What is 4/5 as a decimal? Tap one. Then tap the check mark.",
+  "names.i23.why": "Four fifths are 4 times 0.2.",
+  "names.i24": "What is 5/9? Tap one. Then tap the check mark.",
+  "names.i24.why": "Five ninths are 5 times 0.111…",
+  "names.i25": "What does that tell you? Tap one. Then tap the check mark.",
+  "names.i25.why": "The 6s go on without end, but the screen is full.",
+  "names.i26": "How many such cards would you expect in 1,000? Tap one. Then tap the check mark.",
+  "names.i26.why": "0.4 out of every 100 is 4 out of every 1,000.",
+  "names.i27": "What is its percent? Tap one. Then tap the check mark.",
+  "names.i27.why": "Multiply both ends of 0 to 1 by 100.",
+  "names.i28": "Which step turns 0.07 into a percent? Tap one. Then tap the check mark.",
+  "names.i28.why": "Percent means out of 100, and 0.07 × 100 = 7.",
+  "names.i29": "Which one is right? Tap one. Then tap the check mark.",
+  "names.i29.why": "6 hundredths need two places after the point.",
+  "names.i30": "Which is a good rounded value? Tap one. Then tap the check mark.",
+  "names.i30.why": "2 ÷ 3 = 0.666…, which rounds to 0.67.",
+  "names.i31": "Why does “move the point two places” work for percents? Tap one. Then tap the check mark.",
+  "names.i31.why": "Percent means out of 100, and each place is a factor of 10."
+ }
+}

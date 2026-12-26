@@ -1,0 +1,844 @@
+{
+ "topic": "feedback-and-interaction-design",
+ "learner": "self",
+ "understand": {
+  "talk": "using a machine is like a talk: you do something, it answers; the answer says what has happened, how things stand and what you can do next",
+  "three": "a good answer comes at once, says clearly what happened, and is as strong as the matter is important",
+  "late": "after about 0.1 second an answer still feels immediate; if the work takes longer, say first “I have it”, then how far it is, then how it ended",
+  "error": "a good error message stands beside the place, says in plain words what is wrong and how to mend it, keeps what was typed and blames nobody",
+  "undo": "for a small slip an undo is better than a question before; where nothing can be undone, ask first and name what will be lost",
+  "true": "“Done” may be said only when it is done; a false “done” is worse than silence",
+  "all": "the message must also reach people who do not look at it: a screen reader should be told, without moving the person away; never color alone",
+  "fair": "feedback serves the user; making somebody feel bad for a “no” is a trick"
+ },
+ "can": {
+  "fault": {
+   "claim": "recognize",
+   "does": "finds the main fault of an answer"
+  },
+  "words": {
+   "claim": "explain",
+   "does": "chooses the right answer, moment and wording"
+  },
+  "talk": {
+   "claim": "produce",
+   "does": "writes a form as a talk, with all its answers"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "rewrites bad messages and orders them by weight"
+  }
+ },
+ "errors": {
+  "only-says-that": {
+   "looks": "takes “something is wrong” for enough",
+   "suggests": "the red box is noticed",
+   "next": "what is wrong, and what can the person do?"
+  },
+  "wrong-weight": {
+   "looks": "makes much of a little matter, or little of a great one",
+   "suggests": "loud seems safe, quiet seems polite",
+   "next": "what is lost if it is missed?"
+  },
+  "comes-too-late": {
+   "looks": "overlooks the wait before the answer",
+   "suggests": "it does answer in the end",
+   "next": "what does the person think meanwhile?"
+  },
+  "says-done-too-soon": {
+   "looks": "reports what has not happened yet",
+   "suggests": "it nearly always works",
+   "next": "how does the program know?"
+  },
+  "blames-the-user": {
+   "looks": "puts the fault on the person",
+   "suggests": "the person typed it",
+   "next": "what could the form have said before?"
+  },
+  "fault-as-l": {
+   "looks": "blames the wait where the words are at fault",
+   "suggests": "any bad answer costs time",
+   "next": "would it be fine if it came at once?"
+  },
+  "fault-as-u": {
+   "looks": "asks for clearer words where time or weight is wrong",
+   "suggests": "clear words are always good",
+   "next": "does the user know now what to do?"
+  },
+  "fault-as-b": {
+   "looks": "finds it too loud where it is not",
+   "suggests": "it interrupts",
+   "next": "what would be lost if it were quieter?"
+  },
+  "fault-as-s": {
+   "looks": "finds it too quiet where the matter is small",
+   "suggests": "small signs are easily missed",
+   "next": "what does it cost to miss this one?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-wrong-with-the-answer",
+   "can": "fault",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "fault",
+    "groups": {
+     "l": "it comes too late",
+     "u": "it does not say what is wrong or what to do",
+     "b": "too much noise for a small matter",
+     "s": "too quiet for a great matter"
+    },
+    "items": [
+     {
+      "t": "You press “Send”. After nine seconds of nothing: “Sent to Mia.”",
+      "g": "l",
+      "e": {
+       "u": "fault-as-u",
+       "b": "fault-as-b",
+       "s": "fault-as-s"
+      }
+     },
+     {
+      "t": "The elevator button lights up only when the cabin has arrived.",
+      "g": "l",
+      "e": {
+       "u": "fault-as-u",
+       "b": "fault-as-b",
+       "s": "fault-as-s"
+      }
+     },
+     {
+      "t": "“This code ran out on Friday”, says the page, after you have filled in all six pages.",
+      "g": "l",
+      "e": {
+       "u": "fault-as-u",
+       "b": "fault-as-b",
+       "s": "fault-as-s"
+      }
+     },
+     {
+      "t": "You are told on Monday that Saturday’s order did not go through.",
+      "g": "l",
+      "e": {
+       "u": "fault-as-u",
+       "b": "fault-as-b",
+       "s": "fault-as-s"
+      }
+     },
+     {
+      "t": "The key on the screen turns gray a second and a half after each touch.",
+      "g": "l",
+      "e": {
+       "u": "fault-as-u",
+       "b": "fault-as-b",
+       "s": "fault-as-s"
+      }
+     },
+     {
+      "t": "“Only 20 letters allowed.” You learn it after typing 300.",
+      "g": "l",
+      "e": {
+       "u": "fault-as-u",
+       "b": "fault-as-b",
+       "s": "fault-as-s"
+      }
+     },
+     {
+      "t": "The upload stopped at noon. In the evening it says: “Lost connection at 12:01. Try again.”",
+      "g": "l",
+      "e": {
+       "u": "fault-as-u",
+       "b": "fault-as-b",
+       "s": "fault-as-s"
+      }
+     },
+     {
+      "t": "The speed camera sign shows “You drive too fast” when you have long passed the school.",
+      "g": "l",
+      "e": {
+       "u": "fault-as-u",
+       "b": "fault-as-b",
+       "s": "fault-as-s"
+      }
+     },
+     {
+      "t": "At once, beside the box: “Error 0x44F.”",
+      "g": "u",
+      "e": {
+       "l": "fault-as-l",
+       "b": "fault-as-b",
+       "s": "fault-as-s"
+      }
+     },
+     {
+      "t": "The box gets a red frame and the word “Invalid” as soon as you leave it.",
+      "g": "u",
+      "e": {
+       "l": "fault-as-l",
+       "b": "fault-as-b",
+       "s": "fault-as-s"
+      }
+     },
+     {
+      "t": "“Something went wrong.” That is all, with a button “OK” under it.",
+      "g": "u",
+      "e": {
+       "l": "fault-as-l",
+       "b": "fault-as-b",
+       "s": "fault-as-s"
+      }
+     },
+     {
+      "t": "The machine gives back your bill without a word, three times.",
+      "g": "u",
+      "e": {
+       "l": "fault-as-l",
+       "b": "fault-as-b",
+       "s": "fault-as-s"
+      }
+     },
+     {
+      "t": "“Your input could not be processed due to a conflict.”",
+      "g": "u",
+      "e": {
+       "l": "fault-as-l",
+       "b": "fault-as-b",
+       "s": "fault-as-s"
+      }
+     },
+     {
+      "t": "The door reader blinks red. Wrong card, wrong hour, wrong door?",
+      "g": "u",
+      "e": {
+       "l": "fault-as-l",
+       "b": "fault-as-b",
+       "s": "fault-as-s"
+      }
+     },
+     {
+      "t": "“Please check your entries.” There are fourteen of them.",
+      "g": "u",
+      "e": {
+       "l": "fault-as-l",
+       "b": "fault-as-b",
+       "s": "fault-as-s"
+      }
+     },
+     {
+      "t": "The oven shows E3 and beeps. No list tells you what E3 is.",
+      "g": "u",
+      "e": {
+       "l": "fault-as-l",
+       "b": "fault-as-b",
+       "s": "fault-as-s"
+      }
+     },
+     {
+      "t": "You tick “buy milk”. Fireworks fill the screen for four seconds.",
+      "g": "b",
+      "e": {
+       "l": "fault-as-l",
+       "u": "fault-as-u",
+       "s": "fault-as-s"
+      }
+     },
+     {
+      "t": "Each new mail stops your writing with a window in the middle of the page.",
+      "g": "b",
+      "e": {
+       "l": "fault-as-l",
+       "u": "fault-as-u",
+       "s": "fault-as-s"
+      }
+     },
+     {
+      "t": "“Are you sure?” It asks this each time you turn a page.",
+      "g": "b",
+      "e": {
+       "l": "fault-as-l",
+       "u": "fault-as-u",
+       "s": "fault-as-s"
+      }
+     },
+     {
+      "t": "A trumpet sounds because a photo has been turned upright.",
+      "g": "b",
+      "e": {
+       "l": "fault-as-l",
+       "u": "fault-as-u",
+       "s": "fault-as-s"
+      }
+     },
+     {
+      "t": "You move a chess piece, and a box says: “You have moved a piece. OK?”",
+      "g": "b",
+      "e": {
+       "l": "fault-as-l",
+       "u": "fault-as-u",
+       "s": "fault-as-s"
+      }
+     },
+     {
+      "t": "The whole screen turns red because a comma is missing.",
+      "g": "b",
+      "e": {
+       "l": "fault-as-l",
+       "u": "fault-as-u",
+       "s": "fault-as-s"
+      }
+     },
+     {
+      "t": "You must click through three windows, because your nickname is now “Bo”.",
+      "g": "b",
+      "e": {
+       "l": "fault-as-l",
+       "u": "fault-as-u",
+       "s": "fault-as-s"
+      }
+     },
+     {
+      "t": "The phone buzzes for ten seconds when a game has a new hat to offer.",
+      "g": "b",
+      "e": {
+       "l": "fault-as-l",
+       "u": "fault-as-u",
+       "s": "fault-as-s"
+      }
+     },
+     {
+      "t": "“All 4,000 photos deleted”, in pale gray, for one second, in a corner.",
+      "g": "s",
+      "e": {
+       "l": "fault-as-l",
+       "u": "fault-as-u",
+       "b": "fault-as-b"
+      }
+     },
+     {
+      "t": "Money went to the wrong person. A tiny dot is the only sign.",
+      "g": "s",
+      "e": {
+       "l": "fault-as-l",
+       "u": "fault-as-u",
+       "b": "fault-as-b"
+      }
+     },
+     {
+      "t": "The car’s brakes are failing. A small lamp among thirty others comes on.",
+      "g": "s",
+      "e": {
+       "l": "fault-as-l",
+       "u": "fault-as-u",
+       "b": "fault-as-b"
+      }
+     },
+     {
+      "t": "The freezer is getting warm. Its display says so in tiny figures at the back.",
+      "g": "s",
+      "e": {
+       "l": "fault-as-l",
+       "u": "fault-as-u",
+       "b": "fault-as-b"
+      }
+     },
+     {
+      "t": "The last page of the contract says at the bottom: “Your room is no longer reserved.”",
+      "g": "s",
+      "e": {
+       "l": "fault-as-l",
+       "u": "fault-as-u",
+       "b": "fault-as-b"
+      }
+     },
+     {
+      "t": "The boat is taking on water. The message slides by between two songs.",
+      "g": "s",
+      "e": {
+       "l": "fault-as-l",
+       "u": "fault-as-u",
+       "b": "fault-as-b"
+      }
+     },
+     {
+      "t": "A soft “plop”, and your essay of six hours has been replaced by an old one.",
+      "g": "s",
+      "e": {
+       "l": "fault-as-l",
+       "u": "fault-as-u",
+       "b": "fault-as-b"
+      }
+     },
+     {
+      "t": "The clinic moved your visit to another day. The page changed one digit and says no more.",
+      "g": "s",
+      "e": {
+       "l": "fault-as-l",
+       "u": "fault-as-u",
+       "b": "fault-as-b"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-right-answer",
+   "can": "words",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "answer",
+    "items": [
+     {
+      "id": "i1",
+      "show": "You type your birthday as “February 31, 2012”.",
+      "a": "“February has no day 31. Please check the day.”",
+      "no": {
+       "“Invalid date!” in red, with a warning triangle": "only-says-that",
+       "“You have made a mistake. Try again.”": "blames-the-user"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A form comes back with one error. All other boxes are empty again.",
+      "a": "Everything must be typed once more.",
+      "no": {
+       "There was only one error to be found.": "only-says-that",
+       "The boxes are white and not red.": "wrong-weight"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Password wrong.” The real cause: the Caps Lock key is on.",
+      "a": "“Caps Lock is on”, while you type",
+      "no": {
+       "“Password wrong”, in larger letters": "wrong-weight",
+       "“Password wrong” with a sad face": "only-says-that"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Sending takes 6 seconds.",
+      "a": "“Sending …”, then “Sent”",
+      "no": {
+       "nothing, then “Sent”": "comes-too-late",
+       "“Sent”, then “Sending …”": "says-done-too-soon"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Sent!” stands there at once. The phone is in a tunnel and has no signal.",
+      "a": "“Waiting for a signal. Not sent yet.”",
+      "no": {
+       "“Sent!”, for it will be sent some day": "says-done-too-soon",
+       "nothing, so that nobody worries": "comes-too-late"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "100 people press “Order”. Nothing seems to happen for 5 seconds. 30 press again, and each press counts.",
+      "a": "130",
+      "no": {
+       "100": "comes-too-late",
+       "30": "comes-too-late"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You remove one song from a list of 200.",
+      "a": "“Removed. Undo?”, for some seconds",
+      "no": {
+       "“Do you really want this?”, before each song": "wrong-weight",
+       "a page that explains how lists work": "wrong-weight"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You are about to delete your whole account. It cannot be taken back.",
+      "a": "a question that names what will be lost",
+      "no": {
+       "a small “Undo?” that does not work here": "says-done-too-soon",
+       "nothing, as the button is clear enough": "wrong-weight"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A program asks “Are you sure?” forty times a day. On day 30 someone deletes a real report.",
+      "a": "to press “Yes” without reading",
+      "no": {
+       "to read each question with care": "wrong-weight",
+       "to leave the reports alone": "blames-the-user"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The buttons: “Yes, delete it” and “Keep it”. Another program: “Yes” and “No”, under a text of 50 words.",
+      "a": "The buttons say what they do.",
+      "no": {
+       "The buttons are shorter to read.": "only-says-that",
+       "The buttons ask for no decision.": "wrong-weight"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The buttons under an offer: “Yes, save money” and “No, I like to waste money”.",
+      "a": "It shames people for saying no.",
+      "no": {
+       "It explains the offer plainly.": "only-says-that",
+       "It confirms that you have saved.": "says-done-too-soon"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A page checks your mail address after each letter: “Wrong! Wrong! Wrong!”",
+      "a": "when you leave the box",
+      "no": {
+       "when you open the page": "comes-too-late",
+       "a week after you have sent it": "comes-too-late"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Ruth is blind. After “Save” a green bar with “Saved” appears at the top. Her screen reader is silent.",
+      "a": "mark it as a message to be read out",
+      "no": {
+       "make the bar brighter and wider": "wrong-weight",
+       "move her to the top of the page each time": "wrong-weight"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Wrong boxes get a red frame, right ones a green frame. No words, no signs.",
+      "a": "people who see red and green alike",
+      "no": {
+       "people who type with two fingers": "blames-the-user",
+       "people who fill in all the boxes": "blames-the-user"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "At the top of a long form: “3 errors”. The boxes themselves look as always.",
+      "a": "a mark and a line at each of the three",
+      "no": {
+       "the same line at the bottom as well": "only-says-that",
+       "the names of people who made no errors": "blames-the-user"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A bar shows 90 percent within one second and then stands still for three minutes.",
+      "a": "not to believe the bar",
+      "no": {
+       "that 90 percent is a lot": "only-says-that",
+       "that the work goes fast": "says-done-too-soon"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“You have entered an incorrect amount.”\n“The amount can be between 1 and 500 dollars.”",
+      "a": "It says what will work.",
+      "no": {
+       "It uses more numbers.": "only-says-that",
+       "It proves who is at fault.": "blames-the-user"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A ticket machine is out of paper. It takes the money and then says so.",
+      "a": "a notice before anybody pays",
+      "no": {
+       "a softer voice after the payment": "wrong-weight",
+       "a sorry on the machine’s web page": "comes-too-late"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The machine shows: “Payment failed.” Your bank shows: “Paid.”",
+      "a": "what it knows, and whom you can ask",
+      "no": {
+       "that you should simply pay again": "says-done-too-soon",
+       "that banks are often wrong": "blames-the-user"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Your uncle turns the stove knob. Click. A lamp lights up. The plate gets warm slowly.",
+      "a": "that the stove has reacted",
+      "no": {
+       "that the food is done": "says-done-too-soon",
+       "that the plate is hot already": "says-done-too-soon"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Message 1: a friend likes your drawing.\nMessage 2: your train leaves 20 minutes early.\nMessage 3: smoke in the house.",
+      "a": "1, 2, 3",
+      "no": {
+       "3, 1, 2": "wrong-weight",
+       "2, 3, 1": "wrong-weight"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "All three messages from an app come with the same loud ring: a new hat, a reminder, a break-in at your door.",
+      "a": "People no longer react to the ring.",
+      "no": {
+       "People run each time it rings.": "wrong-weight",
+       "People buy more hats.": "only-says-that"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“Oops! Our little robots tripped over a cable. Try again later!” The page is for paying rent, due today.",
+      "a": "whether the rent has been paid",
+      "no": {
+       "a picture of the robots": "wrong-weight",
+       "a second joke for later": "wrong-weight"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“File too large.”",
+      "a": "the limit, and how large this file is",
+      "no": {
+       "the word “Sorry” in front of it": "only-says-that",
+       "the name of the person who set the limit": "blames-the-user"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The button “Next” is gray and does nothing. The page is silent.",
+      "a": "what is still missing",
+      "no": {
+       "which gray it is": "only-says-that",
+       "who made it gray": "blames-the-user"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You drag a file over a folder. Before you let go, the folder opens a little.",
+      "a": "It would land here.",
+      "no": {
+       "It has landed here.": "says-done-too-soon",
+       "It cannot go here.": "only-says-that"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Test: 8 people send a form. The page says “Thank you!” 5 of them send it again.",
+      "a": "“Thank you” does not say that it arrived.",
+      "no": {
+       "Five people like to fill in forms.": "blames-the-user",
+       "Eight people are too many for one form.": "wrong-weight"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You talk to a voice box in a noisy kitchen. It says: “OK.”",
+      "a": "“Timer, 15 minutes. Started.”",
+      "no": {
+       "“OK, OK, OK, your wish is heard!”": "only-says-that",
+       "“Did you say something?”, each time": "wrong-weight"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“Your session has expired” appears after 20 minutes. All that you wrote is gone.",
+      "a": "warn before it ends, and keep the text",
+      "no": {
+       "say it in a friendlier way": "only-says-that",
+       "tell users to write faster": "blames-the-user"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“Done!” says the robot. It cleaned three of four rooms; the door to the fourth was shut.",
+      "a": "“3 rooms done. Room 4: door shut.”",
+      "no": {
+       "“Done!”, for it did what it could": "says-done-too-soon",
+       "“Failed!”, for one room is missing": "wrong-weight"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-form-as-a-talk",
+   "can": "talk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "borrowing a boat: name, day, how many people (6 at most)"
+     },
+     {
+      "x": "ordering a cake: size, words on it (20 letters at most), day (not before Thursday)"
+     },
+     {
+      "x": "booking a drum room: name, hour (3 to 8 in the afternoon), with or without a piano"
+     }
+    ]
+   },
+   "materials": "paper, pencil, slips of paper",
+   "setup": "form: {x}",
+   "ask": "write the form on a sheet, large | write slips for what it can say: while a box is filled in, after a mistake, while it is sending, when it has arrived, when it failed | act it: one person fills it in, the other is the form and answers only with slips; alone: change chairs | the person makes three mistakes on purpose: a wrong number, an empty box, sending it twice | is there a slip for each? if not, write it | read all slips aloud, one after another: do they still make sense if you cannot see the form?",
+   "watch": [
+    {
+     "see": "the form says only “wrong”",
+     "means": "the person has to guess",
+     "next": "Write what would be right."
+    },
+    {
+     "see": "there is no slip between sending and arriving",
+     "means": "the person will press again",
+     "next": "Add “Sending …”."
+    },
+    {
+     "see": "the slip for “failed” says nothing about what was typed",
+     "means": "people fear that all is lost",
+     "next": "Say whether it has been kept."
+    }
+   ],
+   "safety": "Use made-up names. No real addresses or numbers."
+  },
+  {
+   "id": "mend-three-messages",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "1 “Error.”\n2 “ARE YOU REALLY SURE???” (you want to change a color)\n3 a tiny gray “all data erased”"
+     },
+     {
+      "x": "1 “Wrong input!”\n2 a siren, because a game has a new level\n3 “OK” (after a medicine order was canceled)"
+     },
+     {
+      "x": "1 “Not possible.”\n2 a full page: “You have liked a photo!”\n3 a small dot: “your seat was given to somebody else”"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "messages:\n{x}",
+   "ask": "for each write down: what may have happened? make it up | which fault is it: too late, unclear, too loud, too quiet? | write a new message of at most 15 words: what happened, and what can I do now? | choose where it stands and how strong it is | order your three new messages by weight | read them to a partner, or to yourself tomorrow, without the story: is it clear what to do?",
+   "watch": [
+    {
+     "see": "your message begins with “You have failed to …”",
+     "means": "it blames",
+     "next": "Begin with the thing: “The date is missing.”"
+    },
+    {
+     "see": "it says what is wrong but not what to do",
+     "means": "the person is still stuck",
+     "next": "Add one step."
+    },
+    {
+     "see": "all three are equally loud",
+     "means": "then none stands out",
+     "next": "What is lost if number 1 is missed? And number 3?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "one small thing and its four parts": "micro-interactions-feedback",
+  "states of a button": "ui-design-fundamentals",
+  "the ten rules of thumb": "heuristic-evaluation-in-design"
+ },
+ "sources": [
+  "https://www.nngroup.com/articles/error-message-guidelines/ (opened: near the source, plain words, precise, constructive, no blame, keep the input)",
+  "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html (opened: messages read out without moving the user)",
+  "https://www.w3.org/WAI/WCAG22/Understanding/error-prevention-legal-financial-data.html (opened: reversible, checked or confirmed)",
+  "https://www.nngroup.com/articles/response-times-3-important-limits/ (opened by teen44)",
+  "https://www.deceptive.design/types (opened: confirmshaming)"
+ ],
+ "lines": {
+  "fault": "What is the main fault of this answer?",
+  "fault.l": "What it says is clear, and its weight is right. But for too long nobody knew anything.",
+  "fault.u": "It is there in time and is noticed. Still the user does not know how to go on.",
+  "fault.b": "Right and in time, but it stops people for a trifle.",
+  "fault.s": "Right and in time, but so small that a great loss can pass unseen.",
+  "answer.i1": "Which message helps most?",
+  "answer.i1.why": "It names what is wrong and where to look. The other two only say that something is.",
+  "answer.i2": "What is the worst part?",
+  "answer.i2.why": "What people have typed must be kept. One slip should cost one repair.",
+  "answer.i3": "Which answer is best?",
+  "answer.i3.why": "It gives the likely cause, and before you send it.",
+  "answer.i4": "Which order of answers fits?",
+  "answer.i4.why": "First: I have it. Then: it is done. In silence, people press again.",
+  "answer.i5": "What should it say?",
+  "answer.i5.why": "People rely on “Sent”. An answer must tell the state as it is.",
+  "answer.i6": "How many orders arrive?",
+  "answer.i6.why": "100 and 30 more. An answer at once, and a button that rests while it works, would prevent the 30.",
+  "answer.i7": "What is the best answer?",
+  "answer.i7.why": "A small matter that can be taken back needs no question before.",
+  "answer.i8": "What fits this weight?",
+  "answer.i8.why": "Say: “312 photos and all messages will be gone for good.” Then people can decide.",
+  "answer.i9": "What had the question taught?",
+  "answer.i9.why": "A question that comes always is no longer heard. Keep it for what cannot be undone.",
+  "answer.i10": "What is better about the first pair?",
+  "answer.i10.why": "You can decide without going back to the text.",
+  "answer.i11": "What does the second button do?",
+  "answer.i11.why": "A fair button says “No, thanks”. This trick is known as confirmshaming.",
+  "answer.i12": "When should it check?",
+  "answer.i12.why": "Before you have finished, any address is wrong. After the box you still have it in mind.",
+  "answer.i13": "What must the maker do?",
+  "answer.i13.why": "A message can be spoken without taking her away from her place. That is what the web standard asks for.",
+  "answer.i14": "Who is left alone with it?",
+  "answer.i14.why": "Add a sign and a sentence beside the box. They help all others as well.",
+  "answer.i15": "What is missing?",
+  "answer.i15.why": "The message belongs where the repair is made. A list on top with links can help in addition.",
+  "answer.i16": "What do people learn from this?",
+  "answer.i16.why": "A bar that does not tell the truth is worse than the sentence “This takes about three minutes”.",
+  "answer.i17": "Why is the second one better?",
+  "answer.i17.why": "You can act on it at once. Blame repairs nothing.",
+  "answer.i18": "What should happen, and when?",
+  "answer.i18.why": "What makes the task impossible must be said first.",
+  "answer.i19": "What do you need to hear from the machine?",
+  "answer.i19.why": "If it does not know, it must say so. Paying again could cost you twice.",
+  "answer.i20": "What do click and lamp tell him that the plate cannot tell yet?",
+  "answer.i20.why": "The effect is slow. The sign that it has begun comes at once.",
+  "answer.i21": "Which row goes from quiet to loud?",
+  "answer.i21.why": "The first can wait for hours, the second for minutes, the third not at all: with smoke, everybody gets out at once and calls 911 from outside.",
+  "answer.i22": "What will happen after some weeks?",
+  "answer.i22.why": "If all is loud, nothing is. Let the ring stand for the one that matters.",
+  "answer.i23": "What is missing under the joke?",
+  "answer.i23.why": "People are worried. Say what has happened to their money and what to do before midnight.",
+  "answer.i24": "What would you add so that the user can go on?",
+  "answer.i24.why": "“This file has 12 MB. The limit is 10 MB.” Now one can shrink it.",
+  "answer.i25": "What do people want to know?",
+  "answer.i25.why": "“Choose a day to go on” would tell them.",
+  "answer.i26": "What does this answer tell you?",
+  "answer.i26.why": "It answers before the act, so that you can still change your mind.",
+  "answer.i27": "What could be the reason?",
+  "answer.i27.why": "“We have your form. You will hear from us by Friday” closes the matter.",
+  "answer.i28": "What would be a safer answer?",
+  "answer.i28.why": "It repeats what it understood. If it heard 50, you notice at once.",
+  "answer.i29": "Which change is the best one?",
+  "answer.i29.why": "Some people need more time. A warning with “I need more time” costs nothing.",
+  "answer.i30": "What would be a true answer?",
+  "answer.i30.why": "It says what is done, what is not, and why."
+ }
+}

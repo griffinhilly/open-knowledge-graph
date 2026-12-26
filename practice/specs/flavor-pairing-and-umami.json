@@ -1,0 +1,885 @@
+{
+ "topic": "flavor-pairing-and-umami",
+ "learner": "self",
+ "understand": {
+  "umami": "umami is the fifth taste, savory; it comes from free glutamate, in ripe tomato, aged cheese, soy sauce, miso and kelp",
+  "boost": "a second group of substances, nucleotides, in meat, fish and dried mushrooms, makes glutamate taste much stronger; the pair gives more than the sum",
+  "same-side": "tomato and Parmesan are both glutamate foods: they add up, they are not the famous booster pair",
+  "three-ways": "a partner can deepen a dish, go along with it, or stand against it",
+  "evidence": "the idea that foods with shared smells always fit is a guess; it fits many Western recipes and not many East Asian ones",
+  "taste": "pairings are learned and differ from home to home"
+ },
+ "can": {
+  "what-the-last-thing-does": {
+   "claim": "recognize",
+   "does": "tells whether a partner deepens, goes along or stands against"
+  },
+  "does-it-follow": {
+   "claim": "explain",
+   "does": "uses the booster pair and judges what a finding shows"
+  },
+  "three-seats-at-the-table": {
+   "claim": "transfer",
+   "does": "plans a dish with a base, a deepener, a companion and a contrast"
+  },
+  "does-the-claim-hold": {
+   "claim": "explain",
+   "does": "finds how far a claim goes and what would test it"
+  }
+ },
+ "errors": {
+  "any-savory-is-the-booster": {
+   "looks": "takes two glutamate foods for the pair that multiplies",
+   "suggests": "both taste savory, so it seems to be the same thing",
+   "next": "ask: is there meat, fish or dried mushroom beside the glutamate food?"
+  },
+  "more-is-always-better": {
+   "looks": "adds more of the same",
+   "suggests": "if a little is good, a lot seems better",
+   "next": "ask: what does the dish have plenty of already?"
+  },
+  "takes-a-guess-for-a-law": {
+   "looks": "turns a finding into a rule for all cooking",
+   "suggests": "a rule is easier to remember than “often”",
+   "next": "ask: for which recipes was that tested?"
+  },
+  "fears-the-name": {
+   "looks": "judges a substance by how its name sounds",
+   "suggests": "a chemical name seems strange",
+   "next": "ask: is the same thing in foods that you know?"
+  },
+  "only-own-taste": {
+   "looks": "takes one table’s habit for the right one",
+   "suggests": "the food at home sets the scale",
+   "next": "ask who eats it, and what they grew up with"
+  },
+  "unfair-test": {
+   "looks": "draws a result from a test that was not fair",
+   "suggests": "the result was the expected one",
+   "next": "ask: what else was different?"
+  },
+  "took-it-for-last-d": {
+   "looks": "calls it savory",
+   "suggests": "the dish as a whole is savory",
+   "next": "look at the last thing alone: would it taste of broth or ripe cheese?"
+  },
+  "took-it-for-last-a": {
+   "looks": "says it goes along",
+   "suggests": "the pair is familiar, so it feels alike",
+   "next": "say one word for each side: are the words alike or opposite?"
+  },
+  "took-it-for-last-c": {
+   "looks": "says it stands against",
+   "suggests": "any new thing seems to be different",
+   "next": "ask: does it bring something sour, bitter or crisp?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-the-last-thing-does",
+   "can": "what-the-last-thing-does",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "last",
+    "groups": {
+     "d": "makes it more savory",
+     "a": "goes along: warm and sweet with warm and sweet",
+     "c": "stands against: sour, bitter or crisp"
+    },
+    "items": [
+     {
+      "t": "A spoon of miso in pumpkin soup",
+      "g": "d",
+      "e": {
+       "a": "took-it-for-last-a",
+       "c": "took-it-for-last-c"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Soaked dried mushrooms in a barley stew",
+      "g": "d",
+      "e": {
+       "a": "took-it-for-last-a",
+       "c": "took-it-for-last-c"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "An old Parmesan rind in bean soup",
+      "g": "d",
+      "e": {
+       "a": "took-it-for-last-a",
+       "c": "took-it-for-last-c"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Tomato paste, browned, in a lentil pot",
+      "g": "d",
+      "e": {
+       "a": "took-it-for-last-a",
+       "c": "took-it-for-last-c"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A little fish sauce in cabbage soup",
+      "g": "d",
+      "e": {
+       "a": "took-it-for-last-a",
+       "c": "took-it-for-last-c"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Kelp, soaked in the water for the broth",
+      "g": "d",
+      "e": {
+       "a": "took-it-for-last-a",
+       "c": "took-it-for-last-c"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Soy sauce on plain noodles",
+      "g": "d",
+      "e": {
+       "a": "took-it-for-last-a",
+       "c": "took-it-for-last-c"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Two anchovies, melted into a tomato sauce",
+      "g": "d",
+      "e": {
+       "a": "took-it-for-last-a",
+       "c": "took-it-for-last-c"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Bonito flakes in kelp broth",
+      "g": "d",
+      "e": {
+       "a": "took-it-for-last-a",
+       "c": "took-it-for-last-c"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Yeast flakes on popcorn",
+      "g": "d",
+      "e": {
+       "a": "took-it-for-last-a",
+       "c": "took-it-for-last-c"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Cinnamon in apple sauce",
+      "g": "a",
+      "e": {
+       "d": "took-it-for-last-d",
+       "c": "took-it-for-last-c"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Vanilla with ripe pears",
+      "g": "a",
+      "e": {
+       "d": "took-it-for-last-d",
+       "c": "took-it-for-last-c"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Toasted hazelnuts in brown butter",
+      "g": "a",
+      "e": {
+       "d": "took-it-for-last-d",
+       "c": "took-it-for-last-c"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Honey on roasted carrots",
+      "g": "a",
+      "e": {
+       "d": "took-it-for-last-d",
+       "c": "took-it-for-last-c"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Nutmeg in a baked sweet potato",
+      "g": "a",
+      "e": {
+       "d": "took-it-for-last-d",
+       "c": "took-it-for-last-c"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Ripe mango in coconut rice",
+      "g": "a",
+      "e": {
+       "d": "took-it-for-last-d",
+       "c": "took-it-for-last-c"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Caramel with baked banana",
+      "g": "a",
+      "e": {
+       "d": "took-it-for-last-d",
+       "c": "took-it-for-last-c"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Maple syrup on corn bread",
+      "g": "a",
+      "e": {
+       "d": "took-it-for-last-d",
+       "c": "took-it-for-last-c"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Cardamom in sweet rice pudding",
+      "g": "a",
+      "e": {
+       "d": "took-it-for-last-d",
+       "c": "took-it-for-last-c"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Dates in warm oatmeal with honey",
+      "g": "a",
+      "e": {
+       "d": "took-it-for-last-d",
+       "c": "took-it-for-last-c"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Lime on creamy avocado",
+      "g": "c",
+      "e": {
+       "d": "took-it-for-last-d",
+       "a": "took-it-for-last-a"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Pickled onions on a fatty roast",
+      "g": "c",
+      "e": {
+       "d": "took-it-for-last-d",
+       "a": "took-it-for-last-a"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Radish slices on buttered bread",
+      "g": "c",
+      "e": {
+       "d": "took-it-for-last-d",
+       "a": "took-it-for-last-a"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Lemon on fried fish",
+      "g": "c",
+      "e": {
+       "d": "took-it-for-last-d",
+       "a": "took-it-for-last-a"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Dark, unsweetened cocoa on a very sweet cake",
+      "g": "c",
+      "e": {
+       "d": "took-it-for-last-d",
+       "a": "took-it-for-last-a"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Raw cucumber beside a thick curry",
+      "g": "c",
+      "e": {
+       "d": "took-it-for-last-d",
+       "a": "took-it-for-last-a"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Vinegar in the dressing for oily sardines",
+      "g": "c",
+      "e": {
+       "d": "took-it-for-last-d",
+       "a": "took-it-for-last-a"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Grapefruit in a salad with honeyed nuts",
+      "g": "c",
+      "e": {
+       "d": "took-it-for-last-d",
+       "a": "took-it-for-last-a"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Crunchy cabbage on soft bean tacos",
+      "g": "c",
+      "e": {
+       "d": "took-it-for-last-d",
+       "a": "took-it-for-last-a"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Sour cherries beside rich duck",
+      "g": "c",
+      "e": {
+       "d": "took-it-for-last-d",
+       "a": "took-it-for-last-a"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-it-follow",
+   "can": "does-it-follow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "umm",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Kelp broth alone: savory 3 of 10. Fish flakes alone: 2. Both together: 9.",
+      "a": "more than the sum of the two",
+      "no": {
+       "the double amount of water": "more-is-always-better",
+       "nothing, since 9 is a high number": "unfair-test"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Tomato sauce with Parmesan. Both are rich in glutamate.",
+      "a": "the same group twice: it adds up",
+      "no": {
+       "the booster pair: it multiplies": "any-savory-is-the-booster",
+       "two acids that cancel out": "fears-the-name"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A cook has soy sauce and wants the booster pair without meat or fish.",
+      "a": "dried shiitake",
+      "no": {
+       "well aged cheese": "any-savory-is-the-booster",
+       "more soy sauce": "more-is-always-better"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Bean soup tastes thin. It has miso in it already, plenty.",
+      "a": "a few dried mushrooms",
+      "no": {
+       "three more spoons of miso": "more-is-always-better",
+       "taking the miso out": "fears-the-name"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Fresh shiitake and dried shiitake, the same mushroom.",
+      "a": "the dried one",
+      "no": {
+       "the fresh one, it is natural": "fears-the-name",
+       "both the same, it is one plant": "any-savory-is-the-booster"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Green tomatoes and ripe ones, same plant.",
+      "a": "the ripe ones",
+      "no": {
+       "the green ones, they are fresher": "fears-the-name",
+       "neither, only meat is savory": "any-savory-is-the-booster"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Umami is just another word for meaty.”",
+      "a": "kelp and ripe tomatoes have it",
+      "no": {
+       "some people dislike meat": "only-own-taste",
+       "meat has the most of all": "more-is-always-better"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“MSG is chemical, the glutamate in tomatoes is natural.”",
+      "a": "no difference: the same substance",
+      "no": {
+       "only the first one is real glutamate": "fears-the-name",
+       "only the second one has a taste": "more-is-always-better"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A label says: monosodium glutamate.",
+      "a": "glutamate was added as a seasoning",
+      "no": {
+       "the food was made in a laboratory by machines": "fears-the-name",
+       "the food is not safe to eat": "fears-the-name"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A few people say that they feel unwell after MSG.",
+      "a": "no steady link in normal amounts",
+      "no": {
+       "a danger for everybody": "fears-the-name",
+       "proof that they invented it": "takes-a-guess-for-a-law"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Two foods share many smells. A book says: so they always taste good together.",
+      "a": "it is a guess that fits some cooking",
+      "no": {
+       "it is a law of nature": "takes-a-guess-for-a-law",
+       "it is wrong for all cooking": "only-own-taste"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Suppose that in one kitchen, partners often share smells, and in another they seldom do.",
+      "a": "cooks combine in more than one way",
+      "no": {
+       "one of the two cooks badly": "only-own-taste",
+       "shared smells make food good": "takes-a-guess-for-a-law"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Strawberry with black pepper sounds odd to Jo.",
+      "a": "a small taste",
+      "no": {
+       "a list of shared smells": "takes-a-guess-for-a-law",
+       "asking what is normal": "only-own-taste"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Ana tastes sauce A first, hungry, and sauce B last, full. She likes A.",
+      "a": "the order may have decided it",
+      "no": {
+       "nothing, first is always best": "takes-a-guess-for-a-law",
+       "she should have eaten more of B": "more-is-always-better"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Sam mixes a pinch of MSG into one broth, and salt into the other. He tells the tasters which is which.",
+      "a": "they know what to expect",
+      "no": {
+       "MSG has no place in broth": "fears-the-name",
+       "both should have more of it": "more-is-always-better"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Lentil soup: savory, soft, warm.",
+      "a": "a sour, crisp pickle",
+      "no": {
+       "one more spoon of lentils": "more-is-always-better",
+       "a piece of old cheese": "any-savory-is-the-booster"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Fish tacos: crisp cabbage, lime, fried fish.",
+      "a": "the lime and the cabbage",
+      "no": {
+       "the crust of the fried fish": "any-savory-is-the-booster",
+       "a second piece of fish": "more-is-always-better"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Sweet corn soup with honey, sweet cream and sweet peppers.",
+      "a": "something against the sweet",
+      "no": {
+       "a sweeter kind of corn": "more-is-always-better",
+       "nothing: like goes with like": "any-savory-is-the-booster"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A plate: roast, sour pickle, hot radish, bitter leaves, lemon, vinegar.",
+      "a": "fewer sharp things, one calm one",
+      "no": {
+       "one more sharp thing": "more-is-always-better",
+       "a second kind of vinegar": "any-savory-is-the-booster"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A family eats rice with sour fermented cabbage every day. A guest finds that strange.",
+      "a": "habit shapes what fits",
+      "no": {
+       "the guest knows better": "only-own-taste",
+       "sour never fits with rice": "takes-a-guess-for-a-law"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The guest must keep salt low, on a doctor’s advice.",
+      "a": "tomato paste without salt",
+      "no": {
+       "soy sauce and fish sauce, half each": "any-savory-is-the-booster",
+       "double the Parmesan, no other salt": "more-is-always-better"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A guest is allergic to fish. The kimchi was bought.",
+      "a": "read the label for fish or shrimp",
+      "no": {
+       "trust that cabbage has no fish": "only-own-taste",
+       "rinse it and serve it": "more-is-always-better"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A guest eats nothing from animals. The recipe has a Parmesan rind.",
+      "a": "miso or tomato paste",
+      "no": {
+       "a rind of another cheese": "any-savory-is-the-booster",
+       "nothing: it is only in cheese": "fears-the-name"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Kelp soaks in cold water, and the water turns savory.",
+      "a": "free glutamate",
+      "no": {
+       "the green color": "fears-the-name",
+       "salt and nothing else": "any-savory-is-the-booster"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Suppose chocolate and coffee share many smells, and two other foods share hardly any. Both pairs are loved.",
+      "a": "shared smells are not needed",
+      "no": {
+       "the list must be wrong": "takes-a-guess-for-a-law",
+       "the second pair cannot be good": "only-own-taste"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Mushroom soup: 5 of 10. With a pinch of salt: 6. With a spoon of tomato paste: 8.",
+      "a": "tomato paste changed it most",
+      "no": {
+       "tomato paste is best in every soup": "takes-a-guess-for-a-law",
+       "salt has no effect at all": "any-savory-is-the-booster"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two notes on one soup. Mia: “too savory”. Dad: “just right”.",
+      "a": "people taste differently",
+      "no": {
+       "one of them did not really try it": "unfair-test",
+       "it needs more for both": "more-is-always-better"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You hold your nose and taste broth. You still notice something savory.",
+      "a": "umami is a taste, not a smell",
+      "no": {
+       "the nose does nothing for food": "takes-a-guess-for-a-law",
+       "the broth has too much salt": "any-savory-is-the-booster"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A cook adds dried mushrooms and, at the same time, twice the salt. “The mushrooms did it!”",
+      "a": "two things were changed",
+      "no": {
+       "mushrooms cannot do anything": "fears-the-name",
+       "it needed three changes": "more-is-always-better"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "An old story says that MSG makes people ill. It began with one letter to a journal in 1968.",
+      "a": "nothing yet; it asks a question",
+      "no": {
+       "that it is true for all people": "fears-the-name",
+       "that all letters are false": "takes-a-guess-for-a-law"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-seats-at-the-table",
+   "can": "three-seats-at-the-table",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "base": "white beans, stewed soft",
+      "who": "a guest who eats nothing from animals",
+      "key": "tomato paste; slow onions; lemon and raw celery"
+     },
+     {
+      "base": "plain rice",
+      "who": "four people, one allergic to fish and shrimp",
+      "key": "soy sauce with dried mushrooms (soy sauce often holds wheat: ask); toasted sesame, if all may eat it; pickled radish"
+     },
+     {
+      "base": "roasted pumpkin",
+      "who": "a grandfather who likes it mild",
+      "key": "a little miso; brown butter or nutmeg; yogurt with lemon"
+     },
+     {
+      "base": "noodles in broth",
+      "who": "a family that has $5 for all",
+      "key": "an egg and a spoon of soy sauce; soft onions; vinegar and raw cabbage"
+     },
+     {
+      "base": "grilled eggplant",
+      "who": "two friends who like it sharp",
+      "key": "crushed tomato; warm cumin; lemon, parsley and chili at the table"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the base: {base} | for: {who}",
+   "ask": "write the base in the middle | find one partner that makes it more savory, one that goes along, one that stands against it | write beside each: which word tells what it does? | cross one out: what would the dish lose? | choose a second contrast from another part of the world or from your own table | one way: {key} | ask somebody else for their three: where do you differ?",
+   "watch": [
+    {
+     "see": "all three partners are savory",
+     "means": "it will be deep and a little flat",
+     "next": "swap one for something sour or crisp"
+    },
+    {
+     "see": "you wrote “it just fits”",
+     "means": "it may be right, and it cannot be used again",
+     "next": "add one word: like it, or against it?"
+    },
+    {
+     "see": "your partner finds your plate odd",
+     "means": "pairings are learned",
+     "next": "ask what stands on their table at that spot"
+    },
+    {
+     "see": "a guest’s allergy is in your list",
+     "means": "that ends the idea, however good it is",
+     "next": "find another food for the same job, and read the label"
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "does-the-claim-hold",
+   "can": "does-the-claim-hold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "“Foods that share smells always go well together.”",
+      "key": "often in some kitchens, seldom in others; a study of 56,000 recipes found that many East Asian dishes join foods with few shared smells, and they are loved"
+     },
+     {
+      "claim": "“Parmesan is the booster that multiplies the umami of tomatoes.”",
+      "key": "both are glutamate foods: they add up; a multiplier comes from meat, fish or dried mushrooms"
+     },
+     {
+      "claim": "“MSG is bad for you, tomatoes are good for you, though both hold glutamate.”",
+      "key": "the substance is the same; the FDA counts MSG as safe in normal use; some people report mild signs after a lot"
+     },
+     {
+      "claim": "“Contrast makes every dish better.”",
+      "key": "a calm soup may be wanted for being calm, for example after an illness; contrast is one tool"
+     },
+     {
+      "claim": "“You either have a gift for flavors or you do not.”",
+      "key": "cooks learn patterns: savory, along, against; a list of tries teaches it"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the claim: {claim}",
+   "ask": "say it in your own words | write what would have to be true everywhere for “always” to hold | find one case that fits and one that does not | plan a fair test: what is alike, what is different, who tastes, who does not know which is which? | rewrite the claim so that it is true | compare: {key} | argue the other side for one minute",
+   "watch": [
+    {
+     "see": "you found no case against it",
+     "means": "the claim may be good, or the search was short",
+     "next": "ask somebody from another kitchen"
+    },
+    {
+     "see": "your test changes two things",
+     "means": "then nobody knows which one worked",
+     "next": "keep all but one alike"
+    },
+    {
+     "see": "your new claim has the word “often”",
+     "means": "that is honest",
+     "next": "add where or for whom"
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "five tastes and what salt, sour and fat do": "basic-flavor-components-salt-acid-fat",
+  "mending a dish": "seasoning-and-flavor-basics",
+  "numbers for each food": "sources differ"
+ },
+ "sources": [
+  "https://www.americastestkitchen.com/how_tos/6457-amping-up-savoriness-in-food (opened: glutamate foods and nucleotide foods, tasters rate the mix far higher than either)",
+  "https://www.ift.org/food-technology-magazine/culinary-applications-of-umami and https://artsandculture.google.com/exhibit/UAICxUuU38H8Ig (summary only: aged cheese rich in glutamate; dried shiitake rich in guanylate; seven to eight times at best)",
+  "https://www.fda.gov/food/food-additives-petitions/questions-and-answers-monosodium-glutamate-msg (opened)",
+  "https://arxiv.org/abs/1111.6074 (abstract opened) and https://en.wikipedia.org/wiki/Ingredient-flavor_network (opened: 56,498 recipes); https://pmc.ncbi.nlm.nih.gov/articles/PMC3240947 (summary only: Western recipes tend to pair foods with shared smells, East Asian ones tend not to)",
+  "which dishes are common pairings: from memory",
+  "https://www.sciencehistory.org/stories/magazine/the-rotten-science-behind-the-msg-scare/ (opened: the 1968 letter; later controlled studies found little or no harm)"
+ ],
+ "lines": {
+  "last.d": "it brings umami",
+  "last.a": "both sides are alike in smell or taste",
+  "last.c": "it is the opposite of what is there",
+  "last.r1": "miso is fermented soybean, full of glutamate",
+  "last.r2": "they bring the booster group",
+  "last.r3": "ripe cheese holds much free glutamate",
+  "last.r4": "thick tomato is rich in glutamate",
+  "last.r5": "fermented fish brings both groups",
+  "last.r6": "kelp is one of the richest sources",
+  "last.r7": "it is fermented and savory as well as salty",
+  "last.r8": "anchovy boosts the tomato",
+  "last.r9": "fish and kelp are the classic booster pair",
+  "last.r10": "yeast holds glutamate too",
+  "last.r11": "both seem warm and sweet",
+  "last.r12": "a sweet smell joins a sweet fruit",
+  "last.r13": "both smell nutty",
+  "last.r14": "sweet on sweet roots",
+  "last.r15": "a warm spice on a sweet root",
+  "last.r16": "two round, sweet things",
+  "last.r17": "both sweet and toasty",
+  "last.r18": "sweet on slightly sweet",
+  "last.r19": "a warm smell in a sweet dish",
+  "last.r20": "sweet with sweet",
+  "last.r21": "sour against rich",
+  "last.r22": "sharp and crisp against fat",
+  "last.r23": "crisp and a little hot against soft",
+  "last.r24": "sharp juice against the fried crust",
+  "last.r25": "bitter against sweet",
+  "last.r26": "crisp and cool against rich",
+  "last.r27": "it cuts through the oil of the fish",
+  "last.r28": "bitter and sour against sweet",
+  "last.r29": "crisp against soft",
+  "last.r30": "sour against fat",
+  "last": "What does the last thing do beside the rest?",
+  "umm.i1": "What does the 9 show?",
+  "umm.i1.why": "3 + 2 is only 5; the two groups make each other stronger",
+  "umm.i2": "What kind of pair is that?",
+  "umm.i2.why": "the booster needs the other group, from meat, fish or dried mushrooms",
+  "umm.i3": "What goes with it?",
+  "umm.i3.why": "dried mushrooms bring the second group",
+  "umm.i4": "What is worth a try?",
+  "umm.i4.why": "more miso makes it mostly saltier; the other group lifts what is there",
+  "umm.i5": "Which one gives a broth more depth?",
+  "umm.i5.why": "drying builds up the booster substance",
+  "umm.i6": "Which are more savory?",
+  "umm.i6.why": "glutamate builds up while they ripen",
+  "umm.i7": "What speaks against it?",
+  "umm.i7.why": "plants and fermented beans are among the richest sources",
+  "umm.i8": "What does the body notice?",
+  "umm.i8.why": "the FDA says that the two are chemically alike",
+  "umm.i9": "What does it tell you?",
+  "umm.i9.why": "added MSG has to be named on US labels",
+  "umm.i10": "What did careful studies find?",
+  "umm.i10.why": "reviews found short, mild signs in some people after a large dose without food",
+  "umm.i11": "What is right about that?",
+  "umm.i11.why": "A large study found it in many Western recipes, but not in East Asian ones.",
+  "umm.i12": "What follows?",
+  "umm.i12.why": "both kinds of cooking please the people who eat it",
+  "umm.i13": "What would settle whether Jo likes it?",
+  "umm.i13.why": "no list knows Jo’s tongue",
+  "umm.i14": "What is wrong with the test?",
+  "umm.i14.why": "turn the order around for half of the tasters",
+  "umm.i15": "What spoils the test?",
+  "umm.i15.why": "hide the names; only one thing should differ",
+  "umm.i16": "What would stand against that?",
+  "umm.i16.why": "the opposite of soft and round is sharp and crisp",
+  "umm.i17": "Which part keeps the fat from getting heavy?",
+  "umm.i17.why": "sour and crisp stand against oil",
+  "umm.i18": "What is missing?",
+  "umm.i18.why": "four sweet things tire the tongue; try lime, chili or herbs",
+  "umm.i19": "What would you change?",
+  "umm.i19.why": "contrast needs something to stand against",
+  "umm.i20": "What is true?",
+  "umm.i20.why": "what we eat often feels right to us",
+  "umm.i21": "Which way adds depth without much salt?",
+  "umm.i21.why": "sauces and cheese that are fermented are salty too",
+  "umm.i22": "What do you do?",
+  "umm.i22.why": "Many kinds are made with fish sauce or shrimp. Ask the guest too.",
+  "umm.i23": "What brings the same taste?",
+  "umm.i23.why": "both are glutamate foods from plants",
+  "umm.i24": "What went into the water?",
+  "umm.i24.why": "in 1908 the chemist Kikunae Ikeda found it in this very broth",
+  "umm.i25": "What does the second pair show?",
+  "umm.i25.why": "one counterexample is enough against “always”",
+  "umm.i26": "What can you say?",
+  "umm.i26.why": "the numbers speak about this soup and these tasters",
+  "umm.i27": "How can both be right?",
+  "umm.i27.why": "a score belongs to the person who gave it",
+  "umm.i28": "What does that show?",
+  "umm.i28.why": "the tongue has its own sensors for it",
+  "umm.i29": "What is the trouble?",
+  "umm.i29.why": "leave the salt as it was and taste again",
+  "umm.i30": "What does one letter prove?",
+  "umm.i30.why": "studies came later and found no steady link"
+ }
+}

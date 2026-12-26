@@ -99,7 +99,7 @@
   }
  },
  "lines": {
-  "reason": "Which reason does this line give for the act?",
+  "reason": "Which reason does this line give for the act? Tap one. Then tap the check mark.",
   "reason.w": "A promise has been made, and it is to be kept.",
   "reason.b": "The bond between these two is what counts.",
   "reason.o": "The task that a person holds asks for it.",

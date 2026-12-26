@@ -1,0 +1,769 @@
+{
+ "topic": "resilience-and-bouncing-back",
+ "learner": "self",
+ "understand": {
+  "idea": "resilience: getting through something hard and finding a footing again, with help",
+  "not-alone": "children who do well in spite of great hardship have mostly had at least one grown-up who stood by them",
+  "three": "it is made of people, of what somebody can do, and of what is changed around them",
+  "no-test": "whoever is not up again yet has not failed; it takes time, and it goes back and forth",
+  "no-gift": "hardship is no gift; in one long study people who had been through some hard things reported better health of mind than those with none, and better than those with many",
+  "stop": "some things are not to be borne but to be stopped: blows, threats, touching, bullying",
+  "no-lesson": "nobody has to have learned something from a bad thing"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "sees that recovering has several sources"
+  },
+  "saying": {
+   "claim": "explain",
+   "does": "judges sayings about hard times"
+  },
+  "bridge": {
+   "claim": "produce",
+   "does": "builds a model and says where it is right and where it fails"
+  },
+  "curve": {
+   "claim": "explain",
+   "does": "reads a curve without making a rule of it"
+  }
+ },
+ "errors": {
+  "part-as-p": {
+   "looks": "chose “somebody stands by them” where it does not fit",
+   "suggests": "nearly every help has a person in it somewhere",
+   "next": "ask: is the help the company itself, or a thing that was changed?"
+  },
+  "part-as-s": {
+   "looks": "chose “they do something themselves” where it does not fit",
+   "suggests": "taking an offer is something one does, but the help comes from somewhere else",
+   "next": "ask: who acts in the sentence?"
+  },
+  "part-as-c": {
+   "looks": "chose “something around them is changed” where it does not fit",
+   "suggests": "a change is made by people, so it looks like company",
+   "next": "ask: what is different now, even when nobody is there?"
+  },
+  "saying-as-f": {
+   "looks": "chose “says something true and fair” where it does not fit",
+   "suggests": "it sounds modest, so one may look for a catch",
+   "next": "ask: would it still be right for somebody who is not better yet?"
+  },
+  "saying-as-b": {
+   "looks": "chose “puts the load on the one who suffers” where it does not fit",
+   "suggests": "it does not promise anything, but it makes a demand",
+   "next": "ask: how does it sound to somebody who still cries every day?"
+  },
+  "saying-as-v": {
+   "looks": "chose “promises what nobody can know” where it does not fit",
+   "suggests": "it sounds kind and blames nobody",
+   "next": "ask: how could the speaker know?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-the-help-lie",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "part",
+    "groups": {
+     "p": "somebody stands by them",
+     "s": "they do something themselves",
+     "c": "something around them is changed"
+    },
+    "items": [
+     {
+      "t": "Every Thursday her uncle cooks with her, and they talk or do not.",
+      "g": "p",
+      "e": {
+       "s": "part-as-s",
+       "c": "part-as-c"
+      }
+     },
+     {
+      "t": "A teacher asks each morning how his night was, and listens.",
+      "g": "p",
+      "e": {
+       "s": "part-as-s",
+       "c": "part-as-c"
+      }
+     },
+     {
+      "t": "Two friends sit with him in the hospital garden.",
+      "g": "p",
+      "e": {
+       "s": "part-as-s",
+       "c": "part-as-c"
+      }
+     },
+     {
+      "t": "Her grandmother calls at eight, as always.",
+      "g": "p",
+      "e": {
+       "s": "part-as-s",
+       "c": "part-as-c"
+      }
+     },
+     {
+      "t": "The coach says: “I am glad that you are here, playing or not.”",
+      "g": "p",
+      "e": {
+       "s": "part-as-s",
+       "c": "part-as-c"
+      }
+     },
+     {
+      "t": "A neighbor walks to the bus with her.",
+      "g": "p",
+      "e": {
+       "s": "part-as-s",
+       "c": "part-as-c"
+      }
+     },
+     {
+      "t": "His sister stays in the room until he sleeps.",
+      "g": "p",
+      "e": {
+       "s": "part-as-s",
+       "c": "part-as-c"
+      }
+     },
+     {
+      "t": "Somebody from the grief group writes to him: “I know that kind of Sunday.”",
+      "g": "p",
+      "e": {
+       "s": "part-as-s",
+       "c": "part-as-c"
+      }
+     },
+     {
+      "t": "Her father says: “You may be sad for as long as you are.”",
+      "g": "p",
+      "e": {
+       "s": "part-as-s",
+       "c": "part-as-c"
+      }
+     },
+     {
+      "t": "An old friend comes over with cards and asks nothing.",
+      "g": "p",
+      "e": {
+       "s": "part-as-s",
+       "c": "part-as-c"
+      }
+     },
+     {
+      "t": "The counselor listens to him for half an hour every week.",
+      "g": "p",
+      "e": {
+       "s": "part-as-s",
+       "c": "part-as-c"
+      }
+     },
+     {
+      "t": "He goes back to drawing, ten minutes at first.",
+      "g": "s",
+      "e": {
+       "p": "part-as-p",
+       "c": "part-as-c"
+      }
+     },
+     {
+      "t": "She writes down what must be done today, and leaves out the rest.",
+      "g": "s",
+      "e": {
+       "p": "part-as-p",
+       "c": "part-as-c"
+      }
+     },
+     {
+      "t": "He asks for help in the second week.",
+      "g": "s",
+      "e": {
+       "p": "part-as-p",
+       "c": "part-as-c"
+      }
+     },
+     {
+      "t": "She cries, washes her face and goes for a walk with the dog.",
+      "g": "s",
+      "e": {
+       "p": "part-as-p",
+       "c": "part-as-c"
+      }
+     },
+     {
+      "t": "He tries the crutches on the flat path before the stairs.",
+      "g": "s",
+      "e": {
+       "p": "part-as-p",
+       "c": "part-as-c"
+      }
+     },
+     {
+      "t": "She says no to one more task.",
+      "g": "s",
+      "e": {
+       "p": "part-as-p",
+       "c": "part-as-c"
+      }
+     },
+     {
+      "t": "He reads how others came through the same illness.",
+      "g": "s",
+      "e": {
+       "p": "part-as-p",
+       "c": "part-as-c"
+      }
+     },
+     {
+      "t": "She learns to cook two dishes, because her mother is away.",
+      "g": "s",
+      "e": {
+       "p": "part-as-p",
+       "c": "part-as-c"
+      }
+     },
+     {
+      "t": "He plants beans in the yard where the shed burned down.",
+      "g": "s",
+      "e": {
+       "p": "part-as-p",
+       "c": "part-as-c"
+      }
+     },
+     {
+      "t": "She puts the photos in a box, to look at them later.",
+      "g": "s",
+      "e": {
+       "p": "part-as-p",
+       "c": "part-as-c"
+      }
+     },
+     {
+      "t": "He tells the class that he does not want to talk about it.",
+      "g": "s",
+      "e": {
+       "p": "part-as-p",
+       "c": "part-as-c"
+      }
+     },
+     {
+      "t": "The school moves her test to next month.",
+      "g": "c",
+      "e": {
+       "p": "part-as-p",
+       "s": "part-as-s"
+      }
+     },
+     {
+      "t": "The family gets a ramp at the front door.",
+      "g": "c",
+      "e": {
+       "p": "part-as-p",
+       "s": "part-as-s"
+      }
+     },
+     {
+      "t": "The older boys who hit him were moved to another school bus.",
+      "g": "c",
+      "e": {
+       "p": "part-as-p",
+       "s": "part-as-s"
+      }
+     },
+     {
+      "t": "A fund pays for the burned schoolbooks.",
+      "g": "c",
+      "e": {
+       "p": "part-as-p",
+       "s": "part-as-s"
+      }
+     },
+     {
+      "t": "Her place in the team is kept for her.",
+      "g": "c",
+      "e": {
+       "p": "part-as-p",
+       "s": "part-as-s"
+      }
+     },
+     {
+      "t": "He may leave the classroom without asking.",
+      "g": "c",
+      "e": {
+       "p": "part-as-p",
+       "s": "part-as-s"
+      }
+     },
+     {
+      "t": "The landlord has to repair the heating.",
+      "g": "c",
+      "e": {
+       "p": "part-as-p",
+       "s": "part-as-s"
+      }
+     },
+     {
+      "t": "A nurse now comes twice a week, so she need not do it any more.",
+      "g": "c",
+      "e": {
+       "p": "part-as-p",
+       "s": "part-as-s"
+      }
+     },
+     {
+      "t": "The club has a new rule: nobody trains when hurt.",
+      "g": "c",
+      "e": {
+       "p": "part-as-p",
+       "s": "part-as-s"
+      }
+     },
+     {
+      "t": "The two brothers get a room with a door that shuts.",
+      "g": "c",
+      "e": {
+       "p": "part-as-p",
+       "s": "part-as-s"
+      }
+     },
+     {
+      "t": "The homework for those weeks is dropped.",
+      "g": "c",
+      "e": {
+       "p": "part-as-p",
+       "s": "part-as-s"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fair-blame-or-promise",
+   "can": "saying",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "saying",
+    "groups": {
+     "f": "says something true and fair",
+     "b": "puts the load on the one who suffers",
+     "v": "promises what nobody can know"
+    },
+    "items": [
+     {
+      "t": "“Some days will be better than others, and then worse again.”",
+      "g": "f",
+      "e": {
+       "b": "saying-as-b",
+       "v": "saying-as-v"
+      }
+     },
+     {
+      "t": "“You need not be strong here.”",
+      "g": "f",
+      "e": {
+       "b": "saying-as-b",
+       "v": "saying-as-v"
+      }
+     },
+     {
+      "t": "“It may take long, and there is help for the way.”",
+      "g": "f",
+      "e": {
+       "b": "saying-as-b",
+       "v": "saying-as-v"
+      }
+     },
+     {
+      "t": "“Being sad and laughing can happen on the same day.”",
+      "g": "f",
+      "e": {
+       "b": "saying-as-b",
+       "v": "saying-as-v"
+      }
+     },
+     {
+      "t": "“What happened to you was not all right.”",
+      "g": "f",
+      "e": {
+       "b": "saying-as-b",
+       "v": "saying-as-v"
+      }
+     },
+     {
+      "t": "“Not everybody comes out of it the same way.”",
+      "g": "f",
+      "e": {
+       "b": "saying-as-b",
+       "v": "saying-as-v"
+      }
+     },
+     {
+      "t": "“I do not know what will help you. Shall we find out?”",
+      "g": "f",
+      "e": {
+       "b": "saying-as-b",
+       "v": "saying-as-v"
+      }
+     },
+     {
+      "t": "“It is allowed to hurt after a year.”",
+      "g": "f",
+      "e": {
+       "b": "saying-as-b",
+       "v": "saying-as-v"
+      }
+     },
+     {
+      "t": "“Asking somebody is a way of doing something.”",
+      "g": "f",
+      "e": {
+       "b": "saying-as-b",
+       "v": "saying-as-v"
+      }
+     },
+     {
+      "t": "“There are things that one gets through and never finds good.”",
+      "g": "f",
+      "e": {
+       "b": "saying-as-b",
+       "v": "saying-as-v"
+      }
+     },
+     {
+      "t": "“Many people do feel better after a time, and some need a doctor for it.”",
+      "g": "f",
+      "e": {
+       "b": "saying-as-b",
+       "v": "saying-as-v"
+      }
+     },
+     {
+      "t": "“Others have it much worse, and they do not complain.”",
+      "g": "b",
+      "e": {
+       "f": "saying-as-f",
+       "v": "saying-as-v"
+      }
+     },
+     {
+      "t": "“You must be a fighter now.”",
+      "g": "b",
+      "e": {
+       "f": "saying-as-f",
+       "v": "saying-as-v"
+      }
+     },
+     {
+      "t": "“If you wanted to, you would be over it.”",
+      "g": "b",
+      "e": {
+       "f": "saying-as-f",
+       "v": "saying-as-v"
+      }
+     },
+     {
+      "t": "“Lying in bed never made anybody strong.”",
+      "g": "b",
+      "e": {
+       "f": "saying-as-f",
+       "v": "saying-as-v"
+      }
+     },
+     {
+      "t": "“You let it get to you too much.”",
+      "g": "b",
+      "e": {
+       "f": "saying-as-f",
+       "v": "saying-as-v"
+      }
+     },
+     {
+      "t": "“Your brother went through the same and is fine.”",
+      "g": "b",
+      "e": {
+       "f": "saying-as-f",
+       "v": "saying-as-v"
+      }
+     },
+     {
+      "t": "“Smile, or you will pull everybody down.”",
+      "g": "b",
+      "e": {
+       "f": "saying-as-f",
+       "v": "saying-as-v"
+      }
+     },
+     {
+      "t": "“It has been three months. That is enough.”",
+      "g": "b",
+      "e": {
+       "f": "saying-as-f",
+       "v": "saying-as-v"
+      }
+     },
+     {
+      "t": "“You only have to look at it the right way.”",
+      "g": "b",
+      "e": {
+       "f": "saying-as-f",
+       "v": "saying-as-v"
+      }
+     },
+     {
+      "t": "“Those who break were weak before.”",
+      "g": "b",
+      "e": {
+       "f": "saying-as-f",
+       "v": "saying-as-v"
+      }
+     },
+     {
+      "t": "“Do not make such a drama of it.”",
+      "g": "b",
+      "e": {
+       "f": "saying-as-f",
+       "v": "saying-as-v"
+      }
+     },
+     {
+      "t": "“In a year you will be thankful for it.”",
+      "g": "v",
+      "e": {
+       "f": "saying-as-f",
+       "b": "saying-as-b"
+      }
+     },
+     {
+      "t": "“What does not kill you makes you stronger.”",
+      "g": "v",
+      "e": {
+       "f": "saying-as-f",
+       "b": "saying-as-b"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“Everything happens for a reason, and you will see it soon.”",
+      "g": "v",
+      "e": {
+       "f": "saying-as-f",
+       "b": "saying-as-b"
+      }
+     },
+     {
+      "t": "“After this, nothing can ever hurt you again.”",
+      "g": "v",
+      "e": {
+       "f": "saying-as-f",
+       "b": "saying-as-b"
+      }
+     },
+     {
+      "t": "“Time heals all wounds.”",
+      "g": "v",
+      "e": {
+       "f": "saying-as-f",
+       "b": "saying-as-b"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“By summer you will have forgotten it.”",
+      "g": "v",
+      "e": {
+       "f": "saying-as-f",
+       "b": "saying-as-b"
+      }
+     },
+     {
+      "t": "“You will come out of it a better person.”",
+      "g": "v",
+      "e": {
+       "f": "saying-as-f",
+       "b": "saying-as-b"
+      }
+     },
+     {
+      "t": "“The worst is over, I am quite sure.”",
+      "g": "v",
+      "e": {
+       "f": "saying-as-f",
+       "b": "saying-as-b"
+      }
+     },
+     {
+      "t": "“One door closes, and a better one always opens.”",
+      "g": "v",
+      "e": {
+       "f": "saying-as-f",
+       "b": "saying-as-b"
+      }
+     },
+     {
+      "t": "“It will bring your family closer together.”",
+      "g": "v",
+      "e": {
+       "f": "saying-as-f",
+       "b": "saying-as-b"
+      }
+     },
+     {
+      "t": "“You will help others with it one day, just wait.”",
+      "g": "v",
+      "e": {
+       "f": "saying-as-f",
+       "b": "saying-as-b"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-bridge-on-three-legs",
+   "can": "bridge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "the family’s move after a fire",
+      "p": "an aunt who calls every evening; writing a list for each day; the school lends books and a quiet desk"
+     },
+     {
+      "w": "a broken leg in the middle of the season",
+      "p": "a friend who watches films with him; exercises that the doctor allowed; the coach keeps his place"
+     },
+     {
+      "w": "the death of an old dog",
+      "p": "a sister who remembers him too; a box with his collar and photos; a day off from walking past the park"
+     },
+     {
+      "w": "a hard year at school",
+      "p": "a teacher who explains again; asking early; an extra lesson in place of one other thing"
+     }
+    ]
+   },
+   "materials": "one sheet of paper, two books of the same height, a cup, a few erasers or pencils as a load, more paper",
+   "setup": "invented case: {w} | lay the sheet as a bridge between two books, a hand’s width apart",
+   "ask": "put the load on, one piece after another, until the bridge sags | roll or fold three pieces of paper into legs: people, doing, changes around | put them under the bridge and load it again | write on each leg one piece of help for this case; for example: {p} | take one leg away: which one can the bridge do without, and for how long? | last: what is wrong with the picture? a person is no bridge; write two differences",
+   "watch": [
+    {
+     "see": "you wrote that the load itself could be made smaller",
+     "means": "that is often the best help, and people forget it",
+     "next": "write who could take a piece of the load away in this case"
+    },
+    {
+     "see": "the paper legs fall over",
+     "means": "flat paper cannot carry; a folded or rolled one can",
+     "next": "fold the piece like an accordion or roll it, and try again"
+    },
+    {
+     "see": "you wrote: “The bridge has to be stronger”",
+     "means": "that is what people often say to the one who suffers",
+     "next": "change something else: the load, the legs, the width of the gap"
+    },
+    {
+     "see": "the load is a person who hurts, threatens or touches you, or bullying that goes on",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust right away | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "light things only; nothing that breaks | invented cases; nobody has to tell about a loss of their own"
+  },
+  {
+   "id": "some-many-none",
+   "can": "curve",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "none 60, a few 70, some 65, many 40",
+      "r": "highest at “a few”, lowest at “many”"
+     },
+     {
+      "n": "none 58, a few 66, some 68, many 45",
+      "r": "highest at “some”, lowest at “many”"
+     },
+     {
+      "n": "none 62, a few 69, some 60, many 38",
+      "r": "highest at “a few”, lowest at “many”"
+     }
+    ]
+   },
+   "materials": "squared paper and a pencil",
+   "setup": "a real study followed many people in the US for years; people who had been through some hard events reported better health of mind than those with none, and better than those with many | invented points of the same kind, 0 to 100: {n}",
+   "ask": "draw the four points and join them | say in words: {r} | what does the curve not tell? who, which events, what came first, who had help | somebody says: “So hardship is good for children.” write two reasons why that does not follow | write a sentence that is true to the curve",
+   "watch": [
+    {
+     "see": "you wrote that many hard events went with poorer health",
+     "means": "this half of the finding is often left out",
+     "next": "put it first in your sentence"
+    },
+    {
+     "see": "you wrote: “A little harm would do them good”",
+     "means": "the study only looked back at what had happened; nobody may hurt anybody to make them strong",
+     "next": "write what helps people after hard events instead: company, time, changes, treatment"
+    },
+    {
+     "see": "you asked where you would be on the curve",
+     "means": "it shows averages of many people, not the way of one",
+     "next": "cross out the word “I” and write “on average”"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust right away | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "invented points; you need not count your own hard times"
+  }
+ ],
+ "left_out": {
+  "who helps with what": "building-a-support-network has it",
+  "mending a dark thought": "cognitive-reappraisal has it"
+ },
+ "sources": [
+  "https://developingchild.harvard.edu/resources/supportive-relationships-and-active-skill-building-strengthen-the-foundations-of-resilience/",
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:20939649&format=json&resultType=core",
+  "https://988lifeline.org/faq/"
+ ],
+ "lines": {
+  "part": "an invented person gets through a hard time. where does this piece of help come from?",
+  "part.p": "another person gives time, an ear or company",
+  "part.s": "the person does it with their own hands or head",
+  "part.c": "a rule, a date, a place or a burden is made different, so there is less to bear",
+  "saying": "a saying about hard times. what does it do?",
+  "saying.f": "it leaves room for pain, for help and for time",
+  "saying.b": "whoever is not over it has to feel guilty as well",
+  "saying.v": "it says for sure that something good will come of it, and nobody can say that beforehand",
+  "saying.w1": "It says for sure that something good will come of it, and nobody can say that beforehand. One long study found better health of mind with some hard events than with none or with many. That is no rule for one person.",
+  "saying.w2": "it says for sure that something good will come of it, and nobody can say that beforehand | for many it gets easier, not for all, and some need treatment"
+ }
+}

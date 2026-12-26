@@ -1,0 +1,962 @@
+{
+ "topic": "climate-zones",
+ "learner": "self",
+ "understand": {
+  "zone": "a climate zone is a belt with a similar pattern of temperature and rain over many years",
+  "sun": "the angle of the sun does most: near the equator it stands high at noon all year, near the poles always low, so the same light is spread over more ground",
+  "not-near": "not the distance to the sun: a pole is only a few thousand kilometers farther away, out of 150 million",
+  "lines": "two ways to draw the lines: by the sun (tropics to 23.5°, polar circles from 66.5°, temperate between) or by measured temperature and rain (Köppen); they do not agree everywhere",
+  "more": "height, the sea and its currents, and belts of rising and sinking air change the picture",
+  "dry": "about 30° from the equator air sinks and dries: many large deserts; at the equator it rises: much rain",
+  "words": "temperate means between, not mild; a desert is dry, not always hot: inner Antarctica is one",
+  "soft": "the lines on a map are soft in the field"
+ },
+ "can": {
+  "numbers": {
+   "claim": "produce",
+   "does": "works out sun height, cooling with height and yearly swing"
+  },
+  "cause": {
+   "claim": "recognize",
+   "does": "finds the main cause of a climate"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "explains why two places differ"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "breaks a common belief with a place"
+  }
+ },
+ "errors": {
+  "gives-the-latitude": {
+   "looks": "gives the latitude itself",
+   "suggests": "at the equator the sun is high, not low",
+   "next": "subtract from 90"
+  },
+  "turns-the-direction": {
+   "looks": "goes the wrong way",
+   "suggests": "farther from the sun’s spot: lower; higher up: colder",
+   "next": "draw it"
+  },
+  "thinks-the-sun-is-overhead-everywhere": {
+   "looks": "says 90",
+   "suggests": "only one latitude has it straight above",
+   "next": "how far away from that one is the town?"
+  },
+  "uses-the-wrong-day": {
+   "looks": "reckons for another day",
+   "suggests": "the spot under the sun moves over the year",
+   "next": "where does it stand on this day?"
+  },
+  "doubles-or-halves": {
+   "looks": "is off by two",
+   "suggests": "a factor of two went astray",
+   "next": "put each step on its own line, and look for a 2 that the question does not give."
+  },
+  "counts-one-step-only": {
+   "looks": "counts one kilometer",
+   "suggests": "it is more than one",
+   "next": "times the kilometers"
+  },
+  "forgets-the-rate": {
+   "looks": "uses the bare number",
+   "suggests": "each step has a size",
+   "next": "times the size of a step"
+  },
+  "forgets-the-start": {
+   "looks": "gives one part only",
+   "suggests": "the other number counts too",
+   "next": "what do you begin with?"
+  },
+  "counts-one-step-too-many": {
+   "looks": "goes one step too far",
+   "suggests": "miscounted",
+   "next": "count the steps"
+  },
+  "loses-the-minus": {
+   "looks": "drops the minus",
+   "suggests": "below zero counts as well",
+   "next": "walk along a number line"
+  },
+  "adds-instead": {
+   "looks": "adds",
+   "suggests": "the question asks something else",
+   "next": "what is asked?"
+  },
+  "takes-the-middle": {
+   "looks": "gives an average",
+   "suggests": "the question asks something else",
+   "next": "ask whether the question wants a total, a gap or an average."
+  },
+  "leaves-one-part-out": {
+   "looks": "uses only a part",
+   "suggests": "all numbers count",
+   "next": "tick them off"
+  },
+  "thinks-nothing-changes": {
+   "looks": "leaves it",
+   "suggests": "the same light covers more ground",
+   "next": "share it out"
+  },
+  "subtracts-instead": {
+   "looks": "subtracts",
+   "suggests": "the light is shared",
+   "next": "divide"
+  },
+  "slips-a-place": {
+   "looks": "is off by ten",
+   "suggests": "a zero has slipped",
+   "next": "count the zeros"
+  },
+  "misses-the-main-cause": {
+   "looks": "names another cause",
+   "suggests": "several play a part, one does most here",
+   "next": "what is different from a place without this trait?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "sun-height-and-more",
+   "can": "numbers",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "90°",
+      "no": {
+       "66.5°": "uses-the-wrong-day",
+       "0°": "gives-the-latitude"
+      },
+      "show": "Quito, almost on the equator. On about March 20 the noon sun stands straight above the equator."
+     },
+     {
+      "id": "i2",
+      "a": "60°",
+      "no": {
+       "36.5°": "uses-the-wrong-day",
+       "90°": "thinks-the-sun-is-overhead-everywhere"
+      },
+      "show": "Cairo, at 30° north. On about March 20 the noon sun stands straight above the equator."
+     },
+     {
+      "id": "i3",
+      "a": "45°",
+      "no": {
+       "22.5°": "doubles-or-halves",
+       "21.5°": "uses-the-wrong-day"
+      },
+      "show": "Minneapolis, at 45° north. On about March 20 the noon sun stands straight above the equator."
+     },
+     {
+      "id": "i4",
+      "a": "30°",
+      "no": {
+       "90°": "thinks-the-sun-is-overhead-everywhere",
+       "150°": "turns-the-direction"
+      },
+      "show": "Oslo, at 60° north. On about March 20 the noon sun stands straight above the equator."
+     },
+     {
+      "id": "i5",
+      "a": "56°",
+      "no": {
+       "32.5°": "uses-the-wrong-day",
+       "124°": "turns-the-direction"
+      },
+      "show": "Cape Town, at 34° south. On about March 20 the noon sun stands straight above the equator."
+     },
+     {
+      "id": "i6",
+      "a": "68.5°",
+      "no": {
+       "45°": "uses-the-wrong-day",
+       "21.5°": "turns-the-direction"
+      },
+      "show": "A town lies at 45° north. Around June 21 the noon sun stands straight above 23.5° north."
+     },
+     {
+      "id": "i7",
+      "a": "53.5°",
+      "no": {
+       "60°": "gives-the-latitude",
+       "90°": "thinks-the-sun-is-overhead-everywhere"
+      },
+      "show": "A town lies at 60° north. Around June 21 the noon sun stands straight above 23.5° north."
+     },
+     {
+      "id": "i8",
+      "a": "83.5°",
+      "no": {
+       "60°": "uses-the-wrong-day",
+       "90°": "thinks-the-sun-is-overhead-everywhere"
+      },
+      "show": "A town lies at 30° north. Around June 21 the noon sun stands straight above 23.5° north."
+     },
+     {
+      "id": "i9",
+      "a": "63.5°",
+      "no": {
+       "50°": "gives-the-latitude",
+       "16.5°": "turns-the-direction"
+      },
+      "show": "A town lies at 50° north. Around June 21 the noon sun stands straight above 23.5° north."
+     },
+     {
+      "id": "i10",
+      "a": "13 °C",
+      "no": {
+       "39 °C": "turns-the-direction",
+       "19.5 °C": "counts-one-step-only"
+      },
+      "show": "At the coast it is 26 °C on average. A town nearby lies 2 km higher; it is 6.5 degrees colder for each kilometer."
+     },
+     {
+      "id": "i11",
+      "a": "4 °C",
+      "no": {
+       "26 °C": "forgets-the-start",
+       "23.5 °C": "counts-one-step-only"
+      },
+      "show": "At the coast it is 30 °C on average. A town nearby lies 4 km higher; it is 6.5 degrees colder for each kilometer."
+     },
+     {
+      "id": "i12",
+      "a": "0.5 °C",
+      "no": {
+       "13.5 °C": "counts-one-step-only",
+       "17 °C": "forgets-the-rate"
+      },
+      "show": "At the coast it is 20 °C on average. A town nearby lies 3 km higher; it is 6.5 degrees colder for each kilometer."
+     },
+     {
+      "id": "i13",
+      "a": "21.5 °C",
+      "no": {
+       "27 °C": "forgets-the-rate",
+       "34.5 °C": "turns-the-direction"
+      },
+      "show": "At the coast it is 28 °C on average. A town nearby lies 1 km higher; it is 6.5 degrees colder for each kilometer."
+     },
+     {
+      "id": "i14",
+      "a": "34 degrees",
+      "no": {
+       "7 degrees": "takes-the-middle",
+       "68 degrees": "doubles-or-halves"
+      },
+      "show": "A town deep inland: coldest month −10 °C, warmest month 24 °C."
+     },
+     {
+      "id": "i15",
+      "a": "5 degrees",
+      "no": {
+       "10 degrees": "doubles-or-halves",
+       "14.5 degrees": "takes-the-middle"
+      },
+      "show": "A town by a cool sea: coldest month 12 °C, warmest month 17 °C."
+     },
+     {
+      "id": "i16",
+      "a": "2 degrees",
+      "no": {
+       "4 degrees": "doubles-or-halves",
+       "28 degrees": "leaves-one-part-out"
+      },
+      "show": "A town near the equator: coldest month 26 °C, warmest month 28 °C."
+     },
+     {
+      "id": "i17",
+      "a": "23 degrees",
+      "no": {
+       "2 degrees": "leaves-one-part-out",
+       "27 degrees": "loses-the-minus"
+      },
+      "show": "A polar station: coldest month −25 °C, warmest month −2 °C."
+     },
+     {
+      "id": "i18",
+      "a": "450 units",
+      "no": {
+       "898 units": "subtracts-instead",
+       "1,800 units": "turns-the-direction"
+      },
+      "show": "High sun: a beam lights 1 square meter with 900 units. Low sun: the same beam is spread over 2 square meters."
+     },
+     {
+      "id": "i19",
+      "a": "300 units",
+      "no": {
+       "2,700 units": "turns-the-direction",
+       "900 units": "thinks-nothing-changes"
+      },
+      "show": "High sun: a beam lights 1 square meter with 900 units. Low sun: the same beam is spread over 3 square meters."
+     },
+     {
+      "id": "i20",
+      "a": "250 units",
+      "no": {
+       "125 units": "doubles-or-halves",
+       "4,000 units": "turns-the-direction"
+      },
+      "show": "High sun: a beam lights 1 square meter with 1,000 units. Low sun: the same beam is spread over 4 square meters."
+     },
+     {
+      "id": "i21",
+      "a": "160 units",
+      "no": {
+       "32 units": "counts-one-step-too-many",
+       "80 units": "doubles-or-halves"
+      },
+      "show": "High sun: a beam lights 1 square meter with 800 units. Low sun: the same beam is spread over 5 square meters."
+     },
+     {
+      "id": "i22",
+      "a": "4,440 km",
+      "no": {
+       "44,400 km": "slips-a-place",
+       "5,550 km": "leaves-one-part-out"
+      },
+      "show": "One degree of latitude is about 111 km. Two places lie one above the other on the map, at 10° and 50° north."
+     },
+     {
+      "id": "i23",
+      "a": "4,773 km",
+      "no": {
+       "2,386.5 km": "doubles-or-halves",
+       "9,990 km": "adds-instead"
+      },
+      "show": "One degree of latitude is about 111 km. Two places lie one above the other on the map, at 23.5° and 66.5° north."
+     },
+     {
+      "id": "i24",
+      "a": "2,775 km",
+      "no": {
+       "25 km": "forgets-the-rate",
+       "1,387.5 km": "doubles-or-halves"
+      },
+      "show": "One degree of latitude is about 111 km. Two places lie one above the other on the map, at 35° and 60° north."
+     },
+     {
+      "id": "i25",
+      "a": "4,995 km",
+      "no": {
+       "9,990 km": "doubles-or-halves",
+       "49,950 km": "slips-a-place"
+      },
+      "show": "One degree of latitude is about 111 km. Two places lie one above the other on the map, at 0° and 45° north."
+     },
+     {
+      "id": "i26",
+      "a": "100 cm",
+      "no": {
+       "45 cm": "leaves-one-part-out",
+       "200 cm": "doubles-or-halves"
+      },
+      "show": "Rain in the four seasons: 2, 3, 40 and 55 cm. Less than 25 cm a year is often called a desert."
+     },
+     {
+      "id": "i27",
+      "a": "240 cm",
+      "no": {
+       "80 cm": "leaves-one-part-out",
+       "60 cm": "takes-the-middle"
+      },
+      "show": "Rain in the four seasons: 60, 70, 80 and 30 cm. Less than 25 cm a year is often called a desert."
+     },
+     {
+      "id": "i28",
+      "a": "4 cm",
+      "no": {
+       "29 cm": "adds-instead",
+       "8 cm": "doubles-or-halves"
+      },
+      "show": "Rain in the four seasons: 0, 1, 0 and 3 cm. Less than 25 cm a year is often called a desert."
+     },
+     {
+      "id": "i29",
+      "a": "100 cm",
+      "no": {
+       "25 cm": "takes-the-middle",
+       "200 cm": "doubles-or-halves"
+      },
+      "show": "Rain in the four seasons: 25, 20, 25 and 30 cm. Less than 25 cm a year is often called a desert."
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-makes-it-so",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "cause",
+    "groups": {
+     "l": "how far it is from the equator",
+     "h": "how high it lies",
+     "s": "how near the sea is, or its currents",
+     "w": "rising or sinking air"
+    },
+    "items": [
+     {
+      "t": "Singapore is hot in January as well as in July.",
+      "g": "l",
+      "e": {
+       "h": "misses-the-main-cause",
+       "s": "misses-the-main-cause",
+       "w": "misses-the-main-cause"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "In northern Norway the sun does not set for weeks in June.",
+      "g": "l",
+      "e": {
+       "h": "misses-the-main-cause",
+       "s": "misses-the-main-cause",
+       "w": "misses-the-main-cause"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Miami is much warmer in winter than Boston; both lie by the Atlantic.",
+      "g": "l",
+      "e": {
+       "h": "misses-the-main-cause",
+       "s": "misses-the-main-cause",
+       "w": "misses-the-main-cause"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Flat, low northern Siberia has a short, cool summer.",
+      "g": "l",
+      "e": {
+       "h": "misses-the-main-cause",
+       "s": "misses-the-main-cause",
+       "w": "misses-the-main-cause"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Antarctica is cold also at its coast.",
+      "g": "l",
+      "e": {
+       "h": "misses-the-main-cause",
+       "s": "misses-the-main-cause",
+       "w": "misses-the-main-cause"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Ecuador hardly knows summer and winter.",
+      "g": "l",
+      "e": {
+       "h": "misses-the-main-cause",
+       "s": "misses-the-main-cause",
+       "w": "misses-the-main-cause"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "From Florida to Maine the last frost comes later and later.",
+      "g": "l",
+      "e": {
+       "h": "misses-the-main-cause",
+       "s": "misses-the-main-cause",
+       "w": "misses-the-main-cause"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Southern Chile is cooler than northern Chile, at the same height.",
+      "g": "l",
+      "e": {
+       "h": "misses-the-main-cause",
+       "s": "misses-the-main-cause",
+       "w": "misses-the-main-cause"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Snow lies all year on Kilimanjaro, close to the equator.",
+      "g": "h",
+      "e": {
+       "l": "misses-the-main-cause",
+       "s": "misses-the-main-cause",
+       "w": "misses-the-main-cause"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Quito is spring-like, the coast of Ecuador hot, a short drive away.",
+      "g": "h",
+      "e": {
+       "l": "misses-the-main-cause",
+       "s": "misses-the-main-cause",
+       "w": "misses-the-main-cause"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Farmers in Peru grow bananas below and potatoes above.",
+      "g": "h",
+      "e": {
+       "l": "misses-the-main-cause",
+       "s": "misses-the-main-cause",
+       "w": "misses-the-main-cause"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Going up a mountain trail you pass from leafy trees to bare rock.",
+      "g": "h",
+      "e": {
+       "l": "misses-the-main-cause",
+       "s": "misses-the-main-cause",
+       "w": "misses-the-main-cause"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Denver has cooler nights than Kansas City, as far north.",
+      "g": "h",
+      "e": {
+       "l": "misses-the-main-cause",
+       "s": "misses-the-main-cause",
+       "w": "misses-the-main-cause"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "People of hot lowlands spend the summer in hill towns nearby.",
+      "g": "h",
+      "e": {
+       "l": "misses-the-main-cause",
+       "s": "misses-the-main-cause",
+       "w": "misses-the-main-cause"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Tibet is icy in winter though it lies as far south as Florida and Egypt.",
+      "g": "h",
+      "e": {
+       "l": "misses-the-main-cause",
+       "s": "misses-the-main-cause",
+       "w": "misses-the-main-cause"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "On Hawaii you can stand in snow and look down on palm beaches.",
+      "g": "h",
+      "e": {
+       "l": "misses-the-main-cause",
+       "s": "misses-the-main-cause",
+       "w": "misses-the-main-cause"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "San Francisco stays cool in July, St. Louis is hot; same latitude.",
+      "g": "s",
+      "e": {
+       "l": "misses-the-main-cause",
+       "h": "misses-the-main-cause",
+       "w": "misses-the-main-cause"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Winters in Ireland are mild, in Labrador harsh, equally far north.",
+      "g": "s",
+      "e": {
+       "l": "misses-the-main-cause",
+       "h": "misses-the-main-cause",
+       "w": "misses-the-main-cause"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Moscow swings by about 26 degrees over the year, Dublin by 10.",
+      "g": "s",
+      "e": {
+       "l": "misses-the-main-cause",
+       "h": "misses-the-main-cause",
+       "w": "misses-the-main-cause"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A harbor in Norway stays free of ice beyond the Arctic Circle.",
+      "g": "s",
+      "e": {
+       "l": "misses-the-main-cause",
+       "h": "misses-the-main-cause",
+       "w": "misses-the-main-cause"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Vladivostok freezes, a French coast town as far south does not.",
+      "g": "s",
+      "e": {
+       "l": "misses-the-main-cause",
+       "h": "misses-the-main-cause",
+       "w": "misses-the-main-cause"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "On an island the warmest month comes late, in August or September.",
+      "g": "s",
+      "e": {
+       "l": "misses-the-main-cause",
+       "h": "misses-the-main-cause",
+       "w": "misses-the-main-cause"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Inland towns get hotter by day and colder by night than the shore.",
+      "g": "s",
+      "e": {
+       "l": "misses-the-main-cause",
+       "h": "misses-the-main-cause",
+       "w": "misses-the-main-cause"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Lima on its coast is far cooler than Brazil's coast, as far south.",
+      "g": "s",
+      "e": {
+       "l": "misses-the-main-cause",
+       "h": "misses-the-main-cause",
+       "w": "misses-the-main-cause"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The Sahara lies under clear sky nearly all year.",
+      "g": "w",
+      "e": {
+       "l": "misses-the-main-cause",
+       "h": "misses-the-main-cause",
+       "s": "misses-the-main-cause"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Near the equator towers of cloud pour nearly every afternoon.",
+      "g": "w",
+      "e": {
+       "l": "misses-the-main-cause",
+       "h": "misses-the-main-cause",
+       "s": "misses-the-main-cause"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Deserts lie in two belts, about 30 degrees north and south.",
+      "g": "w",
+      "e": {
+       "l": "misses-the-main-cause",
+       "h": "misses-the-main-cause",
+       "s": "misses-the-main-cause"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "One side of a mountain chain is green, the other a desert.",
+      "g": "w",
+      "e": {
+       "l": "misses-the-main-cause",
+       "h": "misses-the-main-cause",
+       "s": "misses-the-main-cause"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Seattle is wet; two hours east over the pass it is dry.",
+      "g": "w",
+      "e": {
+       "l": "misses-the-main-cause",
+       "h": "misses-the-main-cause",
+       "s": "misses-the-main-cause"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Inner Australia is dry though the sea is on all sides.",
+      "g": "w",
+      "e": {
+       "l": "misses-the-main-cause",
+       "h": "misses-the-main-cause",
+       "s": "misses-the-main-cause"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "The rain belt moves north and south with the noon sun.",
+      "g": "w",
+      "e": {
+       "l": "misses-the-main-cause",
+       "h": "misses-the-main-cause",
+       "s": "misses-the-main-cause"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Death Valley is one of the driest places, behind high ranges.",
+      "g": "w",
+      "e": {
+       "l": "misses-the-main-cause",
+       "h": "misses-the-main-cause",
+       "s": "misses-the-main-cause"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-towns",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "Singapore, 1° north, 26 to 28 °C all year; Reykjavik, 64° north, 0 °C in January, 12 °C in July",
+      "a": "latitude: both lie low and by the sea"
+     },
+     {
+      "n": "Guayaquil, 2° south, 26 °C; Quito, 0°, 14 °C",
+      "a": "height: Quito lies 2,850 meters up"
+     },
+     {
+      "n": "San Francisco, 38° north, July about 17 °C; St. Louis, 39° north, July 27 °C",
+      "a": "the sea: a cold current beside San Francisco"
+     },
+     {
+      "n": "Cairo, 30° north, 2 cm of rain; New Orleans, 30° north, 160 cm of rain",
+      "a": "air: sinking dry air over Egypt, damp air from a warm sea over Louisiana"
+     },
+     {
+      "n": "Dublin, 53° north, January 5 °C; Irkutsk, 52° north, January −18 °C",
+      "a": "the sea: Dublin beside warm water, Irkutsk deep in Asia"
+     }
+    ]
+   },
+   "materials": "paper, pencil; an atlas or a map website",
+   "setup": "two places: {n}",
+   "ask": "find them on the map: latitude, height, distance to the sea | write three possible causes for the difference | cross out each cause that is the same for both | what is left? compare: {a} | say how you would test it with a third town | where on the map would you draw the border between the two climates, and how wide should the line be?",
+   "watch": [
+    {
+     "see": "you name the distance to the sun",
+     "means": "both places are practically equally far away",
+     "next": "compare how high the noon sun stands"
+    },
+    {
+     "see": "you leave two causes standing",
+     "means": "that may be right: they often work together",
+     "next": "which one would you miss more?"
+    },
+    {
+     "see": "you choose a third town that differs in one thing only",
+     "means": "a fair test",
+     "next": "say what you expect there before you look it up"
+    }
+   ],
+   "safety": "map and paper only; never look at the sun to find its height"
+  },
+  {
+   "id": "break-the-belief",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "It is warm at the equator because it is nearer to the sun.",
+      "t": "the Earth is 12,700 km thick, the sun 150 million km away",
+      "e": "the difference is far too small; what counts is that the light comes straight down"
+     },
+     {
+      "x": "Summer is when the Earth is close to the sun.",
+      "t": "early January",
+      "e": "then the Earth is nearest, and the north has winter; the tilt of the Earth makes the seasons"
+     },
+     {
+      "x": "Deserts are hot.",
+      "t": "inner Antarctica, the Gobi in winter",
+      "e": "a desert is dry; it may be icy"
+     },
+     {
+      "x": "Tropical means rainforest.",
+      "t": "Sudan, the coast of Peru",
+      "e": "between the tropics there are also deserts and grasslands with a dry season"
+     },
+     {
+      "x": "Temperate zones have mild weather.",
+      "t": "Winnipeg in January",
+      "e": "the word means between hot and cold belts; winters there can reach −30 °C"
+     }
+    ]
+   },
+   "materials": "paper, pencil; an atlas if you have one",
+   "setup": "somebody says: “{x}”",
+   "ask": "find a place or a month that breaks it: {t} | compare: {e} | mend the sentence | what makes the false one so easy to believe?",
+   "watch": [
+    {
+     "see": "your place does not break it but fits",
+     "means": "you have shown that it can be true",
+     "next": "look for a place where it is false"
+    },
+    {
+     "see": "you use a number",
+     "means": "numbers settle such a matter",
+     "next": "name the source"
+    }
+   ],
+   "safety": "paper only; never look at the sun"
+  }
+ ],
+ "jobs": {
+  "number": "sun-height-and-more",
+  "new place": "two-towns",
+  "find the error and counterexample": "break-the-belief"
+ },
+ "left_out": {
+  "letters of the Köppen system": "climate-classification-systems-koppen",
+  "why there are seasons": "what-causes-seasons",
+  "monthly means": "rounded, from memory"
+ },
+ "sources": [
+  "https://www.noaa.gov/jetstream/global/climate-zones",
+  "https://www.noaa.gov/jetstream/global/global-atmospheric-circulations",
+  "https://scied.ucar.edu/learning-zone/atmosphere/change-atmosphere-altitude"
+ ],
+ "lines": {
+  "num.i1": "how high does it stand there at noon, in degrees above the horizon?",
+  "num.i1.why": "each degree away from the equator takes one degree off: 90 − 0 = 90",
+  "num.i2": "how high does it stand there at noon, in degrees above the horizon?",
+  "num.i2.why": "each degree away from the equator takes one degree off: 90 − 30 = 60",
+  "num.i3": "how high does it stand there at noon, in degrees above the horizon?",
+  "num.i3.why": "each degree away from the equator takes one degree off: 90 − 45 = 45",
+  "num.i4": "how high does it stand there at noon, in degrees above the horizon?",
+  "num.i4.why": "each degree away from the equator takes one degree off: 90 − 60 = 30",
+  "num.i5": "how high does it stand there at noon, in degrees above the horizon?",
+  "num.i5.why": "each degree away from the equator takes one degree off: 90 − 34 = 56",
+  "num.i6": "how high does it stand in the town at noon?",
+  "num.i6.why": "the town is 21.5 degrees from the place under the sun: 90 − 21.5 = 68.5",
+  "num.i7": "how high does it stand in the town at noon?",
+  "num.i7.why": "the town is 36.5 degrees from the place under the sun: 90 − 36.5 = 53.5",
+  "num.i8": "how high does it stand in the town at noon?",
+  "num.i8.why": "the town is 6.5 degrees from the place under the sun: 90 − 6.5 = 83.5",
+  "num.i9": "how high does it stand in the town at noon?",
+  "num.i9.why": "the town is 26.5 degrees from the place under the sun: 90 − 26.5 = 63.5",
+  "num.i10": "what is the average there?",
+  "num.i10.why": "6.5 × 2 = 13; 26 − 13 = 13",
+  "num.i11": "what is the average there?",
+  "num.i11.why": "6.5 × 4 = 26; 30 − 26 = 4",
+  "num.i12": "what is the average there?",
+  "num.i12.why": "6.5 × 3 = 19.5; 20 − 19.5 = 0.5",
+  "num.i13": "what is the average there?",
+  "num.i13.why": "6.5 × 1 = 6.5; 28 − 6.5 = 21.5",
+  "num.i14": "by how many degrees does its year swing?",
+  "num.i14.why": "24 − (−10) = 34",
+  "num.i15": "by how many degrees does its year swing?",
+  "num.i15.why": "17 − 12 = 5",
+  "num.i16": "by how many degrees does its year swing?",
+  "num.i16.why": "28 − 26 = 2",
+  "num.i17": "by how many degrees does its year swing?",
+  "num.i17.why": "−2 − (−25) = 23",
+  "num.i18": "how much does each square meter get now?",
+  "num.i18.why": "900 / 2 = 450: that is why low sun warms less",
+  "num.i19": "how much does each square meter get now?",
+  "num.i19.why": "900 / 3 = 300: that is why low sun warms less",
+  "num.i20": "how much does each square meter get now?",
+  "num.i20.why": "The share is 1,000 / 4 = 250, which is why a low sun warms less.",
+  "num.i21": "how much does each square meter get now?",
+  "num.i21.why": "800 / 5 = 160: that is why low sun warms less",
+  "num.i22": "how far apart are they?",
+  "num.i22.why": "50 − 10 = 40; × 111 = 4,440",
+  "num.i23": "how far apart are they?",
+  "num.i23.why": "66.5 − 23.5 = 43; × 111 = 4,773",
+  "num.i24": "how far apart are they?",
+  "num.i24.why": "60 − 35 = 25; × 111 = 2,775",
+  "num.i25": "how far apart are they?",
+  "num.i25.why": "45 − 0 = 45; × 111 = 4,995",
+  "num.i26": "how much falls in the year?",
+  "num.i26.why": "2 + 3 + 40 + 55 = 100; so no desert",
+  "num.i27": "how much falls in the year?",
+  "num.i27.why": "60 + 70 + 80 + 30 = 240; so no desert",
+  "num.i28": "how much falls in the year?",
+  "num.i28.why": "0 + 1 + 0 + 3 = 4; so a desert",
+  "num.i29": "how much falls in the year?",
+  "num.i29.why": "25 + 20 + 25 + 30 = 100; so no desert",
+  "cause": "what does most to explain this?",
+  "cause.r1": "near the equator the noon sun is high all year",
+  "cause.r2": "far north, tilted toward the sun",
+  "cause.r3": "Miami is much farther south",
+  "cause.r4": "the sun stays low even in July",
+  "cause.r5": "light comes in low, and for months none at all",
+  "cause.r6": "days and sun height barely change there",
+  "cause.r7": "farther north, lower sun",
+  "cause.r8": "farther from the equator",
+  "cause.r9": "almost 6 km up it is about 35 degrees colder",
+  "cause.r10": "Quito lies at 2,850 meters",
+  "cause.r11": "each belt upward is cooler",
+  "cause.r12": "in an hour you climb through belts of climate",
+  "cause.r13": "Denver lies a mile higher",
+  "cause.r14": "upward it cools fast",
+  "cause.r15": "most of it is above 4,000 meters",
+  "cause.r16": "the summit is over 4,000 meters up",
+  "cause.r17": "cold water beside San Francisco, land all round St. Louis",
+  "cause.r18": "warm water and west winds reach Ireland",
+  "cause.r19": "water around Dublin warms and cools slowly",
+  "cause.r20": "warm water flows up the coast",
+  "cause.r21": "winter wind comes off Asia there, off water here",
+  "cause.r22": "water takes long to warm",
+  "cause.r23": "land changes faster than water",
+  "cause.r24": "a cold current runs along Peru",
+  "cause.r25": "air sinks there, warms and dries",
+  "cause.r26": "hot, damp air rises and cools",
+  "cause.r27": "in both belts air sinks",
+  "cause.r28": "air rises and rains out, then sinks dry on the far side",
+  "cause.r29": "the far side of the range lies under sinking air",
+  "cause.r30": "a belt of sinking air lies over it",
+  "cause.r31": "the place where air rises shifts",
+  "cause.r32": "damp air has lost its water on the way up",
+  "cause.l": "the height of the sun and the length of the days",
+  "cause.h": "6.5 degrees colder for each kilometer upward, on average",
+  "cause.s": "water warms and cools slowly; currents bring warm or cold water",
+  "cause.w": "rising air cools and rains out; sinking air warms and dries"
+ }
+}

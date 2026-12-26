@@ -1,0 +1,1199 @@
+{
+ "topic": "tax-brackets-marginal-rates",
+ "learner": "self",
+ "understand": {
+  "layers": "the income is cut into layers; each layer has its own rate; a higher layer never changes the ones below",
+  "marginal": "marginal rate: the rate on the next dollar",
+  "average": "average (effective) rate: the whole tax shared by the whole income; it lies below the top rate as soon as two layers are filled, and equals it if only the first layer is used",
+  "use": "the marginal rate answers what a change costs; the average rate answers how much of all is paid",
+  "creep": "if pay rises only as fast as prices and the lines stay put, more is taxed though nothing more can be bought; US lines are moved for prices each year (IRS)",
+  "cliff": "a bracket never makes a raise a loss; some help for low pay can shrink when pay rises, and that is another rule",
+  "real": "US 2026, single: 10% up to 12,400 dollars of taxable income, 12% above that up to 50,400, then 22% and more (IRS)"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells which rate answers a question"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out tax in three layers, the tax on more pay, and the average rate"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds the slip in what is said about brackets"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "designs layers and tests them on invented people"
+  }
+ },
+ "errors": {
+  "top-rate-on-all": {
+   "looks": "takes the highest rate for all of it",
+   "suggests": "it is the rate people name",
+   "next": "how much lies in each layer?"
+  },
+  "forgets-a-layer": {
+   "looks": "leaves out one layer",
+   "suggests": "there are three of them",
+   "next": "write one line for each layer"
+  },
+  "first-rate-on-all": {
+   "looks": "takes the lowest rate for all of it",
+   "suggests": "it is the first in the table",
+   "next": "what happens above the first line?"
+  },
+  "wrong-layer": {
+   "looks": "takes the rate of another layer",
+   "suggests": "the rates stand close together",
+   "next": "in which layer does the new money land?"
+  },
+  "taxes-it-all-again": {
+   "looks": "works out the tax on all of the pay",
+   "suggests": "the question sounds alike",
+   "next": "only the new dollars are asked for"
+  },
+  "gives-what-is-kept": {
+   "looks": "gives what is left",
+   "suggests": "the other side of the same sum",
+   "next": "is the tax asked for, or the rest?"
+  },
+  "average-of-the-rates": {
+   "looks": "takes the middle of the rates",
+   "suggests": "average sounds like it",
+   "next": "share the whole tax by the whole income"
+  },
+  "marginal-for-average": {
+   "looks": "gives the rate of the top layer",
+   "suggests": "it is also called the rate",
+   "next": "that is the next dollar; the question is about all of them"
+  },
+  "raise-is-a-loss": {
+   "looks": "thinks that a raise can lose money by a bracket",
+   "suggests": "many people say so",
+   "next": "which dollars pay the higher rate?"
+  },
+  "lines-never-move": {
+   "looks": "forgets that prices or lines move",
+   "suggests": "the table looks fixed",
+   "next": "what can the pay buy now?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by the sound of it",
+   "next": "read the scene again: what follows from it?"
+  },
+  "whichrateanswersit-as-m": {
+   "looks": "puts something else under “the rate on the next dollar”",
+   "suggests": "may think that the top rate answers every question",
+   "next": "is it about a change, or about all of the income?"
+  },
+  "whichrateanswersit-as-a": {
+   "looks": "puts something else under “the average rate”",
+   "suggests": "may think that average is always the fair number",
+   "next": "is it about everything, or only about some new dollars?"
+  },
+  "whichrateanswersit-as-n": {
+   "looks": "puts something else under “no tax rate”",
+   "suggests": "may think that no rate is meant because the question does not name one",
+   "next": "would a rate of any kind help here?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-rate-answers-it",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whichrateanswersit",
+    "groups": {
+     "m": "the rate on the next dollar",
+     "a": "the average rate",
+     "n": "no tax rate"
+    },
+    "items": [
+     {
+      "t": "Overtime brings 100 more; how much of it goes to tax?",
+      "g": "m",
+      "e": {
+       "a": "whichrateanswersit-as-a",
+       "n": "whichrateanswersit-as-n"
+      }
+     },
+     {
+      "t": "What does a deduction of 500 save?",
+      "g": "m",
+      "e": {
+       "a": "whichrateanswersit-as-a",
+       "n": "whichrateanswersit-as-n"
+      }
+     },
+     {
+      "t": "Is an extra shift worth it, after tax?",
+      "g": "m",
+      "e": {
+       "a": "whichrateanswersit-as-a",
+       "n": "whichrateanswersit-as-n"
+      }
+     },
+     {
+      "t": "Kim sells one more painting; what is left of the price?",
+      "g": "m",
+      "e": {
+       "a": "whichrateanswersit-as-a",
+       "n": "whichrateanswersit-as-n"
+      }
+     },
+     {
+      "t": "What part of the bonus goes to tax?",
+      "g": "m",
+      "e": {
+       "a": "whichrateanswersit-as-a",
+       "n": "whichrateanswersit-as-n"
+      }
+     },
+     {
+      "t": "Is it cheaper to give 50 to a club that is deductible?",
+      "g": "m",
+      "e": {
+       "a": "whichrateanswersit-as-a",
+       "n": "whichrateanswersit-as-n"
+      }
+     },
+     {
+      "t": "Rent of 200 is added to the pay: how large is the tax on it?",
+      "g": "m",
+      "e": {
+       "a": "whichrateanswersit-as-a",
+       "n": "whichrateanswersit-as-n"
+      }
+     },
+     {
+      "t": "Half a day less work: how much less tax?",
+      "g": "m",
+      "e": {
+       "a": "whichrateanswersit-as-a",
+       "n": "whichrateanswersit-as-n"
+      }
+     },
+     {
+      "t": "Dan puts 1,000 into a plan before tax; what does he save now?",
+      "g": "m",
+      "e": {
+       "a": "whichrateanswersit-as-a",
+       "n": "whichrateanswersit-as-n"
+      }
+     },
+     {
+      "t": "The last dollar earned in December: how much of it is kept?",
+      "g": "m",
+      "e": {
+       "a": "whichrateanswersit-as-a",
+       "n": "whichrateanswersit-as-n"
+      }
+     },
+     {
+      "t": "Which share of everything earned went to tax last year?",
+      "g": "a",
+      "e": {
+       "m": "whichrateanswersit-as-m",
+       "n": "whichrateanswersit-as-n"
+      }
+     },
+     {
+      "t": "Two families compare how heavy the tax was for each, all in all",
+      "g": "a",
+      "e": {
+       "m": "whichrateanswersit-as-m",
+       "n": "whichrateanswersit-as-n"
+      }
+     },
+     {
+      "t": "Of each 100 dollars of the whole year, how many were paid?",
+      "g": "a",
+      "e": {
+       "m": "whichrateanswersit-as-m",
+       "n": "whichrateanswersit-as-n"
+      }
+     },
+     {
+      "t": "A town compares the tax burden of low and of high incomes",
+      "g": "a",
+      "e": {
+       "m": "whichrateanswersit-as-m",
+       "n": "whichrateanswersit-as-n"
+      }
+     },
+     {
+      "t": "How much of the year did one work for the tax, in days?",
+      "g": "a",
+      "e": {
+       "m": "whichrateanswersit-as-m",
+       "n": "whichrateanswersit-as-n"
+      }
+     },
+     {
+      "t": "Mara wants to know what all layers come to together, in percent",
+      "g": "a",
+      "e": {
+       "m": "whichrateanswersit-as-m",
+       "n": "whichrateanswersit-as-n"
+      }
+     },
+     {
+      "t": "Tax 3,000, income 30,000: which rate is that?",
+      "g": "a",
+      "e": {
+       "m": "whichrateanswersit-as-m",
+       "n": "whichrateanswersit-as-n"
+      }
+     },
+     {
+      "t": "Which rate stands behind “She paid 14% of all she earned”?",
+      "g": "a",
+      "e": {
+       "m": "whichrateanswersit-as-m",
+       "n": "whichrateanswersit-as-n"
+      }
+     },
+     {
+      "t": "Did the tax of the whole year weigh more than ten years ago?",
+      "g": "a",
+      "e": {
+       "m": "whichrateanswersit-as-m",
+       "n": "whichrateanswersit-as-n"
+      }
+     },
+     {
+      "t": "Of a full pay of 40,000, which part arrived, looking back?",
+      "g": "a",
+      "e": {
+       "m": "whichrateanswersit-as-m",
+       "n": "whichrateanswersit-as-n"
+      }
+     },
+     {
+      "t": "By which day does the return have to be sent?",
+      "g": "n",
+      "e": {
+       "m": "whichrateanswersit-as-m",
+       "a": "whichrateanswersit-as-a"
+      }
+     },
+     {
+      "t": "Did the boss count all hours?",
+      "g": "n",
+      "e": {
+       "m": "whichrateanswersit-as-m",
+       "a": "whichrateanswersit-as-a"
+      }
+     },
+     {
+      "t": "Which form shows the wages of the year?",
+      "g": "n",
+      "e": {
+       "m": "whichrateanswersit-as-m",
+       "a": "whichrateanswersit-as-a"
+      }
+     },
+     {
+      "t": "How high is the rent in the new town?",
+      "g": "n",
+      "e": {
+       "m": "whichrateanswersit-as-m",
+       "a": "whichrateanswersit-as-a"
+      }
+     },
+     {
+      "t": "Who may sign for a child of 13?",
+      "g": "n",
+      "e": {
+       "m": "whichrateanswersit-as-m",
+       "a": "whichrateanswersit-as-a"
+      }
+     },
+     {
+      "t": "Is the interest on the card higher than on the loan?",
+      "g": "n",
+      "e": {
+       "m": "whichrateanswersit-as-m",
+       "a": "whichrateanswersit-as-a"
+      }
+     },
+     {
+      "t": "Does the library pay its helper by the hour?",
+      "g": "n",
+      "e": {
+       "m": "whichrateanswersit-as-m",
+       "a": "whichrateanswersit-as-a"
+      }
+     },
+     {
+      "t": "How much did Jo work in May?",
+      "g": "n",
+      "e": {
+       "m": "whichrateanswersit-as-m",
+       "a": "whichrateanswersit-as-a"
+      }
+     },
+     {
+      "t": "Which papers should be kept, and for how long?",
+      "g": "n",
+      "e": {
+       "m": "whichrateanswersit-as-m",
+       "a": "whichrateanswersit-as-a"
+      }
+     },
+     {
+      "t": "Is this letter really from the tax office?",
+      "g": "n",
+      "e": {
+       "m": "whichrateanswersit-as-m",
+       "a": "whichrateanswersit-as-a"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pour-it-into-the-layers",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pouritintothelayers",
+    "items": [
+     {
+      "id": "i1",
+      "show": "10% up to $10,000, 20% from there to $20,000, 30% above. Jamal’s taxed income: $26,000.",
+      "a": "$4,800",
+      "no": {
+       "$5,800": "wrong-layer",
+       "$7,800": "top-rate-on-all"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Layers: 10% to $10,000, 20% to $20,000, 30% above. Zoe has $31,000 and earns $1,500 more.",
+      "a": "$450",
+      "no": {
+       "$9,750": "taxes-it-all-again",
+       "$1,050": "gives-what-is-kept"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Sami paid $10,400 of tax on $80,000. The rates of the layers: 5% and 20%.",
+      "a": "13%",
+      "no": {
+       "25%": "does-not-fit-the-scene",
+       "20%": "marginal-for-average"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Made-up country: 10% up to $10,000, 20% from there to $30,000, 30% above. Amara has $49,000.",
+      "a": "$10,700",
+      "no": {
+       "$12,700": "wrong-layer",
+       "$5,000": "forgets-a-layer"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Leo’s taxed income goes from $24,000 to $25,000. Rates: 10% below $10,000, 20% up to $20,000, 30% above.",
+      "a": "$300",
+      "no": {
+       "$100": "first-rate-on-all",
+       "$700": "gives-what-is-kept"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Income $25,000, tax in all $4,500. Chloe’s layers were taxed at 6% and 20%.",
+      "a": "18%",
+      "no": {
+       "20%": "marginal-for-average",
+       "9%": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Ben has a taxed income of $28,000. The layers: 10% up to $10,000, 20% from there to $20,000, 30% above.",
+      "a": "$5,400",
+      "no": {
+       "$4,400": "forgets-a-layer",
+       "$2,400": "forgets-a-layer"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A raise of $600 for Nia, who had $40,000. Below $10,000 the rate is 10%, then 20% up to $20,000, then 30%.",
+      "a": "$180",
+      "no": {
+       "$120": "wrong-layer",
+       "$30": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Two layers, 10% and 25%. All in all Nia paid $3,000 on $20,000.",
+      "a": "15%",
+      "no": {
+       "7.5%": "does-not-fit-the-scene",
+       "10%": "first-rate-on-all"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "10% up to $10,000, 20% from there to $30,000, 30% above. Kiri’s taxed income: $39,000.",
+      "a": "$7,700",
+      "no": {
+       "$11,700": "top-rate-on-all",
+       "$9,700": "wrong-layer"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Layers: 10% to $10,000, 20% to $20,000, 30% above. Hana has $40,000 and earns $300 more.",
+      "a": "$90",
+      "no": {
+       "$12,090": "taxes-it-all-again",
+       "$210": "gives-what-is-kept"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Ivo paid $15,200 of tax on $80,000. The rates of the layers: 6% and 20%.",
+      "a": "19%",
+      "no": {
+       "26%": "does-not-fit-the-scene",
+       "20%": "marginal-for-average"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Made-up country: 10% up to $10,000, 20% from there to $20,000, 30% above. Priya has $32,000.",
+      "a": "$6,600",
+      "no": {
+       "$3,200": "first-rate-on-all",
+       "$9,600": "top-rate-on-all"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Sami’s taxed income goes from $40,000 to $40,500. Rates: 10% below $10,000, 20% up to $20,000, 30% above.",
+      "a": "$150",
+      "no": {
+       "$350": "gives-what-is-kept",
+       "$25": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Income $30,000, tax in all $4,200. Leo’s layers were taxed at 5% and 25%.",
+      "a": "14%",
+      "no": {
+       "7%": "does-not-fit-the-scene",
+       "25%": "marginal-for-average"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Ivo has a taxed income of $46,000. The layers: 10% up to $10,000, 20% from there to $30,000, 30% above.",
+      "a": "$9,800",
+      "no": {
+       "$4,800": "forgets-a-layer",
+       "$4,600": "first-rate-on-all"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A raise of $1,300 for Diego, who had $12,000. Below $10,000 the rate is 10%, then 20% up to $20,000, then 30%.",
+      "a": "$260",
+      "no": {
+       "$130": "wrong-layer",
+       "$65": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Two layers, 5% and 20%. All in all Ben paid $1,800 on $20,000.",
+      "a": "9%",
+      "no": {
+       "4.5%": "does-not-fit-the-scene",
+       "5%": "first-rate-on-all"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "10% up to $10,000, 20% from there to $20,000, 30% above. Ivo’s taxed income: $27,000.",
+      "a": "$5,100",
+      "no": {
+       "$6,100": "wrong-layer",
+       "$8,100": "top-rate-on-all"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Layers: 10% to $10,000, 20% to $20,000, 30% above. Emre has $18,000 and earns $1,500 more.",
+      "a": "$300",
+      "no": {
+       "$3,900": "taxes-it-all-again",
+       "$1,200": "gives-what-is-kept"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Farah paid $2,600 of tax on $20,000. The rates of the layers: 6% and 20%.",
+      "a": "13%",
+      "no": {
+       "26%": "does-not-fit-the-scene",
+       "20%": "marginal-for-average"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Made-up country: 10% up to $10,000, 20% from there to $20,000, 30% above. Mina has $37,000.",
+      "a": "$8,100",
+      "no": {
+       "$11,100": "top-rate-on-all",
+       "$3,000": "forgets-a-layer"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Ivo’s taxed income goes from $18,000 to $18,400. Rates: 10% below $10,000, 20% up to $20,000, 30% above.",
+      "a": "$80",
+      "no": {
+       "$20": "does-not-fit-the-scene",
+       "$120": "wrong-layer"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Income $60,000, tax in all $5,400. Uma’s layers were taxed at 5% and 25%.",
+      "a": "9%",
+      "no": {
+       "4.5%": "does-not-fit-the-scene",
+       "15%": "average-of-the-rates"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Leo has a taxed income of $25,000. The layers: 10% up to $10,000, 20% from there to $20,000, 30% above.",
+      "a": "$4,500",
+      "no": {
+       "$2,500": "first-rate-on-all",
+       "$3,500": "forgets-a-layer"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A raise of $400 for Leo, who had $40,000. Below $10,000 the rate is 10%, then 20% up to $20,000, then 30%.",
+      "a": "$120",
+      "no": {
+       "$40": "first-rate-on-all",
+       "$80": "wrong-layer"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two layers, 10% and 30%. All in all Goran paid $2,600 on $20,000.",
+      "a": "13%",
+      "no": {
+       "6.5%": "does-not-fit-the-scene",
+       "10%": "first-rate-on-all"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "10% up to $10,000, 20% from there to $30,000, 30% above. Emre’s taxed income: $36,000.",
+      "a": "$6,800",
+      "no": {
+       "$10,800": "top-rate-on-all",
+       "$8,800": "wrong-layer"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Layers: 10% to $10,000, 20% to $20,000, 30% above. Chloe has $7,000 and earns $800 more.",
+      "a": "$80",
+      "no": {
+       "$720": "gives-what-is-kept",
+       "$160": "wrong-layer"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Yara paid $7,200 of tax on $60,000. The rates of the layers: 5% and 25%.",
+      "a": "12%",
+      "no": {
+       "25%": "marginal-for-average",
+       "30%": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Made-up country: 10% up to $10,000, 20% from there to $30,000, 30% above. Emre has $38,000.",
+      "a": "$7,400",
+      "no": {
+       "$2,400": "forgets-a-layer",
+       "$9,400": "wrong-layer"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Leo’s taxed income goes from $15,000 to $16,000. Rates: 10% below $10,000, 20% up to $20,000, 30% above.",
+      "a": "$200",
+      "no": {
+       "$50": "does-not-fit-the-scene",
+       "$3,200": "taxes-it-all-again"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Income $20,000, tax in all $3,600. Tia’s layers were taxed at 6% and 22%.",
+      "a": "18%",
+      "no": {
+       "9%": "does-not-fit-the-scene",
+       "28%": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Priya has a taxed income of $33,000. The layers: 10% up to $10,000, 20% from there to $20,000, 30% above.",
+      "a": "$6,900",
+      "no": {
+       "$3,000": "forgets-a-layer",
+       "$5,900": "forgets-a-layer"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "A raise of $300 for Chloe, who had $15,000. Below $10,000 the rate is 10%, then 20% up to $20,000, then 30%.",
+      "a": "$60",
+      "no": {
+       "$15": "does-not-fit-the-scene",
+       "$30": "wrong-layer"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Two layers, 5% and 30%. All in all Uma paid $2,750 on $25,000.",
+      "a": "11%",
+      "no": {
+       "5%": "first-rate-on-all",
+       "5.5%": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-layers-say",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatthelayerssay",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Bella says: “I turned down 1,000 more a year. It would have put me into the 22% layer.” All of it would have been taxed at 22%.",
+      "a": "780 dollars a year",
+      "no": {
+       "nothing, she was clever": "raise-is-a-loss",
+       "220 dollars a year": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Marco says: “I am in the 12% bracket, so I pay 12% of my income.”",
+      "a": "He pays less than 12% of all.",
+      "no": {
+       "He pays exactly 12% of all.": "marginal-for-average",
+       "He pays more than 12% of all.": "top-rate-on-all"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "All of Ina’s taxed income lies in the first layer, at 10%.",
+      "a": "They are equal.",
+      "no": {
+       "The average is lower.": "average-of-the-rates",
+       "The average is higher.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Prices rise by 5%, and so does the pay of Lars, who fills two layers. The lines of the layers stay put.",
+      "a": "a bit less than before",
+      "no": {
+       "exactly the same as before": "lines-never-move",
+       "5% more": "lines-never-move"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Each year the US moves the lines of its brackets for rising prices.",
+      "a": "a higher tax for the same buying power",
+      "no": {
+       "that anybody pays the top rate": "does-not-fit-the-scene",
+       "that prices rise at all": "lines-never-move"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A taxed income of 10,001 dollars. The line is at 10,000; above it 20%, below it 10%.",
+      "a": "20 cents",
+      "no": {
+       "about 1,000 dollars": "top-rate-on-all",
+       "2,000.20 dollars": "top-rate-on-all"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Omar gets 50 more a week and loses help with the rent that ended at his old pay. “The bracket did it.”",
+      "a": "the rule of the rent help",
+      "no": {
+       "the first layer of the tax": "raise-is-a-loss",
+       "the average rate": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Two friends: “My bracket is 22%.” “My average is 13%.”",
+      "a": "Yes, they answer two questions.",
+      "no": {
+       "No, one of them must be wrong.": "marginal-for-average",
+       "Only for a person with two jobs.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A deduction of 1,000 for somebody whose top layer is 24%.",
+      "a": "the one of the top layer",
+      "no": {
+       "the average of all layers": "average-of-the-rates",
+       "the one of the first layer": "first-rate-on-all"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Rich people pay the top rate on everything.”",
+      "a": "the rate of the first layer",
+      "no": {
+       "the top rate": "top-rate-on-all",
+       "nothing at all": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A country has one rate for all, 20%, from the first dollar on.",
+      "a": "not at all",
+      "no": {
+       "The average is lower.": "average-of-the-rates",
+       "The next dollar pays more.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Tax on 20,000: 3,000. Tax on 21,000: 3,200.",
+      "a": "20%",
+      "no": {
+       "about 15%": "marginal-for-average",
+       "32%": "taxes-it-all-again"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Nadia’s bonus of 2,000 arrives with 30% held back. Her top layer is 12%.",
+      "a": "The return settles it by the layers.",
+      "no": {
+       "Bonuses always pay 30%.": "does-not-fit-the-scene",
+       "All her pay is now taxed at 30%.": "top-rate-on-all"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“The tax went from 10% to 12%, so I pay 2 dollars more on each 100 I earn.”",
+      "a": "only on those above the line",
+      "no": {
+       "on all of them, from the first on": "top-rate-on-all",
+       "only on those below the line": "wrong-layer"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Income 40,000, standard deduction 16,000.",
+      "a": "24,000",
+      "no": {
+       "40,000": "does-not-fit-the-scene",
+       "56,000": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A chart shows stairs: 10, 20, 30%. Somebody stands on the third stair.",
+      "a": "The lower stairs still count.",
+      "no": {
+       "Stairs always go down.": "does-not-fit-the-scene",
+       "One leaves the first two behind.": "top-rate-on-all"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Yusuf wants to work out whether Saturday work pays.",
+      "a": "the rate on the next dollars",
+      "no": {
+       "the average rate of last year": "marginal-for-average",
+       "the rate of the first layer": "first-rate-on-all"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Layers: 10% to 10,000, then 20%. Tax for 15,000? Somebody writes 3,000.",
+      "a": "20% was used for all of it.",
+      "no": {
+       "10% was used for all of it.": "first-rate-on-all",
+       "The second layer was forgotten.": "forgets-a-layer"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Layers: 10% up to 10,000, then 20%. The taxed income is 15,000. Somebody writes: “The tax is 1,500.”",
+      "a": "10% was used for all of it.",
+      "no": {
+       "20% was used for all of it.": "top-rate-on-all",
+       "The first layer was left out.": "forgets-a-layer"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“If the top rate goes up, my tax goes up.” Her income ends in the second of seven layers.",
+      "a": "Hers stays as it is.",
+      "no": {
+       "Hers goes up a little.": "top-rate-on-all",
+       "Hers goes down, as others pay more.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A map shows US states: one with a flat rate, one with nine layers, one with no income tax.",
+      "a": "The federal tax is only one part.",
+      "no": {
+       "The states choose the federal rate.": "does-not-fit-the-scene",
+       "People pay the highest rate of any state.": "top-rate-on-all"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Pay rises from 30,000 to 33,000, prices rise by 10%.",
+      "a": "no, the pay buys the same",
+      "no": {
+       "yes, by 3,000": "lines-never-move",
+       "yes, by 10%": "lines-never-move"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A couple adds up both pays. The lines for couples lie higher.",
+      "a": "Each kind of household has its own lines.",
+      "no": {
+       "Couples pay no tax on one of the pays.": "does-not-fit-the-scene",
+       "Tables are only for tax experts.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A teacher asks for one number that is always smaller than the top rate, once two layers are filled.",
+      "a": "the average rate",
+      "no": {
+       "the rate on the next dollar": "marginal-for-average",
+       "the rate of a sales tax": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“A raise puts more in my pocket, whatever the bracket.”",
+      "a": "yes, as long as the rate is below 100%",
+      "no": {
+       "no, never above a line": "raise-is-a-loss",
+       "only for the first raise in a year": "raise-is-a-loss"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "On the web: a table with brackets of 2019.",
+      "a": "The lines have moved since then.",
+      "no": {
+       "Brackets did not exist in 2019.": "does-not-fit-the-scene",
+       "None, a table is a table.": "lines-never-move"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Leon’s income falls from 32,000 to 28,000. The line lies at 30,000.",
+      "a": "at that of the upper layer",
+      "no": {
+       "at that of the lower layer": "wrong-layer",
+       "at the average of both": "average-of-the-rates"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A country has layers 0%, 15% and 25%. Income 8,000, the first line at 9,000.",
+      "a": "nothing",
+      "no": {
+       "15% of 8,000": "wrong-layer",
+       "a third of 40%": "average-of-the-rates"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Jo adds the rates 10, 20 and 30. “I pay 60%!”",
+      "a": "the tax of each layer, in dollars",
+      "no": {
+       "the lines between the layers": "does-not-fit-the-scene",
+       "the first and the last rate only": "average-of-the-rates"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Somebody says: “Layers are fair.” Somebody else: “One rate for all is fair.”",
+      "a": "what each person would pay",
+      "no": {
+       "which of the two is a better person": "does-not-fit-the-scene",
+       "that both pay the same": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "build-your-own-layers",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper, pencil, a ruler",
+   "setup": "a made-up country with these layers: {t}\nthree invented people: Ama has 8,000, Bo 20,000, Cy 60,000 of taxed income",
+   "ask": "draw three tall glasses with lines at the edges of the layers, and fill them | work out the tax of each person, layer by layer | work out each average rate: tax shared by income | compare: {k} | each of the three earns 1,000 more: how much of it does each keep? | now change one rate or one line; before you work it out, say who will notice it | write one reason why somebody would like your change and one why somebody would not",
+   "watch": [
+    {
+     "see": "Cy’s tax is the top rate times 60,000",
+     "means": "the lower layers were lost",
+     "next": "fill the glass from below, line by line"
+    },
+    {
+     "see": "an average rate is above the top rate",
+     "means": "that cannot happen",
+     "next": "look for a tax that was counted twice"
+    },
+    {
+     "see": "your change touches nobody of the three",
+     "means": "that is worth knowing",
+     "next": "whose income would have to be how high?"
+    },
+    {
+     "see": "you wrote that one table is the fair one",
+     "means": "people weigh fairness differently",
+     "next": "write what the other side would say"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "10% up to 10,000; 20% up to 40,000; 30% above",
+      "k": "Ama 800, Bo 3,000, Cy 13,000; 10%, 15% and about 21.7%"
+     },
+     {
+      "t": "0% up to 10,000; 25% above",
+      "k": "Ama 0, Bo 2,500, Cy 12,500; 0%, 12.5% and about 20.8%"
+     },
+     {
+      "t": "one rate for all: 15%",
+      "k": "Ama 1,200, Bo 3,000, Cy 9,000; 15% for each"
+     },
+     {
+      "t": "5% up to 20,000; 10% up to 50,000; 40% above",
+      "k": "Ama 400, Bo 1,000, Cy 8,000; 5%, 5% and about 13.3%"
+     },
+     {
+      "t": "12% up to 8,000; 22% above",
+      "k": "Ama 960, Bo 3,600, Cy 12,400; 12%, 18% and about 20.7%"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "credits, refunds, the return": "tax-filing-basics",
+  "what a deduction saves": "tax-deductions-vs-credits",
+  "which table is fair": "never scored"
+ },
+ "sources": [
+  "https://www.irs.gov/filing/federal-income-tax-rates-and-brackets",
+  "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill"
+ ],
+ "lines": {
+  "whichrateanswersit": "which number do you need to answer this?",
+  "whichrateanswersit.m": "it is about a change: a bit more or a bit less income",
+  "whichrateanswersit.a": "it is about the whole tax and the whole income",
+  "whichrateanswersit.n": "the answer lies somewhere else",
+  "pouritintothelayers.i1": "How much is the tax in all?",
+  "pouritintothelayers.i1.why": "10% of 10,000 is 1,000; 20% of 10,000 is 2,000; 30% of 6,000 is 1,800; together 4,800",
+  "pouritintothelayers.i2": "How much tax falls on the new money?",
+  "pouritintothelayers.i2.why": "the new 1,500 lie in the layer of 30%; 30% of 1,500 is 450",
+  "pouritintothelayers.i3": "What is the average rate?",
+  "pouritintothelayers.i3.why": "10,400 shared by 80,000 is 0.13, and that is 13%",
+  "pouritintothelayers.i4": "How much is the tax in all?",
+  "pouritintothelayers.i4.why": "10% of 10,000 is 1,000; 20% of 20,000 is 4,000; 30% of 19,000 is 5,700; together 10,700",
+  "pouritintothelayers.i5": "How much tax falls on the new money?",
+  "pouritintothelayers.i5.why": "the new 1,000 lie in the layer of 30%; 30% of 1,000 is 300",
+  "pouritintothelayers.i6": "What is the average rate?",
+  "pouritintothelayers.i6.why": "4,500 shared by 25,000 is 0.18, and that is 18%",
+  "pouritintothelayers.i7": "How much is the tax in all?",
+  "pouritintothelayers.i7.why": "10% of 10,000 is 1,000; 20% of 10,000 is 2,000; 30% of 8,000 is 2,400; together 5,400",
+  "pouritintothelayers.i8": "How much tax falls on the new money?",
+  "pouritintothelayers.i8.why": "the new 600 lie in the layer of 30%; 30% of 600 is 180",
+  "pouritintothelayers.i9": "What is the average rate?",
+  "pouritintothelayers.i9.why": "3,000 shared by 20,000 is 0.15, and that is 15%",
+  "pouritintothelayers.i10": "How much is the tax in all?",
+  "pouritintothelayers.i10.why": "10% of 10,000 is 1,000; 20% of 20,000 is 4,000; 30% of 9,000 is 2,700; together 7,700",
+  "pouritintothelayers.i11": "How much tax falls on the new money?",
+  "pouritintothelayers.i11.why": "the new 300 lie in the layer of 30%; 30% of 300 is 90",
+  "pouritintothelayers.i12": "What is the average rate?",
+  "pouritintothelayers.i12.why": "15,200 shared by 80,000 is 0.19, and that is 19%",
+  "pouritintothelayers.i13": "How much is the tax in all?",
+  "pouritintothelayers.i13.why": "10% of 10,000 is 1,000; 20% of 10,000 is 2,000; 30% of 12,000 is 3,600; together 6,600",
+  "pouritintothelayers.i14": "How much tax falls on the new money?",
+  "pouritintothelayers.i14.why": "the new 500 lie in the layer of 30%; 30% of 500 is 150",
+  "pouritintothelayers.i15": "What is the average rate?",
+  "pouritintothelayers.i15.why": "4,200 shared by 30,000 is 0.14, and that is 14%",
+  "pouritintothelayers.i16": "How much is the tax in all?",
+  "pouritintothelayers.i16.why": "10% of 10,000 is 1,000; 20% of 20,000 is 4,000; 30% of 16,000 is 4,800; together 9,800",
+  "pouritintothelayers.i17": "How much tax falls on the new money?",
+  "pouritintothelayers.i17.why": "the new 1,300 lie in the layer of 20%; 20% of 1,300 is 260",
+  "pouritintothelayers.i18": "What is the average rate?",
+  "pouritintothelayers.i18.why": "1,800 shared by 20,000 is 0.09, and that is 9%",
+  "pouritintothelayers.i19": "How much is the tax in all?",
+  "pouritintothelayers.i19.why": "10% of 10,000 is 1,000; 20% of 10,000 is 2,000; 30% of 7,000 is 2,100; together 5,100",
+  "pouritintothelayers.i20": "How much tax falls on the new money?",
+  "pouritintothelayers.i20.why": "the new 1,500 lie in the layer of 20%; 20% of 1,500 is 300",
+  "pouritintothelayers.i21": "What is the average rate?",
+  "pouritintothelayers.i21.why": "2,600 shared by 20,000 is 0.13, and that is 13%",
+  "pouritintothelayers.i22": "How much is the tax in all?",
+  "pouritintothelayers.i22.why": "10% of 10,000 is 1,000; 20% of 10,000 is 2,000; 30% of 17,000 is 5,100; together 8,100",
+  "pouritintothelayers.i23": "How much tax falls on the new money?",
+  "pouritintothelayers.i23.why": "the new 400 lie in the layer of 20%; 20% of 400 is 80",
+  "pouritintothelayers.i24": "What is the average rate?",
+  "pouritintothelayers.i24.why": "5,400 shared by 60,000 is 0.09, and that is 9%",
+  "pouritintothelayers.i25": "How much is the tax in all?",
+  "pouritintothelayers.i25.why": "10% of 10,000 is 1,000; 20% of 10,000 is 2,000; 30% of 5,000 is 1,500; together 4,500",
+  "pouritintothelayers.i26": "How much tax falls on the new money?",
+  "pouritintothelayers.i26.why": "the new 400 lie in the layer of 30%; 30% of 400 is 120",
+  "pouritintothelayers.i27": "What is the average rate?",
+  "pouritintothelayers.i27.why": "2,600 shared by 20,000 is 0.13, and that is 13%",
+  "pouritintothelayers.i28": "How much is the tax in all?",
+  "pouritintothelayers.i28.why": "10% of 10,000 is 1,000; 20% of 20,000 is 4,000; 30% of 6,000 is 1,800; together 6,800",
+  "pouritintothelayers.i29": "How much tax falls on the new money?",
+  "pouritintothelayers.i29.why": "the new 800 lie in the layer of 10%; 10% of 800 is 80",
+  "pouritintothelayers.i30": "What is the average rate?",
+  "pouritintothelayers.i30.why": "7,200 shared by 60,000 is 0.12, and that is 12%",
+  "pouritintothelayers.i31": "How much is the tax in all?",
+  "pouritintothelayers.i31.why": "10% of 10,000 is 1,000; 20% of 20,000 is 4,000; 30% of 8,000 is 2,400; together 7,400",
+  "pouritintothelayers.i32": "How much tax falls on the new money?",
+  "pouritintothelayers.i32.why": "the new 1,000 lie in the layer of 20%; 20% of 1,000 is 200",
+  "pouritintothelayers.i33": "What is the average rate?",
+  "pouritintothelayers.i33.why": "3,600 shared by 20,000 is 0.18, and that is 18%",
+  "pouritintothelayers.i34": "How much is the tax in all?",
+  "pouritintothelayers.i34.why": "10% of 10,000 is 1,000; 20% of 10,000 is 2,000; 30% of 13,000 is 3,900; together 6,900",
+  "pouritintothelayers.i35": "How much tax falls on the new money?",
+  "pouritintothelayers.i35.why": "the new 300 lie in the layer of 20%; 20% of 300 is 60",
+  "pouritintothelayers.i36": "What is the average rate?",
+  "pouritintothelayers.i36.why": "2,750 shared by 25,000 is 0.11, and that is 11%",
+  "whatthelayerssay.i1": "What did it cost Bella?",
+  "whatthelayerssay.i1.why": "22% of 1,000 is 220; 1,000 less 220 is 780",
+  "whatthelayerssay.i2": "What is true if he fills two layers?",
+  "whatthelayerssay.i2.why": "the first layer pays 10%",
+  "whatthelayerssay.i3": "How do her two rates compare?",
+  "whatthelayerssay.i3.why": "with one layer the average is the same as the rate on the next dollar",
+  "whatthelayerssay.i4": "What can he buy after tax?",
+  "whatthelayerssay.i4.why": "more of his pay lies in the higher layer, while things cost 5% more",
+  "whatthelayerssay.i5": "What is that meant to prevent?",
+  "whatthelayerssay.i5.why": "pay that only follows prices should not climb the layers",
+  "whatthelayerssay.i6": "How much tax does the last dollar cost?",
+  "whatthelayerssay.i6.why": "one dollar lies in the second layer",
+  "whatthelayerssay.i7": "What did it?",
+  "whatthelayerssay.i7.why": "such help can end or shrink when pay grows; a bracket cannot do that",
+  "whatthelayerssay.i8": "Can both be true for one person?",
+  "whatthelayerssay.i8.why": "next dollar, and all dollars",
+  "whatthelayerssay.i9": "Which rate tells what it saves?",
+  "whatthelayerssay.i9.why": "the deduction takes the last dollars away",
+  "whatthelayerssay.i10": "What do they pay on their first 10,000 of taxed wages?",
+  "whatthelayerssay.i10.why": "everybody passes the same layers from below",
+  "whatthelayerssay.i11": "How do next-dollar and average rate differ?",
+  "whatthelayerssay.i11.why": "with one rate there are no layers",
+  "whatthelayerssay.i12": "Which rate holds for the last 1,000?",
+  "whatthelayerssay.i12.why": "3,200 less 3,000 is 200; 200 is 20% of 1,000",
+  "whatthelayerssay.i13": "What happens in the end?",
+  "whatthelayerssay.i13.why": "held back is not the same as due",
+  "whatthelayerssay.i14": "On which dollars is this true?",
+  "whatthelayerssay.i14.why": "those below it keep 10%",
+  "whatthelayerssay.i15": "How much goes into the layers?",
+  "whatthelayerssay.i15.why": "40,000 less 16,000 is 24,000",
+  "whatthelayerssay.i16": "What does the picture get wrong if one is not careful?",
+  "whatthelayerssay.i16.why": "the income fills all three steps",
+  "whatthelayerssay.i17": "What does he need?",
+  "whatthelayerssay.i17.why": "Saturday pay lies on top of the rest",
+  "whatthelayerssay.i18": "What went wrong?",
+  "whatthelayerssay.i18.why": "1,000 and 1,000 are 2,000",
+  "whatthelayerssay.i19": "What went wrong?",
+  "whatthelayerssay.i19.why": "the 5,000 above the line pay 20%",
+  "whatthelayerssay.i20": "What is right?",
+  "whatthelayerssay.i20.why": "the top layer is empty for her",
+  "whatthelayerssay.i21": "What does that mean for a person?",
+  "whatthelayerssay.i21.why": "state rules come on top, and they differ",
+  "whatthelayerssay.i22": "Is she richer before tax?",
+  "whatthelayerssay.i22.why": "10% of 30,000 is 3,000",
+  "whatthelayerssay.i23": "Why must one look at the right table?",
+  "whatthelayerssay.i23.why": "single, couple, one parent with children",
+  "whatthelayerssay.i24": "Which one is it?",
+  "whatthelayerssay.i24.why": "the lower layers pull it down",
+  "whatthelayerssay.i25": "Is this right for income tax alone?",
+  "whatthelayerssay.i25.why": "a part of each new dollar is kept",
+  "whatthelayerssay.i26": "What is the trouble with it?",
+  "whatthelayerssay.i26.why": "they are changed for prices each year",
+  "whatthelayerssay.i27": "At which rate does the first 2,000 of the fall save tax?",
+  "whatthelayerssay.i27.why": "from 32,000 down to 30,000 he leaves the upper layer",
+  "whatthelayerssay.i28": "How much is the tax?",
+  "whatthelayerssay.i28.why": "all of it lies in the layer of 0%",
+  "whatthelayerssay.i29": "What should be added instead?",
+  "whatthelayerssay.i29.why": "rates of different layers cannot be added",
+  "whatthelayerssay.i30": "What can sums decide here?",
+  "whatthelayerssay.i30.why": "what is fair is a question of values"
+ }
+}

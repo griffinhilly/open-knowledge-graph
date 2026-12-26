@@ -1,0 +1,261 @@
+{
+ "title": "Health insurance",
+ "intro": "You are learning how a health plan and a patient share the cost of care. You also learn where there is help.",
+ "errors": {
+  "skips-the-deductible": {
+   "means": "You may have left out the deductible, the part the patient pays first.",
+   "next": "What does the patient pay first?"
+  },
+  "stops-at-the-deductible": {
+   "means": "You may have stopped after the first part.",
+   "next": "What share of the rest does the patient pay?"
+  },
+  "ignores-the-cap": {
+   "means": "You may have gone past the most a patient pays in a year.",
+   "next": "Compare it with the maximum."
+  },
+  "pays-it-all": {
+   "means": "You may think that the patient pays the whole bill.",
+   "next": "Which part does the plan take over?"
+  },
+  "swaps-who-pays": {
+   "means": "You may have swapped the patient’s part and the plan’s part.",
+   "next": "Who is asked for: patient or plan?"
+  },
+  "forgets-the-premiums": {
+   "means": "You may have left out the premiums.",
+   "next": "Twelve premiums belong to the year."
+  },
+  "one-month-only": {
+   "means": "You may have counted the premium for one month only.",
+   "next": "How many months has the year?"
+  },
+  "forgets-the-care": {
+   "means": "You may have looked at the premium only.",
+   "next": "Add what the visits or the bill cost."
+  },
+  "low-premium-is-cheap": {
+   "means": "You may think that the lowest premium is always the cheapest plan.",
+   "next": "What happens in a year with a large bill?"
+  },
+  "mixes-up-the-parts": {
+   "means": "You may have swapped the names of two parts of the plan.",
+   "next": "Say what is paid when: each month, first, at the visit, or in all."
+  },
+  "waits-because-of-money": {
+   "means": "You may have let the fear of a bill come before care.",
+   "next": "Care for an emergency comes first; help with the bill comes after."
+  },
+  "no-help-there": {
+   "means": "You may think that there is no help without money or insurance.",
+   "next": "Who could know: school nurse, clinic, hospital office?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again: what follows from it?"
+  },
+  "whichpartoftheplan-as-p": {
+   "means": "You may take every payment to the insurer for the premium.",
+   "next": "Is it due also in a month without a doctor?"
+  },
+  "whichpartoftheplan-as-d": {
+   "means": "You may take every sum the patient pays for the deductible.",
+   "next": "Is it the first money of the year for care?"
+  },
+  "whichpartoftheplan-as-c": {
+   "means": "You may take any small payment for a copay.",
+   "next": "Is it a set sum, or a percent?"
+  },
+  "whichpartoftheplan-as-s": {
+   "means": "You may think that every shared cost is coinsurance.",
+   "next": "Is there a percent in it?"
+  }
+ },
+ "tasks": {
+  "which-part-of-the-plan": {
+   "title": "Which part of the plan?",
+   "about": "This checks that you can name the parts of a health plan."
+  },
+  "what-does-the-patient-pay": {
+   "title": "What does the patient pay?",
+   "about": "This checks that you can work out who pays how much."
+  },
+  "plans-bills-and-help": {
+   "title": "Plans, bills and help",
+   "about": "This checks that you know what to ask, and where there is help."
+  },
+  "three-kinds-of-year": {
+   "title": "Three kinds of year",
+   "materials": "Paper, pencil and a calculator.",
+   "setup": "An invented person:\n{p}\nPlan A: 100 a month, a deductible of 3,000, then 20%, maximum 6,000.\nPlan B: 250 a month, a deductible of 500, then 20%, maximum 3,000.",
+   "say": "1. A quiet year has no bills. Work out both plans for twelve months.\n2. A middle year has one bill of 2,000. Work it out again.\n3. A very hard year has bills of 40,000. Think of the maximum.\n4. Compare:\nQuiet year: A 1,200, B 3,000.\nMiddle year: A 3,200, B 3,800.\nHard year: A 7,200, B 6,000.\n5. Draw the six results as bars.\n6. Now think of this person:\n{k}\n7. Write what each plan asks of the person. What is due each month, and what on a bad day?",
+   "watch": [
+    {
+     "see": "If the premium is missing in the hard year:",
+     "means": "The premium is due in every month.",
+     "next": "Add twelve premiums at the end."
+    },
+    {
+     "see": "If you got 10,400 as the patient’s part for A in the hard year:",
+     "means": "That sum ignores the maximum of 6,000.",
+     "next": "Stop the patient’s part at 6,000."
+    },
+    {
+     "see": "If you wrote that one plan is the best:",
+     "means": "Each plan is better in one kind of year.",
+     "next": "Ask which year this person could not carry."
+    },
+    {
+     "see": "If you wrote that the person can pay for neither:",
+     "means": "That is real for many people.",
+     "next": "Write who could be asked: Medicaid, CHIP or a health center."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home. Nobody has to say anything about health at home. If you feel ill, tell a grown-up, and do not wait because of money. In an emergency call 911.",
+   "values": {
+    "checkups are mostly free with both; what if there is a stay in the hospital?": "Checkups are mostly free with both.\nWhat if there is a stay in the hospital?",
+    "even 100 a month is a lot; first ask about Medicaid and about help with the price": "Even 100 a month is a lot.\nFirst ask about Medicaid and about help with the price.",
+    "she can carry either; the hard year costs less with B": "She can carry either.\nThe hard year costs less with B."
+   }
+  }
+ },
+ "lines": {
+  "whichpartoftheplan": "An invented health plan in the United States. Which part is meant? Tap one. Then tap the check mark.",
+  "whichpartoftheplan.p": "The price for being covered, due each month whether you are ill or not.",
+  "whichpartoftheplan.d": "What the patient pays first in the year, before the plan shares most costs.",
+  "whichpartoftheplan.c": "A set sum for one visit or one medicine.",
+  "whichpartoftheplan.s": "A share in percent of a bill, after the deductible.",
+  "whatdoesthepatientpay.i1": "How much does the patient pay? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i1.why": "18,500 less 2,000 is 16,500.\n30% of 16,500 is 4,950.\n2,000 plus 4,950 is 6,950.\nThat is more than the maximum, so it stops at 4,000.",
+  "whatdoesthepatientpay.i2": "What does the whole year cost? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i2.why": "12 times 170 is 2,040.\n6 times 30 is 180.\n2,040 plus 180 is 2,220.",
+  "whatdoesthepatientpay.i3": "What does the whole year cost? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i3.why": "The bill is below the deductible, so 1,500 are paid in full. 12 times 100 is 1,200. 1,200 plus 1,500 is 2,700.",
+  "whatdoesthepatientpay.i4": "How much does the patient pay? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i4.why": "25,000 less 1,000 is 24,000.\n30% of 24,000 is 7,200.\n1,000 plus 7,200 is 8,200.\nThat is more than the maximum, so it stops at 5,000.",
+  "whatdoesthepatientpay.i5": "What does the whole year cost? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i5.why": "12 times 140 is 1,680.\n8 times 15 is 120.\n1,680 plus 120 is 1,800.",
+  "whatdoesthepatientpay.i6": "What does the whole year cost? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i6.why": "12 times 150 is 1,800.\n1,800 plus 2,000 is 3,800.\nThe premium is not part of the maximum.",
+  "whatdoesthepatientpay.i7": "How much does the patient pay? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i7.why": "29,000 less 500 is 28,500.\n10% of 28,500 is 2,850.\n500 plus 2,850 is 3,350.\nThat is not above the maximum of 5,000.",
+  "whatdoesthepatientpay.i8": "What does the whole year cost? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i8.why": "12 times 210 is 2,520.\n9 times 15 is 135.\n2,520 plus 135 is 2,655.",
+  "whatdoesthepatientpay.i9": "What does the whole year cost? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i9.why": "12 times 290 is 3,480.\n3,480 plus 2,500 is 5,980.\nThe premium is not part of the maximum.",
+  "whatdoesthepatientpay.i10": "How much does the patient pay? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i10.why": "19,000 less 2,000 is 17,000.\n10% of 17,000 is 1,700.\n2,000 plus 1,700 is 3,700.\nThat is not above the maximum of 4,000.",
+  "whatdoesthepatientpay.i11": "What does the whole year cost? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i11.why": "12 times 180 is 2,160.\n5 times 30 is 150.\n2,160 plus 150 is 2,310.",
+  "whatdoesthepatientpay.i12": "What does the whole year cost? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i12.why": "12 times 170 is 2,040.\n2,040 plus 1,500 is 3,540.\nThe premium is not part of the maximum.",
+  "whatdoesthepatientpay.i13": "How much does the patient pay? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i13.why": "4,500 less 1,000 is 3,500.\n20% of 3,500 is 700.\n1,000 plus 700 is 1,700.\nThat is not above the maximum of 5,000.",
+  "whatdoesthepatientpay.i14": "What does the whole year cost? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i14.why": "12 times 280 is 3,360.\n9 times 30 is 270.\n3,360 plus 270 is 3,630.",
+  "whatdoesthepatientpay.i15": "What does the whole year cost? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i15.why": "12 times 360 is 4,320.\n4,320 plus 1,000 is 5,320.\nThe premium is not part of the maximum.",
+  "whatdoesthepatientpay.i16": "How much does the patient pay? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i16.why": "11,000 less 1,000 is 10,000.\n10% of 10,000 is 1,000.\n1,000 plus 1,000 is 2,000.\nThat is not above the maximum of 6,000.",
+  "whatdoesthepatientpay.i17": "What does the whole year cost? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i17.why": "12 times 120 is 1,440.\n8 times 20 is 160.\n1,440 plus 160 is 1,600.",
+  "whatdoesthepatientpay.i18": "What does the whole year cost? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i18.why": "12 times 110 is 1,320.\n1,320 plus 2,000 is 3,320.\nThe premium is not part of the maximum.",
+  "whatdoesthepatientpay.i19": "How much does the patient pay? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i19.why": "25,000 less 1,500 is 23,500.\n20% of 23,500 is 4,700.\n1,500 plus 4,700 is 6,200.\nThat is more than the maximum, so it stops at 4,000.",
+  "whatdoesthepatientpay.i20": "What does the whole year cost? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i20.why": "12 times 300 is 3,600.\n2 times 25 is 50.\n3,600 plus 50 is 3,650.",
+  "whatdoesthepatientpay.i21": "What does the whole year cost? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i21.why": "12 times 300 is 3,600.\n3,600 plus 2,000 is 5,600.\nThe premium is not part of the maximum.",
+  "whatdoesthepatientpay.i22": "How much does the patient pay? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i22.why": "4,000 less 2,000 is 2,000.\n10% of 2,000 is 200.\n2,000 plus 200 is 2,200.\nThat is not above the maximum of 5,000.",
+  "whatdoesthepatientpay.i23": "What does the whole year cost? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i23.why": "12 times 220 is 2,640.\n5 times 25 is 125.\n2,640 plus 125 is 2,765.",
+  "whatdoesthepatientpay.i24": "What does the whole year cost? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i24.why": "12 times 220 is 2,640.\n2,640 plus 1,500 is 4,140.\nThe premium is not part of the maximum.",
+  "whatdoesthepatientpay.i25": "How much does the patient pay? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i25.why": "19,500 less 2,000 is 17,500.\n10% of 17,500 is 1,750.\n2,000 plus 1,750 is 3,750.\nThat is not above the maximum of 5,000.",
+  "whatdoesthepatientpay.i26": "What does the whole year cost? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i26.why": "12 times 350 is 4,200.\n8 times 15 is 120.\n4,200 plus 120 is 4,320.",
+  "whatdoesthepatientpay.i27": "What does the whole year cost? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i27.why": "The bill is below the deductible, so 1,000 are paid in full. 12 times 160 is 1,920. 1,920 plus 1,000 is 2,920.",
+  "whatdoesthepatientpay.i28": "How much does the patient pay? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i28.why": "16,000 less 500 is 15,500.\n10% of 15,500 is 1,550.\n500 plus 1,550 is 2,050.\nThat is not above the maximum of 4,000.",
+  "whatdoesthepatientpay.i29": "What does the whole year cost? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i29.why": "12 times 140 is 1,680.\n7 times 25 is 175.\n1,680 plus 175 is 1,855.",
+  "whatdoesthepatientpay.i30": "What does the whole year cost? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i30.why": "The bill is below the deductible, so 1,100 are paid in full. 12 times 160 is 1,920. 1,920 plus 1,100 is 3,020.",
+  "whatdoesthepatientpay.i31": "How much does the patient pay? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i31.why": "19,500 less 500 is 19,000.\n10% of 19,000 is 1,900.\n500 plus 1,900 is 2,400.\nThat is not above the maximum of 4,000.",
+  "whatdoesthepatientpay.i32": "What does the whole year cost? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i32.why": "12 times 200 is 2,400.\n5 times 25 is 125.\n2,400 plus 125 is 2,525.",
+  "whatdoesthepatientpay.i33": "What does the whole year cost? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i33.why": "12 times 260 is 3,120.\n3,120 plus 2,000 is 5,120.\nThe premium is not part of the maximum.",
+  "whatdoesthepatientpay.i34": "How much does the patient pay? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i34.why": "5,000 less 500 is 4,500.\n20% of 4,500 is 900.\n500 plus 900 is 1,400.\nThat is not above the maximum of 6,000.",
+  "whatdoesthepatientpay.i35": "What does the whole year cost? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i35.why": "12 times 260 is 3,120.\n8 times 25 is 200.\n3,120 plus 200 is 3,320.",
+  "whatdoesthepatientpay.i36": "What does the whole year cost? Tap one. Then tap the check mark.",
+  "whatdoesthepatientpay.i36.why": "12 times 310 is 3,720.\n3,720 plus 2,500 is 6,220.\nThe premium is not part of the maximum.",
+  "plansbillsandhelp.i1": "Which one costs less? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i1.why": "A: 1,200 plus 6,000 is 7,200.\nB: 2,400 plus 2,000 is 4,400.",
+  "plansbillsandhelp.i2": "When does he pay it? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i2.why": "In a year without bills nothing of it is due.",
+  "plansbillsandhelp.i3": "What is a good step in the United States? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i3.why": "Health centers charge by income, also without insurance.",
+  "plansbillsandhelp.i4": "What comes first? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i4.why": "An emergency room must check and treat an emergency whatever one can pay.",
+  "plansbillsandhelp.i5": "What should be asked for first? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i5.why": "Many US hospitals must have such a program. Asking costs nothing.",
+  "plansbillsandhelp.i6": "What may be overlooked? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i6.why": "It covers children free or at low cost. Each state has its own line.",
+  "plansbillsandhelp.i7": "What is right? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i7.why": "Only the marketplace plans have a sign-up season.",
+  "plansbillsandhelp.i8": "What does the patient pay? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i8.why": "Above the maximum the plan pays all of it.",
+  "plansbillsandhelp.i9": "What is left out? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i9.why": "Insurance is for the rare large bill.",
+  "plansbillsandhelp.i10": "What may happen? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i10.why": "The plan has no price agreed with her.",
+  "plansbillsandhelp.i11": "What is right in the US? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i11.why": "Most plans must treat emergency care like care in the network.",
+  "plansbillsandhelp.i12": "What is the likely reason? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i12.why": "Shots and many checkups cost nothing in the network.",
+  "plansbillsandhelp.i13": "What is true? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i13.why": "Illness is not chosen, and prices are high.",
+  "plansbillsandhelp.i14": "What happened? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i14.why": "The deductible comes before the plan’s share.",
+  "plansbillsandhelp.i15": "What is it? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i15.why": "An explanation of benefits. The bill comes from the doctor.",
+  "plansbillsandhelp.i16": "What comes before paying? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i16.why": "Mistakes happen, and one may ask.",
+  "plansbillsandhelp.i17": "What is due? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i17.why": "The card says which rule holds for this visit.",
+  "plansbillsandhelp.i18": "What should she look at before May? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i18.why": "In the US a parents’ plan can usually keep children until 26.",
+  "plansbillsandhelp.i19": "What does the law say? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i19.why": "A bill may come later, and one can ask for help with it.",
+  "plansbillsandhelp.i20": "What is the risk for him? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i20.why": "The low price moves the first large part to him.",
+  "plansbillsandhelp.i21": "What would help most? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i21.why": "Finding a way to pay is the work of grown-ups, and there is help.",
+  "plansbillsandhelp.i22": "What is the missing question? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i22.why": "Cover for a knee does not mean cover at each door.",
+  "plansbillsandhelp.i23": "How much of the bill falls under the deductible? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i23.why": "1,500 less 1,200 is 300.",
+  "plansbillsandhelp.i24": "What is wise? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i24.why": "Real help is at healthcare.gov or 1-877-KIDS-NOW. No one has to give a number to a caller. Tell a grown-up now.",
+  "plansbillsandhelp.i25": "What did the money buy? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i25.why": "The large bill could have come on any day.",
+  "plansbillsandhelp.i26": "Under which one does the patient pay less? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i26.why": "After 500 the plan begins to share.",
+  "plansbillsandhelp.i27": "What is fair to say? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i27.why": "It is no sign of how well she cares. There are other ways to ask for cover.",
+  "plansbillsandhelp.i28": "What is a good question at the desk? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i28.why": "Often the same medicine exists without a brand, or a program helps. A doctor can be asked too.",
+  "plansbillsandhelp.i29": "What still comes? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i29.why": "The plan pays 80%, the patient 20%.",
+  "plansbillsandhelp.i30": "What is careful? Tap one. Then tap the check mark.",
+  "plansbillsandhelp.i30.why": "In the US nobody may ask for that in an emergency."
+ }
+}

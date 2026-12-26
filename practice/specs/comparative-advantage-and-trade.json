@@ -1,0 +1,875 @@
+{
+ "topic": "comparative-advantage-and-trade",
+ "learner": "self",
+ "understand": {
+  "absolute": "absolute advantage: making more of a thing in the same time",
+  "comparative": "comparative advantage: giving up less of the other thing to make it; the thing given up is the opportunity cost",
+  "find": "work it out: one fish costs A so many nuts, B so many; the one with the lower cost has the comparative advantage in fish and the other one in nuts",
+  "gain": "if the costs differ, both can end up with more when each does more of what costs it less and they swap at a price between their two costs",
+  "same": "if the costs are equal, there is no gain from this",
+  "people": "a gain for the country is not a gain for each person: buyers of cheaper goods and sellers of exports gain, those who made the goods that now come from abroad can lose work for years; whether the winners make it up to them is another decision",
+  "model": "the picture has two goods and two producers and leaves out transport, moving, dependence on one seller and power; David Ricardo told it in 1817 with England, Portugal, cloth and wine"
+ },
+ "can": {
+  "cost": {
+   "claim": "transfer",
+   "does": "finds opportunity cost, comparative advantage and a price that helps both"
+  },
+  "who": {
+   "claim": "recognize",
+   "does": "tells who gains and who loses when trade begins"
+  },
+  "island": {
+   "claim": "produce",
+   "does": "invents two producers and shows the gain"
+  },
+  "town": {
+   "claim": "explain",
+   "does": "weighs the case for and against opening a market"
+  }
+ },
+ "errors": {
+  "takes-the-stronger-one": {
+   "looks": "goes by who makes more",
+   "suggests": "that is absolute advantage",
+   "next": "ask: what does each give up for one more?"
+  },
+  "wrong-way-round": {
+   "looks": "turns the opportunity cost round",
+   "suggests": "the two numbers are each other's reciprocals",
+   "next": "write: one of this costs how many of that?"
+  },
+  "outside-the-two-costs": {
+   "looks": "takes a price at which one side would rather make it itself",
+   "suggests": "the price has to lie between the two costs",
+   "next": "compare the price with what each pays at home"
+  },
+  "forgets-to-give-something-up": {
+   "looks": "adds as if time could be used twice",
+   "suggests": "an hour goes to one thing only",
+   "next": "write how the hours are split"
+  },
+  "gain-means-all-gain": {
+   "looks": "takes a gain of the whole for a gain of each person",
+   "suggests": "the sum can grow while some lose",
+   "next": "ask: what does this person sell, and to whom?"
+  },
+  "loss-means-all-lose": {
+   "looks": "takes the loss of some for a loss of all",
+   "suggests": "others may gain at the same time",
+   "next": "ask: who buys the cheaper goods?"
+  },
+  "buyer-or-seller": {
+   "looks": "mixes up buyers and sellers",
+   "suggests": "cheaper goods help the buyer and hurt the rival seller",
+   "next": "ask: does this person buy it or make it?"
+  },
+  "goes-beyond-the-text": {
+   "looks": "says more than the text gives",
+   "suggests": "it may be true, but the text does not show it",
+   "next": "point to the words that say it"
+  },
+  "total-for-gain": {
+   "looks": "takes a new total or a price for the gain, or leaves out one person",
+   "suggests": "“more” means more than before, for both together",
+   "next": "write what both had before, then subtract"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-it-cost-you",
+   "can": "cost",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "cost",
+    "items": [
+     {
+      "id": "i1",
+      "show": "In one day Ada makes 12 fish or 6 coconuts. Bo makes 4 fish or 4 coconuts.",
+      "a": "2 fish",
+      "no": {
+       "1/2 fish": "wrong-way-round",
+       "12 fish": "forgets-to-give-something-up"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "In one day Cleo makes 10 chairs or 30 tables. Dan makes 5 chairs or 5 tables.",
+      "a": "Dan",
+      "no": {
+       "Cleo": "takes-the-stronger-one",
+       "neither of them": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "In one day Eli makes 6 loaves or 12 jars of jam. Fay makes 4 loaves or 4 jars of jam.",
+      "a": "1 1/2 jars of jam",
+      "no": {
+       "3 jars of jam": "outside-the-two-costs",
+       "5 jars of jam": "outside-the-two-costs"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "In one day Gus makes 9 kites or 3 drums. Hana makes 8 kites or 8 drums. Each works two days.",
+      "a": "17 kites and 11 drums",
+      "no": {
+       "34 kites and 22 drums": "forgets-to-give-something-up",
+       "9 kites and 3 drums": "takes-the-stronger-one"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "In one day Ivo makes 20 shirts or 10 hats. Jun makes 6 shirts or 6 hats.",
+      "a": "2 shirts",
+      "no": {
+       "26 shirts": "forgets-to-give-something-up",
+       "20 shirts": "forgets-to-give-something-up"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "In one day Kai makes 5 pots or 20 baskets. Lea makes 4 pots or 8 baskets.",
+      "a": "Kai",
+      "no": {
+       "Lea": "wrong-way-round",
+       "neither of them": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "In one day Ada makes 8 fish or 2 coconuts. Bo makes 6 fish or 3 coconuts.",
+      "a": "3 fish",
+      "no": {
+       "5 fish": "outside-the-two-costs",
+       "1 fish": "outside-the-two-costs"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "In one day Cleo makes 15 chairs or 5 tables. Dan makes 6 chairs or 6 tables. Each works two days.",
+      "a": "21 chairs and 11 tables",
+      "no": {
+       "42 chairs and 22 tables": "forgets-to-give-something-up",
+       "15 chairs and 5 tables": "takes-the-stronger-one"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "In one day Eli makes 4 loaves or 12 jars of jam. Fay makes 3 loaves or 3 jars of jam.",
+      "a": "3 jars of jam",
+      "no": {
+       "1/3 jar of jam": "wrong-way-round",
+       "12 jars of jam": "forgets-to-give-something-up"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "In one day Gus makes 10 kites or 5 drums. Hana makes 2 kites or 4 drums.",
+      "a": "Gus",
+      "no": {
+       "Hana": "wrong-way-round",
+       "neither of them": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "In one day Ivo makes 6 shirts or 18 hats. Jun makes 5 shirts or 10 hats.",
+      "a": "2 1/2 hats",
+      "no": {
+       "4 hats": "outside-the-two-costs",
+       "6 hats": "outside-the-two-costs"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "In one day Kai makes 16 pots or 4 baskets. Lea makes 6 pots or 3 baskets. Each works two days.",
+      "a": "22 pots and 7 baskets",
+      "no": {
+       "44 pots and 14 baskets": "forgets-to-give-something-up",
+       "16 pots and 4 baskets": "takes-the-stronger-one"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In one day Ada makes 7 fish or 21 coconuts. Bo makes 6 fish or 6 coconuts.",
+      "a": "3 coconuts",
+      "no": {
+       "27 coconuts": "forgets-to-give-something-up",
+       "21 coconuts": "forgets-to-give-something-up"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "In one day Cleo makes 12 chairs or 4 tables. Dan makes 5 chairs or 5 tables.",
+      "a": "Dan",
+      "no": {
+       "Cleo": "takes-the-stronger-one",
+       "neither of them": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In one day Eli makes 8 loaves or 40 jars of jam. Fay makes 3 loaves or 9 jars of jam.",
+      "a": "4 jars of jam",
+      "no": {
+       "6 jars of jam": "outside-the-two-costs",
+       "1 1/2 jars of jam": "outside-the-two-costs"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "In one day Gus makes 10 kites or 10 drums. Hana makes 3 kites or 6 drums. Each works two days.",
+      "a": "13 kites and 16 drums",
+      "no": {
+       "26 kites and 32 drums": "forgets-to-give-something-up",
+       "10 kites and 10 drums": "takes-the-stronger-one"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "In one day Mia makes 6 fish or 3 coconuts. Noa makes 2 fish or 4 coconuts. So far each spends one day on each; now Mia makes only fish for two days and Noa only coconuts.",
+      "a": "4",
+      "no": {
+       "12": "total-for-gain",
+       "6": "total-for-gain"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In one day Omar makes 8 shirts or 4 hats. Pia makes 3 shirts or 6 hats. So far each spends one day on each; now Omar makes only shirts for two days and Pia only hats.",
+      "a": "5",
+      "no": {
+       "16": "total-for-gain",
+       "8": "total-for-gain"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "In one day Quin makes 5 pots or 5 baskets. Rosa makes 2 pots or 8 baskets. So far each spends one day on each; now Quin makes only pots for two days and Rosa only baskets.",
+      "a": "3",
+      "no": {
+       "10": "total-for-gain",
+       "5": "total-for-gain"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In one day Sam makes 9 loaves or 3 jars of jam. Tara makes 4 loaves or 4 jars of jam. So far each spends one day on each; now Sam makes only loaves for two days and Tara only jars of jam.",
+      "a": "5",
+      "no": {
+       "18": "total-for-gain",
+       "9": "total-for-gain"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Lu says: “For one drum I must give up 4 kites.” Mo says: “For me it is 2 kites.”",
+      "a": "1/4 drum",
+      "no": {
+       "4 drums": "wrong-way-round",
+       "2 drums": "takes-the-stronger-one"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "For one drum Lu gives up 4 kites, Mo 2. Now Mo sells Lu five drums at 3 kites each.",
+      "a": "5 kites each",
+      "no": {
+       "15 kites each": "total-for-gain",
+       "5 kites for Mo, none for Lu": "buyer-or-seller"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Ann types faster and also gardens faster than Bill. Doing the whole garden costs her 60 typed pages and costs him 20.",
+      "a": "Bill",
+      "no": {
+       "Ann": "takes-the-stronger-one",
+       "both half of it": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "In one day Uma makes 6 pots or 3 baskets. Vic makes 4 pots or 2 baskets.",
+      "a": "nothing",
+      "no": {
+       "2 baskets": "takes-the-stronger-one",
+       "3 pots": "takes-the-stronger-one"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“We are worse at both things, so nobody needs us.”",
+      "a": "what each thing costs in the other",
+      "no": {
+       "that the others work faster": "takes-the-stronger-one",
+       "that the two things are equal": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Land A makes both cloth and wine with less work than land B.",
+      "a": "The two costs differ.",
+      "no": {
+       "B becomes as quick as A.": "takes-the-stronger-one",
+       "A stops making cloth and wine.": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A cook earns $50 an hour. Her own cleaning takes two hours; a cleaner takes three and gets $20 an hour.",
+      "a": "$100",
+      "no": {
+       "$60": "wrong-way-round",
+       "$0": "forgets-to-give-something-up"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“So by the theory each land should make one thing only.” Everything would then hang on one crop and one buyer.",
+      "a": "the risk of having only one",
+      "no": {
+       "that costs can differ": "goes-beyond-the-text",
+       "that trade has two sides": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The model says that weavers become wine growers. In the text the weavers are 50 and own no land.",
+      "a": "that people can change work",
+      "no": {
+       "that wine can be sold": "goes-beyond-the-text",
+       "that weaving takes time": "goes-beyond-the-text"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "At home a coat costs 3 hats in land A and 5 hats in land B. The ship takes 4 hats for each coat.",
+      "a": "It does not pay.",
+      "no": {
+       "A gains 2 hats.": "outside-the-two-costs",
+       "B gains 1 hat.": "outside-the-two-costs"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-wins-who-loses",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "win",
+    "groups": {
+     "b": "gains: buys more cheaply or has more to choose from",
+     "x": "gains: finds more customers abroad",
+     "l": "loses: has a new rival from abroad"
+    },
+    "items": [
+     {
+      "t": "Cheap shoes come in. Nora has three children who grow out of theirs.",
+      "g": "b",
+      "w": "r1",
+      "e": {
+       "x": "buyer-or-seller",
+       "l": "loss-means-all-lose"
+      }
+     },
+     {
+      "t": "Steel gets cheaper through imports. Mr. Lind builds bicycles for people in his own town.",
+      "g": "b",
+      "w": "r2",
+      "e": {
+       "x": "buyer-or-seller",
+       "l": "loss-means-all-lose"
+      }
+     },
+     {
+      "t": "Oranges come from the south in winter. Before, there were only apples.",
+      "g": "b",
+      "w": "r3",
+      "e": {
+       "x": "buyer-or-seller",
+       "l": "loss-means-all-lose"
+      }
+     },
+     {
+      "t": "A small clinic can now get a scanner from abroad at half the price.",
+      "g": "b",
+      "w": "r4",
+      "e": {
+       "x": "buyer-or-seller",
+       "l": "loss-means-all-lose"
+      }
+     },
+     {
+      "t": "Seed from the neighbor land costs less. The farmers of the valley plant with it.",
+      "g": "b",
+      "w": "r5",
+      "e": {
+       "x": "buyer-or-seller",
+       "l": "loss-means-all-lose"
+      }
+     },
+     {
+      "t": "Foreign tents are sold for $60 instead of $110. Scouts camp every month.",
+      "g": "b",
+      "w": "r6",
+      "e": {
+       "x": "buyer-or-seller",
+       "l": "loss-means-all-lose"
+      }
+     },
+     {
+      "t": "Imported yarn is cheap. Grandma Ito knits for her family.",
+      "g": "b",
+      "w": "r7",
+      "e": {
+       "x": "buyer-or-seller",
+       "l": "loss-means-all-lose"
+      }
+     },
+     {
+      "t": "The toy fair now shows games from nine lands. Teo saves up for one.",
+      "g": "b",
+      "w": "r8",
+      "e": {
+       "x": "buyer-or-seller",
+       "l": "loss-means-all-lose"
+      }
+     },
+     {
+      "t": "Bakers here have paid less for sugar since foreign ships began to land.",
+      "g": "b",
+      "w": "r9",
+      "e": {
+       "x": "buyer-or-seller",
+       "l": "loss-means-all-lose"
+      }
+     },
+     {
+      "t": "Lamps from abroad cost a third. The old people's home changes all its lamps.",
+      "g": "b",
+      "w": "r10",
+      "e": {
+       "x": "buyer-or-seller",
+       "l": "loss-means-all-lose"
+      }
+     },
+     {
+      "t": "The neighbor land drops its tax on cheese. Dairies in the hills hire people.",
+      "g": "x",
+      "w": "r11",
+      "e": {
+       "b": "buyer-or-seller",
+       "l": "loss-means-all-lose"
+      }
+     },
+     {
+      "t": "Tourists may now enter without a visa. The inn by the lake adds ten rooms.",
+      "g": "x",
+      "w": "r12",
+      "e": {
+       "b": "buyer-or-seller",
+       "l": "loss-means-all-lose"
+      }
+     },
+     {
+      "t": "A firm for hearing aids sells in forty lands instead of one.",
+      "g": "x",
+      "w": "r13",
+      "e": {
+       "b": "buyer-or-seller",
+       "l": "loss-means-all-lose"
+      }
+     },
+     {
+      "t": "Rice growers in the delta get orders from cities across the sea.",
+      "g": "x",
+      "w": "r14",
+      "e": {
+       "b": "buyer-or-seller",
+       "l": "loss-means-all-lose"
+      }
+     },
+     {
+      "t": "Songs can be sold in the whole region now. A band from the harbor fills halls everywhere.",
+      "g": "x",
+      "w": "r15",
+      "e": {
+       "b": "buyer-or-seller",
+       "l": "loss-means-all-lose"
+      }
+     },
+     {
+      "t": "The port loads twice as many cars built here. The paint shop of the car plant runs day and night.",
+      "g": "x",
+      "w": "r16",
+      "e": {
+       "b": "buyer-or-seller",
+       "l": "loss-means-all-lose"
+      }
+     },
+     {
+      "t": "Since the treaty, wood goes north without tax. Sawmills in the forest work two shifts.",
+      "g": "x",
+      "w": "r17",
+      "e": {
+       "b": "buyer-or-seller",
+       "l": "loss-means-all-lose"
+      }
+     },
+     {
+      "t": "A weaver sells her carpets online to people on three continents.",
+      "g": "x",
+      "w": "r18",
+      "e": {
+       "b": "buyer-or-seller",
+       "l": "loss-means-all-lose"
+      }
+     },
+     {
+      "t": "Machines for bottling are wanted in lands that begin to export juice. Ms. Roth builds them.",
+      "g": "x",
+      "w": "r19",
+      "e": {
+       "b": "buyer-or-seller",
+       "l": "loss-means-all-lose"
+      }
+     },
+     {
+      "t": "A teacher gives lessons in her language by video to learners abroad.",
+      "g": "x",
+      "w": "r20",
+      "e": {
+       "b": "buyer-or-seller",
+       "l": "loss-means-all-lose"
+      }
+     },
+     {
+      "t": "Cheap shoes come in. The shoe plant of the town lets half its workers go.",
+      "g": "l",
+      "w": "r21",
+      "e": {
+       "b": "gain-means-all-gain",
+       "x": "gain-means-all-gain"
+      }
+     },
+     {
+      "t": "Sugar beets no longer pay, for cane sugar arrives by ship. The beet farmers sell their machines.",
+      "g": "l",
+      "w": "r22",
+      "e": {
+       "b": "gain-means-all-gain",
+       "x": "gain-means-all-gain"
+      }
+     },
+     {
+      "t": "Foreign tents fill the shops. Mr. Abel has sewn tents for thirty years.",
+      "g": "l",
+      "w": "r23",
+      "e": {
+       "b": "gain-means-all-gain",
+       "x": "gain-means-all-gain"
+      }
+     },
+     {
+      "t": "Trucks from across the border carry goods for less. A local driver has empty weeks.",
+      "g": "l",
+      "w": "r24",
+      "e": {
+       "b": "gain-means-all-gain",
+       "x": "gain-means-all-gain"
+      }
+     },
+     {
+      "t": "A town made nothing but lamps. Lamps now come in containers. The café beside the plant closes too.",
+      "g": "l",
+      "w": "r25",
+      "e": {
+       "b": "gain-means-all-gain",
+       "x": "gain-means-all-gain"
+      }
+     },
+     {
+      "t": "Fish from far away is sold frozen at half the price. The small boats stay in the harbor.",
+      "g": "l",
+      "w": "r26",
+      "e": {
+       "b": "gain-means-all-gain",
+       "x": "gain-means-all-gain"
+      }
+     },
+     {
+      "t": "Films dubbed from another land are shown each night. The studio here makes one film instead of six.",
+      "g": "l",
+      "w": "r27",
+      "e": {
+       "b": "gain-means-all-gain",
+       "x": "gain-means-all-gain"
+      }
+     },
+     {
+      "t": "At 55 Rita is told that her loom is to be sold. The cloth is woven overseas now.",
+      "g": "l",
+      "w": "r28",
+      "e": {
+       "b": "gain-means-all-gain",
+       "x": "gain-means-all-gain"
+      }
+     },
+     {
+      "t": "Tomatoes under glass from the north cost less than Pablo's from the field.",
+      "g": "l",
+      "w": "r29",
+      "e": {
+       "b": "gain-means-all-gain",
+       "x": "gain-means-all-gain"
+      }
+     },
+     {
+      "t": "The state had kept foreign beer out. Now it is let in, and the village brewery sells a third less.",
+      "g": "l",
+      "w": "r30",
+      "e": {
+       "b": "gain-means-all-gain",
+       "x": "gain-means-all-gain"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-on-an-island",
+   "can": "island",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "Mara catches 6 fish or picks 3 coconuts, Nils catches 2 fish or picks 4 coconuts",
+      "check": "alone 8 fish and 7 coconuts, with sharing 12 fish and 8 coconuts",
+      "twist": "Nils breaks his arm and can do only half"
+     },
+     {
+      "t": "Ora makes 8 pots or 4 baskets, Pau makes 3 pots or 6 baskets",
+      "check": "alone 11 pots and 10 baskets, with sharing 16 pots and 12 baskets",
+      "twist": "the path between them costs half a day"
+     },
+     {
+      "t": "Rui bakes 9 loaves or cooks 3 jars of jam, Sia bakes 4 loaves or cooks 4 jars",
+      "check": "alone 13 loaves and 7 jars, with sharing 18 loaves and 8 jars",
+      "twist": "Rui wants jam only"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "two people on an island; in one day: {t}",
+   "ask": "write for each: one of the first thing costs how much of the second? | who should make more of what? | reckon two days each: first alone, one day for each thing; then each only what costs less | what is there more of, what less? choose a price for the swap so that both have more | check at the end: {check} | now {twist}: does the swap still pay? | explain in three sentences where the extra comes from, though nobody works longer",
+   "watch": [
+    {
+     "see": "the one who is faster at both should do both, you say",
+     "means": "a day can be spent only once",
+     "next": "write what that person gives up"
+    },
+    {
+     "see": "your costs are upside down",
+     "means": "it happens to nearly everybody",
+     "next": "write the sentence: one fish costs me ... coconuts"
+    },
+    {
+     "see": "after the swap one has less than alone",
+     "means": "then the price lies outside the two costs",
+     "next": "move the price toward the middle"
+    },
+    {
+     "see": "the swap no longer pays",
+     "means": "ways, illness and tastes count too",
+     "next": "say how large the gap would have to be"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "open-the-gate",
+   "can": "town",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "good": "cheap shoes",
+      "hint": "one town lives from its shoe plant"
+     },
+     {
+      "good": "foreign milk",
+      "hint": "if the border closes one day, who has cows?"
+     },
+     {
+      "good": "machines for harvest",
+      "hint": "who made them here until now, and who needs them?"
+     },
+     {
+      "good": "films and series",
+      "hint": "whose language will be heard?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a made-up land may let in {good} without a tax",
+   "ask": "write a list: who buys it, who makes it, who sells other things to the neighbor? | letter A, for opening: two good reasons and one number that you invent | letter B, against it: two good reasons and one number; a hint: {hint} | each letter admits one weak point | write what the winners could do for the losers, and who would have to decide it | last sentence: what would you want to know before you vote?",
+   "watch": [
+    {
+     "see": "letter B says only that foreigners are bad",
+     "means": "that is no reason",
+     "next": "write what would happen to one person who makes the goods"
+    },
+    {
+     "see": "letter A says that everybody gains",
+     "means": "the sum may grow and some still lose",
+     "next": "name one who loses"
+    },
+    {
+     "see": "nobody thought of the buyers",
+     "means": "many people gain a little each and hardly notice",
+     "next": "reckon: $10 a year times all households"
+    },
+    {
+     "see": "you know somebody who lost work in this way",
+     "means": "then you know more than the model does",
+     "next": "you need not write about it; take the made-up land"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "tariffs of living governments": "left out on purpose",
+  "whether free trade is right": "people and economists weigh it differently; not scored",
+  "who keeps what in a chain": "economic-production-distribution",
+  "the curve of possible output": "production-possibilities-frontier"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Comparative_advantage",
+  "https://www.nber.org/system/files/working_papers/w18054/w18054.pdf (summary only)",
+  "https://economics.mit.edu/sites/default/files/2025-08/Places-vs-People-NBER-wp33424-Jan-2025.pdf (summary only)"
+ ],
+ "lines": {
+  "cost.i1": "what does one coconut cost Ada?",
+  "cost.i1.why": "Ada gives up 12 fish for 6 coconuts, so 2 for one.",
+  "cost.i2": "who has the comparative advantage in chairs?",
+  "cost.i2.why": "Cost of one chair in tables: for Cleo 3, for Dan 1. The lower cost decides, not the larger number a day.",
+  "cost.i3": "at which price for one loaf can both gain?",
+  "cost.i3.why": "It costs the two 1 and 2 jars of jam. A price between helps both.",
+  "cost.i4": "day 1 on kites, day 2 on drums: how much do both make together?",
+  "cost.i4.why": "9 + 8 and 3 + 8. If instead each stays two days with the thing that costs less, there are 18 kites and 16 drums.",
+  "cost.i5": "what does one hat cost Ivo?",
+  "cost.i5.why": "Ivo gives up 20 shirts for 10 hats, so 2 for one.",
+  "cost.i6": "who has the comparative advantage in baskets?",
+  "cost.i6.why": "Cost of one basket in pots: for Kai 1/4, for Lea 1/2. The lower cost decides, not the larger number a day.",
+  "cost.i7": "at which price for one coconut can both gain?",
+  "cost.i7.why": "It costs the two 2 and 4 fish. A price between helps both.",
+  "cost.i8": "day 1 on chairs, day 2 on tables: how much do both make together?",
+  "cost.i8.why": "15 + 6 and 5 + 6. If instead each stays two days with the thing that costs less, there are 30 chairs and 12 tables.",
+  "cost.i9": "what does one loaf cost Eli?",
+  "cost.i9.why": "Eli gives up 12 jars of jam for 4 loaves, so 3 for one.",
+  "cost.i10": "who has the comparative advantage in kites?",
+  "cost.i10.why": "Cost of one kite in drums: for Gus 1/2, for Hana 2. The lower cost decides, not the larger number a day.",
+  "cost.i11": "at which price for one shirt can both gain?",
+  "cost.i11.why": "It costs the two 2 and 3 hats. A price between helps both.",
+  "cost.i12": "day 1 on pots, day 2 on baskets: how much do both make together?",
+  "cost.i12.why": "16 + 6 and 4 + 3. If instead each stays two days with the thing that costs less, there are 32 pots and 6 baskets.",
+  "cost.i13": "what does one fish cost Ada?",
+  "cost.i13.why": "Ada gives up 21 coconuts for 7 fish, so 3 for one.",
+  "cost.i14": "who has the comparative advantage in tables?",
+  "cost.i14.why": "Cost of one table in chairs: for Cleo 3, for Dan 1. The lower cost decides, not the larger number a day.",
+  "cost.i15": "at which price for one loaf can both gain?",
+  "cost.i15.why": "It costs the two 3 and 5 jars of jam. A price between helps both.",
+  "cost.i16": "day 1 on kites, day 2 on drums: how much do both make together?",
+  "cost.i16.why": "10 + 3 and 10 + 6. If instead each stays two days with the thing that costs less, there are 20 kites and 12 drums.",
+  "cost.i17": "how many more fish are there now?",
+  "cost.i17.why": "Before 6 + 2 = 8 fish, now 12. Of the coconuts there were 7 and are 8.",
+  "cost.i18": "how many more shirts are there now?",
+  "cost.i18.why": "Before 8 + 3 = 11 shirts, now 16. Of the hats there were 10 and are 12.",
+  "cost.i19": "how many more pots are there now?",
+  "cost.i19.why": "Before 5 + 2 = 7 pots, now 10. Of the baskets there were 13 and are 16.",
+  "cost.i20": "how many more loaves are there now?",
+  "cost.i20.why": "Before 9 + 4 = 13 loaves, now 18. Of the jars of jam there were 7 and are 8.",
+  "cost.i21": "what does one kite cost Lu?",
+  "cost.i21.why": "the costs of the two things are each other turned round: 1 drum for 4 kites is 1/4 drum for each kite",
+  "cost.i22": "what does each of them gain?",
+  "cost.i22.why": "Lu saves one kite a drum, and Mo gets one more than a drum costs at home",
+  "cost.i23": "who should do the garden if both share the work?",
+  "cost.i23.why": "the garden costs him far less typing",
+  "cost.i24": "what do they gain from each doing one thing?",
+  "cost.i24.why": "a basket costs both of them 2 pots; equal costs, no gain",
+  "cost.i25": "what does the speaker overlook?",
+  "cost.i25.why": "even the slower one gives up less for one of the two",
+  "cost.i26": "what must be true if both are to gain by trading?",
+  "cost.i26.why": "with different opportunity costs each has something to offer",
+  "cost.i27": "What does it cost her to do the cleaning herself?",
+  "cost.i27.why": "two hours of cooking are worth $100; the cleaner costs $60, though the cook cleans faster",
+  "cost.i28": "what does the simple picture leave out?",
+  "cost.i28.why": "a bad year or a quarrel would hit the whole land",
+  "cost.i29": "what does the model assume too easily?",
+  "cost.i29.why": "in real life the change takes years, and some never make it",
+  "cost.i30": "what happens to the trade?",
+  "cost.i30.why": "the gap between the costs is 2 hats, and the way costs 4",
+  "win.r1": "she buys shoes, she does not make them",
+  "win.r2": "steel is his material, so his costs go down",
+  "win.r3": "more kinds to eat than before",
+  "win.r4": "the clinic uses it and does not produce any",
+  "win.r5": "they need seed as buyers",
+  "win.r6": "the same tent leaves them more money",
+  "win.r7": "yarn is what she needs",
+  "win.r8": "he can choose among more games",
+  "win.r9": "for bakers sugar is a cost",
+  "win.r10": "it pays for lamps and does not sell them",
+  "win.r11": "their cheese now sells across the border",
+  "win.r12": "guests from other lands are new customers",
+  "win.r13": "the market for it has grown",
+  "win.r14": "they have more buyers than at home",
+  "win.r15": "listeners in other lands pay for the songs too",
+  "win.r16": "the cars go to buyers in other lands, and the paint shop with them",
+  "win.r17": "the north has become a customer",
+  "win.r18": "she reaches people who could never come to her stall",
+  "win.r19": "the others' trade brings her orders",
+  "win.r20": "lessons too can be exported",
+  "win.r21": "the new shoes take its customers",
+  "win.r22": "cane sugar has taken their place in the shops",
+  "win.r23": "people now buy the others' tents",
+  "win.r24": "the drivers from outside take his loads",
+  "win.r25": "the plant loses to imports, and those who lived from its workers lose with it",
+  "win.r26": "the frozen fish wins the buyers",
+  "win.r27": "the foreign films take its place on the screen",
+  "win.r28": "she competed with the weavers overseas and has lost",
+  "win.r29": "shoppers take the cheaper ones",
+  "win.r30": "its protection is gone and a rival has come",
+  "win": "how does the new trade first touch this person or firm?",
+  "win.b": "gains: buys more cheaply or has more to choose from",
+  "win.x": "gains: finds more customers abroad",
+  "win.l": "loses: has a new rival from abroad"
+ }
+}

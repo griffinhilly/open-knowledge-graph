@@ -1,0 +1,959 @@
+{
+ "topic": "bacterial-growth-and-reproduction",
+ "learner": "self",
+ "understand": {
+  "split": "a bacterium grows, copies its DNA and splits into two (binary fission); no nucleus, no spindle: simpler than cell division in plants and animals",
+  "same": "the two are copies, apart from rare copying mistakes",
+  "double": "each round doubles the number: 1, 2, 4, 8 …; ten rounds make about a thousand times as many",
+  "time": "doubling takes 20 minutes for E. coli in the best conditions in a lab, 15 to 20 hours for the germ of tuberculosis, about 14 days for that of leprosy",
+  "phases": "in a closed vessel: getting ready (lag), doubling (log), steady (as many die as are added), dying off",
+  "stop": "food runs out and waste piles up, so doubling never goes on for long",
+  "lag": "in the first phase cells are busy, not asleep",
+  "food": "between 4 and 60 °C (40 to 140 °F) germs in food multiply fast: cold food into the fridge within 2 hours, within 1 hour when it is hotter than 32 °C (90 °F)",
+  "medicine": "antibiotics work against some infections by bacteria, not against viruses"
+ },
+ "can": {
+  "double": {
+   "claim": "produce",
+   "does": "works with doublings, waiting time and losses"
+  },
+  "phase": {
+   "claim": "recognize",
+   "does": "names the phase from what the cells do"
+  },
+  "paper": {
+   "claim": "explain",
+   "does": "models growth on paper and says when it must stop"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "uses growth to judge a claim about food or medicine"
+  }
+ },
+ "errors": {
+  "adds-instead-of-doubling": {
+   "looks": "adds the same each time",
+   "suggests": "each cell splits, so it doubles",
+   "next": "write the row 1, 2, 4, 8"
+  },
+  "one-doubling-too-few": {
+   "looks": "stops a round early",
+   "suggests": "miscounted",
+   "next": "make a table with the time"
+  },
+  "one-doubling-too-many": {
+   "looks": "goes a round too far",
+   "suggests": "miscounted",
+   "next": "make a table with the time"
+  },
+  "doubles-only-once": {
+   "looks": "counts one doubling",
+   "suggests": "there was time for more",
+   "next": "how often does it fit?"
+  },
+  "mixes-up-hours-and-minutes": {
+   "looks": "uses the hours as rounds",
+   "suggests": "change to minutes first",
+   "next": "60 minutes in an hour"
+  },
+  "doubles-or-halves": {
+   "looks": "is off by two",
+   "suggests": "a factor of two went astray",
+   "next": "put each step on its own line, and look for a 2 that the question does not give."
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "how often does it fit?",
+   "next": "divide"
+  },
+  "divides-by-the-growth": {
+   "looks": "divides by how many times as many",
+   "suggests": "count doublings, not times",
+   "next": "how often must you double?"
+  },
+  "thinks-half-the-time": {
+   "looks": "says half the time",
+   "suggests": "it doubles in the last step",
+   "next": "go back one step from full"
+  },
+  "thinks-nothing-changes": {
+   "looks": "leaves the number",
+   "suggests": "something is going on",
+   "next": "what is added, what dies?"
+  },
+  "gives-one-doubling-time": {
+   "looks": "gives one step",
+   "suggests": "count from the beginning",
+   "next": "total minus one step"
+  },
+  "leaves-one-part-out": {
+   "looks": "leaves out one part",
+   "suggests": "both happen",
+   "next": "add and subtract"
+  },
+  "turns-the-direction": {
+   "looks": "mixes up plus and minus",
+   "suggests": "splitting adds, dying takes away",
+   "next": "mark them"
+  },
+  "gives-the-other-part": {
+   "looks": "gives the dead ones",
+   "suggests": "the living are asked",
+   "next": "100 minus"
+  },
+  "thinks-all-are-dead": {
+   "looks": "says 0",
+   "suggests": "a few percent live on",
+   "next": "how many are they?"
+  },
+  "slips-a-place": {
+   "looks": "is off by ten",
+   "suggests": "a zero has slipped",
+   "next": "one percent is a hundredth"
+  },
+  "forgets-the-waiting-time": {
+   "looks": "has them double at once",
+   "suggests": "they get ready first",
+   "next": "take off that time"
+  },
+  "mixes-up-the-phases": {
+   "looks": "takes another phase",
+   "suggests": "ask: are cells added? do cells die? which are more?",
+   "next": "what is there of food and waste?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "count-the-doublings",
+   "can": "double",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "64",
+      "no": {
+       "2": "doubles-only-once",
+       "128": "one-doubling-too-many"
+      },
+      "show": "1 bacterium doubles every 20 minutes, with food enough."
+     },
+     {
+      "id": "i2",
+      "a": "1,024",
+      "no": {
+       "2": "doubles-only-once",
+       "2,048": "one-doubling-too-many"
+      },
+      "show": "1 bacterium doubles every 20 minutes, with food enough."
+     },
+     {
+      "id": "i3",
+      "a": "80",
+      "no": {
+       "40": "adds-instead-of-doubling",
+       "10": "doubles-only-once"
+      },
+      "show": "5 bacteria double every 30 minutes, with food enough."
+     },
+     {
+      "id": "i4",
+      "a": "800",
+      "no": {
+       "400": "one-doubling-too-few",
+       "1,600": "one-doubling-too-many"
+      },
+      "show": "100 bacteria double every 20 minutes, with food enough."
+     },
+     {
+      "id": "i5",
+      "a": "6",
+      "no": {
+       "2": "mixes-up-hours-and-minutes",
+       "40": "multiplies-instead"
+      },
+      "show": "A kind of bacterium doubles every 20 minutes."
+     },
+     {
+      "id": "i6",
+      "a": "10",
+      "no": {
+       "9": "one-doubling-too-few",
+       "5": "mixes-up-hours-and-minutes"
+      },
+      "show": "A kind of bacterium doubles every 30 minutes."
+     },
+     {
+      "id": "i7",
+      "a": "4",
+      "no": {
+       "5": "one-doubling-too-many",
+       "135": "multiplies-instead"
+      },
+      "show": "A kind of bacterium doubles every 45 minutes."
+     },
+     {
+      "id": "i8",
+      "a": "3",
+      "no": {
+       "2": "one-doubling-too-few",
+       "4": "one-doubling-too-many"
+      },
+      "show": "A kind of bacterium doubles every 20 hours."
+     },
+     {
+      "id": "i9",
+      "a": "20 minutes",
+      "no": {
+       "7.5 minutes": "divides-by-the-growth",
+       "15 minutes": "one-doubling-too-many"
+      },
+      "show": "In 60 minutes a culture grows from 1,000 to 8,000 cells."
+     },
+     {
+      "id": "i10",
+      "a": "20 minutes",
+      "no": {
+       "40 minutes": "doubles-or-halves",
+       "100 minutes": "doubles-only-once"
+      },
+      "show": "In 100 minutes a culture grows from 500 to 16,000 cells."
+     },
+     {
+      "id": "i11",
+      "a": "30 minutes",
+      "no": {
+       "7.5 minutes": "divides-by-the-growth",
+       "120 minutes": "doubles-only-once"
+      },
+      "show": "In 120 minutes a culture grows from 200 to 3,200 cells."
+     },
+     {
+      "id": "i12",
+      "a": "25 minutes",
+      "no": {
+       "50 minutes": "doubles-only-once",
+       "100 minutes": "multiplies-instead"
+      },
+      "show": "In 50 minutes a culture grows from 3,000 to 12,000 cells."
+     },
+     {
+      "id": "i13",
+      "a": "after 580 minutes",
+      "no": {
+       "after 20 minutes": "gives-one-doubling-time",
+       "after 600 minutes": "thinks-nothing-changes"
+      },
+      "show": "A dish is full after 10 hours. The cells have doubled every 20 minutes all along."
+     },
+     {
+      "id": "i14",
+      "a": "after 450 minutes",
+      "no": {
+       "after 420 minutes": "one-doubling-too-many",
+       "after 480 minutes": "thinks-nothing-changes"
+      },
+      "show": "A dish is full after 8 hours. The cells have doubled every 30 minutes all along."
+     },
+     {
+      "id": "i15",
+      "a": "after 700 minutes",
+      "no": {
+       "after 360 minutes": "thinks-half-the-time",
+       "after 680 minutes": "one-doubling-too-many"
+      },
+      "show": "A dish is full after 12 hours. The cells have doubled every 20 minutes all along."
+     },
+     {
+      "id": "i16",
+      "a": "after 345 minutes",
+      "no": {
+       "after 180 minutes": "thinks-half-the-time",
+       "after 360 minutes": "thinks-nothing-changes"
+      },
+      "show": "A dish is full after 6 hours. The cells have doubled every 15 minutes all along."
+     },
+     {
+      "id": "i17",
+      "a": "4,200",
+      "no": {
+       "4,000": "thinks-nothing-changes",
+       "4,500": "leaves-one-part-out"
+      },
+      "show": "4,000 living cells. In the next hour 500 are added by splitting and 300 die."
+     },
+     {
+      "id": "i18",
+      "a": "9,000",
+      "no": {
+       "0": "leaves-one-part-out",
+       "8,100": "leaves-one-part-out"
+      },
+      "show": "9,000 living cells. In the next hour 900 are added by splitting and 900 die."
+     },
+     {
+      "id": "i19",
+      "a": "6,000",
+      "no": {
+       "12,000": "doubles-only-once",
+       "7,500": "leaves-one-part-out"
+      },
+      "show": "6,000 living cells. In the next hour 1,500 are added by splitting and 1,500 die."
+     },
+     {
+      "id": "i20",
+      "a": "1,400",
+      "no": {
+       "1,300": "leaves-one-part-out",
+       "2,100": "leaves-one-part-out"
+      },
+      "show": "2,000 living cells. In the next hour 100 are added by splitting and 700 die."
+     },
+     {
+      "id": "i21",
+      "a": "80",
+      "no": {
+       "0": "thinks-all-are-dead",
+       "8": "slips-a-place"
+      },
+      "show": "A treatment kills 99 percent of 8,000 bacteria."
+     },
+     {
+      "id": "i22",
+      "a": "10,000",
+      "no": {
+       "20,000": "doubles-or-halves",
+       "990,000": "gives-the-other-part"
+      },
+      "show": "A treatment kills 99 percent of 1,000,000 bacteria."
+     },
+     {
+      "id": "i23",
+      "a": "5,000",
+      "no": {
+       "0": "thinks-all-are-dead",
+       "45,000": "gives-the-other-part"
+      },
+      "show": "A treatment kills 90 percent of 50,000 bacteria."
+     },
+     {
+      "id": "i24",
+      "a": "1,000",
+      "no": {
+       "0": "thinks-all-are-dead",
+       "100": "slips-a-place"
+      },
+      "show": "A treatment kills 50 percent of 2,000 bacteria."
+     },
+     {
+      "id": "i25",
+      "a": "8",
+      "no": {
+       "16": "one-doubling-too-many",
+       "64": "forgets-the-waiting-time"
+      },
+      "show": "One cell is put into fresh food. It gets ready for 60 minutes, then its line doubles every 20 minutes."
+     },
+     {
+      "id": "i26",
+      "a": "8",
+      "no": {
+       "4": "one-doubling-too-few",
+       "16": "forgets-the-waiting-time"
+      },
+      "show": "One cell is put into fresh food. It gets ready for 30 minutes, then its line doubles every 30 minutes."
+     },
+     {
+      "id": "i27",
+      "a": "8",
+      "no": {
+       "1": "thinks-nothing-changes",
+       "6": "adds-instead-of-doubling"
+      },
+      "show": "One cell is put into fresh food. It gets ready for 120 minutes, then its line doubles every 20 minutes."
+     },
+     {
+      "id": "i28",
+      "a": "2",
+      "no": {
+       "4": "one-doubling-too-many",
+       "8": "forgets-the-waiting-time"
+      },
+      "show": "One cell is put into fresh food. It gets ready for 40 minutes, then its line doubles every 20 minutes."
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-phase-is-it",
+   "can": "phase",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "phase",
+    "groups": {
+     "g": "getting ready (lag)",
+     "l": "doubling (log)",
+     "s": "steady (stationary)",
+     "d": "dying off (death)"
+    },
+    "items": [
+     {
+      "t": "Cells from an old, cold flask have just been put into fresh, warm broth.",
+      "g": "g",
+      "e": {
+       "l": "mixes-up-the-phases",
+       "s": "mixes-up-the-phases",
+       "d": "mixes-up-the-phases"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Enzymes for a new kind of sugar are being made; the count has not moved.",
+      "g": "g",
+      "e": {
+       "l": "mixes-up-the-phases",
+       "s": "mixes-up-the-phases",
+       "d": "mixes-up-the-phases"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "1,000 cells at eight o'clock, 1,000 at nine, food in plenty.",
+      "g": "g",
+      "e": {
+       "l": "mixes-up-the-phases",
+       "s": "mixes-up-the-phases",
+       "d": "mixes-up-the-phases"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Cells grow larger, but there are hardly more of them.",
+      "g": "g",
+      "e": {
+       "l": "mixes-up-the-phases",
+       "s": "mixes-up-the-phases",
+       "d": "mixes-up-the-phases"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "They mend damage from storage before anything else.",
+      "g": "g",
+      "e": {
+       "l": "mixes-up-the-phases",
+       "s": "mixes-up-the-phases",
+       "d": "mixes-up-the-phases"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "It would hardly happen if the new broth were just like the old one.",
+      "g": "g",
+      "e": {
+       "l": "mixes-up-the-phases",
+       "s": "mixes-up-the-phases",
+       "d": "mixes-up-the-phases"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The curve starts out flat, before any climb.",
+      "g": "g",
+      "e": {
+       "l": "mixes-up-the-phases",
+       "s": "mixes-up-the-phases",
+       "d": "mixes-up-the-phases"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Germs on a cooled dish that has just been set on a warm table.",
+      "g": "g",
+      "e": {
+       "l": "mixes-up-the-phases",
+       "s": "mixes-up-the-phases",
+       "d": "mixes-up-the-phases"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "1,000 cells, then 2,000, then 4,000, at equal steps of time.",
+      "g": "l",
+      "e": {
+       "g": "mixes-up-the-phases",
+       "s": "mixes-up-the-phases",
+       "d": "mixes-up-the-phases"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The next half hour will add as many cells as all the time before.",
+      "g": "l",
+      "e": {
+       "g": "mixes-up-the-phases",
+       "s": "mixes-up-the-phases",
+       "d": "mixes-up-the-phases"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Food is plentiful, waste is little, and splitting goes on at full speed.",
+      "g": "l",
+      "e": {
+       "g": "mixes-up-the-phases",
+       "s": "mixes-up-the-phases",
+       "d": "mixes-up-the-phases"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Penicillin, which spoils the building of new walls, works best now.",
+      "g": "l",
+      "e": {
+       "g": "mixes-up-the-phases",
+       "s": "mixes-up-the-phases",
+       "d": "mixes-up-the-phases"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "On a chart whose steps go 10, 100, 1,000 the line is straight and climbs.",
+      "g": "l",
+      "e": {
+       "g": "mixes-up-the-phases",
+       "s": "mixes-up-the-phases",
+       "d": "mixes-up-the-phases"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "From a drop to a cloudy broth within a few hours.",
+      "g": "l",
+      "e": {
+       "g": "mixes-up-the-phases",
+       "s": "mixes-up-the-phases",
+       "d": "mixes-up-the-phases"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "300, 600, 1,200, 2,400.",
+      "g": "l",
+      "e": {
+       "g": "mixes-up-the-phases",
+       "s": "mixes-up-the-phases",
+       "d": "mixes-up-the-phases"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The time for one round can be read off best from this part.",
+      "g": "l",
+      "e": {
+       "g": "mixes-up-the-phases",
+       "s": "mixes-up-the-phases",
+       "d": "mixes-up-the-phases"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "5 million at noon, 5 million at three, though cells still split.",
+      "g": "s",
+      "e": {
+       "g": "mixes-up-the-phases",
+       "l": "mixes-up-the-phases",
+       "d": "mixes-up-the-phases"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Food is getting scarce, waste piles up, and the curve has flattened high up.",
+      "g": "s",
+      "e": {
+       "g": "mixes-up-the-phases",
+       "l": "mixes-up-the-phases",
+       "d": "mixes-up-the-phases"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "400 new cells and 400 dead ones in each minute.",
+      "g": "s",
+      "e": {
+       "g": "mixes-up-the-phases",
+       "l": "mixes-up-the-phases",
+       "d": "mixes-up-the-phases"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Food has just run short, and some kinds begin to form tough spores.",
+      "g": "s",
+      "e": {
+       "g": "mixes-up-the-phases",
+       "l": "mixes-up-the-phases",
+       "d": "mixes-up-the-phases"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The climb is just over, and the broth is as cloudy as it will ever get.",
+      "g": "s",
+      "e": {
+       "g": "mixes-up-the-phases",
+       "l": "mixes-up-the-phases",
+       "d": "mixes-up-the-phases"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "After a steep climb the line runs level.",
+      "g": "s",
+      "e": {
+       "g": "mixes-up-the-phases",
+       "l": "mixes-up-the-phases",
+       "d": "mixes-up-the-phases"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Splitting has slowed until it only makes up for losses.",
+      "g": "s",
+      "e": {
+       "g": "mixes-up-the-phases",
+       "l": "mixes-up-the-phases",
+       "d": "mixes-up-the-phases"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The climb has just stopped, and fresh food would start it again.",
+      "g": "s",
+      "e": {
+       "g": "mixes-up-the-phases",
+       "l": "mixes-up-the-phases",
+       "d": "mixes-up-the-phases"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "5 million at noon, 3 million at three, 1 million at six.",
+      "g": "d",
+      "e": {
+       "g": "mixes-up-the-phases",
+       "l": "mixes-up-the-phases",
+       "s": "mixes-up-the-phases"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Waste has poisoned the broth, and fewer cells are alive each hour.",
+      "g": "d",
+      "e": {
+       "g": "mixes-up-the-phases",
+       "l": "mixes-up-the-phases",
+       "s": "mixes-up-the-phases"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "50 new cells and 900 dead ones in each minute.",
+      "g": "d",
+      "e": {
+       "g": "mixes-up-the-phases",
+       "l": "mixes-up-the-phases",
+       "s": "mixes-up-the-phases"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The curve goes down at the end.",
+      "g": "d",
+      "e": {
+       "g": "mixes-up-the-phases",
+       "l": "mixes-up-the-phases",
+       "s": "mixes-up-the-phases"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Only the toughest are left, fewer from hour to hour.",
+      "g": "d",
+      "e": {
+       "g": "mixes-up-the-phases",
+       "l": "mixes-up-the-phases",
+       "s": "mixes-up-the-phases"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Nothing has been added for weeks; most cells have burst.",
+      "g": "d",
+      "e": {
+       "g": "mixes-up-the-phases",
+       "l": "mixes-up-the-phases",
+       "s": "mixes-up-the-phases"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Fewer living cells are found each day, though the broth still looks cloudy.",
+      "g": "d",
+      "e": {
+       "g": "mixes-up-the-phases",
+       "l": "mixes-up-the-phases",
+       "s": "mixes-up-the-phases"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Of a hundred cells ninety are gone by the next day.",
+      "g": "d",
+      "e": {
+       "g": "mixes-up-the-phases",
+       "l": "mixes-up-the-phases",
+       "s": "mixes-up-the-phases"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fill-the-square",
+   "can": "paper",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "start with 1; each cell splits in every round",
+      "a": "after 8 rounds: 1, 2, 4 … 256"
+     },
+     {
+      "r": "start with 4; each cell splits in every round",
+      "a": "after 6 rounds"
+     },
+     {
+      "r": "start with 1; two rounds of getting ready, then each splits in every round",
+      "a": "after 10 rounds"
+     },
+     {
+      "r": "start with 32; each splits in every round",
+      "a": "after 3 rounds"
+     },
+     {
+      "r": "start with 1; one round lasts 20 minutes",
+      "a": "after 8 rounds, 2 hours and 40 minutes"
+     }
+    ]
+   },
+   "materials": "squared paper with a square of 16 by 16 boxes (256 boxes); a pencil; a watch if you like",
+   "setup": "each box holds one cell; rule: {r}",
+   "ask": "round 0: mark the first cells | before each round write a guess, then mark the new ones | make a table: round, cells | after how many rounds is the square full? compare: {a} | when was it half full? | draw the curve: rounds to the right, cells upward | now food runs out as the square fills: how would the curve go on? draw it flat, then falling | write the names of the four phases beside it",
+   "watch": [
+    {
+     "see": "you mark one more each round",
+     "means": "each cell splits, not only one",
+     "next": "count the cells, then double them"
+    },
+    {
+     "see": "you are surprised that it was half full one round before the end",
+     "means": "everybody is; that is what doubling does",
+     "next": "what would a square of double size need? one more round"
+    },
+    {
+     "see": "you say that they fill the Earth in a few days",
+     "means": "on paper yes",
+     "next": "what stops them in fact?"
+    }
+   ],
+   "safety": "paper only: do not grow bacteria at home, not on food, not in a dish or a jar; one cannot see which kinds are growing, and some make people sick"
+  },
+  {
+   "id": "judge-with-doublings",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "The chicken stood out for only five hours; it still smells fine.",
+      "q": "100 germs, a doubling every 30 minutes for 5 hours",
+      "e": "10 doublings: over 100,000; smell does not show it; the rule says 2 hours at most, 1 hour in great heat"
+     },
+     {
+      "x": "In the fridge nothing grows at all.",
+      "q": "one doubling in 20 minutes, or one in a day or two",
+      "e": "most grow far more slowly in the cold, but some still grow; so leftovers do not keep for ever"
+     },
+     {
+      "x": "Soap took off 99 percent, so the rest does not matter.",
+      "q": "10,000 germs, 1 percent left: how many doublings to be back?",
+      "e": "100 left; it is a great help; 7 doublings later there would be 12,800, so one washes hands again before eating"
+     },
+     {
+      "x": "An antibiotic helps against a cold.",
+      "q": "does a virus split as a bacterium does?",
+      "e": "no; colds come from viruses, and antibiotics do not work on them"
+     },
+     {
+      "x": "One bacterium that doubles every 20 minutes would fill a bathtub, so labs must be full of them.",
+      "q": "the four phases",
+      "e": "food runs out and waste piles up long before; growth stops"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a calculator",
+   "setup": "somebody says: “{x}”",
+   "ask": "reckon or draw: {q} | is the claim right? | compare: {e} | write it correctly | whom would you ask in earnest? for food the CDC website, for medicine a doctor or pharmacist",
+   "watch": [
+    {
+     "see": "you find that a few are enough to start again",
+     "means": "the point about doubling",
+     "next": "how many rounds until the old number is back?"
+    },
+    {
+     "see": "you want to try it with real food",
+     "means": "paper is enough, and safe",
+     "next": "reckon a second case"
+    }
+   ],
+   "safety": "paper only; do not taste food to test it; never start, stop or share medicine because of this card: a doctor decides that"
+  }
+ ],
+ "jobs": {
+  "number": "count-the-doublings",
+  "new place": "judge-with-doublings",
+  "find the error and counterexample": "judge-with-doublings",
+  "general rule": "fill-the-square"
+ },
+ "left_out": {
+  "parts of a bacterium": "bacterial-cell-structure",
+  "cell division in animals and plants": "cell-division-basics",
+  "logarithms and the formula for the doubling time": "too early",
+  "growing bacteria": "left out for safety"
+ },
+ "sources": [
+  "https://openstax.org/books/microbiology/pages/9-1-how-microbes-grow",
+  "https://www.cdc.gov/food-safety/prevention/index.html",
+  "https://www.cdc.gov/antibiotic-use/about/index.html"
+ ],
+ "lines": {
+  "num.i1": "how many are there after 2 hours?",
+  "num.i1.why": "6 doublings: 1 × 2 × 2 × 2 × 2 × 2 × 2 = 64",
+  "num.i2": "how many are there after 200 minutes?",
+  "num.i2.why": "10 doublings: 1 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 = 1,024",
+  "num.i3": "how many are there after 2 hours?",
+  "num.i3.why": "4 doublings: 5 × 2 × 2 × 2 × 2 = 80",
+  "num.i4": "how many are there after 1 hour?",
+  "num.i4.why": "3 doublings: 100 × 2 × 2 × 2 = 800",
+  "num.i5": "how many doublings are there in 2 hours?",
+  "num.i5.why": "2 hours are 120 minutes; 120 / 20 = 6",
+  "num.i6": "how many doublings are there in 5 hours?",
+  "num.i6.why": "5 hours are 300 minutes; 300 / 30 = 10",
+  "num.i7": "how many doublings are there in 3 hours?",
+  "num.i7.why": "3 hours are 180 minutes; 180 / 45 = 4",
+  "num.i8": "how many doublings are there in 60 hours?",
+  "num.i8.why": "60 / 20 = 3; slow, as with the germ of tuberculosis",
+  "num.i9": "how long does one doubling take?",
+  "num.i9.why": "8 times as many: 3 doublings; 60 / 3 = 20",
+  "num.i10": "how long does one doubling take?",
+  "num.i10.why": "32 times as many: 5 doublings; 100 / 5 = 20",
+  "num.i11": "how long does one doubling take?",
+  "num.i11.why": "16 times as many: 4 doublings; 120 / 4 = 30",
+  "num.i12": "how long does one doubling take?",
+  "num.i12.why": "4 times as many: 2 doublings; 50 / 2 = 25",
+  "num.i13": "when was it half full?",
+  "num.i13.why": "one doubling before the end: 600 − 20 = 580 minutes",
+  "num.i14": "when was it half full?",
+  "num.i14.why": "one doubling before the end: 480 − 30 = 450 minutes",
+  "num.i15": "when was it half full?",
+  "num.i15.why": "one doubling before the end: 720 − 20 = 700 minutes",
+  "num.i16": "when was it half full?",
+  "num.i16.why": "one doubling before the end: 360 − 15 = 345 minutes",
+  "num.i17": "how many are alive after it?",
+  "num.i17.why": "4,000 + 500 − 300 = 4,200: still growing",
+  "num.i18": "how many are alive after it?",
+  "num.i18.why": "9,000 + 900 − 900 = 9,000: steady phase",
+  "num.i19": "how many are alive after it?",
+  "num.i19.why": "6,000 + 1,500 − 1,500 = 6,000: steady phase",
+  "num.i20": "how many are alive after it?",
+  "num.i20.why": "2,000 + 100 − 700 = 1,400: dying phase",
+  "num.i21": "how many are left?",
+  "num.i21.why": "1 percent of 8,000 is 80; and these can double again",
+  "num.i22": "how many are left?",
+  "num.i22.why": "1 percent of 1,000,000 is 10,000; and these can double again",
+  "num.i23": "how many are left?",
+  "num.i23.why": "10 percent of 50,000 is 5,000; and these can double again",
+  "num.i24": "how many are left?",
+  "num.i24.why": "50 percent of 2,000 is 1,000; and these can double again",
+  "num.i25": "how many are there 2 hours after the start?",
+  "num.i25.why": "120 − 60 = 60 minutes: 3 doublings: 8",
+  "num.i26": "how many are there 2 hours after the start?",
+  "num.i26.why": "120 − 30 = 90 minutes: 3 doublings: 8",
+  "num.i27": "how many are there 3 hours after the start?",
+  "num.i27.why": "180 − 120 = 60 minutes: 3 doublings: 8",
+  "num.i28": "how many are there 1 hour after the start?",
+  "num.i28.why": "60 − 40 = 20 minutes: 1 doubling: 2",
+  "phase": "which phase of growth in a closed vessel is it?",
+  "phase.r1": "they must adjust first",
+  "phase.r2": "busy, but not splitting",
+  "phase.r3": "food is there, yet they do not split",
+  "phase.r4": "they build up before they split",
+  "phase.r5": "repair comes first",
+  "phase.r6": "nothing to adjust to",
+  "phase.r7": "the first part",
+  "phase.r8": "a short while until they are ready",
+  "phase.r9": "equal steps, twice as many",
+  "phase.r10": "that is what twice as many means",
+  "phase.r11": "nothing holds them back",
+  "phase.r12": "many cells are building walls",
+  "phase.r13": "equal times, equal factors",
+  "phase.r14": "many rounds in a row",
+  "phase.r15": "each number is twice the last",
+  "phase.r16": "the rounds are all equally long",
+  "phase.r17": "deaths make up for it",
+  "phase.r18": "the limit has been reached",
+  "phase.r19": "plus and minus are equal",
+  "phase.r20": "food runs short",
+  "phase.r21": "the highest number",
+  "phase.r22": "the third part of the curve",
+  "phase.r23": "balance",
+  "phase.r24": "food was the limit",
+  "phase.r25": "the number falls",
+  "phase.r26": "losses win",
+  "phase.r27": "minus is far larger",
+  "phase.r28": "the last part",
+  "phase.r29": "a few may last long",
+  "phase.r30": "no food, much waste",
+  "phase.r31": "dead cells make it cloudy too",
+  "phase.r32": "far more die than are added",
+  "phase.g": "cells are busy but hardly split yet",
+  "phase.l": "the number doubles in equal times",
+  "phase.s": "as many die as are added",
+  "phase.d": "more die than are added"
+ }
+}

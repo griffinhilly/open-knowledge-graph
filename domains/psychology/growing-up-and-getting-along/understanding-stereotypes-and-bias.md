@@ -23,63 +23,85 @@ status: draft
 # Understanding Stereotypes and Bias
 
 ## Core Idea
-A stereotype is an oversimplified belief about a group of people — that all members of the group share the same traits. Bias is the tendency to favor or disfavor people based on their group membership rather than their individual character. Everyone carries unconscious biases shaped by culture, media, and personal experience. Recognizing your own biases is not an accusation — it is a step toward treating people more fairly. The goal is not to be 'bias-free' (which is impossible) but to catch your biases and choose not to act on them.
+A stereotype is a ready-made picture of a whole group that is put on each member. A bias is a lean for or against somebody that comes before the facts, and you can have one without noticing. A flattering picture is a stereotype as well. What helps is less a good intention than a good step: look at what this person did, and use one yardstick for all. If others put such a picture on you, it is not your fault.
 
 ## How It's Best Learned
-Identify common stereotypes in media (movies, TV, advertising) and discuss how they oversimplify real people. Take implicit association exercises and discuss the results without judgment. Practice the 'counter-example' technique: when you notice a stereotypical thought, think of three specific people who contradict it. Discuss the difference between recognizing cultural patterns and applying stereotypes to individuals.
+You can do this alone or with any partner. No reaction-time test is needed, and such a test cannot tell you what kind of person you are.
+
+1. Take a story, a film or an advertisement.
+2. Choose one figure and write what they do.
+3. Write which group the figure stands for.
+4. Ask whether anything about them does not belong to the ready-made picture.
+5. Change one thing, so that the figure becomes a person.
+6. Look for the arrow: from group to person, or from person to group?
+
+If you are stuck, try an easy group, such as everybody on one bus.
+
+If somebody insults or threatens you because of a group, tell a grown-up you trust now. If somebody hurts you, tell a grown-up now. If the first does not help, tell the next. You can also call Childhelp, 1-800-422-4453, day or night, or text GO to that number. If it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.
 
 ## Common Misconceptions
-- Thinking that only intentionally prejudiced people have biases; unconscious bias is universal and does not make you a bad person.
-- Believing that stereotypes are harmless if they seem positive ('Asians are good at math'); positive stereotypes also reduce individuals to group generalizations.
-- Assuming you can eliminate all bias through willpower alone; managing bias is an ongoing practice of awareness and correction, not a one-time fix.
+- “Only bad people have biases.” Quick leans are common, and what counts is what you do then.
+- “If it is meant nicely, it is harmless.” It still does not look at the person, and it can put pressure on them.
+- “I met one, so I know them all.” One case is one case.
+- You may read “on average” as “each of them.” Two groups can differ on average and still overlap almost wholly.
+- “A test on the internet shows if I am prejudiced.” Its makers say that it cannot show that for one person.
+- Some people say, “You just have to want to be fair.” Steps such as hiding names work better than wishes.
 
 ## Questions
 
 ```yaml
-- question: "What is a stereotype?"
+- question: "Which sentence puts a ready-made picture on somebody?"
   type: multiple-choice
   options:
-    - "A true fact about a group"
-    - "An oversimplified belief about a group that doesn't account for individual differences"
-    - "A helpful way to understand people"
-    - "Something only other people do"
+    - "“You were late on two days this week.”"
+    - "“You sit in row one, so you share.”"
+    - "“You said that you prefer tea.”"
+    - "“You drew this map by yourself.”"
   answer: 1
-  explanation: "Stereotypes are simplified beliefs that ignore the complexity and individuality of people in a group."
+  explanation: "It goes from the group, row one, to one person nobody has asked. The others rest on something this person did or said."
 
-- question: "Stereotypes are harmless if they're positive (like 'all Asians are good at math')."
+- question: "“People from the third floor are always cheerful” is a stereotype, although it is meant kindly."
   type: true-false
-  answer: false
-  explanation: "False. Even 'positive' stereotypes are limiting and harmful. They put pressure on people to fit a mold and ignore who they actually are."
+  answer: true
+  explanation: "It makes one rule for everybody on the third floor. Somebody there who is sad today does not fit in, and nobody asks."
 
-- question: "If you grew up with a bias, that makes you a bad person."
+- question: "A person who has noticed a bias in themselves can still act fairly."
   type: true-false
-  answer: false
-  explanation: "False. Everyone has biases from how they were raised and what they've been exposed to. What matters is noticing them and working to change."
+  answer: true
+  explanation: "A quick thought is not yet an act. You can stop, look at the facts and use the same yardstick for all."
 
-- question: "A good way to avoid bias is:"
+- question: "A choir picks new singers. Which step keeps out a lean best?"
   type: multiple-choice
   options:
-    - "Never talk about race or differences"
-    - "Notice your assumptions, learn about different groups, get to know people as individuals"
-    - "Pretend everyone is the same"
-    - "Accept stereotypes as truth"
-  answer: 1
-  explanation: "Actively questioning assumptions and getting real exposure to different people is how you reduce bias."
+    - "The judges promise to be fair"
+    - "The judges talk with each singer"
+    - "The judges listen without seeing"
+    - "The judges are chosen by the choir"
+  answer: 2
+  explanation: "What the judges cannot see cannot sway them, and they still hear all they need. Somebody who does not notice a lean cannot keep the promise."
 
-- question: "Can you think of a stereotype you've heard? Where did it come from and how is it inaccurate?"
+- question: "A girl from the green team once told Ben to be quiet. Ben says: “The green team hates noise.” Name the jump that he makes, and write a true sentence instead."
   type: short-answer
-  answer: "Examples: 'Quiet kids are shy' — some are private by choice. 'Girls are bad at sports' — depends on the person. 'Teenagers are lazy' — many work hard."
-  explanation: "Good answers show recognizing a stereotype and understanding that individual differences matter more than group categories."
+  answer: "He goes from one person to a whole group. True would be: “One girl from the green team told me to be quiet once.”"
+  explanation: "A good answer gives the direction of the jump and stays with what happened."
 ```
 
 ## Explainer
 
-**Stereotypes are shortcuts your brain takes**. When you encounter a group of people, your brain tries to organize information quickly. Instead of seeing each person as unique, it creates a simplified belief about 'what they're like.' 'Jocks are dumb.' 'Artists are weird.' 'Rich kids are spoiled.' These feel efficient, but they're usually wrong and always limiting.
+**Two words.** A stereotype is a ready-made picture of a whole group. A bias is a lean that comes before the facts.
 
-**Stereotypes ignore reality**. Every group has huge diversity inside it. Every racial group has different individuals. Every gender has people who don't fit the stereotype. Every age group is complex. When you believe a stereotype, you stop seeing the individual person and start seeing the group label. That's when you make wrong assumptions and miss out on actually knowing people.
+**Two jumps.** One goes from the group to a person. The other goes from one person to the group. The brain sorts quickly. This helps with chairs and dogs, and fails with people.
 
-**Positive stereotypes are still harmful**. 'All Asians are good at math' sounds nice, but it's still wrong. It puts pressure on people to fit a mold whether it fits them or not. A kid who's Asian and not good at math feels like a failure. Someone who is good at math and Asian might be exhausted by always being seen through that lens. 'Positive' stereotypes still erase individuals.
+**An example.** A club wants to choose one of two bridge models. The names are on them. One judge says, “She is from class 7B, hers will break.”
 
-**Everyone has bias**. You were born into a culture and family with specific ideas about different groups. You absorbed those ideas without even noticing. That doesn't make you a bad person — it makes you human. What matters is noticing the bias and actively working against it. This means: questioning your assumptions, learning about history, getting to know people who are different from you as *individuals* (not representatives of their group), and noticing when you're making assumptions.
+They stop and take off the names. They write down two things that count: weight held and paper used. Then they test both. The one from class 7B holds more. The first judgment came from a group. The second came from the bridge.
 
-**Seeing people as individuals matters**. When you talk to someone, listen to their actual story instead of filtering it through a stereotype. When you make judgments, base them on what you actually know about that person, not their group. This is harder than using stereotypes as shortcuts — your brain wants to categorize fast. But it's the work of actually seeing people. And it's what creates real respect and genuine friendship.
+**Flattering pictures.** They do harm too. They ask somebody to be what others expect.
+
+**A real study.** Researchers sent over 83,000 invented job applications to large US companies. Only the names differed. The companies with the worst mark favored names common among White Americans over names common among Black Americans by about 24 percent. Those with the best mark did so by about 3 percent. So it is real, and it can be made much smaller.
+
+**What helps.** Hide what does not matter. Set one yardstick beforehand. Get to know people. A review of 515 studies found that meeting one another usually lowers prejudice. Later authors are less sure how much.
+
+**If you are the one judged.** You need not prove anything, and it is not your fault. Tell a grown-up you trust now about insults, threats and attacks.
+
+If somebody hurts you, tell a grown-up now. If the first does not help, tell the next. You can also call Childhelp, 1-800-422-4453, day or night, or text GO to that number. If it all gets too much or you think of hurting yourself, call or text 988 in the US, day or night. In danger now, call 911. You can do each of these yourself.

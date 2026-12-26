@@ -1,0 +1,181 @@
+{
+ "title": "Exposition",
+ "intro": "You are learning to find what a story tells you so that you can follow it. You also see how it tells you.",
+ "errors": {
+  "picks-tell-w": {
+   "means": "A person is named in the sentence, so it may have looked like a description of them.",
+   "next": "Cover the name and see what else you learn."
+  },
+  "picks-tell-p": {
+   "means": "A place or an hour is mentioned in passing, so it may have looked like the point.",
+   "next": "Ask whether the place is the news in this sentence."
+  },
+  "picks-tell-b": {
+   "means": "Most stories are told in the past tense, so it may have looked like a look back.",
+   "next": "Ask whether it lies before the first scene."
+  },
+  "picks-tell-e": {
+   "means": "A verb with movement in it may have looked like an event.",
+   "next": "Ask whether anything is different after this sentence."
+  },
+  "picks-way-n": {
+   "means": "The narrator writes all the sentences, so it may have seemed to be said outright.",
+   "next": "Ask whether the fact is stated, or whether you have to work it out."
+  },
+  "picks-way-t": {
+   "means": "The quotation marks may have made the talk seem natural.",
+   "next": "Ask whether the person spoken to knew this before."
+  },
+  "picks-way-f": {
+   "means": "The sentence holds a lot of information, so it may have sounded forced.",
+   "next": "Ask whether one would say this to somebody who knows it."
+  },
+  "picks-way-s": {
+   "means": "It is told in pictures, so it may have looked shown.",
+   "next": "Ask who says it. If nobody does, ask what you work it out from."
+  }
+ },
+ "tasks": {
+  "what-does-the-sentence-tell": {
+   "title": "What does the sentence tell?",
+   "about": "This checks that you can tell who, where, the past and an event apart."
+  },
+  "how-does-it-get-in": {
+   "title": "How does it get in?",
+   "about": "This checks that you can see how a story gives you a fact."
+  },
+  "as-you-know-sister": {
+   "title": "As you know",
+   "materials": "paper and pencil",
+   "setup": "The talk:\n{d}\nThe reader should learn:\n{f}\nA claim:\n{c}",
+   "say": "Underline each thing that the listener has long known.\nWay 1: bring in somebody who does not know it, and let this person ask.\nWay 2: let the two quarrel. What would they throw at each other?\nWay 3: leave out the talk, and show each fact by a thing.\nKeep the facts that the reader needs at once. Move the others later.\nSay what is wrong with the claim.",
+   "watch": [
+    {
+     "see": "If your stranger only asks questions:",
+     "means": "Then this person is a machine for asking.",
+     "next": "Let your stranger want something as well."
+    },
+    {
+     "see": "If it is still said, only more elegantly:",
+     "means": "The listener may still know it already.",
+     "next": "Try it on somebody you know well. Would you say it to them?"
+    },
+    {
+     "see": "If you want to get everything in:",
+     "means": "Readers like to guess.",
+     "next": "Leave one fact out and see whether anybody misses it."
+    }
+   ],
+   "values": {
+    "they are brothers; the parents are at sea; they live over the fish shop": "They are brothers; the parents are at sea; they live over the fish shop.",
+    "she is the only vet; the cows have been ill for a week; they have known each other for a long time": "She is the only vet; the cows have been ill for a week; they have known each other for a long time.",
+    "they are prisoners; it has been four years; the guard is against one of them": "They are prisoners; it has been four years; the guard is against one of them."
+   }
+  },
+  "one-page-no-explaining": {
+   "title": "One page, no explaining",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "Three facts:\n{a}",
+   "say": "Write an opening of 120 words in which something happens.\nThe three facts must be clear at the end. No sentence may only explain.\nUse at least one thing and one line of talk.\nThen write the same facts in one plain sentence.\nSay when the plain sentence would be better.\nA partner writes down what they learned. Alone, wait a day and check it yourself.",
+   "watch": [
+    {
+     "see": "If nothing happens, though everything is clear:",
+     "means": "Then it is a list in disguise.",
+     "next": "Let somebody want something in the first line."
+    },
+    {
+     "see": "If nobody could guess the facts:",
+     "means": "You know them, and the reader does not.",
+     "next": "Make one clue plainer."
+    },
+    {
+     "see": "If you think a plain sentence is a mistake:",
+     "means": "Many good stories open with one.",
+     "next": "Use it where the reader has to know something quickly."
+    }
+   ],
+   "values": {
+    "it is long after midnight; she is the boss here; she did not always live in this country": "It is long after midnight; she is the boss here; she did not always live in this country.",
+    "the two were once married; it is the last day of school; the car is not theirs": "The two were once married; it is the last day of school; the car is not theirs.",
+    "the story is set in the far future; water costs money; he is new here": "The story is set in the far future; water costs money; he is new here.",
+    "they are brother and sister; there has been a flood; one of them is lying about something": "They are brother and sister; there has been a flood; one of them is lying about something."
+   }
+  }
+ },
+ "lines": {
+  "tell": "What does this sentence chiefly tell the reader? Tap one. Then tap the check mark.",
+  "tell.w": "It gives a role, a job, a tie or a lasting trait.",
+  "tell.p": "It gives the place or the time.",
+  "tell.b": "It looks back and explains how things came to be so.",
+  "tell.e": "Something changes in this moment.",
+  "tell.w1": "We learn what kind of person she is.",
+  "tell.w2": "We learn how they stand to each other.",
+  "tell.w3": "Her job and a trait of hers.",
+  "tell.w4": "It says how the two belong together.",
+  "tell.w5": "It describes how she is, day after day.",
+  "tell.w6": "It names the tie between them, and how he sees it.",
+  "tell.w7": "A job and a habit.",
+  "tell.w8": "It says how she stands with the others.",
+  "tell.w9": "It says where we are: at the edge of a town.",
+  "tell.w10": "It gives a time by a detail.",
+  "tell.w11": "A time of year.",
+  "tell.w12": "It describes the place.",
+  "tell.w13": "Place and hour.",
+  "tell.w14": "It tells us about the place.",
+  "tell.w15": "It is a small place, seen at a glance.",
+  "tell.w16": "It shows what kind of town it is.",
+  "tell.w17": "It looks back to an earlier time.",
+  "tell.w18": "It explains how the bridge came to be so.",
+  "tell.w19": "It comes from her past.",
+  "tell.w20": "The promise lies before the story.",
+  "tell.w21": "It names what happened earlier and still matters.",
+  "tell.w22": "That was once, and now it is different.",
+  "tell.w23": "It goes back to an earlier day.",
+  "tell.w24": "It explains where his wealth comes from.",
+  "tell.w25": "Something happens now.",
+  "tell.w26": "She decides and acts.",
+  "tell.w27": "Something changes in this moment.",
+  "tell.w28": "A deed that starts something.",
+  "tell.w29": "After this the map is no more.",
+  "tell.w30": "She does something now.",
+  "tell.w31": "He has just missed it.",
+  "tell.w32": "It happens now, and it is a riddle.",
+  "way": "How does the reader learn it here? Tap one. Then tap the check mark.",
+  "way.n": "Nobody in the scene says or shows it.",
+  "way.t": "One asks, quarrels or informs, and we listen in.",
+  "way.f": "It is said only so that the reader hears it.",
+  "way.s": "We see something and work it out.",
+  "way.w1": "It is stated plainly.",
+  "way.w2": "The narrator explains the custom.",
+  "way.w3": "It is told straight out.",
+  "way.w4": "Nobody shows it. We are told.",
+  "way.w5": "The narrator knows more than the people do.",
+  "way.w6": "The narrator lists them.",
+  "way.w7": "It is simply said.",
+  "way.w8": "We are told what the others do not notice.",
+  "way.w9": "He did not know it and asks.",
+  "way.w10": "The stranger needs the explanation.",
+  "way.w11": "She hears it for the first time.",
+  "way.w12": "He tells the doctor something new.",
+  "way.w13": "They really did not know.",
+  "way.w14": "The new waiter has to know it.",
+  "way.w15": "The guest is a stranger here.",
+  "way.w16": "Both learn something from it.",
+  "way.w17": "The sister knows that.",
+  "way.w18": "He was there all the time.",
+  "way.w19": "Ruth knows all of it.",
+  "way.w20": "No twin has to be told that.",
+  "way.w21": "She goes up those stairs herself.",
+  "way.w22": "The general declared it.",
+  "way.w23": "She knows what she can do.",
+  "way.w24": "Her partner opened it with her.",
+  "way.w25": "We see that she does it every day.",
+  "way.w26": "The coin shows it. Nobody explains.",
+  "way.w27": "We work out that a friendship has ended.",
+  "way.w28": "The chairs show that nobody comes.",
+  "way.w29": "We guess that he cannot read.",
+  "way.w30": "The circles tell of something that has stopped.",
+  "way.w31": "The second cup tells us that somebody is missing.",
+  "way.w32": "We see how dark it is in this valley."
+ }
+}

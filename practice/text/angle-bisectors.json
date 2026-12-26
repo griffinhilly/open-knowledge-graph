@@ -1,0 +1,171 @@
+{
+ "title": "Angle bisectors",
+ "intro": "You are learning about the ray that cuts an angle into two equal parts, and what is special about its points.",
+ "errors": {
+  "takes-the-bisector-for-the-median": {
+   "means": "The line from a corner to the middle of the opposite side is a median, not a bisector.",
+   "next": "Ask what is cut in half here: the angle or the side."
+  },
+  "measures-along-the-wrong-line": {
+   "means": "A distance to a side is the shortest way, which meets it at a right angle.",
+   "next": "Find where the shortest way from the point meets the side."
+  },
+  "mixes-up-sides-and-corners": {
+   "means": "Angle bisectors give equal distances to sides, perpendicular bisectors give equal distances to corners.",
+   "next": "Say what the distance is measured to."
+  },
+  "thinks-the-point-can-lie-outside": {
+   "means": "Every bisector runs inside its angle, so the three meet inside.",
+   "next": "Sketch a triangle with a very wide angle and draw its bisectors."
+  },
+  "doubles-where-half-fits": {
+   "means": "The answer must be smaller than the number you were given.",
+   "next": "Ask whether the answer should be larger or smaller."
+  },
+  "halves-where-double-fits": {
+   "means": "The answer must be larger than the number you were given.",
+   "next": "Ask whether the answer should be larger or smaller."
+  },
+  "takes-half-without-reason": {
+   "means": "Nothing here is cut in half.",
+   "next": "Find a rule in the words that says something is halved."
+  },
+  "doubles-without-reason": {
+   "means": "Nothing here counts twice.",
+   "next": "Check what the words say about the two lengths."
+  },
+  "takes-nearly-for-exactly": {
+   "means": "Close is not the same as equal.",
+   "next": "Work out the exact value of both parts."
+  },
+  "finds-one-case-only": {
+   "means": "A second case also fits all the facts.",
+   "next": "Look for another place or number that fits."
+  },
+  "uses-one-fact-only": {
+   "means": "Your answer has to fit both facts.",
+   "next": "Test your answer against each sentence."
+  },
+  "takes-half-twice": {
+   "means": "Only one halving is needed here.",
+   "next": "Say what is cut in half, and how often."
+  },
+  "claims-too-much": {
+   "means": "It is true in some cases and not in others.",
+   "next": "Look for one case that breaks the claim."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "two-equal-parts": {
+   "title": "Halves of an angle",
+   "about": "This checks that you can find angles when a bisector is drawn."
+  },
+  "as-far-from-both-sides": {
+   "title": "Equally far away",
+   "about": "This checks that you can use equal distances and the incenter, and find slips."
+  },
+  "fold-the-incenter": {
+   "title": "Fold the incenter",
+   "materials": "paper, a ruler, a pencil, scissors with round tips, a compass or a round thing",
+   "setup": "Cut out a large triangle: {t}.",
+   "say": "1. Guess where the three folds will meet.\n2. Fold each corner so its two sides lie on each other. Open it.\n3. Do the folds meet in one point? Compare: {q}.\n4. From it, measure to each side at a right angle, then to each corner. Are the distances to {e} equal?\n5. Draw a circle that just touches the sides. Work on a firm pad, since the compass point is sharp.\n6. Does a fold hit the middle of the opposite side? Measure.\n7. Explain why a point on two folds lies on the third.",
+   "watch": [
+    {
+     "see": "If the folds make a small triangle and not one point:",
+     "means": "One fold is a little off.",
+     "next": "Fold again so the two sides lie exactly on each other."
+    },
+    {
+     "see": "If the distances to the sides differ:",
+     "means": "They may be measured at a slant.",
+     "next": "Set a square corner of paper on each side."
+    },
+    {
+     "see": "If you named the corners as equally far:",
+     "means": "That belongs to another point of a triangle.",
+     "next": "Measure from your point to two corners and compare."
+    },
+    {
+     "see": "If everything fits:",
+     "means": "Your circle touches each side once.",
+     "next": "Say why no larger circle fits inside."
+    }
+   ],
+   "safety": "Cut with scissors while you sit at a table. A compass has a sharp point, so close it when you finish."
+  }
+ },
+ "lines": {
+  "bis.i1": "How large is each part? Tap one. Then tap the check mark.",
+  "bis.i1.why": "A bisector makes two equal parts, and 76 ÷ 2 = 38.",
+  "bis.i2": "How large is the whole angle? Tap one. Then tap the check mark.",
+  "bis.i2.why": "The two parts are equal, so the whole is 2 × 27 = 54.",
+  "bis.i3": "What is x? Tap one. Then tap the check mark.",
+  "bis.i3.why": "The two parts are equal, so 3x = x + 40 and x = 20.",
+  "bis.i4": "How large is the whole angle? Tap one. Then tap the check mark.",
+  "bis.i4.why": "From 2x + 10 = 3x − 5 you get x = 15, so each part is 40°.",
+  "bis.i5": "How far is it from the other side? Tap one. Then tap the check mark.",
+  "bis.i5.why": "Every point on the bisector is equally far from both sides.",
+  "bis.i6": "How do you measure the distance from P to a side? Tap one. Then tap the check mark.",
+  "bis.i6.why": "The distance is the shortest way, and that meets the side at a right angle.",
+  "bis.i7": "Where is P? Tap one. Then tap the check mark.",
+  "bis.i7.why": "On the bisector both distances would be equal, and 4 cm is the shorter one.",
+  "bis.i8": "How large is the angle between BC and the bisector of angle C? Tap one. Then tap the check mark.",
+  "bis.i8.why": "The angle at C is 180 − 60 − 80 = 40°, and half is 20°.",
+  "bis.i9": "How large is the angle BIC? Tap one. Then tap the check mark.",
+  "bis.i9.why": "Triangle BIC has half of 80° and half of 40°, so 180 − 40 − 20 = 120.",
+  "bis.i10": "How far is I from BC? Tap one. Then tap the check mark.",
+  "bis.i10.why": "The incenter is equally far from all three sides.",
+  "bis.i11": "From what is it equally far? Tap one. Then tap the check mark.",
+  "bis.i11.why": "Each bisector gives equal distances to two sides, so all three sides match.",
+  "bis.i12": "Where is its incenter? Tap one. Then tap the check mark.",
+  "bis.i12.why": "Each bisector runs inside its angle, however wide the angle is.",
+  "bis.i13": "Where is its center? Tap one. Then tap the check mark.",
+  "bis.i13.why": "The center of the largest circle is equally far from all three sides.",
+  "bis.i14": "What is r? Tap one. Then tap the check mark.",
+  "bis.i14.why": "Three small triangles with height r give 42 × r ÷ 2 = 84.",
+  "bis.i15": "Is D the middle of BC? Tap one. Then tap the check mark.",
+  "bis.i15.why": "Only the angle is halved, and D lies nearer to the shorter side.",
+  "bis.i16": "Is D the middle of BC? Tap one. Then tap the check mark.",
+  "bis.i16.why": "AB = AC, the angles at A are equal and AD is shared, so the halves are congruent by SAS.",
+  "bis.i17": "Where can it stand? Tap one. Then tap the check mark.",
+  "bis.i17.why": "Every point of the bisector is equally far from both streets.",
+  "bis.i18": "How many places between the streets fit? Tap one. Then tap the check mark.",
+  "bis.i18.why": "The bisector has just one point that is 20 m from the corner.",
+  "bis.i19": "What is the fold line? Tap one. Then tap the check mark.",
+  "bis.i19.why": "The two parts cover each other, so the fold halves the angle.",
+  "bis.i20": "What does it make? Tap one. Then tap the check mark.",
+  "bis.i20.why": "Half of 180° is 90°, so both parts are right angles.",
+  "bis.i21": "At what angle do the two bisectors meet? Tap one. Then tap the check mark.",
+  "bis.i21.why": "Half of 50° is 25°, half of 130° is 65°, and 25 + 65 = 90.",
+  "bis.i22": "How large is the smallest angle? Tap one. Then tap the check mark.",
+  "bis.i22.why": "Halving 120° gives 60°, and halving 60° gives 30°.",
+  "bis.i23": "Is BD the bisector? Tap one. Then tap the check mark.",
+  "bis.i23.why": "The other part is 70 − 35 = 35°, so both parts are equal.",
+  "bis.i24": "Is BD the bisector? Tap one. Then tap the check mark.",
+  "bis.i24.why": "The other part is 80 − 35 = 45°, which is not 35°.",
+  "bis.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "bis.i25.why": "The parts are equal, so 5x = 2x + 18, not their sum 180.",
+  "bis.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "bis.i26.why": "Only the angle is halved, and the side is halved only when AB = AC.",
+  "bis.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "bis.i27.why": "The way to a side is shorter than the slanted way to the corner.",
+  "bis.i28": "Does the third bisector go through that point? Tap one. Then tap the check mark.",
+  "bis.i28.why": "The point is equally far from all three sides, so it is on the third too.",
+  "bis.i29": "Which test shows that both halves are equal? Tap one. Then tap the check mark.",
+  "bis.i29.why": "The arcs give two pairs of equal sides, and the ray is shared.",
+  "bis.i30": "What does each line from a corner to I do? Tap one. Then tap the check mark.",
+  "bis.i30.why": "The incenter lies on all three angle bisectors, so each line halves its corner."
+ }
+}

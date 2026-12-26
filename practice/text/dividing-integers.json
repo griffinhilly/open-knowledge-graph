@@ -1,0 +1,138 @@
+{
+ "title": "Dividing integers",
+ "intro": "You are learning to divide positive and negative whole numbers, and to check with a product.",
+ "errors": {
+  "divides-by-zero-anyway": {
+   "means": "No number times 0 gives a number that is not 0.",
+   "next": "Ask what times 0 would give the first number."
+  },
+  "uses-the-rule-for-sums": {
+   "means": "Signs in a sum depend on the sizes, but in a quotient on same or different.",
+   "next": "Name the operation before you name the sign."
+  },
+  "rounds-the-wrong-way-below-zero": {
+   "means": "Below zero, −3 is larger than −3.5, not smaller.",
+   "next": "Mark the number on a number line."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim sounded right but was not tried out.",
+   "next": "Put in numbers, or try one case."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  },
+  "misses-the-reason": {
+   "means": "A reason must make the answer certain, and this one does not.",
+   "next": "Ask if the answer would change without this fact."
+  }
+ },
+ "tasks": {
+  "share-with-signs": {
+   "title": "Divide with signs",
+   "about": "This checks that you can divide integers with any signs."
+  },
+  "all-four-with-signs": {
+   "title": "Four operations, signs",
+   "about": "This checks that you pick the right sign rule in all four operations."
+  },
+  "back-to-a-product": {
+   "title": "Back to a product",
+   "about": "This checks that you can use quotients, treat zero and find slips."
+  },
+  "why-the-sign": {
+   "title": "Why that sign?",
+   "materials": "paper and a pencil",
+   "setup": "Here are the four questions:\n{a}\n{b}\n{c}\n{d}",
+   "say": "1. Write each one as a gap: ? × second number = first number.\n2. Fill the gaps with what you know about products. Check: {r}.\n3. Sort the four into same signs and different signs. What do you see?\n4. Now write {z} ÷ 0 as a gap. Which number fits?\n5. Write 0 ÷ 0 as a gap. How many numbers fit?\n6. Write to a younger person why division signs work like product signs. Say why you never divide by 0.",
+   "watch": [
+    {
+     "see": "If your sign is right but your reason is that it is the rule:",
+     "means": "The gap can show you a reason.",
+     "next": "Read the gap aloud and test both signs in it."
+    },
+    {
+     "see": "If you wrote 0 for a division by 0:",
+     "means": "Test it: 0 times 0 is 0, not the first number.",
+     "next": "Try 1, 100 and −3 in the gap as well."
+    },
+    {
+     "see": "If you wrote 1 for 0 ÷ 0:",
+     "means": "The number 1 fits, but so does every other number.",
+     "next": "Put 5 into the gap, then 8."
+    },
+    {
+     "see": "If all four are right and explained:",
+     "means": "You can now invent a story for {b}.",
+     "next": "Say what is shared, and what the minus means there."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "quot.i1": "Which product checks the answer? Tap one. Then tap the check mark.",
+  "quot.i1.why": "The answer times 4 must give −36, so it is −9.",
+  "quot.i2": "Which reason fits the answer 6? Tap one. Then tap the check mark.",
+  "quot.i2.why": "Only the product shows it, since 6 × (−7) = −42.",
+  "quot.i3": "What is it? Tap one. Then tap the check mark.",
+  "quot.i3.why": "The product 0 × (−8) gives 0.",
+  "quot.i4": "What is it? Tap one. Then tap the check mark.",
+  "quot.i4.why": "No number times 0 gives −8.",
+  "quot.i5": "Why does it have no answer? Tap one. Then tap the check mark.",
+  "quot.i5.why": "Both 5 and 7 fit, and a division needs exactly one answer.",
+  "quot.i6": "What is true? Tap one. Then tap the check mark.",
+  "quot.i6.why": "Each has one minus sign, so the signs differ.",
+  "quot.i7": "What is true? Tap one. Then tap the check mark.",
+  "quot.i7.why": "One minus sign may stand on top, below or in front.",
+  "quot.i8": "Which one is equal to it? Tap one. Then tap the check mark.",
+  "quot.i8.why": "Both signs are the same, so the answer is positive.",
+  "quot.i9": "What is the mean? Tap one. Then tap the check mark.",
+  "quot.i9.why": "The sum is −12, and −12 ÷ 4 = −3.",
+  "quot.i10": "What is the mean? Tap one. Then tap the check mark.",
+  "quot.i10.why": "The sum is −10, and the day with 0 counts, so divide by 5.",
+  "quot.i11": "Which number shows the change each week? Tap one. Then tap the check mark.",
+  "quot.i11.why": "The level falls 48 cm in 6 weeks, and −48 ÷ 6 = −8.",
+  "quot.i12": "What does one penalty count? Tap one. Then tap the check mark.",
+  "quot.i12.why": "Nine equal penalties make −63, and −63 ÷ 9 = −7.",
+  "quot.i13": "Which division gives the minutes? Tap one. Then tap the check mark.",
+  "quot.i13.why": "The total change divided by the change in a minute gives the time.",
+  "quot.i14": "Which number is missing? Tap one. Then tap the check mark.",
+  "quot.i14.why": "The missing number is 5 × (−6) = −30.",
+  "quot.i15": "Which number is missing? Tap one. Then tap the check mark.",
+  "quot.i15.why": "The product 9 × (−6) gives −54.",
+  "quot.i16": "What is x? Tap one. Then tap the check mark.",
+  "quot.i16.why": "Divide both sides by −3, and 21 ÷ (−3) = −7.",
+  "quot.i17": "Which one is surely positive? Tap one. Then tap the check mark.",
+  "quot.i17.why": "Both x and −2 are negative, so their signs are the same.",
+  "quot.i18": "What do you know? Tap one. Then tap the check mark.",
+  "quot.i18.why": "A negative quotient needs two numbers with different signs.",
+  "quot.i19": "What is it? Tap one. Then tap the check mark.",
+  "quot.i19.why": "The product −3.5 × 2 gives −7, and a quotient need not be whole.",
+  "quot.i20": "Which whole numbers is it between? Tap one. Then tap the check mark.",
+  "quot.i20.why": "On a number line −3.5 lies between −4 and −3.",
+  "quot.i21": "What is true? Tap one. Then tap the check mark.",
+  "quot.i21.why": "Order matters, and the second one is a small part.",
+  "quot.i22": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "quot.i22.why": "The numbers 6 and −2 have different signs, so the answer is −3.",
+  "quot.i23": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "quot.i23.why": "The signs are the same, so the answer is 8.",
+  "quot.i24": "What is true? Tap one. Then tap the check mark.",
+  "quot.i24.why": "You divide first, and −6 − 4 = −10.",
+  "quot.i25": "Which line is wrong? Tap one. Then tap the check mark.",
+  "quot.i25.why": "A sum of two negative numbers is negative, here −12.",
+  "quot.i26": "Someone says 9. What went wrong? Tap one. Then tap the check mark.",
+  "quot.i26.why": "The check 9 × 8 gives 72, not −72.",
+  "quot.i27": "Which one breaks this? Tap one. Then tap the check mark.",
+  "quot.i27.why": "The answer −4 is larger than −12.",
+  "quot.i28": "What is the balance of each? Tap one. Then tap the check mark.",
+  "quot.i28.why": "A debt is negative, and −90 ÷ 6 = −15.",
+  "quot.i29": "What is −17 ÷ (−17)? Tap one. Then tap the check mark.",
+  "quot.i29.why": "The product 1 × (−17) gives −17.",
+  "quot.i30": "Which division belongs to it? Tap one. Then tap the check mark.",
+  "quot.i30.why": "A product divided by one factor gives the other factor."
+ }
+}

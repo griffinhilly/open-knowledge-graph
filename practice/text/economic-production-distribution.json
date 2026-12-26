@@ -1,0 +1,229 @@
+{
+ "title": "Where things are made",
+ "intro": "You are learning why each step in making a thing happens where it does, and who keeps what.",
+ "errors": {
+  "material-for-market": {
+   "means": "Both reasons are about saving a journey, so it is easy to pick the wrong end of it.",
+   "next": "Ask what would be heavy, costly or spoiled on the longer way."
+  },
+  "overlooks-the-neighbors": {
+   "means": "The land or the buyers are easy to picture, so the firms next door can slip past.",
+   "next": "Ask what the other firms nearby offer."
+  },
+  "overlooks-the-wages": {
+   "means": "Places can seem equally dear, especially when something moves a long way between them.",
+   "next": "Ask how much of the cost is people’s working time."
+  },
+  "all-is-cheap-labor": {
+   "means": "Low pay is a well-known reason, so it can come to mind first.",
+   "next": "Check whether the text speaks of pay at all."
+  },
+  "price-for-value": {
+   "means": "The price at a stage is a number you can see, but it includes earlier work.",
+   "next": "Subtract what the stage paid for the thing."
+  },
+  "wrong-stage": {
+   "means": "A long list of stages and numbers makes it easy to take the neighboring one.",
+   "next": "Go through the stages one at a time."
+  },
+  "one-cause-only": {
+   "means": "One good reason can seem to explain the whole story.",
+   "next": "Ask which reason these words give, and what else would have to be true."
+  },
+  "goes-beyond-the-text": {
+   "means": "The answer may sound sensible or true, though these words do not show it.",
+   "next": "Point to the words that say it."
+  }
+ },
+ "tasks": {
+  "what-holds-it-there": {
+   "title": "What holds it there?",
+   "about": "This checks whether you can name the reason that keeps a plant in its place."
+  },
+  "who-keeps-what": {
+   "title": "Who keeps what?",
+   "about": "This checks whether you can work out who keeps what part of a price."
+  },
+  "from-the-ground-to-the-shelf": {
+   "title": "From ground to shelf",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The thing you follow is {thing}.",
+   "say": "Draw a row of boxes: material, parts, putting together, shipping, design, shop.\nUnder each, write where it could take place, and why there.\nA hint:\n{hint}\nInvent a price. Share it among the boxes so the sum is right.\nColor the box that keeps most.\nNow this happens:\n{event}\nWhich boxes and places feel it first?\nWrite what your drawing leaves out, such as people who drive, clean and repair.",
+   "watch": [
+    {
+     "see": "If your shop box keeps nearly everything:",
+     "means": "Shop rent, pay and the brand are different things.",
+     "next": "Split the box in two."
+    },
+    {
+     "see": "If all places have the same reason:",
+     "means": "Plants stand where they are for different reasons.",
+     "next": "Ask for each box what would be dear to carry."
+    },
+    {
+     "see": "If your shares do not add up to the price:",
+     "means": "One stage may be counted twice.",
+     "next": "Write beside each box what it paid and what it got."
+    },
+    {
+     "see": "If you do not know the true places:",
+     "means": "Nobody expects you to, and most firms do not print them either.",
+     "next": "Write “could be” and give a reason."
+    }
+   ],
+   "values": {
+    "a cotton T-shirt": "a cotton T-shirt",
+    "a wooden chair": "a wooden chair",
+    "a bar of chocolate": "a bar of chocolate",
+    "a bicycle": "a bicycle",
+    "cotton needs warmth and water; sewing takes many hands": "Cotton needs warmth and water, and sewing takes many hands.",
+    "trunks are heavy; chairs take up much room": "Tree trunks are heavy, and chairs take up much room.",
+    "cocoa trees need warm, wet land; milk spoils": "Cocoa trees need warm, wet land, and milk spoils.",
+    "a hundred parts from many makers": "A bicycle has a hundred parts from many makers.",
+    "the port closes for a month": "The port closes for a month.",
+    "the forest burns": "The forest burns.",
+    "the price of cocoa doubles": "The price of cocoa doubles.",
+    "the maker of the chains stops work": "The maker of the chains stops work."
+   }
+  },
+  "the-plant-comes-to-town": {
+   "title": "A plant comes to town",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "A made-up town may get {plant}.",
+   "say": "Write letter A, from somebody who wants it: two good reasons, with a number you invent.\nWrite letter B, from somebody against it: two good reasons, with a number.\nEach letter names one weak point of its own side.\nA hint:\n{hint}\nList who gains, who pays and who is not asked.\nWrite three conditions under which more people could say yes.",
+   "watch": [
+    {
+     "see": "If one letter is much weaker:",
+     "means": "You may have a view of your own, and that is fine.",
+     "next": "Write the weak letter again as if you lived from that side."
+    },
+    {
+     "see": "If both letters speak of the same people:",
+     "means": "Others may gain or pay.",
+     "next": "Ask who lives downstream, next door or far away."
+    },
+    {
+     "see": "If your conditions cost nothing:",
+     "means": "Somebody will have to pay for them.",
+     "next": "Write who does."
+    },
+    {
+     "see": "If you want to say which side is right:",
+     "means": "You may, once the two letters are done.",
+     "next": "Add your view in one sentence at the end."
+    }
+   ],
+   "values": {
+    "a shoe plant with 400 jobs at low pay": "a shoe plant with 400 jobs at low pay",
+    "a huge warehouse beside the highway": "a huge warehouse beside the highway",
+    "a mine that will run for twenty years": "a mine that will run for twenty years",
+    "a cold store and a new road to the port": "a cold store and a new road to the port",
+    "jobs now, but the plant may move on when pay rises": "There are jobs now, but the plant may move on when pay rises.",
+    "quick jobs; trucks day and night": "Jobs come quickly, and trucks run day and night.",
+    "money for a school; what happens in year twenty-one?": "There is money for a school. What happens in year twenty-one?",
+    "farmers can sell abroad; the road cuts two farms in half": "Farmers can sell abroad, but the road cuts two farms in half."
+   }
+  }
+ },
+ "lines": {
+  "why": "Which reason for the place does the text give? Tap one. Then tap the check mark.",
+  "why.m": "near the material",
+  "why.b": "near the buyers",
+  "why.c": "near others in the same trade (agglomeration)",
+  "why.w": "where pay is lower",
+  "why.r1": "Carrying ten tons of beets to save hauling one ton of sugar makes no sense.",
+  "why.r2": "Milk is turned into cheese right where it is, because cheese can travel.",
+  "why.r3": "Bark and waste stay at the sawmill, so the load gets smaller.",
+  "why.r4": "Nobody pays to ship rock that will be thrown away.",
+  "why.r5": "The fish would spoil on a long trip from the harbor.",
+  "why.r6": "Clay is heavy and cheap, so it is not worth a journey.",
+  "why.r7": "The salt is picked up and packed where it lies.",
+  "why.r8": "The river and its logs are what the mill needs in bulk.",
+  "why.r9": "Olives lose quality if they wait, so the press is near the trees.",
+  "why.r10": "Bread has to reach buyers fresh, so bakeries are near them.",
+  "why.r11": "Water is costly to carry, so it is added near those who drink it.",
+  "why.r12": "Concrete hardens fast, so it is mixed near the people building with it.",
+  "why.r13": "The paper must reach readers’ doorsteps by dawn.",
+  "why.r14": "Shipping empty bottles costs money, so they are blown beside the buyer.",
+  "why.r15": "The tailor went where the customers walk past.",
+  "why.r16": "Bulky sofas cost much to move, so the trip to buyers is short.",
+  "why.r17": "The cars are now built where many of their buyers are.",
+  "why.r18": "Ice cream melts, so it is made where the eaters are.",
+  "why.r19": "Many employers and skilled designers in one place draw each other.",
+  "why.r20": "Suppliers already there because of others draw the new watch firm.",
+  "why.r21": "Ideas pass quickly between firms whose people meet.",
+  "why.r22": "Being among the other film firms is worth the high rent.",
+  "why.r23": "Skill trained for earlier workshops draws the next one.",
+  "why.r24": "A shared repair firm pays only where many firms need it.",
+  "why.r25": "Each new firm makes the square more useful to the others.",
+  "why.r26": "The helpers of a trade gather where the trade already is.",
+  "why.r27": "Sewing is mostly working time, so the price of an hour decides.",
+  "why.r28": "Nothing has to be carried, so salaries decide where the center is.",
+  "why.r29": "Hand painting makes pay the main cost, so the firm went where it is lowest.",
+  "why.r30": "The pay gap is larger than the cost of shipping both ways.",
+  "why.r31": "The shoe plants followed lower pay inland.",
+  "why.r32": "Roads and taxes are equal, so the cost of an hour decides.",
+  "why.r33": "Only the hours of typing cost much, and those are paid low there.",
+  "why.r34": "The owner names the price of an hour of work herself.",
+  "chain.i1.why": "The sewing keeps $2 of $20, which is 10 percent.",
+  "chain.i2.why": "The first three keep $8, $16 and $4, which is $28 in all.",
+  "chain.i3.why": "Value added is $110 minus $60, which is $50.",
+  "chain.i4.why": "The farm keeps $4 of $40, which is 10 percent.",
+  "chain.i5.why": "The first three keep $5, $20 and $10, which is $35 in all.",
+  "chain.i6.why": "Value added is $280 minus $120, which is $160.",
+  "chain.i7.why": "Shipping keeps $3 of $60, which is 5 percent.",
+  "chain.i8.why": "The first three keep $6, $12 and $6, which is $24 in all.",
+  "chain.i9.why": "Value added is $15 minus $7, which is $8.",
+  "chain.i10.why": "The brand keeps $20 of $80, which is 25 percent.",
+  "chain.i11.why": "The first three keep $20, $10 and $10, which is $40 in all.",
+  "chain.i12.why": "Value added is $28 minus $14, which is $14.",
+  "chain.i13.why": "The label names the last large step, not the whole chain.",
+  "chain.i14.why": "The other $231 paid for parts that others had made.",
+  "chain.i15.why": "Berries spoil, so the way to the buyer decides who can sell them.",
+  "chain.i16.why": "The line links the mine to the ships and passes the towns by.",
+  "chain.i17.why": "Crowding and high rent push against the pull to gather.",
+  "chain.i18.why": "Being near water is one reason, and cost is another.",
+  "chain.i19.why": "Design and tests are work too, though their fair share is another question.",
+  "chain.i20.why": "To judge a job, you need to know what other choices people have.",
+  "chain.i21.why": "The people who bear a cost may not be the ones who gain.",
+  "chain.i22.why": "The text says that the chocolate is made close to those who eat it.",
+  "chain.i23.why": "When the way costs little, distance counts for less.",
+  "chain.i24.why": "A chain is only as steady as each of its links.",
+  "chain.i25.why": "By spinning the cotton, the country now does one more stage itself.",
+  "chain.i26.why": "With several trades, one can fail while the others go on.",
+  "chain.i27.why": "Mill, ship, roaster and brand stand between farm and shop.",
+  "chain.i28.why": "A map of dots shows where plants are, not why or since when.",
+  "chain.i29.why": "Four hours at $1 cost $4, more than one hour at $3.",
+  "chain.i30.why": "Owners, workers and farmers may have fared differently, so ask who and when.",
+  "chain.i1": "What percent of the price does the stage “sewing” keep? Tap one. Then tap the check mark.",
+  "chain.i2": "How much do the first three stages keep together? Tap one. Then tap the check mark.",
+  "chain.i3": "How much value does this stage add? Tap one. Then tap the check mark.",
+  "chain.i4": "What percent of the price does the stage “farm” keep? Tap one. Then tap the check mark.",
+  "chain.i5": "How much do the first three stages keep together? Tap one. Then tap the check mark.",
+  "chain.i6": "How much value does this stage add? Tap one. Then tap the check mark.",
+  "chain.i7": "What percent of the price does the stage “shipping” keep? Tap one. Then tap the check mark.",
+  "chain.i8": "How much do the first three stages keep together? Tap one. Then tap the check mark.",
+  "chain.i9": "How much value does this stage add? Tap one. Then tap the check mark.",
+  "chain.i10": "What percent of the price does the stage “brand” keep? Tap one. Then tap the check mark.",
+  "chain.i11": "How much do the first three stages keep together? Tap one. Then tap the check mark.",
+  "chain.i12": "How much value does this stage add? Tap one. Then tap the check mark.",
+  "chain.i13": "What does the label tell you for sure? Tap one. Then tap the check mark.",
+  "chain.i14": "How much of the $240 was made in that country? Tap one. Then tap the check mark.",
+  "chain.i15": "Which region can sell fresh berries overseas? Tap one. Then tap the check mark.",
+  "chain.i16": "For whom does the line seem to be built? Tap one. Then tap the check mark.",
+  "chain.i17": "What does this show about agglomeration? Tap one. Then tap the check mark.",
+  "chain.i18": "Which sentence fits? Tap one. Then tap the check mark.",
+  "chain.i19": "What does the speaker overlook? Tap one. Then tap the check mark.",
+  "chain.i20": "Which question does the speaker skip? Tap one. Then tap the check mark.",
+  "chain.i21": "Who is missing in the sentence? Tap one. Then tap the check mark.",
+  "chain.i22": "Which reason for the place of the chocolate factories is given? Tap one. Then tap the check mark.",
+  "chain.i23": "What does this make possible? Tap one. Then tap the check mark.",
+  "chain.i24": "Why do far places feel it? Tap one. Then tap the check mark.",
+  "chain.i25": "What changes for the country? Tap one. Then tap the check mark.",
+  "chain.i26": "What made the town so easy to hurt? Tap one. Then tap the check mark.",
+  "chain.i27": "What is wrong with this? Tap one. Then tap the check mark.",
+  "chain.i28": "What can you say from the map alone? Tap one. Then tap the check mark.",
+  "chain.i29": "Where does the sewing cost less? Tap one. Then tap the check mark.",
+  "chain.i30": "How can both have a point? Tap one. Then tap the check mark."
+ }
+}

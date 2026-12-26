@@ -1,0 +1,917 @@
+{
+ "topic": "introduction-writing",
+ "learner": "self",
+ "understand": {
+  "job": "an introduction brings the reader from where they stand to your question, and usually to your claim",
+  "opening": "the opening raises the question that this essay answers; dramatic is not the test, leading there is",
+  "background": "background is only what the reader must know to understand the claim; support for the claim comes later",
+  "bad": "weak openings: so wide that they fit any essay; about another subject; an announcement that says nothing",
+  "last": "many writers write or rewrite the introduction last, because only then do they know what the essay says",
+  "place": "in school essays the claim often stands at the end of the introduction; that is a custom, not a law, and other places can work",
+  "size": "no fixed number of sentences; a long essay can take a longer way"
+ },
+ "can": {
+  "door": {
+   "claim": "explain",
+   "does": "judges whether an opening leads to the claim"
+  },
+  "background": {
+   "claim": "transfer",
+   "does": "chooses the background that a reader needs to understand the claim"
+  },
+  "three": {
+   "claim": "produce",
+   "does": "writes three openings for one claim and chooses for one reader"
+  },
+  "last": {
+   "claim": "transfer",
+   "does": "writes an introduction after the body and tests what it promises"
+  }
+ },
+ "errors": {
+  "takes-it-as-f": {
+   "looks": "thinks the opening leads to the claim",
+   "suggests": "it mentions the same thing, or it is striking",
+   "next": "which question does it raise, and does the claim answer it?"
+  },
+  "takes-it-as-w": {
+   "looks": "thinks the opening is too wide",
+   "suggests": "it begins with something general",
+   "next": "could an essay on a quite different subject begin with it?"
+  },
+  "takes-it-as-o": {
+   "looks": "thinks it leads to another subject",
+   "suggests": "it begins with a scene or a detail",
+   "next": "what does the claim say about exactly this detail?"
+  },
+  "takes-it-as-a": {
+   "looks": "thinks it is an empty announcement",
+   "suggests": "it is short, or it speaks of what comes",
+   "next": "take the words “this essay” away: is something about the subject left?"
+  },
+  "brings-support-too-early": {
+   "looks": "picks a reason for the claim",
+   "suggests": "it is strong and speaks for the claim",
+   "next": "background explains the words of the claim; reasons come after it"
+  },
+  "brings-a-nice-extra": {
+   "looks": "picks a fact that the claim does not need",
+   "suggests": "it belongs to the subject",
+   "next": "leave it out: is the claim harder to understand?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "does-this-door-lead-there",
+   "can": "door",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "door",
+    "groups": {
+     "f": "It leads there: it raises the question that the claim answers",
+     "w": "Too wide: essays on many other subjects could begin with it",
+     "o": "It leads somewhere else: another subject",
+     "a": "An empty announcement: it only says that an essay follows"
+    },
+    "items": [
+     {
+      "t": "Claim: The night bus should stay.\nOpening: “At 1:40 a.m., nine nurses stand at the stop on Mill Road.”",
+      "g": "f",
+      "w": "f1",
+      "e": {
+       "w": "takes-it-as-w",
+       "o": "takes-it-as-o",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Claim: Old maps are arguments.\nOpening: “On a sailor’s map of 1590, the harbor is larger than the mountains.”",
+      "g": "f",
+      "w": "f2",
+      "e": {
+       "w": "takes-it-as-w",
+       "o": "takes-it-as-o",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Claim: Our pool should teach floating first.\nOpening: “Most of us learned to kick before we learned to lie still.”",
+      "g": "f",
+      "w": "f3",
+      "e": {
+       "w": "takes-it-as-w",
+       "o": "takes-it-as-o",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Claim: Repair is cheaper than it looks.\nOpening: “Mending my coat was going to cost 25 dollars, nearly the price of a new one. I counted the winters it has lasted since.”",
+      "g": "f",
+      "w": "f4",
+      "e": {
+       "w": "takes-it-as-w",
+       "o": "takes-it-as-o",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Claim: Quiet hours help the whole library.\nOpening: “From four to five our library is silent, and in that hour the most books are borrowed.”",
+      "g": "f",
+      "w": "f5",
+      "e": {
+       "w": "takes-it-as-w",
+       "o": "takes-it-as-o",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Claim: The town fair has forgotten the farmers.\nOpening: “This year’s farm fair had eleven food trucks and one sheep.”",
+      "g": "f",
+      "w": "f6",
+      "e": {
+       "w": "takes-it-as-w",
+       "o": "takes-it-as-o",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Claim: Street trees pay for themselves.\nOpening: “A tree on our street costs the town 60 dollars a year. What does it earn?”",
+      "g": "f",
+      "w": "f7",
+      "e": {
+       "w": "takes-it-as-w",
+       "o": "takes-it-as-o",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Claim: Subtitles make films better for everybody.\nOpening: “Half of my friends can hear perfectly well and still switch the subtitles on.”",
+      "g": "f",
+      "w": "f8",
+      "e": {
+       "w": "takes-it-as-w",
+       "o": "takes-it-as-o",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Claim: The night bus should stay.\nOpening: “Since the beginning of time, people have wanted to get from place to place.”",
+      "g": "w",
+      "w": "w1",
+      "e": {
+       "f": "takes-it-as-f",
+       "o": "takes-it-as-o",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Claim: Old maps are arguments.\nOpening: “Throughout history, humans have done many amazing things.”",
+      "g": "w",
+      "w": "w2",
+      "e": {
+       "f": "takes-it-as-f",
+       "o": "takes-it-as-o",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Claim: Our pool should teach floating first.\nOpening: “Learning is one of the most important things in life.”",
+      "g": "w",
+      "w": "w3",
+      "e": {
+       "f": "takes-it-as-f",
+       "o": "takes-it-as-o",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Claim: Repair is cheaper than it looks.\nOpening: “In today’s modern world, everything is changing fast.”",
+      "g": "w",
+      "w": "w4",
+      "e": {
+       "f": "takes-it-as-f",
+       "o": "takes-it-as-o",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Claim: Quiet hours help the whole library.\nOpening: “Everybody is different, and everybody has their own needs.”",
+      "g": "w",
+      "w": "w5",
+      "e": {
+       "f": "takes-it-as-f",
+       "o": "takes-it-as-o",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Claim: The town fair has forgotten the farmers.\nOpening: “Traditions have always meant a lot to people everywhere.”",
+      "g": "w",
+      "w": "w6",
+      "e": {
+       "f": "takes-it-as-f",
+       "o": "takes-it-as-o",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Claim: Street trees pay for themselves.\nOpening: “Nature is all around us and matters to every one of us.”",
+      "g": "w",
+      "w": "w7",
+      "e": {
+       "f": "takes-it-as-f",
+       "o": "takes-it-as-o",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Claim: Subtitles make films better for everybody.\nOpening: “Since the earliest days, humans have told each other stories.”",
+      "g": "w",
+      "w": "w8",
+      "e": {
+       "f": "takes-it-as-f",
+       "o": "takes-it-as-o",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Claim: The night bus should stay.\nOpening: “The first motor buses were loud, and their wheels were made of solid rubber.”",
+      "g": "o",
+      "w": "o1",
+      "e": {
+       "f": "takes-it-as-f",
+       "w": "takes-it-as-w",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Claim: Old maps are arguments.\nOpening: “Paper lasts longest in a cool, dry room, away from the sun.”",
+      "g": "o",
+      "w": "o2",
+      "e": {
+       "f": "takes-it-as-f",
+       "w": "takes-it-as-w",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Claim: Our pool should teach floating first.\nOpening: “The water in our pool is changed every spring, and it takes three days.”",
+      "g": "o",
+      "w": "o3",
+      "e": {
+       "f": "takes-it-as-f",
+       "w": "takes-it-as-w",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Claim: Repair is cheaper than it looks.\nOpening: “The first electric toasters browned one side of the bread at a time.”",
+      "g": "o",
+      "w": "o4",
+      "e": {
+       "f": "takes-it-as-f",
+       "w": "takes-it-as-w",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Claim: Quiet hours help the whole library.\nOpening: “The library roof is copper, and it has turned green over the years.”",
+      "g": "o",
+      "w": "o5",
+      "e": {
+       "f": "takes-it-as-f",
+       "w": "takes-it-as-w",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Claim: The town fair has forgotten the farmers.\nOpening: “A sheep can recognize many faces, and it remembers them for a long time.”",
+      "g": "o",
+      "w": "o6",
+      "e": {
+       "f": "takes-it-as-f",
+       "w": "takes-it-as-w",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Claim: Street trees pay for themselves.\nOpening: “I once saw my grandfather fall out of an apple tree, and he laughed about it for years.”",
+      "g": "o",
+      "w": "o7",
+      "e": {
+       "f": "takes-it-as-f",
+       "w": "takes-it-as-w",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Claim: Subtitles make films better for everybody.\nOpening: “The big movie theater on Lake Street closed in the summer, and its seats were sold.”",
+      "g": "o",
+      "w": "o8",
+      "e": {
+       "f": "takes-it-as-f",
+       "w": "takes-it-as-w",
+       "a": "takes-it-as-a"
+      }
+     },
+     {
+      "t": "Claim: The night bus should stay.\nOpening: “In this essay I am going to write about the night bus.”",
+      "g": "a",
+      "w": "a1",
+      "e": {
+       "f": "takes-it-as-f",
+       "w": "takes-it-as-w",
+       "o": "takes-it-as-o"
+      }
+     },
+     {
+      "t": "Claim: Old maps are arguments.\nOpening: “The topic of this essay, as the title says, is old maps.”",
+      "g": "a",
+      "w": "a2",
+      "e": {
+       "f": "takes-it-as-f",
+       "w": "takes-it-as-w",
+       "o": "takes-it-as-o"
+      }
+     },
+     {
+      "t": "Claim: Our pool should teach floating first.\nOpening: “This text on swimming lessons has an introduction, three main parts and a conclusion.”",
+      "g": "a",
+      "w": "a3",
+      "e": {
+       "f": "takes-it-as-f",
+       "w": "takes-it-as-w",
+       "o": "takes-it-as-o"
+      }
+     },
+     {
+      "t": "Claim: Repair is cheaper than it looks.\nOpening: “There is a lot that one could say about repairing things.”",
+      "g": "a",
+      "w": "a4",
+      "e": {
+       "f": "takes-it-as-f",
+       "w": "takes-it-as-w",
+       "o": "takes-it-as-o"
+      }
+     },
+     {
+      "t": "Claim: Quiet hours help the whole library.\nOpening: “I will now give my opinion on the question of quiet hours.”",
+      "g": "a",
+      "w": "a5",
+      "e": {
+       "f": "takes-it-as-f",
+       "w": "takes-it-as-w",
+       "o": "takes-it-as-o"
+      }
+     },
+     {
+      "t": "Claim: The town fair has forgotten the farmers.\nOpening: “Our town fair is what the following pages will be about.”",
+      "g": "a",
+      "w": "a6",
+      "e": {
+       "f": "takes-it-as-f",
+       "w": "takes-it-as-w",
+       "o": "takes-it-as-o"
+      }
+     },
+     {
+      "t": "Claim: Street trees pay for themselves.\nOpening: “Street trees: that is my subject, and I have found some facts on it.”",
+      "g": "a",
+      "w": "a7",
+      "e": {
+       "f": "takes-it-as-f",
+       "w": "takes-it-as-w",
+       "o": "takes-it-as-o"
+      }
+     },
+     {
+      "t": "Claim: Subtitles make films better for everybody.\nOpening: “Many points can be made about subtitles. I will make mine below.”",
+      "g": "a",
+      "w": "a8",
+      "e": {
+       "f": "takes-it-as-f",
+       "w": "takes-it-as-w",
+       "o": "takes-it-as-o"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-must-they-know-first",
+   "can": "background",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "background",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Claim: “The town should bring back the lamp round.”",
+      "a": "Until 1960, a man walked through the streets each evening and checked every lamp.",
+      "no": {
+       "Last winter eleven lamps were dark for weeks.": "brings-support-too-early",
+       "The oldest lamp stands in front of the bakery, and it was made in a town that is now under a lake.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Claim: “Our school should drop the B week.”",
+      "a": "We have two timetables that take turns, A and B.",
+      "no": {
+       "In B weeks, more pupils come late.": "brings-support-too-early",
+       "The timetable is printed on yellow paper every fall.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Claim: “The third verse belongs back into our town song.”",
+      "a": "In 1950, one verse was cut from the song.",
+      "no": {
+       "It is the only verse that names the river, the mill and the people.": "brings-support-too-early",
+       "The song is sung each year at the fair, once by the choir and once by everybody.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Claim: “The lake needs a slot rule.”",
+      "a": "This slot rule would say: fish of middle size go back into the water.",
+      "no": {
+       "The number of middle-sized fish has fallen.": "brings-support-too-early",
+       "The lake is two miles long, and boats can be rented in summer.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Claim: “Ms. Ferro’s mural must not be painted over.”",
+      "a": "The gym wall carries a painting from 1988 that is to be covered.",
+      "no": {
+       "Three former pupils still visit it.": "brings-support-too-early",
+       "The gym was built with red brick, and it has a flat roof and nine tall windows.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Claim: “We should keep the honor box at the farm stand.”",
+      "a": "At our stand nobody sells; buyers put the money into a box.",
+      "no": {
+       "In five years, hardly any money was missing from the box, not even in summer.": "brings-support-too-early",
+       "The stand sells eggs, plums and, in fall, eleven kinds of squash.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Claim: “The late bell does more harm than good.”",
+      "a": "At 8:05 a second bell marks everybody who is not yet inside.",
+      "no": {
+       "Pupils who hear it often turn round and go home.": "brings-support-too-early",
+       "The bell is made of brass, and it can be heard as far away as the river.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Claim: “Chess clubs should allow touch-back.”",
+      "a": "Under the usual rule, a piece that you touch must be moved.",
+      "no": {
+       "Beginners lose their fun when one slip ends the game.": "brings-support-too-early",
+       "Some of the finest chess sets are carved from wood.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Claim: “The council was right to choose the slow design.”",
+      "a": "Two bridges were on offer: one ready in a year, one in three.",
+      "no": {
+       "The slow one will carry trucks, which the quick one cannot, and it will last longer.": "brings-support-too-early",
+       "The river freezes every tenth winter or so.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Claim: “Our paper should end the ‘no names’ rule.”",
+      "a": "So far, our school paper prints letters without the writer’s name.",
+      "no": {
+       "Unsigned letters have hurt two people this year.": "brings-support-too-early",
+       "The paper comes out on the first Friday of each month, eight pages long.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Claim: “The reading in the story is a test, not a gift.”",
+      "a": "In the story, a boy reads to an old woman.",
+      "no": {
+       "She corrects him only when he skips a page.": "brings-support-too-early",
+       "The author also wrote poems and two plays.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Claim: “Cold frames beat a greenhouse for our garden.”",
+      "a": "A cold frame is a low box with a glass lid for young plants.",
+      "no": {
+       "One costs a tenth of the price, and it can be moved to where the sun is.": "brings-support-too-early",
+       "Our garden lies behind the gym.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Claim: “The museum should show the box unopened.”",
+      "a": "Last month a closed tin box was found.",
+      "no": {
+       "Opening it could destroy the paper inside.": "brings-support-too-early",
+       "The museum is closed on Mondays and on holidays.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Claim: “Zones make our hiking map harder to read.”",
+      "a": "The new map colors each region by how steep it is.",
+      "no": {
+       "In a test, six of ten hikers read the colors wrong.": "brings-support-too-early",
+       "The map costs four dollars.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Claim: “The choir should go back to two leaders.”",
+      "a": "Until last year, two people shared the job of leading it.",
+      "no": {
+       "With one leader, four rehearsals were canceled.": "brings-support-too-early",
+       "The choir has thirty members and sings in the old mill hall.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Claim: “Early voting for the club board is unfair.”",
+      "a": "Members may vote a week before the candidates speak.",
+      "no": {
+       "Last year two people changed their minds too late.": "brings-support-too-early",
+       "The board has five seats.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Claim: “The herring years made this village.”",
+      "a": "The sea here was once full of herring.",
+      "no": {
+       "Every second house was built in that time.": "brings-support-too-early",
+       "Herring is a silver fish that people eat fresh, smoked or pickled.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Claim: “The class pet should live at one home.”",
+      "a": "Every weekend our rabbit goes to a different family.",
+      "no": {
+       "Vets say that rabbits do not take well to constant moving.": "brings-support-too-early",
+       "The rabbit is called Button.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Claim: “Our theater should keep the prompter.”",
+      "a": "A prompter sits hidden and whispers lines that an actor forgets.",
+      "no": {
+       "Twice this year that saved a scene.": "brings-support-too-early",
+       "Our theater has red seats.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Claim: “The well law of 1870 still helps us.”",
+      "a": "It says each street must keep one open well.",
+      "no": {
+       "In the dry summer, forty families used such a well.": "brings-support-too-early",
+       "In 1870 the town had two bakers.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Claim: “The bike kitchen deserves a bigger room.”",
+      "a": "There, neighbors mend bikes together.",
+      "no": {
+       "Last month people had to wait outside.": "brings-support-too-early",
+       "Bicycles have been popular for well over a hundred years.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Claim: “We should measure the creek at the old stake.”",
+      "a": "Our class has moved its measuring point this year.",
+      "no": {
+       "Numbers from two places cannot be compared.": "brings-support-too-early",
+       "The creek has many frogs in spring.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Claim: “The market should drop the token system.”",
+      "a": "Buyers there first change money into wooden coins.",
+      "no": {
+       "Many visitors turn back at the exchange table.": "brings-support-too-early",
+       "The market has cheese, bread, plants and a man who sharpens knives.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Claim: “Her last letter was not meant for him.”",
+      "a": "The novel ends with a letter that a sailor finds in a coat.",
+      "no": {
+       "It uses a name that he never had.": "brings-support-too-early",
+       "The novel has 312 pages.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Claim: “The team should stop rotating captains.”",
+      "a": "Now each game has a new captain.",
+      "no": {
+       "Nobody felt responsible after the quarrel in May.": "brings-support-too-early",
+       "Our colors are green and white.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Claim: “The noon siren should be kept.”",
+      "a": "Every day at twelve, the fire station tests its siren.",
+      "no": {
+       "In March the test showed that it was broken.": "brings-support-too-early",
+       "The fire station has two trucks, and one of them is older than my father.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Claim: “Dead wood should stay in the park.”",
+      "a": "So far, fallen trunks are cleared away within a week.",
+      "no": {
+       "Beetles, birds and mushrooms live on such trunks.": "brings-support-too-early",
+       "The park has a gate from 1920.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Claim: “The left-hand rule makes our stairs safer.”",
+      "a": "Since May, everybody going up keeps to the left.",
+      "no": {
+       "There have been fewer bumps since then.": "brings-support-too-early",
+       "The stairs have forty steps and a window halfway.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Claim: “We should judge the poem by its first version.”",
+      "a": "The poet changed the ending twenty years later.",
+      "no": {
+       "The later ending explains what the first left open.": "brings-support-too-early",
+       "The poet was fond of long walks.": "brings-a-nice-extra"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Claim: “The swap shelf should have no limit.”",
+      "a": "On this shelf, people swap things, two at a time.",
+      "no": {
+       "Good things are thrown out because of the limit.": "brings-support-too-early",
+       "The shelf is made of pine.": "brings-a-nice-extra"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-doors",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Our town should keep its night bus.",
+      "k": "a scene at the stop; a number; a real question",
+      "r": "a council member who drives a car"
+     },
+     {
+      "c": "Mending things should be taught at school.",
+      "k": "a thing that broke; what it cost; what somebody said",
+      "r": "a parent who thinks that school is for books"
+     },
+     {
+      "c": "The old song needs its lost verse back.",
+      "k": "the moment of singing; a line of the verse; how it got lost",
+      "r": "someone who has just moved here"
+     },
+     {
+      "c": "Bees need wild corners in our yards.",
+      "k": "something small one can see; a comparison; an everyday surprise",
+      "r": "a neighbor with a perfect lawn"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the claim, invented: {c}",
+   "ask": "write three openings of one or two sentences; for example: {k}. label invented facts “invented” | under each write the question that it raises | cross out those whose question your claim does not answer | your reader is {r}: which one makes this person want an answer? | go on: write the background they need, then the claim | check three marks: the opening would not fit another essay; every sentence of background is needed for the claim; the claim answers the opening",
+   "watch": [
+    {
+     "see": "your opening is exciting and the claim comes as a jolt",
+     "means": "the way between them is missing",
+     "next": "name the link in one sentence, or change the opening"
+    },
+    {
+     "see": "all three are questions",
+     "means": "that is one kind only",
+     "next": "try a scene, a number or a sentence somebody said"
+    },
+    {
+     "see": "the background runs to six sentences",
+     "means": "some of it is support",
+     "next": "move all that speaks for the claim into the body"
+    },
+    {
+     "see": "the claim stands first and it works",
+     "means": "that is allowed; some readers like it",
+     "next": "say for whom you would do that"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "write-the-door-last",
+   "can": "last",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "1 Forty people wait for the bus after ten. 2 The last bus leaves at nine. 3 One more bus would cost as much as one lamp a week.",
+      "g": "people wait for a bus that does not come, and a bus would be cheap"
+     },
+     {
+      "b": "1 In the tale the wolf keeps his word three times. 2 The hunter breaks his. 3 At the end the village thanks the hunter.",
+      "g": "the tale praises the wrong one"
+     },
+     {
+      "b": "1 The pond was dug for the fire brigade. 2 Since 1970 nobody has needed it. 3 Now frogs, herons and two classes use it.",
+      "g": "the pond has found a new use and should stay"
+     },
+     {
+      "b": "1 The recipe calls for a day of waiting. 2 Two tests without waiting failed. 3 With waiting, both loaves rose.",
+      "g": "waiting is part of the recipe, not a loss of time"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "the body is finished; one line for each paragraph, invented: {b}",
+   "ask": "what does this body really show? write it as a claim, then compare: {g} | write an introduction of three to five sentences: opening, needed background, claim | cover the body; what does your introduction promise? write it down | uncover: is every promise kept? is anything in the body a surprise? | if you have an essay of your own, read only its introduction and do the same | check two marks: no promise without a paragraph; no paragraph without a promise",
+   "watch": [
+    {
+     "see": "your introduction promises more than the body gives",
+     "means": "that happens when it is written first, too",
+     "next": "make the promise smaller"
+    },
+    {
+     "see": "you retell the body in small",
+     "means": "a reader does not need it twice",
+     "next": "give the question and the claim, keep the reasons for later"
+    },
+    {
+     "see": "your claim differs from ours",
+     "means": "it may be just as good",
+     "next": "does each of the three lines support it?"
+    },
+    {
+     "see": "the claim is only a subject: the pond",
+     "means": "then it says nothing yet",
+     "next": "what about the pond?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "in which part of an essay a sentence stands": "essay-organization",
+  "the claim itself": "thesis-statement-development",
+  "which of two good openings is nicer": "taste; not scored"
+ },
+ "sources": [
+  "https://writingcenter.unc.edu/tips-and-tools/introductions/",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/expository_essays.html"
+ ],
+ "lines": {
+  "door": "Does this opening lead to the claim?",
+  "door.f": "the claim answers the question that the opening raises",
+  "door.w": "hundreds of other essays could begin like that",
+  "door.o": "after this opening the reader expects a different essay",
+  "door.a": "it tells the reader nothing about the subject yet",
+  "door.f1": "why do they stand there, and what if no bus came? the claim answers",
+  "door.f2": "why drawn so? the claim gives the answer",
+  "door.f3": "it raises the question of what should come first",
+  "door.f4": "A reader asks whether the 25 dollars paid off, and the claim answers.",
+  "door.f5": "A reader asks how silence could do that, and the claim answers.",
+  "door.f6": "the count raises the question of what happened to the farms",
+  "door.f7": "the question is the very one that the claim answers",
+  "door.f8": "why do they? the claim gives a reason",
+  "door.w1": "an essay on ships, shoes or planes could begin like that",
+  "door.w2": "it fits any essay on people",
+  "door.w3": "it would fit piano, chess or cooking as well",
+  "door.w4": "nothing in it points to repair",
+  "door.w5": "that could open nearly any essay",
+  "door.w6": "no fair, no farm, no town in it",
+  "door.w7": "an essay on whales could begin with it",
+  "door.w8": "it fits every essay on books, films or songs",
+  "door.o1": "the reader now expects the history of buses",
+  "door.o2": "it leads to an essay on storing paper",
+  "door.o3": "it leads to the care of the pool, not to teaching",
+  "door.o4": "it leads to the history of toasters",
+  "door.o5": "the reader expects an essay on the building",
+  "door.o6": "the reader expects an essay on sheep",
+  "door.o7": "it leads to a family story",
+  "door.o8": "The reader now expects an essay on the end of a movie theater.",
+  "door.a1": "one learns only that an essay follows",
+  "door.a2": "it speaks about the task, not about maps",
+  "door.a3": "A list of parts says nothing about how swimming should be taught.",
+  "door.a4": "what could one say? it stays empty",
+  "door.a5": "the opinion itself is still missing",
+  "door.a6": "it names the subject and stops",
+  "door.a7": "no fact is given; it only promises",
+  "door.a8": "no point is made yet",
+  "background.i1": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i1.why": "it says what a lamp round was",
+  "background.i2": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i2.why": "without it nobody knows what a B week is",
+  "background.i3": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i3.why": "the reader must know that a verse is missing",
+  "background.i4": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i4.why": "This sentence explains what the slot rule would say.",
+  "background.i5": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i5.why": "what mural, and who wants to cover it? this answers",
+  "background.i6": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i6.why": "it says what an honor box is",
+  "background.i7": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i7.why": "the reader learns which bell is meant",
+  "background.i8": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i8.why": "touch-back only makes sense if one knows the rule",
+  "background.i9": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i9.why": "the reader must know between what the council chose",
+  "background.i10": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i10.why": "it explains the rule",
+  "background.i11": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i11.why": "a reader who does not know the story needs this scene first",
+  "background.i12": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i12.why": "it explains the word",
+  "background.i13": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i13.why": "which box? this tells",
+  "background.i14": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i14.why": "the reader learns what the zones are",
+  "background.i15": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i15.why": "“go back” needs the earlier state",
+  "background.i16": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i16.why": "one must know what “early” means here",
+  "background.i17": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i17.why": "it says what the herring years were",
+  "background.i18": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i18.why": "the reader must know how it is now",
+  "background.i19": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i19.why": "it explains the job",
+  "background.i20": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i20.why": "without the content of the law the claim stays dark",
+  "background.i21": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i21.why": "the name alone misleads",
+  "background.i22": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i22.why": "it says that there are two places",
+  "background.i23": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i23.why": "it explains the tokens",
+  "background.i24": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i24.why": "the reader must know which letter",
+  "background.i25": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i25.why": "it tells how it is done now",
+  "background.i26": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i26.why": "it says which siren, and why it sounds",
+  "background.i27": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i27.why": "“should stay” needs what happens now",
+  "background.i28": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i28.why": "it states the rule",
+  "background.i29": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i29.why": "one must know that there are two versions",
+  "background.i30": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense?",
+  "background.i30.why": "shelf and limit are explained"
+ }
+}

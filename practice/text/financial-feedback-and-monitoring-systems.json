@@ -1,0 +1,263 @@
+{
+ "title": "Check and correct",
+ "intro": "You are learning to look at what really happens, compare it with what you wanted and then decide something.",
+ "errors": {
+  "takes-what-is-there": {
+   "means": "You may have stopped at what is there now.",
+   "next": "What comes in the months that are left?"
+  },
+  "adds-the-plan": {
+   "means": "You may have used the plan for the months left, not the pace so far.",
+   "next": "What does the pace so far say?"
+  },
+  "one-month-more": {
+   "means": "You may have counted only one more month.",
+   "next": "How many months are left?"
+  },
+  "gives-the-band": {
+   "means": "You may have stopped at the size of the limit.",
+   "next": "The plan plus this band."
+  },
+  "takes-the-plan": {
+   "means": "You may have stopped at the plan and left out the limit above it.",
+   "next": "How much above is still all right here?"
+  },
+  "band-twice": {
+   "means": "You may have added the percent two times.",
+   "next": "Plan plus band, once."
+  },
+  "shares-by-all-months": {
+   "means": "You may have shared by all twelve months.",
+   "next": "How many months are left?"
+  },
+  "forgets-what-is-there": {
+   "means": "You may have left out what is there already.",
+   "next": "What is there already?"
+  },
+  "gives-the-gap": {
+   "means": "You may have stopped at the gap.",
+   "next": "Share it by the months that are left."
+  },
+  "noise-as-news": {
+   "means": "You may take every small change for news.",
+   "next": "Has it left the band that was set?"
+  },
+  "looking-is-doing": {
+   "means": "You may think that looking at numbers is enough.",
+   "next": "What is decided because of them?"
+  },
+  "too-late": {
+   "means": "You may have chosen to look too seldom.",
+   "next": "How fast can this thing go wrong?"
+  },
+  "blames-the-person": {
+   "means": "You may have blamed the person for being off the plan.",
+   "next": "What does the number say about the plan?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again: what follows from it?"
+  },
+  "whichpartoftheloop-as-t": {
+   "means": "You may think that every number is a target.",
+   "next": "Is it what is wanted, or what is?"
+  },
+  "whichpartoftheloop-as-m": {
+   "means": "You may take every sentence with a number for a measurement.",
+   "next": "Is it only what was found, with nothing set beside it?"
+  },
+  "whichpartoftheloop-as-c": {
+   "means": "You may think that every number is already compared with something.",
+   "next": "Are two numbers or states set side by side?"
+  },
+  "whichpartoftheloop-as-a": {
+   "means": "You may take a wish for a change.",
+   "next": "What is done differently now?"
+  }
+ },
+ "tasks": {
+  "which-part-of-the-loop": {
+   "title": "Which part of the loop?",
+   "about": "This checks that you can tell the four parts apart."
+  },
+  "pace-limit-correction": {
+   "title": "Pace, limit, correction",
+   "about": "This checks that you can work out a pace, a limit and a new monthly step."
+  },
+  "watching-and-acting": {
+   "title": "Watching and acting",
+   "about": "This checks that you know when to look, and what to do then."
+  },
+  "five-minutes-on-sunday": {
+   "title": "Five minutes a week",
+   "materials": "Paper, pencil and a ruler.",
+   "setup": "An invented person wants to keep an eye on something:\n{p}",
+   "say": "1. Write the target in one line, with a number and a date.\n2. Say what will be measured, by whom, and where the number comes from.\n3. Choose how often to look: every day, each week or each month. Say why that fits.\n4. Set a limit. How far off the plan is still usual?\n5. Write two sentences ahead: “If it is above the limit, then I will” and “If it is below for three weeks, then I will”.\n6. Now the first five numbers come in:\n{n}\n7. Draw them beside the plan and say after which one something should happen.\n8. Compare:\n{k}",
+   "watch": [
+    {
+     "see": "If you reacted to every number:",
+     "means": "Then the limit has no use.",
+     "next": "Draw the limit as a line and react only above it."
+    },
+    {
+     "see": "If your plan says only “be more careful”:",
+     "means": "That is a wish.",
+     "next": "Write something that one could see: a day, a place or an amount."
+    },
+    {
+     "see": "If the check takes longer than five minutes:",
+     "means": "Then it will not last.",
+     "next": "Leave out one number."
+    },
+    {
+     "see": "If the numbers never leave the limit:",
+     "means": "That is good news.",
+     "next": "Check whether the limit is so wide that nothing could leave it."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "the 90 is outside; the others swing round the plan": "The 90 is outside.\nThe others swing round the plan."
+   }
+  }
+ },
+ "lines": {
+  "whichpartoftheloop": "Which part of the loop is this? Tap one. Then tap the check mark.",
+  "whichpartoftheloop.t": "It says what somebody wants to reach.",
+  "whichpartoftheloop.m": "It says what is, without a judgment.",
+  "whichpartoftheloop.c": "What is and what is wanted stand side by side.",
+  "whichpartoftheloop.a": "Something is done differently from now on.",
+  "pacelimitcorrection.i1": "Where does the year end at this pace? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i1.why": "315 shared by 9 is 35. 12 times 35 is 420.",
+  "pacelimitcorrection.i2": "Above which amount does the closer look begin? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i2.why": "15% of 60 is 9.\n60 plus 9 is 69.",
+  "pacelimitcorrection.i3": "How much does each month left have to bring? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i3.why": "930 less 530 is 400.\n12 less 7 is 5.\n400 shared by 5 is 80.",
+  "pacelimitcorrection.i4": "Where does the year end at this pace? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i4.why": "180 shared by 4 is 45. 12 times 45 is 540.",
+  "pacelimitcorrection.i5": "Above which amount does the closer look begin? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i5.why": "5% of 240 is 12.\n240 plus 12 is 252.",
+  "pacelimitcorrection.i6": "How much does each month left have to bring? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i6.why": "275 less 110 is 165.\n12 less 9 is 3.\n165 shared by 3 is 55.",
+  "pacelimitcorrection.i7": "Where does the year end at this pace? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i7.why": "250 shared by 5 is 50. 12 times 50 is 600.",
+  "pacelimitcorrection.i8": "Above which amount does the closer look begin? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i8.why": "5% of 80 is 4.\n80 plus 4 is 84.",
+  "pacelimitcorrection.i9": "How much does each month left have to bring? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i9.why": "845 less 250 is 595.\n12 less 5 is 7.\n595 shared by 7 is 85.",
+  "pacelimitcorrection.i10": "Where does the year end at this pace? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i10.why": "240 shared by 6 is 40. 12 times 40 is 480.",
+  "pacelimitcorrection.i11": "Above which amount does the closer look begin? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i11.why": "25% of 40 is 10.\n40 plus 10 is 50.",
+  "pacelimitcorrection.i12": "How much does each month left have to bring? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i12.why": "1,450 less 610 is 840.\n12 less 5 is 7.\n840 shared by 7 is 120.",
+  "pacelimitcorrection.i13": "Where does the year end at this pace? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i13.why": "105 shared by 3 is 35. 12 times 35 is 420.",
+  "pacelimitcorrection.i14": "Above which amount does the closer look begin? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i14.why": "5% of 740 is 37.\n740 plus 37 is 777.",
+  "pacelimitcorrection.i15": "How much does each month left have to bring? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i15.why": "910 less 190 is 720.\n12 less 6 is 6.\n720 shared by 6 is 120.",
+  "pacelimitcorrection.i16": "Where does the year end at this pace? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i16.why": "400 shared by 5 is 80. 12 times 80 is 960.",
+  "pacelimitcorrection.i17": "Above which amount does the closer look begin? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i17.why": "25% of 220 is 55.\n220 plus 55 is 275.",
+  "pacelimitcorrection.i18": "How much does each month left have to bring? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i18.why": "830 less 380 is 450.\n12 less 6 is 6.\n450 shared by 6 is 75.",
+  "pacelimitcorrection.i19": "Where does the year end at this pace? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i19.why": "510 shared by 6 is 85. 12 times 85 is 1,020.",
+  "pacelimitcorrection.i20": "Above which amount does the closer look begin? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i20.why": "10% of 40 is 4.\n40 plus 4 is 44.",
+  "pacelimitcorrection.i21": "How much does each month left have to bring? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i21.why": "235 less 40 is 195.\n12 less 9 is 3.\n195 shared by 3 is 65.",
+  "pacelimitcorrection.i22": "Where does the year end at this pace? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i22.why": "160 shared by 4 is 40. 12 times 40 is 480.",
+  "pacelimitcorrection.i23": "Above which amount does the closer look begin? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i23.why": "5% of 120 is 6.\n120 plus 6 is 126.",
+  "pacelimitcorrection.i24": "How much does each month left have to bring? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i24.why": "275 less 170 is 105.\n12 less 9 is 3.\n105 shared by 3 is 35.",
+  "pacelimitcorrection.i25": "Where does the year end at this pace? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i25.why": "240 shared by 6 is 40. 12 times 40 is 480.",
+  "pacelimitcorrection.i26": "Above which amount does the closer look begin? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i26.why": "25% of 540 is 135.\n540 plus 135 is 675.",
+  "pacelimitcorrection.i27": "How much does each month left have to bring? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i27.why": "970 less 290 is 680.\n12 less 4 is 8.\n680 shared by 8 is 85.",
+  "pacelimitcorrection.i28": "Where does the year end at this pace? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i28.why": "585 shared by 9 is 65. 12 times 65 is 780.",
+  "pacelimitcorrection.i29": "Above which amount does the closer look begin? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i29.why": "20% of 40 is 8.\n40 plus 8 is 48.",
+  "pacelimitcorrection.i30": "How much does each month left have to bring? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i30.why": "210 less 60 is 150.\n12 less 7 is 5.\n150 shared by 5 is 30.",
+  "pacelimitcorrection.i31": "Where does the year end at this pace? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i31.why": "120 shared by 2 is 60. 12 times 60 is 720.",
+  "pacelimitcorrection.i32": "Above which amount does the closer look begin? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i32.why": "5% of 580 is 29.\n580 plus 29 is 609.",
+  "pacelimitcorrection.i33": "How much does each month left have to bring? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i33.why": "820 less 420 is 400.\n12 less 7 is 5.\n400 shared by 5 is 80.",
+  "pacelimitcorrection.i34": "Where does the year end at this pace? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i34.why": "40 shared by 4 is 10. 12 times 10 is 120.",
+  "pacelimitcorrection.i35": "Above which amount does the closer look begin? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i35.why": "5% of 400 is 20.\n400 plus 20 is 420.",
+  "pacelimitcorrection.i36": "How much does each month left have to bring? Tap one. Then tap the check mark.",
+  "pacelimitcorrection.i36.why": "670 less 100 is 570.\n12 less 6 is 6.\n570 shared by 6 is 95.",
+  "watchingandacting.i1": "Which part of the loop is missing? Tap one. Then tap the check mark.",
+  "watchingandacting.i1.why": "A number helps only when something follows from it.",
+  "watchingandacting.i2": "What was wrong with the plan? Tap one. Then tap the check mark.",
+  "watchingandacting.i2.why": "An account can run dry within weeks.",
+  "watchingandacting.i3": "What does he see most of the time? Tap one. Then tap the check mark.",
+  "watchingandacting.i3.why": "A price that moves each minute is mostly noise.",
+  "watchingandacting.i4": "What does the rule say? Tap one. Then tap the check mark.",
+  "watchingandacting.i4.why": "10% of 300 is 30.\n315 lies below 330.",
+  "watchingandacting.i5": "What may one see that the limit does not show? Tap one. Then tap the check mark.",
+  "watchingandacting.i5.why": "A small gap in one direction may be a trend.",
+  "watchingandacting.i6": "What should be looked at first? Tap one. Then tap the check mark.",
+  "watchingandacting.i6.why": "Five lunches at 6 are 30.",
+  "watchingandacting.i7": "Where is the comparison? Tap one. Then tap the check mark.",
+  "watchingandacting.i7.why": "What is, beside what is wanted.",
+  "watchingandacting.i8": "What would be calmer? Tap one. Then tap the check mark.",
+  "watchingandacting.i8.why": "The days swing round 100.",
+  "watchingandacting.i9": "What are honest corrections? Tap one. Then tap the check mark.",
+  "watchingandacting.i9.why": "All three are allowed.",
+  "watchingandacting.i10": "What does she know in truth? Tap one. Then tap the check mark.",
+  "watchingandacting.i10.why": "A dip with a known reason needs no alarm.",
+  "watchingandacting.i11": "Which question helps? Tap one. Then tap the check mark.",
+  "watchingandacting.i11.why": "A number that changes no decision may go.",
+  "watchingandacting.i12": "What should he watch as well? Tap one. Then tap the check mark.",
+  "watchingandacting.i12.why": "A good average does not pay the rent in a poor week.",
+  "watchingandacting.i13": "What went wrong? Tap one. Then tap the check mark.",
+  "watchingandacting.i13.why": "One a week that matters is better.",
+  "watchingandacting.i14": "Which part of the loop should move? Tap one. Then tap the check mark.",
+  "watchingandacting.i14.why": "Life changed, so the plan may change.",
+  "watchingandacting.i15": "What is a sensible reaction? Tap one. Then tap the check mark.",
+  "watchingandacting.i15.why": "Far outside the usual range: weather, a new device, a mistake.",
+  "watchingandacting.i16": "What is the risk? Tap one. Then tap the check mark.",
+  "watchingandacting.i16.why": "A fixed day each week shows it earlier.",
+  "watchingandacting.i17": "Which comparison helps more? Tap one. Then tap the check mark.",
+  "watchingandacting.i17.why": "The neighbors have other pay, other needs, other plans.",
+  "watchingandacting.i18": "What is wrong with it? Tap one. Then tap the check mark.",
+  "watchingandacting.i18.why": "Feedback works while one can still turn the wheel.",
+  "watchingandacting.i19": "What can she not tell? Tap one. Then tap the check mark.",
+  "watchingandacting.i19.why": "One change at a time shows more.",
+  "watchingandacting.i20": "What can the numbers do for them? Tap one. Then tap the check mark.",
+  "watchingandacting.i20.why": "An office or a landlord can be shown a clear sheet. No plan can make 900 out of 700.",
+  "watchingandacting.i21": "Is this on pace? Tap one. Then tap the check mark.",
+  "watchingandacting.i21.why": "250 shared by 5 is 50. 12 times 50 is 600.",
+  "watchingandacting.i22": "What might one ask? Tap one. Then tap the check mark.",
+  "watchingandacting.i22.why": "Real life mostly swings a little.",
+  "watchingandacting.i23": "Which one will more likely still happen in May? Tap one. Then tap the check mark.",
+  "watchingandacting.i23.why": "A small habit lasts longer.",
+  "watchingandacting.i24": "What is the reasonable view? Tap one. Then tap the check mark.",
+  "watchingandacting.i24.why": "Buying food is what the money is for.",
+  "watchingandacting.i25": "What is wrong with the alarm? Tap one. Then tap the check mark.",
+  "watchingandacting.i25.why": "The limit has to fit what is coming.",
+  "watchingandacting.i26": "Is that worth a look, too? Tap one. Then tap the check mark.",
+  "watchingandacting.i26.why": "What worked can be done again.",
+  "watchingandacting.i27": "What does not fit? Tap one. Then tap the check mark.",
+  "watchingandacting.i27.why": "One must measure what one wants to change.",
+  "watchingandacting.i28": "What does a tracker really do? Tap one. Then tap the check mark.",
+  "watchingandacting.i28.why": "Acting is left to the person.",
+  "watchingandacting.i29": "What rule could help them? Tap one. Then tap the check mark.",
+  "watchingandacting.i29.why": "Then small swings stay small.",
+  "watchingandacting.i30": "What may she do with the plan? Tap one. Then tap the check mark.",
+  "watchingandacting.i30.why": "The loop begins again with what is there."
+ }
+}

@@ -1,0 +1,898 @@
+{
+ "topic": "galaxies-intro",
+ "learner": "self",
+ "understand": {
+  "what": "a galaxy is a huge crowd of stars with gas, dust and dark matter, held together by gravity",
+  "ours": "the Milky Way: a spiral with a bar, about 100,000 light-years wide and in most parts 1,000 to 2,000 thick, 100 to 400 billion stars; the Sun is about halfway from the middle to the edge",
+  "band": "the pale band in the night sky is our own disk seen from inside",
+  "shapes": "spiral: flat disk with arms, gas, young and old stars; elliptical: round or oval, hardly any gas, mostly old stars; irregular: no clear form, often small and rich in gas",
+  "scale": "Solar System → star neighborhood → Milky Way → other galaxies; the space between stars is far larger than the stars",
+  "time": "a light-year is a distance; light from a galaxy 2.5 million light-years away is 2.5 million years old",
+  "count": "nobody knows the number of galaxies well: estimates go from some hundred billion to two trillion in the part we can see",
+  "center": "space between far galaxies grows everywhere; no galaxy is the middle"
+ },
+ "can": {
+  "scale": {
+   "claim": "produce",
+   "does": "works with light-years, models and samples"
+  },
+  "where": {
+   "claim": "recognize",
+   "does": "puts things inside the Solar System, the Milky Way or beyond"
+  },
+  "shape": {
+   "claim": "explain",
+   "does": "sorts a described galaxy and says why"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a false sentence about the sky"
+  }
+ },
+ "errors": {
+  "slips-a-place": {
+   "looks": "is off by ten or more",
+   "suggests": "a zero has slipped",
+   "next": "write the zeros in groups of three"
+  },
+  "doubles-or-halves": {
+   "looks": "is off by two",
+   "suggests": "a factor of two went astray",
+   "next": "put each step on its own line, and look for a 2 that the question does not give."
+  },
+  "thinks-light-needs-no-time": {
+   "looks": "says 0",
+   "suggests": "light is fast, and the way is huge",
+   "next": "how far does it go in one year?"
+  },
+  "mixes-up-years-and-kilometers": {
+   "looks": "uses the 9.5 trillion kilometers",
+   "suggests": "that is the length of a light-year",
+   "next": "the question asks for time"
+  },
+  "adds-instead": {
+   "looks": "adds",
+   "suggests": "each one has so many",
+   "next": "how much for 2 of them?"
+  },
+  "subtracts-instead": {
+   "looks": "subtracts",
+   "suggests": "how many times means divide",
+   "next": "how often does it fit?"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "slower takes longer",
+   "next": "how long for half the speed?"
+  },
+  "copies-a-number": {
+   "looks": "gives a number from the text",
+   "suggests": "one step is missing",
+   "next": "what belongs to each?"
+  },
+  "forgets-the-slower-speed": {
+   "looks": "gives the time for light",
+   "suggests": "the ship is slower",
+   "next": "how many times as slow?"
+  },
+  "draws-the-circle-too-small": {
+   "looks": "puts it nearer than it is",
+   "suggests": "may think that all points of light are close",
+   "next": "how long does light need to get here?"
+  },
+  "draws-the-circle-too-large": {
+   "looks": "puts it farther than it is",
+   "suggests": "may take our own things for far ones",
+   "next": "does it go round the Sun? does it belong to our disk?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "count-in-light-years",
+   "can": "scale",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "1 m",
+      "no": {
+       "10 m": "slips-a-place",
+       "2 m": "doubles-or-halves"
+      },
+      "show": "The disk of the Milky Way is about 100 thousand light-years wide. In a model 1 centimeter stands for 1 thousand light-years."
+     },
+     {
+      "id": "i2",
+      "a": "25 m",
+      "no": {
+       "12.5 m": "doubles-or-halves",
+       "2,500 m": "slips-a-place"
+      },
+      "show": "The Andromeda Galaxy is about 2,500 thousand light-years away. In a model 1 centimeter stands for 1 thousand light-years."
+     },
+     {
+      "id": "i3",
+      "a": "0.26 m",
+      "no": {
+       "0.026 m": "slips-a-place",
+       "0.13 m": "doubles-or-halves"
+      },
+      "show": "The middle of the Milky Way is about 26 thousand light-years from us. In a model 1 centimeter stands for 1 thousand light-years."
+     },
+     {
+      "id": "i4",
+      "a": "1.6 m",
+      "no": {
+       "16 m": "slips-a-place",
+       "3.2 m": "doubles-or-halves"
+      },
+      "show": "The Large Magellanic Cloud is about 160 thousand light-years away. In a model 1 centimeter stands for 1 thousand light-years."
+     },
+     {
+      "id": "i5",
+      "a": "31 million years",
+      "no": {
+       "0 million years": "thinks-light-needs-no-time",
+       "294.5 million years": "mixes-up-years-and-kilometers"
+      },
+      "show": "Tonight a camera catches light from the Whirlpool Galaxy, 31 million light-years away."
+     },
+     {
+      "id": "i6",
+      "a": "2.5 million years",
+      "no": {
+       "0 million years": "thinks-light-needs-no-time",
+       "1.25 million years": "doubles-or-halves"
+      },
+      "show": "Tonight a camera catches light from the Andromeda Galaxy, 2.5 million light-years away."
+     },
+     {
+      "id": "i7",
+      "a": "12 million years",
+      "no": {
+       "24 million years": "doubles-or-halves",
+       "114 million years": "mixes-up-years-and-kilometers"
+      },
+      "show": "Tonight a camera catches light from a spiral galaxy, 12 million light-years away."
+     },
+     {
+      "id": "i8",
+      "a": "55 million years",
+      "no": {
+       "27.5 million years": "doubles-or-halves",
+       "110 million years": "doubles-or-halves"
+      },
+      "show": "Tonight a camera catches light from a giant elliptical galaxy, 55 million light-years away."
+     },
+     {
+      "id": "i9",
+      "a": "10,000",
+      "no": {
+       "1,000": "slips-a-place",
+       "425": "adds-instead"
+      },
+      "show": "In one small square of a photo you count 25 galaxies. The large photo has 400 such squares, all much alike."
+     },
+     {
+      "id": "i10",
+      "a": "10,800",
+      "no": {
+       "912": "adds-instead",
+       "108,000": "slips-a-place"
+      },
+      "show": "In one small square of a photo you count 12 galaxies. The wide photo has 900 such squares, all much alike."
+     },
+     {
+      "id": "i11",
+      "a": "10,000",
+      "no": {
+       "1,000": "slips-a-place",
+       "100,000": "slips-a-place"
+      },
+      "show": "In one small square of a photo you count 40 galaxies. The square photo has 250 such squares, all much alike."
+     },
+     {
+      "id": "i12",
+      "a": "12,000",
+      "no": {
+       "6,000": "doubles-or-halves",
+       "1,500": "copies-a-number"
+      },
+      "show": "In one small square of a photo you count 8 galaxies. The dark photo has 1,500 such squares, all much alike."
+     },
+     {
+      "id": "i13",
+      "a": "20 times",
+      "no": {
+       "95,000 times": "subtracts-instead",
+       "200 times": "slips-a-place"
+      },
+      "show": "Width of the Milky Way: 100,000 light-years; of a dwarf galaxy: 5,000."
+     },
+     {
+      "id": "i14",
+      "a": "3 times",
+      "no": {
+       "0.3 times": "slips-a-place",
+       "6 times": "doubles-or-halves"
+      },
+      "show": "Width of a giant elliptical: 300,000 light-years; of the Milky Way: 100,000."
+     },
+     {
+      "id": "i15",
+      "a": "12.5 times",
+      "no": {
+       "1.25 times": "slips-a-place",
+       "6.25 times": "doubles-or-halves"
+      },
+      "show": "Width of the Milky Way: 100,000 light-years; of a small irregular galaxy: 8,000."
+     },
+     {
+      "id": "i16",
+      "a": "40 times",
+      "no": {
+       "58,500 times": "subtracts-instead",
+       "400 times": "slips-a-place"
+      },
+      "show": "Width of a spiral: 60,000 light-years; of a dwarf galaxy: 1,500."
+     },
+     {
+      "id": "i17",
+      "a": "20",
+      "no": {
+       "10": "doubles-or-halves",
+       "40": "doubles-or-halves"
+      },
+      "show": "The Sun is about 4,600 million years old. One trip round the middle of the galaxy takes about 230 million years."
+     },
+     {
+      "id": "i18",
+      "a": "3",
+      "no": {
+       "6": "doubles-or-halves",
+       "30": "slips-a-place"
+      },
+      "show": "A cluster of stars is 690 million years old. One trip round the middle of the galaxy takes about 230 million years."
+     },
+     {
+      "id": "i19",
+      "a": "10",
+      "no": {
+       "2,070": "subtracts-instead",
+       "100": "slips-a-place"
+      },
+      "show": "A star is 2,300 million years old. One trip round the middle of the galaxy takes about 230 million years."
+     },
+     {
+      "id": "i20",
+      "a": "5",
+      "no": {
+       "2.5": "doubles-or-halves",
+       "10": "doubles-or-halves"
+      },
+      "show": "A rock is 1,150 million years old. One trip round the middle of the galaxy takes about 230 million years."
+     },
+     {
+      "id": "i21",
+      "a": "42 years",
+      "no": {
+       "4.2 years": "forgets-the-slower-speed",
+       "0.42 years": "divides-instead"
+      },
+      "show": "A star is 4.2 light-years away. A ship of the future flies at one tenth of the speed of light."
+     },
+     {
+      "id": "i22",
+      "a": "2,600 years",
+      "no": {
+       "126 years": "adds-instead",
+       "5,200 years": "doubles-or-halves"
+      },
+      "show": "A star is 26 light-years away. A ship of the future flies at one hundredth of the speed of light."
+     },
+     {
+      "id": "i23",
+      "a": "172 years",
+      "no": {
+       "8.6 years": "forgets-the-slower-speed",
+       "344 years": "doubles-or-halves"
+      },
+      "show": "A star is 8.6 light-years away. A ship of the future flies at one twentieth of the speed of light."
+     },
+     {
+      "id": "i24",
+      "a": "5,000 years",
+      "no": {
+       "150 years": "adds-instead",
+       "2,500 years": "doubles-or-halves"
+      },
+      "show": "A star is 100 light-years away. A ship of the future flies at one fiftieth of the speed of light."
+     },
+     {
+      "id": "i25",
+      "a": "10,000 billion",
+      "no": {
+       "100,000 billion": "slips-a-place",
+       "20,000 billion": "doubles-or-halves"
+      },
+      "show": "A group has 50 galaxies with 200 billion stars each on average."
+     },
+     {
+      "id": "i26",
+      "a": "6,000 billion",
+      "no": {
+       "320 billion": "adds-instead",
+       "60,000 billion": "slips-a-place"
+      },
+      "show": "A group has 20 galaxies with 300 billion stars each on average."
+     },
+     {
+      "id": "i27",
+      "a": "2,000 billion",
+      "no": {
+       "405 billion": "adds-instead",
+       "200 billion": "slips-a-place"
+      },
+      "show": "A group has 5 galaxies with 400 billion stars each on average."
+     },
+     {
+      "id": "i28",
+      "a": "3,000 billion",
+      "no": {
+       "30,000 billion": "slips-a-place",
+       "6,000 billion": "doubles-or-halves"
+      },
+      "show": "A group has 30 galaxies with 100 billion stars each on average."
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-far-out-is-it",
+   "can": "where",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "where",
+    "groups": {
+     "s": "in the Solar System",
+     "m": "in the Milky Way, beyond the Solar System",
+     "o": "outside the Milky Way"
+    },
+    "items": [
+     {
+      "t": "Saturn with its rings",
+      "g": "s",
+      "e": {
+       "m": "draws-the-circle-too-large",
+       "o": "draws-the-circle-too-large"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "a comet with a tail that comes back every 76 years",
+      "g": "s",
+      "e": {
+       "m": "draws-the-circle-too-large",
+       "o": "draws-the-circle-too-large"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "the dwarf planet Pluto",
+      "g": "s",
+      "e": {
+       "m": "draws-the-circle-too-large",
+       "o": "draws-the-circle-too-large"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "the bright evening star that turns out to be Venus",
+      "g": "s",
+      "e": {
+       "m": "draws-the-circle-too-large",
+       "o": "draws-the-circle-too-large"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "a shooting star",
+      "g": "s",
+      "e": {
+       "m": "draws-the-circle-too-large",
+       "o": "draws-the-circle-too-large"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "the belt of rocks between Mars and Jupiter",
+      "g": "s",
+      "e": {
+       "m": "draws-the-circle-too-large",
+       "o": "draws-the-circle-too-large"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "the four large moons that Galileo saw through his tube",
+      "g": "s",
+      "e": {
+       "m": "draws-the-circle-too-large",
+       "o": "draws-the-circle-too-large"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "the star whose light reaches us after 8 minutes",
+      "g": "s",
+      "e": {
+       "m": "draws-the-circle-too-large",
+       "o": "draws-the-circle-too-large"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "frozen bodies far beyond Neptune",
+      "g": "s",
+      "e": {
+       "m": "draws-the-circle-too-large",
+       "o": "draws-the-circle-too-large"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "a red point that wanders past the stars from week to week",
+      "g": "s",
+      "e": {
+       "m": "draws-the-circle-too-large",
+       "o": "draws-the-circle-too-large"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "the thing that hides the Sun in an eclipse",
+      "g": "s",
+      "e": {
+       "m": "draws-the-circle-too-large",
+       "o": "draws-the-circle-too-large"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "every single star you can see with bare eyes, except our own",
+      "g": "m",
+      "e": {
+       "s": "draws-the-circle-too-small",
+       "o": "draws-the-circle-too-large"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "the North Star",
+      "g": "m",
+      "e": {
+       "s": "draws-the-circle-too-small",
+       "o": "draws-the-circle-too-large"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Proxima, the nearest neighbor of the Sun",
+      "g": "m",
+      "e": {
+       "s": "draws-the-circle-too-small",
+       "o": "draws-the-circle-too-large"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "the seven stars of the Big Dipper",
+      "g": "m",
+      "e": {
+       "s": "draws-the-circle-too-small",
+       "o": "draws-the-circle-too-large"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "nearly all the planets that have been found at other stars so far",
+      "g": "m",
+      "e": {
+       "s": "draws-the-circle-too-small",
+       "o": "draws-the-circle-too-large"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "a cloud of gas in Orion in which stars are being born",
+      "g": "m",
+      "e": {
+       "s": "draws-the-circle-too-small",
+       "o": "draws-the-circle-too-large"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "the black hole with 4 million Sun masses that our own stars circle",
+      "g": "m",
+      "e": {
+       "s": "draws-the-circle-too-small",
+       "o": "draws-the-circle-too-large"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "most of what makes up the pale band across a dark night sky",
+      "g": "m",
+      "e": {
+       "s": "draws-the-circle-too-small",
+       "o": "draws-the-circle-too-large"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "the Crab, remains of a star seen to explode in 1054",
+      "g": "m",
+      "e": {
+       "s": "draws-the-circle-too-small",
+       "o": "draws-the-circle-too-large"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "the arm in which the Sun lies",
+      "g": "m",
+      "e": {
+       "s": "draws-the-circle-too-small",
+       "o": "draws-the-circle-too-large"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "a ball of some hundred thousand old stars that circles the middle of our spiral",
+      "g": "m",
+      "e": {
+       "s": "draws-the-circle-too-small",
+       "o": "draws-the-circle-too-large"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "the Andromeda Galaxy",
+      "g": "o",
+      "e": {
+       "s": "draws-the-circle-too-small",
+       "m": "draws-the-circle-too-small"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "the two Magellanic Clouds, bright patches of the southern sky",
+      "g": "o",
+      "e": {
+       "s": "draws-the-circle-too-small",
+       "m": "draws-the-circle-too-small"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "the Whirlpool, a spiral 31 million light-years from us",
+      "g": "o",
+      "e": {
+       "s": "draws-the-circle-too-small",
+       "m": "draws-the-circle-too-small"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "nearly all the small smudges in the Hubble Deep Field",
+      "g": "o",
+      "e": {
+       "s": "draws-the-circle-too-small",
+       "m": "draws-the-circle-too-small"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "a light source whose light set out before the Earth was formed",
+      "g": "o",
+      "e": {
+       "s": "draws-the-circle-too-small",
+       "m": "draws-the-circle-too-small"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "a giant oval with more than a trillion stars",
+      "g": "o",
+      "e": {
+       "s": "draws-the-circle-too-small",
+       "m": "draws-the-circle-too-small"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "a cluster of a thousand spirals and ovals",
+      "g": "o",
+      "e": {
+       "s": "draws-the-circle-too-small",
+       "m": "draws-the-circle-too-small"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "two disks that are tearing long tails out of each other, seen whole in one photo",
+      "g": "o",
+      "e": {
+       "s": "draws-the-circle-too-small",
+       "m": "draws-the-circle-too-small"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "a black hole with 6 billion Sun masses, shown in a famous picture in 2019",
+      "g": "o",
+      "e": {
+       "s": "draws-the-circle-too-small",
+       "m": "draws-the-circle-too-small"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "a spiral that we see exactly from above",
+      "g": "o",
+      "e": {
+       "s": "draws-the-circle-too-small",
+       "m": "draws-the-circle-too-small"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "a supernova in 1987 in a small companion of our own spiral",
+      "g": "o",
+      "e": {
+       "s": "draws-the-circle-too-small",
+       "m": "draws-the-circle-too-small"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sort-the-galaxy",
+   "can": "shape",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "a thin bright streak with a dark line of dust along it and a bulge in the middle",
+      "a": "a spiral seen from the edge: disk, dust, bulge"
+     },
+     {
+      "n": "a smooth, slightly oval glow, reddish, no dust, hardly any gas",
+      "a": "elliptical: mostly old stars"
+     },
+     {
+      "n": "small, no clear shape, many blue spots, much gas; a large neighbor pulls on it",
+      "a": "irregular: young blue stars are being born"
+     },
+     {
+      "n": "a bar of stars in the middle, two long arms with blue and pink spots",
+      "a": "a barred spiral, as our own is thought to be; pink gas and blue stars show births"
+     },
+     {
+      "n": "two disks close together, long tails, many new blue stars",
+      "a": "two spirals that meet; for now neither kind; it may end as an elliptical"
+     }
+    ]
+   },
+   "materials": "paper and pencil; pictures from the NASA website if you like",
+   "setup": "an astronomer notes: {n}",
+   "ask": "draw what you think it looks like, once from above, once from the side | spiral, elliptical or irregular? | compare: {a} | which note decided it, and which would fit two kinds? | are new stars being born there? how can you tell? | which extra picture would you ask for? | mark in a drawing of the Milky Way where the Sun is: about halfway out",
+   "watch": [
+    {
+     "see": "you go by the outline only",
+     "means": "a disk from the edge and an oval can look alike",
+     "next": "look for dust, gas and blue young stars"
+    },
+    {
+     "see": "you say that arms are solid things that turn like a wheel",
+     "means": "they are places where stars and gas crowd, as cars in a slow stretch",
+     "next": "follow one star through an arm"
+    },
+    {
+     "see": "you ask whether a galaxy can change its form",
+     "means": "yes: when two meet, the stars hardly ever hit, but gravity stirs everything",
+     "next": "what could become of two spirals?"
+    }
+   ],
+   "safety": "paper only; if you look at the night sky, do it with a grown-up, away from roads; never point a telescope or binoculars at the sun"
+  },
+  {
+   "id": "mend-the-sky-sentence",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "A light-year is a very long time.",
+      "t": "light: 300,000 kilometers each second",
+      "e": "it is a distance: about 9.5 trillion kilometers, the way of light in one year"
+     },
+     {
+      "x": "The Milky Way is a band of stars far away from us.",
+      "t": "the Sun is 26,000 light-years from its middle, the edge is at about 50,000",
+      "e": "we are inside; the band is our own disk seen along its flat side"
+     },
+     {
+      "x": "Our galaxy is the middle of the universe, since all others fly away from it.",
+      "t": "three dots on a rubber band that is stretched: look from each of them",
+      "e": "from every galaxy the far ones seem to move away; none is the middle"
+     },
+     {
+      "x": "There are exactly 200 billion galaxies.",
+      "t": "one estimate says some hundred billion, another two trillion",
+      "e": "nobody has counted; people count a tiny patch and multiply; faint ones are missed"
+     },
+     {
+      "x": "The stars of a galaxy touch each other.",
+      "t": "Sun as a grain of 1 millimeter: the next star is about 29 kilometers away",
+      "e": "between stars there is nearly empty space; only from far away do they melt into a glow"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a sentence from a website: “{x}”",
+   "ask": "what does the writer mix up? | break it with a number: {t} | compare: {e} | write it so that a ten-year-old and an astronomer could both sign it",
+   "watch": [
+    {
+     "see": "you change “is” into “may be”",
+     "means": "careful, but say what is known",
+     "next": "which part is measured, which is estimated?"
+    },
+    {
+     "see": "you are angry about unknown numbers",
+     "means": "an honest “we do not know yet” is science too",
+     "next": "what would one have to count?"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "jobs": {
+  "number": "count-in-light-years",
+  "new place": "sort-the-galaxy",
+  "find the error and counterexample": "mend-the-sky-sentence"
+ },
+ "left_out": {
+  "how stars live": "stars-and-life-cycles-intro",
+  "whether Andromeda and we will merge": "not certain: studies since 2025 differ widely; not scored"
+ },
+ "sources": [
+  "https://science.nasa.gov/universe/galaxies/",
+  "https://openstax.org/books/astronomy-2e/pages/25-1-the-architecture-of-the-galaxy",
+  "https://openstax.org/books/astronomy-2e/pages/26-2-types-of-galaxies",
+  "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-31/",
+  "https://science.nasa.gov/solar-system/solar-system-facts/"
+ ],
+ "lines": {
+  "num.i1": "how long is that in the model?",
+  "num.i1.why": "100 cm = 1 m",
+  "num.i2": "how long is that in the model?",
+  "num.i2.why": "2,500 cm = 25 m",
+  "num.i3": "how long is that in the model?",
+  "num.i3.why": "26 cm = 0.26 m",
+  "num.i4": "how long is that in the model?",
+  "num.i4.why": "160 cm = 1.6 m",
+  "num.i5": "how long ago did this light set out?",
+  "num.i5.why": "a light-year is the way light goes in one year; so the number of light-years is the number of years",
+  "num.i6": "how long ago did this light set out?",
+  "num.i6.why": "a light-year is the way light goes in one year; so the number of light-years is the number of years",
+  "num.i7": "how long ago did this light set out?",
+  "num.i7.why": "a light-year is the way light goes in one year; so the number of light-years is the number of years",
+  "num.i8": "how long ago did this light set out?",
+  "num.i8.why": "a light-year is the way light goes in one year; so the number of light-years is the number of years",
+  "num.i9": "about how many galaxies are in the photo?",
+  "num.i9.why": "25 × 400 = 10,000; a sample gives an estimate",
+  "num.i10": "about how many galaxies are in the photo?",
+  "num.i10.why": "12 × 900 = 10,800; a sample gives an estimate",
+  "num.i11": "about how many galaxies are in the photo?",
+  "num.i11.why": "40 × 250 = 10,000; a sample gives an estimate",
+  "num.i12": "about how many galaxies are in the photo?",
+  "num.i12.why": "8 × 1,500 = 12,000; a sample gives an estimate",
+  "num.i13": "how many times as wide is the first?",
+  "num.i13.why": "100,000 / 5,000 = 20",
+  "num.i14": "how many times as wide is the first?",
+  "num.i14.why": "300,000 / 100,000 = 3",
+  "num.i15": "how many times as wide is the first?",
+  "num.i15.why": "100,000 / 8,000 = 12.5",
+  "num.i16": "how many times as wide is the first?",
+  "num.i16.why": "60,000 / 1,500 = 40",
+  "num.i17": "how many trips is that?",
+  "num.i17.why": "4,600 / 230 = 20",
+  "num.i18": "how many trips is that?",
+  "num.i18.why": "690 / 230 = 3",
+  "num.i19": "how many trips is that?",
+  "num.i19.why": "2,300 / 230 = 10",
+  "num.i20": "how many trips is that?",
+  "num.i20.why": "1,150 / 230 = 5",
+  "num.i21": "how long is it on its way?",
+  "num.i21.why": "light needs 4.2 years; 10 times as long: 42",
+  "num.i22": "how long is it on its way?",
+  "num.i22.why": "light needs 26 years; 100 times as long: 2,600",
+  "num.i23": "how long is it on its way?",
+  "num.i23.why": "light needs 8.6 years; 20 times as long: 172",
+  "num.i24": "how long is it on its way?",
+  "num.i24.why": "light needs 100 years; 50 times as long: 5,000",
+  "num.i25": "how many billion stars is that?",
+  "num.i25.why": "50 × 200 = 10,000",
+  "num.i26": "how many billion stars is that?",
+  "num.i26.why": "20 × 300 = 6,000",
+  "num.i27": "how many billion stars is that?",
+  "num.i27.why": "5 × 400 = 2,000",
+  "num.i28": "how many billion stars is that?",
+  "num.i28.why": "30 × 100 = 3,000",
+  "where": "where does it belong?",
+  "where.r1": "light needs a bit more than an hour from there",
+  "where.r2": "it goes round the Sun",
+  "where.r3": "light needs about 5 hours",
+  "where.r4": "a planet, no star",
+  "where.r5": "a grain that glows in our own air",
+  "where.r6": "they circle the Sun",
+  "where.r7": "moons of Jupiter",
+  "where.r8": "the Sun",
+  "where.r9": "they still circle the Sun",
+  "where.r10": "Mars; only near things wander so fast",
+  "where.r11": "the Moon",
+  "where.r12": "all of them are in our own galaxy",
+  "where.r13": "a star some 430 light-years away",
+  "where.r14": "4.2 light-years: near for a star, far beyond all planets",
+  "where.r15": "mostly about 80 light-years away",
+  "where.r16": "nearly all within a few thousand light-years",
+  "where.r17": "about 1,300 light-years away",
+  "where.r18": "it sits in the middle, 26,000 light-years away",
+  "where.r19": "the disk around us, seen from inside",
+  "where.r20": "about 6,500 light-years away",
+  "where.r21": "a small arm of our own spiral",
+  "where.r22": "such balls belong to our own galaxy",
+  "where.r23": "2.5 million light-years away; a faint patch for bare eyes",
+  "where.r24": "small neighbors, 160,000 light-years and more away",
+  "where.r25": "our own disk is only 100,000 wide",
+  "where.r26": "each one is a whole crowd of stars",
+  "where.r27": "more than 4,500 million light-years of way",
+  "where.r28": "ours is a flat spiral with fewer",
+  "where.r29": "our own is but one of such things",
+  "where.r30": "we could not see our own from outside",
+  "where.r31": "in the galaxy M87; ours has 4 million",
+  "where.r32": "nobody can see ours from above",
+  "where.r33": "in the Large Magellanic Cloud",
+  "where.s": "it belongs to the Sun",
+  "where.m": "it is one of the things in our own galaxy",
+  "where.o": "it lies beyond our own galaxy"
+ }
+}

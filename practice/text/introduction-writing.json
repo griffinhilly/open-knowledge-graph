@@ -1,0 +1,211 @@
+{
+ "title": "Introductions",
+ "intro": "You are learning to begin an essay: an opening that leads to your claim, and only the background it needs. The examples and facts are invented.",
+ "errors": {
+  "takes-it-as-f": {
+   "means": "You may have thought the opening leads to the claim because it names the same thing or is striking.",
+   "next": "Ask which question it raises and whether the claim answers it."
+  },
+  "takes-it-as-w": {
+   "means": "You may have called the opening too wide because it begins with something general.",
+   "next": "Ask whether an essay on a quite different subject could begin with it."
+  },
+  "takes-it-as-o": {
+   "means": "You may have thought it leads elsewhere because it begins with a scene or a detail.",
+   "next": "Ask what the claim says about exactly this detail."
+  },
+  "takes-it-as-a": {
+   "means": "You may have called it an empty announcement because it is short or speaks of what comes.",
+   "next": "Take away the words “this essay” and see whether anything about the subject is left."
+  },
+  "brings-support-too-early": {
+   "means": "You may have picked a reason for the claim because it is strong and speaks for it.",
+   "next": "Background explains the words of the claim, and reasons come after it."
+  },
+  "brings-a-nice-extra": {
+   "means": "You may have picked a fact that belongs to the subject but that the claim does not need.",
+   "next": "Leave it out and ask whether the claim is now harder to understand."
+  }
+ },
+ "tasks": {
+  "does-this-door-lead-there": {
+   "title": "Does this door lead there?",
+   "about": "This checks that you can tell an opening that leads to the claim from one that does not."
+  },
+  "what-must-they-know-first": {
+   "title": "What must they know first?",
+   "about": "This checks that you can pick the background that a claim needs."
+  },
+  "three-doors": {
+   "title": "Three doors",
+   "materials": "paper and a pencil",
+   "setup": "The claim, invented:\n“{c}”",
+   "say": "Write three openings of one or two sentences. Ideas: {k}. Label invented facts “invented.”\nUnder each, write the question that it raises. Cross out those that your claim does not answer.\nYour reader is {r}. Which opening makes this person want an answer?\nAdd the background they need, and the claim.\nCheck: the opening fits no other essay, all background is needed, and the claim answers the opening.",
+   "watch": [
+    {
+     "see": "If your opening is exciting and the claim comes as a jolt:",
+     "means": "The way between them is missing.",
+     "next": "Name the link in one sentence, or change the opening."
+    },
+    {
+     "see": "If all three openings are questions:",
+     "means": "That is only one kind.",
+     "next": "Try a scene, a number or something somebody said."
+    },
+    {
+     "see": "If your background runs to six sentences:",
+     "means": "Some of it is support.",
+     "next": "Move what argues for the claim into the body."
+    },
+    {
+     "see": "If your claim stands first and it works:",
+     "means": "That is allowed, and some readers like it.",
+     "next": "Say for whom you would do that."
+    }
+   ],
+   "values": {
+    "a scene at the stop; a number; a real question": "a scene at the stop, a number or a real question",
+    "a thing that broke; what it cost; what somebody said": "a thing that broke, what it cost or what somebody said",
+    "the moment of singing; a line of the verse; how it got lost": "the moment of singing, a line of the verse or how it got lost",
+    "something small one can see; a comparison; an everyday surprise": "something small that one can see, a comparison or an everyday surprise"
+   }
+  },
+  "write-the-door-last": {
+   "title": "Write the door last",
+   "materials": "paper and a pencil",
+   "setup": "The body is finished. One line stands for each paragraph, all invented:\n{b}",
+   "say": "What does this body show? Write it as a claim. Then compare:\n“{g}”\nWrite an introduction of three to five sentences: opening, needed background, claim.\nCover the body. Write what your introduction promises, then uncover it. Is anything missing or surprising?\nTry this with an essay of your own.\nCheck: no promise without a paragraph, and no paragraph without a promise.",
+   "watch": [
+    {
+     "see": "If your introduction promises more than the body gives:",
+     "means": "That also happens when you write it last.",
+     "next": "Make the promise smaller."
+    },
+    {
+     "see": "If you retell the body in small:",
+     "means": "Your reader does not need it twice.",
+     "next": "Give the question and the claim, and keep the reasons for later."
+    },
+    {
+     "see": "If your claim differs from ours:",
+     "means": "It may be just as good.",
+     "next": "Ask whether each of the three lines supports it."
+    },
+    {
+     "see": "If your claim is only a subject, such as “the pond”:",
+     "means": "It says nothing yet.",
+     "next": "Ask what about the pond you want to claim."
+    }
+   ],
+   "values": {
+    "1 Forty people wait for the bus after ten. 2 The last bus leaves at nine. 3 One more bus would cost as much as one lamp a week.": "1. Forty people wait for the bus after ten.\n2. The last bus leaves at nine.\n3. One more bus would cost as much as one lamp a week.",
+    "1 In the tale the wolf keeps his word three times. 2 The hunter breaks his. 3 At the end the village thanks the hunter.": "1. In the tale the wolf keeps his word three times.\n2. The hunter breaks his.\n3. At the end the village thanks the hunter.",
+    "1 The pond was dug for the fire brigade. 2 Since 1970 nobody has needed it. 3 Now frogs, herons and two classes use it.": "1. The pond was dug for the fire brigade.\n2. Since 1970 nobody has needed it.\n3. Now frogs, herons and two classes use it.",
+    "1 The recipe calls for a day of waiting. 2 Two tests without waiting failed. 3 With waiting, both loaves rose.": "1. The recipe calls for a day of waiting.\n2. Two tests without waiting failed.\n3. With waiting, both loaves rose.",
+    "people wait for a bus that does not come, and a bus would be cheap": "People wait for a bus that does not come, and a bus would be cheap.",
+    "the tale praises the wrong one": "The tale praises the wrong one.",
+    "the pond has found a new use and should stay": "The pond has found a new use and should stay.",
+    "waiting is part of the recipe, not a loss of time": "Waiting is part of the recipe, not a loss of time."
+   }
+  }
+ },
+ "lines": {
+  "door": "Does this opening lead to the claim? Tap one. Then tap the check mark.",
+  "door.f": "The claim answers the question that the opening raises.",
+  "door.w": "The opening could begin many essays on other subjects.",
+  "door.o": "The opening makes a reader expect a different essay.",
+  "door.a": "The opening says nothing about the subject yet.",
+  "door.f1": "A reader asks why nurses wait so late, and the claim answers.",
+  "door.f2": "A reader asks why the map was drawn so, and the claim answers.",
+  "door.f3": "The opening asks what should be learned first, as the claim does.",
+  "door.f4": "A reader asks whether the 25 dollars paid off, and the claim answers.",
+  "door.f5": "A reader asks how silence could do that, and the claim answers.",
+  "door.f6": "The count makes a reader ask what happened to the farms.",
+  "door.f7": "The opening asks the very question that the claim answers.",
+  "door.f8": "A reader asks why they do it, and the claim gives a reason.",
+  "door.w1": "An essay on ships, shoes or planes could begin like that.",
+  "door.w2": "This could open any essay about people.",
+  "door.w3": "This would suit an essay on piano, chess or cooking as well.",
+  "door.w4": "Nothing in this sentence points to repair.",
+  "door.w5": "This could open nearly any essay.",
+  "door.w6": "The sentence names no fair, no farm and no town.",
+  "door.w7": "An essay on whales could begin with this.",
+  "door.w8": "This would fit every essay on books, films or songs.",
+  "door.o1": "The reader now expects the history of buses.",
+  "door.o2": "The reader now expects an essay on storing paper.",
+  "door.o3": "The reader now expects an essay on looking after the pool.",
+  "door.o4": "The reader now expects the history of toasters.",
+  "door.o5": "The reader now expects an essay on the building.",
+  "door.o6": "The reader now expects an essay on sheep.",
+  "door.o7": "The reader now expects a family story.",
+  "door.o8": "The reader now expects an essay on the end of a movie theater.",
+  "door.a1": "The reader learns only that an essay follows.",
+  "door.a2": "The sentence speaks about the task, not about maps.",
+  "door.a3": "A list of parts says nothing about how swimming should be taught.",
+  "door.a4": "The sentence says there is much to say and says none of it.",
+  "door.a5": "The sentence promises an opinion but gives none.",
+  "door.a6": "The sentence names the subject and stops there.",
+  "door.a7": "The sentence promises facts but gives none.",
+  "door.a8": "The sentence promises points but makes none yet.",
+  "background.i1": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i1.why": "This sentence says what a lamp round was.",
+  "background.i2": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i2.why": "This sentence says what the B week is.",
+  "background.i3": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i3.why": "This sentence tells you that a verse is missing.",
+  "background.i4": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i4.why": "This sentence explains what the slot rule would say.",
+  "background.i5": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i5.why": "This sentence says which mural it is and that it may be covered.",
+  "background.i6": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i6.why": "This sentence says what an honor box is.",
+  "background.i7": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i7.why": "This sentence says which bell is meant.",
+  "background.i8": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i8.why": "This sentence gives the usual rule that touch-back would change.",
+  "background.i9": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i9.why": "This sentence says between which plans the council chose.",
+  "background.i10": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i10.why": "This sentence explains the rule that the claim wants to end.",
+  "background.i11": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i11.why": "This sentence gives the scene that the claim talks about.",
+  "background.i12": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i12.why": "This sentence explains what a cold frame is.",
+  "background.i13": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i13.why": "This sentence says which box the claim means.",
+  "background.i14": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i14.why": "This sentence says what the colored zones show.",
+  "background.i15": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i15.why": "This sentence gives the earlier state that “go back” refers to.",
+  "background.i16": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i16.why": "This sentence says what “early” means here.",
+  "background.i17": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i17.why": "This sentence says what the herring years were.",
+  "background.i18": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i18.why": "This sentence says how the pet lives now.",
+  "background.i19": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i19.why": "This sentence explains what a prompter does.",
+  "background.i20": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i20.why": "This sentence says what the well law contains.",
+  "background.i21": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i21.why": "This sentence says what the bike kitchen is, since its name can mislead.",
+  "background.i22": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i22.why": "This sentence says that the measuring point has moved.",
+  "background.i23": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i23.why": "This sentence explains how the token system works.",
+  "background.i24": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i24.why": "This sentence says which letter the claim means.",
+  "background.i25": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i25.why": "This sentence says how captains are chosen now.",
+  "background.i26": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i26.why": "This sentence says which siren is meant and why it sounds.",
+  "background.i27": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i27.why": "This sentence says what happens to dead wood now.",
+  "background.i28": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i28.why": "This sentence states the left-hand rule.",
+  "background.i29": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i29.why": "This sentence says that there are two versions.",
+  "background.i30": "Your reader knows nothing about this. Which sentence do they need before the claim makes sense? Tap one. Then tap the check mark.",
+  "background.i30.why": "This sentence explains the shelf and its limit."
+ }
+}

@@ -1,0 +1,1238 @@
+{
+ "topic": "tax-loss-harvesting-and-tax-efficiency",
+ "learner": "self",
+ "understand": {
+  "sold": "a gain or a loss counts for tax when the thing is sold, not while it only goes up and down on paper",
+  "net": "gains and losses of one year are set against each other",
+  "rate": "US: held for more than a year counts as long-term and is mostly taxed at a lower rate; a year or less is short-term (IRS)",
+  "cap": "US: a loss beyond the gains may take up to 3,000 dollars a year off other income; the rest moves to later years (IRS)",
+  "wash": "US wash sale: who buys the same again within 30 days before or after the sale may not count the loss now",
+  "truth": "a loss is still a loss: the tax saved is only a part of it; and much of the tax is only moved to a later year",
+  "limits": "most families have no such investments, and that is ordinary; this page explains a rule and advises nothing"
+ },
+ "can": {
+  "counts": {
+   "claim": "recognize",
+   "does": "tells whether something counts for tax this year"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "sets gains and losses against each other"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds the slip in what is said about losses and tax"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "follows an invented person through sales and rules"
+  }
+ },
+ "errors": {
+  "gains-only": {
+   "looks": "counts the gains only",
+   "suggests": "losses are easily left out",
+   "next": "what does the loss take away?"
+  },
+  "adds-the-loss": {
+   "looks": "adds the loss to the gains",
+   "suggests": "a sign may be turned",
+   "next": "does a loss make the taxed gain larger or smaller?"
+  },
+  "one-gain-only": {
+   "looks": "leaves out one of the gains",
+   "suggests": "there are two of them",
+   "next": "tick each sale"
+  },
+  "loss-as-tax": {
+   "looks": "takes the loss for the tax saved",
+   "suggests": "both come off somewhere",
+   "next": "the rate’s share of the loss is saved"
+  },
+  "gives-the-rest": {
+   "looks": "gives the part that is not saved",
+   "suggests": "the two parts belong together",
+   "next": "which part would have been tax?"
+  },
+  "forgets-the-cap": {
+   "looks": "takes off more than the rule allows",
+   "suggests": "the loss is there",
+   "next": "how much may count this year?"
+  },
+  "gives-the-cap": {
+   "looks": "gives what counts this year",
+   "suggests": "the question asks for the other part",
+   "next": "what is left for later?"
+  },
+  "forgets-to-net": {
+   "looks": "does not set the loss against the gains first",
+   "suggests": "one step is easy to miss",
+   "next": "gains and losses first, then the limit"
+  },
+  "paper-counts": {
+   "looks": "counts a change on paper",
+   "suggests": "it feels like a gain or a loss",
+   "next": "was anything sold?"
+  },
+  "loss-is-good": {
+   "looks": "takes a loss for a good thing",
+   "suggests": "the tax does fall",
+   "next": "how much is lost, how much tax is saved?"
+  },
+  "forgets-the-rule": {
+   "looks": "passes over a rule about time",
+   "suggests": "dates are easily overlooked",
+   "next": "how long was it held, and when was it bought again?"
+  },
+  "sure-gain": {
+   "looks": "takes a hope for a sure thing",
+   "suggests": "the past went well",
+   "next": "who could know this price?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by the sound of it",
+   "next": "read the scene again: what follows from it?"
+  },
+  "doesitcountthisyear-as-g": {
+   "looks": "puts something else under “a gain that counts now”",
+   "suggests": "may think that every rise is a gain for tax",
+   "next": "was it sold, and for more than it cost?"
+  },
+  "doesitcountthisyear-as-l": {
+   "looks": "puts something else under “a loss that counts now”",
+   "suggests": "may think that every fall is a loss for tax",
+   "next": "was it sold, and not bought again at once?"
+  },
+  "doesitcountthisyear-as-n": {
+   "looks": "puts something else under “nothing that counts now”",
+   "suggests": "may think that the rule about buying again stops every loss",
+   "next": "was there a sale? was the same thing bought again?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "does-it-count-this-year",
+   "can": "counts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "doesitcountthisyear",
+    "groups": {
+     "g": "a gain that counts now",
+     "l": "a loss that counts now",
+     "n": "nothing that counts now"
+    },
+    "items": [
+     {
+      "t": "Bought for 200, sold in May for 260",
+      "g": "g",
+      "e": {
+       "l": "doesitcountthisyear-as-l",
+       "n": "doesitcountthisyear-as-n"
+      }
+     },
+     {
+      "t": "Ana sells her shares: cost 1,000, price 1,150",
+      "g": "g",
+      "e": {
+       "l": "doesitcountthisyear-as-l",
+       "n": "doesitcountthisyear-as-n"
+      }
+     },
+     {
+      "t": "Half of the fund is sold for 700; that half had cost 500",
+      "g": "g",
+      "e": {
+       "l": "doesitcountthisyear-as-l",
+       "n": "doesitcountthisyear-as-n"
+      }
+     },
+     {
+      "t": "Held for six years, sold for twice the cost",
+      "g": "g",
+      "e": {
+       "l": "doesitcountthisyear-as-l",
+       "n": "doesitcountthisyear-as-n"
+      }
+     },
+     {
+      "t": "Sold after three weeks for 40 more than it cost",
+      "g": "g",
+      "e": {
+       "l": "doesitcountthisyear-as-l",
+       "n": "doesitcountthisyear-as-n"
+      }
+     },
+     {
+      "t": "A piece of land, bought for 9,000, goes for 12,000",
+      "g": "g",
+      "e": {
+       "l": "doesitcountthisyear-as-l",
+       "n": "doesitcountthisyear-as-n"
+      }
+     },
+     {
+      "t": "Gold coins that cost 800 are sold for 950",
+      "g": "g",
+      "e": {
+       "l": "doesitcountthisyear-as-l",
+       "n": "doesitcountthisyear-as-n"
+      }
+     },
+     {
+      "t": "Sold for 510, bought for 480, and the money spent on shoes",
+      "g": "g",
+      "e": {
+       "l": "doesitcountthisyear-as-l",
+       "n": "doesitcountthisyear-as-n"
+      }
+     },
+     {
+      "t": "The price fell first, but Ed sold for 90 more than he had paid",
+      "g": "g",
+      "e": {
+       "l": "doesitcountthisyear-as-l",
+       "n": "doesitcountthisyear-as-n"
+      }
+     },
+     {
+      "t": "Sold in December for 30 more; the money arrives in January",
+      "g": "g",
+      "e": {
+       "l": "doesitcountthisyear-as-l",
+       "n": "doesitcountthisyear-as-n"
+      }
+     },
+     {
+      "t": "Shares that cost 2,000 were traded for others worth 2,300",
+      "g": "g",
+      "e": {
+       "l": "doesitcountthisyear-as-l",
+       "n": "doesitcountthisyear-as-n"
+      }
+     },
+     {
+      "t": "Bought for 300, sold for 220, and never bought again",
+      "g": "l",
+      "e": {
+       "g": "doesitcountthisyear-as-g",
+       "n": "doesitcountthisyear-as-n"
+      }
+     },
+     {
+      "t": "Mo sells for 1,400 what had cost 1,900",
+      "g": "l",
+      "e": {
+       "g": "doesitcountthisyear-as-g",
+       "n": "doesitcountthisyear-as-n"
+      }
+     },
+     {
+      "t": "The firm failed; the shares were sold for one dollar",
+      "g": "l",
+      "e": {
+       "g": "doesitcountthisyear-as-g",
+       "n": "doesitcountthisyear-as-n"
+      }
+     },
+     {
+      "t": "Sold for 60 less than the cost, the money goes to rent",
+      "g": "l",
+      "e": {
+       "g": "doesitcountthisyear-as-g",
+       "n": "doesitcountthisyear-as-n"
+      }
+     },
+     {
+      "t": "Cost 750, sold for 700, and a quite different fund bought",
+      "g": "l",
+      "e": {
+       "g": "doesitcountthisyear-as-g",
+       "n": "doesitcountthisyear-as-n"
+      }
+     },
+     {
+      "t": "She sells at a loss in March and buys the same in July",
+      "g": "l",
+      "e": {
+       "g": "doesitcountthisyear-as-g",
+       "n": "doesitcountthisyear-as-n"
+      }
+     },
+     {
+      "t": "Held for five years, sold for 100 less than it cost",
+      "g": "l",
+      "e": {
+       "g": "doesitcountthisyear-as-g",
+       "n": "doesitcountthisyear-as-n"
+      }
+     },
+     {
+      "t": "Two lots, bought for 500 each and sold for 450 each",
+      "g": "l",
+      "e": {
+       "g": "doesitcountthisyear-as-g",
+       "n": "doesitcountthisyear-as-n"
+      }
+     },
+     {
+      "t": "He sells for 880; two years ago he had paid 1,000",
+      "g": "l",
+      "e": {
+       "g": "doesitcountthisyear-as-g",
+       "n": "doesitcountthisyear-as-n"
+      }
+     },
+     {
+      "t": "Sold for half of the cost after a bad year",
+      "g": "l",
+      "e": {
+       "g": "doesitcountthisyear-as-g",
+       "n": "doesitcountthisyear-as-n"
+      }
+     },
+     {
+      "t": "The price rose at first, but Lu sold for 25 less than she had paid",
+      "g": "l",
+      "e": {
+       "g": "doesitcountthisyear-as-g",
+       "n": "doesitcountthisyear-as-n"
+      }
+     },
+     {
+      "t": "The fund fell by 400, and Ola still has it",
+      "g": "n",
+      "e": {
+       "g": "doesitcountthisyear-as-g",
+       "l": "doesitcountthisyear-as-l"
+      }
+     },
+     {
+      "t": "Shares went up from 500 to 900 and lie untouched",
+      "g": "n",
+      "e": {
+       "g": "doesitcountthisyear-as-g",
+       "l": "doesitcountthisyear-as-l"
+      }
+     },
+     {
+      "t": "Sold at a loss on the 3rd, the same shares bought on the 10th",
+      "g": "n",
+      "e": {
+       "g": "doesitcountthisyear-as-g",
+       "l": "doesitcountthisyear-as-l"
+      }
+     },
+     {
+      "t": "The news says that prices are at their highest",
+      "g": "n",
+      "e": {
+       "g": "doesitcountthisyear-as-g",
+       "l": "doesitcountthisyear-as-l"
+      }
+     },
+     {
+      "t": "Bought in June for 250, and nothing since then",
+      "g": "n",
+      "e": {
+       "g": "doesitcountthisyear-as-g",
+       "l": "doesitcountthisyear-as-l"
+      }
+     },
+     {
+      "t": "He moves his shares from one bank to another",
+      "g": "n",
+      "e": {
+       "g": "doesitcountthisyear-as-g",
+       "l": "doesitcountthisyear-as-l"
+      }
+     },
+     {
+      "t": "A chart is red for eleven days",
+      "g": "n",
+      "e": {
+       "g": "doesitcountthisyear-as-g",
+       "l": "doesitcountthisyear-as-l"
+      }
+     },
+     {
+      "t": "She thinks about selling, but does not",
+      "g": "n",
+      "e": {
+       "g": "doesitcountthisyear-as-g",
+       "l": "doesitcountthisyear-as-l"
+      }
+     },
+     {
+      "t": "Sold for 80 less; her husband buys the same fund a week later",
+      "g": "n",
+      "e": {
+       "g": "doesitcountthisyear-as-g",
+       "l": "doesitcountthisyear-as-l"
+      }
+     },
+     {
+      "t": "The price is back where it was when he bought",
+      "g": "n",
+      "e": {
+       "g": "doesitcountthisyear-as-g",
+       "l": "doesitcountthisyear-as-l"
+      }
+     },
+     {
+      "t": "Same shares bought on the 1st, the old ones sold at a loss on the 20th",
+      "g": "n",
+      "e": {
+       "g": "doesitcountthisyear-as-g",
+       "l": "doesitcountthisyear-as-l"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "gains-less-losses",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gainslesslosses",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Goran sold three things this year: gains of $1,800 and $1,250, one loss of $850.",
+      "a": "$2,200",
+      "no": {
+       "$3,900": "adds-the-loss",
+       "$3,050": "gains-only"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Wen has a gain of $2,300. Then something else is sold at a loss of $2,100. The rate is 15%.",
+      "a": "$315",
+      "no": {
+       "$345": "gains-only",
+       "$1,785": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Rule: beyond the gains, at most $3,000 of a loss count in one year; the rest moves on. Sami: gain $1,300, loss $5,500.",
+      "a": "$1,200",
+      "no": {
+       "$1,300": "does-not-fit-the-scene",
+       "$4,200": "forgets-the-cap"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Sales of Emre: $1,850 more than the cost, $700 less than the cost, $850 more than the cost.",
+      "a": "$2,000",
+      "no": {
+       "$700": "does-not-fit-the-scene",
+       "$3,400": "adds-the-loss"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Rate 20%. Gain of the year $2,100, loss of the year $1,800: that is Zoe’s list.",
+      "a": "$360",
+      "no": {
+       "$420": "gains-only",
+       "$60": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Hana lost $4,400 and gained $400. Of what is left of the loss, $1,000 may count this year.",
+      "a": "$3,000",
+      "no": {
+       "$3,400": "forgets-to-net",
+       "$400": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Gain $1,400, loss $1,150, gain $1,500: the year of Chloe.",
+      "a": "$1,750",
+      "no": {
+       "$1,150": "does-not-fit-the-scene",
+       "$350": "one-gain-only"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Tax rate on gains: 15%. Diego gained $1,300 here and lost $900 there.",
+      "a": "$135",
+      "no": {
+       "$15": "does-not-fit-the-scene",
+       "$60": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Gain $100, loss $4,200. Each year Amara may use up to $2,000 of a loss that is larger than the gains.",
+      "a": "$2,100",
+      "no": {
+       "$2,000": "gives-the-cap",
+       "$100": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Ivo sold three things this year: gains of $600 and $1,150, one loss of $500.",
+      "a": "$1,250",
+      "no": {
+       "$1,750": "gains-only",
+       "$2,250": "adds-the-loss"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Sami has a gain of $4,200. Then something else is sold at a loss of $2,000. The rate is 10%.",
+      "a": "$200",
+      "no": {
+       "$220": "does-not-fit-the-scene",
+       "$420": "gains-only"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Rule: beyond the gains, at most $3,000 of a loss count in one year; the rest moves on. Oren: gain $1,300, loss $8,100.",
+      "a": "$3,800",
+      "no": {
+       "$8,100": "forgets-the-cap",
+       "$5,100": "forgets-to-net"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Sales of Zoe: $1,150 more than the cost, $1,050 less than the cost, $900 more than the cost.",
+      "a": "$1,000",
+      "no": {
+       "$100": "one-gain-only",
+       "$2,050": "gains-only"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Rate 10%. Gain of the year $4,300, loss of the year $2,600: that is Mina’s list.",
+      "a": "$260",
+      "no": {
+       "$2,340": "gives-the-rest",
+       "$170": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Uma lost $6,300 and gained $500. Of what is left of the loss, $2,000 may count this year.",
+      "a": "$3,800",
+      "no": {
+       "$6,300": "forgets-the-cap",
+       "$1,800": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Gain $2,000, loss $950, gain $1,000: the year of Tia.",
+      "a": "$2,050",
+      "no": {
+       "$50": "one-gain-only",
+       "$1,050": "one-gain-only"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Tax rate on gains: 25%. Goran gained $2,700 here and lost $2,200 there.",
+      "a": "$550",
+      "no": {
+       "$25": "does-not-fit-the-scene",
+       "$125": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Gain $1,800, loss $6,100. Each year Oren may use up to $500 of a loss that is larger than the gains.",
+      "a": "$3,800",
+      "no": {
+       "$1,800": "does-not-fit-the-scene",
+       "$3,300": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Viktor sold three things this year: gains of $300 and $1,400, one loss of $950.",
+      "a": "$750",
+      "no": {
+       "$1,700": "gains-only",
+       "$950": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Hana has a gain of $4,000. Then something else is sold at a loss of $3,000. The rate is 25%.",
+      "a": "$750",
+      "no": {
+       "$3,000": "loss-as-tax",
+       "$2,250": "gives-the-rest"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Rule: beyond the gains, at most $1,000 of a loss count in one year; the rest moves on. Wen: gain $1,900, loss $6,900.",
+      "a": "$4,000",
+      "no": {
+       "$6,900": "forgets-the-cap",
+       "$5,000": "forgets-the-cap"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Sales of Farah: $1,750 more than the cost, $850 less than the cost, $1,050 more than the cost.",
+      "a": "$1,950",
+      "no": {
+       "$2,800": "gains-only",
+       "$900": "one-gain-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Rate 10%. Gain of the year $1,000, loss of the year $200: that is Amara’s list.",
+      "a": "$20",
+      "no": {
+       "$100": "gains-only",
+       "$10": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Kiri lost $6,900 and gained $1,800. Of what is left of the loss, $3,000 may count this year.",
+      "a": "$2,100",
+      "no": {
+       "$1,800": "does-not-fit-the-scene",
+       "$3,900": "forgets-to-net"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Gain $1,100, loss $600, gain $450: the year of Amara.",
+      "a": "$950",
+      "no": {
+       "$600": "does-not-fit-the-scene",
+       "$500": "one-gain-only"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Tax rate on gains: 25%. Chloe gained $4,300 here and lost $2,600 there.",
+      "a": "$650",
+      "no": {
+       "$425": "does-not-fit-the-scene",
+       "$25": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Gain $800, loss $7,100. Each year Diego may use up to $3,000 of a loss that is larger than the gains.",
+      "a": "$3,300",
+      "no": {
+       "$300": "does-not-fit-the-scene",
+       "$800": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Diego sold three things this year: gains of $1,200 and $950, one loss of $1,500.",
+      "a": "$650",
+      "no": {
+       "$3,650": "adds-the-loss",
+       "$2,150": "gains-only"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Yara has a gain of $4,600. Then something else is sold at a loss of $2,500. The rate is 25%.",
+      "a": "$625",
+      "no": {
+       "$1,150": "gains-only",
+       "$2,500": "loss-as-tax"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Rule: beyond the gains, at most $3,000 of a loss count in one year; the rest moves on. Emre: gain $500, loss $4,800.",
+      "a": "$1,300",
+      "no": {
+       "$4,800": "forgets-the-cap",
+       "$3,000": "gives-the-cap"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Sales of Diego: $1,700 more than the cost, $550 less than the cost, $300 more than the cost.",
+      "a": "$1,450",
+      "no": {
+       "$2,000": "gains-only",
+       "$1,150": "one-gain-only"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Rate 10%. Gain of the year $3,600, loss of the year $2,900: that is Leo’s list.",
+      "a": "$290",
+      "no": {
+       "$2,900": "loss-as-tax",
+       "$10": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Rosa lost $3,200 and gained $600. Of what is left of the loss, $500 may count this year.",
+      "a": "$2,100",
+      "no": {
+       "$2,600": "forgets-the-cap",
+       "$1,600": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Gain $1,050, loss $1,050, gain $1,450: the year of Diego.",
+      "a": "$1,450",
+      "no": {
+       "$1,050": "does-not-fit-the-scene",
+       "$400": "one-gain-only"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Tax rate on gains: 20%. Nia gained $4,700 here and lost $2,700 there.",
+      "a": "$540",
+      "no": {
+       "$400": "does-not-fit-the-scene",
+       "$20": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Gain $100, loss $1,400. Each year Goran may use up to $500 of a loss that is larger than the gains.",
+      "a": "$800",
+      "no": {
+       "$300": "does-not-fit-the-scene",
+       "$100": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-a-loss-a-win",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "isalossawin",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“I lost 1,000, but I save tax, so I came out ahead.” The rate is 15%.",
+      "a": "850",
+      "no": {
+       "150": "gives-the-rest",
+       "nothing at all": "loss-is-good"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Fund up by 900, not sold. Lia sets money aside for the tax on 900.",
+      "a": "Nothing counts until she sells.",
+      "no": {
+       "The 900 count at once.": "paper-counts",
+       "Half of it counts in each year.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Theo sells at a loss on June 1 and buys the same shares on June 9.",
+      "a": "It does not count for now.",
+      "no": {
+       "It counts in full.": "forgets-the-rule",
+       "It counts twice.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Held for eleven months, sold with a gain.",
+      "a": "short-term, taxed like wages",
+      "no": {
+       "long-term, for it is nearly a year": "forgets-the-rule",
+       "no tax in the first year": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Tax-loss harvesting makes the tax disappear.”",
+      "a": "It moves tax to a later year.",
+      "no": {
+       "It gives the tax to the bank.": "does-not-fit-the-scene",
+       "It doubles the loss for the tax office.": "loss-is-good"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A video says: “This trick makes every investor richer, guaranteed!”",
+      "a": "guaranteed",
+      "no": {
+       "investor": "does-not-fit-the-scene",
+       "trick": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Ivy waits for the lower long-term rate. Meanwhile the price falls by half.",
+      "a": "that the price can fall",
+      "no": {
+       "that the rate would double": "does-not-fit-the-scene",
+       "nothing, waiting always pays": "sure-gain"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A family has no investments. A page says that everybody should harvest losses.",
+      "a": "It has nothing to do with them.",
+      "no": {
+       "They should buy some to lose.": "loss-is-good",
+       "They have done something wrong.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Gain 400, loss 400.",
+      "a": "none",
+      "no": {
+       "400": "gains-only",
+       "800": "adds-the-loss"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Oren sells his old bike for less than he paid. “A loss for my taxes!”",
+      "a": "A loss on things for own use does not count.",
+      "no": {
+       "It counts like shares.": "does-not-fit-the-scene",
+       "It counts up to 3,000 dollars a year.": "forgets-the-cap"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“I sell the good shares and keep the bad ones, for selling at a loss hurts.”",
+      "a": "a feeling, not a plan",
+      "no": {
+       "the tax office, by a letter": "does-not-fit-the-scene",
+       "the wash sale rule": "forgets-the-rule"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Loss of the year: 5,000. No gains. US rule: up to 3,000 a year off other income.",
+      "a": "2,000",
+      "no": {
+       "5,000": "forgets-the-cap",
+       "3,000": "gives-the-cap"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Two people sell with the same gain of 1,000. One pays 0%, one 15%.",
+      "a": "The rate depends on the whole income.",
+      "no": {
+       "One of the two did not tell the truth.": "does-not-fit-the-scene",
+       "The first sale of a year is free.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "In a US retirement account a fund is sold with a gain.",
+      "a": "Nothing is due for the sale.",
+      "no": {
+       "It is due twice.": "does-not-fit-the-scene",
+       "It is due on the same day.": "paper-counts"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“My shares fell, so the tax office owes me money.” Nothing was sold.",
+      "a": "A fall on paper is no loss for tax.",
+      "no": {
+       "The tax office pays such sums only in May.": "does-not-fit-the-scene",
+       "Losses never count at all.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Selling costs a fee of 30. The tax saved would be 12.",
+      "a": "18 less than doing nothing",
+      "no": {
+       "12 more than doing nothing": "loss-is-good",
+       "42 more than doing nothing": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Mara sells a fund at a loss and at once buys a fund on a quite different index.",
+      "a": "Most likely yes.",
+      "no": {
+       "No, she may buy nothing for a year.": "forgets-the-rule",
+       "Only if her bank says so.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A husband sells at a loss, and his wife buys the same shares two weeks later.",
+      "a": "The loss does not count for now.",
+      "no": {
+       "It counts, for she is another person.": "forgets-the-rule",
+       "It counts half for each.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“Tax is the most important thing when I sell.”",
+      "a": "whether the money is needed, and the price",
+      "no": {
+       "the day of the week": "does-not-fit-the-scene",
+       "the color of the chart": "paper-counts"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Gains 2,000, losses 500, rate 20%. Somebody writes: tax 400.",
+      "a": "the losses",
+      "no": {
+       "the rate": "does-not-fit-the-scene",
+       "the second gain": "one-gain-only"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Bought for 100, now 70. “If I do not sell, I have lost nothing.”",
+      "a": "It is worth 30 less, sold or not.",
+      "no": {
+       "It is still worth 100.": "paper-counts",
+       "It will surely be 100 again by summer.": "sure-gain"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Last year harvesting saved me 200. It will save 200 each year.”",
+      "a": "It needs a loss and a gain to set it against.",
+      "no": {
+       "The law allows it once in a life.": "does-not-fit-the-scene",
+       "It rises by itself each year.": "sure-gain"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Bought on March 1, 2025. Sold on March 1, 2026.",
+      "a": "no, one day is missing",
+      "no": {
+       "yes, by a full day": "forgets-the-rule",
+       "yes, since it is a new year": "forgets-the-rule"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A stock split: 10 shares at 40 become 20 at 20.",
+      "a": "nothing",
+      "no": {
+       "a gain of ten shares": "paper-counts",
+       "a loss of 20 per share": "paper-counts"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A grown-up asks a 14-year-old to sell her shares from her phone.",
+      "a": "“That is yours to do.”",
+      "no": {
+       "“Sure, what is the password?”": "does-not-fit-the-scene",
+       "“Only the ones with a loss.”": "loss-is-good"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A page calls a loss “an asset for your taxes.”",
+      "a": "A loss lowers some tax.",
+      "no": {
+       "A loss is worth more than a gain.": "loss-is-good",
+       "A loss is a kind of loan.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Interest from a savings account: 60 dollars. A loss on shares: 60 dollars. No gains.",
+      "a": "yes, within the yearly limit",
+      "no": {
+       "no, only against last year’s gains": "does-not-fit-the-scene",
+       "yes, without any limit": "forgets-the-cap"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The fund company buys more of the same fund with the dividends, by itself, ten days after a sale at a loss.",
+      "a": "stop a part of the loss from counting",
+      "no": {
+       "make the loss count double this year": "loss-is-good",
+       "nothing, since nobody clicked on buy": "forgets-the-rule"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“People who save tax by rules are cheats.”",
+      "a": "Using a rule is allowed, hiding a gain is not.",
+      "no": {
+       "There is none, both are the same.": "does-not-fit-the-scene",
+       "Rules are only for banks.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A friend: “Prices fell for two days. Sell now, harvest, get rich.”",
+      "a": "Is this money needed, and when?",
+      "no": {
+       "Which app has the best colors?": "does-not-fit-the-scene",
+       "How large is the fall on the red chart?": "paper-counts"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-year-of-invented-sales",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper, pencil, a calculator",
+   "setup": "an invented person sells things in one year: {p}. The rate on gains is 20% in this made-up country",
+   "ask": "draw a line for the year and mark each purchase and each sale | write under each sale: gain or loss, and how much | set gains and losses against each other: what is taxed? | compare: {k} | work out how much tax the loss saved, and how much of the loss is still a loss | now this turns up: {e} | does the loss still count under the US rule of 30 days? say why | write one sentence that begins with “A loss is still a loss, because ...”",
+   "watch": [
+    {
+     "see": "something counts that was never sold",
+     "means": "on paper a price moves every day",
+     "next": "cross out all lines without a sale"
+    },
+    {
+     "see": "the tax saved is as large as the loss",
+     "means": "the rate is missing",
+     "next": "take 20% of the loss"
+    },
+    {
+     "see": "you wrote what the person should buy next",
+     "means": "nobody can know later prices",
+     "next": "write only what the rule says"
+    },
+    {
+     "see": "your line of dates has no days on it",
+     "means": "the 30-day rule needs them",
+     "next": "count the days before and after the sale"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "A bought for 500, sold for 800; B bought for 600, sold for 400",
+      "k": "gain 300, loss 200, taxed 100; tax saved 40, still lost 160",
+      "e": "B was bought again after 12 days"
+     },
+     {
+      "p": "C bought for 1,000, sold for 1,500; D bought for 900, sold for 800",
+      "k": "gain 500, loss 100, taxed 400; tax saved 20, still lost 80",
+      "e": "D was bought again after five months"
+     },
+     {
+      "p": "E bought for 300, sold for 900; F fell from 700 to 400, not sold",
+      "k": "gain 600, no loss that counts, taxed 600",
+      "e": "F is sold for 400 on December 30"
+     },
+     {
+      "p": "G bought for 200, sold for 250; H bought for 800, sold for 500",
+      "k": "gain 50, loss 300, taxed 0; 250 of the loss are left over",
+      "e": "the rule there: at most 100 a year of what is left may count"
+     },
+     {
+      "p": "K bought for 2,000, sold for 2,400; L bought for 1,200, sold for 1,000",
+      "k": "gain 400, loss 200, taxed 200; tax saved 40, still lost 160",
+      "e": "the husband bought L three weeks before the sale"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "what to buy, hold or sell": "no advice",
+  "which account for which investment": "left out: investing advice",
+  "saving and investing": "saving-versus-investing-fundamental-distinction"
+ },
+ "sources": [
+  "https://www.irs.gov/taxtopics/tc409",
+  "https://www.irs.gov/publications/p550 (wash sales: 30 days before or after, spouse; loss on things for personal use not deductible)"
+ ],
+ "lines": {
+  "doesitcountthisyear": "US, invented people, an ordinary account: what is this for this year’s tax?",
+  "doesitcountthisyear.g": "it was sold for more than it had cost",
+  "doesitcountthisyear.l": "it was sold for less than it had cost, and no rule stands in the way",
+  "doesitcountthisyear.n": "nothing was sold, or a rule stops the loss for now",
+  "gainslesslosses.i1": "Which gain counts for tax?",
+  "gainslesslosses.i1.why": "1,800 plus 1,250 is 3,050; 3,050 less 850 is 2,200",
+  "gainslesslosses.i2": "How much tax does the loss save?",
+  "gainslesslosses.i2.why": "the loss takes 2,100 off the gain; 15% of 2,100 is 315",
+  "gainslesslosses.i3": "How much of the loss moves to next year?",
+  "gainslesslosses.i3.why": "5,500 less 1,300 is 4,200; 4,200 less 3,000 is 1,200",
+  "gainslesslosses.i4": "Which gain counts for tax?",
+  "gainslesslosses.i4.why": "1,850 plus 850 is 2,700; 2,700 less 700 is 2,000",
+  "gainslesslosses.i5": "How much tax does the loss save?",
+  "gainslesslosses.i5.why": "the loss takes 1,800 off the gain; 20% of 1,800 is 360",
+  "gainslesslosses.i6": "How much of the loss moves to next year?",
+  "gainslesslosses.i6.why": "4,400 less 400 is 4,000; 4,000 less 1,000 is 3,000",
+  "gainslesslosses.i7": "Which gain counts for tax?",
+  "gainslesslosses.i7.why": "1,400 plus 1,500 is 2,900; 2,900 less 1,150 is 1,750",
+  "gainslesslosses.i8": "How much tax does the loss save?",
+  "gainslesslosses.i8.why": "the loss takes 900 off the gain; 15% of 900 is 135",
+  "gainslesslosses.i9": "How much of the loss moves to next year?",
+  "gainslesslosses.i9.why": "4,200 less 100 is 4,100; 4,100 less 2,000 is 2,100",
+  "gainslesslosses.i10": "Which gain counts for tax?",
+  "gainslesslosses.i10.why": "600 plus 1,150 is 1,750; 1,750 less 500 is 1,250",
+  "gainslesslosses.i11": "How much tax does the loss save?",
+  "gainslesslosses.i11.why": "the loss takes 2,000 off the gain; 10% of 2,000 is 200",
+  "gainslesslosses.i12": "How much of the loss moves to next year?",
+  "gainslesslosses.i12.why": "8,100 less 1,300 is 6,800; 6,800 less 3,000 is 3,800",
+  "gainslesslosses.i13": "Which gain counts for tax?",
+  "gainslesslosses.i13.why": "1,150 plus 900 is 2,050; 2,050 less 1,050 is 1,000",
+  "gainslesslosses.i14": "How much tax does the loss save?",
+  "gainslesslosses.i14.why": "the loss takes 2,600 off the gain; 10% of 2,600 is 260",
+  "gainslesslosses.i15": "How much of the loss moves to next year?",
+  "gainslesslosses.i15.why": "6,300 less 500 is 5,800; 5,800 less 2,000 is 3,800",
+  "gainslesslosses.i16": "Which gain counts for tax?",
+  "gainslesslosses.i16.why": "2,000 plus 1,000 is 3,000; 3,000 less 950 is 2,050",
+  "gainslesslosses.i17": "How much tax does the loss save?",
+  "gainslesslosses.i17.why": "the loss takes 2,200 off the gain; 25% of 2,200 is 550",
+  "gainslesslosses.i18": "How much of the loss moves to next year?",
+  "gainslesslosses.i18.why": "6,100 less 1,800 is 4,300; 4,300 less 500 is 3,800",
+  "gainslesslosses.i19": "Which gain counts for tax?",
+  "gainslesslosses.i19.why": "300 plus 1,400 is 1,700; 1,700 less 950 is 750",
+  "gainslesslosses.i20": "How much tax does the loss save?",
+  "gainslesslosses.i20.why": "the loss takes 3,000 off the gain; 25% of 3,000 is 750",
+  "gainslesslosses.i21": "How much of the loss moves to next year?",
+  "gainslesslosses.i21.why": "6,900 less 1,900 is 5,000; 5,000 less 1,000 is 4,000",
+  "gainslesslosses.i22": "Which gain counts for tax?",
+  "gainslesslosses.i22.why": "1,750 plus 1,050 is 2,800; 2,800 less 850 is 1,950",
+  "gainslesslosses.i23": "How much tax does the loss save?",
+  "gainslesslosses.i23.why": "the loss takes 200 off the gain; 10% of 200 is 20",
+  "gainslesslosses.i24": "How much of the loss moves to next year?",
+  "gainslesslosses.i24.why": "6,900 less 1,800 is 5,100; 5,100 less 3,000 is 2,100",
+  "gainslesslosses.i25": "Which gain counts for tax?",
+  "gainslesslosses.i25.why": "1,100 plus 450 is 1,550; 1,550 less 600 is 950",
+  "gainslesslosses.i26": "How much tax does the loss save?",
+  "gainslesslosses.i26.why": "the loss takes 2,600 off the gain; 25% of 2,600 is 650",
+  "gainslesslosses.i27": "How much of the loss moves to next year?",
+  "gainslesslosses.i27.why": "7,100 less 800 is 6,300; 6,300 less 3,000 is 3,300",
+  "gainslesslosses.i28": "Which gain counts for tax?",
+  "gainslesslosses.i28.why": "1,200 plus 950 is 2,150; 2,150 less 1,500 is 650",
+  "gainslesslosses.i29": "How much tax does the loss save?",
+  "gainslesslosses.i29.why": "the loss takes 2,500 off the gain; 25% of 2,500 is 625",
+  "gainslesslosses.i30": "How much of the loss moves to next year?",
+  "gainslesslosses.i30.why": "4,800 less 500 is 4,300; 4,300 less 3,000 is 1,300",
+  "gainslesslosses.i31": "Which gain counts for tax?",
+  "gainslesslosses.i31.why": "1,700 plus 300 is 2,000; 2,000 less 550 is 1,450",
+  "gainslesslosses.i32": "How much tax does the loss save?",
+  "gainslesslosses.i32.why": "the loss takes 2,900 off the gain; 10% of 2,900 is 290",
+  "gainslesslosses.i33": "How much of the loss moves to next year?",
+  "gainslesslosses.i33.why": "3,200 less 600 is 2,600; 2,600 less 500 is 2,100",
+  "gainslesslosses.i34": "Which gain counts for tax?",
+  "gainslesslosses.i34.why": "1,050 plus 1,450 is 2,500; 2,500 less 1,050 is 1,450",
+  "gainslesslosses.i35": "How much tax does the loss save?",
+  "gainslesslosses.i35.why": "the loss takes 2,700 off the gain; 20% of 2,700 is 540",
+  "gainslesslosses.i36": "How much of the loss moves to next year?",
+  "gainslesslosses.i36.why": "1,400 less 100 is 1,300; 1,300 less 500 is 800",
+  "isalossawin.i1": "What is left of the loss after tax?",
+  "isalossawin.i1.why": "15% of 1,000 is 150; 1,000 less 150 is 850",
+  "isalossawin.i2": "What is right for this year?",
+  "isalossawin.i2.why": "in an ordinary account a rise on paper is no gain for tax",
+  "isalossawin.i3": "What about the loss?",
+  "isalossawin.i3.why": "the wash sale rule: 30 days before or after",
+  "isalossawin.i4": "Which US rule holds?",
+  "isalossawin.i4.why": "more than a year would be needed for the lower rates",
+  "isalossawin.i5": "What does it mostly do?",
+  "isalossawin.i5.why": "what is bought next has a lower cost, so a later gain is larger",
+  "isalossawin.i6": "Which word gives it away?",
+  "isalossawin.i6.why": "nobody knows later prices or rates",
+  "isalossawin.i7": "What did the plan leave out?",
+  "isalossawin.i7.why": "a lower rate on a smaller sum can still be a loss",
+  "isalossawin.i8": "What is fair to say?",
+  "isalossawin.i8.why": "the rule is for people who sell investments; many families have none",
+  "isalossawin.i9": "Which sum is taxed?",
+  "isalossawin.i9.why": "400 less 400 is 0",
+  "isalossawin.i10": "What does US law say?",
+  "isalossawin.i10.why": "it is about investments and business",
+  "isalossawin.i11": "What decides here?",
+  "isalossawin.i11.why": "many people dislike a loss more than they like a gain",
+  "isalossawin.i12": "What moves to next year?",
+  "isalossawin.i12.why": "5,000 less 3,000 is 2,000",
+  "isalossawin.i13": "How can that be?",
+  "isalossawin.i13.why": "in the US the long-term rate is 0, 15 or 20%",
+  "isalossawin.i14": "What happens to the tax this year?",
+  "isalossawin.i14.why": "in such accounts sales are not taxed each year",
+  "isalossawin.i15": "What is wrong?",
+  "isalossawin.i15.why": "only a sale makes it count",
+  "isalossawin.i16": "What does the sale bring?",
+  "isalossawin.i16.why": "30 less 12 is 18",
+  "isalossawin.i17": "Is the loss allowed?",
+  "isalossawin.i17.why": "the rule is about the same or nearly the same thing",
+  "isalossawin.i18": "What does the US rule say?",
+  "isalossawin.i18.why": "a purchase by the spouse is counted too",
+  "isalossawin.i19": "What usually weighs more?",
+  "isalossawin.i19.why": "tax takes only a part of a gain",
+  "isalossawin.i20": "What was forgotten?",
+  "isalossawin.i20.why": "2,000 less 500 is 1,500; 20% of 1,500 is 300",
+  "isalossawin.i21": "What is true?",
+  "isalossawin.i21.why": "for tax nothing counts yet, but the worth has fallen",
+  "isalossawin.i22": "Why is that not sure?",
+  "isalossawin.i22.why": "nobody knows whether there will be one",
+  "isalossawin.i23": "Is that more than one year?",
+  "isalossawin.i23.why": "one year or less counts as short-term",
+  "isalossawin.i24": "What counts for tax?",
+  "isalossawin.i24.why": "10 times 40 is 400; 20 times 20 is 400; nothing was sold",
+  "isalossawin.i25": "What is the right answer?",
+  "isalossawin.i25.why": "accounts are for their owners; nobody else logs in",
+  "isalossawin.i26": "How would one say it plainly?",
+  "isalossawin.i26.why": "the rest of it is simply gone",
+  "isalossawin.i27": "May the loss be set against other income in the US?",
+  "isalossawin.i27.why": "up to 3,000 dollars a year",
+  "isalossawin.i28": "What may that do?",
+  "isalossawin.i28.why": "automatic purchases count under the 30-day rule too",
+  "isalossawin.i29": "What is the difference?",
+  "isalossawin.i29.why": "one is in the law, the other is against it",
+  "isalossawin.i30": "Which question comes first?",
+  "isalossawin.i30.why": "a sale is a decision about the money, not only about tax"
+ }
+}

@@ -1,0 +1,848 @@
+{
+ "topic": "progressive-disclosure-in-design",
+ "learner": "self",
+ "understand": {
+  "idea": "a tool can show its simple side first and keep the rest one step away; nothing is taken out, it only waits",
+  "ways": "three ways to do it: on request (a closed part that you open), step by step (one screen after another, everybody passes all of them), by need (a part appears only because of an answer or an event)",
+  "often": "what is used often lies in front; what is used seldom lies one step behind; count uses to find out",
+  "cost": "each hidden thing costs a tap every time; so work out uses times taps before you hide it",
+  "steps": "step by step suits a rare task whose parts do not depend on each other; it is tiring for daily work and when you have to compare two steps",
+  "levels": "more than two levels usually make people lose their way (advice by Nielsen Norman Group)",
+  "all": "the way to the hidden part must be seen, and work with a finger, with keys and with a screen reader; a pointer that hovers does not exist on a phone",
+  "danger": "stop, undo, help and warnings are never hidden, nor is a “no”"
+ },
+ "can": {
+  "way": {
+   "claim": "recognize",
+   "does": "tells which way of revealing a tool uses"
+  },
+  "plan": {
+   "claim": "explain",
+   "does": "works out taps, levels and steps and judges a plan"
+  },
+  "layers": {
+   "claim": "produce",
+   "does": "puts the functions of a tool on layers, by counts"
+  },
+  "steps": {
+   "claim": "transfer",
+   "does": "turns a long form into steps and into questions that appear by need"
+  }
+ },
+ "errors": {
+  "mixes-up-the-ways": {
+   "looks": "takes one way of revealing for another",
+   "suggests": "all of them show things later",
+   "next": "who or what makes the next part appear?"
+  },
+  "counts-the-first-day-only": {
+   "looks": "thinks of newcomers only",
+   "suggests": "the empty screen looks friendly",
+   "next": "what does it cost on day 100?"
+  },
+  "slips-with-the-count": {
+   "looks": "works out taps wrongly",
+   "suggests": "taps are easily forgotten",
+   "next": "how many uses, how many taps each?"
+  },
+  "hides-what-is-urgent": {
+   "looks": "hides stop, undo or a warning",
+   "suggests": "it is seldom used",
+   "next": "what if you need it in one second?"
+  },
+  "too-many-doors": {
+   "looks": "adds level after level",
+   "suggests": "each step seems small",
+   "next": "where are you after three doors?"
+  },
+  "way-as-c": {
+   "looks": "thinks of a closed part where the tool decides",
+   "suggests": "in all cases something shows up later",
+   "next": "could you have opened it whenever you liked, or left it shut?"
+  },
+  "way-as-w": {
+   "looks": "thinks of steps where a part is a matter of choice or of need",
+   "suggests": "one thing follows another",
+   "next": "does each person see every part?"
+  },
+  "way-as-k": {
+   "looks": "thinks that something depended on an answer",
+   "suggests": "it was not there at first",
+   "next": "who would never get to see it, and why?"
+  },
+  "way-as-a": {
+   "looks": "overlooks that something waits",
+   "suggests": "much can be seen already",
+   "next": "is there anything you do not see yet?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-does-it-appear",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "way",
+    "groups": {
+     "c": "on request: closed until you open it",
+     "w": "step by step: all pass each step",
+     "k": "by need: an answer or an event calls it up",
+     "a": "all at once: nothing waits"
+    },
+    "items": [
+     {
+      "t": "A radio with three knobs. Six more sit under a flap that you can lift.",
+      "g": "c",
+      "e": {
+       "w": "way-as-w",
+       "k": "way-as-k",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "A small arrow beside “Colors”. Tap it, and forty shades fold out.",
+      "g": "c",
+      "e": {
+       "w": "way-as-w",
+       "k": "way-as-k",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "“Show all filters” stands below the first four filters.",
+      "g": "c",
+      "e": {
+       "w": "way-as-w",
+       "k": "way-as-k",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "A sewing machine shows eight stitches; a lid with “60 more” covers the others.",
+      "g": "c",
+      "e": {
+       "w": "way-as-w",
+       "k": "way-as-k",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "The calculator has a key “Science”. Press it, and roots and powers join the ten digits.",
+      "g": "c",
+      "e": {
+       "w": "way-as-w",
+       "k": "way-as-k",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "Under each question on the page is a plus sign. A tap unfolds the answer.",
+      "g": "c",
+      "e": {
+       "w": "way-as-w",
+       "k": "way-as-k",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "A map shows roads. In a drawer called “Layers” you can add bike paths.",
+      "g": "c",
+      "e": {
+       "w": "way-as-w",
+       "k": "way-as-k",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "The drawing program has a pencil and an eraser; a button “Toolbox” opens the rest.",
+      "g": "c",
+      "e": {
+       "w": "way-as-w",
+       "k": "way-as-k",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "Setting up a printer: “1 of 4: paper”. Then ink, then cable, then test page.",
+      "g": "w",
+      "e": {
+       "c": "way-as-c",
+       "k": "way-as-k",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "A ticket machine asks where to, then when, then how many, then how you pay.",
+      "g": "w",
+      "e": {
+       "c": "way-as-c",
+       "k": "way-as-k",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "The kit comes in bags with numbers. Each builder opens bag 1, then bag 2, then bag 3.",
+      "g": "w",
+      "e": {
+       "c": "way-as-c",
+       "k": "way-as-k",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "First day of a game: walk, then jump, then swim. Nobody may leave one out.",
+      "g": "w",
+      "e": {
+       "c": "way-as-c",
+       "k": "way-as-k",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "The voice on the phone asks for your name, then your town, then your question.",
+      "g": "w",
+      "e": {
+       "c": "way-as-c",
+       "k": "way-as-k",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "Page after page the form goes on: you, your home, your wish, your signature.",
+      "g": "w",
+      "e": {
+       "c": "way-as-c",
+       "k": "way-as-k",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "A new clock asks each owner for the language, the hour and the date, one after another.",
+      "g": "w",
+      "e": {
+       "c": "way-as-c",
+       "k": "way-as-k",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "The oven leads each cook through dish, weight and start, one question per screen.",
+      "g": "w",
+      "e": {
+       "c": "way-as-c",
+       "k": "way-as-k",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "You tick “I have a dog”, and a box for its name opens. Others never see it.",
+      "g": "k",
+      "e": {
+       "c": "way-as-c",
+       "w": "way-as-w",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "You choose “by boat” and are asked for the harbor. Bus riders are not.",
+      "g": "k",
+      "e": {
+       "c": "way-as-c",
+       "w": "way-as-w",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "You mark a word, and only then a small bar offers bold and slanted.",
+      "g": "k",
+      "e": {
+       "c": "way-as-c",
+       "w": "way-as-w",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "“Are you under 16?” Yes. Now the page asks for a parent’s phone number.",
+      "g": "k",
+      "e": {
+       "c": "way-as-c",
+       "w": "way-as-w",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "The camera notices that it is dark and shows a moon sign. By day it is not there.",
+      "g": "k",
+      "e": {
+       "c": "way-as-c",
+       "w": "way-as-w",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "You put a cake into the basket. A line pops up: “Shall we write a name on it?”",
+      "g": "k",
+      "e": {
+       "c": "way-as-c",
+       "w": "way-as-w",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "A game explains the ladder when you stand in front of one for the first time.",
+      "g": "k",
+      "e": {
+       "c": "way-as-c",
+       "w": "way-as-w",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "The heater shows “Clean the filter” after 500 hours of use.",
+      "g": "k",
+      "e": {
+       "c": "way-as-c",
+       "w": "way-as-w",
+       "a": "way-as-a"
+      }
+     },
+     {
+      "t": "A piano: 88 keys, side by side, from the first day on.",
+      "g": "a",
+      "e": {
+       "c": "way-as-c",
+       "w": "way-as-w",
+       "k": "way-as-k"
+      }
+     },
+     {
+      "t": "A sheet with 30 questions, back and front, handed out in one piece.",
+      "g": "a",
+      "e": {
+       "c": "way-as-c",
+       "w": "way-as-w",
+       "k": "way-as-k"
+      }
+     },
+     {
+      "t": "The panel in a small plane: each switch and each dial lies open before the pilot.",
+      "g": "a",
+      "e": {
+       "c": "way-as-c",
+       "w": "way-as-w",
+       "k": "way-as-k"
+      }
+     },
+     {
+      "t": "A price board with all 24 dishes over the counter.",
+      "g": "a",
+      "e": {
+       "c": "way-as-c",
+       "w": "way-as-w",
+       "k": "way-as-k"
+      }
+     },
+     {
+      "t": "A remote control with 52 keys and no lid.",
+      "g": "a",
+      "e": {
+       "c": "way-as-c",
+       "w": "way-as-w",
+       "k": "way-as-k"
+      }
+     },
+     {
+      "t": "A toolbox tipped out on the table, down to the last screw.",
+      "g": "a",
+      "e": {
+       "c": "way-as-c",
+       "w": "way-as-w",
+       "k": "way-as-k"
+      }
+     },
+     {
+      "t": "One long page with every setting of the program, from A to Z.",
+      "g": "a",
+      "e": {
+       "c": "way-as-c",
+       "w": "way-as-w",
+       "k": "way-as-k"
+      }
+     },
+     {
+      "t": "A wall map of the whole town with each street and each stop.",
+      "g": "a",
+      "e": {
+       "c": "way-as-c",
+       "w": "way-as-w",
+       "k": "way-as-k"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "taps-levels-and-limits",
+   "can": "plan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "plan",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“Copy” is used 40 times a day. Someone moves it behind a menu, which costs one extra tap each time.",
+      "a": "200",
+      "no": {
+       "45": "slips-with-the-count",
+       "400": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Change language” is used about once a year. Behind a menu it costs 2 extra taps.",
+      "a": "2 taps a year cost almost nothing",
+      "no": {
+       "nobody needs another language": "counts-the-first-day-only",
+       "two taps are the least one can have": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Uses in a week: crop 90, brighter 70, add text 8, turn by 1 degree 2.\nThere is room for two buttons in front.",
+      "a": "crop and brighter",
+      "no": {
+       "add text and turn by 1 degree": "slips-with-the-count",
+       "crop and turn by 1 degree": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Uses in a week: A 50, B 30, C 15, D 5. A and B lie in front, C and D behind.",
+      "a": "20 percent",
+      "no": {
+       "50 percent": "slips-with-the-count",
+       "80 percent": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Stop” on a kitchen machine is pressed about once in 100 uses.",
+      "a": "No: when it is needed, it is urgent.",
+      "no": {
+       "Yes: once in 100 is seldom enough.": "hides-what-is-urgent",
+       "Yes, if the menu has a red frame.": "hides-what-is-urgent"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You have deleted a photo by mistake. “Undo” lies in Menu > More > History.",
+      "a": "show “Undo” right after deleting",
+      "no": {
+       "make the menu open more slowly": "too-many-doors",
+       "call the photo back by writing a letter": "hides-what-is-urgent"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Menu > Settings > More > Special > Expert",
+      "a": "People lose track of where they are.",
+      "no": {
+       "People feel like experts at the end.": "counts-the-first-day-only",
+       "People find it faster each day.": "too-many-doors"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A tax form in 12 steps. In step 9 you need the number from step 3.",
+      "a": "The steps depend on one another.",
+      "no": {
+       "Twelve is an unlucky number.": "slips-with-the-count",
+       "Steps are only for children.": "mixes-up-the-ways"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Setting up a clock for the first time: language, time zone, brightness.",
+      "a": "It is done once, and the parts stand alone.",
+      "no": {
+       "It is done daily, so habit makes it quick.": "counts-the-first-day-only",
+       "It must be compared with other clocks.": "mixes-up-the-ways"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A nurse fills in the same form 60 times a day. It has 6 steps with a “Next” after each. All six would fit on one screen with one “Send”.",
+      "a": "300",
+      "no": {
+       "60": "slips-with-the-count",
+       "360": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Step 2” in a form with no word on how many there are.",
+      "a": "“2 of 5”, and a way back",
+      "no": {
+       "“Almost done!” on each page": "hides-what-is-urgent",
+       "a “3” that lights up early": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The help text shows up when the pointer rests on a word. You are on a phone.",
+      "a": "You never learn that there is a help text.",
+      "no": {
+       "You see all the help texts at the same time.": "mixes-up-the-ways",
+       "You see it, but smaller.": "counts-the-first-day-only"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Part “Advanced” is closed. A screen reader says only “button”.",
+      "a": "its name, and that it is closed",
+      "no": {
+       "the color of the button": "hides-what-is-urgent",
+       "how many people have opened it": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A form asks all people: “If you are married, name your husband or wife. If not, write ‘none’.”",
+      "a": "show the question only after “married”",
+      "no": {
+       "print the question in smaller type": "mixes-up-the-ways",
+       "put it at the very end": "too-many-doors"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Tool A hides 80 of 100 functions and says nothing about it.\nTool B hides 80 and shows “80 more tools” below.",
+      "a": "You know that there is more to find.",
+      "no": {
+       "You have fewer functions to pay for.": "mixes-up-the-ways",
+       "You see more functions at once.": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Professional mode” is switched on by a tester. All menus move to other places.",
+      "a": "what the hands had learned",
+      "no": {
+       "the last twenty photos": "hides-what-is-urgent",
+       "the reason for having modes": "mixes-up-the-ways"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "After an update, the front shows whatever you used last. The order changes every day.",
+      "a": "They must search for each thing anew.",
+      "no": {
+       "They see too few things at a time.": "slips-with-the-count",
+       "They use each thing only once.": "counts-the-first-day-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "To say “yes” to being tracked: one tap in front.\nTo say “no”: Settings > Privacy > More > Off, 5 taps.",
+      "a": "“No” has been hidden on purpose.",
+      "no": {
+       "“Yes” should cost 5 taps as well.": "too-many-doors",
+       "Privacy is a matter for experts.": "hides-what-is-urgent"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“This can’t be undone.” The line stands behind a small “i” beside the button “Delete account”.",
+      "a": "in front, before you press",
+      "no": {
+       "in the letter that you get afterward": "hides-what-is-urgent",
+       "there, for the “i” is well known": "hides-what-is-urgent"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A chess app for newcomers shows only the pawns at first.",
+      "a": "It should offer: “I know the rules.”",
+      "no": {
+       "That person has to go through it too.": "counts-the-first-day-only",
+       "That person should use another app.": "counts-the-first-day-only"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Version A: 30 buttons in front.\nVersion B: 6 in front, 24 behind “All tools”.\nNewcomers find “crop” in 11 seconds with A, in 4 with B. Old hands need 1 second with both.",
+      "a": "B helps the new and does not slow the old.",
+      "no": {
+       "B is faster for everyone in the test.": "slips-with-the-count",
+       "A is better, since more can be seen.": "counts-the-first-day-only"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "In the same test nobody was asked to find one of the 24 hidden tools.",
+      "a": "what B costs those who need a hidden tool",
+      "no": {
+       "whether B has more buttons in front than A": "slips-with-the-count",
+       "whether newcomers were tested at all": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Three questions: Name? Age? Phone number?\nTen questions: the same three and seven more.",
+      "a": "for the ten",
+      "no": {
+       "for the three": "too-many-doors",
+       "for neither, as steps are always slow": "counts-the-first-day-only"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Steps: 1 choose a room, 2 choose a day, 3 pay. At step 2 all days are taken.",
+      "a": "go back and keep what I have chosen",
+      "no": {
+       "pay first and look for a day later": "hides-what-is-urgent",
+       "begin again with an empty form": "too-many-doors"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A baking app shows one step at a time. While the dough rests you want to know what comes next.",
+      "a": "a look ahead at all the steps",
+      "no": {
+       "no look, so that nobody gets confused": "hides-what-is-urgent",
+       "a look only at the steps already done": "mixes-up-the-ways"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“We took out 200 functions. Now the tool is simple.”",
+      "a": "Those functions are gone for good.",
+      "no": {
+       "Those functions are one tap away.": "mixes-up-the-ways",
+       "There is no difference at all.": "mixes-up-the-ways"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A maker hides the button “Leave the game” one level deeper each month. Playing time goes up.",
+      "a": "that leaving has become harder",
+      "no": {
+       "that the game has become better": "counts-the-first-day-only",
+       "that players have more time": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "An “Easy” and an “Expert” side. In front you read: “Choose: are you a beginner or an expert?”",
+      "a": "People cannot judge that before they start.",
+      "no": {
+       "Everybody is an expert at something.": "mixes-up-the-ways",
+       "The two words have different lengths.": "slips-with-the-count"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A washing machine: 3 programs in front, 12 under “More programs”. A family uses number 9 every day.",
+      "a": "a way to put number 9 in front",
+      "no": {
+       "a way to hide the other three": "slips-with-the-count",
+       "a lid over the whole panel": "too-many-doors"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You tick “gift”, and three more boxes open: paper, card, name. You untick it.",
+      "a": "The three boxes close again.",
+      "no": {
+       "They stay, and the name is still asked for.": "mixes-up-the-ways",
+       "A new page opens with six boxes.": "too-many-doors"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fronts-and-drawers",
+   "can": "layers",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a radio-controlled toy car",
+      "n": "drive 60, stop 60, left 50, right 50, horn 12, lights 9, slow gear 6, count laps 5, change the code 1"
+     },
+     {
+      "x": "a kitchen scale",
+      "n": "weigh 70, back to zero 40, grams or ounces 6, timer 5, switch off 70, brightness 1, language 1"
+     },
+     {
+      "x": "an app for a choir",
+      "n": "next song 80, stop 80, louder 30, my part only 25, slower 12, notes for the singers 7, new password 1"
+     }
+    ]
+   },
+   "materials": "paper, pencil, slips of paper, blunt scissors",
+   "setup": "tool: {x}",
+   "ask": "uses in a month: {n} | write each function on a slip; think of up to five more and guess their numbers | draw the front; put on it what is used most, six slips at most | the rest goes into one drawer; give it a name that says what is in it | look again at the front: is something missing that is needed at once, though seldom? | work out: how many extra taps does your drawer cost in a month? | which slip would you move, and what would that save?",
+   "watch": [
+    {
+     "see": "stop or undo lies in the drawer",
+     "means": "seldom does not mean unimportant",
+     "next": "Ask: what if you need it in one second?"
+    },
+    {
+     "see": "the drawer is called “More”",
+     "means": "nobody knows what is in it",
+     "next": "Name two things that are inside."
+    },
+    {
+     "see": "all slips are in front",
+     "means": "then the eye has to search each time",
+     "next": "Which four are used least?"
+    }
+   ],
+   "safety": "scissors: cut at a table, away from your fingers"
+  },
+  {
+   "id": "one-long-form-three-shapes",
+   "can": "steps",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "signing up for a summer camp",
+      "q": "name, age, food you cannot eat, can you swim, do you bring a bike, brand of the bike, person to call, T-shirt size, arrival by train, which train"
+     },
+     {
+      "x": "lending out a drum",
+      "q": "name, class, do you play already, since when, do you need sticks, which size, until when, may a brother or sister use it, which one"
+     },
+     {
+      "x": "entering a pet show",
+      "q": "your name, kind of animal, its name, does it need water, how much, is it afraid of dogs, do you need a table, how large"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "form: {x}",
+   "ask": "questions: {q} | shape 1: all on one sheet, as they are | shape 2: two or three steps with a title and “1 of …”; put together what belongs together | shape 3: questions that open only after a “yes”; draw an arrow from the answer to the new box | make up two people with different answers and lead both through shape 3: how many questions does each one get? | which shape would you give to somebody who fills it in once? and to somebody who does it 50 times a day?",
+   "watch": [
+    {
+     "see": "a question opens that does not fit the answer",
+     "means": "the arrow starts at the wrong box",
+     "next": "Say it as a sentence: “If …, then ask …”"
+    },
+    {
+     "see": "a step holds only one question",
+     "means": "then it costs a tap for nothing",
+     "next": "Join it to its neighbor."
+    },
+    {
+     "see": "a question makes you wonder why they ask",
+     "means": "perhaps nobody needs the answer",
+     "next": "Cross it out, and see whether anything is missing."
+    }
+   ],
+   "safety": "Use made-up people and answers. No real names, addresses or phone numbers."
+  }
+ ],
+ "left_out": {
+  "texts and labels": "progressive-disclosure",
+  "groups and paths": "information-architecture-fundamentals",
+  "states of a button": "ui-design-fundamentals"
+ },
+ "sources": [
+  "https://www.nngroup.com/articles/progressive-disclosure/ (opened: staged disclosure and wizards; steps that depend on one another; more than two levels)",
+  "https://www.deceptive.design/types (opened: obstruction, hard to cancel)",
+  "counts made up, checked by hand"
+ ],
+ "lines": {
+  "way": "How does this tool show its parts?",
+  "way.c": "The rest is there for all, but you must open it yourself. You may leave it shut.",
+  "way.w": "Everybody gets the same steps in the same order. No step is skipped.",
+  "way.k": "It is not needed by everybody or at all times. Something that has just happened makes it show up.",
+  "way.a": "Every part can be seen from the first moment.",
+  "plan.i1": "How many more taps is that in 5 days?",
+  "plan.i1.why": "40 times 5 is 200. What is used so often should stay in front.",
+  "plan.i2": "What speaks for hiding it one step away?",
+  "plan.i2.why": "Its label must still be easy to find, best with a sign that people know without reading the language.",
+  "plan.i3": "Which two?",
+  "plan.i3.why": "160 of 170 uses are covered. The other two wait one tap away.",
+  "plan.i4": "What share of all uses needs an extra tap?",
+  "plan.i4.why": "15 plus 5 is 20 of 100 uses.",
+  "plan.i5": "So shall it go into the menu?",
+  "plan.i5.why": "Counting uses is not enough. Ask also what happens if somebody finds it too late.",
+  "plan.i6": "What would you change?",
+  "plan.i6.why": "It is needed only then, but at once. That is showing by need.",
+  "plan.i7": "What is most likely to happen on this way?",
+  "plan.i7.why": "Each door hides the one before. Two levels are mostly the limit.",
+  "plan.i8": "What makes step by step a poor choice here?",
+  "plan.i8.why": "You would jump back and forth. Show both on one screen, or carry the number over.",
+  "plan.i9": "Why does step by step suit this task?",
+  "plan.i9.why": "Nobody has to look back, and nobody has to learn it by heart.",
+  "plan.i10": "How many taps on buttons does one screen save in a day?",
+  "plan.i10.why": "Six taps become one, so five are saved each time. 60 times 5 is 300.",
+  "plan.i11": "What should be added?",
+  "plan.i11.why": "People want to know how far it is. “Almost done” on page 2 would be untrue.",
+  "plan.i12": "What happens?",
+  "plan.i12.why": "A finger does not hover. A small question mark that can be tapped works everywhere.",
+  "plan.i13": "What must it say instead?",
+  "plan.i13.why": "“Advanced, closed” tells a blind user that there is more, and how to get it.",
+  "plan.i14": "What is the kinder way?",
+  "plan.i14.why": "Then nobody has to write “none”. Ask at all only if the office truly needs it.",
+  "plan.i15": "What is better about B?",
+  "plan.i15.why": "Both hide the same number. B tells you where they are.",
+  "plan.i16": "What is lost?",
+  "plan.i16.why": "Better leave the known things where they are, and add the new ones beside them.",
+  "plan.i17": "What will annoy people?",
+  "plan.i17.why": "The eye goes to the old place and finds something else. Fixed places are faster.",
+  "plan.i18": "What is wrong with this split?",
+  "plan.i18.why": "Yes and no belong side by side, with the same size. Making both hard helps nobody.",
+  "plan.i19": "Where should it be?",
+  "plan.i19.why": "It changes what people decide. Such a line must not wait.",
+  "plan.i20": "What does it say to somebody who has played for ten years?",
+  "plan.i20.why": "One way past the first steps serves both. Nobody is held up.",
+  "plan.i21": "What does the test show?",
+  "plan.i21.why": "4 is less than 11, and 1 is equal to 1. For a tool from “All tools” it might look different.",
+  "plan.i22": "What is still not known?",
+  "plan.i22.why": "Test also the seldom tasks. There the hidden part has its price.",
+  "plan.i23": "For how many questions does cutting into steps make the most sense?",
+  "plan.i23.why": "Three fit on one screen at a glance. Ten can be grouped into two or three steps.",
+  "plan.i24": "What do you want to do now?",
+  "plan.i24.why": "A way back that forgets everything is a punishment.",
+  "plan.i25": "What should it allow?",
+  "plan.i25.why": "Showing less at a time must not mean locking people in. The oven may need heating early.",
+  "plan.i26": "How is that different from showing less at first?",
+  "plan.i26.why": "Taking out can be right, too. But who needs one of the 200 can no longer get to it.",
+  "plan.i27": "What do the longer times prove?",
+  "plan.i27.why": "The count went up for a bad reason. The way out belongs in front.",
+  "plan.i28": "What is hard about this first question?",
+  "plan.i28.why": "Better ask nothing: show the simple side, and let the rest be opened at any time.",
+  "plan.i29": "What would help them?",
+  "plan.i29.why": "The average is not every home. Let people choose what lies in front.",
+  "plan.i30": "What should happen?",
+  "plan.i30.why": "They were there only because of the tick. Without it they make no sense."
+ }
+}

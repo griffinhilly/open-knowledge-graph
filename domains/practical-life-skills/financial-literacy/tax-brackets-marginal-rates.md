@@ -27,61 +27,91 @@ status: validated
 # Tax Brackets and Marginal Rates
 
 ## Core Idea
-The U.S. federal income tax uses a progressive bracket system where income is taxed in layers: the first portion at the lowest rate, the next portion at the next rate, and so on. Your marginal rate is the rate on the last dollar earned, while your effective rate is total tax divided by total income — the effective rate is always lower than the marginal rate because lower brackets apply to initial income. Bracket creep occurs when inflation pushes nominal income into higher brackets without any real increase in purchasing power; Congress periodically adjusts bracket thresholds for inflation to mitigate this. Understanding the distinction between marginal and effective rates is essential for evaluating raises, side income, retirement contributions, and deduction strategies, because the tax impact of any financial decision depends on which bracket the relevant dollars fall into.
+Income tax in the United States works in layers, called brackets, and each layer has its own rate. A higher rate falls only on the dollars in that layer, never on the ones below. The rate on your next dollar is your marginal rate. The whole tax shared by the whole income is your average rate. So a higher bracket cannot make a raise a loss.
 
 ## How It's Best Learned
-Take a concrete income (say $85,000 single filer) and manually calculate federal tax by applying each bracket's rate to only the income within that bracket. Then compute the effective rate and compare it to the marginal rate. Repeat the exercise after adding $10,000 in side income to see that only the additional income is taxed at the higher marginal rate — the existing income is unaffected.
+1. Draw a tall glass with two lines, one at 10,000 and one at 20,000.
+2. Write the rates beside the three layers: 10%, 20% and 30%.
+3. Pour in an income of 25,000, from below.
+4. Work out the tax of each layer and add.
+5. Share the tax by 25,000. This is your average rate.
+6. Add 1,000 of income and work out only the tax on the new part.
+7. Say which rate you would use to decide about an extra shift.
+
+If you are stuck, ask: “In which layer does this dollar land?”
 
 ## Common Misconceptions
-- Earning more money can result in less take-home pay because of a higher tax bracket; this is the most persistent tax myth — only the income above the bracket threshold is taxed at the higher rate, so a raise always increases after-tax income.
-- Your tax bracket is a single number that applies to all your income; in reality, a person in the "24% bracket" pays 10%, 12%, 22%, and 24% on successive portions of income — the 24% applies only to the top layer.
-- Bracket creep does not matter because wages generally keep up with inflation; even modest inflation can push taxpayers into higher brackets, increasing real tax burden if thresholds are not adjusted — this is why inflation indexing of brackets matters.
+- “A raise can leave me with less because of my bracket.” Only the dollars above the line pay more. Help for low pay can shrink, but that is another rule.
+- “My bracket is the share of all my income that goes to tax.” The bracket rate holds only for the top layer.
+- “The average rate is the middle of the rates.” It is the whole tax shared by the whole income.
+- “Pay that rises with prices changes nothing.” If the lines stay put, more of the pay is taxed.
 
 ## Questions
 
 ```yaml
-- question: "Sam earns $50,000 and falls in the 22% bracket. He receives a $2,000 raise, pushing his income to $52,000. What happens to his tax bill as a result of the raise?"
+- question: "Layers: 10% up to 10,000 dollars, 20% above. Sam’s taxed income goes from 12,000 to 13,000. How much more tax is due?"
   type: multiple-choice
   options:
-    - "All $52,000 is now taxed at 22%, significantly increasing his total tax"
-    - "Only the $2,000 raise is taxed at 22%; his tax on the original $50,000 is completely unchanged"
-    - "He owes no tax on the raise because it is a small amount"
-    - "His effective rate rises to 22% on his entire income, wiping out the raise"
+    - "100 dollars"
+    - "200 dollars"
+    - "1,000 dollars"
+    - "2,600 dollars"
   answer: 1
-  explanation: "This is the key insight of marginal taxation. Bracket boundaries are not retroactive — crossing into a higher bracket means only the income above the threshold faces that higher rate. Sam's $50,000 continues to be taxed exactly as before; only the additional $2,000 is taxed at 22%. His take-home pay increases, just by slightly less than $2,000 after tax."
+  explanation: "The new 1,000 lie above the line. 20% of 1,000 is 200. 2,600 would be 20% of all."
 
-- question: "A person with $90,000 in taxable income has a marginal rate of 24% and paid $15,000 in total federal taxes. What is their effective tax rate?"
+- question: "Tina paid 3,000 dollars of tax on an income of 25,000. Her layers were taxed at 10% and 20%. What is her average rate?"
   type: multiple-choice
   options:
-    - "24%, because that is the rate of their highest bracket"
-    - "About 16.7%, because effective rate = total tax ÷ total income"
-    - "12%, because lower brackets always dominate"
-    - "Cannot be determined without knowing the exact breakdown of each bracket"
-  answer: 1
-  explanation: "Effective rate = total tax ÷ total taxable income = $15,000 ÷ $90,000 ≈ 16.7%. This is always lower than the marginal rate because the lower brackets apply to the initial layers of income. Confusing marginal rate (24%) with effective rate leads people to believe they pay 24 cents on every dollar, when they actually pay much less on most of their income."
+    - "20%"
+    - "15%"
+    - "10%"
+    - "12%"
+  answer: 3
+  explanation: "3,000 shared by 25,000 is 0.12, and that is 12%. 15% is the middle of the rates, and 20% is the rate on the next dollar."
 
-- question: "Your effective tax rate is always lower than your marginal tax rate."
+- question: "If all of a person’s taxed income lies in the first layer, the average rate and the rate on the next dollar are the same, unless that dollar crosses the line."
   type: true-false
   answer: true
-  explanation: "Because the progressive bracket system taxes the first layers of income at lower rates, the effective rate (average over all income) is always lower than the marginal rate (rate on the last dollar). A person in the 22% bracket is not paying 22% on everything — they paid 10% on the first $11,600 and 12% on the next layer, pulling the average well below 22%."
+  explanation: "With one layer there is only one rate. The average falls below the top rate once a second layer is filled."
 
-- question: "Getting a raise that pushes you into a higher tax bracket can result in less take-home pay than before the raise."
+- question: "Crossing a bracket line makes the lower layers be taxed at the higher rate as well."
   type: true-false
   answer: false
-  explanation: "This is the most persistent tax myth, and it is false. Only the income above the bracket threshold faces the higher rate — your prior income is untouched. A raise always increases after-tax income, just by slightly less than the gross amount. Real harm has occurred from people declining promotions based on this misunderstanding. The progressive structure is specifically designed to prevent a raise from ever leaving you worse off."
+  explanation: "Each layer keeps its own rate. Only the dollars above the line pay more."
 
-- question: "Explain why a raise that moves you into a higher tax bracket never results in lower take-home pay."
+- question: "Layers: 10% up to 10,000 dollars, 30% above. Eli has 10,000 and gets 500 more. How much of the 500 does he keep, and why is it not a loss?"
   type: short-answer
-  answer: "Because tax brackets are applied in layers, not retroactively. The higher rate applies only to the income above the new threshold — all income below that threshold continues to be taxed at the same lower rates as before. Your after-tax income must increase because the additional income is taxed (at most) at your marginal rate, which is always less than 100%."
-  explanation: "The confusion arises from thinking of 'your bracket' as a single rate applied to all income, like a flat tax. In reality, moving into the 22% bracket means 22% applies to only the portion above the bracket entry point. Every dollar you earn is worth something after taxes, no matter which bracket you're in."
+  answer: "He keeps 350 dollars. Only the new 500 are taxed at 30%; the first 10,000 keep their rate."
+  explanation: "30% of 500 is 150. 500 less 150 is 350."
 ```
 
 ## Explainer
 
-From your work with tax filing basics, you know that federal income tax is calculated on your taxable income — your gross income minus deductions. What the bracket system adds is the mechanism for how that tax is computed: not as a single flat percentage, but in layers. Think of it as a staircase where each step has its own rate. The first portion of income climbs the first step at the lowest rate; the next portion climbs the next step at a higher rate; and so on. Your **marginal rate** is simply the rate on the highest step you reached — the rate applied to the last dollar you earned.
+At dinner Uncle Ray says: “Never take that raise. It puts you into the next bracket, and you lose money.” Ines, 13, wants to check it.
 
-Run through a concrete example. Suppose you are a single filer with $85,000 in taxable income using approximate 2024 brackets. The first $11,600 is taxed at 10%, generating $1,160 in tax. The next chunk from $11,601 to $47,150 (about $35,550) is taxed at 12%, generating about $4,266. The remainder from $47,151 to $85,000 (about $37,850) is taxed at 22%, generating about $8,327. Total tax: roughly $13,753. Your marginal rate is 22% — because the last dollars you earned fell in the 22% bracket. But your **effective rate** is $13,753 ÷ $85,000 ≈ 16.2%. You are not paying 22% on everything; you are paying 22% only on the income above $47,150.
+She makes up a country with three layers. The rate is 10% up to 10,000 dollars, 20% from there to 30,000 and 30% above. The layers of a tax are called brackets.
 
-This distinction has direct practical implications. If you receive a $5,000 raise that pushes your income further into the 22% bracket, only that $5,000 is taxed at 22% — your earlier income is completely unaffected. Your after-tax income always goes up when you earn more. The myth that a raise can push you into a higher bracket and leave you with less take-home pay has caused real harm — people have declined promotions based on this misunderstanding. The **progressive tax** structure is precisely designed to prevent this: each bracket boundary is a threshold only for the income above it, never for the income below.
+Think of a tall glass that is filled from below. Ray’s taxed income, the part of his income that tax is worked out on, is 30,000.
 
-**Bracket creep** is the slow drift that occurs when inflation raises nominal incomes without raising real purchasing power. If the bracket thresholds stay fixed and your salary increases with inflation from $80,000 to $90,000, more of your nominal income falls in a higher bracket even though your real standard of living hasn't changed. The IRS typically adjusts bracket thresholds annually for inflation to mitigate this, but in periods of high inflation the adjustments may lag. Understanding marginal rates also shapes contribution decisions: a $6,000 traditional IRA contribution reduces your taxable income by $6,000, and the tax savings equals that $6,000 times your marginal rate. At 22%, that is a $1,320 tax reduction. At 12%, it is $720. Knowing your marginal rate tells you the exact dollar value of every deduction-generating decision you make.
+**Before the raise:**
+10% of 10,000 is 1,000.
+20% of 20,000 is 4,000.
+1,000 plus 4,000 is 5,000 of tax.
+
+**Now the raise of 2,000.** It lies on top, in the layer of 30%.
+30% of 2,000 is 600.
+The lower layers stay as they were.
+5,000 plus 600 is 5,600.
+
+**What is left:**
+30,000 less 5,000 is 25,000 before the raise.
+32,000 less 5,600 is 26,400 after it.
+Ray has 1,400 more. His tax went up, and so did the money he keeps. So Ines can tell him that this raise does not lose him money.
+
+The rate on the next dollar is called the marginal rate. For Ray it is now 30%. It helps to decide about a raise or an extra shift. The average rate is the whole tax shared by the whole income. Here 5,600 shared by 32,000 is 0.175, that is 17.5%.
+
+Where does Ray’s idea come from? Some help, for rent or food, can shrink when pay grows. That can hurt, but it is not the bracket.
+
+**In the United States** there are seven rates. In 2026 a single person pays 10% on the first 12,400 dollars of taxable income. From there up to 50,400 the rate is 12%.
+
+The lines are moved each year, since prices rise. If they stayed put, somebody whose pay only follows the prices would pay a larger share.

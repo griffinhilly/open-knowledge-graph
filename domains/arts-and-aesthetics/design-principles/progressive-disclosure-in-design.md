@@ -21,59 +21,83 @@ status: validated
 # Progressive Disclosure in Design
 
 ## Core Idea
-Progressive disclosure is the practice of revealing information, options, or complexity only when users are ready for them—hiding advanced features initially to keep the interface simple. This technique reduces cognitive load for novices while empowering advanced users to access deeper functionality as needed. It's a balance between simplicity and comprehensiveness.
+A good tool can show its simple side first and keep the rest one step away. There are three ways: you open it yourself, everybody goes step by step, or it appears when an answer or an event calls for it. What is used often stays in front. Stop, undo, warnings and “no” stay in front too, however seldom you use them.
 
 ## How It's Best Learned
-Show users complex interfaces and observe where they feel overwhelmed. Then redesign with progressive disclosure and watch their confidence increase.
+1. Take a tool with many functions, such as a remote control.
+2. Write each function on a slip. Guess how often it is used in a month.
+3. Put the six most used in front and the others in one drawer.
+4. Give the drawer a name that says what is inside.
+5. Bring to the front what is urgent: stop, undo and help.
+6. Work out the extra taps: uses times taps.
+7. Think of somebody who uses it for the first time, and of somebody who uses it 50 times a day.
+
+You can do this alone, or ask a partner to look for three functions on your drawing. If you are stuck, ask which button you would miss first.
 
 ## Common Misconceptions
-That progressive disclosure makes features harder to find. When well-designed, it makes interfaces feel simpler and less intimidating.
+- “Hidden means taken away.” It is still there, one step off.
+- “The emptier the screen, the better.” A nurse who opens the same drawer 60 times a day pays for it.
+- “Seldom used means that it can be hidden.” Not stop, undo or a warning.
+- “Step by step is always easier.” Not if you must go back and forth between the steps.
+- “A hint that shows when the pointer rests on it is enough.” A finger does not hover.
 
 ## Questions
 
 ```yaml
-- question: "A photo editing app has hundreds of adjustments. The design team considers two options: (A) show all adjustments on a single scrollable panel, or (B) show basic adjustments immediately with an 'Advanced' section hidden behind a toggle. What is the strongest argument for option B?"
+- question: "“Copy” is used 40 times a day. In a menu it would cost one more tap each time. What do you do?"
   type: multiple-choice
   options:
-    - "It permanently removes advanced features that most users do not need"
-    - "It reduces cognitive load for new users by limiting visible options, while keeping advanced features accessible with one interaction"
-    - "It ensures expert users never encounter features they use infrequently"
-    - "It eliminates the need for a well-organized information architecture"
-  answer: 1
-  explanation: "Progressive disclosure keeps the primary actions immediately visible while hiding secondary and tertiary options behind deliberate interactions. The result is a simpler, less overwhelming first impression for novices — but experts can always reach advanced features. Option A is wrong because progressive disclosure hides features temporarily behind an interaction, not permanently. Option C is backwards: expert users can easily access the advanced section."
+    - "leave it in front"
+    - "hide it, for the screen looks calmer then"
+    - "hide it two levels deep"
+    - "take it out"
+  answer: 0
+  explanation: "40 more taps a day are a high price. Hide what is used seldom."
 
-- question: "An 'Advanced Settings' toggle in an app requires one extra click to reach advanced options. From a progressive disclosure perspective, this trade-off is best described as:"
+- question: "A form opens the box “Name of your dog” only after you have ticked “I have a dog”. Which way of showing is this?"
   type: multiple-choice
   options:
-    - "Trading usability for aesthetic minimalism"
-    - "Exchanging a small increase in interaction cost for a significant reduction in upfront cognitive load"
-    - "Making advanced features permanently inaccessible to protect novice users from confusion"
-    - "A design failure because important features should never require extra clicks"
-  answer: 1
-  explanation: "Progressive disclosure is explicitly a trade-off: one extra click (small cost) buys a dramatically simpler initial interface (large gain). The key is that the hidden features remain fully accessible — they're not removed, just sequenced. This is the core mechanic: when users need advanced features, they can always reach them; when they don't, they're never burdened by seeing them."
+    - "all at once"
+    - "step by step"
+    - "on request"
+    - "by need"
+  answer: 3
+  explanation: "Your answer calls it up. Those without a dog never see it."
 
-- question: "In progressive disclosure, features are never removed from the product — they are sequenced so that users encounter them at an appropriate level of engagement."
-  type: true-false
-  answer: true
-  explanation: "This is the defining distinction between progressive disclosure and feature removal. The misconception is that 'hiding' features makes them harder to find or removes them. Well-designed progressive disclosure makes the interface feel simpler and less intimidating precisely because users know they can access more depth when they need it. The features exist; they just appear at the right moment in the user's interaction."
-
-- question: "The most effective progressive disclosure design keeps all features at least one interaction deep, so that the initial interface is completely minimal."
+- question: "A function in a drawer has been taken out of the tool."
   type: true-false
   answer: false
-  explanation: "Progressive disclosure requires the most-used features to be immediately visible — burying them degrades usability. The principle is that frequently used actions are always visible, occasionally used actions are one interaction away, and rarely used actions can be two or more levels deep. Hiding everything uniformly violates the principle and forces users to hunt even for common tasks, defeating the purpose."
+  explanation: "It is still there, one step away. The drawer should tell you what is in it."
 
-- question: "What determines which features belong at each layer in a progressive disclosure design, and how does a designer validate those assignments?"
+- question: "“Stop” is used seldom, so it may go into a menu."
+  type: true-false
+  answer: false
+  explanation: "When you need it, you need it at once. Count uses, but also ask what happens if it is found too late."
+
+- question: "A form has 6 steps and a “Next” after each. Who is it good for, and for whom is it tiring?"
   type: short-answer
-  answer: "Frequency and task importance determine layer placement: features used constantly go on the first layer (immediately visible), features used occasionally belong one interaction away, and features used rarely can be two or more levels deep. User testing is the most reliable validation method because designers' intuitions about what users find obvious frequently diverge from actual user behavior."
-  explanation: "This is why progressive disclosure cannot be designed purely by intuition — what feels obvious to an expert designer who knows every feature may be completely non-obvious to a first-time user. Testing reveals which features users reach for immediately and which they search for, allowing layer assignments to be calibrated to actual usage patterns rather than assumptions."
+  answer: "It is good for people who fill it in once, for they see a little at a time. It is tiring for somebody who fills it in 60 times a day, because of all the extra taps."
+  explanation: "The same design can help on the first day and hinder on day 100."
 ```
 
 ## Explainer
 
-From your work with information architecture, you already know that content needs structure — categories, hierarchies, and logical groupings that help users find what they need. **Progressive disclosure** takes that principle one step further: instead of presenting all the structure at once, you reveal it in layers, matching the depth of information to the user's current level of engagement. Think of it as information architecture with a time dimension — not just *where* things live, but *when* they appear.
+A sewing machine shows eight stitches in front and keeps sixty under a lid. A beginner can start at once. A skilled user lifts the lid. This is called progressive disclosure.
 
-The core insight is that most users need only a small fraction of an interface's total capabilities at any given moment. A photo editing app might offer hundreds of adjustments, but a user who just wants to crop an image shouldn't have to wade through color curves and channel mixers to find the crop tool. Progressive disclosure keeps the primary actions visible and tucks secondary and tertiary options behind deliberate interactions — a click, a hover, an "Advanced Settings" toggle, or a contextual menu that appears only when relevant. The user who needs those advanced features can always reach them; the user who doesn't is never burdened by their presence.
+There are three ways to do it. On request: you open a part yourself, like the lid. Step by step: you set up a clock, one question after another. By need: a box for the dog’s name appears after you tick “I have a dog”.
 
-The technique works because of how **cognitive load** operates. When someone encounters an interface for the first time, every visible element competes for attention. Fewer visible options means faster comprehension, faster decision-making, and higher confidence. This is not about hiding functionality — it is about sequencing its appearance. A wizard that walks users through a complex form one section at a time, a tooltip that explains a feature on hover, or a sidebar that expands to reveal sub-navigation are all progressive disclosure patterns. Each one trades a small increase in interaction cost (an extra click) for a large decrease in upfront complexity.
+Each way has its place. On request fits extras. Step by step fits a task done once, whose parts do not depend on each other. By need fits questions that do not concern everybody.
 
-The design challenge is calibrating the layers correctly. If essential features are buried too deep, users feel lost — the interface seems limited rather than simple. If too many options remain visible, the disclosure isn't progressive enough to reduce cognitive load. The key is understanding your users' tasks and frequency patterns: actions performed constantly should be immediately visible, actions performed occasionally should be one interaction away, and actions performed rarely can live two or more levels deep. Testing with real users is the most reliable way to validate these layer assignments, because what designers consider "obvious" often diverges from what users actually need first.
+Here is an example with a photo app. In a week, people crop 90 times and make a picture brighter 70 times. They add text 8 times and turn it by 1 degree 2 times.
+
+There is room for two buttons in front. Crop and brighter get 160 of the 170 uses. The other two go into “More tools: text, turn”. That costs 10 extra taps a week. If you had hidden crop, it would cost 90.
+
+Then ask what is urgent. “Undo” is used seldom, but it shows up right after each change.
+
+Keep the levels few. One drawer is fine. A drawer in a drawer in a drawer is not.
+
+People must see the way to the hidden part. It must work with a finger, with keys and when the screen is read aloud.
+
+Be fair. “No” lies beside “yes”, and the way out is not hidden.
+
+When you decide, think of day 1 and of day 100.

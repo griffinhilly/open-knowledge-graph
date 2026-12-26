@@ -1,0 +1,845 @@
+{
+ "topic": "climax-turning-point-intro",
+ "learner": "self",
+ "understand": {
+  "what": "the climax or turning point is the moment at which the main question of the story is decided",
+  "test": "write the main question (“Will she ...?”); the climax is the moment after which the answer can no longer be the other one",
+  "notloud": "it need not be the loudest or the last scene; afterwards we see what comes of it",
+  "by": "the turn can come by a decision, by a discovery, or by an event that nobody chose",
+  "words": "some teachers use climax for the moment of highest tension and turning point for the moment of change; often they fall together; ask which use your class has"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "finds the moment that decides the main question"
+  },
+  "by": {
+   "claim": "recognize",
+   "does": "tells by what the turn comes"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "argues for one moment by means of the main question"
+  },
+  "move": {
+   "claim": "transfer",
+   "does": "moves the turn to another person or another means"
+  }
+ },
+ "errors": {
+  "takes-the-loudest": {
+   "looks": "picks the loudest or most exciting moment",
+   "suggests": "takes noise for the turn",
+   "next": "is the main question still open after this moment?"
+  },
+  "takes-the-last": {
+   "looks": "picks what comes after, or the last scene",
+   "suggests": "thinks the climax stands at the end",
+   "next": "was the answer clear before this scene?"
+  },
+  "picks-by-d": {
+   "looks": "sees a decision where something is found out or simply happens",
+   "suggests": "a person is acting in it",
+   "next": "could this person have done otherwise, and knew it?"
+  },
+  "picks-by-k": {
+   "looks": "sees a discovery where it was the deed or an outside event that turned things",
+   "suggests": "somebody notices something in it as well",
+   "next": "is new knowledge what turns it, or something else?"
+  },
+  "picks-by-o": {
+   "looks": "sees chance where a person chose or found something out",
+   "suggests": "it comes as a surprise",
+   "next": "who brought it about? if nobody did, it is an event"
+  }
+ },
+ "jobs": [
+  "counterexample: a battle that decides nothing, in game which-moment-decides",
+  "find the error: card three-readers-one-story",
+  "new use: card move-the-turn"
+ ],
+ "left_out": {
+  "the whole arc": "narrative-arc-simple",
+  "climax against turning point as two terms": "usage differs; named, not scored"
+ },
+ "sources": [
+  "own passages",
+  "https://en.wikipedia.org/wiki/Climax_(narrative) (summary only)",
+  "own spec: narrative-arc-simple (twin: there which part; here which moment decides, and by what)"
+ ],
+ "lines": {
+  "which.i1": "which moment decides the question?",
+  "which.i1.why": "After the bed scene she no longer has the crown. The storm left the question open.",
+  "which.i2": "which moment decides the question?",
+  "which.i2.why": "With this question the silence is broken. The fire had not done that.",
+  "which.i3": "which moment decides the question?",
+  "which.i3.why": "Once it is said it cannot be taken back. The poster only follows from it.",
+  "which.i4": "which moment decides the question?",
+  "which.i4.why": "The deed settles whose well it is. The brawl settled nothing.",
+  "which.i5": "which moment decides the question?",
+  "which.i5.why": "With the knife his father lets him go. The waving shows what has been decided.",
+  "which.i6": "which moment decides the question?",
+  "which.i6.why": "Until she throws it, both ends are possible. The chase was only exciting.",
+  "which.i7": "which moment decides the question?",
+  "which.i7.why": "With the contract the sale is off. The tree only made it more likely.",
+  "which.i8": "which moment decides the question?",
+  "which.i8.why": "By giving it away he admits what he did. The cannons were loud, and the truth was still hidden.",
+  "which.i9": "which moment decides the question?",
+  "which.i9.why": "The hand shows that the trust is there. The room is what follows.",
+  "which.i10": "which moment decides the question?",
+  "which.i10.why": "Sitting down is her answer. After it the question is settled.",
+  "which.i11": "which moment decides the question?",
+  "which.i11.why": "The small sign gives him away. The chase had brought nothing to light.",
+  "which.i12": "which moment decides the question?",
+  "which.i12.why": "With the helmet she says no. The drums only made us wait.",
+  "which.i13": "which moment decides the question?",
+  "which.i13.why": "With the first note he has dared. The applause comes after that.",
+  "which.i14": "which moment decides the question?",
+  "which.i14.why": "The birds show the way, and from here on the ship heads for land.",
+  "which.i15": "which moment decides the question?",
+  "which.i15.why": "By ringing she leaves the gang. The watering is what comes of it.",
+  "which.i16": "which moment decides the question?",
+  "which.i16.why": "The wheel was the mistake. From then on it can run.",
+  "which.i17": "which moment decides the question?",
+  "which.i17.why": "By sharing bread they have begun to trust each other. The paper puts it in writing.",
+  "which.i18": "which moment decides the question?",
+  "which.i18.why": "With this sentence it is out. The laughter had covered it.",
+  "which.i19": "which moment decides the question?",
+  "which.i19.why": "He was lost because he asked nobody. Asking turns it round.",
+  "which.i20": "which moment decides the question?",
+  "which.i20.why": "With the empty chair she has found what was missing. The flood only held her up.",
+  "which.i21": "which moment decides the question?",
+  "which.i21.why": "The bowl means that it may stay. The howling could have ended either way.",
+  "which.i22": "which moment decides the question?",
+  "which.i22.why": "When the first one stands, the silence is over. The shouting had not achieved that.",
+  "which.i23": "which moment decides the question?",
+  "which.i23.why": "The order decides it. After the mast broke he still sailed on.",
+  "which.i24": "which moment decides the question?",
+  "which.i24.why": "By pushing it back he gives his answer. The search had only frightened him.",
+  "which.i25": "which moment decides the question?",
+  "which.i25.why": "With the candle the magic ends. The bread shows what is different.",
+  "which.i26": "which moment decides the question?",
+  "which.i26.why": "Two spades mean: we do it together. The slammed door left everything open.",
+  "which.i27": "which moment decides the question?",
+  "which.i27.why": "Once the loose stone is known, the wall cannot hold. The hammering had done nothing.",
+  "which.i28": "which moment decides the question?",
+  "which.i28.why": "With her line the song is whole. The calls had brought nothing.",
+  "which.i29": "which moment decides the question?",
+  "which.i29.why": "Once she has said it, it is out. The vote is what comes of it.",
+  "which.i30": "which moment decides the question?",
+  "which.i30.why": "When he stops, the others cannot go on. The sign comes after.",
+  "by": "this is the turning point of a story: by what does it come about?",
+  "by.d": "a person chooses",
+  "by.k": "from now on it looks different to somebody",
+  "by.o": "weather, chance or time turns it",
+  "by.w1": "He could have used it.",
+  "by.w2": "She gives it up of her own accord.",
+  "by.w3": "She picks one.",
+  "by.w4": "He could have stayed where he was.",
+  "by.w5": "She chooses her brother.",
+  "by.w6": "She could have gone for the goal herself.",
+  "by.w7": "What he sees moves him, but it is his going that turns it.",
+  "by.w8": "He sets it free, though nobody made him.",
+  "by.w9": "She chooses other words.",
+  "by.w10": "He breaks his oath, knowingly.",
+  "by.w11": "He learns how the two are linked.",
+  "by.w12": "They grasp that he is still inside.",
+  "by.w13": "She sees what the maps mean.",
+  "by.w14": "He understands it.",
+  "by.w15": "She finds out something about herself.",
+  "by.w16": "Now she knows.",
+  "by.w17": "They see their mistake.",
+  "by.w18": "He recognizes who the stranger is.",
+  "by.w19": "They grasp what the wolf is doing there.",
+  "by.w20": "He finds the hidden message.",
+  "by.w21": "The thaw ends it.",
+  "by.w22": "The wind does it, and nobody else.",
+  "by.w23": "Nobody brought it about.",
+  "by.w24": "Chance opens the way.",
+  "by.w25": "The sky puts an end to it. Nobody planned that.",
+  "by.w26": "Nobody blew it out.",
+  "by.w27": "The mountain decides it.",
+  "by.w28": "The wind saves the village.",
+  "by.w29": "It simply gives way.",
+  "by.w30": "Luck, by the width of a hand."
+ },
+ "tasks": [
+  {
+   "id": "which-moment-decides",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "which",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Will Ada give back the crown? Thieves storm the castle. In the night Ada puts it on the old queen’s bed. In the morning all are dancing.",
+      "a": "Ada lays it on the old queen’s bed.",
+      "no": {
+       "Thieves storm the castle.": "takes-the-loudest",
+       "All of them dance in the morning.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Will the brothers speak again? The barn burns down. “Can you hold the ladder?” asks Jon. They build a new barn.",
+      "a": "Jon asks about the ladder.",
+      "no": {
+       "The barn burns down.": "takes-the-loudest",
+       "They build a new barn together.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Will Mei tell who wrote the song? At the concert the crowd goes wild. Mei takes the microphone and says a name. Later the poster is reprinted.",
+      "a": "Mei says the name to them all.",
+      "no": {
+       "The crowd goes wild.": "takes-the-loudest",
+       "The poster is printed again.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Will the village keep its well? There is a brawl in the market square. The judge finds the old deed. A rose is planted by the well.",
+      "a": "The judge comes upon the old deed.",
+      "no": {
+       "There is a brawl in the square.": "takes-the-loudest",
+       "A rose is planted.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Will Sami go to sea? A storm sinks three ships. His father hands him his own knife. Sami waves from the deck.",
+      "a": "His father hands him the knife.",
+      "no": {
+       "A storm sinks three ships.": "takes-the-loudest",
+       "Sami stands on deck and waves.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Will the robot be switched off? It races through the city with six cars behind it. It stops and holds out its own switch to the girl. She throws it into the river. They go home.",
+      "a": "She throws the switch away.",
+      "no": {
+       "It races through the whole city.": "takes-the-loudest",
+       "They go home.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Will Grandma sell the house? A tree crashes through the roof. She finds the marks on the door frame that show how the children grew, and tears up the contract. The roof is mended.",
+      "a": "She tears it up.",
+      "no": {
+       "A tree crashes through the roof.": "takes-the-loudest",
+       "The roof is mended.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Will the truth about the race come out? Leo wins, and cannons are fired. He gives the medal to the girl whom he had tripped. Next year they run together.",
+      "a": "Leo gives the medal to her.",
+      "no": {
+       "Cannons are fired for Leo.": "takes-the-loudest",
+       "They run together.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Will the town trust the stranger? Wolves break into the fold. By night the stranger brings back the last lamb. A child gives him her hand. He gets a room.",
+      "a": "A child gives him her hand.",
+      "no": {
+       "Wolves break into the fold.": "takes-the-loudest",
+       "He gets a room.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Will Nadia forgive her mother? They scream at each other on the train. Nadia finds all her own letters, opened and read many times. She sits down beside her. In spring they plant beans.",
+      "a": "Nadia sits down beside her.",
+      "no": {
+       "They scream on the train.": "takes-the-loudest",
+       "They plant beans in spring.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Will the spy be found out? A chase over the roofs ends with nothing. At dinner he counts on his fingers as they do in his own country. He is led away.",
+      "a": "He counts on his fingers.",
+      "no": {
+       "They chase him over the roofs.": "takes-the-loudest",
+       "He is led away.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Will the queen go to war? Drums beat for three days. A messenger brings her a broken toy from the border. She lays down her helmet. The drums are put away.",
+      "a": "She lays her helmet down.",
+      "no": {
+       "Drums beat for three days and nights.": "takes-the-loudest",
+       "The drums are put away.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Will Finn dare to sing? Fireworks go off by mistake. He shuts his eyes and sings the first note. The hall claps.",
+      "a": "He sings one note.",
+      "no": {
+       "Fireworks go off.": "takes-the-loudest",
+       "The whole hall claps.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Will the island be found? A whale rams the ship. The cook sees birds with twigs in their beaks and has the helm turned. They step ashore.",
+      "a": "The cook has the helm turned.",
+      "no": {
+       "A whale rams the ship, and it rocks.": "takes-the-loudest",
+       "They step ashore.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Will Ella stay in the gang? They smash the greenhouse. Ella walks back alone and rings the gardener’s bell. She waters the plants all summer.",
+      "a": "Ella rings the bell.",
+      "no": {
+       "They smash the greenhouse.": "takes-the-loudest",
+       "She waters the plants all summer.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Will the old clock run again? The tower is struck by lightning. The apprentice puts the smallest wheel in the other way round. Pigeons settle on the hands.",
+      "a": "A wheel is turned.",
+      "no": {
+       "Lightning strikes the tower.": "takes-the-loudest",
+       "Pigeons settle on its hands.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Will the two kings ever trust each other? Their armies fight until dark. In the fog the kings meet alone, lay down their swords and share their bread. They sign a paper.",
+      "a": "They share their bread.",
+      "no": {
+       "The armies fight till dark.": "takes-the-loudest",
+       "The two kings sign a paper.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Will Hana’s trick be noticed? The hall shakes with laughter. The blind man says quietly, “There is no bird in that box.” She learns an honest trade.",
+      "a": "The man says there is no bird.",
+      "no": {
+       "The whole hall shakes with laughter.": "takes-the-loudest",
+       "She learns an honest trade.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Will the boy get home? A bridge falls behind him. At a bus stop he dares for the first time to ask the way. His mother is at the door.",
+      "a": "He asks the way.",
+      "no": {
+       "A bridge falls behind him.": "takes-the-loudest",
+       "His mother stands at the door.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Will the painter finish her picture? Her studio floods. She paints over the face that she never could get right and leaves an empty chair. The picture hangs in the hall.",
+      "a": "She paints the empty chair.",
+      "no": {
+       "Her studio floods.": "takes-the-loudest",
+       "The picture hangs in the hall.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Will the dog find a home? It howls all night so that nobody sleeps. The grumpy neighbor puts down a second bowl. On Sunday they walk by the river.",
+      "a": "The neighbor puts down a bowl.",
+      "no": {
+       "It howls all night.": "takes-the-loudest",
+       "They walk by the river on Sunday.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Will the class own up? The principal shouts for ten minutes. Little Ana gets up, then a second one, then all of them. They clean the hall.",
+      "a": "Ana gets up.",
+      "no": {
+       "The principal shouts.": "takes-the-loudest",
+       "They clean the hall.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Will the captain turn round? A mast breaks. He looks at the photograph on the wall and gives the order: “Home.” In the harbor there is music.",
+      "a": "He gives the order.",
+      "no": {
+       "A mast breaks in two.": "takes-the-loudest",
+       "There is music in the harbor.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Will Rafi betray his friend? They search his house and break everything. The officer offers him the money. Rafi pushes it back. He sweeps up the pieces.",
+      "a": "Rafi pushes the money back.",
+      "no": {
+       "They search and break everything.": "takes-the-loudest",
+       "He sweeps up the pieces.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Will the magic last? Dragons fight above the town. The witch blows out the candle of her own free will. The next day the bread rises only with yeast.",
+      "a": "The witch blows out the candle.",
+      "no": {
+       "Dragons fight above the town.": "takes-the-loudest",
+       "The bread needs yeast.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Will the sisters share the farm? One slams the door so hard that the glass breaks. The other comes back with two spades. There is a good harvest.",
+      "a": "She brings spades.",
+      "no": {
+       "The door is slammed.": "takes-the-loudest",
+       "There is a good harvest.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Will the wall come down? A giant hammers at it for a week without a crack. The mason who built it shows them the one loose stone. Children play on the rubble.",
+      "a": "He shows them the loose stone.",
+      "no": {
+       "A giant hammers at it.": "takes-the-loudest",
+       "Children play on the rubble.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Will the lost song be found? The radio station explodes with calls. An old woman hums the missing line in her kitchen. A record is made.",
+      "a": "The old woman hums the line.",
+      "no": {
+       "The radio station gets many calls.": "takes-the-loudest",
+       "A record is made.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Will Pia tell her team that she let the goal in on purpose? The stands boo and whistle. In the locker room she says, “It was not a mistake.” The team votes on a new captain.",
+      "a": "She tells them in the locker room.",
+      "no": {
+       "The stands boo and whistle.": "takes-the-loudest",
+       "The team votes on a new captain.": "takes-the-last"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Will the forest be saved? Machines roar at its edge. The driver of the first machine switches off his engine and climbs down. In fall a sign is put up.",
+      "a": "The driver climbs down.",
+      "no": {
+       "Many machines roar at its edge.": "takes-the-loudest",
+       "A sign is put up.": "takes-the-last"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "by-what-does-it-turn",
+   "can": "by",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "by",
+    "groups": {
+     "d": "by a decision: somebody does something he or she could have left undone",
+     "k": "by a discovery: somebody learns or understands something",
+     "o": "by an event that nobody chose"
+    },
+    "items": [
+     {
+      "t": "All the guards look the other way. Marek has the stolen key in his hand. He hangs it back on its hook.",
+      "g": "d",
+      "e": {
+       "k": "picks-by-k",
+       "o": "picks-by-o"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“Take my place,” says the queen’s daughter, and she gets down from the horse.",
+      "g": "d",
+      "e": {
+       "k": "picks-by-k",
+       "o": "picks-by-o"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Two buttons, red and green. The pilot shuts her eyes, opens them again and presses the green one.",
+      "g": "d",
+      "e": {
+       "k": "picks-by-k",
+       "o": "picks-by-o"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The whole class looks at Bruno. He gets up and sits down beside the one nobody talks to.",
+      "g": "d",
+      "e": {
+       "k": "picks-by-k",
+       "o": "picks-by-o"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "She has the letter that would save her and ruin her brother. She holds it to the flame.",
+      "g": "d",
+      "e": {
+       "k": "picks-by-k",
+       "o": "picks-by-o"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "For the first time in the match Lina passes the ball.",
+      "g": "d",
+      "e": {
+       "k": "picks-by-k",
+       "o": "picks-by-o"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The robber lifts the lid, sees the baby’s shoes in the chest and shuts it again. He leaves with empty hands.",
+      "g": "d",
+      "e": {
+       "k": "picks-by-k",
+       "o": "picks-by-o"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Old Wim takes the rope off the post. “Go,” he says to the bear.",
+      "g": "d",
+      "e": {
+       "k": "picks-by-k",
+       "o": "picks-by-o"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The interpreter could translate the insult. She says, “He greets you.”",
+      "g": "d",
+      "e": {
+       "k": "picks-by-k",
+       "o": "picks-by-o"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "He has sworn never to sing again. The child begs. He tunes the strings.",
+      "g": "d",
+      "e": {
+       "k": "picks-by-k",
+       "o": "picks-by-o"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "He turns the photo over. On the back, in his mother’s hand, is the name of his enemy.",
+      "g": "k",
+      "e": {
+       "d": "picks-by-d",
+       "o": "picks-by-o"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "“But the footprints lead only in,” says the maid. All of them look at the locked door.",
+      "g": "k",
+      "e": {
+       "d": "picks-by-d",
+       "o": "picks-by-o"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Lina holds the two maps against the light, one on top of the other. The lines make a harbor.",
+      "g": "k",
+      "e": {
+       "d": "picks-by-d",
+       "o": "picks-by-o"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "At last he hears what his grandfather’s whistle has always been: the birdcall from the old valley.",
+      "g": "k",
+      "e": {
+       "d": "picks-by-d",
+       "o": "picks-by-o"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The judge compares the handwriting. It is her own.",
+      "g": "k",
+      "e": {
+       "d": "picks-by-d",
+       "o": "picks-by-o"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "She has been waiting for the ship for years. In the harbor book she reads that it never sailed.",
+      "g": "k",
+      "e": {
+       "d": "picks-by-d",
+       "o": "picks-by-o"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "“You count from zero?” asks the captain slowly. So they have been digging at the wrong stone all week.",
+      "g": "k",
+      "e": {
+       "d": "picks-by-d",
+       "o": "picks-by-o"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Wim puts the broken ring to the other half, which the stranger wears round his neck. It fits.",
+      "g": "k",
+      "e": {
+       "d": "picks-by-d",
+       "o": "picks-by-o"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The wolf is not guarding the cave against them. Behind it, in the straw, something is squeaking.",
+      "g": "k",
+      "e": {
+       "d": "picks-by-d",
+       "o": "picks-by-o"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Reading the list for the tenth time, Bruno notices it: the first letters make a name.",
+      "g": "k",
+      "e": {
+       "d": "picks-by-d",
+       "o": "picks-by-o"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The river ice breaks an hour before the attack. Neither army can cross.",
+      "g": "o",
+      "e": {
+       "d": "picks-by-d",
+       "k": "picks-by-k"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A gust of wind carries the only copy of the treaty into the sea.",
+      "g": "o",
+      "e": {
+       "d": "picks-by-d",
+       "k": "picks-by-k"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The old king dies in his sleep, the night before he would have signed.",
+      "g": "o",
+      "e": {
+       "d": "picks-by-d",
+       "k": "picks-by-k"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Lightning strikes the prison wall. In the morning there is a gap in it.",
+      "g": "o",
+      "e": {
+       "d": "picks-by-d",
+       "k": "picks-by-k"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "An hour before the duel the eclipse comes. In the dark nobody can fight.",
+      "g": "o",
+      "e": {
+       "d": "picks-by-d",
+       "k": "picks-by-k"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The last match goes out by itself. From now on they have to wait in the dark.",
+      "g": "o",
+      "e": {
+       "d": "picks-by-d",
+       "k": "picks-by-k"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A landslide has buried the road by which the soldiers were to come.",
+      "g": "o",
+      "e": {
+       "d": "picks-by-d",
+       "k": "picks-by-k"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "In the night the wind turns, and the fire moves away from the village.",
+      "g": "o",
+      "e": {
+       "d": "picks-by-d",
+       "k": "picks-by-k"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The rope that has held them for three days wears through on the rock.",
+      "g": "o",
+      "e": {
+       "d": "picks-by-d",
+       "k": "picks-by-k"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The ball hits the post, rolls along the line and drops in.",
+      "g": "o",
+      "e": {
+       "d": "picks-by-d",
+       "k": "picks-by-k"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-readers-one-story",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "For years Kaya has been hiding that she cannot read the notes. The orchestra makes her its leader. During the great concert a lamp crashes onto the stage. In the break Kaya puts the score down in front of the oldest violinist and says, “Read it to me.” They play until midnight.",
+      "r": "1 “The lamp, because everyone screamed.”\n2 “The end, because the concert is over then.”\n3 “There is no climax, because nobody fights.”",
+      "q": "Will Kaya be able to stop hiding it?"
+     },
+     {
+      "s": "The lighthouse is to be torn down. Old Piet chains himself to the stairs. Police, television, helicopters. In the evening his granddaughter finds a rare bird on its nest in the lamp room. The machines drive away. Piet sweeps the stairs.",
+      "r": "1 “The helicopters, for that is the most exciting part.”\n2 “The chain, because Piet is the main character.”\n3 “The sweeping, because it is the last picture.”",
+      "q": "Will the lighthouse stay?"
+     },
+     {
+      "s": "Two friends have found a treasure map. They dig, quarrel, and dig again. At night one of them moves the marker. In the morning he moves it back and says so. They find a box with nothing in it and laugh.",
+      "r": "1 “The box, because that is what they were looking for.”\n2 “The quarrel, because it is loud.”\n3 “When he moves the marker, because that is mean.”",
+      "q": "Will the friendship last?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the story: {s} | three readers:\n{r}",
+   "ask": "answer each reader: is the main question still open after that moment? | the main question could be: {q} | which moment would you choose, and why? | now ask another main question, and see whether another moment becomes the climax | write in two sentences what changes for the reader if this moment is left out",
+   "watch": [
+    {
+     "see": "you look for the most exciting place",
+     "means": "tension and turn often fall together, but not always",
+     "next": "write the main question first"
+    },
+    {
+     "see": "you and a partner choose different moments",
+     "means": "you may be asking different questions",
+     "next": "write both questions down and compare them"
+    },
+    {
+     "see": "you say that a story must have a fight",
+     "means": "a sentence can decide more",
+     "next": "find a story you know in which the turn is quiet"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "move-the-turn",
+   "can": "move",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "A king wants to have a tree felled that his gardener loves. At the last moment lightning strikes the ax.",
+      "f": "an event",
+      "t": "a decision by the king"
+     },
+     {
+      "s": "Two divers look for a bell. One of them decides to give up, and so they are saved from the storm.",
+      "f": "a decision",
+      "t": "a discovery"
+     },
+     {
+      "s": "A girl learns from an old letter that the mean neighbor is her great-uncle. They make up.",
+      "f": "a discovery",
+      "t": "a decision by the neighbor"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the story: {s} | as it stands, it turns by: {f}",
+   "ask": "write the same story with another turn: {t} | keep the beginning | what has to be prepared earlier so that the new turn does not fall from the sky? put it in | write one sentence for each version: what does the story say now? | which version trusts its characters with more?",
+   "watch": [
+    {
+     "see": "the new turn comes from nowhere",
+     "means": "the reader feels cheated",
+     "next": "put a small sign of it on page one"
+    },
+    {
+     "see": "only the last line is different",
+     "means": "the turn sits earlier",
+     "next": "change the moment at which it is decided"
+    },
+    {
+     "see": "both versions say the same",
+     "means": "look at who is responsible in each",
+     "next": "write down who could be thanked or blamed"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

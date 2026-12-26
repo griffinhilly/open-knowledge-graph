@@ -101,6 +101,6 @@ So such an app is no safe against your own mistakes. A copy on a drive or comput
 
 Before you send a picture, ask four things. What can be seen? What is stored in it? Who is in it, and were they asked?
 
-Somebody may ask for pictures of your body, or threaten you with one. Send nothing more, pay nothing and keep the messages. Report the account to the site, then block it. Tell a grown-up you trust today. If the first one does not help, tell another. It is never your fault, also when you have sent something. In the US report.cybertip.org or 1-800-843-5678, day and night; no adult to turn to: gethelp@ncmec.org. Free help to take pictures down without uploading them: takeitdown.ncmec.org.
+Somebody may ask for pictures of your body, or threaten you with one. Send nothing more, pay nothing and keep the messages. Report the account to the site, then block it. Tell a grown-up you trust right away. If the first one does not help, tell another. It is never your fault, also when you have sent something. In the US report.cybertip.org or 1-800-843-5678, day and night; no adult to turn to: gethelp@ncmec.org. Free help to take pictures down without uploading them: takeitdown.ncmec.org.
 
 Free space ends some day, and videos take the most of it.

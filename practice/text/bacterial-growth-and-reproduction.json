@@ -1,0 +1,255 @@
+{
+ "title": "Bacterial growth",
+ "intro": "You are learning how one bacterium becomes two, and how fast their numbers can rise. You also learn what stops the rise.",
+ "errors": {
+  "adds-instead-of-doubling": {
+   "means": "You may be adding the same number in every round, as in ordinary counting.",
+   "next": "Write the row 1, 2, 4, 8 and see how the steps grow."
+  },
+  "one-doubling-too-few": {
+   "means": "You may have stopped one round early, perhaps while counting the start as a round.",
+   "next": "Make a table with the time beside each round."
+  },
+  "one-doubling-too-many": {
+   "means": "You may have gone one round too far.",
+   "next": "Make a table with the time and stop where the question stops."
+  },
+  "doubles-only-once": {
+   "means": "You may have counted a single doubling, although there was time for more.",
+   "next": "Ask how often one round fits into the whole time."
+  },
+  "mixes-up-hours-and-minutes": {
+   "means": "You may have mixed hours with minutes when counting the rounds.",
+   "next": "Change every time to minutes, with 60 minutes in an hour."
+  },
+  "doubles-or-halves": {
+   "means": "Your answer is twice or half what it should be, so a step may have been done twice or left out.",
+   "next": "Put each step on its own line, and look for a 2 that the question does not give."
+  },
+  "multiplies-instead": {
+   "means": "You may have multiplied two numbers where a division was needed.",
+   "next": "Divide the whole time by the time for one round."
+  },
+  "divides-by-the-growth": {
+   "means": "You may have divided the time by how many times as many cells there are.",
+   "next": "Ask how often you must double to get there."
+  },
+  "thinks-half-the-time": {
+   "means": "You may think a dish is half full after half of the time.",
+   "next": "Start at the full dish and go back one round."
+  },
+  "thinks-nothing-changes": {
+   "means": "You may have left the number as it was, although something is going on.",
+   "next": "Ask what is added and what dies."
+  },
+  "gives-one-doubling-time": {
+   "means": "You may have given the length of one round, not the point in time.",
+   "next": "Take one round away from the whole time."
+  },
+  "leaves-one-part-out": {
+   "means": "You may have left out one part: the cells at the start, the new ones or the dead ones.",
+   "next": "Check that each of the three is in your sum."
+  },
+  "turns-the-direction": {
+   "means": "You may have swapped plus and minus.",
+   "next": "Remember that splitting adds cells and dying takes them away."
+  },
+  "gives-the-other-part": {
+   "means": "You may have given the number that died, although the question asks who is left.",
+   "next": "Take the percent that died away from 100 first."
+  },
+  "thinks-all-are-dead": {
+   "means": "You may think that almost all killed means all killed.",
+   "next": "Work out how many the last few percent are."
+  },
+  "slips-a-place": {
+   "means": "A zero may have slipped, so the answer is ten times off.",
+   "next": "Remember that one percent is one hundredth."
+  },
+  "forgets-the-waiting-time": {
+   "means": "You may have let the cells double from the very start.",
+   "next": "Take off the time in which they are getting ready."
+  },
+  "mixes-up-the-phases": {
+   "means": "You may have picked a phase that looks alike in one way only.",
+   "next": "Ask whether cells are added, whether cells die, and which are more."
+  }
+ },
+ "tasks": {
+  "count-the-doublings": {
+   "title": "Count the doublings",
+   "about": "This checks that you can work with doublings, waiting time and losses."
+  },
+  "which-phase-is-it": {
+   "title": "Which phase is it?",
+   "about": "This checks that you can name a growth phase from what the cells are doing."
+  },
+  "fill-the-square": {
+   "title": "Fill the square",
+   "materials": "squared paper with a square of 16 by 16 boxes (256 boxes) and a pencil; a watch if you like",
+   "setup": "Each box holds one cell. Your rule:\n{r}",
+   "say": "1. Mark your first cells. This is round 0.\n2. Before each round, write down a guess. Then mark the new cells.\n3. Make a table of rounds and cells.\n4. After how many rounds is the square full? Compare:\n{a}\n5. When was it half full?\n6. Draw the curve, with rounds to the right and cells upward.\n7. Now food runs out as the square fills. Draw how the curve goes on: flat, then falling.\n8. Write the names of the four phases beside it.",
+   "watch": [
+    {
+     "see": "If you mark just one more cell each round:",
+     "means": "Every cell splits, so the whole number doubles.",
+     "next": "Count the marked cells and mark that many again."
+    },
+    {
+     "see": "If the half full square surprised you:",
+     "means": "It surprises most people, and it is what doubling does.",
+     "next": "Work out how many more rounds a square of twice the size needs: one."
+    },
+    {
+     "see": "If you say they would fill the Earth in a few days:",
+     "means": "On paper that is what happens.",
+     "next": "Name what stops them in real life."
+    }
+   ],
+   "safety": "Use paper only. Do not grow bacteria at home, not on food and not in a dish or a jar. You cannot see which kinds are growing, and some make people sick.",
+   "values": {
+    "start with 1; each cell splits in every round": "Start with 1 cell. Each cell splits in every round.",
+    "start with 4; each cell splits in every round": "Start with 4 cells. Each cell splits in every round.",
+    "start with 1; two rounds of getting ready, then each splits in every round": "Start with 1 cell. For two rounds it gets ready. Then each cell splits in every round.",
+    "start with 32; each splits in every round": "Start with 32 cells. Each cell splits in every round.",
+    "start with 1; one round lasts 20 minutes": "Start with 1 cell. Each cell splits in every round, and one round lasts 20 minutes.",
+    "after 8 rounds: 1, 2, 4 … 256": "The square is full after 8 rounds: 1, 2, 4 and so on up to 256.",
+    "after 6 rounds": "The square is full after 6 rounds.",
+    "after 10 rounds": "The square is full after 10 rounds.",
+    "after 3 rounds": "The square is full after 3 rounds.",
+    "after 8 rounds, 2 hours and 40 minutes": "The square is full after 8 rounds, which is 2 hours and 40 minutes."
+   }
+  },
+  "judge-with-doublings": {
+   "title": "Test the claim",
+   "materials": "paper, a pencil and a calculator",
+   "setup": "Somebody says:\n“{x}”",
+   "say": "1. Reckon or draw this:\n{q}\n2. Decide whether the claim is right.\n3. Compare:\n{e}\n4. Write the claim correctly.\n5. Say whom you would ask in earnest. For food, use the CDC website. For medicine, ask a doctor or a pharmacist.",
+   "watch": [
+    {
+     "see": "If you find that a few germs are enough to start again:",
+     "means": "You have seen the point about doubling.",
+     "next": "Count how many rounds bring back the old number."
+    },
+    {
+     "see": "If you want to try it with real food:",
+     "means": "Paper is enough, and it is safe.",
+     "next": "Reckon a second case instead."
+    }
+   ],
+   "safety": "Use paper only. Do not taste food to test it. Never start, stop or share medicine because of this card: a doctor decides that.",
+   "values": {
+    "The chicken stood out for only five hours; it still smells fine.": "The chicken stood out for only five hours. It still smells fine.",
+    "100 germs, a doubling every 30 minutes for 5 hours": "Start with 100 germs that double every 30 minutes, for 5 hours.",
+    "10 doublings: over 100,000; smell does not show it; the rule says 2 hours at most, 1 hour in great heat": "There are 10 doublings, which gives over 100,000. Smell does not show it. The rule says 2 hours at most, and 1 hour in great heat.",
+    "In the fridge nothing grows at all.": "In the fridge nothing grows at all.",
+    "one doubling in 20 minutes, or one in a day or two": "Compare one doubling in 20 minutes with one in a day or two.",
+    "most grow far more slowly in the cold, but some still grow; so leftovers do not keep for ever": "Most germs grow far more slowly in the cold, but some still grow. So leftovers do not keep forever.",
+    "Soap took off 99 percent, so the rest does not matter.": "Soap took off 99 percent, so the rest does not matter.",
+    "10,000 germs, 1 percent left: how many doublings to be back?": "Of 10,000 germs 1 percent is left. How many doublings bring back 10,000?",
+    "100 left; it is a great help; 7 doublings later there would be 12,800, so one washes hands again before eating": "100 are left, so washing is a great help. Seven doublings later there would be 12,800. So wash your hands again before eating.",
+    "An antibiotic helps against a cold.": "An antibiotic helps against a cold.",
+    "does a virus split as a bacterium does?": "Does a virus split as a bacterium does?",
+    "no; colds come from viruses, and antibiotics do not work on them": "No. Colds come from viruses, and antibiotics do not work on them.",
+    "One bacterium that doubles every 20 minutes would fill a bathtub, so labs must be full of them.": "One bacterium that doubles every 20 minutes would fill a bathtub, so labs must be full of them.",
+    "the four phases": "Draw the four phases of growth.",
+    "food runs out and waste piles up long before; growth stops": "Food runs out and waste piles up long before that, so growth stops."
+   }
+  }
+ },
+ "lines": {
+  "num.i1": "How many are there after 2 hours? Tap one. Then tap the check mark.",
+  "num.i1.why": "There are 6 doublings: 1 × 2 × 2 × 2 × 2 × 2 × 2 = 64.",
+  "num.i2": "How many are there after 200 minutes? Tap one. Then tap the check mark.",
+  "num.i2.why": "There are 10 doublings: 1 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 = 1,024.",
+  "num.i3": "How many are there after 2 hours? Tap one. Then tap the check mark.",
+  "num.i3.why": "There are 4 doublings: 5 × 2 × 2 × 2 × 2 = 80.",
+  "num.i4": "How many are there after 1 hour? Tap one. Then tap the check mark.",
+  "num.i4.why": "There are 3 doublings: 100 × 2 × 2 × 2 = 800.",
+  "num.i5": "How many doublings are there in 2 hours? Tap one. Then tap the check mark.",
+  "num.i5.why": "Two hours are 120 minutes, and 120 / 20 = 6.",
+  "num.i6": "How many doublings are there in 5 hours? Tap one. Then tap the check mark.",
+  "num.i6.why": "Five hours are 300 minutes, and 300 / 30 = 10.",
+  "num.i7": "How many doublings are there in 3 hours? Tap one. Then tap the check mark.",
+  "num.i7.why": "Three hours are 180 minutes, and 180 / 45 = 4.",
+  "num.i8": "How many doublings are there in 60 hours? Tap one. Then tap the check mark.",
+  "num.i8.why": "The sum is 60 / 20 = 3. That is slow, as with the germ of tuberculosis.",
+  "num.i9": "How long does one doubling take? Tap one. Then tap the check mark.",
+  "num.i9.why": "There are 8 times as many, so 3 doublings, and 60 / 3 = 20.",
+  "num.i10": "How long does one doubling take? Tap one. Then tap the check mark.",
+  "num.i10.why": "There are 32 times as many, so 5 doublings, and 100 / 5 = 20.",
+  "num.i11": "How long does one doubling take? Tap one. Then tap the check mark.",
+  "num.i11.why": "There are 16 times as many, so 4 doublings, and 120 / 4 = 30.",
+  "num.i12": "How long does one doubling take? Tap one. Then tap the check mark.",
+  "num.i12.why": "There are 4 times as many, so 2 doublings, and 50 / 2 = 25.",
+  "num.i13": "When was it half full? Tap one. Then tap the check mark.",
+  "num.i13.why": "It was one doubling before the end: 600 − 20 = 580 minutes.",
+  "num.i14": "When was it half full? Tap one. Then tap the check mark.",
+  "num.i14.why": "It was one doubling before the end: 480 − 30 = 450 minutes.",
+  "num.i15": "When was it half full? Tap one. Then tap the check mark.",
+  "num.i15.why": "It was one doubling before the end: 720 − 20 = 700 minutes.",
+  "num.i16": "When was it half full? Tap one. Then tap the check mark.",
+  "num.i16.why": "It was one doubling before the end: 360 − 15 = 345 minutes.",
+  "num.i17": "How many are alive after it? Tap one. Then tap the check mark.",
+  "num.i17.why": "The sum is 4,000 + 500 − 300 = 4,200, so they are still growing.",
+  "num.i18": "How many are alive after it? Tap one. Then tap the check mark.",
+  "num.i18.why": "The sum is 9,000 + 900 − 900 = 9,000, which is the steady phase.",
+  "num.i19": "How many are alive after it? Tap one. Then tap the check mark.",
+  "num.i19.why": "The sum is 6,000 + 1,500 − 1,500 = 6,000, which is the steady phase.",
+  "num.i20": "How many are alive after it? Tap one. Then tap the check mark.",
+  "num.i20.why": "The sum is 2,000 + 100 − 700 = 1,400, which is the dying phase.",
+  "num.i21": "How many are left? Tap one. Then tap the check mark.",
+  "num.i21.why": "One percent of 8,000 is 80, and these can double again.",
+  "num.i22": "How many are left? Tap one. Then tap the check mark.",
+  "num.i22.why": "One percent of 1,000,000 is 10,000, and these can double again.",
+  "num.i23": "How many are left? Tap one. Then tap the check mark.",
+  "num.i23.why": "Ten percent of 50,000 is 5,000, and these can double again.",
+  "num.i24": "How many are left? Tap one. Then tap the check mark.",
+  "num.i24.why": "Fifty percent of 2,000 is 1,000, and these can double again.",
+  "num.i25": "How many are there 2 hours after the start? Tap one. Then tap the check mark.",
+  "num.i25.why": "The time left is 120 − 60 = 60 minutes: 3 doublings give 8.",
+  "num.i26": "How many are there 2 hours after the start? Tap one. Then tap the check mark.",
+  "num.i26.why": "The time left is 120 − 30 = 90 minutes: 3 doublings give 8.",
+  "num.i27": "How many are there 3 hours after the start? Tap one. Then tap the check mark.",
+  "num.i27.why": "The time left is 180 − 120 = 60 minutes: 3 doublings give 8.",
+  "num.i28": "How many are there 1 hour after the start? Tap one. Then tap the check mark.",
+  "num.i28.why": "The time left is 60 − 40 = 20 minutes: 1 doubling gives 2.",
+  "phase": "Which phase of growth in a closed vessel is it? Tap one. Then tap the check mark.",
+  "phase.r1": "The cells must first adjust to their new home.",
+  "phase.r2": "The cells are busy, but they are not yet splitting.",
+  "phase.r3": "Food is there, yet the cells do not split so far.",
+  "phase.r4": "The cells build up what they need before they split.",
+  "phase.r5": "Damaged cells repair themselves first and split later.",
+  "phase.r6": "With no change of broth there is nothing to adjust to.",
+  "phase.r7": "The flat start is the first part of the curve.",
+  "phase.r8": "The cells need a short while until they are ready.",
+  "phase.r9": "Equal steps of time each give twice as many cells.",
+  "phase.r10": "Doubling means one round adds as many as there already are.",
+  "phase.r11": "Nothing holds the cells back yet, so they split fast.",
+  "phase.r12": "Many cells are building new walls at this time.",
+  "phase.r13": "Equal times give equal factors, which makes that straight line.",
+  "phase.r14": "Such a fast change comes from many doublings in a row.",
+  "phase.r15": "Each number here is twice the one before it.",
+  "phase.r16": "The rounds are all equally long at this stage.",
+  "phase.r17": "Deaths make up for the splitting, so the count stays.",
+  "phase.r18": "The limit of the vessel has been reached.",
+  "phase.r19": "New cells and dead cells are equal in number.",
+  "phase.r20": "Food runs short, and some kinds prepare to wait it out.",
+  "phase.r21": "The number of cells has reached its highest point.",
+  "phase.r22": "The level stretch is the third part of the curve.",
+  "phase.r23": "Gains and losses are now in balance.",
+  "phase.r24": "Food was the limit, so more food lifts it.",
+  "phase.r25": "The number of living cells is falling.",
+  "phase.r26": "The losses are now larger than the gains.",
+  "phase.r27": "Far more cells are lost than are added.",
+  "phase.r28": "The falling stretch is the last part of the curve.",
+  "phase.r29": "A few hardy cells may last for a long time.",
+  "phase.r30": "With no food and much waste, most cells die.",
+  "phase.r31": "Dead cells still make the broth look cloudy.",
+  "phase.r32": "Far more cells die than are added.",
+  "phase.g": "Cells are busy but hardly split yet.",
+  "phase.l": "The number doubles in equal times.",
+  "phase.s": "As many cells die as are added.",
+  "phase.d": "More cells die than are added."
+ }
+}

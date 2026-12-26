@@ -1,0 +1,225 @@
+{
+ "title": "Keeping vegetables green",
+ "intro": "You are learning why green turns olive, what stops it, and how to test that fairly.",
+ "errors": {
+  "more-heat-more-color": {
+   "means": "You may think longer cooking gives more color, since the green did get brighter at first.",
+   "next": "Ask yourself: what happened after the first minutes?"
+  },
+  "sour-keeps-it-fresh": {
+   "means": "You may add lemon to save the green, since lemon keeps apples pale.",
+   "next": "Ask yourself: is it a green leaf or a white fruit?"
+  },
+  "off-means-stop": {
+   "means": "You may think cooking ends when the burner is off.",
+   "next": "Ask yourself: how hot is the food itself?"
+  },
+  "olive-means-spoiled": {
+   "means": "You may take dull green for bad food, since fresh food is bright.",
+   "next": "Ask yourself: how old is it, how was it kept, and what is the dish?"
+  },
+  "unfair-comparison": {
+   "means": "You may compare two pots that differ in more than one way, since the result was plain to see.",
+   "next": "List all that was different."
+  },
+  "one-color-rule-for-all": {
+   "means": "You may use the rule for greens on every color, since all are vegetables.",
+   "next": "Ask yourself: what gives this food its color?"
+  },
+  "took-it-for-grn-b": {
+   "means": "You may have expected it to stay bright because the step sounds careful.",
+   "next": "Ask yourself: how long is it hot, and is anything sour there?"
+  },
+  "took-it-for-grn-o": {
+   "means": "You may have expected olive because heat is known to take color.",
+   "next": "Ask yourself: how many minutes are there really?"
+  },
+  "took-it-for-grn-n": {
+   "means": "You may have expected a change because the step belongs to the recipe.",
+   "next": "Ask yourself: does it touch heat, time or acid?"
+  }
+ },
+ "tasks": {
+  "greener-or-duller": {
+   "title": "Greener or duller?",
+   "about": "This checks that you can foresee how a step changes the color."
+  },
+  "why-is-it-olive": {
+   "title": "Why is it olive?",
+   "about": "This checks that you can explain the color and judge tests and plans."
+  },
+  "five-jars-in-order": {
+   "title": "Samples in order",
+   "materials": "Paper, and green and brown pencils",
+   "setup": "A made-up report from a kitchen test with green vegetables:\n{rep}",
+   "say": "Color a strip for each sample as you imagine it, from brightest to dullest.\nWrite the cause beside each: time, acid or waiting.\nWhich two samples differ in one thing only? What do they show?\nWhich two may not be compared, and why?\nCompare with this answer:\n{key}\nPlan one more sample that would settle an open question.\nWho works with the boiling water in your plan? Write a grown-up’s name.",
+   "watch": [
+    {
+     "see": "If you compare only the brightest with the dullest:",
+     "means": "More than one thing may differ there.",
+     "next": "Find neighbors that differ in one thing."
+    },
+    {
+     "see": "If you cannot say what will happen in one sample:",
+     "means": "That is an honest open question.",
+     "next": "Write how you would find out."
+    },
+    {
+     "see": "If your test has a taste score too:",
+     "means": "Good, since bright is not everything.",
+     "next": "Keep color and taste in two columns."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "all beans: A 3 min, ice; B 3 min, no ice, in a heap; C 12 min, ice; D 3 min with vinegar in the water, ice": "All beans.\nA: 3 min, ice.\nB: 3 min, no ice, in a heap.\nC: 12 min, ice.\nD: 3 min with vinegar in the water, ice.",
+    "A brightest, then B, then C and D; A with B shows the ice, A with C the time, A with D the vinegar": "A is brightest, then B, then C and D.\nA with B shows the ice.\nA with C shows the time, and A with D the vinegar.",
+    "all beans: A 1 min; B 4 min; C 8 min; D 8 min with lemon; all in ice": "All beans, all into ice.\nA: 1 min.\nB: 4 min.\nC: 8 min.\nD: 8 min with lemon.",
+    "A, B, C, D; A to C show time, C with D shows lemon; A with D shows two things at once": "The order is A, B, C, D.\nA to C show time, and C with D shows lemon.\nA with D shows two things at once.",
+    "all beans: A 3 min, ice, eaten at once; B the same, vinegar at the table; C the same, vinegar, eaten next day": "All beans.\nA: 3 min, ice, eaten at once.\nB: the same, vinegar at the table.\nC: the same, vinegar, eaten next day.",
+    "A and B alike, C duller; B with C shows acid plus a day": "A and B look alike, and C is duller.\nB with C shows acid plus a day.",
+    "A peas, 2 min; B beans, 5 min; C beans, 5 min, lemon": "A: peas, 2 min.\nB: beans, 5 min.\nC: beans, 5 min, lemon.",
+    "only B with C is fair; A is another vegetable and another time": "Only B with C is fair.\nA is another vegetable and another time.",
+    "all beans: A 3 min, 1 pound in a large pot; B 3 min, 1 pound in a small pot; C 6 min, small pot; all in ice": "All beans, all into ice.\nA: 3 min, 1 pound in a large pot.\nB: 3 min, 1 pound in a small pot.\nC: 6 min, small pot.",
+    "A with B shows the pot, perhaps no difference; B with C shows time": "A with B shows the pot, perhaps with no difference.\nB with C shows time."
+   }
+  },
+  "green-at-seven": {
+   "title": "Green on time",
+   "materials": "Paper and a pencil",
+   "setup": "The dish: {dish}\nThe table: {when}",
+   "say": "Draw a line that ends at the table.\nMark boiling, ice, waiting in the refrigerator, warming and dressing.\nWrite minutes beside each.\nPut a grown-up’s name at boiling water and draining. Put yours at clock, ice and dressing.\nThe guests are 30 minutes late. Which mark moves, and which does not?\nCompare with this answer:\n{key}\nWrite the plan in three short orders for a cook in a hurry.",
+   "watch": [
+    {
+     "see": "If your dressing goes on early:",
+     "means": "Acid goes on working.",
+     "next": "Move it to the table."
+    },
+    {
+     "see": "If your beans wait in the hot pot:",
+     "means": "They cook on.",
+     "next": "Put ice between."
+    },
+    {
+     "see": "If you worry about olive beans in a stew:",
+     "means": "The dish does not ask for bright.",
+     "next": "Ask what the dish wants first."
+    }
+   ],
+   "safety": "Paper only: no stove, no blade, no raw food.",
+   "values": {
+    "warm green beans with butter, 3 minutes to boil": "warm green beans with butter, 3 minutes to boil",
+    "7:00, the rest of the meal is never on time": "7:00, and the rest of the meal is never on time",
+    "boil at 6:00, ice, dry, cold; into warm butter for a minute when all sit": "Boil at 6:00, then ice, dry and keep cold.\nInto warm butter for a minute when all sit down.",
+    "bean salad with vinegar dressing": "bean salad with vinegar dressing",
+    "picnic at 1:00, packed at 10:00": "picnic at 1:00, packed at 10:00",
+    "beans boiled and cooled by 9:30, on ice; dressing in a jar; mixed at 1:00": "Beans boiled and cooled by 9:30, on ice.\nDressing in a jar.\nMixed at 1:00.",
+    "pasta with broccoli, pasta 10 minutes, broccoli 3": "pasta with broccoli: pasta 10 minutes, broccoli 3",
+    "broccoli into the pasta pot for the last 3 minutes; lemon on the plate": "Broccoli goes into the pasta pot for the last 3 minutes.\nLemon goes on the plate.",
+    "green soup from peas, 4 minutes": "green soup from peas, 4 minutes",
+    "12:30, reheated at school next day": "12:30, reheated at school next day",
+    "cook short, blend, cool flat, keep it cold on the way to school; a duller second day is normal": "Cook short, blend and cool flat in the refrigerator.\nCarry it to school with an ice pack.\nA duller second day is normal.",
+    "beans stewed in tomato, 40 minutes": "beans stewed in tomato, 40 minutes",
+    "no trick needed: this dish is meant to be olive and soft; start at 5:15": "No trick needed: this dish is meant to be olive and soft.\nStart at 5:15.",
+    "6:30": "6:30",
+    "6:00": "6:00"
+   }
+  }
+ },
+ "lines": {
+  "grn.b": "Short heat, quick cooling or no acid.",
+  "grn.o": "Long heat or acid.",
+  "grn.n": "It changes something else.",
+  "grn.r1": "One minute is far too short to dull them.",
+  "grn.r2": "The heat stops at once.",
+  "grn.r3": "Ten seconds only drive the air out.",
+  "grn.r4": "Less time in the heat.",
+  "grn.r5": "The acid has no time.",
+  "grn.r6": "They were dipped in hot water before freezing, and get little more.",
+  "grn.r7": "A minute less counts.",
+  "grn.r8": "A thin layer cools fast.",
+  "grn.r9": "Short and hot.",
+  "grn.r10": "That keeps leaves from darkening.",
+  "grn.r11": "Long heat, and tomato is sour.",
+  "grn.r12": "That is long past done.",
+  "grn.r13": "Acid from the first minute.",
+  "grn.r14": "They go on cooking.",
+  "grn.r15": "An hour of heat.",
+  "grn.r16": "That is why they are olive.",
+  "grn.r17": "Time and acid together.",
+  "grn.r18": "The minutes add up.",
+  "grn.r19": "Hours of acid, even in the cold.",
+  "grn.r20": "Long and sour.",
+  "grn.r21": "The bowl changes only the look around them.",
+  "grn.r22": "It touches neither heat nor acid.",
+  "grn.r23": "The time stays the same.",
+  "grn.r24": "Fat makes it shine, the green stays.",
+  "grn.r25": "Neither one gives off acid.",
+  "grn.r26": "Water at the tap does nothing to it.",
+  "grn.r27": "The minutes are the same.",
+  "grn.r28": "Taste changes, color does not.",
+  "grn.r29": "The time is the same.",
+  "grn.r30": "A name has no color.",
+  "grn": "What will this do to the green, compared with cooking it just until done? Tap one. Then tap the check mark.",
+  "grw.i1": "What has happened? Tap one. Then tap the check mark.",
+  "grw.i1.why": "The air scattered the light; without it the green shows.",
+  "grw.i2": "What has happened to the green stuff? Tap one. Then tap the check mark.",
+  "grw.i2.why": "Heat and acid push the magnesium out, and olive-brown is left.",
+  "grw.i3": "What comes out? Tap one. Then tap the check mark.",
+  "grw.i3.why": "Acid speeds the change up.",
+  "grw.i4": "Why the difference? Tap one. Then tap the check mark.",
+  "grw.i4.why": "Lemon stops the browning of apples; in beans it harms the green stuff.",
+  "grw.i5": "What goes on? Tap one. Then tap the check mark.",
+  "grw.i5.why": "The water stays near boiling for a long while.",
+  "grw.i6": "Why the middle? Tap one. Then tap the check mark.",
+  "grw.i6.why": "The outside cools, the heap keeps its heat.",
+  "grw.i7": "Which stops the cooking faster? Tap one. Then tap the check mark.",
+  "grw.i7.why": "Water takes heat away on all sides.",
+  "grw.i8": "What is wrong? Tap one. Then tap the check mark.",
+  "grw.i8.why": "With three differences nobody can say which one did it.",
+  "grw.i9": "Which plan is fair? Tap one. Then tap the check mark.",
+  "grw.i9.why": "Only the salt may differ.",
+  "grw.i10": "What is wrong? Tap one. Then tap the check mark.",
+  "grw.i10.why": "Look at both side by side.",
+  "grw.i11": "What does it show? Tap one. Then tap the check mark.",
+  "grw.i11.why": "A rule that many repeat can be weaker than it sounds.",
+  "grw.i12": "What do you say? Tap one. Then tap the check mark.",
+  "grw.i12.why": "Color is one goal among others.",
+  "grw.i13": "Is it still fine? Tap one. Then tap the check mark.",
+  "grw.i13.why": "3 to 4 days are the rule; color does not tell safety.",
+  "grw.i14": "Are they fine? Tap one. Then tap the check mark.",
+  "grw.i14.why": "2 hours at most, 1 above 90°F; color does not show germs.",
+  "grw.i15": "What do you learn? Tap one. Then tap the check mark.",
+  "grw.i15.why": "The red stuff likes acid, the green one does not.",
+  "grw.i16": "Why? Tap one. Then tap the check mark.",
+  "grw.i16.why": "Orange comes from another substance.",
+  "grw.i17": "What is the lesson? Tap one. Then tap the check mark.",
+  "grw.i17.why": "It takes acid away, and it also breaks the cell walls.",
+  "grw.i18": "What differs most? Tap one. Then tap the check mark.",
+  "grw.i18.why": "Canning needs much heat, freezing needs a short dip.",
+  "grw.i19": "What is the clever plan? Tap one. Then tap the check mark.",
+  "grw.i19.why": "Cooled beans wait without losing color; a grown-up works with the boiling water.",
+  "grw.i20": "When does the dressing go on? Tap one. Then tap the check mark.",
+  "grw.i20.why": "Acid works on in the cold, only more slowly.",
+  "grw.i21": "Which parts are dull? Tap one. Then tap the check mark.",
+  "grw.i21.why": "Small parts were done long before; cut stems thinner or start them earlier.",
+  "grw.i22": "What was overlooked? Tap one. Then tap the check mark.",
+  "grw.i22.why": "Taste one that has been cooled: it should have a bite and no raw taste.",
+  "grw.i23": "What touched the top? Tap one. Then tap the check mark.",
+  "grw.i23.why": "Air is a second enemy of green leaves. A little oil on top keeps it off, and pesto stays in the refrigerator.",
+  "grw.i24": "What do you answer? Tap one. Then tap the check mark.",
+  "grw.i24.why": "Taste and safety are other questions.",
+  "grw.i25": "What left it? Tap one. Then tap the check mark.",
+  "grw.i25.why": "The leaves lie close together, so the green looks deeper.",
+  "grw.i26": "What may happen? Tap one. Then tap the check mark.",
+  "grw.i26.why": "Cook a pound at a time, or count the time by tasting.",
+  "grw.i27": "What do you do? Tap one. Then tap the check mark.",
+  "grw.i27.why": "Hot water and steam are for him.",
+  "grw.i28": "What do you call this? Tap one. Then tap the check mark.",
+  "grw.i28.why": "Times change, and so do likes.",
+  "grw.i29": "What changed the color of B? Tap one. Then tap the check mark.",
+  "grw.i29.why": "Heat was equal, the vinegar was not.",
+  "grw.i30": "What does that suggest? Tap one. Then tap the check mark.",
+  "grw.i30.why": "Factories can do that; it is nothing for a kitchen."
+ }
+}

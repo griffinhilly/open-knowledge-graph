@@ -1,0 +1,875 @@
+{
+ "topic": "subtext-in-stories",
+ "learner": "self",
+ "understand": {
+  "what": "subtext is what is meant or felt but not said; the reader gathers it from signs",
+  "signs": "three common signs: a deed that does not go with the words; an answer that goes round the question; talk about a thing that stands for something else",
+  "limit": "a reading needs a sign in the text; the signs can make one reading likely, seldom certain",
+  "why": "people leave things unsaid out of fear, pride, politeness or love; a writer uses that",
+  "notall": "not every sentence has a subtext, and a text without one is not worse for it"
+ },
+ "can": {
+  "sign": {
+   "claim": "recognize",
+   "does": "names the sign by which more is meant"
+  },
+  "far": {
+   "claim": "recognize",
+   "does": "chooses the reading that the signs carry"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "corrects a reading that goes too far or stops too early"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes a talk in which the main thing is not said"
+  }
+ },
+ "errors": {
+  "picks-sign-d": {
+   "looks": "sees a clash of words and deeds where the answer slips away or a thing stands for something",
+   "suggests": "somebody does something in the scene as well",
+   "next": "does the deed say the opposite of the words?"
+  },
+  "picks-sign-a": {
+   "looks": "thinks an answer slips away although a deed or a thing carries it",
+   "suggests": "the talk seems to jump",
+   "next": "was there a question? has it been answered?"
+  },
+  "picks-sign-t": {
+   "looks": "takes the thing for a stand-in although the sign is a deed or a missing answer",
+   "suggests": "things are mentioned everywhere",
+   "next": "would they talk so much about it, or so strongly, if it were only a thing?"
+  },
+  "stops-at-the-words": {
+   "looks": "takes only what the words say",
+   "suggests": "has passed over the sign",
+   "next": "what does the person do, or not say?"
+  },
+  "goes-beyond-the-signs": {
+   "looks": "reads more than the signs carry",
+   "suggests": "tells a story of his or her own",
+   "next": "which word in the lines shows that?"
+  }
+ },
+ "jobs": [
+  "counterexample: a plain sentence that means just what it says, in the quiz and card too-much-too-little",
+  "find the error: card too-much-too-little",
+  "new use: card never-say-it"
+ ],
+ "left_out": {
+  "irony, requests and literal lines": "reading-between-lines",
+  "reading real people": "one can be wrong about people; so the lesson says: with people, ask"
+ },
+ "sources": [
+  "own passages",
+  "own specs: reading-between-lines and dialogue-function (twins: there whether something is meant literally, and what a line does; here which sign carries it, and how far it reaches)"
+ ],
+ "lines": {
+  "sign": "by which sign do you notice that there is more behind it?",
+  "sign.d": "the words say one thing, the hands another",
+  "sign.a": "something was asked, and something else is answered",
+  "sign.t": "the thing stands for something between the people",
+  "sign.w1": "His head says that he is.",
+  "sign.w2": "His eyes urge the guest to hurry.",
+  "sign.w3": "She has kept what she says is forgotten.",
+  "sign.w4": "One plate is missing, for the guest.",
+  "sign.w5": "His hands show how much he cares.",
+  "sign.w6": "She checks it, so she does not believe it.",
+  "sign.w7": "He hides what he praises.",
+  "sign.w8": "His clenched teeth say that it does.",
+  "sign.w9": "He says he is going, and he stays.",
+  "sign.w10": "They call him and take away the free seat.",
+  "sign.w11": "Her hand is already leaving.",
+  "sign.w12": "He praises the paper and says nothing of the poem.",
+  "sign.w13": "The question is left lying there.",
+  "sign.w14": "He speaks of the cold and not of coming back.",
+  "sign.w15": "She says what she does, not what she feels.",
+  "sign.w16": "He does not want to say it.",
+  "sign.w17": "She speaks of the wind and leaves the question open.",
+  "sign.w18": "He is careful not to answer.",
+  "sign.w19": "He passes over it.",
+  "sign.w20": "He talks about the stamp and leaves out the rest.",
+  "sign.w21": "She changes the subject.",
+  "sign.w22": "She says what helps now, and not what she thinks.",
+  "sign.w23": "They mean what is between the two of them.",
+  "sign.w24": "It is about the person who used to sit there.",
+  "sign.w25": "She speaks of a key and means the two of them.",
+  "sign.w26": "It is about the visits, not about the soup.",
+  "sign.w27": "He means himself, and what his son is about to do.",
+  "sign.w28": "They mean the friendship.",
+  "sign.w29": "It is about who rules here now, and how.",
+  "sign.w30": "They mean the peace between them.",
+  "sign.w31": "He is speaking of himself as well.",
+  "sign.w32": "They are quarreling about more than a picture.",
+  "sign.w33": "He is defending himself, not only the tree.",
+  "far.i1": "which reading do the signs carry?",
+  "far.i1.why": "The hour and the look at the clock carry the annoyance. Nothing tells us what she will do later.",
+  "far.i2": "which reading do the signs carry?",
+  "far.i2.why": "“It will grow again” comforts, so something is wrong. It speaks of the hair, not of the daughter.",
+  "far.i3": "which reading do the signs carry?",
+  "far.i3.why": "The cap and the extra sentence show that much hangs on her answer. No ring is mentioned.",
+  "far.i4": "which reading do the signs carry?",
+  "far.i4.why": "Staying behind the fence shows caution. We do not learn where it comes from.",
+  "far.i5": "which reading do the signs carry?",
+  "far.i5.why": "The second sandwich is meant for somebody she does not know yet. The rest would be guessing.",
+  "far.i6": "which reading do the signs carry?",
+  "far.i6.why": "Four times is more than laces need. About other races we learn nothing.",
+  "far.i7": "which reading do the signs carry?",
+  "far.i7.why": "The slowness speaks against his “of course.” There is no sign of a plan.",
+  "far.i8": "which reading do the signs carry?",
+  "far.i8.why": "Twice, and set apart: it matters to her. What she will do with it is open.",
+  "far.i9": "which reading do the signs carry?",
+  "far.i9.why": "The hook and the “was” show that he misses it. How long it will last, nobody can say.",
+  "far.i10": "which reading do the signs carry?",
+  "far.i10.why": "Her leaving goes with the sentence: she is not part of it. There is no word of a quarrel.",
+  "far.i11": "which reading do the signs carry?",
+  "far.i11.why": "The list and the clean table show that it bothers him. Hate would be too strong a word.",
+  "far.i12": "which reading do the signs carry?",
+  "far.i12.why": "He stands in its way and speaks of the old times. What he will do at night we do not learn.",
+  "far.i13": "which reading do the signs carry?",
+  "far.i13.why": "One does not keep a piece of just any cup. Whose it was, the lines do not say.",
+  "far.i14": "which reading do the signs carry?",
+  "far.i14.why": "He changes his mind when he sees who it is. We do not learn the reason.",
+  "far.i15": "which reading do the signs carry?",
+  "far.i15.why": "A new car is not handed to just anyone. But she says “drive,” not “keep.”",
+  "far.i16": "which reading do the signs carry?",
+  "far.i16.why": "“Who?” with two glasses on the table is a dodge. What lies behind it is open.",
+  "far.i17": "which reading do the signs carry?",
+  "far.i17.why": "She cannot let go of the shoes. Nothing is said about next year.",
+  "far.i18": "which reading do the signs carry?",
+  "far.i18.why": "At noon it is not the light that is missing. There is no sign of trouble with his eyes.",
+  "far.i19": "which reading do the signs carry?",
+  "far.i19.why": "The biggest piece shows that she is fond of him. The lines do not say what became of the father.",
+  "far.i20": "which reading do the signs carry?",
+  "far.i20.why": "He stands there and denies what we can see. A wish is likely, a theft is made up.",
+  "far.i21": "which reading do the signs carry?",
+  "far.i21.why": "Whoever says it three times is waiting. Danger would need another sign.",
+  "far.i22": "which reading do the signs carry?",
+  "far.i22.why": "The looks point to her. About other days we learn nothing.",
+  "far.i23": "which reading do the signs carry?",
+  "far.i23.why": "Only a bag is there, so she wants no neighbor. The reason remains unknown.",
+  "far.i24": "which reading do the signs carry?",
+  "far.i24.why": "He hides his face and asks for merry music. Of a sinking ship there is no trace.",
+  "far.i25": "which reading do the signs carry?",
+  "far.i25.why": "A dry purse has not been lying in the rain. The lines speak of one purse only.",
+  "far.i26": "which reading do the signs carry?",
+  "far.i26.why": "Two names, and hers is missing. How it goes on is open.",
+  "far.i27": "which reading do the signs carry?",
+  "far.i27.why": "The hand on the wood shows how fond he is of it. A plan is not to be seen.",
+  "far.i28": "which reading do the signs carry?",
+  "far.i28.why": "Whoever knows the number by heart has thought about it. That it was unfair, nobody says.",
+  "far.i29": "which reading do the signs carry?",
+  "far.i29.why": "Good plates are for guests one is glad of. We are told nothing about the family.",
+  "far.i30": "which reading do the signs carry?",
+  "far.i30.why": "The crumpled paper does not go with the calm sentence. Her school is not in question."
+ },
+ "tasks": [
+  {
+   "id": "which-sign",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sign",
+    "groups": {
+     "d": "a deed or the body does not go with the words",
+     "a": "the answer goes round the question",
+     "t": "they talk about a thing and mean something else"
+    },
+    "items": [
+     {
+      "t": "“I am not tired at all,” said Ole and laid his head on the table.",
+      "g": "d",
+      "e": {
+       "a": "picks-sign-a",
+       "t": "picks-sign-t"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“Take your time,” said the clerk and looked at the clock, then at the door, then at the clock.",
+      "g": "d",
+      "e": {
+       "a": "picks-sign-a",
+       "t": "picks-sign-t"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“I have long forgotten him,” said Vesna. The ticket from that evening was still in her purse.",
+      "g": "d",
+      "e": {
+       "a": "picks-sign-a",
+       "t": "picks-sign-t"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“We are so glad you are here!” Aunt Lu had put only two plates on the table.",
+      "g": "d",
+      "e": {
+       "a": "picks-sign-a",
+       "t": "picks-sign-t"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“I do not care who wins,” said the coach. There was nothing left of his paper cup but shreds.",
+      "g": "d",
+      "e": {
+       "a": "picks-sign-a",
+       "t": "picks-sign-t"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“No, no, I believe you,” said Mina, and she went and tried the door handle herself.",
+      "g": "d",
+      "e": {
+       "a": "picks-sign-a",
+       "t": "picks-sign-t"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“What a lovely present.” He put it behind the curtain.",
+      "g": "d",
+      "e": {
+       "a": "picks-sign-a",
+       "t": "picks-sign-t"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“It does not hurt,” said the knight through his teeth.",
+      "g": "d",
+      "e": {
+       "a": "picks-sign-a",
+       "t": "picks-sign-t"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "“I will be off, then,” said Emre for the third time. He had not yet picked up his coat.",
+      "g": "d",
+      "e": {
+       "a": "picks-sign-a",
+       "t": "picks-sign-t"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "“Do sit with us!” cried the girls and put their bags on the last free seat.",
+      "g": "d",
+      "e": {
+       "a": "picks-sign-a",
+       "t": "picks-sign-t"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“I have all the time in the world,” said the doctor, her hand on the light switch.",
+      "g": "d",
+      "e": {
+       "a": "picks-sign-a",
+       "t": "picks-sign-t"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "“Did you like my poem?” Ole turned the page over. “The paper is very good,” he said.",
+      "g": "a",
+      "e": {
+       "d": "picks-sign-d",
+       "t": "picks-sign-t"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "“Where were you last night?” “Is there any bread left?”",
+      "g": "a",
+      "e": {
+       "d": "picks-sign-d",
+       "t": "picks-sign-t"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "“Are you coming back?” Vesna buttoned up his jacket for him. “It is cold on the ship,” said he.",
+      "g": "a",
+      "e": {
+       "d": "picks-sign-d",
+       "t": "picks-sign-t"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“Do you still love the sea?” “I sell shoes now,” said Aunt Lu.",
+      "g": "a",
+      "e": {
+       "d": "picks-sign-d",
+       "t": "picks-sign-t"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "“Will we win?” asked the boy. “Your shoelace is open,” said the coach.",
+      "g": "a",
+      "e": {
+       "d": "picks-sign-d",
+       "t": "picks-sign-t"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "“Was it you who told her?” “What a wind there is today,” said Mina.",
+      "g": "a",
+      "e": {
+       "d": "picks-sign-d",
+       "t": "picks-sign-t"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "“Is he a good king?” The innkeeper wiped the counter. “The roads are dry this year.”",
+      "g": "a",
+      "e": {
+       "d": "picks-sign-d",
+       "t": "picks-sign-t"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "“Are you afraid?” asked the squire. “Give me the lamp,” said the knight.",
+      "g": "a",
+      "e": {
+       "d": "picks-sign-d",
+       "t": "picks-sign-t"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "“What did the letter say?” asked his sister. “It had a nice stamp,” said Emre.",
+      "g": "a",
+      "e": {
+       "d": "picks-sign-d",
+       "t": "picks-sign-t"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "“Do your friends know that I am your brother?” “Hurry up, the bus is coming,” said the girl.",
+      "g": "a",
+      "e": {
+       "d": "picks-sign-d",
+       "t": "picks-sign-t"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "“Will he get well?” The doctor closed her bag. “He should sleep now.”",
+      "g": "a",
+      "e": {
+       "d": "picks-sign-d",
+       "t": "picks-sign-t"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "“You have let the garden go,” said Ole. “It needs somebody every day,” said his wife.",
+      "g": "t",
+      "e": {
+       "d": "picks-sign-d",
+       "a": "picks-sign-a"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "“This chair stays,” said the old man. “Nobody ever sits in it.” “That is why.”",
+      "g": "t",
+      "e": {
+       "d": "picks-sign-d",
+       "a": "picks-sign-a"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Vesna gave him back his key. “It never really fitted. I always had to force it.”",
+      "g": "t",
+      "e": {
+       "d": "picks-sign-d",
+       "a": "picks-sign-a"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "“Your soup is thinner every year,” said Aunt Lu. “And your visits shorter,” said her sister.",
+      "g": "t",
+      "e": {
+       "d": "picks-sign-d",
+       "a": "picks-sign-a"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "“It is a good boat,” said the father. “It does not like being sold.” His son looked at the floor.",
+      "g": "t",
+      "e": {
+       "d": "picks-sign-d",
+       "a": "picks-sign-a"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "“You cannot glue it,” said Mina, the pieces of the cup before her. “One would always see the crack.” Her friend said nothing.",
+      "g": "t",
+      "e": {
+       "d": "picks-sign-d",
+       "a": "picks-sign-a"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "“In our house one always knocked,” said the old queen. “In mine the doors are open,” said the young one.",
+      "g": "t",
+      "e": {
+       "d": "picks-sign-d",
+       "a": "picks-sign-a"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "“The bridge will hold,” said the one brother. “If both sides stand firm,” said the other.",
+      "g": "t",
+      "e": {
+       "d": "picks-sign-d",
+       "a": "picks-sign-a"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "“Must that dog bark all night?” “He barks because he is alone,” said Emre and looked up at her window.",
+      "g": "t",
+      "e": {
+       "d": "picks-sign-d",
+       "a": "picks-sign-a"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "“You hung the picture crooked.” “It was always crooked. You did not want to see it.”",
+      "g": "t",
+      "e": {
+       "d": "picks-sign-d",
+       "a": "picks-sign-a"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "“The old tree has to go,” said the doctor’s wife. “It still bears fruit,” said the doctor, seventy that day.",
+      "g": "t",
+      "e": {
+       "d": "picks-sign-d",
+       "a": "picks-sign-a"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-far-do-the-signs-go",
+   "can": "far",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "far",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“Nice that you could come,” said Lena, and looked at the clock. It was half past nine; she had said seven.",
+      "a": "She is annoyed that he is so late.",
+      "no": {
+       "She wants to know what time it is.": "stops-at-the-words",
+       "She will never invite him again.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“You have cut your hair,” said her mother. After a while she added, “It will grow again.”",
+      "a": "She does not like the haircut.",
+      "no": {
+       "She explains how hair grows.": "stops-at-the-words",
+       "She has never liked her daughter.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Are you going to the feast?” asked Tom. “Everybody else is going,” he added, and turned his cap in his hands.",
+      "a": "He would like her to come.",
+      "no": {
+       "He is counting the guests.": "stops-at-the-words",
+       "He has bought a ring for her.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The new neighbor said, “What a big dog.” She stayed on the other side of the fence.",
+      "a": "She is wary of the dog.",
+      "no": {
+       "She measures dogs.": "stops-at-the-words",
+       "She was once bitten by a dog.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“I packed you a sandwich, Ida,” said Dad. “And a second one, in case somebody there has none.”",
+      "a": "He hopes that Ida will find a friend.",
+      "no": {
+       "He made too much food by mistake.": "stops-at-the-words",
+       "Ida had no friends at her old school.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“The others are faster,” said the boy and tied his laces for the fourth time.",
+      "a": "He is nervous before the race.",
+      "no": {
+       "His laces are too short.": "stops-at-the-words",
+       "He has lost every race so far.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Of course you can have my room,” said Paul, and carried out his things, one by one, very slowly.",
+      "a": "He does not like giving it up.",
+      "no": {
+       "His things are very heavy.": "stops-at-the-words",
+       "He plans to take revenge later.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“I have read your story,” said the teacher. “Twice.” She did not put it on the pile with the others.",
+      "a": "It has made an impression on her.",
+      "no": {
+       "She lost her place the first time.": "stops-at-the-words",
+       "She will have it printed.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Grandpa looked at the empty hook. “He was a good dog,” he said, “he never needed a leash.”",
+      "a": "He misses the dog.",
+      "no": {
+       "He is looking for a leash.": "stops-at-the-words",
+       "He will not get over it.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“You two have a lot to talk about,” said Nora, picked up her tray and sat down somewhere else.",
+      "a": "She feels left out.",
+      "no": {
+       "She wants a table to eat at.": "stops-at-the-words",
+       "She has quarreled with both.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“My brother? He is an engineer,” said the waiter. “In the capital. With an office.” He wiped the clean table again.",
+      "a": "He compares himself with his brother.",
+      "no": {
+       "He is praising life in the capital.": "stops-at-the-words",
+       "He hates his brother.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“That is how we have always done it,” said the old baker, and stepped between the new machine and the dough.",
+      "a": "He does not want the new machine.",
+      "no": {
+       "He wants to stand in the light.": "stops-at-the-words",
+       "He will smash the machine at night.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“It is only a cup,” said Mrs. Ito. She kept the smallest piece.",
+      "a": "The cup meant something to her.",
+      "no": {
+       "She collects small pieces.": "stops-at-the-words",
+       "It was from her dead husband.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“I will take the stairs,” said Milo when he saw who was in the elevator.",
+      "a": "He wants to avoid that person.",
+      "no": {
+       "He likes to climb stairs.": "stops-at-the-words",
+       "He owes that person some money.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“You drive,” said the sister, and threw him the keys to her new car.",
+      "a": "She trusts him.",
+      "no": {
+       "She does not like driving.": "stops-at-the-words",
+       "She is giving him the car.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Was he here?” asked Mother. There were two glasses on the table. “Who?” said Jule.",
+      "a": "Jule does not want to talk of it.",
+      "no": {
+       "Jule has not heard the question.": "stops-at-the-words",
+       "Jule is secretly engaged.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“You can throw them away now,” said the runner about the shoes. Then she took them out of the trash and set them by the door.",
+      "a": "It is hard for her to stop running.",
+      "no": {
+       "She has to clean the shoes.": "stops-at-the-words",
+       "She will win the race again next year.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The king read the list of the lost and asked for one more candle. “It is dark,” he said. It was noon.",
+      "a": "The list weighs on him.",
+      "no": {
+       "The hall has no windows.": "stops-at-the-words",
+       "He is losing his eyesight.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“You are just like your father,” said Grandma, and put the biggest piece of cake on his plate.",
+      "a": "She means it kindly.",
+      "no": {
+       "She compares two faces.": "stops-at-the-words",
+       "His father is dead.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“I am not looking at anything,” said the boy in front of the bicycle shop.",
+      "a": "He longs for a bicycle.",
+      "no": {
+       "He is looking at nothing.": "stops-at-the-words",
+       "He wants to steal one.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“There is no hurry,” wrote Aunt Rosa, and she wrote it three times on one page.",
+      "a": "It is urgent to her.",
+      "no": {
+       "She has plenty of time.": "stops-at-the-words",
+       "She is in great danger.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“We will not mention the vase,” said the father. Everybody at the table looked at Leni.",
+      "a": "They think that she broke it.",
+      "no": {
+       "They do not like the vase.": "stops-at-the-words",
+       "She breaks something every week.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“The seat is taken,” said the woman on the train and put her hand on her bag beside her.",
+      "a": "She wants to sit alone.",
+      "no": {
+       "Her bag has a ticket.": "stops-at-the-words",
+       "She is running from somebody.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“Play something merry,” said the captain. He turned to the wall so that the crew could not see his face.",
+      "a": "He is hiding that he is sad.",
+      "no": {
+       "He listens better that way.": "stops-at-the-words",
+       "The ship is about to sink.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“I found it in the street,” said the thief. The purse was dry, and it had rained all day.",
+      "a": "He is lying about the purse.",
+      "no": {
+       "He has a dry coat.": "stops-at-the-words",
+       "He has robbed many people.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“You could have asked me,” said Yara. She was holding the tickets with only two names on them.",
+      "a": "She is hurt that she was not asked.",
+      "no": {
+       "She wants to print new tickets.": "stops-at-the-words",
+       "She has had enough of both for good.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“Good, that is that, then,” said the carpenter, ran his hand over the finished table and stayed standing there.",
+      "a": "He does not like to let it go.",
+      "no": {
+       "He is looking for a mistake.": "stops-at-the-words",
+       "He will keep it in secret.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“I did not even want to win,” said Kofi. He knew by heart how many points he had been short.",
+      "a": "Losing bothers him.",
+      "no": {
+       "He is good with numbers.": "stops-at-the-words",
+       "He has been cheated.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“Your friend may stay for supper, too,” said the mother and took the good plates from the cupboard.",
+      "a": "She is pleased about the guest.",
+      "no": {
+       "The other plates are dirty.": "stops-at-the-words",
+       "She wants to impress a rich family.": "goes-beyond-the-signs"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“Then I will know next time,” said the new girl. She had pressed the paper with the wrong answers very small in her hand.",
+      "a": "She is ashamed of her mistakes.",
+      "no": {
+       "She is saving paper.": "stops-at-the-words",
+       "She has to change schools again.": "goes-beyond-the-signs"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "too-much-too-little",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "“It is raining,” said Ute and shut the window.",
+      "r": "1 “Ute is shutting out the whole world.”\n2 “She has never been happy.”\n3 “It is raining.”",
+      "x": "here perhaps nothing more is meant"
+     },
+     {
+      "t": "“Keep the umbrella,” said Ute. “You can bring it back some time.” Outside the sun was shining.",
+      "r": "1 “It is about the weather.”\n2 “Ute wants to see him again.”\n3 “Ute has been secretly in love with him for years.”",
+      "x": "the sun makes the umbrella needless; what is left is the wish that he will come back"
+     },
+     {
+      "t": "“My son writes every week,” said the old man. The mailman, who had brought him nothing since spring, nodded.",
+      "r": "1 “The son writes every week.”\n2 “The son is in prison.”\n3 “The old man is ashamed that nobody writes, and the mailman spares him.”",
+      "x": "the mailman knows better and nods; that is kindness"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the lines: {t} | three readings:\n{r}",
+   "ask": "which sign in the lines carries each reading? write it beside it | cross out what has no sign; one view: {x} | write the best reading in the form “probably ..., because ...” | add one sentence to the lines that makes one of the crossed-out readings right | when does it do harm to read too much into real people? one can ask them",
+   "watch": [
+    {
+     "see": "you find something behind every sentence",
+     "means": "sometimes a window is a window",
+     "next": "ask what would be missing if you took it literally"
+    },
+    {
+     "see": "you say “that is only a guess” to everything",
+     "means": "a guess with two signs is a good reading",
+     "next": "write “because” and name the signs"
+    },
+    {
+     "see": "a partner reads it differently",
+     "means": "both may be right if both have signs",
+     "next": "compare the signs, not the feelings"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "never-say-it",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "u": "one of them is moving away tomorrow",
+      "o": "a sandwich"
+     },
+     {
+      "u": "one of them knows who broke the instrument",
+      "o": "the weather"
+     },
+     {
+      "u": "both want the same part in the play",
+      "o": "a pair of shoes"
+     },
+     {
+      "u": "one of them wants to make up and does not know how",
+      "o": "a bicycle bell"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "what is not said: {u} | what they talk about: {o}",
+   "ask": "write a talk of ten lines; the unsaid thing may not be named by anyone | put in one deed that does not go with the words | put in one question that gets no answer | write a second version in which somebody says it straight out | which version is stronger? sometimes it is the second | give a partner the first version, and ask what is going on; alone, read it again after a day",
+   "watch": [
+    {
+     "see": "nobody can guess it",
+     "means": "you know it, the reader does not",
+     "next": "make one sign plainer; do not add an explanation"
+    },
+    {
+     "see": "the narrator gives it away: “she was sad because ...”",
+     "means": "then it is no longer subtext",
+     "next": "take the sentence out"
+    },
+    {
+     "see": "they talk in riddles",
+     "means": "real people leave things out quite simply",
+     "next": "let them talk about {o} as if nothing were wrong"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

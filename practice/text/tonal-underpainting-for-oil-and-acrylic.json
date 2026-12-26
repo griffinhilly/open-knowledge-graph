@@ -1,0 +1,195 @@
+{
+ "title": "Underpainting: light and dark first",
+ "intro": "You are learning to settle light and dark in one color first. Then you plan what thin layers of color will do to it.",
+ "errors": {
+  "forgets-the-layers": {
+   "means": "You may be taking the tone underneath for the final tone, because it is what you see now.",
+   "next": "Ask yourself: how many layers still come?"
+  },
+  "layer-makes-lighter": {
+   "means": "You may expect a see-through layer to lighten, because the paint in the jar looks light.",
+   "next": "Ask yourself: can light pass through paint and come back stronger?"
+  },
+  "hides-the-map": {
+   "means": "You may be covering the underpainting with thick paint, because strong color looks finished.",
+   "next": "Ask yourself: what is left to be seen of the plan?"
+  },
+  "too-much-too-soon": {
+   "means": "You may be putting in detail or color too early, because details are fun.",
+   "next": "Ask yourself: is light and dark settled?"
+  },
+  "wrong-material": {
+   "means": "You may be taking a wrong paint, thinner or order because books name it.",
+   "next": "Ask yourself: what does the label say, and what lies on what?"
+  },
+  "tone-as-f": {
+   "means": "You may think that it fits because the numbers look alike.",
+   "next": "Ask yourself: tone underneath and layers: what do they make together?"
+  },
+  "tone-as-h": {
+   "means": "You may expect it to end too light because the underlayer is lighter than the goal, as it should be.",
+   "next": "Ask yourself: did you count all the layers?"
+  },
+  "tone-as-d": {
+   "means": "You may expect it to end too dark because layers do darken.",
+   "next": "Ask yourself: is the sum really above the goal?"
+  }
+ },
+ "tasks": {
+  "does-the-plan-reach-the-goal": {
+   "title": "Does the plan reach the goal?",
+   "about": "This checks that you can work out where tone and layers end up."
+  },
+  "think-backward": {
+   "title": "Think backward",
+   "about": "This checks that you can plan an underpainting from the goal."
+  },
+  "a-strip-before-the-picture": {
+   "title": "A strip before the picture",
+   "materials": "white cardboard, one dark water-based color, a second see-through color, a flat brush, a wide jar of water marked “paint”, pencil, newspaper under it",
+   "setup": "Dark color: {a}; second color: {b}",
+   "say": "Lay down newspaper. Paint nine boxes with the dark color, from nearly paper white to as dark as it gets, and number them. Let them dry. Paint a thin band of the second color, with much water, across the lower half of all nine. Let it dry. Add a second band across the lowest quarter. How many boxes darker does one layer look? And two? Write your own rule: “With my paint, one layer is about … steps.” Wash your hands.",
+   "watch": [
+    {
+     "see": "If the band hides the boxes.",
+     "means": "The paint is too thick.",
+     "next": "More water, less paint."
+    },
+    {
+     "see": "If the boxes smear.",
+     "means": "They were still damp.",
+     "next": "Wait until the shine is gone, then ten more minutes."
+    },
+    {
+     "see": "If boxes 5 to 9 look alike.",
+     "means": "The paint got dark too quickly.",
+     "next": "Take less paint for each box on a new strip."
+    }
+   ],
+   "safety": "Paint only with the AP seal, the words “conforms to ASTM D4236” and no warning on the label. Paint is not for eating. Cover cuts first.\nNever put the brush in your mouth or shape its tip with your lips.\nPut paint water in a wide, marked jar that nobody drinks from. Keep food and drinks off the table, and pour the water away right after.\nWash your hands with soap and water, never with thinner.\nUse no solvent or thinner at all, also none that is “odorless”. Use no powder pigments and no spray. Stir in no gels or other mediums, only water.\nReal oil paint is not used on this card, also not the kind that mixes with water."
+  },
+  "backward-from-the-goal": {
+   "title": "Backward from the goal",
+   "materials": "the strip from the first card or our rule, paper, cardboard, water-based paint, water, brush",
+   "setup": "Subject: {x}",
+   "say": "Sketch the subject with three large shapes and write the goal tone into each. Choose a see-through color and the number of layers for each shape, none to three. Work backward: goal minus layers, and write the tone for underneath beside it. Paint the underpainting in one color and let it dry. Squint. Do you still know what is what? If not, change it now. Lay the layers, each one after the last is dry. Compare with the goals. Which shape missed its goal, and by how much?",
+   "watch": [
+    {
+     "see": "If a number below 1 comes out.",
+     "means": "That shape is too light for so many layers.",
+     "next": "Take fewer layers there."
+    },
+    {
+     "see": "If everything ended too dark.",
+     "means": "Paint dries, and layers add up.",
+     "next": "Begin one step lighter next time."
+    },
+    {
+     "see": "If the picture is dull but the tones fit.",
+     "means": "Then only the color is left to try.",
+     "next": "Try another see-through color on a scrap."
+    }
+   ],
+   "safety": "Paint only with the AP seal, the words “conforms to ASTM D4236” and no warning on the label. Paint is not for eating. Cover cuts first.\nNever put the brush in your mouth or shape its tip with your lips.\nPut paint water in a wide, marked jar that nobody drinks from. Keep food and drinks off the table, and pour the water away right after.\nWash your hands with soap and water, never with thinner.\nUse no solvent or thinner at all, also none that is “odorless”. Use no powder pigments and no spray. Stir in no gels or other mediums, only water.\nReal oil paint is not used on this card, also not the kind that mixes with water."
+  }
+ },
+ "lines": {
+  "tone": "Tones: 1 = white, 9 = black. Our rule: each see-through layer makes it one step darker. Where does this plan end? Tap one. Then tap the check mark.",
+  "tone.f": "Tone underneath and number of layers together give the goal.",
+  "tone.h": "It ends at a smaller number than the goal.",
+  "tone.d": "It ends at a larger number than the goal. A layer cannot take it back.",
+  "tone.w1": "3 and 2 make 5. That is the goal.",
+  "tone.w2": "5 and 3 make 8. That is the goal.",
+  "tone.w3": "2 and 1 make 3. That is the goal.",
+  "tone.w4": "4 and 4 make 8. That is the goal.",
+  "tone.w5": "6 and 2 make 8. That is the goal.",
+  "tone.w6": "1 and 3 make 4. That is the goal.",
+  "tone.w7": "7 and 1 make 8. That is the goal.",
+  "tone.w8": "2 and 4 make 6. That is the goal.",
+  "tone.w9": "5 and 1 make 6. That is the goal.",
+  "tone.w10": "1 and 2 make 3. That is the goal.",
+  "tone.w11": "4 and 3 make 7. That is the goal.",
+  "tone.w12": "2 and 2 make 4. The goal is 6, so it ends 2 steps too light.",
+  "tone.w13": "3 and 1 make 4. The goal is 5, so it ends 1 step too light.",
+  "tone.w14": "5 and 1 make 6. The goal is 8, so it ends 2 steps too light.",
+  "tone.w15": "1 and 3 make 4. The goal is 7, so it ends 3 steps too light.",
+  "tone.w16": "4 and 3 make 7. The goal is 8, so it ends 1 step too light.",
+  "tone.w17": "6 and 1 make 7. The goal is 9, so it ends 2 steps too light.",
+  "tone.w18": "2 and 3 make 5. The goal is 6, so it ends 1 step too light.",
+  "tone.w19": "1 and 1 make 2. The goal is 4, so it ends 2 steps too light.",
+  "tone.w20": "3 and 4 make 7. The goal is 8, so it ends 1 step too light.",
+  "tone.w21": "4 and 2 make 6. The goal is 9, so it ends 3 steps too light.",
+  "tone.w22": "5 and 2 make 7. The goal is 8, so it ends 1 step too light.",
+  "tone.w23": "4 and 2 make 6. The goal is 5, so it ends 1 step too dark.",
+  "tone.w24": "6 and 3 make 9. The goal is 7, so it ends 2 steps too dark.",
+  "tone.w25": "3 and 3 make 6. The goal is 5, so it ends 1 step too dark.",
+  "tone.w26": "7 and 2 make 9. The goal is 8, so it ends 1 step too dark.",
+  "tone.w27": "5 and 3 make 8. The goal is 5, so it ends 3 steps too dark.",
+  "tone.w28": "2 and 2 make 4. The goal is 3, so it ends 1 step too dark.",
+  "tone.w29": "8 and 1 make 9. The goal is 7, so it ends 2 steps too dark.",
+  "tone.w30": "3 and 4 make 7. The goal is 5, so it ends 2 steps too dark.",
+  "tone.w31": "6 and 1 make 7. The goal is 6, so it ends 1 step too dark.",
+  "tone.w32": "4 and 4 make 8. The goal is 5, so it ends 3 steps too dark.",
+  "tone.w33": "5 and 2 make 7. The goal is 5, so it ends 2 steps too dark.",
+  "think.i1": "Which tone goes underneath? Tap one. Then tap the check mark.",
+  "think.i1.why": "7 minus 3 is 4. You plan backward from the goal.",
+  "think.i2": "What can see-through layers do here? Tap one. Then tap the check mark.",
+  "think.i2.why": "They only take light away. An opaque light tone over it would help, and then you go on.",
+  "think.i3": "What is left of the difference, by our rule? Tap one. Then tap the check mark.",
+  "think.i3.why": "2 becomes 3 and 5 becomes 6. The map stays readable under the color.",
+  "think.i4": "What becomes of the map? Tap one. Then tap the check mark.",
+  "think.i4.why": "Opaque paint hides what lies under it. Then you have to paint light and dark anew.",
+  "think.i5": "What do you expect? Tap one. Then tap the check mark.",
+  "think.i5.why": "Both colors work along. Which paints you have decides how it looks, so make a test strip.",
+  "think.i6": "Who is right? Tap one. Then tap the check mark.",
+  "think.i6.why": "The strips show how they differ. What you prefer for this picture is your choice.",
+  "think.i7": "What comes first? Tap one. Then tap the check mark.",
+  "think.i7.why": "Large light and dark areas are the map. Small things follow, and later layers cover some of them anyway.",
+  "think.i8": "Is that needed? Tap one. Then tap the check mark.",
+  "think.i8.why": "Some painters go far, others stop early. Detail costs time and may vanish under the layers.",
+  "think.i9": "Does this order hold? Tap one. Then tap the check mark.",
+  "think.i9.why": "Oil holds on dry acrylic. Acrylic on oil may come off later.",
+  "think.i10": "What do you take instead? Tap one. Then tap the check mark.",
+  "think.i10.why": "Thinners harm by their vapor, even without a smell. Water-based paint shows the same idea.",
+  "think.i11": "Which one do you use? Tap one. Then tap the check mark.",
+  "think.i11.why": "Read the label and take the one without a warning. A student brown does the same job here.",
+  "think.i12": "What do you do? Tap one. Then tap the check mark.",
+  "think.i12.why": "Powder can be breathed in, and nobody knows what is in it.",
+  "think.i13": "What is likely to happen? Tap one. Then tap the check mark.",
+  "think.i13.why": "Each layer must be dry first. Touch the edge with a dry finger, or wait a while longer.",
+  "think.i14": "What does B’s way make easier? Tap one. Then tap the check mark.",
+  "think.i14.why": "Both ways lead to pictures. B does not have to judge tone and color at once.",
+  "think.i15": "How can this sentence be saved? Tap one. Then tap the check mark.",
+  "think.i15.why": "Others used brown, several colors, or none at all. “All” needs only one exception to fall.",
+  "think.i16": "What is it called? Tap one. Then tap the check mark.",
+  "think.i16.why": "The word comes from French “gris”, gray. Verdaccio is the greenish kind.",
+  "think.i17": "What do you change before any color comes? Tap one. Then tap the check mark.",
+  "think.i17.why": "If it cannot be read now, color will not save it.",
+  "think.i18": "What are they now, by our rule? Tap one. Then tap the check mark.",
+  "think.i18.why": "Each goes one step darker. The order stays the same.",
+  "think.i19": "What goes underneath? Tap one. Then tap the check mark.",
+  "think.i19.why": "Goal minus layers: 4 minus 2 and 8 minus 3. The moon gets no layer at all.",
+  "think.i20": "What do you use for your picture? Tap one. Then tap the check mark.",
+  "think.i20.why": "The rule is only a help for planning. Your paint and your water decide.",
+  "think.i21": "What will go wrong? Tap one. Then tap the check mark.",
+  "think.i21.why": "Two more steps make 8. Begin with 4.",
+  "think.i22": "What do you do with that place? Tap one. Then tap the check mark.",
+  "think.i22.why": "The paper is the lightest thing you have. Each layer takes some of its light.",
+  "think.i23": "In which order does Mia work? Tap one. Then tap the check mark.",
+  "think.i23.why": "From plan to detail. Under the color, the tones still show.",
+  "think.i24": "What does it mean? Tap one. Then tap the check mark.",
+  "think.i24.why": "Lean paint dries sooner. If it lay on top, it could crack while the lower layer still moves. For you this is only to know.",
+  "think.i25": "Why might a painter want the green-gray below? Tap one. Then tap the check mark.",
+  "think.i25.why": "Such underpaintings can be seen in old Italian pictures where the upper layer has faded.",
+  "think.i26": "What can you finish? Tap one. Then tap the check mark.",
+  "think.i26.why": "One color is enough to show light, form and depth. Such a study can stay as it is.",
+  "think.i27": "What will you see in your underpainting? Tap one. Then tap the check mark.",
+  "think.i27.why": "Same tone, no edge. You may leave it lost, or make the table a little lighter on purpose.",
+  "think.i28": "Why is that a weak plan with see-through layers? Tap one. Then tap the check mark.",
+  "think.i28.why": "Only opaque paint could cover them. It is less work to settle the tones first.",
+  "think.i29": "What will the picture be like in the dark places? Tap one. Then tap the check mark.",
+  "think.i29.why": "Little light comes back from the dark gray. So the yellow has little to shine with.",
+  "think.i30": "Which is right? Tap one. Then tap the check mark.",
+  "think.i30.why": "Two jars side by side get mixed up. Wash your hands before you drink or eat."
+ }
+}

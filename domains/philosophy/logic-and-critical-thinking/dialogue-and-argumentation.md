@@ -105,4 +105,4 @@ Talks have different aims. You may want to find something out, to agree on somet
 
 You can also stop well. Try “Let us look it up” or “We see it differently, and that is all right.”
 
-There is a limit. Insults and threats need no answer. You may leave, and it is not your fault. If it happens online, keep the messages, report the account, then block it. Tell an adult you trust today. Call 911 if there is danger now.
+There is a limit. Insults and threats need no answer. You may leave, and it is not your fault. If it happens online, keep the messages, report the account, then block it. Tell an adult you trust right away. Call 911 if there is danger now.

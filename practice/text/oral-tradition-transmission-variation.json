@@ -105,7 +105,7 @@
   }
  },
  "lines": {
-  "tool": "What is at work in this line?",
+  "tool": "What is at work in this line? Tap one. Then tap the check mark.",
   "tool.f": "A few words come back in the same form and fill a place in the line.",
   "tool.s": "The order of events repeats, so that teller and listener know what comes.",
   "tool.x": "The aim is that nothing changes, and there is a way to notice it.",
@@ -146,7 +146,7 @@
   "tool.w34": "Today comes into the tale.",
   "tool.w35": "The teller fits the hero to the listeners.",
   "tool.w36": "An addition for these listeners.",
-  "who": "For whom is this true: the singer who builds the tale anew, the reciter who keeps every word, or both?",
+  "who": "For whom is this true: the singer who builds the tale anew, the reciter who keeps every word, or both? Tap one. Then tap the check mark.",
   "who.s": "The words may differ from one evening to the next.",
   "who.r": "A changed word is a mistake here.",
   "who.b": "It follows from working with voice and memory, whatever the aim.",

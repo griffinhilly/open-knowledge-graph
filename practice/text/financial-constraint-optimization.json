@@ -1,0 +1,258 @@
+{
+ "title": "The best mix within limits",
+ "intro": "You are learning to plan when money or time is limited. There is a goal, there are choices and there are limits.",
+ "errors": {
+  "over-the-limit": {
+   "means": "You may have gone over the limit.",
+   "next": "Add up the prices first."
+  },
+  "dearest-first": {
+   "means": "You may have taken the most expensive thing first.",
+   "next": "Would two smaller ones bring more together?"
+  },
+  "leaves-points-behind": {
+   "means": "You may have stopped at a mix that fits but brings fewer points than another.",
+   "next": "Is there another one with more points?"
+  },
+  "forgets-one-cost": {
+   "means": "You may have left out one cost.",
+   "next": "Tick each number."
+  },
+  "gives-the-costs": {
+   "means": "You may have given the costs, not what is left.",
+   "next": "What is there, less these costs?"
+  },
+  "gives-what-is-there": {
+   "means": "You may have given what is there before anything comes off.",
+   "next": "What comes off?"
+  },
+  "forgets-the-reserve": {
+   "means": "You may have spent the part that was to be kept back.",
+   "next": "How much was to be kept back?"
+  },
+  "sign-turned": {
+   "means": "You may have turned room and gap round.",
+   "next": "Which one is larger?"
+  },
+  "moves-the-fixed": {
+   "means": "You may have moved a limit that stands fast.",
+   "next": "Who could change it this week?"
+  },
+  "fixes-the-movable": {
+   "means": "You may think that a habit cannot change.",
+   "next": "Who said that it has to be so?"
+  },
+  "cuts-the-basics": {
+   "means": "You may have treated food, warmth or medicine as a number to cut.",
+   "next": "What happens to people if it falls?"
+  },
+  "blames-the-person": {
+   "means": "You may have blamed the person when the sum itself does not fit.",
+   "next": "Do the basics fit into the sum at all?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again: what follows from it?"
+  },
+  "goalfenceorgate-as-h": {
+   "means": "You may think that every limit is a wall.",
+   "next": "Who could change it by the end of the month?"
+  },
+  "goalfenceorgate-as-s": {
+   "means": "You may think that every limit can be moved if you only ask.",
+   "next": "Who has set it, and could one ask?"
+  },
+  "goalfenceorgate-as-g": {
+   "means": "You may think that every wish is the goal.",
+   "next": "Does it say what “best” means here?"
+  }
+ },
+ "tasks": {
+  "goal-fence-or-gate": {
+   "title": "Goal or limit?",
+   "about": "This checks that you can tell a goal from a limit, and a fixed limit from a movable one."
+  },
+  "best-mix-room-and-gap": {
+   "title": "Best mix, room and gap",
+   "about": "This checks that you can work out the best mix and what is left or missing."
+  },
+  "tight-but-how": {
+   "title": "Tight, but how?",
+   "about": "This checks that you can say what a plan has missed."
+  },
+  "pack-the-best-day": {
+   "title": "Pack the best day",
+   "materials": "Paper, scissors and a pencil.",
+   "setup": "An invented group plans a day. Limits:\n{l}",
+   "say": "1. Write each thing on a slip, with its price and its points:\n{p}\n2. Find a mix that keeps all limits, and write down its points.\n3. Look for a better one. Write each try down, also the bad ones.\n4. Compare:\n{k}\n5. Now move one limit a little. Does a better mix appear?\n6. Give your own points to the things. What is the best mix now?\n7. Write one sentence: what do the points not know?",
+   "watch": [
+    {
+     "see": "If you began with the most points:",
+     "means": "Many people do.",
+     "next": "See what else would fit if this one stayed out."
+    },
+    {
+     "see": "If one limit is kept and one is broken:",
+     "means": "All limits hold at the same time.",
+     "next": "Write both sums under each try."
+    },
+    {
+     "see": "If your best mix is not the one in the answer:",
+     "means": "You may have found something.",
+     "next": "Check the sums, and if they are right, write it down."
+    },
+    {
+     "see": "If moving the limit changed nothing:",
+     "means": "That is a finding.",
+     "next": "Look for the other limit that holds you back."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "boat ride 20, 9 points; museum 15, 8; ice cream 5, 4; ball game 10, 5": "Boat ride 20, 9 points.\nMuseum 15, 8.\nIce cream 5, 4.\nBall game 10, 5.",
+    "climbing hall 25, 10 points; swimming 15, 7; lunch 15, 8; cards 5, 2": "Climbing hall 25, 10 points.\nSwimming 15, 7.\nLunch 15, 8.\nCards 5, 2.",
+    "cinema 12, 7 points; bus to the lake 8, 6; picnic 10, 6; kite 6, 2": "Cinema 12, 7 points.\nBus to the lake 8, 6.\nPicnic 10, 6.\nKite 6, 2.",
+    "zoo 15, 3 hours, 9 points; minigolf 10, 1 hour, 5; hike 0, 3 hours, 7; pizza 10, 1 hour, 6": "Zoo 15, 3 hours, 9 points.\nMinigolf 10, 1 hour, 5.\nHike 0, 3 hours, 7.\nPizza 10, 1 hour, 6.",
+    "concert 35, 11 points; paint and paper 20, 8; pancakes 15, 6; games night 10, 5": "Concert 35, 11 points.\nPaint and paper 20, 8.\nPancakes 15, 6.\nGames night 10, 5."
+   }
+  }
+ },
+ "lines": {
+  "goalfenceorgate": "An invented person plans this month. What is this in the plan? Tap one. Then tap the check mark.",
+  "goalfenceorgate.h": "Nobody in the scene can move it now.",
+  "goalfenceorgate.s": "It is a habit, a wish or an agreement.",
+  "goalfenceorgate.g": "It says what should come out as large or as small as possible.",
+  "bestmixroomandgap.i1": "What is the highest number of points within the budget? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i1.why": "The best mix is paint, a ball and a kite: it costs 45 dollars and brings 22 points.",
+  "bestmixroomandgap.i2": "How much room is left for choices? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i2.why": "1,100 plus 400 is 1,500.\n1,500 plus 140 is 1,640.\n1,640 plus 20 is 1,660.\n1,900 less 1,660 is 240.",
+  "bestmixroomandgap.i3": "How much is missing, however one plans? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i3.why": "760 plus 560 is 1,320.\n1,320 plus 200 is 1,520.\n1,520 less 1,480 is 40.",
+  "bestmixroomandgap.i4": "What is the highest number of points within the budget? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i4.why": "The best mix is games and lamps: it costs 25 dollars and brings 13 points.",
+  "bestmixroomandgap.i5": "How much room is left for choices? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i5.why": "500 plus 400 is 900.\n900 plus 120 is 1,020.\n1,020 plus 30 is 1,050.\n1,400 less 1,050 is 350.",
+  "bestmixroomandgap.i6": "How much is missing, however one plans? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i6.why": "840 plus 360 is 1,200.\n1,200 plus 100 is 1,300.\n1,300 less 1,080 is 220.",
+  "bestmixroomandgap.i7": "What is the highest number of points within the budget? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i7.why": "The best mix is a map and ropes: it costs 35 dollars and brings 16 points.",
+  "bestmixroomandgap.i8": "How much room is left for choices? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i8.why": "1,100 plus 425 is 1,525.\n1,525 plus 160 is 1,685.\n1,685 plus 140 is 1,825.\n2,150 less 1,825 is 325.",
+  "bestmixroomandgap.i9": "How much is missing, however one plans? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i9.why": "680 plus 540 is 1,220.\n1,220 plus 140 is 1,360.\n1,360 less 880 is 480.",
+  "bestmixroomandgap.i10": "What is the highest number of points within the budget? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i10.why": "The best mix is paint and a kite: it costs 25 dollars and brings 11 points.",
+  "bestmixroomandgap.i11": "How much room is left for choices? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i11.why": "500 plus 150 is 650.\n650 plus 90 is 740.\n740 plus 100 is 840.\n2,350 less 840 is 1,510.",
+  "bestmixroomandgap.i12": "How much is missing, however one plans? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i12.why": "1,080 plus 500 is 1,580.\n1,580 plus 200 is 1,780.\n1,780 less 1,520 is 260.",
+  "bestmixroomandgap.i13": "What is the highest number of points within the budget? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i13.why": "The best mix is music, cakes and games: it costs 50 dollars and brings 20 points.",
+  "bestmixroomandgap.i14": "How much room is left for choices? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i14.why": "900 plus 525 is 1,425.\n1,425 plus 110 is 1,535.\n1,535 plus 100 is 1,635.\n1,900 less 1,635 is 265.",
+  "bestmixroomandgap.i15": "How much is missing, however one plans? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i15.why": "1,060 plus 200 is 1,260.\n1,260 plus 60 is 1,320.\n1,320 less 840 is 480.",
+  "bestmixroomandgap.i16": "What is the highest number of points within the budget? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i16.why": "The best mix is a tent and a map: it costs 35 dollars and brings 11 points.",
+  "bestmixroomandgap.i17": "How much room is left for choices? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i17.why": "350 plus 350 is 700.\n700 plus 20 is 720.\n720 plus 50 is 770.\n2,650 less 770 is 1,880.",
+  "bestmixroomandgap.i18": "How much is missing, however one plans? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i18.why": "820 plus 400 is 1,220.\n1,220 plus 160 is 1,380.\n1,380 less 980 is 400.",
+  "bestmixroomandgap.i19": "What is the highest number of points within the budget? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i19.why": "The best mix is paint, a ball and a kite: it costs 45 dollars and brings 21 points.",
+  "bestmixroomandgap.i20": "How much room is left for choices? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i20.why": "450 plus 150 is 600.\n600 plus 50 is 650.\n650 plus 40 is 690.\n2,400 less 690 is 1,710.",
+  "bestmixroomandgap.i21": "How much is missing, however one plans? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i21.why": "1,020 plus 260 is 1,280.\n1,280 plus 40 is 1,320.\n1,320 less 940 is 380.",
+  "bestmixroomandgap.i22": "What is the highest number of points within the budget? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i22.why": "The best mix is cakes and games: it costs 45 dollars and brings 13 points.",
+  "bestmixroomandgap.i23": "How much room is left for choices? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i23.why": "600 plus 450 is 1,050.\n1,050 plus 180 is 1,230.\n1,230 plus 150 is 1,380.\n1,550 less 1,380 is 170.",
+  "bestmixroomandgap.i24": "How much is missing, however one plans? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i24.why": "1,020 plus 420 is 1,440.\n1,440 plus 40 is 1,480.\n1,480 less 1,220 is 260.",
+  "bestmixroomandgap.i25": "What is the highest number of points within the budget? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i25.why": "The best mix is a tent, a map and ropes: it costs 50 dollars and brings 22 points.",
+  "bestmixroomandgap.i26": "How much room is left for choices? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i26.why": "1,050 plus 175 is 1,225.\n1,225 plus 20 is 1,245.\n1,245 plus 40 is 1,285.\n2,000 less 1,285 is 715.",
+  "bestmixroomandgap.i27": "How much is missing, however one plans? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i27.why": "800 plus 560 is 1,360.\n1,360 plus 40 is 1,400.\n1,400 less 1,140 is 260.",
+  "bestmixroomandgap.i28": "What is the highest number of points within the budget? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i28.why": "The best mix is a ball and a kite: it costs 30 dollars and brings 21 points.",
+  "bestmixroomandgap.i29": "How much room is left for choices? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i29.why": "300 plus 350 is 650.\n650 plus 190 is 840.\n840 plus 90 is 930.\n2,550 less 930 is 1,620.",
+  "bestmixroomandgap.i30": "How much is missing, however one plans? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i30.why": "540 plus 360 is 900.\n900 plus 140 is 1,040.\n1,040 less 860 is 180.",
+  "bestmixroomandgap.i31": "What is the highest number of points within the budget? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i31.why": "The best mix is music and lamps: it costs 45 dollars and brings 20 points.",
+  "bestmixroomandgap.i32": "How much room is left for choices? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i32.why": "950 plus 400 is 1,350.\n1,350 plus 120 is 1,470.\n1,470 plus 30 is 1,500.\n1,550 less 1,500 is 50.",
+  "bestmixroomandgap.i33": "How much is missing, however one plans? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i33.why": "880 plus 280 is 1,160.\n1,160 plus 80 is 1,240.\n1,240 less 1,040 is 200.",
+  "bestmixroomandgap.i34": "What is the highest number of points within the budget? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i34.why": "The best mix is a tent and a picnic: it costs 15 dollars and brings 12 points.",
+  "bestmixroomandgap.i35": "How much room is left for choices? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i35.why": "750 plus 550 is 1,300.\n1,300 plus 30 is 1,330.\n1,330 plus 20 is 1,350.\n2,800 less 1,350 is 1,450.",
+  "bestmixroomandgap.i36": "How much is missing, however one plans? Tap one. Then tap the check mark.",
+  "bestmixroomandgap.i36.why": "680 plus 320 is 1,000.\n1,000 plus 160 is 1,160.\n1,160 less 980 is 180.",
+  "tightbuthow.i1": "Which mix is better? Tap one. Then tap the check mark.",
+  "tightbuthow.i1.why": "15 plus 15 is 30.\n7 plus 6 is 13.",
+  "tightbuthow.i2": "What does the sum say? Tap one. Then tap the check mark.",
+  "tightbuthow.i2.why": "1,050 less 900 is 150.\nHelp or more money is needed, and asking is right.",
+  "tightbuthow.i3": "What went wrong with her goal? Tap one. Then tap the check mark.",
+  "tightbuthow.i3.why": "The least money is not the same as the best life.",
+  "tightbuthow.i4": "Which is cheaper for him? Tap one. Then tap the check mark.",
+  "tightbuthow.i4.why": "14 times 2.50 is 35.",
+  "tightbuthow.i5": "Which is cheaper now? Tap one. Then tap the check mark.",
+  "tightbuthow.i5.why": "20 times 2.50 is 50, and the pass costs 45.",
+  "tightbuthow.i6": "What was taken for a wall? Tap one. Then tap the check mark.",
+  "tightbuthow.i6.why": "It may be movable. Asking costs nothing.",
+  "tightbuthow.i7": "Which one can she take? Tap one. Then tap the check mark.",
+  "tightbuthow.i7.why": "The large one is cheaper by the pound, but it does not fit into her week.",
+  "tightbuthow.i8": "What did the plan lack? Tap one. Then tap the check mark.",
+  "tightbuthow.i8.why": "A bit of slack is a part of a good plan.",
+  "tightbuthow.i9": "Who has the right points? Tap one. Then tap the check mark.",
+  "tightbuthow.i9.why": "Points say what matters to a person.",
+  "tightbuthow.i10": "What is wrong with this plan? Tap one. Then tap the check mark.",
+  "tightbuthow.i10.why": "One can work on it, but this month has 1,500.",
+  "tightbuthow.i11": "What did they measure badly? Tap one. Then tap the check mark.",
+  "tightbuthow.i11.why": "Food that stays on the plate is no meal.",
+  "tightbuthow.i12": "Does it fit? Tap one. Then tap the check mark.",
+  "tightbuthow.i12.why": "All limits hold at once.",
+  "tightbuthow.i13": "What does that show? Tap one. Then tap the check mark.",
+  "tightbuthow.i13.why": "Perhaps it was time or room.",
+  "tightbuthow.i14": "How many are there, with “nothing” as one of them? Tap one. Then tap the check mark.",
+  "tightbuthow.i14.why": "Each thing is in or out: 2 times 2 times 2.",
+  "tightbuthow.i15": "What do the cheap ones cost in a year? Tap one. Then tap the check mark.",
+  "tightbuthow.i15.why": "6 times 15 is 90.\nStill, one must have the 40 at once.",
+  "tightbuthow.i16": "What does the sum leave out? Tap one. Then tap the check mark.",
+  "tightbuthow.i16.why": "Being short of money can make things more expensive.",
+  "tightbuthow.i17": "What do the tips bring her? Tap one. Then tap the check mark.",
+  "tightbuthow.i17.why": "Where nothing is left to cut, cutting does not help.",
+  "tightbuthow.i18": "What is missing in the list of limits? Tap one. Then tap the check mark.",
+  "tightbuthow.i18.why": "A limit that nobody has said is easily broken.",
+  "tightbuthow.i19": "Which one brings more points per dollar? Tap one. Then tap the check mark.",
+  "tightbuthow.i19.why": "0.8 against 0.5.",
+  "tightbuthow.i20": "Which choice has the most points? Tap one. Then tap the check mark.",
+  "tightbuthow.i20.why": "A would leave 20 dollars unused. Both would cost 40.",
+  "tightbuthow.i21": "When is that a good trade? Tap one. Then tap the check mark.",
+  "tightbuthow.i21.why": "Time is a limit as well.",
+  "tightbuthow.i22": "What might a better plan say? Tap one. Then tap the check mark.",
+  "tightbuthow.i22.why": "A plan has to be one that people can live with.",
+  "tightbuthow.i23": "What should be said? Tap one. Then tap the check mark.",
+  "tightbuthow.i23.why": "Tell a grown-up now. A pharmacy or clinic may know cheaper ways.",
+  "tightbuthow.i24": "What makes the difference? Tap one. Then tap the check mark.",
+  "tightbuthow.i24.why": "Time and fares belong to the costs.",
+  "tightbuthow.i25": "For whom does that not hold? Tap one. Then tap the check mark.",
+  "tightbuthow.i25.why": "What is “best” has to be said first.",
+  "tightbuthow.i26": "What could be changed? Tap one. Then tap the check mark.",
+  "tightbuthow.i26.why": "The size of the van stands fast today. The number of trips does not.",
+  "tightbuthow.i27": "What happened to their room? Tap one. Then tap the check mark.",
+  "tightbuthow.i27.why": "100 less 100 is 0.",
+  "tightbuthow.i28": "What should be done with the plan? Tap one. Then tap the check mark.",
+  "tightbuthow.i28.why": "A best mix is best only for these prices.",
+  "tightbuthow.i29": "What did nobody tell it? Tap one. Then tap the check mark.",
+  "tightbuthow.i29.why": "A program knows only the limits it was given.",
+  "tightbuthow.i30": "What does her sheet show? Tap one. Then tap the check mark.",
+  "tightbuthow.i30.why": "Tight limits ask for more skill, not less."
+ }
+}

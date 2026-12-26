@@ -1,0 +1,585 @@
+{
+ "topic": "asking-for-professional-help",
+ "learner": "self",
+ "understand": {
+  "who": "a school counselor, a doctor, a therapist (a psychologist or another trained person), and lines to call or text",
+  "first": "at the first visit a therapist asks about the trouble and about home, school and health; explains how they can help; you set goals together",
+  "private": "most of what you tell a school counselor stays there; it has to be passed on when you or somebody else is in danger, when somebody harms you, or when a court orders it",
+  "differs": "rules differ by state, school and kind of help; you may ask first: what stays between us, and will you tell me before you pass it on?",
+  "why": "passing it on is there to keep you safe; it is no punishment and no betrayal",
+  "988": "a trained counselor answers, asks if you are safe and listens; it is free and confidential; about 2 in 100 calls led to an emergency service; against the caller’s will only as a last resort",
+  "childhelp": "it gives advice and does not take reports; you do not need proof; they do not ask for names or an address; they may have to pass it on if somebody tells who and where a child is being harmed, or says that they are going to end their life",
+  "next": "the first one may not fit or not help; that is not your fault; go on to the next"
+ },
+ "can": {
+  "private": {
+   "claim": "recognize",
+   "does": "knows what a school counselor keeps and what must be passed on"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "knows what really happens when somebody asks for help"
+  },
+  "before": {
+   "claim": "produce",
+   "does": "writes the questions that one may ask before telling anything"
+  },
+  "again": {
+   "claim": "transfer",
+   "does": "finds the next way when the first one was closed"
+  }
+ },
+ "errors": {
+  "private-as-s": {
+   "looks": "chose “stays with the counselor” where it does not fit",
+   "suggests": "it sounds private or sad, but somebody may be in danger",
+   "next": "ask: could somebody be harmed if nobody else knew?"
+  },
+  "private-as-p": {
+   "looks": "chose “is passed on, to keep somebody safe” where it does not fit",
+   "suggests": "it sounds serious, so one expects it to be passed on",
+   "next": "ask: is there danger, or is it only hard?"
+  },
+  "private-as-a": {
+   "looks": "chose “depends: ask about it first” where it does not fit",
+   "suggests": "it is a matter in which one would like a clear rule",
+   "next": "ask: would the answer be the same in every school?"
+  },
+  "starts-at-the-end": {
+   "looks": "put the steps in backward order",
+   "suggests": "may have read the list from the end",
+   "next": "find the step that needs none of the others"
+  },
+  "swaps-two-steps": {
+   "looks": "two steps stand the wrong way round",
+   "suggests": "one of them needs the other one first",
+   "next": "ask of each pair: could this one happen without the other?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "stays-here-or-passed-on",
+   "can": "private",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "private",
+    "groups": {
+     "s": "stays with the counselor",
+     "p": "is passed on, to keep somebody safe",
+     "a": "depends: ask about it first"
+    },
+    "items": [
+     {
+      "t": "“Can you help me? I like somebody in my class.”",
+      "g": "s",
+      "e": {
+       "p": "private-as-p",
+       "a": "private-as-a"
+      }
+     },
+     {
+      "t": "“I do not know if I want to stay in the choir.”",
+      "g": "s",
+      "e": {
+       "p": "private-as-p",
+       "a": "private-as-a"
+      }
+     },
+     {
+      "t": "“Is it mean to be jealous of my sister?”",
+      "g": "s",
+      "e": {
+       "p": "private-as-p",
+       "a": "private-as-a"
+      }
+     },
+     {
+      "t": "“Since we moved I have not found any friends.”",
+      "g": "s",
+      "e": {
+       "p": "private-as-p",
+       "a": "private-as-a"
+      }
+     },
+     {
+      "t": "“I cried because of the math test.”",
+      "g": "s",
+      "e": {
+       "p": "private-as-p",
+       "a": "private-as-a"
+      }
+     },
+     {
+      "t": "“I do not want to become a doctor, as my father hopes.”",
+      "g": "s",
+      "e": {
+       "p": "private-as-p",
+       "a": "private-as-a"
+      }
+     },
+     {
+      "t": "“I am not sure any more what I believe.”",
+      "g": "s",
+      "e": {
+       "p": "private-as-p",
+       "a": "private-as-a"
+      }
+     },
+     {
+      "t": "“My best friend likes somebody else better.”",
+      "g": "s",
+      "e": {
+       "p": "private-as-p",
+       "a": "private-as-a"
+      }
+     },
+     {
+      "t": "“I get so nervous before games.”",
+      "g": "s",
+      "e": {
+       "p": "private-as-p",
+       "a": "private-as-a"
+      }
+     },
+     {
+      "t": "“I miss my old dog.”",
+      "g": "s",
+      "e": {
+       "p": "private-as-p",
+       "a": "private-as-a"
+      }
+     },
+     {
+      "t": "“Do you think that I am boring?”",
+      "g": "s",
+      "e": {
+       "p": "private-as-p",
+       "a": "private-as-a"
+      }
+     },
+     {
+      "t": "“My stepfather hits me when he is angry.”",
+      "g": "p",
+      "e": {
+       "s": "private-as-s",
+       "a": "private-as-a"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“Last night I tried to end my life.”",
+      "g": "p",
+      "e": {
+       "s": "private-as-s",
+       "a": "private-as-a"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“My friend has a plan for ending his life.”",
+      "g": "p",
+      "e": {
+       "s": "private-as-s",
+       "a": "private-as-a"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“Is it normal that my uncle comes into my room at night?”",
+      "g": "p",
+      "e": {
+       "s": "private-as-s",
+       "a": "private-as-a"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“On Friday I will bring a weapon and show them.”",
+      "g": "p",
+      "e": {
+       "s": "private-as-s",
+       "a": "private-as-a"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "“At home there has been nothing to eat for days.”",
+      "g": "p",
+      "e": {
+       "s": "private-as-s",
+       "a": "private-as-a"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“The trainer touches us in the changing room.”",
+      "g": "p",
+      "e": {
+       "s": "private-as-s",
+       "a": "private-as-a"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“I hurt myself on purpose, and nobody knows.”",
+      "g": "p",
+      "e": {
+       "s": "private-as-s",
+       "a": "private-as-a"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“May they lock my little brother in the cellar as a punishment?”",
+      "g": "p",
+      "e": {
+       "s": "private-as-s",
+       "a": "private-as-a"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“My boyfriend is 24, and we have to keep it secret.”",
+      "g": "p",
+      "e": {
+       "s": "private-as-s",
+       "a": "private-as-a"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“My mother says that she will hurt us tonight.”",
+      "g": "p",
+      "e": {
+       "s": "private-as-s",
+       "a": "private-as-a"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“It is about beer. First I would like to know who hears of it.”",
+      "g": "a",
+      "e": {
+       "s": "private-as-s",
+       "p": "private-as-p"
+      }
+     },
+     {
+      "t": "“Do my parents have to agree before I may come here?”",
+      "g": "a",
+      "e": {
+       "s": "private-as-s",
+       "p": "private-as-p"
+      }
+     },
+     {
+      "t": "“Will you write down what I say, and who can read it?”",
+      "g": "a",
+      "e": {
+       "s": "private-as-s",
+       "p": "private-as-p"
+      }
+     },
+     {
+      "t": "“Will my teachers hear why I was here?”",
+      "g": "a",
+      "e": {
+       "s": "private-as-s",
+       "p": "private-as-p"
+      }
+     },
+     {
+      "t": "“I would like to come each week without a note from home.”",
+      "g": "a",
+      "e": {
+       "s": "private-as-s",
+       "p": "private-as-p"
+      }
+     },
+     {
+      "t": "“I would say it in the group if the others keep it to themselves.”",
+      "g": "a",
+      "e": {
+       "s": "private-as-s",
+       "p": "private-as-p"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“Would you tell my mother if she asked you?”",
+      "g": "a",
+      "e": {
+       "s": "private-as-s",
+       "p": "private-as-p"
+      }
+     },
+     {
+      "t": "“Do you talk with other counselors about me?”",
+      "g": "a",
+      "e": {
+       "s": "private-as-s",
+       "p": "private-as-p"
+      }
+     },
+     {
+      "t": "“I suppose it is the same with a therapist outside of school.”",
+      "g": "a",
+      "e": {
+       "s": "private-as-s",
+       "p": "private-as-p"
+      }
+     },
+     {
+      "t": "“Will you ask me before you call my parents?”",
+      "g": "a",
+      "e": {
+       "s": "private-as-s",
+       "p": "private-as-p"
+      }
+     },
+     {
+      "t": "“My parents are in court about me. Can they ask for your notes?”",
+      "g": "a",
+      "e": {
+       "s": "private-as-s",
+       "p": "private-as-p"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-comes-next",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "items": 6,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "call-988",
+      "steps": [
+       "a recorded greeting offers choices, such as Spanish",
+       "music plays while the call is put through",
+       "a counselor gives their name",
+       "the counselor asks if the caller is safe",
+       "the counselor listens and names places that can help"
+      ]
+     },
+     {
+      "id": "text-988",
+      "steps": [
+       "a message goes to 988",
+       "a reply asks to accept the terms",
+       "a few short questions come",
+       "a message says that it will take a moment",
+       "a counselor writes hello and asks if it is safe there",
+       "the counselor reads, answers and stays with it"
+      ]
+     },
+     {
+      "id": "first-visit",
+      "steps": [
+       "somebody makes the appointment",
+       "the therapist asks what the trouble is",
+       "questions about home, school and health follow",
+       "the therapist explains how they can help",
+       "both agree on goals"
+      ]
+     },
+     {
+      "id": "tell-at-school",
+      "steps": [
+       "the student says that somebody hurts them",
+       "the teacher listens and believes it",
+       "the teacher reports it to child protection or the police",
+       "trained people ask what has happened",
+       "they decide what will keep the student safe"
+      ]
+     },
+     {
+      "id": "see-counselor",
+      "steps": [
+       "the student asks at the office how to get to the counselor",
+       "a time is set",
+       "the student asks what stays private",
+       "the student tells the trouble",
+       "the two agree when to meet again"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "questions-before-the-story",
+   "can": "before",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "Tariq wants to tell a counselor that he hardly sleeps",
+      "q": "“Before I begin: what stays between us? What would you have to pass on?”"
+     },
+     {
+      "w": "Lena wants to tell a therapist something about a friend",
+      "q": "“If somebody is in danger, whom do you tell, and will you tell me first?”"
+     },
+     {
+      "w": "Mateo wants to write to a help line at night",
+      "q": "“Do I have to give my name? What happens if I say that I am not safe?”"
+     },
+     {
+      "w": "Joy uses a wheelchair and wants to talk about her parents’ divorce, not about her legs",
+      "q": "“Can we talk about the divorce first?”"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented person: {w}",
+   "ask": "write three questions that this person may ask before the story | one way: {q} | say them aloud, or write them as a message | then write the sentence that comes after: “I would like to tell you that ...” | what if the answer is: “I would have to pass that on”? write one reason to tell all the same | last: which question would you put first?",
+   "watch": [
+    {
+     "see": "you asked what has to be passed on",
+     "means": "then there will be no surprise later",
+     "next": "add: “Will you be with me when you do it?”"
+    },
+    {
+     "see": "you think: “Then I would rather say nothing”",
+     "means": "many people feel that; passing it on is how the harm gets stopped",
+     "next": "write what might go on if nobody knew"
+    },
+    {
+     "see": "your questions sound very polite and long",
+     "means": "one short question is enough when somebody is nervous",
+     "next": "cut it to: “What stays between us?”"
+    },
+    {
+     "see": "what you would like to tell is about somebody who hurts, threatens or touches you",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust right away | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "invented people; nobody has to say if they need help themselves"
+  },
+  {
+   "id": "when-the-first-try-fails",
+   "can": "again",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "The counselor says: “I am free again in three weeks.”",
+      "n": "“It cannot wait that long. Who can see me this week?”; the school nurse, a doctor, a line to call; 988 at any hour if it is too much"
+     },
+     {
+      "t": "Tariq went twice, and the therapist talks only about school marks.",
+      "n": "say it: “I would like to talk about my sleep”; if it still does not fit, ask for somebody else; that is allowed"
+     },
+     {
+      "t": "Lena’s father says: “We do not need strangers in our family.”",
+      "n": "the school counselor, the school nurse or a doctor can be a first step; rules on what needs a parent’s yes differ by state: ask there"
+     },
+     {
+      "t": "Mateo told a teacher that his aunt hits him. The teacher said: “She surely did not mean it.”",
+      "n": "it is not his fault; tell the next grown-up now; Childhelp 1-800-422-4453, call day or night, or text GO to that number; in danger now: 911"
+     },
+     {
+      "t": "Joy’s family cannot pay for a therapist.",
+      "n": "the school counselor costs nothing; 988 is free; a doctor or the counselor can ask about places that cost little"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "what happened to an invented person: {t}",
+   "ask": "what did the person hear, and what did they need? | is this a no, a not yet, or a wrong door? | write the next two steps | compare: {n} | write the exact sentence for the next grown-up | last: whose fault was it that the first try failed?",
+   "watch": [
+    {
+     "see": "you wrote a second and a third way",
+     "means": "that is what gets most people to help in the end",
+     "next": "put a day beside each"
+    },
+    {
+     "see": "you wrote that the person should be patient",
+     "means": "when somebody is hurt or in danger, nobody waits",
+     "next": "for Mateo write “now” beside the step"
+    },
+    {
+     "see": "you wrote that the person said it badly",
+     "means": "a grown-up should have asked and listened",
+     "next": "cross it out and write what the grown-up should have done"
+    },
+    {
+     "see": "you told somebody already that you are being hurt, and nothing was done",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust right away | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "invented cases"
+  }
+ ],
+ "left_out": {
+  "who helps first": "building-a-support-network has it",
+  "asking for what one needs in class": "self-advocacy-speaking-up has it"
+ },
+ "sources": [
+  "https://www.schoolcounselor.org/Standards-Positions/Position-Statements/ASCA-Position-Statements/The-School-Counselor-and-Confidentiality",
+  "https://www.nemours.org/kidshealth/teens/articles/therapist.html",
+  "https://www.nemours.org/kidshealth/teens/articles/school-counselors.html",
+  "https://988lifeline.org/get-help/what-to-expect/",
+  "https://www.cbsnews.com/news/will-988-call-the-police-data-suggests-rarely",
+  "https://www.childhelphotline.org/",
+  "https://ovc.ojp.gov/sites/ovc/files/pubs/helpseries/HelpBrochure_ChildAbuse.html"
+ ],
+ "lines": {
+  "private": "an invented student tells a school counselor this. what happens with it as a rule?",
+  "private.s": "it is the student’s own matter, and nobody is in danger",
+  "private.p": "somebody is being harmed or may be; then the counselor has to get others to help, and should tell the student so; it is no punishment",
+  "private.a": "here rules differ by state, school or kind of talk, so a good question comes before the story",
+  "private.w1": "If you or somebody else has tried to end their life, call 911 or go to the emergency room now, also if nothing hurts. You can also call or text 988, day or night. The counselor has to get others to help, and that is no punishment.",
+  "private.w2": "Nothing to eat for days cannot wait. If it happens to you, tell a grown-up at school now, such as a counselor, a teacher or the nurse. The counselor has to get others to help, and they can bring food. Being poor is nobody’s fault.",
+  "private.w3": "If you do this, tell a grown-up you trust now, and call or text 988, day or night. If somebody is badly hurt, call 911. The counselor has to get others to help, and finds somebody who can treat it. It is no punishment.",
+  "private.w4": "Somebody may be hurt tonight, and it is not the student’s fault. Go where it is safe and tell a grown-up now. You can also call Childhelp, 1-800-422-4453, day or night, or text GO to that number. In danger now, call 911.",
+  "private.w5": "here rules differ by state, school or kind of talk, so a good question comes before the story | a leader can ask the group for silence, and cannot promise it for everybody",
+  "call-988": "somebody calls 988, the line for hard moments. put the steps in order",
+  "call-988.why": "a recorded greeting comes first, then a trained counselor; the first question is about safety, and then comes the listening",
+  "text-988": "somebody texts 988. put the steps in order",
+  "text-988.why": "a few automatic messages come before the person does; that is usual and no sign that nobody wants to answer",
+  "first-visit": "a first visit to a therapist. put the steps in order",
+  "first-visit.why": "the therapist has to know the trouble before a plan can be made, and the goals are set together",
+  "tell-at-school": "a student tells a teacher that somebody hurts them at home. put the steps in order",
+  "tell-at-school.why": "the teacher has to report it; others whose job it is look into it and find ways to keep the student safe",
+  "see-counselor": "a visit to the school counselor. put the steps in order",
+  "see-counselor.why": "the question about privacy belongs before the story; the next meeting is made at the end",
+  "private.w6": "A plan like this cannot stay a secret, also if the friend asked for silence. Tell a grown-up now. Call or text 988, day or night, and call 911 if there is danger now. The counselor has to get others to help.",
+  "private.w7": "This is harm, and it is not the student’s fault. The counselor has to get others to help. If it happens to you or to somebody you know, tell a grown-up now, or call Childhelp, 1-800-422-4453, day or night, or text GO to that number. In danger now, call 911.",
+  "private.w8": "Other people are in danger. Whoever hears this tells a grown-up now and does not go near the weapon. If it may happen soon, call 911. The counselor has to get others to help."
+ }
+}

@@ -24,7 +24,7 @@
    "title": "My people",
    "materials": "Paper and a pencil. You make one of your own beside your child.",
    "setup": "\"Draw yourself in the middle, or write your name.\"",
-   "say": "Ask, \"Whom could you go to {when}?\" Say, \"Put them around you, near or far, as you like. Places may stay empty.\" Try to have {try}. Ask, \"If that one is away, or does not help, or is the trouble, whom then?\" Add two numbers: 988, when it is too much to bear, and Childhelp, 1-800-422-4453, call or text GO, when somebody hurts you. Show your own map, because grown-ups ask for help too. The map belongs to your child, and nobody marks it.",
+   "say": "Ask, \"Whom could you go to {when}?\" Say, \"Put them around you, near or far, as you like. Places may stay empty.\" Try to have {try}. Ask, \"If that one is away, or does not help, or is the trouble, whom then?\" Add two numbers: 988, when it is too much to bear, and Childhelp, 1-800-422-4453, call, or text GO to that number, when somebody hurts you. Show your own map, because grown-ups ask for help too. The map belongs to your child, and nobody marks it.",
    "watch": [
     {
      "see": "Has people in several places.",
@@ -161,7 +161,7 @@
    "title": "Our help sheet",
    "materials": "Paper, a pencil and tape.",
    "setup": "Write it together. Say, \"It is good to have this and seldom need it.\"",
-   "say": "Write and talk about each one. 911: somebody is in danger now, there is a fire, or somebody will not wake up. 988: call or text, day or night, when somebody thinks of ending their life or cannot bear it any more, and also when you are worried about somebody. Childhelp, 1-800-422-4453: call day or night, or text GO, when somebody hurts you or another child, at home or anywhere, or you are worried that somebody does. No name is needed. It takes no reports, so if it is happening now, call 911. Crisis Text Line: text HOME to 741741, day or night, for the same kind of trouble when writing is easier. National Center for Missing & Exploited Children, 1-800-843-5678, day or night: somebody has a picture of your body, asks for one or threatens to show it. Poison Help, 1-800-222-1222: somebody swallowed or breathed in something harmful. Our own people with their numbers: {own}. Our address. Ask, \"Which one if you are not sure?\" Answer: a grown-up near you. If nobody is there and it is urgent, 911. Hang the sheet {place}.",
+   "say": "Write and talk about each one. 911: somebody is in danger now, there is a fire, or somebody will not wake up. 988: call or text, day or night, when somebody thinks of ending their life or cannot bear it any more, and also when you are worried about somebody. Childhelp, 1-800-422-4453: call day or night, or text GO to that number, when somebody hurts you or another child, at home or anywhere, or you are worried that somebody does. No name is needed. It takes no reports, so if it is happening now, call 911. Crisis Text Line: text HOME to 741741, day or night, for the same kind of trouble when writing is easier. National Center for Missing & Exploited Children, 1-800-843-5678, day or night: somebody has a picture of your body, asks for one or threatens to show it. Poison Help, 1-800-222-1222: somebody swallowed or breathed in something harmful. Our own people with their numbers: {own}. Our address. Ask, \"Which one if you are not sure?\" Answer: a grown-up near you. If nobody is there and it is urgent, 911. Hang the sheet {place}.",
    "watch": [
     {
      "see": "Knows which number is for what.",

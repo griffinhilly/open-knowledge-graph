@@ -1,0 +1,214 @@
+{
+ "title": "Byzantine and medieval art",
+ "intro": "You are learning about icons, mosaics, painted books and stained glass. You ask what each was made of, in which light and for what use.",
+ "errors": {
+  "gold-means-one-thing": {
+   "means": "Gold can seem to mark one kind of work, but several kinds use it.",
+   "next": "Check what the gold is lying on."
+  },
+  "overlooks-the-support": {
+   "means": "The picture is striking, so you may pass over what it is made on.",
+   "next": "Ask if it is wood, wall, skin or glass."
+  },
+  "overlooks-the-light": {
+   "means": "Most pictures are lit from the front, so you may not ask about light.",
+   "next": "Ask if light falls on the work or comes through it."
+  },
+  "picks-a-case-that-agrees": {
+   "means": "You chose an example that fits the claim, so it cannot test it.",
+   "next": "Look for a case that would put the claim in trouble."
+  },
+  "wrong-time": {
+   "means": "Your case shows the right thing but comes from another time.",
+   "next": "Check the century."
+  },
+  "mixes-honor-and-worship": {
+   "means": "Honor and worship can show in the same gestures.",
+   "next": "Ask what goes to the person, and what to God alone."
+  },
+  "one-side-only": {
+   "means": "One side of the quarrel is easier to follow.",
+   "next": "Ask what the other side would say."
+  },
+  "source-without-care": {
+   "means": "A source that is old or in print can seem safe, or useless.",
+   "next": "Ask who wrote it, and for whom."
+  },
+  "makes-up-a-story": {
+   "means": "Your cause sounds like a good story, but nothing supports it.",
+   "next": "Point to the word in the text that shows it."
+  },
+  "overlooks-a-given-fact": {
+   "means": "The text gives several facts, and you may have missed one.",
+   "next": "Read it again slowly."
+  },
+  "modern-eyes": {
+   "means": "You know today’s pictures best, so you may judge by today’s habits.",
+   "next": "Ask what the work was for at that time."
+  },
+  "goes-past-the-evidence": {
+   "means": "A source that is strong for one person can seem to speak for all.",
+   "next": "Ask for whom it speaks."
+  },
+  "flat-means-early": {
+   "means": "Many flat works are early, so flatness can look like a date.",
+   "next": "Remember that both ways were used at one time."
+  }
+ },
+ "tasks": {
+  "what-kind-of-work": {
+   "title": "What kind of work?",
+   "about": "This checks that you can name a kind of work from how it was made or used."
+  },
+  "weigh-the-claim": {
+   "title": "Weigh the claim",
+   "about": "This checks that you can test a claim about this art against evidence."
+  },
+  "light-that-moves": {
+   "title": "Light that moves",
+   "materials": "Stiff paper, scissors, glue, a dark pencil and a flashlight; a phone or camera if you have one",
+   "setup": "Make a small panel with a shining ground from {w}.",
+   "say": "Draw a simple figure that looks straight ahead, such as a runner, a musician or yourself. Cut it out and glue it on the shining sheet. Darken the room and move the flashlight slowly round the panel. Write what the ground does and what the figure does. Take a photo, or imagine one, and say what it loses. In two sentences, tell a museum how to light such a panel, and why.",
+   "watch": [
+    {
+     "see": "If the foil only dazzles you:",
+     "means": "The light hits it straight on.",
+     "next": "Hold the light low and shine it from the side."
+    },
+    {
+     "see": "If you write “gold means rich”:",
+     "means": "That is one meaning of many.",
+     "next": "Write what you saw the gold do."
+    },
+    {
+     "see": "If you say the picture needs a landscape:",
+     "means": "You are judging it by another aim.",
+     "next": "Say what a landscape would take away here."
+    }
+   ],
+   "safety": "Use a flashlight, no candles."
+  },
+  "story-page": {
+   "title": "A page for a handmade book",
+   "materials": "Paper, ruler, pencil, pen and colors",
+   "setup": "Make a page for a handmade book. The story: {s}.",
+   "say": "Rule lines lightly and leave a large box for the first letter. Write four to six lines of the story. Draw the letter so large that something from the story fits in it. Make one figure larger than the rest, and decide what the size should tell. Add a small note in the margin, as a scribe, or book copier, might. On the back, write what the page does that the text alone does not.",
+   "watch": [
+    {
+     "see": "If your picture only repeats the words:",
+     "means": "That is the easy way.",
+     "next": "Add something to the letter that the words do not say."
+    },
+    {
+     "see": "If your large figure just looks near:",
+     "means": "Size usually means distance to you.",
+     "next": "Give the figure a sign that shows rank."
+    },
+    {
+     "see": "If your text does not fit:",
+     "means": "The lines were not counted first.",
+     "next": "Count the words per line, as scribes did."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "Read the note about making or use. Which kind of work is it? Tap one. Then tap the check mark.",
+  "kind.i": "Most icons were painted on a wood panel, often with colors bound in egg.",
+  "kind.m": "A mosaic is set from many small cubes pressed into plaster.",
+  "kind.b": "A handmade book is written and painted on prepared animal skin.",
+  "kind.g": "Stained glass is lit from behind and held together by strips of lead.",
+  "kind.r1": "Egg colors on a board: that is a painted panel.",
+  "kind.r2": "A panel fits in a room, and people pray before it.",
+  "kind.r3": "A panel can be carried in a procession.",
+  "kind.r4": "This is how a panel was made ready for paint.",
+  "kind.r5": "Bars on the back belong to a wood panel.",
+  "kind.r6": "A framed panel can hang within reach.",
+  "kind.r7": "Panels were copied so that others could pray before them.",
+  "kind.r8": "Varnish over egg colors points to a panel.",
+  "kind.r9": "Tilted cubes throw light in many directions.",
+  "kind.r10": "Cubes in plaster make a mosaic.",
+  "kind.r11": "The cheek is built from cubes.",
+  "kind.r12": "Only a mosaic leaves beds of cubes.",
+  "kind.r13": "Gold cubes were made like this, with leaf under glass.",
+  "kind.r14": "Thousands of pieces per square meter are cubes.",
+  "kind.r15": "High up, no one sees the gaps between cubes.",
+  "kind.r16": "The panel in San Vitale is set from small pieces.",
+  "kind.r17": "A giant first letter starts a text.",
+  "kind.r18": "Lines were ruled for the scribe.",
+  "kind.r19": "Quills on calf skin make a page.",
+  "kind.r20": "Skin has natural holes. Scribes worked round them.",
+  "kind.r21": "A closed book keeps light away from the colors.",
+  "kind.r22": "Notes in the margin come from scribes.",
+  "kind.r23": "Text on both sides belongs to a leaf.",
+  "kind.r24": "Gold above lines of text: a painted page.",
+  "kind.r25": "It needs daylight from outside.",
+  "kind.r26": "Lead and iron hold a window.",
+  "kind.r27": "The color is in the glass, not on it.",
+  "kind.r28": "Dark paint was fired onto the glass.",
+  "kind.r29": "A window keeps out rain.",
+  "kind.r30": "Windows sit between bars of stone.",
+  "kind.r31": "Daylight has to come through it.",
+  "kind.r32": "Its light changes with the sky.",
+  "claim.i1": "Which work speaks against this? Tap one. Then tap the check mark.",
+  "claim.i1.why": "It was made in Constantinople in the 900s. The old skill was known there.",
+  "claim.i2": "What does it take to correct this? Tap one. Then tap the check mark.",
+  "claim.i2.why": "“All” falls with a single good example. Say “often” or “many”.",
+  "claim.i3": "What did the council allow? Tap one. Then tap the check mark.",
+  "claim.i3.why": "Worship was for God alone. This difference carried the whole decision.",
+  "claim.i4": "What is a fair summary? Tap one. Then tap the check mark.",
+  "claim.i4.why": "You can report both reasons without picking a side.",
+  "claim.i5": "What should a historian do? Tap one. Then tap the check mark.",
+  "claim.i5.why": "A quotation by an enemy can be shortened or bent.",
+  "claim.i6": "Which belief does this put in doubt? Tap one. Then tap the check mark.",
+  "claim.i6.why": "Good blue could cost more. Gold mattered for its light and its meaning.",
+  "claim.i7": "What happens that a photo cannot show? Tap one. Then tap the check mark.",
+  "claim.i7.why": "The panel was made for moving light. A photo freezes one moment.",
+  "claim.i8": "What did he not write? Tap one. Then tap the check mark.",
+  "claim.i8.why": "His letter defends pictures against a bishop who had smashed some. It does not give their only use.",
+  "claim.i9": "What does this make you doubt? Tap one. Then tap the check mark.",
+  "claim.i9.why": "They also filled the room with colored light and honored the saints.",
+  "claim.i10": "Why is “the bakers paid for it” not certain? Tap one. Then tap the check mark.",
+  "claim.i10.why": "Many historians now doubt that the guilds paid. The church may have chosen the scenes.",
+  "claim.i11": "Why was it hardly a book for the poorest? Tap one. Then tap the check mark.",
+  "claim.i11.why": "The name is misleading. It was used mostly by clergy and other readers.",
+  "claim.i12": "What does that tell about its makers? Tap one. Then tap the check mark.",
+  "claim.i12.why": "Such a book cost a great deal. It was treated like a treasure.",
+  "claim.i13": "What may the size mean? Tap one. Then tap the check mark.",
+  "claim.i13.why": "Large can mean important. It can also be needed for the design. Check other pages.",
+  "claim.i14": "How would you test “large means important” here? Tap one. Then tap the check mark.",
+  "claim.i14.why": "If kings, angels and saints follow the same order, the rule holds.",
+  "claim.i15": "What does the picture claim? Tap one. Then tap the check mark.",
+  "claim.i15.why": "The picture stands in for him. It is not a report of a visit.",
+  "claim.i16": "Which sentence is fair? Tap one. Then tap the check mark.",
+  "claim.i16.why": "People have cared for it in several faiths. Each use left traces.",
+  "claim.i17": "For what is this strong evidence? Tap one. Then tap the check mark.",
+  "claim.i17.why": "He paid for it and wrote about it. Visitors may have felt other things.",
+  "claim.i18": "What is the best next step? Tap one. Then tap the check mark.",
+  "claim.i18.why": "Later glass, dirt or blocked windows can make a church darker than it was.",
+  "claim.i19": "What follows from a missing signature? Tap one. Then tap the check mark.",
+  "claim.i19.why": "Bills, letters and notes in books can name a maker.",
+  "claim.i20": "Which claim does this help to correct? Tap one. Then tap the check mark.",
+  "claim.i20.why": "Guda was a nun in Germany. Other women who made books are known as well.",
+  "claim.i21": "Can you date them by style alone? Tap one. Then tap the check mark.",
+  "claim.i21.why": "Flat gold grounds were still used when others painted landscapes.",
+  "claim.i22": "Which sentence fits? Tap one. Then tap the check mark.",
+  "claim.i22.why": "They are made and prayed before now, not only in museums.",
+  "claim.i23": "What has changed most? Tap one. Then tap the check mark.",
+  "claim.i23.why": "It was made for prayer and candlelight. The case turns it into something to look at.",
+  "claim.i24": "What does the name hide? Tap one. Then tap the check mark.",
+  "claim.i24.why": "They thought of themselves as living now. The name was given later.",
+  "claim.i25": "What does this tell you about “Byzantine”? Tap one. Then tap the check mark.",
+  "claim.i25.why": "Their empire was the eastern half of the Roman Empire, and it went on until 1453.",
+  "claim.i26": "What is the best question about these pages? Tap one. Then tap the check mark.",
+  "claim.i26.why": "Slow looking may have been the point. The question starts from their aim.",
+  "claim.i27": "What may the front view do? Tap one. Then tap the check mark.",
+  "claim.i27.why": "For someone at prayer this matters more than depth.",
+  "claim.i28": "What helps most? Tap one. Then tap the check mark.",
+  "claim.i28.why": "Gold also stands behind rulers and in letters. Its meaning is not fixed.",
+  "claim.i29": "What does this teach us? Tap one. Then tap the check mark.",
+  "claim.i29.why": "Our eyes are trained by photos. Theirs were not.",
+  "claim.i30": "What does “medieval art” leave out if it means churches only? Tap one. Then tap the check mark.",
+  "claim.i30.why": "They belong to the same time and the same towns."
+ }
+}

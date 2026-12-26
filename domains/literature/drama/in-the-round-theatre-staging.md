@@ -21,65 +21,89 @@ status: validated
 # In-the-Round Theatre and Audience Intimacy
 
 ## Core Idea
-In-the-round staging places the performance space in the center with audience surrounding on all sides, eliminating the frame-like separation of proscenium theatre. This mode creates immediacy and intimacy, making the audience complicit in the dramatic action. Playwrights and directors must adapt their approach, managing sightlines and using spatial proximity to create engagement and emotional connection.
+In the round means that the audience sits on all sides of the stage. An actor always has their back to somebody. So the actors turn and move, and everybody gets to see a face in turn. Tall things would hide the view, so low things, floor, light and sound show the place. The audience also sees the people on the other side.
 
 ## How It's Best Learned
-Sketch a circular playing space with seats on every side and block a two-person argument so that no section sees only one actor's back for long. Then block the same scene on a proscenium sketch and list what changes: where the actors face, what scenery fits, and how entrances happen. Notice how exits through aisles in the audience alter the scene's effect.
+You can do this alone or with any partner.
+
+1. Draw a circle and put the numbers of a clock around it, for twelve seats.
+2. Lay two coins inside. A drawn nose shows where each one looks.
+3. Take four lines of a talk.
+4. For each line, write down which seats see no face.
+5. Move the coins so that no seat goes without a face for more than two lines.
+6. Draw the moves as arrows with numbers.
+
+If you are stuck, put a coin with its back to an aisle, since nobody sits there.
+
+Whoever tries it in a room clears the floor and walks.
 
 ## Common Misconceptions
-- In-the-round staging is a proscenium play with seats added around it. (The surrounding audience changes blocking, scenery, lighting and entrances, and it makes the audience visible to itself.)
-- Good blocking in the round picks one main direction to face. (There is no single front, so blocking keeps turning to share faces and sightlines around the circle.)
-- In-the-round productions cannot use any scenery. (Tall or bulky pieces block sightlines, but low furniture, props, floor treatments and lighting can still define the space.)
+- “It is a normal stage with more chairs.” Without a front, the moves, the set, the light and the ways in all change.
+- “The actors choose one side as the front.” Then the others see backs all evening.
+- You may think, “No set is possible.” Low furniture, carpets, light, sound and things that hang high work well.
+- “Right and left are as on other stages.” There is no fixed front, so people use a clock or a compass.
 
 ## Questions
 
 ```yaml
-- question: "In a proscenium theatre, the audience observes the action through an invisible 'fourth wall.' What is the equivalent dynamic in in-the-round staging, and why is it different?"
+- question: "Pia faces seat 2 on a clock of twelve seats. Which seat looks straight at her back?"
   type: multiple-choice
   options:
-    - "In-the-round creates a stronger fourth wall because the audience surrounds the action completely"
-    - "In-the-round replaces the fourth wall with complicity — audiences cannot pretend to be invisible because they see each other watching, and actors move through the shared space"
-    - "In-the-round eliminates the audience's awareness of each other, focusing attention entirely on the performers"
-    - "The dynamic is essentially the same as proscenium — audiences remain passive observers regardless of their physical position"
+    - "Seat 5"
+    - "Seat 8"
+    - "Seat 11"
+    - "Seat 2"
   answer: 1
-  explanation: "The fourth wall convention requires the audience to act as if they're not there — peering into a world that doesn't acknowledge them. In-the-round dismantles this because there are no walls at all, and the audience across the circle can see each other watching. The actors move through a space partly defined by the human presence around it. This creates complicity: the audience is part of the event, not a hidden observer of it. The experience is closer to witnessing a ritual or public meeting than to looking through a window."
+  explanation: "The back points the other way, half a clock on. Two and six make eight. Seats 5 and 11 look at her from the side."
 
-- question: "Why are large, illusionistic set pieces generally impossible in in-the-round staging?"
+- question: "Which thing causes trouble in a theater with seats all around?"
   type: multiple-choice
   options:
-    - "They are too expensive to build for in-the-round venues, which typically have smaller budgets"
-    - "Fire safety regulations in venues with surrounding audiences prohibit large structures"
-    - "Large set pieces would obstruct sightlines for portions of the surrounding audience, which cannot be compensated for as in proscenium staging"
-    - "The aesthetic philosophy of in-the-round demands minimalism for ideological reasons alone"
-  answer: 2
-  explanation: "In proscenium, all sightlines converge on a single facing direction — scenic elements can be placed without blocking any audience member's view of the stage. In-the-round, every seat has a different angle, and a large set piece that doesn't obstruct one section will block another. The staging therefore tends toward minimal, suggestive scenery rather than illusionistic environments. This is a structural constraint of the configuration, not purely an aesthetic preference."
+    - "A wardrobe two meters high"
+    - "A carpet as a lake"
+    - "A lamp high above the table"
+    - "A low stool as a boat"
+  answer: 0
+  explanation: "The wardrobe takes the view from the seats behind it for the whole evening. The others hide nobody."
 
-- question: "Choosing in-the-round staging over proscenium staging is itself a meaningful aesthetic and philosophical argument about what theatre is, not simply a neutral venue decision."
+- question: "In a theater in the round, people in the audience can see one another."
   type: true-false
   answer: true
-  explanation: "The topic's central claim is that staging configuration carries meaning. Choosing in-the-round is choosing a particular theory of theatre: that it is a communal event witnessed collectively rather than an illusion to be sustained behind a fourth wall. This is why productions dealing with community, collective judgment, ritual, and public life often reach for arena staging — the form reinforces the content."
+  explanation: "They sit across from each other with the stage between them. For a story about a village or a court this can suit very well."
 
-- question: "In-the-round staging is most advantageous for productions that rely on elaborate scenic spectacle and visual illusion."
+- question: "In the round, one good place is enough for a whole speech, if it is in the middle."
   type: true-false
   answer: false
-  explanation: "The opposite is true. Large scenic elements obstruct sightlines in in-the-round; illusionistic sets that work through a single frontal frame cannot function when the audience surrounds the stage. The form suits psychological intensity over scenic spectacle: chamber plays, small-cast contemporary drama, works that depend on emotional proximity and visible performance. Its advantages are intimacy, proximity, and the physical energy of a surrounded space — not visual grandeur."
+  explanation: "Even in the middle, half of the audience sees the back. The speaker has to turn or walk, so that each side gets a turn."
 
-- question: "How does in-the-round staging alter the audience's experience of their own role in the theatrical event?"
+- question: "Two people quarrel face to face over a low table, with seats on all sides. What do some of the audience miss, and what could the actors do?"
   type: short-answer
-  answer: "In proscenium theatre, the audience is positioned as external, invisible observers — they watch a world that doesn't acknowledge their presence. In-the-round, they become encirclers: physically present around the action, visible to each other across the circle, and part of the room in which the drama occurs. Actors enter and exit through aisles in the audience. The experience becomes more like witnessing a communal event — a ritual, a public meeting — than observing an illusory world through a frame. The audience cannot maintain comfortable passivity because the space makes their presence part of the event."
-  explanation: "This shift in role is why in-the-round is often chosen for material about community, judgment, or collective experience — the form and content reinforce each other. It also explains why the form can feel uncomfortable: the audience's usual protection of invisibility is removed."
+  answer: "Those behind each actor see only a back. The two can walk around the table, sit at a slant or change places, best with a reason in the scene."
+  explanation: "A good answer names who sees nothing and a move that changes it."
 ```
 
 ## Explainer
 
-From your work with stagecraft and proscenium conventions, you understand the **proscenium arch** as a picture-frame: the audience sits on one side, the stage on the other, separated by an invisible fourth wall. That separation creates certain effects — the audience can observe without being observed, scenic illusion can be maintained, and the stage functions as a self-contained world. In-the-round staging dismantles this arrangement entirely. The playing space sits at the center; the audience surrounds it on all sides. There is no fourth wall because there are no walls at all. The actors are seen from every angle simultaneously, and the audience across the circle can see each other watching.
+**The stage.** The audience sits all around it. There is no front and no back. Actors come and go by the aisles between the seats.
 
-This spatial change is not merely logistical — it fundamentally alters the phenomenology of theatrical experience. In proscenium theatre, the audience is positioned as external observer. In-the-round, they are **encirclers** — physically present around the event, visible to each other, part of the room in which the drama is happening. This creates **complicity**: the audience cannot pretend to be invisible witnesses to a world that does not know they are there. The actors move through a space that is partly defined by the human presence around it. The effect is closer to the feeling of being at a sporting event, a ritual, or a public meeting than to looking through a window.
+**The back problem.** An actor always has the back to somebody. So one keeps turning and moving, and shares out who sees the face. Standing at an aisle helps too, since nobody sits there. A drama teacher gives a rule of thumb: stay no longer than about twenty seconds in one spot.
 
-The design and directing challenges are substantial. Because every seat has a different sightline, **blocking** must constantly rotate: actors who face one section of the audience must soon turn to face another, which requires choreographic discipline and prohibits the kind of sustained frontal staging that proscenium allows. Large **set pieces** are generally impossible because they would obstruct sightlines; the staging tends toward minimal, suggestive scenery rather than illusionistic environments. **Lighting** becomes architectural, shaping the space through angle and intensity rather than creating a painted scene behind a frame. Entrances and exits are made through aisles running through the audience, which means characters literally pass through the crowd — another device that collapses the usual separation.
+**An example.** Think of a clock with twelve seats. A stands in the middle and faces seat 12. So seat 6 sees the back. B stands at 3.
 
-The intimacy afforded by in-the-round suits certain kinds of dramatic material unusually well. Plays that depend on psychological intensity rather than scenic spectacle — chamber plays, contemporary realistic drama, plays with small casts — often gain power from the compression and proximity. The audience is close enough to see facial expressions clearly, to feel the physical energy of the performance, to register breathing and pause. The empty space at the center is charged with potential — every entry into it activates the attention of the surrounding audience in a way that a large proscenium stage cannot replicate. Theatres built for the form, such as the Royal Exchange in Manchester, have shown that in the right hands, in-the-round staging can produce theatrical experiences of exceptional intensity with almost no scenic apparatus.
+Line one: “Did you take the key?” A looks at B. Now seat 9 sees A’s back.
 
-The broader lesson is that staging configuration is not a neutral frame for content but an argument about the relationship between performer and audience. Choosing in-the-round is choosing a particular theory of what theatre is: a communal event witnessed collectively rather than an illusion to be sustained. The form carries meaning — one reason why productions dealing with community, collective judgment, ritual, and public life often reach for arena staging rather than proscenium, and why contemporary playwrights have used it to challenge the comfortable passivity that the picture-frame stage can encourage in audiences.
+Line two: B walks to 6, and A turns along. Now seat 12 sees A’s back.
+
+So each side loses the face for one line only.
+
+**The set.** Tall things take the view from somebody. Low furniture, things on the floor or hung high, light and sound can show the place.
+
+**Directions.** Since there is no front, people do not say right and left of the stage. They use a clock or a compass.
+
+**The audience.** People sit near the actors, and they see one another across the stage.
+
+**A real one.** The Royal Exchange in Manchester is a theater with seven sides. It opened in 1976, inside an old trading hall.
+
+**What suits it.** A story that gains from nearness can suit it well. Tricks, big pictures and doors are harder, because somebody sits behind them.
 
 

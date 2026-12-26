@@ -1,0 +1,844 @@
+{
+ "topic": "greco-roman-syncretism-cultural-fusion",
+ "learner": "self",
+ "understand": {
+  "what": "when peoples met, they compared their gods; three things could come of it: two gods were said to be the same, a foreign god was taken over, or a god stayed without a partner",
+  "word": "syncretism is the word for beliefs and customs of different peoples growing together",
+  "rome": "the Romans had gods of their own, knew Greek ones early, partly through the Etruscans, and told Greek stories of Roman gods",
+  "differ": "the same partner does not mean the same god: poets mock Ares, while Mars is honored as father of the Roman people",
+  "both": "Jupiter and Zeus are probably related from the start: both go back to an old sky god",
+  "limits": "not everybody took part: most Jews held that their god has no equal and no other name among the nations; conquest was often behind such meetings"
+ },
+ "can": {
+  "became": {
+   "claim": "recognize",
+   "does": "tells setting equal, taking over and standing alone apart"
+  },
+  "side": {
+   "claim": "recognize",
+   "does": "tells what is Greek, what is Roman and what both share"
+  },
+  "name": {
+   "claim": "explain",
+   "does": "explains what is wrong with “the same gods under other names”"
+  },
+  "invent": {
+   "claim": "transfer",
+   "does": "lets two customs grow together and shows what is lost"
+  }
+ },
+ "errors": {
+  "picks-became-e": {
+   "looks": "thinks two gods were made equal although one was fetched or stands alone",
+   "suggests": "two peoples are named",
+   "next": "are there two gods here before the meeting?"
+  },
+  "picks-became-t": {
+   "looks": "thinks a god was fetched although two were compared or he was always there",
+   "suggests": "a journey or a distance is mentioned",
+   "next": "did the god have a home elsewhere before, and does he or she now have one here too?"
+  },
+  "picks-became-o": {
+   "looks": "thinks the god stands alone although a partner or a foreign home is named",
+   "suggests": "the name is unfamiliar",
+   "next": "is another people’s god named at all?"
+  },
+  "picks-side-g": {
+   "looks": "takes something Roman or shared for Greek",
+   "suggests": "the tales are mostly known from Greece",
+   "next": "is a town, a poem or a custom named that is Greek?"
+  },
+  "picks-side-r": {
+   "looks": "takes something Greek or shared for Roman",
+   "suggests": "the name sounds Latin",
+   "next": "would one have seen this in Rome, and only there?"
+  },
+  "picks-side-b": {
+   "looks": "thinks only one side has it",
+   "suggests": "one has met it on one side first",
+   "next": "can you say the sentence with both names?"
+  }
+ },
+ "jobs": [
+  "counterexample: Janus, who has no Greek partner, in game what-became-of-the-god",
+  "find the error: card same-god-new-name",
+  "new use: card two-towns-one-feast"
+ ],
+ "left_out": {
+  "the Greek gods one by one": "greek-pantheon-olympians",
+  "the founding tale with the twins": "left out because of the violence in it",
+  "the Egyptian gods": "egyptian-pantheon-gods-cosmology"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Interpretatio_graeca",
+  "https://en.wikipedia.org/wiki/Mars_(mythology)",
+  "https://en.wikipedia.org/wiki/Janus",
+  "https://en.wikipedia.org/wiki/Lares",
+  "https://en.wikipedia.org/wiki/Lectisternium",
+  "https://en.wikipedia.org/wiki/Capitoline_Triad",
+  "https://en.wikipedia.org/wiki/Serapis",
+  "Virgil, Aeneid, tr. Dryden, https://www.gutenberg.org/ebooks/228",
+  "Bendis, Epona, Asclepius on the Tiber island, Isis at Pompeii, Robigus, Quirinus, the penates, the genius and the Roman festivals from memory",
+  "https://en.wikipedia.org/wiki/Terminus_(god)",
+  "https://en.wikipedia.org/wiki/Robigalia",
+  "https://en.wikipedia.org/wiki/Fornacalia",
+  "https://en.wikipedia.org/wiki/Cardea",
+  "https://en.wikipedia.org/wiki/Quirinus",
+  "https://en.wikipedia.org/wiki/Saturnalia",
+  "https://en.wikipedia.org/wiki/Vulcanalia",
+  "https://en.wikipedia.org/wiki/Bendis",
+  "https://en.wikipedia.org/wiki/Epona",
+  "https://en.wikipedia.org/wiki/Tiber_Island"
+ ],
+ "lines": {
+  "became": "what happens to the god here?",
+  "became.e": "two names, and people say: that is one and the same",
+  "became.t": "he or she comes from outside and gets a place of worship",
+  "became.o": "Nobody compares this god with a foreign one here, and nobody fetches the god from abroad.",
+  "became.w1": "He finds his own god in the foreign one.",
+  "became.w2": "The two goddesses are named together as one.",
+  "became.w3": "He gets the name of the Roman sky god.",
+  "became.w4": "He puts a Roman name in place of a foreign one.",
+  "became.w5": "Two names for one god.",
+  "became.w6": "He sets the two makers side by side as one.",
+  "became.w7": "He translates the gods like words.",
+  "became.w8": "He says that the two are the same.",
+  "became.w9": "Hera and Juno are treated as one.",
+  "became.w10": "He thinks that behind the names there is one god.",
+  "became.w11": "He came from Greece and got a temple in Rome.",
+  "became.w12": "She is fetched and given a home.",
+  "became.w13": "The god came with his Greek name.",
+  "became.w14": "She has been worshipped far from Egypt.",
+  "became.w15": "The goddess from the north has a festival in Athens.",
+  "became.w16": "He came from Egypt and was worshipped elsewhere.",
+  "became.w17": "A Gallic goddess has followers in Rome.",
+  "became.w18": "A Greek hero is worshipped in Rome.",
+  "became.w19": "Castor and Pollux have come from the Greeks.",
+  "became.w20": "The name came from far away, and he was worshipped there.",
+  "became.w21": "He is a Roman god, and nobody compares him with a foreign one here.",
+  "became.w22": "He is a Roman god of boundary stones. Nobody matches him with a foreign god here.",
+  "became.w23": "They are gods of the Roman house, and no foreign god is named beside them.",
+  "became.w24": "He is a Roman god for one danger. No foreign god comes into it.",
+  "became.w25": "House gods of the Romans.",
+  "became.w26": "It is a Roman idea, and no god from elsewhere comes into it.",
+  "became.w27": "She is a Roman goddess, and nobody matches her with another here.",
+  "became.w28": "He is an old god of Rome, and nobody compares him here.",
+  "became.w29": "No other people is named.",
+  "became.w30": "It is a custom of Rome, and no foreign god comes into it.",
+  "side": "to which side does this belong?",
+  "side.g": "a place, a poem or a festival of the Greeks",
+  "side.r": "a place, an office or a feast of the Romans",
+  "side.b": "it is told of the Greek god and of the Roman partner",
+  "side.w1": "So Zeus speaks to Ares in the Iliad.",
+  "side.w2": "The games belong to Zeus.",
+  "side.w3": "It is told of Athena and Athens.",
+  "side.w4": "It is the oracle of Apollo in Greece.",
+  "side.w5": "In Athens the plays belonged to Dionysus.",
+  "side.w6": "The secret festival was held near Athens.",
+  "side.w7": "The Hymn to Hermes is Greek.",
+  "side.w8": "A custom in honor of Artemis.",
+  "side.w9": "Athena does so in Homer’s poem.",
+  "side.w10": "It showed Zeus.",
+  "side.w11": "March belongs to Mars.",
+  "side.w12": "A triumph ended at Jupiter’s temple.",
+  "side.w13": "They are the Vestals.",
+  "side.w14": "Jupiter, Juno and Minerva on the Capitol.",
+  "side.w15": "It is told of Juno’s geese on the Capitol.",
+  "side.w16": "The Saturnalia in Rome.",
+  "side.w17": "So Caesar said of Venus.",
+  "side.w18": "So the Romans saw Mars.",
+  "side.w19": "A feast of Vulcan in Rome.",
+  "side.w20": "A feast of Mercury in Rome.",
+  "side.w21": "One can say so of Zeus and of Jupiter.",
+  "side.w22": "Poseidon and Neptune both have the trident.",
+  "side.w23": "Hermes and Mercury are shown so.",
+  "side.w24": "It is told of Hephaestus and of Vulcan.",
+  "side.w25": "It is told of Demeter and of Ceres.",
+  "side.w26": "Artemis and Diana.",
+  "side.w27": "Aphrodite with Eros, Venus with Cupid.",
+  "side.w28": "One tells it of Athena, and later of Minerva too.",
+  "side.w29": "Hestia and Vesta.",
+  "side.w30": "Dionysus and Bacchus."
+ },
+ "tasks": [
+  {
+   "id": "what-became-of-the-god",
+   "can": "became",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "became",
+    "groups": {
+     "e": "two gods are said to be the same",
+     "t": "a foreign god is taken over",
+     "o": "a people’s own god: nobody matches or fetches this one here"
+    },
+    "items": [
+     {
+      "t": "Herodotus, a Greek, writes about Egypt: the people there call Zeus Amun.",
+      "g": "e",
+      "e": {
+       "t": "picks-became-t",
+       "o": "picks-became-o"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "At the hot springs of Bath people from Rome pray to Sulis Minerva. Sulis had been there before them.",
+      "g": "e",
+      "e": {
+       "t": "picks-became-t",
+       "o": "picks-became-o"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Soldiers from the East worship a storm god with a double ax. For the camp he and Jupiter are one: Jupiter Dolichenus.",
+      "g": "e",
+      "e": {
+       "t": "picks-became-t",
+       "o": "picks-became-o"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A Roman writes that the Germans honor Mercury above all. They themselves used another name.",
+      "g": "e",
+      "e": {
+       "t": "picks-became-t",
+       "o": "picks-became-o"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A stone in Gaul names Mars, and right beside it a Gallic god of healing: the same one, for the man who set it up.",
+      "g": "e",
+      "e": {
+       "t": "picks-became-t",
+       "o": "picks-became-o"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Herodotus hears of Ptah, the maker, in Memphis. In his book he calls him Hephaestus.",
+      "g": "e",
+      "e": {
+       "t": "picks-became-t",
+       "o": "picks-became-o"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Two brothers are honored in a grove in the north. Tacitus explains to his Roman readers that they are Castor and Pollux.",
+      "g": "e",
+      "e": {
+       "t": "picks-became-t",
+       "o": "picks-became-o"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Osiris died and came back. A Greek visitor to Egypt explains that he is Dionysus.",
+      "g": "e",
+      "e": {
+       "t": "picks-became-t",
+       "o": "picks-became-o"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The poet tells a tale of Hera. In his Latin version the same queen of the gods is called Juno.",
+      "g": "e",
+      "e": {
+       "t": "picks-became-t",
+       "o": "picks-became-o"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A learned Roman says that peoples call the god of the sky by different names and mean the same one.",
+      "g": "e",
+      "e": {
+       "t": "picks-became-t",
+       "o": "picks-became-o"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A plague rages by the Tiber. Ships fetch the Greek god of healing, Asclepius, and he gets an island in the Tiber.",
+      "g": "t",
+      "e": {
+       "e": "picks-became-e",
+       "o": "picks-became-o"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "In 204 BC the Great Mother is brought from Asia Minor, in the shape of a black stone. A temple is built for her.",
+      "g": "t",
+      "e": {
+       "e": "picks-became-e",
+       "o": "picks-became-o"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Apollo gets a temple by the Tiber, and he keeps his old name there.",
+      "g": "t",
+      "e": {
+       "e": "picks-became-e",
+       "o": "picks-became-o"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "In Pompeii, in Italy, priests with shaved heads serve the Egyptian Isis.",
+      "g": "t",
+      "e": {
+       "e": "picks-became-e",
+       "o": "picks-became-o"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Thracians live in the harbor of Athens. Soon there is a night race with torches for their goddess Bendis, and Athenians watch it.",
+      "g": "t",
+      "e": {
+       "e": "picks-became-e",
+       "o": "picks-became-o"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Serapis was at home in Alexandria. Later he has temples far beyond Egypt as well.",
+      "g": "t",
+      "e": {
+       "e": "picks-became-e",
+       "o": "picks-became-o"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Horse grooms in Rome hang roses round the picture of Epona. She comes from Gaul.",
+      "g": "t",
+      "e": {
+       "e": "picks-became-e",
+       "o": "picks-became-o"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Heracles wanders through Italy in the tales. By way of the Etruscans he comes to Rome, and there he has an altar.",
+      "g": "t",
+      "e": {
+       "e": "picks-became-e",
+       "o": "picks-became-o"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The twin riders from Sparta have helped in battle, people say. Rome builds them a temple in the market square.",
+      "g": "t",
+      "e": {
+       "e": "picks-became-e",
+       "o": "picks-became-o"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Soldiers bring Mithras, whose name comes from Persia, to the border on the Rhine. They build him rooms like caves.",
+      "g": "t",
+      "e": {
+       "e": "picks-became-e",
+       "o": "picks-became-o"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Janus has two faces and guards doors and beginnings. In Rome he is called on first when people pray.",
+      "g": "o",
+      "e": {
+       "e": "picks-became-e",
+       "t": "picks-became-t"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Terminus is a boundary stone. In a tale he would not make room even for Jupiter.",
+      "g": "o",
+      "e": {
+       "e": "picks-became-e",
+       "t": "picks-became-t"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The Lares look after the house and the crossroads. Small figures of them stand in a shrine at home.",
+      "g": "o",
+      "e": {
+       "e": "picks-became-e",
+       "t": "picks-became-t"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Before the grain ripens a Roman priest asks Robigus to keep the rust from the ears.",
+      "g": "o",
+      "e": {
+       "e": "picks-became-e",
+       "t": "picks-became-t"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "In the store cupboard of a house in Rome live the penates. The family gives them something from each meal.",
+      "g": "o",
+      "e": {
+       "e": "picks-became-e",
+       "t": "picks-became-t"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Each man has his genius, who is honored on his birthday.",
+      "g": "o",
+      "e": {
+       "e": "picks-became-e",
+       "t": "picks-became-t"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Cardea watches over door hinges, says a Roman writer. Even such a small thing has its goddess.",
+      "g": "o",
+      "e": {
+       "e": "picks-became-e",
+       "t": "picks-became-t"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Quirinus, an old god from one of the hills, has a priest of his own and a feast in February.",
+      "g": "o",
+      "e": {
+       "e": "picks-became-e",
+       "t": "picks-became-t"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Even the oven has a goddess, Fornax, so that the bread will not burn. She has a feast in February.",
+      "g": "o",
+      "e": {
+       "e": "picks-became-e",
+       "t": "picks-became-t"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The gates of Janus stand open in time of war and are shut in time of peace.",
+      "g": "o",
+      "e": {
+       "e": "picks-became-e",
+       "t": "picks-became-t"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "greek-roman-or-both",
+   "can": "side",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "side",
+    "groups": {
+     "g": "to the Greek side",
+     "r": "to the Roman side",
+     "b": "to both"
+    },
+    "items": [
+     {
+      "t": "The poets call him bloodthirsty, and even his father says that he cannot stand him.",
+      "g": "g",
+      "e": {
+       "r": "picks-side-r",
+       "b": "picks-side-b"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Every four years there are races in his honor at Olympia.",
+      "g": "g",
+      "e": {
+       "r": "picks-side-r",
+       "b": "picks-side-b"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "She gives the town an olive tree, and it takes her name.",
+      "g": "g",
+      "e": {
+       "r": "picks-side-r",
+       "b": "picks-side-b"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "His priestess sits in Delphi and answers questions.",
+      "g": "g",
+      "e": {
+       "r": "picks-side-r",
+       "b": "picks-side-b"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "New plays are shown for him, in a theater below the Acropolis.",
+      "g": "g",
+      "e": {
+       "r": "picks-side-r",
+       "b": "picks-side-b"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "At Eleusis they walk in a long line and keep the secret of the goddess of grain.",
+      "g": "g",
+      "e": {
+       "r": "picks-side-r",
+       "b": "picks-side-b"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "He is a baby still, and yet he makes a lyre from a tortoise. A hymn tells it.",
+      "g": "g",
+      "e": {
+       "r": "picks-side-r",
+       "b": "picks-side-b"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Little girls play bears for her at Brauron.",
+      "g": "g",
+      "e": {
+       "r": "picks-side-r",
+       "b": "picks-side-b"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "In the Iliad she takes the shape of his brother and tricks Hector.",
+      "g": "g",
+      "e": {
+       "r": "picks-side-r",
+       "b": "picks-side-b"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "His statue of gold and ivory at Olympia was one of the seven wonders.",
+      "g": "g",
+      "e": {
+       "r": "picks-side-r",
+       "b": "picks-side-b"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A month is named after him, and in it his priests leap through the streets with old shields.",
+      "g": "r",
+      "e": {
+       "g": "picks-side-g",
+       "b": "picks-side-b"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The general drives through the city and up to his temple on the Capitol.",
+      "g": "r",
+      "e": {
+       "g": "picks-side-g",
+       "b": "picks-side-b"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Six women guard her fire in the Forum. It must never go out.",
+      "g": "r",
+      "e": {
+       "g": "picks-side-g",
+       "b": "picks-side-b"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Three share one temple on the hill: he, his wife, and the goddess of skill.",
+      "g": "r",
+      "e": {
+       "g": "picks-side-g",
+       "b": "picks-side-b"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Her holy geese cackle in the night and wake the guards.",
+      "g": "r",
+      "e": {
+       "g": "picks-side-g",
+       "b": "picks-side-b"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "At his feast in December masters wait on their slaves at table for a while.",
+      "g": "r",
+      "e": {
+       "g": "picks-side-g",
+       "b": "picks-side-b"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Through Aeneas she is the ancestor of the family of Caesar.",
+      "g": "r",
+      "e": {
+       "g": "picks-side-g",
+       "b": "picks-side-b"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "He is a father of the people and also guards the fields.",
+      "g": "r",
+      "e": {
+       "g": "picks-side-g",
+       "b": "picks-side-b"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "In August small fish are thrown into the fire for him.",
+      "g": "r",
+      "e": {
+       "g": "picks-side-g",
+       "b": "picks-side-b"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "On the fifteenth of May the merchants go to his temple by the racetrack.",
+      "g": "r",
+      "e": {
+       "g": "picks-side-g",
+       "b": "picks-side-b"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "He throws lightning when he is angry, and rules the sky.",
+      "g": "b",
+      "e": {
+       "g": "picks-side-g",
+       "r": "picks-side-r"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "With a spear of three prongs he stirs up the sea.",
+      "g": "b",
+      "e": {
+       "g": "picks-side-g",
+       "r": "picks-side-r"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "He has wings on his shoes and carries the messages of the gods.",
+      "g": "b",
+      "e": {
+       "g": "picks-side-g",
+       "r": "picks-side-r"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "He limps, and at his forge he makes armor for heroes.",
+      "g": "b",
+      "e": {
+       "g": "picks-side-g",
+       "r": "picks-side-r"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Her daughter has to spend part of the year below the earth, and then nothing grows.",
+      "g": "b",
+      "e": {
+       "g": "picks-side-g",
+       "r": "picks-side-r"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "She goes hunting with a bow and does not want to marry.",
+      "g": "b",
+      "e": {
+       "g": "picks-side-g",
+       "r": "picks-side-r"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Her son shoots arrows, and whoever is hit falls in love.",
+      "g": "b",
+      "e": {
+       "g": "picks-side-g",
+       "r": "picks-side-r"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "She was born from the head of her father, in full armor.",
+      "g": "b",
+      "e": {
+       "g": "picks-side-g",
+       "r": "picks-side-r"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The fire on the hearth is hers, in the house and in the town.",
+      "g": "b",
+      "e": {
+       "g": "picks-side-g",
+       "r": "picks-side-r"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "He has vines round his head and a cup in his hand.",
+      "g": "b",
+      "e": {
+       "g": "picks-side-g",
+       "r": "picks-side-r"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-god-new-name",
+   "can": "name",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Ares and Mars",
+      "g": "in the Iliad he stands for the rage of battle; even his father cannot bear him",
+      "r": "a month bears his name; he is called father; he guards the fields"
+     },
+     {
+      "p": "Hestia and Vesta",
+      "g": "she has the hearth of each house; few tales tell of her",
+      "r": "six women guard her fire for the whole state; if it goes out, the city is afraid"
+     },
+     {
+      "p": "Hermes and Mercury",
+      "g": "a thief in his cradle, a messenger, a guide of the dead",
+      "r": "his name has to do with goods; the merchants of Rome have a feast for him"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the pair: {p} | with the Greeks: {g} | with the Romans: {r}",
+   "ask": "write down what both share | write down what only one of them has | somebody says, “The Romans just took the Greek gods and changed the names.” Answer in three sentences | what might have been the use of saying that both were the same? think of trade, travel, war | who might have been against it, and why? | find a thing that has the same name in two countries and is not quite the same",
+   "watch": [
+    {
+     "see": "you say “stolen” or “copied”",
+     "means": "partly right for tales and statues",
+     "next": "name something that Rome had before"
+    },
+    {
+     "see": "you say “exactly the same”",
+     "means": "then why the differences?",
+     "next": "ask what somebody in each city would ask this god for"
+    },
+    {
+     "see": "you say “quite different”",
+     "means": "then nobody would have confused them",
+     "next": "name what they share"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-towns-one-feast",
+   "can": "invent",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "in Upper Town lanterns are carried to the river in November, in silence",
+      "b": "in Lower Town pots are beaten in November to drive the fog away"
+     },
+     {
+      "a": "the island people thank the first fish of the year",
+      "b": "the mountain people thank the last apple of the year"
+     },
+     {
+      "a": "the old city honors a stone at the gate",
+      "b": "the new settlers honor a tree in the square"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "two invented towns: {a}; {b}",
+   "ask": "the two towns become one; write what the feast looks like after one year, after ten and after a hundred | use all three ways once: something is said to be the same, something is taken over, something stays alone | who decides? let one person gain by it and one lose something | write the sentence that a child of today says when asked, “Why do you do this?” | what has been forgotten? put it in a museum, with a label",
+   "watch": [
+    {
+     "see": "all are happy with it",
+     "means": "perhaps, but seldom all",
+     "next": "let an old person miss something"
+    },
+    {
+     "see": "one town swallows the other",
+     "means": "that happened too",
+     "next": "write what lives on in secret"
+    },
+    {
+     "see": "you use a real religion",
+     "means": "people hold it dear",
+     "next": "stay with the invented towns"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

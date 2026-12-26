@@ -1,0 +1,165 @@
+{
+ "title": "Progressive disclosure",
+ "intro": "You are learning to put first what most people need. The rest waits one step behind, under a label that names it.",
+ "errors": {
+  "hides-what-all-need": {
+   "means": "You may be putting behind what nearly all need, because it makes the page look tidy.",
+   "next": "Ask yourself: can people decide without it?"
+  },
+  "shows-everything": {
+   "means": "You may be putting all in front, so that nothing is missed.",
+   "next": "Ask yourself: who needs this, and how often?"
+  },
+  "empty-label": {
+   "means": "You may be writing labels that say nothing, because “More” seems to fit all.",
+   "next": "Ask yourself: would you know what you will find?"
+  },
+  "too-many-doors": {
+   "means": "You may be building layer behind layer, because each step looks small.",
+   "next": "Ask yourself: how many steps is it to the last one?"
+  },
+  "hides-the-catch": {
+   "means": "You may not see that a cost or a risk is hidden, because the page looks friendly.",
+   "next": "Ask yourself: what would people have wanted to know before?"
+  },
+  "slips-with-the-count": {
+   "means": "You may have read the counts wrongly. Parts and wholes get mixed up.",
+   "next": "Ask yourself: how many of how many?"
+  },
+  "layer-as-m": {
+   "means": "You may put it in front because it is good to know, though only some need it.",
+   "next": "Ask yourself: would most people miss it?"
+  },
+  "layer-as-d": {
+   "means": "You may put it behind because that keeps the page tidy.",
+   "next": "Ask yourself: who looks for this, and who would never?"
+  },
+  "layer-as-x": {
+   "means": "You may leave it out because it sounds like a small matter, though some people need it.",
+   "next": "Ask yourself: is there a traveler who has to know it?"
+  }
+ },
+ "tasks": {
+  "front-behind-or-out": {
+   "title": "Front, behind or out?",
+   "about": "This checks that you can decide what goes in front, one step behind or out."
+  },
+  "what-lies-behind-the-label": {
+   "title": "What lies behind the label?",
+   "about": "This checks that you can judge labels and layers."
+  },
+  "the-folded-sheet": {
+   "title": "The folded sheet",
+   "materials": "a sheet of paper, pencil, blunt scissors for slips",
+   "setup": "Long text: {x}",
+   "say": "Write everything down, one fact on each slip, at least fifteen. Sort them: nearly everybody needs it, some need it, nobody needs it. Throw the third pile away. Fold the sheet in half like a card: pile one on the front, pile two inside. Inside, group the slips and write a label over each group. Put the labels on the front too. Is there a danger, a cost or a condition inside? Move it to the front. Test: ask a partner three questions, or take them yourself tomorrow. Where do you look first?",
+   "watch": [
+    {
+     "see": "If the front has more than eight lines.",
+     "means": "Then nothing stands out.",
+     "next": "Which lines could most people do without?"
+    },
+    {
+     "see": "If a label could stand over anything.",
+     "means": "“Tips” or “More” names nothing.",
+     "next": "Use the word that the reader is looking for."
+    },
+    {
+     "see": "If the danger is inside.",
+     "means": "Nobody has to open the card.",
+     "next": "Put it in front, before the step where it counts."
+    }
+   ],
+   "safety": "Scissors: cut at a table, away from your fingers. Write only, start no machine, and leave stove, medicine and cleaning products alone."
+  },
+  "labels-that-keep-their-word": {
+   "title": "Labels that keep their word",
+   "materials": "paper and pencil, a book with headings",
+   "setup": "What lies behind: {x}",
+   "say": "Write a label of one to four words for each. Cover the facts and read only the labels aloud. What would somebody expect? Now somebody asks in their own words: “{x}”. Does one label catch each question? Change labels that catch none or two. Open a real book at its table of contents. Find one label that tells you much and one that tells you nothing. Rewrite the empty one.",
+   "watch": [
+    {
+     "see": "If two labels could both be right.",
+     "means": "Readers will open the wrong one half of the time.",
+     "next": "Say what tells them apart."
+    },
+    {
+     "see": "If the label is funny.",
+     "means": "A joke seldom says what is there.",
+     "next": "Put the plain word first."
+    },
+    {
+     "see": "If the label uses the maker’s own word.",
+     "means": "Readers look for theirs.",
+     "next": "What would your neighbor call it?"
+    }
+   ]
+  }
+ },
+ "lines": {
+  "layer": "The page of a small ferry. Visitors want to know if, when and for how much they can cross. Where does this go? Tap one. Then tap the check mark.",
+  "layer.m": "Nearly everybody needs it to decide or to cross safely.",
+  "layer.d": "Only some need it, but to them it matters. A label that names it leads them there.",
+  "layer.x": "Nobody needs it for crossing. Behind a label it would still be in the way.",
+  "behind.i1": "What do you change? Tap one. Then tap the check mark.",
+  "behind.i1.why": "If nearly everybody opens it, the closed door only costs them a step.",
+  "behind.i2": "Where does it belong? Tap one. Then tap the check mark.",
+  "behind.i2.why": "Six people have lost something. For them it has to be there, and the label tells them where.",
+  "behind.i3": "What will people find behind it? Tap one. Then tap the check mark.",
+  "behind.i3.why": "A label should name what is there, such as “Swimming lessons”.",
+  "behind.i4": "Which label helps them best? Tap one. Then tap the check mark.",
+  "behind.i4.why": "It names the matter. The other two could stand over anything.",
+  "behind.i5": "What is this? Tap one. Then tap the check mark.",
+  "behind.i5.why": "Everybody needs it before saying yes. Tucking it away counts on people who do not look.",
+  "behind.i6": "Where does this stand on a medicine box? Tap one. Then tap the check mark.",
+  "behind.i6.why": "It concerns all who take it, and it is about danger. The chemistry can stand on the sheet.",
+  "behind.i7": "What is the trouble with this way? Tap one. Then tap the check mark.",
+  "behind.i7.why": "Three jumps for one answer. The front should give the right page at once.",
+  "behind.i8": "What helps first? Tap one. Then tap the check mark.",
+  "behind.i8.why": "The hurried get their answer, and the others see where to go on.",
+  "behind.i9": "You look for one question. What is easier with B? Tap one. Then tap the check mark.",
+  "behind.i9.why": "Sixty lines can be scanned. Whoever wants to read or print everything is better off with A.",
+  "behind.i10": "What should the maker think of? Tap one. Then tap the check mark.",
+  "behind.i10.why": "You cannot tap on paper. Some people take the page along or read it out.",
+  "behind.i11": "What is wrong here? Tap one. Then tap the check mark.",
+  "behind.i11.why": "A label is a promise. What it names must be there.",
+  "behind.i12": "What goes on the first card? Tap one. Then tap the check mark.",
+  "behind.i12.why": "You can play at once. The rest is there when a rare case turns up.",
+  "behind.i13": "What should have been in front? Tap one. Then tap the check mark.",
+  "behind.i13.why": "What decides the game is not a detail. The rest may wait.",
+  "behind.i14": "Someone says: “Take the sources out.” What do you answer? Tap one. Then tap the check mark.",
+  "behind.i14.why": "Few readers, but an important use. Behind a clear label they disturb nobody.",
+  "behind.i15": "What is wrong? Tap one. Then tap the check mark.",
+  "behind.i15.why": "A short answer still has to be true. “By train, except on Sundays” is hardly longer.",
+  "behind.i16": "What do you do with that tip? Tap one. Then tap the check mark.",
+  "behind.i16.why": "What keeps people safe is no extra. It stands where it is needed, before the step.",
+  "behind.i17": "What share is that? Tap one. Then tap the check mark.",
+  "behind.i17.why": "120 of 200 is 60 of 100. More than half: a good reason to show the prices at once.",
+  "behind.i18": "Which part would you open for everybody? Tap one. Then tap the check mark.",
+  "behind.i18.why": "Three of four people go on reading anyway. For the story one label is enough.",
+  "behind.i19": "What do people learn before they open it? Tap one. Then tap the check mark.",
+  "behind.i19.why": "The front is the best place on the sheet. Put the day and the place there.",
+  "behind.i20": "Why is this a good split? Tap one. Then tap the check mark.",
+  "behind.i20.why": "The curious open it, and the hungry go on.",
+  "behind.i21": "Who may be harmed? Tap one. Then tap the check mark.",
+  "behind.i21.why": "For them it decides whether to cook it at all. It belongs in front, beside the list.",
+  "behind.i22": "What are the plus and the minus for? Tap one. Then tap the check mark.",
+  "behind.i22.why": "The sign tells you that there is more, and how to fold it up again. A program that reads aloud should say it, too.",
+  "behind.i23": "Whom does this suit? Tap one. Then tap the check mark.",
+  "behind.i23.why": "Each visitor chooses how deep to go, picture by picture.",
+  "behind.i24": "A visitor asks: “Is there anything more to it?” What failed? Tap one. Then tap the check mark.",
+  "behind.i24.why": "What is hidden must announce itself: “More on the card below”.",
+  "behind.i25": "What does that show? Tap one. Then tap the check mark.",
+  "behind.i25.why": "At first they need little, later more. It was there when they asked.",
+  "behind.i26": "Which question should have come first? Tap one. Then tap the check mark.",
+  "behind.i26.why": "Need decides, not looks. An ugly timetable still belongs in front.",
+  "behind.i27": "What should happen to this line? Tap one. Then tap the check mark.",
+  "behind.i27.why": "It concerns everybody who fills in the form. And people must be free to refuse.",
+  "behind.i28": "You want the opening hours. How many parts might you have to open? Tap one. Then tap the check mark.",
+  "behind.i28.why": "With empty labels you must try your luck. With “Opening hours” one tap is enough.",
+  "behind.i29": "What may you say? Tap one. Then tap the check mark.",
+  "behind.i29.why": "It holds for these people and this text. Nobody asked them what they like.",
+  "behind.i30": "What would you try before you build the third? Tap one. Then tap the check mark.",
+  "behind.i30.why": "Beyond two levels people easily get lost. Perhaps something can go."
+ }
+}

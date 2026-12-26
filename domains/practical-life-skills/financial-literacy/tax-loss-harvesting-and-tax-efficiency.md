@@ -20,61 +20,95 @@ status: validated
 # Tax-Loss Harvesting and Tax-Efficient Investing
 
 ## Core Idea
-Tax-efficient investing—strategically realizing losses to offset gains, prioritizing tax-advantaged accounts, holding assets for long-term capital gains treatment—can add to after-tax returns; how much depends on your tax rate and your accounts. Taxes are often the largest expense investors overlook.
+When somebody sells an investment for more than it cost, the gain can be taxed. When they sell it for less, there is a loss. Gains and losses of one year are set against each other. Selling something at a loss to lower the tax is called tax-loss harvesting. A loss is still a loss, and the tax it saves is only a part of it. Many families have no investments, and this page gives no advice.
 
 ## How It's Best Learned
-Review your own portfolio and identify positions with unrealized losses. Compare the tax implications of selling (long-term vs. short-term capital gains). Research tax-advantaged account contribution limits and where to hold different asset types.
+1. Invent a person with two things, one bought for 500 and one for 600.
+2. Let the person sell the first for 800 and the second for 400.
+3. Write the gain and the loss: 300 and 200.
+4. Set them against each other. Then 100 is taxed.
+5. With a rate of 20%, work out what the loss saved: 40.
+6. Write how much of the loss is still lost: 160.
+7. Let the person buy the second thing again after ten days. Ask what the rule of the United States says.
+
+If you are stuck, ask: “Was anything sold?” Use invented numbers only, and open no account.
 
 ## Common Misconceptions
-Tax efficiency only matters for wealthy investors; you should never sell a losing position; all capital gains are taxed at the same rate; tax-loss harvesting is only for active traders.
+- “A price that falls is a loss for tax.” Only a sale makes it count.
+- “A loss is good, since it saves tax.” It saves only a part of what was lost.
+- “Harvesting makes the tax vanish.” Much of the tax only moves to a later year.
+- “I can sell and buy the same back the next day.” In the United States the loss then does not count for now.
+- “All gains are taxed alike.” In the United States, things held for more than a year mostly have a lower rate.
 
 ## Questions
 
 ```yaml
-- question: "An investor sells Stock A for a $10,000 gain and Stock B for a $7,000 loss in the same tax year. What is their net taxable capital gain?"
+- question: "In one year Ada sells one thing with a gain of 700 dollars and one with a loss of 250 dollars. Which gain counts for tax?"
   type: multiple-choice
   options:
-    - "The full $10,000 is taxable — losses from other investments cannot offset gains"
-    - "$3,000 — the harvested loss reduces the recognized gain"
-    - "The full $7,000 loss is carried forward but does not affect this year's gain"
-    - "$0 — gains and losses cancel each other out completely"
-  answer: 1
-  explanation: "Tax-loss harvesting lets you net losses against gains. The $7,000 loss directly offsets the $10,000 gain, leaving $3,000 of taxable gain. Option A is wrong: losses can offset gains in the same year. Option D is wrong: you only had $7,000 of losses against $10,000 of gains, so $3,000 remains taxable. If losses exceed gains, up to $3,000 of excess losses can offset ordinary income, with any remainder carried forward."
-
-- question: "An investor sells Stock C at a loss and immediately repurchases identical shares the next day to maintain market exposure. What is the tax outcome?"
-  type: multiple-choice
-  options:
-    - "The loss is fully deductible because the sale was genuine and the repurchase was a separate transaction"
-    - "The loss is partially deductible, proportionally reduced by the repurchase"
-    - "The loss is disallowed by the wash sale rule because the investor bought back the same security within 30 days"
-    - "The investor can deduct the loss but must also recognize a gain on the repurchase"
+    - "700 dollars"
+    - "950 dollars"
+    - "450 dollars"
+    - "250 dollars"
   answer: 2
-  explanation: "The wash sale rule disallows a tax loss if you or your spouse buy the same or 'substantially identical' security within 30 days before or after the sale. The key insight is that to stay in the market the investor buys something that is not substantially identical, such as a fund on a different index. Two funds on the same index may count as substantially identical; the IRS has not settled it. The common misconception is that any sale-and-repurchase qualifies; the IRS specifically closes this loophole."
+  explanation: "700 less 250 is 450. 950 adds the loss instead of taking it off."
 
-- question: "Tax-loss harvesting permanently eliminates the taxes owed on the losses you harvest."
+- question: "In the US, Bo sells shares at a loss and buys the same shares back after five days. What about the loss?"
+  type: multiple-choice
+  options:
+    - "It counts in full at once."
+    - "It counts, but only for half."
+    - "It does not count for now."
+    - "It counts twice over this year."
+  answer: 2
+  explanation: "This is the wash sale rule. Whoever buys the same within 30 days before or after the sale may not count the loss now."
+
+- question: "Tax-loss harvesting makes the saved tax vanish for good in every case."
   type: true-false
   answer: false
-  explanation: "Tax-loss harvesting *defers* taxes, it does not eliminate them. When you sell a losing position and buy a replacement, your cost basis in the replacement is lower. When you eventually sell the replacement at a gain, that gain will be larger — and taxable. The benefit is that you delay taxes, allowing the deferred amount to keep compounding. The deferral has real value (a dollar compounding now beats a dollar paid later), but it is not the same as permanent elimination."
+  explanation: "What is bought next has a lower cost, so a later gain can be larger. Much of the tax is only moved."
 
-- question: "A long-term capital gain is taxed at a lower rate than a short-term capital gain for most U.S. investors."
+- question: "If a fund has fallen in price but was not sold, the fall counts as a loss for this year’s tax."
   type: true-false
-  answer: true
-  explanation: "Short-term gains (assets held one year or less) are taxed as ordinary income — the same rate as wages, potentially 22–37%. Long-term gains (held more than one year) receive preferential rates of 0%, 15%, or 20% for most investors. The difference can be dramatic: a $10,000 gain taxed at 24% costs $2,400; the same gain taxed at 15% costs $1,500. Simply waiting past the one-year mark before selling a profitable position is a simple tax move, as long as the price does not fall meanwhile by more than the tax saved."
+  answer: false
+  explanation: "In an ordinary account only a sale makes a gain or a loss count."
 
-- question: "Why does placing bonds inside a tax-advantaged account (like a 401k or IRA) rather than a taxable brokerage account improve after-tax returns?"
+- question: "Kit sells at a loss of 400 dollars and has gains of 1,000. The rate is 10%. How much tax does the loss save, and how much of the loss is still lost?"
   type: short-answer
-  answer: "Bonds generate regular interest income, which is taxed as ordinary income each year in a taxable account. By holding bonds inside a tax-advantaged account, that interest compounds without annual taxation — either tax-deferred (traditional accounts) or tax-free on growth (Roth accounts). Tax-efficient assets like broad index funds generate little income and realize gains only when sold, so they waste less of the tax shelter. Placing the most tax-inefficient assets where they are fully shielded maximizes the value of the account's protection."
-  explanation: "This is the 'asset location' principle — the *type of account* matters as much as *what you hold*. Investors often focus only on what they buy and ignore where they hold it. Tax-inefficient assets (bonds, REITs, actively managed funds with high turnover) produce the most annual taxable events; shielding them inside tax-advantaged wrappers provides the greatest benefit. Index funds, with low turnover and deferred gains, waste comparatively little of a taxable account's flexibility."
+  answer: "It saves 40 dollars; 360 dollars are still lost."
+  explanation: "10% of 400 is 40. 400 less 40 is 360."
 ```
 
 ## Explainer
 
-From your work on tax filing, you know that the government taxes different types of income differently. Investment returns are no exception — and because investments can grow for decades, even small differences in tax treatment compound into large differences in final wealth. **Tax-efficient investing** means making deliberate choices about *what* to hold, *where* to hold it, and *when* to sell, with the goal of minimizing the taxes owed on your investment returns.
+Mr. Abara has two investments, shares in two companies. His granddaughter Zuri, 14, helps him with the sums, not with the decisions. Many families have no shares at all, and that is ordinary.
 
-The most important tax distinction for investors is between **short-term and long-term capital gains**. If you sell an investment you've held for one year or less, the profit is a short-term gain, taxed at your ordinary income rate — the same as wages, which can be 22%, 24%, or higher depending on your bracket. If you've held the investment for more than one year before selling, the gain is a long-term gain, taxed at preferential rates (0%, 15%, or 20% for most people). The difference can be dramatic: a $10,000 gain taxed at 24% costs $2,400; the same gain taxed at 15% costs $1,500. Simply waiting past the one-year mark before selling a profitable position can save a good deal of tax, but the price may fall while you wait.
+He bought A for 1,000 dollars and sold it for 1,600.
+1,600 less 1,000 is 600.
+That is a gain.
 
-**Tax-loss harvesting** is a technique that uses investment losses to reduce taxes on gains. Say you own two investments: one is up $5,000, and another is down $3,000. If you sell both, your taxable gain is only $2,000 (the $5,000 gain minus the $3,000 loss you "harvested"). You've effectively deferred taxes on $3,000 of gains. The key rule is the "wash sale" rule: the loss cannot be deducted if you buy the same or a substantially identical investment in the 30 days before or the 30 days after the sale. Purchases by your spouse and in an IRA or Roth IRA count too, and so do automatic purchases such as reinvested dividends. With a purchase in an IRA the loss is gone for good. A fund on a different index can be bought at once; two funds on the same index may count as substantially identical, and the IRS has not settled it. This technique doesn't eliminate taxes; it defers them, which still has real value because a dollar deferred is a dollar that keeps compounding in the meantime.
+He bought B for 900, and now it is worth 700. As long as he keeps it, nothing counts for tax. Then he sells it for 700.
+900 less 700 is 200.
+That is a loss.
 
-**Asset location** is a third dimension of tax efficiency. Tax-advantaged accounts like a 401(k) or IRA shelter investment returns from annual taxation — either deferring taxes until withdrawal (traditional accounts) or eliminating them entirely on growth (Roth accounts). Because of this, it's generally optimal to hold **tax-inefficient assets** — things that generate lots of taxable income, like bonds, REITs, or actively managed funds with high turnover — *inside* tax-advantaged accounts, while holding tax-efficient assets like broad index funds in taxable brokerage accounts. The gains you're protecting from annual taxation are most valuable inside the shelter.
+Gains and losses of a year are set against each other.
+600 less 200 is 400.
+Only 400 are taxed.
 
-Taken together, these strategies — holding periods, loss harvesting, and asset location — represent the layer of financial management that separates investors who optimize only for pre-tax returns from those who optimize for after-tax outcomes. The government doesn't tax the money in your account; it taxes the money you pull out or realize as gains. Structuring your portfolio to minimize those recognition events, especially over a multi-decade investment horizon, can add noticeably to your final wealth. The investments themselves can still lose value.
+The rate in our example is 15%.
+15% of 600 is 90.
+15% of 400 is 60.
+90 less 60 is 30.
+The loss saved 30 dollars of tax.
+
+“So the loss was good?” No. He lost 200 and saved 30.
+200 less 30 is 170.
+That is still gone.
+
+Selling something at a loss in order to lower the tax has a name: tax-loss harvesting.
+
+**In the United States** there are rules, given here as of December 2026. Say he buys the same shares within 30 days before or after the sale. Then the loss does not count for now. If his losses are larger than his gains, up to 3,000 dollars a year may come off other income. The rest moves on to the next year. What he held for more than a year is mostly taxed at a lower rate.
+
+Often the tax is only moved. If he buys something else for 700 and it rises, the later gain is taxed.
+
+Nobody can know which way a price will go. So this page does not say what to buy or sell. It only shows how the sum works.

@@ -1,0 +1,150 @@
+{
+ "title": "Multiplying integers",
+ "intro": "You are learning the sign of a product of whole numbers, and why it is so.",
+ "errors": {
+  "uses-the-rule-for-sums": {
+   "means": "Two negative numbers have a negative sum but a positive product.",
+   "next": "Name the operation first: plus or times."
+  },
+  "counts-the-minuses-wrong": {
+   "means": "Each pair of negative factors gives a positive one.",
+   "next": "Circle the negative factors in pairs."
+  },
+  "overlooks-the-zero": {
+   "means": "Any number times zero is zero.",
+   "next": "Look for a zero first."
+  },
+  "thinks-times-makes-larger": {
+   "means": "With negative numbers a product can lie far to the left.",
+   "next": "Mark the numbers on a number line."
+  },
+  "claims-too-much": {
+   "means": "It is true in some cases and not in others.",
+   "next": "Look for one case that breaks the claim."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim sounded right but was not tried out.",
+   "next": "Put in numbers, or try one case."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  },
+  "misses-the-reason": {
+   "means": "A reason must make the answer certain, and this one does not.",
+   "next": "Ask if the answer would change without this fact."
+  }
+ },
+ "tasks": {
+  "signs-and-sizes": {
+   "title": "Signs and sizes",
+   "about": "This checks that you can multiply two integers with any signs."
+  },
+  "times-plus-or-minus": {
+   "title": "Times, plus or minus?",
+   "about": "This checks that you keep the rules for sums, differences and products apart."
+  },
+  "signs-with-a-reason": {
+   "title": "Signs with a reason",
+   "about": "This checks that you can give reasons for signs, test claims and find slips."
+  },
+  "rectangle-across-zero": {
+   "title": "A table across zero",
+   "materials": "squared paper, a pencil",
+   "setup": "Draw a table. Across the top and down the side, write 3, 2, 1, 0, −1, −2, −3. You will fill in the products.",
+   "say": "1. Fill the corner you know: positive times positive.\n2. Go on along row {r} to the right. By how much does it change? Keep that step across zero. Check: {s}.\n3. Fill the rows for 3, 2, 1 and 0 to the end.\n4. Go down each column, keep its step across zero, and fill the rest.\n5. In row {c}, check: {p}.\n6. Color positive and negative boxes. What do you see?\n7. Write three sentences: why must negative times negative be positive if the pattern goes on?",
+   "watch": [
+    {
+     "see": "If your row stops at zero:",
+     "means": "The step does not stop there.",
+     "next": "Find the number one step further, with the same change."
+    },
+    {
+     "see": "If negative times negative came out negative:",
+     "means": "The step in that row was turned around.",
+     "next": "Go along the row from the left and watch each change."
+    },
+    {
+     "see": "If the colors make four corners, two and two:",
+     "means": "Same signs give positive, different signs give negative.",
+     "next": "Point to the boxes with no color and say why."
+    },
+    {
+     "see": "If your reason is that the rule says so:",
+     "means": "The table can show you a reason.",
+     "next": "Cover the rule and fill one row aloud, step by step."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "mult.i1": "What is it? Tap one. Then tap the check mark.",
+  "mult.i1.why": "Three negative factors are an odd number, so the product is −6.",
+  "mult.i2": "What is it? Tap one. Then tap the check mark.",
+  "mult.i2.why": "The factors make two pairs, and each pair gives 1.",
+  "mult.i3": "What is the sign? Tap one. Then tap the check mark.",
+  "mult.i3.why": "An even number of factors is negative, so the product is 40.",
+  "mult.i4": "What is it? Tap one. Then tap the check mark.",
+  "mult.i4.why": "One factor is zero, so the product is zero.",
+  "mult.i5": "What is its sign? Tap one. Then tap the check mark.",
+  "mult.i5.why": "Five is odd, so one negative factor is left after two pairs.",
+  "mult.i6": "How many of them can be negative? Tap one. Then tap the check mark.",
+  "mult.i6.why": "A negative product needs an odd number of negative factors.",
+  "mult.i7": "What do you know about a and b? Tap one. Then tap the check mark.",
+  "mult.i7.why": "A positive product comes from two equal signs, as in (−4) × (−5) = 20.",
+  "mult.i8": "What do you know about b? Tap one. Then tap the check mark.",
+  "mult.i8.why": "A negative product needs different signs.",
+  "mult.i9": "What are they? Tap one. Then tap the check mark.",
+  "mult.i9.why": "Two steps left stay left, but two negative factors give a positive product.",
+  "mult.i10": "Where does this saying fit? Tap one. Then tap the check mark.",
+  "mult.i10.why": "It fits a product of two negative numbers, while the others are −9.",
+  "mult.i11": "What comes next? Tap one. Then tap the check mark.",
+  "mult.i11.why": "The list goes −8, −4, 0, and every step adds 4.",
+  "mult.i12": "Which reason fits? Tap one. Then tap the check mark.",
+  "mult.i12.why": "Adding −3 five times gives −15.",
+  "mult.i13": "Which reason fits? Tap one. Then tap the check mark.",
+  "mult.i13.why": "−1 turns a number around, and 5 × (−3) = −15 turned around is 15.",
+  "mult.i14": "Which number is missing? Tap one. Then tap the check mark.",
+  "mult.i14.why": "A positive product needs two equal signs, and 7 × 6 = 42.",
+  "mult.i15": "Which number is missing? Tap one. Then tap the check mark.",
+  "mult.i15.why": "A negative product needs different signs, and 8 × 9 = 72.",
+  "mult.i16": "Which product tells the change in height? Tap one. Then tap the check mark.",
+  "mult.i16.why": "Down is negative, and six changes of −3 make −18.",
+  "mult.i17": "What does (−5) × (−4) = 20 tell? Tap one. Then tap the check mark.",
+  "mult.i17.why": "−5 means five hours back, when there was more in the tank.",
+  "mult.i18": "How does the score change? Tap one. Then tap the check mark.",
+  "mult.i18.why": "Taking away three losses of 2 gives (−3) × (−2) = 6.",
+  "mult.i19": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "mult.i19.why": "8 × (−5) has different signs, so it is −40.",
+  "mult.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "mult.i20.why": "−3 × 7 is −21, so the sum is −24.",
+  "mult.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "mult.i21.why": "−12 − 5 is two steps left, which gives −17.",
+  "mult.i22": "Which one is positive? Tap one. Then tap the check mark.",
+  "mult.i22.why": "x × x has two negative factors, and the others are negative.",
+  "mult.i23": "What is −x? Tap one. Then tap the check mark.",
+  "mult.i23.why": "−x is the opposite of x, and the opposite of −4 is 4.",
+  "mult.i24": "Which one breaks this? Tap one. Then tap the check mark.",
+  "mult.i24.why": "The product −15 is less than both 3 and −5.",
+  "mult.i25": "What is true? Tap one. Then tap the check mark.",
+  "mult.i25.why": "The product is positive, and both numbers are below zero.",
+  "mult.i26": "Which product is the smallest? Tap one. Then tap the check mark.",
+  "mult.i26.why": "The products are −72, 72 and −2, and −72 is farthest left.",
+  "mult.i27": "Which one is not equal to −24? Tap one. Then tap the check mark.",
+  "mult.i27.why": "Two negative factors give a positive 24.",
+  "mult.i28": "What does multiplying by −1 twice do? Tap one. Then tap the check mark.",
+  "mult.i28.why": "Each −1 turns to the other side of zero, so two turns bring you back.",
+  "mult.i29": "What is (−7) × 13? Tap one. Then tap the check mark.",
+  "mult.i29.why": "There is still one negative factor, and the sizes are the same.",
+  "mult.i30": "What is the product now, if the sizes stay? Tap one. Then tap the check mark.",
+  "mult.i30.why": "One negative sign fewer turns an odd number into an even one."
+ }
+}

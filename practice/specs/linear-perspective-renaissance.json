@@ -1,0 +1,902 @@
+{
+ "topic": "linear-perspective-renaissance",
+ "learner": "self",
+ "understand": {
+  "point": "lines that are parallel in a room run to one point in the picture",
+  "eye": "it works for one eye in one place; the hole in Brunelleschi’s panel shows this",
+  "both": "the geometry is real; choosing one fixed eye is a decision",
+  "before": "Lorenzetti came close in 1344; the science of sight came from Greek, Arabic and Latin books",
+  "kinds": "three kinds of sentences: measured, told in a source, read into the picture",
+  "sources": "the panels are lost; we know them from Manetti, who admired Brunelleschi",
+  "free": "painters broke the rule on purpose",
+  "others": "other traditions show space for an eye that travels"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells how a sentence about perspective could be checked"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "says what perspective does and does not show"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "tests the rule on a window"
+  },
+  "break": {
+   "claim": "produce",
+   "does": "breaks the rule on purpose"
+  }
+ },
+ "errors": {
+  "takes-a-measurement-for-a-report": {
+   "looks": "looks for a text where a ruler would do",
+   "suggests": "many facts come from books",
+   "next": "could you see it on a photo of the picture?"
+  },
+  "takes-a-measurement-for-a-reading": {
+   "looks": "takes a fact about lines for an opinion",
+   "suggests": "art seems to be a matter of opinion",
+   "next": "would two rulers disagree?"
+  },
+  "takes-a-report-for-a-measurement": {
+   "looks": "wants to measure what was told",
+   "suggests": "it sounds exact",
+   "next": "is it in the picture at all?"
+  },
+  "takes-a-report-for-a-reading": {
+   "looks": "takes a report for an opinion",
+   "suggests": "reports can be doubtful",
+   "next": "did someone write it down?"
+  },
+  "takes-a-reading-for-a-measurement": {
+   "looks": "takes a meaning for a fact in the picture",
+   "suggests": "lines or doors are named in it",
+   "next": "can you measure the meaning?"
+  },
+  "takes-a-reading-for-a-report": {
+   "looks": "takes a meaning for a report",
+   "suggests": "it sounds learned",
+   "next": "who wrote it, and when?"
+  },
+  "makes-up-a-story": {
+   "looks": "adds something without support",
+   "suggests": "it could be so",
+   "next": "where does it say so?"
+  },
+  "against-the-facts": {
+   "looks": "picks what the case rules out",
+   "suggests": "it is easy to mix up",
+   "next": "picture the scene once more"
+  },
+  "mirror-mixed-up": {
+   "looks": "mixes up what a mirror turns",
+   "suggests": "mirrors are tricky",
+   "next": "hold up your right hand before one"
+  },
+  "trust-all-or-nothing": {
+   "looks": "fully trusts or fully rejects a source",
+   "suggests": "yes or no is easier",
+   "next": "what did the writer see, and what did he want?"
+  },
+  "says-too-much": {
+   "looks": "makes too large a claim",
+   "suggests": "large claims sound good",
+   "next": "what does this one case show?"
+  },
+  "overlooks-the-dates": {
+   "looks": "does not hold the dates against each other",
+   "suggests": "the names are famous",
+   "next": "who came first?"
+  },
+  "picks-a-case-that-agrees": {
+   "looks": "picks a case that does not trouble the claim",
+   "suggests": "it belongs to the topic",
+   "next": "does it show space?"
+  },
+  "beside-the-question": {
+   "looks": "picks something true that does not answer",
+   "suggests": "it is near the topic",
+   "next": "read the question again"
+  },
+  "trusts-a-good-story": {
+   "looks": "passes on a story without a source",
+   "suggests": "it is a good one",
+   "next": "who was there?"
+  },
+  "size-turned-round": {
+   "looks": "turns the size rule round",
+   "suggests": "both are about size",
+   "next": "far things are drawn smaller"
+  },
+  "overlooks-a-given-fact": {
+   "looks": "misses a word in the text",
+   "suggests": "there are several facts",
+   "next": "read it again"
+  },
+  "horizon-turned-round": {
+   "looks": "does not link the horizon with the eye",
+   "suggests": "the word sounds like far away",
+   "next": "how high is the eye that looks?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "ruler-source-or-reading",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "r": "with a ruler on the picture",
+     "s": "in an old text",
+     "i": "not at all: it is a reading"
+    },
+    "items": [
+     {
+      "t": "The edges of the ceiling in the Last Supper run to one point at Christ’s head.",
+      "g": "r",
+      "e": {
+       "s": "takes-a-measurement-for-a-report",
+       "i": "takes-a-measurement-for-a-reading"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "In the Trinity fresco the lines of the vault meet just below the foot of the cross.",
+      "g": "r",
+      "e": {
+       "s": "takes-a-measurement-for-a-report",
+       "i": "takes-a-measurement-for-a-reading"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Each row of floor tiles is a bit narrower than the one in front of it.",
+      "g": "r",
+      "e": {
+       "s": "takes-a-measurement-for-a-report",
+       "i": "takes-a-measurement-for-a-reading"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The table and the floor in this panel have two different meeting points.",
+      "g": "r",
+      "e": {
+       "s": "takes-a-measurement-for-a-report",
+       "i": "takes-a-measurement-for-a-reading"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The man at the back is half as tall as the man in front.",
+      "g": "r",
+      "e": {
+       "s": "takes-a-measurement-for-a-report",
+       "i": "takes-a-measurement-for-a-reading"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A diagonal through the first tile also passes through the corners of the tiles behind it.",
+      "g": "r",
+      "e": {
+       "s": "takes-a-measurement-for-a-report",
+       "i": "takes-a-measurement-for-a-reading"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The horizon of the picture lies at the height of the standing men’s eyes.",
+      "g": "r",
+      "e": {
+       "s": "takes-a-measurement-for-a-report",
+       "i": "takes-a-measurement-for-a-reading"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The left wall is drawn a little steeper than the right one.",
+      "g": "r",
+      "e": {
+       "s": "takes-a-measurement-for-a-report",
+       "i": "takes-a-measurement-for-a-reading"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "All upright edges of the houses stand parallel to the frame.",
+      "g": "r",
+      "e": {
+       "s": "takes-a-measurement-for-a-report",
+       "i": "takes-a-measurement-for-a-reading"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The lines of the roof do not meet in a point at all, however far you draw them.",
+      "g": "r",
+      "e": {
+       "s": "takes-a-measurement-for-a-report",
+       "i": "takes-a-measurement-for-a-reading"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Brunelleschi had people look through a hole in the back of his panel, into a mirror.",
+      "g": "s",
+      "e": {
+       "r": "takes-a-report-for-a-measurement",
+       "i": "takes-a-report-for-a-reading"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Alberti put Brunelleschi’s name at the head of the Italian version of his book on painting.",
+      "g": "s",
+      "e": {
+       "r": "takes-a-report-for-a-measurement",
+       "i": "takes-a-report-for-a-reading"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Uccello stayed up at night over perspective and would not come to bed.",
+      "g": "s",
+      "e": {
+       "r": "takes-a-report-for-a-measurement",
+       "i": "takes-a-report-for-a-reading"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The painter was paid ten florins and had to use good blue.",
+      "g": "s",
+      "e": {
+       "r": "takes-a-report-for-a-measurement",
+       "i": "takes-a-report-for-a-reading"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A monk wrote that visitors took the painted niche for a real one.",
+      "g": "s",
+      "e": {
+       "r": "takes-a-report-for-a-measurement",
+       "i": "takes-a-report-for-a-reading"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Piero della Francesca explained in a book how to draw a cube and a head in perspective.",
+      "g": "s",
+      "e": {
+       "r": "takes-a-report-for-a-measurement",
+       "i": "takes-a-report-for-a-reading"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Alberti told painters to think of the picture as an open window.",
+      "g": "s",
+      "e": {
+       "r": "takes-a-report-for-a-measurement",
+       "i": "takes-a-report-for-a-reading"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The fresco was hidden behind a new altar around 1570.",
+      "g": "s",
+      "e": {
+       "r": "takes-a-report-for-a-measurement",
+       "i": "takes-a-report-for-a-reading"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The painter borrowed the plan of the hall from an architect who was his friend.",
+      "g": "s",
+      "e": {
+       "r": "takes-a-report-for-a-measurement",
+       "i": "takes-a-report-for-a-reading"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Leonardo noted that a painter should stand far enough from the thing he draws.",
+      "g": "s",
+      "e": {
+       "r": "takes-a-report-for-a-measurement",
+       "i": "takes-a-report-for-a-reading"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The deep space makes the viewer feel small before God.",
+      "g": "i",
+      "e": {
+       "r": "takes-a-reading-for-a-measurement",
+       "s": "takes-a-reading-for-a-report"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Perspective shows that people of the Renaissance put humans in the center of the world.",
+      "g": "i",
+      "e": {
+       "r": "takes-a-reading-for-a-measurement",
+       "s": "takes-a-reading-for-a-report"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The empty square behind the figures stands for loneliness.",
+      "g": "i",
+      "e": {
+       "r": "takes-a-reading-for-a-measurement",
+       "s": "takes-a-reading-for-a-report"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "By ordering the space, the painter tells us that the world makes sense.",
+      "g": "i",
+      "e": {
+       "r": "takes-a-reading-for-a-measurement",
+       "s": "takes-a-reading-for-a-report"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The open door at the back is a sign of hope.",
+      "g": "i",
+      "e": {
+       "r": "takes-a-reading-for-a-measurement",
+       "s": "takes-a-reading-for-a-report"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The city wanted to show with this picture that it was well governed.",
+      "g": "i",
+      "e": {
+       "r": "takes-a-reading-for-a-measurement",
+       "s": "takes-a-reading-for-a-report"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The straight lines give the scene a calm that suits a prayer.",
+      "g": "i",
+      "e": {
+       "r": "takes-a-reading-for-a-measurement",
+       "s": "takes-a-reading-for-a-report"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A fixed viewpoint turns the viewer into a little king.",
+      "g": "i",
+      "e": {
+       "r": "takes-a-reading-for-a-measurement",
+       "s": "takes-a-reading-for-a-report"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The painter hides the point behind a curtain, because the truth is hidden from us.",
+      "g": "i",
+      "e": {
+       "r": "takes-a-reading-for-a-measurement",
+       "s": "takes-a-reading-for-a-report"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The steep floor makes the story feel dangerous.",
+      "g": "i",
+      "e": {
+       "r": "takes-a-reading-for-a-measurement",
+       "s": "takes-a-reading-for-a-report"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-perspective-shows",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "ask": "shows",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Brunelleschi painted the baptistery and bored a small hole in the panel. You looked from behind through the hole at a mirror.",
+      "a": "It put your eye in the one right spot.",
+      "no": {
+       "It let more light fall on the painting.": "makes-up-a-story",
+       "It hid the painting from other visitors.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The viewer sees the painted baptistery in the mirror. Then the mirror is taken away, and the real one is seen.",
+      "a": "compare the two from the same place",
+      "no": {
+       "walk around inside the painted building": "against-the-facts",
+       "see the building from its other side": "against-the-facts"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The mirror turns left and right round.",
+      "a": "paint the building the wrong way round",
+      "no": {
+       "paint the building upside down": "mirror-mixed-up",
+       "paint the building twice as large": "mirror-mixed-up"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Brunelleschi’s panels are lost. Manetti says that he held one in his hands. He wrote decades later.",
+      "a": "good, but he admired his hero",
+      "no": {
+       "useless, since the panels are lost": "trust-all-or-nothing",
+       "perfect, since he had held the panel himself": "trust-all-or-nothing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Around 1344 Ambrogio Lorenzetti painted a floor whose lines run to one point. The room above has no such order.",
+      "a": "It makes the start longer and slower.",
+      "no": {
+       "It proves that Brunelleschi did nothing new.": "says-too-much",
+       "It shows that Lorenzetti had read Alberti.": "overlooks-the-dates"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Ibn al-Haytham wrote about light and sight in Cairo in the early 1000s. His book was read in Latin in Europe.",
+      "a": "The science of sight came from many hands.",
+      "no": {
+       "The rule for painters was found in Cairo.": "says-too-much",
+       "Painters in Florence could all read Arabic.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“No people before Florence could show space.”",
+      "a": "scrolls that lead you through hills as they unroll",
+      "no": {
+       "a flat pattern of squares on a floor": "picks-a-case-that-agrees",
+       "a portrait of a saint on a plain gold ground": "picks-a-case-that-agrees"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You stand 3 meters from a picture. It was built for an eye 1 meter away.",
+      "a": "The space looks deeper than it was meant.",
+      "no": {
+       "All lines vanish from the picture.": "against-the-facts",
+       "The figures begin to move.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Photos and perspective pictures agree in many ways.",
+      "a": "Both use straight rays to one point.",
+      "no": {
+       "Photographers have always copied old paintings.": "makes-up-a-story",
+       "Both are made of paint.": "against-the-facts"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Perspective is only a habit, like a language.”",
+      "a": "The lines follow real geometry.",
+      "no": {
+       "People had eyes long before 1400.": "beside-the-question",
+       "Languages have rules, too.": "beside-the-question"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Perspective shows the world just as we see it.”",
+      "a": "We have two eyes, and they move.",
+      "no": {
+       "We see the world in many colors.": "beside-the-question",
+       "Some people wear glasses.": "beside-the-question"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "In the Trinity fresco the meeting point lies about as high as the eyes of a standing visitor.",
+      "a": "You look up at the cross and into the vault.",
+      "no": {
+       "You look down on all the figures from above.": "against-the-facts",
+       "You see the chapel from its back wall.": "against-the-facts"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A tour guide says: “Visitors in 1427 tried to put their hand into the wall!” Vasari, about 1550, says only that the wall seems pierced.",
+      "a": "ask for the source before you repeat it",
+      "no": {
+       "repeat it, since it is a good story": "trusts-a-good-story",
+       "change it to “tried to climb in”": "trusts-a-good-story"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Christ in Leonardo’s Last Supper sits where all lines meet.",
+      "a": "The lines lead the eye to him.",
+      "no": {
+       "Lines that meet always mean holiness.": "says-too-much",
+       "Leonardo could not place him elsewhere.": "says-too-much"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In one Renaissance panel the saint is far larger than the people beside him, though all stand in one row.",
+      "a": "He put rank above the rule of size.",
+      "no": {
+       "He had no idea of near and far.": "says-too-much",
+       "He placed the saint far behind.": "size-turned-round"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A long table is painted with two meeting points instead of one.",
+      "a": "Does it help the picture in some way?",
+      "no": {
+       "Who forgot to clean the ruler?": "makes-up-a-story",
+       "How much did the table cost?": "beside-the-question"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A room with a tiled floor. The lines into the depth meet at a point. A child adds a table whose sides are parallel to them.",
+      "a": "to the same point",
+      "no": {
+       "to a point of their own": "against-the-facts",
+       "to the corner of the sheet": "against-the-facts"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The table in the drawn room is turned a little, so that it is not parallel to the walls.",
+      "a": "at other points at eye level",
+      "no": {
+       "at the same point as the walls": "overlooks-a-given-fact",
+       "nowhere, not even far outside": "against-the-facts"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The painter lowers the horizon from the height of a grown-up’s eyes to the height of a dog’s eyes.",
+      "a": "You seem to look from close to the ground.",
+      "no": {
+       "You seem to float above the roofs.": "horizon-turned-round",
+       "You seem to stand farther to the left.": "horizon-turned-round"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two men of equal size stand on a level floor. The horizon passes through the eyes of the near one.",
+      "a": "through his eyes as well",
+      "no": {
+       "a little above his head": "horizon-turned-round",
+       "through his knees or feet": "horizon-turned-round"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A tile floor: the first row is 8 cm deep on paper, the second 4 cm, the third 2 cm. Each is half of the last.",
+      "a": "draw a diagonal through the tiles",
+      "no": {
+       "add up the three rows": "beside-the-question",
+       "count the tiles in each row": "beside-the-question"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A painter of 1480 in the Netherlands makes rooms that look deep. The lines meet only roughly.",
+      "a": "He worked by eye, not by a drawn rule.",
+      "no": {
+       "He had seen no real room before.": "makes-up-a-story",
+       "The room in the picture had no walls at all.": "against-the-facts"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A book says: “Perspective proves that Florence was the most advanced city of the world.”",
+      "a": "from one tool to the rank of a city",
+      "no": {
+       "from a book to a painting on a wall": "beside-the-question",
+       "from the past into the present day": "beside-the-question"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A stripe on the floor of Holbein’s The Ambassadors turns into a skull when you stand far to the side.",
+      "a": "A picture fits one place of the eye.",
+      "no": {
+       "Skulls look the same from all sides.": "against-the-facts",
+       "Paint changes when you walk.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Chalk pictures on a sidewalk look like deep holes from one spot. From the other side they are stretched smears.",
+      "a": "the one spot from which it works",
+      "no": {
+       "the use of chalk on stone": "beside-the-question",
+       "the wish to scare people": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Raphael’s School of Athens has a strict hall. One globe at the side is drawn as a full circle.",
+      "a": "An oval globe would look wrong to us.",
+      "no": {
+       "The globe in the picture is flat like a plate.": "against-the-facts",
+       "Raphael did not know the rule.": "says-too-much"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Alberti wrote his book in Latin and in Italian.",
+      "a": "He also wanted readers without Latin.",
+      "no": {
+       "He had forgotten most of his Latin by then.": "makes-up-a-story",
+       "Nobody in Italy could read Latin any more.": "says-too-much"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You draw one box three times: with one meeting point, with two, and with parallel edges as in a manual.",
+      "a": "It depends on what you need it for.",
+      "no": {
+       "Only the one with two meeting points.": "says-too-much",
+       "Only the one with one point.": "says-too-much"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A small nail hole sits in the plaster of the Last Supper, where all the lines meet.",
+      "a": "holding strings for the lines",
+      "no": {
+       "hanging the picture on the wall": "overlooks-a-given-fact",
+       "marking the painter’s signature": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A screen in a video game shows a city in perspective. You move your head, and nothing shifts.",
+      "a": "where your eye is",
+      "no": {
+       "how large the city is": "beside-the-question",
+       "which colors you like best on a map": "beside-the-question"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "window-test",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "a street or a yard with a wall or a fence"
+     },
+     {
+      "v": "a hallway or a long room, seen through a clear plastic sheet"
+     }
+    ]
+   },
+   "materials": "a shut window or a clear plastic sheet, washable marker, ruler, tape",
+   "setup": "the view: {v}",
+   "ask": "close one eye and rest your chin on something, so that your head stays still | trace the main edges on the pane or sheet | draw two edges on that run into the depth, until they meet | is this point as high as your eye? hold a level stick at eye level to test it | move your head a hand’s width: what does not fit any more? | write one sentence: what does this rule need from the viewer?",
+   "watch": [
+    {
+     "see": "the lines wobble and nothing meets",
+     "means": "the head moved, or both eyes were open",
+     "next": "rest your chin and take one long edge first"
+    },
+    {
+     "see": "the point lies outside the pane",
+     "means": "the view is slanted",
+     "next": "tape paper beside it and go on"
+    },
+    {
+     "see": "you say that the drawing is what you see",
+     "means": "it fits one eye that does not move",
+     "next": "open the other eye: what changes?"
+    }
+   ],
+   "safety": "only at a shut window that you can reach from the floor; wipe the marker off"
+  },
+  {
+   "id": "break-the-rule",
+   "can": "break",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "a room with a tiled floor",
+      "w": "make the smallest person the most important one"
+     },
+     {
+      "r": "a street of shops",
+      "w": "let one house follow another meeting point"
+     },
+     {
+      "r": "a hall with a table",
+      "w": "let the things on the table be seen from above"
+     }
+    ]
+   },
+   "materials": "paper, ruler, pencil",
+   "setup": "draw: {r}. Then break the rule: {w}",
+   "ask": "draw the scene once with one meeting point | test it: do the lines into the depth meet? | draw it again and break the rule in just the one way | show or look at both: what does the second one tell better? | write a title for the second one",
+   "watch": [
+    {
+     "see": "the second one looks like a mistake",
+     "means": "the break is too small",
+     "next": "make it so clear that it must be meant"
+    },
+    {
+     "see": "the first one is off already",
+     "means": "the ruler slipped",
+     "next": "draw two edges on and correct the others"
+    },
+    {
+     "see": "you find the first one duller",
+     "means": "that is an opinion you may have",
+     "next": "say what the break adds"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "how to draw with one and two points": "linear-perspective-1-and-2-point",
+  "other clues to depth": "depth-perception-on-flat-surfaces"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Perspective_(graphical)",
+  "https://en.wikipedia.org/wiki/Filippo_Brunelleschi",
+  "https://en.wikipedia.org/wiki/De_pictura",
+  "https://en.wikipedia.org/wiki/Leon_Battista_Alberti",
+  "https://en.wikipedia.org/wiki/Holy_Trinity_(Masaccio)",
+  "https://en.wikipedia.org/wiki/The_Last_Supper_(Leonardo)",
+  "https://en.wikipedia.org/wiki/Paolo_Uccello",
+  "https://en.wikipedia.org/wiki/Piero_della_Francesca",
+  "https://en.wikipedia.org/wiki/Annunciation_(Ambrogio_Lorenzetti)",
+  "https://en.wikipedia.org/wiki/The_School_of_Athens",
+  "https://en.wikipedia.org/wiki/The_Ambassadors_(Holbein)"
+ ],
+ "lines": {
+  "kind": "How could you check this sentence?",
+  "kind.r": "You could lay a ruler on a good photo of the picture and see.",
+  "kind.s": "Somebody wrote it down. You can look it up and ask how much the writer knew.",
+  "kind.i": "It tells what the picture may mean. You can give reasons, but not measure it.",
+  "kind.r1": "Draw the edges on, and see where they meet.",
+  "kind.r2": "A ruler finds the meeting point.",
+  "kind.r3": "You can measure the rows.",
+  "kind.r4": "Two rulers show two points.",
+  "kind.r5": "Two heights can be measured.",
+  "kind.r6": "That is a test with one straight line.",
+  "kind.r7": "You can draw a level line and look.",
+  "kind.r8": "Two angles can be compared.",
+  "kind.r9": "Compare them with the frame.",
+  "kind.r10": "Draw them on, and you will see.",
+  "kind.r11": "His biographer Manetti tells this. The panel is lost.",
+  "kind.r12": "You can read it in the book itself.",
+  "kind.r13": "Vasari tells it a hundred years later.",
+  "kind.r14": "A contract or a pay book would say this.",
+  "kind.r15": "You would have to find the monk’s words.",
+  "kind.r16": "The book exists and can be read.",
+  "kind.r17": "The sentence stands in his book of 1435.",
+  "kind.r18": "Records of the rebuilding tell of it.",
+  "kind.r19": "A letter or a report must tell it.",
+  "kind.r20": "You can look for it in his notebooks.",
+  "kind.r21": "One viewer may feel small, another curious.",
+  "kind.r22": "A large thought. You can argue for it, not measure it.",
+  "kind.r23": "The square is there. Its meaning is a proposal.",
+  "kind.r24": "The order can be seen, the message is read into it.",
+  "kind.r25": "A door can mean many things.",
+  "kind.r26": "That may be so. You would need reasons from outside, too.",
+  "kind.r27": "Calm is an effect on you.",
+  "kind.r28": "That is an idea about looking.",
+  "kind.r29": "The curtain is there. The “because” is a reading.",
+  "kind.r30": "Another viewer may just find it steep.",
+  "shows.i1": "What was the hole for?",
+  "shows.i1.why": "Perspective works for one place of the eye. The hole made sure you stood there.",
+  "shows.i2": "What could the viewer now do?",
+  "shows.i2.why": "That is a real test: picture and building from one point.",
+  "shows.i3": "What did the painter have to do so that it fitted?",
+  "shows.i3.why": "The mirror then turned it back.",
+  "shows.i4": "How good is he as a source?",
+  "shows.i4.why": "He saw the panel. He also wanted Brunelleschi to look great.",
+  "shows.i5": "What does it do to “perspective was invented in one day”?",
+  "shows.i5.why": "Painters came close by trial. In the 1400s a rule for the whole picture was worked out.",
+  "shows.i6": "What does this add to the story of Florence?",
+  "shows.i6.why": "Greek, Arabic and Latin writers studied sight first. Florence turned it into a way to draw.",
+  "shows.i7": "Which case corrects this?",
+  "shows.i7.why": "They show space for an eye that travels. One fixed point is one way among several.",
+  "shows.i8": "What happens?",
+  "shows.i8.why": "From farther off, the same lines suggest a longer room.",
+  "shows.i9": "Why is that?",
+  "shows.i9.why": "The lens has one place, like the one eye at the hole. The math is the same.",
+  "shows.i10": "What is missing in this sentence?",
+  "shows.i10.why": "Rays and lines can be calculated. The habit lies in choosing one fixed eye.",
+  "shows.i11": "What is missing in this sentence?",
+  "shows.i11.why": "The rule holds for one eye that keeps still. That is why it is a choice, too.",
+  "shows.i12": "What does that do?",
+  "shows.i12.why": "The painted chapel seems to go on from the real church.",
+  "shows.i13": "What do you do with the guide’s sentence?",
+  "shows.i13.why": "Stories grow. Vasari himself was not there in 1427.",
+  "shows.i14": "What can you say safely?",
+  "shows.i14.why": "You can test it by covering the walls: he stands out less.",
+  "shows.i15": "What did the painter do?",
+  "shows.i15.why": "He could use the rule and break it where another aim counted more.",
+  "shows.i16": "What is the first thing to ask?",
+  "shows.i16.why": "Several points can be a slip, or they can keep a face or a plate easy to see.",
+  "shows.i17": "Where do the edges of the table run?",
+  "shows.i17.why": "Lines that are parallel in the room share one meeting point.",
+  "shows.i18": "Where do its edges meet now?",
+  "shows.i18.why": "Each direction has its own point. Level lines keep to the height of the eye.",
+  "shows.i19": "What changes for the viewer?",
+  "shows.i19.why": "The horizon stands at the height of the eye that looks.",
+  "shows.i20": "Where does it pass through the far one?",
+  "shows.i20.why": "On level ground the horizon cuts equal people at one height.",
+  "shows.i21": "Alberti warns against such a simple rule. How can you test the floor?",
+  "shows.i21.why": "In a true floor one straight line passes through corner after corner.",
+  "shows.i22": "How can this be?",
+  "shows.i22.why": "Light, texture and size can make deep space, even without an exact point.",
+  "shows.i23": "What is the leap?",
+  "shows.i23.why": "A city can be ahead in one thing. “Most advanced” needs a yardstick.",
+  "shows.i24": "What rule does the trick use?",
+  "shows.i24.why": "Most pictures fit an eye in front. This part fits an eye at the edge.",
+  "shows.i25": "What would Brunelleschi recognize?",
+  "shows.i25.why": "His hole in the panel did the same job.",
+  "shows.i26": "By strict rule a globe at the side would be an oval. Why a circle?",
+  "shows.i26.why": "Painters knew this and gave in to the eye.",
+  "shows.i27": "What does the Italian one suggest?",
+  "shows.i27.why": "Painters learned in workshops, and few of them read Latin.",
+  "shows.i28": "Which drawing is right?",
+  "shows.i28.why": "For lengths take the manual, for the look from one spot take the points.",
+  "shows.i29": "What may the nail have been for?",
+  "shows.i29.why": "A string from the nail gives every line into the depth. It fits what we see in the picture.",
+  "shows.i30": "What does the screen not know?",
+  "shows.i30.why": "It draws for one place. With a tracker for the head it could follow you."
+ }
+}

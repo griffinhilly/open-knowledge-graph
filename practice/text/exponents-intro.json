@@ -1,0 +1,146 @@
+{
+ "title": "Exponents",
+ "intro": "You are learning what the small raised number means, and what it belongs to.",
+ "errors": {
+  "gives-the-base-or-the-exponent": {
+   "means": "The exponent is a count, and the base is the factor that is counted.",
+   "next": "Write out all the factors."
+  },
+  "lets-the-exponent-reach-too-far": {
+   "means": "The exponent touches only what stands right beside it.",
+   "next": "Circle what stands right beside the small number."
+  },
+  "thinks-growth-is-even": {
+   "means": "Each step multiplies, so the steps get bigger.",
+   "next": "Write the first five values in a row."
+  },
+  "leaves-a-factor-without-the-power": {
+   "means": "The exponent belongs to everything inside the parentheses.",
+   "next": "Work out the parentheses first."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim sounded right but was not tried out.",
+   "next": "Put in numbers, or try one case."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "what-is-it-worth": {
+   "title": "What is it worth?",
+   "about": "This checks that you can work out powers."
+  },
+  "where-the-minus-belongs": {
+   "title": "Where the minus belongs",
+   "about": "This checks that you can work out powers with negative signs."
+  },
+  "factors-in-a-row": {
+   "title": "Factors in a row",
+   "about": "This checks that you can read, compare and use powers, and find slips."
+  },
+  "fold-it-again": {
+   "title": "Fold it again",
+   "materials": "a sheet of thin paper, a pencil, a calculator if you like",
+   "setup": "You will fold in {w} again and again, count the layers, and ask about {n} folds.",
+   "say": "1. Guess how many layers {n} folds would make. Write it down.\n2. Fold and count. Make a table of folds and layers, starting at 0 folds.\n3. Stop when the paper gets too thick. How does the table go on: {t}, and then?\n4. Write each row as a power of {b}.\n5. Work out {n} folds. Check: {v}. Compare with your guess.\n6. About 500 thin sheets are 2 inches high. How high are {v} layers?\n7. Explain why this grows so differently from adding {b} each time.",
+   "watch": [
+    {
+     "see": "If your guess was far too low:",
+     "means": "Almost everybody expects even steps.",
+     "next": "Look at how much each fold adds: more every time."
+    },
+    {
+     "see": "If you took {b} times {n} as the number of layers:",
+     "means": "That would be adding, not folding.",
+     "next": "Count the layers after 3 folds and compare."
+    },
+    {
+     "see": "If the row for 0 folds looks odd:",
+     "means": "With no fold there is one layer.",
+     "next": "Remember that row for later, when you meet the exponent 0."
+    },
+    {
+     "see": "If the paper will not fold further:",
+     "means": "Real paper gets too thick after a few folds.",
+     "next": "Go on with the table, not with the paper."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "powr.i1": "How is it written as a power? Tap one. Then tap the check mark.",
+  "powr.i1.why": "The factor 6 stands there 5 times, so the small number is 5.",
+  "powr.i2": "What does it mean? Tap one. Then tap the check mark.",
+  "powr.i2.why": "The exponent 5 counts five factors, each of them 2.",
+  "powr.i3": "Which is larger? Tap one. Then tap the check mark.",
+  "powr.i3.why": "2⁵ is 32, and 5² is only 25.",
+  "powr.i4": "What is true? Tap one. Then tap the check mark.",
+  "powr.i4.why": "Both are 16, which is rare: 2³ and 3² differ.",
+  "powr.i5": "Which pair breaks this? Tap one. Then tap the check mark.",
+  "powr.i5.why": "2³ is 8, but 3² is 9.",
+  "powr.i6": "What is it? Tap one. Then tap the check mark.",
+  "powr.i6.why": "The exponent 1 means the factor 7 stands there once.",
+  "powr.i7": "What is it? Tap one. Then tap the check mark.",
+  "powr.i7.why": "1 times 1 stays 1, however often you do it.",
+  "powr.i8": "What is it? Tap one. Then tap the check mark.",
+  "powr.i8.why": "A product with a factor 0 is 0.",
+  "powr.i9": "How is it written out? Tap one. Then tap the check mark.",
+  "powr.i9.why": "10 × 10 × 10 × 10 is a 1 with four zeros.",
+  "powr.i10": "What is it? Tap one. Then tap the check mark.",
+  "powr.i10.why": "The power comes first: 16, and 3 · 16 = 48.",
+  "powr.i11": "What is it? Tap one. Then tap the check mark.",
+  "powr.i11.why": "The parentheses come first: 6, and 6² = 36.",
+  "powr.i12": "What is it? Tap one. Then tap the check mark.",
+  "powr.i12.why": "The power comes first: 8, and 5 + 8 = 13.",
+  "powr.i13": "What is it? Tap one. Then tap the check mark.",
+  "powr.i13.why": "Nine factors of −1 is an odd number of them, so it stays negative.",
+  "powr.i14": "What is it? Tap one. Then tap the check mark.",
+  "powr.i14.why": "The factors make 50 pairs, and each pair gives 1.",
+  "powr.i15": "What is it? Tap one. Then tap the check mark.",
+  "powr.i15.why": "The 2 touches only the 5, so you take the opposite of 5².",
+  "powr.i16": "What is true? Tap one. Then tap the check mark.",
+  "powr.i16.why": "Three negative factors give a negative product, so both are −8.",
+  "powr.i17": "Which exponent n breaks this for a = 2? Tap one. Then tap the check mark.",
+  "powr.i17.why": "(−2)⁴ is 16, but −2⁴ is −16.",
+  "powr.i18": "Which power gives its area? Tap one. Then tap the check mark.",
+  "powr.i18.why": "The area is side times side, 9 × 9.",
+  "powr.i19": "Which power gives its volume? Tap one. Then tap the check mark.",
+  "powr.i19.why": "The volume is length times width times height, 4 × 4 × 4.",
+  "powr.i20": "How many people get it in round 4? Tap one. Then tap the check mark.",
+  "powr.i20.why": "Each round multiplies by 3: 3, 9, 27, 81.",
+  "powr.i21": "How many are there after 6 hours? Tap one. Then tap the check mark.",
+  "powr.i21.why": "The number doubles six times, and 2⁶ = 64.",
+  "powr.i22": "On which day did it cover half? Tap one. Then tap the check mark.",
+  "powr.i22.why": "One doubling before the whole pond is half of it.",
+  "powr.i23": "What is 2¹¹? Tap one. Then tap the check mark.",
+  "powr.i23.why": "One more factor 2 doubles 1,024.",
+  "powr.i24": "What is 5³? Tap one. Then tap the check mark.",
+  "powr.i24.why": "There is one factor 5 fewer, so divide 625 by 5.",
+  "powr.i25": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "powr.i25.why": "Times comes before plus, so it is 4 + 24 = 28.",
+  "powr.i26": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "powr.i26.why": "Only the 5 is squared, so it is 2 · 25 = 50.",
+  "powr.i27": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "powr.i27.why": "Two negative factors give a positive 9.",
+  "powr.i28": "What is n? Tap one. Then tap the check mark.",
+  "powr.i28.why": "Five factors of 2 give 32.",
+  "powr.i29": "Which numbers can x be? Tap one. Then tap the check mark.",
+  "powr.i29.why": "Both 7 · 7 and (−7) · (−7) are 49.",
+  "powr.i30": "What is it? Tap one. Then tap the check mark.",
+  "powr.i30.why": "Three halves multiplied give 1/8, so the value shrinks.",
+  "powr.i31": "Which one breaks this? Tap one. Then tap the check mark.",
+  "powr.i31.why": "(1/2)² is 1/4, which is less than the base 1/2.",
+  "powr.i32": "How many factors 2 are there in all? Tap one. Then tap the check mark.",
+  "powr.i32.why": "Three factors and four more make seven."
+ }
+}

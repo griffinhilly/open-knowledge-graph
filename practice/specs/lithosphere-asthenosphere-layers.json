@@ -1,0 +1,932 @@
+{
+ "topic": "lithosphere-asthenosphere-layers",
+ "learner": "self",
+ "understand": {
+  "two-ways": "one can sort the inside of the Earth by what it is made of (crust, mantle, core) or by how it behaves (stiff, soft)",
+  "litho": "lithosphere: the cool, stiff outer shell, crust and the top of the mantle together; it breaks and bends; its pieces are the plates; under old sea floor about 100 km thick, under old land up to 200 km or more, at a ridge only a few km",
+  "astheno": "asthenosphere: the hotter, softer mantle rock below; solid, but it creeps a few centimeters a year; it often starts near 100 km; how deep it goes depends on who defines it",
+  "same": "above and below the border it is the same kind of rock; only the temperature makes the difference, about 1,300 °C",
+  "solid": "S waves pass through it, a bit more slowly: so it is no liquid; at most a very small share is melted",
+  "moho": "the border between crust and mantle (the Moho) lies inside the plate and is not where plates slide",
+  "both": "rock can be stiff for a quick jolt and flow in thousands of years"
+ },
+ "can": {
+  "numbers": {
+   "claim": "produce",
+   "does": "works out how thick, how deep and how fast"
+  },
+  "which": {
+   "claim": "recognize",
+   "does": "decides whether a statement fits the stiff shell, the soft layer or both"
+  },
+  "putty": {
+   "claim": "explain",
+   "does": "shows that a solid can flow, and says what the model lacks"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "mends a label or a sentence in a drawing"
+  }
+ },
+ "errors": {
+  "adds-instead": {
+   "looks": "adds",
+   "suggests": "the crust is a part of the plate",
+   "next": "take it away"
+  },
+  "thinks-the-plate-is-crust-only": {
+   "looks": "leaves no mantle in the plate",
+   "suggests": "plate and crust are not the same",
+   "next": "what is cool enough to be stiff?"
+  },
+  "forgets-the-crust": {
+   "looks": "gives the whole plate",
+   "suggests": "the crust is part of it",
+   "next": "subtract"
+  },
+  "gives-the-crust": {
+   "looks": "gives the crust",
+   "suggests": "the question asks for something else",
+   "next": "ask what is wanted: the crust, the mantle rock or a share in percent."
+  },
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "how often does the step fit?",
+   "next": "divide"
+  },
+  "subtracts-instead": {
+   "looks": "subtracts",
+   "suggests": "unlike things",
+   "next": "how often does the step fit?"
+  },
+  "doubles-or-halves": {
+   "looks": "is off by two",
+   "suggests": "a factor of two went astray",
+   "next": "put each step on its own line, and look for a 2 that the question does not give."
+  },
+  "slips-a-place": {
+   "looks": "is off by ten",
+   "suggests": "a zero has slipped",
+   "next": "count the zeros"
+  },
+  "forgets-the-root": {
+   "looks": "uses the age itself",
+   "suggests": "the root comes first",
+   "next": "which number times itself gives the age?"
+  },
+  "leaves-out-the-ten": {
+   "looks": "stops at the root",
+   "suggests": "times 10 is missing",
+   "next": "look at the rule"
+  },
+  "gives-the-age": {
+   "looks": "gives the age",
+   "suggests": "that is time, not thickness",
+   "next": "use the rule"
+  },
+  "gives-the-other-part": {
+   "looks": "gives the mantle share",
+   "suggests": "the crust is asked",
+   "next": "which is the smaller part?"
+  },
+  "thinks-solid-rock-cannot-move": {
+   "looks": "says 0",
+   "suggests": "hot solid rock creeps",
+   "next": "think of ice in a glacier"
+  },
+  "mixes-up-the-two-layers": {
+   "looks": "takes the other layer",
+   "suggests": "cool and stiff above, hot and soft below",
+   "next": "would it break or creep?"
+  },
+  "makes-it-a-difference": {
+   "looks": "gives it to one layer only",
+   "suggests": "both have it",
+   "next": "is it a matter of material or of stiffness?"
+  },
+  "overlooks-the-difference": {
+   "looks": "gives it to both",
+   "suggests": "only one of them has it",
+   "next": "how warm is it there?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-thick-is-a-plate",
+   "can": "numbers",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "93 km",
+      "no": {
+       "100 km": "forgets-the-crust",
+       "107 km": "adds-instead"
+      },
+      "show": "Under the old floor of the Pacific the plate is 100 km thick. Its top part, the crust, is 7 km."
+     },
+     {
+      "id": "i2",
+      "a": "110 km",
+      "no": {
+       "55 km": "doubles-or-halves",
+       "150 km": "forgets-the-crust"
+      },
+      "show": "Under a plain in Kansas the plate is 150 km thick. Its top part, the crust, is 40 km."
+     },
+     {
+      "id": "i3",
+      "a": "155 km",
+      "no": {
+       "0 km": "thinks-the-plate-is-crust-only",
+       "45 km": "gives-the-crust"
+      },
+      "show": "Under old northern Canada the plate is 200 km thick. Its top part, the crust, is 45 km."
+     },
+     {
+      "id": "i4",
+      "a": "50 km",
+      "no": {
+       "190 km": "adds-instead",
+       "120 km": "forgets-the-crust"
+      },
+      "show": "Under a high mountain chain the plate is 120 km thick. Its top part, the crust, is 70 km."
+     },
+     {
+      "id": "i5",
+      "a": "100 km",
+      "no": {
+       "10 km": "slips-a-place",
+       "1,287 km": "subtracts-instead"
+      },
+      "show": "Here it gets 13 degrees hotter with each kilometer. Mantle rock becomes soft enough to creep at about 1,300 °C. Begin at 0 °C."
+     },
+     {
+      "id": "i6",
+      "a": "65 km",
+      "no": {
+       "6.5 km": "slips-a-place",
+       "32.5 km": "doubles-or-halves"
+      },
+      "show": "Here it gets 20 degrees hotter with each kilometer. Mantle rock becomes soft enough to creep at about 1,300 °C. Begin at 0 °C."
+     },
+     {
+      "id": "i7",
+      "a": "50 km",
+      "no": {
+       "100 km": "doubles-or-halves",
+       "33,800 km": "multiplies-instead"
+      },
+      "show": "Here it gets 26 degrees hotter with each kilometer. Mantle rock becomes soft enough to creep at about 1,300 °C. Begin at 0 °C."
+     },
+     {
+      "id": "i8",
+      "a": "130 km",
+      "no": {
+       "65 km": "doubles-or-halves",
+       "1,290 km": "subtracts-instead"
+      },
+      "show": "Here it gets 10 degrees hotter with each kilometer. Mantle rock becomes soft enough to creep at about 1,300 °C. Begin at 0 °C."
+     },
+     {
+      "id": "i9",
+      "a": "20 km",
+      "no": {
+       "10 km": "doubles-or-halves",
+       "2 km": "leaves-out-the-ten"
+      },
+      "show": "A rule of thumb for sea floor: thickness of the plate in km = 10 × square root of its age in million years. This floor is 4 million years old."
+     },
+     {
+      "id": "i10",
+      "a": "50 km",
+      "no": {
+       "100 km": "doubles-or-halves",
+       "250 km": "forgets-the-root"
+      },
+      "show": "A rule of thumb for sea floor: thickness of the plate in km = 10 × square root of its age in million years. This floor is 25 million years old."
+     },
+     {
+      "id": "i11",
+      "a": "70 km",
+      "no": {
+       "7 km": "leaves-out-the-ten",
+       "490 km": "forgets-the-root"
+      },
+      "show": "A rule of thumb for sea floor: thickness of the plate in km = 10 × square root of its age in million years. This floor is 49 million years old."
+     },
+     {
+      "id": "i12",
+      "a": "90 km",
+      "no": {
+       "9 km": "leaves-out-the-ten",
+       "45 km": "doubles-or-halves"
+      },
+      "show": "A rule of thumb for sea floor: thickness of the plate in km = 10 × square root of its age in million years. This floor is 81 million years old."
+     },
+     {
+      "id": "i13",
+      "a": "100 km",
+      "no": {
+       "200 km": "doubles-or-halves",
+       "1,000 km": "forgets-the-root"
+      },
+      "show": "A rule of thumb for sea floor: thickness of the plate in km = 10 × square root of its age in million years. This floor is 100 million years old."
+     },
+     {
+      "id": "i14",
+      "a": "20 s",
+      "no": {
+       "10 s": "doubles-or-halves",
+       "405 s": "multiplies-instead"
+      },
+      "show": "S waves of a quake run through stiff mantle rock at 4.5 km a second. The way is 90 km."
+     },
+     {
+      "id": "i15",
+      "a": "20 s",
+      "no": {
+       "10 s": "doubles-or-halves",
+       "2 s": "slips-a-place"
+      },
+      "show": "S waves of a quake run through the softer layer below at 4.2 km a second. The way is 84 km."
+     },
+     {
+      "id": "i16",
+      "a": "30 s",
+      "no": {
+       "60 s": "doubles-or-halves",
+       "130.5 s": "subtracts-instead"
+      },
+      "show": "S waves of a quake run through stiff mantle rock at 4.5 km a second. The way is 135 km."
+     },
+     {
+      "id": "i17",
+      "a": "30 s",
+      "no": {
+       "15 s": "doubles-or-halves",
+       "121.8 s": "subtracts-instead"
+      },
+      "show": "S waves of a quake run through the softer layer below at 4.2 km a second. The way is 126 km."
+     },
+     {
+      "id": "i18",
+      "a": "10 mm",
+      "no": {
+       "1,000 mm": "slips-a-place",
+       "100 mm": "slips-a-place"
+      },
+      "show": "In a drawing of the Earth 1 millimeter stands for 10 km, so the Earth has a radius of 637 mm."
+     },
+     {
+      "id": "i19",
+      "a": "3.5 mm",
+      "no": {
+       "7 mm": "doubles-or-halves",
+       "350 mm": "slips-a-place"
+      },
+      "show": "In a drawing of the Earth 1 millimeter stands for 10 km, so the Earth has a radius of 637 mm."
+     },
+     {
+      "id": "i20",
+      "a": "20 mm",
+      "no": {
+       "2 mm": "slips-a-place",
+       "40 mm": "doubles-or-halves"
+      },
+      "show": "In a drawing of the Earth 1 millimeter stands for 10 km, so the Earth has a radius of 637 mm."
+     },
+     {
+      "id": "i21",
+      "a": "0.7 mm",
+      "no": {
+       "7 mm": "slips-a-place",
+       "1.4 mm": "doubles-or-halves"
+      },
+      "show": "In a drawing of the Earth 1 millimeter stands for 10 km, so the Earth has a radius of 637 mm."
+     },
+     {
+      "id": "i22",
+      "a": "25 %",
+      "no": {
+       "75 %": "gives-the-other-part",
+       "35 %": "gives-the-crust"
+      },
+      "show": "The plate is 140 km thick, its crust 35 km."
+     },
+     {
+      "id": "i23",
+      "a": "10 %",
+      "no": {
+       "5 %": "doubles-or-halves",
+       "20 %": "doubles-or-halves"
+      },
+      "show": "The plate is 100 km thick, its crust 10 km."
+     },
+     {
+      "id": "i24",
+      "a": "20 %",
+      "no": {
+       "100 %": "thinks-the-plate-is-crust-only",
+       "40 %": "gives-the-crust"
+      },
+      "show": "The plate is 200 km thick, its crust 40 km."
+     },
+     {
+      "id": "i25",
+      "a": "25 %",
+      "no": {
+       "100 %": "thinks-the-plate-is-crust-only",
+       "50 %": "doubles-or-halves"
+      },
+      "show": "The plate is 120 km thick, its crust 30 km."
+     },
+     {
+      "id": "i26",
+      "a": "50 m",
+      "no": {
+       "0 m": "thinks-solid-rock-cannot-move",
+       "100 m": "doubles-or-halves"
+      },
+      "show": "Soft mantle rock below a plate creeps 5 cm a year."
+     },
+     {
+      "id": "i27",
+      "a": "60 m",
+      "no": {
+       "6,000 m": "slips-a-place",
+       "120 m": "doubles-or-halves"
+      },
+      "show": "Soft mantle rock below a plate creeps 3 cm a year."
+     },
+     {
+      "id": "i28",
+      "a": "40 m",
+      "no": {
+       "4,000 m": "slips-a-place",
+       "400 m": "slips-a-place"
+      },
+      "show": "Soft mantle rock below a plate creeps 8 cm a year."
+     },
+     {
+      "id": "i29",
+      "a": "200 m",
+      "no": {
+       "0 m": "thinks-solid-rock-cannot-move",
+       "2,000 m": "slips-a-place"
+      },
+      "show": "Soft mantle rock below a plate creeps 2 cm a year."
+     }
+    ]
+   }
+  },
+  {
+   "id": "stiff-shell-or-soft-layer",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "which",
+    "groups": {
+     "l": "the lithosphere",
+     "a": "the asthenosphere",
+     "b": "both of them"
+    },
+    "items": [
+     {
+      "t": "It is broken into large pieces that we call plates.",
+      "g": "l",
+      "e": {
+       "a": "mixes-up-the-two-layers",
+       "b": "overlooks-the-difference"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The crust belongs to it.",
+      "g": "l",
+      "e": {
+       "a": "mixes-up-the-two-layers",
+       "b": "overlooks-the-difference"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Most earthquakes break rock in it.",
+      "g": "l",
+      "e": {
+       "a": "mixes-up-the-two-layers",
+       "b": "overlooks-the-difference"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The border between crust and mantle lies inside it.",
+      "g": "l",
+      "e": {
+       "a": "mixes-up-the-two-layers",
+       "b": "overlooks-the-difference"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "It grows thicker as sea floor moves away from the ridge and ages.",
+      "g": "l",
+      "e": {
+       "a": "mixes-up-the-two-layers",
+       "b": "overlooks-the-difference"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "It bends a little under the weight of an island such as Hawaii.",
+      "g": "l",
+      "e": {
+       "a": "mixes-up-the-two-layers",
+       "b": "overlooks-the-difference"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Under old land it may reach down 200 km or more.",
+      "g": "l",
+      "e": {
+       "a": "mixes-up-the-two-layers",
+       "b": "overlooks-the-difference"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "At a mid-ocean ridge it is only a few kilometers thick.",
+      "g": "l",
+      "e": {
+       "a": "mixes-up-the-two-layers",
+       "b": "overlooks-the-difference"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "You are standing on it now.",
+      "g": "l",
+      "e": {
+       "a": "mixes-up-the-two-layers",
+       "b": "overlooks-the-difference"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A slab of it dives back into the Earth at a trench.",
+      "g": "l",
+      "e": {
+       "a": "mixes-up-the-two-layers",
+       "b": "overlooks-the-difference"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "It carries a push from one side of an ocean to the other.",
+      "g": "l",
+      "e": {
+       "a": "mixes-up-the-two-layers",
+       "b": "overlooks-the-difference"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "It gives way under a load over thousands of years, by creeping.",
+      "g": "a",
+      "e": {
+       "l": "mixes-up-the-two-layers",
+       "b": "overlooks-the-difference"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "It often begins near 100 km below old sea floor.",
+      "g": "a",
+      "e": {
+       "l": "mixes-up-the-two-layers",
+       "b": "overlooks-the-difference"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Quake waves run a bit more slowly in it than just above.",
+      "g": "a",
+      "e": {
+       "l": "mixes-up-the-two-layers",
+       "b": "overlooks-the-difference"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The great pieces above can slide because it is weak.",
+      "g": "a",
+      "e": {
+       "l": "mixes-up-the-two-layers",
+       "b": "overlooks-the-difference"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Its rock is a little below its melting point nearly all through.",
+      "g": "a",
+      "e": {
+       "l": "mixes-up-the-two-layers",
+       "b": "overlooks-the-difference"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "It flows sideways and back when an ice sheet melts away above.",
+      "g": "a",
+      "e": {
+       "l": "mixes-up-the-two-layers",
+       "b": "overlooks-the-difference"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "No drill has come anywhere near it.",
+      "g": "a",
+      "e": {
+       "l": "mixes-up-the-two-layers",
+       "b": "overlooks-the-difference"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "If it cooled by a few hundred degrees, it would become a part of the plate.",
+      "g": "a",
+      "e": {
+       "l": "mixes-up-the-two-layers",
+       "b": "overlooks-the-difference"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "At a ridge it lies closest to the sea floor.",
+      "g": "a",
+      "e": {
+       "l": "mixes-up-the-two-layers",
+       "b": "overlooks-the-difference"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A very small share of it, at most a few parts in a hundred, may be melted.",
+      "g": "a",
+      "e": {
+       "l": "mixes-up-the-two-layers",
+       "b": "overlooks-the-difference"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Every part of it is mantle; none is crust.",
+      "g": "a",
+      "e": {
+       "l": "mixes-up-the-two-layers",
+       "b": "overlooks-the-difference"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "S waves of a quake get through it.",
+      "g": "b",
+      "e": {
+       "l": "makes-it-a-difference",
+       "a": "makes-it-a-difference"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Mantle rock is found in it.",
+      "g": "b",
+      "e": {
+       "l": "makes-it-a-difference",
+       "a": "makes-it-a-difference"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "It lies far above the core.",
+      "g": "b",
+      "e": {
+       "l": "makes-it-a-difference",
+       "a": "makes-it-a-difference"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "In a short, sharp jolt its rock springs back.",
+      "g": "b",
+      "e": {
+       "l": "makes-it-a-difference",
+       "a": "makes-it-a-difference"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "It is much more solid than lava.",
+      "g": "b",
+      "e": {
+       "l": "makes-it-a-difference",
+       "a": "makes-it-a-difference"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "It gets hotter in it on the way down.",
+      "g": "b",
+      "e": {
+       "l": "makes-it-a-difference",
+       "a": "makes-it-a-difference"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Quake waves show how far down it reaches.",
+      "g": "b",
+      "e": {
+       "l": "makes-it-a-difference",
+       "a": "makes-it-a-difference"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "It is thinner than a tenth of the way to the center.",
+      "g": "b",
+      "e": {
+       "l": "makes-it-a-difference",
+       "a": "makes-it-a-difference"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "It is part of a ball that has been cooling for 4,500 million years.",
+      "g": "b",
+      "e": {
+       "l": "makes-it-a-difference",
+       "a": "makes-it-a-difference"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "It moves, though only by centimeters in a year.",
+      "g": "b",
+      "e": {
+       "l": "makes-it-a-difference",
+       "a": "makes-it-a-difference"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "It is denser than granite in its mantle part.",
+      "g": "b",
+      "e": {
+       "l": "makes-it-a-difference",
+       "a": "makes-it-a-difference"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "solid-but-it-flows",
+   "can": "putty",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "press a spoon into the mix quickly, then very slowly",
+      "r": "quickly it holds, slowly the spoon sinks in",
+      "q": "a quake wave, and which like a plate that creeps for ages"
+     },
+     {
+      "d": "roll a lump between your palms, then hold still with an open hand",
+      "r": "it stays a ball while you roll, then it spreads",
+      "q": "stiff rock, and which like soft mantle"
+     },
+     {
+      "d": "lay a coin-sized flat stone on it and wait a minute",
+      "r": "it sinks in slowly",
+      "q": "land under a sheet of ice, and what would happen when you lift the stone"
+     },
+     {
+      "d": "pull a lump apart with a jerk, then another one slowly",
+      "r": "with a jerk it breaks, slowly it draws threads",
+      "q": "an earthquake in the stiff shell, and which like creep below"
+     },
+     {
+      "d": "drag a spoon through it fast, then slowly",
+      "r": "fast it tears and resists, slowly it closes behind the spoon",
+      "q": "a jolt, and which like flow round a sinking slab"
+     }
+    ]
+   },
+   "materials": "a bowl, 6 spoons of cornstarch and about 3 spoons of cold water, mixed until it is like thick honey; a spoon; a tray",
+   "setup": "do this: {d}",
+   "ask": "say first what will happen | try it three times, once fast, once slowly | usual result: {r} | which one is like {q}? | what is the same in the mantle? the same material acts stiff in a jolt and flows when it has time | what is different? the mix is wet and does it in seconds; mantle rock is solid, 1,300 degrees hot, and needs thousands of years | explain why quake waves run through rock that flows",
+   "watch": [
+    {
+     "see": "you say that the mantle is wet or runny then",
+     "means": "the model has only one trait in common",
+     "next": "name three things that are not alike"
+    },
+    {
+     "see": "fast and slow feel the same",
+     "means": "too much or too little water",
+     "next": "add half a spoon of starch or water and try again"
+    },
+    {
+     "see": "you find ice in a glacier as a better example",
+     "means": "very good: solid, and it flows",
+     "next": "what makes ice warm for its kind? it is close to melting"
+    }
+   ],
+   "safety": "cold water only; do not eat it; wipe wet floors; when done, let it dry and put it in the trash, not down the drain; keep it from small children’s mouths; no candle and no stove"
+  },
+  {
+   "id": "mend-the-cross-section",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Lithosphere is another word for crust.",
+      "e": "the crust is only its top part; most of the shell is stiff mantle rock"
+     },
+     {
+      "x": "The asthenosphere is a sea of magma.",
+      "e": "it is solid rock that creeps; S waves pass, and they cannot pass a liquid"
+     },
+     {
+      "x": "Plates slide along the border between crust and mantle.",
+      "e": "that border lies inside the plate; the soft layer begins far below it"
+     },
+     {
+      "x": "The shell is equally thick all round, like an eggshell.",
+      "e": "a few km at a ridge, about 100 under old sea floor, 200 or more under old land"
+     },
+     {
+      "x": "Above and below the border there are two different kinds of rock.",
+      "e": "the same kind of mantle rock, cooler and stiff above, hotter and soft below"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "in a drawing or a text it says: “{x}”",
+   "ask": "draw it as it is told | what is wrong? | compare: {e} | draw it anew and label it twice: on the left by material (crust, mantle), on the right by behavior (stiff, soft) | explain to somebody why one Earth needs two sets of labels",
+   "watch": [
+    {
+     "see": "you write lithosphere where the crust ends",
+     "means": "the shell goes on into the mantle",
+     "next": "where is it about 1,300 °C?"
+    },
+    {
+     "see": "your two sets of borders are at different depths",
+     "means": "that is just how it is",
+     "next": "which border do the plates slide on?"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "jobs": {
+  "number": "how-thick-is-a-plate",
+  "new place": "solid-but-it-flows",
+  "find the error and counterexample": "mend-the-cross-section",
+  "general rule": "stiff-shell-or-soft-layer"
+ },
+ "left_out": {
+  "the deeper inside": "earths-interior-density-composition",
+  "what plates do at their edges": "plate-boundaries-intro",
+  "rule 10 × root of age": "a rule of thumb, for floor up to about 100 million years"
+ },
+ "sources": [
+  "https://www.nps.gov/subjects/geology/plate-tectonics-inner-earth-model.htm",
+  "https://geo.libretexts.org/Bookshelves/Geology/Physical_Geology_(Earle)/09%3A_Earths_Interior/9.01%3A_Understanding_Earth_Through_Seismology"
+ ],
+ "lines": {
+  "num.i1": "how much of the plate is mantle rock?",
+  "num.i1.why": "100 − 7 = 93: the plate reaches into the mantle",
+  "num.i2": "how much of the plate is mantle rock?",
+  "num.i2.why": "150 − 40 = 110: the plate reaches into the mantle",
+  "num.i3": "how much of the plate is mantle rock?",
+  "num.i3.why": "200 − 45 = 155: the plate reaches into the mantle",
+  "num.i4": "how much of the plate is mantle rock?",
+  "num.i4.why": "120 − 70 = 50: the plate reaches into the mantle",
+  "num.i5": "at which depth does the stiff plate end?",
+  "num.i5.why": "1,300 / 13 = 100; hotter ground, thinner plate",
+  "num.i6": "at which depth does the stiff plate end?",
+  "num.i6.why": "1,300 / 20 = 65; hotter ground, thinner plate",
+  "num.i7": "at which depth does the stiff plate end?",
+  "num.i7.why": "1,300 / 26 = 50; hotter ground, thinner plate",
+  "num.i8": "at which depth does the stiff plate end?",
+  "num.i8.why": "1,300 / 10 = 130; hotter ground, thinner plate",
+  "num.i9": "how thick is the plate?",
+  "num.i9.why": "root of 4 is 2; × 10 = 20; it cools and thickens as it ages",
+  "num.i10": "how thick is the plate?",
+  "num.i10.why": "root of 25 is 5; × 10 = 50; it cools and thickens as it ages",
+  "num.i11": "how thick is the plate?",
+  "num.i11.why": "root of 49 is 7; × 10 = 70; it cools and thickens as it ages",
+  "num.i12": "how thick is the plate?",
+  "num.i12.why": "root of 81 is 9; × 10 = 90; it cools and thickens as it ages",
+  "num.i13": "how thick is the plate?",
+  "num.i13.why": "root of 100 is 10; × 10 = 100; it cools and thickens as it ages",
+  "num.i14": "how long do they need?",
+  "num.i14.why": "90 / 4.5 = 20; they do get through, so the layer is no liquid",
+  "num.i15": "how long do they need?",
+  "num.i15.why": "84 / 4.2 = 20; they do get through, so the layer is no liquid",
+  "num.i16": "how long do they need?",
+  "num.i16.why": "135 / 4.5 = 30; they do get through, so the layer is no liquid",
+  "num.i17": "how long do they need?",
+  "num.i17.why": "126 / 4.2 = 30; they do get through, so the layer is no liquid",
+  "num.i18": "how thick must you draw the plate under old sea floor, 100 km?",
+  "num.i18.why": "100 / 10 = 10 mm: a thin rind",
+  "num.i19": "how thick must you draw the crust under a plain, 35 km?",
+  "num.i19.why": "35 / 10 = 3.5 mm: a thin rind",
+  "num.i20": "how thick must you draw the plate under old land, 200 km?",
+  "num.i20.why": "200 / 10 = 20 mm: a thin rind",
+  "num.i21": "how thick must you draw the crust under the sea, 7 km?",
+  "num.i21.why": "7 / 10 = 0.7 mm: a thin rind",
+  "num.i22": "what share of the plate is crust?",
+  "num.i22.why": "35 / 140 = 0.25",
+  "num.i23": "what share of the plate is crust?",
+  "num.i23.why": "10 / 100 = 0.1",
+  "num.i24": "what share of the plate is crust?",
+  "num.i24.why": "40 / 200 = 0.2",
+  "num.i25": "what share of the plate is crust?",
+  "num.i25.why": "30 / 120 = 0.25",
+  "num.i26": "how far does it creep in 1,000 years?",
+  "num.i26.why": "5 × 1,000 = 5,000 cm = 50 m; solid, and yet it moves",
+  "num.i27": "how far does it creep in 2,000 years?",
+  "num.i27.why": "3 × 2,000 = 6,000 cm = 60 m; solid, and yet it moves",
+  "num.i28": "how far does it creep in 500 years?",
+  "num.i28.why": "8 × 500 = 4,000 cm = 40 m; solid, and yet it moves",
+  "num.i29": "how far does it creep in 10,000 years?",
+  "num.i29.why": "2 × 10,000 = 20,000 cm = 200 m; solid, and yet it moves",
+  "which": "what does this sentence fit?",
+  "which.r1": "the plates are its pieces",
+  "which.r2": "crust and top mantle together",
+  "which.r3": "only stiff rock snaps",
+  "which.r4": "the Moho is not its lower edge",
+  "which.r5": "it cools from the top down",
+  "which.r6": "like a stiff board, not like dough",
+  "which.r7": "old land is cold far down",
+  "which.r8": "hot rock lies close below",
+  "which.r9": "the outer shell",
+  "which.r10": "cold, dense and still stiff for a long way",
+  "which.r11": "only a stiff thing passes on a push so far",
+  "which.r12": "hot rock flows slowly",
+  "which.r13": "where rock comes close to its melting point",
+  "which.r14": "softer rock springs back more weakly",
+  "which.r15": "it is the weak layer, though solid",
+  "which.r16": "hot enough to creep, not to melt",
+  "which.r17": "so the land can rise again",
+  "which.r18": "the deepest hole is 12 km",
+  "which.r19": "the same rock, only colder and stiff",
+  "which.r20": "there the shell is thinnest",
+  "which.r21": "tiny films between the grains",
+  "which.r22": "it begins below the plate",
+  "which.r23": "so it is solid as a whole",
+  "which.r24": "the top mantle belongs to the shell, the rest lies below",
+  "which.r25": "the core begins at 2,890 km",
+  "which.r26": "that is why quake waves can run through",
+  "which.r27": "neither is a sea of melt",
+  "which.r28": "that holds nearly everywhere in the Earth",
+  "which.r29": "Nobody can go to its lower edge and look.",
+  "which.r30": "6,371 km to the center; each is some hundred km",
+  "which.r31": "heat still flows outward",
+  "which.r32": "The plates move, and the soft rock below them creeps.",
+  "which.r33": "mantle rock has about 3.3 grams in a cubic centimeter",
+  "which.l": "cool and stiff",
+  "which.a": "hot and able to creep",
+  "which.b": "stiffness does not matter here"
+ }
+}

@@ -1,0 +1,552 @@
+{
+ "topic": "midpoint-formula",
+ "learner": "self",
+ "understand": {
+  "mean": "the middle of a segment has the mean of the two x-values and the mean of the two y-values",
+  "formula": "M = ((x₁ + x₂)/2, (y₁ + y₂)/2)",
+  "why": "the mean of two numbers lies halfway between them on a number line; the same holds across and up",
+  "pair": "a midpoint is a point, so the answer is two numbers",
+  "back": "from one end and the middle, go the same step again to find the other end",
+  "differ": "the middle uses sums, the length uses differences"
+ },
+ "can": {
+  "mid": {
+   "claim": "produce",
+   "does": "finds the midpoint of a segment"
+  },
+  "both": {
+   "claim": "produce",
+   "does": "tells midpoint and length apart"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "finds the missing end, uses midpoints in figures, finds slips"
+  },
+  "check": {
+   "claim": "explain",
+   "does": "shows on squared paper why the mean gives the middle"
+  }
+ },
+ "errors": {
+  "mixes-the-coordinates-of-one-point": {
+   "looks": "adds the x and the y of the same point",
+   "suggests": "x goes with x, y goes with y",
+   "next": "write the two x-values side by side"
+  },
+  "gives-half-the-way-as-the-point": {
+   "looks": "gives the half step and forgets where it began",
+   "suggests": "half the way must be added to the start",
+   "next": "from where do you go that step?"
+  },
+  "adds-instead-of-doubling": {
+   "looks": "adds where the middle value should be doubled",
+   "suggests": "the two ends together are twice the middle",
+   "next": "what is twice the middle?"
+  },
+  "rounds-without-reason": {
+   "looks": "rounds a coordinate to a whole number",
+   "suggests": "the middle may lie between two grid points",
+   "next": "is it as far from one end as from the other?"
+  },
+  "takes-the-end-for-the-middle": {
+   "looks": "treats the given midpoint as an end",
+   "suggests": "the middle is known; the other end lies as far beyond it",
+   "next": "which of the points is named M?"
+  },
+  "thinks-equally-far-is-enough": {
+   "looks": "takes any point equally far from both ends for the midpoint",
+   "suggests": "the midpoint also lies on the segment",
+   "next": "does it lie between the ends?"
+  },
+  "goes-to-the-wrong-side": {
+   "looks": "goes from the middle back past the wrong end",
+   "suggests": "the other end lies beyond the middle, seen from the end you know",
+   "next": "which way do you go from the known end to the middle?"
+  },
+  "halves-where-double-fits": {
+   "looks": "halves where the double is right",
+   "suggests": "the answer must be larger than the given number",
+   "next": "should it be larger or smaller?"
+  },
+  "takes-half-without-reason": {
+   "looks": "takes half although nothing is cut in half",
+   "suggests": "the words do not speak of a half here",
+   "next": "which rule says that something is halved?"
+  },
+  "does-not-test-the-claim": {
+   "looks": "takes a claim or an answer without trying it",
+   "suggests": "it may have sounded right",
+   "next": "put the numbers in, or try one case"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-middle",
+   "can": "mid",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "segment",
+   "items": 8,
+   "params": {
+    "forms": [
+     "midpoint"
+    ]
+   }
+  },
+  {
+   "id": "middle-or-length",
+   "can": "both",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "segment",
+   "items": 8,
+   "params": {
+    "forms": [
+     "midpoint",
+     "distance"
+    ]
+   }
+  },
+  {
+   "id": "halfway",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "midp",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A(2, 3) and B(8, 11)",
+      "a": "(5, 7)",
+      "no": {
+       "(3, 4)": "gives-half-the-way-as-the-point",
+       "(10, 14)": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A(−4, 1) and B(6, 5)",
+      "a": "(1, 3)",
+      "no": {
+       "(5, 2)": "gives-half-the-way-as-the-point",
+       "(−1.5, 5.5)": "mixes-the-coordinates-of-one-point"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A(−3, −7) and B(−9, 1)",
+      "a": "(−6, −3)",
+      "no": {
+       "(−3, 4)": "gives-half-the-way-as-the-point",
+       "(−6, 3)": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A(1, 2) and B(4, 9)",
+      "a": "(2.5, 5.5)",
+      "no": {
+       "(3, 5)": "rounds-without-reason",
+       "(1.5, 3.5)": "gives-half-the-way-as-the-point"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "One end is A(1, 2), the midpoint is M(4, 6).",
+      "a": "(7, 10)",
+      "no": {
+       "(2.5, 4)": "takes-the-end-for-the-middle",
+       "(3, 4)": "gives-half-the-way-as-the-point"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "One end is A(5, −1), the midpoint is M(2, 3).",
+      "a": "(−1, 7)",
+      "no": {
+       "(8, −5)": "goes-to-the-wrong-side",
+       "(3.5, 1)": "takes-the-end-for-the-middle"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "One end is A(0, 0), the midpoint is M(−3, 5).",
+      "a": "(−6, 10)",
+      "no": {
+       "(−1.5, 2.5)": "takes-the-end-for-the-middle",
+       "(3, −5)": "goes-to-the-wrong-side"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The midpoint of A(3, 4) and B(x, 10) is (5, 7).",
+      "a": "7",
+      "no": {
+       "8": "adds-instead-of-doubling",
+       "4": "takes-the-end-for-the-middle"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A circle has a diameter from (−2, 1) to (6, 7).",
+      "a": "(2, 4)",
+      "no": {
+       "(4, 3)": "gives-half-the-way-as-the-point",
+       "(8, 6)": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A circle has a diameter from (−2, 1) to (6, 7).",
+      "a": "5",
+      "no": {
+       "10": "takes-the-diameter-for-the-radius",
+       "7": "adds-without-squaring"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A(2, 5) and B(2, −9)",
+      "a": "(2, −2)",
+      "no": {
+       "(0, −7)": "gives-half-the-way-as-the-point",
+       "(2, 7)": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The midpoint of a segment is (0, 0). One end is (4, −7).",
+      "a": "(−4, 7)",
+      "no": {
+       "(4, 7)": "changes-one-sign-only",
+       "(8, −14)": "goes-to-the-wrong-side"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "P is 5 units from A and 5 units from B. A and B are 8 units apart.",
+      "a": "no, the midpoint is 4 units from each",
+      "no": {
+       "yes, it is equally far from both": "thinks-equally-far-is-enough",
+       "yes, 5 is more than 4": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "M is the midpoint of AB. AM is 6 cm long.",
+      "a": "12 cm",
+      "no": {
+       "6 cm": "may-be-guessing",
+       "3 cm": "halves-where-double-fits"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A(1, 1) and B(9, 5). C is a quarter of the way from A to B.",
+      "a": "(3, 2)",
+      "no": {
+       "(5, 3)": "may-be-guessing",
+       "(2, 1)": "gives-half-the-way-as-the-point"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The corners of a rectangle: (1, 2), (7, 2), (7, 10), (1, 10)",
+      "a": "(4, 6)",
+      "no": {
+       "(3, 4)": "gives-half-the-way-as-the-point",
+       "(6, 8)": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "ABCD is a parallelogram with A(0, 0), B(6, 1) and C(8, 5).",
+      "a": "the midpoint of A and C, (4, 2.5)",
+      "no": {
+       "the midpoint of A and B, (3, 0.5)": "may-be-guessing",
+       "the midpoint of B and C, (7, 3)": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A phone tower must stand halfway between towns at (−10, 4) and (14, −6) on a map.",
+      "a": "(2, −1)",
+      "no": {
+       "(12, −5)": "gives-half-the-way-as-the-point",
+       "(4, −2)": "forgets-to-halve"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A(3, 8) and B(7, 2)",
+      "a": "halved the differences",
+      "no": {
+       "forgot to halve": "does-not-test-the-claim",
+       "mixed x and y": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A(3, 8) and B(7, 2)",
+      "a": "averaged x and y of the same point",
+      "no": {
+       "averaged the two x-values": "does-not-test-the-claim",
+       "forgot to halve": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1: A(−5, 2), B(3, 8)\nLine 2: x: (−5 + 3)/2 = −4\nLine 3: y: (2 + 8)/2 = 5",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-wrong-slip",
+       "Nothing is wrong.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Line 1: A(4, 1), M(6, 4)\nLine 2: B = ((4 + 6)/2, (1 + 4)/2)\nLine 3: B = (5, 2.5)",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "takes-the-end-for-the-middle"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You swap A and B in the formula.",
+      "a": "It stays the same.",
+      "no": {
+       "It moves to the other side.": "goes-to-the-wrong-side",
+       "Its signs change.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A and B are both moved 3 to the right.",
+      "a": "It moves 3 to the right.",
+      "no": {
+       "It moves 6 to the right.": "forgets-to-halve",
+       "It moves 1.5 to the right.": "takes-half-without-reason"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Only B is moved 4 up.",
+      "a": "It moves 2 up.",
+      "no": {
+       "It moves 4 up.": "forgets-to-halve",
+       "It does not move.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A(x₁, y₁) and B(x₂, y₂)",
+      "a": "squares of the differences, added, then the root",
+      "no": {
+       "sums of the coordinates, then half": "may-be-guessing",
+       "differences of the coordinates, then half": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The endpoints have whole coordinates. The x-values are 3 and 8.",
+      "a": "Its x-value is not whole.",
+      "no": {
+       "Its x-value is whole.": "may-be-guessing",
+       "Its y-value is not whole.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "M(2, 3) is the midpoint of AB, and N is the midpoint of AM. A is (−2, −1).",
+      "a": "(0, 1)",
+      "no": {
+       "(6, 7)": "goes-to-the-wrong-side",
+       "(2, 2)": "gives-half-the-way-as-the-point"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The midpoint of (a, 6) and (−a, 10)",
+      "a": "(0, 8)",
+      "no": {
+       "(a, 8)": "forgets-to-halve",
+       "(0, 2)": "gives-half-the-way-as-the-point"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A straight road has marks at 40 miles and 112 miles.",
+      "a": "76",
+      "no": {
+       "36": "gives-half-the-way-as-the-point",
+       "152": "forgets-to-halve"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "halfway-on-paper",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "(−6, 2)",
+      "b": "(4, 8)",
+      "m": "(−1, 5)",
+      "s": "5 right and 3 up",
+      "c": "(14, 14)"
+     },
+     {
+      "a": "(−3, −5)",
+      "b": "(7, 1)",
+      "m": "(2, −2)",
+      "s": "5 right and 3 up",
+      "c": "(17, 7)"
+     },
+     {
+      "a": "(−8, 7)",
+      "b": "(2, −1)",
+      "m": "(−3, 3)",
+      "s": "5 right and 4 down",
+      "c": "(12, −9)"
+     },
+     {
+      "a": "(1, 9)",
+      "b": "(−7, −3)",
+      "m": "(−3, 3)",
+      "s": "4 left and 6 down",
+      "c": "(−15, −15)"
+     }
+    ]
+   },
+   "materials": "squared paper, a ruler, a pencil",
+   "setup": "draw axes from −10 to 10; mark A{a} and B{b}",
+   "ask": "draw the segment; guess the middle and mark it lightly | go from A to B only sideways, then only up or down; halve each way: what is half the step? ({s}) | go half the step from A: where do you land? ({m}) | now use the means of the x-values and of the y-values: the same point? | measure from the point to A and to B | take B as the middle of a new segment that begins at A: where does it end? ({c}; it may lie off your paper) | explain why adding and halving gives the same point as half a step",
+   "watch": [
+    {
+     "see": "half the step is given as the middle",
+     "means": "the step begins at A, not at zero",
+     "next": "put your finger on A and walk it"
+    },
+    {
+     "see": "x and y are mixed",
+     "means": "sideways belongs to x only",
+     "next": "write the two x-values below each other"
+    },
+    {
+     "see": "both distances differ a little",
+     "means": "the ruler or the drawing is off by a little",
+     "next": "which of the two results does not depend on drawing?"
+    },
+    {
+     "see": "both ways agree",
+     "means": "halfway is start plus half the difference",
+     "next": "try it with letters: x₁ + (x₂ − x₁)/2"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the missing end with fresh numbers": "no form of segment; the list has seven",
+  "points that divide a segment in other ratios": "later topic"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bisection"
+ ],
+ "lines": {
+  "midp.i1": "Where is the midpoint?",
+  "midp.i1.why": "(2 + 8)/2 = 5 and (3 + 11)/2 = 7.",
+  "midp.i2": "Where is the midpoint?",
+  "midp.i2.why": "(−4 + 6)/2 = 1 and (1 + 5)/2 = 3.",
+  "midp.i3": "Where is the midpoint?",
+  "midp.i3.why": "(−3 − 9)/2 = −6 and (−7 + 1)/2 = −3.",
+  "midp.i4": "Where is the midpoint?",
+  "midp.i4.why": "5/2 = 2.5 and 11/2 = 5.5. The middle need not be on a grid point.",
+  "midp.i5": "Where is the other end B?",
+  "midp.i5.why": "From A to M: 3 right, 4 up. The same again leads to B.",
+  "midp.i6": "Where is the other end B?",
+  "midp.i6.why": "From A to M: 3 left, 4 up. Once more from M.",
+  "midp.i7": "Where is the other end B?",
+  "midp.i7.why": "Double both coordinates, because A is at zero.",
+  "midp.i8": "What is x?",
+  "midp.i8.why": "3 + x must be 10.",
+  "midp.i9": "Where is its center?",
+  "midp.i9.why": "The center is the middle of any diameter.",
+  "midp.i10": "How long is its radius?",
+  "midp.i10.why": "The diameter is √(64 + 36) = 10.",
+  "midp.i11": "Where is the midpoint?",
+  "midp.i11.why": "The segment is upright: x stays 2, and (5 − 9)/2 = −2.",
+  "midp.i12": "Where is the other end?",
+  "midp.i12.why": "The two ends lie opposite each other around zero.",
+  "midp.i13": "Is P the midpoint?",
+  "midp.i13.why": "P lies beside the segment, not on it.",
+  "midp.i14": "How long is AB?",
+  "midp.i14.why": "AM and MB are equal.",
+  "midp.i15": "Where is C?",
+  "midp.i15.why": "Take the midpoint (5, 3), then the midpoint of A and that point.",
+  "midp.i16": "Where do the diagonals cross?",
+  "midp.i16.why": "Both diagonals have the same midpoint.",
+  "midp.i17": "Which point do you find first to get D?",
+  "midp.i17.why": "The diagonals AC and BD share their midpoint. Then D is (2, 4).",
+  "midp.i18": "Where on the map?",
+  "midp.i18.why": "(−10 + 14)/2 = 2 and (4 − 6)/2 = −1.",
+  "midp.i19": "Lin: the midpoint is (2, −3). What did Lin do?",
+  "midp.i19.why": "(7 − 3)/2 = 2 and (2 − 8)/2 = −3. That is the step from A to the middle. The middle is (5, 5).",
+  "midp.i20": "Tom: the midpoint is (5.5, 4.5). What did Tom do?",
+  "midp.i20.why": "(3 + 8)/2 = 5.5 and (7 + 2)/2 = 4.5. x belongs with x.",
+  "midp.i21": "Where is the first mistake?",
+  "midp.i21.why": "−5 + 3 = −2, and half of it is −1.",
+  "midp.i22": "Where is the first mistake?",
+  "midp.i22.why": "M is the middle, not an end. B is (8, 7).",
+  "midp.i23": "What happens to the midpoint?",
+  "midp.i23.why": "A sum does not depend on the order.",
+  "midp.i24": "What happens to the midpoint?",
+  "midp.i24.why": "(3 + 3)/2 = 3.",
+  "midp.i25": "What happens to the midpoint?",
+  "midp.i25.why": "Half of the change of one end.",
+  "midp.i26": "Choose one.",
+  "midp.i26.why": "Length needs differences. The middle needs sums.",
+  "midp.i27": "What do you know about the midpoint?",
+  "midp.i27.why": "3 + 8 = 11 is odd, so half of it is 5.5.",
+  "midp.i28": "Where is N?",
+  "midp.i28.why": "(−2 + 2)/2 = 0 and (−1 + 3)/2 = 1.",
+  "midp.i29": "Where is it, whatever a is?",
+  "midp.i29.why": "a and −a add up to 0.",
+  "midp.i30": "At which mark is the middle?",
+  "midp.i30.why": "(40 + 112)/2 = 76. The 36 is only half the way."
+ }
+}

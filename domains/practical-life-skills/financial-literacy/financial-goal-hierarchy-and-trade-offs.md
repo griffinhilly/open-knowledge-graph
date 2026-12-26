@@ -24,53 +24,75 @@ status: validated
 # Financial Goal Hierarchy and Trade-offs
 
 ## Core Idea
-Not all financial goals can be pursued simultaneously—buying a house, retiring early, funding education, and building wealth require different time horizons and capital allocation. A goal hierarchy ranks priorities (emergency fund first, then debt reduction, then investing) while explicit trade-off analysis shows what you gain and lose with each choice. Strategic prioritization ensures limited resources address what matters most.
+You cannot reach all your goals at once, because money for one is money that another does not get. This is called a trade-off. Three questions help to put goals in order. Is there a fixed day? Does waiting make it more expensive? How bad would it be without it? Food, home and medicine come before all goals. Numbers show what an order costs, and what matters most is also up to you.
 
 ## Questions
 
 ```yaml
-- question: "A person has $500/month for financial goals: $10,000 in credit card debt at 22% interest, and a 401(k) with a 50% employer match up to $200/month. What is the optimal allocation?"
+- question: "Finn has 40 dollars a month. First he pays back 120 dollars, then he saves 200 for a course. After how many months is the course paid?"
   type: multiple-choice
   options:
-    - "Put all $500 toward credit card debt first, then start 401(k) contributions once debt is eliminated"
-    - "Contribute $200 to the 401(k) to capture the full employer match, then apply the remaining $300 to credit card debt"
-    - "Split evenly: $250 to debt repayment and $250 to retirement savings"
-    - "Put all $500 into the 401(k) because compound growth over decades outweighs the interest cost"
-  answer: 1
-  explanation: "The employer 401(k) match is a 100% immediate return on matched dollars — a dollar contributed becomes two dollars instantly. This beats even the guaranteed 22% return from eliminating credit card interest. After capturing the full match ($200), the next best use of remaining dollars is eliminating the 22% debt. Option A forfeits the employer match, which is essentially free money. Option D ignores that 22% guaranteed debt elimination outperforms an expected ~8% investment return."
+    - "3 months"
+    - "5 months"
+    - "8 months"
+    - "10 months"
+  answer: 2
+  explanation: "120 plus 200 is 320. 320 shared by 40 is 8. 5 months would be the course alone."
 
-- question: "Why does a goal hierarchy typically place the emergency fund before both debt repayment and investing?"
+- question: "Which of these gets more expensive the longer it waits?"
   type: multiple-choice
   options:
-    - "Emergency funds earn higher returns than investments in most market conditions"
-    - "Without emergency savings, unexpected expenses force high-interest borrowing that erases progress on all other goals"
-    - "Emergency funds are legally required before contributing to retirement accounts"
-    - "The tax benefits of emergency fund accounts outweigh those of 401(k) contributions"
+    - "a poster for the room"
+    - "a leak in the wall"
+    - "a second pair of sunglasses"
+    - "a trip that is possible in any year"
   answer: 1
-  explanation: "The emergency fund is not positioned first because of returns — it earns little or nothing. It functions as insurance against catastrophic setbacks. Without it, a $1,000 unexpected expense (car repair, medical bill) forces credit card borrowing at 20%+, potentially undoing months of progress. It is the structural foundation that makes all other goals sustainable. Options A, C, and D are false — the emergency fund's logic is purely about preventing cascading financial damage."
+  explanation: "The wall suffers more every week. The others cost about the same next year."
 
-- question: "Explicitly naming a financial goal as lower priority — even if it matters to you — leads to better financial outcomes than pursuing all goals simultaneously."
-  type: true-false
-  answer: true
-  explanation: "An unranked goal drains money and attention without your awareness. Explicit deprioritization means you consciously choose to fund Goal A before Goal B, can monitor whether the trade-off still makes sense, and can redirect resources when circumstances change. Spreading money across every goal simultaneously means making little progress on anything. A goal you haven't consciously deprioritized is one that reduces your progress on higher-priority goals without your awareness."
-
-- question: "Paying off credit card debt at 20% interest is a worse use of money than investing in a diversified stock portfolio, because investments compound wealth over many decades."
+- question: "There is one order of goals that is right for every family."
   type: true-false
   answer: false
-  explanation: "Eliminating 20% credit card debt provides a guaranteed 20% return (the interest you stop paying). Stock market historical averages of 7–10% annually are both lower and uncertain. The comparison is not 'debt payoff vs. potential gains' but 'guaranteed 20% vs. expected ~8%.' The certain, higher return wins. The compounding argument doesn't reverse the math — compound interest on debt at 20% also grows, and it does so with certainty against you."
+  explanation: "Dates, prices, dangers and values differ. The same questions can lead to different orders."
 
-- question: "Explain what it means to make a financial trade-off 'explicit rather than implicit,' and why this distinction matters."
+- question: "If two goals run side by side with half of the money each, each one takes longer than it would alone."
+  type: true-false
+  answer: true
+  explanation: "Half of the money takes twice as long, but both goals move forward."
+
+- question: "A debt of 500 dollars costs 2% a month. Somebody saves for a trip first and lets the debt wait for 4 months, paying only the interest. What does the waiting cost?"
   type: short-answer
-  answer: "An explicit trade-off is one you consciously acknowledge and decide: 'I am directing $300/month to debt repayment instead of the house down payment because the 20% interest rate is a better return than what I'd earn by saving for a house.' An implicit trade-off happens when money drifts toward an appealing goal without comparing it against alternatives. The distinction matters because explicit trade-offs are made using return rates and priorities, while implicit ones are made by inertia or emotion. You own explicit decisions and can revisit them; implicit ones happen to you."
-  explanation: "The goal hierarchy framework is ultimately a tool for converting implicit financial drift into explicit choices. Every dollar has an opportunity cost — naming that cost is what separates deliberate financial planning from simply spending what's left."
+  answer: "40 dollars"
+  explanation: "2% of 500 is 10. 4 times 10 is 40."
 ```
 
 ## Explainer
 
-You've already learned how to set financial goals and why every financial decision involves opportunity cost — choosing one thing means forgoing another. Goal hierarchy takes those two ideas and puts them together into a decision framework. The core problem it solves is this: you have one stream of income but many competing uses for it. Without a hierarchy, you end up spreading money across everything and making little progress on anything. With a hierarchy, you direct resources sequentially toward what matters most first.
+Jamila is 14 and earns 30 dollars a month by helping in a garden. She has three goals:
 
-The classic hierarchy that financial planners recommend begins with your **emergency fund** — typically three to six months of living expenses in a liquid, accessible account. This comes first not because it earns returns but because it prevents catastrophe. Without an emergency cushion, any unexpected expense (car repair, medical bill, job loss) forces you into high-interest debt, undoing months of progress elsewhere. Think of it as the foundation before you build anything else. Once the emergency fund is in place, the hierarchy typically shifts to **high-interest debt elimination** — particularly credit card debt carrying 20%+ interest rates. Paying off that debt earns a guaranteed 20% return (by avoiding the interest), which no investment reliably matches.
+60 dollars that she owes her cousin.
+90 for a school trip, due in month five.
+120 for a skateboard.
 
-This is where opportunity cost from your prerequisite work becomes concrete. Every dollar directed at a goal is a dollar not directed at another goal. The explicit trade-off question is: what is the return on each use of this dollar? Eliminating a 20% credit card balance beats contributing extra to a retirement account earning a historical average of 7–10%. But contributing to a 401(k) up to the employer match limit beats almost everything — a 100% immediate return on matched contributions is hard to beat. The hierarchy is not arbitrary; it follows the math of returns and risk.
+All at once does not work. A dollar for the board is a dollar that the trip does not get. That is called a trade-off.
 
-**Trade-off analysis** gets more nuanced when goals have similar priority levels. Saving for a house down payment competes with contributing to retirement accounts. Funding a child's education competes with your own financial security. There's no universal right answer — it depends on your time horizon, income trajectory, tax situation, and values. But the framework is always the same: assign each goal a time horizon, estimate its funding requirement, calculate the monthly savings needed, rank by return or urgency, and make the trade-off explicit rather than implicit. A goal you haven't consciously deprioritized is a goal that drains your attention and money without your awareness. Naming the hierarchy forces you to own your choices rather than drift into them.
+She asks three questions about each goal. Is there a fixed day? Yes, for the trip. Does waiting make it more expensive? The cousin takes no interest, but she waits for her money. How bad would it be without it? Without the board nothing bad happens.
+
+**One order: debt, trip, board.**
+60 shared by 30 is 2, so the debt is gone after month 2.
+60 plus 90 is 150.
+150 shared by 30 is 5, so the trip is paid in month 5, just in time.
+150 plus 120 is 270.
+270 shared by 30 is 9, so the board comes in month 9.
+
+**Another order: board first.**
+120 shared by 30 is 4.
+Then comes the debt, until month 6.
+The trip would be paid in month 9, and that is too late.
+
+Could she do two side by side? Yes. Then each of them takes longer, but the cousin sees a little every month.
+
+In month three her bus card is lost. That costs 30 dollars. Now everything moves by one month, and the trip would be late. She asks the school whether the last 30 dollars may come in month six. The school says yes.
+
+Is her order the right one? For her it is. Somebody else might put a visit to a grandmother first. Numbers show what an order costs, but not what matters.
+
+And some families have nothing left after rent and food. That is not a lack of goals. It is a lack of money, and it is nobody’s fault.

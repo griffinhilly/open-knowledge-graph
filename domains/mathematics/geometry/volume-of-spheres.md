@@ -21,61 +21,92 @@ status: validated
 # Volume of Spheres
 
 ## Core Idea
-The volume of a sphere with radius r is V = (4/3)*pi*r^3. The surface area is SA = 4*pi*r^2. These formulas, discovered by Archimedes, relate to the fact that a sphere fits perfectly inside a cylinder of the same radius and height (diameter), with the sphere's volume being 2/3 of the cylinder's volume. These are typically presented without proof in geometry, with full derivation deferred to calculus.
+The **volume** of a ball with radius r is V = 4/3 · π · r³.
+A ball with radius 3 cm holds 4/3 · π · 27 = 36π, about 113 cubic cm.
+It fills two thirds of the cylinder that just holds it.
+Twice the radius gives 8 times the volume.
 
 ## How It's Best Learned
-Present the formulas and practice computing volumes and surface areas. Compare sphere, cylinder, and cone of the same radius and height to reinforce the relationships (cone = 1/3, sphere = 2/3, cylinder = 3/3 of pi*r^2*(2r)). Solve for radius given volume or surface area. Apply to real-world problems (sports balls, planets).
+1. Write the radius. If you have the diameter, halve it first.
+2. Find r³ = r · r · r. For 3 it is 27, not 9.
+3. Multiply by 4 and divide by 3 to get 36. Keep π to get 36π, then round to about 113.
+4. Compare with the cylinder around it. It holds π · 9 · 6 = 54π, and 36 is two thirds of 54.
+5. Double the radius. You get 288π, which is 8 times as much.
+6. For half a ball, take half of the result.
+
+If you are stuck, ask if the question is about filling or covering. Filling needs r³.
 
 ## Common Misconceptions
-- Confusing the volume formula (4/3*pi*r^3) with the surface area formula (4*pi*r^2).
-- Cubing the diameter instead of the radius.
-- Forgetting the 4/3 coefficient.
+- “V = 4πr².” That is the surface. A volume needs r³.
+- “Twice as wide gives twice the volume.” It gives 2 × 2 × 2 = 8 times.
+- “d = 6, so work out 6³.” Halve first, so r = 3.
+- “3³ = 9.” It is 3 · 3 · 3 = 27.
+- “V = πr³.” The 4/3 belongs in front.
 
 ## Questions
 
 ```yaml
-- question: "A sphere has radius 3 cm. You double the radius to 6 cm. By what factor does the volume increase?"
+- question: "A ball has a diameter of 6 cm. What is its volume?"
   type: multiple-choice
   options:
-    - "2 — the volume doubles because the radius doubled"
-    - "4 — the volume quadruples because area scales as r²"
-    - "6 — the factor matches the new radius value"
-    - "8 — the volume increases 8-fold because volume scales as r³"
-  answer: 3
-  explanation: "Volume scales as r³. When radius doubles, volume increases by 2³ = 8. This is the most counterintuitive property of sphere volume: a seemingly modest linear change produces a dramatic volumetric change. Answer A would be correct if volume scaled linearly; answer B would be correct if volume scaled as r² (like area does). Recognizing that volume involves r³ while area involves r² is the key dimensional check for all 3D formulas."
-
-- question: "A sphere is inscribed in a cylinder such that the sphere's diameter equals both the cylinder's diameter and height. What fraction of the cylinder's volume does the sphere occupy?"
-  type: multiple-choice
-  options:
-    - "1/3"
-    - "1/2"
-    - "2/3"
-    - "3/4"
+    - "288π cubic cm"
+    - "27π cubic cm"
+    - "36π cubic cm"
+    - "12π cubic cm"
   answer: 2
-  explanation: "This is Archimedes' proportion. The cylinder has volume πr² × 2r = 2πr³. The sphere has volume (4/3)πr³. Dividing: (4/3)πr³ ÷ 2πr³ = (4/3) ÷ 2 = 2/3. The sphere occupies exactly 2/3 of its circumscribed cylinder. The remaining 1/3 is the gap between sphere and cylinder. This 2/3 relationship is part of the elegant 1:2:3 ratio between cone, sphere, and cylinder sharing the same radius and height equal to the diameter."
+  explanation: "r = 3 and r³ = 27, so 4/3 · 27 = 36. The number 288π uses the diameter, 27π forgets the 4/3, and 12π only squares."
 
-- question: "The volume formula V = (4/3)πr³ and the surface area formula SA = 4πr² involve the same variables, so either could be used to find volume depending on which is easier to remember."
-  type: true-false
-  answer: false
-  explanation: "These formulas measure fundamentally different things and cannot be substituted for each other. Volume involves r³ and is measured in cubic units (cm³, m³); surface area involves r² and is measured in square units (cm², m²). This dimensional difference is a built-in error check: if you compute 'volume' and get an answer involving r², you've used the wrong formula. The structural distinction between r² (area) and r³ (volume) is more important than the specific coefficients."
+- question: "The radius of a ball is doubled. How does its volume change?"
+  type: multiple-choice
+  options:
+    - "It is 2 times as large."
+    - "It is 8 times as large."
+    - "It is 4 times as large."
+    - "It is 6 times as large."
+  answer: 1
+  explanation: "All three directions double, so 2 × 2 × 2 = 8. The surface is what becomes 4 times as large."
 
-- question: "When solving for the radius of a sphere given its volume, you must take the cube root of a rearranged expression — not the square root."
+- question: "A ball fills two thirds of the cylinder that just holds it."
   type: true-false
   answer: true
-  explanation: "From V = (4/3)πr³, solving for r gives r³ = 3V/(4π), so r = ∛(3V/4π). Students who reach automatically for a square root are applying the logic of 2D area formulas, where r = √(A/π) for a circle. That logic does not transfer to volume. The cube root step is the one most commonly skipped under exam pressure — and it produces an answer in the wrong units, which dimensional analysis would catch."
+  explanation: "4/3 · πr³ is two thirds of 2πr³."
 
-- question: "Explain the '1:2:3 ratio' that Archimedes discovered, and explain why it is useful as a practical computational shortcut."
+- question: "4πr² gives the volume of a ball."
+  type: true-false
+  answer: false
+  explanation: "It gives the surface. A volume has r³ and cubic units."
+
+- question: "A bowl is half a ball with a radius of 6 cm. How much does it hold? Give the answer with π and rounded."
   type: short-answer
-  answer: "For a cone, sphere, and cylinder that all share radius r and height 2r (the sphere's diameter), their volumes are in a 1:2:3 ratio. The cone has volume (2/3)πr³, the sphere (4/3)πr³, and the cylinder 2πr³ — ratios of 1:2:3. Once you know any one of these volumes, you can find the others by multiplying or dividing by 2, without recomputing from the formulas. The sphere is always 2/3 of the circumscribed cylinder; the cone is always 1/3."
-  explanation: "Archimedes valued this result so highly that he asked for a diagram of the sphere inscribed in a cylinder to be carved on his tomb. The practical value is as a cross-check: the 1:2:3 ratio is clean enough that a deviation from it signals a calculation error. It also provides intuition about scale — a sphere is surprisingly large relative to its enclosing cylinder, occupying 2/3 of it — which is useful for estimation problems and for building 3D spatial intuition."
+  answer: "The whole ball is 4/3 · π · 216 = 288π. Half is 144π, about 452 cubic cm."
+  explanation: "Take half at the end. Halving the radius would leave only one eighth."
 ```
 
 ## Explainer
 
-You already know how to find the volume of cylinders, cones, and pyramids. The sphere formula V = (4/3)πr³ fits into this family through an elegant relationship that Archimedes discovered over two thousand years ago. A **sphere** of radius r fits inside a cylinder of the same radius and height equal to the diameter (2r). That cylinder has volume πr² × 2r = 2πr³. The sphere's volume is (4/3)πr³, which is exactly 2/3 of the cylinder's volume.
+How much ice cream is in one round scoop? A scoop is about a ball, and a ball has its own rule.
 
-The cone with the same radius and height (2r) has volume (1/3)πr² × 2r = (2/3)πr³. So the cone, sphere, and cylinder with matching radius all relate: volume ratios are 1 : 2 : 3. This is **Archimedes' proportion** — a structural relationship between these three solids that serves as a useful shortcut. When you see a sphere inscribed in a cylinder, or a cone and sphere with the same dimensions, the 1:2:3 ratio tells you the volume relationships without any calculation.
+Think of the cylinder that just holds the ball. It has the radius r and the height 2r. Its volume is πr² · 2r = 2πr³. The ball fills two thirds of it, which is 4/3 · πr³. Archimedes proved this long ago. You can test it yourself with rice.
 
-The surface area formula SA = 4πr² can be understood as wrapping four copies of a circle of radius r around the sphere (each circle has area πr²). More precisely, Archimedes showed that the surface area of a sphere equals the lateral surface area of its circumscribed cylinder — both equal 4πr². Notice the dimensional pattern: area involves r², volume involves r³. This is a useful sanity check — if your volume answer involves r² or your surface area answer involves r³, something is wrong.
+So the **volume** of a ball is V = 4/3 · π · r³. The radius appears three times because space has three directions.
 
-Working with sphere formulas requires careful attention to radius versus diameter. Since radius appears cubed in the volume formula, a sphere with twice the radius has 2³ = 8 times the volume. This scaling behavior is counterintuitive — doubling a linear dimension multiplies volume by eight — and it explains why large spherical objects (planets, cells) grow much faster in volume than in apparent size. When solving for radius from a given volume, isolate r³ = 3V/(4π) and take the **cube root**, not the square root. The cube root step is the one most commonly forgotten under pressure.
+Here is a worked example. A ball is 10 cm across.
+
+Halve it:
+r = 5
+Cube it:
+r³ = 125
+Multiply by 4/3:
+4/3 · 125 = 500/3
+So V = 500/3 · π, about 523.6 cubic cm.
+Check it with the cube around the ball. The cube holds 1,000, so the ball is a little over half.
+
+Now compare sizes. A scoop 6 cm across is twice as wide as one 3 cm across. It is also twice as deep and twice as high. So 8 small scoops make one large one.
+
+For half a ball, take half of the volume. A dome 6 m across has r = 3, so it holds half of 36π, which is 18π cubic meters.
+
+Keep surface and volume apart. The surface is 4πr², in square units, and it covers. The volume is 4/3 · πr³, in cubic units, and it fills. For r = 3 both numbers are 36π, but they do not mean the same thing.
+
+You can go backward too. A ball has the volume 36π cubic cm. Then 4/3 · r³ = 36, so r³ = 36 · 3/4 = 27. Since 3 · 3 · 3 = 27, the radius is 3 cm.
+
+A round estimate helps you catch slips. π is a bit more than 3, so 4/3 · π is a bit more than 4. A ball holds a bit more than 4 · r³.

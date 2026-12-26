@@ -1,0 +1,159 @@
+{
+ "title": "Volume of prisms",
+ "intro": "You are learning why the volume of a prism is its base area times its height.",
+ "errors": {
+  "takes-the-side-it-stands-on": {
+   "means": "The base is the shape that stays the same when you cut across.",
+   "next": "Find the two equal, opposite faces joined by straight edges."
+  },
+  "uses-a-length-of-the-base-as-height": {
+   "means": "One height lies in the base, another runs between the bases.",
+   "next": "Point to each of the two heights."
+  },
+  "counts-in-square-units": {
+   "means": "Volume counts cubes, not squares.",
+   "next": "Write a cubic unit."
+  },
+  "scales-both-sides": {
+   "means": "Only the lengths that really change bring in the factor.",
+   "next": "Count which lengths changed, and how many."
+  },
+  "forgets-the-units": {
+   "means": "Change one length first, then count in all three directions.",
+   "next": "Work out how many centimeters are in one meter."
+  },
+  "scales-a-volume-like-a-length": {
+   "means": "Every length that grows brings its own factor.",
+   "next": "Count which of the three lengths grow."
+  },
+  "found-one-part-only": {
+   "means": "The whole has more parts than this one.",
+   "next": "List what else must be counted."
+  },
+  "multiplies-where-adding-fits": {
+   "means": "Parts that lie beside each other are added.",
+   "next": "Ask if the parts are put together or repeated."
+  },
+  "takes-half-without-reason": {
+   "means": "Nothing here is cut in half.",
+   "next": "Find a rule in the words that says something is halved."
+  },
+  "finds-the-slip-too-late": {
+   "means": "A later line only carries the mistake on.",
+   "next": "Check the lines from the top, one by one."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you chose follows from what stands above it.",
+   "next": "Ask of each line whether it follows from the line above."
+  },
+  "may-be-guessing": {
+   "means": "Nothing in the question points to this answer.",
+   "next": "Say in your own words what is asked."
+  }
+ },
+ "tasks": {
+  "box-and-prism": {
+   "title": "Boxes and prisms",
+   "about": "This checks that you can find the volume of boxes and simple prisms."
+  },
+  "on-a-triangle": {
+   "title": "Prisms on a triangle",
+   "about": "This checks that you can find the volume of a prism with triangle ends."
+  },
+  "layer-on-layer": {
+   "title": "Layer on layer",
+   "about": "This checks that you can find a base or height, compare volumes and find slips."
+  },
+  "layers-of-a-prism": {
+   "title": "Layers of a prism",
+   "materials": "squared paper, a pencil, a ruler; small cubes or square sticky notes if you have them",
+   "setup": "Your base is {b}. The prism is {h} layers high, each 1 cm thick.",
+   "say": "1. Draw the base on squared paper and find its area. Check: {a} square centimeters.\n2. How many 1 cm cubes fill one layer? Count cut cubes by their part.\n3. How many are in {h} layers? Check: {v}.\n4. Sketch the prism standing, then lying on another side. Mark the base in both.\n5. Find a box or package that is a prism. Measure it and find its volume.\n6. Explain in three sentences why volume is base area times height for any base.",
+   "watch": [
+    {
+     "see": "If your base changes when the prism lies down:",
+     "means": "The base is the shape that repeats.",
+     "next": "Ask where to cut to get equal slices."
+    },
+    {
+     "see": "If your triangle comes out twice too large:",
+     "means": "A triangle is only part of its rectangle.",
+     "next": "Draw the rectangle around it and halve its area."
+    },
+    {
+     "see": "If you use length × width × height for every shape:",
+     "means": "That fits boxes only.",
+     "next": "Start with the area of the base, whatever its shape."
+    },
+    {
+     "see": "If you counted only the outside cubes:",
+     "means": "Cubes in the middle count too.",
+     "next": "Count the cubes in one full layer."
+    }
+   ],
+   "safety": "Small cubes are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "pris.i1": "What is the volume? Tap one. Then tap the check mark.",
+  "pris.i1.why": "There are 5 layers with 12 cubes each.",
+  "pris.i2": "What is the area of its base? Tap one. Then tap the check mark.",
+  "pris.i2.why": "12 × 7 = 84, so the base is 12.",
+  "pris.i3": "How high is the water? Tap one. Then tap the check mark.",
+  "pris.i3.why": "The base is 1,000 square cm, and 30,000 ÷ 1,000 = 30.",
+  "pris.i4": "What is the volume? Tap one. Then tap the check mark.",
+  "pris.i4.why": "The front is 1.5 square m, and 1.5 × 3 = 4.5.",
+  "pris.i5": "Which face is the base of the prism? Tap one. Then tap the check mark.",
+  "pris.i5.why": "The triangle repeats all along the tent, and the floor does not.",
+  "pris.i6": "What is the volume? Tap one. Then tap the check mark.",
+  "pris.i6.why": "Any base works, so take area times height.",
+  "pris.i7": "Which of these is a prism? Tap one. Then tap the check mark.",
+  "pris.i7.why": "It has two equal, parallel ends joined by straight edges.",
+  "pris.i8": "Which one is not a prism? Tap one. Then tap the check mark.",
+  "pris.i8.why": "A pyramid gets smaller toward its top.",
+  "pris.i9": "What happens to the volume? Tap one. Then tap the check mark.",
+  "pris.i9.why": "There are twice as many layers.",
+  "pris.i10": "What happens to the volume? Tap one. Then tap the check mark.",
+  "pris.i10.why": "All three lengths double, and 2 × 2 × 2 = 8.",
+  "pris.i11": "What happens to the volume? Tap one. Then tap the check mark.",
+  "pris.i11.why": "The two changes cancel, since 2 × 1/2 = 1.",
+  "pris.i12": "How do the volumes compare? Tap one. Then tap the check mark.",
+  "pris.i12.why": "The triangle is half of the rectangle in every layer.",
+  "pris.i13": "How many cubes are that? Tap one. Then tap the check mark.",
+  "pris.i13.why": "One layer has 24 cubes, and three layers have 72.",
+  "pris.i14": "How many cubic centimeters is that? Tap one. Then tap the check mark.",
+  "pris.i14.why": "It is 100 × 100 × 100.",
+  "pris.i15": "How much water does it hold? Tap one. Then tap the check mark.",
+  "pris.i15.why": "10 × 10 × 10 = 1,000 cubic cm, which is one liter.",
+  "pris.i16": "What is the volume? Tap one. Then tap the check mark.",
+  "pris.i16.why": "The base is 8 + 6 = 14, and 14 × 5 = 70.",
+  "pris.i17": "How long is the prism? Tap one. Then tap the check mark.",
+  "pris.i17.why": "The base is 15, and 90 ÷ 15 = 6.",
+  "pris.i18": "What is the volume? Tap one. Then tap the check mark.",
+  "pris.i18.why": "The base is 3 × 4 ÷ 2 = 6, times 10.",
+  "pris.i19": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pris.i19.why": "The triangle is half of 24, so the base is 12.",
+  "pris.i20": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pris.i20.why": "A volume counts cubes, so it needs cubic cm.",
+  "pris.i21": "Where is the first mistake? Tap one. Then tap the check mark.",
+  "pris.i21.why": "The length between the two triangles is 9, not 4.",
+  "pris.i22": "Which question asks for a volume? Tap one. Then tap the check mark.",
+  "pris.i22.why": "Filling is volume, but covering is surface.",
+  "pris.i23": "What happens to its volume? Tap one. Then tap the check mark.",
+  "pris.i23.why": "The same sheets stay, and the height straight up is the same.",
+  "pris.i24": "What is its volume? Tap one. Then tap the check mark.",
+  "pris.i24.why": "The height straight up counts, not the slanted edge.",
+  "pris.i25": "Which holds more? Tap one. Then tap the check mark.",
+  "pris.i25.why": "A holds 2 × 3 × 10 = 60, and B holds 4 × 4 × 4 = 64.",
+  "pris.i26": "What is its volume? Tap one. Then tap the check mark.",
+  "pris.i26.why": "The end area is given, so there is nothing to halve.",
+  "pris.i27": "What is true of the pieces? Tap one. Then tap the check mark.",
+  "pris.i27.why": "The base stays, and each length is a third.",
+  "pris.i28": "How much water is in it? Tap one. Then tap the check mark.",
+  "pris.i28.why": "10 × 4 × 1.5 = 60.",
+  "pris.i29": "What is the volume of the stone? Tap one. Then tap the check mark.",
+  "pris.i29.why": "The stone pushes aside a box of water 20 by 10 by 2.",
+  "pris.i30": "How much concrete does it need? Tap one. Then tap the check mark.",
+  "pris.i30.why": "The side is 0.5 square m, and 0.5 × 3 = 1.5."
+ }
+}

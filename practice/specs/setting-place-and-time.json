@@ -1,0 +1,878 @@
+{
+ "topic": "setting-place-and-time",
+ "learner": "self",
+ "understand": {
+  "what": "the setting is the place and the time of a story, with the customs, tools and rules that go with them",
+  "does": "it can make the plot possible, it can color the mood, and it can tell us something about a person",
+  "test": "move the story elsewhere: does the plot still work? if not, the setting carries it",
+  "time": "details must fit the time; a thing that does not belong to it is called an anachronism; some writers do it on purpose",
+  "real": "invented places need rules as well, and keep to them"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "says what the place or time does in a scene"
+  },
+  "time": {
+   "claim": "recognize",
+   "does": "finds the thing that does not belong to the time and place"
+  },
+  "move": {
+   "claim": "explain",
+   "does": "moves a story and says what breaks"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "invents a place with one odd rule and lets a plot grow from it"
+  }
+ },
+ "errors": {
+  "picks-job-m": {
+   "looks": "thinks the plot hangs on the place although it could happen anywhere",
+   "suggests": "the place is described at length",
+   "next": "move the scene to another place: does it still work?"
+  },
+  "picks-job-f": {
+   "looks": "takes it for mood although the plot needs it, or it shows who lives there",
+   "suggests": "it sounds like atmosphere",
+   "next": "what would be missing without it: a step in the plot, a feeling, or something about a person?"
+  },
+  "picks-job-p": {
+   "looks": "thinks it shows a person although nobody has shaped this place",
+   "suggests": "a person stands in it",
+   "next": "who has made it so? what does it say about him or her?"
+  },
+  "takes-the-odd-but-right-thing": {
+   "looks": "picks something that sounds too modern and did exist",
+   "suggests": "thinks of earlier times as simpler than they were",
+   "next": "do you know it, or does it only feel too new?"
+  },
+  "takes-the-everyday-thing": {
+   "looks": "picks something that nobody doubts",
+   "suggests": "has missed the clue in the time or the place",
+   "next": "which of the three had to be invented, or brought from another continent?"
+  }
+ },
+ "jobs": [
+  "counterexample: a detail that surprises and is right all the same, in game what-does-not-belong",
+  "find the error: card move-the-story",
+  "new use: card a-place-with-one-odd-rule"
+ ],
+ "left_out": {
+  "weather and land as opponents": "person-vs-nature-conflict",
+  "details for the senses": "sensory-details-description"
+ },
+ "sources": [
+  "general knowledge of inventions and foods, from memory; dates given only where they are well established",
+  "https://en.wikipedia.org/wiki/Anachronism (summary only)",
+  "own spec: person-vs-nature-conflict (twin: there nature as an obstacle)",
+  "https://en.wikipedia.org/wiki/Tomato",
+  "https://en.wikipedia.org/wiki/Senet",
+  "https://en.wikipedia.org/wiki/Coin",
+  "https://en.wikipedia.org/wiki/Coffeehouse",
+  "https://en.wikipedia.org/wiki/Mechane",
+  "https://en.wikipedia.org/wiki/Diamond_Sutra",
+  "https://en.wikipedia.org/wiki/Telescope",
+  "https://en.wikipedia.org/wiki/Glasses",
+  "https://en.wikipedia.org/wiki/Inca_road_system",
+  "https://en.wikipedia.org/wiki/Mechanical_Turk",
+  "https://en.wikipedia.org/wiki/Metropolitan_Railway",
+  "https://en.wikipedia.org/wiki/Potsdamer_Platz",
+  "https://en.wikipedia.org/wiki/SMS",
+  "https://en.wikipedia.org/wiki/Walkman"
+ ],
+ "lines": {
+  "job": "what does the setting do in these lines?",
+  "job.m": "the place or the time carries what happens",
+  "job.f": "weather, light or rooms color a scene",
+  "job.p": "we learn from the place who lives or works there",
+  "job.w1": "The thief must be on the train. In a street he would be far away.",
+  "job.w2": "In a city there would be a dentist.",
+  "job.w3": "The one telephone makes his secret public.",
+  "job.w4": "With a phone this story would be over in a minute.",
+  "job.w5": "Only here is the mistake possible.",
+  "job.w6": "The far north takes their hiding place away.",
+  "job.w7": "The wall gives them their story.",
+  "job.w8": "On land they would walk to a well.",
+  "job.w9": "The custom of the time makes the disguise necessary.",
+  "job.w10": "The snow keeps them together.",
+  "job.w11": "It could have said no in sunshine as well. The rain sets the tone.",
+  "job.w12": "The lamps make it lonely. The sum is the same.",
+  "job.w13": "The warm evening suits it, but he could ask anywhere.",
+  "job.w14": "The fog adds something dark. The cow costs the same.",
+  "job.w15": "The bells make it festive, and the glasses do not need them.",
+  "job.w16": "The hall makes one shiver. The list would be the same in another room.",
+  "job.w17": "They could say it in a kitchen. The leaves give it a fall mood.",
+  "job.w18": "The rumbling makes the silence heavier.",
+  "job.w19": "It looks lovely, and the speech does not depend on it.",
+  "job.w20": "The music makes us sad. She would be packing without it as well.",
+  "job.w21": "He loves order, down to the last knife.",
+  "job.w22": "She forgets all else over her work.",
+  "job.w23": "Somebody there does not want to see himself.",
+  "job.w24": "Somebody is still waiting for a child to visit.",
+  "job.w25": "He wants others to feel small.",
+  "job.w26": "She dreams of the sea and helps herself.",
+  "job.w27": "He starts a lot and finishes little.",
+  "job.w28": "He hides his soft side.",
+  "job.w29": "He is strict, even when nobody is looking.",
+  "job.w30": "She is rich and stingy.",
+  "time.i1": "a story is set here. Which thing cannot belong to it?",
+  "time.i1.why": "Tomatoes come from the Americas and reached Europe many centuries later. Rich Romans had floors heated from below.",
+  "time.i2": "a story is set here. Which thing cannot belong to it?",
+  "time.i2.why": "Printing came to Europe much later. Many people in Rome lived in houses of several stories.",
+  "time.i3": "a story is set here. Which thing cannot belong to it?",
+  "time.i3.why": "Corn comes from the Americas. Board games with pieces have been found in Egyptian graves.",
+  "time.i4": "a story is set here. Which thing cannot belong to it?",
+  "time.i4.why": "Coins came many centuries later. Folding stools were found in the tomb of Tutankhamun.",
+  "time.i5": "a story is set here. Which thing cannot belong to it?",
+  "time.i5.why": "Coffee came to Europe some two thousand years later. The theater did have such a crane, for gods who came flying.",
+  "time.i6": "a story is set here. Which thing cannot belong to it?",
+  "time.i6.why": "Potatoes come from South America. Coins from the Arab world have been found in the north in great numbers.",
+  "time.i7": "a story is set here. Which thing cannot belong to it?",
+  "time.i7.why": "Cacao comes from the Americas. Chess was already known in England.",
+  "time.i8": "a story is set here. Which thing cannot belong to it?",
+  "time.i8.why": "Tea reached England only much later. Mechanical clocks already struck the hours.",
+  "time.i9": "a story is set here. Which thing cannot belong to it?",
+  "time.i9.why": "The first coffee houses in Paris opened centuries later. Playing cards had already come into fashion.",
+  "time.i10": "a story is set here. Which thing cannot belong to it?",
+  "time.i10.why": "Chili peppers come from the Americas. Paper money was already in use in China.",
+  "time.i11": "a story is set here. Which thing cannot belong to it?",
+  "time.i11.why": "The telescope was invented many centuries later. Books were already being printed in China.",
+  "time.i12": "a story is set here. Which thing cannot belong to it?",
+  "time.i12.why": "Horses came later, with the Spaniards. Cacao was drunk there.",
+  "time.i13": "a story is set here. Which thing cannot belong to it?",
+  "time.i13.why": "The Inca used no wheeled carts. Their rope bridges crossed deep gorges.",
+  "time.i14": "a story is set here. Which thing cannot belong to it?",
+  "time.i14.why": "Horses came to the Plains only after the Spaniards had brought them. Dogs pulled loads there before.",
+  "time.i15": "a story is set here. Which thing cannot belong to it?",
+  "time.i15.why": "The telescope came about a hundred years later. Glasses had been known in Italy for a long time.",
+  "time.i16": "a story is set here. Which thing cannot belong to it?",
+  "time.i16.why": "Steam trains came more than two hundred years later. Women’s parts were played by boys.",
+  "time.i17": "a story is set here. Which thing cannot belong to it?",
+  "time.i17.why": "Photographs came only in the nineteenth century. Microscopes were already in use.",
+  "time.i18": "a story is set here. Which thing cannot belong to it?",
+  "time.i18.why": "Matches that light when struck came in the next century. Women such as Anne Bonny and Mary Read sailed as pirates then.",
+  "time.i19": "a story is set here. Which thing cannot belong to it?",
+  "time.i19.why": "The telegraph came in the next century. Benjamin Franklin had already helped to start a lending library there.",
+  "time.i20": "a story is set here. Which thing cannot belong to it?",
+  "time.i20.why": "Electric lamps came in the next century. People had already flown over Paris in a balloon.",
+  "time.i21": "a story is set here. Which thing cannot belong to it?",
+  "time.i21.why": "Recorded sound came much later. A chess machine called the Turk had already been shown in Vienna.",
+  "time.i22": "a story is set here. Which thing cannot belong to it?",
+  "time.i22.why": "Airplanes with motors came in the next century. Trains already ran under the ground in London.",
+  "time.i23": "a story is set here. Which thing cannot belong to it?",
+  "time.i23.why": "The telephone came later. Food in cans was already being sold.",
+  "time.i24": "a story is set here. Which thing cannot belong to it?",
+  "time.i24.why": "Radio with music came only in the next century. The telephone was already known in this town.",
+  "time.i25": "a story is set here. Which thing cannot belong to it?",
+  "time.i25.why": "Films with recorded talk came to theaters later. New York already had its subway.",
+  "time.i26": "a story is set here. Which thing cannot belong to it?",
+  "time.i26.why": "Television came into homes later. Berlin already had a traffic light.",
+  "time.i27": "a story is set here. Which thing cannot belong to it?",
+  "time.i27.why": "The microwave oven came after the Second World War. Many kitchens already had a refrigerator.",
+  "time.i28": "a story is set here. Which thing cannot belong to it?",
+  "time.i28.why": "Calculators for the pocket came years later. Many families already had a television.",
+  "time.i29": "a story is set here. Which thing cannot belong to it?",
+  "time.i29.why": "Text messages came much later. In 1969, two people did walk on the moon.",
+  "time.i30": "a story is set here. Which thing cannot belong to it?",
+  "time.i30.why": "The Web came later. Players for tapes, worn with headphones, were already sold.",
+  "time.i31": "a story is set here. Which thing cannot belong to it?",
+  "time.i31.why": "The revolver came many centuries later. Murasaki Shikibu was writing The Tale of Genji around that time.",
+  "time.i32": "a story is set here. Which thing cannot belong to it?",
+  "time.i32.why": "Solar panels came much later. Books were a prized trade good in Timbuktu."
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-place-do",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "job",
+    "groups": {
+     "m": "it makes the plot possible: elsewhere it could not go like this",
+     "f": "it gives the mood; the event could happen anywhere",
+     "p": "it tells us about a person"
+    },
+    "items": [
+     {
+      "t": "On the night train nobody can get off before six. The ring was there at two, and at three it is gone.",
+      "g": "m",
+      "e": {
+       "f": "picks-job-f",
+       "p": "picks-job-p"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "There is no doctor within three days’ ride. So the smith has to pull the tooth.",
+      "g": "m",
+      "e": {
+       "f": "picks-job-f",
+       "p": "picks-job-p"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The island has one telephone, and it stands in the post office. Everybody hears what he says to her.",
+      "g": "m",
+      "e": {
+       "f": "picks-job-f",
+       "p": "picks-job-p"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "In 1911 a letter takes a week to cross the ocean. When she reads “Come!”, he has already left.",
+      "g": "m",
+      "e": {
+       "f": "picks-job-f",
+       "p": "picks-job-p"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "In this town all the houses are numbered by age. The messenger brings the secret plans to the wrong door.",
+      "g": "m",
+      "e": {
+       "f": "picks-job-f",
+       "p": "picks-job-p"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The sun does not set in June. The fugitives wait in vain for the dark.",
+      "g": "m",
+      "e": {
+       "f": "picks-job-f",
+       "p": "picks-job-p"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The wall between the two gardens is so thin that they talk through it for a year without ever seeing each other.",
+      "g": "m",
+      "e": {
+       "f": "picks-job-f",
+       "p": "picks-job-p"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "On the ship salt water is all around them, and the last barrel is leaking.",
+      "g": "m",
+      "e": {
+       "f": "picks-job-f",
+       "p": "picks-job-p"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Women may not perform on this stage. So Lucia plays a boy who plays a queen.",
+      "g": "m",
+      "e": {
+       "f": "picks-job-f",
+       "p": "picks-job-p"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The hotel is snowed in. The two who have sworn never to meet again share one table.",
+      "g": "m",
+      "e": {
+       "f": "picks-job-f",
+       "p": "picks-job-p"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Rain ran down the windows while he read the letter. It said no.",
+      "g": "f",
+      "e": {
+       "m": "picks-job-m",
+       "p": "picks-job-p"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The street lamps were humming. She counted her money, and it was not enough.",
+      "g": "f",
+      "e": {
+       "m": "picks-job-m",
+       "p": "picks-job-p"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The first warm evening had come. “Marry me,” said Karl, on the steps of the town hall.",
+      "g": "f",
+      "e": {
+       "m": "picks-job-m",
+       "p": "picks-job-p"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Fog hung over the harbor. The brothers settled the price of the cow.",
+      "g": "f",
+      "e": {
+       "m": "picks-job-m",
+       "p": "picks-job-p"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "All over the valley bells rang. Tessa found her glasses in her hair.",
+      "g": "f",
+      "e": {
+       "m": "picks-job-m",
+       "p": "picks-job-p"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The gray hall smelled of stone. His name was the third one on the list.",
+      "g": "f",
+      "e": {
+       "m": "picks-job-m",
+       "p": "picks-job-p"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Leaves blew across the empty square. “I am sorry,” he said, and she said, “Me too.”",
+      "g": "f",
+      "e": {
+       "m": "picks-job-m",
+       "p": "picks-job-p"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A thunderstorm was rumbling in the distance. Mother cut the bread, and nobody spoke.",
+      "g": "f",
+      "e": {
+       "m": "picks-job-m",
+       "p": "picks-job-p"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The moon shone on the parking lot. Yusuf practiced his speech.",
+      "g": "f",
+      "e": {
+       "m": "picks-job-m",
+       "p": "picks-job-p"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "In the courtyard someone was playing the accordion. She packed her suitcase, shirt by shirt.",
+      "g": "f",
+      "e": {
+       "m": "picks-job-m",
+       "p": "picks-job-p"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "In his kitchen the knives hang in order of size, and beside each one is a drawing of it.",
+      "g": "p",
+      "e": {
+       "m": "picks-job-m",
+       "f": "picks-job-f"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "On her desk there are nine cups, and in one of them something is growing.",
+      "g": "p",
+      "e": {
+       "m": "picks-job-m",
+       "f": "picks-job-f"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "All the mirrors in the villa have been turned to the wall.",
+      "g": "p",
+      "e": {
+       "m": "picks-job-m",
+       "f": "picks-job-f"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "There is a second pair of slippers by the door, small ones, and they have dust on them.",
+      "g": "p",
+      "e": {
+       "m": "picks-job-m",
+       "f": "picks-job-f"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The president’s office has one chair. Visitors stand.",
+      "g": "p",
+      "e": {
+       "m": "picks-job-m",
+       "f": "picks-job-f"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The caretaker’s room has no window, but on the wall she has painted one, with a view of the sea.",
+      "g": "p",
+      "e": {
+       "m": "picks-job-m",
+       "f": "picks-job-f"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Each book on the shelf has a slip of paper in it, and none of the slips is past page thirty.",
+      "g": "p",
+      "e": {
+       "m": "picks-job-m",
+       "f": "picks-job-f"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "His garden is all vegetables, with a single row of roses behind the shed, where nobody sees them.",
+      "g": "p",
+      "e": {
+       "m": "picks-job-m",
+       "f": "picks-job-f"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "In the captain’s cabin the bed is made so tight that a coin would jump on it.",
+      "g": "p",
+      "e": {
+       "m": "picks-job-m",
+       "f": "picks-job-f"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The rich aunt’s hall is ice-cold. On the table lies a list: one log per day.",
+      "g": "p",
+      "e": {
+       "m": "picks-job-m",
+       "f": "picks-job-f"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-not-belong",
+   "can": "time",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "time",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Rome, about the year 100",
+      "a": "meat in tomato sauce",
+      "no": {
+       "a heated floor": "takes-the-odd-but-right-thing",
+       "bread and olives": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Rome, about the year 50",
+      "a": "a printed newspaper",
+      "no": {
+       "houses with several floors": "takes-the-odd-but-right-thing",
+       "a donkey with baskets": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Egypt, about 2500 BC",
+      "a": "a basket of corn on the cob",
+      "no": {
+       "a board game with pieces": "takes-the-odd-but-right-thing",
+       "a boat on the Nile": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Egypt, about 1300 BC",
+      "a": "a purse of coins",
+      "no": {
+       "a folding stool": "takes-the-odd-but-right-thing",
+       "a jug of beer": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Athens, about 430 BC",
+      "a": "a cup of coffee",
+      "no": {
+       "a crane that lifts an actor": "takes-the-odd-but-right-thing",
+       "a clay lamp": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A Viking village, about 900",
+      "a": "potatoes in the pot",
+      "no": {
+       "a silver coin from Baghdad": "takes-the-odd-but-right-thing",
+       "a comb made of antler": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A castle in England, about 1200",
+      "a": "a chocolate cake",
+      "no": {
+       "a game of chess": "takes-the-odd-but-right-thing",
+       "a fire in the hall": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A monastery in England, about 1350",
+      "a": "a pot of black tea with milk",
+      "no": {
+       "a clock with a bell": "takes-the-odd-but-right-thing",
+       "candles made of wax": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Paris, about 1400",
+      "a": "a house where people drink coffee",
+      "no": {
+       "a deck of cards": "takes-the-odd-but-right-thing",
+       "a market with fish": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "China, about 1050",
+      "a": "a soup with red chilies",
+      "no": {
+       "paper money": "takes-the-odd-but-right-thing",
+       "a bowl of rice": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "China, about 870",
+      "a": "a telescope",
+      "no": {
+       "a printed book": "takes-the-odd-but-right-thing",
+       "a cup of tea": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The city of the Aztecs, about 1480",
+      "a": "a rider on a horse",
+      "no": {
+       "a drink made of cacao": "takes-the-odd-but-right-thing",
+       "a boat on the lake": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The empire of the Inca, about 1450",
+      "a": "a cart with wheels",
+      "no": {
+       "a bridge made of rope": "takes-the-odd-but-right-thing",
+       "a herd of llamas": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The Great Plains of North America, about 1400",
+      "a": "a bison hunt on horseback",
+      "no": {
+       "dogs that pull heavy loads": "takes-the-odd-but-right-thing",
+       "a fire at night": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Florence, about 1500",
+      "a": "a telescope",
+      "no": {
+       "a pair of glasses": "takes-the-odd-but-right-thing",
+       "a loaf of bread": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "London, about 1600",
+      "a": "a steam train",
+      "no": {
+       "a boy who plays Juliet": "takes-the-odd-but-right-thing",
+       "a boat on the Thames": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Amsterdam, about 1660",
+      "a": "a photograph",
+      "no": {
+       "a microscope": "takes-the-odd-but-right-thing",
+       "a tulip in a vase": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A pirate ship, about 1720",
+      "a": "a box of matches in a pocket",
+      "no": {
+       "a woman among the crew": "takes-the-odd-but-right-thing",
+       "a barrel of water": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Philadelphia, about 1776",
+      "a": "a telegram",
+      "no": {
+       "a lending library": "takes-the-odd-but-right-thing",
+       "a horse and carriage": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Paris, about 1789",
+      "a": "an electric lamp",
+      "no": {
+       "a balloon with people in it": "takes-the-odd-but-right-thing",
+       "a baker’s shop": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Vienna, about 1800",
+      "a": "a record player",
+      "no": {
+       "a machine that plays chess, with a man hidden in it": "takes-the-odd-but-right-thing",
+       "a piano": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "London, about 1870",
+      "a": "an airplane",
+      "no": {
+       "a train under the ground": "takes-the-odd-but-right-thing",
+       "a horse and cab": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The American West, about 1850",
+      "a": "a telephone",
+      "no": {
+       "a can of food": "takes-the-odd-but-right-thing",
+       "a covered wagon": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Boston, about 1885",
+      "a": "radio music",
+      "no": {
+       "a telephone": "takes-the-odd-but-right-thing",
+       "a gas lamp": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "New York, about 1905",
+      "a": "a film with sound",
+      "no": {
+       "a subway": "takes-the-odd-but-right-thing",
+       "a boy selling newspapers": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Berlin, about 1926",
+      "a": "television at home",
+      "no": {
+       "a traffic light": "takes-the-odd-but-right-thing",
+       "a café with music": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Chicago, about 1935",
+      "a": "a microwave oven",
+      "no": {
+       "an electric refrigerator": "takes-the-odd-but-right-thing",
+       "a radio": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A small American town, about 1955",
+      "a": "a pocket calculator",
+      "no": {
+       "a television set": "takes-the-odd-but-right-thing",
+       "a vanilla milkshake": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Houston, about 1969",
+      "a": "a text message",
+      "no": {
+       "a person on the moon": "takes-the-odd-but-right-thing",
+       "a phone with a dial": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Tokyo, about 1985",
+      "a": "a search on the Internet",
+      "no": {
+       "music on headphones in the street": "takes-the-odd-but-right-thing",
+       "a video game": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "The court of Japan, about 1010",
+      "a": "a revolver",
+      "no": {
+       "a long novel written by a woman": "takes-the-odd-but-right-thing",
+       "a paper fan": "takes-the-everyday-thing"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Timbuktu in Mali, about 1500",
+      "a": "solar panels on the roofs",
+      "no": {
+       "a trade in books": "takes-the-odd-but-right-thing",
+       "a caravan of camels": "takes-the-everyday-thing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "move-the-story",
+   "can": "move",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "On an island without a telephone a boy waits for the mail boat. It is to bring word of whether he may go to school on the mainland. The boat is three days late.",
+      "n": "a big city today",
+      "c": "“The place does not matter, for it is about the boy.”"
+     },
+     {
+      "s": "In a village where everybody knows everybody, a woman finds a purse with a love letter in it and no name. By evening the whole village knows.",
+      "n": "an airport",
+      "c": "“Then we just change the names of the streets.”"
+     },
+     {
+      "s": "In the year 1890 two sisters want to ride bicycles. Their aunts are horrified, for girls do not do that.",
+      "n": "your own town, today",
+      "c": "“It would be the same story, for there are still aunts.”"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the story: {s} | the new setting: {n}",
+   "ask": "cross out everything that no longer works in the new setting | what does the plot lose by that: a step, a danger, a wait? | find something in the new setting that can do the same job | write the story again in four sentences | what is wrong with this claim? {c} | which of the two versions could only happen where it happens?",
+   "watch": [
+    {
+     "see": "everything still works",
+     "means": "then the setting was only mood",
+     "next": "make it carry something: a rule, a distance, a silence"
+    },
+    {
+     "see": "nothing works any more",
+     "means": "good, now you know what the place was doing",
+     "next": "look for the need below it, for example waiting, or being seen"
+    },
+    {
+     "see": "your new setting has a phone that solves everything",
+     "means": "that happens often",
+     "next": "ask what a phone cannot do; it need not be broken"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-place-with-one-odd-rule",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "at noon everybody has to say one true sentence"
+     },
+     {
+      "r": "nobody has a shadow, and whoever gets one has to leave"
+     },
+     {
+      "r": "things cost what they weigh"
+     },
+     {
+      "r": "each person may use a hundred words a day"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a town in which this holds: {r}",
+   "ask": "list what follows from it: in school, at the market, at home | who does well out of the rule, and who does badly? | write a scene of 120 words in which the rule gives somebody a problem | do not explain the rule; let the reader find it out | check: does anybody break the rule by mistake? if so, change it, or let it have consequences",
+   "watch": [
+    {
+     "see": "the rule turns up once and is then forgotten",
+     "means": "then it is only decoration",
+     "next": "let the end depend on it"
+    },
+    {
+     "see": "the narrator explains it in the first line",
+     "means": "you can, but try it without",
+     "next": "begin with somebody who comes too close to the rule"
+    },
+    {
+     "see": "you set it among a real people as “their strange custom”",
+     "means": "that makes real people look odd",
+     "next": "take an invented town"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

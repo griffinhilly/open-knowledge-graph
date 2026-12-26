@@ -20,61 +20,88 @@ status: draft
 # Sensory Details: Making Settings Come Alive
 
 ## Core Idea
-Sensory details appeal to the five senses—sight, sound, smell, taste, and touch. By including specific sensory descriptions, authors help readers see, hear, and feel the setting vividly, making the story more immersive and emotionally resonant. Sensory details ground abstract concepts in concrete experience.
+A sensory detail is something you could see, hear, smell, taste or feel on your skin if you stood there. Words such as “beautiful”, “awful” or “cozy” are judgments, and they do not say what is there. One well-chosen detail can do more than five. What a person notices also shows who this person is.
 
 ## How It's Best Learned
-Read a passage with rich sensory detail and identify which senses it appeals to. Then compare it to a version with no sensory detail—what is lost? Try rewriting a bland setting description by adding sensory elements.
+You can do this alone or with any partner.
+
+1. Take a sentence that describes something.
+2. Ask which sense could check it. If none could, it is a judgment.
+3. Replace the judgment by what is there. Write “a blanket on every chair”, not “cozy”.
+4. Ask who is noticing it, and what this person wants.
+5. Choose the one or two details that only this person would notice.
+6. Cut the rest.
+
+If you are stuck, go to a window and shut your eyes for a minute. Write down what you hear.
 
 ## Common Misconceptions
-- Thinking all senses must be included in every description; selective use is more powerful.
-- Confusing quantity of details with quality; three vivid sensory details often work better than a list of ten generic ones.
-- Assuming sensory writing is only for descriptive passages; sensory details can appear in dialogue, action, and reflection too.
+- “The more adjectives, the better.” The red, round, smooth, sweet-smelling apple tires the reader. “She had already counted the apples twice” does not.
+- “Awful is a detail, because I feel it.” It tells what you think. “It smelled of wet dog” tells what is there.
+- “A good description uses all five senses.” One or two that fit are enough.
+- “Details belong only in descriptions of nature.” They can stand in the middle of a quarrel.
+- “Everybody would notice the same.” A tailor sees the wrong thread, and a baker misses the smell of bread.
 
 ## Questions
 
 ```yaml
-- question: 'Compare these two descriptions: (A) ''The coffee shop was crowded and noisy, with a pleasant smell.'' (B) ''The coffee shop was packed shoulder-to-shoulder, voices layering into white noise, the sharp tang of espresso and sweet vanilla cutting through the stuffy air.'' Which uses sensory details more effectively?'
+- question: "Which sentence gives you something that a sense can check?"
   type: multiple-choice
   options:
-  - Both are equally effective
-  - 'Option B uses sensory details more effectively. Instead of telling readers it was ''crowded'' and ''noisy,'' it shows specific sensory experience: bodies pressed close, voices creating white noise, specific smells. Readers can nearly be in the shop. Option A lists qualities; Option B puts readers there'
-  - Option A is more concise so it's better
-  - Length determines quality of description
-  answer: 1
-  explanation: Sensory details put readers into the experience rather than describing it from distance. Vivid, specific sensory language (sharp tang, white noise, packed shoulder-to-shoulder) creates immersion more effectively than generic adjectives (pleasant, crowded, noisy).
+  - "The hall was impressive."
+  - "It smelled awful in there."
+  - "The third stair creaked."
+  - "Something about the house was not right."
+  answer: 2
+  explanation: "You could hear the stair. The others say what somebody thinks or feels and leave open what is there."
 
-- question: A scene depicts a character remembering childhood trauma. The passage uses visual details (the room was dark), but doesn't include sound, smell, taste, or touch. Is this limited sensory detail a weakness?
+- question: "A thief stands in a dark hall. Which detail would he be the first to notice?"
   type: multiple-choice
   options:
-  - Yes, all five senses should always be included
-  - No, selective sensory details are often more powerful than attempting all five. In a trauma memory, silence or the absence of sound might be more evocative than including every sense. Using only a few well-chosen sensory details creates focus and emotional intensity
-  - Sensory details must be comprehensive
-  - Sound and smell aren't important
-  answer: 1
-  explanation: Quality and appropriateness matter more than comprehensiveness. Choosing which sensory details to include allows authors to direct reader attention and create specific emotional effects. Selective sensory detail is sophisticated craft.
+  - "Which board gives underfoot"
+  - "That the wallpaper is new"
+  - "That it is a stormy night"
+  - "That the house has a nice hall"
+  answer: 0
+  explanation: "A noise would betray him, so he listens and feels for the boards. What people notice shows what they want."
 
-- question: 'True or False: Sensory details are only useful in descriptive passages about settings.'
+- question: "“A loud orange ran across the walls” gives you something for the ears."
   type: true-false
   answer: false
-  explanation: Sensory details appear throughout stories—in dialogue (how the character's voice sounds), in action (how movement feels), in internal reflection (how emotions register sensorially). A character's trembling hands, the taste of fear, the weight of guilt—these are sensory details that ground abstract experience in bodily reality.
+  explanation: "The word loud is borrowed. An orange wall is something one sees."
 
-- question: 'True or False: More sensory details are always better than fewer.'
+- question: "A passage that uses only one sense can be a good one."
   type: true-false
-  answer: false
-  explanation: Three vivid, carefully chosen sensory details often create more impact than ten generic ones. Overpacking description with sensory detail can slow pacing and blur focus. Strategic, selective sensory detail is more effective.
+  answer: true
+  explanation: "A single detail that fits can be enough. No rule asks for all five."
 
-- question: A character walks into a restaurant they haven't visited in ten years. How might sensory details make this moment emotionally powerful?
+- question: "Replace the judgment in “It was a dull town” by one detail."
   type: short-answer
-  answer: 'Sensory details can trigger memory and emotion powerfully. If the author includes the specific smell of the restaurant (let''s say woodsmoke and garlic), or the sound of the kitchen, or the particular texture of the tablecloths, these sensory triggers can evoke emotional response. A character might smell the restaurant and suddenly feel the emotions of their past self—joy, sadness, longing. Sensory details are how authors ground emotional memory in physical experience. By putting readers in sensory contact with the setting, the author helps readers feel what the character feels: the rush of memory, the flood of emotion that a familiar smell can provoke. This is the power of sensory details—they make emotional experience bodily and real.'
-  explanation: This tests understanding that sensory details serve emotional and thematic purposes, not just visual vividness. By choosing sensory details carefully, authors can trigger emotional resonance and make abstract concepts tangible.
+  answer: "For example: “At five past six the last shutter went down, and the traffic light changed for nobody.”"
+  explanation: "The reader now draws the conclusion alone. Other details are good, as long as a sense could check them."
 ```
 
 ## Explainer
 
-Sensory details are how authors put readers into a story's world. Rather than describing a setting from distance ("the beach was beautiful"), sensory details immerse readers in the experience: the salt-tang of the air, the grit of sand between skin and clothing, the sound of waves and gulls, the warmth of sun on skin. These details make settings real and present. Readers move from knowing about a place to being in it.
+“The room was cozy.” What do you see? Probably your own idea of cozy. Now try this: “On every chair lay a blanket, and one of them was still warm.”
 
-Sensory details appeal to readers on a fundamental level because sensation is how humans experience the world. We live through our senses. When authors engage the senses, they engage readers directly. A description of a taste—bitter, sharp, slightly metallic—can trigger readers' sense memory. They might recall their own bitter tastes, their own sharp sensations. This creates a bridge between the story's world and readers' lived experience. It makes fiction feel true because it resonates with actual bodily sensation.
+A sensory detail is something that a sense can check: eye, ear, nose, tongue or skin.
 
-Importantly, sensory details are selective, not exhaustive. Including all five senses in every description would be exhausting and distracting. Instead, authors choose which senses matter in a particular moment. In a scene of violence, the sound might dominate—the crack of impact, the ringing silence after. In a scene of grief, the absence of sensation might matter—the numbness, the inability to feel anything at all. This selectivity allows authors to direct reader attention and create specific emotional effects.
+A judgment is what somebody thinks of a thing: beautiful, awful, cozy, interesting. A judgment is allowed, but it shows nothing.
 
-Sensory details also serve narrative purposes beyond description. A character in distress might experience the world sensorially: their heartbeat loud, their vision tunnel-narrowed, their mouth dry. A character in love might see the world in sensory richness: colors brighter, sounds more musical. By varying sensory detail according to character state, authors show emotion through perception. This is sophisticated craft: not telling readers "she was afraid" but showing how fear changes what she sees, hears, and feels. When sensory details vary with emotion, description becomes characterization.
+There is a trap. Words can be borrowed from one sense for another. “A loud orange” is for the eyes. “It smelled awful” names the nose and tells no smell.
+
+Here is an example. “It was a terrible forest.” A boy is looking for his sister in it.
+
+Step 1: which sense can check “terrible”? None.
+
+Step 2: what does the boy want? He wants to hear her.
+
+Step 3: so what does he notice? Sounds.
+
+Step 4: here is a try. “A branch cracked. He held his breath. It cracked again, and it was too light for her.”
+
+Step 5: what have we gained? We have the forest, his fear and his hope. None of the three is named.
+
+Different people notice different things. A thief knows which board creaks. A gardener sees the dry pot. So a detail tells about two things, the place and the person.
+
+Enough is enough. Read the passage aloud. Where you get bored, the reader does too. No rule says that all the senses must appear.

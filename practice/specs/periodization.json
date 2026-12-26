@@ -1,0 +1,893 @@
+{
+ "topic": "periodization",
+ "learner": "self",
+ "understand": {
+  "tool": "a period is a tool: people draw the line, for a question",
+  "earn": "a line needs a reason: name what changes there and what goes on",
+  "place": "a line holds for a place and a subject",
+  "whose": "one date can be a turning point for some and nothing for others",
+  "names": "names such as “Middle Ages”, “dark” or “golden” were given by somebody, often later",
+  "slope": "slow changes need a band, not a line",
+  "test": "compare sources from both sides of the line"
+ },
+ "can": {
+  "line": {
+   "claim": "recognize",
+   "does": "sees what a line changes, leaves alone or does not touch"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "gives reasons for and against a line"
+  },
+  "cut": {
+   "claim": "transfer",
+   "does": "cuts one story in two ways"
+  },
+  "whose": {
+   "claim": "produce",
+   "does": "shows for whom a date counted"
+  }
+ },
+ "errors": {
+  "overlooks-the-change": {
+   "looks": "overlooks what ends or begins",
+   "suggests": "daily life goes on as well",
+   "next": "who ruled, or what was the law, after this date?"
+  },
+  "overlooks-the-place": {
+   "looks": "does not see that place and line belong together",
+   "suggests": "the thing seems small",
+   "next": "does it happen where the line is drawn?"
+  },
+  "line-changes-everything": {
+   "looks": "lets the line change all of life",
+   "suggests": "the date is famous",
+   "next": "would a farmer or a baker notice it?"
+  },
+  "line-holds-everywhere": {
+   "looks": "lets a line hold for the whole world",
+   "suggests": "the year is the same",
+   "next": "had people there heard of it?"
+  },
+  "line-from-politics": {
+   "looks": "takes a ruler’s date for any subject",
+   "suggests": "books often do so",
+   "next": "does it change what you ask about?"
+  },
+  "round-number": {
+   "looks": "cuts at a round or easy number",
+   "suggests": "it is easy to learn",
+   "next": "what happens in this year?"
+  },
+  "one-true-line": {
+   "looks": "believes in one right line",
+   "suggests": "school books show one",
+   "next": "what if the question were another one?"
+  },
+  "anything-goes": {
+   "looks": "thinks that no reason is needed",
+   "suggests": "lines are made by people",
+   "next": "which line explains more?"
+  },
+  "misreads-the-word": {
+   "looks": "takes a name literally",
+   "suggests": "the word is an everyday word",
+   "next": "who said it, and what did they want?"
+  },
+  "overlooks-the-name-giver": {
+   "looks": "does not ask who could give the name",
+   "suggests": "the name is so common",
+   "next": "could people say this about their own time?"
+  },
+  "against-the-text": {
+   "looks": "picks what the text rules out",
+   "suggests": "it is short",
+   "next": "read it again"
+  },
+  "beside-the-question": {
+   "looks": "picks something true that does not help",
+   "suggests": "it is near the topic",
+   "next": "would it change your line?"
+  },
+  "one-side-only": {
+   "looks": "drops one group",
+   "suggests": "one story is simpler",
+   "next": "for whom does each date count?"
+  },
+  "trusts-the-name": {
+   "looks": "takes a name or a slogan at its word",
+   "suggests": "it is well known",
+   "next": "calculate, or ask for the place"
+  },
+  "miscounts": {
+   "looks": "reckons with the wrong years",
+   "suggests": "two dates are close to hand",
+   "next": "later year minus earlier year"
+  },
+  "makes-up-a-story": {
+   "looks": "adds something without support",
+   "suggests": "it could be so",
+   "next": "where does it say so?"
+  },
+  "says-too-much": {
+   "looks": "makes too large a claim",
+   "suggests": "short sentences sound strong",
+   "next": "all, or some?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "break-or-carry-on",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "line",
+    "groups": {
+     "b": "it changes at the line",
+     "o": "it goes on there as before",
+     "n": "it belongs to another place"
+    },
+    "items": [
+     {
+      "t": "Line: 1453, the Ottomans take Constantinople. Fact: the city’s ruler, from emperor to sultan.",
+      "g": "b",
+      "e": {
+       "o": "overlooks-the-change",
+       "n": "overlooks-the-place"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Line: 1789, France. Fact: the old rights of the nobles, which were struck down that August.",
+      "g": "b",
+      "e": {
+       "o": "overlooks-the-change",
+       "n": "overlooks-the-place"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Line: 1868, Japan. Fact: the rule of the shogun.",
+      "g": "b",
+      "e": {
+       "o": "overlooks-the-change",
+       "n": "overlooks-the-place"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Line: 1945, Germany. Fact: the Nazi government.",
+      "g": "b",
+      "e": {
+       "o": "overlooks-the-change",
+       "n": "overlooks-the-place"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Line: 1865, United States. Fact: slavery under the law.",
+      "g": "b",
+      "e": {
+       "o": "overlooks-the-change",
+       "n": "overlooks-the-place"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Line: 1957, Ghana. Fact: who governs from the castle in Accra.",
+      "g": "b",
+      "e": {
+       "o": "overlooks-the-change",
+       "n": "overlooks-the-place"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Line: 1066, England. Fact: the language of the king’s court.",
+      "g": "b",
+      "e": {
+       "o": "overlooks-the-change",
+       "n": "overlooks-the-place"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Line: 1521, Tenochtitlan. Fact: who rules the city on the lake.",
+      "g": "b",
+      "e": {
+       "o": "overlooks-the-change",
+       "n": "overlooks-the-place"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Line: 1994, South Africa. Fact: who may vote for parliament.",
+      "g": "b",
+      "e": {
+       "o": "overlooks-the-change",
+       "n": "overlooks-the-place"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Line: 1989, Berlin. Fact: the guarded border through the middle of the city.",
+      "g": "b",
+      "e": {
+       "o": "overlooks-the-change",
+       "n": "overlooks-the-place"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Line: 1453, Constantinople. Fact: fishing boats go out on the Bosporus each morning.",
+      "g": "o",
+      "e": {
+       "b": "line-changes-everything",
+       "n": "overlooks-the-place"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Line: 1789, France. Fact: most people live in villages and work the land.",
+      "g": "o",
+      "e": {
+       "b": "line-changes-everything",
+       "n": "overlooks-the-place"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Line: 1868, Japan. Fact: farmers plant rice by hand.",
+      "g": "o",
+      "e": {
+       "b": "line-changes-everything",
+       "n": "overlooks-the-place"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Line: 1865, United States. Fact: cotton is picked by hand in the South.",
+      "g": "o",
+      "e": {
+       "b": "line-changes-everything",
+       "n": "overlooks-the-place"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Line: 1957, Ghana. Fact: weavers in Bonwire make kente.",
+      "g": "o",
+      "e": {
+       "b": "line-changes-everything",
+       "n": "overlooks-the-place"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Line: 1066, England. Fact: villagers speak English.",
+      "g": "o",
+      "e": {
+       "b": "line-changes-everything",
+       "n": "overlooks-the-place"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Line: 1521, central Mexico. Fact: families grow corn and speak Nahuatl.",
+      "g": "o",
+      "e": {
+       "b": "line-changes-everything",
+       "n": "overlooks-the-place"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Line: 1945, Germany. Fact: bakers bake rye bread, as far as there is flour.",
+      "g": "o",
+      "e": {
+       "b": "line-changes-everything",
+       "n": "overlooks-the-place"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Line: 1920, United States: women win the vote. Fact: women do most of the housework.",
+      "g": "o",
+      "e": {
+       "b": "line-changes-everything",
+       "n": "overlooks-the-place"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Line: 1989, Berlin. Fact: people go to work by subway.",
+      "g": "o",
+      "e": {
+       "b": "line-changes-everything",
+       "n": "overlooks-the-place"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Line: 1453, Constantinople. Fact: Inca builders lay out roads in the Andes.",
+      "g": "n",
+      "e": {
+       "b": "line-holds-everywhere",
+       "o": "line-holds-everywhere"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Line: 1789, France. Fact: Edo printers bring out new color prints.",
+      "g": "n",
+      "e": {
+       "b": "line-holds-everywhere",
+       "o": "line-holds-everywhere"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Line: 1066, England. Fact: potters in Song China fire celadon bowls.",
+      "g": "n",
+      "e": {
+       "b": "line-holds-everywhere",
+       "o": "line-holds-everywhere"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Line: 1868, Japan. Fact: a harvest of 1868 in Peru.",
+      "g": "n",
+      "e": {
+       "b": "line-holds-everywhere",
+       "o": "line-holds-everywhere"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Line: 1521, Tenochtitlan. Fact: a flood in China in the same year.",
+      "g": "n",
+      "e": {
+       "b": "line-holds-everywhere",
+       "o": "line-holds-everywhere"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Line: 476, Rome loses its last western emperor. Fact: Teotihuacan’s painters cover walls with murals.",
+      "g": "n",
+      "e": {
+       "b": "line-holds-everywhere",
+       "o": "line-holds-everywhere"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Line: 1957, Ghana. Fact: a snowstorm in Norway.",
+      "g": "n",
+      "e": {
+       "b": "line-holds-everywhere",
+       "o": "line-holds-everywhere"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Line: 1492, Columbus lands in the Caribbean. Fact: a wedding in Beijing that year.",
+      "g": "n",
+      "e": {
+       "b": "line-holds-everywhere",
+       "o": "line-holds-everywhere"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Line: 622, the Muslim calendar begins. Fact: Maya scribes in Palenque count their own long years.",
+      "g": "n",
+      "e": {
+       "b": "line-holds-everywhere",
+       "o": "line-holds-everywhere"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Line: 1603, the Tokugawa rule Japan. Fact: a play by Shakespeare is staged in London.",
+      "g": "n",
+      "e": {
+       "b": "line-holds-everywhere",
+       "o": "line-holds-everywhere"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "argue-for-a-line",
+   "can": "argue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "ask": "cut",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Question: when did most families in one valley start to buy bread instead of baking it?",
+      "a": "the years when bakeries opened there",
+      "no": {
+       "the year when the king died": "line-from-politics",
+       "the year 1900, since it is a round number": "round-number"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A book cuts at 1500, another at 1492, a third at 1453. All write about Europe.",
+      "a": "Each watches another change.",
+      "no": {
+       "Two of them have wrong dates.": "one-true-line",
+       "Dates do not matter much in such books.": "anything-goes"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“All lines are made by people, so any line is as good as any other.”",
+      "a": "A line has to earn its place with reasons.",
+      "no": {
+       "Right, one may cut wherever one likes to cut.": "anything-goes",
+       "Wrong, lines are found like stones.": "one-true-line"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Petrarch and later writers called the centuries before them dark. They themselves loved ancient Rome.",
+      "a": "what they thought of the time before them",
+      "no": {
+       "how much light there was in the streets": "misreads-the-word",
+       "that nobody wrote a book in those centuries": "misreads-the-word"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Middle Ages” means: the time in between.",
+      "a": "people who lived after it",
+      "no": {
+       "people who lived right in it": "overlooks-the-name-giver",
+       "people who lived before it": "overlooks-the-name-giver"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A textbook divides Africa’s past into “before the Europeans”, “colonial” and “after”.",
+      "a": "It makes Europeans the hinge of the story.",
+      "no": {
+       "It gives each kingdom a chapter of its own.": "against-the-text",
+       "It leaves the Europeans out of the story.": "against-the-text"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You plan a history of Mali. You could cut at about 1235, when Sundiata won his great battle.",
+      "a": "It comes from inside this history.",
+      "no": {
+       "It is easy to learn by heart.": "round-number",
+       "It is close to an important date in England.": "line-from-politics"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Women in France got the right to vote in 1944. Men had it from 1848.",
+      "a": "Half of the people came almost a century later.",
+      "no": {
+       "Voting was never allowed to anyone in France.": "against-the-text",
+       "The year 1848 comes before the year 1944.": "beside-the-question"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "1776: thirteen colonies declare their independence. For most enslaved people, nothing changes that day.",
+      "a": "name two lines, and say for whom each one counts",
+      "no": {
+       "leave out 1776, since it did not count for all": "one-side-only",
+       "leave out slavery, since it has another date": "one-side-only"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A decade is a box of ten years. People speak of “the sixties” and mean music, protest and clothes.",
+      "a": "Such things do not start in a year with a zero.",
+      "no": {
+       "It has more than ten years.": "against-the-text",
+       "Nobody can remember what the sixties were like.": "against-the-text"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Historians speak of a “long 19th century”, from 1789 to 1914.",
+      "a": "125",
+      "no": {
+       "100": "trusts-the-name",
+       "114": "miscounts"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The “short 20th century” in one well-known book runs from 1914 to 1991.",
+      "a": "77",
+      "no": {
+       "91": "miscounts",
+       "100": "trusts-the-name"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A period runs from 1185 to 1333. The roof beam of a temple gate was raised in 1199.",
+      "a": "about one tenth",
+      "no": {
+       "about one half": "miscounts",
+       "almost all of it": "miscounts"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A town got its first railroad in 1870. A historian of the town cuts there.",
+      "a": "Trade and travel had grown steadily since 1840.",
+      "no": {
+       "The new station had a red roof and two large clocks.": "beside-the-question",
+       "The next town got its railroad in 1875.": "beside-the-question"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two historians cut Chinese history: one by ruling families, one by how rice was grown.",
+      "a": "each one for the question they ask",
+      "no": {
+       "the one with fewer lines": "anything-goes",
+       "the one who wrote the first book": "anything-goes"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The change from hunting to farming took thousands of years. A poster gives it one line: 8000 BC.",
+      "a": "a wide band that fades in",
+      "no": {
+       "a thinner and sharper line": "one-true-line",
+       "a line at a rounder number": "round-number"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "In 1582 some countries dropped ten days from the calendar. Britain changed only in 1752.",
+      "a": "One day can bear two dates.",
+      "no": {
+       "People had no dates in that year.": "against-the-text",
+       "Letters took about ten days to write.": "misreads-the-word"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The Muslim calendar counts from 622, the year when Muhammad went from Mecca to Medina.",
+      "a": "what mattered to those who count",
+      "no": {
+       "when time itself began": "one-true-line",
+       "when writing was first invented": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A museum room is called “The Golden Age”. It shows Dutch paintings of the 1600s. Some Dutch ships carried enslaved people then.",
+      "a": "It speaks for those who did well.",
+      "no": {
+       "It tells how much gold there was.": "misreads-the-word",
+       "It names the color of the picture frames.": "misreads-the-word"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You must cut your own life into three periods.",
+      "a": "the move to another town, since nearly all your days changed",
+      "no": {
+       "your tenth birthday, since ten is a round number": "round-number",
+       "a Tuesday, since some day has to be chosen": "anything-goes"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A cousin cuts the same family story at the birth of her brother, not at the move.",
+      "a": "A turning point depends on whose story it is.",
+      "no": {
+       "One of the two has a poor memory.": "one-true-line",
+       "Families have no history of their own.": "anything-goes"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Before 1914 many people in Europe did not call their time “prewar”.",
+      "a": "They did not know that a war would come.",
+      "no": {
+       "They did not like to talk about time.": "makes-up-a-story",
+       "They called their own time the Middle Ages.": "against-the-text"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“In 1500 the world became modern.”",
+      "a": "Whose world, and what changed there?",
+      "no": {
+       "On which day of the year 1500 was it?": "beside-the-question",
+       "How do you spell “modern”?": "beside-the-question"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Printers in Korea used metal type by the 1300s. Gutenberg printed with it in Germany around 1450.",
+      "a": "add “in Europe”",
+      "no": {
+       "delete it, since printing never mattered": "anything-goes",
+       "keep it, since books repeat it": "trusts-the-name"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Two lines for the start of the space age: 1957, the first satellite; 1961, the first human in orbit.",
+      "a": "to say what you mean by “space age”",
+      "no": {
+       "to ask which date is easier to learn by heart": "round-number",
+       "to find out which rocket was taller": "beside-the-question"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A student writes: “The Renaissance made people curious again.”",
+      "a": "A period name is treated like a person.",
+      "no": {
+       "The Renaissance was before Rome.": "against-the-text",
+       "People have never been curious.": "says-too-much"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The emperor in the West was removed in 476. The empire in the East went on until 1453.",
+      "a": "which part of it",
+      "no": {
+       "which month of the year it was": "beside-the-question",
+       "which old family he came from": "beside-the-question"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A line at 1990 is useful in a history of phones and useless in a history of coastlines.",
+      "a": "No line fits every subject.",
+      "no": {
+       "Coastlines have no history.": "says-too-much",
+       "Phones are more important than coasts.": "says-too-much"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You want to show that 1920 was a turning point for one school.",
+      "a": "class lists and rules from before and after 1920",
+      "no": {
+       "a speech of 1920 that calls it a new age": "trusts-the-name",
+       "a photo of the school from 1920": "beside-the-question"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A chapter ends in 1750, the next one begins there. A diary runs from 1740 to 1760.",
+      "a": "It can serve both, and test the cut.",
+      "no": {
+       "In none of them, since it does not fit.": "one-true-line",
+       "Only in the first, where it begins.": "one-true-line"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "cut-a-story-twice",
+   "can": "cut",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "the history of your school or town"
+     },
+     {
+      "s": "the history of the telephone"
+     },
+     {
+      "s": "your own life so far"
+     },
+     {
+      "s": "the history of one sport"
+     }
+    ]
+   },
+   "materials": "a strip of paper, two colored pencils, a book or web page with dates",
+   "setup": "your story: {s}",
+   "ask": "enter eight to ten dated facts on the strip | cut it into three periods with the first color; write the question that led you | now ask another question and cut again with the second color | for each line, name one thing that changes there and one thing that goes on | give your periods names; then ask: who would not like this name? | choose the set that fits its question better, and say why",
+   "watch": [
+    {
+     "see": "the lines stand at round numbers",
+     "means": "zeros look like borders",
+     "next": "what changes in this very year?"
+    },
+    {
+     "see": "both sets are the same",
+     "means": "the question stayed the same",
+     "next": "ask from another person’s view: a cook, a player, a neighbor"
+    },
+    {
+     "see": "a name praises or blames",
+     "means": "“golden” or “dark” slips in easily",
+     "next": "find a name that describes"
+    }
+   ],
+   "safety": "leave out private things if you show it to others"
+  },
+  {
+   "id": "who-was-it-a-turn-for",
+   "can": "whose",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "1865 in the United States"
+     },
+     {
+      "d": "1868 in Japan"
+     },
+     {
+      "d": "1789 in France"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a history book or encyclopedia",
+   "setup": "the line: {d}",
+   "ask": "draw four people on both sides of the line: one with power, one worker, one woman, one child | look up what the date changed for people like them | write a small “before” and “after” for each | color the line thick where much changed and thin where little did | write a title for the date that is fair to all four",
+   "watch": [
+    {
+     "see": "all four have the same change",
+     "means": "one report was used for all",
+     "next": "look for a source on work or on schools"
+    },
+    {
+     "see": "you find nothing about one of them",
+     "means": "that is a finding, too",
+     "next": "write “no source found so far”"
+    },
+    {
+     "see": "the title sounds like a cheer",
+     "means": "the date is a holiday",
+     "next": "would all four cheer?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "where the names of art periods come from": "art-history-periodization",
+  "the Middle Ages in detail": "medieval-world-definition-periodization",
+  "first steps with periods": "periodization-and-historical-division"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Periodization",
+  "https://en.wikipedia.org/wiki/Middle_Ages",
+  "https://en.wikipedia.org/wiki/Meiji_era",
+  "https://en.wikipedia.org/wiki/Julian_calendar"
+ ],
+ "lines": {
+  "line": "Someone draws a line at a date. What does the line do to this fact?",
+  "line.b": "Here something is really different before and after.",
+  "line.o": "In the same place, the thing goes on as before.",
+  "line.n": "It belongs to another place that did not feel this date.",
+  "line.r1": "The ruler changed with the conquest.",
+  "line.r2": "These rights ended in that year.",
+  "line.r3": "The shogun lost power then.",
+  "line.r4": "It ended with the defeat.",
+  "line.r5": "An amendment banned it that year.",
+  "line.r6": "A free state took over from a colony.",
+  "line.r7": "French-speaking Normans took over the court.",
+  "line.r8": "Spain and its allies had defeated the Mexica.",
+  "line.r9": "People of every color could vote for the first time.",
+  "line.r10": "The wall opened in that year.",
+  "line.r11": "People went on fishing under the new ruler.",
+  "line.r12": "That stayed so for a long time.",
+  "line.r13": "A new government did not change this work.",
+  "line.r14": "Work by hand went on, often under harsh contracts.",
+  "line.r15": "The craft went on in the new state.",
+  "line.r16": "The court changed its language, the villages did not.",
+  "line.r17": "Many people speak Nahuatl even today.",
+  "line.r18": "The bread is the same before and after.",
+  "line.r19": "A new right did not change this habit.",
+  "line.r20": "Trains ran before and after, with more stations later.",
+  "line.r21": "No news of the city reached the Andes.",
+  "line.r22": "The prints followed their own market.",
+  "line.r23": "The kilns did not feel this battle.",
+  "line.r24": "The new government in Tokyo did not touch it.",
+  "line.r25": "No road leads from one to the other.",
+  "line.r26": "Mexico had no link with Rome.",
+  "line.r27": "Weather in Norway has no part in it.",
+  "line.r28": "In 1492 nobody in Beijing knew of it.",
+  "line.r29": "The Maya had a calendar of their own.",
+  "line.r30": "London’s theaters did not follow Japan’s rulers.",
+  "cut.i1": "What is the best place for the line?",
+  "cut.i1.why": "A line should fit the question. A king’s death does not change breakfast.",
+  "cut.i2": "Why can all three be useful?",
+  "cut.i2.why": "Fall of a city, sea routes, a round date for a whole bundle: the question decides.",
+  "cut.i3": "What is the best reply?",
+  "cut.i3.why": "Made does not mean random. Ask how much really changes there.",
+  "cut.i4": "What does the word “dark” tell you?",
+  "cut.i4.why": "They praised their own age by it. The centuries had universities, cathedrals and new plows.",
+  "cut.i5": "Who could first use such a name?",
+  "cut.i5.why": "You cannot know that you are in the middle. The words turn up in the 1400s.",
+  "cut.i6": "What does this plan do?",
+  "cut.i6.why": "Kingdoms, trade and faiths changed many times before. They shrink to one box.",
+  "cut.i7": "What speaks for this line?",
+  "cut.i7.why": "It marks the start of an empire. The line answers a question about Mali.",
+  "cut.i8": "“Since 1848 the French people have voted.” What is hidden?",
+  "cut.i8.why": "Ask for whom a date was a turning point.",
+  "cut.i9": "How can a book be fair to both?",
+  "cut.i9.why": "For many, 1865 weighs more. One date can be large and small at the same time.",
+  "cut.i10": "What is odd about this box?",
+  "cut.i10.why": "Some historians speak of a “long” decade and move its edges.",
+  "cut.i11": "How many years is that?",
+  "cut.i11.why": "1914 minus 1789 is 125. The name follows events, not the calendar.",
+  "cut.i12": "How many years is that?",
+  "cut.i12.why": "1991 minus 1914 is 77. It begins with a war and ends with the Soviet Union.",
+  "cut.i13": "What share of the period had passed by then?",
+  "cut.i13.why": "14 of 148 years. “From that period” would hide how early the gate is.",
+  "cut.i14": "Which finding would speak most against this line?",
+  "cut.i14.why": "Then 1870 would be one step of a long slope, not a break.",
+  "cut.i15": "Whom should you believe?",
+  "cut.i15.why": "One tells who ruled, one tells how people ate. The lines need not agree.",
+  "cut.i16": "What would be more honest on the poster?",
+  "cut.i16.why": "A slow change needs a slope. It began at different times in different places.",
+  "cut.i17": "What must you watch out for with letters from 1600?",
+  "cut.i17.why": "A letter from Paris can seem to arrive before it was sent.",
+  "cut.i18": "What does the choice of a year one tell?",
+  "cut.i18.why": "Other calendars start elsewhere. Each start is a statement.",
+  "cut.i19": "What does the name do?",
+  "cut.i19.why": "One museum in Amsterdam stopped using the name in 2019. The paintings stayed.",
+  "cut.i20": "Which cut has the best reason?",
+  "cut.i20.why": "Many things changed at once, and you can name them.",
+  "cut.i21": "What does this show?",
+  "cut.i21.why": "Both dates are true. They weigh differently for two people.",
+  "cut.i22": "Why not?",
+  "cut.i22.why": "Some names can only be given from behind. They make the time look like a waiting room.",
+  "cut.i23": "Which question shakes this sentence most?",
+  "cut.i23.why": "For a farmer in India or a smith in Benin the year 1500 had no such ring.",
+  "cut.i24": "“Printing with metal type began about 1450.” What do you do with this sentence?",
+  "cut.i24.why": "The date can stay, if the place is named.",
+  "cut.i25": "What do you need before you choose?",
+  "cut.i25.why": "Machines in space, or people in space? The words come before the date.",
+  "cut.i26": "What is the slip?",
+  "cut.i26.why": "A name for some centuries does nothing. People did things, and later we named the time.",
+  "cut.i27": "“Rome fell in 476.” What is missing?",
+  "cut.i27.why": "In Constantinople people went on calling themselves Romans.",
+  "cut.i28": "What is the lesson?",
+  "cut.i28.why": "Coasts change over thousands of years, phones over a few.",
+  "cut.i29": "Which evidence is strongest?",
+  "cut.i29.why": "A break shows only when both sides are compared.",
+  "cut.i30": "In which chapter does it belong?",
+  "cut.i30.why": "Sources that cross a line show if people felt any break."
+ }
+}

@@ -1,0 +1,924 @@
+{
+ "topic": "expository-writing",
+ "learner": "self",
+ "understand": {
+  "aim": "expository writing explains; it is done when a reader who did not understand now does",
+  "ways": "common ways to explain: a process (how it goes, step by step), cause and effect (why, or what comes of it), comparison (how two things are alike and differ), definition and classification (what it is, what kinds there are)",
+  "order": "the order is the reader’s, not the writer’s: what do they need first?",
+  "gap": "two gaps lose a reader: a word used before it is explained, and a step left out because the writer finds it obvious",
+  "thesis": "an explaining text also has a main sentence; it says what the reader will understand",
+  "neutral": "it explains views without arguing for one; if you want to win the reader over, it is an argument",
+  "five": "five paragraphs are one school form; an explanation has as many parts as it needs"
+ },
+ "can": {
+  "way": {
+   "claim": "explain",
+   "does": "tells four ways of explaining apart"
+  },
+  "gap": {
+   "claim": "transfer",
+   "does": "finds the sentence at which a newcomer loses the thread"
+  },
+  "process": {
+   "claim": "produce",
+   "does": "writes directions and has them followed to the letter"
+  },
+  "explain": {
+   "claim": "transfer",
+   "does": "explains a thing of one’s own in two ways"
+  }
+ },
+ "errors": {
+  "reads-it-as-p": {
+   "looks": "takes it for a process",
+   "suggests": "things happen one after another, or it sounds like directions",
+   "next": "are these steps toward one end, in an order that must be kept?"
+  },
+  "reads-it-as-c": {
+   "looks": "takes it for cause and effect",
+   "suggests": "one thing seems to lead to another",
+   "next": "does it answer “why?” or “what comes of it?”"
+  },
+  "reads-it-as-k": {
+   "looks": "takes it for a comparison",
+   "suggests": "more than one thing is named",
+   "next": "are two things measured against each other?"
+  },
+  "reads-it-as-d": {
+   "looks": "takes it for a definition",
+   "suggests": "something is described",
+   "next": "could you use it as an entry in a dictionary or as a list of kinds?"
+  },
+  "stops-too-early": {
+   "looks": "stops at a sentence that is still clear",
+   "suggests": "it has a hard-looking word or number",
+   "next": "is everything in it explained, or known from everyday life?"
+  },
+  "stops-too-late": {
+   "looks": "names a later sentence",
+   "suggests": "one is already guessing by then",
+   "next": "go back: what was the first thing you had to guess?"
+  },
+  "finds-a-gap-in-a-clear-text": {
+   "looks": "finds a gap where none is",
+   "suggests": "one expects one each time",
+   "next": "what exactly is missing? if you cannot say it, it is clear"
+  },
+  "overlooks-the-gap": {
+   "looks": "finds no gap",
+   "suggests": "the subject is known to you",
+   "next": "read as somebody who has never seen it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-way-of-explaining",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "way",
+    "groups": {
+     "p": "It tells the steps of a process",
+     "c": "It gives a cause or an effect",
+     "k": "It compares two things",
+     "d": "It defines or sorts into kinds"
+    },
+    "items": [
+     {
+      "t": "Soak the beans overnight. In the morning, pour the water off and cover them with fresh water.",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "c": "reads-it-as-c",
+       "k": "reads-it-as-k",
+       "d": "reads-it-as-d"
+      }
+     },
+     {
+      "t": "The letter is weighed, stamped and thrown into a bag; at night a truck picks up the bag.",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "c": "reads-it-as-c",
+       "k": "reads-it-as-k",
+       "d": "reads-it-as-d"
+      }
+     },
+     {
+      "t": "A new club rule starts as a note; three members sign it; then the whole club votes.",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "c": "reads-it-as-c",
+       "k": "reads-it-as-k",
+       "d": "reads-it-as-d"
+      }
+     },
+     {
+      "t": "To fold the boat, begin with a hat, open it at the bottom and press it flat the other way.",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "c": "reads-it-as-c",
+       "k": "reads-it-as-k",
+       "d": "reads-it-as-d"
+      }
+     },
+     {
+      "t": "The caterpillar fastens itself to a twig, sheds its skin and stays still in a case until the butterfly climbs out.",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "c": "reads-it-as-c",
+       "k": "reads-it-as-k",
+       "d": "reads-it-as-d"
+      }
+     },
+     {
+      "t": "Clay is kneaded, thrown on the wheel, dried and only then fired.",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "c": "reads-it-as-c",
+       "k": "reads-it-as-k",
+       "d": "reads-it-as-d"
+      }
+     },
+     {
+      "t": "When a book comes back, someone checks the pages, scans the code and puts it on the cart.",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "c": "reads-it-as-c",
+       "k": "reads-it-as-k",
+       "d": "reads-it-as-d"
+      }
+     },
+     {
+      "t": "The singer breathes in low, holds for a beat and lets the air go slowly on the note.",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "c": "reads-it-as-c",
+       "k": "reads-it-as-k",
+       "d": "reads-it-as-d"
+      }
+     },
+     {
+      "t": "The bread stayed flat because the water had been too hot for the yeast.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "p": "reads-it-as-p",
+       "k": "reads-it-as-k",
+       "d": "reads-it-as-d"
+      }
+     },
+     {
+      "t": "Since the shop closed, people drive to town, and the bus has more riders than before.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "p": "reads-it-as-p",
+       "k": "reads-it-as-k",
+       "d": "reads-it-as-d"
+      }
+     },
+     {
+      "t": "Salt lowers the point at which water freezes; that is why the sea freezes later than a lake.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "p": "reads-it-as-p",
+       "k": "reads-it-as-k",
+       "d": "reads-it-as-d"
+      }
+     },
+     {
+      "t": "The hall echoes, for its walls are bare stone and throw the sound back.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "p": "reads-it-as-p",
+       "k": "reads-it-as-k",
+       "d": "reads-it-as-d"
+      }
+     },
+     {
+      "t": "Without shade the stream warms up, and warm water holds less oxygen for the fish.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "p": "reads-it-as-p",
+       "k": "reads-it-as-k",
+       "d": "reads-it-as-d"
+      }
+     },
+     {
+      "t": "More light in winter made the hens lay more eggs.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "p": "reads-it-as-p",
+       "k": "reads-it-as-k",
+       "d": "reads-it-as-d"
+      }
+     },
+     {
+      "t": "The word died out when the tool it named was no longer used.",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "p": "reads-it-as-p",
+       "k": "reads-it-as-k",
+       "d": "reads-it-as-d"
+      }
+     },
+     {
+      "t": "Two dry summers led to small rings in the wood of the oak.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "p": "reads-it-as-p",
+       "k": "reads-it-as-k",
+       "d": "reads-it-as-d"
+      }
+     },
+     {
+      "t": "Both frogs and toads begin in water, but a toad’s skin is drier and more bumpy.",
+      "g": "k",
+      "w": "k1",
+      "e": {
+       "p": "reads-it-as-p",
+       "c": "reads-it-as-c",
+       "d": "reads-it-as-d"
+      }
+     },
+     {
+      "t": "A violin is held under the chin; a cello stands on the floor.",
+      "g": "k",
+      "w": "k2",
+      "e": {
+       "p": "reads-it-as-p",
+       "c": "reads-it-as-c",
+       "d": "reads-it-as-d"
+      }
+     },
+     {
+      "t": "Unlike a diary, a logbook is written for others.",
+      "g": "k",
+      "w": "k3",
+      "e": {
+       "p": "reads-it-as-p",
+       "c": "reads-it-as-c",
+       "d": "reads-it-as-d"
+      }
+     },
+     {
+      "t": "The old map shows roads by width, the new one by color.",
+      "g": "k",
+      "w": "k4",
+      "e": {
+       "p": "reads-it-as-p",
+       "c": "reads-it-as-c",
+       "d": "reads-it-as-d"
+      }
+     },
+     {
+      "t": "Ice hockey is played with a puck, field hockey with a ball; the sticks differ, too.",
+      "g": "k",
+      "w": "k5",
+      "e": {
+       "p": "reads-it-as-p",
+       "c": "reads-it-as-c",
+       "d": "reads-it-as-d"
+      }
+     },
+     {
+      "t": "Paper remembers every mistake; a screen forgets each one at once.",
+      "g": "k",
+      "w": "k6",
+      "e": {
+       "p": "reads-it-as-p",
+       "c": "reads-it-as-c",
+       "d": "reads-it-as-d"
+      }
+     },
+     {
+      "t": "Rye rises less than wheat and stays moist longer.",
+      "g": "k",
+      "w": "k7",
+      "e": {
+       "p": "reads-it-as-p",
+       "c": "reads-it-as-c",
+       "d": "reads-it-as-d"
+      }
+     },
+     {
+      "t": "On foot the way takes an hour, by boat ten minutes, but the boat goes only twice a day.",
+      "g": "k",
+      "w": "k8",
+      "e": {
+       "p": "reads-it-as-p",
+       "c": "reads-it-as-c",
+       "d": "reads-it-as-d"
+      }
+     },
+     {
+      "t": "A fable is a short tale, often with animals, that carries a lesson.",
+      "g": "d",
+      "w": "d1",
+      "e": {
+       "p": "reads-it-as-p",
+       "c": "reads-it-as-c",
+       "k": "reads-it-as-k"
+      }
+     },
+     {
+      "t": "Knots fall into three groups: those that stop, those that join and those that hold a loop.",
+      "g": "d",
+      "w": "d2",
+      "e": {
+       "p": "reads-it-as-p",
+       "c": "reads-it-as-c",
+       "k": "reads-it-as-k"
+      }
+     },
+     {
+      "t": "By “regulars” we mean guests who come at least once a week.",
+      "g": "d",
+      "w": "d3",
+      "e": {
+       "p": "reads-it-as-p",
+       "c": "reads-it-as-c",
+       "k": "reads-it-as-k"
+      }
+     },
+     {
+      "t": "An archipelago is a group of islands.",
+      "g": "d",
+      "w": "d4",
+      "e": {
+       "p": "reads-it-as-p",
+       "c": "reads-it-as-c",
+       "k": "reads-it-as-k"
+      }
+     },
+     {
+      "t": "There are two sorts of members: those who vote and those who only visit.",
+      "g": "d",
+      "w": "d5",
+      "e": {
+       "p": "reads-it-as-p",
+       "c": "reads-it-as-c",
+       "k": "reads-it-as-k"
+      }
+     },
+     {
+      "t": "A map’s legend is the box that explains its signs.",
+      "g": "d",
+      "w": "d6",
+      "e": {
+       "p": "reads-it-as-p",
+       "c": "reads-it-as-c",
+       "k": "reads-it-as-k"
+      }
+     },
+     {
+      "t": "Percussion is the name for drums, cymbals and other instruments that you strike or shake.",
+      "g": "d",
+      "w": "d7",
+      "e": {
+       "p": "reads-it-as-p",
+       "c": "reads-it-as-c",
+       "k": "reads-it-as-k"
+      }
+     },
+     {
+      "t": "What we call a “ghost sign” is an old painted ad that still shows on a wall.",
+      "g": "d",
+      "w": "d8",
+      "e": {
+       "p": "reads-it-as-p",
+       "c": "reads-it-as-c",
+       "k": "reads-it-as-k"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-does-the-newcomer-stop",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gap",
+    "items": [
+     {
+      "id": "i1",
+      "show": "(1) A cold frame is a low box with a glass lid. (2) Young plants stand in it. (3) Before they go outside, harden them off. (4) Then plant them in May.",
+      "a": "at sentence 3",
+      "no": {
+       "at sentence 2": "stops-too-early",
+       "nowhere at all": "overlooks-the-gap"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "(1) Castle early in the game. (2) The king is safer near the corner. (3) The rook comes into play as well.",
+      "a": "at sentence 1",
+      "no": {
+       "at sentence 2": "stops-too-late",
+       "nowhere at all": "overlooks-the-gap"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "(1) Fold the sheet in half. (2) Open it again: a crease runs down the middle. (3) Fold both upper corners to this crease.",
+      "a": "nowhere at all",
+      "no": {
+       "at sentence 2": "finds-a-gap-in-a-clear-text",
+       "at sentence 3": "finds-a-gap-in-a-clear-text"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "(1) Put the seeds on wet paper. (2) Keep it wet for a week. (3) Now cut off the second leaves.",
+      "a": "at sentence 3",
+      "no": {
+       "at sentence 1": "stops-too-early",
+       "nowhere at all": "overlooks-the-gap"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "(1) A tide is the slow rise and fall of the sea. (2) At a neap tide the difference is small. (3) The currents are weaker then.",
+      "a": "at sentence 2",
+      "no": {
+       "at sentence 1": "stops-too-early",
+       "at sentence 3": "stops-too-late"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "(1) Our club has a treasurer, who looks after the money. (2) Each spring two members check the treasurer’s book. (3) They sign it if all is right.",
+      "a": "nowhere at all",
+      "no": {
+       "at sentence 1": "finds-a-gap-in-a-clear-text",
+       "at sentence 2": "finds-a-gap-in-a-clear-text"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "(1) The baker weighs the flour. (2) She feeds the mother. (3) After an hour she kneads the dough.",
+      "a": "at sentence 2",
+      "no": {
+       "at sentence 3": "stops-too-late",
+       "nowhere at all": "overlooks-the-gap"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "(1) Push the lever down. (2) The lid opens. (3) Take out the old filter and put in a new one.",
+      "a": "nowhere at all",
+      "no": {
+       "at sentence 1": "finds-a-gap-in-a-clear-text",
+       "at sentence 3": "finds-a-gap-in-a-clear-text"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "(1) A sonnet has fourteen lines. (2) The volta often comes after line eight. (3) There the poem changes its mind.",
+      "a": "at sentence 2",
+      "no": {
+       "at sentence 1": "stops-too-early",
+       "nowhere at all": "overlooks-the-gap"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "(1) Two teams stand on a square field. (2) One throws, the other catches. (3) After a power play the sides change.",
+      "a": "at sentence 3",
+      "no": {
+       "at sentence 2": "stops-too-early",
+       "nowhere at all": "overlooks-the-gap"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "(1) The letters were set in lead, one by one. (2) Each line was locked in a frame. (3) The frame was inked and pressed on paper.",
+      "a": "nowhere at all",
+      "no": {
+       "at sentence 2": "finds-a-gap-in-a-clear-text",
+       "at sentence 3": "finds-a-gap-in-a-clear-text"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "(1) Rub butter into the flour. (2) Blind-bake the case for ten minutes. (3) Fill it with plums.",
+      "a": "at sentence 2",
+      "no": {
+       "at sentence 1": "stops-too-early",
+       "at sentence 3": "stops-too-late"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "(1) Every player gets seven cards. (2) The rest lie in a pile, face down. (3) Each player in turn takes one card from the pile.",
+      "a": "nowhere at all",
+      "no": {
+       "at sentence 1": "finds-a-gap-in-a-clear-text",
+       "at sentence 3": "finds-a-gap-in-a-clear-text"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "(1) The dam holds the river back. (2) So the turbine turns. (3) It makes power for the town.",
+      "a": "at sentence 2",
+      "no": {
+       "at sentence 1": "stops-too-early",
+       "nowhere at all": "overlooks-the-gap"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "(1) A barn owl hears a mouse in the dark grass. (2) The openings of its ears sit at two different heights. (3) So a sound from below is louder in one ear than in the other, and the owl knows how low to strike.",
+      "a": "nowhere at all",
+      "no": {
+       "at sentence 2": "finds-a-gap-in-a-clear-text",
+       "at sentence 3": "finds-a-gap-in-a-clear-text"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "(1) Write the word on a card. (2) Look at it each day. (3) After the third box you may throw it away.",
+      "a": "at sentence 3",
+      "no": {
+       "at sentence 2": "stops-too-early",
+       "nowhere at all": "overlooks-the-gap"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "(1) Our town has a ward system. (2) So the north elects its own two members. (3) Together they make up the council.",
+      "a": "at sentence 1",
+      "no": {
+       "at sentence 2": "stops-too-late",
+       "at sentence 3": "stops-too-late"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "(1) The dough rests under a cloth. (2) It is ready when a finger leaves a dent. (3) Then shape it into a ball.",
+      "a": "nowhere at all",
+      "no": {
+       "at sentence 1": "finds-a-gap-in-a-clear-text",
+       "at sentence 2": "finds-a-gap-in-a-clear-text"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "(1) A choir has four groups of voices. (2) The highest sing the tune. (3) The others sing below it, and the basses hold the pedal.",
+      "a": "at sentence 3",
+      "no": {
+       "at sentence 1": "stops-too-early",
+       "nowhere at all": "overlooks-the-gap"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "(1) Bees dance to show the way to food. (2) The longer the dance, the farther the flowers. (3) Other bees follow and fly out.",
+      "a": "nowhere at all",
+      "no": {
+       "at sentence 1": "finds-a-gap-in-a-clear-text",
+       "at sentence 2": "finds-a-gap-in-a-clear-text"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "(1) The paper is dipped into the bath. (2) After a minute, the picture appears. (3) Another bath keeps it from turning dark.",
+      "a": "at sentence 1",
+      "no": {
+       "at sentence 2": "stops-too-late",
+       "nowhere at all": "overlooks-the-gap"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "(1) A contour line joins places of the same height. (2) Where the lines are close, the hill is steep. (3) Where they lie far apart, you can stroll.",
+      "a": "nowhere at all",
+      "no": {
+       "at sentence 1": "finds-a-gap-in-a-clear-text",
+       "at sentence 3": "finds-a-gap-in-a-clear-text"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "(1) Glue the two boards together. (2) Clamp them overnight. (3) The next day, plane the squeeze-out flat.",
+      "a": "at sentence 3",
+      "no": {
+       "at sentence 1": "stops-too-early",
+       "at sentence 2": "stops-too-early"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "(1) The first runner carries a stick. (2) She hands it to the second in a marked zone. (3) If the stick changes hands outside the zone, the team is out.",
+      "a": "nowhere at all",
+      "no": {
+       "at sentence 2": "finds-a-gap-in-a-clear-text",
+       "at sentence 3": "finds-a-gap-in-a-clear-text"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "(1) A library gives each book a number. (2) The numbers follow the Dewey order. (3) So books on birds stand together.",
+      "a": "at sentence 2",
+      "no": {
+       "at sentence 1": "stops-too-early",
+       "nowhere at all": "overlooks-the-gap"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "(1) Milk turns sour when tiny living things eat its sugar. (2) They leave an acid behind. (3) The acid makes the milk thick.",
+      "a": "nowhere at all",
+      "no": {
+       "at sentence 1": "finds-a-gap-in-a-clear-text",
+       "at sentence 2": "finds-a-gap-in-a-clear-text"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "(1) To save the file, press the button at the top. (2) Pick a folder. (3) The file is now synced.",
+      "a": "at sentence 3",
+      "no": {
+       "at sentence 1": "stops-too-early",
+       "at sentence 2": "stops-too-early"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "(1) Weave one thread over and one under. (2) In the next row, do it the other way round. (3) Beat the weft down after each row.",
+      "a": "at sentence 3",
+      "no": {
+       "at sentence 2": "stops-too-early",
+       "nowhere at all": "overlooks-the-gap"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "(1) At noon the shadow of a stick is shortest. (2) In the morning and the evening it is long. (3) So a stick and some stones can serve as a clock.",
+      "a": "nowhere at all",
+      "no": {
+       "at sentence 1": "finds-a-gap-in-a-clear-text",
+       "at sentence 3": "finds-a-gap-in-a-clear-text"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "(1) The jury reads all poems without the names. (2) Each member gives points. (3) In a tie, the chair has the casting vote.",
+      "a": "at sentence 3",
+      "no": {
+       "at sentence 2": "stops-too-early",
+       "nowhere at all": "overlooks-the-gap"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "exactly-as-written",
+   "can": "process",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "j": "draw a house with a door, two windows and a chimney, without naming the word house",
+      "t": "how large, where on the sheet, what touches what"
+     },
+     {
+      "j": "fold a paper airplane or a paper hat",
+      "t": "which edge, which side up, how far"
+     },
+     {
+      "j": "lay five coins or buttons into a pattern of your own",
+      "t": "left or right of what, touching or apart"
+     },
+     {
+      "j": "play a card game or a game with pencil and paper that you know",
+      "t": "who begins, what one may do in a turn, when it is over"
+     }
+    ]
+   },
+   "materials": "paper, pencil; for some versions coins, buttons or cards",
+   "setup": "your process: {j}",
+   "ask": "do it once and write each movement down as a numbered step | think of: {t} | explain each word that a newcomer cannot know, right where you use it | now follow your own directions the next day, or let a partner follow them: exactly what is written, nothing more | mark the step at which it goes wrong | mend it with as few words as possible | check three marks: no step uses a thing that has not been named; each step can be done without asking; the end is said, so one knows when it is finished",
+   "watch": [
+    {
+     "see": "the partner guesses right although a step is missing",
+     "means": "friendly readers fill gaps",
+     "next": "ask them to do only what is written"
+    },
+    {
+     "see": "you begin with how you learned it",
+     "means": "that is your way, not theirs",
+     "next": "begin with what one needs on the table"
+    },
+    {
+     "see": "two actions stand in one step",
+     "means": "the second gets lost",
+     "next": "split the step"
+    },
+    {
+     "see": "the pattern came out as a mirror image",
+     "means": "left and right depend on where one sits",
+     "next": "say from whose side"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "for-someone-who-knows-nothing",
+   "can": "explain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a rule from a game or sport that you know well",
+      "n": "offside, castling, a free throw: what must one know before the rule makes sense?"
+     },
+     {
+      "x": "a word that only your family, class or club uses",
+      "n": "what it means, where it comes from, what it is not"
+     },
+     {
+      "x": "why something at home works the way it does, for example a zipper, a seesaw or a pepper mill",
+      "n": "which part moves which"
+     },
+     {
+      "x": "two things that people often mix up",
+      "n": "what is the same, what is the one sure difference?"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "choose: {x} think of: {n}",
+   "ask": "write your main sentence: after this, the reader will understand why or how … | list the words that a newcomer does not know | choose a way: steps, cause, comparison or definition | write 100 to 150 words | then explain the same in a second way, in three sentences | read both as the newcomer: mark the first place where you have to guess | check three marks: every special word is explained at its first use; nothing in it says what one should think or buy; the main sentence came true | give it to somebody who does not know the thing: what do they ask?",
+   "watch": [
+    {
+     "see": "you explain everything about the subject",
+     "means": "the reader asked for one thing",
+     "next": "go back to your main sentence"
+    },
+    {
+     "see": "it says best, should, unfortunately",
+     "means": "you have begun to argue",
+     "next": "cut it, or write an argument on another sheet"
+    },
+    {
+     "see": "the second way is clearer",
+     "means": "then it should come first",
+     "next": "change the order"
+    },
+    {
+     "see": "the thing works by electricity, gas or hot parts",
+     "means": "do not open it",
+     "next": "explain it from the outside or from a drawing"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "telling explaining from arguing, telling and describing": "writing-modes-overview",
+  "facts and boxes for a first report": "informative-writing-early",
+  "patterns for an argument": "organizational-patterns-argument"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/expository_essays.html",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/index.html",
+  "https://web.stanford.edu/group/stanfordbirds/text/essays/How_Owls_Hunt.html"
+ ],
+ "lines": {
+  "way": "How does this passage explain?",
+  "way.p": "it says what is done or happens, one step after another",
+  "way.c": "it says why something is so, or what comes of it",
+  "way.k": "it sets two things side by side",
+  "way.d": "it says what something is, or which kinds there are",
+  "way.p1": "steps in a fixed order",
+  "way.p2": "the way of a letter, step by step",
+  "way.p3": "from note to vote, in order",
+  "way.p4": "directions in order",
+  "way.p5": "stages of one change",
+  "way.p6": "four steps of a craft",
+  "way.p7": "what happens to the book, one thing after another",
+  "way.p8": "one breath in three steps",
+  "way.c1": "it answers why",
+  "way.c2": "it says what came of the closing",
+  "way.c3": "a reason for something one can see",
+  "way.c4": "walls as the cause of the echo",
+  "way.c5": "one change leads to the next",
+  "way.c6": "light is the cause, eggs are the effect",
+  "way.c7": "it says why the word is gone",
+  "way.c8": "dry summers as the cause",
+  "way.k1": "what is alike and what differs",
+  "way.k2": "two instruments, one question",
+  "way.k3": "two books are set against each other",
+  "way.k4": "two maps, one question: how are roads shown?",
+  "way.k5": "two games side by side",
+  "way.k6": "two surfaces are set side by side",
+  "way.k7": "two flours measured by the same points",
+  "way.k8": "two ways of getting there",
+  "way.d1": "it says what a fable is",
+  "way.d2": "kinds are named",
+  "way.d3": "a word is given its limits",
+  "way.d4": "a definition in seven words",
+  "way.d5": "sorting into kinds",
+  "way.d6": "it says what the thing is",
+  "way.d7": "The passage says what the word “percussion” covers.",
+  "way.d8": "a name is explained",
+  "gap.i1": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i1.why": "nobody has said what “harden off” means",
+  "gap.i2": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i2.why": "“castle” as a move is not explained",
+  "gap.i3": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i3.why": "the crease is made in 2 and used in 3",
+  "gap.i4": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i4.why": "leaves? that the seeds sprout, and what second leaves are, was left out",
+  "gap.i5": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i5.why": "“neap” comes without a word of explanation",
+  "gap.i6": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i6.why": "treasurer is explained in the same sentence",
+  "gap.i7": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i7.why": "in baking, a “mother” is a sour starter; a newcomer thinks of a person",
+  "gap.i8": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i8.why": "each step can be done; a filter that one can see and swap needs no more",
+  "gap.i9": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i9.why": "“volta” is used before it is explained; sentence 3 explains it too late",
+  "gap.i10": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i10.why": "what a power play is was not said",
+  "gap.i11": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i11.why": "letters, line, frame, paper: each thing is there before it is used",
+  "gap.i12": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i12.why": "“blind-bake” and “case” are both new",
+  "gap.i13": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i13.why": "the pile is named before it is used",
+  "gap.i14": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i14.why": "how does water that is held back turn anything? the step with the falling water is missing",
+  "gap.i15": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i15.why": "2 gives the fact, 3 says what it is good for",
+  "gap.i16": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i16.why": "which box? the boxes were never mentioned",
+  "gap.i17": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i17.why": "what a ward is was not explained",
+  "gap.i18": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i18.why": "each step says what to do and how one can tell",
+  "gap.i19": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i19.why": "“pedal”, a long low note, is not explained",
+  "gap.i20": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i20.why": "it says what the dance is for and how it is read",
+  "gap.i21": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i21.why": "what paper, what bath? that this is about photographs was never said",
+  "gap.i22": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i22.why": "the hard word is explained at once",
+  "gap.i23": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i23.why": "“squeeze-out”, the glue that came out at the edge, is new",
+  "gap.i24": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i24.why": "stick and zone are both there before the rule",
+  "gap.i25": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i25.why": "what the Dewey order is was not said",
+  "gap.i26": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i26.why": "each sentence takes up the last one",
+  "gap.i27": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i27.why": "“synced” is new, and what happened stays dark",
+  "gap.i28": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i28.why": "which thread is the weft? it was not named",
+  "gap.i29": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i29.why": "the change of the shadow is the reason for the clock",
+  "gap.i30": "A newcomer reads this. At which sentence do they lose the thread first?",
+  "gap.i30.why": "“casting vote” needs a word: the vote that decides when the numbers are equal"
+ }
+}

@@ -21,64 +21,88 @@ status: draft
 # Egyptian Pantheon: Gods, Cosmic Order, and Divine Kingship
 
 ## Core Idea
-Egyptian gods embody natural forces and abstract principles like order (maat) and chaos (isfet). The pharaoh is understood as a god, maintaining cosmic order through ritual and governance. Egyptian cosmology emphasizes eternal return and cyclical time. The complex pantheon evolved across dynasties, with different regional gods gaining prominence, suggesting fluid theology rather than fixed doctrine.
+The people of ancient Egypt honored many gods for some three thousand years. Towns had their own chief gods and their own accounts of how the world began, and these stood side by side. Two gods could be joined into one, and one god could have many forms. What held it together was maat, right order. Gods, king and people had to keep it up every day.
 
 ## How It's Best Learned
-Study key Egyptian deities and their relationships, noting how they embody natural cycles and cosmological principles. Research Egyptian kingship theology and how myths justify pharaonic authority.
+You can do this alone or with any partner.
+
+1. Choose one god and write down the town the god belongs to.
+2. List the forms: animal, person and sign.
+3. Ask what each form says about the god.
+4. Look for a second god with the same task, and write both side by side.
+5. Look for a joined name, such as Amun-Ra.
+6. Where you were going to write “the Egyptians”, write “in Memphis” or “at that time”.
+
+If you are stuck, look at a picture and read it like a sentence, from the head to the hand.
 
 ## Common Misconceptions
-Egyptian gods are completely alien to modern thought. (While culturally specific, Egyptian theology addresses universal concerns.) All Egyptian temples worshipped the same gods. (Regional variation was significant.)
+- “Each god has one job.” Thoth, Hathor and Set each have several, and the sun has several gods.
+- “The accounts contradict each other, so somebody was wrong.” Towns kept different accounts, and one text could use two.
+- “They worshipped animals.” The head of an animal says something about the god.
+- “Set is the devil.” He kills Osiris, and he guards the sun against the great snake.
+- “The pharaoh was simply a god.” How far he was seen as one, and when, is debated among scholars.
 
 ## Questions
 
 ```yaml
-- question: "Egyptian gods embody natural forces and abstract principles systematically, functioning as:"
+- question: "In Thebes people prayed to Amun-Ra. What does the name show?"
   type: multiple-choice
   options:
-    - "Arbitrary supernatural beings with no coherent theology"
-    - "A systematic theology mapping cosmic functions and natural forces onto divine figures organized by cosmic role"
-    - "Simple entertainment with no theological significance"
-    - "Identical to Greek gods under different names"
+  - "That Amun was a son of the god Ra"
+  - "That two gods could be joined"
+  - "That Ra had lost all his power"
+  - "That Thebes had only one god"
   answer: 1
-  explanation: "Egyptian polytheism is systematically organized. Each god embodies a specific cosmic function or natural force. Horus embodies kingship; Thoth embodies wisdom; Sekhmet embodies divine wrath. Their relationships reflect cosmic structure. This is not primitive mythology but sophisticated theology."
+  explanation: "The name draws the hidden god and the sun together. Each of them could still be called on alone."
 
-- question: "The pharaoh's status as a god in Egyptian theology primarily establishes:"
+- question: "Why does Anubis have the head of a dog or jackal?"
   type: multiple-choice
   options:
-    - "That the pharaoh is personally immortal and exempt from moral accountability"
-    - "A functional theological role: the pharaoh as mediator between cosmic order and chaos, responsible for maintaining maat through ritual and governance"
-    - "That Egyptians did not truly believe in real gods"
-    - "Arbitrary divine privilege with no cosmic significance"
-  answer: 1
-  explanation: "The pharaoh's divinity is functional, not personal. It establishes that the pharaoh's authority derives from cosmic responsibility—maintaining maat (order) against isfet (chaos). This theology integrates political authority with cosmic function."
+  - "Artists could not draw human faces"
+  - "People had seen such a being"
+  - "Such animals prowled round graves"
+  - "All gods of Egypt had this head"
+  answer: 2
+  explanation: "The animal that disturbs graves becomes their guardian. The head says something about his work."
 
-- question: "The Egyptian pantheon represents a coherent, systematic theology rather than random mythology."
+- question: "Different Egyptian towns told different accounts of how the world began."
   type: true-false
   answer: true
-  explanation: "Egyptian polytheism systematically organizes gods by cosmic function and natural force. Each god's role relates to others; relationships reflect cosmic order. This systematic structure is not primitive but sophisticated theology."
+  explanation: "In Heliopolis it was Atum, in Memphis Ptah. The accounts stood side by side for a very long time."
 
-- question: "Egyptian theological understanding of the pharaoh as god is invalidated by the fact that Egyptians also believed in numerous other gods."
+- question: "Set was only a god of evil in ancient Egypt."
   type: true-false
   answer: false
-  explanation: "The pharaoh's divinity operates within the systematic theology, not outside it. It establishes a functional role within the cosmic order, not a contradiction of Egyptian polytheism."
+  explanation: "He kills Osiris, and he also guards the sun’s boat against the snake Apep. Some kings were named after him."
 
-- question: "Explain how Egyptian polytheism—despite having many gods—structures a coherent cosmology."
+- question: "A book says, “The Egyptians believed that Ptah made the world.” How could one say it more exactly?"
   type: short-answer
-  answer: "Each god embodies a specific cosmic function or natural force systematically. Horus embodies kingship; Thoth embodies wisdom; Sekhmet embodies wrath; Osiris embodies renewal. Their relationships reflect cosmic order. The pantheon is not arbitrary but a systematic theology mapping natural forces and social functions onto divine figures."
-  explanation: "Sophisticated theology is not compromised by polytheism if gods are systematically organized by function and relationship."
+  answer: "“In Memphis, the town of Ptah, people told that he made the world by thinking and speaking.” It names the place, and it leaves room for the other accounts."
+  explanation: "The gods were honored for some three thousand years and in many towns. A place and a time make the sentence true."
 ```
 
 ## Explainer
 
+In Memphis they say that Ptah made the world by thinking and speaking. Not far away, in Heliopolis, they say that Atum rose from dark waters. Nobody goes to war over it, and both accounts stand side by side.
 
-The Egyptian pantheon is a systematically organized theology, not random mythology. Each god embodies a specific cosmic function or natural force: Horus embodies kingship; Thoth embodies wisdom and writing; Sekhmet embodies divine wrath and healing. The fundamental cosmic tension is between maat (order) and isfet (chaos), with gods working to maintain order.
+People along the Nile honored their gods for some three thousand years. Towns had their own chief gods. There was Ptah in Memphis, Atum and Ra in Heliopolis, Amun in Thebes, Khnum on the island of Elephantine.
 
-The pharaoh's status as a god establishes the pharaoh's functional role in maintaining cosmic order. Egyptologists debate how far the king himself was seen as divine; many distinguish the divine office of kingship from the human who held it. Either way, the pharaoh was responsible for sustaining maat through ritual and governance. This integrates political authority with cosmic responsibility.
+Three habits of thought help. One is to join: Amun and Ra become Amun-Ra. One is to let things stand side by side: the sky is a woman, and the sky is a cow. One is to give one god many forms: Thoth is an ibis and a baboon.
 
-Egyptian theology never settled into one fixed system. Major cult centers told different creation accounts. At Heliopolis, the creator Atum produced the first divine pair, and from them came the Ennead, a family of nine gods. At Memphis, Ptah created the world by conceiving it in his heart and speaking it with his tongue. At Hermopolis, creation began with the Ogdoad, eight deities who personified the formless state before creation, such as darkness and the watery abyss. These accounts seem to have existed side by side rather than as rivals. Gods could also merge: as Thebes rose to power, its god Amun was joined with the sun god as Amun-Ra.
+Here is an example of reading a picture. Anubis is a man with the head of a dog or jackal.
 
-The contest between maat and isfet played out as a repeating cycle. Each day the sun god crossed the sky, and each night he traveled through the underworld, the Duat, where the serpent Apophis tried to stop him. His rebirth at dawn renewed creation. Order was never won once and for all; it had to be restored again and again.
+Step 1: what does this animal do? It prowls round graves and digs.
 
-The Osiris myth ties this cosmology to kingship. Set murders his brother Osiris, Isis restores him, and Osiris becomes ruler of the dead, while his son Horus defeats Set and takes the throne. The living king was identified with Horus and the dead king with Osiris, so each royal succession repeated the myth. Temple reliefs show the king offering a small figure of the goddess Maat to the other gods, a picture of his duty to give order back to them.
+Step 2: what does the god do? He guards graves and the wrapping of the dead.
 
-When you meet an unfamiliar deity, three questions help place it: what force or principle does it embody, which city honored it most, and how is it linked to the king?
+Step 3: the sentence is that he turns the danger into protection.
+
+Step 4: the picture does not say that anybody had seen such a being.
+
+Maat is right order: the sun comes up, the flood comes, judges are fair. Maat is also a goddess with a feather. Against her stands disorder, such as the snake Apep, who attacks the sun’s boat every night. Order is never won for good.
+
+The king was to keep up maat, and he stood between people and gods. How far he himself was held to be a god is debated.
+
+Things changed. Amun became great when Thebes became powerful. Akhenaten, about 1350 BC, put the sun disk Aten in the center and had other names chiseled out. After him it was undone.
+
+Temple texts were written by a few. We can only guess what most people thought, from small things. One is a figure of Bes in a house.

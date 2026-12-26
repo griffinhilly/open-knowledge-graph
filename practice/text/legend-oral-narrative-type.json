@@ -109,7 +109,7 @@
   }
  },
  "lines": {
-  "when": "Read the evidence. What can you say about this part of the legend?",
+  "when": "Read the evidence. What can you say about this part of the legend? Tap one. Then tap the check mark.",
   "when.l": "Older sources tell the story without it, or it turns up long after the first ones.",
   "when.o": "The first ones already tell it; that does not yet make it true.",
   "when.u": "The sources are silent, late or can be read in two ways.",
@@ -140,7 +140,7 @@
   "when.w25": "It may be so; there is no way to check it here.",
   "when.w26": "A missing page speaks for nobody.",
   "when.w27": "At least one is wrong, and the evidence does not say which.",
-  "check": "You hear or read this. What do you have in your hand?",
+  "check": "You hear or read this. What do you have in your hand? Tap one. Then tap the check mark.",
   "check.c": "There is a name, a date, a place or a record that you could look up.",
   "check.b": "It says that it is true, and gives you nobody and nothing to ask.",
   "check.f": "The teller lets you know that it is made up.",

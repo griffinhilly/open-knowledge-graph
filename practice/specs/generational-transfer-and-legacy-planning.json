@@ -1,0 +1,1200 @@
+{
+ "topic": "generational-transfer-and-legacy-planning",
+ "learner": "self",
+ "understand": {
+  "legacy": "what people pass on is more than money: skills, stories, a language, duties, things, a good name",
+  "talk": "things go better when the older ones say what they wish and why, and the younger ones may ask and may say no",
+  "equal": "equal and fair are not always the same; both can be meant well",
+  "papers": "papers settle who gets what; a will does not change an account that has a name on a form (US; many job retirement plans put the husband or wife first)",
+  "debts": "debts are paid from what is left behind; children and grandchildren mostly do not have to pay them from their own money (CFPB)",
+  "tax": "US: the federal estate tax begins above 15,000,000 dollars in 2026, so most families never meet it (IRS)",
+  "normal": "many families have little money to pass on, or send it to parents and relatives while they live: that is a legacy as well"
+ },
+ "can": {
+  "what": {
+   "claim": "recognize",
+   "does": "tells what kind of thing is passed on"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out gifts over years, equal shares and how long a fund lasts"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds the slip in what is said about inheriting"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "plans how a skill or a story is passed on"
+  }
+ },
+ "errors": {
+  "one-year-only": {
+   "looks": "counts one year",
+   "suggests": "the sum is given for a year",
+   "next": "how many years does it run?"
+  },
+  "one-person-only": {
+   "looks": "counts one person",
+   "suggests": "the text speaks of each one",
+   "next": "how many are there?"
+  },
+  "adds-not-times": {
+   "looks": "adds instead of multiplying",
+   "suggests": "all numbers are used",
+   "next": "how often is this sum given?"
+  },
+  "forgets-the-thing": {
+   "looks": "shares only the money",
+   "suggests": "the house or the boat is no money",
+   "next": "it is worth something too; what do both parts come to?"
+  },
+  "half-of-all": {
+   "looks": "gives half of everything",
+   "suggests": "that is what each one should have in the end",
+   "next": "how much of it has this person got already?"
+  },
+  "gives-the-worth": {
+   "looks": "gives the worth of the thing",
+   "suggests": "it stands in the text",
+   "next": "the question asks for a part of the money"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by the sound of it",
+   "next": "read the scene again: what follows from it?"
+  },
+  "money-is-all": {
+   "looks": "thinks of money only",
+   "suggests": "that is how the word is mostly used",
+   "next": "what else did this person hand on?"
+  },
+  "nobody-may-ask": {
+   "looks": "takes silence for politeness",
+   "suggests": "the subject is a tender one",
+   "next": "who is helped if nobody knows?"
+  },
+  "must-accept": {
+   "looks": "thinks that one has to take on what is handed down",
+   "suggests": "respect is a good reason",
+   "next": "may the younger one choose?"
+  },
+  "debts-go-to-children": {
+   "looks": "lets the children pay the debts",
+   "suggests": "debt collectors sometimes act as if",
+   "next": "from whose money are they paid?"
+  },
+  "whatishandedon-as-t": {
+   "looks": "puts something else under “money or a thing”",
+   "suggests": "may think that every inheritance is a thing",
+   "next": "could it be put on a table or into an account?"
+  },
+  "whatishandedon-as-k": {
+   "looks": "puts something else under “a skill or knowledge”",
+   "suggests": "may have thought of what a person has to be able to do for it",
+   "next": "who can do something now that they could not do before?"
+  },
+  "whatishandedon-as-d": {
+   "looks": "puts something else under “a duty or a decision”",
+   "suggests": "may think that whoever gets a thing gets a duty with it",
+   "next": "who has to act from now on?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-handed-on",
+   "can": "what",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatishandedon",
+    "groups": {
+     "t": "money or a thing",
+     "k": "a skill or knowledge",
+     "d": "a duty or a decision"
+    },
+    "items": [
+     {
+      "t": "The silver spoons go to Lea",
+      "g": "t",
+      "e": {
+       "k": "whatishandedon-as-k",
+       "d": "whatishandedon-as-d"
+      }
+     },
+     {
+      "t": "A piano, brought by four people on a Saturday",
+      "g": "t",
+      "e": {
+       "k": "whatishandedon-as-k",
+       "d": "whatishandedon-as-d"
+      }
+     },
+     {
+      "t": "Shares of the family firm for each cousin",
+      "g": "t",
+      "e": {
+       "k": "whatishandedon-as-k",
+       "d": "whatishandedon-as-d"
+      }
+     },
+     {
+      "t": "200 dollars in an envelope for each graduation",
+      "g": "t",
+      "e": {
+       "k": "whatishandedon-as-k",
+       "d": "whatishandedon-as-d"
+      }
+     },
+     {
+      "t": "Grandfather’s watch, wrapped in a cloth",
+      "g": "t",
+      "e": {
+       "k": "whatishandedon-as-k",
+       "d": "whatishandedon-as-d"
+      }
+     },
+     {
+      "t": "The field by the road now belongs to Tomas",
+      "g": "t",
+      "e": {
+       "k": "whatishandedon-as-k",
+       "d": "whatishandedon-as-d"
+      }
+     },
+     {
+      "t": "The rest of the savings, however small, goes to the animal shelter",
+      "g": "t",
+      "e": {
+       "k": "whatishandedon-as-k",
+       "d": "whatishandedon-as-d"
+      }
+     },
+     {
+      "t": "A box of letters with a ribbon",
+      "g": "t",
+      "e": {
+       "k": "whatishandedon-as-k",
+       "d": "whatishandedon-as-d"
+      }
+     },
+     {
+      "t": "The boat, with both oars",
+      "g": "t",
+      "e": {
+       "k": "whatishandedon-as-k",
+       "d": "whatishandedon-as-d"
+      }
+     },
+     {
+      "t": "A ring that has been in the family for 90 years",
+      "g": "t",
+      "e": {
+       "k": "whatishandedon-as-k",
+       "d": "whatishandedon-as-d"
+      }
+     },
+     {
+      "t": "Aunt Mei shows how the dough must feel",
+      "g": "k",
+      "e": {
+       "t": "whatishandedon-as-t",
+       "d": "whatishandedon-as-d"
+      }
+     },
+     {
+      "t": "Reading the clouds before going out to sea",
+      "g": "k",
+      "e": {
+       "t": "whatishandedon-as-t",
+       "d": "whatishandedon-as-d"
+      }
+     },
+     {
+      "t": "Songs that nobody has ever written down",
+      "g": "k",
+      "e": {
+       "t": "whatishandedon-as-t",
+       "d": "whatishandedon-as-d"
+      }
+     },
+     {
+      "t": "Sam learns the language of his grandparents at the stove",
+      "g": "k",
+      "e": {
+       "t": "whatishandedon-as-t",
+       "d": "whatishandedon-as-d"
+      }
+     },
+     {
+      "t": "Which mushrooms one must never touch, told again and again",
+      "g": "k",
+      "e": {
+       "t": "whatishandedon-as-t",
+       "d": "whatishandedon-as-d"
+      }
+     },
+     {
+      "t": "Sharpening a chisel without spoiling it",
+      "g": "k",
+      "e": {
+       "t": "whatishandedon-as-t",
+       "d": "whatishandedon-as-d"
+      }
+     },
+     {
+      "t": "The story of how the family came here",
+      "g": "k",
+      "e": {
+       "t": "whatishandedon-as-t",
+       "d": "whatishandedon-as-d"
+      }
+     },
+     {
+      "t": "Grandmother goes through the shop’s books with Ada until Ada can do them alone",
+      "g": "k",
+      "e": {
+       "t": "whatishandedon-as-t",
+       "d": "whatishandedon-as-d"
+      }
+     },
+     {
+      "t": "Why the third gear sticks, and what helps",
+      "g": "k",
+      "e": {
+       "t": "whatishandedon-as-t",
+       "d": "whatishandedon-as-d"
+      }
+     },
+     {
+      "t": "How one says no to a customer in a friendly way",
+      "g": "k",
+      "e": {
+       "t": "whatishandedon-as-t",
+       "d": "whatishandedon-as-d"
+      }
+     },
+     {
+      "t": "From now on Jon feeds the horses at six",
+      "g": "d",
+      "e": {
+       "t": "whatishandedon-as-t",
+       "k": "whatishandedon-as-k"
+      }
+     },
+     {
+      "t": "Mina speaks for the family at the meeting of the village",
+      "g": "d",
+      "e": {
+       "t": "whatishandedon-as-t",
+       "k": "whatishandedon-as-k"
+      }
+     },
+     {
+      "t": "How the graves look each spring is now up to Paul",
+      "g": "d",
+      "e": {
+       "t": "whatishandedon-as-t",
+       "k": "whatishandedon-as-k"
+      }
+     },
+     {
+      "t": "Her brother cannot live alone; now Rita sees to his care",
+      "g": "d",
+      "e": {
+       "t": "whatishandedon-as-t",
+       "k": "whatishandedon-as-k"
+      }
+     },
+     {
+      "t": "After 30 years somebody else has the last word in the firm",
+      "g": "d",
+      "e": {
+       "t": "whatishandedon-as-t",
+       "k": "whatishandedon-as-k"
+      }
+     },
+     {
+      "t": "The key of the hall, and with it opening and closing up",
+      "g": "d",
+      "e": {
+       "t": "whatishandedon-as-t",
+       "k": "whatishandedon-as-k"
+      }
+     },
+     {
+      "t": "Nadia signs for her mother, who can no longer do it",
+      "g": "d",
+      "e": {
+       "t": "whatishandedon-as-t",
+       "k": "whatishandedon-as-k"
+      }
+     },
+     {
+      "t": "The oldest one now calls everybody together for the feast",
+      "g": "d",
+      "e": {
+       "t": "whatishandedon-as-t",
+       "k": "whatishandedon-as-k"
+      }
+     },
+     {
+      "t": "Ben is to see that the will is carried out",
+      "g": "d",
+      "e": {
+       "t": "whatishandedon-as-t",
+       "k": "whatishandedon-as-k"
+      }
+     },
+     {
+      "t": "Keeping the promise that the well stays open to all",
+      "g": "d",
+      "e": {
+       "t": "whatishandedon-as-t",
+       "k": "whatishandedon-as-k"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "over-years-and-between-people",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "overyearsandbetweenpeople",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Farah puts $40 a year aside for each of 2 grandchildren, for 16 years.",
+      "a": "$1,280",
+      "no": {
+       "$1,360": "does-not-fit-the-scene",
+       "$2,560": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Rosa and a cousin are to get equal shares. Rosa takes the boat, worth $17,500. There are also $27,500 in money.",
+      "a": "$5,000",
+      "no": {
+       "$13,750": "forgets-the-thing",
+       "$22,500": "half-of-all"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Ivo leaves $14,300 for a village prize. Each year $1,350 go out and $250 come in from a bake sale.",
+      "a": "13 years",
+      "no": {
+       "18 years": "does-not-fit-the-scene",
+       "26 years": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Each of 5 grandchildren gets $20 on every birthday, 5 years long. That is Leo’s plan.",
+      "a": "$500",
+      "no": {
+       "$600": "does-not-fit-the-scene",
+       "$200": "adds-not-times"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Two people, equal shares: the piano (worth $12,500) and $30,500 in cash. Zoe wants the piano.",
+      "a": "$9,000",
+      "no": {
+       "$15,250": "forgets-the-thing",
+       "$4,500": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A family fund holds $4,800. It gives $750 a year for school things; the cousins put in $150 a year. Wen keeps the book.",
+      "a": "8 years",
+      "no": {
+       "1 year": "one-year-only",
+       "16 years": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "7 years, 3 children, $150 for each child and year: Rosa writes it down.",
+      "a": "$3,150",
+      "no": {
+       "$1,050": "one-person-only",
+       "$450": "one-year-only"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Amara and a sister are to get equal shares. Amara takes the piano, worth $6,000. There are also $22,500 in money.",
+      "a": "$8,250",
+      "no": {
+       "$4,125": "does-not-fit-the-scene",
+       "$6,000": "gives-the-worth"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Fund: $4,800. Out each year: $500. In each year: $100. Viktor works it out.",
+      "a": "12 years",
+      "no": {
+       "1 year": "one-year-only",
+       "8 years": "adds-not-times"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Farah puts $50 a year aside for each of 3 grandchildren, for 5 years.",
+      "a": "$750",
+      "no": {
+       "$1,500": "does-not-fit-the-scene",
+       "$900": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Two people, equal shares: the boat (worth $15,500) and $25,500 in cash. Sami wants the boat.",
+      "a": "$5,000",
+      "no": {
+       "$12,750": "forgets-the-thing",
+       "$20,500": "half-of-all"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Jamal leaves $7,700 for a village prize. Each year $1,150 go out and $600 come in from a bake sale.",
+      "a": "14 years",
+      "no": {
+       "28 years": "does-not-fit-the-scene",
+       "19 years": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Each of 3 grandchildren gets $20 on every birthday, 5 years long. That is Uma’s plan.",
+      "a": "$300",
+      "no": {
+       "$160": "adds-not-times",
+       "$600": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Diego and a sister are to get equal shares. Diego takes the piano, worth $3,000. There are also $8,500 in money.",
+      "a": "$2,750",
+      "no": {
+       "$1,375": "does-not-fit-the-scene",
+       "$5,750": "half-of-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A family fund holds $11,400. It gives $1,450 a year for school things; the cousins put in $500 a year. Hana keeps the book.",
+      "a": "12 years",
+      "no": {
+       "17 years": "does-not-fit-the-scene",
+       "1 year": "one-year-only"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "4 years, 2 children, $20 for each child and year: Uma writes it down.",
+      "a": "$160",
+      "no": {
+       "$40": "one-year-only",
+       "$80": "one-person-only"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two people, equal shares: the field (worth $12,500) and $39,500 in cash. Priya wants the field.",
+      "a": "$13,500",
+      "no": {
+       "$6,750": "does-not-fit-the-scene",
+       "$12,500": "gives-the-worth"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Fund: $9,000. Out each year: $1,150. In each year: $650. Hana works it out.",
+      "a": "18 years",
+      "no": {
+       "1 year": "one-year-only",
+       "5 years": "adds-not-times"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Sami puts $20 a year aside for each of 6 grandchildren, for 5 years.",
+      "a": "$600",
+      "no": {
+       "$1,200": "does-not-fit-the-scene",
+       "$720": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Ivo and a brother are to get equal shares. Ivo takes the workshop, worth $14,000. There are also $34,000 in money.",
+      "a": "$10,000",
+      "no": {
+       "$17,000": "forgets-the-thing",
+       "$24,000": "half-of-all"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Yara leaves $4,000 for a village prize. Each year $400 go out and $200 come in from a bake sale.",
+      "a": "20 years",
+      "no": {
+       "25 years": "does-not-fit-the-scene",
+       "40 years": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Each of 4 grandchildren gets $75 on every birthday, 18 years long. That is Chloe’s plan.",
+      "a": "$5,400",
+      "no": {
+       "$6,480": "does-not-fit-the-scene",
+       "$1,350": "one-person-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Two people, equal shares: the piano (worth $1,000) and $5,500 in cash. Goran wants the piano.",
+      "a": "$2,250",
+      "no": {
+       "$3,250": "half-of-all",
+       "$1,000": "gives-the-worth"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A family fund holds $10,200. It gives $1,050 a year for school things; the cousins put in $200 a year. Yara keeps the book.",
+      "a": "12 years",
+      "no": {
+       "1 year": "one-year-only",
+       "24 years": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "8 years, 4 children, $25 for each child and year: Farah writes it down.",
+      "a": "$800",
+      "no": {
+       "$200": "one-person-only",
+       "$300": "adds-not-times"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Goran and a brother are to get equal shares. Goran takes the boat, worth $2,500. There are also $24,500 in money.",
+      "a": "$11,000",
+      "no": {
+       "$5,500": "does-not-fit-the-scene",
+       "$2,500": "gives-the-worth"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Fund: $2,800. Out each year: $900. In each year: $500. Jamal works it out.",
+      "a": "7 years",
+      "no": {
+       "2 years": "adds-not-times",
+       "1 year": "one-year-only"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Rosa puts $75 a year aside for each of 4 grandchildren, for 16 years.",
+      "a": "$4,800",
+      "no": {
+       "$5,100": "does-not-fit-the-scene",
+       "$5,760": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two people, equal shares: the van (worth $19,500) and $49,000 in cash. Rosa wants the van.",
+      "a": "$14,750",
+      "no": {
+       "$19,500": "gives-the-worth",
+       "$24,500": "forgets-the-thing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Oren leaves $3,200 for a village prize. Each year $900 go out and $500 come in from a bake sale.",
+      "a": "8 years",
+      "no": {
+       "13 years": "does-not-fit-the-scene",
+       "16 years": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Each of 6 grandchildren gets $15 on every birthday, 10 years long. That is Chloe’s plan.",
+      "a": "$900",
+      "no": {
+       "$90": "one-year-only",
+       "$990": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Hana and a sister are to get equal shares. Hana takes the piano, worth $16,500. There are also $34,500 in money.",
+      "a": "$9,000",
+      "no": {
+       "$17,250": "forgets-the-thing",
+       "$4,500": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "A family fund holds $1,000. It gives $750 a year for school things; the cousins put in $550 a year. Oren keeps the book.",
+      "a": "5 years",
+      "no": {
+       "1 year": "one-year-only",
+       "10 years": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "10 years, 4 children, $50 for each child and year: Oren writes it down.",
+      "a": "$2,000",
+      "no": {
+       "$500": "one-person-only",
+       "$700": "adds-not-times"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Two people, equal shares: the field (worth $11,000) and $36,000 in cash. Tia wants the field.",
+      "a": "$12,500",
+      "no": {
+       "$6,250": "does-not-fit-the-scene",
+       "$11,000": "gives-the-worth"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Fund: $1,800. Out each year: $400. In each year: $200. Mina works it out.",
+      "a": "9 years",
+      "no": {
+       "1 year": "one-year-only",
+       "3 years": "adds-not-times"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-do-they-really-leave",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatdotheyreallyleave",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“My grandfather left nothing.” He had taught the whole street to swim.",
+      "a": "what people can do because of him",
+      "no": {
+       "the price of the swimming pool": "money-is-all",
+       "that he must have hidden some money": "money-is-all"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Grandmother leaves debts of 2,000 and nothing else. A caller says that her grandson, 15, must pay.",
+      "a": "He does not have to pay it.",
+      "no": {
+       "He must pay it by the age of 18.": "debts-go-to-children",
+       "He must pay at least one half of it.": "debts-go-to-children"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A farmer wants his daughter to take over the farm. She wants to be a nurse.",
+      "a": "saying it openly and looking for a third way",
+      "no": {
+       "keeping quiet until it is too late": "nobody-may-ask",
+       "letting her feel guilty until she stays": "must-accept"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Two sisters: one cared for the mother for six years, one lives far away. The will gives the first one more.",
+      "a": "No, equal and fair can differ.",
+      "no": {
+       "Yes, the law asks for the same for all.": "does-not-fit-the-scene",
+       "Yes, care has nothing to do with it.": "money-is-all"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“We never talk about it, it brings bad luck.”",
+      "a": "those who must decide one day",
+      "no": {
+       "nobody, a talk changes nothing": "nobody-may-ask",
+       "only the lawyers": "nobody-may-ask"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A family sends 150 dollars each month to parents in another country.",
+      "a": "help that goes back to the older ones",
+      "no": {
+       "a loss for the family’s plan": "money-is-all",
+       "a debt that the parents have to pay back": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "An old man writes the names on the back of his pictures.",
+      "a": "the knowledge of who they were",
+      "no": {
+       "a higher price for the pictures": "money-is-all",
+       "a duty to keep each one": "must-accept"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The will gives the savings account to Ida. The bank’s form for this account names Tom.",
+      "a": "Tom, by the form",
+      "no": {
+       "Ida, because of the will": "does-not-fit-the-scene",
+       "both of them, half each": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Tax will eat what my parents leave me.” They own a small house and a car.",
+      "a": "They are far below the line.",
+      "no": {
+       "They pay it on the house, not on the car.": "does-not-fit-the-scene",
+       "They pay it twice, as two people.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Milo gets a violin from his aunt and does not like to play.",
+      "a": "yes; asking the aunt is a kind step",
+      "no": {
+       "no, he has to learn it now": "must-accept",
+       "only when he is 30": "must-accept"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A shop has been in the family for four generations. The fifth wants to change what it sells.",
+      "a": "the shop and the decision about it",
+      "no": {
+       "a rule that nothing may change": "must-accept",
+       "only the old sign above the shop door": "money-is-all"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Aunt Rosa’s soup is loved by all. Nobody ever asked how she makes it. She is 81.",
+      "a": "cooking it with her and writing it down",
+      "no": {
+       "buying soup in a can for her": "does-not-fit-the-scene",
+       "waiting until she offers it": "nobody-may-ask"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“Whoever inherits is lazy.”",
+      "a": "that it says nothing about the person",
+      "no": {
+       "that heirs never work": "does-not-fit-the-scene",
+       "that it is forbidden to inherit things": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Three children, one ring.",
+      "a": "taking turns, or something else for the other two",
+      "no": {
+       "melting it down in secret": "nobody-may-ask",
+       "giving it to the loudest one": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A mother writes a letter: why she gave more to the shelter, and what she wishes for her children.",
+      "a": "no, but it explains it",
+      "no": {
+       "yes, a letter counts more than a will": "does-not-fit-the-scene",
+       "no, so it is useless": "money-is-all"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The Lees put 30 dollars a month aside for a grandchild’s school. It is hard for them.",
+      "a": "“Is that all?”",
+      "no": {
+       "“Thank you for thinking of me.”": "does-not-fit-the-scene",
+       "“How long have you done that?”": "nobody-may-ask"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Uncle Per has promised the boat to two nephews, each on his own.",
+      "a": "talking with both at one table",
+      "no": {
+       "letting them find out by themselves one day": "nobody-may-ask",
+       "telling each once more in private": "nobody-may-ask"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“When I am 18, I will have to take over my father’s debts with his shop.”",
+      "a": "Nobody has to take over a shop.",
+      "no": {
+       "A son always has to take both.": "debts-go-to-children",
+       "He takes only the debts.": "debts-go-to-children"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A language is spoken by 40 old people in a village.",
+      "a": "children who hear it and use it",
+      "no": {
+       "a large sum in the bank": "money-is-all",
+       "a sign at the edge of the village": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“I will tell my children about the money when I am very ill.”",
+      "a": "There may be no time to explain.",
+      "no": {
+       "Then there is no more money to talk about.": "money-is-all",
+       "Then the children are too old for it.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "An aunt leaves Kim 500 dollars “for something that makes you happy.” Kim gives 100 of it to a friend in need.",
+      "a": "no, Kim decides about it",
+      "no": {
+       "yes, all of it must be spent on toys": "must-accept",
+       "yes, gifts of money may never be shared": "must-accept"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The grandparents want to leave their house to all six grandchildren together.",
+      "a": "How will six people decide about one house?",
+      "no": {
+       "Which of the six is the tallest?": "does-not-fit-the-scene",
+       "How can it be kept a secret?": "nobody-may-ask"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“A trust is only for the rich.”",
+      "a": "It is a tool that some families use.",
+      "no": {
+       "It is a kind of bank account for kings.": "does-not-fit-the-scene",
+       "Every family has to have one.": "must-accept"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A club gets 1,000 from a member who died. The note says: “for the young ones.”",
+      "a": "It says what the money is for.",
+      "no": {
+       "It takes the money back from the club.": "does-not-fit-the-scene",
+       "It makes the sum a debt of the club.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A page says: “90% of rich families lose everything by the third generation.”",
+      "a": "Where does this number come from?",
+      "no": {
+       "Which family is the richest of all?": "money-is-all",
+       "How can one be the first?": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Sana’s family has never owned land or a house.",
+      "a": "trades, stories, songs, ways to help",
+      "no": {
+       "nothing worth naming": "money-is-all",
+       "only debts": "debts-go-to-children"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A grandfather gives each grandchild the same 50 dollars. One of them is ill and needs a wheelchair.",
+      "a": "whether “the same” is fair here",
+      "no": {
+       "whether the ill one gets nothing": "does-not-fit-the-scene",
+       "nothing, talking about it is rude": "nobody-may-ask"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Who keeps the old letters? Three cousins want them.",
+      "a": "make copies for all",
+      "no": {
+       "sail with them": "does-not-fit-the-scene",
+       "sell each word": "money-is-all"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Tilda is sad when her grandmother speaks about her will.",
+      "a": "“That makes me sad. May we talk about it slowly?”",
+      "no": {
+       "“You must never speak of it again.”": "nobody-may-ask",
+       "“How much is it?”": "money-is-all"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A baker shows her helper the bread and also gives her the list of customers who cannot pay.",
+      "a": "a way of treating people",
+      "no": {
+       "a list of bad people": "does-not-fit-the-scene",
+       "a sum that the helper owes now": "debts-go-to-children"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "something-worth-handing-on",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper and pencil",
+   "setup": "choose for yourself, or take this: {p}",
+   "ask": "write in one line what you would like to hand on; it may be very small | make it ready for somebody who was not there: {f} | leave out nothing that you do without thinking; those are the steps that get lost | let a partner try it, or put it away for a day and follow it yourself, word by word | mend the places where it failed | write one sentence that says why it matters to you | write what the other one may change, for whoever gets something may also change it",
+   "watch": [
+    {
+     "see": "a step was missing when somebody tried",
+     "means": "your hands know it, the page does not",
+     "next": "do it slowly once more and stop at each move"
+    },
+    {
+     "see": "you thought first of something that costs money",
+     "means": "many do",
+     "next": "what can you do that somebody younger cannot do yet?"
+    },
+    {
+     "see": "you could not think of anything",
+     "means": "small things count: a joke, a way to fold a paper boat, how to calm a dog",
+     "next": "ask yourself what somebody has learned from you before"
+    },
+    {
+     "see": "the reason is missing",
+     "means": "without it one keeps the thing and loses the sense",
+     "next": "finish the sentence: “I want it to go on, because ...”"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home | choose nothing with fire, blades, tools or medicine | nobody has to talk about a loss, about family or about what will be left to whom; if you feel sad, you may stop and talk with somebody you trust",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a game that you play on the schoolyard",
+      "f": "the rules on one page, with one drawing"
+     },
+     {
+      "p": "a song or a rhyme from home",
+      "f": "the words, and signs for high, low, long and short"
+     },
+     {
+      "p": "how you make a paper boat or a braid of yarn",
+      "f": "five to eight drawings with a few words"
+     },
+     {
+      "p": "a story that an older person told you, one that may be told",
+      "f": "who, where, what happened, and who told it to you"
+     },
+     {
+      "p": "how you explain something hard, such as fractions, to somebody younger",
+      "f": "three steps and one example"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "the papers": "estate-planning-basics; wills-and-probate-basics",
+  "trusts": "trusts-revocable-irrevocable",
+  "saving tax": "no advice; most families never meet this tax",
+  "who should get what": "never scored"
+ },
+ "sources": [
+  "https://www.irs.gov/businesses/small-businesses-self-employed/estate-tax",
+  "https://www.consumerfinance.gov/ask-cfpb/am-i-responsible-for-my-spouses-debts-after-they-die-en-1467/"
+ ],
+ "lines": {
+  "whatishandedon": "what is passed on here?",
+  "whatishandedon.t": "it can be held, sold or shared out",
+  "whatishandedon.k": "the other one can do or knows something now",
+  "whatishandedon.d": "somebody has to look after something or decide from now on",
+  "overyearsandbetweenpeople.i1": "How much is that in all?",
+  "overyearsandbetweenpeople.i1.why": "2 times 40 is 80; 16 times 80 is 1,280",
+  "overyearsandbetweenpeople.i2": "How much of the money goes to Rosa?",
+  "overyearsandbetweenpeople.i2.why": "17,500 plus 27,500 is 45,000; 45,000 shared by 2 is 22,500; 22,500 less 17,500 is 5,000",
+  "overyearsandbetweenpeople.i3": "After how many years is it empty?",
+  "overyearsandbetweenpeople.i3.why": "1,350 less 250 is 1,100; 14,300 shared by 1,100 is 13",
+  "overyearsandbetweenpeople.i4": "How much is that in all?",
+  "overyearsandbetweenpeople.i4.why": "5 times 20 is 100; 5 times 100 is 500",
+  "overyearsandbetweenpeople.i5": "How much of the money goes to Zoe?",
+  "overyearsandbetweenpeople.i5.why": "12,500 plus 30,500 is 43,000; 43,000 shared by 2 is 21,500; 21,500 less 12,500 is 9,000",
+  "overyearsandbetweenpeople.i6": "After how many years is it empty?",
+  "overyearsandbetweenpeople.i6.why": "750 less 150 is 600; 4,800 shared by 600 is 8",
+  "overyearsandbetweenpeople.i7": "How much is that in all?",
+  "overyearsandbetweenpeople.i7.why": "3 times 150 is 450; 7 times 450 is 3,150",
+  "overyearsandbetweenpeople.i8": "How much of the money goes to Amara?",
+  "overyearsandbetweenpeople.i8.why": "6,000 plus 22,500 is 28,500; 28,500 shared by 2 is 14,250; 14,250 less 6,000 is 8,250",
+  "overyearsandbetweenpeople.i9": "After how many years is it empty?",
+  "overyearsandbetweenpeople.i9.why": "500 less 100 is 400; 4,800 shared by 400 is 12",
+  "overyearsandbetweenpeople.i10": "How much is that in all?",
+  "overyearsandbetweenpeople.i10.why": "3 times 50 is 150; 5 times 150 is 750",
+  "overyearsandbetweenpeople.i11": "How much of the money goes to Sami?",
+  "overyearsandbetweenpeople.i11.why": "15,500 plus 25,500 is 41,000; 41,000 shared by 2 is 20,500; 20,500 less 15,500 is 5,000",
+  "overyearsandbetweenpeople.i12": "After how many years is it empty?",
+  "overyearsandbetweenpeople.i12.why": "1,150 less 600 is 550; 7,700 shared by 550 is 14",
+  "overyearsandbetweenpeople.i13": "How much is that in all?",
+  "overyearsandbetweenpeople.i13.why": "3 times 20 is 60; 5 times 60 is 300",
+  "overyearsandbetweenpeople.i14": "How much of the money goes to Diego?",
+  "overyearsandbetweenpeople.i14.why": "3,000 plus 8,500 is 11,500; 11,500 shared by 2 is 5,750; 5,750 less 3,000 is 2,750",
+  "overyearsandbetweenpeople.i15": "After how many years is it empty?",
+  "overyearsandbetweenpeople.i15.why": "1,450 less 500 is 950; 11,400 shared by 950 is 12",
+  "overyearsandbetweenpeople.i16": "How much is that in all?",
+  "overyearsandbetweenpeople.i16.why": "2 times 20 is 40; 4 times 40 is 160",
+  "overyearsandbetweenpeople.i17": "How much of the money goes to Priya?",
+  "overyearsandbetweenpeople.i17.why": "12,500 plus 39,500 is 52,000; 52,000 shared by 2 is 26,000; 26,000 less 12,500 is 13,500",
+  "overyearsandbetweenpeople.i18": "After how many years is it empty?",
+  "overyearsandbetweenpeople.i18.why": "1,150 less 650 is 500; 9,000 shared by 500 is 18",
+  "overyearsandbetweenpeople.i19": "How much is that in all?",
+  "overyearsandbetweenpeople.i19.why": "6 times 20 is 120; 5 times 120 is 600",
+  "overyearsandbetweenpeople.i20": "How much of the money goes to Ivo?",
+  "overyearsandbetweenpeople.i20.why": "14,000 plus 34,000 is 48,000; 48,000 shared by 2 is 24,000; 24,000 less 14,000 is 10,000",
+  "overyearsandbetweenpeople.i21": "After how many years is it empty?",
+  "overyearsandbetweenpeople.i21.why": "400 less 200 is 200; 4,000 shared by 200 is 20",
+  "overyearsandbetweenpeople.i22": "How much is that in all?",
+  "overyearsandbetweenpeople.i22.why": "4 times 75 is 300; 18 times 300 is 5,400",
+  "overyearsandbetweenpeople.i23": "How much of the money goes to Goran?",
+  "overyearsandbetweenpeople.i23.why": "1,000 plus 5,500 is 6,500; 6,500 shared by 2 is 3,250; 3,250 less 1,000 is 2,250",
+  "overyearsandbetweenpeople.i24": "After how many years is it empty?",
+  "overyearsandbetweenpeople.i24.why": "1,050 less 200 is 850; 10,200 shared by 850 is 12",
+  "overyearsandbetweenpeople.i25": "How much is that in all?",
+  "overyearsandbetweenpeople.i25.why": "4 times 25 is 100; 8 times 100 is 800",
+  "overyearsandbetweenpeople.i26": "How much of the money goes to Goran?",
+  "overyearsandbetweenpeople.i26.why": "2,500 plus 24,500 is 27,000; 27,000 shared by 2 is 13,500; 13,500 less 2,500 is 11,000",
+  "overyearsandbetweenpeople.i27": "After how many years is it empty?",
+  "overyearsandbetweenpeople.i27.why": "900 less 500 is 400; 2,800 shared by 400 is 7",
+  "overyearsandbetweenpeople.i28": "How much is that in all?",
+  "overyearsandbetweenpeople.i28.why": "4 times 75 is 300; 16 times 300 is 4,800",
+  "overyearsandbetweenpeople.i29": "How much of the money goes to Rosa?",
+  "overyearsandbetweenpeople.i29.why": "19,500 plus 49,000 is 68,500; 68,500 shared by 2 is 34,250; 34,250 less 19,500 is 14,750",
+  "overyearsandbetweenpeople.i30": "After how many years is it empty?",
+  "overyearsandbetweenpeople.i30.why": "900 less 500 is 400; 3,200 shared by 400 is 8",
+  "overyearsandbetweenpeople.i31": "How much is that in all?",
+  "overyearsandbetweenpeople.i31.why": "6 times 15 is 90; 10 times 90 is 900",
+  "overyearsandbetweenpeople.i32": "How much of the money goes to Hana?",
+  "overyearsandbetweenpeople.i32.why": "16,500 plus 34,500 is 51,000; 51,000 shared by 2 is 25,500; 25,500 less 16,500 is 9,000",
+  "overyearsandbetweenpeople.i33": "After how many years is it empty?",
+  "overyearsandbetweenpeople.i33.why": "750 less 550 is 200; 1,000 shared by 200 is 5",
+  "overyearsandbetweenpeople.i34": "How much is that in all?",
+  "overyearsandbetweenpeople.i34.why": "4 times 50 is 200; 10 times 200 is 2,000",
+  "overyearsandbetweenpeople.i35": "How much of the money goes to Tia?",
+  "overyearsandbetweenpeople.i35.why": "11,000 plus 36,000 is 47,000; 47,000 shared by 2 is 23,500; 23,500 less 11,000 is 12,500",
+  "overyearsandbetweenpeople.i36": "After how many years is it empty?",
+  "overyearsandbetweenpeople.i36.why": "400 less 200 is 200; 1,800 shared by 200 is 9",
+  "whatdotheyreallyleave.i1": "What was overlooked?",
+  "whatdotheyreallyleave.i1.why": "a legacy can be a skill",
+  "whatdotheyreallyleave.i2": "What is right in the US?",
+  "whatdotheyreallyleave.i2.why": "debts are paid from what she left; tell a grown-up now, who can ask the caller for a letter",
+  "whatdotheyreallyleave.i3": "What helps both most?",
+  "whatdotheyreallyleave.i3.why": "an uncle, a tenant or a sale may be possible",
+  "whatdotheyreallyleave.i4": "Is that a mistake?",
+  "whatdotheyreallyleave.i4.why": "the mother may have wanted to thank for the care; saying why would help",
+  "whatdotheyreallyleave.i5": "Who is helped by a talk?",
+  "whatdotheyreallyleave.i5.why": "they need not guess what was wished",
+  "whatdotheyreallyleave.i6": "What is that, seen over generations?",
+  "whatdotheyreallyleave.i6.why": "money and care flow both ways",
+  "whatdotheyreallyleave.i7": "What does he leave with that?",
+  "whatdotheyreallyleave.i7.why": "without names a box of pictures falls silent",
+  "whatdotheyreallyleave.i8": "Who will most likely get the account in the US?",
+  "whatdotheyreallyleave.i8.why": "the will does not change an account with a named person",
+  "whatdotheyreallyleave.i9": "What is likely about the US federal estate tax in 2026?",
+  "whatdotheyreallyleave.i9.why": "it begins above 15,000,000 dollars; some states have rules of their own",
+  "whatdotheyreallyleave.i10": "May he give it to a cousin who plays?",
+  "whatdotheyreallyleave.i10.why": "a gift belongs to the one who got it",
+  "whatdotheyreallyleave.i11": "What was handed on?",
+  "whatdotheyreallyleave.i11.why": "who gets the duty gets the say, too",
+  "whatdotheyreallyleave.i12": "What would be a good use of Sunday?",
+  "whatdotheyreallyleave.i12.why": "knowledge goes when nobody takes it over",
+  "whatdotheyreallyleave.i13": "What does this forget?",
+  "whatdotheyreallyleave.i13.why": "many get something small, and many use it for work or school",
+  "whatdotheyreallyleave.i14": "What can be fair without cutting the ring?",
+  "whatdotheyreallyleave.i14.why": "it helps to ask what the ring means to each",
+  "whatdotheyreallyleave.i15": "Does the letter replace a will?",
+  "whatdotheyreallyleave.i15.why": "a will has its form; a letter gives the reasons",
+  "whatdotheyreallyleave.i16": "What would be wrong to say?",
+  "whatdotheyreallyleave.i16.why": "what a gift weighs depends on who gives it",
+  "whatdotheyreallyleave.i17": "What would clear it up best while he lives?",
+  "whatdotheyreallyleave.i17.why": "a will should then say the same",
+  "whatdotheyreallyleave.i18": "What is true?",
+  "whatdotheyreallyleave.i18.why": "one can say no; before a yes one should look at the books with somebody who knows",
+  "whatdotheyreallyleave.i19": "What makes it live on?",
+  "whatdotheyreallyleave.i19.why": "a language is handed on by speaking",
+  "whatdotheyreallyleave.i20": "What is the weak point?",
+  "whatdotheyreallyleave.i20.why": "illness does not come by plan",
+  "whatdotheyreallyleave.i21": "Did Kim break a rule?",
+  "whatdotheyreallyleave.i21.why": "a wish is a wish; and helping can make one happy",
+  "whatdotheyreallyleave.i22": "Which question should come early?",
+  "whatdotheyreallyleave.i22.why": "who lives there, who pays the roof, what if one wants to sell",
+  "whatdotheyreallyleave.i23": "What is more careful?",
+  "whatdotheyreallyleave.i23.why": "it can also look after a child or somebody who needs care; it costs money to set up",
+  "whatdotheyreallyleave.i24": "What does the note do?",
+  "whatdotheyreallyleave.i24.why": "the club should follow the wish",
+  "whatdotheyreallyleave.i25": "What should one ask?",
+  "whatdotheyreallyleave.i25.why": "such numbers are often repeated, and the evidence is thin",
+  "whatdotheyreallyleave.i26": "What may still go from one generation to the next?",
+  "whatdotheyreallyleave.i26.why": "most of what people hand on has no price",
+  "whatdotheyreallyleave.i27": "What could the family talk about?",
+  "whatdotheyreallyleave.i27.why": "needs differ; both views have good reasons",
+  "whatdotheyreallyleave.i28": "What can be done with letters that cannot be done with a boat?",
+  "whatdotheyreallyleave.i28.why": "what is written can be shared without loss",
+  "whatdotheyreallyleave.i29": "What may she say?",
+  "whatdotheyreallyleave.i29.why": "feelings belong to it; nobody has to talk at once",
+  "whatdotheyreallyleave.i30": "What does the list hand on?",
+  "whatdotheyreallyleave.i30.why": "a habit of the house: they get bread all the same"
+ }
+}

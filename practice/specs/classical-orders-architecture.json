@@ -1,0 +1,937 @@
+{
+ "topic": "classical-orders-architecture",
+ "learner": "self",
+ "understand": {
+  "top": "the top tells the order: plain cushion Doric, scrolls Ionic, leaves Corinthian, scrolls and leaves Composite; Tuscan is a plain Roman kind with a foot",
+  "unit": "the width at the foot is the unit; height and gaps are given in it",
+  "ratios": "the numbers changed: old Doric about 4 to 5, Vitruvius 6 then 7, Ionic about 8 or 9, Corinthian about 9 or 10",
+  "mixed": "builders mixed: the Parthenon is Doric outside and has an Ionic frieze",
+  "support": "columns can carry or only decorate, as on the Colosseum",
+  "source": "Vitruvius wrote centuries after the Greek temples; his tales and comparisons are his",
+  "meaning": "an order has no fixed meaning; use and place count"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "names the order from a description"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "works with ratios and says what a fact can show"
+  },
+  "design": {
+   "claim": "produce",
+   "does": "makes an order with a rule"
+  }
+ },
+ "errors": {
+  "overlooks-the-top": {
+   "looks": "goes by the shaft or a side note",
+   "suggests": "the shaft is the largest part",
+   "next": "what does the top look like?"
+  },
+  "scroll-or-leaf": {
+   "looks": "mixes up scrolls and leaves",
+   "suggests": "both are curly",
+   "next": "two big spirals, or a bell of leaves?"
+  },
+  "scroll-and-leaf": {
+   "looks": "sees a mixture where one sign is small or missing",
+   "suggests": "Corinthian tops have small curls too",
+   "next": "are both large?"
+  },
+  "stops-at-one-sign": {
+   "looks": "decides after the first sign",
+   "suggests": "one sign often is enough",
+   "next": "is there a second sign?"
+  },
+  "adds-instead-of-times": {
+   "looks": "adds the ratio to the width",
+   "suggests": "both numbers stand side by side",
+   "next": "six times as tall: what does “times” ask for?"
+  },
+  "takes-another-order": {
+   "looks": "uses the ratio of another order",
+   "suggests": "several numbers are in play",
+   "next": "which order is named?"
+  },
+  "turns-the-ratio-round": {
+   "looks": "turns the ratio round",
+   "suggests": "thick and tall get mixed up",
+   "next": "same height: who is wider?"
+  },
+  "counts-corners-twice": {
+   "looks": "counts the corner columns twice",
+   "suggests": "each corner belongs to two sides",
+   "next": "which columns were counted two times?"
+  },
+  "overlooks-a-given-fact": {
+   "looks": "misses a fact in the text",
+   "suggests": "there are several numbers or dates",
+   "next": "read it again"
+  },
+  "says-too-much": {
+   "looks": "makes a rule or a proof out of one hint",
+   "suggests": "it sounds learned",
+   "next": "what would a careful guide say?"
+  },
+  "makes-up-a-story": {
+   "looks": "gives a cause without support",
+   "suggests": "it could have been so",
+   "next": "where does the text say it?"
+  },
+  "decoration-for-support": {
+   "looks": "takes decoration for support",
+   "suggests": "columns often carry",
+   "next": "what is behind them?"
+  },
+  "picks-a-case-that-agrees": {
+   "looks": "picks a case that fits the claim",
+   "suggests": "it belongs to the topic",
+   "next": "would it trouble the claim?"
+  },
+  "judges-by-likeness": {
+   "looks": "asks only how good the copy is",
+   "suggests": "likeness is easy to see",
+   "next": "what were they for?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "name-the-order",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 11,
+   "params": {
+    "ask": "order",
+    "groups": {
+     "d": "Doric",
+     "i": "Ionic",
+     "c": "Corinthian",
+     "o": "Composite"
+    },
+    "items": [
+     {
+      "t": "The shaft stands right on the top step. Its ridges are so sharp that many have chipped.",
+      "g": "d",
+      "e": {
+       "i": "overlooks-the-top",
+       "c": "overlooks-the-top",
+       "o": "overlooks-the-top"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "On top there is a round cushion of stone, and on it a square slab. That is all.",
+      "g": "d",
+      "e": {
+       "i": "overlooks-the-top",
+       "c": "overlooks-the-top",
+       "o": "overlooks-the-top"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Above the columns, blocks with three upright bars take turns with square panels.",
+      "g": "d",
+      "e": {
+       "i": "overlooks-the-top",
+       "c": "overlooks-the-top",
+       "o": "overlooks-the-top"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "It is the thickest column in the book: hardly six times as tall as it is wide.",
+      "g": "d",
+      "e": {
+       "i": "overlooks-the-top",
+       "c": "overlooks-the-top",
+       "o": "overlooks-the-top"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "I counted twenty hollows round the shaft. They meet in edges like the back of a knife.",
+      "g": "d",
+      "e": {
+       "i": "overlooks-the-top",
+       "c": "overlooks-the-top",
+       "o": "overlooks-the-top"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The lowest story of the Colosseum has half columns with a plain, round cushion on top.",
+      "g": "d",
+      "e": {
+       "i": "overlooks-the-top",
+       "c": "overlooks-the-top",
+       "o": "overlooks-the-top"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "No foot, no curls, no leaves. From below the top looks like a bowl under a tile.",
+      "g": "d",
+      "e": {
+       "i": "overlooks-the-top",
+       "c": "overlooks-the-top",
+       "o": "overlooks-the-top"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The outer columns of the Parthenon: heavy, with a bare top.",
+      "g": "d",
+      "e": {
+       "i": "overlooks-the-top",
+       "c": "overlooks-the-top",
+       "o": "overlooks-the-top"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The top looks like a rolled-up mat. A curl hangs down at each side, and there is no leaf.",
+      "g": "i",
+      "e": {
+       "d": "overlooks-the-top",
+       "c": "scroll-or-leaf",
+       "o": "scroll-and-leaf"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Seen from the front there are two big spirals; seen from the side, a sort of bolster.",
+      "g": "i",
+      "e": {
+       "d": "overlooks-the-top",
+       "c": "scroll-or-leaf",
+       "o": "scroll-and-leaf"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Between the hollows runs a narrow flat strip. There are twenty-four hollows and two curls on top.",
+      "g": "i",
+      "e": {
+       "d": "overlooks-the-top",
+       "c": "scroll-or-leaf",
+       "o": "scroll-and-leaf"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The shaft stands on a round foot with swelling rings. On top I see two ram’s horns.",
+      "g": "i",
+      "e": {
+       "d": "overlooks-the-top",
+       "c": "scroll-or-leaf",
+       "o": "scroll-and-leaf"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Jefferson took this one for Virginia: it has curls, but he did not want the leaves.",
+      "g": "i",
+      "e": {
+       "d": "overlooks-the-top",
+       "c": "scroll-or-leaf",
+       "o": "scroll-and-leaf"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The corner column is odd: its outer curl is bent forward, so that both fronts show curls.",
+      "g": "i",
+      "e": {
+       "d": "overlooks-the-top",
+       "c": "scroll-or-leaf",
+       "o": "scroll-and-leaf"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The slim columns of the Erechtheion wear scrolls above a band of carved flowers.",
+      "g": "i",
+      "e": {
+       "d": "overlooks-the-top",
+       "c": "scroll-or-leaf",
+       "o": "scroll-and-leaf"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The second story of the Colosseum has half columns with a scroll at each side.",
+      "g": "i",
+      "e": {
+       "d": "overlooks-the-top",
+       "c": "scroll-or-leaf",
+       "o": "scroll-and-leaf"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The top is a tall bell. Two rows of jagged leaves grow round it, with thin curls at the corners.",
+      "g": "c",
+      "e": {
+       "d": "overlooks-the-top",
+       "i": "scroll-or-leaf",
+       "o": "scroll-and-leaf"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A Roman tale says that a sculptor saw a basket on a grave with a plant grown round it.",
+      "g": "c",
+      "e": {
+       "d": "overlooks-the-top",
+       "i": "scroll-or-leaf",
+       "o": "scroll-and-leaf"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "It looks the same from all four sides, like a potted plant with spiny leaves.",
+      "g": "c",
+      "e": {
+       "d": "overlooks-the-top",
+       "i": "scroll-or-leaf",
+       "o": "scroll-and-leaf"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "At the Pantheon in Rome sixteen huge granite shafts carry leaves, and only small curls peep out.",
+      "g": "c",
+      "e": {
+       "d": "overlooks-the-top",
+       "i": "scroll-or-leaf",
+       "o": "scroll-and-leaf"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The temple in Nîmes has it: crisp leaves in rows, right up to the slab.",
+      "g": "c",
+      "e": {
+       "d": "overlooks-the-top",
+       "i": "scroll-or-leaf",
+       "o": "scroll-and-leaf"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The third story of the Colosseum has half columns with leaves.",
+      "g": "c",
+      "e": {
+       "d": "overlooks-the-top",
+       "i": "scroll-or-leaf",
+       "o": "scroll-and-leaf"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A small round monument in Athens shows it on its outside, as the first that we know. Leaves cover its bell.",
+      "g": "c",
+      "e": {
+       "d": "overlooks-the-top",
+       "i": "scroll-or-leaf",
+       "o": "scroll-and-leaf"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The capital is taller than wide. Leaves climb it, and thin stalks curl up under the corners.",
+      "g": "c",
+      "e": {
+       "d": "overlooks-the-top",
+       "i": "scroll-or-leaf",
+       "o": "scroll-and-leaf"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Two rows of leaves below, and above them big scrolls that push out at the corners.",
+      "g": "o",
+      "e": {
+       "d": "overlooks-the-top",
+       "i": "stops-at-one-sign",
+       "c": "stops-at-one-sign"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "It is as if someone had set a scroll capital on top of a leafy one.",
+      "g": "o",
+      "e": {
+       "d": "overlooks-the-top",
+       "i": "stops-at-one-sign",
+       "c": "stops-at-one-sign"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "On the Arch of Titus in Rome large curls sit on a wreath of leaves.",
+      "g": "o",
+      "e": {
+       "d": "overlooks-the-top",
+       "i": "stops-at-one-sign",
+       "c": "stops-at-one-sign"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The guide calls it a Roman mixture. I see jagged leaves, and curls as large as on the second story.",
+      "g": "o",
+      "e": {
+       "d": "overlooks-the-top",
+       "i": "stops-at-one-sign",
+       "c": "stops-at-one-sign"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "I first thought: leaves, so it is the one from Nîmes. Then I saw the huge scrolls.",
+      "g": "o",
+      "e": {
+       "d": "overlooks-the-top",
+       "i": "stops-at-one-sign",
+       "c": "stops-at-one-sign"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "I first thought: scrolls, as in Virginia. But two rows of leaves stand below them.",
+      "g": "o",
+      "e": {
+       "d": "overlooks-the-top",
+       "i": "stops-at-one-sign",
+       "c": "stops-at-one-sign"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "The richest of the five: a leafy bell, a band of eggs and darts, and four fat curls.",
+      "g": "o",
+      "e": {
+       "d": "overlooks-the-top",
+       "i": "stops-at-one-sign",
+       "c": "stops-at-one-sign"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Renaissance writers gave it a name of its own, for it joins two older kinds.",
+      "g": "o",
+      "e": {
+       "d": "overlooks-the-top",
+       "i": "stops-at-one-sign",
+       "c": "stops-at-one-sign"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "measure-and-argue",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 10,
+   "params": {
+    "ask": "measure",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Suppose a builder makes Doric columns 6 times as tall as the shaft is wide at the foot. The shaft is 1.5 meters wide.",
+      "a": "9 meters",
+      "no": {
+       "7.5 meters": "adds-instead-of-times",
+       "12 meters": "takes-another-order"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Suppose a builder makes Ionic columns 8 times as tall as the shaft is wide at the foot. The shaft is 1.5 meters wide.",
+      "a": "12 meters",
+      "no": {
+       "9.5 meters": "adds-instead-of-times",
+       "15 meters": "takes-another-order"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Suppose a builder makes Corinthian columns 10 times as tall as the shaft is wide at the foot. The shaft is 0.5 meters wide.",
+      "a": "5 meters",
+      "no": {
+       "10.5 meters": "adds-instead-of-times",
+       "4 meters": "takes-another-order"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A column is 12 meters tall and 2 meters wide at the foot. The usual ratios here: Doric 6, Ionic 8, Corinthian 10.",
+      "a": "Doric",
+      "no": {
+       "Ionic": "takes-another-order",
+       "Corinthian": "takes-another-order"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A column is 8 meters tall and 0.8 meters wide at the foot. The usual ratios here: Doric 6, Ionic 8, Corinthian 10.",
+      "a": "Corinthian",
+      "no": {
+       "Ionic": "takes-another-order",
+       "Doric": "takes-another-order"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Two columns are equally tall. One is Doric (6 times its width), one Ionic (8 times).",
+      "a": "the Doric one",
+      "no": {
+       "the Ionic one": "turns-the-ratio-round",
+       "both are the same": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A builder doubles the width of the shaft and keeps the order and its rule.",
+      "a": "It doubles too.",
+      "no": {
+       "It stays the same.": "overlooks-a-given-fact",
+       "It is cut in half.": "turns-the-ratio-round"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The front of the Parthenon has 8 columns, each long side has 17. The corner columns count for both.",
+      "a": "46",
+      "no": {
+       "25": "overlooks-a-given-fact",
+       "50": "counts-corners-twice"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Vitruvius writes that Doric columns were six times as tall as wide, and that later builders made them seven.",
+      "a": "The rule changed over time.",
+      "no": {
+       "The rule was false from the start.": "says-too-much",
+       "Doric columns grow a little each year.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Old Doric temples have columns about four or five times as tall as wide. The Parthenon’s are over five.",
+      "a": "Doric columns became slimmer.",
+      "no": {
+       "Doric columns became thicker.": "turns-the-ratio-round",
+       "Doric columns got a round foot.": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Vitruvius wrote in the time of Augustus. The Parthenon was finished four hundred years earlier.",
+      "a": "what the Parthenon’s builders had in mind",
+      "no": {
+       "what Romans of his own time thought": "overlooks-a-given-fact",
+       "which rules he liked himself": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Doric, Ionic and Corinthian half columns decorate the Colosseum. Behind them are walls and arches of stone and concrete.",
+      "a": "the walls and arches behind them",
+      "no": {
+       "the half columns with their capitals": "decoration-for-support",
+       "the leaves of the upper capitals": "decoration-for-support"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“The Parthenon is purely Doric.”",
+      "a": "A long frieze inside runs on without a break.",
+      "no": {
+       "Its outer columns stand without a foot.": "picks-a-case-that-agrees",
+       "Its outer capitals are plain cushions.": "picks-a-case-that-agrees"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The Parthenon and the Erechtheion stand on one hill and were built within about forty years. One is Doric, one Ionic.",
+      "a": "that each age had only one order",
+      "no": {
+       "that Greeks used two orders": "overlooks-a-given-fact",
+       "that both were built in Athens": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Vitruvius compares Doric columns to a man’s body and Ionic ones to a woman’s.",
+      "a": "as a view held by one Roman writer",
+      "no": {
+       "as a rule for who may enter the temple": "makes-up-a-story",
+       "as a proof that men built Doric temples": "says-too-much"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The tale of the basket and the plant explains the Corinthian capital. Vitruvius tells it about four hundred years later.",
+      "a": "“A Roman writer tells that ...”",
+      "no": {
+       "“It is proved that ...”": "says-too-much",
+       "“Nobody has ever said that ...”": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Doric shafts swell a little in the middle. The Greeks left no note on why.",
+      "a": "It may make the shaft look livelier or stronger.",
+      "no": {
+       "It was done because the stone sagged.": "makes-up-a-story",
+       "It proves that the masons were careless.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The floor of the Parthenon rises by about 10 cm toward the middle of its 70-meter sides.",
+      "a": "let rain run off",
+      "no": {
+       "make the floor perfectly flat": "overlooks-a-given-fact",
+       "save half of the marble": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The Doric frieze may copy the ends of wooden beams from older temples. No such wooden temple survives.",
+      "a": "likely to many, but not proved",
+      "no": {
+       "fully certain, since beams have ends": "says-too-much",
+       "impossible, since wood cannot be carved": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Your town’s library has fat, smooth columns with a round foot and a plain cushion.",
+      "a": "the foot",
+      "no": {
+       "the cushion": "picks-a-case-that-agrees",
+       "the fat shape": "picks-a-case-that-agrees"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A shop front has Corinthian columns made of painted plastic. They touch neither floor nor ceiling.",
+      "a": "telling you something about the shop",
+      "no": {
+       "carrying the floor above the shop": "decoration-for-support",
+       "keeping the rain off the door": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The Corinthian capital has the same view from all four sides. The Ionic one has a front and a side.",
+      "a": "at the corner of a temple",
+      "no": {
+       "in the middle of a long row": "overlooks-a-given-fact",
+       "on the floor of the cellar": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“Doric means strength, so every Doric building is about strength.”",
+      "a": "a Doric porch on a small tearoom",
+      "no": {
+       "a Doric porch on an army fort": "picks-a-case-that-agrees",
+       "a Doric temple for a war god": "picks-a-case-that-agrees"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A guide says: “The marble was always white.” Traces of blue and red paint were found on temples.",
+      "a": "At least some parts were painted.",
+      "no": {
+       "All marble was blue in those days.": "says-too-much",
+       "The paint must be from our time.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Six stone women carry a porch of the Erechtheion. Five originals are in Athens, one is in London. Greece asks for it back.",
+      "a": "one that says how it got there and who wants it",
+      "no": {
+       "one that says only “woman, marble”": "overlooks-a-given-fact",
+       "one that says that nobody minds": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A Renaissance book gives five orders with exact numbers for each part.",
+      "a": "The book made one neat rule out of many cases.",
+      "no": {
+       "All ten ruins were built by mistake.": "says-too-much",
+       "The book is about other columns.": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Drums of one Greek column lie on the ground: five round pieces with a square hole in the middle.",
+      "a": "A peg helped to center the drums.",
+      "no": {
+       "The columns carried water inside.": "makes-up-a-story",
+       "The columns were made of wood.": "overlooks-a-given-fact"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You see only the lower half of a column: a round foot, flat strips between the hollows.",
+      "a": "not Greek Doric, but no more than that",
+      "no": {
+       "surely Ionic, since it has a foot": "stops-at-one-sign",
+       "surely Corinthian, since it is slim": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Builders in Virginia, Berlin and Calcutta used Greek and Roman columns around 1800.",
+      "a": "What did these builders want them to say?",
+      "no": {
+       "Which of the three is the best copy?": "judges-by-likeness",
+       "Which city has the most columns?": "makes-up-a-story"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A sketch shows a capital with leaves only. The corner is broken off.",
+      "a": "the missing corner",
+      "no": {
+       "the color of the stone": "makes-up-a-story",
+       "the height of the steps": "makes-up-a-story"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "column-walk",
+   "can": "name",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a photo of the Colosseum on a museum or city website"
+     },
+     {
+      "p": "a public building near you, seen from the sidewalk"
+     },
+     {
+      "p": "a paper bill or coin with a building on it"
+     }
+    ]
+   },
+   "materials": "paper, pencil, ruler",
+   "setup": "look for columns here: {p}",
+   "ask": "draw one column from foot to top, about as long as your hand | look at the top first: cushion, scrolls, leaves, or scrolls and leaves? | then the foot, then the shaft | measure in your picture: how often does the width at the foot fit into the height? | name the order, or write what is still missing | does the column carry something, or does it only decorate?",
+   "watch": [
+    {
+     "see": "the number does not fit the book",
+     "means": "real columns vary, and photos taken from below shorten them",
+     "next": "use the top to decide, the number only as a hint"
+    },
+    {
+     "see": "you say Ionic because of a foot",
+     "means": "three orders have one",
+     "next": "look at the top"
+    },
+    {
+     "see": "you see no order at all",
+     "means": "many modern columns have none",
+     "next": "write “none of the five” and say why"
+    }
+   ],
+   "safety": "stay on the sidewalk and do not climb on steps or walls"
+  },
+  {
+   "id": "paper-order",
+   "can": "design",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "2 cm",
+      "r": "6"
+     },
+     {
+      "d": "2 cm",
+      "r": "8"
+     },
+     {
+      "d": "1.5 cm",
+      "r": "10"
+     }
+    ]
+   },
+   "materials": "paper, ruler, pencil, scissors, glue",
+   "setup": "your unit is the width at the foot: {d}. Your column is {r} times as tall as this unit",
+   "ask": "work out the height and draw the column on paper | design a top of your own: take something that grows or lives near you | give the shaft hollows, strips or nothing, and decide on a foot | set three equal columns in a row; try gaps of one unit, two units and three units | lay a beam across and write: which gap looks steady, which one looks weak? | give your order a name and write its rule in one line",
+   "watch": [
+    {
+     "see": "all columns look alike",
+     "means": "only the top changed",
+     "next": "change the ratio: what does a thicker shaft do?"
+    },
+    {
+     "see": "the rule is missing",
+     "means": "the drawing came first",
+     "next": "which number would a friend need to draw it again?"
+    },
+    {
+     "see": "you want to know which gap is correct",
+     "means": "there is no single answer",
+     "next": "Vitruvius lists several gaps, too: what is yours for?"
+    }
+   ],
+   "safety": "cut away from your hand"
+  }
+ ],
+ "left_out": {
+  "why later builders came back to them": "art-historical-revival-movements",
+  "Roman messages in stone": "ancient-roman-art"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Classical_order",
+  "https://en.wikipedia.org/wiki/Doric_order",
+  "https://en.wikipedia.org/wiki/Ionic_order",
+  "https://en.wikipedia.org/wiki/Corinthian_order",
+  "https://en.wikipedia.org/wiki/Composite_order",
+  "https://en.wikipedia.org/wiki/Tuscan_order",
+  "https://en.wikipedia.org/wiki/Parthenon",
+  "https://en.wikipedia.org/wiki/Erechtheion",
+  "https://en.wikipedia.org/wiki/Colosseum",
+  "https://en.wikipedia.org/wiki/Pantheon,_Rome",
+  "https://en.wikipedia.org/wiki/Entasis",
+  "https://en.wikipedia.org/wiki/Vitruvius",
+  "https://en.wikipedia.org/wiki/Choragic_Monument_of_Lysicrates",
+  "https://en.wikipedia.org/wiki/Caryatid"
+ ],
+ "lines": {
+  "order": "A note from a sketchbook. Which order is it?",
+  "order.d": "A plain cushion on top, sharp ridges on the shaft, and in Greece no foot.",
+  "order.i": "Two large scrolls and no rows of leaves.",
+  "order.c": "A tall bell of leaves; any curls at the corners are small.",
+  "order.o": "Large scrolls and rows of leaves on one capital.",
+  "order.r1": "No foot and sharp ridges: Greek Doric.",
+  "order.r2": "Cushion and slab are the plain capital.",
+  "order.r3": "Bars and panels in turn belong to a Doric frieze.",
+  "order.r4": "The thick, short build is typical.",
+  "order.r5": "Twenty hollows with sharp edges are the usual Greek number.",
+  "order.r6": "The lowest story carries the plainest order.",
+  "order.r7": "Bowl and tile are cushion and slab.",
+  "order.r8": "Outside, the Parthenon follows this order.",
+  "order.r9": "Two curls and no leaves.",
+  "order.r10": "The capital has a front and a side.",
+  "order.r11": "Flat strips between the hollows, and curls.",
+  "order.r12": "The “horns” are the scrolls.",
+  "order.r13": "Curls without leaves.",
+  "order.r14": "Only a capital with a front and a side has this trouble.",
+  "order.r15": "Scrolls rule; a band of flowers is no bell of leaves.",
+  "order.r16": "The middle story carries this order.",
+  "order.r17": "Leaves cover the bell, and the curls stay thin.",
+  "order.r18": "The tale explains the leafy capital.",
+  "order.r19": "Leaves on all sides, and no front.",
+  "order.r20": "The porch has leafy capitals with small curls.",
+  "order.r21": "This is the capital that Jefferson did not copy.",
+  "order.r22": "The upper row of half columns carries leaves.",
+  "order.r23": "The monument of Lysicrates is known for this.",
+  "order.r24": "A tall bell, leaves and stalks.",
+  "order.r25": "Leaves and large scrolls together.",
+  "order.r26": "Two capitals in one.",
+  "order.r27": "This arch is a well-known early case.",
+  "order.r28": "A mixture of leaves and large curls.",
+  "order.r29": "The large scrolls change the answer.",
+  "order.r30": "The rows of leaves change the answer.",
+  "order.r31": "Four fat curls over leaves.",
+  "order.r32": "It joins scrolls and leaves.",
+  "measure.i1": "How tall is the column?",
+  "measure.i1.why": "6 times 1.5 is 9.",
+  "measure.i2": "How tall is the column?",
+  "measure.i2.why": "8 times 1.5 is 12.",
+  "measure.i3": "How tall is the column?",
+  "measure.i3.why": "10 times 0.5 is 5.",
+  "measure.i4": "Which order do its proportions suggest?",
+  "measure.i4.why": "12 divided by 2 is 6. Check the capital as well, for ratios varied.",
+  "measure.i5": "Which order do its proportions suggest?",
+  "measure.i5.why": "8 divided by 0.8 is 10.",
+  "measure.i6": "Which one is wider at the foot?",
+  "measure.i6.why": "The same height divided by a smaller number gives more width.",
+  "measure.i7": "What happens to the height of the column?",
+  "measure.i7.why": "The width at the foot is the unit. All parts grow with it.",
+  "measure.i8": "How many columns stand round the outside?",
+  "measure.i8.why": "8 + 8 + 17 + 17 is 50. The four corners were counted twice, so 46.",
+  "measure.i9": "What does this show?",
+  "measure.i9.why": "The orders were habits that builders improved, not laws from the start.",
+  "measure.i10": "What trend do you see?",
+  "measure.i10.why": "Measured columns show it better than any book of rules.",
+  "measure.i11": "What can his book not tell us directly?",
+  "measure.i11.why": "He knew older books that are lost. Still, he was no witness.",
+  "measure.i12": "What carries most of the weight?",
+  "measure.i12.why": "Here the orders give the wall a rhythm. Elsewhere columns really carry the roof.",
+  "measure.i13": "Which fact calls for a “mostly”?",
+  "measure.i13.why": "A frieze without bars and panels is an Ionic habit. The builders mixed.",
+  "measure.i14": "What does this rule out?",
+  "measure.i14.why": "The choice was open. Site, use and taste could all play a part.",
+  "measure.i15": "How should you use this today?",
+  "measure.i15.why": "It tells how he thought about proportion. It is no fact about columns or people.",
+  "measure.i16": "What is the best way to pass it on?",
+  "measure.i16.why": "It may be a pretty invention. Leafy tops were known in Egypt long before.",
+  "measure.i17": "Which sentence is careful?",
+  "measure.i17.why": "There are several ideas: the eye, the look of strength, plain habit.",
+  "measure.i18": "What did this do for certain?",
+  "measure.i18.why": "Water runs down a curve. What it did for the eye is still discussed.",
+  "measure.i19": "How sure is this?",
+  "measure.i19.why": "Shape and ancient writers speak for it. Finds are missing.",
+  "measure.i20": "It is hardly Greek Doric. Which clue tells you?",
+  "measure.i20.why": "Greek Doric had none. Romans added one, and called the plainest kind Tuscan.",
+  "measure.i21": "What are they doing?",
+  "measure.i21.why": "They hold nothing. They borrow the look of old and rich buildings.",
+  "measure.i22": "Where does this help a builder?",
+  "measure.i22.why": "Both streets see a front. The Ionic one needs a special corner piece.",
+  "measure.i23": "Which case tests this?",
+  "measure.i23.why": "Meaning comes from place and use as well. One such case breaks “every”.",
+  "measure.i24": "What follows?",
+  "measure.i24.why": "Paint on capitals and friezes is well proved. How much was painted is studied piece by piece.",
+  "measure.i25": "What is a fair label for the one in London?",
+  "measure.i25.why": "Lord Elgin’s men took it in the early 1800s. A label can say this without a shout.",
+  "measure.i26": "You measure ten Roman ruins. The numbers never match quite. What is likely?",
+  "measure.i26.why": "Writers liked order. Builders followed site, stone and money.",
+  "measure.i27": "What do the holes suggest?",
+  "measure.i27.why": "Columns were stacked. Remains of wooden pegs have been found in such holes.",
+  "measure.i28": "What can you say?",
+  "measure.i28.why": "Ionic, Corinthian and Composite shafts look alike below. The top decides.",
+  "measure.i29": "Which question should come first for each?",
+  "measure.i29.why": "The same column could speak of a republic, a king or an empire.",
+  "measure.i30": "Corinthian or Composite: what do you need?",
+  "measure.i30.why": "Large scrolls would sit there. Without it the question stays open."
+ }
+}

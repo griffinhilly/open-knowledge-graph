@@ -1,0 +1,926 @@
+{
+ "topic": "circle-basics",
+ "learner": "self",
+ "understand": {
+  "all": "a circle is the set of all points at one fixed distance, the radius r, from the center",
+  "dia": "the diameter d goes from side to side through the center: d = 2r; it is the longest chord",
+  "chord": "a chord joins two points of the circle; the diameter is a chord through the center",
+  "pi": "around / across is the same for every circle, π, about 3.14; so C = πd = 2πr",
+  "area": "A = πr²; the space inside belongs to the disk, not to the line",
+  "arc": "an arc is a piece of the circle, a sector a slice between two radii, a tangent touches the circle in one point only"
+ },
+ "can": {
+  "place": {
+   "claim": "recognize",
+   "does": "tells from the distance whether a point lies inside, on or outside a circle"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "names the parts of a circle, works with radius, chord, circumference and area, finds slips"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "draws circles with a string or a strip and checks the fixed distance"
+  }
+ },
+ "errors": {
+  "takes-inside-for-on": {
+   "looks": "takes a point inside for a point on the circle",
+   "suggests": "the circle is only the line; every point on it is exactly r away",
+   "next": "how far is the point from the center?"
+  },
+  "uses-the-diameter-as-the-limit": {
+   "looks": "compares the distance with the diameter",
+   "suggests": "the edge is one radius from the center",
+   "next": "what is half of the diameter?"
+  },
+  "adds-the-two-steps": {
+   "looks": "adds the steps across and up to get the distance",
+   "suggests": "the straight way is shorter; use a² + b²",
+   "next": "what is the square of the distance?"
+  },
+  "calls-every-chord-a-diameter": {
+   "looks": "takes any line across for a diameter",
+   "suggests": "only a chord through the center is one",
+   "next": "does it go through the center?"
+  },
+  "mixes-up-the-parts": {
+   "looks": "mixes up two words for parts of a circle",
+   "suggests": "the words tell where a line begins and ends",
+   "next": "where are its two ends?"
+  },
+  "squares-instead-of-doubling": {
+   "looks": "multiplies the radius by itself where it should be doubled",
+   "suggests": "the diameter is two radii laid end to end",
+   "next": "how many radii fit across the circle?"
+  },
+  "subtracts-before-squaring": {
+   "looks": "takes the difference of the radii and squares it",
+   "suggests": "a ring is the large disk minus the small disk",
+   "next": "what is the area of each disk alone?"
+  },
+  "thinks-pi-depends-on-the-size": {
+   "looks": "thinks a larger circle has another π",
+   "suggests": "around divided by across is the same for all circles",
+   "next": "what changes when the circle grows?"
+  },
+  "halves-where-double-fits": {
+   "looks": "halves where the double is right",
+   "suggests": "the answer must be larger than the given number",
+   "next": "should it be larger or smaller?"
+  },
+  "doubles-where-half-fits": {
+   "looks": "doubles where half is right",
+   "suggests": "the answer must be smaller than the given number",
+   "next": "should it be larger or smaller?"
+  },
+  "doubles-without-reason": {
+   "looks": "doubles a number that should stay",
+   "suggests": "nothing here is there twice",
+   "next": "what does the drawing or the sentence say about the two lengths?"
+  },
+  "takes-180-for-the-whole-turn": {
+   "looks": "counts with 180° where the whole turn is meant",
+   "suggests": "a full turn has 360°",
+   "next": "how many degrees has a whole circle?"
+  },
+  "takes-nearly-for-exactly": {
+   "looks": "takes nearly right for exactly right",
+   "suggests": "close is not equal",
+   "next": "what is the exact value?"
+  },
+  "takes-half-twice": {
+   "looks": "takes half two times",
+   "suggests": "one half is enough here",
+   "next": "what is cut in half, and how often?"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "points to a later line",
+   "suggests": "a later line only carries the mistake on",
+   "next": "check the lines from the top, one by one"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "points to a line that follows from the one above",
+   "suggests": "may not have checked each line by itself",
+   "next": "does this line follow from the one above it?"
+  },
+  "gives-another-number-from-the-story": {
+   "looks": "gives a number from the question that was not asked for",
+   "suggests": "may have stopped at the first number that fits",
+   "next": "read the question again and name its unit"
+  },
+  "may-be-guessing": {
+   "looks": "takes an answer that nothing in the question points to",
+   "suggests": "may be a guess",
+   "next": "say in your own words what is asked"
+  }
+ },
+ "tasks": [
+  {
+   "id": "inside-on-outside",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "groups": {
+     "in": "inside the circle",
+     "on": "on the circle",
+     "out": "outside the circle"
+    },
+    "ask": "where",
+    "items": [
+     {
+      "g": "on",
+      "t": "center (0, 0), radius 5, point (3, 4)",
+      "e": {
+       "in": "takes-inside-for-on",
+       "out": "adds-the-two-steps"
+      },
+      "w": "w1"
+     },
+     {
+      "g": "on",
+      "t": "center (0, 0), radius 10, point (−6, 8)",
+      "e": {
+       "in": "takes-inside-for-on",
+       "out": "adds-the-two-steps"
+      },
+      "w": "w2"
+     },
+     {
+      "g": "on",
+      "t": "center (0, 0), radius 13, point (5, −12)",
+      "e": {
+       "in": "takes-inside-for-on",
+       "out": "adds-the-two-steps"
+      },
+      "w": "w3"
+     },
+     {
+      "g": "on",
+      "t": "center (1, 2), radius 5, point (5, 5)",
+      "e": {
+       "in": "takes-inside-for-on",
+       "out": "adds-the-two-steps"
+      },
+      "w": "w4"
+     },
+     {
+      "g": "on",
+      "t": "center (2, −1), radius 5, point (−1, 3)",
+      "e": {
+       "in": "takes-inside-for-on",
+       "out": "adds-the-two-steps"
+      },
+      "w": "w5"
+     },
+     {
+      "g": "on",
+      "t": "center (−3, 1), radius 10, point (5, 7)",
+      "e": {
+       "in": "takes-inside-for-on",
+       "out": "adds-the-two-steps"
+      },
+      "w": "w6"
+     },
+     {
+      "g": "on",
+      "t": "center (4, 4), radius 3, point (4, 7)",
+      "e": {
+       "in": "takes-inside-for-on",
+       "out": "may-be-guessing"
+      },
+      "w": "w7"
+     },
+     {
+      "g": "in",
+      "t": "center (0, 0), radius 5, point (3, 3)",
+      "e": {
+       "on": "takes-inside-for-on",
+       "out": "adds-the-two-steps"
+      },
+      "w": "w8"
+     },
+     {
+      "g": "in",
+      "t": "center (0, 0), radius 7, point (4, 5)",
+      "e": {
+       "on": "takes-inside-for-on",
+       "out": "adds-the-two-steps"
+      },
+      "w": "w9"
+     },
+     {
+      "g": "in",
+      "t": "center (0, 0), radius 10, point (7, 7)",
+      "e": {
+       "on": "takes-inside-for-on",
+       "out": "adds-the-two-steps"
+      },
+      "w": "w10"
+     },
+     {
+      "g": "in",
+      "t": "center (1, 1), radius 5, point (4, 4)",
+      "e": {
+       "on": "takes-inside-for-on",
+       "out": "adds-the-two-steps"
+      },
+      "w": "w11"
+     },
+     {
+      "g": "in",
+      "t": "center (2, 0), radius 6, point (−2, 4)",
+      "e": {
+       "on": "takes-inside-for-on",
+       "out": "adds-the-two-steps"
+      },
+      "w": "w12"
+     },
+     {
+      "g": "in",
+      "t": "center (−1, −2), radius 4, point (1, 1)",
+      "e": {
+       "on": "takes-inside-for-on",
+       "out": "adds-the-two-steps"
+      },
+      "w": "w13"
+     },
+     {
+      "g": "in",
+      "t": "center (5, 3), radius 4, point (2, 3)",
+      "e": {
+       "on": "takes-inside-for-on",
+       "out": "may-be-guessing"
+      },
+      "w": "w14"
+     },
+     {
+      "g": "out",
+      "t": "center (0, 0), radius 5, point (4, 4)",
+      "e": {
+       "in": "may-be-guessing",
+       "on": "may-be-guessing"
+      },
+      "w": "w15"
+     },
+     {
+      "g": "out",
+      "t": "center (0, 0), radius 4, point (3, 3)",
+      "e": {
+       "in": "may-be-guessing",
+       "on": "may-be-guessing"
+      },
+      "w": "w16"
+     },
+     {
+      "g": "out",
+      "t": "center (0, 0), radius 7, point (−5, 5)",
+      "e": {
+       "in": "may-be-guessing",
+       "on": "may-be-guessing"
+      },
+      "w": "w17"
+     },
+     {
+      "g": "out",
+      "t": "center (1, 2), radius 5, point (4, 7)",
+      "e": {
+       "in": "may-be-guessing",
+       "on": "may-be-guessing"
+      },
+      "w": "w18"
+     },
+     {
+      "g": "out",
+      "t": "center (2, −1), radius 6, point (−3, 3)",
+      "e": {
+       "in": "may-be-guessing",
+       "on": "may-be-guessing"
+      },
+      "w": "w19"
+     },
+     {
+      "g": "out",
+      "t": "center (−3, 1), radius 3, point (−1, 4)",
+      "e": {
+       "in": "may-be-guessing",
+       "on": "may-be-guessing"
+      },
+      "w": "w20"
+     },
+     {
+      "g": "out",
+      "t": "center (0, 6), radius 5, point (0, 0)",
+      "e": {
+       "in": "may-be-guessing",
+       "on": "may-be-guessing"
+      },
+      "w": "w21"
+     },
+     {
+      "g": "on",
+      "t": "center (0, 0), diameter 10, point (−4, 3)",
+      "e": {
+       "in": "uses-the-diameter-as-the-limit",
+       "out": "adds-the-two-steps"
+      },
+      "w": "w22"
+     },
+     {
+      "g": "out",
+      "t": "center (0, 0), diameter 10, point (6, 5)",
+      "e": {
+       "in": "uses-the-diameter-as-the-limit",
+       "on": "may-be-guessing"
+      },
+      "w": "w23"
+     },
+     {
+      "g": "in",
+      "t": "center (0, 0), diameter 10, point (2, 4)",
+      "e": {
+       "on": "takes-inside-for-on",
+       "out": "adds-the-two-steps"
+      },
+      "w": "w24"
+     },
+     {
+      "g": "on",
+      "t": "diameter 12 cm, the point is 6 cm from the center",
+      "e": {
+       "in": "uses-the-diameter-as-the-limit",
+       "out": "may-be-guessing"
+      },
+      "w": "w25"
+     },
+     {
+      "g": "on",
+      "t": "diameter 9 cm, the point is 4.5 cm from the center",
+      "e": {
+       "in": "uses-the-diameter-as-the-limit",
+       "out": "may-be-guessing"
+      },
+      "w": "w26"
+     },
+     {
+      "g": "on",
+      "t": "radius 8 cm, the point is 8 cm from the center",
+      "e": {
+       "in": "takes-inside-for-on",
+       "out": "may-be-guessing"
+      },
+      "w": "w27"
+     },
+     {
+      "g": "on",
+      "t": "diameter 5 cm, the point is 2.5 cm from the center",
+      "e": {
+       "in": "uses-the-diameter-as-the-limit",
+       "out": "may-be-guessing"
+      },
+      "w": "w28"
+     },
+     {
+      "g": "in",
+      "t": "radius 7 cm, the point is 6.9 cm from the center",
+      "e": {
+       "on": "takes-inside-for-on",
+       "out": "may-be-guessing"
+      },
+      "w": "w29"
+     },
+     {
+      "g": "in",
+      "t": "diameter 10 cm, the point is 3 cm from the center",
+      "e": {
+       "on": "takes-inside-for-on",
+       "out": "may-be-guessing"
+      },
+      "w": "w30"
+     },
+     {
+      "g": "in",
+      "t": "radius 9 cm, the point is 1 cm from the center",
+      "e": {
+       "on": "takes-inside-for-on",
+       "out": "may-be-guessing"
+      },
+      "w": "w31"
+     },
+     {
+      "g": "in",
+      "t": "diameter 12 cm, the point is 5.5 cm from the center",
+      "e": {
+       "on": "takes-inside-for-on",
+       "out": "may-be-guessing"
+      },
+      "w": "w32"
+     },
+     {
+      "g": "out",
+      "t": "diameter 10 cm, the point is 7 cm from the center",
+      "e": {
+       "in": "uses-the-diameter-as-the-limit",
+       "on": "may-be-guessing"
+      },
+      "w": "w33"
+     },
+     {
+      "g": "out",
+      "t": "diameter 12 cm, the point is 10 cm from the center",
+      "e": {
+       "in": "uses-the-diameter-as-the-limit",
+       "on": "may-be-guessing"
+      },
+      "w": "w34"
+     },
+     {
+      "g": "out",
+      "t": "radius 4 cm, the point is 4.1 cm from the center",
+      "e": {
+       "in": "may-be-guessing",
+       "on": "may-be-guessing"
+      },
+      "w": "w35"
+     },
+     {
+      "g": "out",
+      "t": "diameter 18 cm, the point is 12 cm from the center",
+      "e": {
+       "in": "uses-the-diameter-as-the-limit",
+       "on": "may-be-guessing"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "around-the-center",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "circ",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The radius of a circle is 7 cm.",
+      "a": "14 cm",
+      "no": {
+       "3.5 cm": "halves-where-double-fits",
+       "49 cm": "squares-instead-of-doubling"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A round table is 120 cm across.",
+      "a": "60 cm",
+      "no": {
+       "240 cm": "doubles-where-half-fits",
+       "377 cm": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The radius of a circle is 5 cm.",
+      "a": "10π cm",
+      "no": {
+       "25π cm": "mixes-up-area-and-circumference",
+       "5π cm": "forgets-to-double"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The radius of a circle is 5 cm.",
+      "a": "25π square cm",
+      "no": {
+       "10π square cm": "mixes-up-area-and-circumference",
+       "100π square cm": "takes-the-diameter-for-the-radius"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The diameter of a circle is 8 cm.",
+      "a": "16π square cm",
+      "no": {
+       "64π square cm": "takes-the-diameter-for-the-radius",
+       "8π square cm": "mixes-up-area-and-circumference"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The distance around a circle is 30π cm.",
+      "a": "15 cm",
+      "no": {
+       "30 cm": "takes-the-diameter-for-the-radius",
+       "60 cm": "doubles-where-half-fits"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The area of a circle is 49π square cm.",
+      "a": "7 cm",
+      "no": {
+       "24.5 cm": "halves-instead-of-taking-the-root",
+       "14 cm": "takes-the-diameter-for-the-radius"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The radius of a circle is doubled.",
+      "a": "It doubles.",
+      "no": {
+       "It becomes 4 times as long.": "mixes-up-area-and-circumference",
+       "It stays the same.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The radius of a circle is doubled.",
+      "a": "It becomes 4 times as large.",
+      "no": {
+       "It doubles.": "scales-the-area-like-a-length",
+       "It becomes 8 times as large.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A small plate and a large plate are measured: around ÷ across.",
+      "a": "about 3.14 for both",
+      "no": {
+       "a larger number for the large plate": "thinks-pi-depends-on-the-size",
+       "a smaller number for the large plate": "thinks-pi-depends-on-the-size"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A chord is 9 cm long and passes through the center.",
+      "a": "4.5 cm",
+      "no": {
+       "9 cm": "takes-the-diameter-for-the-radius",
+       "18 cm": "doubles-where-half-fits"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A chord is 9 cm long and does not pass through the center.",
+      "a": "It is longer than 9 cm.",
+      "no": {
+       "It is exactly 9 cm.": "calls-every-chord-a-diameter",
+       "It is shorter than 9 cm.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A circle has a radius of 6 cm.",
+      "a": "13 cm",
+      "no": {
+       "12 cm": "takes-the-radius-for-the-diameter",
+       "1 cm": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A line touches a circle in just one point and does not enter it.",
+      "a": "a tangent",
+      "no": {
+       "a chord": "mixes-up-the-parts",
+       "a radius": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A pizza slice: two straight edges from the center and a piece of crust.",
+      "a": "a sector",
+      "no": {
+       "an arc": "mixes-up-the-parts",
+       "a chord": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The crust of one pizza slice",
+      "a": "an arc",
+      "no": {
+       "a tangent": "mixes-up-the-parts",
+       "a sector": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A segment goes from the center to a point on the circle.",
+      "a": "a radius",
+      "no": {
+       "a diameter": "takes-the-radius-for-the-diameter",
+       "a chord": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "All radii of one circle",
+      "a": "All have the same length.",
+      "no": {
+       "The ones going up are longer.": "may-be-guessing",
+       "Only opposite ones are equal.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A goat is tied to a post by a 4 m rope on flat grass.",
+      "a": "the whole inside of a circle, radius 4 m",
+      "no": {
+       "only the line of a circle, radius 4 m": "takes-inside-for-on",
+       "the whole inside of a circle, diameter 4 m": "takes-the-diameter-for-the-radius"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two circles have the same center, with radius 3 cm and radius 5 cm.",
+      "a": "2 cm",
+      "no": {
+       "8 cm": "adds-instead-of-subtracting",
+       "4 cm": "doubles-without-reason"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two circles have the same center, with radius 3 and radius 5.",
+      "a": "16π",
+      "no": {
+       "4π": "subtracts-before-squaring",
+       "34π": "adds-instead-of-subtracting"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A wheel has a diameter of 50 cm. It rolls once around.",
+      "a": "157 cm",
+      "no": {
+       "50 cm": "gives-another-number-from-the-story",
+       "79 cm": "forgets-to-double"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Six equal slices make a pie.",
+      "a": "60°",
+      "no": {
+       "30°": "takes-180-for-the-whole-turn",
+       "6°": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line 1: diameter 10\nLine 2: A = π · 10²\nLine 3: A = 100π",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "takes-the-diameter-for-the-radius"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Line 1: radius 4\nLine 2: C = π · 4²\nLine 3: C = 16π",
+      "a": "in line 2",
+      "no": {
+       "in line 3": "finds-the-slip-too-late",
+       "Nothing is wrong.": "mixes-up-area-and-circumference"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Line 1: distance around 12π\nLine 2: d = 12\nLine 3: r = 24",
+      "a": "in line 3",
+      "no": {
+       "in line 2": "finds-the-wrong-slip",
+       "Nothing is wrong.": "doubles-where-half-fits"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "3.14 and π",
+      "a": "3.14 is a rounded value of π.",
+      "no": {
+       "Both are exactly the same.": "takes-nearly-for-exactly",
+       "π is 3.14 only for small circles.": "thinks-pi-depends-on-the-size"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A point is 6 cm from the center of a circle with diameter 10 cm.",
+      "a": "outside",
+      "no": {
+       "inside": "uses-the-diameter-as-the-limit",
+       "on the circle": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A square with side 10 cm. The largest circle in it touches all four sides.",
+      "a": "5 cm",
+      "no": {
+       "10 cm": "takes-the-diameter-for-the-radius",
+       "2.5 cm": "takes-half-twice"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You only know one point of a circle and its center.",
+      "a": "yes, the distance between them is the radius",
+      "no": {
+       "no, you need three points": "may-be-guessing",
+       "no, you need the area too": "may-be-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "circle-without-a-compass",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "5",
+      "d": "10",
+      "c": "31",
+      "h": "8",
+      "k": "3"
+     },
+     {
+      "r": "6",
+      "d": "12",
+      "c": "38",
+      "h": "10",
+      "k": "3.3"
+     },
+     {
+      "r": "7",
+      "d": "14",
+      "c": "44",
+      "h": "12",
+      "k": "3.6"
+     },
+     {
+      "r": "4",
+      "d": "8",
+      "c": "25",
+      "h": "6",
+      "k": "2.6"
+     }
+    ]
+   },
+   "materials": "a strip of cardboard about 15 cm long, two pencils, paper, a ruler, string",
+   "setup": "make two holes in the strip with a pencil point, {r} cm apart; hold one pencil still in the first hole, draw with the other",
+   "ask": "draw the circle; mark five points on it and measure each distance from the center: what do you find? | draw a diameter ({d} cm), a chord of {h} cm that misses the center, and a tangent | lay a string around the circle and measure it (about {c} cm); divide by the diameter | mark one point inside and one outside; say how you can tell without looking at the line | how far is the chord from the center? (about {k} cm) | write the definition of a circle in your own words; use the word distance",
+   "watch": [
+    {
+     "see": "the line does not close",
+     "means": "the still pencil moved",
+     "next": "hold it upright and turn the paper instead"
+    },
+    {
+     "see": "around ÷ across is not near 3.1",
+     "means": "the string slipped or was pulled long",
+     "next": "lay it down piece by piece, or take a larger round thing"
+    },
+    {
+     "see": "“a circle is a round shape”",
+     "means": "an egg shape is round too",
+     "next": "which distance is the same for every point?"
+    },
+    {
+     "see": "the chord goes through the center",
+     "means": "then it is the diameter, the longest one",
+     "next": "move it aside until it measures {h} cm"
+    }
+   ],
+   "safety": "make the holes on a table, with the point away from your hand"
+  }
+ ],
+ "left_out": {
+  "reading radius, diameter or chord off a drawing": "no generator form; named in the report",
+  "the equation of a circle": "later topic"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Circular_arc"
+ ],
+ "lines": {
+  "where": "Where does the point lie?",
+  "where.in": "Its distance from the center is smaller than the radius.",
+  "where.on": "Its distance from the center is exactly the radius.",
+  "where.out": "Its distance from the center is larger than the radius.",
+  "where.w1": "3 across and 4 up or down: 9 + 16 = 25. The radius times itself is 25.",
+  "where.w2": "6 across and 8 up or down: 36 + 64 = 100. The radius times itself is 100.",
+  "where.w3": "5 across and 12 up or down: 25 + 144 = 169. The radius times itself is 169.",
+  "where.w4": "4 across and 3 up or down: 16 + 9 = 25. The radius times itself is 25.",
+  "where.w5": "3 across and 4 up or down: 9 + 16 = 25. The radius times itself is 25.",
+  "where.w6": "8 across and 6 up or down: 64 + 36 = 100. The radius times itself is 100.",
+  "where.w7": "The distance is 3, the radius 3.",
+  "where.w8": "3 across and 3 up or down: 9 + 9 = 18. The radius times itself is 25.",
+  "where.w9": "4 across and 5 up or down: 16 + 25 = 41. The radius times itself is 49.",
+  "where.w10": "7 across and 7 up or down: 49 + 49 = 98. The radius times itself is 100.",
+  "where.w11": "3 across and 3 up or down: 9 + 9 = 18. The radius times itself is 25.",
+  "where.w12": "4 across and 4 up or down: 16 + 16 = 32. The radius times itself is 36.",
+  "where.w13": "2 across and 3 up or down: 4 + 9 = 13. The radius times itself is 16.",
+  "where.w14": "The distance is 3, the radius 4.",
+  "where.w15": "4 across and 4 up or down: 16 + 16 = 32. The radius times itself is 25.",
+  "where.w16": "3 across and 3 up or down: 9 + 9 = 18. The radius times itself is 16.",
+  "where.w17": "5 across and 5 up or down: 25 + 25 = 50. The radius times itself is 49.",
+  "where.w18": "3 across and 5 up or down: 9 + 25 = 34. The radius times itself is 25.",
+  "where.w19": "5 across and 4 up or down: 25 + 16 = 41. The radius times itself is 36.",
+  "where.w20": "2 across and 3 up or down: 4 + 9 = 13. The radius times itself is 9.",
+  "where.w21": "The distance is 6, the radius 5.",
+  "where.w22": "4 across and 3 up or down: 16 + 9 = 25. The radius times itself is 25.",
+  "where.w23": "6 across and 5 up or down: 36 + 25 = 61. The radius times itself is 25.",
+  "where.w24": "2 across and 4 up or down: 4 + 16 = 20. The radius times itself is 25.",
+  "where.w25": "Half of 12 is 6, the radius. 6 equals 6.",
+  "where.w26": "Half of 9 is 4.5, the radius. 4.5 equals 4.5.",
+  "where.w27": "8 equals 8.",
+  "where.w28": "Half of 5 is 2.5, the radius. 2.5 equals 2.5.",
+  "where.w29": "6.9 is less than 7.",
+  "where.w30": "Half of 10 is 5, the radius. 3 is less than 5.",
+  "where.w31": "1 is less than 9.",
+  "where.w32": "Half of 12 is 6, the radius. 5.5 is less than 6.",
+  "where.w33": "Half of 10 is 5, the radius. 7 is more than 5.",
+  "where.w34": "Half of 12 is 6, the radius. 10 is more than 6.",
+  "where.w35": "4.1 is more than 4.",
+  "where.w36": "Half of 18 is 9, the radius. 12 is more than 9.",
+  "circ.i1": "How long is its diameter?",
+  "circ.i1.why": "The diameter is two radii in one line.",
+  "circ.i2": "How long is its radius?",
+  "circ.i2.why": "Across is the diameter. Half of it is the radius.",
+  "circ.i3": "How far around is it, in terms of π?",
+  "circ.i3.why": "C = 2 · π · 5.",
+  "circ.i4": "How large is its area, in terms of π?",
+  "circ.i4.why": "A = π · 5 · 5.",
+  "circ.i5": "How large is its area, in terms of π?",
+  "circ.i5.why": "The radius is 4, and 4 · 4 = 16.",
+  "circ.i6": "How long is its radius?",
+  "circ.i6.why": "30π = 2 · π · r, so r = 15.",
+  "circ.i7": "How long is its radius?",
+  "circ.i7.why": "r · r = 49.",
+  "circ.i8": "What happens to the distance around it?",
+  "circ.i8.why": "C = 2πr has r as a single factor.",
+  "circ.i9": "What happens to its area?",
+  "circ.i9.why": "2r · 2r = 4 · r · r.",
+  "circ.i10": "What do you find?",
+  "circ.i10.why": "All circles have the same shape, so the ratio is always π.",
+  "circ.i11": "How long is the radius?",
+  "circ.i11.why": "A chord through the center is a diameter.",
+  "circ.i12": "What do you know about the diameter?",
+  "circ.i12.why": "The diameter is the longest chord.",
+  "circ.i13": "Which length can no chord have?",
+  "circ.i13.why": "No chord is longer than the diameter, 12 cm.",
+  "circ.i14": "What is it called?",
+  "circ.i14.why": "A chord has two points on the circle.",
+  "circ.i15": "What is its shape called?",
+  "circ.i15.why": "The crust alone would be the arc.",
+  "circ.i16": "Which part of the circle is it like?",
+  "circ.i16.why": "An arc is a piece of the line of the circle.",
+  "circ.i17": "What is it?",
+  "circ.i17.why": "A chord has both ends on the circle.",
+  "circ.i18": "What is true of them?",
+  "circ.i18.why": "That is what makes it a circle.",
+  "circ.i19": "Which shape can it graze?",
+  "circ.i19.why": "It reaches every point that is 4 m or less from the post.",
+  "circ.i20": "How wide is the ring between them?",
+  "circ.i20.why": "5 − 3 = 2.",
+  "circ.i21": "How large is the ring between them, in terms of π?",
+  "circ.i21.why": "25π − 9π.",
+  "circ.i22": "About how far does it go?",
+  "circ.i22.why": "π · 50 is about 157.",
+  "circ.i23": "How large is the angle of each slice at the center?",
+  "circ.i23.why": "360 ÷ 6 = 60.",
+  "circ.i24": "Where is the first mistake?",
+  "circ.i24.why": "The radius is 5, so A = 25π.",
+  "circ.i25": "Where is the first mistake?",
+  "circ.i25.why": "That is the area. C = 2 · π · 4 = 8π.",
+  "circ.i26": "Where is the first mistake?",
+  "circ.i26.why": "The radius is half of 12: 6.",
+  "circ.i27": "What is true?",
+  "circ.i27.why": "π = 3.14159… goes on without end.",
+  "circ.i28": "Where is it?",
+  "circ.i28.why": "The radius is 5 cm, and 6 is more.",
+  "circ.i29": "How long is its radius?",
+  "circ.i29.why": "Its diameter is as long as the side.",
+  "circ.i30": "Is the circle fixed?",
+  "circ.i30.why": "Center and radius fix a circle."
+ }
+}

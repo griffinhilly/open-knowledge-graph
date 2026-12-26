@@ -17,62 +17,84 @@ status: validated
 # Bacterial Growth and Reproduction
 
 ## Core Idea
-Bacteria reproduce asexually through binary fission — a single cell duplicates its DNA, elongates, and divides into two genetically identical daughter cells. Population growth follows a predictable four-phase curve: the lag phase (adaptation, no division), the log (exponential) phase (rapid, constant-rate division), the stationary phase (growth rate equals death rate as nutrients deplete), and the death phase (cells die faster than they divide). Doubling time — the time required for a population to double — varies enormously by species and conditions, from ~20 minutes for E. coli under ideal lab conditions to days or weeks for slow-growing species like Mycobacterium tuberculosis.
+A bacterium grows, copies its DNA and splits into two. This splitting is called binary fission. So the number doubles in equal times: 1, 2, 4, 8, 16. In a closed vessel growth has four phases: getting ready, doubling, steady and dying off. In the best conditions some kinds double in 20 minutes, while others need many hours or days.
 
 ## How It's Best Learned
-Plot actual growth data on both linear and semi-log graphs so students can see why the log phase appears as a straight line on a semi-log plot. Have students calculate doubling time from real datasets using the formula t_d = t × ln(2) / ln(N_t / N_0). Connect each growth phase to what's happening at the cellular level — why do cells "lag" before dividing? What resource limits trigger the stationary phase? Lab exercises growing bacteria on agar plates and counting colonies at intervals make the abstract curve tangible.
+Work on paper, alone or with any partner.
+
+1. Draw a square of 16 by 16 boxes on squared paper.
+2. Mark 1 box for 1 cell. In each round, double the number of marked boxes.
+3. Make a table of rounds and cells. Write a guess before each round, then mark the boxes and check it.
+4. Note when the square is half full. It happens one round before the end.
+5. Draw the curve of cells against rounds. Then go on: food runs out, so the line turns flat and later falls. Write the four phases beside it.
+6. If you get stuck, write the row 1, 2, 4, 8 with the time beside each number.
+
+Use paper only. Do not grow bacteria at home, not on food and not in a dish.
 
 ## Common Misconceptions
-- Thinking binary fission is the same as mitosis — fission is simpler, with no spindle apparatus or defined chromosome condensation.
-- Assuming bacteria always grow exponentially — real populations hit resource limits and enter stationary or death phases.
-- Confusing generation time with the time for a single cell to divide — generation time is a population-level average.
-- Believing the lag phase means nothing is happening — cells are actively synthesizing enzymes and adapting to the medium.
+- “Bacteria grow by one each time.” Every cell splits, so the number doubles.
+- “They go on doubling for ever.” Food runs out and waste piles up.
+- “In the first phase nothing happens.” The cells are making what they need.
+- “In the steady phase nobody splits.” As many cells are added as die.
+- “It is the same as cell division in animals.” It is simpler: a bacterium has no nucleus and no spindle.
+- “After half the time the vessel is half full.” It is half full one doubling before the end.
 
 ## Questions
 
 ```yaml
-- question: "A culture of E. coli is treated with penicillin, which inhibits cell wall synthesis during division. At which growth phase would penicillin be MOST effective at killing the bacteria?"
+- question: "Penicillin keeps bacteria from building new cell walls. In which phase does it hit them hardest?"
   type: multiple-choice
   options:
-    - "Lag phase, because cells are most vulnerable when adapting to a new environment"
-    - "Log phase, because cells are actively dividing and building new cell walls"
-    - "Stationary phase, because the equal death rate means defenses are lowered"
-    - "Death phase, because cells are already dying and resistance is minimal"
+    - "getting ready"
+    - "doubling"
+    - "steady"
+    - "dying off"
   answer: 1
-  explanation: "Penicillin works by disrupting cell wall synthesis — a process that only occurs during active cell division. Cells in the log phase are dividing as rapidly as possible, making them maximally vulnerable to any drug targeting the division process. Stationary-phase and death-phase cells are largely not dividing, so their cell walls are not being actively synthesized, and many develop stress-response mechanisms that confer resistance. The lag phase is also wrong: cells are not yet dividing, so there is no cell wall synthesis to disrupt."
+  explanation: "Cells that split all the time must build new walls all the time. So the doubling phase is hit hardest."
 
-- question: "A student plots bacterial population over time on a standard linear (arithmetic) graph. The log phase appears as an almost-vertical sweep upward. The student then re-plots the same data on a semi-logarithmic graph (log scale on the y-axis). What does the log phase look like on the semi-log graph?"
+- question: "A dish is full after 10 hours; the cells doubled every 20 minutes. When was it half full?"
   type: multiple-choice
   options:
-    - "A steep upward curve, even steeper than on the linear graph"
-    - "A flat horizontal line, because exponential growth is constant"
-    - "A straight diagonal line, because equal doublings produce equal log increments"
-    - "An S-shaped curve, reflecting the transition from lag to stationary phase"
+    - "after 5 hours"
+    - "after 8 hours 20 minutes"
+    - "after 9 hours 40 minutes"
+    - "after 9 hours 50 minutes"
   answer: 2
-  explanation: "Exponential growth means the population multiplies by a constant factor (doubling) in each equal time interval. On a log scale, multiplying by a constant factor corresponds to adding a constant amount to the log — so the log-transformed data plots as a straight line. The slope of that line is the growth rate constant. This is exactly why microbiologists prefer semi-log graphs for growth data: the log phase becomes a clean straight line, making the doubling time trivially readable from the slope. On a linear graph, exponential growth produces a curve so steep it is hard to analyze."
+  explanation: "The last doubling takes the dish from half to full, and that takes 20 minutes."
 
-- question: "During the lag phase, bacterial cells are not dividing and therefore are doing nothing metabolically significant."
+- question: "In the first phase the number hardly rises, so the cells are at rest."
   type: true-false
   answer: false
-  explanation: "This is a common misconception. The lag phase is characterized by an absence of division, but not an absence of activity. Cells are actively sensing their new environment, inducing the genes and synthesizing the enzymes needed to metabolize available nutrients, building up pools of ribosomes and other cellular machinery, and repairing damage. The duration of the lag phase depends on how different the new environment is from the old one — cells moved into identical fresh medium may have almost no lag, while cells transferred to a new carbon source must synthesize entirely new enzymes before growth can begin. The lag is a preparation phase, not a dormancy phase."
+  explanation: "They are making enzymes for the new food and mending damage. Then they begin to split."
 
-- question: "Binary fission in bacteria is essentially the same process as mitosis in eukaryotic cells, since both result in two genetically identical daughter cells."
+- question: "A bacterium needs no nucleus and no spindle in order to split."
   type: true-false
-  answer: false
-  explanation: "Although both processes produce two genetically identical daughter cells, the mechanisms are fundamentally different. Mitosis involves a mitotic spindle built from tubulin, condensed chromosomes, a nuclear envelope that breaks down and reforms, and a complex choreography of chromosome capture and segregation. Binary fission has none of these: bacteria have no nucleus, no spindle apparatus, and chromosomes do not condense. Instead, the replicated circular chromosomes attach to the cell membrane and are passively separated as the cell elongates. Fission is simpler, faster, and entirely different in its molecular machinery — the shared outcome (two identical cells) does not mean the processes are equivalent."
+  answer: true
+  explanation: "It copies its one ring of DNA, gets longer and builds a wall across the middle. Cells of animals and plants have a nucleus and need more steps."
 
-- question: "Why does exponential bacterial growth eventually stop, and what specifically characterizes the transition from log phase to stationary phase?"
+- question: "Why do bacteria in a closed flask stop increasing, although cells still split?"
   type: short-answer
-  answer: "Exponential growth cannot continue indefinitely because resources are finite. As the population grows, nutrients are consumed, toxic metabolic byproducts accumulate, and physical space may become limiting. The transition to stationary phase occurs when the growth rate (new cells produced per unit time) equals the death rate — total population holds constant, but both division and death continue at equal rates."
-  explanation: "The stationary phase is not a stable equilibrium in the sense of cells simply pausing — it is a dynamic balance of ongoing birth and death. Cells in stationary phase often activate stress-response pathways, form biofilms, or initiate sporulation. This matters practically: stationary-phase bacteria have fundamentally different physiology than log-phase bacteria, including different susceptibility to antibiotics, different gene expression patterns, and different surface properties. Understanding growth phases is therefore essential for microbiology applications from drug treatment to industrial fermentation."
+  answer: "Food runs out and waste piles up, so as many cells die as are added."
+  explanation: "This is the steady phase. When still more cells die than are added, the number falls."
 ```
 
 ## Explainer
 
-From your understanding of bacterial cell structure, you know that a bacterium is a self-contained unit with a chromosome, ribosomes, a cell membrane, and usually a cell wall. **Binary fission** is the process by which this single cell becomes two. The cell replicates its circular chromosome starting from a single origin of replication, and the two copies attach to different points on the cell membrane. As the cell elongates, the chromosomes are passively separated. A septum of new cell wall and membrane material grows inward at the cell's midpoint, eventually pinching the cell into two daughter cells. Unlike eukaryotic mitosis, there is no mitotic spindle, no nuclear envelope breakdown, and no condensed chromosomes — fission is a simpler, faster process that allows bacteria to divide with remarkable speed.
+One cell splits every 20 minutes and has all the food it needs. How many cells are there after 10 hours? Guess first.
 
-When you place bacteria into fresh growth medium and track population size over time, you observe the characteristic **bacterial growth curve** with four phases. During the **lag phase**, cells are not dividing — but they are far from idle. They are sensing their new environment, activating genes for metabolizing available nutrients, synthesizing the enzymes and ribosomes they will need, and repairing any damage accumulated during storage. The length of the lag phase depends on how different the new conditions are from the old; cells transferred to identical fresh medium may have almost no lag, while cells moved from a glucose-rich to a lactose-only medium must first induce the lac operon before growth can begin.
+A bacterium is a living thing made of one cell. It copies its DNA, the molecule that carries its instructions. Then the cell gets longer, and a new wall grows across the middle. Now there are two cells, and they are copies of each other. This way of splitting is called binary fission.
 
-Once the cells are metabolically prepared, they enter the **log phase** (also called exponential phase), where each cell divides at a constant rate, and population size doubles at regular intervals. The **doubling time** (or generation time) is the key parameter: *E. coli* in rich media at 37°C doubles roughly every 20 minutes, meaning one cell becomes over a billion in about 10 hours. On a standard linear graph, exponential growth produces a steeply curving upward line that becomes nearly vertical, which is why microbiologists often plot growth on a semi-logarithmic scale — the log phase appears as a clean straight line, making doubling time easy to calculate from the slope.
+Here is the sum. Ten hours are 600 minutes. Each round, or doubling time, lasts 20 minutes, and 600 / 20 = 30. So the number doubles 30 times. Ten doublings make about 1,000 times as many. Thirty doublings are three lots of ten: 1,000 × 1,000 × 1,000. That is about a billion cells, or exactly 1,073,741,824.
 
-Exponential growth cannot continue indefinitely. As nutrients deplete, waste products accumulate, and physical space becomes limiting, the growth rate slows until it matches the death rate — this is the **stationary phase**. The total population holds roughly constant, but it is not a static state: cells are still dividing and dying at equal rates, and many species activate stress-response genes, form biofilms, or begin sporulation during this phase. Eventually, conditions deteriorate further and cells die faster than they divide, entering the **death phase**. Understanding these phases matters practically: antibiotics like penicillin target actively dividing cells and are most effective during log phase, while stationary-phase bacteria are often more resistant to treatment, which is one reason chronic infections can be so difficult to clear.
+Why is the world not full of them? Food runs out and waste piles up. In a closed vessel, growth passes through four phases:
+
+- In the lag phase, the cells get ready and hardly split.
+- In the log phase, their number doubles in equal times.
+- In the stationary phase, as many cells die as are added.
+- In the death phase, more die than are added.
+
+Kinds differ in speed. E. coli, a gut bacterium, doubles in about 20 minutes in a lab at its best. The germ of tuberculosis needs 15 to 20 hours, and the germ of leprosy about 14 days. That slow pace is one reason why treating tuberculosis takes months.
+
+In the kitchen, germs in food multiply fast between 4 and 60 °C (40 to 140 °F). So food that can spoil goes into the fridge within 2 hours, cooked food too. When it is hotter than 32 °C (90 °F), it goes in within 1 hour.
+
+In medicine, penicillin spoils the building of new walls, so it hits cells that are splitting. Antibiotics are medicines against bacteria, and they do not work on viruses. Most bacteria do people no harm, and many help.

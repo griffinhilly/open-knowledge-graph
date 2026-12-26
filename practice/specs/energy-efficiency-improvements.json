@@ -1,0 +1,964 @@
+{
+ "topic": "energy-efficiency-improvements",
+ "learner": "self",
+ "understand": {
+  "payback": "payback time is the cost divided by the saving of one year",
+  "order": "first free habits, then small sealing jobs, then insulation, then machines when they are worn out",
+  "leaks": "moving air carries much heat away; still air inside insulation slows it down",
+  "breathing": "a tighter home needs safe air: furnace, water heater and stove need their vents, and CO alarms have to work",
+  "numbers": "savings differ from home to home; a bill from last year is better than a promise",
+  "people": "some must be warm or cool for their health; saving stops there"
+ },
+ "can": {
+  "who-does-it": {
+   "claim": "transfer",
+   "does": "tells habits, small jobs, professional work and dangerous ideas apart"
+  },
+  "what-pays-first": {
+   "claim": "transfer",
+   "does": "works out payback times and weighs money, safety and people"
+  },
+  "the-bill-afterwards": {
+   "claim": "produce",
+   "does": "works out what is left after a saving, and how much was saved"
+  },
+  "order-by-payback": {
+   "claim": "produce",
+   "does": "orders improvements by payback time, budget and safety"
+  },
+  "read-the-report": {
+   "claim": "explain",
+   "does": "questions a report or an offer and finds what is missing"
+  }
+ },
+ "errors": {
+  "biggest-saving-first": {
+   "looks": "goes for the largest saving and overlooks the cost",
+   "suggests": "the large number stands out",
+   "next": "divide the cost by the saving of one year"
+  },
+  "payback-upside-down": {
+   "looks": "divides the saving by the cost",
+   "suggests": "both numbers are there, and the order seems not to matter",
+   "next": "ask: after how many years have I got my money back?"
+  },
+  "seals-the-air-away": {
+   "looks": "closes an opening that a flame or people need",
+   "suggests": "a leak is a leak",
+   "next": "ask: does anything burn in this home, and where does it get its air?"
+  },
+  "believes-the-promise": {
+   "looks": "takes the advertised number as sure",
+   "suggests": "it is printed",
+   "next": "ask: up to? for which home? who says so?"
+  },
+  "saves-at-peoples-cost": {
+   "looks": "saves where it hurts somebody",
+   "suggests": "less use seems always good",
+   "next": "ask: who lives here, and what do they need?"
+  },
+  "slip-with-the-units": {
+   "looks": "mixes up months and years, or cents and dollars",
+   "suggests": "the sum has several steps",
+   "next": "write the unit behind each number"
+  },
+  "took-it-for-nrg-h": {
+   "looks": "calls it a free habit",
+   "suggests": "it sounds easy",
+   "next": "ask: does it need a tool, a purchase or a grown-up?"
+  },
+  "took-it-for-nrg-g": {
+   "looks": "calls it a small job",
+   "suggests": "many jobs at home are small",
+   "next": "ask: does it touch gas, wiring, or things nobody can see?"
+  },
+  "took-it-for-nrg-p": {
+   "looks": "would call a professional",
+   "suggests": "being careful is good",
+   "next": "ask: is there really gas, a wire or old material involved?"
+  },
+  "took-it-for-nrg-n": {
+   "looks": "calls it dangerous",
+   "suggests": "it sounds risky",
+   "next": "ask: what could burn, or fill the room with gas?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-does-it",
+   "can": "who-does-it",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "nrg",
+    "groups": {
+     "h": "free, and you can do it",
+     "g": "a small job for a grown-up",
+     "p": "a trained professional",
+     "n": "never, it is dangerous"
+    },
+    "items": [
+     {
+      "t": "Close the curtains when it gets dark on cold evenings",
+      "g": "h",
+      "e": {
+       "g": "took-it-for-nrg-g",
+       "p": "took-it-for-nrg-p",
+       "n": "took-it-for-nrg-n"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Switch off the lamp when you are the last one to leave",
+      "g": "h",
+      "e": {
+       "g": "took-it-for-nrg-g",
+       "p": "took-it-for-nrg-p",
+       "n": "took-it-for-nrg-n"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Wash clothes at a cold setting",
+      "g": "h",
+      "e": {
+       "g": "took-it-for-nrg-g",
+       "p": "took-it-for-nrg-p",
+       "n": "took-it-for-nrg-n"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Start the dishwasher only when it is full",
+      "g": "h",
+      "e": {
+       "g": "took-it-for-nrg-g",
+       "p": "took-it-for-nrg-p",
+       "n": "took-it-for-nrg-n"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Pull the shades on the sunny side in July",
+      "g": "h",
+      "e": {
+       "g": "took-it-for-nrg-g",
+       "p": "took-it-for-nrg-p",
+       "n": "took-it-for-nrg-n"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Take shorter hot showers",
+      "g": "h",
+      "e": {
+       "g": "took-it-for-nrg-g",
+       "p": "took-it-for-nrg-p",
+       "n": "took-it-for-nrg-n"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Shut the doors to rooms that nobody uses, unless a heater there needs air",
+      "g": "h",
+      "e": {
+       "g": "took-it-for-nrg-g",
+       "p": "took-it-for-nrg-p",
+       "n": "took-it-for-nrg-n"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Put the game console on real “off”, not on standby",
+      "g": "h",
+      "e": {
+       "g": "took-it-for-nrg-g",
+       "p": "took-it-for-nrg-p",
+       "n": "took-it-for-nrg-n"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Stick a new foam strip to the frame of a drafty front door",
+      "g": "g",
+      "e": {
+       "h": "took-it-for-nrg-h",
+       "p": "took-it-for-nrg-p",
+       "n": "took-it-for-nrg-n"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Screw a brush strip to the bottom of the back door",
+      "g": "g",
+      "e": {
+       "h": "took-it-for-nrg-h",
+       "p": "took-it-for-nrg-p",
+       "n": "took-it-for-nrg-n"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Swap the last old bulbs for LED ones, lamp off and cool",
+      "g": "g",
+      "e": {
+       "h": "took-it-for-nrg-h",
+       "p": "took-it-for-nrg-p",
+       "n": "took-it-for-nrg-n"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Change the furnace filter, furnace switched off, as the manual says",
+      "g": "g",
+      "e": {
+       "h": "took-it-for-nrg-h",
+       "p": "took-it-for-nrg-p",
+       "n": "took-it-for-nrg-n"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Turn the water heater’s dial to 120°F",
+      "g": "g",
+      "e": {
+       "h": "took-it-for-nrg-h",
+       "p": "took-it-for-nrg-p",
+       "n": "took-it-for-nrg-n"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Put clear film on a drafty bedroom window for the winter, not on the escape window",
+      "g": "g",
+      "e": {
+       "h": "took-it-for-nrg-h",
+       "p": "took-it-for-nrg-p",
+       "n": "took-it-for-nrg-n"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Wrap foam tubes around the warm-water pipe in the basement, away from the burner’s flue",
+      "g": "g",
+      "e": {
+       "h": "took-it-for-nrg-h",
+       "p": "took-it-for-nrg-p",
+       "n": "took-it-for-nrg-n"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Set a program on the thermostat: cooler at night",
+      "g": "g",
+      "e": {
+       "h": "took-it-for-nrg-h",
+       "p": "took-it-for-nrg-p",
+       "n": "took-it-for-nrg-n"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Blow new insulation into the walls",
+      "g": "p",
+      "e": {
+       "h": "took-it-for-nrg-h",
+       "g": "took-it-for-nrg-g",
+       "n": "took-it-for-nrg-n"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Look at gray, pebble-like stuff in the attic from 1960",
+      "g": "p",
+      "e": {
+       "h": "took-it-for-nrg-h",
+       "g": "took-it-for-nrg-g",
+       "n": "took-it-for-nrg-n"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Find leaks with a large fan in the front door and check the flue afterwards",
+      "g": "p",
+      "e": {
+       "h": "took-it-for-nrg-h",
+       "g": "took-it-for-nrg-g",
+       "n": "took-it-for-nrg-n"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Put a gasket behind the cover of an outlet",
+      "g": "p",
+      "e": {
+       "h": "took-it-for-nrg-h",
+       "g": "took-it-for-nrg-g",
+       "n": "took-it-for-nrg-n"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Replace the gas furnace with a heat pump",
+      "g": "p",
+      "e": {
+       "h": "took-it-for-nrg-h",
+       "g": "took-it-for-nrg-g",
+       "n": "took-it-for-nrg-n"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Clean and tune the furnace before winter",
+      "g": "p",
+      "e": {
+       "h": "took-it-for-nrg-h",
+       "g": "took-it-for-nrg-g",
+       "n": "took-it-for-nrg-n"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Mend a duct joint in the crawl space beside the furnace",
+      "g": "p",
+      "e": {
+       "h": "took-it-for-nrg-h",
+       "g": "took-it-for-nrg-g",
+       "n": "took-it-for-nrg-n"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Close the gap around the metal chimney pipe in the attic",
+      "g": "p",
+      "e": {
+       "h": "took-it-for-nrg-h",
+       "g": "took-it-for-nrg-g",
+       "n": "took-it-for-nrg-n"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Stuff a towel into the vent of the water heater, “since cold air comes in”",
+      "g": "n",
+      "e": {
+       "h": "took-it-for-nrg-h",
+       "g": "took-it-for-nrg-g",
+       "p": "took-it-for-nrg-p"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Heat the kitchen with the oven door open",
+      "g": "n",
+      "e": {
+       "h": "took-it-for-nrg-h",
+       "g": "took-it-for-nrg-g",
+       "p": "took-it-for-nrg-p"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Put the charcoal grill into the living room during a power cut",
+      "g": "n",
+      "e": {
+       "h": "took-it-for-nrg-h",
+       "g": "took-it-for-nrg-g",
+       "p": "took-it-for-nrg-p"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Take the battery out of the CO alarm, because it beeps",
+      "g": "n",
+      "e": {
+       "h": "took-it-for-nrg-h",
+       "g": "took-it-for-nrg-g",
+       "p": "took-it-for-nrg-p"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Tape plastic over the furnace’s air opening",
+      "g": "n",
+      "e": {
+       "h": "took-it-for-nrg-h",
+       "g": "took-it-for-nrg-g",
+       "p": "took-it-for-nrg-p"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Run the generator in the garage with the door open",
+      "g": "n",
+      "e": {
+       "h": "took-it-for-nrg-h",
+       "g": "took-it-for-nrg-g",
+       "p": "took-it-for-nrg-p"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Hang laundry over the space heater to use its warmth twice",
+      "g": "n",
+      "e": {
+       "h": "took-it-for-nrg-h",
+       "g": "took-it-for-nrg-g",
+       "p": "took-it-for-nrg-p"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Foam up the kitchen’s gas pipe and the vent hood, so that no air gets out",
+      "g": "n",
+      "e": {
+       "h": "took-it-for-nrg-h",
+       "g": "took-it-for-nrg-g",
+       "p": "took-it-for-nrg-p"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-pays-first",
+   "can": "what-pays-first",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pay",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A door strip costs $12 and saves $24 a year.",
+      "a": "after half a year",
+      "no": {
+       "after 2 years": "payback-upside-down",
+       "after 12 years": "slip-with-the-units"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "New windows: $9,000. Saving: $300 a year.",
+      "a": "30 years",
+      "no": {
+       "about 12 days": "payback-upside-down",
+       "3 years": "slip-with-the-units"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A: costs $40, saves $80 a year. B: costs $2,000, saves $250 a year. There is money for one only: $60.",
+      "a": "A",
+      "no": {
+       "B, it saves more": "biggest-saving-first",
+       "neither, wait for a sale": "believes-the-promise"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Attic insulation: $1,500, saves $250 a year.",
+      "a": "6 years",
+      "no": {
+       "2 months": "payback-upside-down",
+       "250 years": "biggest-saving-first"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "An LED bulb: $3. It saves 50 cents a month.",
+      "a": "after 6 months",
+      "no": {
+       "after 6 years": "slip-with-the-units",
+       "after 2 months": "payback-upside-down"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The old refrigerator works. A new one costs $800 and saves $60 a year.",
+      "a": "keep it until it fails, then choose well",
+      "no": {
+       "buy it now, it saves each year": "biggest-saving-first",
+       "buy it now, paid back within weeks": "payback-upside-down"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The refrigerator has died. Model A: $700, uses $90 a year. Model B: $760, uses $60 a year.",
+      "a": "B, by $240",
+      "no": {
+       "A, by $60": "biggest-saving-first",
+       "both the same": "slip-with-the-units"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Save up to 40%!” says the ad for a window film.",
+      "a": "40% at best",
+      "no": {
+       "40% for everybody": "believes-the-promise",
+       "at least 40%": "believes-the-promise"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A flyer says: “Sealing saves 30%.” ENERGY STAR says: on average 15% of heating and cooling, together with insulation.",
+      "a": "the careful one",
+      "no": {
+       "the higher one, it looks better": "biggest-saving-first",
+       "the two added up, 45%": "believes-the-promise"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Heating and cooling cost $1,200 a year. 15% can be saved.",
+      "a": "$180",
+      "no": {
+       "$15": "slip-with-the-units",
+       "$1,020": "biggest-saving-first"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "All energy costs $2,400 a year; half of it is heating and cooling. 15% of that half is saved.",
+      "a": "$180",
+      "no": {
+       "$360": "slip-with-the-units",
+       "$1,200": "biggest-saving-first"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A home with a gas water heater was sealed tightly. The CO alarm sounds.",
+      "a": "all out, call 911 from outside",
+      "no": {
+       "open a window and look for the cause": "seals-the-air-away",
+       "press the button until it is quiet": "seals-the-air-away"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Everybody has a headache at home, and it goes away outdoors. The furnace runs. There is no alarm.",
+      "a": "carbon monoxide: out, call 911",
+      "no": {
+       "too little heating": "saves-at-peoples-cost",
+       "nothing, there is no alarm": "believes-the-promise"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Before the sealing work, the professional tests furnace and water heater, and after it again.",
+      "a": "a tighter home may trap exhaust",
+      "no": {
+       "to be paid twice": "believes-the-promise",
+       "to make the flame hotter": "biggest-saving-first"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A cold draft comes from a grille beside the furnace.",
+      "a": "air that the flame needs",
+      "no": {
+       "a leak that should be closed": "seals-the-air-away",
+       "a mistake of the builder": "believes-the-promise"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Grandma is 84. Somebody wants 58°F in her room, to save.",
+      "a": "no: old people can get too cold",
+      "no": {
+       "yes, a sweater will do": "saves-at-peoples-cost",
+       "yes, that saves the most": "biggest-saving-first"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A heat wave, 100°F. Your aunt keeps the air conditioner off because of the bill.",
+      "a": "that she stays cool today",
+      "no": {
+       "the bill, heat is only unpleasant": "saves-at-peoples-cost",
+       "the savings at the end of the year": "biggest-saving-first"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The family rents. The window leaks air.",
+      "a": "the landlord, so ask first",
+      "no": {
+       "the family, it saves money": "biggest-saving-first",
+       "nobody, tape it all shut for good": "seals-the-air-away"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The bill is higher than last January: $210 against $180. It was also much colder.",
+      "a": "nothing yet",
+      "no": {
+       "that it does not work": "believes-the-promise",
+       "that it costs $30 a month": "biggest-saving-first"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Program: 8°F cooler for 8 hours each night. Suppose it saves 10% on heating. Heating costs $900.",
+      "a": "$90 a year",
+      "no": {
+       "$90 a month": "slip-with-the-units",
+       "$720 a year": "biggest-saving-first"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A tissue flutters at the window frame on a windy day.",
+      "a": "a leak",
+      "no": {
+       "a vent that is needed": "seals-the-air-away",
+       "a broken window": "believes-the-promise"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A strip of paper stays still at the frame, and yet the glass feels cold.",
+      "a": "it goes through the glass",
+      "no": {
+       "it does not leave at all": "believes-the-promise",
+       "it leaves through a gap": "seals-the-air-away"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Leaks first or insulation first, in the attic?",
+      "a": "leaks first",
+      "no": {
+       "insulation, it costs more": "biggest-saving-first",
+       "both are the same thing": "believes-the-promise"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Your phone charger draws 0.1 watts, the old basement freezer 80.",
+      "a": "at the freezer",
+      "no": {
+       "at the charger, all say so": "believes-the-promise",
+       "at both alike": "biggest-saving-first"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A lamp of 60 watts burns 5 hours a day.",
+      "a": "3 kilowatt-hours",
+      "no": {
+       "3,000 kilowatt-hours": "slip-with-the-units",
+       "300 kilowatt-hours": "slip-with-the-units"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A kilowatt-hour costs 17 cents. A heater of 1,500 watts runs 4 hours.",
+      "a": "about $1",
+      "no": {
+       "about $100": "slip-with-the-units",
+       "about 10 cents": "slip-with-the-units"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A salesperson at the door: “Free solar if you sign today!”",
+      "a": "nothing is signed today",
+      "no": {
+       "sign, it is free": "believes-the-promise",
+       "sign, it saves the most": "biggest-saving-first"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Two ideas save the same. One is a habit for all, one is a program that runs by itself.",
+      "a": "the program",
+      "no": {
+       "the habit, all will always remember": "saves-at-peoples-cost",
+       "neither": "believes-the-promise"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A power cut in winter. The neighbor wants to bring the camp stove in for warmth.",
+      "a": "no: it gives off carbon monoxide",
+      "no": {
+       "yes, if the windows are taped": "seals-the-air-away",
+       "yes, warmth comes first": "saves-at-peoples-cost"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A plan has cost and saving, and no line about CO alarms.",
+      "a": "an alarm on every floor, tested",
+      "no": {
+       "a larger saving": "biggest-saving-first",
+       "foam for the last gaps": "seals-the-air-away"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-bill-afterwards",
+   "can": "the-bill-afterwards",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "down",
+     "part",
+     "rate"
+    ]
+   }
+  },
+  {
+   "id": "order-by-payback",
+   "can": "order-by-payback",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "home": "gas furnace, old doors, four people",
+      "ideas": "door strips $30, $60; LED bulbs $24, $36; attic insulation $1,400, $200; new windows $8,000, $250",
+      "money": "$100",
+      "key": "half a year, 8 months, 7 years, 32 years; strips and bulbs now; CO alarms tested, no vent closed"
+     },
+     {
+      "home": "rented apartment, electric heat",
+      "ideas": "window film $25, $30; new windows $5,000, $180; shower head $15, $45; thermostat program $0, $40",
+      "money": "$50",
+      "key": "program at once, shower head 4 months, film 10 months; windows are a matter for the owner"
+     },
+     {
+      "home": "wood stove and gas water heater",
+      "ideas": "chimney check $150, no saving; door strip $20, $25; pipe foam $20, $10; heat pump $6,000, $500",
+      "money": "$200",
+      "key": "the check comes first although it saves nothing; strip 10 months, foam 2 years, heat pump 12 years"
+     },
+     {
+      "home": "two old people who feel cold easily",
+      "ideas": "curtains $60, $30; attic insulation $900, $180; cooler nights $0, $80; furnace check $120, $20",
+      "money": "$250",
+      "key": "furnace check and curtains; insulation in 5 years, ask about grants; not cooler where they sleep"
+     },
+     {
+      "home": "a flat in a hot town, air conditioner",
+      "ideas": "shades outside $90, $60; LED bulbs $20, $30; new air conditioner $3,600, $300; filter $10, $20",
+      "money": "$130",
+      "key": "filter half a year, bulbs 8 months, shades a year and a half; the machine 12 years, so when it fails; $120 in all"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a calculator if you like",
+   "setup": "the home: {home} | the ideas, cost and saving a year: {ideas} | the money now: {money}",
+   "ask": "make a table: idea, cost, saving a year, payback time, who does it | divide cost by saving | write the order; what fits into the money now? | what is done with the savings of the first year? | write the safety line for this home | compare: {key} | one number was too rosy by half: does your order change?",
+   "watch": [
+    {
+     "see": "your payback times are below 1 for the expensive things",
+     "means": "the division stands upside down",
+     "next": "cost goes on top"
+    },
+    {
+     "see": "the safety work is at the end, since it saves nothing",
+     "means": "it keeps people alive",
+     "next": "it has no payback time and comes first"
+    },
+    {
+     "see": "somebody in the home would have to freeze",
+     "means": "that is no saving",
+     "next": "ask them what they need"
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food | Never seal a vent or an air opening of a furnace, water heater or fireplace. Working CO alarms on every floor. | Carbon monoxide alarm: everyone goes out to fresh air at once, also when nobody feels ill. Then call 911 from outside. Go back only when the responders say so. | Nothing, not mesh and not foam, goes over or into a dryer vent, a flue, a chimney or an air opening for a flame. It could start a fire or keep carbon monoxide in the home."
+  },
+  {
+   "id": "read-the-report",
+   "can": "read-the-report",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "text": "“New windows cost $10,000 and save $400 a year: paid back in 4 years!”",
+      "key": "10,000 ÷ 400 = 25 years; who measured the $400?"
+     },
+     {
+      "text": "“We seal every opening in your basement. Gas furnace on site.”",
+      "key": "every opening is too many: the furnace needs air; ask for a test before and after, and for CO alarms"
+     },
+     {
+      "text": "“Our customers save up to 50%.”",
+      "key": "up to: the best one; ask for the average and for homes like this one"
+     },
+     {
+      "text": "“Attic from 1958: loose gray pebbles, to be swept aside, then new insulation.”",
+      "key": "it may hold asbestos; nobody sweeps; a trained person takes a sample"
+     },
+     {
+      "text": "“Bill before: January $240. Bill after: April $120. Saving: half.”",
+      "key": "January and April differ in weather; compare January with January, and by how cold it was"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "an invented report says: {text}",
+   "ask": "underline each number: measured, guessed or promised? | which number has no “for whom” or “compared with what”? | check one sum | what is missing about safety: vents, flames, alarms, old materials? | write three questions that a grown-up could ask the firm | compare: {key} | write one honest sentence in place of the boldest one",
+   "watch": [
+    {
+     "see": "you find nothing wrong",
+     "means": "the sum may hide it",
+     "next": "divide cost by saving yourself"
+    },
+    {
+     "see": "you trust no number at all",
+     "means": "some can be checked",
+     "next": "ask where it comes from"
+    },
+    {
+     "see": "a flame and a tight room stand in one plan",
+     "means": "that is the most urgent point",
+     "next": "write it at the top"
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food | Nothing, not mesh and not foam, goes over or into a dryer vent, a flue, a chimney or an air opening for a flame. It could start a fire or keep carbon monoxide in the home."
+  }
+ ],
+ "left_out": {
+  "how sealing is done": "insulation-and-air-sealing",
+  "windows": "window-weatherization",
+  "climate": "left for other pages"
+ },
+ "sources": [
+  "https://www.energystar.gov/saveathome/seal_insulate/why-seal-and-insulate (opened: on average 15 percent of heating and cooling costs for sealing and insulation together)",
+  "energy.gov on thermostats: 7 to 10°F for 8 hours a day, up to 10 percent a year; heat pumps are a special case (search summary only; the page did not open)",
+  "practice/HAZARD-RULE.md and practice/SAFETY-FACTS.md: carbon monoxide, vents, asbestos in loose attic insulation",
+  "testing gas appliances before and after air sealing: search summary of energy department pages",
+  "prices and savings in the tasks are invented; all sums: worked out by script"
+ ],
+ "lines": {
+  "nrg.h": "a habit that needs no tool",
+  "nrg.g": "cheap, done in an hour or two",
+  "nrg.p": "gas, wiring, hidden dangers or large machines",
+  "nrg.n": "fire, or air that nobody can breathe",
+  "nrg.r1": "Cloth keeps some of the warm air inside. It must not touch a heater.",
+  "nrg.r2": "a lamp for nobody",
+  "nrg.r3": "most of the energy goes into warm water",
+  "nrg.r4": "half a load takes nearly as much",
+  "nrg.r5": "the sun stays out",
+  "nrg.r6": "less water to warm",
+  "nrg.r7": "fewer rooms to warm",
+  "nrg.r8": "it draws power while it waits",
+  "nrg.r9": "a few dollars and a clean frame",
+  "nrg.r10": "a drill or a screwdriver, and done",
+  "nrg.r11": "a stool, a steady hand",
+  "nrg.r12": "a dirty one makes the fan work harder",
+  "nrg.r13": "it also keeps people from being scalded",
+  "nrg.r14": "a kit and an hour",
+  "nrg.r15": "cut to length and clip on",
+  "nrg.r16": "the manual, ten minutes",
+  "nrg.r17": "drills, a machine, and what is in there already?",
+  "nrg.r18": "it may hold asbestos; nobody goes near",
+  "nrg.r19": "the test can pull exhaust gas into the rooms",
+  "nrg.r20": "there are live wires behind it",
+  "nrg.r21": "gas, refrigerant and wiring",
+  "nrg.r22": "a flame has to burn right",
+  "nrg.r23": "tight space, and exhaust close by",
+  "nrg.r24": "it gets hot; only certain material may touch it",
+  "nrg.r25": "the exhaust gas stays in the home",
+  "nrg.r26": "burns, fire, and gas in the air",
+  "nrg.r27": "it gives off carbon monoxide",
+  "nrg.r28": "Then nobody is warned. Loud beeps again and again: all go out at once and call 911 from outside. One chirp now and then: a grown-up puts in a new battery.",
+  "nrg.r29": "the flame gets too little air",
+  "nrg.r30": "the gas creeps into the home all the same",
+  "nrg.r31": "cloth catches fire; 3 feet stay free",
+  "nrg.r32": "the hood has to carry fumes away",
+  "nrg": "An idea for a home with a gas furnace and a small budget. What is it?",
+  "pay.i1": "When has it paid for itself?",
+  "pay.i1.why": "12 ÷ 24 = 0.5",
+  "pay.i2": "How long is the payback time?",
+  "pay.i2.why": "9,000 ÷ 300 = 30",
+  "pay.i3": "Which comes first?",
+  "pay.i3.why": "half a year against 8 years, and B is beyond the budget",
+  "pay.i4": "How long is the payback time?",
+  "pay.i4.why": "1,500 ÷ 250 = 6",
+  "pay.i5": "When has it paid for itself?",
+  "pay.i5.why": "3 ÷ 0.50 = 6, in months",
+  "pay.i6": "What is sensible?",
+  "pay.i6.why": "800 ÷ 60 is more than 13 years",
+  "pay.i7": "Which is cheaper over 10 years?",
+  "pay.i7.why": "A 700 + 900 = 1,600; B 760 + 600 = 1,360",
+  "pay.i8": "What does “up to” mean?",
+  "pay.i8.why": "ask what a home like yours got",
+  "pay.i9": "Which number goes into your plan?",
+  "pay.i9.why": "with the lower number you will not be disappointed",
+  "pay.i10": "How much is that?",
+  "pay.i10.why": "0.15 × 1,200 = 180",
+  "pay.i11": "How much is that?",
+  "pay.i11.why": "half is 1,200, and 15% of it is 180",
+  "pay.i12": "What now?",
+  "pay.i12.why": "at once, also if nobody feels ill",
+  "pay.i13": "What might it be?",
+  "pay.i13.why": "The gas has no smell and no color. Do not wait: everyone goes out at once.",
+  "pay.i14": "Why twice?",
+  "pay.i14.why": "the draft can turn around",
+  "pay.i15": "What is it probably?",
+  "pay.i15.why": "it has to stay open",
+  "pay.i16": "What do you say?",
+  "pay.i16.why": "saving ends where health begins",
+  "pay.i17": "What matters more?",
+  "pay.i17.why": "heat can kill; ask about cooling centers and help with bills",
+  "pay.i18": "Who decides about a new window?",
+  "pay.i18.why": "a renter can add film or a strip; the window belongs to the owner",
+  "pay.i19": "What does that show about the new strip at the door?",
+  "pay.i19.why": "compare months that were equally cold",
+  "pay.i20": "How much is that?",
+  "pay.i20.why": "10% of 900 is 90, and the $900 are for a year.",
+  "pay.i21": "What did you find?",
+  "pay.i21.why": "a tissue shows moving air; no candle, no match",
+  "pay.i22": "What does heat do here?",
+  "pay.i22.why": "heat has more than one way out",
+  "pay.i23": "What does the usual order say?",
+  "pay.i23.why": "air that streams through takes the warmth along; a professional does it",
+  "pay.i24": "Where is the money?",
+  "pay.i24.why": "800 times as much",
+  "pay.i25": "How much is that in 10 days?",
+  "pay.i25.why": "60 × 5 × 10 = 3,000 watt-hours, that is 3 kilowatt-hours",
+  "pay.i26": "What does it cost?",
+  "pay.i26.why": "1.5 × 4 = 6 kilowatt-hours, 6 × 17 = 102 cents",
+  "pay.i27": "What is a good answer?",
+  "pay.i27.why": "a real offer can be read tomorrow; a grown-up compares",
+  "pay.i28": "Which one is more likely to last?",
+  "pay.i28.why": "what runs by itself is not forgotten",
+  "pay.i29": "What do you say?",
+  "pay.i29.why": "blankets, one room, or a warm public place",
+  "pay.i30": "What do you add?",
+  "pay.i30.why": "a tighter home has to stay safe"
+ }
+}

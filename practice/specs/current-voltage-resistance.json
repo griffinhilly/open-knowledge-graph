@@ -1,0 +1,984 @@
+{
+ "topic": "current-voltage-resistance",
+ "learner": "self",
+ "understand": {
+  "current": "how much charge passes a point each second, in amperes",
+  "voltage": "the push between two points: the energy for each bit of charge, in volts; it can be there without any flow",
+  "resistance": "how hard it is for charge to pass, in ohms; long and thin: more, short and thick: less",
+  "rule": "current = voltage / resistance, as long as the resistance stays the same",
+  "loop": "in a single loop the current is the same everywhere; energy is handed over, charge is not used up",
+  "drift": "the wire is full of electrons all along; each drifts less than a millimeter a second in an ordinary wire, but the push spreads at a good part of the speed of light, so all start almost at once",
+  "heat": "many things, such as an old-style bulb, change their resistance when they get hot; then the rule holds with the resistance of that moment"
+ },
+ "can": {
+  "rule": {
+   "claim": "produce",
+   "does": "works out volts, amperes or ohms from the other two"
+  },
+  "prop": {
+   "claim": "produce",
+   "does": "uses twice as much and half as much"
+  },
+  "which": {
+   "claim": "recognize",
+   "does": "tells the three apart from what they do"
+  },
+  "model": {
+   "claim": "explain",
+   "does": "shows with a model what happens in the whole loop"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds the misused word and proves it with numbers"
+  }
+ },
+ "errors": {
+  "multiplies-instead": {
+   "looks": "multiplies",
+   "suggests": "the rule is the wrong way round",
+   "next": "more ohms must give less current: does your answer?"
+  },
+  "divides-instead": {
+   "looks": "divides",
+   "suggests": "the rule is the wrong way round",
+   "next": "volts = amperes × ohms"
+  },
+  "divides-the-wrong-way": {
+   "looks": "divides the other way",
+   "suggests": "the two numbers are swapped",
+   "next": "volts on top"
+  },
+  "adds-instead": {
+   "looks": "adds",
+   "suggests": "different units cannot be added",
+   "next": "write the rule first"
+  },
+  "subtracts-instead": {
+   "looks": "subtracts",
+   "suggests": "different units cannot be subtracted",
+   "next": "write the rule first"
+  },
+  "halves-it": {
+   "looks": "gives half",
+   "suggests": "a factor of two too many",
+   "next": "is anything shared here?"
+  },
+  "doubles-it": {
+   "looks": "gives twice as much",
+   "suggests": "a factor of two too many",
+   "next": "read again what is there once"
+  },
+  "thinks-current-is-used-up": {
+   "looks": "lets the lamp eat current",
+   "suggests": "it takes energy, not charge",
+   "next": "where would the missing charge go?"
+  },
+  "forgets-the-time": {
+   "looks": "gives the whole charge",
+   "suggests": "current is charge each second",
+   "next": "share it over the seconds"
+  },
+  "turns-the-rule-round": {
+   "looks": "goes the wrong way",
+   "suggests": "more push: more; more resistance: less",
+   "next": "try 12 volts and easy ohms"
+  },
+  "thinks-nothing-changes": {
+   "looks": "leaves it the same",
+   "suggests": "one of the two has changed",
+   "next": "which side of the rule is it on?"
+  },
+  "slips-a-place": {
+   "looks": "is ten times off",
+   "suggests": "a decimal point has slipped",
+   "next": "1,000 milliamperes are 1 ampere"
+  },
+  "mixes-up-the-three": {
+   "looks": "takes another of the three",
+   "suggests": "may go by the feeling of strength",
+   "next": "flow, push or hindrance: which is it?"
+  },
+  "mixes-up-direct-and-inverse": {
+   "looks": "uses the other rule",
+   "suggests": "direct: both grow; inverse: one grows, one shrinks",
+   "next": "voltage and current grow together; resistance and current do not"
+  }
+ },
+ "tasks": [
+  {
+   "id": "volts-amperes-ohms",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "a": "2 A",
+      "no": {
+       "18 A": "multiplies-instead",
+       "9 A": "adds-instead"
+      },
+      "show": "6 volts push through a resistance of 3 ohms."
+     },
+     {
+      "id": "i2",
+      "a": "3 A",
+      "no": {
+       "0.33 A": "divides-the-wrong-way",
+       "8 A": "subtracts-instead"
+      },
+      "show": "12 volts push through a resistance of 4 ohms."
+     },
+     {
+      "id": "i3",
+      "a": "3 A",
+      "no": {
+       "0.33 A": "divides-the-wrong-way",
+       "1.5 A": "halves-it"
+      },
+      "show": "9 volts push through a resistance of 3 ohms."
+     },
+     {
+      "id": "i4",
+      "a": "6 A",
+      "no": {
+       "10 A": "subtracts-instead",
+       "24 A": "multiplies-instead"
+      },
+      "show": "12 volts push through a resistance of 2 ohms."
+     },
+     {
+      "id": "i5",
+      "a": "3 A",
+      "no": {
+       "0.33 A": "divides-the-wrong-way",
+       "32 A": "adds-instead"
+      },
+      "show": "24 volts push through a resistance of 8 ohms."
+     },
+     {
+      "id": "i6",
+      "a": "10 V",
+      "no": {
+       "5 V": "halves-it",
+       "2.5 V": "divides-instead"
+      },
+      "show": "A current of 2 amperes runs through 5 ohms."
+     },
+     {
+      "id": "i7",
+      "a": "12 V",
+      "no": {
+       "7 V": "adds-instead",
+       "24 V": "doubles-it"
+      },
+      "show": "A current of 3 amperes runs through 4 ohms."
+     },
+     {
+      "id": "i8",
+      "a": "6 V",
+      "no": {
+       "3 V": "halves-it",
+       "12 V": "doubles-it"
+      },
+      "show": "A current of 0.5 amperes runs through 12 ohms."
+     },
+     {
+      "id": "i9",
+      "a": "12 V",
+      "no": {
+       "7 V": "adds-instead",
+       "6 V": "halves-it"
+      },
+      "show": "A current of 4 amperes runs through 3 ohms."
+     },
+     {
+      "id": "i10",
+      "a": "4 Ω",
+      "no": {
+       "36 Ω": "multiplies-instead",
+       "8 Ω": "doubles-it"
+      },
+      "show": "At 12 volts, 3 amperes flow through a lamp."
+     },
+     {
+      "id": "i11",
+      "a": "12 Ω",
+      "no": {
+       "5.5 Ω": "subtracts-instead",
+       "24 Ω": "doubles-it"
+      },
+      "show": "At 6 volts, 0.5 amperes flow through a lamp."
+     },
+     {
+      "id": "i12",
+      "a": "6 Ω",
+      "no": {
+       "7.5 Ω": "subtracts-instead",
+       "12 Ω": "doubles-it"
+      },
+      "show": "At 9 volts, 1.5 amperes flow through a lamp."
+     },
+     {
+      "id": "i13",
+      "a": "4.8 Ω",
+      "no": {
+       "9.5 Ω": "subtracts-instead",
+       "30 Ω": "multiplies-instead"
+      },
+      "show": "At 12 volts, 2.5 amperes flow through a lamp."
+     },
+     {
+      "id": "i14",
+      "a": "2 A",
+      "no": {
+       "1 A": "thinks-current-is-used-up",
+       "0 A": "thinks-current-is-used-up"
+      },
+      "show": "One loop: battery, lamp A, lamp B, battery. 2 amperes flow into lamp A."
+     },
+     {
+      "id": "i15",
+      "a": "3 A",
+      "no": {
+       "1.5 A": "thinks-current-is-used-up",
+       "6 A": "doubles-it"
+      },
+      "show": "One loop: battery, lamp A, lamp B, battery. 3 amperes flow into lamp A."
+     },
+     {
+      "id": "i16",
+      "a": "4 A",
+      "no": {
+       "2 A": "thinks-current-is-used-up",
+       "0 A": "thinks-current-is-used-up"
+      },
+      "show": "One loop: battery, lamp A, lamp B, battery. 4 amperes flow into lamp A."
+     },
+     {
+      "id": "i17",
+      "a": "3 A",
+      "no": {
+       "0.33 A": "divides-the-wrong-way",
+       "12 A": "forgets-the-time"
+      },
+      "show": "12 coulombs of charge pass a point of the wire in 4 seconds."
+     },
+     {
+      "id": "i18",
+      "a": "6 A",
+      "no": {
+       "30 A": "forgets-the-time",
+       "150 A": "multiplies-instead"
+      },
+      "show": "30 coulombs of charge pass a point of the wire in 5 seconds."
+     },
+     {
+      "id": "i19",
+      "a": "0.2 A",
+      "no": {
+       "2 A": "forgets-the-time",
+       "0.4 A": "doubles-it"
+      },
+      "show": "2 coulombs of charge pass a point of the wire in 10 seconds."
+     },
+     {
+      "id": "i20",
+      "a": "6 A",
+      "no": {
+       "0.17 A": "divides-the-wrong-way",
+       "18 A": "forgets-the-time"
+      },
+      "show": "18 coulombs of charge pass a point of the wire in 3 seconds."
+     },
+     {
+      "id": "i21",
+      "a": "6 A",
+      "no": {
+       "5 A": "adds-instead",
+       "2 A": "thinks-nothing-changes"
+      },
+      "show": "2 amperes flow. Then the voltage is made 3 times as large; the resistance stays."
+     },
+     {
+      "id": "i22",
+      "a": "3 A",
+      "no": {
+       "3.5 A": "adds-instead",
+       "6 A": "doubles-it"
+      },
+      "show": "1.5 amperes flow. Then the voltage is made 2 times as large; the resistance stays."
+     },
+     {
+      "id": "i23",
+      "a": "8 A",
+      "no": {
+       "4 A": "thinks-nothing-changes",
+       "16 A": "doubles-it"
+      },
+      "show": "4 amperes flow. Then the voltage is made 2 times as large; the resistance stays."
+     },
+     {
+      "id": "i24",
+      "a": "12 A",
+      "no": {
+       "7 A": "adds-instead",
+       "3 A": "thinks-nothing-changes"
+      },
+      "show": "3 amperes flow. Then the voltage is made 4 times as large; the resistance stays."
+     },
+     {
+      "id": "i25",
+      "a": "3 A",
+      "no": {
+       "6 A": "thinks-nothing-changes",
+       "4 A": "subtracts-instead"
+      },
+      "show": "6 amperes flow. Then the resistance is made 2 times as large; the voltage stays."
+     },
+     {
+      "id": "i26",
+      "a": "4 A",
+      "no": {
+       "2 A": "halves-it",
+       "12 A": "thinks-nothing-changes"
+      },
+      "show": "12 amperes flow. Then the resistance is made 3 times as large; the voltage stays."
+     },
+     {
+      "id": "i27",
+      "a": "2 A",
+      "no": {
+       "4 A": "subtracts-instead",
+       "8 A": "thinks-nothing-changes"
+      },
+      "show": "8 amperes flow. Then the resistance is made 4 times as large; the voltage stays."
+     },
+     {
+      "id": "i28",
+      "a": "3 A",
+      "no": {
+       "6 A": "subtracts-instead",
+       "27 A": "turns-the-rule-round"
+      },
+      "show": "9 amperes flow. Then the resistance is made 3 times as large; the voltage stays."
+     },
+     {
+      "id": "i29",
+      "a": "0.2 A",
+      "no": {
+       "0.02 A": "slips-a-place",
+       "200,000 A": "multiplies-instead"
+      },
+      "show": "Current through a small lamp: 200 milliamperes. 1 ampere is 1,000 milliamperes."
+     },
+     {
+      "id": "i30",
+      "a": "0.5 A",
+      "no": {
+       "500,000 A": "multiplies-instead",
+       "50 A": "slips-a-place"
+      },
+      "show": "Current through a small lamp: 500 milliamperes. 1 ampere is 1,000 milliamperes."
+     },
+     {
+      "id": "i31",
+      "a": "0.35 A",
+      "no": {
+       "35 A": "slips-a-place",
+       "350,000 A": "multiplies-instead"
+      },
+      "show": "Current through a small lamp: 350 milliamperes. 1 ampere is 1,000 milliamperes."
+     },
+     {
+      "id": "i32",
+      "a": "0.25 A",
+      "no": {
+       "0.025 A": "slips-a-place",
+       "250,000 A": "multiplies-instead"
+      },
+      "show": "Current through a small lamp: 250 milliamperes. 1 ampere is 1,000 milliamperes."
+     }
+    ]
+   }
+  },
+  {
+   "id": "twice-the-push",
+   "can": "prop",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "direct",
+     "inverse"
+    ]
+   }
+  },
+  {
+   "id": "who-is-meant",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "which",
+    "groups": {
+     "i": "current",
+     "v": "voltage",
+     "r": "resistance"
+    },
+    "items": [
+     {
+      "t": "It is counted in amperes.",
+      "g": "i",
+      "e": {
+       "v": "mixes-up-the-three",
+       "r": "mixes-up-the-three"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "In a single loop it is the same before and after the lamp.",
+      "g": "i",
+      "e": {
+       "v": "mixes-up-the-three",
+       "r": "mixes-up-the-three"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "One coulomb goes past a point each second.",
+      "g": "i",
+      "e": {
+       "v": "mixes-up-the-three",
+       "r": "mixes-up-the-three"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "It becomes half as large everywhere in the loop when a second equal lamp joins.",
+      "g": "i",
+      "e": {
+       "v": "mixes-up-the-three",
+       "r": "mixes-up-the-three"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "It stops at once everywhere when the loop is cut.",
+      "g": "i",
+      "e": {
+       "v": "mixes-up-the-three",
+       "r": "mixes-up-the-three"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "In the water picture: liters that run past each second.",
+      "g": "i",
+      "e": {
+       "v": "mixes-up-the-three",
+       "r": "mixes-up-the-three"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "In a metal wire it is a slow drift of very many electrons.",
+      "g": "i",
+      "e": {
+       "v": "mixes-up-the-three",
+       "r": "mixes-up-the-three"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A meter for it sits inside the loop, so that all charge goes through it.",
+      "g": "i",
+      "e": {
+       "v": "mixes-up-the-three",
+       "r": "mixes-up-the-three"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "It is what grows when only the push grows.",
+      "g": "i",
+      "e": {
+       "v": "mixes-up-the-three",
+       "r": "mixes-up-the-three"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "In a string loop: how much string slides through your hand each second.",
+      "g": "i",
+      "e": {
+       "v": "mixes-up-the-three",
+       "r": "mixes-up-the-three"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A fuse melts when there is too much of it in a wire.",
+      "g": "i",
+      "e": {
+       "v": "mixes-up-the-three",
+       "r": "mixes-up-the-three"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A new AA cell has 1.5 of it even while it lies on a shelf.",
+      "g": "v",
+      "e": {
+       "i": "mixes-up-the-three",
+       "r": "mixes-up-the-three"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "It is counted between two points, not at one.",
+      "g": "v",
+      "e": {
+       "i": "mixes-up-the-three",
+       "r": "mixes-up-the-three"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "In the water picture: the difference in height between two tanks.",
+      "g": "v",
+      "e": {
+       "i": "mixes-up-the-three",
+       "r": "mixes-up-the-three"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Two cells one behind the other have twice as much of it, even with no loop.",
+      "g": "v",
+      "e": {
+       "i": "mixes-up-the-three",
+       "r": "mixes-up-the-three"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "It is there between the ends of a battery even when the loop is open.",
+      "g": "v",
+      "e": {
+       "i": "mixes-up-the-three",
+       "r": "mixes-up-the-three"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "It tells how much energy each coulomb brings.",
+      "g": "v",
+      "e": {
+       "i": "mixes-up-the-three",
+       "r": "mixes-up-the-three"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "In a string loop: how hard the one hand pulls.",
+      "g": "v",
+      "e": {
+       "i": "mixes-up-the-three",
+       "r": "mixes-up-the-three"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Current times ohms gives it.",
+      "g": "v",
+      "e": {
+       "i": "mixes-up-the-three",
+       "r": "mixes-up-the-three"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "There is hardly any of it between the two feet of a bird on one wire.",
+      "g": "v",
+      "e": {
+       "i": "mixes-up-the-three",
+       "r": "mixes-up-the-three"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The number 1.5 printed on a small battery tells you this.",
+      "g": "v",
+      "e": {
+       "i": "mixes-up-the-three",
+       "r": "mixes-up-the-three"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A bulb made for 3 of it burns out on a battery that has 12 of it.",
+      "g": "v",
+      "e": {
+       "i": "mixes-up-the-three",
+       "r": "mixes-up-the-three"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A long thin wire has more of it than a short thick one.",
+      "g": "r",
+      "e": {
+       "i": "mixes-up-the-three",
+       "v": "mixes-up-the-three"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Rubber has a huge amount of it, copper very little.",
+      "g": "r",
+      "e": {
+       "i": "mixes-up-the-three",
+       "v": "mixes-up-the-three"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "In the water picture: a narrow, rough piece of pipe.",
+      "g": "r",
+      "e": {
+       "i": "mixes-up-the-three",
+       "v": "mixes-up-the-three"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "It is counted in ohms.",
+      "g": "r",
+      "e": {
+       "i": "mixes-up-the-three",
+       "v": "mixes-up-the-three"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "It gets larger when the same wire is made twice as long.",
+      "g": "r",
+      "e": {
+       "i": "mixes-up-the-three",
+       "v": "mixes-up-the-three"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "It gets smaller when a wire is made thicker.",
+      "g": "r",
+      "e": {
+       "i": "mixes-up-the-three",
+       "v": "mixes-up-the-three"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "In a string loop: how tightly a hand grips the string.",
+      "g": "r",
+      "e": {
+       "i": "mixes-up-the-three",
+       "v": "mixes-up-the-three"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "In the thread of an old-style bulb it is high, so the thread glows.",
+      "g": "r",
+      "e": {
+       "i": "mixes-up-the-three",
+       "v": "mixes-up-the-three"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Volts divided by amperes gives it.",
+      "g": "r",
+      "e": {
+       "i": "mixes-up-the-three",
+       "v": "mixes-up-the-three"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "With the same battery, more of it means less flow.",
+      "g": "r",
+      "e": {
+       "i": "mixes-up-the-three",
+       "v": "mixes-up-the-three"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "For a metal wire it rises when the wire gets hot.",
+      "g": "r",
+      "e": {
+       "i": "mixes-up-the-three",
+       "v": "mixes-up-the-three"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-crowd-in-the-hall",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "the battery gives twice the voltage",
+      "r": "every bit moves twice as fast: twice the current",
+      "m": "the paper does not show where the energy goes"
+     },
+     {
+      "c": "a second equal lamp joins the same loop",
+      "r": "every bit in the whole loop moves half as fast, also before the first lamp",
+      "m": "it looks as if the battery had to know about the second lamp; in truth the slow-down spreads almost at once"
+     },
+     {
+      "c": "the wire is cut at one place",
+      "r": "all bits stop, also far from the cut",
+      "m": "real air can be crossed by a spark if the voltage is very high"
+     },
+     {
+      "c": "one part of the wire becomes half as wide",
+      "r": "the whole loop slows down; in the narrow part the bits go faster than elsewhere, but as many pass each second",
+      "m": "the bits are far too few and too large"
+     },
+     {
+      "c": "the lamp is swapped for one with a third of the resistance",
+      "r": "every bit moves three times as fast",
+      "m": "nothing on paper gets hot, and a real wire can"
+     }
+    ]
+   },
+   "materials": "paper and pencil; about 20 small paper bits as the charge; a ruler as the narrow place",
+   "setup": "draw a loop as wide as your hand on paper: a battery, a lamp, wires | lay the bits all along the wires: they are there before anything is switched on | the change: {c}",
+   "ask": "move all bits one step round, all at the same time, never one alone | what does one bit do, what does the whole loop do? | now make the change: how must the bits move now? | compare: {r} | say it with the three words current, voltage, resistance | what does this model show badly? {m} | why does a far lamp go on at once although each electron drifts more slowly than a snail?",
+   "watch": [
+    {
+     "see": "you send bits out of the battery into an empty wire",
+     "means": "the wire is full of electrons from the start",
+     "next": "lay bits everywhere first"
+    },
+    {
+     "see": "fewer bits come back than went out",
+     "means": "that would be charge used up",
+     "next": "what does the lamp take, if not bits? energy"
+    },
+    {
+     "see": "you say the electrons race round at the speed of light",
+     "means": "the push spreads that fast; each electron drifts less than a millimeter a second in an ordinary wire",
+     "next": "move all bits together: the last one starts with the first"
+    },
+    {
+     "see": "you use all three words and each has its own job",
+     "means": "the three are sorted",
+     "next": "say what happens when two of them change at once"
+    }
+   ],
+   "safety": "paper only: no battery, wire or lamp is needed; nobody tries anything at an outlet, a cord or a charger"
+  },
+  {
+   "id": "mend-the-circuit-claim",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "The lamp uses up half of the current.",
+      "e": "as much comes out as goes in; the lamp takes energy: each coulomb leaves with less of it"
+     },
+     {
+      "x": "12 volts flow through the wire.",
+      "e": "voltage does not flow; say: 12 volts between the ends drive a current of so many amperes"
+     },
+     {
+      "x": "A battery is a can full of current.",
+      "e": "it stores chemical energy; the charge is in the wires already; how much flows depends on the loop"
+     },
+     {
+      "x": "A thick wire gives more resistance, for there is more metal in the way.",
+      "e": "more metal is more room: the thick wire has less resistance"
+     },
+     {
+      "x": "More ohms, more current: 12 volts and 6 ohms give more than 12 volts and 3 ohms.",
+      "e": "12 / 6 = 2 amperes, 12 / 3 = 4 amperes: more ohms, less current"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody writes: “{x}”",
+   "ask": "which word is used wrongly? | give a case with numbers that breaks the claim | compare: {e} | write it anew with the right word | explain it to somebody with water in pipes; where does the water picture fail? water runs out of a cut pipe, charge does not run out of a cut wire",
+   "watch": [
+    {
+     "see": "you swap the word but cannot give numbers",
+     "means": "the word may be a guess",
+     "next": "choose easy ones: 12 volts and 4 ohms"
+    },
+    {
+     "see": "you say that voltage flows",
+     "means": "voltage is between two points; charge flows",
+     "next": "read it as a difference in height"
+    },
+    {
+     "see": "your new sentence would convince somebody else",
+     "means": "you see where the mistake comes from",
+     "next": "find such a sentence in an advertisement or a film"
+    }
+   ],
+   "safety": "paper only; real circuits belong to the lesson on simple circuits, with a grown-up; nothing at an outlet"
+  }
+ ],
+ "jobs": {
+  "number": "volts-amperes-ohms and twice-the-push",
+  "new place": "the-crowd-in-the-hall",
+  "find the error and counterexample": "mend-the-circuit-claim"
+ },
+ "left_out": {
+  "building circuits": "simple-circuits, with a grown-up",
+  "power and cost": "later topics",
+  "twice-the-push": "bare x and y; the about text says: x is the voltage, y the current (y = always x times the same number); or x is the resistance, y the current (x times y stays the same)"
+ },
+ "sources": [
+  "https://openstax.org/books/physics/pages/19-1-ohms-law",
+  "https://openstax.org/books/college-physics-2e/pages/20-1-current"
+ ],
+ "lines": {
+  "num.i1": "how large is the current?",
+  "num.i1.why": "current = volts / ohms: 6 / 3 = 2",
+  "num.i2": "how large is the current?",
+  "num.i2.why": "current = volts / ohms: 12 / 4 = 3",
+  "num.i3": "how large is the current?",
+  "num.i3.why": "current = volts / ohms: 9 / 3 = 3",
+  "num.i4": "how large is the current?",
+  "num.i4.why": "current = volts / ohms: 12 / 2 = 6",
+  "num.i5": "how large is the current?",
+  "num.i5.why": "current = volts / ohms: 24 / 8 = 3",
+  "num.i6": "which voltage drives it?",
+  "num.i6.why": "volts = amperes × ohms: 2 × 5 = 10",
+  "num.i7": "which voltage drives it?",
+  "num.i7.why": "volts = amperes × ohms: 3 × 4 = 12",
+  "num.i8": "which voltage drives it?",
+  "num.i8.why": "volts = amperes × ohms: 0.5 × 12 = 6",
+  "num.i9": "which voltage drives it?",
+  "num.i9.why": "volts = amperes × ohms: 4 × 3 = 12",
+  "num.i10": "what is its resistance now?",
+  "num.i10.why": "ohms = volts / amperes: 12 / 3 = 4",
+  "num.i11": "what is its resistance now?",
+  "num.i11.why": "ohms = volts / amperes: 6 / 0.5 = 12",
+  "num.i12": "what is its resistance now?",
+  "num.i12.why": "ohms = volts / amperes: 9 / 1.5 = 6",
+  "num.i13": "what is its resistance now?",
+  "num.i13.why": "ohms = volts / amperes: 12 / 2.5 = 4.8",
+  "num.i14": "how much flows out of lamp B?",
+  "num.i14.why": "in one loop the current is the same everywhere; the lamps take energy, not charge",
+  "num.i15": "how much flows out of lamp B?",
+  "num.i15.why": "in one loop the current is the same everywhere; the lamps take energy, not charge",
+  "num.i16": "how much flows out of lamp B?",
+  "num.i16.why": "in one loop the current is the same everywhere; the lamps take energy, not charge",
+  "num.i17": "how large is the current?",
+  "num.i17.why": "one ampere is one coulomb each second: 12 / 4 = 3",
+  "num.i18": "how large is the current?",
+  "num.i18.why": "one ampere is one coulomb each second: 30 / 5 = 6",
+  "num.i19": "how large is the current?",
+  "num.i19.why": "one ampere is one coulomb each second: 2 / 10 = 0.2",
+  "num.i20": "how large is the current?",
+  "num.i20.why": "one ampere is one coulomb each second: 18 / 3 = 6",
+  "num.i21": "how large is the current now?",
+  "num.i21.why": "3 times the push, 3 times the flow: 6",
+  "num.i22": "how large is the current now?",
+  "num.i22.why": "2 times the push, 2 times the flow: 3",
+  "num.i23": "how large is the current now?",
+  "num.i23.why": "2 times the push, 2 times the flow: 8",
+  "num.i24": "how large is the current now?",
+  "num.i24.why": "4 times the push, 4 times the flow: 12",
+  "num.i25": "how large is the current now?",
+  "num.i25.why": "2 times the resistance leaves 1/2 of the flow: 3",
+  "num.i26": "how large is the current now?",
+  "num.i26.why": "3 times the resistance leaves 1/3 of the flow: 4",
+  "num.i27": "how large is the current now?",
+  "num.i27.why": "4 times the resistance leaves 1/4 of the flow: 2",
+  "num.i28": "how large is the current now?",
+  "num.i28.why": "3 times the resistance leaves 1/3 of the flow: 3",
+  "num.i29": "how many amperes is that?",
+  "num.i29.why": "200 / 1,000 = 0.2",
+  "num.i30": "how many amperes is that?",
+  "num.i30.why": "500 / 1,000 = 0.5",
+  "num.i31": "how many amperes is that?",
+  "num.i31.why": "350 / 1,000 = 0.35",
+  "num.i32": "how many amperes is that?",
+  "num.i32.why": "250 / 1,000 = 0.25",
+  "which": "which of the three is meant?",
+  "which.r1": "the ampere belongs to the flow",
+  "which.r2": "charge cannot pile up or vanish on the way",
+  "which.r3": "charge each second: that is an ampere",
+  "which.r4": "twice the resistance, half the flow",
+  "which.r5": "no loop, no flow",
+  "which.r6": "liters each second stand for charge each second",
+  "which.r7": "the drift is the flow",
+  "which.r8": "what flows must pass the meter",
+  "which.r9": "more push drives more flow",
+  "which.r10": "the sliding string stands for charge that flows",
+  "which.r11": "too much flow heats the thin wire",
+  "which.r12": "the push is there also when nothing flows",
+  "which.r13": "it is a difference, like a difference in height",
+  "which.r14": "the height drives the water",
+  "which.r15": "the pushes add up",
+  "which.r16": "push without flow",
+  "which.r17": "one volt is one joule for each coulomb",
+  "which.r18": "the pull stands for the push of the battery",
+  "which.r19": "I × R",
+  "which.r20": "Between two points of one wire there is almost none. Between wire and ground there is very much, so people stay far away.",
+  "which.r21": "The number is in volts and tells how strongly the battery can push.",
+  "which.r22": "too much push, too much flow, and the thread burns out",
+  "which.r23": "a longer way and less room",
+  "which.r24": "copper lets charge pass easily",
+  "which.r25": "narrow pipe slows the flow",
+  "which.r26": "volts for each ampere",
+  "which.r27": "twice the way through the metal",
+  "which.r28": "more lanes side by side",
+  "which.r29": "the grip slows the loop",
+  "which.r30": "charge gives off much energy there",
+  "which.r31": "V / I",
+  "which.r32": "the rule read from the other side",
+  "which.r33": "hot atoms shake more and are in the way more",
+  "which.i": "how much charge flows past each second",
+  "which.v": "how strong the push is between two points",
+  "which.r": "how hard it is for charge to pass"
+ }
+}

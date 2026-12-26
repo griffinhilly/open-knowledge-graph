@@ -1,0 +1,1199 @@
+{
+ "topic": "w2-vs-1099-income",
+ "learner": "self",
+ "understand": {
+  "w2": "US: an employee gets form W-2; the employer takes off taxes and pays half of the Social Security and Medicare tax",
+  "nec": "an independent contractor runs a business of their own, is paid the full price, and pays income tax and both halves, 15.3%, alone; a customer reports the pay on form 1099-NEC, from 2,000 dollars a year on (payments in 2026); smaller sums count as income too (IRS)",
+  "test": "what decides is the real work: who directs how it is done, who carries costs and risk, how the two are tied; no single sign decides, and neither does the name in the contract (IRS)",
+  "compare": "the same number of dollars is not the same pay: unpaid hours, costs, both halves, no paid days off",
+  "neither": "neither way is better; it depends on the work and the person; both are honest"
+ },
+ "can": {
+  "sign": {
+   "claim": "recognize",
+   "does": "tells what a sign of the working relation points to"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "compares a wage with a contract price"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds the slip in what is said about employees and contractors"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "looks at invented jobs from both sides"
+  }
+ },
+ "errors": {
+  "forgets-the-costs": {
+   "looks": "leaves out the costs",
+   "suggests": "the price looks like pay",
+   "next": "what must the person pay for the work?"
+  },
+  "forgets-unpaid-hours": {
+   "looks": "counts only the paid hours",
+   "suggests": "the others stand in small print",
+   "next": "add the hours of offers, bills and driving"
+  },
+  "gives-the-costs": {
+   "looks": "gives the costs",
+   "suggests": "may have answered another question",
+   "next": "the price less this sum"
+  },
+  "adds-the-costs": {
+   "looks": "adds the costs to the pay",
+   "suggests": "a sign may be turned",
+   "next": "do costs come in or go out?"
+  },
+  "forgets-the-extra": {
+   "looks": "leaves out what the employer adds",
+   "suggests": "it does not stand on the pay slip",
+   "next": "what would one have to buy alone?"
+  },
+  "takes-one-side-only": {
+   "looks": "gives one side of the comparison",
+   "suggests": "half of the way",
+   "next": "now the other side, then the difference"
+  },
+  "name-decides": {
+   "looks": "lets the name in the contract decide",
+   "suggests": "a signature looks final",
+   "next": "who directs the work in truth?"
+  },
+  "untaxed-if-not-held-back": {
+   "looks": "thinks that no line means no tax",
+   "suggests": "nothing was taken off",
+   "next": "who pays it now, and when?"
+  },
+  "one-sign-decides": {
+   "looks": "lets one sign decide",
+   "suggests": "it is a strong sign",
+   "next": "which other signs are there?"
+  },
+  "one-is-better": {
+   "looks": "thinks that one way is always better",
+   "suggests": "for some people it is",
+   "next": "for whom would it be the other way round?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by the sound of it",
+   "next": "read the scene again: what follows from it?"
+  },
+  "whatdoesthissignpointto-as-e": {
+   "looks": "puts something else under “being an employee”",
+   "suggests": "may think that anybody who is told what is wanted is an employee",
+   "next": "who decides how, when and with whose tools?"
+  },
+  "whatdoesthissignpointto-as-c": {
+   "looks": "puts something else under “running a business of one’s own”",
+   "suggests": "may think that whoever works hard and alone runs a business",
+   "next": "could this person lose money on the job?"
+  },
+  "whatdoesthissignpointto-as-n": {
+   "looks": "puts something else under “it says nothing about it”",
+   "suggests": "may think that this detail could be found on both sides",
+   "next": "could it be just the same the other way round?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-this-sign-point-to",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatdoesthissignpointto",
+    "groups": {
+     "e": "being an employee",
+     "c": "running a business of one’s own",
+     "n": "it says nothing about it"
+    },
+    "items": [
+     {
+      "t": "The shop sets the hours for each week",
+      "g": "e",
+      "e": {
+       "c": "whatdoesthissignpointto-as-c",
+       "n": "whatdoesthissignpointto-as-n"
+      }
+     },
+     {
+      "t": "Training in how each step has to be done",
+      "g": "e",
+      "e": {
+       "c": "whatdoesthissignpointto-as-c",
+       "n": "whatdoesthissignpointto-as-n"
+      }
+     },
+     {
+      "t": "The oven, the van and the uniform belong to the firm",
+      "g": "e",
+      "e": {
+       "c": "whatdoesthissignpointto-as-c",
+       "n": "whatdoesthissignpointto-as-n"
+      }
+     },
+     {
+      "t": "Paid vacation after six months",
+      "g": "e",
+      "e": {
+       "c": "whatdoesthissignpointto-as-c",
+       "n": "whatdoesthissignpointto-as-n"
+      }
+     },
+     {
+      "t": "A boss who may send her to another task at any time",
+      "g": "e",
+      "e": {
+       "c": "whatdoesthissignpointto-as-c",
+       "n": "whatdoesthissignpointto-as-n"
+      }
+     },
+     {
+      "t": "She may not send somebody else in her place",
+      "g": "e",
+      "e": {
+       "c": "whatdoesthissignpointto-as-c",
+       "n": "whatdoesthissignpointto-as-n"
+      }
+     },
+     {
+      "t": "Pay by the hour, with no costs of her own",
+      "g": "e",
+      "e": {
+       "c": "whatdoesthissignpointto-as-c",
+       "n": "whatdoesthissignpointto-as-n"
+      }
+     },
+     {
+      "t": "Each step is checked and corrected while the work goes on",
+      "g": "e",
+      "e": {
+       "c": "whatdoesthissignpointto-as-c",
+       "n": "whatdoesthissignpointto-as-n"
+      }
+     },
+     {
+      "t": "The work is the daily heart of the firm and has no end date",
+      "g": "e",
+      "e": {
+       "c": "whatdoesthissignpointto-as-c",
+       "n": "whatdoesthissignpointto-as-n"
+      }
+     },
+     {
+      "t": "Asking for a day off, and waiting for a yes",
+      "g": "e",
+      "e": {
+       "c": "whatdoesthissignpointto-as-c",
+       "n": "whatdoesthissignpointto-as-n"
+      }
+     },
+     {
+      "t": "He sends a bill when the job is done",
+      "g": "c",
+      "e": {
+       "e": "whatdoesthissignpointto-as-e",
+       "n": "whatdoesthissignpointto-as-n"
+      }
+     },
+     {
+      "t": "Five different customers in one month",
+      "g": "c",
+      "e": {
+       "e": "whatdoesthissignpointto-as-e",
+       "n": "whatdoesthissignpointto-as-n"
+      }
+     },
+     {
+      "t": "She buys her own ladder, paint and insurance",
+      "g": "c",
+      "e": {
+       "e": "whatdoesthissignpointto-as-e",
+       "n": "whatdoesthissignpointto-as-n"
+      }
+     },
+     {
+      "t": "If the job takes twice as long, he earns less per hour",
+      "g": "c",
+      "e": {
+       "e": "whatdoesthissignpointto-as-e",
+       "n": "whatdoesthissignpointto-as-n"
+      }
+     },
+     {
+      "t": "She decides alone in which order the rooms are done",
+      "g": "c",
+      "e": {
+       "e": "whatdoesthissignpointto-as-e",
+       "n": "whatdoesthissignpointto-as-n"
+      }
+     },
+     {
+      "t": "He hires a helper and pays the helper himself",
+      "g": "c",
+      "e": {
+       "e": "whatdoesthissignpointto-as-e",
+       "n": "whatdoesthissignpointto-as-n"
+      }
+     },
+     {
+      "t": "An ad of her own, with prices, in the paper",
+      "g": "c",
+      "e": {
+       "e": "whatdoesthissignpointto-as-e",
+       "n": "whatdoesthissignpointto-as-n"
+      }
+     },
+     {
+      "t": "One price for the whole fence, agreed before the start",
+      "g": "c",
+      "e": {
+       "e": "whatdoesthissignpointto-as-e",
+       "n": "whatdoesthissignpointto-as-n"
+      }
+     },
+     {
+      "t": "He turned down the job, for his week was full",
+      "g": "c",
+      "e": {
+       "e": "whatdoesthissignpointto-as-e",
+       "n": "whatdoesthissignpointto-as-n"
+      }
+     },
+     {
+      "t": "She pays rent for a workshop of her own",
+      "g": "c",
+      "e": {
+       "e": "whatdoesthissignpointto-as-e",
+       "n": "whatdoesthissignpointto-as-n"
+      }
+     },
+     {
+      "t": "The pay comes on a Friday",
+      "g": "n",
+      "e": {
+       "e": "whatdoesthissignpointto-as-e",
+       "c": "whatdoesthissignpointto-as-c"
+      }
+     },
+     {
+      "t": "The work is hard and dirty",
+      "g": "n",
+      "e": {
+       "e": "whatdoesthissignpointto-as-e",
+       "c": "whatdoesthissignpointto-as-c"
+      }
+     },
+     {
+      "t": "She is very good at it",
+      "g": "n",
+      "e": {
+       "e": "whatdoesthissignpointto-as-e",
+       "c": "whatdoesthissignpointto-as-c"
+      }
+     },
+     {
+      "t": "He is paid in cash",
+      "g": "n",
+      "e": {
+       "e": "whatdoesthissignpointto-as-e",
+       "c": "whatdoesthissignpointto-as-c"
+      }
+     },
+     {
+      "t": "They like each other and joke a lot",
+      "g": "n",
+      "e": {
+       "e": "whatdoesthissignpointto-as-e",
+       "c": "whatdoesthissignpointto-as-c"
+      }
+     },
+     {
+      "t": "The work is done in the evening",
+      "g": "n",
+      "e": {
+       "e": "whatdoesthissignpointto-as-e",
+       "c": "whatdoesthissignpointto-as-c"
+      }
+     },
+     {
+      "t": "He has done this kind of work for ten years",
+      "g": "n",
+      "e": {
+       "e": "whatdoesthissignpointto-as-e",
+       "c": "whatdoesthissignpointto-as-c"
+      }
+     },
+     {
+      "t": "She wears boots and gloves",
+      "g": "n",
+      "e": {
+       "e": "whatdoesthissignpointto-as-e",
+       "c": "whatdoesthissignpointto-as-c"
+      }
+     },
+     {
+      "t": "The pay went up this year",
+      "g": "n",
+      "e": {
+       "e": "whatdoesthissignpointto-as-e",
+       "c": "whatdoesthissignpointto-as-c"
+      }
+     },
+     {
+      "t": "The work has to be done well",
+      "g": "n",
+      "e": {
+       "e": "whatdoesthissignpointto-as-e",
+       "c": "whatdoesthissignpointto-as-c"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-same-dollars-or-not",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "thesamedollarsornot",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Nia works on contract: 300 paid hours at $41. Tools and insurance cost $3,500 a year.",
+      "a": "$8,800",
+      "no": {
+       "$15,800": "adds-the-costs",
+       "$12,300": "forgets-the-costs"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Leo is paid for 30 hours at $28. Another 10 hours go into offers, bills and driving, unpaid.",
+      "a": "$21",
+      "no": {
+       "$28": "forgets-unpaid-hours",
+       "$84": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Job: 1,000 hours at $27, and the employer adds $1,500 for insurance. Contract: 1,000 hours at $35, costs $1,500.",
+      "a": "$5,000",
+      "no": {
+       "$6,500": "forgets-the-extra",
+       "$33,500": "takes-one-side-only"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Contract work of Ben: $26 an hour, 900 hours. Costs: $1,900.",
+      "a": "$21,500",
+      "no": {
+       "$23,400": "forgets-the-costs",
+       "$1,900": "gives-the-costs"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "One week of Ben on contract: 10 paid hours, 5 unpaid ones, $42 for each paid hour.",
+      "a": "$28",
+      "no": {
+       "$26": "does-not-fit-the-scene",
+       "$37": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Zoe compares. Contract: $27 for 1,000 hours, less $5,500 of costs. Job: $22 for 1,000 hours, plus $5,000 paid by the employer.",
+      "a": "$5,500",
+      "no": {
+       "$5,000": "forgets-the-costs",
+       "$27,000": "takes-one-side-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Costs of the year: $1,500. Paid: 800 hours at $35 each. Mina runs a business.",
+      "a": "$26,500",
+      "no": {
+       "$28,000": "forgets-the-costs",
+       "$1,500": "gives-the-costs"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "$32 an hour sounds good. Ben works 35 paid hours and 5 hours that nobody pays.",
+      "a": "$28",
+      "no": {
+       "$26": "does-not-fit-the-scene",
+       "$27": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Job: 1,000 hours at $21, and the employer adds $4,500 for insurance. Contract: 1,000 hours at $24, costs $2,500.",
+      "a": "$4,000",
+      "no": {
+       "$1,500": "forgets-the-costs",
+       "$3,000": "forgets-the-costs"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Yara works on contract: 950 paid hours at $45. Tools and insurance cost $800 a year.",
+      "a": "$41,950",
+      "no": {
+       "$42,750": "forgets-the-costs",
+       "$43,550": "adds-the-costs"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Leo is paid for 9 hours at $24. Another 3 hours go into offers, bills and driving, unpaid.",
+      "a": "$18",
+      "no": {
+       "$24": "forgets-unpaid-hours",
+       "$21": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Farah compares. Contract: $25 for 1,000 hours, less $1,500 of costs. Job: $16 for 1,000 hours, plus $3,000 paid by the employer.",
+      "a": "$4,500",
+      "no": {
+       "$23,500": "takes-one-side-only",
+       "$7,500": "forgets-the-extra"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Contract work of Yara: $35 an hour, 750 hours. Costs: $4,700.",
+      "a": "$21,550",
+      "no": {
+       "$4,700": "gives-the-costs",
+       "$26,250": "forgets-the-costs"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "One week of Goran on contract: 14 paid hours, 6 unpaid ones, $40 for each paid hour.",
+      "a": "$28",
+      "no": {
+       "$34": "does-not-fit-the-scene",
+       "$26": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Job: 1,000 hours at $19, and the employer adds $2,000 for insurance. Contract: 1,000 hours at $24, costs $6,000.",
+      "a": "$3,000",
+      "no": {
+       "$5,000": "forgets-the-costs",
+       "$1,000": "forgets-the-extra"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Costs of the year: $2,800. Paid: 300 hours at $33 each. Rosa runs a business.",
+      "a": "$7,100",
+      "no": {
+       "$12,700": "adds-the-costs",
+       "$9,900": "forgets-the-costs"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "$16 an hour sounds good. Kiri works 35 paid hours and 5 hours that nobody pays.",
+      "a": "$14",
+      "no": {
+       "$11": "does-not-fit-the-scene",
+       "$12": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Wen compares. Contract: $32 for 1,000 hours, less $2,000 of costs. Job: $30 for 1,000 hours, plus $3,000 paid by the employer.",
+      "a": "$3,000",
+      "no": {
+       "$1,000": "forgets-the-costs",
+       "$2,000": "forgets-the-costs"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Tia works on contract: 1,000 paid hours at $30. Tools and insurance cost $4,600 a year.",
+      "a": "$25,400",
+      "no": {
+       "$34,600": "adds-the-costs",
+       "$30,000": "forgets-the-costs"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Amara is paid for 21 hours at $30. Another 9 hours go into offers, bills and driving, unpaid.",
+      "a": "$21",
+      "no": {
+       "$70": "does-not-fit-the-scene",
+       "$30": "forgets-unpaid-hours"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Job: 1,000 hours at $25, and the employer adds $4,000 for insurance. Contract: 1,000 hours at $34, costs $1,500.",
+      "a": "$3,500",
+      "no": {
+       "$32,500": "takes-one-side-only",
+       "$7,500": "forgets-the-extra"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Contract work of Yara: $18 an hour, 1,000 hours. Costs: $3,800.",
+      "a": "$14,200",
+      "no": {
+       "$3,800": "gives-the-costs",
+       "$18,000": "forgets-the-costs"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "One week of Mina on contract: 16 paid hours, 4 unpaid ones, $20 for each paid hour.",
+      "a": "$16",
+      "no": {
+       "$14": "does-not-fit-the-scene",
+       "$80": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Priya compares. Contract: $28 for 1,000 hours, less $4,500 of costs. Job: $24 for 1,000 hours, plus $4,500 paid by the employer.",
+      "a": "$5,000",
+      "no": {
+       "$4,000": "forgets-the-costs",
+       "$28,500": "takes-one-side-only"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Costs of the year: $3,200. Paid: 800 hours at $34 each. Leo runs a business.",
+      "a": "$24,000",
+      "no": {
+       "$3,200": "gives-the-costs",
+       "$27,200": "forgets-the-costs"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "$30 an hour sounds good. Nia works 36 paid hours and 4 hours that nobody pays.",
+      "a": "$27",
+      "no": {
+       "$25": "does-not-fit-the-scene",
+       "$26": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Job: 1,000 hours at $30, and the employer adds $4,500 for insurance. Contract: 1,000 hours at $33, costs $4,000.",
+      "a": "$5,500",
+      "no": {
+       "$1,000": "forgets-the-extra",
+       "$1,500": "forgets-the-costs"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Tia works on contract: 350 paid hours at $40. Tools and insurance cost $3,400 a year.",
+      "a": "$10,600",
+      "no": {
+       "$14,000": "forgets-the-costs",
+       "$17,400": "adds-the-costs"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Yara is paid for 8 hours at $39. Another 4 hours go into offers, bills and driving, unpaid.",
+      "a": "$26",
+      "no": {
+       "$78": "does-not-fit-the-scene",
+       "$35": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Farah compares. Contract: $27 for 1,000 hours, less $3,500 of costs. Job: $16 for 1,000 hours, plus $2,500 paid by the employer.",
+      "a": "$5,000",
+      "no": {
+       "$8,500": "forgets-the-costs",
+       "$11,000": "forgets-the-costs"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Contract work of Diego: $40 an hour, 750 hours. Costs: $4,600.",
+      "a": "$25,400",
+      "no": {
+       "$30,000": "forgets-the-costs",
+       "$4,600": "gives-the-costs"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "One week of Uma on contract: 7 paid hours, 3 unpaid ones, $30 for each paid hour.",
+      "a": "$21",
+      "no": {
+       "$19": "does-not-fit-the-scene",
+       "$30": "forgets-unpaid-hours"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Job: 1,000 hours at $17, and the employer adds $3,500 for insurance. Contract: 1,000 hours at $20, costs $5,500.",
+      "a": "$6,000",
+      "no": {
+       "$3,000": "forgets-the-costs",
+       "$20,500": "takes-one-side-only"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Costs of the year: $2,700. Paid: 850 hours at $34 each. Tia runs a business.",
+      "a": "$26,200",
+      "no": {
+       "$2,700": "gives-the-costs",
+       "$31,600": "adds-the-costs"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "$24 an hour sounds good. Rosa works 25 paid hours and 5 hours that nobody pays.",
+      "a": "$20",
+      "no": {
+       "$18": "does-not-fit-the-scene",
+       "$19": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Sami compares. Contract: $23 for 1,000 hours, less $5,000 of costs. Job: $17 for 1,000 hours, plus $4,500 paid by the employer.",
+      "a": "$3,500",
+      "no": {
+       "$1,500": "forgets-the-costs",
+       "$1,000": "forgets-the-extra"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "employee-or-own-business",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "employeeorownbusiness",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“Nothing is taken off my pay, so I pay no taxes.” Yara sews on contract.",
+      "a": "She pays them herself.",
+      "no": {
+       "Her customers pay them.": "untaxed-if-not-held-back",
+       "They start in her third year.": "untaxed-if-not-held-back"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The contract says “independent contractor.” The firm sets hours, tools and each step.",
+      "a": "that the worker is an employee",
+      "no": {
+       "that the contract settles it": "name-decides",
+       "that the worker has two jobs": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A firm says: “We call you a contractor, it saves us money.”",
+      "a": "how the work is really done",
+      "no": {
+       "what both sides signed on the first day": "name-decides",
+       "what the firm saves by it": "name-decides"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Job: 20 an hour with insurance and paid days off. Contract: 22 an hour, nothing else.",
+      "a": "what one must pay for alone",
+      "no": {
+       "the taxes of the employee": "untaxed-if-not-held-back",
+       "nothing, 22 is more than 20": "one-is-better"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Hugo painted a fence for 300. No form came in January.",
+      "a": "They count as income anyway.",
+      "no": {
+       "They are free of tax.": "untaxed-if-not-held-back",
+       "They count once a form arrives.": "untaxed-if-not-held-back"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“Contractors are cheats who dodge taxes.”",
+      "a": "Most follow the rules like others.",
+      "no": {
+       "It is a way to work without any rules.": "one-is-better",
+       "Only employees are honest.": "one-is-better"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A nanny comes each weekday, the parents set the hours and how things are done.",
+      "a": "an employee of the family",
+      "no": {
+       "the owner of a business": "one-sign-decides",
+       "a guest of the family": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "An employee pays 7.65%, a contractor 15.3%.",
+      "a": "the employer pays it",
+      "no": {
+       "the state adds it": "does-not-fit-the-scene",
+       "it is dropped for employees": "untaxed-if-not-held-back"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Tarek uses his own laptop at work. “So I must be a contractor.”",
+      "a": "One sign alone does not decide.",
+      "no": {
+       "A laptop is never a tool for work.": "does-not-fit-the-scene",
+       "Only cars count as a sign.": "one-sign-decides"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A contractor breaks her wrist and cannot work for six weeks.",
+      "a": "insurance through an employer",
+      "no": {
+       "the customers’ phone numbers": "does-not-fit-the-scene",
+       "the right to see a doctor": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "January: Lena holds a W-2 from a bakery and a 1099-NEC for a wedding cake.",
+      "a": "both kinds of work",
+      "no": {
+       "the same job, reported twice by mistake": "one-sign-decides",
+       "work for the tax office": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Gig driver Amir may work when he likes. The app sets the price and the way.",
+      "a": "The signs point both ways.",
+      "no": {
+       "He is an employee, for he wears a cap.": "one-sign-decides",
+       "He is his own boss, for he may choose the hours.": "one-sign-decides"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Workers think they are called contractors by mistake.",
+      "a": "form SS-8, to have it checked",
+      "no": {
+       "a prize for the best contract": "does-not-fit-the-scene",
+       "nothing, the contract is final": "name-decides"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“I earn 30 an hour now instead of 25, so I am 5 ahead.” She works 25 paid and 5 unpaid hours a week.",
+      "a": "25 dollars",
+      "no": {
+       "30 dollars": "forgets-unpaid-hours",
+       "35 dollars": "adds-the-costs"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A firm fires all its drivers and takes them back the next day as “contractors.” Nothing else changes.",
+      "a": "They are still employees.",
+      "no": {
+       "They are now free of all taxes.": "untaxed-if-not-held-back",
+       "They now own the firm.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Ivy likes to choose her customers and her hours. Ned likes a steady pay day.",
+      "a": "both, for their own lives",
+      "no": {
+       "Ned, since jobs are always better": "one-is-better",
+       "Ivy, since bosses are bad": "one-is-better"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A contractor gets 1,000 for a job and spends all of it the same week.",
+      "a": "tax that is due later",
+      "no": {
+       "that 1,000 is the net pay": "untaxed-if-not-held-back",
+       "that she must send it back": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A contract runs two weeks, for one website, at one price.",
+      "a": "to a business of one’s own",
+      "no": {
+       "to being an employee of the firm": "one-sign-decides",
+       "to no work at all": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“An employee costs the firm exactly the wage.”",
+      "a": "taxes and benefits on top",
+      "no": {
+       "the wage of the boss": "does-not-fit-the-scene",
+       "nothing, a wage is a wage": "forgets-the-extra"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Cleaner Rosa brings mops, sets her prices and cleans for nine homes. One home gives her a key.",
+      "a": "No, the other signs weigh more.",
+      "no": {
+       "Yes, a key is the strongest sign.": "one-sign-decides",
+       "Yes, from the second key on.": "one-sign-decides"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A boy of 15 mows lawns for six neighbors with his own mower.",
+      "a": "a small business",
+      "no": {
+       "an employee of the street": "one-sign-decides",
+       "a volunteer": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“The customer kept my 1099, so the tax office knows nothing.”",
+      "a": "A copy went to the tax office.",
+      "no": {
+       "Customers keep them for their own fun.": "does-not-fit-the-scene",
+       "Then nothing has to be paid.": "untaxed-if-not-held-back"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A firm wants to pay cash “so that we both save.” Olga would be an employee.",
+      "a": "proof of pay and later benefits",
+      "no": {
+       "nothing, cash is the same pay": "untaxed-if-not-held-back",
+       "her right to a break only on Fridays": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Employee: 40,000 in wages. Contractor: 40,000 after costs. “Their Social Security and Medicare tax is the same.”",
+      "a": "The contractor pays about twice as much.",
+      "no": {
+       "The employee pays twice as much.": "does-not-fit-the-scene",
+       "Neither of them pays any of it.": "untaxed-if-not-held-back"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Ada loses her job at the mill. Bo loses his only customer.",
+      "a": "unemployment pay",
+      "no": {
+       "a new customer": "does-not-fit-the-scene",
+       "a W-2 for next year": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A cook is told: “Bring your own knives, and you are self-employed.”",
+      "a": "Who directs the work?",
+      "no": {
+       "Who sharpens the knives?": "one-sign-decides",
+       "Who signed first, and on which day?": "name-decides"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A contractor buys a drill for 90 for a job that pays 400.",
+      "a": "on what is left after the drill",
+      "no": {
+       "on the 400": "forgets-the-costs",
+       "on the 90": "gives-the-costs"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Two offers for the same work: 50,000 as an employee or 50,000 on contract.",
+      "a": "costs, benefits and risk on each side",
+      "no": {
+       "the boss’s own yearly wage": "does-not-fit-the-scene",
+       "nothing, they are equal": "forgets-the-extra"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Mr. Diaz has three helpers with fixed hours and pays them in cash as “friends who help.”",
+      "a": "employees",
+      "no": {
+       "contractors with the same friend": "name-decides",
+       "volunteers, since no form was filled in": "name-decides"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A letter with “1099-NEC” arrives. Eli, 16, has never worked for that firm.",
+      "a": "show it to a grown-up and ask the firm",
+      "no": {
+       "throw it away": "does-not-fit-the-scene",
+       "write to them with his identity number": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "both-sides-of-the-job",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper and pencil",
+   "setup": "invented work: {p}",
+   "ask": "make two columns: signs of an employee, signs of a business of one’s own | sort the facts of the case into them | write one question that would help most to decide | change the case in two places, so that it clearly goes the other way | now talk or write from both sides: what does the worker gain, what does the firm gain, if the worker runs a business? | compare: {k} | write one sentence for the worker: what will be different in January, when the forms come?",
+   "watch": [
+    {
+     "see": "you decided by the word in the contract",
+     "means": "the name does not settle it",
+     "next": "who directs how the work is done?"
+    },
+    {
+     "see": "all facts landed in one column",
+     "means": "real cases are often mixed",
+     "next": "look for one fact that pulls the other way"
+    },
+    {
+     "see": "you wrote that one way is simply better",
+     "means": "for whom?",
+     "next": "write for whom it would be worse"
+    },
+    {
+     "see": "you forgot the unpaid hours",
+     "means": "they are easy to miss",
+     "next": "think of the way there, offers and bills"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Nora writes texts for one firm, at home, when she likes; paid per text; no other customers",
+      "k": "mixed: free hours and pay per piece point to a business of one’s own, one firm only and no end date to an employee; a good question: may she work for others?"
+     },
+     {
+      "p": "Ali delivers food with his own bike; an app gives him the orders and the price",
+      "k": "mixed: own bike and free hours on one side, price and orders set by the app on the other; states judge this differently"
+     },
+     {
+      "p": "Grete repairs pianos in many homes, with her own tools and her own prices",
+      "k": "a business of her own: her own tools, her own prices, many customers"
+     },
+     {
+      "p": "Sam works in a store every day from 9 to 5; his contract says “contractor”",
+      "k": "an employee: fixed hours, one firm, directed work; the name does not change it"
+     },
+     {
+      "p": "Lucia teaches dance in a hall: the hall sets the hours and the price, she decides how she teaches",
+      "k": "mixed: hours and price are set by the hall, the way of teaching is hers; a good question: who loses money if nobody comes?"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "how self-employment tax is worked out": "self-employment-tax-basics",
+  "price, log and reserve of a small business": "gig-economy-and-side-income-management",
+  "state rules for app work": "they differ and change; not scored"
+ },
+ "sources": [
+  "https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-self-employed-or-employee",
+  "https://www.irs.gov/instructions/i1099mec",
+  "https://www.irs.gov/taxtopics/tc554",
+  "https://www.irs.gov/taxtopics/tc751"
+ ],
+ "lines": {
+  "whatdoesthissignpointto": "US: which way of working does this sign point to? No single sign decides.",
+  "whatdoesthissignpointto.e": "the business directs the work or ties the worker to it",
+  "whatdoesthissignpointto.c": "the person carries the costs and the risk, or chooses the way",
+  "whatdoesthissignpointto.n": "this is found with both kinds of work",
+  "thesamedollarsornot.i1": "What is left before taxes?",
+  "thesamedollarsornot.i1.why": "300 times 41 is 12,300; 12,300 less 3,500 is 8,800",
+  "thesamedollarsornot.i2": "What does one hour of work bring, before costs?",
+  "thesamedollarsornot.i2.why": "30 times 28 is 840; 30 plus 10 is 40; 840 shared by 40 is 21",
+  "thesamedollarsornot.i3": "By how much is the higher one ahead, before taxes?",
+  "thesamedollarsornot.i3.why": "job: 1,000 times 27 is 27,000; 27,000 plus 1,500 is 28,500; contract: 1,000 times 35 is 35,000; 35,000 less 1,500 is 33,500; difference 5,000",
+  "thesamedollarsornot.i4": "What is left before taxes?",
+  "thesamedollarsornot.i4.why": "900 times 26 is 23,400; 23,400 less 1,900 is 21,500",
+  "thesamedollarsornot.i5": "What does one hour of work bring, before costs?",
+  "thesamedollarsornot.i5.why": "10 times 42 is 420; 10 plus 5 is 15; 420 shared by 15 is 28",
+  "thesamedollarsornot.i6": "By how much is the higher one ahead, before taxes?",
+  "thesamedollarsornot.i6.why": "job: 1,000 times 22 is 22,000; 22,000 plus 5,000 is 27,000; contract: 1,000 times 27 is 27,000; 27,000 less 5,500 is 21,500; difference 5,500",
+  "thesamedollarsornot.i7": "What is left before taxes?",
+  "thesamedollarsornot.i7.why": "800 times 35 is 28,000; 28,000 less 1,500 is 26,500",
+  "thesamedollarsornot.i8": "What does one hour of work bring, before costs?",
+  "thesamedollarsornot.i8.why": "35 times 32 is 1,120; 35 plus 5 is 40; 1,120 shared by 40 is 28",
+  "thesamedollarsornot.i9": "By how much is the higher one ahead, before taxes?",
+  "thesamedollarsornot.i9.why": "job: 1,000 times 21 is 21,000; 21,000 plus 4,500 is 25,500; contract: 1,000 times 24 is 24,000; 24,000 less 2,500 is 21,500; difference 4,000",
+  "thesamedollarsornot.i10": "What is left before taxes?",
+  "thesamedollarsornot.i10.why": "950 times 45 is 42,750; 42,750 less 800 is 41,950",
+  "thesamedollarsornot.i11": "What does one hour of work bring, before costs?",
+  "thesamedollarsornot.i11.why": "9 times 24 is 216; 9 plus 3 is 12; 216 shared by 12 is 18",
+  "thesamedollarsornot.i12": "By how much is the higher one ahead, before taxes?",
+  "thesamedollarsornot.i12.why": "job: 1,000 times 16 is 16,000; 16,000 plus 3,000 is 19,000; contract: 1,000 times 25 is 25,000; 25,000 less 1,500 is 23,500; difference 4,500",
+  "thesamedollarsornot.i13": "What is left before taxes?",
+  "thesamedollarsornot.i13.why": "750 times 35 is 26,250; 26,250 less 4,700 is 21,550",
+  "thesamedollarsornot.i14": "What does one hour of work bring, before costs?",
+  "thesamedollarsornot.i14.why": "14 times 40 is 560; 14 plus 6 is 20; 560 shared by 20 is 28",
+  "thesamedollarsornot.i15": "By how much is the higher one ahead, before taxes?",
+  "thesamedollarsornot.i15.why": "job: 1,000 times 19 is 19,000; 19,000 plus 2,000 is 21,000; contract: 1,000 times 24 is 24,000; 24,000 less 6,000 is 18,000; difference 3,000",
+  "thesamedollarsornot.i16": "What is left before taxes?",
+  "thesamedollarsornot.i16.why": "300 times 33 is 9,900; 9,900 less 2,800 is 7,100",
+  "thesamedollarsornot.i17": "What does one hour of work bring, before costs?",
+  "thesamedollarsornot.i17.why": "35 times 16 is 560; 35 plus 5 is 40; 560 shared by 40 is 14",
+  "thesamedollarsornot.i18": "By how much is the higher one ahead, before taxes?",
+  "thesamedollarsornot.i18.why": "job: 1,000 times 30 is 30,000; 30,000 plus 3,000 is 33,000; contract: 1,000 times 32 is 32,000; 32,000 less 2,000 is 30,000; difference 3,000",
+  "thesamedollarsornot.i19": "What is left before taxes?",
+  "thesamedollarsornot.i19.why": "1,000 times 30 is 30,000; 30,000 less 4,600 is 25,400",
+  "thesamedollarsornot.i20": "What does one hour of work bring, before costs?",
+  "thesamedollarsornot.i20.why": "21 times 30 is 630; 21 plus 9 is 30; 630 shared by 30 is 21",
+  "thesamedollarsornot.i21": "By how much is the higher one ahead, before taxes?",
+  "thesamedollarsornot.i21.why": "job: 1,000 times 25 is 25,000; 25,000 plus 4,000 is 29,000; contract: 1,000 times 34 is 34,000; 34,000 less 1,500 is 32,500; difference 3,500",
+  "thesamedollarsornot.i22": "What is left before taxes?",
+  "thesamedollarsornot.i22.why": "1,000 times 18 is 18,000; 18,000 less 3,800 is 14,200",
+  "thesamedollarsornot.i23": "What does one hour of work bring, before costs?",
+  "thesamedollarsornot.i23.why": "16 times 20 is 320; 16 plus 4 is 20; 320 shared by 20 is 16",
+  "thesamedollarsornot.i24": "By how much is the higher one ahead, before taxes?",
+  "thesamedollarsornot.i24.why": "job: 1,000 times 24 is 24,000; 24,000 plus 4,500 is 28,500; contract: 1,000 times 28 is 28,000; 28,000 less 4,500 is 23,500; difference 5,000",
+  "thesamedollarsornot.i25": "What is left before taxes?",
+  "thesamedollarsornot.i25.why": "800 times 34 is 27,200; 27,200 less 3,200 is 24,000",
+  "thesamedollarsornot.i26": "What does one hour of work bring, before costs?",
+  "thesamedollarsornot.i26.why": "36 times 30 is 1,080; 36 plus 4 is 40; 1,080 shared by 40 is 27",
+  "thesamedollarsornot.i27": "By how much is the higher one ahead, before taxes?",
+  "thesamedollarsornot.i27.why": "job: 1,000 times 30 is 30,000; 30,000 plus 4,500 is 34,500; contract: 1,000 times 33 is 33,000; 33,000 less 4,000 is 29,000; difference 5,500",
+  "thesamedollarsornot.i28": "What is left before taxes?",
+  "thesamedollarsornot.i28.why": "350 times 40 is 14,000; 14,000 less 3,400 is 10,600",
+  "thesamedollarsornot.i29": "What does one hour of work bring, before costs?",
+  "thesamedollarsornot.i29.why": "8 times 39 is 312; 8 plus 4 is 12; 312 shared by 12 is 26",
+  "thesamedollarsornot.i30": "By how much is the higher one ahead, before taxes?",
+  "thesamedollarsornot.i30.why": "job: 1,000 times 16 is 16,000; 16,000 plus 2,500 is 18,500; contract: 1,000 times 27 is 27,000; 27,000 less 3,500 is 23,500; difference 5,000",
+  "thesamedollarsornot.i31": "What is left before taxes?",
+  "thesamedollarsornot.i31.why": "750 times 40 is 30,000; 30,000 less 4,600 is 25,400",
+  "thesamedollarsornot.i32": "What does one hour of work bring, before costs?",
+  "thesamedollarsornot.i32.why": "7 times 30 is 210; 7 plus 3 is 10; 210 shared by 10 is 21",
+  "thesamedollarsornot.i33": "By how much is the higher one ahead, before taxes?",
+  "thesamedollarsornot.i33.why": "job: 1,000 times 17 is 17,000; 17,000 plus 3,500 is 20,500; contract: 1,000 times 20 is 20,000; 20,000 less 5,500 is 14,500; difference 6,000",
+  "thesamedollarsornot.i34": "What is left before taxes?",
+  "thesamedollarsornot.i34.why": "850 times 34 is 28,900; 28,900 less 2,700 is 26,200",
+  "thesamedollarsornot.i35": "What does one hour of work bring, before costs?",
+  "thesamedollarsornot.i35.why": "25 times 24 is 600; 25 plus 5 is 30; 600 shared by 30 is 20",
+  "thesamedollarsornot.i36": "By how much is the higher one ahead, before taxes?",
+  "thesamedollarsornot.i36.why": "job: 1,000 times 17 is 17,000; 17,000 plus 4,500 is 21,500; contract: 1,000 times 23 is 23,000; 23,000 less 5,000 is 18,000; difference 3,500",
+  "employeeorownbusiness.i1": "What is right?",
+  "employeeorownbusiness.i1.why": "nobody holds them back for her; they are still due",
+  "employeeorownbusiness.i2": "What may the tax office think?",
+  "employeeorownbusiness.i2.why": "the real work counts, not the name",
+  "employeeorownbusiness.i3": "What decides whether that is allowed?",
+  "employeeorownbusiness.i3.why": "control, money matters and how the two are tied are looked at together",
+  "employeeorownbusiness.i4": "What does the 22 leave out?",
+  "employeeorownbusiness.i4.why": "insurance, days off and the second half of the payroll tax",
+  "employeeorownbusiness.i5": "What about the 300?",
+  "employeeorownbusiness.i5.why": "forms are only sent from a certain sum on; the income counts without one",
+  "employeeorownbusiness.i6": "What is true?",
+  "employeeorownbusiness.i6.why": "it is an honest way of working, with rules of its own",
+  "employeeorownbusiness.i7": "What is she most likely in the US?",
+  "employeeorownbusiness.i7.why": "a home can be an employer, too",
+  "employeeorownbusiness.i8": "Where does the second half come from in a job?",
+  "employeeorownbusiness.i8.why": "both programs get the same in the end",
+  "employeeorownbusiness.i9": "What is wrong?",
+  "employeeorownbusiness.i9.why": "many employees use a thing of their own",
+  "employeeorownbusiness.i10": "What is she likely to miss?",
+  "employeeorownbusiness.i10.why": "in most states contractors are not covered by workers’ compensation unless they buy it",
+  "employeeorownbusiness.i11": "What did she do last year?",
+  "employeeorownbusiness.i11.why": "one person can be an employee here and a business there",
+  "employeeorownbusiness.i12": "What is fair to say?",
+  "employeeorownbusiness.i12.why": "that is why courts and states argue about such work",
+  "employeeorownbusiness.i13": "What does the US tax office offer?",
+  "employeeorownbusiness.i13.why": "the worker or the firm can ask for a decision; it can take six months or more",
+  "employeeorownbusiness.i14": "What does an hour of work bring?",
+  "employeeorownbusiness.i14.why": "25 times 30 is 750; 750 shared by 30 is 25",
+  "employeeorownbusiness.i15": "What is likely?",
+  "employeeorownbusiness.i15.why": "the same work under a new name",
+  "employeeorownbusiness.i16": "Who is right?",
+  "employeeorownbusiness.i16.why": "freedom and steadiness are worth different things to people",
+  "employeeorownbusiness.i17": "What has she likely forgotten?",
+  "employeeorownbusiness.i17.why": "nobody held it back; she has to keep a part",
+  "employeeorownbusiness.i18": "Which way does this point?",
+  "employeeorownbusiness.i18.why": "one job, one price, an end",
+  "employeeorownbusiness.i19": "What is missing?",
+  "employeeorownbusiness.i19.why": "the employer’s half, insurance, days off",
+  "employeeorownbusiness.i20": "Does the key make her an employee?",
+  "employeeorownbusiness.i20.why": "own tools, own prices, many customers",
+  "employeeorownbusiness.i21": "What is he most like?",
+  "employeeorownbusiness.i21.why": "his own tool, his own customers; a parent helps with the papers",
+  "employeeorownbusiness.i22": "What is likely?",
+  "employeeorownbusiness.i22.why": "and the income has to be reported in any case",
+  "employeeorownbusiness.i23": "What could she lose?",
+  "employeeorownbusiness.i23.why": "Social Security counts what is reported; the wage laws hold for cash too",
+  "employeeorownbusiness.i24": "What is true?",
+  "employeeorownbusiness.i24.why": "both halves instead of one; a small part of it lowers the income tax",
+  "employeeorownbusiness.i25": "What can Ada usually ask for that Bo often cannot?",
+  "employeeorownbusiness.i25.why": "in the US it is mostly for people who were employees",
+  "employeeorownbusiness.i26": "What is the better question?",
+  "employeeorownbusiness.i26.why": "knives are one sign among many",
+  "employeeorownbusiness.i27": "On what is the self-employment tax counted?",
+  "employeeorownbusiness.i27.why": "business costs come off first",
+  "employeeorownbusiness.i28": "What is missing before one can choose?",
+  "employeeorownbusiness.i28.why": "the same number hides different things",
+  "employeeorownbusiness.i29": "What are they likely?",
+  "employeeorownbusiness.i29.why": "fixed hours and pay count, not the word friends",
+  "employeeorownbusiness.i30": "What is wise?",
+  "employeeorownbusiness.i30.why": "a mistake, or somebody used his number; tell a grown-up now"
+ }
+}

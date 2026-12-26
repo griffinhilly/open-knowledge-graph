@@ -1,0 +1,860 @@
+{
+ "topic": "myth-structural-analysis-levi-strauss",
+ "learner": "self",
+ "understand": {
+  "what": "the anthropologist Claude Lévi-Strauss (1908 to 2009) proposed in 1955 to read myths by their structure: not what one figure means, but how the parts stand to each other",
+  "steps": "he cut a myth into short sentences, looked for those that belong together, and set them in columns, as in a musical score: across it is the story, down it is the pattern",
+  "opposites": "the pattern often consists of opposites, such as life and death or raw and cooked, and of something that goes between them",
+  "versions": "all versions of a myth count; none is the true one",
+  "critics": "critics say that another reader would find other columns; that teller, listeners and occasion drop out; that he chose the myths that fitted; others have found the method fruitful",
+  "one": "it is one way of reading among several"
+ },
+ "can": {
+  "side": {
+   "claim": "recognize",
+   "does": "places the parts of a tale on two sides, between them, or outside"
+  },
+  "voice": {
+   "claim": "recognize",
+   "does": "tells a structural sentence from an objection and from another kind of reading"
+  },
+  "chart": {
+   "claim": "explain",
+   "does": "shows why two charts of one tale can differ"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes a chart of a tale and says what it leaves out"
+  }
+ },
+ "errors": {
+  "picks-side-s": {
+   "looks": "puts it on one side although it goes between them or plays no part",
+   "suggests": "it is named together with one side",
+   "next": "does it have a share in the other side as well?"
+  },
+  "picks-side-g": {
+   "looks": "puts it between although it belongs to one side or plays no part",
+   "suggests": "it moves about",
+   "next": "what does it have from the one side, and what from the other?"
+  },
+  "picks-side-o": {
+   "looks": "thinks it plays no part although it stands on one side or between",
+   "suggests": "it is mentioned briefly",
+   "next": "take it away: does the pair change?"
+  },
+  "picks-voice-s": {
+   "looks": "hears structure although somebody objects to it or asks something else",
+   "suggests": "the words sound learned",
+   "next": "does it speak of a pair, a pattern or several versions?"
+  },
+  "picks-voice-k": {
+   "looks": "hears an objection where somebody uses the method or simply asks something else",
+   "suggests": "it sounds critical",
+   "next": "is it about the myth, or about the way of reading?"
+  },
+  "picks-voice-a": {
+   "looks": "thinks it is structural or an objection although it asks a question of its own",
+   "suggests": "it is about the same myth",
+   "next": "what does this person want to know?"
+  }
+ },
+ "jobs": [
+  "counterexample: a detail that the reading leaves out, in game which-side-is-it-on",
+  "find the error: card two-readers-two-charts",
+  "new use: card chart-a-tale"
+ ],
+ "left_out": {
+  "his example of Oedipus": "named only; its story is not fit for a game here",
+  "other ways of reading in depth": "the lessons on Jung, on symbols and on what myths are for",
+  "myths of living peoples as raw material": "the practice tales are our own"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Structuralist_theory_of_mythology",
+  "https://spot.colorado.edu/~klages/2010/levistrauss.docx (lecture notes by Mary Klages)",
+  "https://ccat.sas.upenn.edu/~jfarrell/courses/myth/topics/structuralism.html (Joseph Farrell)",
+  "the essay \"The Structural Study of Myth\" (1955) itself: not opened; what it says is taken from the pages above",
+  "Partisan Review 1975 (Kurzweil) and Leach (ed.) 1967 with Mary Douglas: summary only"
+ ],
+ "lines": {
+  "side": "the two sides are named; where does the thing in quotation marks stand in this tale?",
+  "side.s": "it belongs to one side only",
+  "side.g": "it has a share in both, or carries something across",
+  "side.o": "the pair leaves it out",
+  "side.w1": "It is above and stays there.",
+  "side.w2": "It touches both.",
+  "side.w3": "The name says nothing about above and below.",
+  "side.w4": "It belongs to the raw side.",
+  "side.w5": "It is neither raw nor quite cooked, and it goes from one side to the other.",
+  "side.w6": "The color has nothing to do with food.",
+  "side.w7": "It is wholly on the side of the living.",
+  "side.w8": "He is at home on both banks.",
+  "side.w9": "The squeak belongs to neither side.",
+  "side.w10": "It is dry, like its lord.",
+  "side.w11": "It has a share in both.",
+  "side.w12": "How many brothers there are is neither dry nor wet.",
+  "side.w13": "It could not be tamer.",
+  "side.w14": "It listens to both.",
+  "side.w15": "The price does not touch the pair.",
+  "side.w16": "They belong to the day.",
+  "side.w17": "Both peoples hear it.",
+  "side.w18": "The distance matters to neither of them.",
+  "side.w19": "It is on the side of silence.",
+  "side.w20": "It is stone and speech in one.",
+  "side.w21": "Left or right, it is neither silent nor does it speak.",
+  "side.w22": "She holds the side of the old.",
+  "side.w23": "White hair on a young head has a share in both.",
+  "side.w24": "The name of the hill does not matter to the pair.",
+  "side.w25": "It stands on the side of the prey.",
+  "side.w26": "It eats like a hunter and does not hunt.",
+  "side.w27": "Where it lies says nothing about hunting.",
+  "side.w28": "She is all home.",
+  "side.w29": "He carries things across the hedge.",
+  "side.w30": "The pair does not touch it.",
+  "side.w31": "It belongs to the ice.",
+  "side.w32": "It has something of both.",
+  "side.w33": "His counting is neither hot nor cold.",
+  "voice": "what kind of sentence about a myth is this?",
+  "voice.s": "opposites, columns, go-betweens, comparing versions",
+  "voice.k": "it says what the method misses, or doubts it",
+  "voice.a": "it asks about use, history, feeling or belief",
+  "voice.w1": "It compares versions and finds a pair.",
+  "voice.w2": "So one sorts a tale into columns.",
+  "voice.w3": "It is seen by its place between two sides.",
+  "voice.w4": "The relation counts, not the single sign.",
+  "voice.w5": "That is the picture Lévi-Strauss used.",
+  "voice.w6": "All versions belong to the myth.",
+  "voice.w7": "Two pairs are set side by side.",
+  "voice.w8": "It looks for a contradiction.",
+  "voice.w9": "The place in the pattern counts.",
+  "voice.w10": "It is the first step of the method.",
+  "voice.w11": "It doubts that the method leads to one result.",
+  "voice.w12": "The method leaves out the teller.",
+  "voice.w13": "It finds fault with the choice.",
+  "voice.w14": "It misses a test.",
+  "voice.w15": "Something is lost by the method.",
+  "voice.w16": "It doubts that pairs fit everywhere.",
+  "voice.w17": "It asks whose view counts.",
+  "voice.w18": "It says that the method finds what it looks for.",
+  "voice.w19": "It misses the history.",
+  "voice.w20": "It doubts that so much can be put into one pattern.",
+  "voice.w21": "It asks what the tale is used for.",
+  "voice.w22": "It is about history.",
+  "voice.w23": "It is about the teller and her listener.",
+  "voice.w24": "It speaks of belief.",
+  "voice.w25": "It is about one’s own feelings.",
+  "voice.w26": "It asks about words and roads.",
+  "voice.w27": "It is about what the tale explains.",
+  "voice.w28": "It asks what one learns from it.",
+  "voice.w29": "It gives a sign a meaning within a person.",
+  "voice.w30": "It asks who gains by it."
+ },
+ "tasks": [
+  {
+   "id": "which-side-is-it-on",
+   "can": "side",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "side",
+    "groups": {
+     "s": "on one of the two sides",
+     "g": "between the two sides",
+     "o": "outside: this pair of opposites does not touch it"
+    },
+    "items": [
+     {
+      "t": "Above and below. The sky people never come down. “The star” looks at the well and envies it.",
+      "g": "s",
+      "e": {
+       "g": "picks-side-g",
+       "o": "picks-side-o"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Above and below. The sky people never come down. “The rope” hangs from the cloud to the well.",
+      "g": "g",
+      "e": {
+       "s": "picks-side-s",
+       "o": "picks-side-o"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Above and below. The sky people never come down. “The nephew’s name” is Pim.",
+      "g": "o",
+      "e": {
+       "s": "picks-side-s",
+       "g": "picks-side-g"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Raw and cooked. In the forest they eat raw, in the village cooked. “The wolf” laughs at soup.",
+      "g": "s",
+      "e": {
+       "g": "picks-side-g",
+       "o": "picks-side-o"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Raw and cooked. In the forest they eat raw, in the village cooked. “The bread of the girl” is half-baked when she brings it to the wolf.",
+      "g": "g",
+      "e": {
+       "s": "picks-side-s",
+       "o": "picks-side-o"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Raw and cooked. In the forest they eat raw, in the village cooked. “The color of the fence” has been green since last year.",
+      "g": "o",
+      "e": {
+       "s": "picks-side-s",
+       "g": "picks-side-g"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Living and dead. The dead live beyond the river. “The baby” has just been given its name.",
+      "g": "s",
+      "e": {
+       "g": "picks-side-g",
+       "o": "picks-side-o"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Living and dead. The dead live beyond the river. “The ferryman” eats with both.",
+      "g": "g",
+      "e": {
+       "s": "picks-side-s",
+       "o": "picks-side-o"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Living and dead. The dead live beyond the river. “The squeak of a cart” can be heard all day.",
+      "g": "o",
+      "e": {
+       "s": "picks-side-s",
+       "g": "picks-side-g"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Dry and wet. The salt king cannot bear water. “The dust of his castle” has never been wet.",
+      "g": "s",
+      "e": {
+       "g": "picks-side-g",
+       "o": "picks-side-o"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Dry and wet. The salt king cannot bear water. “The frog” sleeps in the dust and wakes in the rain.",
+      "g": "g",
+      "e": {
+       "s": "picks-side-s",
+       "o": "picks-side-o"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Dry and wet. The salt king cannot bear water. “The number of the cook’s brothers” is three.",
+      "g": "o",
+      "e": {
+       "s": "picks-side-s",
+       "g": "picks-side-g"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Wild and tame. The horses belong to the steppe, the goats to the yard. “The oldest goat” sleeps by the stove.",
+      "g": "s",
+      "e": {
+       "g": "picks-side-g",
+       "o": "picks-side-o"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Wild and tame. The horses belong to the steppe, the goats to the yard. “The dog” howls with the wolves and guards the goats.",
+      "g": "g",
+      "e": {
+       "s": "picks-side-s",
+       "o": "picks-side-o"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Wild and tame. The horses belong to the steppe, the goats to the yard. “The price of the gate” was four coins.",
+      "g": "o",
+      "e": {
+       "s": "picks-side-s",
+       "g": "picks-side-g"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Day and night. Two peoples share a town and never meet. “The baker’s children” have never seen a star.",
+      "g": "s",
+      "e": {
+       "g": "picks-side-g",
+       "o": "picks-side-o"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Day and night. Two peoples share a town and never meet. “The greeting of the lamplighter” is good morning and good night.",
+      "g": "g",
+      "e": {
+       "s": "picks-side-s",
+       "o": "picks-side-o"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Day and night. Two peoples share a town and never meet. “The distance to the coast” is three miles.",
+      "g": "o",
+      "e": {
+       "s": "picks-side-s",
+       "g": "picks-side-g"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Silence and speech. The stones are silent, the birds talk. “The silence of the cliff” has lasted a thousand years.",
+      "g": "s",
+      "e": {
+       "g": "picks-side-g",
+       "o": "picks-side-o"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Silence and speech. The stones are silent, the birds talk. “The voice of the echo” comes out of the stone.",
+      "g": "g",
+      "e": {
+       "s": "picks-side-s",
+       "o": "picks-side-o"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Silence and speech. The stones are silent, the birds talk. “The bend in the path” goes to the left.",
+      "g": "o",
+      "e": {
+       "s": "picks-side-s",
+       "g": "picks-side-g"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Old and young. The old ones have the fire, the young ones the wood. “The grandmother” sits on the embers and will not share.",
+      "g": "s",
+      "e": {
+       "g": "picks-side-g",
+       "o": "picks-side-o"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Old and young. The old ones have the fire, the young ones the wood. “The hair of the boy” is white, and both sides let him in.",
+      "g": "g",
+      "e": {
+       "s": "picks-side-s",
+       "o": "picks-side-o"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Old and young. The old ones have the fire, the young ones the wood. “The name of the hill” is Long Hill.",
+      "g": "o",
+      "e": {
+       "s": "picks-side-s",
+       "g": "picks-side-g"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Hunter and prey. By day the bear hunts. “The hare” runs whenever a twig cracks.",
+      "g": "s",
+      "e": {
+       "g": "picks-side-g",
+       "o": "picks-side-o"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Hunter and prey. By day the bear hunts. “The raven” kills nothing, but eats meat all the same.",
+      "g": "g",
+      "e": {
+       "s": "picks-side-s",
+       "o": "picks-side-o"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Hunter and prey. By day the bear hunts. “The place of the spring” is a little to the north.",
+      "g": "o",
+      "e": {
+       "s": "picks-side-s",
+       "g": "picks-side-g"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Home and foreign parts. No one may cross the hedge. “The aunt” has not left her chair since the wedding.",
+      "g": "s",
+      "e": {
+       "g": "picks-side-g",
+       "o": "picks-side-o"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Home and foreign parts. No one may cross the hedge. “The peddler” knows the songs from here and from there.",
+      "g": "g",
+      "e": {
+       "s": "picks-side-s",
+       "o": "picks-side-o"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Home and foreign parts. No one may cross the hedge. “The number of raisins in the cake” is eleven.",
+      "g": "o",
+      "e": {
+       "s": "picks-side-s",
+       "g": "picks-side-g"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Fire and ice. In the south the ground glows, in the north it is frozen. “The snow hare” has never been warm.",
+      "g": "s",
+      "e": {
+       "g": "picks-side-g",
+       "o": "picks-side-o"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Fire and ice. In the south the ground glows, in the north it is frozen. “The hot spring” steams among the glaciers.",
+      "g": "g",
+      "e": {
+       "s": "picks-side-s",
+       "o": "picks-side-o"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Fire and ice. In the south the ground glows, in the north it is frozen. “The giant’s counting” stops at nine.",
+      "g": "o",
+      "e": {
+       "s": "picks-side-s",
+       "g": "picks-side-g"
+      },
+      "w": "w33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-speaks-like-that",
+   "can": "voice",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "voice",
+    "groups": {
+     "s": "structural: it is about how the parts stand to each other",
+     "k": "an objection to this method",
+     "a": "another way of reading"
+    },
+    "items": [
+     {
+      "t": "“In all six versions somebody eats too much and somebody nothing at all.”",
+      "g": "s",
+      "e": {
+       "k": "picks-voice-k",
+       "a": "picks-voice-a"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“Put the sentences about giving in one column, those about taking in the next.”",
+      "g": "s",
+      "e": {
+       "k": "picks-voice-k",
+       "a": "picks-voice-a"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“The coyote matters because it stands between hunters and plant eaters.”",
+      "g": "s",
+      "e": {
+       "k": "picks-voice-k",
+       "a": "picks-voice-a"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“What counts is not what the moon means, but that it is set against the sun.”",
+      "g": "s",
+      "e": {
+       "k": "picks-voice-k",
+       "a": "picks-voice-a"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“Read it like a score: across for the story, down for the pattern.”",
+      "g": "s",
+      "e": {
+       "k": "picks-voice-k",
+       "a": "picks-voice-a"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“The late version counts as much as the early one, for it keeps the same pairs.”",
+      "g": "s",
+      "e": {
+       "k": "picks-voice-k",
+       "a": "picks-voice-a"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“House and forest are to each other as cooked and raw.”",
+      "g": "s",
+      "e": {
+       "k": "picks-voice-k",
+       "a": "picks-voice-a"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“The hero is born from the earth, and yet he has parents: the tale turns round this contradiction.”",
+      "g": "s",
+      "e": {
+       "k": "picks-voice-k",
+       "a": "picks-voice-a"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "“If the bird is swapped for a fish, the pattern stays, as long as it goes between above and below.”",
+      "g": "s",
+      "e": {
+       "k": "picks-voice-k",
+       "a": "picks-voice-a"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "“First I cut the tale into the shortest sentences I can, one deed each.”",
+      "g": "s",
+      "e": {
+       "k": "picks-voice-k",
+       "a": "picks-voice-a"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“Another reader would make four different columns. Who decides?”",
+      "g": "k",
+      "e": {
+       "s": "picks-voice-s",
+       "a": "picks-voice-a"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "“We hear nothing about the woman who told it, nor about why she told it that night.”",
+      "g": "k",
+      "e": {
+       "s": "picks-voice-s",
+       "a": "picks-voice-a"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "“You only take the myths that suit your chart.”",
+      "g": "k",
+      "e": {
+       "s": "picks-voice-s",
+       "a": "picks-voice-a"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "“How could one ever show that such a chart is wrong?”",
+      "g": "k",
+      "e": {
+       "s": "picks-voice-s",
+       "a": "picks-voice-a"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“What makes it funny is gone once it is cut into slips of paper.”",
+      "g": "k",
+      "e": {
+       "s": "picks-voice-s",
+       "a": "picks-voice-a"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "“Must everything come in twos? The tale has three sisters, and it needs all three.”",
+      "g": "k",
+      "e": {
+       "s": "picks-voice-s",
+       "a": "picks-voice-a"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "“The people whose tale it is do not see these opposites. They should at least be asked.”",
+      "g": "k",
+      "e": {
+       "s": "picks-voice-s",
+       "a": "picks-voice-a"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "“With enough skill you can find a go-between in a phone book.”",
+      "g": "k",
+      "e": {
+       "s": "picks-voice-s",
+       "a": "picks-voice-a"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "“The chart treats a tale of 1700 and one of 1900 as if nothing had happened in between.”",
+      "g": "k",
+      "e": {
+       "s": "picks-voice-s",
+       "a": "picks-voice-a"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "“So all myths say the same in the end? Then why do they tell so many?”",
+      "g": "k",
+      "e": {
+       "s": "picks-voice-s",
+       "a": "picks-voice-a"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "“The tale is told at sowing time. What does it do for the people who sow?”",
+      "g": "a",
+      "e": {
+       "s": "picks-voice-s",
+       "k": "picks-voice-k"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "“In 1820 the village moved. After that the river turns up in the tale.”",
+      "g": "a",
+      "e": {
+       "s": "picks-voice-s",
+       "k": "picks-voice-k"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "“When she tells it, she always looks at her youngest.”",
+      "g": "a",
+      "e": {
+       "s": "picks-voice-s",
+       "k": "picks-voice-k"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "“I pray to her. The tale tells me how she cares for us.”",
+      "g": "a",
+      "e": {
+       "s": "picks-voice-s",
+       "k": "picks-voice-k"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "“I dreamed of the big fish as a child. That is why the tale moves me.”",
+      "g": "a",
+      "e": {
+       "s": "picks-voice-s",
+       "k": "picks-voice-k"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "“The word for the monster comes from the language of the neighbors. So the tale may have traveled.”",
+      "g": "a",
+      "e": {
+       "s": "picks-voice-s",
+       "k": "picks-voice-k"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "“The tale explains why the stork has red legs.”",
+      "g": "a",
+      "e": {
+       "s": "picks-voice-s",
+       "k": "picks-voice-k"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "“The boy learns by it not to go down to the harbor alone.”",
+      "g": "a",
+      "e": {
+       "s": "picks-voice-s",
+       "k": "picks-voice-k"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "“The forest may stand for all that one fears in oneself.”",
+      "g": "a",
+      "e": {
+       "s": "picks-voice-s",
+       "k": "picks-voice-k"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "“The kings had it told because it makes their family older than all the others.”",
+      "g": "a",
+      "e": {
+       "s": "picks-voice-s",
+       "k": "picks-voice-k"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-readers-two-charts",
+   "can": "chart",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "A woman of the sea marries a man of the land. She may not get dry, he may not get wet. Their daughter builds a house on stilts. At high tide the mother visits, at low tide the father.",
+      "x": "wet: the mother, high tide; dry: the father, low tide; between: the daughter, the stilts",
+      "y": "alone: the mother, the father; together: the wedding; between: the visits"
+     },
+     {
+      "t": "The sun has stolen all colors. A gray bird sings so long that the sun leans down to it. The bird snaps up red and carries it home under its wing. Since then it has had a red breast.",
+      "x": "above: the sun; below: the gray earth; between: the bird",
+      "y": "taking: the sun, the bird; giving: the song; between: nobody"
+     },
+     {
+      "t": "Three brothers inherit a mill, a donkey and a door. The one with the door has no house. He sets it up in the field. Everybody who goes through it becomes his guest.",
+      "x": "inside: the house; outside: the field; between: the door",
+      "y": "to have: the mill, the donkey; to have nothing: the field; between: the door, the guests"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the tale (our own): {t}",
+   "ask": "two readers have made charts; copy both of them | reader 1: {x} | reader 2: {y} | what does each chart show that the other does not? | what does neither of them show? | one critic says, “So the method proves nothing.” One friend says, “So the method makes us look closely.” Write one sentence for each that is fair | make a third chart, or say why none fits",
+   "watch": [
+    {
+     "see": "you look for the right chart",
+     "means": "there may be more than one",
+     "next": "ask which one explains more parts of the tale"
+    },
+    {
+     "see": "you find the whole thing arbitrary",
+     "means": "a good point, critics say so too",
+     "next": "test it: is there a chart that clearly does not fit?"
+    },
+    {
+     "see": "you change the tale so that it fits",
+     "means": "this is just what critics feared",
+     "next": "leave the tale, and change the chart"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "chart-a-tale",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a tale you know by heart, for example “Little Red Riding Hood”",
+      "p": "house and forest; to obey and not to obey"
+     },
+     {
+      "t": "the plot of a film that you have seen twice",
+      "p": "rich and poor; city and country; human and machine"
+     },
+     {
+      "t": "a tale you make up yourself in six sentences, with a figure that belongs to two worlds",
+      "p": "above and below; old and new"
+     }
+    ]
+   },
+   "materials": "paper, scissors or a pencil",
+   "setup": "your tale: {t}",
+   "ask": "write it in eight to twelve short sentences, one deed in each, and cut them apart | which sentences belong together, though they do not follow each other? lay them in columns | name the opposites; ideas: {p} | is there somebody or something between them? | read across: do you still get the story? read down: do you see the pattern? | write below: this is what my chart leaves out",
+   "watch": [
+    {
+     "see": "every sentence gets a column of its own",
+     "means": "then you have not sorted yet",
+     "next": "look for two sentences that tell the same kind of deed"
+    },
+    {
+     "see": "everything fits perfectly",
+     "means": "be careful",
+     "next": "try to find a sentence that does not fit, and keep it"
+    },
+    {
+     "see": "you take a tale that is sacred to people today",
+     "means": "to them it is more than a puzzle",
+     "next": "take a fairy tale, a film or your own"
+    }
+   ],
+   "safety": ""
+  }
+ ]
+}

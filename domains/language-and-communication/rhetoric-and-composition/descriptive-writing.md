@@ -26,60 +26,88 @@ status: validated
 # Descriptive Writing and Sensory Detail
 
 ## Core Idea
-Descriptive writing conveys the qualities of a subject — its appearance, sound, texture, smell, taste, and emotional atmosphere — through precise sensory language that allows a reader to imaginatively experience what the writer observed or imagined. The principle 'show, don't tell' captures the distinction between stating an impression ('the room was depressing') and generating it through concrete detail ('the single bulb cast a yellow arc over peeling wallpaper and a mattress without a frame'). Effective description selects details purposefully: not everything observed, but the details that serve the larger meaning.
+A description lets your reader be in a place without going there. Give details that one could see, hear, smell, taste or touch, and let the reader draw the conclusion. This is meant by “show, don’t tell.” “The room was depressing” is a verdict. “One bulb hung over a mattress without a frame” lets your reader find that out. Choose a few details to fit your aim and one main impression.
 
 ## How It's Best Learned
-Practice the 'zoom' exercise: write one sentence about a scene from far away (establishing shot), then zoom progressively closer in three more sentences to the most specific, evocative detail available. Compare 'telling' drafts with 'showing' revisions to develop intuition for the difference.
+1. Choose a place that you can look at now.
+2. Write one word for the impression you want. Put it aside.
+3. List ten details.
+4. Cross out all that do not serve your word.
+5. Write four sentences: far, closer, closer still, and one mark on one thing.
+6. Hunt for verdicts such as “nice” or “strange.” Replace each with what made you think so.
+7. Replace one adjective with a more exact noun or verb.
+8. Let a partner say the impression in one word, or read it yourself the next day.
+
+If you are stuck, describe one hand, one door or one table instead of the whole place. You need not use all five senses to describe well.
 
 ## Common Misconceptions
-- More adjectives produce better description; precise nouns and active verbs often create stronger images than piled-on modifiers.
-- Descriptive writing is only used in literary or personal writing; descriptive precision is equally important in scientific reporting and technical documentation.
+- “More adjectives make a better picture.” “He shuffled” does more than “He walked in a slow and tired way.”
+- “Description is only for stories.” A lab report, a bird guide and a lost-bag form all live on exact details.
+- You may have heard “You must always show and never tell.” A short “We waited three days” is right when nothing in those days matters.
+- “A good description has everything in it.” It has what serves the impression.
+- “You must use all five senses.” One well-chosen detail can be enough.
 
 ## Questions
 
 ```yaml
-- question: "A student writes: 'The old man was tired and weak.' Their teacher says this is 'telling, not showing.' Which revision best fixes this?"
+- question: "Your description should give the impression that nobody has been in the house for years. Which detail works against it?"
   type: multiple-choice
   options:
-    - "The old man was very tired and extremely weak"
-    - "The old man shuffled forward, pausing twice to press one hand against the wall"
-    - "The old man was tired, weak, frail, and exhausted"
-    - "The old man seemed like he might be tired and weak"
+    - "Dust lay on the piano keys."
+    - "The kettle was still warm."
+    - "A small tree grew out of the sofa."
+    - "The calendar showed a month long past."
   answer: 1
-  explanation: "The original 'tells' by stating a conclusion ('tired and weak'). Option B 'shows' by giving specific physical actions — shuffling, pausing, pressing against the wall — that let the reader infer tiredness and weakness independently. Options A and C pile on more adjectives, which intensifies the telling but doesn't convert it to showing. Option D just adds a hedge to the same telling language."
+  explanation: "A warm kettle needs somebody who heated it. The tree is strange, but it fits."
 
-- question: "Which sentence uses the 'show, don't tell' principle most effectively?"
+- question: "Which sentence holds only details and no verdict?"
   type: multiple-choice
   options:
-    - "The kitchen was a very messy disaster zone"
-    - "The kitchen had lots of dirty dishes and was generally disorganized"
-    - "Three towers of crusted pans leaned against the splashback; a jar of peanut butter, lid off, sat open on the floor"
-    - "The kitchen was messy, dirty, cluttered, and in terrible condition"
+    - "It was an ugly lamp with a base like a fish."
+    - "The kitchen was a complete disaster."
+    - "Eleven coats hung on hooks made for six."
+    - "The clerk stamped slowly, just to annoy us."
   answer: 2
-  explanation: "Option C provides two specific, concrete, sensory details — 'three towers of crusted pans' and 'a jar of peanut butter, lid off, on the floor' — that let the reader construct the impression of a messy kitchen themselves. Options A, B, and D all 'tell' by labeling the kitchen rather than showing conditions. Notice that C uses no adjectives like 'messy' at all, yet is the most vivid."
+  explanation: "Somebody could count the coats and the hooks. “Ugly,” “disaster” and “just to annoy us” are what the writer thinks."
 
-- question: "Adding more adjectives to a description always makes it more vivid and effective."
+- question: "“We waited three days for the part” is a mistake, because it tells and does not show."
   type: true-false
   answer: false
-  explanation: "More adjectives often weaken description rather than strengthen it. A precise noun — 'splattered windshield,' 'gravel driveway,' 'milk-crate shelf' — does more perceptual work than a vague noun paired with multiple modifiers. Effective descriptive writing uses precise nouns and active verbs first, then reaches for adjectives selectively when they add specific information not already conveyed."
+  explanation: "A short summary is right when the days themselves do not matter."
 
-- question: "Descriptive writing's 'show, don't tell' principle only applies in fiction and personal narrative — technical and scientific writing rely on direct statements of fact instead."
+- question: "A bird guide and a poem about the same bird may need different details."
   type: true-false
-  answer: false
-  explanation: "While the form of detail shifts in technical contexts, the underlying principle — precise, specific detail over vague generalization — applies broadly. A scientific observation that records 'the solution turned bright orange' is more precise and useful than one that says 'the solution changed color.' Descriptive precision serves all writing; the commitment to specificity does not disappear outside literary genres."
+  answer: true
+  explanation: "The guide needs what helps you to recognize the bird. The poem needs what gives the mood."
 
-- question: "Explain in your own words why 'a single bulb threw a yellow arc over peeling wallpaper' creates a stronger impression than 'the room was depressing.'"
+- question: "Rewrite “The waiting room was depressing” in two sentences without any word that judges."
   type: short-answer
-  answer: "The concrete description stages specific sensory details — the bulb's light, the color, the peeling surface — that let the reader's mind independently arrive at 'depressing.' The telling version asks the reader to take the writer's word for an abstract emotion. The showing version makes the reader experience the conditions and draw their own conclusion, which is more convincing because the reader reaches the impression through their own perception rather than being told what to feel."
-  explanation: "Readers simulate what they read. Concrete sensory details activate that simulation, making the impression feel real rather than asserted. A reader who constructs 'depressing' from physical evidence is more convinced than one who was simply told. The showing version also communicates more — you know what kind of depressing it is — while the telling version is abstract and gives no visual or sensory information at all."
+  answer: "For example: “The magazines were three years old. A fly walked round and round the only lamp.” Yours will differ."
+  explanation: "Check two things. Could a visitor see, hear, smell or touch everything in it? Would the visitor find the room depressing without being told?"
 ```
 
 ## Explainer
 
-The phrase "show, don't tell" sounds like a rule, but it is really a theory of how language creates experience. When you write "the room was depressing," you are reporting a conclusion — asking the reader to take your word for it. When you write "a single bulb threw a yellow arc over peeling wallpaper and a mattress propped on milk crates," you are staging conditions and letting the reader's mind arrive at the conclusion independently. The reader who reaches "depressing" on their own is more convinced than one who was told. This is the engine behind descriptive writing: **concrete sensory detail** generates impressions rather than declaring them.
+A description takes your reader into a place. One famous piece of advice is “show, don’t tell.” It means that you give details and let your reader draw the conclusion.
 
-You already know that adjectives and adverbs modify nouns and verbs. The lesson of descriptive writing is that you should reach for them last, not first. A precise noun — "mattress," "milk crate," "peeling wallpaper" — does more perceptual work than a vague noun plus adjective. "A deteriorating piece of furniture" is less vivid than "a mattress without a frame." Strong description recruits sight, sound, smell, taste, and touch — the five senses — because readers simulate the world they read about. If you activate sensory channels beyond vision alone, the simulation becomes richer and more immersive.
+A detail is something that one could see, hear, smell, taste or touch. A verdict is what the writer thinks about it. “It held three pens” can be checked by looking. “The kitchen was a disaster” is what somebody thinks.
 
-The craft skill here is **selective detail**: not everything that can be observed, but the details that do work. Good description chooses the two or three details that stand for an experience, not every item in the room. This requires knowing what your description is *for*. If you are building a mood of constriction, choose details that suggest confinement. If you are revealing character, choose details that would only be noticed by that character's particular consciousness. From your work in writing modes, you know that every piece of writing has a purpose — descriptive writing is no exception. The details must serve the larger meaning.
+Here is one kitchen, seen in four steps that come closer each time.
 
-**Zoom** is a useful way to practice the skill: begin with a wide shot (a general establishing sentence), then zoom progressively to a mid-range detail, then to one highly specific, sensory moment. "The kitchen was cluttered. Dishes rose in unsteady stacks near the sink. One mug, its handle snapped at the base, held three pens and a dead lighter." Each sentence closes in and becomes more particular. The final detail — the broken mug holding unlikely objects — does more to characterize a space (and imply a life) than any adjective applied to "kitchen" could. This practice trains the eye to move from summary to texture, which is the fundamental motion of descriptive writing.
+Step 1 gives the whole place: “The kitchen was large and dark.”
+
+Step 2 moves nearer: “Dishes rose in stacks beside the sink.”
+
+Step 3 moves nearer again, to one thing: “One mug had lost its handle.”
+
+Step 4 ends on something that nobody would expect: “It held three pens and a dead lighter.”
+
+Step 5 is your reader’s work. What may somebody conclude? Perhaps the person who lives here does not throw things away. Nobody had to say it.
+
+Now choose with care. Suppose that you want the impression “Somebody lives here alone.” A second mug, still warm, works against it. Take it out, unless you want that surprise.
+
+Look for exact words too. “A mattress without a frame” does more than “a sad old bed.” It gives your reader something to see. A verb can work the same way: “He shuffled” does more than “He walked in a slow and tired way.”
+
+You may still tell. Use a short statement for what your reader needs quickly, such as how long somebody waited. “We waited three days” is enough when nothing in those days matters.
+
+Your aim decides which details count. A report for a lost-and-found office needs color, size and marks, not mood. A story needs details that make your reader feel where they are.

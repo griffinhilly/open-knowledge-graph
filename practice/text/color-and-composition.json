@@ -1,0 +1,208 @@
+{
+ "title": "Color and composition",
+ "intro": "You are learning the jobs of color inside a picture. Color can part areas, tie places together or single one thing out.",
+ "errors": {
+  "largest-is-accent": {
+   "means": "The color with the largest area may be the first you see on a map of letters.",
+   "next": "Count, because an accent is small and rare."
+  },
+  "counts-too-few": {
+   "means": "The numbers lie close together, so the second color can seem right.",
+   "next": "Count the fields row by row."
+  },
+  "accent-is-ground": {
+   "means": "A rare color catches your eye, so it can seem to be the ground tone.",
+   "next": "Ask which color covers the most."
+  },
+  "most-is-link": {
+   "means": "A frequent color is there so often that it can seem to be the answer.",
+   "next": "Check each row, or each half, and look for a gap."
+  },
+  "sees-link-in-a-border": {
+   "means": "The areas lie next to each other, so they can seem tied.",
+   "next": "Ask if the same color comes back, or if two colors meet."
+  },
+  "every-contrast-is-accent": {
+   "means": "A strong difference catches the eye, so it can seem to be an accent.",
+   "next": "Ask if it is one small thing against many, or something larger."
+  },
+  "accent-as-border": {
+   "means": "It does differ from its ground, so it can seem to part areas.",
+   "next": "Check how large it is and how many there are."
+  },
+  "counts-colors-not-places": {
+   "means": "The number of colors is easier to see than where they stand.",
+   "next": "Ask in how many places this color stands."
+  }
+ },
+ "tasks": {
+  "read-the-color-map": {
+   "title": "Read the color map",
+   "about": "This checks that you can read areas, accents and ties in a map of colors."
+  },
+  "part-tie-or-point": {
+   "title": "Part, tie or point",
+   "about": "This checks that you can name the job that a color does."
+  },
+  "one-scene-three-plans": {
+   "title": "One scene, three plans",
+   "materials": "A sheet of paper folded into four fields, a pencil, and colored pencils or scraps of colored paper",
+   "setup": "Your scene: {s}.\nDraw it small and simple, the same way in all four fields, or trace it.",
+   "say": "Leave field 1 without color and mark with a cross what a viewer should see first. In field 2, use color to part two large areas clearly. In field 3, tie the picture with one color in three places far apart. In field 4, use quiet colors and one strong small spot on your cross. Hold the sheet at arm’s length and watch where your eye goes. Choose the plan that fits your cross best, and write one sentence why.",
+   "watch": [
+    {
+     "see": "If the spot in field 4 does not stand out:",
+     "means": "The colors around it are strong too.",
+     "next": "Make the neighbors duller, not the spot larger."
+    },
+    {
+     "see": "If your eye goes to a face in all four:",
+     "means": "Faces pull the eye even without color.",
+     "next": "Put the strong color on the face, or turn the face away."
+    },
+    {
+     "see": "If the three places in field 3 look like three accents:",
+     "means": "They are the strongest colors in the field.",
+     "next": "Make the tying color calm and give it larger areas."
+    },
+    {
+     "see": "If a red spot stands behind and still looks far away:",
+     "means": "Size and overlap decide about near and far.",
+     "next": "Keep your finding, because warm is not always near."
+    }
+   ]
+  },
+  "gray-copy-color-copy": {
+   "title": "Gray copy, color copy",
+   "materials": "{p}; a phone or computer that can turn it gray, or a printer; pencil and paper",
+   "setup": "Your picture: {p}.\nYou need it once in color and once in gray.",
+   "say": "Look at the color version for three seconds. What did you see first? Do the same with the gray version. If the same thing comes first, light and dark do the work. If it is another thing, color did the work. Name one place where color parts, one where it ties and one where it points. Suggest one change of color that would send the eye elsewhere.",
+   "watch": [
+    {
+     "see": "If the same thing comes first in both:",
+     "means": "Lightness, size or a face carries it.",
+     "next": "Look for a second thing that is lost in gray."
+    },
+    {
+     "see": "If nothing ties the picture together:",
+     "means": "Not each picture uses color for this.",
+     "next": "Write “no tie,” because that is a finding."
+    },
+    {
+     "see": "If you name colors that you like:",
+     "means": "Taste is not the question here.",
+     "next": "Write what the color does, not how it looks to you."
+    },
+    {
+     "see": "If you and a partner see different things first:",
+     "means": "People look for different things.",
+     "next": "Write both down, since three seconds is short."
+    }
+   ],
+   "safety": "Use a picture that shows nobody who would mind, and do not post it."
+  }
+ },
+ "lines": {
+  "map.i1": "Each letter is one field. Which color works as a single accent? Tap one. Then tap the check mark.",
+  "map.i1.why": "White stands in one field only. Gray stands in four, yellow in eight.",
+  "map.i2": "Which color sets the ground tone, since it covers the most fields? Tap one. Then tap the check mark.",
+  "map.i2.why": "Red covers 10 of 24 fields, blue 8 and violet 6.",
+  "map.i3": "Which color ties all four rows together, since it comes back in each? Tap one. Then tap the check mark.",
+  "map.i3.why": "Gray stands in every row. Yellow is missing in row 3, orange in row 2.",
+  "map.i4": "Which color pulls to one side, since it stands only in the left half? Tap one. Then tap the check mark.",
+  "map.i4.why": "All four white fields lie left of the middle. The other colors stand on both sides.",
+  "map.i5": "Each letter is one field. Which color works as a single accent? Tap one. Then tap the check mark.",
+  "map.i5.why": "Gray stands in one field only. Orange stands in four, yellow in eight.",
+  "map.i6": "Which color sets the ground tone, since it covers the most fields? Tap one. Then tap the check mark.",
+  "map.i6.why": "White covers 10 of 24 fields, orange 8 and red 6.",
+  "map.i7": "Which color ties all four rows together, since it comes back in each? Tap one. Then tap the check mark.",
+  "map.i7.why": "Orange stands in every row. White is missing in row 4, gray in row 2.",
+  "map.i8": "Which color pulls to one side, since it stands only in the left half? Tap one. Then tap the check mark.",
+  "map.i8.why": "All four gray fields lie left of the middle. The other colors stand on both sides.",
+  "map.i9": "Each letter is one field. Which color works as a single accent? Tap one. Then tap the check mark.",
+  "map.i9.why": "Red stands in one field only. Blue stands in four, orange in eight.",
+  "map.i10": "Which color sets the ground tone, since it covers the most fields? Tap one. Then tap the check mark.",
+  "map.i10.why": "White covers 10 of 24 fields, yellow 8 and gray 6.",
+  "map.i11": "Which color ties all four rows together, since it comes back in each? Tap one. Then tap the check mark.",
+  "map.i11.why": "Violet stands in every row. Gray is missing in row 4, orange in row 3.",
+  "map.i12": "Which color pulls to one side, since it stands only in the left half? Tap one. Then tap the check mark.",
+  "map.i12.why": "All four red fields lie left of the middle. The other colors stand on both sides.",
+  "map.i13": "Each letter is one field. Which color works as a single accent? Tap one. Then tap the check mark.",
+  "map.i13.why": "Orange stands in one field only. Red stands in four, blue in eight.",
+  "map.i14": "Which color sets the ground tone, since it covers the most fields? Tap one. Then tap the check mark.",
+  "map.i14.why": "Violet covers 10 of 24 fields, orange 8 and white 6.",
+  "map.i15": "Which color ties all four rows together, since it comes back in each? Tap one. Then tap the check mark.",
+  "map.i15.why": "Red stands in every row. Blue is missing in row 4, violet in row 3.",
+  "map.i16": "Which color pulls to one side, since it stands only in the left half? Tap one. Then tap the check mark.",
+  "map.i16.why": "All four red fields lie left of the middle. The other colors stand on both sides.",
+  "map.i17": "Each letter is one field. Which color works as a single accent? Tap one. Then tap the check mark.",
+  "map.i17.why": "Violet stands in one field only. Orange stands in four, yellow in eight.",
+  "map.i18": "Which color sets the ground tone, since it covers the most fields? Tap one. Then tap the check mark.",
+  "map.i18.why": "Red covers 10 of 24 fields, yellow 8 and white 6.",
+  "map.i19": "Which color ties all four rows together, since it comes back in each? Tap one. Then tap the check mark.",
+  "map.i19.why": "Red stands in every row. Blue is missing in row 3, yellow in row 1.",
+  "map.i20": "Which color pulls to one side, since it stands only in the right half? Tap one. Then tap the check mark.",
+  "map.i20.why": "All four orange fields lie right of the middle. The other colors stand on both sides.",
+  "map.i21": "Each letter is one field. Which color works as a single accent? Tap one. Then tap the check mark.",
+  "map.i21.why": "White stands in one field only. Violet stands in four, red in eight.",
+  "map.i22": "Which color sets the ground tone, since it covers the most fields? Tap one. Then tap the check mark.",
+  "map.i22.why": "Yellow covers 10 of 24 fields, orange 8 and white 6.",
+  "map.i23": "Which color ties all four rows together, since it comes back in each? Tap one. Then tap the check mark.",
+  "map.i23.why": "White stands in every row. Orange is missing in row 4, red in row 2.",
+  "map.i24": "Which color pulls to one side, since it stands only in the left half? Tap one. Then tap the check mark.",
+  "map.i24.why": "All four gray fields lie left of the middle. The other colors stand on both sides.",
+  "map.i25": "Each letter is one field. Which color works as a single accent? Tap one. Then tap the check mark.",
+  "map.i25.why": "Blue stands in one field only. Red stands in four, violet in eight.",
+  "map.i26": "Which color sets the ground tone, since it covers the most fields? Tap one. Then tap the check mark.",
+  "map.i26.why": "White covers 10 of 24 fields, gray 8 and orange 6.",
+  "map.i27": "Which color ties all four rows together, since it comes back in each? Tap one. Then tap the check mark.",
+  "map.i27.why": "Violet stands in every row. White is missing in row 3, blue in row 1.",
+  "map.i28": "Which color pulls to one side, since it stands only in the left half? Tap one. Then tap the check mark.",
+  "map.i28.why": "All four orange fields lie left of the middle. The other colors stand on both sides.",
+  "map.i29": "Each letter is one field. Which color works as a single accent? Tap one. Then tap the check mark.",
+  "map.i29.why": "White stands in one field only. Gray stands in four, yellow in eight.",
+  "map.i30": "Which color sets the ground tone, since it covers the most fields? Tap one. Then tap the check mark.",
+  "map.i30.why": "Blue covers 10 of 24 fields, red 8 and orange 6.",
+  "map.i31": "Which color ties all four rows together, since it comes back in each? Tap one. Then tap the check mark.",
+  "map.i31.why": "Blue stands in every row. Red is missing in row 3, violet in row 2.",
+  "map.i32": "Which color pulls to one side, since it stands only in the right half? Tap one. Then tap the check mark.",
+  "map.i32.why": "All four white fields lie right of the middle. The other colors stand on both sides.",
+  "job": "Which job does the color do here? Tap one. Then tap the check mark.",
+  "job.p": "Two large areas meet, and their colors keep them apart.",
+  "job.t": "One color comes back in several places.",
+  "job.o": "One small thing differs from all that surrounds it.",
+  "job.r1": "The change of color is the shoreline.",
+  "job.r2": "Two fields, two colors, and you see where one ends.",
+  "job.r3": "The two times lie side by side and do not mix.",
+  "job.r4": "The color tells where the floor stops.",
+  "job.r5": "You know at once which world you are in.",
+  "job.r6": "The gray keeps the notes away from the text.",
+  "job.r7": "Two bands meet, and nothing else is needed.",
+  "job.r8": "Light and shade become two areas.",
+  "job.r9": "The colors draw the border of the two halves.",
+  "job.r10": "The shore shows, since the colors change there.",
+  "job.r11": "The ground color cuts the chart in two.",
+  "job.r12": "Your eye can hop from red to red.",
+  "job.r13": "The top and the bottom share a color.",
+  "job.r14": "The crowd becomes one group.",
+  "job.r15": "Each color carries a trace of the same paint.",
+  "job.r16": "From page to page you meet the same red.",
+  "job.r17": "Three far places are joined by one color.",
+  "job.r18": "Lamp, cat and book become one path.",
+  "job.r19": "The color tells you: still the same house.",
+  "job.r20": "Sky, ground and face are linked.",
+  "job.r21": "The color connects stops that lie far apart.",
+  "job.r22": "One quiet tone returns in all parts.",
+  "job.r23": "Among so much gray, the yellow is found at once.",
+  "job.r24": "The orange is the only strong color.",
+  "job.r25": "The white chair is the one that the picture is about.",
+  "job.r26": "The coat is small, but no other thing is red.",
+  "job.r27": "Your eye lands on today.",
+  "job.r28": "Amid many colors, no color stands out.",
+  "job.r29": "The one fresh color pulls you to the window.",
+  "job.r30": "The other bars step back.",
+  "job.r31": "The dog is a dot, yet it is seen first.",
+  "job.r32": "The odd color says: this one matters.",
+  "job.r33": "One against many is easy to find."
+ }
+}

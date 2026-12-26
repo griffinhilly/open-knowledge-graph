@@ -1,0 +1,216 @@
+{
+  "title": "The social contract",
+  "intro": "You are learning why rule might be rightful: because people agreed to it, or would have good reason to.",
+  "errors": {
+    "fear-for-rights": {
+      "means": "Hobbes and Locke both start without a state and end with one, so they are easy to swap.",
+      "next": "Ask what the speaker fears most: disorder, or a ruler who breaks the deal."
+    },
+    "rights-for-common-will": {
+      "means": "Locke and Rousseau both speak of free people, so their words can sound alike.",
+      "next": "Ask whether the speaker guards “mine” or asks what “we” all will."
+    },
+    "fear-for-common-will": {
+      "means": "Hobbes and Rousseau both ask people to give a great deal to the whole.",
+      "next": "Ask who makes the laws in the end."
+    },
+    "takes-it-for-history": {
+      "means": "A contract in daily life is signed on some day, so you may look for that day.",
+      "next": "Look for a date in the words, or for “suppose.”"
+    },
+    "silent-is-yes": {
+      "means": "Staying can look like a yes, because the person could seem free to go.",
+      "next": "Ask whether this person could really have said no."
+    },
+    "would-is-did": {
+      "means": "A good reason to agree can feel the same as having agreed.",
+      "next": "Ask whether anything was actually promised."
+    },
+    "who-was-asked": {
+      "means": "The word “all” sounds as if nobody was left out.",
+      "next": "List who could not take part."
+    },
+    "goes-beyond-the-text": {
+      "means": "The answer may sound sensible or true, though these words do not show it.",
+      "next": "Point to the words that say it."
+    }
+  },
+  "tasks": {
+    "whose-argument": {
+      "title": "Whose argument?",
+      "about": "This checks whether you can tell whose way of arguing you are reading."
+    },
+    "what-does-it-hit": {
+      "title": "What does it hit?",
+      "about": "This checks whether you can find what an objection is aimed at."
+    },
+    "after-the-shipwreck": {
+      "title": "After the shipwreck",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "Forty people are on an island. There is no state and no ship in sight.\n{who}",
+      "say": "Write the first week without rules. What goes wrong, and what goes well?\nThen write their contract in five sentences at most.\nSay who decides, what nobody may be forced to do, and what each gives.\nLet four people speak: one who is afraid, one who owns something, one who is weak, one who says no.\nDoes your contract bind the one who said no? Why?\n{later}\nDoes it bind the newcomers to it?\nWhich sentences would Hobbes, Locke and Rousseau praise?",
+      "watch": [
+        {
+          "see": "If your first week is only robbery, or only friendship:",
+          "means": "Each of those shows one half.",
+          "next": "Write both, since Hobbes and Rousseau each saw one."
+        },
+        {
+          "see": "If the one who said no is thrown out:",
+          "means": "On an island there is nowhere to go.",
+          "next": "Think of Hume’s sleeper, carried aboard a ship."
+        },
+        {
+          "see": "If all agree at once:",
+          "means": "The hard question has been left out.",
+          "next": "Let those with something to lose ask for more."
+        },
+        {
+          "see": "If those who come later were not asked:",
+          "means": "Nobody is asked before being born.",
+          "next": "Write how they could say yes or no."
+        }
+      ],
+      "values": {
+        "ten of them have the only tools": "Ten of them have the only tools.",
+        "a doctor is among them, and she is tired": "A doctor is among them, and she is tired.",
+        "three have fallen out from the first day": "Three have fallen out from the first day.",
+        "five years later eight children have grown up": "Five years later, eight children have grown up.",
+        "a second boat brings twelve strangers": "A second boat brings twelve strangers.",
+        "half of those who agreed have died": "Half of those who agreed have died."
+      }
+    },
+    "you-do-not-know-who-you-are": {
+      "title": "Rules behind a veil",
+      "materials": "paper and pencil, or a blank document",
+      "setup": "You choose a rule for {what}. You do not know who you will be there.\nThe possible people:\n{roles}",
+      "say": "Do not pick a person yet. Write the rule you want in two sentences.\nNow draw lots or roll a die. Who are you? Is the rule still fair to you?\nDraw four more times.\nIf you change the rule, forget who you drew. Give a reason that holds for every person.\nWrite what this blind choice helps with, and one thing it hides.",
+      "watch": [
+        {
+          "see": "If your rule helps one person only:",
+          "means": "You have peeped.",
+          "next": "Ask whether you would sign it as number 3."
+        },
+        {
+          "see": "If you make everybody exactly equal:",
+          "means": "Equal is not always fair, since some need more.",
+          "next": "Give a reason why somebody gets more."
+        },
+        {
+          "see": "If you take a risk and hope to be lucky:",
+          "means": "Some thinkers would allow that.",
+          "next": "Say what happens to the person with the worst place."
+        },
+        {
+          "see": "When you find something the blind choice hides:",
+          "means": "Who people are to each other can count too.",
+          "next": "Write what only somebody in that place could tell you."
+        }
+      ],
+      "values": {
+        "a house with one kitchen": "a house with one kitchen",
+        "a boat with too little water for three days": "a boat with too little water for three days",
+        "a school with ten computers and thirty children": "a school with ten computers and thirty children",
+        "1 cooks for five, 2 works at night, 3 cannot stand long, 4 is messy, 5 owns the pots, 6 has just moved in": "1 cooks for five\n2 works at night\n3 cannot stand long\n4 is messy\n5 owns the pots\n6 has just moved in",
+        "1 rows, 2 is ill, 3 found the water, 4 is a baby, 5 is strong and thirsty, 6 is old": "1 rows\n2 is ill\n3 found the water\n4 is a baby\n5 is strong and thirsty\n6 is old",
+        "1 has one at home, 2 has none, 3 cannot see well, 4 loves to play, 5 is slow at typing, 6 is new to the language": "1 has a computer at home\n2 has none at home\n3 cannot see well\n4 loves to play\n5 is slow at typing\n6 is new to the language"
+      }
+    }
+  },
+  "lines": {
+    "who": "Whose way of arguing is this? One sentence here is a thinker’s own. The others are ours, though some stay close to a thinker’s words. Tap one. Then tap the check mark.",
+    "who.h": "Hobbes",
+    "who.l": "Locke",
+    "who.r": "Rousseau",
+    "who.r1": "Hobbes puts the fear of a life without order first.",
+    "who.r2": "Hobbes says equal danger gives everyone a reason to want one power.",
+    "who.r3": "Hobbes holds that someone strong must make people keep agreements.",
+    "who.r4": "Hobbes wants the power in one hand, to keep the peace.",
+    "who.r5": "Hobbes measures every law against the terror of having none.",
+    "who.r6": "Hobbes has everyone give up arms to one who receives them.",
+    "who.r7": "Hobbes sees revolt as the worst of dangers.",
+    "who.r8": "Hobbes says that without safety there is no work and no trade.",
+    "who.r9": "Hobbes says the contract binds the subjects, not the ruler above them.",
+    "who.r10": "Hobbes counts even a yes that was given out of fear.",
+    "who.r11": "Locke says that a right is older than the state.",
+    "who.r12": "Locke says that a state which breaks its task loses its right.",
+    "who.r13": "Locke misses a fair judge in life without a state.",
+    "who.r14": "Locke says that taking what is mine needs a yes.",
+    "who.r15": "Locke counts living under a state as a silent yes.",
+    "who.r16": "Locke sees rule as a trust that can be ended.",
+    "who.r17": "Locke says that work makes property before any state exists.",
+    "who.r18": "Locke starts with free people who have rights, not with fear.",
+    "who.r19": "Locke holds that even the highest power has limits.",
+    "who.r20": "Locke allows resistance, after patience with smaller wrongs.",
+    "who.r21": "This is Rousseau’s own sentence, in English. It opens the first chapter of his book of 1762.",
+    "who.r22": "Rousseau wants no master, only the whole that each belongs to.",
+    "who.r23": "Rousseau asks voters to seek the general will, the good of all.",
+    "who.r24": "Rousseau did not trust others to make laws for the people.",
+    "who.r25": "Rousseau wrote that inequality came along with property.",
+    "who.r26": "Rousseau says freedom is living under laws you help make.",
+    "who.r27": "Rousseau thought a common will needs some equality.",
+    "who.r28": "Rousseau says that mere strength gives no duty to obey.",
+    "who.r29": "Rousseau does not think that humans are bad by nature.",
+    "who.r30": "Rousseau says the general will is more than added wishes.",
+    "hit.i1.why": "Most thinkers ask what you would have reason to agree to, so no paper is needed.",
+    "hit.i2.why": "Hume’s point hits the story of how states began, not every use of the idea.",
+    "hit.i3.why": "Staying counts as a yes only if the person could have gone.",
+    "hit.i4.why": "A choice with no real way out is no choice.",
+    "hit.i5.why": "An old objection says that nobody can promise for everyone who comes later.",
+    "hit.i6.why": "What you would have done may give a reason, but it is not a contract.",
+    "hit.i7.why": "Rawls uses the idea as a test of rules, not as a signature.",
+    "hit.i8.why": "Carole Pateman and Charles Mills asked who was left out when it said “all.”",
+    "hit.i9.why": "Many hold that the founding needs everyone, so it cannot simply bind those who refused.",
+    "hit.i10.why": "Locke thought each person joins by consent, and then the majority decides.",
+    "hit.i11.why": "An oath is open consent, the clearest case, though few people ever give one.",
+    "hit.i12.why": "A promise needs you to know that you are giving it.",
+    "hit.i13.why": "Locke mocked people who guard against polecats and foxes but feel safe when lions eat them.",
+    "hit.i14.why": "For Hobbes nothing is worse than a war like that.",
+    "hit.i15.why": "Critics fear that people who disagree could be silenced in the name of all.",
+    "hit.i16.why": "Rawls called this blindness the veil of ignorance.",
+    "hit.i17.why": "Rawls thought a careful person would look at the worst place.",
+    "hit.i18.why": "Critics of Rawls say that people behind the veil may choose differently.",
+    "hit.i19.why": "If right comes only from agreement, those who cannot agree fall outside it.",
+    "hit.i20.why": "A duty not to endanger others does not have to come from a contract.",
+    "hit.i21.why": "The people whom a deal touches were not asked about it.",
+    "hit.i22.why": "A real yes needs you to understand what you agree to.",
+    "hit.i23.why": "Someone who expects wolves wants a strong keeper.",
+    "hit.i24.why": "No state is not the same as war of all against all, though such groups know violence too.",
+    "hit.i25.why": "The town turns a silent yes into an open one, though the no may not be free.",
+    "hit.i26.why": "Consent is not the only road to a duty.",
+    "hit.i27.why": "For Locke the majority is bound too, by the reason the state was founded.",
+    "hit.i28.why": "States face this trouble with every new person born.",
+    "hit.i29.why": "Pateman and Mills show the gap, and Mills still used a mended contract.",
+    "hit.i30.why": "Some promises can hold without a state, though strangers in millions are another question.",
+    "hit.i1": "What has the speaker misunderstood? Tap one. Then tap the check mark.",
+    "hit.i2": "Which claim does this hit? Tap one. Then tap the check mark.",
+    "hit.i3": "Which objection is Hume's? Tap one. Then tap the check mark.",
+    "hit.i4": "What is Hume's picture about? Tap one. Then tap the check mark.",
+    "hit.i5": "What is the question for me? Tap one. Then tap the check mark.",
+    "hit.i6": "What is his point? Tap one. Then tap the check mark.",
+    "hit.i7": "Which answer fits best? Tap one. Then tap the check mark.",
+    "hit.i8": "Whom does this objection follow? Tap one. Then tap the check mark.",
+    "hit.i9": "What is the trouble at the very start? Tap one. Then tap the check mark.",
+    "hit.i10": "Why is this no contradiction? Tap one. Then tap the check mark.",
+    "hit.i11": "What kind of consent is this? Tap one. Then tap the check mark.",
+    "hit.i12": "What may one object? Tap one. Then tap the check mark.",
+    "hit.i13": "What would Locke say? Tap one. Then tap the check mark.",
+    "hit.i14": "What would Hobbes say? Tap one. Then tap the check mark.",
+    "hit.i15": "What do critics fear in this sentence? Tap one. Then tap the check mark.",
+    "hit.i16": "What is this blindness for? Tap one. Then tap the check mark.",
+    "hit.i17": "What would Rawls ask him? Tap one. Then tap the check mark.",
+    "hit.i18": "What does this show? Tap one. Then tap the check mark.",
+    "hit.i19": "Which hole does this show? Tap one. Then tap the check mark.",
+    "hit.i20": "What else, besides consent, could bind the speaker? Tap one. Then tap the check mark.",
+    "hit.i21": "What does this show about agreement? Tap one. Then tap the check mark.",
+    "hit.i22": "Which weak spot of consent is this like? Tap one. Then tap the check mark.",
+    "hit.i23": "What follows for the argument? Tap one. Then tap the check mark.",
+    "hit.i24": "Against whom does this speak first? Tap one. Then tap the check mark.",
+    "hit.i25": "Which weak spot does the town try to mend? Tap one. Then tap the check mark.",
+    "hit.i26": "What is wrong with the last step? Tap one. Then tap the check mark.",
+    "hit.i27": "What would Locke hold against it? Tap one. Then tap the check mark.",
+    "hit.i28": "Which old question is back? Tap one. Then tap the check mark.",
+    "hit.i29": "What can one do with the theory today? Tap one. Then tap the check mark.",
+    "hit.i30": "What does the example show? Tap one. Then tap the check mark."
+  }
+}

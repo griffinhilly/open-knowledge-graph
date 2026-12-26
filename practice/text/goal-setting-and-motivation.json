@@ -1,0 +1,133 @@
+{
+ "title": "Goals and motivation",
+ "intro": "You are learning how to turn a wish into a plan, and when to change or stop.",
+ "errors": {
+  "kind-as-w": {
+   "means": "A sentence can sound firm and still have no point where you see it is done.",
+   "next": "Ask how somebody else would see that it is done."
+  },
+  "kind-as-g": {
+   "means": "There may be a number or a date, so it can look like a plan.",
+   "next": "Ask what happens tomorrow, and at which moment."
+  },
+  "kind-as-p": {
+   "means": "A clear goal can sound much like a plan.",
+   "next": "Look for the moment that sets it off."
+  },
+  "turn-as-s": {
+   "means": "The way looks blocked, so a new time or place may seem enough.",
+   "next": "Ask whether the person still wants it, and whether it does them good."
+  },
+  "turn-as-z": {
+   "means": "When something gets in the way, giving up the goal can look like the answer.",
+   "next": "Ask whether a better plan would make the person want it again."
+  },
+  "turn-as-h": {
+   "means": "Effort can feel hard, so hard and harmful can be mixed up.",
+   "next": "Ask whether this hurts a person, or only takes effort."
+  }
+ },
+ "tasks": {
+  "wish-goal-or-plan": {
+   "title": "Wish, goal, or plan?",
+   "about": "This checks that you can tell a wish, a clear goal and an if-then plan apart."
+  },
+  "keep-change-or-stop": {
+   "title": "Keep, change, or stop?",
+   "about": "This checks that you can tell whether the plan, the goal or somebody’s safety is at stake."
+  },
+  "build-an-if-then": {
+   "title": "Build a plan",
+   "materials": "paper and pencil",
+   "setup": "An invented goal: {g}\nWhat gets in the way: {h}.",
+   "say": "Find a moment that comes every day anyway.\nTie the smallest useful step to it: “When ..., I ...”\nWrite a second one for the hurdle: “If ..., then I ...”\nOne way:\n{p}\nMake both so exact that somebody else could film them.\nWhere would even the best plan not help?\nLast, what does the person do after a week in which nothing worked?",
+   "watch": [
+    {
+     "see": "If your plan names a moment that really comes.",
+     "means": "Then it does not have to be remembered.",
+     "next": "Test it. When did this moment come yesterday?"
+    },
+    {
+     "see": "If you wrote “If I have time.”",
+     "means": "Free time is no moment, because it has to be made.",
+     "next": "Take something that happens: a door, a meal, a bus."
+    },
+    {
+     "see": "If your step takes an hour.",
+     "means": "That is a big step for a start.",
+     "next": "Cut it until it takes five minutes."
+    },
+    {
+     "see": "If you wrote “Then the person must have more discipline.”",
+     "means": "People mostly fail because of the plan, the time or the conditions.",
+     "next": "Change one of the three."
+    }
+   ],
+   "safety": "The goals are invented. Make no goals about weight, food or looks.",
+   "values": {
+    "he forgets it; in the evening he is tired": "he forgets it, and in the evening he is tired",
+    "“When I sit on the bus, I open the list.” “If I am too tired in the evening, I listen to five words.”": "“When I sit on the bus, I open the list.”\n“If I am too tired in the evening, I listen to five words.”",
+    "it rains; the birds fly off": "it rains, and the birds fly off",
+    "“If it rains, I draw from a photo.” “If a bird flies off, I draw only its outline.”": "“If it rains, I draw from a photo.”\n“If a bird flies off, I draw only its outline.”",
+    "“When I sit down, I first write a bad sentence.” “If it buzzes, the phone goes into the hall.”": "“When I sit down, I first write a bad sentence.”\n“If it buzzes, the phone goes into the hall.”",
+    "she stares at the empty page; her phone buzzes": "she stares at the empty page, and her phone buzzes"
+   }
+  },
+  "reward-or-interest": {
+   "title": "Reward or interest?",
+   "materials": "paper and pencil",
+   "setup": "An invented case:\n{c}\nResearchers put 183 studies together. Interest went more with how well something was done. Rewards went more with how much.",
+   "say": "What is counted here: how much, or how well?\nWhat will probably happen in the first week? And after the reward ends?\nOne thought:\n{v}\nChange one thing so that interest gets a chance: choice, help, or showing it to somebody.\nDo the studies say that rewards spoil everything?\nHow could you test it with two groups?",
+   "watch": [
+    {
+     "see": "If you wrote that both can work together.",
+     "means": "That is what the review says too.",
+     "next": "Give an example in which both are there."
+    },
+    {
+     "see": "If you wrote “Rewards are bad.”",
+     "means": "For amounts and for beginning, they can be useful.",
+     "next": "Name one task that a reward suits well."
+    },
+    {
+     "see": "If you noticed that somebody may be pressed by it.",
+     "means": "Rewards can feel like orders.",
+     "next": "Write how the person could say no."
+    },
+    {
+     "see": "If you are punished, hit or locked in when you do not reach what others want.",
+     "means": "That is not an exercise. It has to stop, and a grown-up has to stop it.",
+     "next": "It is not your fault.\nYou may tell, also if you promised not to, and also if it happened long ago. A report is right even if somebody asked for silence.\nCall 911 if there is danger now.\nTell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative. If the first does not help, tell the next, until somebody does.\nTo find the number of child-protection services or to talk it over first, call the Childhelp hotline, 1-800-422-4453, day or night, or text GO to that number. You can do that yourself. It gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "If you think of hurting yourself or of not being alive, or you cannot bear it any more.",
+     "means": "It is serious, it is not your fault, and you need not carry it alone.",
+     "next": "Call 911 or go to the emergency room now if you have hurt yourself or are in danger now.\nSwallowed medicine or a cleaning product: call Poison Help, 1-800-222-1222, now. Call 911 if somebody is hard to wake, has a seizure or struggles to breathe.\nGo where another person is, away from anything that could hurt you.\nCall or text 988 in the US, day or night. You can do that yourself, alone, also when you are not sure that it is bad enough.\nThen tell a grown-up you trust right away.\nOutside the US, call your country’s emergency number."
+    }
+   ],
+   "safety": "The cases are invented. Nobody has to tell about marks or money at home.",
+   "values": {
+    "more books, perhaps thinner ones; whoever loves reading reads on anyway": "Perhaps more books, and thinner ones. Whoever loves reading reads on anyway.",
+    "here the amount counts, and a reward fits it well": "Here the amount counts, and a reward fits it well.",
+    "the prize can give a push to begin; a good poem needs interest and time as well": "The prize can give a push to begin. A good poem needs interest and time as well.",
+    "it can help for a while; it does not explain fractions, and it can press": "It can help for a while. It does not explain fractions, and it can press."
+   }
+  }
+ },
+ "lines": {
+  "kind": "What is this? Tap one. Then tap the check mark.",
+  "kind.w": "Nobody could say on which day it has come true.",
+  "kind.g": "You can see when it is reached, but not when and where the work is done.",
+  "kind.p": "A moment is tied to an act, so nobody has to decide anew.",
+  "turn": "Somebody works toward a goal, and something gets in the way. What needs to change here? Tap one. Then tap the check mark.",
+  "turn.s": "The goal still fits and does no harm. Only the way does not work.",
+  "turn.z": "The person wants something else now, or it was never their own goal. Letting go is no failure.",
+  "turn.h": "Somebody is being harmed, or the body gives a warning. No goal is worth that. Stop, and tell a grown-up now. If the first does not help, tell the next.",
+  "turn.w1": "A body needs food, and no goal is worth going without. Tell a grown-up now, and a doctor can help. It is not her fault.",
+  "turn.w2": "The body gives a warning, and no goal is worth that. Stop, tell a grown-up, and have a doctor called now. If somebody faints or struggles to breathe, call 911.",
+  "turn.w3": "This needs help now, and it is not her fault. Tell a grown-up now, and call or text 988, day or night. You can do that yourself. In danger now, call 911.",
+  "turn.w4": "No goal asks for this, and it is not the fault of the young person. Tell a grown-up now, or call Childhelp, 1-800-422-4453, day or night, or text GO to that number. In danger now, call 911.",
+  "turn.w5": "The body gives a warning. Get out of the water, tell a grown-up now, and do not swim until a doctor has said yes. If somebody passes out, call 911.",
+  "turn.w6": "Take no more of them, and tell a grown-up now. Poison Help, 1-800-222-1222, answers day or night. Call 911 if somebody collapses, has a seizure, has trouble breathing or cannot be woken."
+ }
+}

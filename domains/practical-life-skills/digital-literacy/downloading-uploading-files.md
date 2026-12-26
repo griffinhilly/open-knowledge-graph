@@ -108,4 +108,4 @@ Wait for a message such as “Received, 14:02” before you close the page.
 
 A page or a person may ask for a picture of a card, your face or your body. Do not send it. Tell a grown-up you trust.
 
-Have you already sent one, or does somebody threaten you? It is never your fault. Send nothing more, pay nothing and keep the messages. Tell a grown-up you trust today. If the first one does not help, tell another. In the US report.cybertip.org or 1-800-843-5678, day and night; no adult to turn to: gethelp@ncmec.org. Free help to take pictures down without uploading them: takeitdown.ncmec.org.
+Have you already sent one, or does somebody threaten you? It is never your fault. Send nothing more, pay nothing and keep the messages. Tell a grown-up you trust right away. If the first one does not help, tell another. In the US report.cybertip.org or 1-800-843-5678, day and night; no adult to turn to: gethelp@ncmec.org. Free help to take pictures down without uploading them: takeitdown.ncmec.org.

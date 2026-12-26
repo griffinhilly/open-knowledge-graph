@@ -25,56 +25,85 @@ status: validated
 # Unity: Harmony and Visual Cohesion
 
 ## Core Idea
-Unity means all elements of a composition work together as a coherent whole, sharing visual qualities and creating a sense that everything belongs. Harmony is achieved through repetition of colors, consistent style, shared materials, and thematic or conceptual connections. A unified composition feels intentional and complete rather than random or fragmented; it satisfies the viewer's desire for coherence and meaning.
+Unity means that the parts of a work belong together, because one theme runs through nearly all of them. A theme can be a color, a kind of line, a shape or a subject. Harmony, where parts are alike, is one way to get there. A part that breaks the theme is fine if it has a job, such as showing where to look first. To test a page, cover one part and ask what is lost.
 
 ## How It's Best Learned
-Analyze artworks for the elements that create unity—repeated colors, consistent style, thematic connection—then create your own unified composition combining multiple elements and principles learned. Compare a unified work to one with conflicting visual elements and notice the difference.
+1. Take a poster or a book cover. Write in one sentence what runs through nearly all of it.
+2. Cover one part with a sheet. Ask if the rest still belongs together.
+3. Ask if the covered part follows the theme, does a job, or does neither.
+4. Do this with five parts.
+5. Draw six simple things that share one theme, such as slanted lines.
+6. Change one of them so that it breaks the theme, and give it a job.
+
+If you are stuck, look for the feature that most parts share. Do not look for the part that you like best.
+
+## Common Misconceptions
+
+- “Unity means that everything looks the same.” One shared feature is enough, and the rest may change.
+- “Every odd part spoils the unity.” An odd part with a job makes the theme easier to see.
+- “Harmony and unity are the same.” Harmony means that parts are alike. A strong contrast kept up all over can also hold a work together.
+- “If I like it, it has unity.” Liking is one question, and a shared theme is another.
+- “The artist had a reason, so it fits.” The reason must do something for the work.
 
 ## Questions
 
 ```yaml
-- question: "An artist renders most of a painting in loose, gestural brushwork but paints one central object with precise photorealistic detail. Does this necessarily destroy the composition's unity?"
+- question: "A picture is painted in loose brush marks. Only the letter in the girl’s hand is painted sharply, and the story turns on it. What does the sharp letter do?"
   type: multiple-choice
   options:
-    - "Yes — mixing rendering styles always fragments a composition and creates visual disunity"
-    - "No — if the photorealistic object is a purposeful focal point and every other element echoes the gestural style, the contrast is a controlled exception that reinforces rather than breaks unity"
-    - "No — all styles have equal visual weight and cannot create disunity regardless of combination"
-    - "Yes — unity requires that every element use an identical technique throughout"
+    - "It ruins the unity, since all parts must be painted alike."
+    - "It breaks the theme and shows you where to look."
+    - "It follows the theme, since it is painted too."
+    - "It proves that a second painter helped."
   answer: 1
-  explanation: "Unity does not mean sameness — it means coherence with purposeful exceptions. A dominant visual idea (here: the gestural mark quality) threads through the composition, and the one precisely rendered object stands out as a controlled focal point. That exception is meaningful precisely because everything else follows the dominant rule. What breaks unity is random, unmotivated variation — not a single purposeful departure from the pattern."
+  explanation: "The theme is the loose mark; the letter breaks it and has a job; unity does not ask for sameness; a second painter is a guess."
 
-- question: "An artist composes a painting using only closely related analogous blue-green colors with similar shapes throughout. The result feels unified but flat and uninteresting. What ingredient is most likely missing?"
+- question: "All parts of a drawing are thin, blue and wavy. You want one spot to be seen first, and you want to keep the unity. What do you do?"
   type: multiple-choice
   options:
-    - "A single dominant color that anchors the composition's focal point"
-    - "Controlled variation or contrast — rhythm and purposeful difference — that creates visual interest within the unified structure"
-    - "A more consistent mark quality to reinforce the shared color palette"
-    - "More elements to fill empty areas and increase visual density"
+    - "Make every part another color"
+    - "Make one part thick and leave the rest"
+    - "Add more thin blue waves everywhere"
+    - "Erase half of the drawing"
   answer: 1
-  explanation: "Harmony (pleasing, low-conflict color and shape relationships) is one path to unity, but harmony alone produces monotony. The explainer notes this directly: 'a painting of blue circles on a blue-green background is harmonious but unexciting.' Rhythm — controlled variation within a unified structure — prevents monotony while preserving coherence. Unity and variety are in productive tension: unity is the frame; variety is what makes the frame interesting."
+  explanation: "One break among many alike parts is seen first; if every part differs there is no theme left; more of the same shows no spot."
 
-- question: "A composition achieves unity when a dominant visual idea — such as a repeated color or consistent mark quality — runs through every element, while purposeful exceptions serve as focal points."
+- question: "A page of only gray photos can still have unity if one photo has a yellow coat that leads you through the story."
   type: true-false
   answer: true
-  explanation: "This is the practical formula for unity: establish a dominant visual idea that most elements echo, then allow controlled exceptions that create focal points. The exceptions are meaningful because they contrast with the dominant pattern — without the unity of the surrounding elements, the exception would have no power. Every element either echoes the dominant idea or provides a purposeful, controlled departure from it."
+  explanation: "The gray is the theme; the yellow coat breaks it for a job; the more even the rest is, the better the job is done."
 
-- question: "Harmony and unity are the same concept: any harmonious composition is automatically unified, and any unified composition is automatically harmonious."
+- question: "If a work has unity, its parts must be gentle and alike."
   type: true-false
   answer: false
-  explanation: "Harmony is a specific kind of unity that emphasizes pleasing, low-conflict relationships — analogous colors, similar shapes, consistent textures. But unity is broader: you can achieve it through contrast and tension rather than harmonic similarity, as long as a dominant idea threads through the composition. A painting can be powerfully unified through structured opposition (warm against cool, rough against smooth) without being harmonious in the conventional sense."
+  explanation: "That is harmony, one road to unity; a poster in which hard black meets hard white all over has unity too: the contrast itself is the theme."
 
-- question: "How does the 'cover test' reveal whether a composition has achieved unity? What would a unified composition look and feel like under this test?"
+- question: "How do you use the cover test, and what does it tell you?"
   type: short-answer
-  answer: "Cover any section of the composition and ask two questions: do the remaining parts still feel like they belong together? And would the covered section feel like an outsider if revealed in a different context? In a unified composition, every part passes — nothing could be removed without leaving a visible hole, and nothing feels as though it was imported from a different image. Each element either echoes the dominant visual idea or provides a purposeful exception to it, so every part is necessary and nothing is arbitrary."
-  explanation: "The test works because unity is relational: each element is unified not in isolation but in relation to the others. A part that could be swapped in from a different composition without anyone noticing is evidence that it is not contributing to the composition's specific visual logic — it is there by coincidence, not by intention. The cover test makes this visible by forcing you to ask whether every part belongs specifically to this composition."
+  answer: "Cover one part and look at the rest. Ask if the rest still shares a theme, and what is lost without the covered part. If nothing is lost and the part did not follow the theme, it is a stray."
+  explanation: "The test does not measure beauty; it makes you say what each part is for."
 ```
 
 ## Explainer
 
-You have already worked with rhythm — the way repetition with variation creates visual pacing — and with balance — the way symmetrical and asymmetrical arrangements distribute visual weight. Unity is what happens when those principles, along with every other element and principle in a composition, cooperate to produce a single coherent impression. A unified work feels like one thing, not a collection of parts that happen to share the same frame.
+Picture six friends who each draw one card for a memory game. Five draw with a thin black pen. One glues on a shiny sticker. You see at once which card is odd.
 
-The most reliable path to unity is **repetition of shared visual qualities**. If three objects in a still life share a warm orange undertone, that repeated color thread stitches them together visually even if they differ in size, shape, and texture. Similarly, a consistent **mark quality** — whether every stroke is crisp and geometric or loose and gestural — signals that everything in the image was made by the same sensibility for the same purpose. The opposite condition is easy to recognize: a composition that mixes photorealistic rendering in one area with cartoon-like flatness in another feels fractured, because the visual language changes mid-sentence.
+What holds the others together is their theme. A theme is something that runs through nearly all parts. It can be a color, a kind of line, a shape or a subject.
 
-**Harmony** is a specific kind of unity that emphasizes pleasing, low-conflict relationships between elements. Analogous colors (neighbors on the color wheel), similar shapes, and consistent textures all produce harmony. But harmony alone can become bland — a painting of blue circles on a blue-green background is harmonious but unexciting. This is where your understanding of rhythm becomes essential: rhythm introduces controlled variation within a unified structure, preventing the composition from becoming monotonous while still maintaining coherence. The tension between harmony (sameness) and variety (difference) is the engine of visual interest.
+Unity means that the parts belong together. Harmony means that parts are alike and do not clash. Unity is wider than harmony. A page with hard black against hard white all over also holds together.
 
-The practical test for unity is straightforward: cover any section of the composition and ask whether the remaining parts still feel like they belong together, and whether the covered section would feel like an outsider if revealed in a different context. If every part passes that test — if nothing could be removed without leaving a hole and nothing feels imported from a different image — the composition has achieved unity. When analyzing or building a composition, look for a **dominant visual idea** (a controlling color, a repeated shape family, a consistent level of detail) and make sure every element either echoes that idea or provides a purposeful, controlled exception to it. The exceptions create the focal points; the echoes create the unity that makes those focal points meaningful.
+Try it with a poster for a school concert. First, make a plan: everything is drawn in thin blue lines.
+
+Second, add the parts: a drum, a violin, a clock and the date, all in thin blue lines. Their sizes differ. That is fine, because the plan says nothing about size.
+
+Third, make one exception. Draw the date in thick red. Its job is that people must find it first.
+
+Fourth, look for a stray, a part that breaks the theme with no job. Here it is a glued photo of a cat, left over from another poster. Cover it. Nothing is lost. So take it off, or draw the cat in thin blue lines.
+
+Fifth, look at the result. You have one theme and one exception with a job.
+
+Why so few exceptions? With one red spot, your eye goes there. With ten red spots, it does not know where to go.
+
+The cover test asks three questions about a part that you hide. Does the rest hold together? What is lost? Does the part have a job?
+
+The test cannot say if the poster is beautiful. That is for you to judge.

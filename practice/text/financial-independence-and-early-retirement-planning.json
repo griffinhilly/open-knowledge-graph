@@ -1,0 +1,255 @@
+{
+ "title": "Money that could pay for life",
+ "intro": "You are learning what it means when savings could pay the costs of life. This is a sum with invented people, not advice.",
+ "errors": {
+  "month-for-year": {
+   "means": "You may have used the costs of a month for a year.",
+   "next": "How many months has a year?"
+  },
+  "yearly-only": {
+   "means": "You may have stopped at the costs of one year.",
+   "next": "How many times does the rule count them?"
+  },
+  "wrong-factor": {
+   "means": "You may have counted with another number than the one in the text.",
+   "next": "Which number does the text name?"
+  },
+  "swaps-the-two": {
+   "means": "You may have swapped the two numbers.",
+   "next": "Which part of the costs is covered?"
+  },
+  "gives-the-rest": {
+   "means": "You may have given the other share.",
+   "next": "Covered or not covered?"
+  },
+  "forgets-what-comes-in": {
+   "means": "You may have left out money that comes in each year.",
+   "next": "What has to come from the savings each year?"
+  },
+  "sure-promise": {
+   "means": "You may think that the rule is a promise.",
+   "next": "What could go differently?"
+  },
+  "pay-decides": {
+   "means": "You may think that pay alone decides.",
+   "next": "What are the costs?"
+  },
+  "blames-the-person": {
+   "means": "You may have blamed somebody for what they could not choose.",
+   "next": "What can a person not choose?"
+  },
+  "saves-in-the-wrong-place": {
+   "means": "You may have saved on food, health or rest.",
+   "next": "What does it cost later, and whom?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again: what follows from it?"
+  },
+  "whatmovesthetarget-as-u": {
+   "means": "You may think that every large cost raises the target.",
+   "next": "Does it cost more in every year from now on?"
+  },
+  "whatmovesthetarget-as-d": {
+   "means": "You may think that every good thing lowers the target.",
+   "next": "Does it cost less, or bring in something, in every year from now on?"
+  },
+  "whatmovesthetarget-as-n": {
+   "means": "You may think that a small change each month does not move the target.",
+   "next": "Does it change the costs of each year, or only what is there today?"
+  }
+ },
+ "tasks": {
+  "what-moves-the-target": {
+   "title": "What moves the target?",
+   "about": "This checks that you can tell what makes the target larger or smaller."
+  },
+  "target-share-years": {
+   "title": "Target, share and years",
+   "about": "This checks that you can work out a target, a share or a number of years."
+  },
+  "can-they-stop-working": {
+   "title": "Can they stop working?",
+   "about": "This checks that you can say what the rule tells, and what it does not."
+  },
+  "a-plan-and-bad-luck": {
+   "title": "A plan and bad luck",
+   "materials": "Paper, pencil and a coin.",
+   "setup": "An invented person. The numbers are made up, and this is no advice.\n{p}",
+   "say": "1. Work out the target by the rule of thumb: 25 times the yearly costs.\n2. Write how many years of costs are there already.\n3. Now play five years with a coin. At the start of each year the costs come out of the savings.\n4. Heads: what is left grows by 10%. Tails: it shrinks by 10%.\n5. Write the sum after each year. Begin a second time and compare the two runs.\n6. Compare:\n{k}\n7. Then this happens in year three:\n{e}\n8. Write two things that this person can steer and two that nobody can.",
+   "watch": [
+    {
+     "see": "If both runs ended at the same sum:",
+     "means": "That can happen, but mostly it will not.",
+     "next": "Play a third run."
+    },
+    {
+     "see": "If the savings were gone before year five:",
+     "means": "That is a real result.",
+     "next": "Ask which would have helped more, lower costs or some paid work."
+    },
+    {
+     "see": "If you wrote that the person must save more:",
+     "means": "Perhaps there is nothing left to save.",
+     "next": "Write what else could change."
+    },
+    {
+     "see": "If the first two tosses were tails:",
+     "means": "An early fall weighs most.",
+     "next": "Compare with a run in which the tails came late."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home. An example with invented numbers. It does not show how real investments go. Food, medicine and rest are never crossed out to save.",
+   "values": {
+    "Kaya: costs 20,000 a year; savings 200,000": "Kaya: costs 20,000 a year.\nSavings 200,000.",
+    "target 500,000; ten years of costs are there": "Target 500,000.\nTen years of costs are there.",
+    "Luis: costs 16,000 a year; savings 400,000": "Luis: costs 16,000 a year.\nSavings 400,000.",
+    "target 400,000; 25 years of costs are there": "Target 400,000.\n25 years of costs are there.",
+    "Bibi and Jan: costs 40,000 a year; savings 300,000": "Bibi and Jan: costs 40,000 a year.\nSavings 300,000.",
+    "target 1,000,000; seven and a half years of costs are there": "Target 1,000,000.\nSeven and a half years of costs are there.",
+    "Sofia: costs 12,000 a year; savings 120,000": "Sofia: costs 12,000 a year.\nSavings 120,000.",
+    "target 300,000; ten years of costs are there": "Target 300,000.\nTen years of costs are there.",
+    "Old Tam: costs 18,000 a year, a pension of 15,000; savings 45,000": "Old Tam: costs 18,000 a year, a pension of 15,000.\nSavings 45,000.",
+    "only 3,000 a year must come from savings; target 75,000; 15 years are there": "Only 3,000 a year must come from savings.\nTarget 75,000.\n15 years are there."
+   }
+  }
+ },
+ "lines": {
+  "whatmovesthetarget": "The target is 25 times the yearly costs that savings must cover. What does this do to it? Tap one. Then tap the check mark.",
+  "whatmovesthetarget.u": "The yearly costs that savings must cover grow.",
+  "whatmovesthetarget.d": "The yearly costs that savings must cover shrink.",
+  "whatmovesthetarget.n": "The costs of each year do not change. At most the savings do.",
+  "targetshareyears.i1": "Which target does the rule give? Tap one. Then tap the check mark.",
+  "targetshareyears.i1.why": "12 times 2,700 is 32,400.\n25 times 32,400 is 810,000.",
+  "targetshareyears.i2": "Which share of the costs did savings cover? Tap one. Then tap the check mark.",
+  "targetshareyears.i2.why": "2,400 shared by 12,000 is 0.20, and that is 20%.",
+  "targetshareyears.i3": "How many years do the savings last? Tap one. Then tap the check mark.",
+  "targetshareyears.i3.why": "35,000 less 11,000 is 24,000.\n264,000 shared by 24,000 is 11.",
+  "targetshareyears.i4": "Which target does the rule give? Tap one. Then tap the check mark.",
+  "targetshareyears.i4.why": "12 times 3,200 is 38,400.\n25 times 38,400 is 960,000.",
+  "targetshareyears.i5": "Which share of the costs did savings cover? Tap one. Then tap the check mark.",
+  "targetshareyears.i5.why": "7,200 shared by 12,000 is 0.60, and that is 60%.",
+  "targetshareyears.i6": "How many years do the savings last? Tap one. Then tap the check mark.",
+  "targetshareyears.i6.why": "30,000 less 11,000 is 19,000.\n57,000 shared by 19,000 is 3.",
+  "targetshareyears.i7": "Which target does the rule give? Tap one. Then tap the check mark.",
+  "targetshareyears.i7.why": "12 times 2,300 is 27,600.\n25 times 27,600 is 690,000.",
+  "targetshareyears.i8": "Which share of the costs did savings cover? Tap one. Then tap the check mark.",
+  "targetshareyears.i8.why": "3,000 shared by 30,000 is 0.10, and that is 10%.",
+  "targetshareyears.i9": "How many years do the savings last? Tap one. Then tap the check mark.",
+  "targetshareyears.i9.why": "13,000 less 2,000 is 11,000.\n176,000 shared by 11,000 is 16.",
+  "targetshareyears.i10": "Which target does the rule give? Tap one. Then tap the check mark.",
+  "targetshareyears.i10.why": "12 times 3,100 is 37,200.\n25 times 37,200 is 930,000.",
+  "targetshareyears.i11": "Which share of the costs did savings cover? Tap one. Then tap the check mark.",
+  "targetshareyears.i11.why": "3,600 shared by 12,000 is 0.30, and that is 30%.",
+  "targetshareyears.i12": "How many years do the savings last? Tap one. Then tap the check mark.",
+  "targetshareyears.i12.why": "33,000 less 7,000 is 26,000.\n234,000 shared by 26,000 is 9.",
+  "targetshareyears.i13": "Which target does the rule give? Tap one. Then tap the check mark.",
+  "targetshareyears.i13.why": "12 times 2,500 is 30,000.\n25 times 30,000 is 750,000.",
+  "targetshareyears.i14": "Which share of the costs did savings cover? Tap one. Then tap the check mark.",
+  "targetshareyears.i14.why": "9,000 shared by 36,000 is 0.25, and that is 25%.",
+  "targetshareyears.i15": "How many years do the savings last? Tap one. Then tap the check mark.",
+  "targetshareyears.i15.why": "21,000 less 5,000 is 16,000.\n320,000 shared by 16,000 is 20.",
+  "targetshareyears.i16": "Which target does the rule give? Tap one. Then tap the check mark.",
+  "targetshareyears.i16.why": "12 times 2,400 is 28,800.\n25 times 28,800 is 720,000.",
+  "targetshareyears.i17": "Which share of the costs did savings cover? Tap one. Then tap the check mark.",
+  "targetshareyears.i17.why": "18,000 shared by 30,000 is 0.60, and that is 60%.",
+  "targetshareyears.i18": "How many years do the savings last? Tap one. Then tap the check mark.",
+  "targetshareyears.i18.why": "14,000 less 3,000 is 11,000.\n143,000 shared by 11,000 is 13.",
+  "targetshareyears.i19": "Which target does the rule give? Tap one. Then tap the check mark.",
+  "targetshareyears.i19.why": "12 times 2,800 is 33,600.\n25 times 33,600 is 840,000.",
+  "targetshareyears.i20": "Which share of the costs did savings cover? Tap one. Then tap the check mark.",
+  "targetshareyears.i20.why": "3,600 shared by 36,000 is 0.10, and that is 10%.",
+  "targetshareyears.i21": "How many years do the savings last? Tap one. Then tap the check mark.",
+  "targetshareyears.i21.why": "31,000 less 8,000 is 23,000.\n391,000 shared by 23,000 is 17.",
+  "targetshareyears.i22": "Which target does the rule give? Tap one. Then tap the check mark.",
+  "targetshareyears.i22.why": "12 times 3,700 is 44,400.\n25 times 44,400 is 1,110,000.",
+  "targetshareyears.i23": "Which share of the costs did savings cover? Tap one. Then tap the check mark.",
+  "targetshareyears.i23.why": "10,000 shared by 20,000 is 0.50, and that is 50%.",
+  "targetshareyears.i24": "How many years do the savings last? Tap one. Then tap the check mark.",
+  "targetshareyears.i24.why": "19,000 less 5,000 is 14,000.\n238,000 shared by 14,000 is 17.",
+  "targetshareyears.i25": "Which target does the rule give? Tap one. Then tap the check mark.",
+  "targetshareyears.i25.why": "12 times 2,000 is 24,000.\n25 times 24,000 is 600,000.",
+  "targetshareyears.i26": "Which share of the costs did savings cover? Tap one. Then tap the check mark.",
+  "targetshareyears.i26.why": "14,400 shared by 36,000 is 0.40, and that is 40%.",
+  "targetshareyears.i27": "How many years do the savings last? Tap one. Then tap the check mark.",
+  "targetshareyears.i27.why": "21,000 less 5,000 is 16,000.\n160,000 shared by 16,000 is 10.",
+  "targetshareyears.i28": "Which target does the rule give? Tap one. Then tap the check mark.",
+  "targetshareyears.i28.why": "12 times 3,000 is 36,000.\n25 times 36,000 is 900,000.",
+  "targetshareyears.i29": "Which share of the costs did savings cover? Tap one. Then tap the check mark.",
+  "targetshareyears.i29.why": "4,800 shared by 12,000 is 0.40, and that is 40%.",
+  "targetshareyears.i30": "How many years do the savings last? Tap one. Then tap the check mark.",
+  "targetshareyears.i30.why": "17,000 less 11,000 is 6,000.\n84,000 shared by 6,000 is 14.",
+  "targetshareyears.i31": "Which target does the rule give? Tap one. Then tap the check mark.",
+  "targetshareyears.i31.why": "12 times 1,800 is 21,600.\n25 times 21,600 is 540,000.",
+  "targetshareyears.i32": "Which share of the costs did savings cover? Tap one. Then tap the check mark.",
+  "targetshareyears.i32.why": "8,000 shared by 40,000 is 0.20, and that is 20%.",
+  "targetshareyears.i33": "How many years do the savings last? Tap one. Then tap the check mark.",
+  "targetshareyears.i33.why": "39,000 less 7,000 is 32,000.\n96,000 shared by 32,000 is 3.",
+  "targetshareyears.i34": "Which target does the rule give? Tap one. Then tap the check mark.",
+  "targetshareyears.i34.why": "12 times 2,600 is 31,200.\n25 times 31,200 is 780,000.",
+  "targetshareyears.i35": "Which share of the costs did savings cover? Tap one. Then tap the check mark.",
+  "targetshareyears.i35.why": "1,200 shared by 24,000 is 0.05, and that is 5%.",
+  "targetshareyears.i36": "How many years do the savings last? Tap one. Then tap the check mark.",
+  "targetshareyears.i36.why": "38,000 less 12,000 is 26,000.\n598,000 shared by 26,000 is 23.",
+  "cantheystopworking.i1": "What does the rule not promise? Tap one. Then tap the check mark.",
+  "cantheystopworking.i1.why": "It was tested on about 30 years of the past.",
+  "cantheystopworking.i2": "Who comes closer to such a target? Tap one. Then tap the check mark.",
+  "cantheystopworking.i2.why": "What is put aside counts. Her costs also make her target far larger.",
+  "cantheystopworking.i3": "What is left out? Tap one. Then tap the check mark.",
+  "cantheystopworking.i3.why": "Much of it nobody chooses.",
+  "cantheystopworking.i4": "What is wrong with the plan? Tap one. Then tap the check mark.",
+  "cantheystopworking.i4.why": "Health is no place to save.",
+  "cantheystopworking.i5": "By how much does the target fall? Tap one. Then tap the check mark.",
+  "cantheystopworking.i5.why": "12 times 100 is 1,200.\n25 times 1,200 is 30,000.",
+  "cantheystopworking.i6": "What is more careful? Tap one. Then tap the check mark.",
+  "cantheystopworking.i6.why": "An average of the past is no promise.",
+  "cantheystopworking.i7": "Did she do something wrong? Tap one. Then tap the check mark.",
+  "cantheystopworking.i7.why": "The idea was to have a choice.",
+  "cantheystopworking.i8": "Who is worse off? Tap one. Then tap the check mark.",
+  "cantheystopworking.i8.why": "Taking money out of a smaller pot leaves less to recover.",
+  "cantheystopworking.i9": "What is fair to say? Tap one. Then tap the check mark.",
+  "cantheystopworking.i9.why": "When rent and food take nearly all, no trick makes a half.",
+  "cantheystopworking.i10": "What does the word mean here? Tap one. Then tap the check mark.",
+  "cantheystopworking.i10.why": "Friends, doctors and neighbors are needed all the same.",
+  "cantheystopworking.i11": "Which cost is most likely forgotten? Tap one. Then tap the check mark.",
+  "cantheystopworking.i11.why": "Insurance and care often cost more when no job pays a part.",
+  "cantheystopworking.i12": "What is wrong? Tap one. Then tap the check mark.",
+  "cantheystopworking.i12.why": "A target has to grow with prices.",
+  "cantheystopworking.i13": "Is that the same as early retirement? Tap one. Then tap the check mark.",
+  "cantheystopworking.i13.why": "Many leave a job because somebody needs them.",
+  "cantheystopworking.i14": "Who surely earns by it? Tap one. Then tap the check mark.",
+  "cantheystopworking.i14.why": "Nobody can sell a sure gain.",
+  "cantheystopworking.i15": "What does that already change? Tap one. Then tap the check mark.",
+  "cantheystopworking.i15.why": "A part of the choice is there.",
+  "cantheystopworking.i16": "What does the sentence not know? Tap one. Then tap the check mark.",
+  "cantheystopworking.i16.why": "Some teach, care, build or make music.",
+  "cantheystopworking.i17": "What does he add to the plan? Tap one. Then tap the check mark.",
+  "cantheystopworking.i17.why": "One firm can fail.",
+  "cantheystopworking.i18": "For which sum does the rule count? Tap one. Then tap the check mark.",
+  "cantheystopworking.i18.why": "24,000 less 6,000 is 18,000.\nOnly that has to come from savings.",
+  "cantheystopworking.i19": "What is a calm answer? Tap one. Then tap the check mark.",
+  "cantheystopworking.i19.why": "Nobody has to plan the end of work at 13.",
+  "cantheystopworking.i20": "What does the larger factor do? Tap one. Then tap the check mark.",
+  "cantheystopworking.i20.why": "33 times 20,000 is 660,000.",
+  "cantheystopworking.i21": "Why are the two not the same? Tap one. Then tap the check mark.",
+  "cantheystopworking.i21.why": "The same meal can be a plan or a need.",
+  "cantheystopworking.i22": "How long do they last? Tap one. Then tap the check mark.",
+  "cantheystopworking.i22.why": "60,000 shared by 20,000 is 3.",
+  "cantheystopworking.i23": "What does the small print change? Tap one. Then tap the check mark.",
+  "cantheystopworking.i23.why": "He has no rent, which makes the target far smaller.",
+  "cantheystopworking.i24": "What should a plan have? Tap one. Then tap the check mark.",
+  "cantheystopworking.i24.why": "Bad luck is a part of life.",
+  "cantheystopworking.i25": "What is wrong? Tap one. Then tap the check mark.",
+  "cantheystopworking.i25.why": "The target is a multiple of the costs.",
+  "cantheystopworking.i26": "What does that mean for his plan? Tap one. Then tap the check mark.",
+  "cantheystopworking.i26.why": "And fewer years of work can make it smaller.",
+  "cantheystopworking.i27": "Does she have to follow such a plan? Tap one. Then tap the check mark.",
+  "cantheystopworking.i27.why": "What is worth it is hers to say.",
+  "cantheystopworking.i28": "What can one say about the two people? Tap one. Then tap the check mark.",
+  "cantheystopworking.i28.why": "25 times 12,000 and 25 times 36,000.",
+  "cantheystopworking.i29": "Which word should be crossed out? Tap one. Then tap the check mark.",
+  "cantheystopworking.i29.why": "In the past it mostly lasted for about 30 years.",
+  "cantheystopworking.i30": "Which cost does not stand in the table? Tap one. Then tap the check mark.",
+  "cantheystopworking.i30.why": "Money is not the only thing one spends."
+ }
+}

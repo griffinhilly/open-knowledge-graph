@@ -1,0 +1,857 @@
+{
+ "topic": "social-media-and-emotional-wellbeing",
+ "learner": "self",
+ "understand": {
+  "both": "it can connect and support, and it can hurt; it depends on the person, on what happens there and on what it pushes aside",
+  "ways": "three ways to feel worse: measuring yourself against others, losing sleep and time, being attacked",
+  "evidence": "a large report of 2023: not enough evidence that social media changes the health of young people as a whole; it can harm and help single ones",
+  "small": "one study of over 300,000 people: screen time went with at most 0.4 percent of the differences in well-being; being bullied counted over four times as much",
+  "breaks": "studies on taking a break disagree: one review found a small gain, another none",
+  "direction": "two things that go together: either may cause the other, or a third thing both",
+  "attack": "whoever is attacked, pressed or threatened online has not used it wrongly; a grown-up has to help",
+  "report": "keep the messages, show a grown-up, report, then block"
+ },
+ "can": {
+  "happen": {
+   "claim": "recognize",
+   "does": "tells contact, comparing, crowding out and attack apart"
+  },
+  "study": {
+   "claim": "explain",
+   "does": "holds a sentence against what was found"
+  },
+  "week": {
+   "claim": "explain",
+   "does": "reads a table without jumping to a cause"
+  },
+  "answer": {
+   "claim": "produce",
+   "does": "writes an answer that helps and puts no blame on the writer"
+  }
+ },
+ "errors": {
+  "happen-as-v": {
+   "looks": "chose “it brings people together” where it does not fit",
+   "suggests": "people are together in an attack too, or in a comparison",
+   "next": "ask: does each of them gain something here?"
+  },
+  "happen-as-m": {
+   "looks": "chose “measuring oneself against others” where it does not fit",
+   "suggests": "a feeling of being small can have other causes",
+   "next": "ask: which two things are laid side by side?"
+  },
+  "happen-as-t": {
+   "looks": "chose “it pushes something else aside” where it does not fit",
+   "suggests": "time can go by without anything being lost",
+   "next": "ask: what did not happen because of it?"
+  },
+  "happen-as-a": {
+   "looks": "chose “somebody is attacked or pressed” where it does not fit",
+   "suggests": "a mean feeling can come without anybody attacking",
+   "next": "ask: does somebody do something to another person here?"
+  },
+  "study-as-f": {
+   "looks": "chose “fits what was found” where it does not fit",
+   "suggests": "careful sentences can still go too far",
+   "next": "check each half of the sentence against what was found"
+  },
+  "study-as-d": {
+   "looks": "chose “paints it too dark” where it does not fit",
+   "suggests": "the sentence names a harm, and some harms are real",
+   "next": "ask: does it speak of some or of all? of “can” or of “does”?"
+  },
+  "study-as-h": {
+   "looks": "chose “paints it too bright” where it does not fit",
+   "suggests": "a small average sounds as if nobody were harmed",
+   "next": "ask: what about the single person who is attacked or cannot sleep?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-happening-here",
+   "can": "happen",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "items": 8,
+   "gen": "sortInto",
+   "params": {
+    "ask": "happen",
+    "groups": {
+     "v": "it brings people together",
+     "m": "measuring oneself against others",
+     "t": "it pushes something else aside",
+     "a": "somebody is attacked or pressed"
+    },
+    "items": [
+     {
+      "t": "Four cousins in three countries cook the same soup on a call.",
+      "g": "v",
+      "e": {
+       "m": "happen-as-m",
+       "t": "happen-as-t",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "Aylin finds others who stutter and trade tips.",
+      "g": "v",
+      "e": {
+       "m": "happen-as-m",
+       "t": "happen-as-t",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "The band plans its rehearsal in the group.",
+      "g": "v",
+      "e": {
+       "m": "happen-as-m",
+       "t": "happen-as-t",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "Kofi posts a crossword, and two classmates solve it with him.",
+      "g": "v",
+      "e": {
+       "m": "happen-as-m",
+       "t": "happen-as-t",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "In a forum somebody explains the bike brake to Nele.",
+      "g": "v",
+      "e": {
+       "m": "happen-as-m",
+       "t": "happen-as-t",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "Luis sends his sick friend the notes from today.",
+      "g": "v",
+      "e": {
+       "m": "happen-as-m",
+       "t": "happen-as-t",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "The chess club plays by message during the holidays.",
+      "g": "v",
+      "e": {
+       "m": "happen-as-m",
+       "t": "happen-as-t",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "Deaf teens tell one another signs for new words.",
+      "g": "v",
+      "e": {
+       "m": "happen-as-m",
+       "t": "happen-as-t",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "Ava learns three chords from an open lesson and shows them to her cousin.",
+      "g": "v",
+      "e": {
+       "m": "happen-as-m",
+       "t": "happen-as-t",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "Nele counts the likes under her picture and under Ava’s.",
+      "g": "m",
+      "e": {
+       "v": "happen-as-v",
+       "t": "happen-as-t",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "“Everybody was at the lake. Only I sat at home.”",
+      "g": "m",
+      "e": {
+       "v": "happen-as-v",
+       "t": "happen-as-t",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "Kofi looks at vacation pictures and finds his own summer dull.",
+      "g": "m",
+      "e": {
+       "v": "happen-as-v",
+       "t": "happen-as-t",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "Luis deletes his drawing, because another one got more hearts.",
+      "g": "m",
+      "e": {
+       "v": "happen-as-v",
+       "t": "happen-as-t",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "“She practices five hours a day. What do I do?”",
+      "g": "m",
+      "e": {
+       "v": "happen-as-v",
+       "t": "happen-as-t",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "Aylin holds her room against one from a furniture video.",
+      "g": "m",
+      "e": {
+       "v": "happen-as-v",
+       "t": "happen-as-t",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "“At his age he has a company already.”",
+      "g": "m",
+      "e": {
+       "v": "happen-as-v",
+       "t": "happen-as-t",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "Theo looks at old posts of the winner and feels slow.",
+      "g": "m",
+      "e": {
+       "v": "happen-as-v",
+       "t": "happen-as-t",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "“My birthday looked nothing like that.”",
+      "g": "m",
+      "e": {
+       "v": "happen-as-v",
+       "t": "happen-as-t",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "It is two in the morning, and Theo is still watching.",
+      "g": "t",
+      "e": {
+       "v": "happen-as-v",
+       "m": "happen-as-m",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "Ava answers under the table while her grandfather talks.",
+      "g": "t",
+      "e": {
+       "v": "happen-as-v",
+       "m": "happen-as-m",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "The essay lies there, begun at four; now it is nine.",
+      "g": "t",
+      "e": {
+       "v": "happen-as-v",
+       "m": "happen-as-m",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "Luis has not been to swimming for three weeks because of a game.",
+      "g": "t",
+      "e": {
+       "v": "happen-as-v",
+       "m": "happen-as-m",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "Nele wakes up five times to look at the screen.",
+      "g": "t",
+      "e": {
+       "v": "happen-as-v",
+       "m": "happen-as-m",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "The soup burns while Kofi writes a comment.",
+      "g": "t",
+      "e": {
+       "v": "happen-as-v",
+       "m": "happen-as-m",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "Aylin misses her stop for the second time.",
+      "g": "t",
+      "e": {
+       "v": "happen-as-v",
+       "m": "happen-as-m",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "The two sit side by side and have not spoken for an hour.",
+      "g": "t",
+      "e": {
+       "v": "happen-as-v",
+       "m": "happen-as-m",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "Theo reads news until midnight and falls asleep in class.",
+      "g": "t",
+      "e": {
+       "v": "happen-as-v",
+       "m": "happen-as-m",
+       "a": "happen-as-a"
+      }
+     },
+     {
+      "t": "Someone puts Nele’s face on a cruel picture.",
+      "g": "a",
+      "e": {
+       "v": "happen-as-v",
+       "m": "happen-as-m",
+       "t": "happen-as-t"
+      }
+     },
+     {
+      "t": "“Send me one more, or everybody will see the first.”",
+      "g": "a",
+      "e": {
+       "v": "happen-as-v",
+       "m": "happen-as-m",
+       "t": "happen-as-t"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A man of thirty asks Ava not to tell anybody about their chats.",
+      "g": "a",
+      "e": {
+       "v": "happen-as-v",
+       "m": "happen-as-m",
+       "t": "happen-as-t"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Twenty people write to Luis on one evening: “Go away.”",
+      "g": "a",
+      "e": {
+       "v": "happen-as-v",
+       "m": "happen-as-m",
+       "t": "happen-as-t"
+      }
+     },
+     {
+      "t": "A classmate opens a page in Kofi’s name and posts insults.",
+      "g": "a",
+      "e": {
+       "v": "happen-as-v",
+       "m": "happen-as-m",
+       "t": "happen-as-t"
+      }
+     },
+     {
+      "t": "“If you do not answer now, I will come to your house.”",
+      "g": "a",
+      "e": {
+       "v": "happen-as-v",
+       "m": "happen-as-m",
+       "t": "happen-as-t"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Somebody passes on what Aylin wrote to one friend only.",
+      "g": "a",
+      "e": {
+       "v": "happen-as-v",
+       "m": "happen-as-m",
+       "t": "happen-as-t"
+      }
+     },
+     {
+      "t": "They vote in the chat on who should be left out.",
+      "g": "a",
+      "e": {
+       "v": "happen-as-v",
+       "m": "happen-as-m",
+       "t": "happen-as-t"
+      }
+     },
+     {
+      "t": "He wants to see where she is at every hour, or there is trouble.",
+      "g": "a",
+      "e": {
+       "v": "happen-as-v",
+       "m": "happen-as-m",
+       "t": "happen-as-t"
+      },
+      "w": "w2"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fits-too-dark-too-bright",
+   "can": "study",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "items": 9,
+   "gen": "sortInto",
+   "params": {
+    "ask": "study",
+    "groups": {
+     "f": "fits what was found",
+     "d": "paints it too dark",
+     "h": "paints it too bright"
+    },
+    "items": [
+     {
+      "t": "Some young people are harmed by it, and some are helped.",
+      "g": "f",
+      "e": {
+       "d": "study-as-d",
+       "h": "study-as-h"
+      }
+     },
+     {
+      "t": "On average, the link with well-being was very small.",
+      "g": "f",
+      "e": {
+       "d": "study-as-d",
+       "h": "study-as-h"
+      }
+     },
+     {
+      "t": "Being bullied weighed more than time at a screen.",
+      "g": "f",
+      "e": {
+       "d": "study-as-d",
+       "h": "study-as-h"
+      }
+     },
+     {
+      "t": "A break may do one person good and leave another as before.",
+      "g": "f",
+      "e": {
+       "d": "study-as-d",
+       "h": "study-as-h"
+      }
+     },
+     {
+      "t": "From an average one cannot tell how Nele is doing.",
+      "g": "f",
+      "e": {
+       "d": "study-as-d",
+       "h": "study-as-h"
+      }
+     },
+     {
+      "t": "Researchers still argue about what a break brings.",
+      "g": "f",
+      "e": {
+       "d": "study-as-d",
+       "h": "study-as-h"
+      }
+     },
+     {
+      "t": "The report asks for more and better studies.",
+      "g": "f",
+      "e": {
+       "d": "study-as-d",
+       "h": "study-as-h"
+      }
+     },
+     {
+      "t": "What goes together need not be cause and effect.",
+      "g": "f",
+      "e": {
+       "d": "study-as-d",
+       "h": "study-as-h"
+      }
+     },
+     {
+      "t": "Less than one percent of the differences went with screen time.",
+      "g": "f",
+      "e": {
+       "d": "study-as-d",
+       "h": "study-as-h"
+      }
+     },
+     {
+      "t": "For a teen who is alone, a group online can be a support.",
+      "g": "f",
+      "e": {
+       "d": "study-as-d",
+       "h": "study-as-h"
+      }
+     },
+     {
+      "t": "A small average can hide a few who are hurt badly.",
+      "g": "f",
+      "e": {
+       "d": "study-as-d",
+       "h": "study-as-h"
+      }
+     },
+     {
+      "t": "Social media is making a whole generation ill.",
+      "g": "d",
+      "e": {
+       "f": "study-as-f",
+       "h": "study-as-h"
+      }
+     },
+     {
+      "t": "Anybody with a phone will be unhappy sooner or later.",
+      "g": "d",
+      "e": {
+       "f": "study-as-f",
+       "h": "study-as-h"
+      }
+     },
+     {
+      "t": "Half of all sadness comes from screens.",
+      "g": "d",
+      "e": {
+       "f": "study-as-f",
+       "h": "study-as-h"
+      }
+     },
+     {
+      "t": "The report proves that the apps cause depression.",
+      "g": "d",
+      "e": {
+       "f": "study-as-f",
+       "h": "study-as-h"
+      }
+     },
+     {
+      "t": "One hour a day is enough to damage your mind.",
+      "g": "d",
+      "e": {
+       "f": "study-as-f",
+       "h": "study-as-h"
+      }
+     },
+     {
+      "t": "Whoever does not take a break will get ill from it.",
+      "g": "d",
+      "e": {
+       "f": "study-as-f",
+       "h": "study-as-h"
+      }
+     },
+     {
+      "t": "No good has ever come out of a chat group.",
+      "g": "d",
+      "e": {
+       "f": "study-as-f",
+       "h": "study-as-h"
+      }
+     },
+     {
+      "t": "A screen is worse for you than being bullied.",
+      "g": "d",
+      "e": {
+       "f": "study-as-f",
+       "h": "study-as-h"
+      }
+     },
+     {
+      "t": "If Luis is sad, his phone must be the reason.",
+      "g": "d",
+      "e": {
+       "f": "study-as-f",
+       "h": "study-as-h"
+      }
+     },
+     {
+      "t": "All researchers agree that it should be forbidden.",
+      "g": "d",
+      "e": {
+       "f": "study-as-f",
+       "h": "study-as-h"
+      }
+     },
+     {
+      "t": "Young people who post cannot have real friends.",
+      "g": "d",
+      "e": {
+       "f": "study-as-f",
+       "h": "study-as-h"
+      }
+     },
+     {
+      "t": "It has been shown that nobody is ever harmed there.",
+      "g": "h",
+      "e": {
+       "f": "study-as-f",
+       "d": "study-as-d"
+      }
+     },
+     {
+      "t": "Words on a screen cannot hurt.",
+      "g": "h",
+      "e": {
+       "f": "study-as-f",
+       "d": "study-as-d"
+      }
+     },
+     {
+      "t": "Because the average is small, Nele’s sleepless nights do not count.",
+      "g": "h",
+      "e": {
+       "f": "study-as-f",
+       "d": "study-as-d"
+      }
+     },
+     {
+      "t": "The study says that the more time, the better.",
+      "g": "h",
+      "e": {
+       "f": "study-as-f",
+       "d": "study-as-d"
+      }
+     },
+     {
+      "t": "One review found no gain from a break, so the apps do no harm.",
+      "g": "h",
+      "e": {
+       "f": "study-as-f",
+       "d": "study-as-d"
+      }
+     },
+     {
+      "t": "The report gives social media a clean bill of health.",
+      "g": "h",
+      "e": {
+       "f": "study-as-f",
+       "d": "study-as-d"
+      }
+     },
+     {
+      "t": "Bullying online weighs less, since one can switch it off.",
+      "g": "h",
+      "e": {
+       "f": "study-as-f",
+       "d": "study-as-d"
+      }
+     },
+     {
+      "t": "Whoever feels worse from it is just too sensitive.",
+      "g": "h",
+      "e": {
+       "f": "study-as-f",
+       "d": "study-as-d"
+      }
+     },
+     {
+      "t": "There is nothing left to study.",
+      "g": "h",
+      "e": {
+       "f": "study-as-f",
+       "d": "study-as-d"
+      }
+     },
+     {
+      "t": "With 0.4 percent, parents need not listen to complaints.",
+      "g": "h",
+      "e": {
+       "f": "study-as-f",
+       "d": "study-as-d"
+      }
+     },
+     {
+      "t": "The apps make every lonely person less lonely.",
+      "g": "h",
+      "e": {
+       "f": "study-as-f",
+       "d": "study-as-d"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-week-in-numbers",
+   "can": "week",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "Theo",
+      "d": "minutes 30, 60, 90, 120, 150; mood from 1 to 5: 4, 4, 3, 3, 2; the day with 150 was the day after a quarrel",
+      "o": "more minutes on bad days; but the quarrel came first"
+     },
+     {
+      "w": "Aylin",
+      "d": "minutes 100, 20, 90, 30, 110; mood 4, 2, 4, 2, 5; on the short days she was ill",
+      "o": "more minutes on good days; being ill may explain both"
+     },
+     {
+      "w": "Luis",
+      "d": "minutes 60, 60, 60, 60, 60; mood 2, 4, 3, 5, 2; on days 1 and 5 mean messages came",
+      "o": "the time was always the same; what happened there made the difference"
+     },
+     {
+      "w": "Nele",
+      "d": "minutes 40, 45, 200, 190, 50; mood 4, 4, 3, 2, 4; on days 3 and 4 she slept five hours",
+      "o": "long evenings, short nights; sleep may be the link"
+     }
+    ]
+   },
+   "materials": "squared paper and a pencil",
+   "setup": "an invented week of {w}, five days: {d}",
+   "ask": "draw a dot for each day: minutes to the right, mood upward | what do you see? {o} | write two different stories that could both explain the dots | what would you have to ask, or change for a week, to find out which one is right? | why are five days too few? | last: what would be the first thing to change here, the time or what happens in that time?",
+   "watch": [
+    {
+     "see": "you found a second explanation",
+     "means": "that is how researchers think too",
+     "next": "write what one would see if it were right"
+    },
+    {
+     "see": "you wrote at once: “The phone makes sad”",
+     "means": "it may be so; the sadness may also lead to the phone",
+     "next": "turn the sentence round and see if it still fits the dots"
+    },
+    {
+     "see": "for Luis you wanted to cut the time",
+     "means": "the messages would go on",
+     "next": "write whom Luis can show them to"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust right away | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "an invented table; you need not count or show your own time"
+  },
+  {
+   "id": "answer-for-somebody-online",
+   "can": "answer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "“Since the summer I look at Ava’s pictures every night, and then I cannot stand my own life.” (13)",
+      "f": "pictures are chosen; muting Ava’s page is no insult to her; tell a grown-up now how bad the evenings are, do not wait for weeks; call or text 988, day or night, also if you are not sure that it is bad enough"
+     },
+     {
+      "l": "“They made a group against me. My friend says: Just turn off your phone.” (12)",
+      "f": "it is not your fault, and switching off does not end it; keep the messages, show them to a grown-up you trust, report them, block; if the first grown-up does nothing, tell the next"
+     },
+     {
+      "l": "“He is 19 and so nice. He says our chats are our secret, and he wants a photo.” (12)",
+      "f": "an older person who asks for secrets and pictures does wrong, not you; send nothing more; keep the chat; tell a grown-up now; 1-800-843-5678, day and night, or report.cybertip.org"
+     },
+     {
+      "l": "“I only have friends online. My aunt says that they are not real. Do I have to delete them?” (14)",
+      "f": "such friends can be real support; stay safe: no address, no meeting alone, no pictures you would not show; if one asks for secrets or money, tell a grown-up"
+     },
+     {
+      "l": "“I keep getting videos about hurting yourself. I did not look for them. Now I think about it too.” (13)",
+      "f": "tell a grown-up now, and let them help to report and clear the page; call or text 988, day or night, also if you are not sure that it is bad enough; danger now: 911"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented letter: {l}",
+   "ask": "write five sentences: thank you for writing; it is not your fault; one fact; one step for now; who can help | facts you may use: {f} | cross out “just” and “you should have” | does the step still work if the writer is afraid? | what must only a grown-up do here?",
+   "watch": [
+    {
+     "see": "your answer names a person and a step for now",
+     "means": "then it can be used at once",
+     "next": "write the first sentence the writer could say to that person"
+    },
+    {
+     "see": "you wrote: “Delete the app”",
+     "means": "that can be right, but it also takes away friends and the proof",
+     "next": "first keep the messages and show them, then decide"
+    },
+    {
+     "see": "you wrote that the writer should have known",
+     "means": "then they will not write again",
+     "next": "put in its place: “Whoever did that to you is in the wrong”"
+    },
+    {
+     "see": "somebody wants a private picture from you, has one, or threatens you with one",
+     "means": "you did nothing wrong, also if you have sent one",
+     "next": "send nothing more, no picture and no money; keep the account and the messages | tell a grown-up you trust; 1-800-843-5678, day and night, or report.cybertip.org; takeitdown.ncmec.org helps to take pictures down, free, and you need not give your name | in danger now: 911"
+    },
+    {
+     "see": "one of the letters is like yours, or a person online or near you hurts, presses or threatens you",
+     "means": "that is not an exercise; it has to stop, and a grown-up has to stop it",
+     "next": "it is not your fault | you may tell, also if you promised not to, and also if it happened long ago; a report is right even if somebody asked for silence | 911 if there is danger now | tell a grown-up who is not part of it: a teacher, a school counselor, a doctor, a relative; if the first does not help, tell the next, until somebody does | to find the number of child-protection services or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; you can do that yourself; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "you think of hurting yourself or of not being alive, or you cannot bear it any more",
+     "means": "it is serious, it is not your fault, and you need not carry it alone",
+     "next": "911 or the emergency room now if you have hurt yourself or are in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if somebody is hard to wake, has a seizure or struggles to breathe | go where another person is, away from anything that could hurt you | call or text 988 in the US, day or night: you can do that yourself, alone, also when you are not sure that it is bad enough | then tell a grown-up you trust right away | outside the US: your country's emergency number"
+    }
+   ],
+   "safety": "invented letters; send nothing, write to nobody you do not know"
+  }
+ ],
+ "left_out": {
+  "how the feed chooses, checking a post": "social-media-literacy has them",
+  "pictures of bodies": "healthy-body-image has them"
+ },
+ "sources": [
+  "https://www.nationalacademies.org/news/2023/12/to-minimize-harms-and-maximize-benefits-of-social-media-to-adolescent-health-new-report-recommends-setting-industrywide-standards-new-protections-against-harassment",
+  "https://www.oii.ox.ac.uk/technology-use-explains-at-most-0-4-of-adolescent-wellbeing/",
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:40038410&format=json&resultType=core",
+  "https://www.mdpi.com/2076-328X/15/3/290"
+ ],
+ "lines": {
+  "happen": "an invented person is online. what is happening here?",
+  "happen.v": "somebody gives or gets company, help or fun with others",
+  "happen.m": "one’s own life, looks or numbers are held against a chosen piece of somebody else’s",
+  "happen.t": "sleep, movement, school or people in the room get less because of it",
+  "happen.a": "One person hurts, threatens or presses another. The one it happens to is not to blame. Keep the messages and show them to a grown-up now. If the first does not help, tell the next.",
+  "study": "found: a report of 2023 sees not enough evidence that social media changes young people’s health as a whole; it can harm and help single ones. a study of over 300,000: screen time went with at most 0.4 percent of the differences in well-being; bullying weighed over four times as much. breaks: one review found a small gain, another none. does the sentence fit?",
+  "study.f": "it says as much as was found, and no more",
+  "study.d": "it makes the harm bigger, surer or more general than anything that was found",
+  "study.h": "it wipes away harm that was found or left open",
+  "happen.w1": "The one who presses is in the wrong, not the one who is pressed, also if a picture was sent. Send nothing more and pay nothing. Keep the messages and tell a grown-up now. Call 1-800-843-5678, day and night, or go to report.cybertip.org.",
+  "happen.w2": "A threat is never the fault of the one who gets it. Keep the messages and tell a grown-up now. If the first does not help, tell the next. In danger now, call 911."
+ }
+}

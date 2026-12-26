@@ -1,0 +1,878 @@
+{
+ "topic": "ingredient-substitution-and-flexibility",
+ "learner": "self",
+ "understand": {
+  "frame": "many dishes are a frame with places: a base, something filling, something green, something sharp; a place can be filled in many ways",
+  "tight-loose": "soups, stews, salads and stir-fries are loose; cakes and breads are tight, since each part does a job by weight",
+  "three-changes": "a swap may change nothing, or it may need another amount, another time or another moment",
+  "people-first": "an allergy is no matter of taste: leave it out completely, read the label, ask the person",
+  "reason": "swaps save money and food; they are no second best"
+ },
+ "can": {
+  "how-big-is-the-change": {
+   "claim": "transfer",
+   "does": "tells an easy swap from one that needs more care or does not work"
+  },
+  "the-shelf-is-half-empty": {
+   "claim": "transfer",
+   "does": "finds a swap that fits the dish, the money and the people"
+  },
+  "dish-with-empty-places": {
+   "claim": "transfer",
+   "does": "turns a recipe into a frame and fills it three times"
+  },
+  "it-is-not-the-real-one": {
+   "claim": "explain",
+   "does": "answers someone who thinks a swap is second best or no problem at all"
+  }
+ },
+ "errors": {
+  "swaps-by-name": {
+   "looks": "swaps because the names or the looks are alike",
+   "suggests": "both are called flour, or both are white",
+   "next": "ask: what does it do in this dish?"
+  },
+  "forgets-time-and-water": {
+   "looks": "swaps one for one and forgets how long it takes or how wet it is",
+   "suggests": "the shape is the same",
+   "next": "ask: is it harder, wetter or saltier than the first one?"
+  },
+  "takes-tight-for-loose": {
+   "looks": "treats a cake like a soup",
+   "suggests": "in most dishes a swap is fine",
+   "next": "ask: does something have to rise or set here?"
+  },
+  "nothing-can-change": {
+   "looks": "gives up because one thing is missing",
+   "suggests": "the recipe looks like a law",
+   "next": "ask: what would be lost without it?"
+  },
+  "forgets-the-guest": {
+   "looks": "overlooks an allergy or a rule that a guest keeps",
+   "suggests": "the cook thinks of the pot, not of the person",
+   "next": "read the label and ask before the cooking starts"
+  },
+  "took-it-for-swp-o": {
+   "looks": "thinks nothing has to change",
+   "suggests": "the two foods look or sound alike",
+   "next": "compare how hard, how wet and how salty they are"
+  },
+  "took-it-for-swp-c": {
+   "looks": "expects that time or amount must change",
+   "suggests": "a careful cook expects some change",
+   "next": "ask: is there really a difference in hardness, water or strength?"
+  },
+  "took-it-for-swp-x": {
+   "looks": "thinks that the dish is lost",
+   "suggests": "the recipe names something else",
+   "next": "ask: does anything here have to rise, set or hold together?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-big-is-the-change",
+   "can": "how-big-is-the-change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "swp",
+    "groups": {
+     "o": "nothing: straight in",
+     "c": "the time or the amount",
+     "x": "it turns into another dish"
+    },
+    "items": [
+     {
+      "t": "Kale for collard greens in a long soup",
+      "g": "o",
+      "e": {
+       "c": "took-it-for-swp-c",
+       "x": "took-it-for-swp-x"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Pinto beans from a can for black beans from a can, in tacos",
+      "g": "o",
+      "e": {
+       "c": "took-it-for-swp-c",
+       "x": "took-it-for-swp-x"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Lime for lemon on fish",
+      "g": "o",
+      "e": {
+       "c": "took-it-for-swp-c",
+       "x": "took-it-for-swp-x"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Cashews for almonds on rice, for people who may eat nuts",
+      "g": "o",
+      "e": {
+       "c": "took-it-for-swp-c",
+       "x": "took-it-for-swp-x"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Red onion for yellow onion in a stew",
+      "g": "o",
+      "e": {
+       "c": "took-it-for-swp-c",
+       "x": "took-it-for-swp-x"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Pears for apples in a crumble",
+      "g": "o",
+      "e": {
+       "c": "took-it-for-swp-c",
+       "x": "took-it-for-swp-x"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Spaghetti for linguine with tomato sauce",
+      "g": "o",
+      "e": {
+       "c": "took-it-for-swp-c",
+       "x": "took-it-for-swp-x"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Turnip cubes for rutabaga cubes in a roast",
+      "g": "o",
+      "e": {
+       "c": "took-it-for-swp-c",
+       "x": "took-it-for-swp-x"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Broccoli for cauliflower on a tray",
+      "g": "o",
+      "e": {
+       "c": "took-it-for-swp-c",
+       "x": "took-it-for-swp-x"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Cider vinegar for wine vinegar in a dressing",
+      "g": "o",
+      "e": {
+       "c": "took-it-for-swp-c",
+       "x": "took-it-for-swp-x"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Dry chickpeas for canned ones in a stew",
+      "g": "c",
+      "e": {
+       "o": "took-it-for-swp-o",
+       "x": "took-it-for-swp-x"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Potatoes for zucchini in a pan",
+      "g": "c",
+      "e": {
+       "o": "took-it-for-swp-o",
+       "x": "took-it-for-swp-x"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Frozen spinach for fresh spinach in a pie",
+      "g": "c",
+      "e": {
+       "o": "took-it-for-swp-o",
+       "x": "took-it-for-swp-x"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Dried thyme for fresh thyme in a soup",
+      "g": "c",
+      "e": {
+       "o": "took-it-for-swp-o",
+       "x": "took-it-for-swp-x"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Fine salt for coarse salt, by the spoon",
+      "g": "c",
+      "e": {
+       "o": "took-it-for-swp-o",
+       "x": "took-it-for-swp-x"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Brown rice for white rice in a pot",
+      "g": "c",
+      "e": {
+       "o": "took-it-for-swp-o",
+       "x": "took-it-for-swp-x"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Fresh tomatoes for tomato paste in chili",
+      "g": "c",
+      "e": {
+       "o": "took-it-for-swp-o",
+       "x": "took-it-for-swp-x"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Honey for sugar in a salad dressing",
+      "g": "c",
+      "e": {
+       "o": "took-it-for-swp-o",
+       "x": "took-it-for-swp-x"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Carrots for peppers in a quick stir-fry",
+      "g": "c",
+      "e": {
+       "o": "took-it-for-swp-o",
+       "x": "took-it-for-swp-x"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Soy sauce for salt in a soup, for guests who may eat soy and wheat",
+      "g": "c",
+      "e": {
+       "o": "took-it-for-swp-o",
+       "x": "took-it-for-swp-x"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Water for eggs in a sponge cake",
+      "g": "x",
+      "e": {
+       "o": "took-it-for-swp-o",
+       "c": "took-it-for-swp-c"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Almond flour for wheat flour in a loaf with yeast",
+      "g": "x",
+      "e": {
+       "o": "took-it-for-swp-o",
+       "c": "took-it-for-swp-c"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Oil for butter in puff pastry",
+      "g": "x",
+      "e": {
+       "o": "took-it-for-swp-o",
+       "c": "took-it-for-swp-c"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Milk for cream in whipped cream",
+      "g": "x",
+      "e": {
+       "o": "took-it-for-swp-o",
+       "c": "took-it-for-swp-c"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Yogurt for yeast in pizza dough, all else unchanged",
+      "g": "x",
+      "e": {
+       "o": "took-it-for-swp-o",
+       "c": "took-it-for-swp-c"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Cocoa for flour in a cake, cup for cup",
+      "g": "x",
+      "e": {
+       "o": "took-it-for-swp-o",
+       "c": "took-it-for-swp-c"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Lettuce for cabbage in a stew of two hours",
+      "g": "x",
+      "e": {
+       "o": "took-it-for-swp-o",
+       "c": "took-it-for-swp-c"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Rice flour for wheat flour in hand-pulled noodles",
+      "g": "x",
+      "e": {
+       "o": "took-it-for-swp-o",
+       "c": "took-it-for-swp-c"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Juice for sugar in caramel",
+      "g": "x",
+      "e": {
+       "o": "took-it-for-swp-o",
+       "c": "took-it-for-swp-c"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Sweet potato for lemon in lemonade",
+      "g": "x",
+      "e": {
+       "o": "took-it-for-swp-o",
+       "c": "took-it-for-swp-c"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-shelf-is-half-empty",
+   "can": "the-shelf-is-half-empty",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "shf",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Fried rice asks for peas, carrots and egg. There are cabbage, corn and egg.",
+      "a": "uses cabbage and corn",
+      "no": {
+       "waits for peas and carrots": "nothing-can-change",
+       "uses lettuce, it is green like peas": "swaps-by-name"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Vegetable soup asks for celery. There is none, and it is $2.",
+      "a": "a little of its smell",
+      "no": {
+       "the soup cannot be made": "nothing-can-change",
+       "the soup will not thicken": "takes-tight-for-loose"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Muffins need 1 cup of buttermilk. There are milk and vinegar.",
+      "a": "1 tablespoon of vinegar, milk up to 1 cup",
+      "no": {
+       "1 cup of plain milk, it is white too": "swaps-by-name",
+       "1 cup of water and more flour": "takes-tight-for-loose"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A cake for tomorrow, no eggs at home. A stew for tonight, no carrots.",
+      "a": "the cake",
+      "no": {
+       "the stew": "takes-tight-for-loose",
+       "both must be cancelled": "nothing-can-change"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Chili: ground beef is $6. A bag of dry lentils is $2.",
+      "a": "lentils need water and time",
+      "no": {
+       "the color, all else is the same": "swaps-by-name",
+       "it may not be made without beef": "nothing-can-change"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Pesto asks for pine nuts at $9. The guests may eat all nuts and seeds.",
+      "a": "toasted sunflower seeds",
+      "no": {
+       "pine nuts, there is no other way": "nothing-can-change",
+       "nutmeg, it has nut in its name": "swaps-by-name"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The same pesto. Now one guest is allergic to nuts.",
+      "a": "asks which foods, and reads each label",
+      "no": {
+       "picks the nuts out of that plate": "forgets-the-guest",
+       "uses fewer nuts for everybody": "forgets-the-guest"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A sauce for noodles has cream in it. A guest is allergic to milk.",
+      "a": "coconut cream, label read first",
+      "no": {
+       "butter, there is less milk in it": "forgets-the-guest",
+       "the same cream, cooked for longer": "forgets-the-guest"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A guest eats no pork. The beans are cooked with bacon.",
+      "a": "smoked paprika in place of bacon",
+      "no": {
+       "the bacon is lifted out at the end": "forgets-the-guest",
+       "no beans for the guest": "nothing-can-change"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A friend is ten months old and may taste. The recipe has honey in it.",
+      "a": "no honey at all for the baby",
+      "no": {
+       "a little less honey for all": "forgets-the-guest",
+       "honey, if it is baked in": "forgets-time-and-water"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Greens for a stir-fry: spinach in place of cabbage.",
+      "a": "it goes in at the very end",
+      "no": {
+       "nothing, both are green leaves": "forgets-time-and-water",
+       "it cannot be used in a pan": "nothing-can-change"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A tray asks for cauliflower. There are carrots, whole.",
+      "a": "cut them small, all alike",
+      "no": {
+       "leave them whole, same time": "forgets-time-and-water",
+       "only use the pale ones": "swaps-by-name"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Soup asks for cream. There are potatoes.",
+      "a": "cooked soft and mashed in",
+      "no": {
+       "cut in cubes, they are pale too": "swaps-by-name",
+       "not at all": "nothing-can-change"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Tacos ask for sour cream. There is plain yogurt.",
+      "a": "a little thinner and sourer",
+      "no": {
+       "nothing at all, both are white": "swaps-by-name",
+       "the tacos are ruined": "nothing-can-change"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A recipe says “1 bunch of parsley”. There is cilantro.",
+      "a": "who dislikes it",
+      "no": {
+       "is it the same green?": "swaps-by-name",
+       "where can I buy parsley?": "nothing-can-change"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The bread asks for bread flour. There is all-purpose flour.",
+      "a": "a slightly softer loaf",
+      "no": {
+       "no bread at all": "nothing-can-change",
+       "no change of any kind": "takes-tight-for-loose"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The bread asks for flour. There is cornstarch.",
+      "a": "no loaf: nothing holds the gas",
+      "no": {
+       "the same loaf, both are white powder": "swaps-by-name",
+       "the same loaf, a longer bake": "forgets-time-and-water"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A soup is planned for tonight. Dry beans are in the cupboard, canned beans are not.",
+      "a": "they need soaking and hours",
+      "no": {
+       "they are another kind of food": "swaps-by-name",
+       "a soup without cans is not possible": "nothing-can-change"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Dry kidney beans go into the slow cooker in place of canned ones.",
+      "a": "soaked, then boiled hard, 30 minutes",
+      "no": {
+       "no step at all, since it cooks all day": "forgets-time-and-water",
+       "only a quick rinse, like those from the can": "swaps-by-name"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Recipe: 3 tablespoons of fresh dill. There is only dried.",
+      "a": "1 tablespoon",
+      "no": {
+       "3 tablespoons": "forgets-time-and-water",
+       "9 tablespoons": "takes-tight-for-loose"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two swaps in one pot: less salt and other beans. It tastes dull.",
+      "a": "nobody can tell yet",
+      "no": {
+       "the beans, they looked different": "swaps-by-name",
+       "a swap never works": "nothing-can-change"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“I had no walnuts, so I left them out of the banana bread.”",
+      "a": "it rises as before, with less crunch",
+      "no": {
+       "it falls flat": "takes-tight-for-loose",
+       "it may not be called banana bread": "nothing-can-change"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“I had no baking powder, so I left it out of the banana bread.”",
+      "a": "it stays flat, heavy and damp",
+      "no": {
+       "it only takes longer": "forgets-time-and-water",
+       "nothing, it was a spoonful": "swaps-by-name"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Carrots $1, peppers $4. The stir-fry wants color and crunch.",
+      "a": "carrots, cut into thin strips",
+      "no": {
+       "peppers, the recipe says so": "nothing-can-change",
+       "carrots, in thick chunks, same time": "forgets-time-and-water"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A box of vegetables arrives: beets, chard, a squash. The plan was pasta with zucchini.",
+      "a": "roast squash and chard with the pasta",
+      "no": {
+       "give it away, it does not fit": "nothing-can-change",
+       "raw beet in place of zucchini, two minutes": "forgets-time-and-water"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Canned fish in place of fresh fish in fish cakes.",
+      "a": "salt and water in the can",
+      "no": {
+       "the time, it cooks for longer": "forgets-time-and-water",
+       "only the color": "swaps-by-name"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Oat drink in place of milk in pancakes. The guest has celiac disease.",
+      "a": "whether the oats are gluten-free",
+      "no": {
+       "nothing, oats are not wheat": "forgets-the-guest",
+       "nothing, the pan is hot": "forgets-the-guest"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A cook has 1 egg left. Pancakes need 2.",
+      "a": "half of the recipe",
+      "no": {
+       "all of it, with one egg less": "takes-tight-for-loose",
+       "another dinner, without eggs": "nothing-can-change"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Grandma’s dumplings ask for lard. Tariq’s family does not eat pork.",
+      "a": "uses vegetable fat and says so",
+      "no": {
+       "uses lard and says nothing": "forgets-the-guest",
+       "drops the dumplings": "nothing-can-change"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A soup got a new vegetable, and all liked it.",
+      "a": "what, how much and when it went in",
+      "no": {
+       "nothing, it was no real recipe": "nothing-can-change",
+       "only the name of the soup": "swaps-by-name"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dish-with-empty-places",
+   "can": "dish-with-empty-places",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dish": "fried rice: rice, egg, peas, carrots, soy sauce, spring onion",
+      "shelf": "cooked barley from yesterday, cabbage, corn, an egg, vinegar, an onion",
+      "key": "filling, protein, two small vegetables, something salty, something sharp; cabbage in earlier than corn"
+     },
+     {
+      "dish": "noodle soup: broth, noodles, chicken, bok choy, lime",
+      "shelf": "rice noodles, tofu, spinach, lemon, broth cubes",
+      "key": "liquid, filling, protein, green, sour; spinach in the last minute; cubes are salty, so salt last"
+     },
+     {
+      "dish": "bean tacos: tortillas, black beans, cheese, lettuce, salsa",
+      "shelf": "flat bread, lentils, yogurt, raw cabbage, canned tomato",
+      "key": "wrap, soft and savory, creamy, crisp, sharp; lentils are cooked first"
+     },
+     {
+      "dish": "potato salad: potatoes, egg, pickles, mayonnaise, herbs",
+      "shelf": "white beans in a can, cucumber, vinegar, oil, dried dill",
+      "key": "filling, something rich, something sour, a smell; no egg needed; a third as much dried dill"
+     },
+     {
+      "dish": "baked oatmeal: oats, milk, egg, banana, cinnamon",
+      "shelf": "oats, water, peanut butter, apples, no egg",
+      "key": "this one is half tight: egg holds it; without it, spoon it warm from the bowl; peanut butter only if nobody is allergic"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the dish: {dish} | the shelf: {shelf}",
+   "ask": "write the dish as places, not as foods: “something filling”, “something green” | fill the places from the shelf | write beside each new food: straight in, later, earlier, less, or cooked first | fill the frame a second time for a person who may not eat one of the things | fill it a third time with foods from your own neighborhood | compare: {key} | give the frame, without foods, to somebody: what do they cook?",
+   "watch": [
+    {
+     "see": "your places have names of foods",
+     "means": "then only that food fits",
+     "next": "write what it does: crisp, sour, filling"
+    },
+    {
+     "see": "one place stays empty",
+     "means": "some places may",
+     "next": "ask what the dish would lose"
+    },
+    {
+     "see": "you put a cake on this list",
+     "means": "cakes are tight",
+     "next": "write which two parts may change and which may not"
+    },
+    {
+     "see": "the guest’s food shares a spoon with the rest",
+     "means": "for an allergy that is too much",
+     "next": "clean pan, clean spoon, guest’s plate first"
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  },
+  {
+   "id": "it-is-not-the-real-one",
+   "can": "it-is-not-the-real-one",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "say": "“Without coconut milk it is not a real curry.”",
+      "key": "curries of many regions use none: yogurt, tomato or broth; it is another curry"
+     },
+     {
+      "say": "“Flour is flour. I took rice flour for the bread.”",
+      "key": "in a sauce fine, in a loaf not: nothing holds the gas"
+     },
+     {
+      "say": "“A tiny bit of peanut will not hurt your friend.”",
+      "key": "it can: a trace may be enough for a severe reaction; so none at all"
+     },
+     {
+      "say": "“Poor people’s food is full of swaps.”",
+      "key": "so is every kitchen; many famous dishes began with what was there"
+     },
+     {
+      "say": "“The recipe says 20 minutes, so my potatoes get 20 minutes, like the zucchini did.”",
+      "key": "potatoes are harder; cut them small, start earlier, test with a fork"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "somebody says: {say}",
+   "ask": "write what is right in it | write what it overlooks | give one example from a kitchen, with the job of the food | write an answer in three sentences that the person would like to read | compare: {key} | switch sides: what would they answer?",
+   "watch": [
+    {
+     "see": "your answer only says no",
+     "means": "then nobody learns how it works",
+     "next": "add one swap that would work"
+    },
+    {
+     "see": "you agree with the person now",
+     "means": "they may have a point",
+     "next": "write down for which dish it is true"
+    },
+    {
+     "see": "it is about an allergy",
+     "means": "taste does not matter then",
+     "next": "say it briefly and firmly"
+    }
+   ],
+   "safety": "paper only: no stove, no blade, no raw food"
+  }
+ ],
+ "left_out": {
+  "what each part does in a recipe": "recipe-adaptation-and-substitutions",
+  "cooking with what is left": "creative-leftover-cooking",
+  "amounts for more people": "cooking-conversions-scaling"
+ },
+ "sources": [
+  "https://extension.illinois.edu/food/recipe-substitutions (opened for the sister topic)",
+  "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies (opened for the sister topic)",
+  "https://www.cdc.gov/botulism/prevention/index.html (through practice/SAFETY-FACTS.md: no honey under one year)",
+  "which vegetables behave alike in a pan: from memory, please check",
+  "sums: worked out by script"
+ ],
+ "lines": {
+  "swp.o": "they behave alike here",
+  "swp.c": "it works with one change",
+  "swp.x": "the job is not done any more",
+  "swp.r1": "both are tough leaves that soften slowly",
+  "swp.r2": "same size, same softness",
+  "swp.r3": "both are sour and fresh",
+  "swp.r4": "both are there for the crunch",
+  "swp.r5": "they cook alike",
+  "swp.r6": "both are firm fruit, cut in slices",
+  "swp.r7": "nearly the same shape, about the same time",
+  "swp.r8": "two firm roots of one size",
+  "swp.r9": "they brown at about the same pace",
+  "swp.r10": "both about as sour",
+  "swp.r11": "they need soaking and more than an hour first",
+  "swp.r12": "potatoes take far longer to get soft",
+  "swp.r13": "it holds much water and is pressed out first",
+  "swp.r14": "about a third as much",
+  "swp.r15": "a spoon of fine salt holds more",
+  "swp.r16": "more water, about twice the time",
+  "swp.r17": "far wetter, so it cooks down longer",
+  "swp.r18": "it is sweeter, so less will do",
+  "swp.r19": "cut thinner or put in earlier",
+  "swp.r20": "add it bit by bit, since it is salty and dark",
+  "swp.r21": "nothing is left to hold the air",
+  "swp.r22": "no gluten, so it cannot hold the gas",
+  "swp.r23": "the layers need a fat that is firm when cold",
+  "swp.r24": "too little fat to hold the bubbles",
+  "swp.r25": "nothing makes the gas",
+  "swp.r26": "bitter, and little to hold it up",
+  "swp.r27": "it falls apart into threads",
+  "swp.r28": "the dough tears when it is pulled",
+  "swp.r29": "there is not enough sugar to melt and brown",
+  "swp.r30": "nothing sour is left",
+  "swp": "A cook makes this swap. What else has to change?",
+  "shf.i1": "What does the cook do?",
+  "shf.i1.why": "the place in the dish is “small vegetables”",
+  "shf.i2": "What is lost without it?",
+  "shf.i2.why": "celery is one of several smells here; onion and carrot carry on",
+  "shf.i3": "Which swap does the same job?",
+  "shf.i3.why": "buttermilk is sour, and the baking soda needs something sour",
+  "shf.i4": "Which one needs more care?",
+  "shf.i4.why": "in a cake eggs hold and lift; a stew is loose",
+  "shf.i5": "What changes besides the price?",
+  "shf.i5.why": "they drink the liquid; add more and taste",
+  "shf.i6": "What does the same job for less?",
+  "shf.i6.why": "the job is a soft, nutty body",
+  "shf.i7": "What does the cook do?",
+  "shf.i7.why": "traces stay behind; the guest knows what is safe",
+  "shf.i8": "What fits?",
+  "shf.i8.why": "heat does not take the milk protein away; and ask about coconut",
+  "shf.i9": "What is a good plan?",
+  "shf.i9.why": "the job is smoke; and the fat of the bacon stays in the pot if it is only lifted out",
+  "shf.i10": "What is right?",
+  "shf.i10.why": "no honey before the first birthday, also not cooked in",
+  "shf.i11": "What changes?",
+  "shf.i11.why": "spinach falls together in a minute",
+  "shf.i12": "How will they be done in time?",
+  "shf.i12.why": "thick, hard pieces need longer; small ones do not",
+  "shf.i13": "How can they help?",
+  "shf.i13.why": "the job is a thick, smooth body",
+  "shf.i14": "What is different?",
+  "shf.i14.why": "same place, same job, slightly another taste",
+  "shf.i15": "What does the cook ask first?",
+  "shf.i15.why": "both are fresh leaves; for some people cilantro tastes like soap",
+  "shf.i16": "What will happen?",
+  "shf.i16.why": "it has a little less protein, so the net is weaker",
+  "shf.i17": "What will happen?",
+  "shf.i17.why": "starch alone makes no net",
+  "shf.i18": "What is the trouble?",
+  "shf.i18.why": "ready by tomorrow; tonight red lentils would do, 20 minutes",
+  "shf.i19": "What has to happen first?",
+  "shf.i19.why": "raw kidney beans hold a poison that low heat leaves in; a grown-up boils them in fresh water",
+  "shf.i20": "How much?",
+  "shf.i20.why": "about a third, since the water is gone",
+  "shf.i21": "What was the cause?",
+  "shf.i21.why": "change one thing, taste, then the next",
+  "shf.i22": "What happens?",
+  "shf.i22.why": "nuts hold nothing up",
+  "shf.i23": "What happens?",
+  "shf.i23.why": "a small amount can have a large job",
+  "shf.i24": "What does a tight budget say?",
+  "shf.i24.why": "the place asks for color and crunch",
+  "shf.i25": "What is a loose way to use it?",
+  "shf.i25.why": "the frame stays: pasta, a vegetable, something sharp",
+  "shf.i26": "What does the cook check?",
+  "shf.i26.why": "drain it, taste, and salt later; it is cooked already",
+  "shf.i27": "What is still open?",
+  "shf.i27.why": "many oats meet wheat on the way; the label must say it",
+  "shf.i28": "What is worth a try?",
+  "shf.i28.why": "half of all things keeps the balance",
+  "shf.i29": "What does he do?",
+  "shf.i29.why": "a firm fat does the job; people have a right to know what they eat",
+  "shf.i30": "What does the cook write down?",
+  "shf.i30.why": "then the swap can be used again"
+ }
+}

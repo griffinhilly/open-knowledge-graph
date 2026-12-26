@@ -42,7 +42,7 @@ Rules about streets, fire, water, medicine and the internet stay. If somebody sa
 - You may think a rule must be fair, for it is a rule. (Until 1960 the city of Greenville, South Carolina, kept its main library for white people only.)
 - You may think one just breaks a rule one does not like. (Ask what it is for, propose a better one and find others.)
 - You may think without rules all are free. (Then the strongest often decides.)
-- You may think I must keep a secret if a grown-up calls it a rule. (No. Tell a grown-up you trust, today. You have done nothing wrong. If the first one does not help, tell another.)
+- You may think I must keep a secret if a grown-up calls it a rule. (No. Tell a grown-up you trust right away. You have done nothing wrong. If the first one does not help, tell another.)
 
 ## Questions
 
